@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.CommonLiveFrozen
+import NumberTheory.DirichletL.Moments.CommonLiveFrozen
 
 namespace OAI
 

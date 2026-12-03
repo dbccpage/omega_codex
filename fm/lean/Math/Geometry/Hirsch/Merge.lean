@@ -1,4 +1,4 @@
-import geometry.hirsch.Cluster
+import Geometry.Hirsch.Cluster
 
 noncomputable section
 

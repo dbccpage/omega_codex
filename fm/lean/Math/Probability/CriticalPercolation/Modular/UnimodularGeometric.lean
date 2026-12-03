@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.modular.OrbitalMassTransport
-import probability.critical_percolation.modular.UnimodularUnique
+import Probability.CriticalPercolation.Modular.OrbitalMassTransport
+import Probability.CriticalPercolation.Modular.UnimodularUnique
 
 namespace OAI
 

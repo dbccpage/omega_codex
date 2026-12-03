@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.Model
-import algebraic_geometry.seshadri.bertini.Derivations
-import algebraic_geometry.seshadri.configurations.SmoothRationalPoints
+import AlgebraicGeometry.Seshadri.Model
+import AlgebraicGeometry.Seshadri.Bertini.Derivations
+import AlgebraicGeometry.Seshadri.Configurations.SmoothRationalPoints
 
 namespace OAI
 

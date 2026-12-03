@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.ConductorBounds
-import number_theory.dirichlet_l.CharacterTransport
+import NumberTheory.DirichletL.ConductorBounds
+import NumberTheory.DirichletL.CharacterTransport
 
 namespace OAI
 

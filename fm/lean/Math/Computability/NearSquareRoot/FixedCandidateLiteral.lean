@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateEffectiveRelease
-import computability.near_square_root.ScheduleGeneratorSyntaxMultipliers
+import Computability.NearSquareRoot.FixedCandidateEffectiveRelease
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxMultipliers
 
 /-! # Literal public ROM files and the fixed machine running each candidate -/
 

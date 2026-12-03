@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CentralVectorSupport
+import Analysis.KadisonKastler.CentralVectorSupport
 
 namespace OAI
 

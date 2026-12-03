@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.GroupOperationDescent
-import arithmetic_geometry.models.spreading_out.GenericFaithfulness
+import ArithmeticGeometry.Models.SpreadingOut.GroupOperationDescent
+import ArithmeticGeometry.Models.SpreadingOut.GenericFaithfulness
 
 /-! # Group -/
 

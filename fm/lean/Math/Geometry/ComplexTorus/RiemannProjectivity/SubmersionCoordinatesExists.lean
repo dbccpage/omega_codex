@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
-import geometry.complex_torus.riemann_projectivity.FiniteBranchesAt
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteBranchesAt
 import Mathlib.Analysis.Calculus.Implicit
 
 /-! # Submersion Coordinates Exists -/

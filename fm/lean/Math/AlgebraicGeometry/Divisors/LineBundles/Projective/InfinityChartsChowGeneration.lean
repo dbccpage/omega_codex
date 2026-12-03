@@ -1,10 +1,10 @@
-import algebraic_geometry.divisors.line_bundles.projective.GenerationOnClosed
-import algebraic_geometry.divisors.line_bundles.free.ProjectiveChartGeneration
-import algebraic_geometry.divisors.line_bundles.projective_chow.GenerationLocalization
-import algebraic_geometry.divisors.line_bundles.projective.GenerationIso
-import algebraic_geometry.divisors.line_bundles.free.ProjectiveInfinityChart
-import algebraic_geometry.divisors.line_bundles.open.RelativeBaseChangeChart
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowExtension
+import AlgebraicGeometry.Divisors.LineBundles.Projective.GenerationOnClosed
+import AlgebraicGeometry.Divisors.LineBundles.Free.ProjectiveChartGeneration
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.GenerationLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Projective.GenerationIso
+import AlgebraicGeometry.Divisors.LineBundles.Free.ProjectiveInfinityChart
+import AlgebraicGeometry.Divisors.LineBundles.Open.RelativeBaseChangeChart
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowExtension
 
 /-! # Infinity Charts Chow Generation -/
 

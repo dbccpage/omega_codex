@@ -3,7 +3,7 @@ import Mathlib.LinearAlgebra.Dimension.RankNullity
 import Mathlib.LinearAlgebra.Dimension.DivisionRing
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.LinearAlgebra.Prod
-import algebraic_geometry.cycle_class.geometric.ComplexOrientation
+import AlgebraicGeometry.CycleClass.Geometric.ComplexOrientation
 
 /-! # Complex Normal Eq -/
 

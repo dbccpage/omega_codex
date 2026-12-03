@@ -1,4 +1,4 @@
-import analysis.strict_means.CriticalCovariance
+import Analysis.StrictMeans.CriticalCovariance
 
 namespace OAI
 

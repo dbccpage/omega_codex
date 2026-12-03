@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.SectionMultiplicity
-import algebraic_geometry.intersection_theory.projection_formula.integral.FiberCycles
-import algebraic_geometry.intersection_theory.projection_formula.closed.EmbeddingCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.SectionMultiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.FiberCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.EmbeddingCycle
 
 /-! # Section Pair -/
 

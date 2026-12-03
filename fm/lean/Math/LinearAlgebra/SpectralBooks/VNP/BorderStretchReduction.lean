@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.vnp.WeightedClosing
-import linear_algebra.spectral_books.SignedQueries
-import linear_algebra.spectral_books.ProfileShortening
+import LinearAlgebra.SpectralBooks.VNP.WeightedClosing
+import LinearAlgebra.SpectralBooks.SignedQueries
+import LinearAlgebra.SpectralBooks.ProfileShortening
 
 /-! # Reduction of the border stretch bound to effective pins and the programmed contraction
 

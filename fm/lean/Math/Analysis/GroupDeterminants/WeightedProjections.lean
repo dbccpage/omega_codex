@@ -1,4 +1,4 @@
-import analysis.group_determinants.ClosedTrace
+import Analysis.GroupDeterminants.ClosedTrace
 
 namespace OAI
 

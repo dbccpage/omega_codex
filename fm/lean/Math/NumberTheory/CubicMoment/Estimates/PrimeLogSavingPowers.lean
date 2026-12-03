@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LogarithmicPrimeInput
+import NumberTheory.CubicMoment.Estimates.LogarithmicPrimeInput
 
 namespace OAI
 

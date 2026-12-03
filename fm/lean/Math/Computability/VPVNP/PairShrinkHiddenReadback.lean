@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkHiddenParser
-import computability.vpvnp.PairShrinkHiddenStep
-import computability.vpvnp.PairNodeChildPackets
+import Computability.VPVNP.PairShrinkHiddenParser
+import Computability.VPVNP.PairShrinkHiddenStep
+import Computability.VPVNP.PairNodeChildPackets
 
 /-!
 # Reading both map columns after the complete hidden-field scan

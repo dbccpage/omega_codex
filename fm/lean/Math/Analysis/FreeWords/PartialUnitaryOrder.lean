@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.PartialUnitaryAlgebra
+import Analysis.FreeWords.PartialUnitaryAlgebra
 
 namespace OAI
 

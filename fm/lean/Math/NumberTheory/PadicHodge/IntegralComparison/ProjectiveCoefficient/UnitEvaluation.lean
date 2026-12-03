@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.HomGlobal
-import number_theory.padic_hodge.integral_comparison.projective_refinement.AffineMap
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.UnitNormalization
-import number_theory.padic_hodge.integral_comparison.projective_refinement.PointEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.HomGlobal
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.AffineMap
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.UnitNormalization
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.PointEvaluation
 
 /-! # Unit Evaluation -/
 

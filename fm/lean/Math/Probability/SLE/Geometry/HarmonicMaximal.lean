@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarHarmonicSampling
+import Probability.SLE.Stochastic.PlanarHarmonicSampling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedDirichletCube
-import number_theory.cubic_moment.theta.CubicThetaRamifiedMissingClass
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedDirichletCube
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedMissingClass
 
 namespace OAI
 

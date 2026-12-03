@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.InactiveQuadrantAction
-import group_theory.simple_amenable.polygon_geometry.InactiveQuadrantAnchors
-import group_theory.simple_amenable.polygon_geometry.ConcurrentInwardModel
-import group_theory.simple_amenable.polygon_geometry.InwardMargins
+import GroupTheory.SimpleAmenable.PolygonGeometry.InactiveQuadrantAction
+import GroupTheory.SimpleAmenable.PolygonGeometry.InactiveQuadrantAnchors
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentInwardModel
+import GroupTheory.SimpleAmenable.PolygonGeometry.InwardMargins
 
 namespace OAI
 

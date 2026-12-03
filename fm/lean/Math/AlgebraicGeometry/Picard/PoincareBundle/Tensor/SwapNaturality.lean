@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.CongrMapComparison
-import algebraic_geometry.picard.poincare_bundle.line.TensorSelfSymmetry
-import algebraic_geometry.picard.poincare_bundle.tensor.UnitPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CongrMapComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Line.TensorSelfSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.UnitPullback
 
 /-! # Swap Naturality -/
 

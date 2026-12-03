@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.FluxBounds
+import Analysis.BernoulliCone.FluxBounds
 
 namespace OAI
 

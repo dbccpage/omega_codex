@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ExceptionalRecoveryMap
-import number_theory.pi_exponent.local_algebra.IdealPullbackOpenSquare
+import NumberTheory.PiExponent.Ampleness.ExceptionalRecoveryMap
+import NumberTheory.PiExponent.LocalAlgebra.IdealPullbackOpenSquare
 
 namespace OAI
 

@@ -3,10 +3,10 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.Manifold
-import algebraic_topology.local_homology.ChartFundamentalClassGenerator
-import algebraic_topology.local_homology.EuclideanVanishing
-import algebraic_topology.singular.SheafChainStalk
+import AlgebraicGeometry.ComplexPoint.Manifold
+import AlgebraicTopology.LocalHomology.ChartFundamentalClassGenerator
+import AlgebraicTopology.LocalHomology.EuclideanVanishing
+import AlgebraicTopology.Singular.SheafChainStalk
 
 /-! # Local Homology Vanishing -/
 

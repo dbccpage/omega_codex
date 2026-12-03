@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PairedFrequencyTreeSumData
+import NumberTheory.Ostmann.Arithmetic.PairedFrequencyTreeSumData
 
 namespace OAI
 

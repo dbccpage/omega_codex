@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import three_flat.ram.TraceBucketAtom
+import ThreeFlat.RAM.TraceBucketAtom
 
 namespace OAI
 /-! # Fixed instruction-text bound of the four-word initial bucket emitter -/

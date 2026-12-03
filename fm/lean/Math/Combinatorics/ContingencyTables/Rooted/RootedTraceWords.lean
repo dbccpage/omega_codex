@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedArithmeticStep
-import combinatorics.contingency_tables.counting.CompanionTraceWords
+import Combinatorics.ContingencyTables.Rooted.RootedArithmeticStep
+import Combinatorics.ContingencyTables.Counting.CompanionTraceWords
 
 namespace OAI
 

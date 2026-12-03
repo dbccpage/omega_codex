@@ -1,5 +1,5 @@
-import hierarchy.DescentPriorOperandResolve
-import hierarchy.DescentOperandResolverWords
+import Hierarchy.DescentPriorOperandResolve
+import Hierarchy.DescentOperandResolverWords
 
 namespace OAI
 /-! # Scalar observation of the unchanged native projection, ticket and resolution phases -/

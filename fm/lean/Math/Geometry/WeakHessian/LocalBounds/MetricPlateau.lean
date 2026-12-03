@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.measure.LocalizedTestCutoff
+import Geometry.WeakHessian.Measure.LocalizedTestCutoff
 
 namespace OAI
 

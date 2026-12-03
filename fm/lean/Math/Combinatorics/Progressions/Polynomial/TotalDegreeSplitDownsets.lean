@@ -1,6 +1,6 @@
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Order.UpperLower.Basic
-import combinatorics.progressions.estimates.PolarizedCoefficientPermutation
+import Combinatorics.Progressions.Estimates.PolarizedCoefficientPermutation
 
 namespace OAI
 

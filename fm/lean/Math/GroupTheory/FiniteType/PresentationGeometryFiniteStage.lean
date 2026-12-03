@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.CWWhitehead
-import group_theory.finite_type.CoreDeckLeftQuotientCovering
+import GroupTheory.FiniteType.CWWhitehead
+import GroupTheory.FiniteType.CoreDeckLeftQuotientCovering
 
 namespace OAI
 

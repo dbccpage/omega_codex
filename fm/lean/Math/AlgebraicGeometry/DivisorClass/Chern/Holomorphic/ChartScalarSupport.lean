@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiSchwartzTests
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiSchwartzTests
 
 /-! # Chart Scalar Support -/
 

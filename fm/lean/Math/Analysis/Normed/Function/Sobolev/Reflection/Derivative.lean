@@ -1,4 +1,4 @@
-import analysis.normed.function.sobolev.reflection.Test
+import Analysis.Normed.Function.Sobolev.Reflection.Test
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

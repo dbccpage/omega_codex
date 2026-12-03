@@ -1,4 +1,4 @@
-import geometry.projection_bodies.SphericalGap
+import Geometry.ProjectionBodies.SphericalGap
 
 namespace OAI
 

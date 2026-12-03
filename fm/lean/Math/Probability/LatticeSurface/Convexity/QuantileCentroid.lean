@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.convexity.FacetQuantile
-import probability.lattice_surface.convexity.InteriorQuantile
+import Probability.LatticeSurface.Convexity.FacetQuantile
+import Probability.LatticeSurface.Convexity.InteriorQuantile
 
 namespace OAI
 

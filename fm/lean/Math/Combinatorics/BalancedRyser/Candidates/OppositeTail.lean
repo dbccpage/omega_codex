@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.OppositeAssembly
-import combinatorics.balanced_ryser.probability.ProbabilityPerturbation
+import Combinatorics.BalancedRyser.Candidates.OppositeAssembly
+import Combinatorics.BalancedRyser.Probability.ProbabilityPerturbation
 
 namespace OAI
 

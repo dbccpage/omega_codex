@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSieveTranspose
-import number_theory.ostmann.preliminaries.FiniteMatrixDuality
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveTranspose
+import NumberTheory.Ostmann.Preliminaries.FiniteMatrixDuality
 
 namespace OAI
 

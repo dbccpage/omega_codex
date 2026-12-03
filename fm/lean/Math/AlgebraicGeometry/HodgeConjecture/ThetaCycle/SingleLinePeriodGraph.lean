@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicIndexedGraphs
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourcePeriodAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicIndexedGraphs
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourcePeriodAction
 
 /-! # Single Line Period Graph -/
 

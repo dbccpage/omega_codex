@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SignWireOuterJob
-import optimization.linear_programming.compression.SignWireResidentHigh
+import Optimization.LinearProgramming.Compression.SignWireOuterJob
+import Optimization.LinearProgramming.Compression.SignWireResidentHigh
 
 /-! Re-enter the nested numeric comparison after arbitrary changes to the low
 registers of the outer bit controller. Only the high physical even bank is

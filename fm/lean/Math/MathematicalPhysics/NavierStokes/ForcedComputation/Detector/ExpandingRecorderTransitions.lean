@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingRecorderAlphabet
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteStackArithmetic
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingRecorderAlphabet
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteStackArithmetic
 
 namespace OAI
 

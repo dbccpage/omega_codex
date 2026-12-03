@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AntisymmetricPartitionApproximation
-import combinatorics.progressions.estimates.DiagramNativeExternalNetMonotone
-import combinatorics.progressions.linear.RefiltrationLayerBasis
+import Combinatorics.Progressions.Estimates.AntisymmetricPartitionApproximation
+import Combinatorics.Progressions.Estimates.DiagramNativeExternalNetMonotone
+import Combinatorics.Progressions.Linear.RefiltrationLayerBasis
 
 namespace OAI
 

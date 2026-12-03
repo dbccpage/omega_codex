@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ExteriorSquarePairing
+import GroupTheory.PolycyclicRecognition.Algebra.ExteriorSquarePairing
 
 namespace OAI
 

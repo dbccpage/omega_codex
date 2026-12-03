@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ParticleEvents
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ParticleEvents
 
 namespace OAI
 

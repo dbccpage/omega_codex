@@ -1,4 +1,4 @@
-import analysis.nuclearity.BoundedStarCompletion
+import Analysis.Nuclearity.BoundedStarCompletion
 
 namespace OAI
 

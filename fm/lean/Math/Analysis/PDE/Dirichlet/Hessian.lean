@@ -1,5 +1,5 @@
-import analysis.calculus.quaternion.Algebra
-import analysis.pde.dirichlet.Maximum
+import Analysis.Calculus.Quaternion.Algebra
+import Analysis.PDE.Dirichlet.Maximum
 import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 noncomputable section

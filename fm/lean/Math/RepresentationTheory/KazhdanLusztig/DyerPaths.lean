@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.CharacterReciprocity
+import RepresentationTheory.KazhdanLusztig.CharacterReciprocity
 
 namespace OAI
 

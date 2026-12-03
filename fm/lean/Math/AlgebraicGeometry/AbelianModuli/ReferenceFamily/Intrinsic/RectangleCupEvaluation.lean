@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.RectangleCupShuffle
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RectangleDetector
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RectangleCupShuffle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RectangleDetector
 
 /-! # Rectangle Cup Evaluation -/
 

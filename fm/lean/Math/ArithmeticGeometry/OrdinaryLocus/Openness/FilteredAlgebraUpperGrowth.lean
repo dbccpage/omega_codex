@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FilteredModuleFg
-import arithmetic_geometry.ordinary_locus.openness.NoetherNormalizationDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.FilteredModuleFg
+import ArithmeticGeometry.OrdinaryLocus.Openness.NoetherNormalizationDimension
 import Mathlib.RingTheory.Finiteness.Subalgebra
 
 /-! # Filtered Algebra Upper Growth -/

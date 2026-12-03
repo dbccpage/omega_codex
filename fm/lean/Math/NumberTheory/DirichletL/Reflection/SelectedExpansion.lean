@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.SourceSelection
-import number_theory.dirichlet_l.reflection.MarkedLevel
+import NumberTheory.DirichletL.Reflection.SourceSelection
+import NumberTheory.DirichletL.Reflection.MarkedLevel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedSchedule
-import computability.border_vnp.CellSparseExteriorBudget
+import Computability.BorderVNP.DiagonalSelectedSchedule
+import Computability.BorderVNP.CellSparseExteriorBudget
 
 /-! # Common stretched schedule for the physical sparse packet and signed cell -/
 

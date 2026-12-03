@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.PhaseStock
+import Geometry.Immersion.ClosedSurface.PhaseStock
 
 namespace OAI
 

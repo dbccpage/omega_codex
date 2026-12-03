@@ -1,5 +1,5 @@
-import probability.sle.loewner.UnivalentInverseAnalytic
-import probability.sle.AngularLaws
+import Probability.SLE.Loewner.UnivalentInverseAnalytic
+import Probability.SLE.AngularLaws
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameAmbient
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameClosed
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameBaseIdeal
-import number_theory.padic_hodge.geometric_comparison.crystalline.OpenFactor
-import number_theory.padic_hodge.geometric_comparison.crystalline.ClosedRange
-import number_theory.padic_hodge.geometric_comparison.crystalline.AmbientFormula
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameAmbient
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameClosed
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameBaseIdeal
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.OpenFactor
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.ClosedRange
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.AmbientFormula
 
 /-! # Open Factor -/
 

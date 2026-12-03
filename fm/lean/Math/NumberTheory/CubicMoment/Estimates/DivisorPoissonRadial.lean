@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorFrequency
-import number_theory.cubic_moment.estimates.FinitePoissonRadial
+import NumberTheory.CubicMoment.Estimates.DivisorFrequency
+import NumberTheory.CubicMoment.Estimates.FinitePoissonRadial
 
 namespace OAI
 

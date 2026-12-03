@@ -1,4 +1,4 @@
-import computability.wl_identification.WordCommands
+import Computability.WLIdentification.WordCommands
 
 namespace OAI
 

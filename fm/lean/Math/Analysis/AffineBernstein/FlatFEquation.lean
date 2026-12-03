@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.FlatFCalculus
+import Analysis.AffineBernstein.FlatFCalculus
 
 namespace OAI
 

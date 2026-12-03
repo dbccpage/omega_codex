@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CountableAmplificationNormal
-import analysis.kadison_kastler.SpatialAssociator
+import Analysis.KadisonKastler.CountableAmplificationNormal
+import Analysis.KadisonKastler.SpatialAssociator
 
 namespace OAI
 

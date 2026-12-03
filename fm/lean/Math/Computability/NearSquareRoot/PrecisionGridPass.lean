@@ -1,8 +1,8 @@
-import computability.near_square_root.PrecisionCartesian
-import computability.near_square_root.PrecisionBoundedMap
-import computability.near_square_root.BoundedProgramForget
-import computability.near_square_root.PrecisionGridTask
-import computability.near_square_root.PrecisionGridStream
+import Computability.NearSquareRoot.PrecisionCartesian
+import Computability.NearSquareRoot.PrecisionBoundedMap
+import Computability.NearSquareRoot.BoundedProgramForget
+import Computability.NearSquareRoot.PrecisionGridTask
+import Computability.NearSquareRoot.PrecisionGridStream
 
 /-! # Framed execution of a prefix-table pass -/
 

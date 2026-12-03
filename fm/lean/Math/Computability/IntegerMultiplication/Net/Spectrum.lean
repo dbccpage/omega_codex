@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Butter
+import Computability.IntegerMultiplication.Net.Butter
 
 namespace OAI
 namespace Computability

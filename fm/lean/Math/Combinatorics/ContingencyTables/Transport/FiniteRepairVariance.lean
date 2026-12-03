@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.FiniteExposureVariance
-import combinatorics.contingency_tables.transport.AuxiliaryRepairMass
+import Combinatorics.ContingencyTables.Transport.FiniteExposureVariance
+import Combinatorics.ContingencyTables.Transport.AuxiliaryRepairMass
 
 namespace OAI
 

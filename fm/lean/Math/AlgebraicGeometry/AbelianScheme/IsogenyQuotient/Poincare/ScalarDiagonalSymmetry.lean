@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.CoordinateOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.CoordinateOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarOrigin
 
 /-! # Scalar Diagonal Symmetry -/
 

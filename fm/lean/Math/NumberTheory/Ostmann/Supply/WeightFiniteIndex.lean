@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.NaturalWeight
-import number_theory.ostmann.supply.PrimeEnumeration
+import NumberTheory.Ostmann.Supply.NaturalWeight
+import NumberTheory.Ostmann.Supply.PrimeEnumeration
 
 namespace OAI
 

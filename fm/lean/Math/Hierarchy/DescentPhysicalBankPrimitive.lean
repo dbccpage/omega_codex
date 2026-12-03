@@ -1,7 +1,7 @@
-import hierarchy.DescentResetNodeAdmission
-import hierarchy.DescentResetBankTagCases
-import hierarchy.DescentPrimitiveBankRoleFields
-import hierarchy.DescentBundleBank
+import Hierarchy.DescentResetNodeAdmission
+import Hierarchy.DescentResetBankTagCases
+import Hierarchy.DescentPrimitiveBankRoleFields
+import Hierarchy.DescentBundleBank
 
 namespace OAI
 /-! # Every reached bank-local primitive from original rotation words and cable spans -/

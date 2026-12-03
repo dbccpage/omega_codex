@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.AcyclicResolution
-import algebraic_geometry.sheaf_cohomology.cech.TopCatRestrict
+import AlgebraicGeometry.SheafCohomology.Cech.AcyclicResolution
+import AlgebraicGeometry.SheafCohomology.Cech.TopCatRestrict
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 
 /-! # Injective Resolution Sections -/

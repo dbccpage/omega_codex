@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.LocalizedStationaryExpansion
+import MeasureTheory.Falconer.Angular.LocalizedStationaryExpansion
 
 namespace OAI
 

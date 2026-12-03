@@ -1,20 +1,20 @@
 import Mathlib
-import analysis.conductivity.sources.WeightedGaugeDN
-import analysis.conductivity.sobolev.CriticalWallParticularC0
-import analysis.conductivity.fourier.PoissonGreen
-import analysis.conductivity.walls.SeamCubicRate
-import analysis.conductivity.walls.PhysicalCollarCutoff
-import analysis.conductivity.geometry.CylinderPhysicalEquiv
-import analysis.conductivity.branching.ChildFullEndEnergy
-import analysis.conductivity.variational.BoundedPiolaCorrection
-import analysis.conductivity.geometry.RegularPatchLinear
-import analysis.conductivity.variational.PhysicalCentralRegularPair
-import analysis.conductivity.fourier.GeneralModeRecombinedEnding
-import analysis.conductivity.geometry.RegularPatchCoordinates
-import analysis.conductivity.variational.CentralCorrectedRepresentative
-import analysis.conductivity.branching.PhysicalBlockRepresentative
-import analysis.conductivity.sources.PhysicalPatching
-import analysis.conductivity.sources.IteratedAverages
+import Analysis.Conductivity.Sources.WeightedGaugeDN
+import Analysis.Conductivity.Sobolev.CriticalWallParticularC0
+import Analysis.Conductivity.Fourier.PoissonGreen
+import Analysis.Conductivity.Walls.SeamCubicRate
+import Analysis.Conductivity.Walls.PhysicalCollarCutoff
+import Analysis.Conductivity.Geometry.CylinderPhysicalEquiv
+import Analysis.Conductivity.Branching.ChildFullEndEnergy
+import Analysis.Conductivity.Variational.BoundedPiolaCorrection
+import Analysis.Conductivity.Geometry.RegularPatchLinear
+import Analysis.Conductivity.Variational.PhysicalCentralRegularPair
+import Analysis.Conductivity.Fourier.GeneralModeRecombinedEnding
+import Analysis.Conductivity.Geometry.RegularPatchCoordinates
+import Analysis.Conductivity.Variational.CentralCorrectedRepresentative
+import Analysis.Conductivity.Branching.PhysicalBlockRepresentative
+import Analysis.Conductivity.Sources.PhysicalPatching
+import Analysis.Conductivity.Sources.IteratedAverages
 
 namespace OAI
 

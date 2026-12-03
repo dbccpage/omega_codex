@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPurchaseShelfGeometry
-import hierarchy.ProtocolRAMPurchaseAllocation
-import hierarchy.ProbeStageTemplateSize
-import hierarchy.ProbeAdvisedPurchase
+import Hierarchy.ProtocolRAMPurchaseShelfGeometry
+import Hierarchy.ProtocolRAMPurchaseAllocation
+import Hierarchy.ProbeStageTemplateSize
+import Hierarchy.ProbeAdvisedPurchase
 
 namespace OAI
 /-! The upper end of the actual allocated frozen-purchase shelf. -/

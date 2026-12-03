@@ -1,4 +1,4 @@
-import probability.radial_transition.ParameterPressure
+import Probability.RadialTransition.ParameterPressure
 
 namespace OAI
 

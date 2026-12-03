@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.decomposition.StoppedDivisorCube
-import number_theory.cubic_moment.estimates.DivisorCubeTerm
-import number_theory.cubic_moment.decomposition.StoppedCubeRoughness
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorCube
+import NumberTheory.CubicMoment.Estimates.DivisorCubeTerm
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeRoughness
 
 namespace OAI
 

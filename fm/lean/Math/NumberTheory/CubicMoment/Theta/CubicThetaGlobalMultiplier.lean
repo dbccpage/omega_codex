@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGlobalL2
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalL2
 import Mathlib.MeasureTheory.Function.LpSeminorm.Monotonicity
 
 namespace OAI

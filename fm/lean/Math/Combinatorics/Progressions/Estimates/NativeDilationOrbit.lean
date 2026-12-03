@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.NativeDilationPairProjections
+import Combinatorics.Progressions.Linear.NativeDilationPairProjections
 
 namespace OAI
 

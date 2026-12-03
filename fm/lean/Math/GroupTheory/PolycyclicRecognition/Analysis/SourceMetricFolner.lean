@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.RightFolnerExpansion
+import GroupTheory.PolycyclicRecognition.Analysis.RightFolnerExpansion
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.profiles.ProfileGridMeasures
-import combinatorics.balanced_ryser.profiles.ProfileWeakDetection
+import Combinatorics.BalancedRyser.Profiles.ProfileGridMeasures
+import Combinatorics.BalancedRyser.Profiles.ProfileWeakDetection
 
 namespace OAI
 

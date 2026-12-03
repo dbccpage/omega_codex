@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.BallMoments
+import Analysis.PDE.Schauder.Calculus.Schauder.BallMoments
 
 /-! The exact Hessian mass of a smooth radial regularization on a ball. -/
 

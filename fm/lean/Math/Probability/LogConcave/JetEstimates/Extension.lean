@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.jet_estimates.AssignmentsFinset
-import probability.log_concave.jet_estimates.MixedJetAdd
+import Probability.LogConcave.JetEstimates.AssignmentsFinset
+import Probability.LogConcave.JetEstimates.MixedJetAdd
 
 namespace OAI
 

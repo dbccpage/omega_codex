@@ -1,4 +1,4 @@
-import probability.sle.geometry.MarkedCornerChart
+import Probability.SLE.Geometry.MarkedCornerChart
 
 namespace OAI
 

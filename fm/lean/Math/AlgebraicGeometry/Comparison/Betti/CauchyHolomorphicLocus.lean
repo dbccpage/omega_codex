@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.VectorCauchyRightInverse
-import algebraic_geometry.comparison.betti.VectorAntiholomorphicDerivative
+import AlgebraicGeometry.Comparison.Betti.VectorCauchyRightInverse
+import AlgebraicGeometry.Comparison.Betti.VectorAntiholomorphicDerivative
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 
 /-! # Cauchy Holomorphic Locus -/

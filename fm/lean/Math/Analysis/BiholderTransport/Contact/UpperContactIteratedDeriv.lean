@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.LocalMinSecondDeriv
+import Analysis.BiholderTransport.Regularity.LocalMinSecondDeriv
 
 namespace OAI
 

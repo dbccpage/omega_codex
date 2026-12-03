@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEmitterInputFrames
-import hierarchy.DescentTerminalEmitterBoot
+import Hierarchy.DescentTerminalEmitterInputFrames
+import Hierarchy.DescentTerminalEmitterBoot
 
 namespace OAI
 /-! # Literal source words and numerical dictionaries of the fixed chip prefix -/

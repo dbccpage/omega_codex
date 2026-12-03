@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAHeader
-import computability.border_vnp.RoutingISAAddressProof
+import Computability.BorderVNP.RoutingISAHeader
+import Computability.BorderVNP.RoutingISAAddressProof
 
 /-!
 # Fitted data for the common-prefix reader

@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.VisualEdgeMalnormal
+import Topology.ArtinGroups.ParabolicIntersections.VisualEdgeMalnormal
 
 namespace OAI
 

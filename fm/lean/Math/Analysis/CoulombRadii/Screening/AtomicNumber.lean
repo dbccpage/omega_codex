@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.AtomicWeightGeometry
+import Analysis.CoulombRadii.FieldAnalysis.AtomicWeightGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceComponents
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicBall
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceComponents
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicBall
 
 /-! # Source Scales -/
 

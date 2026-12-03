@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.GammaL2Bound
+import Geometry.RCD.Sobolev.GammaL2Bound
 
 namespace OAI
 

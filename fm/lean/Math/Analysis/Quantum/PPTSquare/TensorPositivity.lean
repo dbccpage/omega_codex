@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.TensorModel
+import Analysis.Quantum.PPTSquare.TensorModel
 
 namespace OAI
 

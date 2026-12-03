@@ -1,5 +1,5 @@
-import three_flat.diagonal.TracePhysicalAddress
-import three_flat.diagonal.TraceRowMasks
+import ThreeFlat.Diagonal.TracePhysicalAddress
+import ThreeFlat.Diagonal.TraceRowMasks
 
 namespace OAI
 /-! # XOR reachability of the addressed physical trace rows -/

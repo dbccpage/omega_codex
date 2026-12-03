@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.SectionMetric
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartMeasure
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.SectionMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartMeasure
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-! # Integral Pair -/

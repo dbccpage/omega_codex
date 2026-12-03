@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.Bonferroni
+import NumberTheory.TwoPoint.Bounds.Bonferroni
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Data.Fintype.Pi
 

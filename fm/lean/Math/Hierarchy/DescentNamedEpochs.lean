@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedSeedChronology
-import hierarchy.DescentSeedChosenOrigin
+import Hierarchy.DescentNamedSeedChronology
+import Hierarchy.DescentSeedChosenOrigin
 
 namespace OAI
 /-! # Issued epochs starting in the physical order read by the first matching pass -/

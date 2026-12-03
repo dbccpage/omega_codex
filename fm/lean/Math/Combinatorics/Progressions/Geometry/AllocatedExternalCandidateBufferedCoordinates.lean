@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedExternalCandidateRetainedSliceLaw
+import Combinatorics.Progressions.Probability.AllocatedExternalCandidateRetainedSliceLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.NoChangeProbability
+import NumberTheory.JointDickman.Amplification.NoChangeProbability
 
 namespace OAI
 

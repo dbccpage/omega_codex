@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledFullMatchingGraph
-import number_theory.ostmann.construction.ScheduledFinalComparison
+import NumberTheory.Ostmann.Construction.ScheduledFullMatchingGraph
+import NumberTheory.Ostmann.Construction.ScheduledFinalComparison
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.StageInjection
-import probability.ballisticity.stationary.EpisodeRetention
-import probability.ballisticity.estimates.GlobalTuple
+import Probability.Ballisticity.Estimates.StageInjection
+import Probability.Ballisticity.Stationary.EpisodeRetention
+import Probability.Ballisticity.Estimates.GlobalTuple
 
 namespace OAI
 

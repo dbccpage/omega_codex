@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Spatial
+import Analysis.InterpolatedFactors.Spatial
 
 namespace OAI
 

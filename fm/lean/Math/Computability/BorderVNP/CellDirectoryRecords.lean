@@ -1,6 +1,6 @@
-import computability.border_vnp.CellRecordGuardsBudget
-import computability.border_vnp.CellRecordGuardsSize
-import computability.border_vnp.CellProfileBinarySize
+import Computability.BorderVNP.CellRecordGuardsBudget
+import Computability.BorderVNP.CellRecordGuardsSize
+import Computability.BorderVNP.CellProfileBinarySize
 
 /-! # Static syntax of the public wiring records -/
 

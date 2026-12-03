@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarPorousGrowth
+import MeasureTheory.Falconer.Estimates.ScalarPorousGrowth
 
 namespace OAI
 

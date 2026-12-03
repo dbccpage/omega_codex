@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.BaseChange
-import algebraic_geometry.quotients.finite_descent.TensorSection
-import algebraic_geometry.picard.homomorphisms.TensorPowerGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.BaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorSection
+import AlgebraicGeometry.Picard.Homomorphisms.TensorPowerGroup
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Ample Tensor -/

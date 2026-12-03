@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CorrectedIntrinsicProducts
-import algebraic_geometry.abelian_moduli.reference_family.family.CorrectedProductAgreement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CorrectedIntrinsicProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CorrectedProductAgreement
 
 /-! # Corrected Intrinsic Agreement -/
 

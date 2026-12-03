@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionAncestors
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConversePairRaw
-import number_theory.ostmann.arithmetic.HistoryPairBulkTransportAssigned
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionAncestors
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConversePairRaw
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkTransportAssigned
 
 namespace OAI
 

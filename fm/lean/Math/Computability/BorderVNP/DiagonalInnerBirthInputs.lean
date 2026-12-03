@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSavedBirthInputs
-import computability.border_vnp.DiagonalFlatBirthInput
-import computability.border_vnp.DiagonalTrackedReplayRead
-import computability.border_vnp.PackedHistoryLeafPrograms
+import Computability.BorderVNP.DiagonalSavedBirthInputs
+import Computability.BorderVNP.DiagonalFlatBirthInput
+import Computability.BorderVNP.DiagonalTrackedReplayRead
+import Computability.BorderVNP.PackedHistoryLeafPrograms
 
 /-! # Private birth inputs at the tracked power slots of a normalized epoch
 

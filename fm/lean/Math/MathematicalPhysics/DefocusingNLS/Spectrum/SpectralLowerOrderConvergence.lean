@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLowerOrderOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLowerOrderOperator
 
 namespace OAI
 

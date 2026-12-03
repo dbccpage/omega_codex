@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.PositiveLagMass
+import NumberTheory.JointDickman.Counting.PositiveLagMass
 
 namespace OAI
 

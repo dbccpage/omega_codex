@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityPrefixAffineFamily
-import probability.invariant_ising.cavity.OffsetBlockPrior
-import probability.invariant_ising.cavity.ConsecutiveRationalTrialWitness
+import Probability.InvariantIsing.Cavity.CavityPrefixAffineFamily
+import Probability.InvariantIsing.Cavity.OffsetBlockPrior
+import Probability.InvariantIsing.Cavity.ConsecutiveRationalTrialWitness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.entire_functions.NormalizedHadamardTransfer
-import number_theory.siegel_zeros.estimates.ConstantCancellation
+import NumberTheory.SiegelZeros.EntireFunctions.NormalizedHadamardTransfer
+import NumberTheory.SiegelZeros.Estimates.ConstantCancellation
 
 namespace OAI
 

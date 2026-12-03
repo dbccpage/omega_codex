@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowBoundaryEquation
+import MathematicalPhysics.DefocusingNLS.Profile.SlowBoundaryEquation
 
 namespace OAI
 

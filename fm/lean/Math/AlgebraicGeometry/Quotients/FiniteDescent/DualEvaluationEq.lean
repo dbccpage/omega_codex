@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.DualLine
-import algebraic_geometry.sheaf_cohomology.projective.Evaluation
+import AlgebraicGeometry.Quotients.FiniteDescent.DualLine
+import AlgebraicGeometry.SheafCohomology.Projective.Evaluation
 
 /-! # Dual Evaluation Eq -/
 

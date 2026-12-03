@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.uniform.ContainedBoundaryComponent
-import algebraic_geometry.resolution.blowups.uniform.PrefixBoundaryReindex
-import algebraic_geometry.resolution.blowups.global_boundary.Labels
-import algebraic_geometry.resolution.blowups.global_boundary.AuxiliarySequence
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ContainedBoundaryComponent
+import AlgebraicGeometry.Resolution.Blowups.Uniform.PrefixBoundaryReindex
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Labels
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.AuxiliarySequence
 
 /-! # Auxiliary Prefix Boundary -/
 

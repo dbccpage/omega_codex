@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
 
 /-! # Isogeny Pair Comparison -/
 

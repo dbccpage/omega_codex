@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCompiledGuardedHistory
+import Computability.BorderVNP.DiagonalCompiledGuardedHistory
 
 /-! # Original wires and cube path of the selected signed execution -/
 

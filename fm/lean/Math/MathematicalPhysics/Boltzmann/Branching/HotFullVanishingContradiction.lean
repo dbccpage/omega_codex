@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.HotRatioCollisionTrace
-import mathematical_physics.boltzmann.branching.OffAxisBoxExhaustion
-import mathematical_physics.boltzmann.approximation.CapEscapingSeed
+import MathematicalPhysics.Boltzmann.Branching.HotRatioCollisionTrace
+import MathematicalPhysics.Boltzmann.Branching.OffAxisBoxExhaustion
+import MathematicalPhysics.Boltzmann.Approximation.CapEscapingSeed
 
 namespace OAI
 

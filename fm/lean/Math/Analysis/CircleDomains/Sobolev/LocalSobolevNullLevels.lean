@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SobolevNullLevels
-import analysis.circle_domains.sobolev.LocalSobolevSmoothing
+import Analysis.CircleDomains.Sobolev.SobolevNullLevels
+import Analysis.CircleDomains.Sobolev.LocalSobolevSmoothing
 import Mathlib.Topology.Compactness.SigmaCompact
 
 namespace OAI

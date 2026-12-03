@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.ColumnBounds
+import Probability.SKValue.GroundState.ColumnBounds
 
 namespace OAI
 

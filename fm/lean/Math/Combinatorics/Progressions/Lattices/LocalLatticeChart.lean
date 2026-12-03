@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NormalizedSmallLiftHaar
-import combinatorics.progressions.geometry.QuantitativeProjectedChart
+import Combinatorics.Progressions.Estimates.NormalizedSmallLiftHaar
+import Combinatorics.Progressions.Geometry.QuantitativeProjectedChart
 
 namespace OAI
 

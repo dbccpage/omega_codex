@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryPadScan
-import three_flat.ram.ExpressionScan
+import ThreeFlat.RAM.HistoryPadScan
+import ThreeFlat.RAM.ExpressionScan
 
 namespace OAI
 /-! # A native variable-length sweep for fixed-shape metadata padding -/

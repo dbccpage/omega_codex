@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.FiniteWordDependent
+import Combinatorics.ContingencyTables.Machines.FiniteWordDependent
 
 namespace OAI
 

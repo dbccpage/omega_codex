@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RemainingFactorRebase
-import number_theory.duke_prime_degree.geometry.RestrictedLeafProduct
-import number_theory.duke_prime_degree.geometry.NormalizedProductRectangle
+import NumberTheory.DukePrimeDegree.Geometry.RemainingFactorRebase
+import NumberTheory.DukePrimeDegree.Geometry.RestrictedLeafProduct
+import NumberTheory.DukePrimeDegree.Geometry.NormalizedProductRectangle
 
 namespace OAI
 

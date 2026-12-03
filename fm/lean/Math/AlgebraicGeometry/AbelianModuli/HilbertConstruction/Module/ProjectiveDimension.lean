@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.CategoryProjectives
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.DimensionBasic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.CategoryProjectives
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.DimensionBasic
 
 /-! # Projective Dimension -/
 

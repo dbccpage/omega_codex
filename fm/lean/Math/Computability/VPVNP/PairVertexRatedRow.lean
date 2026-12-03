@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexOrdinalReportCosts
+import Computability.VPVNP.PairVertexOrdinalReportCosts
 
 /-! # A selected ordinal with the measurements of its physical root and role jobs -/
 

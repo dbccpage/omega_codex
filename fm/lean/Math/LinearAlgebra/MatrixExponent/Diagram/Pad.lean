@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.diagram.Basic
-import linear_algebra.matrix_exponent.diagonal.Input
-import linear_algebra.matrix_exponent.transcript.Seats
-import linear_algebra.matrix_exponent.tagged.ColumnNetwork
-import linear_algebra.matrix_exponent.sphere.layout.Encode
+import LinearAlgebra.MatrixExponent.Diagram.Basic
+import LinearAlgebra.MatrixExponent.Diagonal.Input
+import LinearAlgebra.MatrixExponent.Transcript.Seats
+import LinearAlgebra.MatrixExponent.Tagged.ColumnNetwork
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Encode
 
 section
 /-! # Removing scalar stations from a diagram -/

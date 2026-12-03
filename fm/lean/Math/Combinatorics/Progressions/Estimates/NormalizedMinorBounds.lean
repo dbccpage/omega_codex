@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.NormalizedMinorCoordinates
-import combinatorics.progressions.geometry.ProductEuclideanCoordinates
+import Combinatorics.Progressions.Geometry.NormalizedMinorCoordinates
+import Combinatorics.Progressions.Geometry.ProductEuclideanCoordinates
 
 namespace OAI
 

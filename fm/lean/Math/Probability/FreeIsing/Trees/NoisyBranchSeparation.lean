@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.Regrouping
-import probability.free_ising.trees.NoisyBranchTransport
+import Probability.FreeIsing.Conditioning.Regrouping
+import Probability.FreeIsing.Trees.NoisyBranchTransport
 
 namespace OAI
 

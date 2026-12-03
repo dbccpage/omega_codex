@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinarySignedParents
+import Hierarchy.DescentOrdinarySignedParents
 
 namespace OAI
 /-! One literal table shared by all queries turns the original eleven local

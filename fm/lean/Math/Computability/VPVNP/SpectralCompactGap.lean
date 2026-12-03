@@ -1,4 +1,4 @@
-import computability.vpvnp.SpectralLocalizationCone
+import Computability.VPVNP.SpectralLocalizationCone
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Topology.Order.Compact
 

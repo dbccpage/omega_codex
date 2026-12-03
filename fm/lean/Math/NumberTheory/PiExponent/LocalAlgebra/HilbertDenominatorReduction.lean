@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.analysis.ColonSeriesTelescope
+import NumberTheory.PiExponent.Analysis.ColonSeriesTelescope
 
 namespace OAI
 

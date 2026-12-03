@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemTable
-import hierarchy.DescentResetStemKeyKernel
+import Hierarchy.DescentResetStemTable
+import Hierarchy.DescentResetStemKeyKernel
 
 namespace OAI
 /-! # Finite height and exact three-bit descriptor fields at reset stems -/

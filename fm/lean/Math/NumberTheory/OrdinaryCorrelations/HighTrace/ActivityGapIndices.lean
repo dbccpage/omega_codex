@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.Subpath
+import NumberTheory.OrdinaryCorrelations.HighTrace.Subpath
 
 namespace OAI
 

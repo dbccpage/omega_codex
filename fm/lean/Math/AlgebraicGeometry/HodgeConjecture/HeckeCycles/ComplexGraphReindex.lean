@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.FrameComplexChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.FrameComplexChange
 
 /-! # Complex Graph Reindex -/
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.NoChangeConditional
-import number_theory.joint_dickman.counting.FirstCoefficientAverage
+import NumberTheory.JointDickman.Amplification.NoChangeConditional
+import NumberTheory.JointDickman.Counting.FirstCoefficientAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSIMDEncodedPin
-import hierarchy.DescentPackedCensusRows
+import Hierarchy.DescentSIMDEncodedPin
+import Hierarchy.DescentPackedCensusRows
 
 namespace OAI
 /-! # Literal local occupancy, outgoing, history and hub pins of the packed census -/

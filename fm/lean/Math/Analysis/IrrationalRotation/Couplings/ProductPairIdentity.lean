@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductOrbitPair
-import analysis.irrational_rotation.product.ProductPairTransfer
+import Analysis.IrrationalRotation.Product.ProductOrbitPair
+import Analysis.IrrationalRotation.Product.ProductPairTransfer
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.cannon.scalar_limits.TransformedScalarEnergyConstant
-import geometry.cannon.energy.GeometricLimitMeasureHolder
-import geometry.cannon.scalar_limits.BoundaryRecordScalarLimit
-import geometry.cannon.scalar_limits.UniformlyImage
-import geometry.cannon.energy.ChartSquareInterior
+import Geometry.Cannon.ScalarLimits.TransformedScalarEnergyConstant
+import Geometry.Cannon.Energy.GeometricLimitMeasureHolder
+import Geometry.Cannon.ScalarLimits.BoundaryRecordScalarLimit
+import Geometry.Cannon.ScalarLimits.UniformlyImage
+import Geometry.Cannon.Energy.ChartSquareInterior
 
 namespace OAI
 

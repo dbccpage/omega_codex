@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RealCoordinateImageSpan
+import Combinatorics.Progressions.Linear.RealCoordinateImageSpan
 
 namespace OAI
 

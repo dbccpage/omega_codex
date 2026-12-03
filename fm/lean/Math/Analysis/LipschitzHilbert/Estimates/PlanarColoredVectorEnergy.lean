@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ColoredPlanarEnergy
+import Analysis.LipschitzHilbert.Estimates.ColoredPlanarEnergy
 
 namespace OAI
 

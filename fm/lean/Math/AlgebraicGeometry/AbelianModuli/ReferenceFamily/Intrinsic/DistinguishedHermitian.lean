@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CompactHermitian
-import algebraic_geometry.abelian_moduli.reference_family.OrthogonalHermitianCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CompactHermitian
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OrthogonalHermitianCoordinates
 
 /-! # Distinguished Hermitian -/
 

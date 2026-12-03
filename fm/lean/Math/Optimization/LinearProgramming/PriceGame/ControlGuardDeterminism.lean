@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlCampaignGuarded
+import Optimization.LinearProgramming.PriceGame.ControlCampaignGuarded
 
 /-! Equality of full data-only endpoint states after the same public transcript and
 the same number of silent and answered instructions. -/

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothPlaneSobolev
-import analysis.circle_domains.sobolev.WeakPairEnergy
+import Analysis.CircleDomains.Sobolev.SmoothPlaneSobolev
+import Analysis.CircleDomains.Sobolev.WeakPairEnergy
 import Mathlib.Topology.Order.LiminfLimsup
 
 namespace OAI

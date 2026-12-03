@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryPhysicalInitial
-import combinatorics.edit_approximation.queries.QueryWarmupProgram
-import combinatorics.edit_approximation.geometry.ChargedGlobalQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryPhysicalInitial
+import Combinatorics.EditApproximation.Queries.QueryWarmupProgram
+import Combinatorics.EditApproximation.Geometry.ChargedGlobalQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

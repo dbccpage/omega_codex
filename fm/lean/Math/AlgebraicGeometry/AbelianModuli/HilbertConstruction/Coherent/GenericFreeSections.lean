@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.PresentationGenericFreeness
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.ModuleFreenessTransfer
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentFiniteTypeSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.QuasicoherentLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.PresentationGenericFreeness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.ModuleFreenessTransfer
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentFiniteTypeSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.QuasicoherentLocalization
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Generic Free Sections -/

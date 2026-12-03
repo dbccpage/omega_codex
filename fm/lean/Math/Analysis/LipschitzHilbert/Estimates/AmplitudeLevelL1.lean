@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeEnergy
-import analysis.lipschitz_hilbert.trees.AmplitudeMassTails
+import Analysis.LipschitzHilbert.Estimates.AmplitudeEnergy
+import Analysis.LipschitzHilbert.Trees.AmplitudeMassTails
 
 namespace OAI
 

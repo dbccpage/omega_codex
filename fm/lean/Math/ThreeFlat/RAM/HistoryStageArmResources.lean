@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageJoinResources
-import three_flat.ram.HistoryStageBody
+import ThreeFlat.RAM.HistoryStageJoinResources
+import ThreeFlat.RAM.HistoryStageBody
 
 namespace OAI
 /-! # Static resources of the node, gather, motif, kernel and root procedures -/

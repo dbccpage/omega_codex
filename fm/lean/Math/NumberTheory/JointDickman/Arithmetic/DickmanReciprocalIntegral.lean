@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.DickmanDistribution
+import NumberTheory.JointDickman.Arithmetic.DickmanDistribution
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 
 namespace OAI

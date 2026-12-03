@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.DifferenceDivisibilityBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.DifferenceDivisibilityBound
 import Mathlib.Algebra.Order.Monoid.Unbundled.Pow
 
 /-! # Prime Divisible Difference Component -/

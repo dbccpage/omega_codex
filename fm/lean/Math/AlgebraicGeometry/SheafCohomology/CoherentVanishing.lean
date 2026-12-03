@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.ConstantCoefficients
-import algebraic_geometry.sheaf_cohomology.ExtLeft
-import algebraic_geometry.sheaf_cohomology.DimensionBound
-import algebraic_geometry.sheaf_cohomology.VanishingGrothendieckVanishing
+import AlgebraicGeometry.SheafCohomology.ConstantCoefficients
+import AlgebraicGeometry.SheafCohomology.ExtLeft
+import AlgebraicGeometry.SheafCohomology.DimensionBound
+import AlgebraicGeometry.SheafCohomology.VanishingGrothendieckVanishing
 
 /-! # Coherent Vanishing -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentBucketPrefixSteps
-import computability.border_vnp.FragmentBucketLoop
+import Computability.BorderVNP.FragmentBucketPrefixSteps
+import Computability.BorderVNP.FragmentBucketLoop
 
 /-! # Executing stable counting-sort header construction in linear work -/
 

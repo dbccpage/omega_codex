@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.InitialState
+import LinearAlgebra.MatrixFields.Construction.InitialState
 
 namespace OAI
 

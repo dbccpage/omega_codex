@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.BinaryPublicWidth
+import Optimization.LinearProgramming.Compression.BinaryPublicWidth
 
 namespace OAI
 namespace Optimization

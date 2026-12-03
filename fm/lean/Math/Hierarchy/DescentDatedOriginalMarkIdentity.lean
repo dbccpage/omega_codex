@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryOriginalMarkBits
-import hierarchy.DescentOrdinaryMarkSignedInput
-import hierarchy.DescentIssuedSignedChart
-import hierarchy.DescentDatedMeter
+import Hierarchy.DescentOrdinaryOriginalMarkBits
+import Hierarchy.DescentOrdinaryMarkSignedInput
+import Hierarchy.DescentIssuedSignedChart
+import Hierarchy.DescentDatedMeter
 
 namespace OAI
 /-! The ordinary drawing and the signed program read the same marks on the issued shape. -/

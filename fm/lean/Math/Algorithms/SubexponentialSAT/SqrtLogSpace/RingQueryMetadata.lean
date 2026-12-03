@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.RingNodeMetadata
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedSource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingNodeMetadata
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedSource
 
 /-! The actual query frontend links its addressed head node count to the
 numeric bank. The generic native factor construction is independent of this

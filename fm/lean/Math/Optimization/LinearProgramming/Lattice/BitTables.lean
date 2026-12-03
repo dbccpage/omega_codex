@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitState
-import optimization.linear_programming.lattice.BitList
+import Optimization.LinearProgramming.Lattice.BitState
+import Optimization.LinearProgramming.Lattice.BitList
 
 /-! Input-sized table construction and binary indexed access for the packed LLL state. -/
 

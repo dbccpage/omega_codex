@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.ParentCompletionJoin
+import Analysis.Conductivity.Sobolev.ParentCompletionJoin
 
 namespace OAI
 

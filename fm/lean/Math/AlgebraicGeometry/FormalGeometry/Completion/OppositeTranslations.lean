@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GroupAffine
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupAffine
 
 /-! # Opposite Translations -/
 

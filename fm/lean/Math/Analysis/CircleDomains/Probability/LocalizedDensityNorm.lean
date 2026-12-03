@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.SphericalDensityNorm
-import analysis.circle_domains.topology.PhysicalPlaneCoordinates
+import Analysis.CircleDomains.Probability.SphericalDensityNorm
+import Analysis.CircleDomains.Topology.PhysicalPlaneCoordinates
 
 namespace OAI
 

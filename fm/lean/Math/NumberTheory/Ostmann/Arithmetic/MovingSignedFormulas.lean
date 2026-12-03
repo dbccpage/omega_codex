@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingIntegralFrequencySplit
-import number_theory.ostmann.arithmetic.MovingRealResidues
+import NumberTheory.Ostmann.Arithmetic.MovingIntegralFrequencySplit
+import NumberTheory.Ostmann.Arithmetic.MovingRealResidues
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ExistentialWitnesses
-import number_theory.two_point.bounds.SplitBadWordSum
+import NumberTheory.TwoPoint.Bounds.ExistentialWitnesses
+import NumberTheory.TwoPoint.Bounds.SplitBadWordSum
 
 namespace OAI
 

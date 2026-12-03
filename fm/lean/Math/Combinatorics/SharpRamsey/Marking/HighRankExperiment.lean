@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.InformationScales
-import combinatorics.sharp_ramsey.marking.HighRankStream
+import Combinatorics.SharpRamsey.Entropy.InformationScales
+import Combinatorics.SharpRamsey.Marking.HighRankStream
 
 namespace OAI
 

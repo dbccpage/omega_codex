@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.RealSubspaceCoordinateRetraction
-import combinatorics.progressions.geometry.SubmoduleQuotientCoordinates
+import Combinatorics.Progressions.Geometry.RealSubspaceCoordinateRetraction
+import Combinatorics.Progressions.Geometry.SubmoduleQuotientCoordinates
 
 namespace OAI
 

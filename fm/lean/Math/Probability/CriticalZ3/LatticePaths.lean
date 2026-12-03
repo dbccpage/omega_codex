@@ -1,4 +1,4 @@
-import probability.critical_z3.BoxGeometry
+import Probability.CriticalZ3.BoxGeometry
 
 namespace OAI
 

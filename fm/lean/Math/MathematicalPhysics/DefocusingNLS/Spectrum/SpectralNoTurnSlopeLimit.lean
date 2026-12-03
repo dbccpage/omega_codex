@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnLogarithmic
-import mathematical_physics.defocusing_nls.spectrum.SpectralNoTurnEventual
-import mathematical_physics.defocusing_nls.spectrum.SpectralPositiveMomentum
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnLogarithmic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNoTurnEventual
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPositiveMomentum
 
 namespace OAI
 

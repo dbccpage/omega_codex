@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.RoundedGraphCyclicCoordinates
-import combinatorics.progressions.lattices.CyclicModelAffineBox
-import combinatorics.progressions.lattices.NativeProperAffineRecovery
+import Combinatorics.Progressions.Geometry.RoundedGraphCyclicCoordinates
+import Combinatorics.Progressions.Lattices.CyclicModelAffineBox
+import Combinatorics.Progressions.Lattices.NativeProperAffineRecovery
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSingletStar
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSingletStar
 
 namespace OAI
 

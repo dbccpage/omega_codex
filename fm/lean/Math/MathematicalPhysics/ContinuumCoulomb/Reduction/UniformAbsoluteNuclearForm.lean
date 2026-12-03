@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.AbsoluteNuclearForm
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedTransport
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.AbsoluteNuclearForm
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedTransport
 
 namespace OAI
 

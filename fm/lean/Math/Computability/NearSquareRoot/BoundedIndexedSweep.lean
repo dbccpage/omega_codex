@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionGridPassSpace
+import Computability.NearSquareRoot.PrecisionGridPassSpace
 
 /-! # Indexed layer sweeps with separate time and workspace estimates -/
 

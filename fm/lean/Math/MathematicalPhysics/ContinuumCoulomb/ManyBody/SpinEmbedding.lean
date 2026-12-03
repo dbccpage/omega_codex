@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.HubbardSpin
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardSpin
 
 namespace OAI
 

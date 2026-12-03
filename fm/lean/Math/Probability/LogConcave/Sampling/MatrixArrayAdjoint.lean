@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.ComposedJetMajorant
-import probability.log_concave.jet_estimates.JetCompactIntegral
+import Probability.LogConcave.Sampling.ComposedJetMajorant
+import Probability.LogConcave.JetEstimates.JetCompactIntegral
 
 namespace OAI
 

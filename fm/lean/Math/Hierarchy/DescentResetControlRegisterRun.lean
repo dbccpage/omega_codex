@@ -1,5 +1,5 @@
-import hierarchy.DescentResetControlRegisters
-import hierarchy.DescentVenueQuantityPrice
+import Hierarchy.DescentResetControlRegisters
+import Hierarchy.DescentVenueQuantityPrice
 
 namespace OAI
 namespace Hierarchy.DescentResetControlRegisters.Chart

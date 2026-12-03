@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorScalar
+import Algebra.AuslanderReiten.Tensor.ExternalTensorScalar
 import Mathlib.Algebra.Category.ModuleCat.Ext.HasExt
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 import Mathlib.Algebra.Category.ModuleCat.Algebra

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.SupportTopCochains
-import algebraic_geometry.comparison.betti.SupportedCochainSorting
+import AlgebraicGeometry.Comparison.Betti.SupportTopCochains
+import AlgebraicGeometry.Comparison.Betti.SupportedCochainSorting
 
 /-! # Support Top Cycles -/
 

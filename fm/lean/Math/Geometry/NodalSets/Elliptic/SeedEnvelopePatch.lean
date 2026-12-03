@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.SeedCoefficientNeighborhood
-import geometry.nodal_sets.elliptic.PositiveContravariant
-import geometry.nodal_sets.elliptic.SeedCoordinateCube
+import Geometry.NodalSets.Coefficients.SeedCoefficientNeighborhood
+import Geometry.NodalSets.Elliptic.PositiveContravariant
+import Geometry.NodalSets.Elliptic.SeedCoordinateCube
 
 namespace OAI
 

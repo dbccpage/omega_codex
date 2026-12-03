@@ -2,7 +2,7 @@ import Mathlib.Analysis.Meromorphic.FactorizedRational
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.Algebra.Polynomial.Monic
 import Mathlib.Algebra.BigOperators.Fin
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.RootMomentsNe
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.RootMomentsNe
 
 /-! # Disk Factorization On -/
 

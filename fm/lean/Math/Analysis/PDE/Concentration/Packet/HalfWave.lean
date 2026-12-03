@@ -1,6 +1,6 @@
-import analysis.pde.concentration.packet.Gaussian
-import analysis.pde.concentration.output.Coordinates
-import analysis.pde.concentration.DensityBounds
+import Analysis.PDE.Concentration.Packet.Gaussian
+import Analysis.PDE.Concentration.Output.Coordinates
+import Analysis.PDE.Concentration.DensityBounds
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

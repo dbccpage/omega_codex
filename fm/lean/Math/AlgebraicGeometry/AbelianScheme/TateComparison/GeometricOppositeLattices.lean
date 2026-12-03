@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricWeilBalance
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricWeilPreimages
-import algebraic_geometry.abelian_scheme.tate_comparison.SelfDualBlockLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.FlagComposites
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricWeilBalance
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricWeilPreimages
+import AlgebraicGeometry.AbelianScheme.TateComparison.SelfDualBlockLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.FlagComposites
 
 /-! # Geometric Opposite Lattices -/
 

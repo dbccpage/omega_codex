@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionHomotopy
-import number_theory.padic_hodge.geometric_comparison.bounded.OpenCohomology
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.TopCone
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.OpenCohomology
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.TopCone
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
 
 /-! # Global Cone -/
 

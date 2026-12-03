@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.FiniteProjectionFrames
-import number_theory.duke_prime_degree.geometry.FrameChangeOfBasis
+import NumberTheory.DukePrimeDegree.Geometry.FiniteProjectionFrames
+import NumberTheory.DukePrimeDegree.Geometry.FrameChangeOfBasis
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 namespace OAI

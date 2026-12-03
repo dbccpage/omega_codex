@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.estimates.ActualQApplicability
-import geometry.isometric_immersion.comparison.QApproximationMargins
-import geometry.isometric_immersion.estimates.ActualQMomentPositive
+import Geometry.IsometricImmersion.Estimates.ActualQApplicability
+import Geometry.IsometricImmersion.Comparison.QApproximationMargins
+import Geometry.IsometricImmersion.Estimates.ActualQMomentPositive
 
 namespace OAI
 

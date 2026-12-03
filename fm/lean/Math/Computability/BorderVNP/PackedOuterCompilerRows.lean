@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedCompilerFields
-import computability.border_vnp.PackedFlatCompilerRows
-import computability.border_vnp.PackedHistoryOuterPrivateSites
-import computability.border_vnp.PackedSubdivisionCompilerRows
+import Computability.BorderVNP.PackedCompilerFields
+import Computability.BorderVNP.PackedFlatCompilerRows
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedSubdivisionCompilerRows
 
 /-! # Compiler rows of every attained outer history
 

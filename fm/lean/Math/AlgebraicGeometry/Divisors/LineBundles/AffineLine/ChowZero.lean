@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.ChowEquiv
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ChowEquiv
 
 /-! # Chow Zero -/
 

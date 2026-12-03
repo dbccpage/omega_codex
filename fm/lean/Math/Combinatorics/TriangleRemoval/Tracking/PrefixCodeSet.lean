@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.SplitQueryPaths
+import Combinatorics.TriangleRemoval.Queries.SplitQueryPaths
 
 namespace OAI
 

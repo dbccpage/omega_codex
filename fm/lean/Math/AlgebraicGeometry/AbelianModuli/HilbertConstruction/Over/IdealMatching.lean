@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdealOpenMatching
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdealOpenMatching
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyOpenCover
 
 /-! # Ideal Matching -/
 

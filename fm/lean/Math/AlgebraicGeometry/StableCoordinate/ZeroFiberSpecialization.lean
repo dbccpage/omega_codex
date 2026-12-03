@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.ZeroFiber
+import AlgebraicGeometry.StableCoordinate.ZeroFiber
 
 namespace OAI
 

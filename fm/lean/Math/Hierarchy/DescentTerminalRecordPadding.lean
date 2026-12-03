@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRecordFields
+import Hierarchy.DescentTerminalRecordFields
 
 namespace OAI
 /-! # Padding on occupied terminal recipe records -/

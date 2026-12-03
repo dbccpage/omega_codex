@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GridPlacement
-import linear_algebra.spectral_books.BookCubePrices
+import LinearAlgebra.SpectralBooks.GridPlacement
+import LinearAlgebra.SpectralBooks.BookCubePrices
 
 /-! # Mean widths of the finite doubled-grid placements
 

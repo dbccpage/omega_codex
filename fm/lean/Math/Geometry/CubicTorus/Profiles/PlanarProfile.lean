@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.AtanPoly
+import Geometry.CubicTorus.Profiles.AtanPoly
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.CodedEqualityRelations
+import SetTheory.PartitionPrinciple.Definability.CodedEqualityRelations
 
 namespace OAI
 

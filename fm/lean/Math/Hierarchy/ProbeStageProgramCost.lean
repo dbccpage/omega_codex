@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageProgramRun
-import hierarchy.ProbeStageHistoryCost
+import Hierarchy.ProbeStageProgramRun
+import Hierarchy.ProbeStageHistoryCost
 
 namespace OAI
 /-! # Separating the actual native scan and saturation costs -/

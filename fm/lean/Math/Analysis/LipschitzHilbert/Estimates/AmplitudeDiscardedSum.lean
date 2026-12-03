@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeNormalizedEnergy
+import Analysis.LipschitzHilbert.Estimates.AmplitudeNormalizedEnergy
 
 namespace OAI
 

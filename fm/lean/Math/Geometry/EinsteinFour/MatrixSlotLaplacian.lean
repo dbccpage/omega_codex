@@ -1,5 +1,5 @@
-import geometry.einstein_four.MatrixSlotCompression
-import geometry.einstein_four.RicciGradient
+import Geometry.EinsteinFour.MatrixSlotCompression
+import Geometry.EinsteinFour.RicciGradient
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import category_theory.thomason.simplicial.ConstructedPosetCosieves
-import category_theory.thomason.simplicial.SieveFiberPresentation
-import category_theory.thomason.simplicial.SimplexCubeRetract
-import category_theory.thomason.strict.StrictPosetStarSemantics
+import CategoryTheory.Thomason.Simplicial.ConstructedPosetCosieves
+import CategoryTheory.Thomason.Simplicial.SieveFiberPresentation
+import CategoryTheory.Thomason.Simplicial.SimplexCubeRetract
+import CategoryTheory.Thomason.Strict.StrictPosetStarSemantics
 
 namespace OAI
 

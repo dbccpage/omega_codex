@@ -1,4 +1,4 @@
-import optimization.linear_programming.primal_dual.CopyRAM
+import Optimization.LinearProgramming.PrimalDual.CopyRAM
 
 /-! Binding the streaming block's cursor registers to caller-supplied high registers. -/
 namespace OAI

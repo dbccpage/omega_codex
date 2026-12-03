@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.chord_graph.ChordWiring
-import linear_algebra.spectral_books.site_tensor.TreeFourPoint
+import LinearAlgebra.SpectralBooks.ChordGraph.ChordWiring
+import LinearAlgebra.SpectralBooks.SiteTensor.TreeFourPoint
 
 /-! # Uncrossing graph tensors over a field with no spectral plane -/
 

@@ -1,6 +1,6 @@
-import topology.coarse_assembly.BoundedFamilyHomotopy
-import topology.coarse_assembly.HomotopySubdivision
-import topology.coarse_assembly.ControlledBoundaryNearby
+import Topology.CoarseAssembly.BoundedFamilyHomotopy
+import Topology.CoarseAssembly.HomotopySubdivision
+import Topology.CoarseAssembly.ControlledBoundaryNearby
 
 namespace OAI
 

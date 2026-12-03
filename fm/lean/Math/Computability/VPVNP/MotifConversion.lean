@@ -1,8 +1,8 @@
-import computability.vpvnp.MotifBlocks
-import computability.vpvnp.MotifAdmission
-import computability.vpvnp.MotifParameters
-import computability.vpvnp.MotifPowerExpansion
-import computability.vpvnp.MotifEntry
+import Computability.VPVNP.MotifBlocks
+import Computability.VPVNP.MotifAdmission
+import Computability.VPVNP.MotifParameters
+import Computability.VPVNP.MotifPowerExpansion
+import Computability.VPVNP.MotifEntry
 
 /-!
 # Conversion of a fixed wire motif

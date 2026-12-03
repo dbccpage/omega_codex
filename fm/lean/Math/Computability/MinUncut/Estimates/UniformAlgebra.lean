@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformTransport
-import computability.min_uncut.estimates.UniformRestrict
-import computability.min_uncut.encoding.QuestionEncoding
+import Computability.MinUncut.Estimates.UniformTransport
+import Computability.MinUncut.Estimates.UniformRestrict
+import Computability.MinUncut.Encoding.QuestionEncoding
 
 namespace OAI
 

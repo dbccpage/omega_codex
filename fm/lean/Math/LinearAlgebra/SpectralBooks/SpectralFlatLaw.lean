@@ -1,8 +1,8 @@
-import geometry.hyperbolic_groups.CATZero
-import linear_algebra.spectral_books.DiagonalMonotonicity
-import linear_algebra.spectral_books.FlatLaw
-import linear_algebra.spectral_books.IntersectingSubmodularity
-import linear_algebra.spectral_books.TriangleSemiperimeter
+import Geometry.HyperbolicGroups.CATZero
+import LinearAlgebra.SpectralBooks.DiagonalMonotonicity
+import LinearAlgebra.SpectralBooks.FlatLaw
+import LinearAlgebra.SpectralBooks.IntersectingSubmodularity
+import LinearAlgebra.SpectralBooks.TriangleSemiperimeter
 
 /-! # The flat diagonal law for spectral placement prices
 

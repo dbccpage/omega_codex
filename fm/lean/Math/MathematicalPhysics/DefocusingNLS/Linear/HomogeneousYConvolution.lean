@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousConvolutionBound
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousConvolutionBound
 
 namespace OAI
 

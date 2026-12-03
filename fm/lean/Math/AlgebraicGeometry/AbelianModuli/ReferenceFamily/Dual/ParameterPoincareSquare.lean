@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.KernelMorphism
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterLineKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.KernelMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterLineKernel
 
 /-! # Parameter Poincare Square -/
 

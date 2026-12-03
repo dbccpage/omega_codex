@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.DegreeOneCover
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricRegular
-import algebraic_geometry.divisors.line_bundles.graded.ChartRegular
-import algebraic_geometry.divisors.line_bundles.symmetric.AffineCompactification
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.DegreeOneCover
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricRegular
+import AlgebraicGeometry.Divisors.LineBundles.Graded.ChartRegular
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.AffineCompactification
 
 /-! # Hyperplane Charts -/
 

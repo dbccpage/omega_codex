@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.QuotientCollarJordan
-import analysis.circle_domains.topology.LimitSphereExtension
+import Analysis.CircleDomains.Topology.QuotientCollarJordan
+import Analysis.CircleDomains.Topology.LimitSphereExtension
 import Mathlib.Topology.Homotopy.Basic
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.SelectedJointGame
-import combinatorics.independent_sets.repetition.QuestionMarginal
-import combinatorics.independent_sets.repetition.ProfileBounds
+import Combinatorics.IndependentSets.Repetition.SelectedJointGame
+import Combinatorics.IndependentSets.Repetition.QuestionMarginal
+import Combinatorics.IndependentSets.Repetition.ProfileBounds
 
 namespace OAI
 

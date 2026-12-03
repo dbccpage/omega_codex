@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.GeometricAmpleNeighborhood
-import algebraic_geometry.pel_moduli.integral_model.affine.BaseAmpleness
+import AlgebraicGeometry.PELModuli.IntegralModel.GeometricAmpleNeighborhood
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.BaseAmpleness
 
 /-! # Noetherian Model Recovery -/
 

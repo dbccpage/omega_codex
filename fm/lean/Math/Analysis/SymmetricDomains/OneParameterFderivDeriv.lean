@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.FiniteDimensionalCompleteGenerator
+import Analysis.SymmetricDomains.FiniteDimensionalCompleteGenerator
 
 namespace OAI
 

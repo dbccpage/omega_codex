@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ZetaLocalLogDerivative
-import number_theory.ostmann.zero_density.ShiftedRealHadamard
+import NumberTheory.Ostmann.ZeroDensity.ZetaLocalLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.ShiftedRealHadamard
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.angular.AngularStoppedCubeRoughness
-import number_theory.cubic_moment.decomposition.StoppedCubeError
-import number_theory.cubic_moment.decomposition.StoppedCubeRoughness
-import number_theory.cubic_moment.estimates.CubeUniformError
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Angular.AngularStoppedCubeRoughness
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeError
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeRoughness
+import NumberTheory.CubicMoment.Estimates.CubeUniformError
 
 namespace OAI
 

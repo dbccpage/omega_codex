@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceCursorBoundary
-import three_flat.diagonal.TraceFormRead
-import three_flat.diagonal.LaneRelayNetwork
+import ThreeFlat.Diagonal.TraceCursorBoundary
+import ThreeFlat.Diagonal.TraceFormRead
+import ThreeFlat.Diagonal.LaneRelayNetwork
 
 namespace OAI
 /-! # The native outgoing/incoming port words read the two banks of a cursor leaf -/

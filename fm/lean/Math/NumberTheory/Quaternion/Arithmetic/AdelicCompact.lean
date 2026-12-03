@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.AdelicOrbitCorrection
-import number_theory.quaternion.arithmetic.MultiplicativeReduction
-import number_theory.quaternion.arithmetic.AdelicGroup
+import NumberTheory.Quaternion.Arithmetic.AdelicOrbitCorrection
+import NumberTheory.Quaternion.Arithmetic.MultiplicativeReduction
+import NumberTheory.Quaternion.Arithmetic.AdelicGroup
 
 /-! # Adelic Compact -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FiniteGateObstacles
+import Analysis.CircleDomains.Selection.FiniteGateObstacles
 import Mathlib.Topology.Separation.Regular
 
 namespace OAI

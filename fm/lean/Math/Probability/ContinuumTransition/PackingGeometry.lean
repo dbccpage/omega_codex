@@ -1,4 +1,4 @@
-import probability.continuum_transition.TriangleGeometry
+import Probability.ContinuumTransition.TriangleGeometry
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.coherent.TensorPowers
-import number_theory.padic_hodge.integral_comparison.projective.EulerSections
-import algebraic_geometry.sheaf_cohomology.projective.UniversalPowers
-import algebraic_geometry.formal_geometry.completion.PolynomialDifference
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.TensorPowers
+import NumberTheory.PadicHodge.IntegralComparison.Projective.EulerSections
+import AlgebraicGeometry.SheafCohomology.Projective.UniversalPowers
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialDifference
 
 /-! # Euler Hilbert -/
 

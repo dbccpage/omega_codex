@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.FppfConditions
-import algebraic_geometry.pel_moduli.integral_model.pel.RelativePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.FppfConditions
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.RelativePullback
 
 /-! # Object After Base Change -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLargeEntry
-import algorithms.subexponential_sat.sqrt_log_space.Statement
-import algorithms.subexponential_sat.sqrt_log.StatementCanonical
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLargeEntry
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Statement
+import Algorithms.SubexponentialSAT.SqrtLog.StatementCanonical
 
 /-! Exact counting and SAT on one fixed primitive run, with the unchanged
 ETH square-root-log time scale and polynomial all-prefix visited space. -/

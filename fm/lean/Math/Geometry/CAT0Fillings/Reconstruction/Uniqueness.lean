@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.slices.JointKernel
-import geometry.cat0_fillings.bv.JointPoincare
+import Geometry.CAT0Fillings.Slices.JointKernel
+import Geometry.CAT0Fillings.BV.JointPoincare
 
 namespace OAI
 

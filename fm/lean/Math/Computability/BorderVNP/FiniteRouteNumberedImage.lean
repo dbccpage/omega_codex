@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorRouteScheduleOwners
+import Computability.BorderVNP.FiniteEvaluatorRouteScheduleOwners
 
 /-! # Original finite cell and delivery numbers in the public histogram -/
 

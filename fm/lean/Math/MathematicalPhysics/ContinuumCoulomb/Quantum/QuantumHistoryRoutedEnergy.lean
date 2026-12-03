@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistorySourceProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialFinalEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistorySourceProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialFinalEnergy
 
 namespace OAI
 

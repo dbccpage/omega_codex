@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.IntegralModulus
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
+import RepresentationTheory.Theta.Adelic.IntegralModulus
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
 
 /-! # Integral Cayley Phase -/
 

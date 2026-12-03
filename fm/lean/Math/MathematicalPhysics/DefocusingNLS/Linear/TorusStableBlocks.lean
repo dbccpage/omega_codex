@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.certificates.CorrectedTorusFrame
-import mathematical_physics.defocusing_nls.certificates.KernelOperatorBound
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileOperator
+import MathematicalPhysics.DefocusingNLS.Certificates.CorrectedTorusFrame
+import MathematicalPhysics.DefocusingNLS.Certificates.KernelOperatorBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileOperator
 
 namespace OAI
 

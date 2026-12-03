@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.Foundations
+import Analysis.RCDHeat.Foundations
 
 namespace OAI
 

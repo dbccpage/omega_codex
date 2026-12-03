@@ -1,4 +1,4 @@
-import analysis.pde.green.CellQuaternion
+import Analysis.PDE.Green.CellQuaternion
 
 /-! First Green identities on periodic cells. The test function vanishes only
 on the genuine lateral boundary, not on the artificial periodic faces. -/

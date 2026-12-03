@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamOwnedGroups
-import computability.border_vnp.RoutingISAOrdinaryCost
+import Computability.BorderVNP.CubeTeamOwnedGroups
+import Computability.BorderVNP.RoutingISAOrdinaryCost
 
 /-! # Publishing the owned vertex count from the actual record cursor
 

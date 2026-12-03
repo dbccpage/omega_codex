@@ -1,5 +1,5 @@
-import algebra.finitistic.dimension.PDBalancedRight
-import algebra.finitistic.dimension.PDRadical
+import Algebra.Finitistic.Dimension.PDBalancedRight
+import Algebra.Finitistic.Dimension.PDRadical
 
 namespace OAI
 noncomputable section

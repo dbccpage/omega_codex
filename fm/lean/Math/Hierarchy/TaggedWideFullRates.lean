@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideFullMount
-import hierarchy.TaggedWideCorrectedSpillRate
-import hierarchy.TaggedWideWidthRoom
-import hierarchy.TaggedWideInstalledCheap
+import Hierarchy.TaggedWideFullMount
+import Hierarchy.TaggedWideCorrectedSpillRate
+import Hierarchy.TaggedWideWidthRoom
+import Hierarchy.TaggedWideInstalledCheap
 
 namespace OAI
 /-! # Cofinal finite hardware for the complete paid parent control and its spill pages -/

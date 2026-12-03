@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.PureRecursion
+import InformationTheory.AmplitudeDamping.PureRecursion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.SourceMarkedStopping
+import NumberTheory.Jacobsthal.Probability.SourceMarkedStopping
 
 namespace OAI
 

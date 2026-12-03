@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.WordEntropy
+import Dynamics.SmoothObstruction.WordEntropy
 
 namespace OAI
 

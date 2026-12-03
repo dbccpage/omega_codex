@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.RequestGraphPrepare
-import optimization.linear_programming.compression.RequestGraphRounding
-import optimization.linear_programming.lattice.BitSelectorSize
+import Optimization.LinearProgramming.Compression.RequestGraphPrepare
+import Optimization.LinearProgramming.Compression.RequestGraphRounding
+import Optimization.LinearProgramming.Lattice.BitSelectorSize
 
 /-! A dimension-only polynomial for the actual bit tape encoding the rounded
 vector and the power-of-two request grid. -/

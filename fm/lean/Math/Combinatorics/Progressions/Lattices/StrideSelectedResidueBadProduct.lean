@@ -1,7 +1,7 @@
 import Mathlib.Data.Nat.Factorization.Basic
-import combinatorics.progressions.estimates.ReweightedFiberDomination
-import combinatorics.progressions.polynomial.CRTPolynomialChargeBound
-import combinatorics.progressions.probability.FiniteProductWitnessProbability
+import Combinatorics.Progressions.Estimates.ReweightedFiberDomination
+import Combinatorics.Progressions.Polynomial.CRTPolynomialChargeBound
+import Combinatorics.Progressions.Probability.FiniteProductWitnessProbability
 
 namespace OAI
 

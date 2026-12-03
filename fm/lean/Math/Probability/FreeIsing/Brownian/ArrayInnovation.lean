@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.ArrayMoments
-import probability.free_ising.brownian.Innovation
-import probability.free_ising.estimates.ProgressiveArrayInnovation
+import Probability.FreeIsing.Brownian.ArrayMoments
+import Probability.FreeIsing.Brownian.Innovation
+import Probability.FreeIsing.Estimates.ProgressiveArrayInnovation
 
 namespace OAI
 

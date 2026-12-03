@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.Witness
-import combinatorics.independent_sets.reduction.ThresholdDecidable
+import Combinatorics.IndependentSets.Geometry.Witness
+import Combinatorics.IndependentSets.Reduction.ThresholdDecidable
 
 namespace OAI
 

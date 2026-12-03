@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRowHeightEquation
-import number_theory.cubic_moment.theta.CubicThetaHyperbolicChain
+import NumberTheory.CubicMoment.Theta.CubicThetaRowHeightEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaHyperbolicChain
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
-import mathematical_physics.boltzmann.compactness.L1VelocityTranslationApproximation
-import mathematical_physics.boltzmann.compactness.NormalizedGainCompactness
-import mathematical_physics.boltzmann.compactness.PeriodicInitialEntropyLimit
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Compactness.L1VelocityTranslationApproximation
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedGainCompactness
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicInitialEntropyLimit
 
 namespace OAI
 

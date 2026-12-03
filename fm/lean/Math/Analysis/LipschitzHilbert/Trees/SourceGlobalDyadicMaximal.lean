@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLineMaximal
-import analysis.lipschitz_hilbert.estimates.PartitionIntegral
+import Analysis.LipschitzHilbert.Trees.SourceLineMaximal
+import Analysis.LipschitzHilbert.Estimates.PartitionIntegral
 
 namespace OAI
 

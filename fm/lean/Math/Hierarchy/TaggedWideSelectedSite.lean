@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSitePublisher
-import hierarchy.TaggedWideActiveBits
-import hierarchy.ProbeAwayPartyBits
+import Hierarchy.TaggedWideSitePublisher
+import Hierarchy.TaggedWideActiveBits
+import Hierarchy.ProbeAwayPartyBits
 
 namespace OAI
 /-! # Actual participant and finite signed branch at a permanent spatial site -/

@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.RawArcNullTrace
-import analysis.circle_domains.topology.LevelQuotient
-import analysis.circle_domains.selection.LusinInput
+import Analysis.CircleDomains.Rigidity.RawArcNullTrace
+import Analysis.CircleDomains.Topology.LevelQuotient
+import Analysis.CircleDomains.Selection.LusinInput
 
 namespace OAI
 

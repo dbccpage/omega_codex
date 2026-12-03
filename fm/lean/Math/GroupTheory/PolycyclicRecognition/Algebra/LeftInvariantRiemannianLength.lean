@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.LeftInvariantRiemannianMetric
+import GroupTheory.PolycyclicRecognition.Analysis.LeftInvariantRiemannianMetric
 
 namespace OAI
 

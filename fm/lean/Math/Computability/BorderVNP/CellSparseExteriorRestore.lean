@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseExteriorPrivate
+import Computability.BorderVNP.CellSparseExteriorPrivate
 
 /-! # Private restoration at the original typed translator's input port -/
 

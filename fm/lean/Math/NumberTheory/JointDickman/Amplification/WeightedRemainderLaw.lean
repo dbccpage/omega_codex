@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.RequiredPrimeSubset
-import number_theory.joint_dickman.amplification.IndependentRootMean
-import number_theory.joint_dickman.arithmetic.ConditionalPrimeParameters
+import NumberTheory.JointDickman.Arithmetic.RequiredPrimeSubset
+import NumberTheory.JointDickman.Amplification.IndependentRootMean
+import NumberTheory.JointDickman.Arithmetic.ConditionalPrimeParameters
 
 namespace OAI
 

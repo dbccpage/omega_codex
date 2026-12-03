@@ -1,4 +1,4 @@
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.VPVNP.VerifierMachineNetwork
 
 /-! # Conjunctions of independently addressed Boolean checks -/
 

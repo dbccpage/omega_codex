@@ -1,5 +1,5 @@
-import combinatorics.crossing.NodeRankLoss
-import combinatorics.crossing.RankMultiplicity
+import Combinatorics.Crossing.NodeRankLoss
+import Combinatorics.Crossing.RankMultiplicity
 
 namespace OAI
 

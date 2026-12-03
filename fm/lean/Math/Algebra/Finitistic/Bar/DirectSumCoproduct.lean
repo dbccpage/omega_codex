@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.ChainSplitting
+import Algebra.Finitistic.Bar.ChainSplitting
 import Mathlib.Algebra.Homology.HomologicalComplexLimits
 
 namespace OAI

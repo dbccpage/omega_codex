@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.MinorArcRealWindow
-import number_theory.egyptian_fractions.MinorArcBudget
+import NumberTheory.EgyptianFractions.MinorArcRealWindow
+import NumberTheory.EgyptianFractions.MinorArcBudget
 
 namespace OAI
 noncomputable section

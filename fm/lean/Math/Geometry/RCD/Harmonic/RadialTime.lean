@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ConcentratedTimeLimit
-import geometry.rcd.harmonic.RadialContractionFactor
+import Geometry.RCD.Metric.ConcentratedTimeLimit
+import Geometry.RCD.Harmonic.RadialContractionFactor
 
 namespace OAI
 

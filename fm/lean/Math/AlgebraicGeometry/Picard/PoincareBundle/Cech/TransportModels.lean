@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.cech.Transport
-import algebraic_geometry.picard.poincare_bundle.cech.FlatCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.Transport
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.FlatCoordinates
 
 /-! # Transport Models -/
 

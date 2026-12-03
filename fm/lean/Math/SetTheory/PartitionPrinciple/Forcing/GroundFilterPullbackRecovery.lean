@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.PairPushFilterFamilies
+import SetTheory.PartitionPrinciple.Definability.PairPushFilterFamilies
 
 namespace OAI
 

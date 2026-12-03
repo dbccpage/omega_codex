@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateLocalRoster
+import Hierarchy.DescentPrivateLocalRoster
 
 namespace OAI
 /-! # Both signed public-contact rows at a physical post-reset receiver -/

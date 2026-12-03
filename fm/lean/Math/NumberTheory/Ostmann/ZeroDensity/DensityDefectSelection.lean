@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CollisionTestTransfer
-import number_theory.ostmann.construction.WeightedPrimeSelection
+import NumberTheory.Ostmann.Construction.CollisionTestTransfer
+import NumberTheory.Ostmann.Construction.WeightedPrimeSelection
 
 namespace OAI
 

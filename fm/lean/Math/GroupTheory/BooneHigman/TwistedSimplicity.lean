@@ -1,4 +1,4 @@
-import group_theory.boone_higman.CantorBricks
+import GroupTheory.BooneHigman.CantorBricks
 
 namespace OAI
 

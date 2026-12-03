@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.product_measure.BitMeasure
-import probability.critical_percolation.gluing.MoveExit
-import probability.critical_percolation.gluing.StripMoves
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.ProductMeasure.BitMeasure
+import Probability.CriticalPercolation.Gluing.MoveExit
+import Probability.CriticalPercolation.Gluing.StripMoves
 
 namespace OAI
 

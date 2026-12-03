@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.coverage.CoverageScale
-import probability.sk_barriers.dynamics.GreedyNumerics
-import probability.sk_barriers.dynamics.BankCardinality
+import Probability.SKBarriers.Coverage.CoverageScale
+import Probability.SKBarriers.Dynamics.GreedyNumerics
+import Probability.SKBarriers.Dynamics.BankCardinality
 
 namespace OAI
 

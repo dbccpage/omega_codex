@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixSockets
-import hierarchy.TaggedRadixStages
+import Hierarchy.TaggedRadixSockets
+import Hierarchy.TaggedRadixStages
 
 namespace OAI
 /-! # Numbering the oracle sockets of a chain of radix passes -/

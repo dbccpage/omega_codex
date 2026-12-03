@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ReindexHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ReindexHeisenberg
 import Mathlib.MeasureTheory.Constructions.Pi
 
 /-! # Test Reindex -/

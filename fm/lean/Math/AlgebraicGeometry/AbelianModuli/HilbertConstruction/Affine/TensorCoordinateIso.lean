@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorDiagramIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorDiagramIso
 
 /-! # Tensor Coordinate Iso -/
 

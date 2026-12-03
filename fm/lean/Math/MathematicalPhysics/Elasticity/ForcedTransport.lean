@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.Transport
+import MathematicalPhysics.Elasticity.Transport
 
 namespace OAI
 

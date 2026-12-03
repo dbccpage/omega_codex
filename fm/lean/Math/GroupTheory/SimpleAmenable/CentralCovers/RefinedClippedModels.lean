@@ -1,9 +1,9 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FormalLaws
-import group_theory.simple_amenable.central_covers.PhaseClippedModels
-import group_theory.simple_amenable.polygon_geometry.CoordinateModels
-import group_theory.simple_amenable.polygon_geometry.LocalClippedBoxFormula
-import group_theory.simple_amenable.polygon_geometry.RefinedLocalDecisions
+import GroupTheory.SimpleAmenable.CentralCovers.FormalLaws
+import GroupTheory.SimpleAmenable.CentralCovers.PhaseClippedModels
+import GroupTheory.SimpleAmenable.PolygonGeometry.CoordinateModels
+import GroupTheory.SimpleAmenable.PolygonGeometry.LocalClippedBoxFormula
+import GroupTheory.SimpleAmenable.PolygonGeometry.RefinedLocalDecisions
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedPublicValueRegisters
-import hierarchy.DescentNamedPublicPackedInputs
-import hierarchy.DescentNamedPacketParents
-import hierarchy.DescentPreparedPairPackedRows
+import Hierarchy.DescentNamedPublicValueRegisters
+import Hierarchy.DescentNamedPublicPackedInputs
+import Hierarchy.DescentNamedPacketParents
+import Hierarchy.DescentPreparedPairPackedRows
 
 namespace OAI
 /-! # The five public operand arrays on the actual named reset -/

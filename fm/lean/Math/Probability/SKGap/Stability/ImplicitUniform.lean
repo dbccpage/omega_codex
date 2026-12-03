@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.ImplicitCoefficient
-import probability.sk_gap.stability.ImplicitFrobenius
+import Probability.SKGap.Stability.ImplicitCoefficient
+import Probability.SKGap.Stability.ImplicitFrobenius
 
 namespace OAI
 

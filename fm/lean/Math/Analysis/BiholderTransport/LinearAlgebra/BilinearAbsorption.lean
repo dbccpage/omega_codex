@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.BilinearClose
+import Analysis.BiholderTransport.LinearAlgebra.BilinearClose
 
 namespace OAI
 

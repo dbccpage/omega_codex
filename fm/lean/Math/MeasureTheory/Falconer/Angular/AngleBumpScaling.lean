@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.SmoothAngleMask
+import MeasureTheory.Falconer.Angular.SmoothAngleMask
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 

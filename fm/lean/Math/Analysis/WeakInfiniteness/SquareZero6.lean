@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.SquareZero5
+import Analysis.WeakInfiniteness.SquareZero5
 
 namespace OAI
 

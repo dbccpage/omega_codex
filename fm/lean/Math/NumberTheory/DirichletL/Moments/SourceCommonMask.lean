@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.CommonProfile
-import number_theory.dirichlet_l.moments.CompleteCommon
+import NumberTheory.DirichletL.Moments.CommonProfile
+import NumberTheory.DirichletL.Moments.CompleteCommon
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.RecurrenceUnrolling
+import NumberTheory.ShortEgyptian.RecurrenceUnrolling
 
 namespace OAI
 

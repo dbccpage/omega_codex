@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PairedSquarefreeMass
+import NumberTheory.TotientAsymptotic.PairedSquarefreeMass
 
 namespace OAI
 

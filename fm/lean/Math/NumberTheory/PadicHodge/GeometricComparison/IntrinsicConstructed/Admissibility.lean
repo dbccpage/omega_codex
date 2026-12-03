@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.FrobeniusDivisibility
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.FrobeniusEquiv
-import number_theory.padic_hodge.geometric_comparison.intrinsic.LatticeAdmissibility
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.FrobeniusDivisibility
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.FrobeniusEquiv
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.LatticeAdmissibility
 
 /-! # Admissibility -/
 

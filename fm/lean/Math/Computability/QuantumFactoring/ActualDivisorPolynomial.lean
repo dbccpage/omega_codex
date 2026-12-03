@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalSplitDecoder
-import computability.quantum_factoring.OrderDecoderPolynomial
-import computability.quantum_factoring.SplitDecoderPolynomial
+import Computability.QuantumFactoring.PhysicalSplitDecoder
+import Computability.QuantumFactoring.OrderDecoderPolynomial
+import Computability.QuantumFactoring.SplitDecoderPolynomial
 
 namespace OAI
 

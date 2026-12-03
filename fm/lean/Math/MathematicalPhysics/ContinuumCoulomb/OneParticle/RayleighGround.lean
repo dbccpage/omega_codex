@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.FormStability
-import analysis.coulomb_radii.form_domain.CoreKinetic
+import MathematicalPhysics.ContinuumCoulomb.Reduction.FormStability
+import Analysis.CoulombRadii.FormDomain.CoreKinetic
 
 namespace OAI
 

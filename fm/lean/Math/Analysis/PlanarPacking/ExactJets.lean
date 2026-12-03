@@ -1,7 +1,7 @@
-import analysis.planar_packing.Entire
-import analysis.planar_packing.KernelDerivative
-import analysis.planar_packing.DataSplit
-import analysis.planar_packing.FixedRHS
+import Analysis.PlanarPacking.Entire
+import Analysis.PlanarPacking.KernelDerivative
+import Analysis.PlanarPacking.DataSplit
+import Analysis.PlanarPacking.FixedRHS
 
 namespace OAI
 

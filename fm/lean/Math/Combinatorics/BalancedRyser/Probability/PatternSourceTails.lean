@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.FiniteCenteredPatternLemmas
-import combinatorics.balanced_ryser.probability.PatternMomentTails
+import Combinatorics.BalancedRyser.Probability.FiniteCenteredPatternLemmas
+import Combinatorics.BalancedRyser.Probability.PatternMomentTails
 
 namespace OAI
 

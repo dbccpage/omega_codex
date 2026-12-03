@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.PrimeNonprincipal
-import number_theory.dirichlet_l.hecke.PrimeScale
-import number_theory.dirichlet_l.hecke.DetectorFamilyInclusion
+import NumberTheory.DirichletL.Hecke.PrimeNonprincipal
+import NumberTheory.DirichletL.Hecke.PrimeScale
+import NumberTheory.DirichletL.Hecke.DetectorFamilyInclusion
 
 namespace OAI
 

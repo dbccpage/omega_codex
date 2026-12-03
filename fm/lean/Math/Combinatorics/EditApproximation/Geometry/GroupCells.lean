@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.LocalGrid
-import combinatorics.edit_approximation.geometry.ActualRepresentatives
-import combinatorics.edit_approximation.geometry.BandRounding
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.LocalGrid
+import Combinatorics.EditApproximation.Geometry.ActualRepresentatives
+import Combinatorics.EditApproximation.Geometry.BandRounding
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.CechCup
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricResolutionCech
-import number_theory.padic_hodge.integral_comparison.bounded_general.ResolutionExt
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.CechCup
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricResolutionCech
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.ResolutionExt
 
 /-! # Geometric Resolution -/
 

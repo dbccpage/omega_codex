@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Reduction
-import representation_theory.satake.GL3GL
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Reduction
+import RepresentationTheory.Satake.GL3GL
 
 /-! # Borel -/
 

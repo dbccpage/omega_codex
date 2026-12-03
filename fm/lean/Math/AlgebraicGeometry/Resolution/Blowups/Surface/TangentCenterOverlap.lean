@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.SurfaceTangentIndependence
-import algebraic_geometry.resolution.blowups.etale.Dimension
-import algebraic_geometry.resolution.blowups.etale.DerivationHom
+import AlgebraicGeometry.Resolution.Blowups.Smooth.SurfaceTangentIndependence
+import AlgebraicGeometry.Resolution.Blowups.Etale.Dimension
+import AlgebraicGeometry.Resolution.Blowups.Etale.DerivationHom
 
 /-! # Tangent Center Overlap -/
 

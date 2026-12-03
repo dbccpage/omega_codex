@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandRecordedSide
-import hierarchy.DescentOrdinaryRegisteredOperands
-import hierarchy.DescentDatedOperandDigits
+import Hierarchy.DescentDatedOperandRecordedSide
+import Hierarchy.DescentOrdinaryRegisteredOperands
+import Hierarchy.DescentDatedOperandDigits
 
 namespace OAI
 /-! Relating the six physical side fields to the original registered operand book. -/

@@ -1,4 +1,4 @@
-import analysis.lp_dimension.SymmetricMoments
+import Analysis.LpDimension.SymmetricMoments
 
 namespace OAI
 

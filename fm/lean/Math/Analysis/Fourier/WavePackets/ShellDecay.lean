@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.ShellSchwartz
+import Analysis.Fourier.WavePackets.ShellSchwartz
 
 namespace OAI.Analysis.Fourier.WavePackets
 

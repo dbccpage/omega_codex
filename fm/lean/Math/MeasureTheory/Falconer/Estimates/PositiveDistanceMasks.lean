@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PositiveDistancePushforward
+import MeasureTheory.Falconer.Estimates.PositiveDistancePushforward
 
 namespace OAI
 

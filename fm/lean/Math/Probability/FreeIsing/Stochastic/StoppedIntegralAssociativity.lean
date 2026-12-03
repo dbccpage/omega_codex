@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ContinuousAssociativity
-import probability.free_ising.stochastic.RandomStoppedBrownianIntegral
+import Probability.FreeIsing.Brownian.ContinuousAssociativity
+import Probability.FreeIsing.Stochastic.RandomStoppedBrownianIntegral
 
 namespace OAI
 

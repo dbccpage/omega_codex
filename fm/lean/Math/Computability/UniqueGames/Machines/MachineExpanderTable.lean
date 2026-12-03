@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineExpanderTableLoop
-import computability.unique_games.machines.MachineExpanderTableReverse
+import Computability.UniqueGames.Machines.MachineExpanderTableLoop
+import Computability.UniqueGames.Machines.MachineExpanderTableReverse
 
 namespace OAI
 

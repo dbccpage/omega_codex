@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NextProductChain
+import NumberTheory.DukePrimeDegree.Geometry.NextProductChain
 
 namespace OAI
 

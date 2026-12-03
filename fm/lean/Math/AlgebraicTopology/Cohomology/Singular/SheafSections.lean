@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.LeftExactHomology
-import algebraic_topology.cohomology.singular.SheafQuasiIso
-import algebraic_topology.cohomology.singular.Stalk
+import AlgebraicTopology.Cohomology.Singular.LeftExactHomology
+import AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
+import AlgebraicTopology.Cohomology.Singular.Stalk
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Sheaf Sections -/

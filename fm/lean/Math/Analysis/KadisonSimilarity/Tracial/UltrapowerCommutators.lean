@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.HilbertUltraproduct
-import analysis.kadison_similarity.free_product.BaseCommutatorCompression
+import Analysis.NuclearUltrapower.HilbertUltraproduct
+import Analysis.KadisonSimilarity.FreeProduct.BaseCommutatorCompression
 
 namespace OAI
 

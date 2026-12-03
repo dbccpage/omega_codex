@@ -1,6 +1,6 @@
-import three_flat.diagonal.NavigationPass
-import three_flat.diagonal.PhysicalRefreshContract
-import three_flat.diagonal.RefreshCursorFrame
+import ThreeFlat.Diagonal.NavigationPass
+import ThreeFlat.Diagonal.PhysicalRefreshContract
+import ThreeFlat.Diagonal.RefreshCursorFrame
 
 namespace OAI
 /-! # Admission of untrusted refresh count words under the computed tile descriptor -/

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSpillTurns
-import hierarchy.ProbeFixedWideSpillOffsetWork
-import hierarchy.ProtocolRAMDateSpillTurnCost
-import hierarchy.ProbeFixedWideTerminalRate
+import Hierarchy.ProbeFixedWideSpillTurns
+import Hierarchy.ProbeFixedWideSpillOffsetWork
+import Hierarchy.ProtocolRAMDateSpillTurnCost
+import Hierarchy.ProbeFixedWideTerminalRate
 
 namespace OAI
 /-! # Charging the relocated chronological shelf on every real dated spill -/

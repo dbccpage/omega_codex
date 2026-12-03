@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SegmentEdges
-import number_theory.ordinary_correlations.high_trace.LabelPrimeSetEraseProduct
+import NumberTheory.OrdinaryCorrelations.HighTrace.SegmentEdges
+import NumberTheory.OrdinaryCorrelations.HighTrace.LabelPrimeSetEraseProduct
 
 namespace OAI
 

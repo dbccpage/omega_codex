@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.PhysicalLikelihoodBridge
+import Analysis.CoulombRadii.RandomFields.PhysicalLikelihoodBridge
 
 namespace OAI
 

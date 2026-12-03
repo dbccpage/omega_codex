@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.Identity
-import topology.artin_groups.complexes.ReverseTwistProjectionCommute
+import Topology.ArtinGroups.Complexes.Identity
+import Topology.ArtinGroups.Complexes.ReverseTwistProjectionCommute
 
 namespace OAI
 

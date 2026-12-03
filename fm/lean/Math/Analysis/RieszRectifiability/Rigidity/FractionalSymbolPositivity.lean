@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalSymbolBounds
+import Analysis.RieszRectifiability.Rigidity.FractionalSymbolBounds
 
 namespace OAI
 

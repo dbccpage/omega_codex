@@ -1,5 +1,5 @@
-import three_flat.diagonal.TracePreparedSuffix
-import three_flat.diagonal.TracePairLeaf
+import ThreeFlat.Diagonal.TracePreparedSuffix
+import ThreeFlat.Diagonal.TracePairLeaf
 
 namespace OAI
 /-! # All public H advice is fixed before exposing the genuine matrix endpoints -/

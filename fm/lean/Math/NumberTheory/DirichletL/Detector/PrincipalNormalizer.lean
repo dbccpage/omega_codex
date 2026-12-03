@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.PrincipalResidue
-import number_theory.dirichlet_l.PrincipalSignalComparison
-import number_theory.dirichlet_l.detector.RadialMellin
+import NumberTheory.DirichletL.Hecke.PrincipalResidue
+import NumberTheory.DirichletL.PrincipalSignalComparison
+import NumberTheory.DirichletL.Detector.RadialMellin
 
 namespace OAI
 

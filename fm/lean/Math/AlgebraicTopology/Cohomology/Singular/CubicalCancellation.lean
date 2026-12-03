@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.cohomology.singular.CubicalFaces
-import algebraic_topology.cohomology.singular.ContinuousFormulas
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Cohomology.Singular.CubicalFaces
+import AlgebraicTopology.Cohomology.Singular.ContinuousFormulas
 import Mathlib.GroupTheory.Perm.Sign
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 

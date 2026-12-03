@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.OpenWord
-import combinatorics.polynomial_vacuum.cylinder.OpenIce
+import Combinatorics.PolynomialVacuum.Cylinder.OpenWord
+import Combinatorics.PolynomialVacuum.Cylinder.OpenIce
 
 namespace OAI
 

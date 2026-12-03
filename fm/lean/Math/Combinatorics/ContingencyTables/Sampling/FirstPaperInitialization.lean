@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.GreedyFeasibleTable
-import combinatorics.contingency_tables.transport.ReferenceFiniteDraw
-import combinatorics.contingency_tables.sampling.FirstPaperSuccessEvent
+import Combinatorics.ContingencyTables.Sampling.GreedyFeasibleTable
+import Combinatorics.ContingencyTables.Transport.ReferenceFiniteDraw
+import Combinatorics.ContingencyTables.Sampling.FirstPaperSuccessEvent
 
 namespace OAI
 

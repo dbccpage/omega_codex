@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulResolution
-import number_theory.padic_hodge.integral_comparison.koszul.DeterminantTransition
-import number_theory.padic_hodge.integral_comparison.projective_resolution.Hom
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulResolution
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.DeterminantTransition
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.Hom
 
 /-! # Resolution Orientation -/
 

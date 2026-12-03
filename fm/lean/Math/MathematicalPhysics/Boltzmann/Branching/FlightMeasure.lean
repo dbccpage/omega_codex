@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.GaussianLocalExistence
-import mathematical_physics.boltzmann.collision.CollisionMeasure
+import MathematicalPhysics.Boltzmann.Collision.GaussianLocalExistence
+import MathematicalPhysics.Boltzmann.Collision.CollisionMeasure
 
 namespace OAI
 

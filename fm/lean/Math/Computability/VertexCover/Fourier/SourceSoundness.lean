@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.fourier.SourceGame
-import computability.vertex_cover.fourier.SourceOccurrences
+import Computability.VertexCover.Fourier.SourceGame
+import Computability.VertexCover.Fourier.SourceOccurrences
 
 namespace OAI
 

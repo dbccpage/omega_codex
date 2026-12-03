@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.finite.EtaleAnalyticCover
-import representation_theory.theta.geometric.ComponentVarieties
+import RepresentationTheory.Theta.Geometric.Finite.EtaleAnalyticCover
+import RepresentationTheory.Theta.Geometric.ComponentVarieties
 
 /-! # Correspondence Covering -/
 

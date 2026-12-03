@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.CountParameters
+import Analysis.LipschitzHilbert.Estimates.CountParameters
 
 namespace OAI
 

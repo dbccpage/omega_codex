@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.counting.CoefficientPairMajorant
-import number_theory.joint_dickman.amplification.TwoFormSubtraction
-import number_theory.joint_dickman.counting.TiltedCoefficient
-import number_theory.joint_dickman.amplification.IntervalRemainder
+import NumberTheory.JointDickman.Counting.CoefficientPairMajorant
+import NumberTheory.JointDickman.Amplification.TwoFormSubtraction
+import NumberTheory.JointDickman.Counting.TiltedCoefficient
+import NumberTheory.JointDickman.Amplification.IntervalRemainder
 
 namespace OAI
 

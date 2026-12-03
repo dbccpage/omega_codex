@@ -1,4 +1,4 @@
-import analysis.rotation_weights.TracialAction
+import Analysis.RotationWeights.TracialAction
 
 namespace OAI
 

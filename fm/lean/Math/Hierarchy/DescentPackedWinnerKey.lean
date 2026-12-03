@@ -1,7 +1,7 @@
-import hierarchy.DescentColonyMultipliers
-import hierarchy.DescentMultiplierSeeds
-import hierarchy.DescentPackedSplitContribution
-import hierarchy.DescentAffineColors
+import Hierarchy.DescentColonyMultipliers
+import Hierarchy.DescentMultiplierSeeds
+import Hierarchy.DescentPackedSplitContribution
+import Hierarchy.DescentAffineColors
 
 namespace OAI
 /-! # Relative colony names and affine sides in an old occurrence -/

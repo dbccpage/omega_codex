@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarSelectedForks
+import MeasureTheory.Falconer.Estimates.ScalarSelectedForks
 import Mathlib.Data.Set.Function
 
 namespace OAI

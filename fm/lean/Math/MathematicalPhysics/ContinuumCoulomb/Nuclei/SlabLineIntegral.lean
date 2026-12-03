@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.DensitySynthesis
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.DensitySynthesis
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 

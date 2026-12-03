@@ -1,4 +1,4 @@
-import combinatorics.automata.Relations
+import Combinatorics.Automata.Relations
 
 namespace OAI
 

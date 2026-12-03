@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.L2
-import analysis.pde.weak.elliptic.TestSupport
+import Analysis.PDE.Weak.Elliptic.L2
+import Analysis.PDE.Weak.Elliptic.TestSupport
 
 noncomputable section
 open Set _root_.MeasureTheory InnerProductSpace

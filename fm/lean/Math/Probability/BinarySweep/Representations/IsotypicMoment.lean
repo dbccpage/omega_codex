@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.representations.IsotypicTrace
-import probability.binary_sweep.matrix_bounds.PositiveTraceRestriction
+import Probability.BinarySweep.Representations.IsotypicTrace
+import Probability.BinarySweep.MatrixBounds.PositiveTraceRestriction
 
 namespace OAI
 

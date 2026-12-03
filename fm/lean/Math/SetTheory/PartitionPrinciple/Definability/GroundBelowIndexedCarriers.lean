@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundBelowExternalPoints
+import SetTheory.PartitionPrinciple.Geometry.GroundBelowExternalPoints
 
 namespace OAI
 

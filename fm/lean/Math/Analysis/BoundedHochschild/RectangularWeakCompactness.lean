@@ -1,4 +1,4 @@
-import analysis.factor_generation.OperatorLimits
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

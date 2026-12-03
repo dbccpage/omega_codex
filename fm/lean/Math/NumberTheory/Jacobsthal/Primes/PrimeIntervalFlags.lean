@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.LargeModulusSiegelWalfisz
+import NumberTheory.Jacobsthal.Sieve.LargeModulusSiegelWalfisz
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.CanonicalCaps
+import NumberTheory.DirichletL.Reflection.CanonicalCaps
 
 namespace OAI
 

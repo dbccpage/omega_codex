@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireRowGraph
-import hierarchy.TaggedWireHopBits
-import hierarchy.TaggedWireEdgeWords
-import hierarchy.TaggedWireNativeSlot
-import computability.vpvnp.RAMSerialization
+import Hierarchy.TaggedWireRowGraph
+import Hierarchy.TaggedWireHopBits
+import Hierarchy.TaggedWireEdgeWords
+import Hierarchy.TaggedWireNativeSlot
+import Computability.VPVNP.RAMSerialization
 
 namespace OAI
 /-! # Copying physical native edge bits on the literal aggregate chord states -/

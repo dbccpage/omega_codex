@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ChartAbsDetOne
-import analysis.symmetric_domains.BiHaarInvInvariant
+import Analysis.SymmetricDomains.ChartAbsDetOne
+import Analysis.SymmetricDomains.BiHaarInvInvariant
 
 namespace OAI
 

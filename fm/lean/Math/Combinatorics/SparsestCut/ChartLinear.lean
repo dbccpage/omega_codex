@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.PivotFamily
+import Combinatorics.SparsestCut.PivotFamily
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.SmoothFiberEstimate
-import measure_theory.falconer.radial.RadialTonelli
-import measure_theory.falconer.radial.RadialMixedEnergy
+import MeasureTheory.Falconer.Graphs.SmoothFiberEstimate
+import MeasureTheory.Falconer.Radial.RadialTonelli
+import MeasureTheory.Falconer.Radial.RadialMixedEnergy
 
 namespace OAI
 

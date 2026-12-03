@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinarySampledOnline
+import Combinatorics.EditApproximation.Binary.BinarySampledOnline
 
 namespace OAI
 

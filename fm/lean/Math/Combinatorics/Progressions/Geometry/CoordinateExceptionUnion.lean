@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.ConditionalCoordinateExceptions
+import Combinatorics.Progressions.Probability.ConditionalCoordinateExceptions
 
 namespace OAI
 

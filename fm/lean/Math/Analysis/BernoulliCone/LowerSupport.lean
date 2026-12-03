@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.SobolevCalculus
+import Analysis.BernoulliCone.SobolevCalculus
 
 namespace OAI
 

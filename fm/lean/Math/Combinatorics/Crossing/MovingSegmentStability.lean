@@ -1,4 +1,4 @@
-import combinatorics.crossing.ShiftedSegmentStability
+import Combinatorics.Crossing.ShiftedSegmentStability
 
 namespace OAI
 

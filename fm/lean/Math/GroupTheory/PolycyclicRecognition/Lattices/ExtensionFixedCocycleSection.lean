@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CentralizerLiftJordanFactor
-import group_theory.polycyclic_recognition.algebra.SemisimpleCocycleReduction
-import group_theory.polycyclic_recognition.algebra.GaugeExtensionSection
+import GroupTheory.PolycyclicRecognition.Geometry.CentralizerLiftJordanFactor
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleCocycleReduction
+import GroupTheory.PolycyclicRecognition.Algebra.GaugeExtensionSection
 
 namespace OAI
 

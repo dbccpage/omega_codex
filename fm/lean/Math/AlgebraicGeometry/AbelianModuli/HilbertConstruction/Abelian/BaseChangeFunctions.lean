@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldBaseChangeConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.Support
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldBaseChangeConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.Support
 
 /-! # Base Change Functions -/
 

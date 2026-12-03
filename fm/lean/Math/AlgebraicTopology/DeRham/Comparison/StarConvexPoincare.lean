@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.RadialOpenPoincare
-import analysis.differential_forms.manifold.OpenPullback
+import AlgebraicTopology.DeRham.Comparison.RadialOpenPoincare
+import Analysis.DifferentialForms.Manifold.OpenPullback
 
 /-! # Star Convex Poincare -/
 

@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.estimates.HeightBilinearScale
-import number_theory.cubic_moment.angular.AngularHeightFullVariance
-import number_theory.cubic_moment.estimates.HeightBilinear
-import number_theory.cubic_moment.estimates.CorrectedBilinearScale
-import number_theory.cubic_moment.estimates.DispersionCutoff
+import NumberTheory.CubicMoment.Estimates.HeightBilinearScale
+import NumberTheory.CubicMoment.Angular.AngularHeightFullVariance
+import NumberTheory.CubicMoment.Estimates.HeightBilinear
+import NumberTheory.CubicMoment.Estimates.CorrectedBilinearScale
+import NumberTheory.CubicMoment.Estimates.DispersionCutoff
 
 namespace OAI
 

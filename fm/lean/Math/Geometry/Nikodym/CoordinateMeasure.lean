@@ -1,4 +1,4 @@
-import geometry.nikodym.Coordinates
+import Geometry.Nikodym.Coordinates
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 open OAI.Analysis.Fourier.Wave

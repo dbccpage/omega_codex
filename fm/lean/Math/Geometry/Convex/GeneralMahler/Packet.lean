@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.MatrixDeriv
+import Geometry.Convex.GeneralMahler.MatrixDeriv
 
 namespace OAI
 /-! Fixed profiles supplementing Profile.d,v,g, exact constants

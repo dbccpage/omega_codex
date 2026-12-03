@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.OffsetAffineIncrement
-import probability.invariant_ising.cavity.OffsetWindowTrialWitness
+import Probability.InvariantIsing.Cavity.OffsetAffineIncrement
+import Probability.InvariantIsing.Cavity.OffsetWindowTrialWitness
 
 namespace OAI
 

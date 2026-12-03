@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.BasisAffineChart
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceBase
-import algebraic_geometry.divisors.line_bundles.PullbackRange
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.BasisAffineChart
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceBase
+import AlgebraicGeometry.Divisors.LineBundles.PullbackRange
 
 /-! # Basis Base Change Cover -/
 

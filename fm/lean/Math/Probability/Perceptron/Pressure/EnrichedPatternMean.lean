@@ -1,8 +1,8 @@
 import Mathlib
-import probability.perceptron.variational.VarianceProdMemLp
-import probability.perceptron.variational.EnrichedMoments
-import probability.perceptron.cascade.CascadeParameters
-import probability.perceptron.variational.GaussianLinearStability
+import Probability.Perceptron.Variational.VarianceProdMemLp
+import Probability.Perceptron.Variational.EnrichedMoments
+import Probability.Perceptron.Cascade.CascadeParameters
+import Probability.Perceptron.Variational.GaussianLinearStability
 
 namespace OAI
 

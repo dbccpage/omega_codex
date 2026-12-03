@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OpenPullbackMapGluing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PullbackSectionSquares
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BasisPullbackMapGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapCoverEquality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OpenPullbackMapGluing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PullbackSectionSquares
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BasisPullbackMapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapCoverEquality
 
 /-! # Open Section Gluing -/
 

@@ -1,7 +1,7 @@
-import geometry.rcd.heat.ScaledHeatLipschitzEnergy
-import geometry.rcd.sobolev.WeightedTimeAverageEnergy
-import geometry.rcd.harmonic.RadialTimeAverageRepresentative
-import geometry.rcd.harmonic.RadialAverageTimeDerivative
+import Geometry.RCD.Heat.ScaledHeatLipschitzEnergy
+import Geometry.RCD.Sobolev.WeightedTimeAverageEnergy
+import Geometry.RCD.Harmonic.RadialTimeAverageRepresentative
+import Geometry.RCD.Harmonic.RadialAverageTimeDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.spin_angle.Core
+import RepresentationTheory.SpinAngle.Core
 
 namespace OAI
 

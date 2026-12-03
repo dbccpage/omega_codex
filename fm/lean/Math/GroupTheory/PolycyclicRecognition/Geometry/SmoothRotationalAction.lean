@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ComplexFactorLocalChart
-import group_theory.polycyclic_recognition.geometry.IntegratedCartanRotations
-import group_theory.polycyclic_recognition.geometry.RealTorusSmoothRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.ComplexFactorLocalChart
+import GroupTheory.PolycyclicRecognition.Geometry.IntegratedCartanRotations
+import GroupTheory.PolycyclicRecognition.Geometry.RealTorusSmoothRepresentation
 
 namespace OAI
 

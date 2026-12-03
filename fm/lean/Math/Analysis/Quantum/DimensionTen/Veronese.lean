@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.PureMatrices
+import Analysis.Quantum.DimensionTen.PureMatrices
 
 namespace OAI
 

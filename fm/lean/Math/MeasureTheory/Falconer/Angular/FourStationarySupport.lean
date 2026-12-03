@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.StationaryApproximantSupport
-import measure_theory.falconer.measures.FourSpatialPairMeasure
+import MeasureTheory.Falconer.Angular.StationaryApproximantSupport
+import MeasureTheory.Falconer.Measures.FourSpatialPairMeasure
 
 namespace OAI
 

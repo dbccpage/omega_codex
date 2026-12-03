@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularTransform
-import measure_theory.falconer.measures.DyadicIntegralSplitting
+import MeasureTheory.Falconer.Angular.AngularTransform
+import MeasureTheory.Falconer.Measures.DyadicIntegralSplitting
 
 namespace OAI
 

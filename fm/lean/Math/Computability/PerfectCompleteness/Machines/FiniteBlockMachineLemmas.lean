@@ -1,10 +1,10 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Powerset
 import Mathlib.Data.List.OfFn
-import computability.perfect_completeness.foundations.CanonicalKeys
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineFiniteTable
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalKeys
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineFiniteTable
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ReferenceDivisors
+import NumberTheory.DirichletL.Energy.ReferenceDivisors
 
 namespace OAI
 

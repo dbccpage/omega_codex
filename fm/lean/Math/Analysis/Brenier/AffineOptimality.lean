@@ -1,7 +1,7 @@
-import analysis.brenier.AffineCertificate
-import analysis.brenier.AffineTies
-import analysis.brenier.CompactMeasure
-import analysis.brenier.Optimality
+import Analysis.Brenier.AffineCertificate
+import Analysis.Brenier.AffineTies
+import Analysis.Brenier.CompactMeasure
+import Analysis.Brenier.Optimality
 
 namespace OAI
 

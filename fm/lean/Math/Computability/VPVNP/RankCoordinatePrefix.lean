@@ -1,5 +1,5 @@
-import computability.vpvnp.RoutineSpace
-import computability.vpvnp.GreedySuffixIndex
+import Computability.VPVNP.RoutineSpace
+import Computability.VPVNP.GreedySuffixIndex
 
 /-! # Physical prefix scan for the greedy row and column indices of Appendix D.2
 

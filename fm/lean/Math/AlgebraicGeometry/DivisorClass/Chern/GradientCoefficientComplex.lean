@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GradientTensorCoefficient
-import analysis.hodge_theory.decomposition.ComplexOperatorLift
+import AlgebraicGeometry.DivisorClass.Chern.GradientTensorCoefficient
+import Analysis.HodgeTheory.Decomposition.ComplexOperatorLift
 
 /-! # Gradient Coefficient Complex -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProperProducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GradedParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProperProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GradedParameters
 
 /-! # Parameter Properness -/
 

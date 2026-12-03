@@ -1,5 +1,5 @@
-import hierarchy.TaggedPhysicalRun
-import hierarchy.TaggedRadixLayout
+import Hierarchy.TaggedPhysicalRun
+import Hierarchy.TaggedRadixLayout
 
 namespace OAI
 /-! # Packing wide tagged calls into bounded-digit stable radix passes -/

@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.streams.PrefixMachine
-import combinatorics.low_space_subset_sum.streams.PrefixTaskCount
-import combinatorics.low_space_subset_sum.search.WatchdogRanking
+import Combinatorics.LowSpaceSubsetSum.Streams.PrefixMachine
+import Combinatorics.LowSpaceSubsetSum.Streams.PrefixTaskCount
+import Combinatorics.LowSpaceSubsetSum.Search.WatchdogRanking
 
 namespace OAI
 

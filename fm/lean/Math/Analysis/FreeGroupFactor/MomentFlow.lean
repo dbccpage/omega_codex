@@ -1,4 +1,4 @@
-import analysis.free_group_factor.Operators
+import Analysis.FreeGroupFactor.Operators
 
 namespace OAI
 

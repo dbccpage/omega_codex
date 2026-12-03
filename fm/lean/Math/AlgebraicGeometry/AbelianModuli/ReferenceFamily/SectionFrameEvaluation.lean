@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SectionLocalFrames
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticFrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SectionLocalFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticFrameTransitions
 
 /-! # Section Frame Evaluation -/
 

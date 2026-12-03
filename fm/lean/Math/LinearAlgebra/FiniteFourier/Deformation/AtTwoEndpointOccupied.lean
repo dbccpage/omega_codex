@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointGridWords
-import linear_algebra.finite_fourier.FiberSynchronization
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointGridWords
+import LinearAlgebra.FiniteFourier.FiberSynchronization
 
 /-! # Split-endpoint words with occupied Fourier workspace
 

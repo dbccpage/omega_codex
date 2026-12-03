@@ -1,4 +1,4 @@
-import probability.sat_computability.PoissonGrid
+import Probability.SATComputability.PoissonGrid
 
 namespace OAI
 

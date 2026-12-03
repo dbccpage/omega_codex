@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalSelectedStartCharges
-import computability.vpvnp.LiveVirtualPairPaperDescriptor
-import computability.vpvnp.LiveVirtualPairPreludeRoom
+import Computability.VPVNP.PairTerminalSelectedStartCharges
+import Computability.VPVNP.LiveVirtualPairPaperDescriptor
+import Computability.VPVNP.LiveVirtualPairPreludeRoom
 
 /-! # Forced terminal charges on the selected finite-model descriptor -/
 

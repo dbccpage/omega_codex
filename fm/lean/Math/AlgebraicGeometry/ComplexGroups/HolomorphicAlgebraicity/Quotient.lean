@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.BoundedQuotient
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.GenericDegree
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.LocalPreparation
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ParametricIntegralAt
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.BoundedQuotient
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.GenericDegree
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.LocalPreparation
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ParametricIntegralAt
 
 /-! # Quotient -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentSixPartySeed
+import Hierarchy.DescentSixPartySeed
 
 namespace OAI
 /-! # Enumerating the actual demand and supply ports of each of the six parties -/

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.finite.FlatCoefficientSections
-import number_theory.padic_hodge.integral_comparison.affine.FiniteProjectivePurity
-import number_theory.padic_hodge.integral_comparison.zero.CoefficientPurity
-import number_theory.padic_hodge.integral_comparison.projective.InternalHomCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FlatCoefficientSections
+import NumberTheory.PadicHodge.IntegralComparison.Affine.FiniteProjectivePurity
+import NumberTheory.PadicHodge.IntegralComparison.Zero.CoefficientPurity
+import NumberTheory.PadicHodge.IntegralComparison.Projective.InternalHomCoherence
 
 /-! # Coefficient Local Purity -/
 

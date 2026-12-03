@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondSectorRetained
+import NumberTheory.DirichletL.Moments.SecondSectorRetained
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSpillMiddleBounds
-import hierarchy.ProbeFixedSharpPaidRows
-import hierarchy.TaggedWideSourceAlignmentUnique
-import hierarchy.TaggedWideSpillChordLimits
+import Hierarchy.ProbeFixedWideSpillMiddleBounds
+import Hierarchy.ProbeFixedSharpPaidRows
+import Hierarchy.TaggedWideSourceAlignmentUnique
+import Hierarchy.TaggedWideSpillChordLimits
 
 namespace OAI
 /-! # The original paid per-event unit covers every dated spill-only bit aperture -/

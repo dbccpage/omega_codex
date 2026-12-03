@@ -1,4 +1,4 @@
-import category_theory.globular.ReverseWhisker
+import CategoryTheory.Globular.ReverseWhisker
 
 namespace OAI
 

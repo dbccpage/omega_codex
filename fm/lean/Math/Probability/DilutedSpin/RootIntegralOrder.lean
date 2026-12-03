@@ -1,4 +1,4 @@
-import probability.diluted_spin.AveragedEnergyRoot
+import Probability.DilutedSpin.AveragedEnergyRoot
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.AngularGeometry
+import Analysis.Mahler.AngularGeometry
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 

@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.cycle_class.geometric.SmallChainImage
-import algebraic_geometry.cycle_class.geometric.SubdivisionHomotopy
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.CycleClass.Geometric.SmallChainImage
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionHomotopy
 
 /-! # Natural Small Chains -/
 

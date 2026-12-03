@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.SquarefreeHarmonic
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SquarefreeHarmonic
 
 namespace OAI
 

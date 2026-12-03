@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.ComplexLocalVanishing
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalVanishing
 import Mathlib.Analysis.Convex.Contractible
 
 /-! # Real Local Homology -/

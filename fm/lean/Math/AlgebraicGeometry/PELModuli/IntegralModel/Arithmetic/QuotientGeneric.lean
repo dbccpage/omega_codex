@@ -1,9 +1,9 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.GenericProjection
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.QuotientScalarFibers
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleQuotientComparison
-import algebraic_geometry.pel_moduli.integral_model.FineMapFibers
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.GenericReduced
-import algebraic_geometry.pel_moduli.integral_model.Specialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.GenericProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.QuotientScalarFibers
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleQuotientComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.FineMapFibers
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.GenericReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.Specialization
 
 /-! # Quotient Generic -/
 

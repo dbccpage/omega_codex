@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledDualPullback
-import algebraic_geometry.picard.homomorphisms.UnbundledTensorPower
-import algebraic_geometry.picard.homomorphisms.FrobeniusPairing
-import algebraic_geometry.picard.homomorphisms.UnbundledDualBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualPullback
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledTensorPower
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusPairing
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualBaseChange
 
 /-! # Unbundled Dual Frobenius -/
 

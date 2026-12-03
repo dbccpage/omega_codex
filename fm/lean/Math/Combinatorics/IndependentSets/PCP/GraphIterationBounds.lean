@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.TableIteration
-import combinatorics.independent_sets.machines.GraphCounterPrefix
+import Combinatorics.IndependentSets.PCP.TableIteration
+import Combinatorics.IndependentSets.Machines.GraphCounterPrefix
 
 namespace OAI
 

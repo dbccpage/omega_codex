@@ -1,4 +1,4 @@
-import combinatorics.square_difference.EulerBudget
+import Combinatorics.SquareDifference.EulerBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideMountedControlFields
-import hierarchy.TaggedWideDatedLayout
-import hierarchy.TaggedWideSitePublisher
+import Hierarchy.TaggedWideMountedControlFields
+import Hierarchy.TaggedWideDatedLayout
+import Hierarchy.TaggedWideSitePublisher
 
 namespace OAI
 /-! # Dense site control publication after the sparse ballot tables -/

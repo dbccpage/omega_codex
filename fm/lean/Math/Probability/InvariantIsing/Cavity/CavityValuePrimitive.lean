@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityValueFubini
-import probability.invariant_ising.cavity.CavityRRightDerivative
+import Probability.InvariantIsing.Cavity.CavityValueFubini
+import Probability.InvariantIsing.Cavity.CavityRRightDerivative
 
 namespace OAI
 

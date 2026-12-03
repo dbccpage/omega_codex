@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.StrongOperatorConvergence
-import analysis.irrational_rotation.operators.TracialVectorSeparating
+import Analysis.IrrationalRotation.Operators.StrongOperatorConvergence
+import Analysis.IrrationalRotation.Operators.TracialVectorSeparating
 
 namespace OAI
 

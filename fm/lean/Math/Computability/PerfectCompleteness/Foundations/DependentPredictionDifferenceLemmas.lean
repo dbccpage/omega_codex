@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.TupleIndexEmitterLemmas
-import computability.perfect_completeness.reduction.CompletionSoundness
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Foundations.TupleIndexEmitterLemmas
+import Computability.PerfectCompleteness.Reduction.CompletionSoundness
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

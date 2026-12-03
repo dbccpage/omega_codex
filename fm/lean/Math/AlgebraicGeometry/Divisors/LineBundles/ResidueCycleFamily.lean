@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.normal.PointResidue
-import algebraic_geometry.divisors.line_bundles.geometric.ResidueLaws
-import algebraic_geometry.divisors.line_bundles.support.PrincipalLaws
+import AlgebraicGeometry.Divisors.LineBundles.Normal.PointResidue
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.ResidueLaws
+import AlgebraicGeometry.Divisors.LineBundles.Support.PrincipalLaws
 
 /-! # Residue Cycle Family -/
 

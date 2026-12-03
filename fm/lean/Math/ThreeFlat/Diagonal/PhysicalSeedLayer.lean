@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationArchiveDirectory
-import three_flat.ram.NavigationNodeFields
+import ThreeFlat.Diagonal.NavigationArchiveDirectory
+import ThreeFlat.RAM.NavigationNodeFields
 
 namespace OAI
 /-! # Node record for the initial rows of a physical archive -/

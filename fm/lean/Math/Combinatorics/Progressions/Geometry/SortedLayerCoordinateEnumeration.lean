@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SortedPositiveWeights
-import combinatorics.progressions.polynomial.PolynomialPatchProductBudget
+import Combinatorics.Progressions.Estimates.SortedPositiveWeights
+import Combinatorics.Progressions.Polynomial.PolynomialPatchProductBudget
 
 namespace OAI
 

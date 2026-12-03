@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPoissonBound
-import number_theory.two_point.short_intervals.MRTSparsePolynomial
+import NumberTheory.TwoPoint.Halasz.HalaszPoissonBound
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparsePolynomial
 
 namespace OAI
 

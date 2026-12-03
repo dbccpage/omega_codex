@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.UltraSurjectivity
+import RepresentationTheory.Weil.UnitarySplitting.UltraSurjectivity
 
 /-! # Generator Surjectivity -/
 

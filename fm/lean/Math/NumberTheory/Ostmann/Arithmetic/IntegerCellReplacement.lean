@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.IntegerCellLog
-import number_theory.ostmann.arithmetic.IntegerCellSupport
+import NumberTheory.Ostmann.Arithmetic.IntegerCellLog
+import NumberTheory.Ostmann.Arithmetic.IntegerCellSupport
 
 namespace OAI
 

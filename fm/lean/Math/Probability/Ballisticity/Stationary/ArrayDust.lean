@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayProfileConsistency
-import probability.ballisticity.estimates.SurvivalLimit
-import probability.ballisticity.stationary.ArrayPermutation
-import probability.ballisticity.estimates.Dust
+import Probability.Ballisticity.Stationary.ArrayProfileConsistency
+import Probability.Ballisticity.Estimates.SurvivalLimit
+import Probability.Ballisticity.Stationary.ArrayPermutation
+import Probability.Ballisticity.Estimates.Dust
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.FiniteFreeTensorCohomology
-import ring_theory.multiplicity.ReesRootGLayer
+import RingTheory.Multiplicity.FiniteFreeTensorCohomology
+import RingTheory.Multiplicity.ReesRootGLayer
 
 namespace OAI
 

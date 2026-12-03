@@ -1,4 +1,4 @@
-import analysis.henon_emden.Tonelli
+import Analysis.HenonEmden.Tonelli
 
 namespace OAI
 

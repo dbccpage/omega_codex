@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.brouwer.Fixed
-import geometry.convex.general_mahler.Inward
-import geometry.convex.general_mahler.Update
+import Geometry.Convex.GeneralMahler.Brouwer.Fixed
+import Geometry.Convex.GeneralMahler.Inward
+import Geometry.Convex.GeneralMahler.Update
 
 namespace OAI
 /-! Simultaneous normalization on two spectral boxes using scalar endpoint

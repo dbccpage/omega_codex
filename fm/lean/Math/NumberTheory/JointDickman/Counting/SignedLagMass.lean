@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.GraphLagSwap
+import NumberTheory.JointDickman.Counting.GraphLagSwap
 
 namespace OAI
 

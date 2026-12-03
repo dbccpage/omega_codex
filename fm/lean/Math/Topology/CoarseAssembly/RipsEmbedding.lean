@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.FiniteRips
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.FiniteRips
 
 namespace OAI
 

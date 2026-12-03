@@ -1,5 +1,5 @@
-import geometry.relativity.cks.PhysicalCovariantTensor
-import geometry.relativity.cks.PhysicalFrameContractions
+import Geometry.Relativity.CKS.PhysicalCovariantTensor
+import Geometry.Relativity.CKS.PhysicalFrameContractions
 
 namespace OAI
 

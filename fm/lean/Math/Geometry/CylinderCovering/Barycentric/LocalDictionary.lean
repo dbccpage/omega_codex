@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.barycentric.CanonicalMapDefinitions
-import geometry.cylinder_covering.radial.PairedActual
+import Geometry.CylinderCovering.Barycentric.CanonicalMapDefinitions
+import Geometry.CylinderCovering.Radial.PairedActual
 
 namespace OAI
 

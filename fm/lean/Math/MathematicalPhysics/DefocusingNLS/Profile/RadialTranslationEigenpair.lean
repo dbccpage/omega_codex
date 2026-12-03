@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSymmetryConjugate
-import mathematical_physics.defocusing_nls.profile.RadialMatchedEvenProfile
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSymmetryConjugate
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedEvenProfile
 
 namespace OAI
 

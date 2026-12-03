@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ReferenceDatum
-import algebraic_geometry.hodge_conjecture.theta_cycle.QuadraticModel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ReferenceDatum
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.QuadraticModel
 
 /-! # Real Places -/
 

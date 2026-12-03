@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.UniformGraphEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.UniformGraphEmbedding
 
 /-! # Graph Embedding Cover -/
 

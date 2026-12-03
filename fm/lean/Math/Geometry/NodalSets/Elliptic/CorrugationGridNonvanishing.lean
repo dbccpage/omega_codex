@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CorrugationGridAssembly
-import geometry.nodal_sets.elliptic.CorrugationNonvanishing
+import Geometry.NodalSets.Elliptic.CorrugationGridAssembly
+import Geometry.NodalSets.Elliptic.CorrugationNonvanishing
 
 namespace OAI
 

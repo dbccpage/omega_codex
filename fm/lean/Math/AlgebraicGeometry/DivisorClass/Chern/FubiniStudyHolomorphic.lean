@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ReferenceHodgeHolomorphicBundles
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveCurvatureIntegration
+import AlgebraicGeometry.DivisorClass.Chern.ReferenceHodgeHolomorphicBundles
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveCurvatureIntegration
 
 /-! # Fubini Study Holomorphic -/
 

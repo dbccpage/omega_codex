@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargeTupleBoxRange
+import NumberTheory.CubicMoment.Estimates.LargeTupleBoxRange
 
 namespace OAI
 

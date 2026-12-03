@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.IdealLift
+import Computability.DegreeRigidity.SetModels.IdealLift
 
 namespace OAI
 

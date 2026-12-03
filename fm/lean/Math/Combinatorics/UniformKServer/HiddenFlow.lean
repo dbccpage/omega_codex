@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ConditionalRanks
-import combinatorics.uniform_k_server.PilotEdits
+import Combinatorics.UniformKServer.ConditionalRanks
+import Combinatorics.UniformKServer.PilotEdits
 
 namespace OAI
 

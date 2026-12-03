@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.search.CodeArithmetic
+import Computability.MinUncut.Search.CodeArithmetic
 
 namespace OAI
 

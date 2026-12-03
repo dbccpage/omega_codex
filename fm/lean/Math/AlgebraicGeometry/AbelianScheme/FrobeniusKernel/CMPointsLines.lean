@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsTransport
 
 /-! # CM Points Lines -/
 

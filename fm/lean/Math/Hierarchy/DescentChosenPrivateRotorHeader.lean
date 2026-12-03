@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRotorArgumentHeader
-import hierarchy.DescentActualPrivateRotorFace
+import Hierarchy.DescentResetRotorArgumentHeader
+import Hierarchy.DescentActualPrivateRotorFace
 
 namespace OAI
 /-! The emitted private operand header at its attained rotor socket. -/

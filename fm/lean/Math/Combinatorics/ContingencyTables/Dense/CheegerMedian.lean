@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.CheegerCoarea
+import Combinatorics.ContingencyTables.Dense.CheegerCoarea
 
 namespace OAI
 

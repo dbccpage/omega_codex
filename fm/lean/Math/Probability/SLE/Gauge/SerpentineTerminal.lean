@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineEmbedding
+import Probability.SLE.Gauge.SerpentineEmbedding
 
 namespace OAI
 

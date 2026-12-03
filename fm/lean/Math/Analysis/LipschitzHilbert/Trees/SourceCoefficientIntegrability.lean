@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalCoefficient
-import analysis.lipschitz_hilbert.estimates.CoefficientPolarization
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalCoefficient
+import Analysis.LipschitzHilbert.Estimates.CoefficientPolarization
 
 namespace OAI
 

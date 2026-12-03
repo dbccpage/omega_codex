@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.ColorSpan
+import Combinatorics.ParityLifts.ColorSpan
 
 namespace OAI
 

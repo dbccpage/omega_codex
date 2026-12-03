@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.MertensReciprocal
-import number_theory.totient_asymptotic.PrimeShiftWeight
+import NumberTheory.TotientAsymptotic.MertensReciprocal
+import NumberTheory.TotientAsymptotic.PrimeShiftWeight
 
 namespace OAI
 

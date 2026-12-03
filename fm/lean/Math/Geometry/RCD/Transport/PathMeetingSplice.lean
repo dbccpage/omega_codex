@@ -1,5 +1,5 @@
-import geometry.rcd.transport.LastPathAgreement
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Transport.LastPathAgreement
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

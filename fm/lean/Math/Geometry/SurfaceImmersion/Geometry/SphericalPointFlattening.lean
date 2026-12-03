@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.QuadraticJetCutoff
+import Geometry.SurfaceImmersion.Atlas.QuadraticJetCutoff
 
 namespace OAI
 

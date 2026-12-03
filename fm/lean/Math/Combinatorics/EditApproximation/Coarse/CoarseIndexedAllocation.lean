@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseAccessAllocation
-import combinatorics.edit_approximation.coarse.CoarseChildAllocation
-import combinatorics.edit_approximation.coarse.CoarseIndexedExecution
+import Combinatorics.EditApproximation.Coarse.CoarseAccessAllocation
+import Combinatorics.EditApproximation.Coarse.CoarseChildAllocation
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedExecution
 
 namespace OAI
 

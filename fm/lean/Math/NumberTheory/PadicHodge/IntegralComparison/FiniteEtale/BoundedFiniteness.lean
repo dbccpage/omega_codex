@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.BoundedCrystalline
-import number_theory.padic_hodge.integral_comparison.smooth_witt.DeRham
-import number_theory.padic_hodge.integral_comparison.finite.PerfectWittQuotient
-import number_theory.padic_hodge.integral_comparison.finite.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.BoundedCrystalline
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PerfectWittQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Finite.ModuleHomology
 
 /-! # Bounded Finiteness -/
 

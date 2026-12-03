@@ -1,5 +1,5 @@
-import hierarchy.ABPFirstCutStep
-import hierarchy.ABPFirstCutAvoid
+import Hierarchy.ABPFirstCutStep
+import Hierarchy.ABPFirstCutAvoid
 
 namespace OAI
 /-! # Coefficients of prefixes up to the first cut

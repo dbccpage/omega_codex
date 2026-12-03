@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Coprime.Lemmas
-import combinatorics.progressions.estimates.FiniteFiberPMF
-import combinatorics.progressions.lattices.SmoothBadPrimeProduct
+import Combinatorics.Progressions.Estimates.FiniteFiberPMF
+import Combinatorics.Progressions.Lattices.SmoothBadPrimeProduct
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.AnnularPVPartialBound
-import analysis.lipschitz_hilbert.fourier.PublishedBandReductionInput
+import Analysis.LipschitzHilbert.Fourier.AnnularPVPartialBound
+import Analysis.LipschitzHilbert.Fourier.PublishedBandReductionInput
 
 namespace OAI
 

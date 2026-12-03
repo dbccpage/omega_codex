@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.AllocatedUnitSiteEarlyBudget
-import combinatorics.progressions.dynamics.PreparedFiniteStageNativeBudget
-import combinatorics.progressions.estimates.AllocatedWholeProfileEnvelope
-import combinatorics.progressions.geometry.AllocatedProductChartRadius
+import Combinatorics.Progressions.Dynamics.AllocatedUnitSiteEarlyBudget
+import Combinatorics.Progressions.Dynamics.PreparedFiniteStageNativeBudget
+import Combinatorics.Progressions.Estimates.AllocatedWholeProfileEnvelope
+import Combinatorics.Progressions.Geometry.AllocatedProductChartRadius
 
 namespace OAI
 

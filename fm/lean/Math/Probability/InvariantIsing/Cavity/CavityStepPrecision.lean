@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityDiagonalGap
-import probability.invariant_ising.cavity.CavityGaussianFactorAlgebra
+import Probability.InvariantIsing.Cavity.CavityDiagonalGap
+import Probability.InvariantIsing.Cavity.CavityGaussianFactorAlgebra
 
 namespace OAI
 

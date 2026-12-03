@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.FilteredModuleFg
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredModuleFg
 
 /-! # Filtered Module Scalar Change -/
 

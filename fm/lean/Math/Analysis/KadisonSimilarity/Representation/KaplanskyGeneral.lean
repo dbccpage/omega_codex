@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.KaplanskySelfAdjoint
-import analysis.kadison_similarity.free_product.TracialSymmetryExtraction
+import Analysis.KadisonSimilarity.Representation.KaplanskySelfAdjoint
+import Analysis.KadisonSimilarity.FreeProduct.TracialSymmetryExtraction
 
 namespace OAI
 

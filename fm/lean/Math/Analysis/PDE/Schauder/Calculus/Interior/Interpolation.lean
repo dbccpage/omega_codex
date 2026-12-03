@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.schauder.Interpolation
-import analysis.pde.nonlinear.Dilation
-import analysis.pde.schauder.dirichlet.HalfspaceLowerJets
+import Analysis.PDE.Schauder.Calculus.Schauder.Interpolation
+import Analysis.PDE.Nonlinear.Dilation
+import Analysis.PDE.Schauder.Dirichlet.HalfspaceLowerJets
 
 /-! Quantitative full-space lower-jet interpolation, with arbitrary absorption. -/
 

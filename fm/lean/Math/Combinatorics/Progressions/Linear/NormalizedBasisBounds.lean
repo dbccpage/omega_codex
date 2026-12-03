@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.GramCovolume
-import combinatorics.progressions.linear.BasisAxisNormalization
-import combinatorics.progressions.linear.BasisImageSection
-import combinatorics.progressions.linear.MatrixSupInverse
+import Combinatorics.Progressions.Estimates.GramCovolume
+import Combinatorics.Progressions.Linear.BasisAxisNormalization
+import Combinatorics.Progressions.Linear.BasisImageSection
+import Combinatorics.Progressions.Linear.MatrixSupInverse
 
 namespace OAI
 

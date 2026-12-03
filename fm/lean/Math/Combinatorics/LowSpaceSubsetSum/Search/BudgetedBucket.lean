@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.search.BudgetedConcretePrefix
-import combinatorics.low_space_subset_sum.representation.RepresentationBucketProgram
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedConcretePrefix
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationBucketProgram
 
 namespace OAI
 

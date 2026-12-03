@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Connecting
-import algebraic_geometry.divisor_class.chern.rational.ConstantSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Connecting
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ConstantSheaf
 import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 
 /-! # Holomorphic Period -/

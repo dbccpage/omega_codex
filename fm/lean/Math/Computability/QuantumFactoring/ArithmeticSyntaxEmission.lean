@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.RationalConditionals
-import computability.quantum_factoring.RationalRounding
-import computability.quantum_factoring.BitStackRationals
-import computability.quantum_factoring.SignedSyntaxEmission
+import Computability.QuantumFactoring.RationalConditionals
+import Computability.QuantumFactoring.RationalRounding
+import Computability.QuantumFactoring.BitStackRationals
+import Computability.QuantumFactoring.SignedSyntaxEmission
 
 namespace OAI
 

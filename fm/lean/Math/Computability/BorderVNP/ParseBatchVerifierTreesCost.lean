@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchVerifierTreesStructure
+import Computability.BorderVNP.ParseBatchVerifierTreesStructure
 
 /-! # Absolute gate bounds for the assembled batch verifier -/
 

@@ -1,8 +1,8 @@
-import analysis.circle_domains.topology.LogarithmicDiskLift
-import analysis.circle_domains.topology.RectangleNeighborhoods
-import analysis.circle_domains.sobolev.PlanarSliceIntegrals
-import analysis.circle_domains.topology.PhysicalPlaneCoordinates
-import analysis.circle_domains.sobolev.LocalSmoothPartition
+import Analysis.CircleDomains.Topology.LogarithmicDiskLift
+import Analysis.CircleDomains.Topology.RectangleNeighborhoods
+import Analysis.CircleDomains.Sobolev.PlanarSliceIntegrals
+import Analysis.CircleDomains.Topology.PhysicalPlaneCoordinates
+import Analysis.CircleDomains.Sobolev.LocalSmoothPartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualPointLifts
-import representation_theory.theta.geometric.DescendedInfinitesimalComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualPointLifts
+import RepresentationTheory.Theta.Geometric.DescendedInfinitesimalComparison
 
 /-! # Infinitesimal Picard Lift -/
 

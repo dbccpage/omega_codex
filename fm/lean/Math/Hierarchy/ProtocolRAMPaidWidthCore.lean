@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMRepairScatter
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.ProbeRouteOccurrences
+import Hierarchy.ProtocolRAMRepairScatter
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProbeRouteOccurrences
 
 namespace OAI
 /-! # Positive sparse native width compilation and repeated-edge double counting -/

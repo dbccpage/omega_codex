@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.CechProducts
-import ring_theory.multiplicity.ReesRootUnfiltered
+import RingTheory.Multiplicity.CechProducts
+import RingTheory.Multiplicity.ReesRootUnfiltered
 
 namespace OAI
 

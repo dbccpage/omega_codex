@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SphereRealDifferential
-import analysis.circle_domains.sobolev.CircleEnergyChange
-import analysis.circle_domains.sobolev.CircleEnergy
+import Analysis.CircleDomains.Sobolev.SphereRealDifferential
+import Analysis.CircleDomains.Sobolev.CircleEnergyChange
+import Analysis.CircleDomains.Sobolev.CircleEnergy
 
 namespace OAI
 

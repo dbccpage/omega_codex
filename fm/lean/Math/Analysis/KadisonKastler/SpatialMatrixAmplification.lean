@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SpatialMatrixDensity
-import analysis.kadison_kastler.CompletelyPositive
-import analysis.kadison_kastler.MatrixOperatorGeneration
+import Analysis.KadisonKastler.SpatialMatrixDensity
+import Analysis.KadisonKastler.CompletelyPositive
+import Analysis.KadisonKastler.MatrixOperatorGeneration
 
 namespace OAI
 

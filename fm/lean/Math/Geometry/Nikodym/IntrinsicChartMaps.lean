@@ -1,5 +1,5 @@
-import geometry.nikodym.IntrinsicVolume
-import geometry.nikodym.chart.Neighborhood
+import Geometry.Nikodym.IntrinsicVolume
+import Geometry.Nikodym.Chart.Neighborhood
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.LocalBeltramiChart

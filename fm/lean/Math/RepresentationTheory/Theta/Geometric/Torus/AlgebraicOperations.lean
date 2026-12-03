@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.torus.RealManifold
-import geometry.complex_torus.riemann_projectivity.HolomorphicAlgebraizationGraph
-import representation_theory.theta.geometric.torus.IntrinsicPeriodComparison
-import algebraic_geometry.albanese.construction.SegreClosed
+import RepresentationTheory.Theta.Geometric.Torus.RealManifold
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicAlgebraizationGraph
+import RepresentationTheory.Theta.Geometric.Torus.IntrinsicPeriodComparison
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 
 /-! # Algebraic Operations -/

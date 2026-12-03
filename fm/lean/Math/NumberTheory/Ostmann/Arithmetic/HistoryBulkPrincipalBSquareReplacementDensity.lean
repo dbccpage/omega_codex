@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReplacementDensitySelected
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReplacementFrequency
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReplacementDensitySelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReplacementFrequency
 
 namespace OAI
 

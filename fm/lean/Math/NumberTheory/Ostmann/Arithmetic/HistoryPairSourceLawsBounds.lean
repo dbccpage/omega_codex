@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsBoundsUpdate
-import number_theory.ostmann.arithmetic.HistorySelectedFlagMassBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsBoundsUpdate
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedFlagMassBounds
 
 namespace OAI
 

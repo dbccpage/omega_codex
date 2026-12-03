@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.CommonNativeSquareFactors
-import combinatorics.progressions.estimates.ReindexSymbolFactorization
-import combinatorics.progressions.linear.BasisFamilyLogHeight
-import combinatorics.progressions.linear.ReindexQuotientBasis
+import Combinatorics.Progressions.Estimates.CommonNativeSquareFactors
+import Combinatorics.Progressions.Estimates.ReindexSymbolFactorization
+import Combinatorics.Progressions.Linear.BasisFamilyLogHeight
+import Combinatorics.Progressions.Linear.ReindexQuotientBasis
 
 namespace OAI
 

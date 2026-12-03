@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSliceSchedule
+import Computability.VPVNP.CompressorSliceSchedule
 
 /-!
 # Interval frames from precomputed field starts

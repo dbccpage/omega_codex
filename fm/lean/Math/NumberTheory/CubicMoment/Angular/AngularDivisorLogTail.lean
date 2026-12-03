@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularDivisorLogEnvelope
-import number_theory.cubic_moment.estimates.PoissonTailSum
+import NumberTheory.CubicMoment.Angular.AngularDivisorLogEnvelope
+import NumberTheory.CubicMoment.Estimates.PoissonTailSum
 
 namespace OAI
 

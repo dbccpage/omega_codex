@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RationalLieSubalgebra
+import Combinatorics.Progressions.Estimates.RationalLieSubalgebra
 
 namespace OAI
 

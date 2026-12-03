@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.TaggedAlignment
-import combinatorics.binary_edit.TaggedArrayPrerequisites
+import Combinatorics.BinaryEdit.TaggedAlignment
+import Combinatorics.BinaryEdit.TaggedArrayPrerequisites
 
 namespace OAI
 

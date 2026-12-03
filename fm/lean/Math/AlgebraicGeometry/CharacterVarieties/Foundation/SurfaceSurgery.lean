@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.foundation.BoundaryFrames
-import algebraic_geometry.character_varieties.foundation.DiskGauge
+import AlgebraicGeometry.CharacterVarieties.Foundation.BoundaryFrames
+import AlgebraicGeometry.CharacterVarieties.Foundation.DiskGauge
 
 namespace OAI
 

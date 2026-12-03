@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanAbsoluteContinuousBalls
+import Geometry.RCD.Metric.EuclideanAbsoluteContinuousBalls
 
 namespace OAI
 

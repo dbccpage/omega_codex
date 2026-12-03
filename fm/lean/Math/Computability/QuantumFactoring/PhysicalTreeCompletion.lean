@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalTreeQueue
-import computability.quantum_factoring.PhysicalTreeMachine
-import computability.quantum_factoring.PhysicalTreeMass
-import computability.quantum_factoring.OccurrenceQueue
-import computability.quantum_factoring.CanonicalWords
+import Computability.QuantumFactoring.PhysicalTreeQueue
+import Computability.QuantumFactoring.PhysicalTreeMachine
+import Computability.QuantumFactoring.PhysicalTreeMass
+import Computability.QuantumFactoring.OccurrenceQueue
+import Computability.QuantumFactoring.CanonicalWords
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowPathFamily
-import analysis.biholder_transport.local_flow.SmoothFlowEndpoint
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowPathFamily
+import Analysis.BiholderTransport.LocalFlow.SmoothFlowEndpoint
 
 namespace OAI
 

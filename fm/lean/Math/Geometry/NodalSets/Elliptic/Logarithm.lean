@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.AmplitudeBounds
-import geometry.nodal_sets.waves.WaveGerm
+import Geometry.NodalSets.Elliptic.AmplitudeBounds
+import Geometry.NodalSets.Waves.WaveGerm
 
 namespace OAI
 

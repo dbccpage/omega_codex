@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.selection.SelectionCensorProbability
-import combinatorics.balanced_ryser.selection.SelectionCensoredMeans
-import combinatorics.balanced_ryser.selection.SelectionPostcheckTail
-import combinatorics.balanced_ryser.selection.SelectionProcessScales
+import Combinatorics.BalancedRyser.Selection.SelectionCensorProbability
+import Combinatorics.BalancedRyser.Selection.SelectionCensoredMeans
+import Combinatorics.BalancedRyser.Selection.SelectionPostcheckTail
+import Combinatorics.BalancedRyser.Selection.SelectionProcessScales
 
 namespace OAI
 

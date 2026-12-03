@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.ChildCompletionJoin
-import analysis.conductivity.branching.ChildInverse
-import analysis.conductivity.variational.WholeBallJet
+import Analysis.Conductivity.Sobolev.ChildCompletionJoin
+import Analysis.Conductivity.Branching.ChildInverse
+import Analysis.Conductivity.Variational.WholeBallJet
 
 namespace OAI
 

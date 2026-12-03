@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemSample
-import hierarchy.DescentCommonHostEdges
+import Hierarchy.DescentResetStemSample
+import Hierarchy.DescentCommonHostEdges
 
 namespace OAI
 /-! # Both endpoints of a reset stem from its measured signed window -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.GroupDescentIs
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceOverComposition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GroupDescentIs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceOverComposition
 
 /-! # Product -/
 

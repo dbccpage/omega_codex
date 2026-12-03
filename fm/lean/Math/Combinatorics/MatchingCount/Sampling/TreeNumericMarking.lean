@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeNumberedSets
-import combinatorics.matching_count.machines.TreePostRealization
-import combinatorics.matching_count.algorithm.TreeReweight
-import combinatorics.matching_count.sampling.TreeMarking
+import Combinatorics.MatchingCount.Machines.TreeNumberedSets
+import Combinatorics.MatchingCount.Machines.TreePostRealization
+import Combinatorics.MatchingCount.Algorithm.TreeReweight
+import Combinatorics.MatchingCount.Sampling.TreeMarking
 
 namespace OAI
 

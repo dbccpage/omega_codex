@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.TerminalFields
+import Computability.MultitapeWeakETH.TerminalFields
 
 /-! # Addressing the actual endpoint slots of a terminal vertex -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.PositiveProductScalar
+import NumberTheory.PadicHodge.IntegralComparison.PositiveProductScalar
 
 /-! # Positive Product Uniform Detection -/
 

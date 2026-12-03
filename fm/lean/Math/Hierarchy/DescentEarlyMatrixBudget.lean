@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalChartScale
-import hierarchy.DescentPrivateGateScale
-import hierarchy.DescentResetDigits
-import hierarchy.DescentNativeSocketScale
-import hierarchy.DescentOpenSplitStageCount
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentPrivateGateScale
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentOpenSplitStageCount
 
 namespace OAI
 /-! # Dated matrix ROM and the price of the original open-port reel at a common height -/

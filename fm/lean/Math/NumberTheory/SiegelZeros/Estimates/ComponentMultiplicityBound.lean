@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.hilbert.HilbertMultiplicityFiltration
+import NumberTheory.SiegelZeros.Hilbert.HilbertMultiplicityFiltration
 
 namespace OAI
 

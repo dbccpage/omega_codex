@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSuccessorTags
-import computability.vpvnp.RAMSuccessorDecodeCost
+import Computability.VPVNP.RAMTapeSuccessorTags
+import Computability.VPVNP.RAMSuccessorDecodeCost
 
 /-!
 # The finite control test for an eight-word successor field

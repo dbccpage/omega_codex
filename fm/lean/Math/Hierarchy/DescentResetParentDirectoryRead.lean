@@ -1,6 +1,6 @@
-import hierarchy.DescentResetParentAperture
-import hierarchy.DescentResetParentDate
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentResetParentAperture
+import Hierarchy.DescentResetParentDate
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # The bounded directory instruction recovers the preceding host of every real reset actor -/

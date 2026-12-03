@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldScalarLogCoshSecond
+import Probability.InvariantIsing.Fields.FieldScalarLogCoshSecond
 
 namespace OAI
 

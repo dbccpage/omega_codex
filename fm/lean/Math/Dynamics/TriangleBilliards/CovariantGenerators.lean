@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.CircleFourier
+import Dynamics.TriangleBilliards.CircleFourier
 
 namespace OAI
 

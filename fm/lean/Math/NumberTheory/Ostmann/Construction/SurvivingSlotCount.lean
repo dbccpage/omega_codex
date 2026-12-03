@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledTemplateBounds
-import number_theory.ostmann.construction.ScheduledBulkMatchingCount
+import NumberTheory.Ostmann.Construction.ScheduledTemplateBounds
+import NumberTheory.Ostmann.Construction.ScheduledBulkMatchingCount
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.open.BaseConditions
-import algebraic_geometry.abelian_moduli.reference_family.relative.RosatiBasisPullback
-import algebraic_geometry.pel_moduli.integral_model.RosatiIsoTransport
-import algebraic_geometry.pel_moduli.integral_model.pel.Iso
-import algebraic_geometry.pel_moduli.integral_model.LieRankPullbackComposition
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseConditions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.RosatiBasisPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.RosatiIsoTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Iso
+import AlgebraicGeometry.PELModuli.IntegralModel.LieRankPullbackComposition
 
 /-! # Base Rosati Condition -/
 

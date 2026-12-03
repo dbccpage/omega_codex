@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCoefficientMass
-import number_theory.cubic_moment.theta.CubicThetaUnitCount
+import NumberTheory.CubicMoment.Theta.CubicThetaCoefficientMass
+import NumberTheory.CubicMoment.Theta.CubicThetaUnitCount
 
 namespace OAI
 

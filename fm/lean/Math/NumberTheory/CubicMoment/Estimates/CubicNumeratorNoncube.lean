@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.RamifiedCubicNonprincipal
+import NumberTheory.CubicMoment.Estimates.RamifiedCubicNonprincipal
 
 namespace OAI
 

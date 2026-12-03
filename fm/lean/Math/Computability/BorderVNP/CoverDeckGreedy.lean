@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeckProductKey
+import Computability.BorderVNP.CoverDeckProductKey
 
 /-!
 # Completing a deterministic deck translation down the tower

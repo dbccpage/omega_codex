@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMAddress
+import Computability.NearSquareRoot.InterchangeROMAddress
 
 /-! # Projecting a native layout header onto a single field -/
 

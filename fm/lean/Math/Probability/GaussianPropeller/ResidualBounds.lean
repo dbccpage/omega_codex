@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.PairBounds
+import Probability.GaussianPropeller.PairBounds
 
 namespace OAI
 

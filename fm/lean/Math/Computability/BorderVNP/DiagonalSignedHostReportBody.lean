@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedOpaqueReportRetention
-import computability.border_vnp.DiagonalReportSupplyPreserved
-import computability.border_vnp.FiniteEvaluatorOpenedHostWords
+import Computability.BorderVNP.DiagonalSignedOpaqueReportRetention
+import Computability.BorderVNP.DiagonalReportSupplyPreserved
+import Computability.BorderVNP.FiniteEvaluatorOpenedHostWords
 
 /-! # Report-bound original verifier bytes after the selected host scatter -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNativeLocalFragment
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentNativeLocalFragment
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! Exact two-sided memory frame of allocating the successor operand resolver. -/

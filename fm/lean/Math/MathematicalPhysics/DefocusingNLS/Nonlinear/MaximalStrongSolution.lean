@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.MaximalSobolevEndpoint
-import mathematical_physics.defocusing_nls.linear.SobolevDuhamelIntegral
-import mathematical_physics.defocusing_nls.nonlinear.BlowupRate
+import MathematicalPhysics.DefocusingNLS.Nonlinear.MaximalSobolevEndpoint
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevDuhamelIntegral
+import MathematicalPhysics.DefocusingNLS.Nonlinear.BlowupRate
 
 namespace OAI
 

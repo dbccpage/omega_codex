@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.TransportJet
+import Geometry.NodalSets.Elliptic.TransportJet
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothJordanExhaustion
-import analysis.circle_domains.topology.JordanSideCorrespondence
+import Analysis.CircleDomains.Sobolev.SmoothJordanExhaustion
+import Analysis.CircleDomains.Topology.JordanSideCorrespondence
 
 namespace OAI
 

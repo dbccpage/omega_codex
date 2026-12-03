@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.TriangularToeplitzWord
-import linear_algebra.finite_fourier.GeometricCost
-import linear_algebra.finite_fourier.DyadicFourierNewton
+import LinearAlgebra.FiniteFourier.TriangularToeplitzWord
+import LinearAlgebra.FiniteFourier.GeometricCost
+import LinearAlgebra.FiniteFourier.DyadicFourierNewton
 
 /-! # Occupied-register words for protected Newton factors -/
 

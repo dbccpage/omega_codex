@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafPhysicalInput
-import computability.vpvnp.PairSimulationLeafReadback
-import computability.vpvnp.PairSimulationNominationAssembly
+import Computability.VPVNP.PairSimulationLeafPhysicalInput
+import Computability.VPVNP.PairSimulationLeafReadback
+import Computability.VPVNP.PairSimulationNominationAssembly
 
 /-!
 # Exact acceptance at the cursor leaves of the selected compression tree

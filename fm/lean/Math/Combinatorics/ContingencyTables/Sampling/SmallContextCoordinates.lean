@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallContextFibres
-import combinatorics.contingency_tables.rooted.LargePairEnumeration
+import Combinatorics.ContingencyTables.Sampling.SmallContextFibres
+import Combinatorics.ContingencyTables.Rooted.LargePairEnumeration
 
 namespace OAI
 

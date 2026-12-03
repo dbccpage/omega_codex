@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.HeatKernelsContDiffKernel
+import MathematicalPhysics.NavierStokes.VelocityDetection.HeatKernelsContDiffKernel
 
 namespace OAI
 

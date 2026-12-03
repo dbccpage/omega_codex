@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.pullback.Product
-import algebraic_geometry.abelian_moduli.reference_family.pullback.MorphismFiberEquality
-import algebraic_geometry.abelian_moduli.reference_family.VaryingDualReduction
-import representation_theory.theta.geometric.dual.BaseChangeReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.Product
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.MorphismFiberEquality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.VaryingDualReduction
+import RepresentationTheory.Theta.Geometric.Dual.BaseChangeReduction
 
 /-! # Pullback Morphism Reduction -/
 

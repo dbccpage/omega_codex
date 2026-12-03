@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.HeightAveraging
-import number_theory.cubic_moment.estimates.LowCoreHeightSaving
-import number_theory.cubic_moment.estimates.CubicCoreCoverage
+import NumberTheory.CubicMoment.Estimates.HeightAveraging
+import NumberTheory.CubicMoment.Estimates.LowCoreHeightSaving
+import NumberTheory.CubicMoment.Estimates.CubicCoreCoverage
 
 namespace OAI
 

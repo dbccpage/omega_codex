@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfDilation
-import analysis.coulomb_ionization.thomas_fermi.PatchEuler
+import Analysis.CoulombIonization.ThomasFermi.TfDilation
+import Analysis.CoulombIonization.ThomasFermi.PatchEuler
 
 namespace OAI
 

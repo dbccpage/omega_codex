@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceSlots
-import number_theory.dirichlet_l.moments.SlotNormalization
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceSlots
+import NumberTheory.DirichletL.Moments.SlotNormalization
 
 namespace OAI
 

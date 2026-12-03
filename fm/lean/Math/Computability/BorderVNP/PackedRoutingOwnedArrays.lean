@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedRoutingPrivateViews
+import Computability.BorderVNP.PackedRoutingPrivateViews
 
 /-! # Native original-box and owned-cell operands following the live placement rows -/
 

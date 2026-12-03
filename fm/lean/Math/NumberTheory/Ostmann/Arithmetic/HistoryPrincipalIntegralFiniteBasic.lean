@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralAverageMixed
-import number_theory.ostmann.construction.FiniteTransfer
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralAverageMixed
+import NumberTheory.Ostmann.Construction.FiniteTransfer
 
 namespace OAI
 

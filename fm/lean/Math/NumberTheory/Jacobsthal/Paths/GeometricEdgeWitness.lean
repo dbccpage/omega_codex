@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.CandidateExceptionMass
+import NumberTheory.Jacobsthal.Estimates.CandidateExceptionMass
 
 namespace OAI
 

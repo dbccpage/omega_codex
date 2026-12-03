@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ModelCartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ModelCartesian
 import Mathlib.RingTheory.TensorProduct.Quotient
 import Mathlib.RingTheory.Ideal.Over
 

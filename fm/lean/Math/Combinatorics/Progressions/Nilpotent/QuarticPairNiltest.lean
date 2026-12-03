@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticPairFactors
+import Combinatorics.Progressions.Estimates.QuarticPairFactors
 
 namespace OAI
 

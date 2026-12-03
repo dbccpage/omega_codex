@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.FunctionsComparison
+import AlgebraicGeometry.FormalGeometry.Completion.FunctionsComparison
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Comparison Injective -/

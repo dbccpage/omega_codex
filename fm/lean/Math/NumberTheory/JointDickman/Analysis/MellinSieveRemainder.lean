@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinSieveQuadratic
-import number_theory.joint_dickman.analysis.MellinPrimeSieve
+import NumberTheory.JointDickman.Analysis.MellinSieveQuadratic
+import NumberTheory.JointDickman.Analysis.MellinPrimeSieve
 import Mathlib.Data.Nat.GCD.BigOperators
 
 namespace OAI

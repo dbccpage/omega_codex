@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.specification.RawBandPipelineFootprintBridges
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Specification.RawBandPipelineFootprintBridges
+import Combinatorics.EditApproximation.Definitions
 
 namespace OAI.EditApproximation
 open Filter MeasureTheory

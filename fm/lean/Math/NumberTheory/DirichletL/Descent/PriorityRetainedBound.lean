@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.PrioritySourceEnergy
-import number_theory.dirichlet_l.descent.PrioritySourceBudget
+import NumberTheory.DirichletL.Descent.PrioritySourceEnergy
+import NumberTheory.DirichletL.Descent.PrioritySourceBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.FixedPoints
+import NumberTheory.PadicHodge.IntegralComparison.Affine.FixedPoints
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-! # Field Frobenius -/

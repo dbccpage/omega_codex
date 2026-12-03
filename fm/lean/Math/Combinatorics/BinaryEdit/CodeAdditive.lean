@@ -1,7 +1,7 @@
-import combinatorics.binary_edit.CodeEqualMatches
-import combinatorics.binary_edit.CodeNumerics
-import combinatorics.binary_edit.EncodingUpper
-import combinatorics.binary_edit.LCS
+import Combinatorics.BinaryEdit.CodeEqualMatches
+import Combinatorics.BinaryEdit.CodeNumerics
+import Combinatorics.BinaryEdit.EncodingUpper
+import Combinatorics.BinaryEdit.LCS
 
 namespace OAI
 

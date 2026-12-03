@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CountableColumnRegrouping
+import Analysis.BoundedHochschild.CountableColumnRegrouping
 
 namespace OAI
 

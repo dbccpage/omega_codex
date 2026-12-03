@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ActualFavorableGiant
-import number_theory.ostmann.construction.FavorableBlockEndpoint
+import NumberTheory.Ostmann.Construction.ActualFavorableGiant
+import NumberTheory.Ostmann.Construction.FavorableBlockEndpoint
 
 namespace OAI
 

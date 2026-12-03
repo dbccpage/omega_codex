@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsNormalize
-import number_theory.ostmann.arithmetic.HistorySmoothWeightRelativeConstants
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsNormalize
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightRelativeConstants
 
 namespace OAI
 

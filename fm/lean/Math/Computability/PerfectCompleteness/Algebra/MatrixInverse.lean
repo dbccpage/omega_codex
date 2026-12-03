@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.GlobalityLemmas
+import Computability.PerfectCompleteness.Foundations.GlobalityLemmas
 
 namespace OAI
 

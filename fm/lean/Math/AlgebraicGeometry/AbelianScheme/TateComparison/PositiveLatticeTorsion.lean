@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PositiveQuadraticBounds
+import AlgebraicGeometry.AbelianScheme.TateComparison.PositiveQuadraticBounds
 import Mathlib.Algebra.Module.ZLattice.Basic
 
 /-! # Positive Lattice Torsion -/

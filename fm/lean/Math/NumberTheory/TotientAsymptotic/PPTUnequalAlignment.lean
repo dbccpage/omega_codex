@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalBandAllocation
+import NumberTheory.TotientAsymptotic.NormalBandAllocation
 
 namespace OAI
 

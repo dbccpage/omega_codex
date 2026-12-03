@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.FiniteCenters
-import algebraic_geometry.seshadri.sheaves.AffineOrderRestriction
+import AlgebraicGeometry.Seshadri.Blowup.FiniteCenters
+import AlgebraicGeometry.Seshadri.Sheaves.AffineOrderRestriction
 
 namespace OAI
 

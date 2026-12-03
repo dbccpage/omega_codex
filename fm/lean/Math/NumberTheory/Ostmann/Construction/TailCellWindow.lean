@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TailGoodPrimeCells
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.Construction.TailGoodPrimeCells
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
 
 namespace OAI
 

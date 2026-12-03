@@ -1,4 +1,4 @@
-import analysis.daugavet.TailEstimates
+import Analysis.Daugavet.TailEstimates
 
 namespace OAI
 

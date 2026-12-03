@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.EquivariantCommutatorFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.EquivariantCommutatorFiltration
 
 namespace OAI
 

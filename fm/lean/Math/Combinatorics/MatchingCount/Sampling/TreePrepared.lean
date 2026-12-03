@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeLadder
-import combinatorics.matching_count.sampling.TreePrepareLadder
-import combinatorics.matching_count.algorithm.TreeReweight
+import Combinatorics.MatchingCount.Sampling.TreeLadder
+import Combinatorics.MatchingCount.Sampling.TreePrepareLadder
+import Combinatorics.MatchingCount.Algorithm.TreeReweight
 
 namespace OAI
 

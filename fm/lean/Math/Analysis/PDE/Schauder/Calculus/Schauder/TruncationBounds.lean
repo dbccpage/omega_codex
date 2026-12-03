@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Truncation
+import Analysis.PDE.Schauder.Calculus.Schauder.Truncation
 
 /-! Scale-uniform first derivative estimates for the far-field kernel. -/
 

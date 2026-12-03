@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparseCoverageContradiction
+import NumberTheory.Ostmann.Characters.SparseCoverageContradiction
 
 namespace OAI
 

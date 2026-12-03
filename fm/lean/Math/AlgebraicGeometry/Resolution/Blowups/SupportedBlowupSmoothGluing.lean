@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.SupportedCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.SupportedCenterBlowup
 
 /-! # Supported Blowup Smooth Gluing -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeGroupLoad
-import computability.border_vnp.CubePhysicalDeclaration
+import Computability.BorderVNP.CubeGroupLoad
+import Computability.BorderVNP.CubePhysicalDeclaration
 
 /-! # Exact raw-wire charge of a symbol group
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.NestedSupportedCochainUnit
-import algebraic_geometry.divisor_class.chern.supported.ThomCupStage
-import algebraic_geometry.divisor_class.chern.GoodShiftFunctorRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.NestedSupportedCochainUnit
+import AlgebraicGeometry.DivisorClass.Chern.Supported.ThomCupStage
+import AlgebraicGeometry.DivisorClass.Chern.GoodShiftFunctorRepresentatives
 
 /-! # Supported Thom Functor Model -/
 

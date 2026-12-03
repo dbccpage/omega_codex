@@ -1,4 +1,4 @@
-import hierarchy.BinaryTreeCore
+import Hierarchy.BinaryTreeCore
 
 namespace OAI
 /-! # Edges outside a grandchild subtree of a complete binary tree -/

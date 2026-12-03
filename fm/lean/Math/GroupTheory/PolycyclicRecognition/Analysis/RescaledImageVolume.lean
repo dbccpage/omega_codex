@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialSubsetVolume
-import group_theory.polycyclic_recognition.algebra.SubexponentialBounds
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialSubsetVolume
+import GroupTheory.PolycyclicRecognition.Algebra.SubexponentialBounds
 import Mathlib.MeasureTheory.Group.Measure
 
 namespace OAI

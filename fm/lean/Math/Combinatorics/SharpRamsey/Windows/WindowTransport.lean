@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.OutputComposition
-import combinatorics.sharp_ramsey.marking.ClassTransport
-import combinatorics.sharp_ramsey.windows.PopulationSublist
+import Combinatorics.SharpRamsey.Execution.OutputComposition
+import Combinatorics.SharpRamsey.Marking.ClassTransport
+import Combinatorics.SharpRamsey.Windows.PopulationSublist
 
 namespace OAI
 

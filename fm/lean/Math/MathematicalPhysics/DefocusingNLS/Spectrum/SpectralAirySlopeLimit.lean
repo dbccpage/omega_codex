@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralAiryRiccati
-import mathematical_physics.defocusing_nls.spectrum.SpectralAiryMass
-import mathematical_physics.defocusing_nls.spectrum.SpectralRiccatiLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAiryRiccati
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAiryMass
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRiccatiLimit
 
 namespace OAI
 

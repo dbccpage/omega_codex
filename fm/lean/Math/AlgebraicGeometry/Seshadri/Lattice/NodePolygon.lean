@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.nodal.NodalIntersection
-import algebraic_geometry.seshadri.lattice.InitialWeights
+import AlgebraicGeometry.Seshadri.Nodal.NodalIntersection
+import AlgebraicGeometry.Seshadri.Lattice.InitialWeights
 
 namespace OAI
 

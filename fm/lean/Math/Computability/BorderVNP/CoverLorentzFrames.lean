@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverLorentzCompact
-import computability.border_vnp.CoverLorentzTorsion
-import computability.border_vnp.CoverHeckeCorrespondence
+import Computability.BorderVNP.CoverLorentzCompact
+import Computability.BorderVNP.CoverLorentzTorsion
+import Computability.BorderVNP.CoverHeckeCorrespondence
 
 /-!
 # Compact quaternion frame quotients

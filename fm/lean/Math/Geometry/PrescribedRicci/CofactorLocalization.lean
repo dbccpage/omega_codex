@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.CofactorBilin
-import geometry.prescribed_ricci.CofactorCore
-import geometry.prescribed_potential.GlobalHessian
+import Geometry.PrescribedRicci.CofactorBilin
+import Geometry.PrescribedRicci.CofactorCore
+import Geometry.PrescribedPotential.GlobalHessian
 
 namespace OAI
 

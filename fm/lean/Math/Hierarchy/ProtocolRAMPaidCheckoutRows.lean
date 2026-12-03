@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPaidWidthCore
-import hierarchy.ProtocolRAMBinarySpan
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # Reconstructing paid scatter loads from the occupied archive rows -/

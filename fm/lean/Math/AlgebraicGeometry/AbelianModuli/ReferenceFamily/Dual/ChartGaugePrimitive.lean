@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGauge
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.ChartGaugeCancellation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGauge
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.ChartGaugeCancellation
 
 /-! # Chart Gauge Primitive -/
 

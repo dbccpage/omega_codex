@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.CompactGradient
+import Analysis.BernoulliCone.CompactGradient
 
 namespace OAI
 

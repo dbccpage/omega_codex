@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPhysicalOrdinary
-import hierarchy.DescentOrdinaryHeadRetileLayout
+import Hierarchy.DescentDatedPhysicalOrdinary
+import Hierarchy.DescentOrdinaryHeadRetileLayout
 
 namespace OAI
 /-! # The five ordinary routing inputs, grouped by their actual SIMD digit widths -/

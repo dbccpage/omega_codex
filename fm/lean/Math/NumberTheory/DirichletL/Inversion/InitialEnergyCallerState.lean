@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerWindowGeometry
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerClipping
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerWindowGeometry
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerClipping
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralL2ComplexMultiplier
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralL2ComplexMultiplier
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.QuadraticCorrelationModes
-import number_theory.ostmann.quadratic_center.QuadraticEnergyCounting
-import number_theory.ostmann.quadratic_center.QuadraticEnergyHighMass
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticCorrelationModes
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyCounting
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyHighMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ManifoldSmoothing
+import Geometry.SurfaceImmersion.Correction.ManifoldSmoothing
 
 namespace OAI
 

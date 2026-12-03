@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Module.ZLattice.Basic
 import Mathlib.LinearAlgebra.Basis.Prod
 import Mathlib.LinearAlgebra.Prod
-import combinatorics.progressions.geometry.ProductEuclideanCoordinates
-import combinatorics.progressions.linear.ShortVectorProjection
-import combinatorics.progressions.sampling.DerivativeGridPoints
+import Combinatorics.Progressions.Geometry.ProductEuclideanCoordinates
+import Combinatorics.Progressions.Linear.ShortVectorProjection
+import Combinatorics.Progressions.Sampling.DerivativeGridPoints
 
 namespace OAI
 

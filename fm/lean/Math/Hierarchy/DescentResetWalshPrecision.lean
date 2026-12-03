@@ -1,6 +1,6 @@
-import hierarchy.DescentLocalWalshBits
-import hierarchy.DescentWalshPrecision
-import hierarchy.DescentResetIssuedWords
+import Hierarchy.DescentLocalWalshBits
+import Hierarchy.DescentWalshPrecision
+import Hierarchy.DescentResetIssuedWords
 
 namespace OAI
 /-! # Original reset-load and gain precision from the installed census -/

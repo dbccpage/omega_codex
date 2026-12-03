@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.BackwardCoverage
+import NumberTheory.GaussianMoat.BackwardCoverage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.cech.ModelNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.ModelNaturality
 import Mathlib.CategoryTheory.Monad.Adjunction
 
 /-! # Coalgebra Map Coordinates -/

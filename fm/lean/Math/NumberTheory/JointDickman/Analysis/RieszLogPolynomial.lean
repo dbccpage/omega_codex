@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.LogRieszBounds
+import NumberTheory.JointDickman.Analysis.LogRieszBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AnchorGraphEvolution
-import number_theory.ostmann.construction.MatchedGraphQuotient
+import NumberTheory.Ostmann.Characters.AnchorGraphEvolution
+import NumberTheory.Ostmann.Construction.MatchedGraphQuotient
 
 namespace OAI
 

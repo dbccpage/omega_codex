@@ -1,4 +1,4 @@
-import hierarchy.GraphVNPSelector
+import Hierarchy.GraphVNPSelector
 
 namespace OAI
 /-! # Recovering a contraction by summing its Boolean witnesses -/

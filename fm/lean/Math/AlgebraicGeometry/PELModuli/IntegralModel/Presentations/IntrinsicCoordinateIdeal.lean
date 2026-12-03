@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.SinglePolynomialChart
-import algebraic_geometry.pel_moduli.integral_model.HilbertCoefficientTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.SinglePolynomialChart
+import AlgebraicGeometry.PELModuli.IntegralModel.HilbertCoefficientTransport
 
 /-! # Intrinsic Coordinate Ideal -/
 

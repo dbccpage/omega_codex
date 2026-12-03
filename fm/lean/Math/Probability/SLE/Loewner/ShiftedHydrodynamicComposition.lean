@@ -1,4 +1,4 @@
-import probability.sle.loewner.HydrodynamicComposition
+import Probability.SLE.Loewner.HydrodynamicComposition
 import Mathlib.Topology.Algebra.Group.ContinuousDiv
 
 namespace OAI

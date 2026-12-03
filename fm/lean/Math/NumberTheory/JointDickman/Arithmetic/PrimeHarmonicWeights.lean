@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeMassApproximation
-import number_theory.joint_dickman.arithmetic.RoughConvolution
+import NumberTheory.JointDickman.Arithmetic.PrimeMassApproximation
+import NumberTheory.JointDickman.Arithmetic.RoughConvolution
 
 namespace OAI
 

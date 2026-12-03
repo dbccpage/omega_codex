@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LayeredCoverSiteExtension
+import Combinatorics.Progressions.Estimates.LayeredCoverSiteExtension
 
 namespace OAI
 

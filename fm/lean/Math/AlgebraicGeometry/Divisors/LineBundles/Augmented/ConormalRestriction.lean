@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.augmented.SemilinearMap
-import algebraic_geometry.divisors.line_bundles.conormal.ConormalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SemilinearMap
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.ConormalRestriction
 
 /-! # Conormal Restriction -/
 

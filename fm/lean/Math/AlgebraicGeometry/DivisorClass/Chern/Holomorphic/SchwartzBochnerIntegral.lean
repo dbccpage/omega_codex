@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.BochnerTestField
-import algebraic_geometry.divisor_class.chern.holomorphic.SchwartzOuterField
-import algebraic_geometry.divisor_class.chern.SchwartzCovectorField
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.BochnerTestField
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SchwartzOuterField
+import AlgebraicGeometry.DivisorClass.Chern.SchwartzCovectorField
 
 /-! # Schwartz Bochner Integral -/
 

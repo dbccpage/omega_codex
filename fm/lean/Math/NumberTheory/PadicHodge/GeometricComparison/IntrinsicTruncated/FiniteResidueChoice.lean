@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PairedScalar
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PairedNeighborhood
-import number_theory.padic_hodge.integral_comparison.intrinsic.SectionFormChart
-import number_theory.padic_hodge.integral_comparison.projective_finite.EtalePointSupportedResidue
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PairedScalar
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PairedNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SectionFormChart
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.EtalePointSupportedResidue
 
 /-! # Finite Residue Choice -/
 

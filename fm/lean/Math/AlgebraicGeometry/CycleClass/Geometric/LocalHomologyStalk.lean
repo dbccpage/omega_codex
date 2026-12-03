@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.LocalHomologyPresheaf
-import algebraic_geometry.cycle_class.geometric.FiniteChainSeparation
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomologyPresheaf
+import AlgebraicGeometry.CycleClass.Geometric.FiniteChainSeparation
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 
 /-! # Local Homology Stalk -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationCompiledBudget
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationCompiledBudget
 
 namespace OAI
 

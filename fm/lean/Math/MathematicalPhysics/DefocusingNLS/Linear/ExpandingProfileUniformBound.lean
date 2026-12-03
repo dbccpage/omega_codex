@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProfilePropagator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfilePropagator
 
 namespace OAI
 

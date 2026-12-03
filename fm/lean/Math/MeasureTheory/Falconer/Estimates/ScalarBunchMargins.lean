@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarBunchSizes
+import MeasureTheory.Falconer.Estimates.ScalarBunchSizes
 
 namespace OAI
 

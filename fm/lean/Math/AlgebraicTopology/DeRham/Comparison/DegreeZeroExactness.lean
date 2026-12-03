@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.DegreeZero
+import Analysis.DifferentialForms.Manifold.DegreeZero
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.FDeriv.Congr
 

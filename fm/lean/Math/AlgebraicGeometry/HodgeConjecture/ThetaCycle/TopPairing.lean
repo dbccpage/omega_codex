@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SmoothTopology
-import algebraic_geometry.hodge_conjecture.theta_cycle.ChartIntegration
-import analysis.hodge_theory.TopForms
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SmoothTopology
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ChartIntegration
+import Analysis.HodgeTheory.TopForms
 
 /-! # Top Pairing -/
 

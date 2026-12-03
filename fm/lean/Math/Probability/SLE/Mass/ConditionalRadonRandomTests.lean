@@ -1,5 +1,5 @@
-import probability.sle.mass.RadonRandomTesting
-import probability.sle.mass.RadonTestFamily
+import Probability.SLE.Mass.RadonRandomTesting
+import Probability.SLE.Mass.RadonTestFamily
 
 namespace OAI
 

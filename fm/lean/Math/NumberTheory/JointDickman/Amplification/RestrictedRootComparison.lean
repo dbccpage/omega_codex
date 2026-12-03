@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RestrictedRootMass
-import number_theory.joint_dickman.amplification.ConditionedRootComparison
+import NumberTheory.JointDickman.Amplification.RestrictedRootMass
+import NumberTheory.JointDickman.Amplification.ConditionedRootComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.AffineUnitEnergy
-import number_theory.ostmann.tree.MeanInner
+import NumberTheory.Ostmann.Tree.AffineUnitEnergy
+import NumberTheory.Ostmann.Tree.MeanInner
 
 namespace OAI
 

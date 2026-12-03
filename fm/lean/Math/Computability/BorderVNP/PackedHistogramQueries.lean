@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistogram
+import Computability.BorderVNP.PackedHistogram
 
 /-! # Padded layout for arbitrary source rows and sparse query ordinals -/
 

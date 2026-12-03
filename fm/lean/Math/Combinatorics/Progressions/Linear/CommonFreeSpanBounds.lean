@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CommonFreeSunflower
-import combinatorics.progressions.nilpotent.FreeDegreeRankNilmanifold
+import Combinatorics.Progressions.Estimates.CommonFreeSunflower
+import Combinatorics.Progressions.Nilpotent.FreeDegreeRankNilmanifold
 
 namespace OAI
 

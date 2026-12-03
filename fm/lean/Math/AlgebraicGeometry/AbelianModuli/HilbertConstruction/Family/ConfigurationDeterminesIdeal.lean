@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.SectionPullbackZero
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.DetectionByFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedFlatIdeals
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyReconstruction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.SectionPullbackZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.DetectionByFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedFlatIdeals
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyReconstruction
 
 /-! # Configuration Determines Ideal -/
 

@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationSeparatorTrial
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSeparatorTrial
 
 namespace OAI
 

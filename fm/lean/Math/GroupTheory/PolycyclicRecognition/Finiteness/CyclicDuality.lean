@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.InfiniteCyclicDuality
-import group_theory.polycyclic_recognition.finiteness.TrivialGroupDuality
-import group_theory.polycyclic_recognition.finiteness.PolycyclicDualityComparison
+import GroupTheory.PolycyclicRecognition.Finiteness.InfiniteCyclicDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.TrivialGroupDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.PolycyclicDualityComparison
 
 namespace OAI
 

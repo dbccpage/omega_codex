@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.GoodCells
+import Combinatorics.MatchingPSD.GoodCells
 
 namespace OAI
 

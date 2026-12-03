@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.ScalarPruningPreservation
-import measure_theory.falconer.estimates.ScalarGroupedPaths
+import MeasureTheory.Falconer.Measures.ScalarPruningPreservation
+import MeasureTheory.Falconer.Estimates.ScalarGroupedPaths
 
 namespace OAI
 

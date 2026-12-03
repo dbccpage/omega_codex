@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.BarFunctor
+import Algebra.Finitistic.Bar.BarFunctor
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits

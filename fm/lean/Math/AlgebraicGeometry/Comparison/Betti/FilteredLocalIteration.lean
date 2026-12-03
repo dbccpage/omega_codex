@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.LowestTypeDolbeaultClosed
-import algebraic_geometry.comparison.betti.ManifoldDolbeaultPoincare
+import AlgebraicGeometry.Comparison.Betti.LowestTypeDolbeaultClosed
+import AlgebraicGeometry.Comparison.Betti.ManifoldDolbeaultPoincare
 
 /-! # Filtered Local Iteration -/
 

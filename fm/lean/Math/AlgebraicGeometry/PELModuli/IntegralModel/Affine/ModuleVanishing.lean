@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.ModuleVanishingOpen
-import algebraic_geometry.pel_moduli.integral_model.finite.ModuleAnnihilation
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import AlgebraicGeometry.PELModuli.IntegralModel.ModuleVanishingOpen
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ModuleAnnihilation
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 
 /-! # Module Vanishing -/
 

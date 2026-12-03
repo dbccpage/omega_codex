@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.CutoffTest
+import Analysis.PDE.Weak.Elliptic.CutoffTest
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

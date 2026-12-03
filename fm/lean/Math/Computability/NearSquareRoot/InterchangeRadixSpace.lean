@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeBoundedFatRecursion
-import computability.near_square_root.InterchangeNodeSpace
-import computability.near_square_root.InterchangeBoundedMain
+import Computability.NearSquareRoot.InterchangeBoundedFatRecursion
+import Computability.NearSquareRoot.InterchangeNodeSpace
+import Computability.NearSquareRoot.InterchangeBoundedMain
 
 /-! # The physical recursive interchange of two radix fields -/
 

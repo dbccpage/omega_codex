@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleState
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedFactorFields
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadLoader
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryArithmetic
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleSource
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplay
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputPackingTransport
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleState
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedFactorFields
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadLoader
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryArithmetic
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleSource
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplay
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputPackingTransport
 
 /-! Concrete query-entry facts from the actual arithmetic and native cache
 producers. Pair masks are installed by the paid pair-start command. -/

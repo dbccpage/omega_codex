@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.RaySlots
+import NumberTheory.DirichletL.Detector.RaySlots
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

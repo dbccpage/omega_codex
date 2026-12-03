@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.SpecScalarSections
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ScalarMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SpecScalarSections
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ScalarMaps
 
 /-! # Spec Stalk Algebra -/
 

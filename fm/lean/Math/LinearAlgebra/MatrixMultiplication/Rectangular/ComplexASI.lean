@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexEqualSummandASI
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialWitnessProduct
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexEqualSummandASI
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialWitnessProduct
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathCoverage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathCoverage
 
 namespace OAI
 

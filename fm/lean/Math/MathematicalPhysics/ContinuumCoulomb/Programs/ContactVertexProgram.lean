@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactRationalCoordinates
-import mathematical_physics.continuum_coulomb.programs.ContactHeightScheduleProgram
-import computability.quantum_factoring.BitStackListOps
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactRationalCoordinates
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactHeightScheduleProgram
+import Computability.QuantumFactoring.BitStackListOps
 
 namespace OAI
 

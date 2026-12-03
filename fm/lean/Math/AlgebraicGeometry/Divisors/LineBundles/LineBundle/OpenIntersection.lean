@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenSupportDivisor
-import algebraic_geometry.divisors.line_bundles.line_bundle.IntersectionComparison
-import algebraic_geometry.divisors.line_bundles.open.SupportGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenSupportDivisor
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.IntersectionComparison
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportGenericPoint
 
 /-! # Open Intersection -/
 

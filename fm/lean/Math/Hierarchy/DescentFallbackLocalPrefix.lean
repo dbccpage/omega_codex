@@ -1,5 +1,5 @@
-import hierarchy.DescentPlainTerminal
-import hierarchy.DescentCoarseCellSum
+import Hierarchy.DescentPlainTerminal
+import Hierarchy.DescentCoarseCellSum
 
 namespace OAI
 /-! # Both actual balanced row prefixes within the chosen coarse cell -/

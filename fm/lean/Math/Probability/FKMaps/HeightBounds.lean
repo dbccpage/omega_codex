@@ -1,4 +1,4 @@
-import probability.fk_maps.ConditionedWalk
+import Probability.FKMaps.ConditionedWalk
 
 namespace OAI
 

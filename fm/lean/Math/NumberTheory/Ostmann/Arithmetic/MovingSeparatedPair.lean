@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSeparatedWeight
-import number_theory.ostmann.arithmetic.MovingReducedCRT
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedWeight
+import NumberTheory.Ostmann.Arithmetic.MovingReducedCRT
 
 namespace OAI
 

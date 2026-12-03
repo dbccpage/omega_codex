@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.polynomial.DegreeBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.DegreeBaseChange
 
 /-! # Degree Geometry -/
 

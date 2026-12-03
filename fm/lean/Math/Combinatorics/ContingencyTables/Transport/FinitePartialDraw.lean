@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.FiniteFairBits
-import combinatorics.contingency_tables.transport.CompletionKernelIdentification
-import combinatorics.contingency_tables.transport.RationalMapProducts
+import Combinatorics.ContingencyTables.Machines.FiniteFairBits
+import Combinatorics.ContingencyTables.Transport.CompletionKernelIdentification
+import Combinatorics.ContingencyTables.Transport.RationalMapProducts
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

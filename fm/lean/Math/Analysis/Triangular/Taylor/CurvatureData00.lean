@@ -1,4 +1,4 @@
-import analysis.triangular.construction.CurvatureBoxes
+import Analysis.Triangular.Construction.CurvatureBoxes
 
 namespace OAI
 

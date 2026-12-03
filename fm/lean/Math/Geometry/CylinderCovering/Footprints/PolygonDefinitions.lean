@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.footprints.ShapesDefinitions
+import Geometry.CylinderCovering.Footprints.ShapesDefinitions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.DistancePoissonExtensions
+import Geometry.RCD.Sobolev.DistancePoissonExtensions
 
 namespace OAI
 

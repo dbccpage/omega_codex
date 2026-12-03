@@ -1,4 +1,4 @@
-import probability.first_passage.Paths
+import Probability.FirstPassage.Paths
 import Mathlib.Data.List.Count
 
 namespace OAI

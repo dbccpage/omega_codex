@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.Derivative
-import analysis.differential_forms.manifold.DegreeTransport
+import Analysis.DifferentialForms.Manifold.Derivative
+import Analysis.DifferentialForms.Manifold.DegreeTransport
 
 /-! # Manifold Degree Transport -/
 

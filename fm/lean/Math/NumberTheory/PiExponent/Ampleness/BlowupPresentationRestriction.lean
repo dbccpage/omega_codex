@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.GlobalBlowupRestriction
-import number_theory.pi_exponent.cohomology.PencilCohomologySections
+import NumberTheory.PiExponent.Ampleness.GlobalBlowupRestriction
+import NumberTheory.PiExponent.Cohomology.PencilCohomologySections
 
 namespace OAI
 

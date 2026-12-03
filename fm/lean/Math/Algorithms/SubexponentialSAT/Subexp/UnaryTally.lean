@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.PaddedCompletion
-import algorithms.subexponential_sat.subexp.UnaryCompare
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.PaddedCompletion
+import Algorithms.SubexponentialSAT.Subexp.UnaryCompare
 
 namespace OAI.Algorithms
 

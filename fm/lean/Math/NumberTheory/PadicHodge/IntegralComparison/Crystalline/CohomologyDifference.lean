@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.BoundedCohomologySequence
-import number_theory.padic_hodge.integral_comparison.bounded_section.CohomologyDifference
-import number_theory.padic_hodge.integral_comparison.ProductLinearDifference
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.BoundedCohomologySequence
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.CohomologyDifference
+import NumberTheory.PadicHodge.IntegralComparison.ProductLinearDifference
 
 /-! # Cohomology Difference -/
 

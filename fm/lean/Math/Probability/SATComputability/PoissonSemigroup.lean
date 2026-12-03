@@ -1,4 +1,4 @@
-import probability.sat_computability.PoissonKernel
+import Probability.SATComputability.PoissonKernel
 
 namespace OAI
 

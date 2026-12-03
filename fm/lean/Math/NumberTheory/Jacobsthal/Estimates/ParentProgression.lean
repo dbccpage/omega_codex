@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.PrimeHitRepresentative
+import NumberTheory.Jacobsthal.Primes.PrimeHitRepresentative
 
 namespace OAI
 

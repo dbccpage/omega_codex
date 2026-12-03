@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EulerOrthogonality
+import Geometry.RCD.Sobolev.EulerOrthogonality
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 namespace OAI

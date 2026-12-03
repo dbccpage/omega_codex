@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ShiftedRadonCutoff
+import Geometry.RCD.Sobolev.ShiftedRadonCutoff
 
 namespace OAI
 

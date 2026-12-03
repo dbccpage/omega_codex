@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSeedActualTokens
-import hierarchy.DescentSeedCompleteArchive
+import Hierarchy.DescentDatedSeedActualTokens
+import Hierarchy.DescentSeedCompleteArchive
 
 namespace OAI
 /-! # The complete original two-plus-seven field archive after the real seed prelude -/

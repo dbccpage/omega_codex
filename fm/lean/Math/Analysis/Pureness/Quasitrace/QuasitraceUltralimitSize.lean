@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceFilteredQuotient
+import Analysis.Pureness.Quasitrace.QuasitraceFilteredQuotient
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

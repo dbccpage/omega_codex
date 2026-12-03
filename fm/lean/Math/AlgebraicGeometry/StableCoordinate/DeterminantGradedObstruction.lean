@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.DeterminantWeights
-import algebraic_geometry.stable_coordinate.DeterminantGradings
+import AlgebraicGeometry.StableCoordinate.DeterminantWeights
+import AlgebraicGeometry.StableCoordinate.DeterminantGradings
 
 namespace OAI
 

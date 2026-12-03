@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.Space
+import Geometry.Perimeter.Regularity.Space
 
 namespace OAI
 

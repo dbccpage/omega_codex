@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.Isomorphisms
-import algebraic_geometry.crystalline.cohomology.pd.ThickeningTopology
+import AlgebraicGeometry.Crystalline.Cohomology.Isomorphisms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.ThickeningTopology
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Isomorphisms -/

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.ReferenceContinuity
-import probability.ballisticity.entropy.WindowProjectionEntropy
+import Probability.Ballisticity.Estimates.ReferenceContinuity
+import Probability.Ballisticity.Entropy.WindowProjectionEntropy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDeployedFrozenColumns
-import computability.border_vnp.DiagonalFrozenSiteRealization
+import Computability.BorderVNP.DiagonalDeployedFrozenColumns
+import Computability.BorderVNP.DiagonalFrozenSiteRealization
 
 /-! # Realization on the signed task's installed site and its original mean packets -/
 

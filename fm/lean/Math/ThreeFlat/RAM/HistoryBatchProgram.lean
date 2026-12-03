@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryBatchRows
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.HistoryBatchRows
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # A native nine-column postorder task generator for motif batches -/

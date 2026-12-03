@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.WholeSlotDeletion
-import number_theory.dirichlet_l.moments.RayNonprincipal
+import NumberTheory.DirichletL.Moments.WholeSlotDeletion
+import NumberTheory.DirichletL.Moments.RayNonprincipal
 
 namespace OAI
 

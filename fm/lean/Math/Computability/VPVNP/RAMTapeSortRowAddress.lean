@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeSortRowAddressScan
-import computability.vpvnp.RAMTapeSortRowAddressUnary
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.RAMSortFieldIndex
+import Computability.VPVNP.RAMTapeSortRowAddressScan
+import Computability.VPVNP.RAMTapeSortRowAddressUnary
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.RAMSortFieldIndex
 
 /-! # The bitonic sorter’s finite row-address machine
 

@@ -1,19 +1,19 @@
-import combinatorics.sharp_threshold.BlockOrbit
-import combinatorics.sharp_threshold.BlockParameters
-import combinatorics.sharp_threshold.FiniteParseval
-import combinatorics.sharp_threshold.FourierAnalysis
-import combinatorics.sharp_threshold.GraphSupport
-import combinatorics.sharp_threshold.GraphSymmetry
-import combinatorics.sharp_threshold.GraphVarianceBound
-import combinatorics.sharp_threshold.LowDegreeCounting
-import combinatorics.sharp_threshold.LowDegreeSupport
-import combinatorics.sharp_threshold.NoiseKernel
-import combinatorics.sharp_threshold.OrbitInfluence
-import combinatorics.sharp_threshold.ProductReindex
-import combinatorics.sharp_threshold.ProductRestriction
-import combinatorics.sharp_threshold.QuantileAnalysis
-import combinatorics.sharp_threshold.RestrictionMass
-import combinatorics.sharp_threshold.SharpThreshold
+import Combinatorics.SharpThreshold.BlockOrbit
+import Combinatorics.SharpThreshold.BlockParameters
+import Combinatorics.SharpThreshold.FiniteParseval
+import Combinatorics.SharpThreshold.FourierAnalysis
+import Combinatorics.SharpThreshold.GraphSupport
+import Combinatorics.SharpThreshold.GraphSymmetry
+import Combinatorics.SharpThreshold.GraphVarianceBound
+import Combinatorics.SharpThreshold.LowDegreeCounting
+import Combinatorics.SharpThreshold.LowDegreeSupport
+import Combinatorics.SharpThreshold.NoiseKernel
+import Combinatorics.SharpThreshold.OrbitInfluence
+import Combinatorics.SharpThreshold.ProductReindex
+import Combinatorics.SharpThreshold.ProductRestriction
+import Combinatorics.SharpThreshold.QuantileAnalysis
+import Combinatorics.SharpThreshold.RestrictionMass
+import Combinatorics.SharpThreshold.SharpThreshold
 
 namespace OAI
 

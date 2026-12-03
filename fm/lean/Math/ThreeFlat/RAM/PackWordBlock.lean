@@ -1,5 +1,5 @@
-import three_flat.ram.PackedTraceImage
-import three_flat.ram.ContinuationLink
+import ThreeFlat.RAM.PackedTraceImage
+import ThreeFlat.RAM.ContinuationLink
 
 namespace OAI
 /-! # Relocatable packing of the public local trace image -/

@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.CriticalScalarPotential
-import measure_theory.falconer.recursion.TruncatedScalarPotential
+import MeasureTheory.Falconer.Recursion.CriticalScalarPotential
+import MeasureTheory.Falconer.Recursion.TruncatedScalarPotential
 
 namespace OAI
 

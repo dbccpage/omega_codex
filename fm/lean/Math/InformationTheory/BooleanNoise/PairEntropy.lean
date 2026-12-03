@@ -1,8 +1,8 @@
-import information_theory.boolean_noise.Basic
-import information_theory.boolean_noise.EntropyScalars
-import information_theory.boolean_noise.EntropyBounds
-import information_theory.boolean_noise.InverseRegularity
-import information_theory.boolean_noise.KRegularity
+import InformationTheory.BooleanNoise.Basic
+import InformationTheory.BooleanNoise.EntropyScalars
+import InformationTheory.BooleanNoise.EntropyBounds
+import InformationTheory.BooleanNoise.InverseRegularity
+import InformationTheory.BooleanNoise.KRegularity
 import Mathlib.Analysis.Convex.Function
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

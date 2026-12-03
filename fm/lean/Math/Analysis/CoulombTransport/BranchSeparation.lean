@@ -1,6 +1,6 @@
-import analysis.coulomb_transport.BranchCoupling
-import analysis.coulomb_transport.CompactSeparation
-import analysis.coulomb_transport.CoulombEstimates
+import Analysis.CoulombTransport.BranchCoupling
+import Analysis.CoulombTransport.CompactSeparation
+import Analysis.CoulombTransport.CoulombEstimates
 
 namespace OAI
 

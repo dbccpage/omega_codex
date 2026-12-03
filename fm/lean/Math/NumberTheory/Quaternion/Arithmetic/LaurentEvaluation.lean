@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.Laurent
-import number_theory.quaternion.arithmetic.BinomialPolynomials
+import NumberTheory.ArithmeticGroups.Lattices.Laurent
+import NumberTheory.Quaternion.Arithmetic.BinomialPolynomials
 
 /-! # Laurent Evaluation -/
 

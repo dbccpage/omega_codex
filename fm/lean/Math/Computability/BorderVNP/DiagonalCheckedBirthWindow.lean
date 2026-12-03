@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalNativeCorePaths
-import computability.border_vnp.PackedBottomRetainedReports
-import computability.border_vnp.DiagonalSewnBirthInputs
-import computability.border_vnp.DiagonalCheckedSeedReportRows
-import computability.border_vnp.PackedBundleGroups
+import Computability.BorderVNP.DiagonalNativeCorePaths
+import Computability.BorderVNP.PackedBottomRetainedReports
+import Computability.BorderVNP.DiagonalSewnBirthInputs
+import Computability.BorderVNP.DiagonalCheckedSeedReportRows
+import Computability.BorderVNP.PackedBundleGroups
 
 /-! # Original work and observations inside a passing physical cell -/
 

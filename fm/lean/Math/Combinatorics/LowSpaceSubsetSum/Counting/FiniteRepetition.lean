@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.FiniteSamplerCoupling
-import combinatorics.low_space_subset_sum.counting.Amplification
+import Combinatorics.LowSpaceSubsetSum.Counting.FiniteSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Counting.Amplification
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

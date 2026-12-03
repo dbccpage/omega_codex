@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialWordBinIdentification
-import number_theory.ostmann.arithmetic.AtomIntervalRanges
+import NumberTheory.Ostmann.Construction.InitialWordBinIdentification
+import NumberTheory.Ostmann.Arithmetic.AtomIntervalRanges
 
 namespace OAI
 

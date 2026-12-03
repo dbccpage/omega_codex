@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorCoefficient
-import mathematical_physics.defocusing_nls.profile.SlowAsymptoticCoefficients
-import mathematical_physics.defocusing_nls.profile.SlowAllOrdersAsymptotic
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorCoefficient
+import MathematicalPhysics.DefocusingNLS.Profile.SlowAsymptoticCoefficients
+import MathematicalPhysics.DefocusingNLS.Profile.SlowAllOrdersAsymptotic
 
 namespace OAI
 

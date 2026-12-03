@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LargestPrimeCount
+import NumberTheory.TotientAsymptotic.LargestPrimeCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.clusters.KernelMoments
+import Probability.UnimodularPercolation.Clusters.KernelMoments
 
 namespace OAI
 

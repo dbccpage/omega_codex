@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.MatrixKernel
+import Geometry.Borsuk.MatrixGeometry.MatrixKernel
 
 namespace OAI
 

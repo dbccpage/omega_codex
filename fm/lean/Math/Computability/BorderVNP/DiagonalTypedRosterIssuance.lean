@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSourceRosterIssuer
+import Computability.BorderVNP.DiagonalSourceRosterIssuer
 
 /-! # Types for the native issued evidence at a fixed original roster -/
 

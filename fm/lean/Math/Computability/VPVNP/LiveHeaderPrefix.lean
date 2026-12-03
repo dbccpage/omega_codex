@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderProgramRun
+import Computability.VPVNP.LiveHeaderProgramRun
 
 /-!
 # Composable native header prefixes

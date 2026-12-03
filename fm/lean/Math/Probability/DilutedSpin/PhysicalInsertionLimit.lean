@@ -1,5 +1,5 @@
-import probability.diluted_spin.PatternComparison
-import probability.diluted_spin.PhysicalInsertionComparison
+import Probability.DilutedSpin.PatternComparison
+import Probability.DilutedSpin.PhysicalInsertionComparison
 
 namespace OAI
 

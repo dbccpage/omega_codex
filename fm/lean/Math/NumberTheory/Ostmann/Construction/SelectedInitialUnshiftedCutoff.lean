@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedScheduledCutoffs
-import number_theory.ostmann.arithmetic.MovingProductInitialCutoff
-import number_theory.ostmann.arithmetic.MovingFrequencyRateMonotone
+import NumberTheory.Ostmann.Construction.SelectedScheduledCutoffs
+import NumberTheory.Ostmann.Arithmetic.MovingProductInitialCutoff
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyRateMonotone
 
 namespace OAI
 

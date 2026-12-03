@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseNormalizer
+import Combinatorics.ContingencyTables.Dense.DenseNormalizer
 
 namespace OAI
 

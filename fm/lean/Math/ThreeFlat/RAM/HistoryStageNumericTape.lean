@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageTypedRows
-import three_flat.ram.HistoryStageBankArena
+import ThreeFlat.RAM.HistoryStageTypedRows
+import ThreeFlat.RAM.HistoryStageBankArena
 
 namespace OAI
 /-! # Numeric operands of a selected stage after a relabeling of its old chart -/

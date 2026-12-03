@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteConsistencyExits
-import computability.border_vnp.TeamSiteConsistencyHandoff
+import Computability.BorderVNP.TeamSiteConsistencyExits
+import Computability.BorderVNP.TeamSiteConsistencyHandoff
 
 /-! # Array form of independent physical processor endpoints
 

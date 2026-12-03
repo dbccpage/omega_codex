@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszKernel
-import number_theory.joint_dickman.analysis.ZetaRectangleLog
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszKernel
+import NumberTheory.JointDickman.Analysis.ZetaRectangleLog
 
 namespace OAI
 

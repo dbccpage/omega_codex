@@ -1,4 +1,4 @@
-import geometry.zonotope.Halfspaces
+import Geometry.Zonotope.Halfspaces
 
 namespace OAI
 

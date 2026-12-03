@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.DiagonalPermutationCountPositions
+import NumberTheory.Ostmann.Construction.DiagonalPermutationCountPositions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TickScheduledTeam
-import three_flat.diagonal.NavigationLeafPairs
-import three_flat.ram.TickSelectedPins
+import ThreeFlat.Diagonal.TickScheduledTeam
+import ThreeFlat.Diagonal.NavigationLeafPairs
+import ThreeFlat.RAM.TickSelectedPins
 
 namespace OAI
 /-! # From a seed's interleaved H endpoint to its physical group pair pin -/

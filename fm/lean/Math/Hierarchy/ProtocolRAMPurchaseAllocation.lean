@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMPurchaseROMData
-import hierarchy.ProtocolRAMPurchaseSourceLayout
-import hierarchy.ProtocolRAMPurchaseCTShape
-import hierarchy.ProtocolRAMPurchaseSampler
-import hierarchy.ProtocolRAMPurchaseFields
+import Hierarchy.ProtocolRAMPurchaseROMData
+import Hierarchy.ProtocolRAMPurchaseSourceLayout
+import Hierarchy.ProtocolRAMPurchaseCTShape
+import Hierarchy.ProtocolRAMPurchaseSampler
+import Hierarchy.ProtocolRAMPurchaseFields
 
 namespace OAI
 /-! # Consecutive memory regions for one sampler purchase stage

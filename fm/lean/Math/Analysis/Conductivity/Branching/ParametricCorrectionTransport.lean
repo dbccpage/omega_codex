@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.ParametricLocalRegularCorrection
+import Analysis.Conductivity.Variational.ParametricLocalRegularCorrection
 
 namespace OAI
 

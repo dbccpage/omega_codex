@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finitistic.dimension.PDMinimalData
-import algebra.finitistic_asymmetry.nakayama.Modules
+import Algebra.Finitistic.Dimension.PDMinimalData
+import Algebra.FinitisticAsymmetry.Nakayama.Modules
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.ProbabilityNodes
-import probability.log_concave.complexity.CenteringStateBudget
+import Probability.LogConcave.Sampling.ProbabilityNodes
+import Probability.LogConcave.Complexity.CenteringStateBudget
 
 namespace OAI
 

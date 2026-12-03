@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.EtaleCoordinates
+import AlgebraicGeometry.Seshadri.Bertini.EtaleCoordinates
 
 namespace OAI
 

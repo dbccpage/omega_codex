@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.ConnectedUnitaryLift
-import analysis.jiang_su.central_sequences.NormUltrapowerUnitaryLift
+import Analysis.PureInfiniteness.ConnectedUnitaryLift
+import Analysis.JiangSu.CentralSequences.NormUltrapowerUnitaryLift
 
 namespace OAI
 

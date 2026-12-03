@@ -1,4 +1,4 @@
-import analysis.daugavet.Clipping
+import Analysis.Daugavet.Clipping
 
 namespace OAI
 

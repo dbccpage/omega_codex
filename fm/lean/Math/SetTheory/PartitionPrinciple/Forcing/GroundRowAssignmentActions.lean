@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.BoundedRelationImageEquality
-import set_theory.partition_principle.definability.MapFamilyApplicationGraphs
+import SetTheory.PartitionPrinciple.Definability.BoundedRelationImageEquality
+import SetTheory.PartitionPrinciple.Definability.MapFamilyApplicationGraphs
 
 namespace OAI
 

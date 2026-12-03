@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.pairing.RowCyclic
-import combinatorics.polynomial_vacuum.algebra.AnalyticNormalization
+import Combinatorics.PolynomialVacuum.Pairing.RowCyclic
+import Combinatorics.PolynomialVacuum.Algebra.AnalyticNormalization
 
 namespace OAI
 

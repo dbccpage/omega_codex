@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.SimplexMeasures
+import RingTheory.BassTrace.SimplexMeasures
 
 namespace OAI
 

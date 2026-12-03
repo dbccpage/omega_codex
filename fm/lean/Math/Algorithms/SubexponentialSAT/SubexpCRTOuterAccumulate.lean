@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpCRTOuterSetup
-import algorithms.subexponential_sat.SubexpCRTWeightedMachine
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpCRTOuterSetup
+import Algorithms.SubexponentialSAT.SubexpCRTWeightedMachine
 
 namespace OAI.Algorithms
 

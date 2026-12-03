@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBookExteriorCount
-import hierarchy.DescentNamedFrozenPublicRank
+import Hierarchy.DescentTerminalBookExteriorCount
+import Hierarchy.DescentNamedFrozenPublicRank
 
 namespace OAI
 /-! The sixth local book field at a public pin of a reached named branch. -/

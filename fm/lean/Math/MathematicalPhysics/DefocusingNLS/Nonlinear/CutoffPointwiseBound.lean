@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzNonlinearPeriodization
-import mathematical_physics.defocusing_nls.linear.SchwartzDyadicCutoff
-import mathematical_physics.defocusing_nls.nonlinear.UnitTorusPhysical
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzNonlinearPeriodization
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzDyadicCutoff
+import MathematicalPhysics.DefocusingNLS.Nonlinear.UnitTorusPhysical
 
 namespace OAI
 

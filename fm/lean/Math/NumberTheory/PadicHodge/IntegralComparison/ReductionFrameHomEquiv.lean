@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.LevelReductionAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.LevelReductionAdjunction
 
 /-! # Reduction Frame Hom Equiv -/
 

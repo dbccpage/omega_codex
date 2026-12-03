@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalSignedOwnedAddress
-import computability.border_vnp.DiagonalTallyAllocatedInputsBundle
-import computability.border_vnp.DiagonalFrozenPaddingControls
-import computability.border_vnp.DiagonalPublishedHostCables
-import computability.border_vnp.DiagonalSparseReportOrdinals
-import computability.border_vnp.DiagonalCanonicalReportDirectory
+import Computability.BorderVNP.DiagonalSignedOwnedAddress
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsBundle
+import Computability.BorderVNP.DiagonalFrozenPaddingControls
+import Computability.BorderVNP.DiagonalPublishedHostCables
+import Computability.BorderVNP.DiagonalSparseReportOrdinals
+import Computability.BorderVNP.DiagonalCanonicalReportDirectory
 
 /-! # The full original marked site at the actual owned host scatter -/
 

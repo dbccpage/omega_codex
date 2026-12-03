@@ -1,4 +1,4 @@
-import analysis.pde.schauder.dirichlet.EuclideanCoefficientHolder
+import Analysis.PDE.Schauder.Dirichlet.EuclideanCoefficientHolder
 
 open InnerProductSpace Set Filter
 open scoped Topology Matrix.Norms.Elementwise

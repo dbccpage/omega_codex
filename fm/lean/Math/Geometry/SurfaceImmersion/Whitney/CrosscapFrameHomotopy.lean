@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.StandardCrosscapDerivative
+import Geometry.SurfaceImmersion.Whitney.StandardCrosscapDerivative
 
 namespace OAI
 

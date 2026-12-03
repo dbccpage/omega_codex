@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.Rank
+import Geometry.Borsuk.MatrixGeometry.Rank
 
 namespace OAI
 

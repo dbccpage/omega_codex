@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.GaussianPairCovariance
+import Geometry.NodalSets.Waves.GaussianPairCovariance
 
 namespace OAI
 

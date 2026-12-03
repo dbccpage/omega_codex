@@ -1,4 +1,4 @@
-import algebra.drinfeld.Boundary
+import Algebra.Drinfeld.Boundary
 
 namespace OAI
 

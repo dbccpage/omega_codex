@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakBandSecondMoment
-import probability.benjamini_schramm.WeightedMomentCauchy
+import Probability.BenjaminiSchramm.PeakBandSecondMoment
+import Probability.BenjaminiSchramm.WeightedMomentCauchy
 
 namespace OAI
 

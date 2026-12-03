@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedBaseCoefficientLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedDeRhamLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedBaseCoefficientLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedDeRhamLevelMap
 
 /-! # Reduced Base Level -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.conormal.InfinityGluing
-import algebraic_geometry.divisors.line_bundles.conormal.ProjectiveGluing
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Naturality
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Base
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.InfinityGluing
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.ProjectiveGluing
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Naturality
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Base
 
 /-! # Infinity Inclusion Diagram -/
 

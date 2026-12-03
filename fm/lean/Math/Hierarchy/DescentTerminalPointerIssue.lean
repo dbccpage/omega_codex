@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalPointerOrigin
-import hierarchy.DescentTerminalOperandSlots
-import hierarchy.DescentTerminalPointerSource
-import hierarchy.DescentTerminalBoundaryPointer
-import hierarchy.DescentTerminalRoleChannel
+import Hierarchy.DescentTerminalPointerOrigin
+import Hierarchy.DescentTerminalOperandSlots
+import Hierarchy.DescentTerminalPointerSource
+import Hierarchy.DescentTerminalBoundaryPointer
+import Hierarchy.DescentTerminalRoleChannel
 
 namespace OAI
 /-! # Physical terminal pointer emission for the numbered, restricted scalar recipe -/

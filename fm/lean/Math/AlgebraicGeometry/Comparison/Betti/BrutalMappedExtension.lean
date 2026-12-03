@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.BrutalMappedIsomorphism
-import algebraic_geometry.comparison.betti.complex.Extension
+import AlgebraicGeometry.Comparison.Betti.BrutalMappedIsomorphism
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
 
 /-! # Brutal Mapped Extension -/
 

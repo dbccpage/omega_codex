@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.integral.CoherentCohomology
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeFormCoherence
-import number_theory.padic_hodge.geometric_comparison.ExtRight
-import algebraic_geometry.sheaf_cohomology.AffineVanishing
+import NumberTheory.PadicHodge.GeometricComparison.Integral.CoherentCohomology
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeFormCoherence
+import NumberTheory.PadicHodge.GeometricComparison.ExtRight
+import AlgebraicGeometry.SheafCohomology.AffineVanishing
 
 /-! # Form Ext Vanishing -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.RestoredHarmonicCells
-import number_theory.ostmann.construction.OriginalPrimeCellExpectation
+import NumberTheory.Ostmann.Arithmetic.RestoredHarmonicCells
+import NumberTheory.Ostmann.Construction.OriginalPrimeCellExpectation
 
 namespace OAI
 

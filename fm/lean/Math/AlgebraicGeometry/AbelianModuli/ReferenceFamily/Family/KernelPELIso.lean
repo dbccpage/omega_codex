@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.EmbeddingMatrices
-import representation_theory.theta.geometric.relative.MarkedTransport
-import representation_theory.theta.geometric.relative.LevelIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.EmbeddingMatrices
+import RepresentationTheory.Theta.Geometric.Relative.MarkedTransport
+import RepresentationTheory.Theta.Geometric.Relative.LevelIso
 
 /-! # Kernel PEL Iso -/
 

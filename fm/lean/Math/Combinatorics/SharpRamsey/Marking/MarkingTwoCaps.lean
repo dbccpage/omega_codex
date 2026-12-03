@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.MarkingCaps
+import Combinatorics.SharpRamsey.Marking.MarkingCaps
 
 namespace OAI
 

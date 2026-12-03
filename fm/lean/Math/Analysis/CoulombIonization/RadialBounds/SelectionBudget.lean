@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.FullAnnulusGoodEvent
-import analysis.coulomb_ionization.radial_bounds.ExteriorScreenNumerics
+import Analysis.CoulombIonization.RadialBounds.FullAnnulusGoodEvent
+import Analysis.CoulombIonization.RadialBounds.ExteriorScreenNumerics
 
 namespace OAI
 

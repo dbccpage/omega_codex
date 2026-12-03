@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderDistanceDefect
-import geometry.rcd.coordinates.FirstOrderCoordinateDistance
+import Geometry.RCD.Harmonic.FirstOrderDistanceDefect
+import Geometry.RCD.Coordinates.FirstOrderCoordinateDistance
 
 namespace OAI
 

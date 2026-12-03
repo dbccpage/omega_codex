@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLinearGaussianMoment
-import probability.invariant_ising.cavity.CavityRootedGaussian
+import Probability.InvariantIsing.Cavity.CavityLinearGaussianMoment
+import Probability.InvariantIsing.Cavity.CavityRootedGaussian
 
 namespace OAI
 

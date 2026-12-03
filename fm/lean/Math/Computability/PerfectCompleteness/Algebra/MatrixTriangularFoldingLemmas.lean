@@ -1,8 +1,8 @@
 import Mathlib.Tactic.Abel
-import computability.perfect_completeness.algebra.BilinearGramCompressionLemmas
-import computability.perfect_completeness.algebra.CanonicalMatrixTable
-import computability.perfect_completeness.construction.FactoredFunctionsLemmas
-import computability.perfect_completeness.foundations.TriangularFolding
+import Computability.PerfectCompleteness.Algebra.BilinearGramCompressionLemmas
+import Computability.PerfectCompleteness.Algebra.CanonicalMatrixTable
+import Computability.PerfectCompleteness.Construction.FactoredFunctionsLemmas
+import Computability.PerfectCompleteness.Foundations.TriangularFolding
 
 namespace OAI
 

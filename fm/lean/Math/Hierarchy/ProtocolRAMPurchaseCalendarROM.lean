@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMPurchaseShelfGeometry
-import hierarchy.ProtocolRAMPurchaseROMData
-import hierarchy.ProtocolRAMStaticSlabs
-import hierarchy.ProtocolRAMPrices
-import hierarchy.TaggedShorterPathPorts
+import Hierarchy.ProtocolRAMPurchaseShelfGeometry
+import Hierarchy.ProtocolRAMPurchaseROMData
+import Hierarchy.ProtocolRAMStaticSlabs
+import Hierarchy.ProtocolRAMPrices
+import Hierarchy.TaggedShorterPathPorts
 
 namespace OAI
 /-! # The native subdivision banks and the original static words for each market -/

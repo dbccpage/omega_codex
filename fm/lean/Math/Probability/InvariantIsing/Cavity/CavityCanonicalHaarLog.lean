@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityCanonicalCappedLog
-import probability.invariant_ising.cavity.CavityHaarLogObservable
-import probability.invariant_ising.cavity.CavityCanonicalRestrictedLaw
+import Probability.InvariantIsing.Cavity.CavityCanonicalCappedLog
+import Probability.InvariantIsing.Cavity.CavityHaarLogObservable
+import Probability.InvariantIsing.Cavity.CavityCanonicalRestrictedLaw
 
 namespace OAI
 

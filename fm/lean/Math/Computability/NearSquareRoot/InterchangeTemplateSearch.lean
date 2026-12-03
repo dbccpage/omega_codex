@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeTemplateData
-import computability.near_square_root.InterchangeFlatAtlasPrimrec
+import Computability.NearSquareRoot.InterchangeTemplateData
+import Computability.NearSquareRoot.InterchangeFlatAtlasPrimrec
 
 /-! # One search over all finite interchange control tables -/
 

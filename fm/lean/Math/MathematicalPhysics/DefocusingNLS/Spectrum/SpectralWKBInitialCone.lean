@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBInitialError
-import mathematical_physics.defocusing_nls.spectrum.SpectralGrowingBranchCone
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBFrameValue
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBInitialError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGrowingBranchCone
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBFrameValue
 
 namespace OAI
 

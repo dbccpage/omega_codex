@@ -1,4 +1,4 @@
-import geometry.nikodym.jacobi.RadialMetric
+import Geometry.Nikodym.Jacobi.RadialMetric
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

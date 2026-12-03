@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticActualInverse
-import number_theory.cubic_moment.transform.MetaplecticInverseScale
-import number_theory.cubic_moment.transform.MetaplecticRetainedContinuity
+import NumberTheory.CubicMoment.Transform.MetaplecticActualInverse
+import NumberTheory.CubicMoment.Transform.MetaplecticInverseScale
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedContinuity
 
 namespace OAI
 

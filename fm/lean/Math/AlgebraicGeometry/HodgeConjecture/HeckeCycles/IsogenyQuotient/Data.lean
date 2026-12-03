@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.UniqueKernels
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Models
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.UniqueKernels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Models
 
 /-! # Data -/
 

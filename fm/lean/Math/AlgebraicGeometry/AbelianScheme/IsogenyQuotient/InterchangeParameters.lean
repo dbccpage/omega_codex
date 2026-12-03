@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AssociativeParameters
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AssociativeParameters
 
 /-! # Interchange Parameters -/
 

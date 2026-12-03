@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalibratedProposalSparseFields
-import computability.border_vnp.DiagonalSelectedBareReportBodies
-import computability.border_vnp.DiagonalReportArgumentEmission
-import computability.border_vnp.FiniteEvaluatorReturnedTerminalOperands
+import Computability.BorderVNP.DiagonalCalibratedProposalSparseFields
+import Computability.BorderVNP.DiagonalSelectedBareReportBodies
+import Computability.BorderVNP.DiagonalReportArgumentEmission
+import Computability.BorderVNP.FiniteEvaluatorReturnedTerminalOperands
 
 /-! # Preparing every sampled sparse report on the selected native network -/
 

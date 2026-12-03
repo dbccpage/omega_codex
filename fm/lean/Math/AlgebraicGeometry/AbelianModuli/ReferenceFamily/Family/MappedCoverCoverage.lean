@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.AffineCoverIntersections
-import algebraic_geometry.abelian_moduli.reference_family.OverPullbackOpenCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.AffineCoverIntersections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverPullbackOpenCover
 
 /-! # Mapped Cover Coverage -/
 

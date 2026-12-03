@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.BaseSectionPullbackRestriction
-import algebraic_geometry.quotients.finite_descent.OrderedCechEq
+import AlgebraicGeometry.FormalGeometry.Completion.BaseSectionPullbackRestriction
+import AlgebraicGeometry.Quotients.FiniteDescent.OrderedCechEq
 
 /-! # Cech Axis Functional -/
 

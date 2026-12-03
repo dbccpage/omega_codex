@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.Epochs
-import combinatorics.uniform_k_server.StackTape
+import Combinatorics.UniformKServer.Epochs
+import Combinatorics.UniformKServer.StackTape
 
 namespace OAI
 

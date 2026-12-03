@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularBochnerPositivity
+import Geometry.RCD.Coordinates.RegularBochnerPositivity
 
 namespace OAI
 

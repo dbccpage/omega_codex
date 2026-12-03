@@ -2,7 +2,7 @@ import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import number_theory.catalan.determinants.RealColumnDeterminant
+import NumberTheory.Catalan.Determinants.RealColumnDeterminant
 
 namespace OAI
 

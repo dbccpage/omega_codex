@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.triangle_removal.process.GraphCardSqrt
-import combinatorics.triangle_removal.process.EdgePairNe
-import combinatorics.triangle_removal.stability.CavityGenerator
-import combinatorics.triangle_removal.spectral.MatrixInfinityAlgHom
-import combinatorics.triangle_removal.process.ActiveHypergraph
+import Combinatorics.TriangleRemoval.Process.GraphCardSqrt
+import Combinatorics.TriangleRemoval.Process.EdgePairNe
+import Combinatorics.TriangleRemoval.Stability.CavityGenerator
+import Combinatorics.TriangleRemoval.Spectral.MatrixInfinityAlgHom
+import Combinatorics.TriangleRemoval.Process.ActiveHypergraph
 
 namespace OAI
 

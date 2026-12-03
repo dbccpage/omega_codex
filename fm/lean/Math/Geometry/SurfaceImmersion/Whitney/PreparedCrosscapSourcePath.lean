@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CrosscapPathInterior
-import geometry.surface_immersion.whitney.SimpleCrosscapArc
+import Geometry.SurfaceImmersion.Whitney.CrosscapPathInterior
+import Geometry.SurfaceImmersion.Whitney.SimpleCrosscapArc
 
 namespace OAI
 

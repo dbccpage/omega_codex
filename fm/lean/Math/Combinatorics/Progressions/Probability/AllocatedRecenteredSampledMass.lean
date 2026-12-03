@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedRecenteredProfileComparison
-import combinatorics.progressions.estimates.AllocatedRecenteredProfileError
+import Combinatorics.Progressions.Estimates.AllocatedRecenteredProfileComparison
+import Combinatorics.Progressions.Estimates.AllocatedRecenteredProfileError
 
 namespace OAI
 

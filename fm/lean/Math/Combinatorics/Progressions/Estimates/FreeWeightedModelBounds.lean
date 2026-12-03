@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.FreeWeightedNilpotentLieAlgebra
+import Combinatorics.Progressions.Nilpotent.FreeWeightedNilpotentLieAlgebra
 
 namespace OAI
 

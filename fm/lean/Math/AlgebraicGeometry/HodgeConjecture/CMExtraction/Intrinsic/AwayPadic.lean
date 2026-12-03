@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.AwayPadic
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PlaceFibers
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.AwayPadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PlaceFibers
 
 /-! # Away Padic -/
 

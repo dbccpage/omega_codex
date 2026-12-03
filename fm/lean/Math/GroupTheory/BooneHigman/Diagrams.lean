@@ -1,4 +1,4 @@
-import group_theory.boone_higman.TreeCoherence
+import GroupTheory.BooneHigman.TreeCoherence
 
 namespace OAI
 

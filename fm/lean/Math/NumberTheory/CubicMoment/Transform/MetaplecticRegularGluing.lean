@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticWeightedContinuation
-import number_theory.cubic_moment.estimates.MellinNonvanishingTest
+import NumberTheory.CubicMoment.Transform.MetaplecticWeightedContinuation
+import NumberTheory.CubicMoment.Estimates.MellinNonvanishingTest
 import Mathlib.Analysis.Analytic.Uniqueness
 
 namespace OAI

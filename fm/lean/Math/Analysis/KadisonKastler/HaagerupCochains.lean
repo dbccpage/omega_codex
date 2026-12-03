@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Haagerup
+import Analysis.KadisonKastler.Haagerup
 
 namespace OAI
 

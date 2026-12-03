@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ConjugateRightAlgebra
+import Analysis.KadisonKastler.ConjugateRightAlgebra
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unique
 
 namespace OAI

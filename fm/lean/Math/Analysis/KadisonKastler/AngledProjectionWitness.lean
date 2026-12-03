@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SymmetricProjectionWitness
+import Analysis.KadisonKastler.SymmetricProjectionWitness
 
 namespace OAI
 

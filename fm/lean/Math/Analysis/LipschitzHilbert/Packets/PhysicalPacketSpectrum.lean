@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketSpectrum
-import analysis.lipschitz_hilbert.fourier.PhysicalPlanarJet
+import Analysis.LipschitzHilbert.Packets.SourcePacketSpectrum
+import Analysis.LipschitzHilbert.Fourier.PhysicalPlanarJet
 
 namespace OAI
 

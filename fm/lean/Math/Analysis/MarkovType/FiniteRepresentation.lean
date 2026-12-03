@@ -1,7 +1,7 @@
-import analysis.markov_type.DenseFiniteApproximation
-import analysis.markov_type.FiniteCoordinateSupport
-import analysis.markov_type.FinitelyRepresentable
-import analysis.markov_type.NormedC00
+import Analysis.MarkovType.DenseFiniteApproximation
+import Analysis.MarkovType.FiniteCoordinateSupport
+import Analysis.MarkovType.FinitelyRepresentable
+import Analysis.MarkovType.NormedC00
 import Mathlib.Analysis.Normed.Module.Completion
 import Mathlib.Tactic.Linarith
 

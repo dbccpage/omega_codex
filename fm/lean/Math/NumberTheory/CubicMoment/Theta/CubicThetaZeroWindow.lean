@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaScatteringRegularResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaScatteringRegularResidue
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.finite.OpenProgramGluing
-import algebraic_geometry.resolution.blowups.open.CompatibilityTargetRestriction
-import algebraic_geometry.resolution.blowups.open.FamilyUnion
-import algebraic_geometry.resolution.blowups.IncidenceTraceOpenDescent
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhoodBoundary
+import AlgebraicGeometry.Resolution.Blowups.Finite.OpenProgramGluing
+import AlgebraicGeometry.Resolution.Blowups.Open.CompatibilityTargetRestriction
+import AlgebraicGeometry.Resolution.Blowups.Open.FamilyUnion
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceOpenDescent
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhoodBoundary
 
 /-! # Order Cover Program Gluing -/
 

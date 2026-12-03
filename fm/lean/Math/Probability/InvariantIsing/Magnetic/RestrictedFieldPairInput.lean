@@ -1,8 +1,8 @@
-import probability.invariant_ising.magnetic.RestrictedAncestorEndpoint
-import probability.invariant_ising.fields.MarkEndpointIntegral
-import probability.invariant_ising.fields.VectorPairIntegral
-import probability.invariant_ising.magnetic.RestrictedTerminalIntegrability
-import probability.invariant_ising.magnetic.RestrictedFieldPublishedInput
+import Probability.InvariantIsing.Magnetic.RestrictedAncestorEndpoint
+import Probability.InvariantIsing.Fields.MarkEndpointIntegral
+import Probability.InvariantIsing.Fields.VectorPairIntegral
+import Probability.InvariantIsing.Magnetic.RestrictedTerminalIntegrability
+import Probability.InvariantIsing.Magnetic.RestrictedFieldPublishedInput
 
 namespace OAI
 

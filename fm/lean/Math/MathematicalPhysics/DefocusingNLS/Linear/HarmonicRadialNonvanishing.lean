@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicSmoothness
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularUniqueness
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularUniqueness
 
 namespace OAI
 

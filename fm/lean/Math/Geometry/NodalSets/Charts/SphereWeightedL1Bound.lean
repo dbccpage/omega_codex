@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereEnergyL2Map
+import Geometry.NodalSets.Charts.SphereEnergyL2Map
 
 namespace OAI
 

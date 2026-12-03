@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.InverseTwistIdentity
-import topology.artin_groups.complexes.ReverseTwistDifferential
-import topology.artin_groups.complexes.ReverseTwistProjection
-import topology.artin_groups.diagrams.ReverseDifferential
+import Topology.ArtinGroups.Complexes.InverseTwistIdentity
+import Topology.ArtinGroups.Complexes.ReverseTwistDifferential
+import Topology.ArtinGroups.Complexes.ReverseTwistProjection
+import Topology.ArtinGroups.Diagrams.ReverseDifferential
 
 namespace OAI
 

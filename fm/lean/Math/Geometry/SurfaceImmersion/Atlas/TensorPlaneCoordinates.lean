@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.TensorChartRead
-import geometry.surface_immersion.geometry.LocalIsometryBounds
+import Geometry.SurfaceImmersion.Atlas.TensorChartRead
+import Geometry.SurfaceImmersion.Geometry.LocalIsometryBounds
 
 namespace OAI
 

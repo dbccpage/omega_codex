@@ -1,7 +1,7 @@
-import combinatorics.ramsey.cycle_clique.construction.InteriorSelectionPacking
-import combinatorics.ramsey.cycle_clique.construction.TerminalProfileMinimum
-import combinatorics.ramsey.cycle_clique.construction.TerminalPackingCases
-import combinatorics.ramsey.cycle_clique.construction.ShortRepresentativePath
+import Combinatorics.Ramsey.CycleClique.Construction.InteriorSelectionPacking
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalProfileMinimum
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalPackingCases
+import Combinatorics.Ramsey.CycleClique.Construction.ShortRepresentativePath
 
 namespace OAI
 

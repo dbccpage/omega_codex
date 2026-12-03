@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ExceptionalFibre
-import ring_theory.multiplicity.RootSectionBase
+import RingTheory.Multiplicity.ExceptionalFibre
+import RingTheory.Multiplicity.RootSectionBase
 
 namespace OAI
 

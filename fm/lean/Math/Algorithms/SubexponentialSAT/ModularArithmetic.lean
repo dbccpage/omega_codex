@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.BinaryArithmetic
-import algorithms.subexponential_sat.Computation
-import algorithms.subexponential_sat.NilpotentDefect
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.BinaryArithmetic
+import Algorithms.SubexponentialSAT.Computation
+import Algorithms.SubexponentialSAT.NilpotentDefect
 
 namespace OAI.Algorithms
 

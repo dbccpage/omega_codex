@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.LocalLog
-import algebraic_geometry.picard.theta_construction.PolarizationCurvature
-import analysis.differential_forms.manifold.DegreeZero
+import AlgebraicGeometry.Picard.ThetaConstruction.LocalLog
+import AlgebraicGeometry.Picard.ThetaConstruction.PolarizationCurvature
+import Analysis.DifferentialForms.Manifold.DegreeZero
 
 /-! # Torus Theta -/
 

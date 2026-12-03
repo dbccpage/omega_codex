@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.RecursiveNodeExpansion
+import NumberTheory.Ostmann.Arithmetic.RecursiveNodeExpansion
 
 namespace OAI
 

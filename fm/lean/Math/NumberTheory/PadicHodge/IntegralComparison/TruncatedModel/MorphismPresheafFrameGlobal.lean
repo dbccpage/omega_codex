@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafNaturalityCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafCoordinates
-import number_theory.padic_hodge.integral_comparison.RefinedInferred
-import algebraic_geometry.crystalline.cohomology.cech.TotalHomotopySquare
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafNaturalityCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.RefinedInferred
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.TotalHomotopySquare
 
 /-! # Morphism Presheaf Frame Global -/
 

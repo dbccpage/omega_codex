@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.TorusBall
+import Analysis.HardSphere.Geometry.TorusBall
 
 namespace OAI
 

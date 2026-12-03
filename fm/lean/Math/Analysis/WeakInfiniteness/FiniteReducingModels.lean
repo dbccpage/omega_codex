@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.weak_infiniteness.FixedColumns
-import analysis.weak_infiniteness.OperatorReducing
-import analysis.weak_infiniteness.Plateau
-import analysis.weak_infiniteness.ReducingColumns
+import Analysis.WeakInfiniteness.FixedColumns
+import Analysis.WeakInfiniteness.OperatorReducing
+import Analysis.WeakInfiniteness.Plateau
+import Analysis.WeakInfiniteness.ReducingColumns
 
 namespace OAI
 

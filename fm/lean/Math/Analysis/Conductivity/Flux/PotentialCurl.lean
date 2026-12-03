@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.CrossingBlock
-import analysis.conductivity.variational.DirectionCalculus
+import Analysis.Conductivity.Branching.CrossingBlock
+import Analysis.Conductivity.Variational.DirectionCalculus
 
 namespace OAI
 

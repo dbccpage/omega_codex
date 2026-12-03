@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.SourceSelectedPacketPacking
-import analysis.lipschitz_hilbert.packets.SourceReferencePacketEnvelope
+import Analysis.LipschitzHilbert.Geometry.SourceSelectedPacketPacking
+import Analysis.LipschitzHilbert.Packets.SourceReferencePacketEnvelope
 
 namespace OAI
 

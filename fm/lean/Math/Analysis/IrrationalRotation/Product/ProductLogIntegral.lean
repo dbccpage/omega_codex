@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.product.ProductWeightBridge
+import Analysis.IrrationalRotation.Product.ProductWeightBridge
 
 namespace OAI
 

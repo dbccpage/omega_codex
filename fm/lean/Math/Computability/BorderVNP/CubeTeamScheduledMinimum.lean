@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAHeaderDecodeReadout
-import computability.border_vnp.CubeTeamDeclarationReturn
+import Computability.BorderVNP.CubeISAHeaderDecodeReadout
+import Computability.BorderVNP.CubeTeamDeclarationReturn
 
 /-! # The minimum check on columns materialized by the signed evaluator -/
 

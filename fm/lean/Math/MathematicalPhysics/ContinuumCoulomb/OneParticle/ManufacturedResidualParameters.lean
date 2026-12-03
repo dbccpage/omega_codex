@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedResidualMajorant
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedResidualMajorant
 
 namespace OAI
 

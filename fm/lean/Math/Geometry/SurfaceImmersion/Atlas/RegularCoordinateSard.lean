@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CriticalSetClosed
-import geometry.surface_immersion.atlas.ScalarSubmersionChart
+import Geometry.SurfaceImmersion.Geometry.CriticalSetClosed
+import Geometry.SurfaceImmersion.Atlas.ScalarSubmersionChart
 
 namespace OAI
 

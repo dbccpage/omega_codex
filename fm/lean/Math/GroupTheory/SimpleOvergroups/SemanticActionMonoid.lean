@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_overgroups.ActionMonoid
-import group_theory.simple_overgroups.NamedActions
+import GroupTheory.SimpleOvergroups.ActionMonoid
+import GroupTheory.SimpleOvergroups.NamedActions
 
 namespace OAI
 

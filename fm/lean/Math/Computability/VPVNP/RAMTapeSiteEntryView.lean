@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSiteEntryFrame
-import computability.vpvnp.RAMTapeSiteCutSnapshot
+import Computability.VPVNP.RAMTapeSiteEntryFrame
+import Computability.VPVNP.RAMTapeSiteCutSnapshot
 
 /-!
 # The call controller's physical input view

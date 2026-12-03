@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.EnhancedCoefficientComparisons
-import arithmetic_geometry.descent.cm_variety.EnhancementExtension
+import ArithmeticGeometry.Descent.CMVariety.EnhancedCoefficientComparisons
+import ArithmeticGeometry.Descent.CMVariety.EnhancementExtension
 
 /-! # Enhanced Tuple Extension -/
 

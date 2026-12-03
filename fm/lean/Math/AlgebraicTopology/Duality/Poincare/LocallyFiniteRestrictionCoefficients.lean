@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.LocallyFiniteCoefficientHomology
-import algebraic_topology.duality.poincare.RelativeRationalEvaluationComparison
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteScalarRestriction
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteCoefficientHomology
+import AlgebraicTopology.Duality.Poincare.RelativeRationalEvaluationComparison
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteScalarRestriction
 
 /-! # Locally Finite Restriction Coefficients -/
 

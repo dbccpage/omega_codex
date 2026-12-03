@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ProductSamplingPhaseScale
-import analysis.irrational_rotation.analysis.ScalarKernelMomentNumerics
+import Analysis.IrrationalRotation.Sampling.ProductSamplingPhaseScale
+import Analysis.IrrationalRotation.Analysis.ScalarKernelMomentNumerics
 
 namespace OAI
 

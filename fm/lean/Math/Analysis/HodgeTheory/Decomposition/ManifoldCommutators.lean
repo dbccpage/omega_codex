@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.RealMultiplier
+import Analysis.HodgeTheory.Decomposition.RealMultiplier
 
 /-! # Manifold Commutators -/
 

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.WordExpression
-import computability.vpvnp.CompressorRefreshMapOperands
+import Computability.MultitapeWeakETH.WordExpression
+import Computability.VPVNP.CompressorRefreshMapOperands
 
 /-! # Reading native operand ranges from packed node arguments -/
 

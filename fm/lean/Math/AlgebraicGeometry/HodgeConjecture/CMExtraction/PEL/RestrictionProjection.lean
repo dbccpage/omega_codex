@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PELRestriction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SquareProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PELRestriction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SquareProjection
 
 /-! # Restriction Projection -/
 

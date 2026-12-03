@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.Euler
-import number_theory.dirichlet_l.detector.Local
+import NumberTheory.DirichletL.Detector.Euler
+import NumberTheory.DirichletL.Detector.Local
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 

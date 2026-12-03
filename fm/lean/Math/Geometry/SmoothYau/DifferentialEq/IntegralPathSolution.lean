@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.FlowParameters
+import Geometry.SmoothYau.Smoothness.FlowParameters
 
 namespace OAI
 

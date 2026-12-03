@@ -1,7 +1,7 @@
-import analysis.fourier.square_function.square.TimeHolder
-import analysis.fourier.bochner_riesz.TimeDecay
-import analysis.fourier.bochner_riesz.shell.Time
-import analysis.fourier.bochner_riesz.shell.Formula
+import Analysis.Fourier.SquareFunction.Square.TimeHolder
+import Analysis.Fourier.BochnerRiesz.TimeDecay
+import Analysis.Fourier.BochnerRiesz.Shell.Time
+import Analysis.Fourier.BochnerRiesz.Shell.Formula
 
 open OAI.Analysis.Fourier.Wave
 

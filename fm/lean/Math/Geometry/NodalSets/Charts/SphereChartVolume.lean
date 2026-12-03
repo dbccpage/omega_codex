@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.RadialMetricIdentification
-import geometry.nodal_sets.charts.TangentGramDeterminant
+import Geometry.NodalSets.Charts.RadialMetricIdentification
+import Geometry.NodalSets.Charts.TangentGramDeterminant
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalPaletteEncoding
-import hierarchy.DescentPrimitivePaletteLabels
-import hierarchy.DescentChosenRotorMenu
-import hierarchy.DescentEpochTagKeys
+import Hierarchy.DescentOriginalPaletteEncoding
+import Hierarchy.DescentPrimitivePaletteLabels
+import Hierarchy.DescentChosenRotorMenu
+import Hierarchy.DescentEpochTagKeys
 
 namespace OAI
 /-! # The single coefficient dictionary of a branch of the paid descent -/

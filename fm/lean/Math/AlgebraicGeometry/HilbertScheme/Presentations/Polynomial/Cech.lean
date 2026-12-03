@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.LaurentCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.cech.Differential
+import AlgebraicGeometry.HilbertScheme.Presentations.LaurentCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.Differential
 
 /-! # Cech -/
 

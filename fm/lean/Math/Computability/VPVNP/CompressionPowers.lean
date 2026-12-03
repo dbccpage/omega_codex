@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressionProcedure
+import Computability.VPVNP.CompressionProcedure
 
 /-!
 # Repeating an exact compressor block

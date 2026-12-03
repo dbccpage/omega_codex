@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.TensorBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.GraphTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.GraphEmbeddingCartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.GraphTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.GraphEmbeddingCartesian
 
 /-! # Graph Base Change -/
 

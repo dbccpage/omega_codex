@@ -1,5 +1,5 @@
 import Mathlib.Tactic.IntervalCases
-import mathematical_physics.transonic.certificates.FixedIntegerBound
+import MathematicalPhysics.Transonic.Certificates.FixedIntegerBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.OscillatoryTests
-import number_theory.joint_dickman.amplification.CellAverageOscillation
+import NumberTheory.JointDickman.Amplification.OscillatoryTests
+import NumberTheory.JointDickman.Amplification.CellAverageOscillation
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

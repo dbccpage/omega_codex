@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.assembly.restore.Travel
-import linear_algebra.matrix_exponent.assembly.restore.Answer
-import linear_algebra.matrix_exponent.assembly.history.Reads
-import linear_algebra.matrix_exponent.assembly.history.BoardPush
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.assembly.Boundary
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Travel
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Answer
+import LinearAlgebra.MatrixExponent.Assembly.History.Reads
+import LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
 
 /-! # Computing the restoration masks once per host -/
 

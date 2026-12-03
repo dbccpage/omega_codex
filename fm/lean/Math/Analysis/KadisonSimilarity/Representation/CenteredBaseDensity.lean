@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.BaseSymmetry
+import Analysis.KadisonSimilarity.FreeProduct.BaseSymmetry
 
 namespace OAI
 

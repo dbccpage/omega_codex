@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.compact.NeighborhoodTest
-import algebraic_geometry.divisor_class.chern.ConnectionChartDerivative
+import AlgebraicGeometry.DivisorClass.Chern.Compact.NeighborhoodTest
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionChartDerivative
 
 /-! # Point Log Cutoff -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Entry
-import combinatorics.k_median_recovery.encoding.InstructionBits
+import Combinatorics.KMedianRecovery.Recovery.Entry
+import Combinatorics.KMedianRecovery.Encoding.InstructionBits
 
 namespace OAI
 

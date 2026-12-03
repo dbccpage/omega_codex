@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationUniqueness
-import algebraic_geometry.quotients.finite_descent.LineRigidificationAt
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
-import arithmetic_geometry.models.spreading_out.SmoothGeometricIntegrality
-import algebraic_geometry.picard.poincare_bundle.InterchangeNeutralFrames
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplicationIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationUniqueness
+import AlgebraicGeometry.Quotients.FiniteDescent.LineRigidificationAt
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
+import ArithmeticGeometry.Models.SpreadingOut.SmoothGeometricIntegrality
+import AlgebraicGeometry.Picard.PoincareBundle.InterchangeNeutralFrames
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplicationIso
 
 /-! # Origin Normalization -/
 

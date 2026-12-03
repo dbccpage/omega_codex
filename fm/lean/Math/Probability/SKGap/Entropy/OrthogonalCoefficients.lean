@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.IntegrableLinearCombinationSq
-import probability.sk_gap.localization.ProdEventSectionLaw
+import Probability.SKGap.Localization.IntegrableLinearCombinationSq
+import Probability.SKGap.Localization.ProdEventSectionLaw
 
 namespace OAI
 

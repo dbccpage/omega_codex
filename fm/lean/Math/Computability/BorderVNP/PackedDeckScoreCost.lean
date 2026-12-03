@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDeckChoiceCircuit
+import Computability.BorderVNP.PackedDeckChoiceCircuit
 
 /-! # Output-linear bit costs of one conditional deck digit -/
 

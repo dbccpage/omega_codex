@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ResolventContinuousCalculus
-import analysis.kadison_kastler.ResolventCoordinateMultiplier
-import analysis.kadison_kastler.TomitaMiddleCore
+import Analysis.KadisonKastler.ResolventContinuousCalculus
+import Analysis.KadisonKastler.ResolventCoordinateMultiplier
+import Analysis.KadisonKastler.TomitaMiddleCore
 
 namespace OAI
 

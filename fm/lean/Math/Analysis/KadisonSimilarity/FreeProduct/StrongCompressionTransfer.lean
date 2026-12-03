@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.derivation.FiniteDerivationColumns
-import analysis.kadison_similarity.representation.WeakOperatorLimits
-import analysis.kadison_similarity.representation.OrthogonalColumns
+import Analysis.KadisonSimilarity.Derivation.FiniteDerivationColumns
+import Analysis.KadisonSimilarity.Representation.WeakOperatorLimits
+import Analysis.KadisonSimilarity.Representation.OrthogonalColumns
 
 namespace OAI
 

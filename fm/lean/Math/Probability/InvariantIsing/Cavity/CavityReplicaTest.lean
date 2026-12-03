@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityCountableTest
+import Probability.InvariantIsing.Cavity.CavityCountableTest
 
 namespace OAI
 

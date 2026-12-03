@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.UniversalPowers
-import algebraic_geometry.sheaf_cohomology.projective.SectionCoverEpi
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.Nonvanishing
+import AlgebraicGeometry.SheafCohomology.Projective.UniversalPowers
+import AlgebraicGeometry.SheafCohomology.Projective.SectionCoverEpi
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.Nonvanishing
 
 /-! # Positive Twist Section Generators -/
 

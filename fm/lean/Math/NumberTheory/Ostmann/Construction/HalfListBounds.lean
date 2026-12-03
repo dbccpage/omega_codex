@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ActualTestBounds
-import number_theory.ostmann.construction.HalfListTest
-import number_theory.ostmann.construction.SmoothedStatistic
+import NumberTheory.Ostmann.Construction.ActualTestBounds
+import NumberTheory.Ostmann.Construction.HalfListTest
+import NumberTheory.Ostmann.Construction.SmoothedStatistic
 
 namespace OAI
 

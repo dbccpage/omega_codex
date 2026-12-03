@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPrimarySpans
-import hierarchy.DescentScheduledPrimaryCensus
+import Hierarchy.DescentCalendarPrimarySpans
+import Hierarchy.DescentScheduledPrimaryCensus
 
 namespace OAI
 /-! # Previous node census on arbitrary physical GL rows of the scheduled receiver -/

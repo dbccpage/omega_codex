@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.MatrixCommutants
-import analysis.bounded_hochschild.MatrixDisplacement
+import Analysis.BoundedHochschild.MatrixCommutants
+import Analysis.BoundedHochschild.MatrixDisplacement
 
 namespace OAI
 

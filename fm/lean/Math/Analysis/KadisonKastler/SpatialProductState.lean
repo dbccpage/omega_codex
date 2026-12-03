@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProductMatrixStages
-import analysis.kadison_kastler.SpatialMatrixDensity
+import Analysis.KadisonKastler.ProductMatrixStages
+import Analysis.KadisonKastler.SpatialMatrixDensity
 
 namespace OAI
 

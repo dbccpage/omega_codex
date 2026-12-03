@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FinitePELHomeomorph
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FiniteAway
-import algebraic_geometry.hodge_conjecture.cm_extraction.RestrictedInsert
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PrincipalOpen
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FinitePELHomeomorph
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FiniteAway
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RestrictedInsert
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PrincipalOpen
 
 /-! # Away PEL Level -/
 

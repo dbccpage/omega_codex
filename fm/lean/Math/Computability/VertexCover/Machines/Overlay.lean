@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.RegularRow
-import computability.vertex_cover.machines.PortBuilder
+import Computability.VertexCover.Machines.RegularRow
+import Computability.VertexCover.Machines.PortBuilder
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseNormalizeProgram
-import combinatorics.contingency_tables.transport.TableReindex
+import Combinatorics.ContingencyTables.Dense.DenseNormalizeProgram
+import Combinatorics.ContingencyTables.Transport.TableReindex
 
 namespace OAI
 

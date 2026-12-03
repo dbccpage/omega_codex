@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSlowIdentification
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSecondIdentification
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSlowIdentification
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSecondIdentification
 
 namespace OAI
 

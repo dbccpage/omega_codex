@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondCanonical
+import NumberTheory.DirichletL.Moments.SecondCanonical
 
 namespace OAI
 

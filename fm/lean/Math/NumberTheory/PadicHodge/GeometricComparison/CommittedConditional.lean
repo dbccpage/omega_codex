@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.GraphPrerequisite
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.Target
+import NumberTheory.PadicHodge.GeometricComparison.GraphPrerequisite
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.Target
 
 /-! # Committed Conditional -/
 

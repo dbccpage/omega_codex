@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CoefficientPreimage
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FixedGroup
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FixedTorsionBlockEmbedding
-import algebraic_geometry.picard.homomorphisms.FinitePresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CoefficientPreimage
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FixedGroup
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FixedTorsionBlockEmbedding
+import AlgebraicGeometry.Picard.Homomorphisms.FinitePresentation
 
 /-! # Coefficient Fixed Cover -/
 

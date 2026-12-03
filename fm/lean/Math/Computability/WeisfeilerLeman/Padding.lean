@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Marking
+import Computability.WeisfeilerLeman.Marking
 
 namespace OAI
 

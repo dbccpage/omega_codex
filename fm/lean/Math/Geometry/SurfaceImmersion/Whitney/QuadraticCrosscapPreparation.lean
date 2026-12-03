@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.SurfaceC2Difference
-import geometry.surface_immersion.whitney.CrosscapJetStability
-import geometry.surface_immersion.whitney.CrosscapKernelCapture
+import Geometry.SurfaceImmersion.Geometry.SurfaceC2Difference
+import Geometry.SurfaceImmersion.Whitney.CrosscapJetStability
+import Geometry.SurfaceImmersion.Whitney.CrosscapKernelCapture
 
 namespace OAI
 

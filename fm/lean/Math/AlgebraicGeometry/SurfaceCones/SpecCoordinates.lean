@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.PolynomialRangeTranscendence
+import AlgebraicGeometry.SurfaceCones.PolynomialRangeTranscendence
 
 namespace OAI
 

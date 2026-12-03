@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.LabelCoverData
+import Combinatorics.IndependentSets.PCP.LabelCoverData
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralSphericalAlgebra
-import algebraic_geometry.abelian_scheme.tate_comparison.LinearMultiplicativity
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralSphericalAlgebra
+import AlgebraicGeometry.AbelianScheme.TateComparison.LinearMultiplicativity
 
 /-! # Integral Spherical Hom -/
 

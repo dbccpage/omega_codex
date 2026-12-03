@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeProductLocalLaw
-import number_theory.joint_dickman.arithmetic.RoughDensityRegularity
+import NumberTheory.JointDickman.Arithmetic.PrimeProductLocalLaw
+import NumberTheory.JointDickman.Arithmetic.RoughDensityRegularity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.RadialVariationBound
+import Geometry.RCD.Harmonic.RadialVariationBound
 
 namespace OAI
 

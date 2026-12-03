@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.encoding.FixedPositiveSerializer
+import Analysis.MatrixSigning.Encoding.FixedPositiveSerializer
 
 namespace OAI
 

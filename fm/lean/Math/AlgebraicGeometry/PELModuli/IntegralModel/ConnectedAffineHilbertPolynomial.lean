@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.FlatHilbertPolynomialPartition
-import algebraic_geometry.hilbert_scheme.presentations.CanonicalFiberPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.FlatHilbertPolynomialPartition
+import AlgebraicGeometry.HilbertScheme.Presentations.CanonicalFiberPolynomial
 
 /-! # Connected Affine Hilbert Polynomial -/
 

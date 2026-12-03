@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.FiniteGroupMultimodularity
-import analysis.bounded_hochschild.CountableMatrixGroups
+import Analysis.BoundedHochschild.FiniteGroupMultimodularity
+import Analysis.BoundedHochschild.CountableMatrixGroups
 
 namespace OAI
 

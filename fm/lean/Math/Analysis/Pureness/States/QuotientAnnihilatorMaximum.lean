@@ -1,4 +1,4 @@
-import analysis.pureness.projections.QuotientProjectionJoins
+import Analysis.Pureness.Projections.QuotientProjectionJoins
 
 namespace OAI
 noncomputable section

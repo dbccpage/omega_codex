@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PreparedUniformDegreeDirectMasterBudget
-import combinatorics.progressions.sampling.SharedWidthPreparedShortForecastSourceModelAttachment
+import Combinatorics.Progressions.Polynomial.PreparedUniformDegreeDirectMasterBudget
+import Combinatorics.Progressions.Sampling.SharedWidthPreparedShortForecastSourceModelAttachment
 
 namespace OAI
 

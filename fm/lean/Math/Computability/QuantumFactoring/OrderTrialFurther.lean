@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.OrderTrial
+import Computability.QuantumFactoring.OrderTrial
 
 namespace OAI
 

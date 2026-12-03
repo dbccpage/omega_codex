@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceBanks
-import three_flat.ram.Weighted
+import ThreeFlat.Diagonal.TraceBanks
+import ThreeFlat.RAM.Weighted
 
 namespace OAI
 /-! # Register-only execution of the weighted RAM

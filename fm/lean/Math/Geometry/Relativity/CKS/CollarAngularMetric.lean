@@ -1,4 +1,4 @@
-import geometry.relativity.cks.AngularCurvature
+import Geometry.Relativity.CKS.AngularCurvature
 
 namespace OAI
 

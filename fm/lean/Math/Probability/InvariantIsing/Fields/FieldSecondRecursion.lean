@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSecondMeanBounds
+import Probability.InvariantIsing.Fields.FieldSecondMeanBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.Pointwise
+import Analysis.Fourier.SquareFunction.Pointwise
 
 open _root_.MeasureTheory FourierTransform Set
 open scoped ENNReal

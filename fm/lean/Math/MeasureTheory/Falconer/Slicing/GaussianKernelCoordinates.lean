@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianKernelGeometry
-import measure_theory.falconer.slicing.SliceBallTransfer
+import MeasureTheory.Falconer.Slicing.GaussianKernelGeometry
+import MeasureTheory.Falconer.Slicing.SliceBallTransfer
 
 namespace OAI
 

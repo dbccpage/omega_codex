@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.TriangleDrift
-import combinatorics.triangle_removal.process.History
+import Combinatorics.TriangleRemoval.Tracking.TriangleDrift
+import Combinatorics.TriangleRemoval.Process.History
 
 namespace OAI
 

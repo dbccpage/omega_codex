@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldParameterOrder
+import Probability.InvariantIsing.Fields.FieldParameterOrder
 
 namespace OAI
 

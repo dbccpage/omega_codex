@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.MainLimitCoverageFormulas
+import SetTheory.PartitionPrinciple.Definability.MainLimitCoverageFormulas
 
 namespace OAI
 

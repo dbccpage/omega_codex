@@ -1,6 +1,6 @@
 import Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic
-import combinatorics.progressions.estimates.PowerIndexFromOrderedGenerators
-import combinatorics.progressions.nilpotent.BCHOuterGridChangeBasis
+import Combinatorics.Progressions.Estimates.PowerIndexFromOrderedGenerators
+import Combinatorics.Progressions.Nilpotent.BCHOuterGridChangeBasis
 
 namespace OAI
 

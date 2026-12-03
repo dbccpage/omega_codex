@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeDerivationExtension
-import group_theory.polycyclic_recognition.lattices.LatticeWordExtension
-import group_theory.polycyclic_recognition.lattices.LatticeAutomorphismFlow
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeDerivationExtension
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeWordExtension
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeAutomorphismFlow
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductCovariance
-import analysis.irrational_rotation.operators.CovariantTracialVector
+import Analysis.IrrationalRotation.Product.ProductCovariance
+import Analysis.IrrationalRotation.Operators.CovariantTracialVector
 
 namespace OAI
 

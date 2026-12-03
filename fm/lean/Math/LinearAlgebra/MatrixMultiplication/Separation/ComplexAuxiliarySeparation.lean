@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexSeparationAsymptotics
-import linear_algebra.matrix_multiplication.tensor.ComplexSeparatedTensorDecomposition
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexSeparationAsymptotics
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexSeparatedTensorDecomposition
 
 namespace OAI
 

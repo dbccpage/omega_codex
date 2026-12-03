@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffAnnulusUniform
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffAnnulusUniform
 
 namespace OAI
 

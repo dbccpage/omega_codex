@@ -1,4 +1,4 @@
-import analysis.markov_type.SubdivisionProfileExpansion
+import Analysis.MarkovType.SubdivisionProfileExpansion
 import Mathlib.Analysis.Convex.Slope
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Linarith

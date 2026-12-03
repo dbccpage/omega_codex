@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PlainPositiveScale
-import number_theory.dirichlet_l.moments.OriginalRadialComparison
+import NumberTheory.DirichletL.Moments.PlainPositiveScale
+import NumberTheory.DirichletL.Moments.OriginalRadialComparison
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.MetricCurveSpeed
-import analysis.biholder_transport.geodesics.GeodesicExistence
-import analysis.biholder_transport.coordinates.NormalRigidity
+import Analysis.BiholderTransport.Geodesics.MetricCurveSpeed
+import Analysis.BiholderTransport.Geodesics.GeodesicExistence
+import Analysis.BiholderTransport.Coordinates.NormalRigidity
 
 namespace OAI
 

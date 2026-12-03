@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayExponentISA
-import computability.vpvnp.MacaulayQueryBounds
+import Computability.VPVNP.MacaulayExponentISA
+import Computability.VPVNP.MacaulayQueryBounds
 
 /-!
 # Bit-stack queries for the exponents in Macaulay entries

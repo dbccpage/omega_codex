@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideHistoryUnit
-import hierarchy.TaggedWireRoleIndices
-import hierarchy.TaggedWireCalendarPorts
-import hierarchy.ProbeArchiveRowBound
-import hierarchy.ProtocolRAMCalendarCatalystArchive
+import Hierarchy.TaggedWideHistoryUnit
+import Hierarchy.TaggedWireRoleIndices
+import Hierarchy.TaggedWireCalendarPorts
+import Hierarchy.ProbeArchiveRowBound
+import Hierarchy.ProtocolRAMCalendarCatalystArchive
 
 namespace OAI
 /-! # Fixed local storage for all native live and archived wires -/

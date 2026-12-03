@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedOptimalSubplan
-import geometry.rcd.transport.MaximalScalarMidpoint
+import Geometry.RCD.Coordinates.NormalizedOptimalSubplan
+import Geometry.RCD.Transport.MaximalScalarMidpoint
 
 namespace OAI
 

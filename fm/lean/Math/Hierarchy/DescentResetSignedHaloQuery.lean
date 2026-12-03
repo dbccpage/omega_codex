@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSignedHaloPacked
-import hierarchy.DescentResetOppositeRectangle
-import hierarchy.DescentResetSignedHaloDecoder
+import Hierarchy.DescentResetSignedHaloPacked
+import Hierarchy.DescentResetOppositeRectangle
+import Hierarchy.DescentResetSignedHaloDecoder
 
 namespace OAI
 /-! # The real previous signed field selects self or its source neighbor -/

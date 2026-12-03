@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.LeftVertexHomology
-import algebra.finitistic.localization.EvaluationModule
+import Algebra.Finitistic.Rectification.LeftVertexHomology
+import Algebra.Finitistic.Localization.EvaluationModule
 
 namespace OAI
 noncomputable section

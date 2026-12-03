@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateCodeFamily
-import number_theory.ostmann.characters.DiagonalEstimateNormalizationActual
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCodeFamily
+import NumberTheory.Ostmann.Characters.DiagonalEstimateNormalizationActual
 
 namespace OAI
 

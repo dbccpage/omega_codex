@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRecordedOrdinaryVenue
-import hierarchy.DescentRegisteredSelectedActors
+import Hierarchy.DescentDatedRecordedOrdinaryVenue
+import Hierarchy.DescentRegisteredSelectedActors
 
 namespace OAI
 /-! # The selected board and its two signed ends give the genuine returned ordinary venue -/

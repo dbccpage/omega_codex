@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.CounterWidth
-import algorithms.subexponential_sat.ExecCNFTupleEnumeration
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.CounterWidth
+import Algorithms.SubexponentialSAT.ExecCNFTupleEnumeration
+import Algorithms.SubexponentialSAT.BitProgramSpace
 import Mathlib.Data.Nat.Size
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.Counters

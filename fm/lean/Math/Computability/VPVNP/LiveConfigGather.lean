@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterAdminExec
-import computability.vpvnp.PrimedInputRAMOnce
-import computability.vpvnp.RAMTapeWord
+import Computability.VPVNP.PrimedCounterAdminExec
+import Computability.VPVNP.PrimedInputRAMOnce
+import Computability.VPVNP.RAMTapeWord
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.Ring
 

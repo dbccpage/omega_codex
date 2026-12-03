@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.PencilGeometry
+import Combinatorics.SharpRamsey.Geometry.PencilGeometry
 
 namespace OAI
 

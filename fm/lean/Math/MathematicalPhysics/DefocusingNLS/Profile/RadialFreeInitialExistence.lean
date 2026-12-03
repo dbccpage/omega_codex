@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeInitialField
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeInitialField
 
 namespace OAI
 

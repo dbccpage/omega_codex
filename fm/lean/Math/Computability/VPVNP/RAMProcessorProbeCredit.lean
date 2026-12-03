@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorOrdinal
+import Computability.VPVNP.RAMProcessorOrdinal
 
 /-!
 # Charged probe entry and post-emission timestamps

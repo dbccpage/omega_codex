@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.BaseMapPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.BaseMapPullback
 
 /-! # Equal Base Pullback Projections -/
 

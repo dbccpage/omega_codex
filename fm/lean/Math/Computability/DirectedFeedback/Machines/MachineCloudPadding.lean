@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.encoding.PreprocessingRegularTables
-import computability.directed_feedback.machines.MachineCloudCount
+import Computability.DirectedFeedback.Encoding.PreprocessingRegularTables
+import Computability.DirectedFeedback.Machines.MachineCloudCount
 
 namespace OAI
 

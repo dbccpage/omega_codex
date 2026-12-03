@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalMixedSectors
-import hierarchy.DescentCalendarMixedGeometry
+import Hierarchy.DescentPhysicalMixedSectors
+import Hierarchy.DescentCalendarMixedGeometry
 
 namespace OAI
 /-! # Row-major mixed job addresses for the two non-stem candidate sectors -/

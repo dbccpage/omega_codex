@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ProperFunctionsEq
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperFunctionsEq
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
 
 /-! # Trivial Bundle -/
 

@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceJournalRecovery
-import hierarchy.TraceShrinkWordVisitData
-import three_flat.diagonal.NavigationRecordedWordStep
-import three_flat.diagonal.PhysicalProgramAssembly
+import ThreeFlat.Diagonal.TraceJournalRecovery
+import Hierarchy.TraceShrinkWordVisitData
+import ThreeFlat.Diagonal.NavigationRecordedWordStep
+import ThreeFlat.Diagonal.PhysicalProgramAssembly
 
 namespace OAI
 /-! # Word recovery for a retained receiver trace -/

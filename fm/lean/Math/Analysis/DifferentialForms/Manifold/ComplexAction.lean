@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.TangentCoordinates
-import analysis.differential_forms.manifold.ComplexCharts
+import Analysis.DifferentialForms.Manifold.TangentCoordinates
+import Analysis.DifferentialForms.Manifold.ComplexCharts
 import Mathlib.Algebra.Module.TransferInstance
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 import Mathlib.Analysis.Normed.Operator.Mul

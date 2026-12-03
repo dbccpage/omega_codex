@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshRecursion
-import computability.near_square_root.SelectedWalsh
+import Computability.NearSquareRoot.PhysicalWalshRecursion
+import Computability.NearSquareRoot.SelectedWalsh
 
 /-! # Integer clocks and arena sizes for the recursive Walsh program
 

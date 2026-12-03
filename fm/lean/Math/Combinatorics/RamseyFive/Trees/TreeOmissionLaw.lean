@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.PivotTree
+import Combinatorics.RamseyFive.Trees.PivotTree
 
 namespace OAI
 

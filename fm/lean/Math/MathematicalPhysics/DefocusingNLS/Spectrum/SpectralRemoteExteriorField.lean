@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteJetOperations
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralLocalizationSubunit
-import mathematical_physics.defocusing_nls.profile.RadialODEGrowthRegularity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteJetOperations
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralLocalizationSubunit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialODEGrowthRegularity
 
 namespace OAI
 

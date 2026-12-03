@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileCompactness
+import MeasureTheory.Falconer.Recursion.ProfileCompactness
 
 namespace OAI
 

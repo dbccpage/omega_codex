@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective_twist.ReferenceCechMap
-import algebraic_geometry.comparison.betti.cech.ProjectionTransport
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.ReferenceCechMap
+import AlgebraicGeometry.Comparison.Betti.Cech.ProjectionTransport
 
 /-! # Reference Cech Factors -/
 

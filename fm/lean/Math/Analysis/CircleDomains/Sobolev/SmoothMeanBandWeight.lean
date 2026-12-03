@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.ExactBandMeasure
-import analysis.circle_domains.sobolev.SmoothMeanPeriodConsequences
+import Analysis.CircleDomains.Probability.ExactBandMeasure
+import Analysis.CircleDomains.Sobolev.SmoothMeanPeriodConsequences
 
 namespace OAI
 

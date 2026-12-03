@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.FourSplittings
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoefficientPeriods
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FourSplittings
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoefficientPeriods
 
 /-! # Transport New -/
 

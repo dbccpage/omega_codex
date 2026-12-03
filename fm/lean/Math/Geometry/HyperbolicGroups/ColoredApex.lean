@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.CycleCount
-import geometry.hyperbolic_groups.PermEuler
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.CycleCount
+import Geometry.HyperbolicGroups.PermEuler
 
 namespace OAI
 

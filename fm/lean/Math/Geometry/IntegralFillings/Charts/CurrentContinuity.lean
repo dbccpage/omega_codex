@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.integral_fillings.jacobian.WeakLimits
-import geometry.integral_fillings.charts.ExtensionsLimit
-import geometry.integral_fillings.charts.Scalar
+import Geometry.IntegralFillings.Jacobian.WeakLimits
+import Geometry.IntegralFillings.Charts.ExtensionsLimit
+import Geometry.IntegralFillings.Charts.Scalar
 
 namespace OAI
 

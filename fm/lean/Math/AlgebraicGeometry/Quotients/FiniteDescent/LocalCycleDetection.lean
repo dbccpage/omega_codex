@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CohomologySectionLifting
-import algebraic_geometry.quotients.finite_descent.HomologyInjective
+import AlgebraicGeometry.Quotients.FiniteDescent.CohomologySectionLifting
+import AlgebraicGeometry.Quotients.FiniteDescent.HomologyInjective
 
 /-! # Local Cycle Detection -/
 

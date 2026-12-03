@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.Cutoff
+import MathematicalPhysics.NavierStokes.VelocityDetection.Cutoff
 
 namespace OAI
 

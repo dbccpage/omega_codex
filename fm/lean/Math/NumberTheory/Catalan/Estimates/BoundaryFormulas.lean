@@ -1,4 +1,4 @@
-import number_theory.catalan.polynomial.CentralCoefficients
+import NumberTheory.Catalan.Polynomial.CentralCoefficients
 
 namespace OAI
 

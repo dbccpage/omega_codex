@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.CounterexampleAssembly
-import analysis.coulomb_transport.Calibration
+import Analysis.CoulombTransport.CounterexampleAssembly
+import Analysis.CoulombTransport.Calibration
 
 namespace OAI
 

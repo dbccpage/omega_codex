@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatLiYau
-import geometry.rcd.heat.KernelHeatGeneratorDerivative
+import Geometry.RCD.Heat.HeatLiYau
+import Geometry.RCD.Heat.KernelHeatGeneratorDerivative
 
 namespace OAI
 

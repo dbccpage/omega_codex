@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.StructureUnit
+import NumberTheory.PadicHodge.IntegralComparison.Cech.StructureUnit
 
 /-! # Structure Pullback Unit -/
 

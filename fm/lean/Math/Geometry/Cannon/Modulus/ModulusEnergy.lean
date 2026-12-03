@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.modulus.Cost
+import Geometry.Cannon.Modulus.Cost
 
 namespace OAI
 

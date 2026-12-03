@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.GaussianDerivativeMartingaleRowRefinementCovariance
+import Probability.JammingConcavity.GaussianDerivativeMartingaleRowRefinementCovariance
 
 namespace OAI
 

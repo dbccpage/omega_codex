@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.EtaleCoordinateCharacters
-import algebraic_geometry.formal_geometry.completion.affine.PointAlgebraHom
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.FormalGeometry.Completion.EtaleCoordinateCharacters
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.PointAlgebraHom
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 

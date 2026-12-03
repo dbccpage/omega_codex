@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControlHeight
-import hierarchy.TaggedWidthInduction
+import Hierarchy.TaggedWideControlHeight
+import Hierarchy.TaggedWidthInduction
 
 namespace OAI
 /-! # Width-one control prices over all wide integer parent formats -/

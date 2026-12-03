@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.Linear
-import algebraic_geometry.cycle_class.thom.tor_algebra.Symmetry
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Linear
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Symmetry
 import Mathlib.RingTheory.Regular.Category
 import Mathlib.RingTheory.Regular.IsSMulRegular
 

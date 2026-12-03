@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.MeanGradient
-import geometry.rcd.coordinates.NormalizedPairing
-import geometry.rcd.harmonic.AffineCenterBounds
-import geometry.rcd.harmonic.LocalL2Restriction
+import Geometry.RCD.Sobolev.MeanGradient
+import Geometry.RCD.Coordinates.NormalizedPairing
+import Geometry.RCD.Harmonic.AffineCenterBounds
+import Geometry.RCD.Harmonic.LocalL2Restriction
 
 namespace OAI
 

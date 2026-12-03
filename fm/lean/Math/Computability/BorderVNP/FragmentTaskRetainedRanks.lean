@@ -1,7 +1,7 @@
-import computability.border_vnp.FragmentTaskPublishedRanks
-import computability.border_vnp.PackedTerminalRetainedReturn
-import computability.border_vnp.CubeRouteProfileControls
-import computability.border_vnp.FiniteEvaluatorOwnedReportSeed
+import Computability.BorderVNP.FragmentTaskPublishedRanks
+import Computability.BorderVNP.PackedTerminalRetainedReturn
+import Computability.BorderVNP.CubeRouteProfileControls
+import Computability.BorderVNP.FiniteEvaluatorOwnedReportSeed
 
 /-! # Task marker ranks on the native geometry and control returns -/
 

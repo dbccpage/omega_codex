@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.recovery.RecoveryGrowth
+import LinearAlgebra.MatrixMultiplication.Recovery.RecoveryGrowth
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Data.Fintype.BigOperators
 

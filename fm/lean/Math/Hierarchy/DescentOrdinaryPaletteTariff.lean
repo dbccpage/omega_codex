@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedPrimitiveUpdate
-import hierarchy.DescentOrdinaryRoleRetileRate
-import hierarchy.DescentOrdinaryOriginPrice
-import hierarchy.DescentPackedMatchedAll
+import Hierarchy.DescentDatedPrimitiveUpdate
+import Hierarchy.DescentOrdinaryRoleRetileRate
+import Hierarchy.DescentOrdinaryOriginPrice
+import Hierarchy.DescentPackedMatchedAll
 
 namespace OAI
 /-! The fixed-age primitive update pays for all four repitches, actual ROM contents, halo probes, and final origin selection. -/

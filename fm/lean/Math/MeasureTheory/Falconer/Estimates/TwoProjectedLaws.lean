@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ChooseNonchargingProjection
-import measure_theory.falconer.measures.SecondProjectedFrostman
+import MeasureTheory.Falconer.Geometry.ChooseNonchargingProjection
+import MeasureTheory.Falconer.Measures.SecondProjectedFrostman
 
 namespace OAI
 

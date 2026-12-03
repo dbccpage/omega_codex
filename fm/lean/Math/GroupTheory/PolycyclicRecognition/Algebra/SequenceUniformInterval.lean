@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.UniformIntervalSamples
-import group_theory.polycyclic_recognition.algebra.SequenceParameterDensity
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Analysis.UniformIntervalSamples
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceParameterDensity
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

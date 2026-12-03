@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.CutoffLossFrequency
-import mathematical_physics.boltzmann.branching.MovingCutoffWeakLimit
-import mathematical_physics.boltzmann.collision.CollisionWeakMarginals
-import mathematical_physics.boltzmann.collision.GaussianEstimates
-import mathematical_physics.boltzmann.compactness.PairRepresentative
+import MathematicalPhysics.Boltzmann.Approximation.CutoffLossFrequency
+import MathematicalPhysics.Boltzmann.Branching.MovingCutoffWeakLimit
+import MathematicalPhysics.Boltzmann.Collision.CollisionWeakMarginals
+import MathematicalPhysics.Boltzmann.Collision.GaussianEstimates
+import MathematicalPhysics.Boltzmann.Compactness.PairRepresentative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.MapStupidTrunc
-import algebraic_geometry.complex_multiplication.reference.HypercohomologyPullback
-import algebraic_geometry.complex_multiplication.reference.InverseImageMap
+import AlgebraicGeometry.ComplexMultiplication.MapStupidTrunc
+import AlgebraicGeometry.ComplexMultiplication.Reference.HypercohomologyPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.InverseImageMap
 
 /-! # Filtered Pullback -/
 

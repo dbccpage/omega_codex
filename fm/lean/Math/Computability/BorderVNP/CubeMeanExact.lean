@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeMeanRows
+import Computability.BorderVNP.CubeMeanRows
 
 /-! # Exact agreement of the sparse integer label scan with the conditional-mean chooser
 

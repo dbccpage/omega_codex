@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedCanvasExtent
-import hierarchy.DescentPackedCanvasProgram
-import hierarchy.DescentPackedWalshStaticText
-import hierarchy.DescentBaseDepthBill
+import Hierarchy.DescentPackedCanvasExtent
+import Hierarchy.DescentPackedCanvasProgram
+import Hierarchy.DescentPackedWalshStaticText
+import Hierarchy.DescentBaseDepthBill
 
 namespace OAI
 /-! # The full pre-estimator native tariff at the packed group pitch -/

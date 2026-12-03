@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteConsistencyMemory
-import computability.border_vnp.TeamSiteConsistencyLinks
-import computability.border_vnp.TeamSiteConsistencyBounds
+import Computability.BorderVNP.TeamSiteConsistencyMemory
+import Computability.BorderVNP.TeamSiteConsistencyLinks
+import Computability.BorderVNP.TeamSiteConsistencyBounds
 
 /-! # Individual raw assignments of the team interior
 

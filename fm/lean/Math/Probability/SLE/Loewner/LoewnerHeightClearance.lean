@@ -1,6 +1,6 @@
-import probability.sle.gauge.RibbonSurvival
-import probability.sle.geometry.NormalizedMarkedState
-import probability.sle.geometry.HyperbolicGuideCompactness
+import Probability.SLE.Gauge.RibbonSurvival
+import Probability.SLE.Geometry.NormalizedMarkedState
+import Probability.SLE.Geometry.HyperbolicGuideCompactness
 
 namespace OAI
 

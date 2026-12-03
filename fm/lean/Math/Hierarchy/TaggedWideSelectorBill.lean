@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireChosenTape
+import Hierarchy.TaggedWireChosenTape
 
 namespace OAI
 /-! # Price of the actual concatenated native histogram selector bits -/

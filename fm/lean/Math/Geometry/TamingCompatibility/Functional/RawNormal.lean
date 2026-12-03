@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.AntiEnergy
-import geometry.taming_compatibility.charts.ChartTestPairing
-import geometry.taming_compatibility.functional.ChartNormalTest
+import Geometry.TamingCompatibility.DifferentialForms.AntiEnergy
+import Geometry.TamingCompatibility.Charts.ChartTestPairing
+import Geometry.TamingCompatibility.Functional.ChartNormalTest
 
 namespace OAI
 

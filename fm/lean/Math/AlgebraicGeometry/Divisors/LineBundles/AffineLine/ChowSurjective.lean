@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.RelationGrading
-import algebraic_geometry.divisors.line_bundles.affine_line.ChowExtension
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.RelationGrading
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ChowExtension
 
 /-! # Chow Surjective -/
 

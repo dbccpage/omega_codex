@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalShrinkAssembly
-import three_flat.diagonal.ShrinkChildSend
-import three_flat.diagonal.HistoryScopeOffsets
+import ThreeFlat.Diagonal.PhysicalShrinkAssembly
+import ThreeFlat.Diagonal.ShrinkChildSend
+import ThreeFlat.Diagonal.HistoryScopeOffsets
 
 namespace OAI
 /-! # Predecessor half-bit prefixes across the physical shrink chart -/

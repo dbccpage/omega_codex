@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.StructuredSupportBounds
-import number_theory.cubic_moment.estimates.PrimeConvolutionMoments
-import number_theory.cubic_moment.estimates.QuantitativeNoncube
-import number_theory.cubic_moment.estimates.FixedScalePowers
+import NumberTheory.CubicMoment.Estimates.StructuredSupportBounds
+import NumberTheory.CubicMoment.Estimates.PrimeConvolutionMoments
+import NumberTheory.CubicMoment.Estimates.QuantitativeNoncube
+import NumberTheory.CubicMoment.Estimates.FixedScalePowers
 
 namespace OAI
 

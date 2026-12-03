@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularStateAction
+import Analysis.KadisonKastler.ModularStateAction
 
 namespace OAI
 

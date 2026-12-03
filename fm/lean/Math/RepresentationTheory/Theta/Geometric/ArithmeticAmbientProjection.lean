@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ArithmeticBall
-import representation_theory.theta.geometric.period.ThetaAt
-import geometry.complex_ball.QuotientSubmersion
+import RepresentationTheory.Theta.Geometric.ArithmeticBall
+import RepresentationTheory.Theta.Geometric.Period.ThetaAt
+import Geometry.ComplexBall.QuotientSubmersion
 
 /-! # Arithmetic Ambient Projection -/
 

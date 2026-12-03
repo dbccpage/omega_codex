@@ -1,4 +1,4 @@
-import computability.near_square_root.CommonAlphabetAlign
+import Computability.NearSquareRoot.CommonAlphabetAlign
 
 /-! # Returning the physical output head and clearing its distance counter -/
 

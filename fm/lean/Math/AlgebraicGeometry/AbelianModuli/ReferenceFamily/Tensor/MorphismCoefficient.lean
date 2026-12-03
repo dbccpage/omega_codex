@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.CommonLineFrames
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.LineMorphismCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.FrameClass
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.GlobalGluing
-import algebraic_geometry.divisor_class.chern.holomorphic.FunctionGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CommonLineFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.LineMorphismCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.FrameClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.GlobalGluing
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FunctionGluing
 
 /-! # Morphism Coefficient -/
 

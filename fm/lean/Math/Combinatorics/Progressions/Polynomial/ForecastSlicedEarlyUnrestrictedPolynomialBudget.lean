@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastSlicedPrimitiveCutoffBudget
+import Combinatorics.Progressions.Sampling.ForecastSlicedPrimitiveCutoffBudget
 
 namespace OAI
 

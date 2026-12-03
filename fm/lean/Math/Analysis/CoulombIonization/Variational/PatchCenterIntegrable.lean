@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.PatchCenterObservable
-import analysis.coulomb_ionization.thomas_fermi.PatchTruncationLoss
+import Analysis.CoulombIonization.Localization.PatchCenterObservable
+import Analysis.CoulombIonization.ThomasFermi.PatchTruncationLoss
 
 namespace OAI
 

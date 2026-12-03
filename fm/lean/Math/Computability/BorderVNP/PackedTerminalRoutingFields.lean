@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalCellOrdinals
-import computability.border_vnp.DiagonalExternalSewFieldFrame
-import computability.border_vnp.ParseBatchRawWord
+import Computability.BorderVNP.PackedTerminalCellOrdinals
+import Computability.BorderVNP.DiagonalExternalSewFieldFrame
+import Computability.BorderVNP.ParseBatchRawWord
 
 /-! # Final site, edge, and port fields read from the retained history
 

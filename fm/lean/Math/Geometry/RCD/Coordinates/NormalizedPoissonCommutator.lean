@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.ActualPoissonCommutator
-import geometry.rcd.sobolev.PoissonPairDefect
-import geometry.rcd.harmonic.RadialVolumeUnits
-import geometry.rcd.metric.VolumeRigidityInput
+import Geometry.RCD.Sobolev.ActualPoissonCommutator
+import Geometry.RCD.Sobolev.PoissonPairDefect
+import Geometry.RCD.Harmonic.RadialVolumeUnits
+import Geometry.RCD.Metric.VolumeRigidityInput
 
 namespace OAI
 

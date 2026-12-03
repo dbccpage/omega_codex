@@ -1,4 +1,4 @@
-import dynamics.standard_map.TestObservations
+import Dynamics.StandardMap.TestObservations
 
 namespace OAI
 

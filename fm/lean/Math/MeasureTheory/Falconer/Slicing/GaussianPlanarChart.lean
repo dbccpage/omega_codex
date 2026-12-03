@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.OrientedSlice
-import measure_theory.falconer.slicing.GaussianRowDimension
-import measure_theory.falconer.slicing.GaussianKernelCoordinates
+import MeasureTheory.Falconer.Slicing.OrientedSlice
+import MeasureTheory.Falconer.Slicing.GaussianRowDimension
+import MeasureTheory.Falconer.Slicing.GaussianKernelCoordinates
 
 namespace OAI
 

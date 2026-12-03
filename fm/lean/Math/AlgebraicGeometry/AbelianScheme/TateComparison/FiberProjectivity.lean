@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberPolarizationType
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FiberProjectivity
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexBasis
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberPolarizationType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FiberProjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexBasis
 
 /-! # Fiber Projectivity -/
 

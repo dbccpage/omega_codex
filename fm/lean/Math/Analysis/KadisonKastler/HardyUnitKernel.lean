@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.HardyCauchyBoundary
-import analysis.kadison_kastler.HardyCompression
-import analysis.kadison_kastler.MeasurablePoisson
+import Analysis.KadisonKastler.HardyCauchyBoundary
+import Analysis.KadisonKastler.HardyCompression
+import Analysis.KadisonKastler.MeasurablePoisson
 
 namespace OAI
 

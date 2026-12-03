@@ -1,5 +1,5 @@
-import analysis.operator_algebra.FiniteVectorDensityTensor
-import analysis.operator_algebra.ExpectationFiniteDensity
+import Analysis.OperatorAlgebra.FiniteVectorDensityTensor
+import Analysis.OperatorAlgebra.ExpectationFiniteDensity
 
 namespace OAI
 

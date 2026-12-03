@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularEnvelope
-import measure_theory.falconer.angular.SharedAngular
+import MeasureTheory.Falconer.Angular.AngularEnvelope
+import MeasureTheory.Falconer.Angular.SharedAngular
 
 namespace OAI
 

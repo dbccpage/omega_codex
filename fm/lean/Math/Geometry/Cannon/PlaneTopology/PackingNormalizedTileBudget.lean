@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.FaceHullCompact
-import geometry.cannon.modulus.LocalSubdisk
+import Geometry.Cannon.PlaneTopology.FaceHullCompact
+import Geometry.Cannon.Modulus.LocalSubdisk
 
 namespace OAI
 

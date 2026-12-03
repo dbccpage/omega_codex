@@ -1,8 +1,8 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveModuleSectionFiltration
-import arithmetic_geometry.ordinary_locus.openness.FactoredPushforwardOpenModule
-import arithmetic_geometry.ordinary_locus.openness.FilteredModuleScalarChange
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveFilteredSections
-import arithmetic_geometry.ordinary_locus.openness.FinitePushforward
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveModuleSectionFiltration
+import ArithmeticGeometry.OrdinaryLocus.Openness.FactoredPushforwardOpenModule
+import ArithmeticGeometry.OrdinaryLocus.Openness.FilteredModuleScalarChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveFilteredSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.FinitePushforward
 
 /-! # Factored Projective Module Filtration -/
 

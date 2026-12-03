@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.ReversePair
+import Analysis.HardSphere.Bridges.ReversePair
 
 namespace OAI
 

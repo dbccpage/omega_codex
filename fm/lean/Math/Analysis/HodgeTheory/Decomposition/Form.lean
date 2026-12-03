@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.PositiveVolume
-import analysis.hodge_theory.decomposition.GlobalOrthogonality
+import Analysis.HodgeTheory.Decomposition.PositiveVolume
+import Analysis.HodgeTheory.Decomposition.GlobalOrthogonality
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.Analysis.InnerProductSpace.Completion
 

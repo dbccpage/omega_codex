@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.RankThreeEmbeddingCoordinates
-import algebraic_geometry.complex_multiplication.EmbeddingHodgeType
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RankThreeEmbeddingCoordinates
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingHodgeType
 
 /-! # Embedding Hodge Criterion -/
 

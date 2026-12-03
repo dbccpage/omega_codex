@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.BitEpoch
+import Optimization.LinearProgramming.Recovery.BitEpoch
 
 /-! Compose the sealed finite PCG bit time across interrupted epochs, carrying the
 actual minor service forward. Each epoch can use its own simultaneous hidden costs. -/

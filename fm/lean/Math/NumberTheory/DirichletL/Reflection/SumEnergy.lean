@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.CommonMeasure
+import NumberTheory.DirichletL.Reflection.CommonMeasure
 
 namespace OAI
 

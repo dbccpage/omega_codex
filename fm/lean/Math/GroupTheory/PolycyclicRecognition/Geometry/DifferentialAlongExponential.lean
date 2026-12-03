@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.HomExponentialDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.HomExponentialDerivative
 
 namespace OAI
 

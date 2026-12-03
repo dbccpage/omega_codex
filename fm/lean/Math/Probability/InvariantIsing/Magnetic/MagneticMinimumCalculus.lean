@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.LHopital
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
-import probability.invariant_ising.magnetic.MagneticImplicitBias
+import Probability.InvariantIsing.Magnetic.MagneticImplicitBias
 
 namespace OAI
 

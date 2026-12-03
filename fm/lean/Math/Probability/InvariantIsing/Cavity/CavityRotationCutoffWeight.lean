@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityBaseCutoffFactor
-import probability.invariant_ising.cavity.CavityBaseCutoffLaw
+import Probability.InvariantIsing.Cavity.CavityBaseCutoffFactor
+import Probability.InvariantIsing.Cavity.CavityBaseCutoffLaw
 
 namespace OAI
 

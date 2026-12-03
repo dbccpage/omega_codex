@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.NegativeTwistGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.FiniteCoproducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.LineBundleSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.NegativeTwistGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.FiniteCoproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.LineBundleSectionFiniteness
 
 /-! # Negative Twist Cover -/
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.ext.ExtTensorAction
+import Algebra.AuslanderReiten.Ext.ExtTensorAction
 
 namespace OAI
 

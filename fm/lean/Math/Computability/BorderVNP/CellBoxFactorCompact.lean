@@ -1,5 +1,5 @@
-import computability.border_vnp.CellBoxCost
-import computability.border_vnp.CellProfileBinarySize
+import Computability.BorderVNP.CellBoxCost
+import Computability.BorderVNP.CellProfileBinarySize
 
 /-! # Size and numeric fields of one stored factor fragment
 

@@ -1,4 +1,4 @@
-import analysis.mahler.HomogeneousSphereIntegral
+import Analysis.Mahler.HomogeneousSphereIntegral
 
 namespace OAI
 

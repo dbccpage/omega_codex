@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideMenuFractions
-import hierarchy.ProbeReportPool
+import Hierarchy.TaggedWideMenuFractions
+import Hierarchy.ProbeReportPool
 
 namespace OAI
 /-! # The actual common physical directory across all width types -/

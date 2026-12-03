@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryRepeat
-import combinatorics.k_median.compression.CompressionBounds
-import combinatorics.k_median.programs.RationalFeatureProgram
+import Combinatorics.KMedian.Binary.BinaryRepeat
+import Combinatorics.KMedian.Compression.CompressionBounds
+import Combinatorics.KMedian.Programs.RationalFeatureProgram
 
 namespace OAI
 

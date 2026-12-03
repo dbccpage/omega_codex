@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticAntisymmetricTransfer
+import Combinatorics.Progressions.Estimates.QuarticAntisymmetricTransfer
 
 namespace OAI
 

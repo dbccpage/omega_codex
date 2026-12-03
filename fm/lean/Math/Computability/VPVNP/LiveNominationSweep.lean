@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveNominations
-import computability.vpvnp.PrimedInputRAMChoices
-import computability.vpvnp.RAMWordBits
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.LiveNominations
+import Computability.VPVNP.PrimedInputRAMChoices
+import Computability.VPVNP.RAMWordBits
+import Computability.VPVNP.RAMChain
 
 /-!
 # Chronological RAM calls for the nominated histogram

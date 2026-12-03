@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorReplay
-import hierarchy.DescentStaticWordCheap
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.DescentExteriorReplay
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # Static host, shape and frozen-digit pages for one exterior hop -/

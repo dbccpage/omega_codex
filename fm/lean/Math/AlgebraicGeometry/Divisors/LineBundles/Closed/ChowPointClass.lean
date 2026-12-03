@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.closed.ChowOver
-import algebraic_geometry.divisors.line_bundles.finite.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.point.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowOver
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Point.ChowTransport
 
 /-! # Chow Point Class -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.Compat
+import AlgebraicGeometry.SheafCohomology.Cech.Compat
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 

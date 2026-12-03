@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimitiveRowFactorization
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimitiveRowFactorization
 
 namespace OAI
 

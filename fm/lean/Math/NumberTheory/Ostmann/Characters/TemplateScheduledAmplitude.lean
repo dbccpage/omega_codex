@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceScheduledData
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceTransfer
-import number_theory.ostmann.characters.TemplateHistoryRangeStep
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceScheduledData
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceTransfer
+import NumberTheory.Ostmann.Characters.TemplateHistoryRangeStep
 
 namespace OAI
 

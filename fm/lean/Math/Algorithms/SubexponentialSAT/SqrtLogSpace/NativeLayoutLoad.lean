@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log.LeafProgramLayoutMasters
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramNativeInputs
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
-import algorithms.subexponential_sat.sqrt_log_space.CommandRegisterFrames
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramLayoutMasters
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramNativeInputs
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CommandRegisterFrames
 
 /-! Paid node-start loading of the parked source bank. Only the original
 layout copy program is called; no head enumeration is imported or executed. -/

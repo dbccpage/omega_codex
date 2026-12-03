@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.square.ExtensionLocalSmoothing
+import Analysis.Fourier.SquareFunction.Square.ExtensionLocalSmoothing
 
 open OAI.Analysis.Fourier.Wave
 

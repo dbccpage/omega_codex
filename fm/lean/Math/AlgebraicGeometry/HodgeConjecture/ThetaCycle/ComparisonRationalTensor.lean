@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicTensorComplexCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicTensorComplexCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicCoordinates
 
 /-! # Comparison Rational Tensor -/
 

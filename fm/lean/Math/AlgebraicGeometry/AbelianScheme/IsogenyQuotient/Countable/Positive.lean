@@ -1,10 +1,10 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.DualLineModel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RecoveredDescent
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PositiveFormulaDescent
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizationFormulaRecovery
-import algebraic_geometry.picard.poincare_bundle.reference.PositiveFormula
-import algebraic_geometry.picard.poincare_bundle.GroundFormulaGeometricPositivity
-import algebraic_geometry.abelian_scheme.central_action.PolarizationEtale
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.DualLineModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RecoveredDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PositiveFormulaDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizationFormulaRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.PositiveFormula
+import AlgebraicGeometry.Picard.PoincareBundle.GroundFormulaGeometricPositivity
+import AlgebraicGeometry.AbelianScheme.CentralAction.PolarizationEtale
 
 /-! # Positive -/
 

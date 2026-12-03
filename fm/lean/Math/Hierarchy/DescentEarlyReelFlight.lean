@@ -1,6 +1,6 @@
-import hierarchy.DescentEarlyReelScale
-import hierarchy.DescentStageSnapshotTariff
-import hierarchy.DescentTerminalHostInvoice
+import Hierarchy.DescentEarlyReelScale
+import Hierarchy.DescentStageSnapshotTariff
+import Hierarchy.DescentTerminalHostInvoice
 
 namespace OAI
 /-! # Snapshots, old-hub moves and the roster share the original reel's open-host account -/

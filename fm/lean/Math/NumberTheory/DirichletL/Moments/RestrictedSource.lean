@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RestrictedDomain
-import number_theory.dirichlet_l.moments.OriginalChildEnergy
+import NumberTheory.DirichletL.Moments.RestrictedDomain
+import NumberTheory.DirichletL.Moments.OriginalChildEnergy
 
 namespace OAI
 

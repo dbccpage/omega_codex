@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.WeakCompactness
+import Dynamics.TriangleBilliards.WeakCompactness
 
 namespace OAI
 

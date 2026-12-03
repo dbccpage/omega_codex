@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.energy.CircularEnergy
-import geometry.ball_packing.necessity.SquareBounds
+import Geometry.BallPacking.Energy.CircularEnergy
+import Geometry.BallPacking.Necessity.SquareBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ClosedTwo
-import analysis.hodge_theory.decomposition.EuclideanForms
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ClosedTwo
+import Analysis.HodgeTheory.Decomposition.EuclideanForms
 
 /-! # Two Form Chart Coefficients -/
 

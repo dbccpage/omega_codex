@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactHeatMeasure
+import Geometry.RCD.Heat.CompactHeatMeasure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.WeakRepresentationAverages
+import Analysis.BoundedHochschild.WeakRepresentationAverages
 
 namespace OAI
 

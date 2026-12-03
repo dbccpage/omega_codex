@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.ComplexCompactFundamental
-import algebraic_geometry.cycle_class.geometric.LocalChartMaps
-import algebraic_geometry.cycle_class.geometric.ComplexOpenOrientation
+import AlgebraicGeometry.CycleClass.Geometric.ComplexCompactFundamental
+import AlgebraicGeometry.CycleClass.Geometric.LocalChartMaps
+import AlgebraicGeometry.CycleClass.Geometric.ComplexOpenOrientation
 
 /-! # Open Fundamental -/
 

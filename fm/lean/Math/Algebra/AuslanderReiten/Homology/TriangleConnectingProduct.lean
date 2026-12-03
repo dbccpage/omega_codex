@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.homology.TriangleGradedSequence
+import Algebra.AuslanderReiten.Homology.TriangleGradedSequence
 import Mathlib.CategoryTheory.Shift.ShiftedHom
 
 namespace OAI

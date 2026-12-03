@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CircleDigitCoupling
-import analysis.irrational_rotation.analysis.UniformQuantization
+import Analysis.IrrationalRotation.Model.CircleDigitCoupling
+import Analysis.IrrationalRotation.Analysis.UniformQuantization
 import Mathlib.Tactic
 
 namespace OAI

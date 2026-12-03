@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.TransportWitness
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.TransportWitness
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
 
 /-! # Transport -/
 

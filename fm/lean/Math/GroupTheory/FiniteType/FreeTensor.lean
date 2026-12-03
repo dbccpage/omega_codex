@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.PresentationGeometryFiniteStage
+import GroupTheory.FiniteType.PresentationGeometryFiniteStage
 
 namespace OAI
 

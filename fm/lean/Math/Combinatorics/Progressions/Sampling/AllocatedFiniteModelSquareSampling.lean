@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedModelCoefficientCover
-import combinatorics.progressions.estimates.CoefficientSignedExpansion
-import combinatorics.progressions.estimates.CoefficientUniformSmallError
-import combinatorics.progressions.probability.ReferenceJetPositiveMass
+import Combinatorics.Progressions.Estimates.AllocatedModelCoefficientCover
+import Combinatorics.Progressions.Estimates.CoefficientSignedExpansion
+import Combinatorics.Progressions.Estimates.CoefficientUniformSmallError
+import Combinatorics.Progressions.Probability.ReferenceJetPositiveMass
 
 namespace OAI
 

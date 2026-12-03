@@ -1,8 +1,8 @@
-import optimization.linear_programming.price_game.ControlTrialLiveKernel
-import optimization.linear_programming.price_game.ControlTrialSourceCaps
-import optimization.linear_programming.price_game.ControlTrialNativeBase
-import optimization.linear_programming.price_game.ControlTrialFinishCorrect
-import optimization.linear_programming.price_game.ControlAssemblyDeploy
+import Optimization.LinearProgramming.PriceGame.ControlTrialLiveKernel
+import Optimization.LinearProgramming.PriceGame.ControlTrialSourceCaps
+import Optimization.LinearProgramming.PriceGame.ControlTrialNativeBase
+import Optimization.LinearProgramming.PriceGame.ControlTrialFinishCorrect
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyDeploy
 
 /-! The literal bit-stack transition implements every instruction on actual
 recursive-trial data, including both successors of an unanswered public query. -/

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CircleEnergy
-import analysis.circle_domains.selection.FinitePatching
+import Analysis.CircleDomains.Sobolev.CircleEnergy
+import Analysis.CircleDomains.Selection.FinitePatching
 
 namespace OAI
 

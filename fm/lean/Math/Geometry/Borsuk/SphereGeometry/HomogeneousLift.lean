@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.projectors.Basic
+import Geometry.Borsuk.Projectors.Basic
 
 namespace OAI
 

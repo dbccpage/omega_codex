@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeFixedWidth
+import LinearAlgebra.FiniteFourier.PrimeFixedWidth
 
 /-! # A fixed repair pencil over a finite free coefficient extension
 

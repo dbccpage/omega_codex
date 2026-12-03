@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentScheduledEnergy
-import number_theory.ostmann.construction.RoundedEnergyCutoffs
+import NumberTheory.Ostmann.Construction.ConstituentScheduledEnergy
+import NumberTheory.Ostmann.Construction.RoundedEnergyCutoffs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.FrameTransitionUnitCoherence
-import representation_theory.theta.geometric.pullback.Algebraic
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.FunctionsBaseChange
+import RepresentationTheory.Theta.Geometric.FrameTransitionUnitCoherence
+import RepresentationTheory.Theta.Geometric.Pullback.Algebraic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.FunctionsBaseChange
 
 /-! # Frame Transition Pullback -/
 

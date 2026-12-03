@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.SectionGerms
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SectionGerms
 import Mathlib.Topology.Sheaves.Stalks
 import Mathlib.Algebra.Category.Ring.Colimits
 import Mathlib.Algebra.Category.Ring.FilteredColimits

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.FrozenPrimeGroup
+import NumberTheory.Jacobsthal.Primes.FrozenPrimeGroup
 
 namespace OAI
 

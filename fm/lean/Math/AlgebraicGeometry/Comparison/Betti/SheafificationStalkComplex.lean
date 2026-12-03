@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.complex.Adjunction
+import AlgebraicGeometry.Comparison.Betti.Complex.Adjunction
 import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Topology.Sheaves.Sheafify
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex

@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.FlowParameterFields
-import analysis.fourier.wave_packets.packet.SmoothCoefficients
-import analysis.fourier.wave_packets.packet.BaseData
+import Analysis.Fourier.WavePackets.FlowParameterFields
+import Analysis.Fourier.WavePackets.Packet.SmoothCoefficients
+import Analysis.Fourier.WavePackets.Packet.BaseData
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

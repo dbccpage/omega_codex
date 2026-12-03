@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Nullity
+import Combinatorics.Sidorenko.Nullity
 
 namespace OAI
 

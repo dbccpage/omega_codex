@@ -1,4 +1,4 @@
-import geometry.einstein_four.Averages
+import Geometry.EinsteinFour.Averages
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.completion.Labels
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialRestriction
+import LinearAlgebra.MatrixMultiplication.Completion.Labels
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialRestriction
 
 namespace OAI
 

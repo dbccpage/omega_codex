@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.LogCellPartitionIntegerBoundary
-import number_theory.ostmann.arithmetic.LogCellPartitionMixedTuples
-import number_theory.ostmann.arithmetic.MixedCellIntegralFreezingLog
-import number_theory.ostmann.arithmetic.MixedCellJointReplacementAlgebra
-import number_theory.ostmann.arithmetic.PrimeCellAssignedReplacement
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionIntegerBoundary
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionMixedTuples
+import NumberTheory.Ostmann.Arithmetic.MixedCellIntegralFreezingLog
+import NumberTheory.Ostmann.Arithmetic.MixedCellJointReplacementAlgebra
+import NumberTheory.Ostmann.Arithmetic.PrimeCellAssignedReplacement
 
 namespace OAI
 

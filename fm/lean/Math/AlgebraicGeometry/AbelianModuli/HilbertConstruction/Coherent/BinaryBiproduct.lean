@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BinaryBiproductCoproduct
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.RestrictionFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BinaryBiproductCoproduct
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.RestrictionFiniteType
 
 /-! # Binary Biproduct -/
 

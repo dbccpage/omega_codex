@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeSupportDomain
-import computability.near_square_root.InterchangeStageWords
+import Computability.NearSquareRoot.InterchangeSupportDomain
+import Computability.NearSquareRoot.InterchangeStageWords
 
 /-!
 # Simultaneous physical specialization of a rectangle atlas

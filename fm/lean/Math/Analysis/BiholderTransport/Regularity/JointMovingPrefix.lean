@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MovingPrefix
-import analysis.biholder_transport.regularity.ActiveGraphLimit
+import Analysis.BiholderTransport.Regularity.MovingPrefix
+import Analysis.BiholderTransport.Regularity.ActiveGraphLimit
 
 namespace OAI
 

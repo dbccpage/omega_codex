@@ -1,6 +1,6 @@
-import geometry.rcd.metric.AlmostEuclideanSourceBudget
-import geometry.rcd.metric.VolumeRegime
-import geometry.rcd.metric.VolumeRigidityInput
+import Geometry.RCD.Metric.AlmostEuclideanSourceBudget
+import Geometry.RCD.Metric.VolumeRegime
+import Geometry.RCD.Metric.VolumeRigidityInput
 
 namespace OAI
 

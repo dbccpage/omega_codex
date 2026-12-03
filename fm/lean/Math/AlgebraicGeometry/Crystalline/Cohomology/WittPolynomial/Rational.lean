@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.PolynomialComplex
-import algebraic_geometry.crystalline.cohomology.polynomial.Frobenius
-import algebraic_geometry.crystalline.cohomology.LiftedWitt
-import algebraic_geometry.crystalline.cohomology.affine.RationalComparison
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.PolynomialComplex
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.Frobenius
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedWitt
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.RationalComparison
 
 /-! # Rational -/
 

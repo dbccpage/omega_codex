@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.CubeModeUniformBudget
+import Combinatorics.Progressions.Dynamics.CubeModeUniformBudget
 
 namespace OAI
 

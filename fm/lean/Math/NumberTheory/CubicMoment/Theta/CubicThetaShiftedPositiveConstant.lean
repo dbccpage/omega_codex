@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedFullFourier
-import number_theory.cubic_moment.theta.CubicThetaShiftedConstantCoefficient
-import number_theory.cubic_moment.theta.CubicThetaPositiveHeightSeparation
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedFullFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedConstantCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveHeightSeparation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.KernelScaling
+import NumberTheory.CubicMoment.Estimates.KernelScaling
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.ExactSequenceLength
+import AlgebraicGeometry.Divisors.LineBundles.ExactSequenceLength
 
 /-! # Cyclic Exact Length -/
 

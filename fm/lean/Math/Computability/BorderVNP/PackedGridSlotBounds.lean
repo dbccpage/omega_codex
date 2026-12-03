@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridSlots
-import computability.border_vnp.PackedGridLocalBounds
+import Computability.BorderVNP.PackedGridSlots
+import Computability.BorderVNP.PackedGridLocalBounds
 
 /-! # Counting the sites retained in the paper's padded initial slots
 

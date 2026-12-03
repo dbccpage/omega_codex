@@ -1,4 +1,4 @@
-import probability.diluted_spin.ScheduledMarkerEstimate
+import Probability.DilutedSpin.ScheduledMarkerEstimate
 
 namespace OAI
 

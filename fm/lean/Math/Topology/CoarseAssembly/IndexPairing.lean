@@ -1,4 +1,4 @@
-import topology.coarse_assembly.DirectSumIndex
+import Topology.CoarseAssembly.DirectSumIndex
 
 namespace OAI
 

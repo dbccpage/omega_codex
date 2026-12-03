@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicPhaseMass
-import number_theory.ordinary_correlations.absolute_defect.PeriodicEvenBoundFromNP
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicPhaseMass
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PeriodicEvenBoundFromNP
 
 namespace OAI
 

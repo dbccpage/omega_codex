@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.RadialStationaryProfile
-import measure_theory.falconer.angular.SignedStationaryJet
+import MeasureTheory.Falconer.Angular.RadialStationaryProfile
+import MeasureTheory.Falconer.Angular.SignedStationaryJet
 
 namespace OAI
 

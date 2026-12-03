@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationShrinkGatherSource
-import computability.vpvnp.PairTerminalFootprint
+import Computability.VPVNP.PairSimulationShrinkGatherSource
+import Computability.VPVNP.PairTerminalFootprint
 
 /-!
 # Exact reads of the selected map route

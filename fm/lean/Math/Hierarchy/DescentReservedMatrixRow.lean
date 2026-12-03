@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalRootBook
+import Hierarchy.DescentPhysicalRootBook
 
 namespace OAI
 /-! # Matrix operands of the physical reserved root book -/

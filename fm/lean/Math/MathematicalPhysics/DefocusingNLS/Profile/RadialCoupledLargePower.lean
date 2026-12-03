@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerFixedPoint
-import mathematical_physics.defocusing_nls.profile.RadialScalarLargePower
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerFixedPoint
+import MathematicalPhysics.DefocusingNLS.Profile.RadialScalarLargePower
 
 namespace OAI
 

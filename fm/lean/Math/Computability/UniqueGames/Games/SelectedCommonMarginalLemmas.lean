@@ -1,10 +1,10 @@
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.foundations.SharedProfiles
-import computability.unique_games.foundations.ValueLemmas
-import computability.unique_games.games.FactorizationLemmas
-import computability.unique_games.games.Overlap
-import computability.unique_games.games.PartialRevealLemmas
-import computability.unique_games.games.SelectedInformationLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Foundations.SharedProfiles
+import Computability.UniqueGames.Foundations.ValueLemmas
+import Computability.UniqueGames.Games.FactorizationLemmas
+import Computability.UniqueGames.Games.Overlap
+import Computability.UniqueGames.Games.PartialRevealLemmas
+import Computability.UniqueGames.Games.SelectedInformationLemmas
 
 namespace OAI
 

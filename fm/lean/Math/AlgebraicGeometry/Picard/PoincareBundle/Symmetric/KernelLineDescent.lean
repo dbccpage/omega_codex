@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.symmetric.KernelLinearization
-import algebraic_geometry.picard.poincare_bundle.kernel.TransportLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.KernelLinearization
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.TransportLineDescent
 
 /-! # Kernel Line Descent -/
 

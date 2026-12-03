@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.machines.CoinTM1Finite
-import combinatorics.matching_count.tapes.TapeTools
-import combinatorics.matching_count.machines.PhysicalProcess
-import combinatorics.matching_count.graphs.SafeTrace
+import Combinatorics.MatchingCount.Machines.CoinTM1Finite
+import Combinatorics.MatchingCount.Tapes.TapeTools
+import Combinatorics.MatchingCount.Machines.PhysicalProcess
+import Combinatorics.MatchingCount.Graphs.SafeTrace
 
 namespace OAI
 

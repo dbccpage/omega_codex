@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.RadialZoomFiniteBalls
+import MeasureTheory.Falconer.Incidence.RadialZoomFiniteBalls
 
 namespace OAI
 

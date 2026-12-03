@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PackedWidthCost
-import linear_algebra.finite_fourier.PackedParameters
+import LinearAlgebra.FiniteFourier.PackedWidthCost
+import LinearAlgebra.FiniteFourier.PackedParameters
 
 /-! # From the two local prime-axis constructions to integral open descent -/
 

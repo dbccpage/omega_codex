@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FamilyCharacterLineCover
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product.LineKernelCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FamilyCharacterLineCover
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Product.LineKernelCharacter
 
 /-! # Family Picard Kernel Cover -/
 

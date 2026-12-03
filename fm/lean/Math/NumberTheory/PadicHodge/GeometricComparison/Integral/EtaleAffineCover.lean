@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.finite.AffineCover
-import number_theory.padic_hodge.geometric_comparison.smooth.IntegralFirstThreeSections
-import number_theory.padic_hodge.integral_comparison.smooth.EtaleCoordinates
-import number_theory.padic_hodge.integral_comparison.affine_open.EtaleCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Finite.AffineCover
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.IntegralFirstThreeSections
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.EtaleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.EtaleCoordinates
 
 /-! # Etale Affine Cover -/
 

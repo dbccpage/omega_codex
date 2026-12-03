@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.RemainderSplit
+import NumberTheory.TotientAsymptotic.RemainderSplit
 
 namespace OAI
 

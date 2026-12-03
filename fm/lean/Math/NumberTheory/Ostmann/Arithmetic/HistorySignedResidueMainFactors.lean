@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairSquareProbabilityBAverage
-import number_theory.ostmann.arithmetic.HistorySignedResidueAverages
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorDiagramAverage
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSquareProbabilityBAverage
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueAverages
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorDiagramAverage
 
 namespace OAI
 

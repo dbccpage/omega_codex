@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshPieceExecution
-import computability.near_square_root.PhysicalWalshNodeRouterRate
+import Computability.NearSquareRoot.PhysicalWalshPieceExecution
+import Computability.NearSquareRoot.PhysicalWalshNodeRouterRate
 
 /-! # Compiling the rounded sweep at the individual piece rates
 

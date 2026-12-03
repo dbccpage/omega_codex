@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.ParameterizedPicardClass
+import RepresentationTheory.Theta.Geometric.ParameterizedPicardClass
 import Mathlib.AlgebraicGeometry.Sites.Small
 
 /-! # Open Cover Equality -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighEuler
+import NumberTheory.DirichletL.Detector.HighEuler
 
 namespace OAI
 

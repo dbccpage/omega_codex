@@ -1,5 +1,5 @@
-import probability.posterior_replicas.gaussian.GaussianWishart
-import probability.posterior_replicas.information.RandomProjectionInformation
+import Probability.PosteriorReplicas.Gaussian.GaussianWishart
+import Probability.PosteriorReplicas.Information.RandomProjectionInformation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePacketFits
-import hierarchy.TaggedWireEarnedSites
-import hierarchy.ProbeFixedWidePaidOperands
+import Hierarchy.ProbeFixedWidePacketFits
+import Hierarchy.TaggedWireEarnedSites
+import Hierarchy.ProbeFixedWidePaidOperands
 
 namespace OAI
 /-! # Original paid rows and inventory suffice for the complete dated ballot residency -/

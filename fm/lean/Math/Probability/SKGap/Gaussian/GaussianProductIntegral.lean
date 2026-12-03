@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.terminal.PowExponentialPair
+import Probability.SKGap.Terminal.PowExponentialPair
 
 namespace OAI
 

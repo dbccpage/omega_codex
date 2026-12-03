@@ -1,6 +1,6 @@
-import computability.unique_games.machines.FinalCNFPattern
-import computability.unique_games.pcp.InputLemmas
-import computability.unique_games.pcp.SourceGapLemmas
+import Computability.UniqueGames.Machines.FinalCNFPattern
+import Computability.UniqueGames.PCP.InputLemmas
+import Computability.UniqueGames.PCP.SourceGapLemmas
 
 namespace OAI
 

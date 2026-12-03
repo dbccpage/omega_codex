@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AmbientComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.SubgroupModel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AmbientComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.SubgroupModel
 
 /-! # Generic Ambient Pullback -/
 

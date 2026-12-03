@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWidePacketMiddleCost
-import hierarchy.TaggedWidePacketMenuFit
-import hierarchy.TaggedWireSignedSocketKey
-import hierarchy.TaggedWireEarnedQuantities
+import Hierarchy.ProbeFixedWidePacketMiddleCost
+import Hierarchy.TaggedWidePacketMenuFit
+import Hierarchy.TaggedWireSignedSocketKey
+import Hierarchy.TaggedWireEarnedQuantities
 
 namespace OAI
 /-! # The paid selector, sites and all finite install fields use only resident banks -/

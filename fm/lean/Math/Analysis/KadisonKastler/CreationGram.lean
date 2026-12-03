@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CenteredLabels
-import analysis.kadison_kastler.RectangularOperator
+import Analysis.KadisonKastler.CenteredLabels
+import Analysis.KadisonKastler.RectangularOperator
 
 namespace OAI
 

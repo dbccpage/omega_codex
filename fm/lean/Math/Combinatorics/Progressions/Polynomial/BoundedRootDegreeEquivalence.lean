@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeMultidegreeDilation
-import combinatorics.progressions.estimates.TensorSquarePairComparison
+import Combinatorics.Progressions.Estimates.NativeMultidegreeDilation
+import Combinatorics.Progressions.Estimates.TensorSquarePairComparison
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.supported.Winding
-import algebraic_geometry.divisor_class.chern.rational.Coordinates
-import algebraic_geometry.divisor_class.chern.AnalyticCover
-import algebraic_geometry.divisor_class.chern.open.Logarithms
+import AlgebraicGeometry.DivisorClass.Chern.Supported.Winding
+import AlgebraicGeometry.DivisorClass.Chern.Rational.Coordinates
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticCover
+import AlgebraicGeometry.DivisorClass.Chern.Open.Logarithms
 
 /-! # Section Winding -/
 

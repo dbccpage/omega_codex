@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ScalingLogPartition
+import Geometry.RCD.Heat.ScalingLogPartition
 
 namespace OAI
 

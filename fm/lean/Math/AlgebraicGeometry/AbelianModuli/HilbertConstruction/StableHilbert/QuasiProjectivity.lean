@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.AmbientPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.RankQuasiProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.AmbientPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.RankQuasiProjectivity
 
 /-! # Quasi Projectivity -/
 

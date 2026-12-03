@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.CardTreeVerticesLe
-import number_theory.ordinary_correlations.high_trace.PrimeFactorsCardLeLog
+import NumberTheory.OrdinaryCorrelations.HighTrace.CardTreeVerticesLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrimeFactorsCardLeLog
 
 namespace OAI
 

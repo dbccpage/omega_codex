@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameRefinement
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalCohomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.GlobalFrame
-import number_theory.padic_hodge.integral_comparison.RefinedInferred
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafTypedRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalCohomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.GlobalFrame
+import NumberTheory.PadicHodge.IntegralComparison.RefinedInferred
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafTypedRefinement
 
 /-! # Morphism Frame Typed Maps -/
 

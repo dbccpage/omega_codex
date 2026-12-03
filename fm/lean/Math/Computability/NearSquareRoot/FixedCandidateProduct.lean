@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedCandidateFrame
+import Computability.NearSquareRoot.FixedCandidateFrame
 
 /-! # The physical pointwise product between the two transform calls -/
 

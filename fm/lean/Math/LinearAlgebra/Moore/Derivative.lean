@@ -1,4 +1,4 @@
-import linear_algebra.moore.rank.One
+import LinearAlgebra.Moore.Rank.One
 
 /-! The full first variation of the signed Moore determinant. -/
 

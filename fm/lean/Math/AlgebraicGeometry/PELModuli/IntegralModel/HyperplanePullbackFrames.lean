@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.pullback.OpenFrameRestriction
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneFrameTransition
+import RepresentationTheory.Theta.Geometric.Pullback.OpenFrameRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneFrameTransition
 
 /-! # Hyperplane Pullback Frames -/
 

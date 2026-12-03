@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.RecursiveJunction
+import Combinatorics.ListHadwiger.RecursiveJunction
 
 namespace OAI
 

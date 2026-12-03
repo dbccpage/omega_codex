@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SymmetricFrameDiagonal
-import algebraic_geometry.picard.poincare_bundle.symmetric.TransverseFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SymmetricFrameDiagonal
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.TransverseFrames
 
 /-! # Symmetric Multiplication Units -/
 

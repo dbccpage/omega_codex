@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedActiveResidueComparison
-import combinatorics.progressions.lattices.AllocatedOriginalSampleFullResidueRiemann
+import Combinatorics.Progressions.Lattices.AllocatedActiveResidueComparison
+import Combinatorics.Progressions.Lattices.AllocatedOriginalSampleFullResidueRiemann
 
 namespace OAI
 

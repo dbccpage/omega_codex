@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.LocalAdjointForm
+import Analysis.HodgeTheory.Decomposition.LocalAdjointForm
 
 /-! # First Order Connection Integration -/
 

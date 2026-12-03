@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamClockedProgram
-import computability.border_vnp.FiniteOutput
+import Computability.BorderVNP.TeamClockedProgram
+import Computability.BorderVNP.FiniteOutput
 
 /-! # Field weights of elementary stack executions
 

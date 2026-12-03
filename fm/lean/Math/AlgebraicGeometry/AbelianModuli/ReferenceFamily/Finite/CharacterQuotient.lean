@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.UnramifiedCharacterQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UnramifiedCharacterQuotient
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-! # Character Quotient -/

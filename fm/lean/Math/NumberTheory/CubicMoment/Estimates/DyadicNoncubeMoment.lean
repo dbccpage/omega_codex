@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FullNoncubeMoment
-import number_theory.cubic_moment.estimates.ExceptionalBenchmark
+import NumberTheory.CubicMoment.Estimates.FullNoncubeMoment
+import NumberTheory.CubicMoment.Estimates.ExceptionalBenchmark
 
 namespace OAI
 

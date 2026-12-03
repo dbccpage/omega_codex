@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.PrefixCocycleCap
-import analysis.irrational_rotation.operators.OperatorCompactTransfer
-import analysis.irrational_rotation.sampling.ProductSamplingAbsoluteContinuity
+import Analysis.IrrationalRotation.Sampling.PrefixCocycleCap
+import Analysis.IrrationalRotation.Operators.OperatorCompactTransfer
+import Analysis.IrrationalRotation.Sampling.ProductSamplingAbsoluteContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RegularPieceFlowOrbit
-import analysis.circle_domains.selection.RegularContours
+import Analysis.CircleDomains.Selection.RegularPieceFlowOrbit
+import Analysis.CircleDomains.Selection.RegularContours
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
 
 namespace OAI

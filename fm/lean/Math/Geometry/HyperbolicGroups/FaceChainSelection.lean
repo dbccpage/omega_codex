@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarMean
-import geometry.hyperbolic_groups.PolygonTarget
-import geometry.hyperbolic_groups.FrozenSideExists
+import Geometry.HyperbolicGroups.StarMean
+import Geometry.HyperbolicGroups.PolygonTarget
+import Geometry.HyperbolicGroups.FrozenSideExists
 
 namespace OAI
 

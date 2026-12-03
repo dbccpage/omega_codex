@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.MainIntersection
-import topology.artin_groups.parabolic_intersections.DynamicsDefinitions
+import Topology.ArtinGroups.ParabolicIntersections.MainIntersection
+import Topology.ArtinGroups.ParabolicIntersections.DynamicsDefinitions
 
 namespace OAI
 

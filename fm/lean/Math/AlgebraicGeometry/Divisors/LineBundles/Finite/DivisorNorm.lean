@@ -1,9 +1,9 @@
-import algebraic_geometry.divisors.line_bundles.BirationalFactorTo
-import algebraic_geometry.divisors.line_bundles.finite.RelativeIsomorphism
-import algebraic_geometry.divisors.line_bundles.IsomorphismDivisorPushforward
-import algebraic_geometry.divisors.line_bundles.NormalizationDivisorPushforward
-import algebraic_geometry.divisors.line_bundles.finite.FunctionFields
-import algebraic_geometry.divisors.line_bundles.principal.DivisorLaws
+import AlgebraicGeometry.Divisors.LineBundles.BirationalFactorTo
+import AlgebraicGeometry.Divisors.LineBundles.Finite.RelativeIsomorphism
+import AlgebraicGeometry.Divisors.LineBundles.IsomorphismDivisorPushforward
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationDivisorPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Finite.FunctionFields
+import AlgebraicGeometry.Divisors.LineBundles.Principal.DivisorLaws
 
 /-! # Divisor Norm -/
 

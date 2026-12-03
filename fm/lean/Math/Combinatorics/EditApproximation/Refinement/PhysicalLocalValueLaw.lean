@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalLocalJointProgram
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalJointProgram
 
 namespace OAI
 

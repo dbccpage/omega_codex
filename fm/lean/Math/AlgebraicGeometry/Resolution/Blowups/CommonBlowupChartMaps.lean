@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.ChartSpecifiedMap
-import algebraic_geometry.resolution.blowups.blowup.Overlap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartSpecifiedMap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Overlap
 
 /-! # Common Blowup Chart Maps -/
 

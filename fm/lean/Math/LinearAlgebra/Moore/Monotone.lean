@@ -1,4 +1,4 @@
-import linear_algebra.moore.Positive
+import LinearAlgebra.Moore.Positive
 
 /-! Strict ellipticity and determinant monotonicity on the positive cone. -/
 

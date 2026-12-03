@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.NumericalRange
+import Analysis.Crouzeix.NumericalRange
 
 namespace OAI
 

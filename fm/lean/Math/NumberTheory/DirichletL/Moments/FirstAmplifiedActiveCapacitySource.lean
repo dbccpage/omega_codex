@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.FirstAmplifiedCapacitySource
-import number_theory.dirichlet_l.moments.FirstSecondActiveErrorGates
-import number_theory.dirichlet_l.moments.SecondCapacitySourceShift
-import number_theory.dirichlet_l.moments.AmplificationChildSourceCaps
-import number_theory.dirichlet_l.energy.InputParentCapacity
+import NumberTheory.DirichletL.Moments.FirstAmplifiedCapacitySource
+import NumberTheory.DirichletL.Moments.FirstSecondActiveErrorGates
+import NumberTheory.DirichletL.Moments.SecondCapacitySourceShift
+import NumberTheory.DirichletL.Moments.AmplificationChildSourceCaps
+import NumberTheory.DirichletL.Energy.InputParentCapacity
 
 namespace OAI
 

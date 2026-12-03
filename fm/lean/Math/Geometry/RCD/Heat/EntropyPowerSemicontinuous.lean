@@ -1,4 +1,4 @@
-import geometry.rcd.transport.BoundedEntropySemicontinuous
+import Geometry.RCD.Transport.BoundedEntropySemicontinuous
 
 namespace OAI
 

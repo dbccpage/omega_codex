@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.AssignedSubcollection
-import combinatorics.ramsey.cycle_clique.construction.PathProfiles
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedSubcollection
+import Combinatorics.Ramsey.CycleClique.Construction.PathProfiles
 import Mathlib.Data.List.OfFn
 
 namespace OAI

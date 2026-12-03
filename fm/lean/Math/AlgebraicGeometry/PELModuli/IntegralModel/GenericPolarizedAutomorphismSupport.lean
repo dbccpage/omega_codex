@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.GeometricRigidity
-import algebraic_geometry.pel_moduli.integral_model.SmoothEquationSupport
-import algebraic_geometry.pel_moduli.integral_model.NoetherianGenericClosedLocus
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.GeometricRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothEquationSupport
+import AlgebraicGeometry.PELModuli.IntegralModel.NoetherianGenericClosedLocus
 
 /-! # Generic Polarized Automorphism Support -/
 

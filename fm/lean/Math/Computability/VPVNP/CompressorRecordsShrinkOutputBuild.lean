@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkOutputAllocation
-import computability.vpvnp.CompressorRecordsShrinkPreimages
-import computability.vpvnp.ShrinkFieldBounds
+import Computability.VPVNP.CompressorShrinkOutputAllocation
+import Computability.VPVNP.CompressorRecordsShrinkPreimages
+import Computability.VPVNP.ShrinkFieldBounds
 
 /-! # Constructing the next shrinking incidence directory from selected term rows
 

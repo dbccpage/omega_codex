@@ -1,8 +1,8 @@
-import geometry.heilbronn_triangle.AnisotropicGeometry
-import geometry.heilbronn_triangle.AnisotropicDyadic
-import geometry.heilbronn_triangle.PlaneFiberAssembly
-import geometry.heilbronn_triangle.IntegerNormalGroups
-import geometry.heilbronn_triangle.AnisotropicPlaneData
+import Geometry.HeilbronnTriangle.AnisotropicGeometry
+import Geometry.HeilbronnTriangle.AnisotropicDyadic
+import Geometry.HeilbronnTriangle.PlaneFiberAssembly
+import Geometry.HeilbronnTriangle.IntegerNormalGroups
+import Geometry.HeilbronnTriangle.AnisotropicPlaneData
 
 namespace OAI
 

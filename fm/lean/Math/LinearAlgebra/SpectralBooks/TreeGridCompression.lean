@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.port_graph.ReplacementRoundIdentity
-import linear_algebra.spectral_books.port_graph.ReplacementCatalogueCircuit
-import linear_algebra.spectral_books.uniform_decorations.GridAllFamilies
-import linear_algebra.spectral_books.TreeProfileShortening
-import linear_algebra.spectral_books.IndependentSetHardness
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundIdentity
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementCatalogueCircuit
+import LinearAlgebra.SpectralBooks.UniformDecorations.GridAllFamilies
+import LinearAlgebra.SpectralBooks.TreeProfileShortening
+import LinearAlgebra.SpectralBooks.IndependentSetHardness
 
 /-! # Uniform planar compression and the independent-set obstruction to the tree case
 

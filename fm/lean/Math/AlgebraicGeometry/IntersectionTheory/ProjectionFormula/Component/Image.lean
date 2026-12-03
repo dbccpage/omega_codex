@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.Grading
-import algebraic_geometry.foundations.scheme.OpenFunctionField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Grading
+import AlgebraicGeometry.Foundations.Scheme.OpenFunctionField
 
 /-! # Image -/
 

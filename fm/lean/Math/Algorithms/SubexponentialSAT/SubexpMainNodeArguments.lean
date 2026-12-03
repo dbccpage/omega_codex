@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainMomentRouting
-import algorithms.subexponential_sat.SubexpMainMomentHeaders
-import algorithms.subexponential_sat.SubexpMainMomentReadback
-import algorithms.subexponential_sat.SubexpNodeWorkerEvidence
-import algorithms.subexponential_sat.SubexpNodeCanonicalJet
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainMomentRouting
+import Algorithms.SubexponentialSAT.SubexpMainMomentHeaders
+import Algorithms.SubexponentialSAT.SubexpMainMomentReadback
+import Algorithms.SubexponentialSAT.SubexpNodeWorkerEvidence
+import Algorithms.SubexponentialSAT.SubexpNodeCanonicalJet
 
 namespace OAI.Algorithms
 

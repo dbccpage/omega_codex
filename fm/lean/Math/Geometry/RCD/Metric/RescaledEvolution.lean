@@ -1,4 +1,4 @@
-import geometry.rcd.heat.TwoRateEvolution
+import Geometry.RCD.Heat.TwoRateEvolution
 
 namespace OAI
 

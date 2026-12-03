@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.PoincareClassCoverDetection
-import algebraic_geometry.abelian_moduli.reference_family.PoincareProductZero
-import algebraic_geometry.abelian_moduli.reference_family.level.IsoPoincareLocal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincareClassCoverDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincareProductZero
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.IsoPoincareLocal
 
 /-! # Iso Poincare Descent -/
 

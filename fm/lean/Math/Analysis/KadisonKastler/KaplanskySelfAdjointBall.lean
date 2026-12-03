@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.KaplanskyRational
-import analysis.kadison_kastler.NormClosureUnitBall
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.KaplanskyRational
+import Analysis.KadisonKastler.NormClosureUnitBall
+import Analysis.KadisonKastler.Algebra
 
 namespace OAI
 

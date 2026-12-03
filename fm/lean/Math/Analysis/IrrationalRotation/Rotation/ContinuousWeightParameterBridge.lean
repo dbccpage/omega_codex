@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.ContinuousWeightAssembly
-import analysis.irrational_rotation.rotation.ParameterCircleCocycle
+import Analysis.IrrationalRotation.Rotation.ContinuousWeightAssembly
+import Analysis.IrrationalRotation.Rotation.ParameterCircleCocycle
 
 namespace OAI
 

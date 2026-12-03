@@ -1,4 +1,4 @@
-import three_flat.BitNetwork
+import ThreeFlat.BitNetwork
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.Fintype.Prod
 

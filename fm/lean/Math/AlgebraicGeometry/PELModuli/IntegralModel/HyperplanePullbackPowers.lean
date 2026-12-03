@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.IntrinsicProjectivePowers
+import AlgebraicGeometry.PELModuli.IntegralModel.IntrinsicProjectivePowers
 
 /-! # Hyperplane Pullback Powers -/
 

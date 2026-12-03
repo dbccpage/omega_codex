@@ -1,6 +1,6 @@
-import computability.vpvnp.Classes
-import computability.vpvnp.HamiltonianPadding
-import computability.vpvnp.PermanentPadding
+import Computability.VPVNP.Classes
+import Computability.VPVNP.HamiltonianPadding
+import Computability.VPVNP.PermanentPadding
 
 /-!
 # Exact circuit sizes of the complete families under padding

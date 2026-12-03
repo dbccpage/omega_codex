@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ParameterKernels
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CorrespondenceFibers
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ParameterKernels
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CorrespondenceFibers
 
 /-! # Parameter Kernels -/
 

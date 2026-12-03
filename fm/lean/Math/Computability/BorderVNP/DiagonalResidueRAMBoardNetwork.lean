@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMBoard
+import Computability.BorderVNP.DiagonalResidueRAMBoard
 
 /-!
 # The complete padded-pin query preprocessor

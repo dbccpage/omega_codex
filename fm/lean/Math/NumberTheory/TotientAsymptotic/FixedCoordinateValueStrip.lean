@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FixedCoordinateTerminalMass
-import number_theory.totient_asymptotic.TerminalPrefixMassCount
+import NumberTheory.TotientAsymptotic.FixedCoordinateTerminalMass
+import NumberTheory.TotientAsymptotic.TerminalPrefixMassCount
 
 namespace OAI
 

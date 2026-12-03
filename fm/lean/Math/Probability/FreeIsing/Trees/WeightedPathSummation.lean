@@ -1,5 +1,5 @@
-import probability.free_ising.critical.GlobalEndgame
-import probability.free_ising.trees.EndpointFromPaths
+import Probability.FreeIsing.Critical.GlobalEndgame
+import Probability.FreeIsing.Trees.EndpointFromPaths
 
 namespace OAI
 

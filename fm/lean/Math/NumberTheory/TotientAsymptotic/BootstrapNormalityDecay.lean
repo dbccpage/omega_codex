@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BootstrapCutoffs
-import number_theory.totient_asymptotic.UniformNonNormalCount
+import NumberTheory.TotientAsymptotic.BootstrapCutoffs
+import NumberTheory.TotientAsymptotic.UniformNonNormalCount
 
 namespace OAI
 

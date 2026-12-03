@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.ModuleSharpBounds
-import representation_theory.vertex_algebra.ModulePositiveColumn
+import RepresentationTheory.VertexAlgebra.ModuleSharpBounds
+import RepresentationTheory.VertexAlgebra.ModulePositiveColumn
 
 namespace OAI
 

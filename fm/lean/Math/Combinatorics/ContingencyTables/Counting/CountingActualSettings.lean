@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionCanonicalPhaseLaw
-import combinatorics.contingency_tables.counting.CountingActualInitialization
+import Combinatorics.ContingencyTables.Counting.CompanionCanonicalPhaseLaw
+import Combinatorics.ContingencyTables.Counting.CountingActualInitialization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorShrinkWidthDecode
-import three_flat.diagonal.CompressorDemandROM
+import ThreeFlat.Diagonal.CompressorShrinkWidthDecode
+import ThreeFlat.Diagonal.CompressorDemandROM
 
 namespace OAI
 /-! # Exact word evaluation of the inverse rooted-edge identifier -/

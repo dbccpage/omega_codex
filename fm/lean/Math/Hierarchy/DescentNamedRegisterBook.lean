@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedRootRegisterLayout
-import hierarchy.DescentNamedOriginalHeader
-import hierarchy.DescentIssuedRootRegisterKit
-import hierarchy.DescentFundedJobCalendar
-import hierarchy.DescentNamedCensusPacketLimits
+import Hierarchy.DescentNamedRootRegisterLayout
+import Hierarchy.DescentNamedOriginalHeader
+import Hierarchy.DescentIssuedRootRegisterKit
+import Hierarchy.DescentFundedJobCalendar
+import Hierarchy.DescentNamedCensusPacketLimits
 
 namespace OAI
 /-! # The literal fresh gate dictionary and batch count of the named reset -/

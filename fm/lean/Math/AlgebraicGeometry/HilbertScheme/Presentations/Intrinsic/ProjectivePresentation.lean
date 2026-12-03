@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.Has
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialAmbient
+import AlgebraicGeometry.HilbertScheme.Presentations.Has
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialAmbient
 
 /-! # Projective Presentation -/
 

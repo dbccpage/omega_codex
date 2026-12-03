@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralDeficitDerivative
-import probability.invariant_ising.spectral.SpectralOverlapPaths
+import Probability.InvariantIsing.Spectral.SpectralDeficitDerivative
+import Probability.InvariantIsing.Spectral.SpectralOverlapPaths
 import Mathlib.MeasureTheory.Integral.DivergenceTheorem
 
 namespace OAI

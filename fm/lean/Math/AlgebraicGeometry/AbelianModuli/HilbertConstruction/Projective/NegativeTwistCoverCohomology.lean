@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.CechHomologyFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CechCoproductFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.NegativeTwistCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.CechHomologyFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CechCoproductFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.NegativeTwistCover
 
 /-! # Negative Twist Cover Cohomology -/
 

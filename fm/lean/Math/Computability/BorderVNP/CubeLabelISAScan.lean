@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeLabelISANodes
-import computability.border_vnp.CubeLabelISAEdge
-import computability.border_vnp.RoutingISAOrdinaryCost
+import Computability.BorderVNP.CubeLabelISANodes
+import Computability.BorderVNP.CubeLabelISAEdge
+import Computability.BorderVNP.RoutingISAOrdinaryCost
 
 /-! # Scanning only the cables incident at the cell being assigned
 

@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.PeakSprinklingCell
-import probability.benjamini_schramm.PeakLayerCost
-import probability.benjamini_schramm.SprinklingAvoidanceProfile
+import Probability.BenjaminiSchramm.PeakSprinklingCell
+import Probability.BenjaminiSchramm.PeakLayerCost
+import Probability.BenjaminiSchramm.SprinklingAvoidanceProfile
 
 namespace OAI
 

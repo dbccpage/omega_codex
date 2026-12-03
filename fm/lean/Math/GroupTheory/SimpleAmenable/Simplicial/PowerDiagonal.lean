@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.StageEvaluationEquiv
-import group_theory.simple_amenable.simplicial.StageMonoidal
-import group_theory.simple_amenable.simplicial.TripleComposition
+import GroupTheory.SimpleAmenable.Configurations.StageEvaluationEquiv
+import GroupTheory.SimpleAmenable.Simplicial.StageMonoidal
+import GroupTheory.SimpleAmenable.Simplicial.TripleComposition
 
 namespace OAI
 

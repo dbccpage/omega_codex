@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.EqualColorPair
+import Topology.ArtinGroups.Complexes.EqualColorPair
 
 namespace OAI
 

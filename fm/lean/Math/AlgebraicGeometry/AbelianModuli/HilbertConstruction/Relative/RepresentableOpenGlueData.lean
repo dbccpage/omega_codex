@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.RepresentableTripleCycle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.RepresentableTripleCycle
 import Mathlib.CategoryTheory.MorphismProperty.Comma
 import Mathlib.CategoryTheory.Limits.Over
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic

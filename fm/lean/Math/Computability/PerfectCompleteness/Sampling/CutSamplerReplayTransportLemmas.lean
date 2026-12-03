@@ -1,9 +1,9 @@
-import computability.perfect_completeness.construction.LocalReconstruction
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.perfect_completeness.sampling.CutSamplerKeyLocalityLemmas
-import computability.perfect_completeness.sampling.RecordSeedSamplingLemmas
-import computability.unique_games.foundations.Conditioning
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Construction.LocalReconstruction
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.PerfectCompleteness.Sampling.CutSamplerKeyLocalityLemmas
+import Computability.PerfectCompleteness.Sampling.RecordSeedSamplingLemmas
+import Computability.UniqueGames.Foundations.Conditioning
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

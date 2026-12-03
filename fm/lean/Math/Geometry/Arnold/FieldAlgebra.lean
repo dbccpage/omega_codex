@@ -1,4 +1,4 @@
-import geometry.arnold.Parameter
+import Geometry.Arnold.Parameter
 
 namespace OAI
 

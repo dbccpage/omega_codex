@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchRecords
+import Computability.BorderVNP.ParseBatchRecords
 import Mathlib.Data.Nat.Log
 
 /-! # Fixed-width fields for the guessed preorder records of Lemma 2.3 -/

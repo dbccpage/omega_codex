@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.FiniteFourier
+import NumberTheory.ShortEgyptian.FiniteFourier
 
 namespace OAI
 

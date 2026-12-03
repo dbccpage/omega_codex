@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LocalSquareDecay
-import number_theory.totient_asymptotic.ResidualDyadicMass
-import number_theory.totient_asymptotic.LocalNormalityMass
+import NumberTheory.TotientAsymptotic.LocalSquareDecay
+import NumberTheory.TotientAsymptotic.ResidualDyadicMass
+import NumberTheory.TotientAsymptotic.LocalNormalityMass
 
 namespace OAI
 

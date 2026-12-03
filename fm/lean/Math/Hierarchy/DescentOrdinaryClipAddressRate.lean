@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryVenueClipExtent
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentOrdinaryVenueClipExtent
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # The original panel, actor and half-table address space for the funded clip -/

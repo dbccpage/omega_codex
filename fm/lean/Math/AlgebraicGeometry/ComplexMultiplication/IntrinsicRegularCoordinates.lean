@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.RegularSectionBridge
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
-import algebraic_geometry.complex_point.Manifold
+import AlgebraicGeometry.ComplexMultiplication.RegularSectionBridge
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
+import AlgebraicGeometry.ComplexPoint.Manifold
 
 /-! # Intrinsic Regular Coordinates -/
 

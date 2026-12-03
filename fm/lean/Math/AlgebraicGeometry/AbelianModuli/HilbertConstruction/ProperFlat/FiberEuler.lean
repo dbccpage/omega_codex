@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.FiberEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.FiberEuler
 
 /-! # Fiber Euler -/
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.LeftTranslation
-import number_theory.arithmetic_groups.lattices.Zariski
+import NumberTheory.ArithmeticGroups.Lattices.LeftTranslation
+import NumberTheory.ArithmeticGroups.Lattices.Zariski
 
 /-! # Rational Zariski -/
 

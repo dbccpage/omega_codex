@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFieldCacheLoad
-import algorithms.subexponential_sat.SubexpFieldCacheInterpretation
-import algorithms.subexponential_sat.SubexpPreparedRingStaging
-import algorithms.subexponential_sat.RegisterResetProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFieldCacheLoad
+import Algorithms.SubexponentialSAT.SubexpFieldCacheInterpretation
+import Algorithms.SubexponentialSAT.SubexpPreparedRingStaging
+import Algorithms.SubexponentialSAT.RegisterResetProgram
 
 namespace OAI.Algorithms
 

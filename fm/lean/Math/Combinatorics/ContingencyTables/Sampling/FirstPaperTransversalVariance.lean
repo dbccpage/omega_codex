@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.WordContextVariance
-import combinatorics.contingency_tables.sampling.FirstPaperExposureVariance
-import combinatorics.contingency_tables.transport.FiniteExposureBudget
+import Combinatorics.ContingencyTables.Transport.WordContextVariance
+import Combinatorics.ContingencyTables.Sampling.FirstPaperExposureVariance
+import Combinatorics.ContingencyTables.Transport.FiniteExposureBudget
 
 namespace OAI
 

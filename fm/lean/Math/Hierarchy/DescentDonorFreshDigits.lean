@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorShape
-import hierarchy.DescentPackedDonorPrimitives
+import Hierarchy.DescentDonorShape
+import Hierarchy.DescentPackedDonorPrimitives
 
 namespace OAI
 /-! # The eight supply widths from the funded per-leaf topology and birth words -/

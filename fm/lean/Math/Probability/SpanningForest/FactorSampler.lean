@@ -1,6 +1,6 @@
-import probability.spanning_forest.FactorLawTransport
-import probability.spanning_forest.PicardSamplerLaw
-import probability.spanning_forest.CanonicalIID
+import Probability.SpanningForest.FactorLawTransport
+import Probability.SpanningForest.PicardSamplerLaw
+import Probability.SpanningForest.CanonicalIID
 
 namespace OAI
 

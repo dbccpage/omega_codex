@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.CanonicalExistence
+import AlgebraicGeometry.NumericalDimension.CanonicalExistence
 
 namespace OAI
 

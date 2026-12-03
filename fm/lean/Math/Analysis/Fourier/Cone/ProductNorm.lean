@@ -1,6 +1,6 @@
-import analysis.fourier.cone.Slicing
-import analysis.fourier.square_function.DilationNorm
-import analysis.fourier.restriction.Markov
+import Analysis.Fourier.Cone.Slicing
+import Analysis.Fourier.SquareFunction.DilationNorm
+import Analysis.Fourier.Restriction.Markov
 
 open OAI.Analysis.Fourier.Wave
 

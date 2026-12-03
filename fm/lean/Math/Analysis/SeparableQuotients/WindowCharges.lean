@@ -1,4 +1,4 @@
-import analysis.separable_quotients.WindowThinning
+import Analysis.SeparableQuotients.WindowThinning
 
 namespace OAI
 

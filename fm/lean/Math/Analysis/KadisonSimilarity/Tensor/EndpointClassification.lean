@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tensor.InvariantIntertwiners
-import analysis.kadison_similarity.tensor.EndpointDensity
+import Analysis.KadisonSimilarity.Tensor.InvariantIntertwiners
+import Analysis.KadisonSimilarity.Tensor.EndpointDensity
 
 namespace OAI
 

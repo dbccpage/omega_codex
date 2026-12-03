@@ -1,7 +1,7 @@
 import Mathlib.Data.List.FinRange
-import computability.bin_packing.computation.MachineCanonicalOutput
-import computability.bin_packing.computation.MachineLazyRows
-import computability.bin_packing.computation.MachineVertexPadding
+import Computability.BinPacking.Computation.MachineCanonicalOutput
+import Computability.BinPacking.Computation.MachineLazyRows
+import Computability.BinPacking.Computation.MachineVertexPadding
 
 namespace OAI
 

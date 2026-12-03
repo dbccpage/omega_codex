@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMColorLabels
-import computability.near_square_root.InterchangeROMAddressLanes
+import Computability.NearSquareRoot.InterchangeROMColorLabels
+import Computability.NearSquareRoot.InterchangeROMAddressLanes
 
 /-! # Compiling source and destination mask banks
 

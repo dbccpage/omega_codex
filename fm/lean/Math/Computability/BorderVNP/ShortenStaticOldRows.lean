@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenStaticRowEmit
-import computability.border_vnp.ShortenStaticRowCircuitCorrect
-import computability.border_vnp.ShortenSeedDescriptorFrozen
+import Computability.BorderVNP.ShortenStaticRowEmit
+import Computability.BorderVNP.ShortenStaticRowCircuitCorrect
+import Computability.BorderVNP.ShortenSeedDescriptorFrozen
 
 /-!
 # End-to-end shared Boolean circuit for the three old-cable rectangles

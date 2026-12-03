@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.AdditiveSpectralAction
-import number_theory.arithmetic_groups.lattices.AdditiveSpectralScaling
-import number_theory.arithmetic_groups.lattices.SemisimpleMatrixDiagonalization
+import NumberTheory.ArithmeticGroups.Lattices.AdditiveSpectralAction
+import NumberTheory.ArithmeticGroups.Lattices.AdditiveSpectralScaling
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleMatrixDiagonalization
 
 /-! # Eigenbasis Matrix Spectral -/
 

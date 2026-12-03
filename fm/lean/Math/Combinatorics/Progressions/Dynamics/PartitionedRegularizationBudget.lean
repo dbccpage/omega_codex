@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.PartitionedProfileMassComparison
+import Combinatorics.Progressions.Probability.PartitionedProfileMassComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeEndpointColumnPairs
+import LinearAlgebra.FiniteFourier.PrimeEndpointColumnPairs
 import Mathlib.Algebra.Module.ZMod
 
 /-! # Additive frequency and label coordinates of a free rectangle

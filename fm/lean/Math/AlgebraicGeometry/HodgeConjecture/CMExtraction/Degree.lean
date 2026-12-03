@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeDegree
-import algebraic_geometry.hodge_conjecture.cm_extraction.Minuscule
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeDegree
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Minuscule
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
 
 /-! # Degree -/
 

@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.Mod41Powers02
+import Analysis.Quantum.PPTSquare.Mod41Powers02
 
 namespace OAI
 

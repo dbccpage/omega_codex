@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.UnsignedPrimeMass
+import NumberTheory.Ostmann.ZeroDensity.UnsignedPrimeMass
 
 namespace OAI
 

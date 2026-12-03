@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.CuntzGramMap
+import Analysis.PureInfiniteness.CuntzGramMap
 
 namespace OAI
 

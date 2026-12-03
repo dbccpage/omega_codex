@@ -1,4 +1,4 @@
-import probability.radial_transition.CanonicalDuality
+import Probability.RadialTransition.CanonicalDuality
 
 namespace OAI
 

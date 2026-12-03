@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.FreeSplit
-import number_theory.ordinary_correlations.high_trace.DataInjective
-import number_theory.ordinary_correlations.high_trace.AmplitudeGeOne
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeSplit
+import NumberTheory.OrdinaryCorrelations.HighTrace.DataInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.AmplitudeGeOne
 
 namespace OAI
 

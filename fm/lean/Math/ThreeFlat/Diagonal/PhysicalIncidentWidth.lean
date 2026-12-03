@@ -1,5 +1,5 @@
-import three_flat.diagonal.BlockEnergyPotential
-import three_flat.diagonal.PhysicalStateWidth
+import ThreeFlat.Diagonal.BlockEnergyPotential
+import ThreeFlat.Diagonal.PhysicalStateWidth
 
 namespace OAI
 /-! # Total width of the outgoing and incoming physical half-ports at a site -/

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.AbelianGNSSpectral
-import analysis.commutator.UnitaryCenterTransport
-import analysis.commutator.StableCenterRange
-import analysis.commutator.StableScalarGeometry
+import Analysis.Commutator.AbelianGNSSpectral
+import Analysis.Commutator.UnitaryCenterTransport
+import Analysis.Commutator.StableCenterRange
+import Analysis.Commutator.StableScalarGeometry
 
 namespace OAI
 

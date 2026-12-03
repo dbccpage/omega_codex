@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.MatrixAmplification
+import Analysis.BoundedHochschild.MatrixAmplification
 
 namespace OAI
 

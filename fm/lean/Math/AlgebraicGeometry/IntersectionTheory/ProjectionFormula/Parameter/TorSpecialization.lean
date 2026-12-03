@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.Resolution
-import algebraic_geometry.intersection_theory.projection_formula.parameter.TensorComparison
-import algebraic_geometry.intersection_theory.projection_formula.parameter.ComplexEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.Resolution
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.TensorComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.ComplexEuler
 
 /-! # Tor Specialization -/
 

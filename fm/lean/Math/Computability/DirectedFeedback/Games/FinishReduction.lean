@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.TensorDomination
+import Computability.DirectedFeedback.Games.TensorDomination
 
 namespace OAI
 

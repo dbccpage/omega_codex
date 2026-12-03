@@ -1,4 +1,4 @@
-import probability.sle.mass.LevelStoppingKernel
+import Probability.SLE.Mass.LevelStoppingKernel
 
 namespace OAI
 

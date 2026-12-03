@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.CoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.CoefficientNaturality
 
 /-! # Complex Constants -/
 

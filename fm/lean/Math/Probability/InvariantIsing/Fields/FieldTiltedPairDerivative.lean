@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldTiltedFamilyDerivative
+import Probability.InvariantIsing.Fields.FieldTiltedFamilyDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.CechAcyclicIntersections
+import AlgebraicGeometry.SheafCohomology.CechAcyclicIntersections
 
 /-! # Cech Finite Cover -/
 

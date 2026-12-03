@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTIndexGap
+import NumberTheory.TotientAsymptotic.PPTIndexGap
 
 namespace OAI
 

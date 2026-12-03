@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOriginalStoredPacketValue
-import computability.border_vnp.DiagonalCalendarStoredOriginalReportFamily
+import Computability.BorderVNP.DiagonalOriginalStoredPacketValue
+import Computability.BorderVNP.DiagonalCalendarStoredOriginalReportFamily
 
 /-! # The entire original reported call, with its original issued and saved facts -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.AmplificationEligibility
+import NumberTheory.DirichletL.Moments.AmplificationEligibility
 
 namespace OAI
 

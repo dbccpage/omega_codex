@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SquareProjection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FiberFormulaTransfer
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeFieldPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SquareProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FiberFormulaTransfer
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeFieldPoints
 
 /-! # Reduction Point Projection -/
 

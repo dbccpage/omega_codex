@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatTimeAverageEnergy
-import geometry.rcd.harmonic.AveragedEndpointPairing
+import Geometry.RCD.Heat.ScaledHeatTimeAverageEnergy
+import Geometry.RCD.Harmonic.AveragedEndpointPairing
 
 namespace OAI
 

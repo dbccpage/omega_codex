@@ -1,4 +1,4 @@
-import geometry.pinned_distances.CutGeometry
+import Geometry.PinnedDistances.CutGeometry
 
 namespace OAI
 

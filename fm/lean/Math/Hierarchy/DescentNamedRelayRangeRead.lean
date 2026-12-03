@@ -1,8 +1,8 @@
-import hierarchy.DescentIssuedRangeRequests
-import hierarchy.DescentRelayOperandRelabel
-import hierarchy.DescentNativeFreshRangePlaces
-import hierarchy.DescentNativeRelayRanks
-import hierarchy.DescentObservedRotorFaces
+import Hierarchy.DescentIssuedRangeRequests
+import Hierarchy.DescentRelayOperandRelabel
+import Hierarchy.DescentNativeFreshRangePlaces
+import Hierarchy.DescentNativeRelayRanks
+import Hierarchy.DescentObservedRotorFaces
 
 namespace OAI
 /-! # The range digit read from a physically measured right-trunk row -/

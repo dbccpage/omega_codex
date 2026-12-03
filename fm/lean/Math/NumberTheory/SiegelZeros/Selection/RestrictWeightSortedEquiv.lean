@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.characters.BiquadraticArithmeticFull
-import number_theory.siegel_zeros.selection.WeightedJetIndices
+import NumberTheory.SiegelZeros.Characters.BiquadraticArithmeticFull
+import NumberTheory.SiegelZeros.Selection.WeightedJetIndices
 
 namespace OAI
 

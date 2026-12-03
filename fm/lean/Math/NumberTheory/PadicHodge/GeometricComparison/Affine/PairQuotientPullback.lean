@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.IndexedOrdinaryCech
-import number_theory.padic_hodge.geometric_comparison.affine.PairOrdinaryPullback
+import NumberTheory.PadicHodge.GeometricComparison.IndexedOrdinaryCech
+import NumberTheory.PadicHodge.GeometricComparison.Affine.PairOrdinaryPullback
 
 /-! # Pair Quotient Pullback -/
 

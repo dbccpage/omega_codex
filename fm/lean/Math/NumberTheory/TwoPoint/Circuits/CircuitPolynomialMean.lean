@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitClauseIndependence
+import NumberTheory.TwoPoint.Circuits.CircuitClauseIndependence
 
 namespace OAI
 

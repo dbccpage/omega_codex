@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.SectionNaturality
-import algebraic_geometry.seshadri.sheaves.FramedPullback
+import AlgebraicGeometry.Seshadri.Divisors.SectionNaturality
+import AlgebraicGeometry.Seshadri.Sheaves.FramedPullback
 
 namespace OAI
 

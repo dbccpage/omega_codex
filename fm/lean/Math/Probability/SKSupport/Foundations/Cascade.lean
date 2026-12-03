@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.backward.Backward
-import probability.sk_support.foundations.SoftAbs
+import Probability.SKSupport.Backward.Backward
+import Probability.SKSupport.Foundations.SoftAbs
 
 namespace OAI
 

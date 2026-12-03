@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.contact.HopfSupports
-import analysis.biholder_transport.convexity.StrongCostConvexity
-import analysis.biholder_transport.convexity.ParametricSemiconvex
+import Analysis.BiholderTransport.Contact.HopfSupports
+import Analysis.BiholderTransport.Convexity.StrongCostConvexity
+import Analysis.BiholderTransport.Convexity.ParametricSemiconvex
 
 namespace OAI
 

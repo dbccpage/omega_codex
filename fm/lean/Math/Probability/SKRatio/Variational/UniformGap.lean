@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.calculus.SpectralLower
-import probability.sk_ratio.calculus.Curvature
+import Probability.SKRatio.Calculus.SpectralLower
+import Probability.SKRatio.Calculus.Curvature
 
 namespace OAI
 

@@ -1,12 +1,12 @@
-import topology.artin_groups.parabolic_intersections.PointedCosetGeometry
-import topology.artin_groups.parabolic_intersections.PointedResidueAllowed
-import topology.artin_groups.parabolic_intersections.PointedProfile
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedCap
-import topology.artin_groups.harmonic.ResidueEarlierLower
+import Topology.ArtinGroups.ParabolicIntersections.PointedCosetGeometry
+import Topology.ArtinGroups.ParabolicIntersections.PointedResidueAllowed
+import Topology.ArtinGroups.ParabolicIntersections.PointedProfile
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedCap
+import Topology.ArtinGroups.Harmonic.ResidueEarlierLower
 import Mathlib
-import topology.artin_groups.realizations.NerveOrderRetractionEquiv
-import topology.artin_groups.harmonic.ResidueAllowed
+import Topology.ArtinGroups.Realizations.NerveOrderRetractionEquiv
+import Topology.ArtinGroups.Harmonic.ResidueAllowed
 
 namespace OAI
 

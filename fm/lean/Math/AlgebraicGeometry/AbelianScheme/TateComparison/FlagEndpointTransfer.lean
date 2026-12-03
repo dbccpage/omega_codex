@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricFlagEndpoints
-import algebraic_geometry.abelian_scheme.tate_comparison.LinearFlagEndpoints
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricLatticeTargets
-import algebraic_geometry.abelian_scheme.tate_comparison.RecursiveFlagLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricFlagEndpoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.LinearFlagEndpoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricLatticeTargets
+import AlgebraicGeometry.AbelianScheme.TateComparison.RecursiveFlagLattices
 
 /-! # Flag Endpoint Transfer -/
 

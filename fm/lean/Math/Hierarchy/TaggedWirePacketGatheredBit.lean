@@ -1,9 +1,9 @@
-import hierarchy.TaggedWideChordAperture
-import hierarchy.TaggedWideActiveBits
-import hierarchy.TaggedWirePacketNeighbor
-import hierarchy.TaggedWirePacketPortBits
-import hierarchy.TaggedWireAggregatePrefix
-import hierarchy.TaggedWireShelfReads
+import Hierarchy.TaggedWideChordAperture
+import Hierarchy.TaggedWideActiveBits
+import Hierarchy.TaggedWirePacketNeighbor
+import Hierarchy.TaggedWirePacketPortBits
+import Hierarchy.TaggedWireAggregatePrefix
+import Hierarchy.TaggedWireShelfReads
 
 namespace OAI
 /-! # Read a paid lane directly in the packed active neighbor, with all parallel physical prefixes -/

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchCertificates
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchCertificates
 
 /-! # Round priorities under injective vertex naming -/
 

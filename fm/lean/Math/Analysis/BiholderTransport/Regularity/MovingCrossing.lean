@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.regularity.NormLower
-import analysis.biholder_transport.linear_algebra.InverseProfile
-import analysis.biholder_transport.regularity.FixedJoinUpper
-import analysis.biholder_transport.linear_algebra.CompactCrossing
-import analysis.biholder_transport.calculus.DerivativeNegLowerCrossing
+import Analysis.BiholderTransport.Regularity.NormLower
+import Analysis.BiholderTransport.LinearAlgebra.InverseProfile
+import Analysis.BiholderTransport.Regularity.FixedJoinUpper
+import Analysis.BiholderTransport.LinearAlgebra.CompactCrossing
+import Analysis.BiholderTransport.Calculus.DerivativeNegLowerCrossing
 
 namespace OAI
 

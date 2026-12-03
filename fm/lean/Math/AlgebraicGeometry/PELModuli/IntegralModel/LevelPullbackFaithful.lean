@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.group.SectionPullback
-import algebraic_geometry.abelian_moduli.reference_family.UniversalFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.SectionPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniversalFrames
 
 /-! # Level Pullback Faithful -/
 

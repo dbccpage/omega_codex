@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SparsePairEnergyBudget
-import number_theory.ostmann.supply.ConstantModeBudget
-import number_theory.ostmann.characters.SparseCoverageContradiction
+import NumberTheory.Ostmann.Characters.SparsePairEnergyBudget
+import NumberTheory.Ostmann.Supply.ConstantModeBudget
+import NumberTheory.Ostmann.Characters.SparseCoverageContradiction
 
 namespace OAI
 

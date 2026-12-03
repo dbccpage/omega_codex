@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LocalScaledGammaL2
+import Geometry.RCD.Sobolev.LocalScaledGammaL2
 
 namespace OAI
 

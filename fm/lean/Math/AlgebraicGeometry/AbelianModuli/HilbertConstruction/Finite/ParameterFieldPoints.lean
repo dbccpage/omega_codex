@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.OverChartPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.IsoMorphismProperty
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.OverChartPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.IsoMorphismProperty
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.LinearAlgebra.FreeModule.Finite.Matrix
 

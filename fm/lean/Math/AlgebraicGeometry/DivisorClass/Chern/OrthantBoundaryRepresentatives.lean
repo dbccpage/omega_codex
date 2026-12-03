@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.OrthantSphereEquator
-import algebraic_geometry.divisor_class.chern.OrthantHemisphereFaces
-import algebraic_geometry.divisor_class.chern.OrthantWeightedBoundary
-import algebraic_geometry.divisor_class.chern.OrthantSphereCycle
+import AlgebraicGeometry.DivisorClass.Chern.OrthantSphereEquator
+import AlgebraicGeometry.DivisorClass.Chern.OrthantHemisphereFaces
+import AlgebraicGeometry.DivisorClass.Chern.OrthantWeightedBoundary
+import AlgebraicGeometry.DivisorClass.Chern.OrthantSphereCycle
 
 /-! # Orthant Boundary Representatives -/
 

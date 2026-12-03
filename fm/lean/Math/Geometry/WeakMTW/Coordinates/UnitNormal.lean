@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.NormalEndpoint
+import Geometry.WeakMTW.Coordinates.NormalEndpoint
 
 namespace OAI
 

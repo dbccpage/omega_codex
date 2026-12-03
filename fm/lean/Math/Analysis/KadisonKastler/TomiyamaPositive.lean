@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomiyamaNormGeometry
+import Analysis.KadisonKastler.TomiyamaNormGeometry
 import Mathlib.Analysis.CStarAlgebra.SpecialFunctions.PosPart
 
 namespace OAI

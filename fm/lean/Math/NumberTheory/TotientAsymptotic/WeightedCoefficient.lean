@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.WeightedMass
+import NumberTheory.TotientAsymptotic.WeightedMass
 
 namespace OAI
 

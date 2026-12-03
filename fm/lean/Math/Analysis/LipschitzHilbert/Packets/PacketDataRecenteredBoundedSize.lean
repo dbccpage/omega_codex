@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceBoundedTreeSize
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedDuality
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedSum
+import Analysis.LipschitzHilbert.Trees.SourceBoundedTreeSize
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedDuality
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedSum
 
 namespace OAI
 

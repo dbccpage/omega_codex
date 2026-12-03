@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.MergeCross
-import combinatorics.k_median_recovery.geometry.FamilyMetric
+import Combinatorics.KMedianRecovery.Recovery.MergeCross
+import Combinatorics.KMedianRecovery.Geometry.FamilyMetric
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HermitianComplement
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.EmbeddingConjugation
-import algebraic_geometry.abelian_moduli.reference_family.marked.HodgeCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HermitianComplement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.EmbeddingConjugation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.HodgeCriterion
 
 /-! # CM Type Hodge Criterion -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetDateOutput
-import hierarchy.DescentResetFundedTaps
+import Hierarchy.DescentPhysicalResetDateOutput
+import Hierarchy.DescentResetFundedTaps
 
 namespace OAI
 /-! The stable pre-projection window in the real operand-date output. -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.SourceExposure
-import combinatorics.sharp_ramsey.exposure.SourceZero
+import Combinatorics.SharpRamsey.Exposure.SourceExposure
+import Combinatorics.SharpRamsey.Exposure.SourceZero
 
 namespace OAI
 

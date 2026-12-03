@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterDigits
+import Computability.BorderVNP.CubeScatterDigits
 import Mathlib.Data.List.GetD
 
 /-! # Exact image of a packet scatter with its two routed input streams -/

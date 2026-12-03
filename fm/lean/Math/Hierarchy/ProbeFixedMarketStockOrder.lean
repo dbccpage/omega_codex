@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedStockWindow
-import hierarchy.ProbeMarketStockBounds
+import Hierarchy.ProbeFixedStockWindow
+import Hierarchy.ProbeMarketStockBounds
 
 namespace OAI
 /-! # The predecessor stock address at each actual market date -/

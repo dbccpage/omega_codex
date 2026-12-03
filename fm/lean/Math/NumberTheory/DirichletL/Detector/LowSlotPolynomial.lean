@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowSlotSplit
+import NumberTheory.DirichletL.Detector.LowSlotSplit
 
 namespace OAI
 

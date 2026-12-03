@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.SliceArithmeticCallClear
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.SliceArithmeticCallClear
 
 /-! # Overwriting words between the RAM registers and physical probe slots
 

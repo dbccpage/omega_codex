@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.FinalBooleanVerifier
-import computability.vertex_cover.fourier.SourceGap
+import Computability.VertexCover.PCP.FinalBooleanVerifier
+import Computability.VertexCover.Fourier.SourceGap
 
 namespace OAI
 

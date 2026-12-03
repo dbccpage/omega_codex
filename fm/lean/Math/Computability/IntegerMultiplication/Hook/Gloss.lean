@@ -1,5 +1,5 @@
-import computability.integer_multiplication.hook.Tell
-import computability.integer_multiplication.bits.Multiply
+import Computability.IntegerMultiplication.Hook.Tell
+import Computability.IntegerMultiplication.Bits.Multiply
 
 namespace OAI
 namespace Computability

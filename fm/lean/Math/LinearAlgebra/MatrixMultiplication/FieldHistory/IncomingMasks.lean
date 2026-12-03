@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.field_history.IncomingCore
-import linear_algebra.matrix_multiplication.field_history.MaskLaws
-import linear_algebra.matrix_multiplication.field_history.RawMasks
-import linear_algebra.matrix_multiplication.field_history.StageCIncoming
-import linear_algebra.matrix_multiplication.field_history.Tensors
+import LinearAlgebra.MatrixMultiplication.FieldHistory.IncomingCore
+import LinearAlgebra.MatrixMultiplication.FieldHistory.MaskLaws
+import LinearAlgebra.MatrixMultiplication.FieldHistory.RawMasks
+import LinearAlgebra.MatrixMultiplication.FieldHistory.StageCIncoming
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Tensors
 
 namespace OAI
 

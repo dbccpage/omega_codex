@@ -1,9 +1,9 @@
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.foundations.QuarterBalanceLemmas
-import computability.perfect_completeness.repetition.CutChildCleanLawLemmas
-import computability.perfect_completeness.sampling.BucketUniformLemmas
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
-import computability.perfect_completeness.sampling.UniformLatent
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Foundations.QuarterBalanceLemmas
+import Computability.PerfectCompleteness.Repetition.CutChildCleanLawLemmas
+import Computability.PerfectCompleteness.Sampling.BucketUniformLemmas
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Sampling.UniformLatent
 
 namespace OAI
 

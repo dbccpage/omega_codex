@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.SchauderIsometryEquation
+import Analysis.PDE.Dirichlet.SchauderIsometryEquation
 
 noncomputable section
 namespace OAI.Analysis.PDE.Dirichlet

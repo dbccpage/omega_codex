@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.HomogeneousPicardUniversality
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.Data
+import RepresentationTheory.Theta.Geometric.HomogeneousPicardUniversality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.Data
 
 /-! # Picard Data -/
 

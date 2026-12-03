@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.MeanC
-import number_theory.ordinary_correlations.absolute_defect.SmoothRoughCorrelation
-import number_theory.ordinary_correlations.absolute_defect.ShiftedMultiplesCard
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MeanC
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SmoothRoughCorrelation
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ShiftedMultiplesCard
 
 namespace OAI
 

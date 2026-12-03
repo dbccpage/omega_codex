@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothParameterIntegral
+import Geometry.SurfaceImmersion.Correction.SmoothParameterIntegral
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 namespace OAI

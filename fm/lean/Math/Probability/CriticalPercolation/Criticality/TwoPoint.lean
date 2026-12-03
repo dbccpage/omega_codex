@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.FiniteSumConnection
-import probability.critical_percolation.criticality.DeleteImageIso
+import Probability.CriticalPercolation.GraphGeometry.FiniteSumConnection
+import Probability.CriticalPercolation.Criticality.DeleteImageIso
 
 namespace OAI
 

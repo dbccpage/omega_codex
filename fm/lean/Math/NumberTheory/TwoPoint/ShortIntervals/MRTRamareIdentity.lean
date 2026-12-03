@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FinitePrimePhases
-import number_theory.two_point.bounds.DivisibilityPrefix
+import NumberTheory.TwoPoint.Bounds.FinitePrimePhases
+import NumberTheory.TwoPoint.Bounds.DivisibilityPrefix
 
 namespace OAI
 

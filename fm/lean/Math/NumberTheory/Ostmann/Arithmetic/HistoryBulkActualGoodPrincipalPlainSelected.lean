@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalPlain
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalPlain
 
 namespace OAI
 

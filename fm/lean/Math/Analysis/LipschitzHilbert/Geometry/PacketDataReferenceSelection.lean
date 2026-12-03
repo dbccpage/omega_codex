@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataDensity
-import analysis.lipschitz_hilbert.phase.PacketAngularAssignment
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Packets.PacketDataDensity
+import Analysis.LipschitzHilbert.Phase.PacketAngularAssignment
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
 
 namespace OAI
 

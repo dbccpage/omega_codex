@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.homology.ExceptionalHomology
-import algebra.auslander_reiten.duality.DualTensorComplex
+import Algebra.AuslanderReiten.Homology.ExceptionalHomology
+import Algebra.AuslanderReiten.Duality.DualTensorComplex
 
 namespace OAI
 

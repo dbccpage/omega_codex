@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.ExposedReference
-import analysis.hard_sphere.comparison.ParameterTarget
+import Analysis.HardSphere.Bridges.ExposedReference
+import Analysis.HardSphere.Comparison.ParameterTarget
 
 namespace OAI
 

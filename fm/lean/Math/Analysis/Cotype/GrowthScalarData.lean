@@ -1,5 +1,5 @@
-import analysis.cotype.PatternProjections
-import analysis.cotype.CoefficientCompactness
+import Analysis.Cotype.PatternProjections
+import Analysis.Cotype.CoefficientCompactness
 
 namespace OAI
 

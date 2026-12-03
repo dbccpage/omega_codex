@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.DenseFiniteMaximum
+import Probability.InvariantIsing.Core.DenseFiniteMaximum
 
 namespace OAI
 

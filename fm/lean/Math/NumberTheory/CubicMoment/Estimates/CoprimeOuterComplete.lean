@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.OuterDualBound
-import number_theory.cubic_moment.estimates.OuterPrimalScale
-import number_theory.cubic_moment.estimates.CoprimeUnitFrequency
+import NumberTheory.CubicMoment.Estimates.OuterDualBound
+import NumberTheory.CubicMoment.Estimates.OuterPrimalScale
+import NumberTheory.CubicMoment.Estimates.CoprimeUnitFrequency
 
 namespace OAI
 

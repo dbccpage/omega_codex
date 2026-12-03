@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.OneVectorLocalFormula
-import algebraic_geometry.cycle_class.thom.VectorStepEuler
-import algebraic_geometry.cycle_class.thom.IsolatedVectorSectionHead
+import AlgebraicGeometry.CycleClass.Thom.OneVectorLocalFormula
+import AlgebraicGeometry.CycleClass.Thom.VectorStepEuler
+import AlgebraicGeometry.CycleClass.Thom.IsolatedVectorSectionHead
 
 /-! # Isolated Vector -/
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.CopyAlgebra
-import analysis.laughlin.four_body.TotalAllowance
+import Analysis.Laughlin.FourBody.CopyAlgebra
+import Analysis.Laughlin.FourBody.TotalAllowance
 
 namespace OAI
 

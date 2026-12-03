@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittCoordinates
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.Basis
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.Basis
 
 /-! # Witt Form Basis -/
 

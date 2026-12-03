@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.MergeCross
-import combinatorics.k_median_recovery.geometry.NearestImage
-import combinatorics.k_median_recovery.geometry.NearestMap
-import combinatorics.k_median_recovery.algorithms.BudgetBound
-import combinatorics.k_median_recovery.encoding.RationalLeaves
+import Combinatorics.KMedianRecovery.Recovery.MergeCross
+import Combinatorics.KMedianRecovery.Geometry.NearestImage
+import Combinatorics.KMedianRecovery.Geometry.NearestMap
+import Combinatorics.KMedianRecovery.Algorithms.BudgetBound
+import Combinatorics.KMedianRecovery.Encoding.RationalLeaves
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.MonotoneLowpass
-import measure_theory.falconer.measures.DistributionAbsoluteContinuity
+import MeasureTheory.Falconer.Estimates.MonotoneLowpass
+import MeasureTheory.Falconer.Measures.DistributionAbsoluteContinuity
 
 namespace OAI
 

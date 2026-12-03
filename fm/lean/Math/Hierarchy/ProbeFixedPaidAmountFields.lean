@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPaidProductFits
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProtocolRAMCalendarPaidSlices
-import hierarchy.ProtocolRAMCatalystTerminalLayout
+import Hierarchy.ProtocolRAMPaidProductFits
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMCatalystTerminalLayout
 
 namespace OAI
 /-! # Archived amount reads in the original terminal paid-slice program -/

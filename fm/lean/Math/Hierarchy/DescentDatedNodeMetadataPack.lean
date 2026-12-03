@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedNodeMetadata
-import hierarchy.DescentMetadataInputCore
+import Hierarchy.DescentDatedNodeMetadata
+import Hierarchy.DescentMetadataInputCore
 
 namespace OAI
 /-! # Recovering and checkpointing real node arities after an ordinary or reset venue is funded -/

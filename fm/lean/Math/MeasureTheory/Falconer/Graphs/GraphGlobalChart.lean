@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.GraphTorusRadial
-import measure_theory.falconer.graphs.GraphPolarAnnulus
+import MeasureTheory.Falconer.Radial.GraphTorusRadial
+import MeasureTheory.Falconer.Graphs.GraphPolarAnnulus
 
 namespace OAI
 

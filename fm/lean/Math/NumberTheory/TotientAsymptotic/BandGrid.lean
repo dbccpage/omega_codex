@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrimeBoxGeometry
-import number_theory.totient_asymptotic.PrefixRelaxation
+import NumberTheory.TotientAsymptotic.PrimeBoxGeometry
+import NumberTheory.TotientAsymptotic.PrefixRelaxation
 
 namespace OAI
 

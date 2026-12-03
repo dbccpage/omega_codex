@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechComplex
-import number_theory.padic_hodge.integral_comparison.cech.ComplexBaseChange
-import number_theory.padic_hodge.integral_comparison.finite_etale.TraceRank
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechComplex
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TraceRank
 import Mathlib.Algebra.Homology.Additive
 
 /-! # Cech Transfer -/

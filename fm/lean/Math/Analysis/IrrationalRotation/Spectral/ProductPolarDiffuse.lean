@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.spectral.ProductWeightPolar
-import analysis.irrational_rotation.analysis.PurePointDiffuse
-import analysis.irrational_rotation.analysis.OrbitFiberNull
-import analysis.irrational_rotation.product.ProductOrbitFiberNull
+import Analysis.IrrationalRotation.Spectral.ProductWeightPolar
+import Analysis.IrrationalRotation.Analysis.PurePointDiffuse
+import Analysis.IrrationalRotation.Analysis.OrbitFiberNull
+import Analysis.IrrationalRotation.Product.ProductOrbitFiberNull
 
 namespace OAI
 

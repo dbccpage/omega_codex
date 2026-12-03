@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.DifferentialNaturality
+import RepresentationTheory.Theta.Geometric.DifferentialNaturality
 
 /-! # Differentials -/
 

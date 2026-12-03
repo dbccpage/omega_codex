@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PELTransport
-import algebraic_geometry.abelian_moduli.reference_family.reference.Points
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallOrbitQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PELTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Points
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallOrbitQuotient
 
 /-! # Orbit Map -/
 

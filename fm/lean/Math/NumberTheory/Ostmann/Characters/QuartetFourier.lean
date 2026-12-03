@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TwistCauchy
-import number_theory.ostmann.characters.CharacterEnergy
-import number_theory.ostmann.preliminaries.OrientedAutocorrelation
+import NumberTheory.Ostmann.Characters.TwistCauchy
+import NumberTheory.Ostmann.Characters.CharacterEnergy
+import NumberTheory.Ostmann.Preliminaries.OrientedAutocorrelation
 
 namespace OAI
 

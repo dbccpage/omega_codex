@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.DolbeaultBound
-import algebraic_geometry.divisor_class.chern.holomorphic.WeightedNorm
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.DolbeaultBound
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.WeightedNorm
 
 /-! # Dolbeault Integral Bound -/
 

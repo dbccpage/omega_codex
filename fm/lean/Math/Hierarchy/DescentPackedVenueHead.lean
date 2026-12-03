@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedOwnerWord
-import hierarchy.DescentPackedReverseMatch
-import hierarchy.DescentStarKeys
+import Hierarchy.DescentPackedOwnerWord
+import Hierarchy.DescentPackedReverseMatch
+import Hierarchy.DescentStarKeys
 
 namespace OAI
 /-! # Recovering the actual redirect of a previous thin pack from its issued rows -/

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMOuterSequence
-import computability.near_square_root.PhysicalWalshCompileBank
+import Computability.NearSquareRoot.InterchangeROMOuterSequence
+import Computability.NearSquareRoot.PhysicalWalshCompileBank
 
 /-! # The emitted wiring for the physical row split and merge
 

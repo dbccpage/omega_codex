@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RefinementPolynomialBound
+import Combinatorics.Progressions.Polynomial.RefinementPolynomialBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import information_theory.entanglement.SecretDefinitions
+import InformationTheory.Entanglement.SecretDefinitions
 
 namespace OAI
 

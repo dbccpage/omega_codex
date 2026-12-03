@@ -1,4 +1,4 @@
-import three_flat.routing.SpillSlots
+import ThreeFlat.Routing.SpillSlots
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

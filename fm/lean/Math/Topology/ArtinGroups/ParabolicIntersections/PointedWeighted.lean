@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.PointedMultiplicity
-import topology.artin_groups.harmonic.FrameFamily
+import Topology.ArtinGroups.ParabolicIntersections.PointedMultiplicity
+import Topology.ArtinGroups.Harmonic.FrameFamily
 
 namespace OAI
 

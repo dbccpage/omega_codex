@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.ResidualMultiplier
+import Probability.SKGap.Localization.ResidualMultiplier
 
 namespace OAI
 

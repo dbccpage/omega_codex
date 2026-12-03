@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.shooting.ShootingMatch
+import MathematicalPhysics.Transonic.Shooting.ShootingMatch
 
 namespace OAI
 

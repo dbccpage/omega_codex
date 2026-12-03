@@ -1,6 +1,6 @@
-import geometry.rcd.transport.LocalHarmonicOptimalMean
-import geometry.rcd.metric.DominatedCompactProbability
-import geometry.rcd.transport.CompressedFiniteUnique
+import Geometry.RCD.Transport.LocalHarmonicOptimalMean
+import Geometry.RCD.Metric.DominatedCompactProbability
+import Geometry.RCD.Transport.CompressedFiniteUnique
 
 namespace OAI
 

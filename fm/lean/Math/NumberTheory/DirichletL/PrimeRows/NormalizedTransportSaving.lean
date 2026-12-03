@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.NormalizedTransport
+import NumberTheory.DirichletL.PrimeRows.NormalizedTransport
 
 namespace OAI
 

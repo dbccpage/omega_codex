@@ -1,6 +1,6 @@
-import hierarchy.TaggedGapScale
-import hierarchy.TaggedRadixScales
-import hierarchy.TaggedRadixPrice
+import Hierarchy.TaggedGapScale
+import Hierarchy.TaggedRadixScales
+import Hierarchy.TaggedRadixPrice
 
 namespace OAI
 /-! # Specialization of exposed approximations to both radix grids -/

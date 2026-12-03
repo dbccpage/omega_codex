@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.SmoothHorizontalBound
+import NumberTheory.Ostmann.ZeroDensity.SmoothHorizontalBound
 
 namespace OAI
 

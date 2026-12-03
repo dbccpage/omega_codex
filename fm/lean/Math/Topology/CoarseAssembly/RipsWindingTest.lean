@@ -1,6 +1,6 @@
-import topology.coarse_assembly.CocyclePathLifting
-import topology.coarse_assembly.FiniteRips
-import topology.coarse_assembly.GraphMetric
+import Topology.CoarseAssembly.CocyclePathLifting
+import Topology.CoarseAssembly.FiniteRips
+import Topology.CoarseAssembly.GraphMetric
 
 namespace OAI
 

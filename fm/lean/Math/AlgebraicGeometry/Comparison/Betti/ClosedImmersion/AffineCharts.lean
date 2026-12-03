@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothClosedImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothClosedImmersion
 
 /-! # Affine Charts -/
 

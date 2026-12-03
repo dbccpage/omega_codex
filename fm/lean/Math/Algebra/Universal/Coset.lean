@@ -1,4 +1,4 @@
-import algebra.universal.Congruence
+import Algebra.Universal.Congruence
 import Mathlib.GroupTheory.GroupAction.Quotient
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Setoid.Basic

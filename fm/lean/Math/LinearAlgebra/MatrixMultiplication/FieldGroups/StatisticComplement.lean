@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_groups.OrbitData
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWCompatibilityTransfer
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitData
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWCompatibilityTransfer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FiniteFastBounds
+import Geometry.SurfaceImmersion.Geometry.FiniteFastBounds
 
 namespace OAI
 

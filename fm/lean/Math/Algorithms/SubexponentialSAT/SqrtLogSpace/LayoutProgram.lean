@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log.LayoutSourceRowsProgramNative
-import algorithms.subexponential_sat.sqrt_log.LayoutSourceRowsProgramOutputSize
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramNativeContract
-import algorithms.subexponential_sat.sqrt_log.PackingCallerProgram
-import algorithms.subexponential_sat.sqrt_log.LeafProgramSourceNativeCost
-import algorithms.subexponential_sat.sqrt_log_space.ABI
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourceRowsProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourceRowsProgramOutputSize
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramNativeContract
+import Algorithms.SubexponentialSAT.SqrtLog.PackingCallerProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramSourceNativeCost
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ABI
 
 /-! The concrete layout source-row producer, with exact serialized output size.
 The producer executes selected packing metadata and ring caches; it takes no

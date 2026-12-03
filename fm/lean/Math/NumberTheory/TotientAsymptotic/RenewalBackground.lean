@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RenewalDifference
-import number_theory.totient_asymptotic.PrefixCoordinates
+import NumberTheory.TotientAsymptotic.RenewalDifference
+import NumberTheory.TotientAsymptotic.PrefixCoordinates
 
 namespace OAI
 

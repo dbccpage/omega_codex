@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.WeightedRieszTails
-import number_theory.ostmann.zero_density.RieszTruncation
+import NumberTheory.Ostmann.ZeroDensity.WeightedRieszTails
+import NumberTheory.Ostmann.ZeroDensity.RieszTruncation
 
 namespace OAI
 

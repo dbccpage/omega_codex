@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.ResponseJets
+import Probability.SKValue.Equations.ResponseJets
 
 namespace OAI
 

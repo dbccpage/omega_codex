@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexLocatedBody
-import computability.vpvnp.PairVertexSegmentChain
+import Computability.VPVNP.PairVertexLocatedBody
+import Computability.VPVNP.PairVertexSegmentChain
 
 /-!
 # Reloading the geometry and histogram heads before the shrinking maps

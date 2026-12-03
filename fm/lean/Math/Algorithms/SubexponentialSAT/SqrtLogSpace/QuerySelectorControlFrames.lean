@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLayoutLoad
-import algorithms.subexponential_sat.sqrt_log_space.PairNativeSetup
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryAdapter
-import algorithms.subexponential_sat.sqrt_log_space.QueryAssembler
-import algorithms.subexponential_sat.sqrt_log_space.QueryReconstruction
-import algorithms.subexponential_sat.sqrt_log_space.NodeFinishReplay
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayMacros
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLayoutLoad
+import Algorithms.SubexponentialSAT.SqrtLogSpace.PairNativeSetup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryAssembler
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryReconstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NodeFinishReplay
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayMacros
 
 /-! Actual query control commands exclude every read, peek and write in the
 retained selector bank768..831. Calls into the original768-stack bank are

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFreePhysical
-import computability.border_vnp.DiagonalExternalSewGlobalRecords
+import Computability.BorderVNP.DiagonalExternalFreePhysical
+import Computability.BorderVNP.DiagonalExternalSewGlobalRecords
 
 /-! # Records charged at the true final cells after exterior sewing
 

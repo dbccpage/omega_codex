@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.Call
-import optimization.linear_programming.ram.CallFrameView
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Call
+import Optimization.LinearProgramming.RAM.CallFrameView
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Binding a verified external scalar RAM program to the actual calling convention. -/
 namespace OAI

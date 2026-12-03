@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.HierarchicalAdviceExperimentLemmas
-import computability.perfect_completeness.foundations.HierarchicalPairCoarse
-import computability.perfect_completeness.sampling.CandidateCoupling
+import Computability.PerfectCompleteness.Foundations.HierarchicalAdviceExperimentLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalPairCoarse
+import Computability.PerfectCompleteness.Sampling.CandidateCoupling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ParameterDependencyAsymptotics
-import combinatorics.edit_approximation.coarse.CoarseWorkAsymptotics
+import Combinatorics.EditApproximation.Geometry.ParameterDependencyAsymptotics
+import Combinatorics.EditApproximation.Coarse.CoarseWorkAsymptotics
 
 namespace OAI
 

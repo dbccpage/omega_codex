@@ -4,10 +4,10 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistTransitions
-import algebraic_geometry.sheaf_cohomology.projective.OverFrameScalarTransfer
-import algebraic_geometry.sheaf_cohomology.projective.ModuleHomOverlapGluing
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateCompatibleExtensions
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistTransitions
+import AlgebraicGeometry.SheafCohomology.Projective.OverFrameScalarTransfer
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleHomOverlapGluing
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateCompatibleExtensions
 
 /-! # Negative Twist Maps -/
 

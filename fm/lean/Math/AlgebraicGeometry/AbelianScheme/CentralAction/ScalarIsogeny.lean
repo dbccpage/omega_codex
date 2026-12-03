@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.Scalar
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
+import AlgebraicGeometry.AbelianScheme.CentralAction.Scalar
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
 
 /-! # Scalar Isogeny -/
 

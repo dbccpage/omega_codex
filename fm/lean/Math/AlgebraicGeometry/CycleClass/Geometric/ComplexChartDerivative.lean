@@ -1,5 +1,5 @@
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-import algebraic_geometry.cycle_class.geometric.ComplexOrientation
+import AlgebraicGeometry.CycleClass.Geometric.ComplexOrientation
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv

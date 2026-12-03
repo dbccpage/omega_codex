@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedVertexRow
+import Computability.BorderVNP.CubeISAOwnedVertexRow
 
 /-! # Recovering the physical origin of every emitted vertex record
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ActualFixedSpatialGoodPrimeDeletion
+import Combinatorics.Progressions.Lattices.ActualFixedSpatialGoodPrimeDeletion
 
 namespace OAI
 

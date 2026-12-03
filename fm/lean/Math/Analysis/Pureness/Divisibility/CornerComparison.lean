@@ -1,5 +1,5 @@
-import analysis.pureness.operators.FiniteCorners
-import analysis.pureness.cuntz.CuntzSubequivalence
+import Analysis.Pureness.Operators.FiniteCorners
+import Analysis.Pureness.Cuntz.CuntzSubequivalence
 
 namespace OAI
 namespace CuntzPureness

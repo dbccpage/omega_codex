@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedArchivePrefix
-import hierarchy.DescentPositiveTaggedArchive
+import Hierarchy.DescentNamedArchivePrefix
+import Hierarchy.DescentPositiveTaggedArchive
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed

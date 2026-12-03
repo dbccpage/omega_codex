@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentCyclicFiniteIndexLattice
-import group_theory.polycyclic_recognition.lattices.NilpotentFiniteIndexLattice
-import group_theory.polycyclic_recognition.algebra.CharacteristicCyclicSubgroup
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentCyclicFiniteIndexLattice
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentFiniteIndexLattice
+import GroupTheory.PolycyclicRecognition.Algebra.CharacteristicCyclicSubgroup
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.UniformGramLayout
-import optimization.linear_programming.ram.StrideCopy
+import Optimization.LinearProgramming.Geometry.UniformGramLayout
+import Optimization.LinearProgramming.RAM.StrideCopy
 
 /-! Load a normal zero-based input tape into retained high storage, including entry zero.
 The second copy relocates the dual matrix to a disjoint slot before the primal matrix. -/

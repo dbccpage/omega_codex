@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.GraphProjection
-import algebraic_geometry.divisors.line_bundles.scheme.EtaleLocalGraphProjection
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.GraphProjection
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.EtaleLocalGraphProjection
 
 /-! # Local Graph Projection -/
 

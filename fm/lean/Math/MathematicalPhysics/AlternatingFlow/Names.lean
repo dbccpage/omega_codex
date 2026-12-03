@@ -1,5 +1,5 @@
-import mathematical_physics.alternating_flow.DerivativeBounds
-import mathematical_physics.alternating_flow.Arithmetic
+import MathematicalPhysics.AlternatingFlow.DerivativeBounds
+import MathematicalPhysics.AlternatingFlow.Arithmetic
 
 namespace OAI
 

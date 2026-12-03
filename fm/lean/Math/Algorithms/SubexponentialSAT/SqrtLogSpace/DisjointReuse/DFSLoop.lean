@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSVisit
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSCompletedTree
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSVisit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSCompletedTree
 
 /-! Well-founded assembly of the actual fixed DFS while command.
 The body obligation is the concrete visit theorem; no finite successful run,

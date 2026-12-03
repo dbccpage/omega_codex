@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.IndexedWitnessFilling
-import number_theory.ordinary_correlations.high_trace.SumEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.IndexedWitnessFilling
+import NumberTheory.OrdinaryCorrelations.HighTrace.SumEquiv
 
 namespace OAI
 

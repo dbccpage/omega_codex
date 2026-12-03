@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Embedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Generators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Embedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Generators
 
 /-! # Projective Presentation -/
 

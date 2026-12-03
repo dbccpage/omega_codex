@@ -1,5 +1,5 @@
-import analysis.brenier.SharpOptimality
-import analysis.brenier.SharpRectangle
+import Analysis.Brenier.SharpOptimality
+import Analysis.Brenier.SharpRectangle
 
 namespace OAI
 

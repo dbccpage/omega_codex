@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.NodalTorusScalar
+import Geometry.CubicTorus.Profiles.NodalTorusScalar
 
 namespace OAI
 

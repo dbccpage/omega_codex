@@ -1,5 +1,5 @@
-import hierarchy.DescentGoodBaseMatrix
-import computability.border_vnp.CrossingNetwork
+import Hierarchy.DescentGoodBaseMatrix
+import Computability.BorderVNP.CrossingNetwork
 
 namespace OAI
 /-! # The configured layered rotor as a literal open binary network -/

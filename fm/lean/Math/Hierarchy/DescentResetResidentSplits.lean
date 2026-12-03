@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPackedSplit
-import hierarchy.DescentResetGLPanels
-import hierarchy.DescentPackedColonyFrame
+import Hierarchy.DescentResetPackedSplit
+import Hierarchy.DescentResetGLPanels
+import Hierarchy.DescentPackedColonyFrame
 
 namespace OAI
 /-! # Computing reset split flags on the previously remixed amount bank -/

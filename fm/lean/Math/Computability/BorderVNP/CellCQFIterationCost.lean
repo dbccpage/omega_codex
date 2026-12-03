@@ -1,5 +1,5 @@
-import computability.border_vnp.CellCQFCost
-import computability.quantum_factoring.BitStackNaturals
+import Computability.BorderVNP.CellCQFCost
+import Computability.QuantumFactoring.BitStackNaturals
 
 /-! # Actual cost of bounded iteration in the private packet compiler
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.AbelianProducts
-import algebraic_geometry.pel_moduli.cm_points.EndomorphismNumberFieldDescent
+import AlgebraicGeometry.PELModuli.CMPoints.AbelianProducts
+import AlgebraicGeometry.PELModuli.CMPoints.EndomorphismNumberFieldDescent
 
 /-! # Hom Number Field Descent -/
 

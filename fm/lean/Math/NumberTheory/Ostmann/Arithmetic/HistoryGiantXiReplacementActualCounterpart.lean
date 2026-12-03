@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCorrectedXiBoundsRemoved
-import number_theory.ostmann.arithmetic.HistoryGiantCounterpartBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCorrectedXiBoundsRemoved
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCounterpartBoundsBasic
 
 namespace OAI
 

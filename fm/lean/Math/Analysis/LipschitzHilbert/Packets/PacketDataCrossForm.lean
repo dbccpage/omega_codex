@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataCrossValue
-import analysis.lipschitz_hilbert.packets.PacketDataAdjoint
+import Analysis.LipschitzHilbert.Packets.PacketDataCrossValue
+import Analysis.LipschitzHilbert.Packets.PacketDataAdjoint
 
 namespace OAI
 

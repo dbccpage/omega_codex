@@ -1,4 +1,4 @@
-import geometry.translative_covering.SphericalLaw
+import Geometry.TranslativeCovering.SphericalLaw
 
 namespace OAI
 

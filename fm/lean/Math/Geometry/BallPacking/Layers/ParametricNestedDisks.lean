@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.disk_maps.ParameterRelativeDiskMoser
+import Geometry.BallPacking.DiskMaps.ParameterRelativeDiskMoser
 
 namespace OAI
 

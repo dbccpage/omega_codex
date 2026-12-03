@@ -1,5 +1,5 @@
-import analysis.laughlin.fock.SharpGap
-import analysis.laughlin.Main
+import Analysis.Laughlin.Fock.SharpGap
+import Analysis.Laughlin.Main
 
 namespace OAI
 

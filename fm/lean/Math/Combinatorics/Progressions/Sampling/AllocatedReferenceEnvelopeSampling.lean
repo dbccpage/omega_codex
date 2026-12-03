@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedResidueSitePrimitiveAverage
+import Combinatorics.Progressions.Lattices.AllocatedResidueSitePrimitiveAverage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.EuclideanCovectorIsometry
+import Geometry.RCD.Coordinates.EuclideanCovectorIsometry
 
 namespace OAI
 

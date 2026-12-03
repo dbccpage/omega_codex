@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.ActualProjectionConfiguration
-import geometry.rcd.harmonic.ActualProjectionUnits
-import geometry.rcd.sobolev.SharpProjectionGradient
+import Geometry.RCD.Harmonic.ActualProjectionConfiguration
+import Geometry.RCD.Harmonic.ActualProjectionUnits
+import Geometry.RCD.Sobolev.SharpProjectionGradient
 
 namespace OAI
 

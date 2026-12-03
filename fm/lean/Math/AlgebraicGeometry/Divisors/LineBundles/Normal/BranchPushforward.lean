@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.normal.AffineOrder
-import algebraic_geometry.divisors.line_bundles.affine.ResidueDegree
-import algebraic_geometry.intersection_theory.projection_formula.CyclePushforward
+import AlgebraicGeometry.Divisors.LineBundles.Normal.AffineOrder
+import AlgebraicGeometry.Divisors.LineBundles.Affine.ResidueDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CyclePushforward
 
 /-! # Branch Pushforward -/
 

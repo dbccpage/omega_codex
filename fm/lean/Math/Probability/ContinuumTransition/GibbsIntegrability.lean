@@ -1,4 +1,4 @@
-import probability.continuum_transition.LabelConvolution
+import Probability.ContinuumTransition.LabelConvolution
 
 namespace OAI
 

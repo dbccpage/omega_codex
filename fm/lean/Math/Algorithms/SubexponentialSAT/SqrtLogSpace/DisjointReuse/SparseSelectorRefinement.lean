@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSResource
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseCountProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparsePriorityProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSResource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseCountProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparsePriorityProgram
 
 /-! The actual root selector call and its typed Appendix A certificates.
 The success and terminal conclusions, return instruction, and every-prefix

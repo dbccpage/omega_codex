@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Functor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Functor
 
 /-! # Refinement -/
 

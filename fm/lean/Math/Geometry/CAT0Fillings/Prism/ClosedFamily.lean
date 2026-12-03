@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.currents.PushBoundary
-import geometry.cat0_fillings.prism.Boundary
-import geometry.cat0_fillings.prism.ClosedCylinder
+import Geometry.CAT0Fillings.Currents.PushBoundary
+import Geometry.CAT0Fillings.Prism.Boundary
+import Geometry.CAT0Fillings.Prism.ClosedCylinder
 
 namespace OAI
 

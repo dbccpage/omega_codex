@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.ScalarCell
+import Combinatorics.IndependentSets.Repetition.ScalarCell
 
 namespace OAI
 

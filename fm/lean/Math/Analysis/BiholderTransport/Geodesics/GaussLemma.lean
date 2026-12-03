@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.Coordinates
-import analysis.biholder_transport.calculus.PartialCalculus
+import Analysis.BiholderTransport.Coordinates.Coordinates
+import Analysis.BiholderTransport.Calculus.PartialCalculus
 
 namespace OAI
 

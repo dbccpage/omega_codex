@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoordinateDualHecke
-import representation_theory.hecke.SphericalActionModelInverse
-import representation_theory.theta.geometric.intrinsic.Action
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryCoordinate
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoordinateDualHecke
+import RepresentationTheory.Hecke.SphericalActionModelInverse
+import RepresentationTheory.Theta.Geometric.Intrinsic.Action
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryCoordinate
 
 /-! # Spherical Covariance -/
 

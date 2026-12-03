@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.HistoryField
-import computability.vpvnp.MotifEntry
+import Computability.MultitapeWeakETH.HistoryField
+import Computability.VPVNP.MotifEntry
 
 /-! # Polynomial bit-tape reads of the finite motif table coordinates -/
 

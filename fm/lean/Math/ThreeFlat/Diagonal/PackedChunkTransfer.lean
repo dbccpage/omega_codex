@@ -1,5 +1,5 @@
-import three_flat.diagonal.PackedBucketBijection
-import three_flat.diagonal.RotatedChunkGuards
+import ThreeFlat.Diagonal.PackedBucketBijection
+import ThreeFlat.Diagonal.RotatedChunkGuards
 
 namespace OAI
 /-! # Summing a group's exact packed endpoint choices -/

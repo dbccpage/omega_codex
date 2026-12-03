@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.AnnularMean
+import Geometry.BallPacking.Annuli.AnnularMean
 
 namespace OAI
 

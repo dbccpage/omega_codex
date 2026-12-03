@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.TorusCoordinatePermute
+import Geometry.CubicTorus.Estimates.TorusCoordinatePermute
 
 namespace OAI
 

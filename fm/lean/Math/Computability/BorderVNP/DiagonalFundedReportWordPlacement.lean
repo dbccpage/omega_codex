@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReportSourcePlacement
+import Computability.BorderVNP.DiagonalReportSourcePlacement
 
 /-! # Transport the original report along the same placements as the funded writer -/
 

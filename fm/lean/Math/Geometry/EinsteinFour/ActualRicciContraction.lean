@@ -1,4 +1,4 @@
-import geometry.einstein_four.OrthonormalFrame
+import Geometry.EinsteinFour.OrthonormalFrame
 
 namespace OAI
 

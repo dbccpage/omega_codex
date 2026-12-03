@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.GenerationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.GenerationBaseChange
 
 /-! # Generation Open -/
 

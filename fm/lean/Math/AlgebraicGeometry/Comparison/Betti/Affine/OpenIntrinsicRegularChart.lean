@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.OpenChartDimension
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
+import AlgebraicGeometry.Comparison.Betti.Affine.OpenChartDimension
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
 
 /-! # Open Intrinsic Regular Chart -/
 

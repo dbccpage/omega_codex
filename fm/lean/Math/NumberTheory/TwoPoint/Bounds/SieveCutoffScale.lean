@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SieveGoldbachPairs
+import NumberTheory.TwoPoint.Bounds.SieveGoldbachPairs
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

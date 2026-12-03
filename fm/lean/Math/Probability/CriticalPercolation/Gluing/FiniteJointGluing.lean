@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.clusters.HitValue
-import probability.critical_percolation.gluing.FiniteJointGluingStrict
-import probability.critical_percolation.product_measure.ContinuousExpectWeights
+import Probability.CriticalPercolation.Clusters.HitValue
+import Probability.CriticalPercolation.Gluing.FiniteJointGluingStrict
+import Probability.CriticalPercolation.ProductMeasure.ContinuousExpectWeights
 
 namespace OAI
 

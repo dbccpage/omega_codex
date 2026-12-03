@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AcyclicResolutionCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.TopologicalSheafRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AcyclicResolutionCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TopologicalSheafRestriction
 
 /-! # Injective Open Sections Cohomology -/
 

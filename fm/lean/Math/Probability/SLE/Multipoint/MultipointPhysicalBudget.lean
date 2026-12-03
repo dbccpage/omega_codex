@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointPhysicalGeometry
-import probability.sle.multipoint.MultipointLoewnerDrop
+import Probability.SLE.Multipoint.MultipointPhysicalGeometry
+import Probability.SLE.Multipoint.MultipointLoewnerDrop
 
 namespace OAI
 

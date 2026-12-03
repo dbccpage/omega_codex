@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryTreeLeaves
-import number_theory.ostmann.conclusion.BulkPositionPermutation
-import number_theory.ostmann.construction.CanonicalSourceLabels
-import number_theory.ostmann.construction.DiagonalRegroupingCounterpart
+import NumberTheory.Ostmann.Arithmetic.HistoryTreeLeaves
+import NumberTheory.Ostmann.Conclusion.BulkPositionPermutation
+import NumberTheory.Ostmann.Construction.CanonicalSourceLabels
+import NumberTheory.Ostmann.Construction.DiagonalRegroupingCounterpart
 
 namespace OAI
 

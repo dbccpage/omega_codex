@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ComparisonSpecialization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BaseChangeEvaluation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointFormulaTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ComparisonSpecialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BaseChangeEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointFormulaTransport
 
 /-! # Extending Point Action -/
 

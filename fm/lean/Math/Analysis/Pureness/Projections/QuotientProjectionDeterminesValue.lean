@@ -1,6 +1,6 @@
-import analysis.pureness.projections.QuotientFiniteSpectralApproximation
-import analysis.pureness.quasitrace.QuasitraceQuotientFiniteSpectrumValue
-import analysis.pureness.quasitrace.QuasitraceQuotientNormContinuity
+import Analysis.Pureness.Projections.QuotientFiniteSpectralApproximation
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientFiniteSpectrumValue
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientNormContinuity
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
 
 namespace OAI

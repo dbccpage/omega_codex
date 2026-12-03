@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticCompletionCoefficient
-import number_theory.cubic_moment.transform.MetaplecticCubeFiberSum
-import number_theory.cubic_moment.transform.MetaplecticCompletedBox
+import NumberTheory.CubicMoment.Transform.MetaplecticCompletionCoefficient
+import NumberTheory.CubicMoment.Transform.MetaplecticCubeFiberSum
+import NumberTheory.CubicMoment.Transform.MetaplecticCompletedBox
 
 namespace OAI
 

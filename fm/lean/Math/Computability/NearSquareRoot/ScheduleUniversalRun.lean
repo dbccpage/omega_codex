@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleProgram
-import computability.near_square_root.ScheduleUniversalTrace
+import Computability.NearSquareRoot.ScheduleProgram
+import Computability.NearSquareRoot.ScheduleUniversalTrace
 
 /-!
 # Simulation on the common tape family

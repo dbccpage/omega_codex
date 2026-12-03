@@ -14,8 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.sheaf.FlasqueBoundedIs
+import Algebra.Homology.Notation
+import AlgebraicTopology.Sheaf.FlasqueBoundedIs
 import Mathlib.Algebra.Homology.HomotopyCategory.MappingCone
 import Mathlib.Algebra.Homology.HomotopyCategory.Plus
 

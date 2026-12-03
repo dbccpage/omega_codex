@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteSymmetricEnergy
+import Combinatorics.ContingencyTables.Transport.FiniteSymmetricEnergy
 
 namespace OAI
 

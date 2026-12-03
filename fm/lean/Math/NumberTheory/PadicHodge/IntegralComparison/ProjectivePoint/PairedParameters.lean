@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ParameterLiftRestriction
-import number_theory.padic_hodge.integral_comparison.affine_open.ParameterRestriction
-import number_theory.padic_hodge.integral_comparison.closed.SectionPrincipalNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ParameterLiftRestriction
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.ParameterRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Closed.SectionPrincipalNeighborhood
 
 /-! # Paired Parameters -/
 

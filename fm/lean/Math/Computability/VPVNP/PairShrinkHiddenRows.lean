@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkHiddenParser
-import computability.vpvnp.PairShrinkHiddenGuess
-import computability.vpvnp.CompressorShrinkResidentLayout
+import Computability.VPVNP.PairShrinkHiddenParser
+import Computability.VPVNP.PairShrinkHiddenGuess
+import Computability.VPVNP.CompressorShrinkResidentLayout
 
 /-!
 # The native absorbed-field loop on a shrinking history

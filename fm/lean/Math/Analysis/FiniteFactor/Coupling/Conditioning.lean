@@ -1,5 +1,5 @@
-import analysis.finite_factor.coupling.Noncrossing
-import analysis.finite_factor.TailEstimate
+import Analysis.FiniteFactor.Coupling.Noncrossing
+import Analysis.FiniteFactor.TailEstimate
 import Mathlib.Probability.Kernel.CondDistrib
 
 namespace OAI

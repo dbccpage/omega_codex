@@ -1,4 +1,4 @@
-import geometry.rcd.metric.BallLimitGluing
+import Geometry.RCD.Metric.BallLimitGluing
 
 namespace OAI
 

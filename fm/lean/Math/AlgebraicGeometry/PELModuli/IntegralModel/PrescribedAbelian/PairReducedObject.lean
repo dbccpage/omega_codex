@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairObject
-import algebraic_geometry.pel_moduli.integral_model.ObjectAfterBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairObject
+import AlgebraicGeometry.PELModuli.IntegralModel.ObjectAfterBaseChange
 
 /-! # Pair Reduced Object -/
 

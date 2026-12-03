@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarNativeAccounts
-import hierarchy.ProbeReportedGeometry
+import Hierarchy.ProtocolRAMCalendarNativeAccounts
+import Hierarchy.ProbeReportedGeometry
 
 namespace OAI
 /-! # One opening fee for each actually bought catalogue link -/

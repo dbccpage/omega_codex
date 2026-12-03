@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
 
 namespace OAI
 /-! # Lane counts consumed by repetitions of a fixed physical block -/

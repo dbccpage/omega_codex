@@ -1,4 +1,4 @@
-import analysis.o_infinity.FockConvergence
+import Analysis.OInfinity.FockConvergence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.RawTickBuilder
+import ThreeFlat.RAM.RawTickBuilder
 
 namespace OAI
 /-! # Logical word memory for on-demand raw trace records -/

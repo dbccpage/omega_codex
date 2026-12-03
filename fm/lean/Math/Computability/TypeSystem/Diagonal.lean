@@ -1,4 +1,4 @@
-import computability.type_system.Response
+import Computability.TypeSystem.Response
 
 namespace OAI
 

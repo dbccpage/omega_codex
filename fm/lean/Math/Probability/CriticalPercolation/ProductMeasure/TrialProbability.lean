@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.gluing.FreshTrial
-import probability.critical_percolation.criticality.BlockIndependence
+import Probability.CriticalPercolation.Gluing.FreshTrial
+import Probability.CriticalPercolation.Criticality.BlockIndependence
 
 namespace OAI
 

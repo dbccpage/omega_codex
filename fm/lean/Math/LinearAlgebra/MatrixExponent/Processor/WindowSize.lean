@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.processor.Handle
-import linear_algebra.matrix_exponent.processor.DispatchSize
-import linear_algebra.matrix_exponent.diagonal.Broadcast
+import LinearAlgebra.MatrixExponent.Processor.Handle
+import LinearAlgebra.MatrixExponent.Processor.DispatchSize
+import LinearAlgebra.MatrixExponent.Diagonal.Broadcast
 
 section
 /-! # Finite size estimates before the working width is chosen -/

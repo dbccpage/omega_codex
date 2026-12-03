@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverOwnerMount
-import three_flat.ram.HistoryRootsCorrect
-import three_flat.ram.HistorySelectedOwners
+import Hierarchy.TraceReceiverOwnerMount
+import ThreeFlat.RAM.HistoryRootsCorrect
+import ThreeFlat.RAM.HistorySelectedOwners
 
 namespace OAI
 /-! # The mounted selector scans the true parent and classifier rows -/

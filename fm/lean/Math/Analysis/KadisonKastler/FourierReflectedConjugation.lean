@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularReflection
-import analysis.kadison_kastler.L2FourierNaturality
+import Analysis.KadisonKastler.RegularReflection
+import Analysis.KadisonKastler.L2FourierNaturality
 
 namespace OAI
 

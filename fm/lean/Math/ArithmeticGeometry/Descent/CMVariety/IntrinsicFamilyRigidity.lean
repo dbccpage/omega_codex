@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.PeriodMatrixRigidity
-import arithmetic_geometry.descent.cm_variety.PeriodCoordinateContinuity
-import arithmetic_geometry.descent.cm_variety.LinearLiftDerivative
+import ArithmeticGeometry.Descent.CMVariety.PeriodMatrixRigidity
+import ArithmeticGeometry.Descent.CMVariety.PeriodCoordinateContinuity
+import ArithmeticGeometry.Descent.CMVariety.LinearLiftDerivative
 
 /-! # Intrinsic Family Rigidity -/
 

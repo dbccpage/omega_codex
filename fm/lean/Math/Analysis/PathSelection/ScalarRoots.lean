@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.AnalyticFactors
+import Analysis.PathSelection.AnalyticFactors
 
 namespace OAI
 

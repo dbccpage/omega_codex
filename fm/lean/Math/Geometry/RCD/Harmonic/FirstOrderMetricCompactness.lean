@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderMetricLimit
-import geometry.rcd.metric.MovingPointedData
+import Geometry.RCD.Harmonic.FirstOrderMetricLimit
+import Geometry.RCD.Metric.MovingPointedData
 
 namespace OAI
 

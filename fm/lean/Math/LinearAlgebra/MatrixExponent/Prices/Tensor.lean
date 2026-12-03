@@ -1,11 +1,11 @@
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Algebra.BigOperators.Group.List.Basic
 import Mathlib.Tactic.Ring
-import linear_algebra.matrix_exponent.prices.Padding
+import LinearAlgebra.MatrixExponent.Prices.Padding
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import linear_algebra.matrix_exponent.spectrum.Constrained
+import LinearAlgebra.MatrixExponent.Spectrum.Constrained
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import linear_algebra.matrix_exponent.spectral.Rank
+import LinearAlgebra.MatrixExponent.Spectral.Rank
 
 section
 /-!

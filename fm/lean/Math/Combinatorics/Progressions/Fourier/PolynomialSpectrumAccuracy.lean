@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.FiniteSpectrumCutoff
-import combinatorics.progressions.polynomial.IndependentPhaseCoefficients
+import Combinatorics.Progressions.Fourier.FiniteSpectrumCutoff
+import Combinatorics.Progressions.Polynomial.IndependentPhaseCoefficients
 
 namespace OAI
 

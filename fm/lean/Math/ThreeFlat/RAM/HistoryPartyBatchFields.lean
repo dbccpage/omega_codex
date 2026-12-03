@@ -1,7 +1,7 @@
-import three_flat.ram.HistoryPartyHeader
-import three_flat.ram.HistoryBoundedJoin
-import three_flat.ram.HistoryScratch
-import three_flat.ram.HeaderScanProcedure
+import ThreeFlat.RAM.HistoryPartyHeader
+import ThreeFlat.RAM.HistoryBoundedJoin
+import ThreeFlat.RAM.HistoryScratch
+import ThreeFlat.RAM.HeaderScanProcedure
 
 namespace OAI
 /-! # Source cursors and result words of a selected histogram party -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicSelectedOperands
+import Computability.BorderVNP.ShortenPublicSelectedOperands
 
 /-!
 # The selected dense receipt and its saved physical successor on one circuit

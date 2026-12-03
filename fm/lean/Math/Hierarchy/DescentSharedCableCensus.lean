@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentPackedCensusRows
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentPackedCensusRows
 
 namespace OAI
 /-! # Exact two-bit census tags of the compiled physical signed cable panel -/

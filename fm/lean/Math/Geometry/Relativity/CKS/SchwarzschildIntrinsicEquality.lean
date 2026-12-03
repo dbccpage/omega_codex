@@ -1,6 +1,6 @@
-import geometry.relativity.cks.SchwarzschildEquality
-import geometry.relativity.cks.SchwarzschildHorizonExclusion
-import geometry.relativity.cks.SchwarzschildIntrinsicHorizonDefinitions
+import Geometry.Relativity.CKS.SchwarzschildEquality
+import Geometry.Relativity.CKS.SchwarzschildHorizonExclusion
+import Geometry.Relativity.CKS.SchwarzschildIntrinsicHorizonDefinitions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.LevelFlowCoordinate
+import Analysis.CircleDomains.Selection.LevelFlowCoordinate
 
 namespace OAI
 

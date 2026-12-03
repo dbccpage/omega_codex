@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.BinaryPowerProgram
+import Combinatorics.ContingencyTables.Machines.BinaryPowerProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.UniformSideComparisons
-import combinatorics.hadwiger_counterexample.ProjectedSurrogates
+import Combinatorics.HadwigerCounterexample.UniformSideComparisons
+import Combinatorics.HadwigerCounterexample.ProjectedSurrogates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiApproximation
+import Geometry.EinsteinFour.JacobiApproximation
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Topology.Instances.Matrix
 

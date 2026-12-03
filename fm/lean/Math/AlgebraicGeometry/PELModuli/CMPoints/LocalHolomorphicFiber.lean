@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.CountableHolomorphicImage
-import algebraic_geometry.pel_moduli.cm_points.LocalPeriods
-import algebraic_geometry.pel_moduli.cm_points.PeriodRealization
+import AlgebraicGeometry.PELModuli.CMPoints.CountableHolomorphicImage
+import AlgebraicGeometry.PELModuli.CMPoints.LocalPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodRealization
 
 /-! # Local Holomorphic Fiber -/
 

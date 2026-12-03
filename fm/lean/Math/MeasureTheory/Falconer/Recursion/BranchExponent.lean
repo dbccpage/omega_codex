@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.BranchExponentAlgebra
-import measure_theory.falconer.estimates.ActualRegularizedClasses
+import MeasureTheory.Falconer.Recursion.BranchExponentAlgebra
+import MeasureTheory.Falconer.Estimates.ActualRegularizedClasses
 
 namespace OAI
 

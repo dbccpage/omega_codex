@@ -1,6 +1,6 @@
-import computability.integer_multiplication.olive.Axis
-import computability.integer_multiplication.bureau.Tour
-import computability.integer_multiplication.cone.Banner
+import Computability.IntegerMultiplication.Olive.Axis
+import Computability.IntegerMultiplication.Bureau.Tour
+import Computability.IntegerMultiplication.Cone.Banner
 
 namespace OAI
 namespace Computability

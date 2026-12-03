@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.OuterTrialProgram
-import combinatorics.contingency_tables.machines.TranslationDecisionProgram
-import combinatorics.contingency_tables.sampling.SmallViewLookupProgram
-import combinatorics.contingency_tables.rooted.LargeMarginReference
+import Combinatorics.ContingencyTables.Sampling.OuterTrialProgram
+import Combinatorics.ContingencyTables.Machines.TranslationDecisionProgram
+import Combinatorics.ContingencyTables.Sampling.SmallViewLookupProgram
+import Combinatorics.ContingencyTables.Rooted.LargeMarginReference
 
 namespace OAI
 

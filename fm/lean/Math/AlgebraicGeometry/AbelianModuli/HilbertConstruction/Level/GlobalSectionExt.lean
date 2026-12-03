@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GlobalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Iff
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Iff
 
 /-! # Global Section Ext -/
 

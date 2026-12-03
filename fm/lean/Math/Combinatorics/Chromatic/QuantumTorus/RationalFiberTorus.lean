@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.RationalFiberScale
+import Combinatorics.Chromatic.Walls.RationalFiberScale
 
 namespace OAI
 

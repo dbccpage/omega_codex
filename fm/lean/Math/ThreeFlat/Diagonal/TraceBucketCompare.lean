@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceBucketEmit
-import three_flat.diagonal.TraceBucketTranslated
-import three_flat.diagonal.TraceBucketGeometry
-import three_flat.ram.TraceBucketFields
+import ThreeFlat.Diagonal.TraceBucketEmit
+import ThreeFlat.Diagonal.TraceBucketTranslated
+import ThreeFlat.Diagonal.TraceBucketGeometry
+import ThreeFlat.RAM.TraceBucketFields
 
 namespace OAI
 /-! # Numerical comparison and padding record semantics for a physical lane -/

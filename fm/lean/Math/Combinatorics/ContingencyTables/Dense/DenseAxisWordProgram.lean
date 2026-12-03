@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseAxisSemantics
-import combinatorics.contingency_tables.dense.DenseAxisBits
+import Combinatorics.ContingencyTables.Dense.DenseAxisSemantics
+import Combinatorics.ContingencyTables.Dense.DenseAxisBits
 
 namespace OAI
 

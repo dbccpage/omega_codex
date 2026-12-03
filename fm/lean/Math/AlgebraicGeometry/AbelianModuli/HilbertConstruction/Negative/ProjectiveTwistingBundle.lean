@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.TransitionRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.InverseFrameTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.Bundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.TransitionRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InverseFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.Bundle
 
 /-! # Projective Twisting Bundle -/
 

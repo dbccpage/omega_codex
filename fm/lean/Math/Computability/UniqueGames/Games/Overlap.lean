@@ -1,5 +1,5 @@
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.games.Variation
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Games.Variation
 
 namespace OAI
 

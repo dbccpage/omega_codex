@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.ResponseFixedPoint
+import Combinatorics.ThinTrees.ResponseFixedPoint
 
 namespace OAI
 

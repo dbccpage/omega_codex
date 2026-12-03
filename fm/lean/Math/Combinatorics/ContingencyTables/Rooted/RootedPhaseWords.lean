@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedWeightOracle
-import combinatorics.contingency_tables.counting.CompanionPhaseWords
+import Combinatorics.ContingencyTables.Rooted.RootedWeightOracle
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseWords
 
 namespace OAI
 

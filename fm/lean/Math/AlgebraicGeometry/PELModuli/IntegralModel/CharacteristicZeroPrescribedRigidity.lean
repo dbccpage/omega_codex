@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.RigidityBaseChange
-import algebraic_geometry.pel_moduli.integral_model.CharacteristicZeroPolarizedRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.RigidityBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.CharacteristicZeroPolarizedRigidity
 
 /-! # Characteristic Zero Prescribed Rigidity -/
 

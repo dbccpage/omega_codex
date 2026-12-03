@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.open.CycleRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.CycleRestriction
 import Mathlib.AlgebraicGeometry.Limits
 
 /-! # Cycle Open Square -/

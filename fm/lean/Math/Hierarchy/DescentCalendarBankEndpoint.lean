@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackRootSocket
-import hierarchy.DescentInstalledTreeArc
+import Hierarchy.DescentFallbackRootSocket
+import Hierarchy.DescentInstalledTreeArc
 
 namespace OAI
 /-! # Final hosts of the genuine installed bank edge endpoints -/

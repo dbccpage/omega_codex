@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth.RelativeDimensionUnique
-import number_theory.padic_hodge.geometric_comparison.ProjectiveBettiDimension
-import number_theory.padic_hodge.CrystallineDimension
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RelativeDimensionUnique
+import NumberTheory.PadicHodge.GeometricComparison.ProjectiveBettiDimension
+import NumberTheory.PadicHodge.CrystallineDimension
 
 /-! # Dimension -/
 

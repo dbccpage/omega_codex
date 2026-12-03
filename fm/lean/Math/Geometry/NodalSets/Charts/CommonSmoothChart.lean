@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.CommonInjectiveChart
+import Geometry.NodalSets.Charts.CommonInjectiveChart
 
 namespace OAI
 

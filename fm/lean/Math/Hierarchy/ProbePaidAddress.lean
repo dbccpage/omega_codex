@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarInstalledCharge
+import Hierarchy.ProtocolRAMCalendarInstalledCharge
 
 namespace OAI
 /-! # The paid toll of an original word address, with the true discarded-address convention -/

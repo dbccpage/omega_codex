@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarProductSwap
-import analysis.kadison_kastler.ParameterizedBoundaryMean
+import Analysis.KadisonKastler.ScalarProductSwap
+import Analysis.KadisonKastler.ParameterizedBoundaryMean
 
 namespace OAI
 

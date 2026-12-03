@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.TM0RapidPresentation
-import analysis.periodic_lattice.Basic
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TM0RapidPresentation
+import Analysis.PeriodicLattice.Basic
 
 namespace OAI
 

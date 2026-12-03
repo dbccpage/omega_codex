@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.CoordinateCone
-import algebraic_geometry.divisors.line_bundles.CoordinatePowerContraction
-import algebraic_geometry.divisors.line_bundles.normal.ConeInjection
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.CoordinateCone
+import AlgebraicGeometry.Divisors.LineBundles.CoordinatePowerContraction
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ConeInjection
 
 /-! # Coordinate Cone -/
 

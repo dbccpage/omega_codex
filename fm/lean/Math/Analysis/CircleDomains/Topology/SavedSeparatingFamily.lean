@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SavedAppendingContours
-import analysis.circle_domains.sobolev.AppendingEnergyTolerance
+import Analysis.CircleDomains.Selection.SavedAppendingContours
+import Analysis.CircleDomains.Sobolev.AppendingEnergyTolerance
 
 namespace OAI
 

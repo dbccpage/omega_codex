@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloCompilation
-import hierarchy.DescentColonyDynamicSplit
+import Hierarchy.DescentHaloCompilation
+import Hierarchy.DescentColonyDynamicSplit
 
 namespace OAI
 /-! # Mount the same native dynamic roster used by stage geometry -/

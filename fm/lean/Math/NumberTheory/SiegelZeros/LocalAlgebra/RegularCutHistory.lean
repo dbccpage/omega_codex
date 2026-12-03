@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.intersection.CompleteIntersectionComponentBound
-import number_theory.siegel_zeros.structure.MultiplicityCycles
+import NumberTheory.SiegelZeros.Intersection.CompleteIntersectionComponentBound
+import NumberTheory.SiegelZeros.Structure.MultiplicityCycles
 
 namespace OAI
 

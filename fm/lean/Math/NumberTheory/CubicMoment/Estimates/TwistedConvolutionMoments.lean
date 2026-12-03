@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ComplexWeightedConvolution
-import number_theory.cubic_moment.estimates.BalancedConvolutionMoment
+import NumberTheory.CubicMoment.Estimates.ComplexWeightedConvolution
+import NumberTheory.CubicMoment.Estimates.BalancedConvolutionMoment
 
 namespace OAI
 

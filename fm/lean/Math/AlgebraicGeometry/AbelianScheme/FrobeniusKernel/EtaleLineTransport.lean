@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleLabelTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleLabelTransport
 
 /-! # Etale Line Transport -/
 

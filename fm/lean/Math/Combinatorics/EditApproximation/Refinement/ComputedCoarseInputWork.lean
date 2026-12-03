@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalCoarseInputWork
-import combinatorics.edit_approximation.refinement.ComputedExecutionCosts
+import Combinatorics.EditApproximation.Refinement.PhysicalCoarseInputWork
+import Combinatorics.EditApproximation.Refinement.ComputedExecutionCosts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.InjectiveExtPullback
-import algebraic_geometry.comparison.betti.derived.ConstantPullback
-import algebraic_geometry.comparison.betti.ExtCoefficientFunctor
+import AlgebraicGeometry.Comparison.Betti.InjectiveExtPullback
+import AlgebraicGeometry.Comparison.Betti.Derived.ConstantPullback
+import AlgebraicGeometry.Comparison.Betti.ExtCoefficientFunctor
 
 /-! # Ext Derived Pullback -/
 

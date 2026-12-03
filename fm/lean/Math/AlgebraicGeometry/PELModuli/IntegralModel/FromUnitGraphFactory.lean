@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.FineNoetherianTests
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.DegreePolarizedNoetherianModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.ModeledTargetIsoExistence
-import algebraic_geometry.abelian_moduli.reference_family.OverOpenCoverGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.FineNoetherianTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.DegreePolarizedNoetherianModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ModeledTargetIsoExistence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverOpenCoverGluing
 
 /-! # From Unit Graph Factory -/
 

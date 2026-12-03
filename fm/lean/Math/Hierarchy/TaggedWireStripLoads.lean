@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireStripNative
+import Hierarchy.TaggedWireStripNative
 
 namespace OAI
 /-! # The exact native widths charged by a signed one-ball operator -/

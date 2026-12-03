@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Fin
-import combinatorics.progressions.estimates.WeightedSummandCorrelation
-import combinatorics.progressions.probability.FiniteProbabilityLipschitz
-import combinatorics.progressions.sampling.ModelScoreComparison
+import Combinatorics.Progressions.Estimates.WeightedSummandCorrelation
+import Combinatorics.Progressions.Probability.FiniteProbabilityLipschitz
+import Combinatorics.Progressions.Sampling.ModelScoreComparison
 
 namespace OAI
 

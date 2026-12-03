@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.CollisionTupleProgram
-import algorithms.subexponential_sat.subexp.TupleProgram
-import algorithms.subexponential_sat.subexp.UnaryTally
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.CollisionTupleProgram
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
+import Algorithms.SubexponentialSAT.Subexp.UnaryTally
 
 namespace OAI.Algorithms
 

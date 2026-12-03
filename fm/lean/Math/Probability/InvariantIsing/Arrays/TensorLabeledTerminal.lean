@@ -1,6 +1,6 @@
-import probability.invariant_ising.pressure.GibbsMap
-import probability.invariant_ising.arrays.TensorSeedReplicaTransport
-import probability.invariant_ising.arrays.NSpinTensorPairConditioning
+import Probability.InvariantIsing.Pressure.GibbsMap
+import Probability.InvariantIsing.Arrays.TensorSeedReplicaTransport
+import Probability.InvariantIsing.Arrays.NSpinTensorPairConditioning
 
 namespace OAI
 

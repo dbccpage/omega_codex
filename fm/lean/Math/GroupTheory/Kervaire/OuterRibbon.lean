@@ -1,4 +1,4 @@
-import group_theory.kervaire.Capping
+import GroupTheory.Kervaire.Capping
 
 namespace OAI
 

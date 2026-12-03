@@ -1,4 +1,4 @@
-import hierarchy.GridLensSites
+import Hierarchy.GridLensSites
 
 namespace OAI
 /-! # Directed segments of one mounted rail -/

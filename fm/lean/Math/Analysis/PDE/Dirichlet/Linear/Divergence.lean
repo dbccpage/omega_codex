@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.CellTransport
+import Analysis.PDE.Dirichlet.CellTransport
 import Mathlib.Analysis.InnerProductSpace.Trace
 
 open Set Filter InnerProductSpace

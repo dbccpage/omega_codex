@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ProhibitedWeightSupport
+import NumberTheory.TwoPoint.Walks.ProhibitedWeightSupport
 
 namespace OAI
 

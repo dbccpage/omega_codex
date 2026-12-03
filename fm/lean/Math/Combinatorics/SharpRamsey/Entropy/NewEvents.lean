@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.TwoAnchorCrossCost
+import Combinatorics.SharpRamsey.Entropy.TwoAnchorCrossCost
 
 namespace OAI
 

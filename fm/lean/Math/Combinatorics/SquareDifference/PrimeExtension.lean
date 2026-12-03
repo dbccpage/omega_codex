@@ -1,4 +1,4 @@
-import combinatorics.square_difference.ResidueReindex
+import Combinatorics.SquareDifference.ResidueReindex
 
 namespace OAI
 

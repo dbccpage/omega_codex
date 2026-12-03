@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FrequencyCovariance
-import analysis.kadison_kastler.DemodulatedInverseBounds
-import analysis.kadison_kastler.AnalyticAlgebraBounds
+import Analysis.KadisonKastler.FrequencyCovariance
+import Analysis.KadisonKastler.DemodulatedInverseBounds
+import Analysis.KadisonKastler.AnalyticAlgebraBounds
 
 namespace OAI
 

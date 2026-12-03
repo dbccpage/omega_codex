@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalScheduleMachineBudget
-import computability.border_vnp.RoutingISATypedPrivateClock
+import Computability.BorderVNP.DiagonalScheduleMachineBudget
+import Computability.BorderVNP.RoutingISATypedPrivateClock
 
 /-! # The complete private cell evaluation within the common machine window
 

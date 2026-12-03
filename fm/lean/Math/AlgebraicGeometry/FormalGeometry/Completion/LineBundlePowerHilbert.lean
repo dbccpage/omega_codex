@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.LineBundleHilbertCoefficients
-import algebraic_geometry.quotients.finite_descent.PicardPowersAdd
+import AlgebraicGeometry.FormalGeometry.Completion.LineBundleHilbertCoefficients
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPowersAdd
 
 /-! # Line Bundle Power Hilbert -/
 

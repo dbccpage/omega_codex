@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.boundary.continuity.Method
-import analysis.pde.dirichlet.boundary.continuity.Step
-import analysis.pde.dirichlet.rough.moore.C4Regularity
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Method
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Step
+import Analysis.PDE.Dirichlet.Rough.Moore.C4Regularity
 
 noncomputable section
 open Set Filter Module

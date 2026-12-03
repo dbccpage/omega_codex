@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FrozenGermDerivative
-import geometry.surface_immersion.geometry.SurfaceRegularPairLocus
+import Geometry.SurfaceImmersion.Geometry.FrozenGermDerivative
+import Geometry.SurfaceImmersion.Geometry.SurfaceRegularPairLocus
 
 namespace OAI
 

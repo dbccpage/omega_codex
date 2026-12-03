@@ -1,6 +1,6 @@
-import hierarchy.GraphClassification
-import hierarchy.GraphVNP
-import hierarchy.GridWitness
+import Hierarchy.GraphClassification
+import Hierarchy.GraphVNP
+import Hierarchy.GridWitness
 
 namespace OAI
 /-! # Square grids witness the circuit separation under the graph lower bound -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicRelativeCharged
-import computability.border_vnp.ShortenPublicSubdivisionRows
+import Computability.BorderVNP.ShortenPublicRelativeCharged
+import Computability.BorderVNP.ShortenPublicSubdivisionRows
 
 /-! # Public site-route rows passed between physical epochs
 

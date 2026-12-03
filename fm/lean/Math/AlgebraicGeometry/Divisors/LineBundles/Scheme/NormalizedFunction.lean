@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.Topology
-import algebraic_geometry.cycle_class.thom.scheme.PrincipalDivisorComparison
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.Topology
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrincipalDivisorComparison
 
 /-! # Normalized Function -/
 

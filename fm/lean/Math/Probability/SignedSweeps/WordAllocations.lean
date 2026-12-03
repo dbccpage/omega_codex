@@ -1,4 +1,4 @@
-import probability.signed_sweeps.HilbertBlocks
+import Probability.SignedSweeps.HilbertBlocks
 
 namespace OAI
 

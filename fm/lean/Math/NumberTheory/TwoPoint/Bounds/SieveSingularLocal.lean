@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SieveEulerLower
+import NumberTheory.TwoPoint.Bounds.SieveEulerLower
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.FiniteWeightedCoefficient
-import number_theory.joint_dickman.counting.HighCofactorWindow
+import NumberTheory.JointDickman.Counting.FiniteWeightedCoefficient
+import NumberTheory.JointDickman.Counting.HighCofactorWindow
 
 namespace OAI
 

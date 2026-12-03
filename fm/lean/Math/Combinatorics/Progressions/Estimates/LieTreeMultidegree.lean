@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Multilinear.Curry
-import combinatorics.progressions.estimates.MultilinearFirstOrder
-import combinatorics.progressions.geometry.LieTreeSupport
-import combinatorics.progressions.nilpotent.DegreeRankLieBrackets
+import Combinatorics.Progressions.Estimates.MultilinearFirstOrder
+import Combinatorics.Progressions.Geometry.LieTreeSupport
+import Combinatorics.Progressions.Nilpotent.DegreeRankLieBrackets
 
 namespace OAI
 

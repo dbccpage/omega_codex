@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianLossAbsorption
+import MeasureTheory.Falconer.Slicing.GaussianLossAbsorption
 
 namespace OAI
 

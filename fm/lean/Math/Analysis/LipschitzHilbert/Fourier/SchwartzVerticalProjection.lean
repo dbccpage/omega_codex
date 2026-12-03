@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.VerticalInverseMultiplier
+import Analysis.LipschitzHilbert.Fourier.VerticalInverseMultiplier
 
 namespace OAI
 

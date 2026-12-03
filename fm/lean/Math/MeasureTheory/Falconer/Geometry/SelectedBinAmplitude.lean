@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.SelectedAngularBins
-import measure_theory.falconer.estimates.ScaleUniformNonstationary
-import measure_theory.falconer.geometry.CompactMultiplierScale
+import MeasureTheory.Falconer.Angular.SelectedAngularBins
+import MeasureTheory.Falconer.Estimates.ScaleUniformNonstationary
+import MeasureTheory.Falconer.Geometry.CompactMultiplierScale
 
 namespace OAI
 

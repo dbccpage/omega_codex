@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.BandDimension
-import combinatorics.edit_approximation.refinement.PhysicalOnlineBand
+import Combinatorics.EditApproximation.Geometry.BandDimension
+import Combinatorics.EditApproximation.Refinement.PhysicalOnlineBand
 
 namespace OAI
 

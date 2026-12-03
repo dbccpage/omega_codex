@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticCompactSpectrum
-import probability.invariant_ising.magnetic.MagneticSpectralClipping
-import probability.invariant_ising.spectral.SpectralExcess
+import Probability.InvariantIsing.Magnetic.MagneticCompactSpectrum
+import Probability.InvariantIsing.Magnetic.MagneticSpectralClipping
+import Probability.InvariantIsing.Spectral.SpectralExcess
 
 namespace OAI
 

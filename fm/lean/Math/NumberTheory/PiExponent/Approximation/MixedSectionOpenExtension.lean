@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.MixedFrameExtension
-import number_theory.pi_exponent.cohomology.PencilCohomologySections
+import NumberTheory.PiExponent.Approximation.MixedFrameExtension
+import NumberTheory.PiExponent.Cohomology.PencilCohomologySections
 
 namespace OAI
 

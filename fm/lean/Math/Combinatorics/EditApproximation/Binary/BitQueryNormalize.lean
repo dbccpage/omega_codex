@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BitQueryOn
-import combinatorics.edit_approximation.binary.BinaryCachedContinuation
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitQueryOn
+import Combinatorics.EditApproximation.Binary.BinaryCachedContinuation
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

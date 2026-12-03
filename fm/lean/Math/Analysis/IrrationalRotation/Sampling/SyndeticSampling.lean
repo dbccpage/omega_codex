@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.irrational_rotation.analysis.OrbitPartition
-import analysis.irrational_rotation.analysis.SeparatedPowers
+import Analysis.IrrationalRotation.Analysis.OrbitPartition
+import Analysis.IrrationalRotation.Analysis.SeparatedPowers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.ConePositive
-import analysis.hyperbolic_cones.ConeContinuity
+import Analysis.HyperbolicCones.ConePositive
+import Analysis.HyperbolicCones.ConeContinuity
 
 namespace OAI
 

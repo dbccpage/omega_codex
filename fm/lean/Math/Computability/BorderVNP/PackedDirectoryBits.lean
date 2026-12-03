@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDirectory
-import computability.border_vnp.PackedTailCapacity
+import Computability.BorderVNP.PackedDirectory
+import Computability.BorderVNP.PackedTailCapacity
 
 /-! # Bitwise correspondence for compact private and live demands -/
 

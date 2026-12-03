@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ComplexSourceWitness
-import analysis.circle_domains.sobolev.SummableEnergyCutoffs
+import Analysis.CircleDomains.Transfer.ComplexSourceWitness
+import Analysis.CircleDomains.Sobolev.SummableEnergyCutoffs
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.CollisionBalancedPrior
-import number_theory.ostmann.construction.WholeShellRetainedLinearMass
-import number_theory.ostmann.construction.SelectedCellGap
-import number_theory.ostmann.construction.TailFourierMass
+import NumberTheory.Ostmann.Construction.CollisionBalancedPrior
+import NumberTheory.Ostmann.Construction.WholeShellRetainedLinearMass
+import NumberTheory.Ostmann.Construction.SelectedCellGap
+import NumberTheory.Ostmann.Construction.TailFourierMass
 
 namespace OAI
 

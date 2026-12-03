@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.dense.DenseCompletionProgram
-import combinatorics.contingency_tables.sampling.SmallCellCatalogProgram
-import combinatorics.contingency_tables.transport.SignedMarginTranslation
-import combinatorics.contingency_tables.dense.DenseTrialSemantics
+import Combinatorics.ContingencyTables.Dense.DenseCompletionProgram
+import Combinatorics.ContingencyTables.Sampling.SmallCellCatalogProgram
+import Combinatorics.ContingencyTables.Transport.SignedMarginTranslation
+import Combinatorics.ContingencyTables.Dense.DenseTrialSemantics
 
 namespace OAI
 

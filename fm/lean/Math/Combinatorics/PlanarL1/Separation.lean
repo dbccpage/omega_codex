@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.SurvivingSeeds
+import Combinatorics.PlanarL1.SurvivingSeeds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.radial.SweepDefinitions
-import geometry.cylinder_covering.beams.Coverage
-import geometry.cylinder_covering.beams.Cost
+import Geometry.CylinderCovering.Radial.SweepDefinitions
+import Geometry.CylinderCovering.Beams.Coverage
+import Geometry.CylinderCovering.Beams.Cost
 
 namespace OAI
 

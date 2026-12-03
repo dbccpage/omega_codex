@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SupportedRootAmplitude
-import geometry.surface_immersion.correction.UniformNormalizedMean
+import Geometry.SurfaceImmersion.Geometry.SupportedRootAmplitude
+import Geometry.SurfaceImmersion.Correction.UniformNormalizedMean
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DyadicDimensionNormal
-import analysis.commutator.ProjectionJoin
-import analysis.commutator.ProjectionStrong
+import Analysis.Commutator.DyadicDimensionNormal
+import Analysis.Commutator.ProjectionJoin
+import Analysis.Commutator.ProjectionStrong
 
 namespace OAI
 

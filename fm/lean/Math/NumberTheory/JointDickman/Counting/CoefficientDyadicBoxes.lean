@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientProbabilityLoss
+import NumberTheory.JointDickman.Counting.CoefficientProbabilityLoss
 import Mathlib.Data.Nat.Log
 
 namespace OAI

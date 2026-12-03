@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.homology.VectorCochainKunnethCycles
-import algebra.auslander_reiten.homology.CochainCycleClass
+import Algebra.AuslanderReiten.Homology.VectorCochainKunnethCycles
+import Algebra.AuslanderReiten.Homology.CochainCycleClass
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic
 
 namespace OAI

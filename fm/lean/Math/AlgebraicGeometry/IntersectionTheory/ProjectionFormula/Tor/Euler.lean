@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.ExactSequence
-import algebraic_geometry.intersection_theory.projection_formula.ExactLength
-import algebraic_geometry.intersection_theory.projection_formula.BoundedResolution
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.ExactSequence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ExactLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BoundedResolution
 
 /-! # Euler -/
 

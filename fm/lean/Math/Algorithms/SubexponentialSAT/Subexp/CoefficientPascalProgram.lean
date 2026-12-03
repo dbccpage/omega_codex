@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.CoefficientDynamics
-import algorithms.subexponential_sat.subexp.MatrixScalarProgram
-import algorithms.subexponential_sat.subexp.MatrixWordEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.CoefficientDynamics
+import Algorithms.SubexponentialSAT.Subexp.MatrixScalarProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixWordEncoding
 
 namespace OAI.Algorithms
 

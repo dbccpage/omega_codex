@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedCompleteAfterAt
-import hierarchy.DescentNamedSeedPosition
-import hierarchy.DescentNamedSeedHeadData
+import Hierarchy.DescentSeedCompleteAfterAt
+import Hierarchy.DescentNamedSeedPosition
+import Hierarchy.DescentNamedSeedHeadData
 
 namespace OAI
 /-! # Startup cost at the original registered position of the dyadic machine -/

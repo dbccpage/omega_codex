@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ParameterLineMultiplication
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterDeformationClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ParameterLineMultiplication
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterDeformationClass
 
 /-! # Parameter Class Addition -/
 

@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.CechTotalFunctor
-import algebraic_topology.de_rham.comparison.DoubleComplexAugmentation
+import AlgebraicTopology.DeRham.Comparison.CechTotalFunctor
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexAugmentation
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Cech Complex Augmentation -/

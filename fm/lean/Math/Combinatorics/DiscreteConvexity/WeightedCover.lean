@@ -1,5 +1,5 @@
-import combinatorics.discrete_convexity.Bins
-import combinatorics.discrete_convexity.ElementaryCovering
+import Combinatorics.DiscreteConvexity.Bins
+import Combinatorics.DiscreteConvexity.ElementaryCovering
 import Lean.Elab.Tactic.Omega
 import Mathlib.Tactic.Linarith
 

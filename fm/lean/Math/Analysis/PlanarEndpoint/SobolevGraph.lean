@@ -1,8 +1,8 @@
-import analysis.planar_endpoint.Extension
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.GraphDual
-import analysis.planar_endpoint.GraphTree
-import analysis.planar_endpoint.WeightedGraph
+import Analysis.PlanarEndpoint.Extension
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.GraphDual
+import Analysis.PlanarEndpoint.GraphTree
+import Analysis.PlanarEndpoint.WeightedGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.MaximalRank
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.GenericDegree
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.MaximalRank
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.GenericDegree
 
 /-! # Finite Pullback -/
 

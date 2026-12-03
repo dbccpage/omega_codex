@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.profile.Equations
+import MathematicalPhysics.Transonic.Profile.Equations
 
 namespace OAI
 

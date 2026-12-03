@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.Representation
+import GroupTheory.FiniteType.Representation
 
 namespace OAI
 

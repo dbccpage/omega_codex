@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryContraction
+import ThreeFlat.Diagonal.HistoryContraction
 import Mathlib.Data.List.GetD
 
 namespace OAI

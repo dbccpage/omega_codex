@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledRowPackets
-import computability.near_square_root.CRTControlledSizes
+import Computability.NearSquareRoot.CRTControlledRowPackets
+import Computability.NearSquareRoot.CRTControlledSizes
 
 /-! # Space and payload reserves for a binary XOR window
 

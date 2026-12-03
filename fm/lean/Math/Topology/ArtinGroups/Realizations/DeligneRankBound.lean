@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.realizations.OrderWeightsContractibleUnique
-import topology.artin_groups.harmonic.ResidueActiveEmpty
-import topology.artin_groups.harmonic.ResidueEarlierLowerIso
+import Topology.ArtinGroups.Realizations.OrderWeightsContractibleUnique
+import Topology.ArtinGroups.Harmonic.ResidueActiveEmpty
+import Topology.ArtinGroups.Harmonic.ResidueEarlierLowerIso
 
 namespace OAI
 

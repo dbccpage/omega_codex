@@ -1,4 +1,4 @@
-import analysis.numerical_range.ConvexExterior
+import Analysis.NumericalRange.ConvexExterior
 
 namespace OAI
 

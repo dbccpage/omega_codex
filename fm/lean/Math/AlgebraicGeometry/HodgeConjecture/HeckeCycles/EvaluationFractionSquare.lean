@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.EvaluationDVR
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ValuativePoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.EvaluationDVR
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ValuativePoints
 
 /-! # Evaluation Fraction Square -/
 

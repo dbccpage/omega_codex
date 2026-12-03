@@ -1,4 +1,4 @@
-import analysis.tree_potential.StartQuotient
+import Analysis.TreePotential.StartQuotient
 
 namespace OAI
 

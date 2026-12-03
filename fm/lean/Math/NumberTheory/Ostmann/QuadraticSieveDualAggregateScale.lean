@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualCorrectionRowsBasic
-import number_theory.ostmann.QuadraticSieveRecursionNumerics
+import NumberTheory.Ostmann.QuadraticSieveDualCorrectionRowsBasic
+import NumberTheory.Ostmann.QuadraticSieveRecursionNumerics
 
 namespace OAI
 

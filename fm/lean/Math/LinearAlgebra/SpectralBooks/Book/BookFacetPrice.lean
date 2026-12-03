@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.book.BookPriceFlat
-import linear_algebra.spectral_books.FacetChart
+import LinearAlgebra.SpectralBooks.Book.BookPriceFlat
+import LinearAlgebra.SpectralBooks.FacetChart
 
 /-!
 # Outward comparison for a doubled cube

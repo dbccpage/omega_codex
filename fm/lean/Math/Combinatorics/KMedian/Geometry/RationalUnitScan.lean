@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalGeometryScan
-import combinatorics.k_median.geometry.RationalAllParameters
-import combinatorics.k_median.geometry.RationalUnitInput
+import Combinatorics.KMedian.Geometry.RationalGeometryScan
+import Combinatorics.KMedian.Geometry.RationalAllParameters
+import Combinatorics.KMedian.Geometry.RationalUnitInput
 
 namespace OAI
 

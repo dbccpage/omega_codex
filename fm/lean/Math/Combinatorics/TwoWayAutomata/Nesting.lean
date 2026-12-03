@@ -1,4 +1,4 @@
-import combinatorics.two_way_automata.Transport
+import Combinatorics.TwoWayAutomata.Transport
 
 namespace OAI
 

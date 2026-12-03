@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SupportedRootAmplitude
+import Geometry.SurfaceImmersion.Geometry.SupportedRootAmplitude
 
 namespace OAI
 

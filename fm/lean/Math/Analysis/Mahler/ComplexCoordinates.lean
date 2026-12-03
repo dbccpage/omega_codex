@@ -1,4 +1,4 @@
-import analysis.mahler.CoordinateEuclidean
+import Analysis.Mahler.CoordinateEuclidean
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map

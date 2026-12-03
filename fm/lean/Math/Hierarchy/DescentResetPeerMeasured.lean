@@ -1,8 +1,8 @@
-import hierarchy.DescentResetPeerPortfolio
-import hierarchy.DescentResetPrivatePortfolio
-import hierarchy.DescentResetStemPeerEvidence
-import hierarchy.DescentResetTrunkMarkers
-import hierarchy.DescentContactPortfolio
+import Hierarchy.DescentResetPeerPortfolio
+import Hierarchy.DescentResetPrivatePortfolio
+import Hierarchy.DescentResetStemPeerEvidence
+import Hierarchy.DescentResetTrunkMarkers
+import Hierarchy.DescentContactPortfolio
 
 namespace OAI
 /-! # Chronological coverage of all physical raw reset peer markers, including empty reservations -/

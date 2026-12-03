@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveStageLinkRun
+import Computability.VPVNP.LiveStageLinkRun
 
 /-!
 # Consecutive calls and overhead of the linked program

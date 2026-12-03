@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import number_theory.ostmann.quadratic.QuadraticLogFourierEnvelope
+import NumberTheory.Ostmann.Quadratic.QuadraticLogFourierEnvelope
 
 namespace OAI
 

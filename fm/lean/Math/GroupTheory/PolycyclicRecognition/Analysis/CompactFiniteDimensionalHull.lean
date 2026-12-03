@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PositiveZeroSums
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveZeroSums
 import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Analysis.Normed.Module.FiniteDimension

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ResidueCounts
+import NumberTheory.TwoPointCorrelations.ResidueCounts
 import Mathlib.Data.ZMod.QuotientRing
 import Mathlib.Data.Fintype.Pi
 

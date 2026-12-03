@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.FullGroupStability
-import group_theory.simple_amenable.configurations.SymmetricConfiguration
+import GroupTheory.SimpleAmenable.Homology.FullGroupStability
+import GroupTheory.SimpleAmenable.Configurations.SymmetricConfiguration
 
 namespace OAI
 

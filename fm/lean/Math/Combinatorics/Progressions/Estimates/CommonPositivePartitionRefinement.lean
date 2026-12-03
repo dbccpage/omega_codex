@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NativeIntervalResiduePartition
+import Combinatorics.Progressions.Lattices.NativeIntervalResiduePartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ConvexPackingDimension
-import geometry.rcd.sobolev.FiniteSpanOfIndependentBound
+import Geometry.RCD.Metric.ConvexPackingDimension
+import Geometry.RCD.Sobolev.FiniteSpanOfIndependentBound
 
 namespace OAI
 

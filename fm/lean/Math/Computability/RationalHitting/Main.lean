@@ -1,4 +1,4 @@
-import computability.rational_hitting.OutputComputation
+import Computability.RationalHitting.OutputComputation
 
 namespace OAI
 

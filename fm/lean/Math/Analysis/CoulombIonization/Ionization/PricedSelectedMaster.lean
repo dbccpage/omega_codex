@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SelectedMasterComparison
+import Analysis.CoulombIonization.Variational.SelectedMasterComparison
 
 namespace OAI
 

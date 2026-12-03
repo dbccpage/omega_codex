@@ -1,7 +1,7 @@
-import measure_theory.falconer.angular.FourPointCaps
-import measure_theory.falconer.estimates.RotatedNonstationary
-import measure_theory.falconer.angular.InverseStationaryCutoff
-import measure_theory.falconer.angular.StationaryOppositePhase
+import MeasureTheory.Falconer.Angular.FourPointCaps
+import MeasureTheory.Falconer.Estimates.RotatedNonstationary
+import MeasureTheory.Falconer.Angular.InverseStationaryCutoff
+import MeasureTheory.Falconer.Angular.StationaryOppositePhase
 
 namespace OAI
 

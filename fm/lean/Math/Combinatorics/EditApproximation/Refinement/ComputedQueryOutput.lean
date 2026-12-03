@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.ComputedQueryAnswer
+import Combinatorics.EditApproximation.Refinement.ComputedQueryAnswer
 
 namespace OAI
 

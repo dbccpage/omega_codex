@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FiniteMap
+import NumberTheory.TotientAsymptotic.FiniteMap
 
 namespace OAI
 

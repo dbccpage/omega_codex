@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondCellParameters
-import number_theory.dirichlet_l.descent.PriorityCellEnergy
+import NumberTheory.DirichletL.Descent.SecondCellParameters
+import NumberTheory.DirichletL.Descent.PriorityCellEnergy
 
 namespace OAI
 

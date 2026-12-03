@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ConditionedRootErrorLimit
-import number_theory.joint_dickman.arithmetic.PrimeSiteTranspose
+import NumberTheory.JointDickman.Amplification.ConditionedRootErrorLimit
+import NumberTheory.JointDickman.Arithmetic.PrimeSiteTranspose
 
 namespace OAI
 

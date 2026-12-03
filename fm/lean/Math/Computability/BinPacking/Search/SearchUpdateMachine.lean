@@ -1,6 +1,6 @@
-import computability.bin_packing.arithmetic.BinaryTallyMachine
-import computability.bin_packing.machines.FrameEmitMachine
-import computability.bin_packing.search.SearchFixedReplaceMachine
+import Computability.BinPacking.Arithmetic.BinaryTallyMachine
+import Computability.BinPacking.Machines.FrameEmitMachine
+import Computability.BinPacking.Search.SearchFixedReplaceMachine
 
 namespace OAI
 

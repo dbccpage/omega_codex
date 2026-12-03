@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.FlatConstancy
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ProjectiveCriterion
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Existence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.FlatConstancy
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ProjectiveCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Existence
 
 /-! # Projective Criterion -/
 

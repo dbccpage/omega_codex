@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalOperandRepack
-import hierarchy.DescentTerminalWingPitch
+import Hierarchy.DescentTerminalOperandRepack
+import Hierarchy.DescentTerminalWingPitch
 
 namespace OAI
 /-! # Clocks, installed tables, and the per-host word of the final operand reblocking -/

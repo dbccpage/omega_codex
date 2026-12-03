@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshTraversalHeaders
-import computability.vpvnp.CompressorRecordsShrinkFrame
+import Computability.VPVNP.CompressorRefreshTraversalHeaders
+import Computability.VPVNP.CompressorRecordsShrinkFrame
 
 /-! # The current graph at a selected compression boundary
 

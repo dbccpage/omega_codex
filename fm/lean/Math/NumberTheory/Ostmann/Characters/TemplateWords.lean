@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.BinaryHaar
-import number_theory.ostmann.characters.TemplateHistory
+import NumberTheory.Ostmann.Characters.BinaryHaar
+import NumberTheory.Ostmann.Characters.TemplateHistory
 
 namespace OAI
 

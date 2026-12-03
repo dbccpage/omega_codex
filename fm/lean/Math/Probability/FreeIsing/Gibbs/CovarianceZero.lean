@@ -1,8 +1,8 @@
-import probability.free_ising.estimates.FreeIsingMeasure
-import probability.free_ising.estimates.RadialSummability
-import probability.free_ising.gibbs.CovarianceL2Limit
-import probability.free_ising.gibbs.PosteriorSymmetry
-import probability.free_ising.trees.AutDistance
+import Probability.FreeIsing.Estimates.FreeIsingMeasure
+import Probability.FreeIsing.Estimates.RadialSummability
+import Probability.FreeIsing.Gibbs.CovarianceL2Limit
+import Probability.FreeIsing.Gibbs.PosteriorSymmetry
+import Probability.FreeIsing.Trees.AutDistance
 
 namespace OAI
 

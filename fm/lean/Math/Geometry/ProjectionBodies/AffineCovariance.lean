@@ -1,4 +1,4 @@
-import geometry.projection_bodies.Normalization
+import Geometry.ProjectionBodies.Normalization
 
 namespace OAI
 

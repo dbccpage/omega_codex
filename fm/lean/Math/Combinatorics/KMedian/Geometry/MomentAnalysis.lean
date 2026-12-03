@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.analysis.Coefficients
+import Combinatorics.KMedian.Analysis.Coefficients
 
 namespace OAI
 

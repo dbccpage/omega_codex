@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedPrimarySeries
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedPrimarySeries
 
 namespace OAI
 

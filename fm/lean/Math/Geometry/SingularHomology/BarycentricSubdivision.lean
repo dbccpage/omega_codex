@@ -1,6 +1,6 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.SingularSubdivision
-import geometry.singular_homology.AffineSimplexGeometry
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.SingularSubdivision
+import Geometry.SingularHomology.AffineSimplexGeometry
 
 namespace OAI
 

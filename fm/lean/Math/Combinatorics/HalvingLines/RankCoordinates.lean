@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Compactness
+import Combinatorics.HalvingLines.Compactness
 
 namespace OAI
 

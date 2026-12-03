@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.PlateScales
-import measure_theory.falconer.estimates.DyadicLossAbsorption
+import MeasureTheory.Falconer.Radial.PlateScales
+import MeasureTheory.Falconer.Estimates.DyadicLossAbsorption
 
 namespace OAI
 

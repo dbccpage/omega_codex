@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.LinearHomBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.LinearHomBaseChange
 
 /-! # Linear Purity Base Change -/
 

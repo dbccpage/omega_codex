@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalCubeRawGrid
-import computability.border_vnp.PackedInheritedMergedEnds
+import Computability.BorderVNP.FiniteDiagonalCubeRawGrid
+import Computability.BorderVNP.PackedInheritedMergedEnds
 
 /-! # The true raw field weight as the product over the owned private cells
 

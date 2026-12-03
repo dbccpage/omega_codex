@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeScatterReturnedOwnedDeck
-import computability.border_vnp.FiniteEvaluatorSignedCubeAllocation
-import computability.border_vnp.FiniteEvaluatorCubeBanksNative
-import computability.border_vnp.DiagonalTallyCallReadback
+import Computability.BorderVNP.CubeScatterReturnedOwnedDeck
+import Computability.BorderVNP.FiniteEvaluatorSignedCubeAllocation
+import Computability.BorderVNP.FiniteEvaluatorCubeBanksNative
+import Computability.BorderVNP.DiagonalTallyCallReadback
 
 /-! # Raw gadget position lookup from the signed evaluator's owned cube receipts -/
 

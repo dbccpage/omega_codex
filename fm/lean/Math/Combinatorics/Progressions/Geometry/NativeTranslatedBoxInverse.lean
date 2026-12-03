@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NativeIntegerBoxInverse
+import Combinatorics.Progressions.Lattices.NativeIntegerBoxInverse
 
 namespace OAI
 

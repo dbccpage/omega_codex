@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.DyadicGeometry
+import MeasureTheory.Falconer.Geometry.DyadicGeometry
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 

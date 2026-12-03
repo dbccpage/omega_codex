@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.PrefixScoreNonneg
-import probability.critical_percolation.entropy.FiberValue
+import Probability.CriticalPercolation.Exploration.PrefixScoreNonneg
+import Probability.CriticalPercolation.Entropy.FiberValue
 
 namespace OAI
 

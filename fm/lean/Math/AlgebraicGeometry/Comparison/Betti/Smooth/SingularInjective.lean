@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.ResolutionFromQuasiIso
-import algebraic_geometry.comparison.betti.IntegrationSheafMap
-import algebraic_geometry.comparison.betti.SingularInjective
-import algebraic_geometry.comparison.betti.ResolutionUniqueness
+import AlgebraicGeometry.Comparison.Betti.ResolutionFromQuasiIso
+import AlgebraicGeometry.Comparison.Betti.IntegrationSheafMap
+import AlgebraicGeometry.Comparison.Betti.SingularInjective
+import AlgebraicGeometry.Comparison.Betti.ResolutionUniqueness
 
 /-! # Singular Injective -/
 

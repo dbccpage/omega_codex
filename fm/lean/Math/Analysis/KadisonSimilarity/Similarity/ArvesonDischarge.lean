@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.similarity.ArvesonCompleteNorm
+import Analysis.KadisonSimilarity.Similarity.ArvesonCompleteNorm
 
 namespace OAI
 

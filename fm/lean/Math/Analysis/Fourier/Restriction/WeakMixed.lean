@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.Basic
-import analysis.fourier.restriction.Markov
-import analysis.fourier.restriction.TruncationMoments
+import Analysis.Fourier.Restriction.Basic
+import Analysis.Fourier.Restriction.Markov
+import Analysis.Fourier.Restriction.TruncationMoments
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.procedure.Rating
+import Analysis.FourierLLogL.Procedure.Rating
 
 /-! # Weight of transfers to static processing -/
 open Function Set Filter

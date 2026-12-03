@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.Model
-import mathematical_physics.continuum_coulomb.nuclei.NuclearRounding
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Model
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearRounding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PrivatePlacementAddressed
-import computability.border_vnp.PrivatePlacementSupplied
+import Computability.BorderVNP.PrivatePlacementAddressed
+import Computability.BorderVNP.PrivatePlacementSupplied
 
 /-! # Native placement for the packed network with private report-tail capacity -/
 

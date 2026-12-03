@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.PeriodicKernel
-import analysis.fourier.restriction.LatticeBound
+import Analysis.Fourier.WavePackets.PeriodicKernel
+import Analysis.Fourier.Restriction.LatticeBound
 
 open OAI.Analysis.Fourier.Wave
 

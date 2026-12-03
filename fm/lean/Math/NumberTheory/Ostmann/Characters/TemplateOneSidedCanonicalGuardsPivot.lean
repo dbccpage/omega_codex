@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceCanonical
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsPivotRange
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSubstitution
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceCanonical
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsPivotRange
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSubstitution
 
 namespace OAI
 

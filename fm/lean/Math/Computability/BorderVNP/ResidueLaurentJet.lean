@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueLaurent
+import Computability.BorderVNP.ResidueLaurent
 
 /-! # Frobenius coordinates and truncated Taylor evaluation
 

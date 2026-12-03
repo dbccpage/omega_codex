@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Polynomial.RuleOfSigns
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesX0Group0
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesX0Group1
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesX0Group2
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesX0Group0
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesX0Group1
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesX0Group2
 
 namespace OAI
 

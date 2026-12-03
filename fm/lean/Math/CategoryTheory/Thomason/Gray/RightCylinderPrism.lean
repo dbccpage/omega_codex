@@ -1,6 +1,6 @@
-import category_theory.thomason.chains.SimplexBasisHeight
-import category_theory.thomason.gray.DirectedGlobeUniversal
-import category_theory.thomason.simplicial.RealizedSimplexWeakEquivalences
+import CategoryTheory.Thomason.Chains.SimplexBasisHeight
+import CategoryTheory.Thomason.Gray.DirectedGlobeUniversal
+import CategoryTheory.Thomason.Simplicial.RealizedSimplexWeakEquivalences
 import Mathlib.Data.Nat.Bits
 
 namespace OAI

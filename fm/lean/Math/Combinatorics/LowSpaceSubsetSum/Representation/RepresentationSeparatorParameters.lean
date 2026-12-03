@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorParameters
-import combinatorics.low_space_subset_sum.representation.RepresentationTopCoordinates
-import combinatorics.low_space_subset_sum.separators.SeparatorEncodedBounds
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorParameters
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationTopCoordinates
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorEncodedBounds
 
 namespace OAI
 

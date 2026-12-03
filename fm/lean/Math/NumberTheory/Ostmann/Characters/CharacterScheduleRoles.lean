@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialScheduleWordAmplitude
-import number_theory.ostmann.arithmetic.FiniteArithmeticIteration
+import NumberTheory.Ostmann.Construction.InitialScheduleWordAmplitude
+import NumberTheory.Ostmann.Arithmetic.FiniteArithmeticIteration
 
 namespace OAI
 

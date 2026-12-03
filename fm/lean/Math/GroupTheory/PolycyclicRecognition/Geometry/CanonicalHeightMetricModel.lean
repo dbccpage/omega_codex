@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.TriangularLieDifferential
-import group_theory.polycyclic_recognition.geometry.CanonicalHeightIntegration
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalHeightIntegration
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

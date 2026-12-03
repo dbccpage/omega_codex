@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ScalarSamplingEstimates
-import analysis.irrational_rotation.model.CircleParameters
-import analysis.irrational_rotation.analysis.ScalarKernelEstimates
-import analysis.irrational_rotation.sampling.UniformIntervalPhase
+import Analysis.IrrationalRotation.Model.ScalarSamplingEstimates
+import Analysis.IrrationalRotation.Model.CircleParameters
+import Analysis.IrrationalRotation.Analysis.ScalarKernelEstimates
+import Analysis.IrrationalRotation.Sampling.UniformIntervalPhase
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.Coefficient
-import arithmetic_geometry.models.spreading_out.CoverDescent
+import ArithmeticGeometry.Models.SpreadingOut.Coefficient
+import ArithmeticGeometry.Models.SpreadingOut.CoverDescent
 
 /-! # Cover -/
 

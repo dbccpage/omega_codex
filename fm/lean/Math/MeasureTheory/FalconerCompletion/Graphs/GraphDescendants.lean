@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.GraphDegrees
-import measure_theory.falconer_completion.graphs.GraphJetMul
-import measure_theory.falconer_completion.sphere.ScalarCapPartition
+import MeasureTheory.FalconerCompletion.Graphs.GraphDegrees
+import MeasureTheory.FalconerCompletion.Graphs.GraphJetMul
+import MeasureTheory.FalconerCompletion.Sphere.ScalarCapPartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSubdivisionGateSource
-import computability.border_vnp.PackedInheritedEndpointViews
+import Computability.BorderVNP.PackedSubdivisionGateSource
+import Computability.BorderVNP.PackedInheritedEndpointViews
 
 /-! # Compiling subdivision commands from both genuine incidence address scans -/
 

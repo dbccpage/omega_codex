@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.CommonDependentWordFrequency
-import combinatorics.progressions.linear.BoundedRankIntegralModel
+import Combinatorics.Progressions.Fourier.CommonDependentWordFrequency
+import Combinatorics.Progressions.Linear.BoundedRankIntegralModel
 
 namespace OAI
 

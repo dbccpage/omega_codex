@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceSourceTransportBlocks
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceSourceTransportBlocks
 
 namespace OAI
 

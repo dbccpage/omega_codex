@@ -1,4 +1,4 @@
-import analysis.calculus.quaternion.CompactSmooth
+import Analysis.Calculus.Quaternion.CompactSmooth
 
 /-! Smooth parameter dependence of a compact integral over a fixed domain.
 The integrand need only be smooth on an open neighborhood of the parameterized

@@ -1,4 +1,4 @@
-import three_flat.ram.ChunkRequestScan
+import ThreeFlat.RAM.ChunkRequestScan
 
 namespace OAI
 /-! # Continuation semantics for the native chunk scanner -/

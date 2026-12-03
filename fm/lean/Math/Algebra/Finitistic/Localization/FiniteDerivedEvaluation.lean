@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.FiniteEvaluationTarget
-import algebra.finitistic.localization.BoundedDerivedEmbedding
+import Algebra.Finitistic.Localization.FiniteEvaluationTarget
+import Algebra.Finitistic.Localization.BoundedDerivedEmbedding
 
 namespace OAI
 noncomputable section

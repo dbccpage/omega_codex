@@ -1,8 +1,8 @@
-import analysis.ancient_flat.evolution.ConstantEvolution
-import analysis.ancient_flat.evolution.HeatDilation
-import analysis.ancient_flat.evolution.CompactDifferenceCore
-import analysis.ancient_flat.kernel.SymbolSemigroup
-import analysis.ancient_flat.evolution.MovingNorm
+import Analysis.AncientFlat.Evolution.ConstantEvolution
+import Analysis.AncientFlat.Evolution.HeatDilation
+import Analysis.AncientFlat.Evolution.CompactDifferenceCore
+import Analysis.AncientFlat.Kernel.SymbolSemigroup
+import Analysis.AncientFlat.Evolution.MovingNorm
 
 namespace OAI
 noncomputable section

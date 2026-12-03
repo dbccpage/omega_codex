@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredClipRoom
-import hierarchy.DescentNamedRegisteredProfile
-import hierarchy.DescentNamedPrefixState
-import hierarchy.DescentRegisteredResetFits
+import Hierarchy.DescentRegisteredClipRoom
+import Hierarchy.DescentNamedRegisteredProfile
+import Hierarchy.DescentNamedPrefixState
+import Hierarchy.DescentRegisteredResetFits
 
 namespace OAI
 /-! # Public room for the actual profiled ordinary and reset opcodes -/

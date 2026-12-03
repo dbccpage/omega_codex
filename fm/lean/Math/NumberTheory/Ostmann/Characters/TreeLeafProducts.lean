@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Sum
-import number_theory.ostmann.tree.ProductFibers
+import NumberTheory.Ostmann.Tree.ProductFibers
 
 namespace OAI
 

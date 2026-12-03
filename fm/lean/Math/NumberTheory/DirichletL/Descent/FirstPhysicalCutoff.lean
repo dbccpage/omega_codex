@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstCutoffScale
+import NumberTheory.DirichletL.Descent.FirstCutoffScale
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticCorrelatingVerticalPair
+import Combinatorics.Progressions.Estimates.QuarticCorrelatingVerticalPair
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentParallelBase
-import hierarchy.DescentRawCableRoster
-import hierarchy.DescentOrdinarySiblingSerial
+import Hierarchy.DescentParallelBase
+import Hierarchy.DescentRawCableRoster
+import Hierarchy.DescentOrdinarySiblingSerial
 
 namespace OAI
 /-! # Actual retained ordinary parents partition the new network’s grain tape -/

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SymbolWeights
+import Analysis.LipschitzHilbert.Fourier.SymbolWeights
 
 namespace OAI
 

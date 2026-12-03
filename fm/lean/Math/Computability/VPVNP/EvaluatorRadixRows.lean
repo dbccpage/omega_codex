@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorRadixSpace
-import computability.vpvnp.RAMTapeSuccessorFields
+import Computability.VPVNP.EvaluatorRadixSpace
+import Computability.VPVNP.RAMTapeSuccessorFields
 
 /-!
 # Packed radix-digit rows for all label exponents

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentZeroCoefficients
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentZeroCoefficients
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.LinearAlgebra.Finsupp.Supported
 

@@ -1,10 +1,10 @@
 import Mathlib
-import computability.quantum_factoring.PrimalityAuxiliaryPrime
-import computability.quantum_factoring.CyclicPrimality
-import computability.quantum_factoring.AKSCriteria
-import computability.quantum_factoring.AKSNetworks
-import computability.quantum_factoring.CyclicTestBounds
-import computability.quantum_factoring.PerfectPowerCircuit
+import Computability.QuantumFactoring.PrimalityAuxiliaryPrime
+import Computability.QuantumFactoring.CyclicPrimality
+import Computability.QuantumFactoring.AKSCriteria
+import Computability.QuantumFactoring.AKSNetworks
+import Computability.QuantumFactoring.CyclicTestBounds
+import Computability.QuantumFactoring.PerfectPowerCircuit
 
 namespace OAI
 

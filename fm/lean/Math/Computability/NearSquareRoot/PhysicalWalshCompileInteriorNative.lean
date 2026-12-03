@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileInteriorHeader
-import computability.near_square_root.PhysicalWalshXorInterior
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorHeader
+import Computability.NearSquareRoot.PhysicalWalshXorInterior
 
 /-! # One three-slot native command for all arities at a fixed exponent -/
 

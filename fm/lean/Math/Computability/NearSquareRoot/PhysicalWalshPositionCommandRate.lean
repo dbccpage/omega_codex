@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshPositionRate
-import computability.near_square_root.CRTPositionClock
+import Computability.NearSquareRoot.PhysicalWalshPositionRate
+import Computability.NearSquareRoot.CRTPositionClock
 
 /-! # Native bit-cloth volume and the selected Walsh clock -/
 

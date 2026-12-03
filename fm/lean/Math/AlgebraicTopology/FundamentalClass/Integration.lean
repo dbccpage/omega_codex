@@ -1,6 +1,6 @@
-import algebraic_topology.fundamental_class.IntegrationOrientation
-import analysis.hodge_theory.Integration
-import analysis.differential_forms.manifold.Algebra
+import AlgebraicTopology.FundamentalClass.IntegrationOrientation
+import Analysis.HodgeTheory.Integration
+import Analysis.DifferentialForms.Manifold.Algebra
 import Mathlib.MeasureTheory.Constructions.Pi
 
 /-! # Integration -/

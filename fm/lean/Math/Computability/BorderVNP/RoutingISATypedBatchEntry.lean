@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATypedBatchMemory
-import computability.border_vnp.RoutingISAAddressProof
+import Computability.BorderVNP.RoutingISATypedBatchMemory
+import Computability.BorderVNP.RoutingISAAddressProof
 
 /-! # Loading the typed argument directory from the live evaluator frame
 

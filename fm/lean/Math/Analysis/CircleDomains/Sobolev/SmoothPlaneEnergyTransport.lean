@@ -1,8 +1,8 @@
-import analysis.circle_domains.sobolev.TransportedRealEnergy
-import analysis.circle_domains.topology.ConformalSphericalMetric
-import analysis.circle_domains.sobolev.RealGradientNorm
-import analysis.circle_domains.sobolev.ComplexSobolevTransport
-import analysis.circle_domains.sobolev.SphericalGradientEnergyNorm
+import Analysis.CircleDomains.Sobolev.TransportedRealEnergy
+import Analysis.CircleDomains.Topology.ConformalSphericalMetric
+import Analysis.CircleDomains.Sobolev.RealGradientNorm
+import Analysis.CircleDomains.Sobolev.ComplexSobolevTransport
+import Analysis.CircleDomains.Sobolev.SphericalGradientEnergyNorm
 
 namespace OAI
 

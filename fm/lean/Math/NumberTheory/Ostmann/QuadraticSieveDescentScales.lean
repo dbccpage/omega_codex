@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import number_theory.ostmann.QuadraticSieveRecursionDescent
+import NumberTheory.Ostmann.QuadraticSieveRecursionDescent
 
 namespace OAI
 

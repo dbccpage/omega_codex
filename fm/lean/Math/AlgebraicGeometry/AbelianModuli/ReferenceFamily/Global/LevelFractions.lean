@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.NormDenominator
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.NormDenominator
 import Mathlib.Tactic.FieldSimp
 
 /-! # Level Fractions -/

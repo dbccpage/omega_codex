@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.Model
-import algebraic_geometry.seshadri.cohomology.AffineVanishing
+import AlgebraicGeometry.Seshadri.Model
+import AlgebraicGeometry.Seshadri.Cohomology.AffineVanishing
 
 namespace OAI
 

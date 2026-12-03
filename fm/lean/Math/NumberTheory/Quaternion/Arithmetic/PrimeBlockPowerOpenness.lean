@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.PrimeBlockOpenness
-import number_theory.quaternion.arithmetic.TangentPowers
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockOpenness
+import NumberTheory.Quaternion.Arithmetic.TangentPowers
 
 /-! # Prime Block Power Openness -/
 

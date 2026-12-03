@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.GroupAmpleBundle
-import arithmetic_geometry.ordinary_locus.openness.TensorPowerComparison
+import ArithmeticGeometry.OrdinaryLocus.Openness.GroupAmpleBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorPowerComparison
 
 /-! # Ample Multiplication Bundle -/
 

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.SubgroupRelativeEquiv
-import number_theory.arithmetic_groups.lattices.compact.ProductHaarCoordinates
-import number_theory.arithmetic_groups.lattices.compact.ProductFiniteMeasure
+import NumberTheory.ArithmeticGroups.Lattices.SubgroupRelativeEquiv
+import NumberTheory.ArithmeticGroups.Lattices.Compact.ProductHaarCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Compact.ProductFiniteMeasure
 
 /-! # Compact Factor Finite Volume -/
 

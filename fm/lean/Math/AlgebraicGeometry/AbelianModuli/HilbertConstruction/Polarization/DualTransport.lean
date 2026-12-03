@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.TargetTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.FiberComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.TargetTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.FiberComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorBaseChange
 
 /-! # Dual Transport -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.modeled.MixedBoundaryFamily
+import AlgebraicGeometry.Resolution.Blowups.Modeled.MixedBoundaryFamily
 
 /-! # Mixed Boundary Comparison -/
 

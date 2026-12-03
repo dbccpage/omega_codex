@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.AlgebraicConjugationCharacters
+import GroupTheory.PolycyclicRecognition.Algebra.AlgebraicConjugationCharacters
 import Mathlib.LinearAlgebra.Dual.Defs
 import Mathlib.LinearAlgebra.Eigenspace.Basic
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedLocalAtoms
+import Hierarchy.DescentPackedLocalAtoms
 
 namespace OAI
 /-! A compacted numerical field is bounded by the original fields, including every padded output. -/

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.SiblingPlaneCarlemanS
+import Geometry.CubicTorus.Profiles.SiblingPlaneCarlemanS
 
 namespace OAI
 

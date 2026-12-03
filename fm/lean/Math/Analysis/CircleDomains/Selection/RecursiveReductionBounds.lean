@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RecursiveCompactReduction
-import analysis.circle_domains.topology.PhysicalBoundaryGate
+import Analysis.CircleDomains.Topology.RecursiveCompactReduction
+import Analysis.CircleDomains.Topology.PhysicalBoundaryGate
 
 namespace OAI
 

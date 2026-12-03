@@ -1,7 +1,7 @@
-import hierarchy.TaggedLocalBuckets
-import hierarchy.TaggedPassWideRead
-import hierarchy.TaggedPassInvariants
-import hierarchy.TaggedPackedBuckets
+import Hierarchy.TaggedLocalBuckets
+import Hierarchy.TaggedPassWideRead
+import Hierarchy.TaggedPassInvariants
+import Hierarchy.TaggedPackedBuckets
 
 namespace OAI
 /-! # The deterministic physical radix pass stably sorts one digit

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.SupportGeometry
+import RingTheory.BassTrace.SupportGeometry
 
 namespace OAI
 

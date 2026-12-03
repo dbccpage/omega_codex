@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeVectorSpaceContraction
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeVectorSpaceContraction
 
 /-! # Cube Kunneth Degree One -/
 

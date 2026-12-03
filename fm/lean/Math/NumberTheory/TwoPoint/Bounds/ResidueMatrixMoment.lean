@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.UniformResidueTranslation
-import number_theory.two_point.bounds.MaskedWeightPeriodicity
-import number_theory.two_point.bounds.ShiftTraceComparison
+import NumberTheory.TwoPoint.Bounds.UniformResidueTranslation
+import NumberTheory.TwoPoint.Bounds.MaskedWeightPeriodicity
+import NumberTheory.TwoPoint.Bounds.ShiftTraceComparison
 
 namespace OAI
 

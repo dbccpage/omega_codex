@@ -1,6 +1,6 @@
-import three_flat.ram.FixedTraceProgram
-import three_flat.ram.PhysicalScanFrame
-import three_flat.ram.PhysicalTraceRows
+import ThreeFlat.RAM.FixedTraceProgram
+import ThreeFlat.RAM.PhysicalScanFrame
+import ThreeFlat.RAM.PhysicalTraceRows
 
 namespace OAI
 /-! # Native construction of the eleven-word X records read by the H program -/

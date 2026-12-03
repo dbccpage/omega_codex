@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.ProjectionWeighted
-import analysis.commutator.SelfAdjointSpectral
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.ProjectionWeighted
+import Analysis.Commutator.SelfAdjointSpectral
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

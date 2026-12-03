@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RetaggedCost
-import analysis.circle_domains.selection.PreterminalTolls
+import Analysis.CircleDomains.Modulus.RetaggedCost
+import Analysis.CircleDomains.Selection.PreterminalTolls
 
 namespace OAI
 

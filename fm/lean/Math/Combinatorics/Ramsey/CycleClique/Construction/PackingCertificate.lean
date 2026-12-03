@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.FinitePacking
+import Combinatorics.Ramsey.CycleClique.Construction.FinitePacking
 
 namespace OAI
 

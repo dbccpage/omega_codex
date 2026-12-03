@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstMixedExceptionalLow
+import NumberTheory.DirichletL.Moments.FirstMixedExceptionalLow
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.SymbolProduct
-import measure_theory.falconer.estimates.RegularizationSubpower
+import MeasureTheory.Falconer.Fourier.SymbolProduct
+import MeasureTheory.Falconer.Estimates.RegularizationSubpower
 
 namespace OAI
 

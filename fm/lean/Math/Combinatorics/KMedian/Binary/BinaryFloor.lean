@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryAutomatic
+import Combinatorics.KMedian.Binary.BinaryAutomatic
 
 namespace OAI
 

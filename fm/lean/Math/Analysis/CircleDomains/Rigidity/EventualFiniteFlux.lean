@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.rigidity.ConditionalFiniteFlux
-import analysis.circle_domains.sobolev.ActualLocalIntegrability
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Rigidity.ConditionalFiniteFlux
+import Analysis.CircleDomains.Sobolev.ActualLocalIntegrability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerRecordedFlag
-import hierarchy.DescentResetPeerRootOrigins
+import Hierarchy.DescentResetPeerRecordedFlag
+import Hierarchy.DescentResetPeerRootOrigins
 
 namespace OAI
 /-! # The recorded reset inputs determine all four structural neighbor families -/

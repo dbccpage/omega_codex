@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularGaugeTransport
-import analysis.kadison_kastler.ResolventSqrtCalculus
-import analysis.kadison_kastler.TomitaPolarCorePairing
+import Analysis.KadisonKastler.ModularGaugeTransport
+import Analysis.KadisonKastler.ResolventSqrtCalculus
+import Analysis.KadisonKastler.TomitaPolarCorePairing
 
 namespace OAI
 

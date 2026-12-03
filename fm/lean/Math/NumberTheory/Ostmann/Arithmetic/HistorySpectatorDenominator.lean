@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryResidueRegular
-import number_theory.ostmann.construction.Coefficient
+import NumberTheory.Ostmann.Arithmetic.HistoryResidueRegular
+import NumberTheory.Ostmann.Construction.Coefficient
 
 namespace OAI
 

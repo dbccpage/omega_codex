@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarization.Complement
-import algebraic_geometry.abelian_moduli.reference_family.AmpleAffinePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.Complement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AmpleAffinePullback
 
 /-! # Projectivity -/
 

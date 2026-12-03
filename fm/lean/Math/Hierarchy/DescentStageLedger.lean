@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalHostInvoice
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalHostInvoice
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Every epoch's common-word and private small-field invoices on the actual scheduled rectangles -/

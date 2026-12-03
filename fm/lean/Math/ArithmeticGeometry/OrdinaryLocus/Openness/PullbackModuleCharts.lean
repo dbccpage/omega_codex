@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ModuleSectionsBaseChange
-import arithmetic_geometry.ordinary_locus.openness.OpenPullbackSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleSectionsBaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenPullbackSections
 
 /-! # Pullback Module Charts -/
 

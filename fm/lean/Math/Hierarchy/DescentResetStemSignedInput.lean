@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemObservedInputs
-import hierarchy.DescentResetStemChipProjection
-import hierarchy.DescentResetHostParentDirectory
+import Hierarchy.DescentResetStemObservedInputs
+import Hierarchy.DescentResetStemChipProjection
+import Hierarchy.DescentResetHostParentDirectory
 
 namespace OAI
 /-! # Original signed low-block and its actual owner on the stem ordinal shelf -/

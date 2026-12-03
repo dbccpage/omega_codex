@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.estimates.GeometricBoundary
+import NumberTheory.SiegelZeros.Estimates.GeometricBoundary
 
 namespace OAI
 

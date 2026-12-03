@@ -1,4 +1,4 @@
-import computability.border_vnp.CellFragmentWords
+import Computability.BorderVNP.CellFragmentWords
 
 /-! # Binary loop index for repeated sparse private blocks -/
 

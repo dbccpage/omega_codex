@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.programs.DependentSparseProgram
-import combinatorics.k_median.sparse.SparseProductProgram
-import combinatorics.k_median.process.CountListOperations
+import Combinatorics.KMedian.Programs.DependentSparseProgram
+import Combinatorics.KMedian.Sparse.SparseProductProgram
+import Combinatorics.KMedian.Process.CountListOperations
 
 namespace OAI
 

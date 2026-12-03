@@ -1,4 +1,4 @@
-import probability.first_passage.PassageTime
+import Probability.FirstPassage.PassageTime
 import Mathlib.Probability.Independence.InfinitePi
 
 namespace OAI

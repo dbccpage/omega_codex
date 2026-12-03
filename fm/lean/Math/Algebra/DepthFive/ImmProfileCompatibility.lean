@@ -1,5 +1,5 @@
-import algebra.depth_five.PathInjectivity
-import algebra.depth_five.ImmPairingCompatibility
+import Algebra.DepthFive.PathInjectivity
+import Algebra.DepthFive.ImmPairingCompatibility
 
 namespace OAI
 

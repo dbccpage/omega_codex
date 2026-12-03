@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.FiniteWordOperations
+import SetTheory.PartitionPrinciple.Geometry.FiniteWordOperations
 
 namespace OAI
 

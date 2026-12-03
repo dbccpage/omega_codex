@@ -1,9 +1,9 @@
-import analysis.lipschitz_hilbert.phase.AngularTranslationMeasurable
-import analysis.lipschitz_hilbert.phase.AngularBoundaryNull
-import analysis.lipschitz_hilbert.trees.SourceBoundaryMajorant
-import analysis.lipschitz_hilbert.trees.SourceBoundaryLossBounds
-import analysis.lipschitz_hilbert.trees.SourceBoundaryDeficit
-import analysis.lipschitz_hilbert.trees.SourceRadialAverage
+import Analysis.LipschitzHilbert.Phase.AngularTranslationMeasurable
+import Analysis.LipschitzHilbert.Phase.AngularBoundaryNull
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryMajorant
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryLossBounds
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryDeficit
+import Analysis.LipschitzHilbert.Trees.SourceRadialAverage
 
 namespace OAI
 

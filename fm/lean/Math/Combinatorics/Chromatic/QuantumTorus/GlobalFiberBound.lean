@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.UpstreamSimpleFiber
+import Combinatorics.Chromatic.QuantumTorus.UpstreamSimpleFiber
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordInputs
-import number_theory.totient_asymptotic.PPTFixedBandLimit
+import NumberTheory.TotientAsymptotic.FordInputs
+import NumberTheory.TotientAsymptotic.PPTFixedBandLimit
 
 namespace OAI
 

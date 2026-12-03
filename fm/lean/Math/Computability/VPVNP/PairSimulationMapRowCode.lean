@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapRow
+import Computability.VPVNP.PairSimulationMapRow
 
 /-!
 # Finite instruction table for one decoded base row

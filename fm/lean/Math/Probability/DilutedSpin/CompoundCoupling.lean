@@ -1,4 +1,4 @@
-import probability.diluted_spin.CompoundMoment
+import Probability.DilutedSpin.CompoundMoment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.QuotientDense
-import computability.degree_rigidity.set_models.RecursiveNames
+import Computability.DegreeRigidity.CohenForcing.QuotientDense
+import Computability.DegreeRigidity.SetModels.RecursiveNames
 
 namespace OAI
 

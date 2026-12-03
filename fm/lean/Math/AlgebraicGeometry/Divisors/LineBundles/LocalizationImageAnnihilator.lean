@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.LocalizationImage
-import algebraic_geometry.divisors.line_bundles.LocalizedEquationLength
+import AlgebraicGeometry.Divisors.LineBundles.LocalizationImage
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedEquationLength
 
 /-! # Localization Image Annihilator -/
 

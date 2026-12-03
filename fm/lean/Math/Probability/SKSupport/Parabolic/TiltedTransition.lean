@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.backward.TiltedBackward
-import probability.sk_support.foundations.RightGenerator
+import Probability.SKSupport.Backward.TiltedBackward
+import Probability.SKSupport.Foundations.RightGenerator
 
 namespace OAI
 

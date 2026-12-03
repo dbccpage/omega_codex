@@ -1,4 +1,4 @@
-import hierarchy.TaggedWidthInduction
+import Hierarchy.TaggedWidthInduction
 
 namespace OAI
 /-! # Uniform cost margin at the initial width exponent -/

@@ -1,4 +1,4 @@
-import computability.mean_payoff.WinnerCorrespondence
+import Computability.MeanPayoff.WinnerCorrespondence
 
 namespace OAI
 

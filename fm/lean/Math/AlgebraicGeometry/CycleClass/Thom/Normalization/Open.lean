@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization.GenericCover
-import algebraic_geometry.cycle_class.thom.cycle.DenseOpenImage
+import AlgebraicGeometry.CycleClass.Thom.Normalization.GenericCover
+import AlgebraicGeometry.CycleClass.Thom.Cycle.DenseOpenImage
 
 /-! # Open -/
 

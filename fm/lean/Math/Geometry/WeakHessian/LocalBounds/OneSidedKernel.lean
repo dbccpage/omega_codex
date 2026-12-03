@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.SmoothDensity
+import Geometry.WeakHessian.Entropy.SmoothDensity
 
 namespace OAI
 

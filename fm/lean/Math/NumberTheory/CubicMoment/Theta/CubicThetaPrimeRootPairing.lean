@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootFourierMass
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootWeylMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootFourierMass
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootWeylMeasure
 
 namespace OAI
 

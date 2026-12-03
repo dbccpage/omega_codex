@@ -1,4 +1,4 @@
-import geometry.rcd.heat.SupportedGaussianVolume
+import Geometry.RCD.Heat.SupportedGaussianVolume
 
 namespace OAI
 

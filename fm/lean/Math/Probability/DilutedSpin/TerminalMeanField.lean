@@ -1,6 +1,6 @@
-import probability.diluted_spin.TerminalMeanCavity
-import probability.diluted_spin.TowerTerminalPad
-import probability.diluted_spin.UpperTrial
+import Probability.DilutedSpin.TerminalMeanCavity
+import Probability.DilutedSpin.TowerTerminalPad
+import Probability.DilutedSpin.UpperTrial
 
 namespace OAI
 

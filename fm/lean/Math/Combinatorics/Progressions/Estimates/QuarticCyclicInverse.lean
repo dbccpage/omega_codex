@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AxisCompression
-import combinatorics.progressions.nilpotent.QuarticPrimitiveNiltest
+import Combinatorics.Progressions.Estimates.AxisCompression
+import Combinatorics.Progressions.Nilpotent.QuarticPrimitiveNiltest
 
 namespace OAI
 

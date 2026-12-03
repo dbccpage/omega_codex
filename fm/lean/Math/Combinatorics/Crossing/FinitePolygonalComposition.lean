@@ -1,4 +1,4 @@
-import combinatorics.crossing.SegmentTraversalReversal
+import Combinatorics.Crossing.SegmentTraversalReversal
 
 namespace OAI
 

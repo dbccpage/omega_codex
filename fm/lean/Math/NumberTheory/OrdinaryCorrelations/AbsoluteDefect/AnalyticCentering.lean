@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.ReciprocalRangeMass
-import number_theory.ordinary_correlations.absolute_defect.PrimeWeight
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ReciprocalRangeMass
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeWeight
 
 namespace OAI
 

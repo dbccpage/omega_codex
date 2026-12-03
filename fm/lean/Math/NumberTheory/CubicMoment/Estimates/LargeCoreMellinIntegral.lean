@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LargeCorePolynomialHeight
-import number_theory.cubic_moment.estimates.FullStructuredHeightEnvelope
-import number_theory.cubic_moment.estimates.MellinWindowIntegral
+import NumberTheory.CubicMoment.Estimates.LargeCorePolynomialHeight
+import NumberTheory.CubicMoment.Estimates.FullStructuredHeightEnvelope
+import NumberTheory.CubicMoment.Estimates.MellinWindowIntegral
 
 namespace OAI
 

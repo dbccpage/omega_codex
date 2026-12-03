@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.Residue
-import algebraic_geometry.crystalline.cohomology.Foundations
+import NumberTheory.PadicHodge.GeometricComparison.Residue
+import AlgebraicGeometry.Crystalline.Cohomology.Foundations
 
 /-! # DVR -/
 

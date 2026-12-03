@@ -1,5 +1,5 @@
-import geometry.einstein_four.HighestActionCoordinates
-import geometry.einstein_four.TensorPairing
+import Geometry.EinsteinFour.HighestActionCoordinates
+import Geometry.EinsteinFour.TensorPairing
 
 namespace OAI
 

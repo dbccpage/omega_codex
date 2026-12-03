@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorCubeStopWord
+import Computability.BorderVNP.FiniteEvaluatorCubeStopWord
 
 /-! # Using the dimensions of a returned evaluator's address bound -/
 

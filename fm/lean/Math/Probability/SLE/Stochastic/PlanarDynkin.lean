@@ -1,5 +1,5 @@
-import probability.sle.stochastic.PlanarDynkinStep
-import probability.sle.OptionalStopping
+import Probability.SLE.Stochastic.PlanarDynkinStep
+import Probability.SLE.OptionalStopping
 
 namespace OAI
 

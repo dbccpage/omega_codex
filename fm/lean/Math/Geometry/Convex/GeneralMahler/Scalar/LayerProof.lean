@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.scalar.LayerAlg
-import geometry.convex.general_mahler.scalar.Universal
+import Geometry.Convex.GeneralMahler.Scalar.LayerAlg
+import Geometry.Convex.GeneralMahler.Scalar.Universal
 
 namespace OAI
 /-! Pointwise scalar covariance and layer inequalities. -/

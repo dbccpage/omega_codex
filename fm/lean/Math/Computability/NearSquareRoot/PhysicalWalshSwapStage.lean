@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshSwapGeometry
-import computability.near_square_root.PhysicalWalshNodeMachine
+import Computability.NearSquareRoot.PhysicalWalshSwapGeometry
+import Computability.NearSquareRoot.PhysicalWalshNodeMachine
 
 /-! # Charging the fixed preprocessing and postprocessing passes of a slot swap -/
 

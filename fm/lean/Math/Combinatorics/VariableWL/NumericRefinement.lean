@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.Procedure
+import Combinatorics.VariableWL.Procedure
 
 namespace OAI
 

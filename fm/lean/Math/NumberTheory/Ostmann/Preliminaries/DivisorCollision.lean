@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.DivisorLog
-import number_theory.ostmann.preliminaries.ProjectedMass
+import NumberTheory.Ostmann.Preliminaries.DivisorLog
+import NumberTheory.Ostmann.Preliminaries.ProjectedMass
 
 namespace OAI
 

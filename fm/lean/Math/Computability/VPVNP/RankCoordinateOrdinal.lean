@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryGramReadSpace
+import Computability.VPVNP.RankQueryGramReadSpace
 
 /-! # Calling convention for a streamed greedy index
 

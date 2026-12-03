@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.JointPrincipalCoefficientComparison
+import Combinatorics.Progressions.Estimates.JointPrincipalCoefficientComparison
 
 namespace OAI
 

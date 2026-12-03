@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicResidualPhase
-import representation_theory.theta.kernel.IntrinsicCotangentPairing
-import representation_theory.theta.kernel.IntrinsicMomentumEquiv
+import RepresentationTheory.Theta.Kernel.IntrinsicResidualPhase
+import RepresentationTheory.Theta.Kernel.IntrinsicCotangentPairing
+import RepresentationTheory.Theta.Kernel.IntrinsicMomentumEquiv
 
 /-! # Intrinsic Residual Equiv -/
 

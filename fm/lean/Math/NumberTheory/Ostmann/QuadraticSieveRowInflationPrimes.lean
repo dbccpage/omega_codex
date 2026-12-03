@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.Counting
-import number_theory.ostmann.preliminaries.DivisorLog
+import NumberTheory.Ostmann.Preliminaries.Counting
+import NumberTheory.Ostmann.Preliminaries.DivisorLog
 
 namespace OAI
 

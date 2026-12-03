@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterSharedArenaLayout
-import computability.border_vnp.CubeScatterWriterSources
+import Computability.BorderVNP.CubeScatterSharedArenaLayout
+import Computability.BorderVNP.CubeScatterWriterSources
 
 /-! # Inputs of the native shared writer in the actual data writer's output RAM -/
 

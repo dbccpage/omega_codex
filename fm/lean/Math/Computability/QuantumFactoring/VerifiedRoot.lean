@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalTreeLaunch
-import computability.quantum_factoring.NodeVerifiedCircuit
+import Computability.QuantumFactoring.PhysicalTreeLaunch
+import Computability.QuantumFactoring.NodeVerifiedCircuit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.mean_payoff.Packets
+import Computability.MeanPayoff.Packets
 
 namespace OAI
 

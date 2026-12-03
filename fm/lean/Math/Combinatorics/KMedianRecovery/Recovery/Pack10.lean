@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.StoredForms
-import combinatorics.k_median_recovery.recovery.Rectangular
+import Combinatorics.KMedianRecovery.Recovery.StoredForms
+import Combinatorics.KMedianRecovery.Recovery.Rectangular
 
 namespace OAI
 

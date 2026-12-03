@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.harmonic.PairAssembleEquiv
+import Probability.ThorpRouting.Harmonic.PairAssembleEquiv
 
 namespace OAI
 

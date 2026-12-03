@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.ArchimedeanOrbitCompact
-import number_theory.quaternion.arithmetic.AdelicLatticeLocalCoordinates
-import number_theory.arithmetic_groups.lattices.minkowski.IntegralAction
+import NumberTheory.Quaternion.Arithmetic.ArchimedeanOrbitCompact
+import NumberTheory.Quaternion.Arithmetic.AdelicLatticeLocalCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.IntegralAction
 
 /-! # Adelic Orbit Correction -/
 

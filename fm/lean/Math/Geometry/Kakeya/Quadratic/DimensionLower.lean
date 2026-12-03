@@ -1,6 +1,6 @@
-import geometry.kakeya.quadratic.CompactExample
-import geometry.kakeya.quadratic.OpenSlopes
-import geometry.kakeya.quadratic.HausdorffProductEuclidean
+import Geometry.Kakeya.Quadratic.CompactExample
+import Geometry.Kakeya.Quadratic.OpenSlopes
+import Geometry.Kakeya.Quadratic.HausdorffProductEuclidean
 
 open Set _root_.MeasureTheory Metric Module
 open scoped Topology ENNReal

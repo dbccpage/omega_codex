@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyScatterGuards
+import Computability.BorderVNP.DiagonalTallyScatterGuards
 
 /-! # Overflow rejection implies natural bounds on each actually returned operand stream -/
 

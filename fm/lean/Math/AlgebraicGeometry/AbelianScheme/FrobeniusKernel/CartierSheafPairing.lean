@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierSheafKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierSheafKernels
 
 /-! # Cartier Sheaf Pairing -/
 

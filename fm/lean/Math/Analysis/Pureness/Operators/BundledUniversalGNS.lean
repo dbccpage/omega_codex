@@ -1,4 +1,4 @@
-import analysis.pureness.operators.UniversalStateHilbertInstances
+import Analysis.Pureness.Operators.UniversalStateHilbertInstances
 
 namespace OAI
 noncomputable section

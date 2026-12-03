@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalStagedChart
-import computability.border_vnp.TeamContractionLayout
-import computability.border_vnp.DiagonalEvaluator
+import Computability.BorderVNP.DiagonalStagedChart
+import Computability.BorderVNP.TeamContractionLayout
+import Computability.BorderVNP.DiagonalEvaluator
 
 /-! # The concrete row expansion and live-column target for the fixed processor
 

@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.pair_targets.Data
+import Analysis.MutuallyUnbiased.PairTargets.Data
 
 namespace OAI
 

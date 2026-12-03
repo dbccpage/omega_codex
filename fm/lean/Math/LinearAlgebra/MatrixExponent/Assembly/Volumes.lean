@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.assembly.Serial
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.assembly.Fragments
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.batch_descent.PortRelay
-import linear_algebra.matrix_exponent.assembly.RetagStore
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Assembly.Serial
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Assembly.Fragments
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.BatchDescent.PortRelay
+import LinearAlgebra.MatrixExponent.Assembly.RetagStore
 
 /-!
 # Joining a controller to its data path

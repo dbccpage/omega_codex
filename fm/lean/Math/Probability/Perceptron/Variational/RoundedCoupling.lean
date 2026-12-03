@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.BulkMarkedTangentLimit
-import probability.perceptron.variational.ProbabilityMaps
-import probability.perceptron.variational.RoundedLaw
+import Probability.Perceptron.Cavity.BulkMarkedTangentLimit
+import Probability.Perceptron.Variational.ProbabilityMaps
+import Probability.Perceptron.Variational.RoundedLaw
 
 namespace OAI
 

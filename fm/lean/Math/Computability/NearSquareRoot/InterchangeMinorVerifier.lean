@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeConfiguredBatch
+import Computability.NearSquareRoot.InterchangeConfiguredBatch
 
 /-! # Checking the proposed rank without computing an abstract module rank -/
 

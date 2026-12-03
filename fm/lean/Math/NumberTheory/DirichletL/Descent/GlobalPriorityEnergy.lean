@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.PriorityRetainedMovingRadius
-import number_theory.dirichlet_l.descent.GlobalPrioritySource
-import number_theory.dirichlet_l.inversion.WholePriorityRetainedSource
+import NumberTheory.DirichletL.Descent.PriorityRetainedMovingRadius
+import NumberTheory.DirichletL.Descent.GlobalPrioritySource
+import NumberTheory.DirichletL.Inversion.WholePriorityRetainedSource
 
 namespace OAI
 

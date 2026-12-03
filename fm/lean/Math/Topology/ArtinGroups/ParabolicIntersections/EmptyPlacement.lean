@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.LayerErasure
+import Topology.ArtinGroups.ParabolicIntersections.LayerErasure
 
 namespace OAI
 

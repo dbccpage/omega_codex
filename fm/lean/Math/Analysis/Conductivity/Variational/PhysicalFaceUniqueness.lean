@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.PhysicalTensorPatch
+import Analysis.Conductivity.Flux.PhysicalTensorPatch
 
 namespace OAI
 

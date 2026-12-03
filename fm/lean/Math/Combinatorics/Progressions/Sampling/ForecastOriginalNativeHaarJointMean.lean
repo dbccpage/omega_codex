@@ -1,6 +1,6 @@
-import combinatorics.progressions.sampling.AllocatedFixedPathRecoveredJointGridComparison
-import combinatorics.progressions.sampling.ForecastNativeRawSpatialFamily
-import combinatorics.progressions.sampling.ForecastShortGridEquiv
+import Combinatorics.Progressions.Sampling.AllocatedFixedPathRecoveredJointGridComparison
+import Combinatorics.Progressions.Sampling.ForecastNativeRawSpatialFamily
+import Combinatorics.Progressions.Sampling.ForecastShortGridEquiv
 
 namespace OAI
 

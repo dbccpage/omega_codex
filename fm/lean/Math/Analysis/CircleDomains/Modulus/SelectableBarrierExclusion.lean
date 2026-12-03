@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RealExclusionWitness
-import analysis.circle_domains.modulus.SelectableLevelBarrier
+import Analysis.CircleDomains.Selection.RealExclusionWitness
+import Analysis.CircleDomains.Modulus.SelectableLevelBarrier
 
 namespace OAI
 

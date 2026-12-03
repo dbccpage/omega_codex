@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.GenericCurvePhases
+import Geometry.SurfaceImmersion.Atlas.GenericCurvePhases
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.ChartPullback
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.ChartPullback
 
 /-! # Immersion -/
 

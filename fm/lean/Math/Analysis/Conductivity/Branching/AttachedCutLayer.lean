@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.AttachedEndLayer
-import analysis.conductivity.variational.AffineLayer
-import analysis.conductivity.walls.LocalizedMatchedSeam
+import Analysis.Conductivity.Branching.AttachedEndLayer
+import Analysis.Conductivity.Variational.AffineLayer
+import Analysis.Conductivity.Walls.LocalizedMatchedSeam
 
 namespace OAI
 

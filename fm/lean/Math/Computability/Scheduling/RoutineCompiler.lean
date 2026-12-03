@@ -1,4 +1,4 @@
-import computability.scheduling.RegisterMachine
+import Computability.Scheduling.RegisterMachine
 
 namespace OAI
 

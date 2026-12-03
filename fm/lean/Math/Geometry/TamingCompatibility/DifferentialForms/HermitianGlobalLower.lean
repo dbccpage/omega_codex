@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.LogErrorAbsorption
-import geometry.taming_compatibility.differential_forms.HermitianOff
-import geometry.taming_compatibility.differential_forms.HermitianCombinedBounds
-import geometry.taming_compatibility.functional.ChartCompactNeighborhood
+import Geometry.TamingCompatibility.DifferentialForms.LogErrorAbsorption
+import Geometry.TamingCompatibility.DifferentialForms.HermitianOff
+import Geometry.TamingCompatibility.DifferentialForms.HermitianCombinedBounds
+import Geometry.TamingCompatibility.Functional.ChartCompactNeighborhood
 
 namespace OAI
 

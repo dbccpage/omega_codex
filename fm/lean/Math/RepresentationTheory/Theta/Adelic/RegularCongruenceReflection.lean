@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.UnitaryAlgebraicModel
+import RepresentationTheory.Theta.Adelic.UnitaryAlgebraicModel
 
 /-! # Regular Congruence Reflection -/
 

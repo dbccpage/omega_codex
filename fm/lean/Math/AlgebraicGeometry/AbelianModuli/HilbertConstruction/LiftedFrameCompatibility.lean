@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.TransitionEquations
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReindexedOpenFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.TransitionEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReindexedOpenFrameTransitions
 
 /-! # Lifted Frame Compatibility -/
 

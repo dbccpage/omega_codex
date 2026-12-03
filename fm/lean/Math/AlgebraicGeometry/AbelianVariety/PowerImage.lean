@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_variety.AnalyticGroup
-import algebraic_geometry.abelian_variety.PowerLie
-import algebraic_geometry.albanese.construction.GeneratedClosed
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
-import algebraic_geometry.betti.ProjectiveCohomology
-import algebraic_topology.de_rham.comparison.ProjectiveMaps
+import AlgebraicGeometry.AbelianVariety.AnalyticGroup
+import AlgebraicGeometry.AbelianVariety.PowerLie
+import AlgebraicGeometry.Albanese.Construction.GeneratedClosed
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
+import AlgebraicGeometry.Betti.ProjectiveCohomology
+import AlgebraicTopology.DeRham.Comparison.ProjectiveMaps
 
 /-! # Power Image -/
 

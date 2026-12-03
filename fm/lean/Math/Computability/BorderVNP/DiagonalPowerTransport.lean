@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPowerSites
-import computability.border_vnp.ShortenSeedIntervalsNetwork
-import computability.border_vnp.PackedSubdivision
-import computability.border_vnp.CrossingParallel
+import Computability.BorderVNP.DiagonalPowerSites
+import Computability.BorderVNP.ShortenSeedIntervalsNetwork
+import Computability.BorderVNP.PackedSubdivision
+import Computability.BorderVNP.CrossingParallel
 
 /-! # Transporting the original unary sites through public rewiring -/
 

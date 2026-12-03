@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.JetSystems
-import algebra.finite_tensor.PositiveObstruction
+import Algebra.FiniteTensor.JetSystems
+import Algebra.FiniteTensor.PositiveObstruction
 
 namespace OAI
 

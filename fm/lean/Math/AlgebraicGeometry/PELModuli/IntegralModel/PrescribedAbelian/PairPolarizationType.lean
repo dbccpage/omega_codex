@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPolarizationIntrinsicComparison
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPolarizationIsogeny
-import algebraic_geometry.pel_moduli.integral_model.IsogenyPairComparison
-import algebraic_geometry.pel_moduli.integral_model.IsogenyTypeBaseDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPolarizationIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPolarizationIsogeny
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyPairComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyTypeBaseDescent
 
 /-! # Pair Polarization Type -/
 

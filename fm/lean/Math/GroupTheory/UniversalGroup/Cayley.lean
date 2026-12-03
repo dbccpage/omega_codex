@@ -1,4 +1,4 @@
-import group_theory.universal_group.CellularAttachment
+import GroupTheory.UniversalGroup.CellularAttachment
 
 namespace OAI
 

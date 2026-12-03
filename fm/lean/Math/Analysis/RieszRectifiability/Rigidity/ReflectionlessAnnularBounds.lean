@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.NormalizedBumpPairings
-import analysis.riesz_rectifiability.kernel.RieszPairingMeanCorrection
+import Analysis.RieszRectifiability.Kernel.NormalizedBumpPairings
+import Analysis.RieszRectifiability.Kernel.RieszPairingMeanCorrection
 
 namespace OAI
 

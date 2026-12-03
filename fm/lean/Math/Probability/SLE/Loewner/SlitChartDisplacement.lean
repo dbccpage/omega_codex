@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitChartBoundaryBasics
-import probability.sle.loewner.HalfPlaneDisplacementBound
+import Probability.SLE.Loewner.SlitChartBoundaryBasics
+import Probability.SLE.Loewner.HalfPlaneDisplacementBound
 
 namespace OAI
 

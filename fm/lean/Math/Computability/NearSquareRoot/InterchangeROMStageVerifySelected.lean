@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageSelect
-import computability.near_square_root.InterchangeROMStageVerifyTrajectory
+import Computability.NearSquareRoot.InterchangeROMStageSelect
+import Computability.NearSquareRoot.InterchangeROMStageVerifyTrajectory
 
 /-! # Twelve boundary states of the selected native pencil -/
 

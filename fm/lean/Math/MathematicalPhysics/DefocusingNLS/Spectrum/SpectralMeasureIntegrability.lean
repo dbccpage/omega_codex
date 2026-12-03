@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralAngularComplexIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralAngularComplexIntegral
 
 namespace OAI
 

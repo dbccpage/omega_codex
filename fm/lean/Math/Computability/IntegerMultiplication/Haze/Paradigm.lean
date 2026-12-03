@@ -1,4 +1,4 @@
-import computability.integer_multiplication.haze.Sin
+import Computability.IntegerMultiplication.Haze.Sin
 
 namespace OAI
 namespace Computability

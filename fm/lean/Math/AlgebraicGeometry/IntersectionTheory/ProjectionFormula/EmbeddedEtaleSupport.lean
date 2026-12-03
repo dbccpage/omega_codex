@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.ImmersionSupport
-import algebraic_geometry.intersection_theory.projection_formula.support.Stalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.ImmersionSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Stalk
 
 /-! # Embedded Etale Support -/
 

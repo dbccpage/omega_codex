@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkKernelSlices
-import computability.vpvnp.CompressorShrinkMotifOrder
+import Computability.VPVNP.CompressorShrinkKernelSlices
+import Computability.VPVNP.CompressorShrinkMotifOrder
 
 /-!
 # Scanning the shrinking supply rows

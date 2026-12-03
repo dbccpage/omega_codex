@@ -1,5 +1,5 @@
-import geometry.rcd.transport.HyperbolicChord
-import geometry.rcd.heat.GaussianCoshComparison
+import Geometry.RCD.Transport.HyperbolicChord
+import Geometry.RCD.Heat.GaussianCoshComparison
 
 namespace OAI
 

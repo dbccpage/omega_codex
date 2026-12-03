@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.probability.IndependentDoobGrouping
-import combinatorics.balanced_ryser.probability.IndependentTrialGrouping
-import combinatorics.balanced_ryser.probability.IndependentTrialIncrement
-import combinatorics.balanced_ryser.probability.IndependentTrialPrefix
-import combinatorics.balanced_ryser.probability.IndependentTrialReassembly
+import Combinatorics.BalancedRyser.Probability.IndependentDoobGrouping
+import Combinatorics.BalancedRyser.Probability.IndependentTrialGrouping
+import Combinatorics.BalancedRyser.Probability.IndependentTrialIncrement
+import Combinatorics.BalancedRyser.Probability.IndependentTrialPrefix
+import Combinatorics.BalancedRyser.Probability.IndependentTrialReassembly
 
 namespace OAI
 

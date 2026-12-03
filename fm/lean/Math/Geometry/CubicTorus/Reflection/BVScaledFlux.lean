@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVRadialVariation
+import Geometry.CubicTorus.Regularity.BVRadialVariation
 
 namespace OAI
 

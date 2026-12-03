@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticZeroRealPolydisc
-import analysis.symmetric_domains.AnalyticNashRank
-import analysis.symmetric_domains.AlgebraicGraphPolynomial
+import Analysis.SymmetricDomains.AnalyticZeroRealPolydisc
+import Analysis.SymmetricDomains.AnalyticNashRank
+import Analysis.SymmetricDomains.AlgebraicGraphPolynomial
 
 namespace OAI
 

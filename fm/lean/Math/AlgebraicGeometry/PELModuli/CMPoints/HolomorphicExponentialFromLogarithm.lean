@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicInverseCoordinates
-import geometry.complex_torus.riemann_projectivity.HolomorphicRegularityAt
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicInverseCoordinates
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicRegularityAt
 
 /-! # Holomorphic Exponential From Logarithm -/
 

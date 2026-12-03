@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.CountableObservationInformation
-import number_theory.duke_prime_degree.entropy.ConditionalSigmaLimit
-import number_theory.prime_packets.FiniteGeneratingObservations
+import NumberTheory.DukePrimeDegree.Entropy.CountableObservationInformation
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalSigmaLimit
+import NumberTheory.PrimePackets.FiniteGeneratingObservations
 
 namespace OAI
 

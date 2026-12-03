@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.CoordinateDeformation
-import algebraic_geometry.divisors.line_bundles.polynomial.RegularParameterInjection
-import algebraic_geometry.divisors.line_bundles.GenericFiber
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.CoordinateDeformation
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.RegularParameterInjection
+import AlgebraicGeometry.Divisors.LineBundles.GenericFiber
 
 /-! # Deformation Equiv -/
 

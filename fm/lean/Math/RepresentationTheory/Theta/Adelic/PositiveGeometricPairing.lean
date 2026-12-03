@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.ComplexSymplecticPairing
-import representation_theory.theta.adelic.GeometricConjugation
-import representation_theory.theta.adelic.HodgeMetricPositivity
+import RepresentationTheory.Theta.Adelic.ComplexSymplecticPairing
+import RepresentationTheory.Theta.Adelic.GeometricConjugation
+import RepresentationTheory.Theta.Adelic.HodgeMetricPositivity
 
 /-! # Positive Geometric Pairing -/
 

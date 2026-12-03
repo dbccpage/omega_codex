@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedTreeMarginal
-import combinatorics.contingency_tables.rooted.TreeMarginalBounds
+import Combinatorics.ContingencyTables.Rooted.RootedTreeMarginal
+import Combinatorics.ContingencyTables.Rooted.TreeMarginalBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CoreTraceFrequencyVector
-import analysis.kadison_kastler.RegularCoreRepresentation
+import Analysis.KadisonKastler.CoreTraceFrequencyVector
+import Analysis.KadisonKastler.RegularCoreRepresentation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ArithmeticLineIntegration
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLineIntegration
 
 namespace OAI
 

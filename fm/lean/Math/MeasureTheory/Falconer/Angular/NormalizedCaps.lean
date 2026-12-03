@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CapReciprocal
+import MeasureTheory.Falconer.Angular.CapReciprocal
 
 namespace OAI
 

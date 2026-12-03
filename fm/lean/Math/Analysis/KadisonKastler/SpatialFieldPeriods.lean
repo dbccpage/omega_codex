@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialProduct
-import analysis.kadison_kastler.RegularCoreDensePeriods
+import Analysis.KadisonKastler.SpatialProduct
+import Analysis.KadisonKastler.RegularCoreDensePeriods
 
 namespace OAI
 

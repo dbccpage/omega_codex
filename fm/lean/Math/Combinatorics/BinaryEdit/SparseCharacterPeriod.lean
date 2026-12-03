@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.FinitePeriod
-import combinatorics.binary_edit.FiniteNumeric
+import Combinatorics.BinaryEdit.FinitePeriod
+import Combinatorics.BinaryEdit.FiniteNumeric
 
 namespace OAI
 

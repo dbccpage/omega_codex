@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeISALocalRowPublicBoot
-import computability.border_vnp.CubeISALocalRowDecoderRoom
-import computability.border_vnp.RoutingISACubeArenaFields
-import computability.border_vnp.PackedRoutingChooserHeader
+import Computability.BorderVNP.CubeISALocalRowPublicBoot
+import Computability.BorderVNP.CubeISALocalRowDecoderRoom
+import Computability.BorderVNP.RoutingISACubeArenaFields
+import Computability.BorderVNP.PackedRoutingChooserHeader
 
 /-! # Resident cube pins and copied declaration through public placement
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternSeparatedConditions
-import number_theory.ostmann.arithmetic.MovingPatternRegularUnits
-import number_theory.ostmann.characters.NormalizedResidueFamily
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSeparatedConditions
+import NumberTheory.Ostmann.Arithmetic.MovingPatternRegularUnits
+import NumberTheory.Ostmann.Characters.NormalizedResidueFamily
 
 namespace OAI
 

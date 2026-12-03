@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.MixedAmbientKernel
-import algebraic_geometry.isogenies.neighbor_counting.AmbientKernelFactors
+import AlgebraicGeometry.Isogenies.NeighborCounting.MixedAmbientKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.AmbientKernelFactors
 
 /-! # Mixed Torsion Kernel Factors -/
 

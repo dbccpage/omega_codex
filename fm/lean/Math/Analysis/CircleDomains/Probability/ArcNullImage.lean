@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.LocalNullImage
+import Analysis.CircleDomains.Probability.LocalNullImage
 import Mathlib.Topology.Path
 
 namespace OAI

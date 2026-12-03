@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
-import group_theory.polycyclic_recognition.algebra.QuotientSectionCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.QuotientSectionCoordinates
 
 namespace OAI
 

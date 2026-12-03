@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.CubeProducts
-import algebraic_geometry.picard.theta_construction.FieldFrameReflection
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
-import algebraic_geometry.quotients.finite_descent.LineTrivializationOf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.CubeProducts
+import AlgebraicGeometry.Picard.ThetaConstruction.FieldFrameReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
+import AlgebraicGeometry.Quotients.FiniteDescent.LineTrivializationOf
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Field Cube -/

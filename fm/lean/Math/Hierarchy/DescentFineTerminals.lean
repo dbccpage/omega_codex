@@ -1,5 +1,5 @@
-import hierarchy.DescentContactNumbers
-import hierarchy.DescentColonyLayout
+import Hierarchy.DescentContactNumbers
+import Hierarchy.DescentColonyLayout
 
 namespace OAI
 /-! # The actual dyadic terminal directory after refinement and hub merging -/

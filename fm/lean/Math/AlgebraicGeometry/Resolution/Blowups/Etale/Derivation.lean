@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Etale.Kaehler
-import algebraic_geometry.resolution.blowups.DifferentialIdealTransform
+import AlgebraicGeometry.Resolution.Blowups.DifferentialIdealTransform
 
 /-! # Derivation -/
 

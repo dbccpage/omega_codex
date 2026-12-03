@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.SpectralBounds
-import combinatorics.sharp_threshold.ExpQuadratic
+import Combinatorics.SharpThreshold.SpectralBounds
+import Combinatorics.SharpThreshold.ExpQuadratic
 
 namespace OAI
 

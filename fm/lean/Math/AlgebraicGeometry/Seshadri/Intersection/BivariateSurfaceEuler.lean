@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.CurveIdealDegree
-import algebraic_geometry.seshadri.intersection.GeneralSurfaceEuler
+import AlgebraicGeometry.Seshadri.Intersection.CurveIdealDegree
+import AlgebraicGeometry.Seshadri.Intersection.GeneralSurfaceEuler
 
 namespace OAI
 

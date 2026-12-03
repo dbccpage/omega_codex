@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterEmittedRoleRows
-import hierarchy.DescentDatedPrimitivePitch
+import Hierarchy.DescentRegisterEmittedRoleRows
+import Hierarchy.DescentDatedPrimitivePitch
 
 namespace OAI
 /-! # The preceding primitive register has a positive pitch at every noninitial reset -/

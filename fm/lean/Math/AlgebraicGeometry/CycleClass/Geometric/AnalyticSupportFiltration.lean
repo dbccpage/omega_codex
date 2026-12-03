@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.FrontierClosedFiltration
-import algebraic_geometry.cycle_class.geometric.ClosedSupportFiltration
-import algebraic_geometry.complex_points.analytic.StratificationPointPartition
-import algebraic_geometry.complex_points.analytic.StratumDimensionBounds
-import algebraic_geometry.complex_points.analytic.SupportRegularBoundary
+import AlgebraicGeometry.CycleClass.Geometric.FrontierClosedFiltration
+import AlgebraicGeometry.CycleClass.Geometric.ClosedSupportFiltration
+import AlgebraicGeometry.ComplexPoints.Analytic.StratificationPointPartition
+import AlgebraicGeometry.ComplexPoints.Analytic.StratumDimensionBounds
+import AlgebraicGeometry.ComplexPoints.Analytic.SupportRegularBoundary
 
 /-! # Analytic Support Filtration -/
 

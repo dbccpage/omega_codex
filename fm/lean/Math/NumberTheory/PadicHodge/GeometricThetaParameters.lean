@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.FrobeniusSlopeThetaRoot
-import number_theory.padic_hodge.GeometricRootValuation
-import number_theory.padic_hodge.ExtremeSlopesGeometricRootAt
+import NumberTheory.PadicHodge.FrobeniusSlopeThetaRoot
+import NumberTheory.PadicHodge.GeometricRootValuation
+import NumberTheory.PadicHodge.ExtremeSlopesGeometricRootAt
 
 /-! # Geometric Theta Parameters -/
 

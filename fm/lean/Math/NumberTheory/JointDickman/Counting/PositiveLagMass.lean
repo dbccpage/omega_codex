@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.GraphLagMajorant
+import NumberTheory.JointDickman.Counting.GraphLagMajorant
 
 namespace OAI
 

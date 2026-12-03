@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarMatrixOrigins
-import hierarchy.DescentCalendarPeerRegisters
-import hierarchy.DescentResetPrefixRoom
+import Hierarchy.DescentCalendarMatrixOrigins
+import Hierarchy.DescentCalendarPeerRegisters
+import Hierarchy.DescentResetPrefixRoom
 
 namespace OAI
 /-! # The original signed and stencil windows at the calendar peer program -/

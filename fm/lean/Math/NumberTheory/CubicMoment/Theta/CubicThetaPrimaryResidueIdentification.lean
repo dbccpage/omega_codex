@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaInvertedFourierObservable
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedFourierObservable
 
 namespace OAI
 

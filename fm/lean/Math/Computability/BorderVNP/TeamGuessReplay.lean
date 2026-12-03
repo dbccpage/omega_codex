@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamGuessWord
-import computability.border_vnp.TeamPrivateFragment
+import Computability.BorderVNP.TeamGuessWord
+import Computability.BorderVNP.TeamPrivateFragment
 
 /-! # Exact choice-bit consumption of a team word guess
 

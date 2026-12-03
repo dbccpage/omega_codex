@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ChartContraction
+import GroupTheory.PolycyclicRecognition.Geometry.ChartContraction
 import Mathlib.Analysis.Normed.Group.Basic
 
 namespace OAI

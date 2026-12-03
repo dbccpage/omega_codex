@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.TopResidue
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.TopCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.TruncatedModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.AllDegreeComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.TopResidue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.TopCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.TruncatedModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.AllDegreeComparison
 
 /-! # Cohomology Residue -/
 

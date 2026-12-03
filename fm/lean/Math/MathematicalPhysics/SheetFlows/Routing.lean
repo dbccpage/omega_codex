@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.sheet_flows.ShearCore
+import MathematicalPhysics.SheetFlows.ShearCore
 
 namespace OAI
 

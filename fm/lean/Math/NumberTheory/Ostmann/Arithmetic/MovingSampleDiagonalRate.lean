@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingReducedDiagonalRate
-import number_theory.ostmann.arithmetic.MovingSampleModulusRange
-import number_theory.ostmann.arithmetic.MovingFullPageDeletion
+import NumberTheory.Ostmann.Arithmetic.MovingReducedDiagonalRate
+import NumberTheory.Ostmann.Arithmetic.MovingSampleModulusRange
+import NumberTheory.Ostmann.Arithmetic.MovingFullPageDeletion
 
 namespace OAI
 

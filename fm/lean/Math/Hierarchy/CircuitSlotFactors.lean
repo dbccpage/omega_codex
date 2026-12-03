@@ -1,6 +1,6 @@
-import hierarchy.ABPFirstCutCoeffProduct
-import hierarchy.ABPFirstCutRank
-import hierarchy.SlotCoefficientClosure
+import Hierarchy.ABPFirstCutCoeffProduct
+import Hierarchy.ABPFirstCutRank
+import Hierarchy.SlotCoefficientClosure
 import Mathlib.Data.Fintype.Powerset
 
 namespace OAI

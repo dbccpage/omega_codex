@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.FragmentHull
+import Computability.DegreeRigidity.SetModels.FragmentHull
 
 namespace OAI
 

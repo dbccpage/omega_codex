@@ -1,4 +1,4 @@
-import analysis.markov_type.DyadicTree
+import Analysis.MarkovType.DyadicTree
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 import Mathlib.Tactic.Positivity
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.StandardSmoothJacobian
-import algebraic_geometry.foundations.scheme.SmoothComplexPoint
-import algebraic_geometry.complex_points.analytic.PolynomialDerivative
+import AlgebraicGeometry.Foundations.Scheme.StandardSmoothJacobian
+import AlgebraicGeometry.Foundations.Scheme.SmoothComplexPoint
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialDerivative
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.Determinant

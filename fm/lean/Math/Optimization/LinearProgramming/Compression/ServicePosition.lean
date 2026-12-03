@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.NativeCache
-import optimization.linear_programming.compression.ServiceTableOrder
+import Optimization.LinearProgramming.Compression.NativeCache
+import Optimization.LinearProgramming.Compression.ServiceTableOrder
 
 /-! The rank counted by the physical sorted-table scan is the coordinate used by the
 finite native LLL policy. This includes the rank of a repeated generator. -/

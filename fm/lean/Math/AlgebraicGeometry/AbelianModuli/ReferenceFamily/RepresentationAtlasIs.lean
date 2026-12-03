@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.open.RepresentationLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.RepresentationLifts
 import Mathlib.AlgebraicGeometry.Gluing
 import Mathlib.AlgebraicGeometry.Limits
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic

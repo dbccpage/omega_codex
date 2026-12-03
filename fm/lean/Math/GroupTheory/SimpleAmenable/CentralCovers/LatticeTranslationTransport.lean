@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.TranslationRoutingHelpers
-import group_theory.simple_amenable.polygon_geometry.TranslationTransport
+import GroupTheory.SimpleAmenable.PolygonGeometry.TranslationRoutingHelpers
+import GroupTheory.SimpleAmenable.PolygonGeometry.TranslationTransport
 
 namespace OAI
 

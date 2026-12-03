@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalResetOperandRead
-import hierarchy.DescentTerminalResetRoleArity
+import Hierarchy.DescentTerminalResetOperandRead
+import Hierarchy.DescentTerminalResetRoleArity
 
 namespace OAI
 /-! # All seven retained operand fields in the actual dated output -/

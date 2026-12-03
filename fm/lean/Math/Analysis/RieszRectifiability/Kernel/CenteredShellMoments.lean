@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.InnerEnergyRestriction
+import Analysis.RieszRectifiability.Kernel.InnerEnergyRestriction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticUniformGauss
-import number_theory.ostmann.quadratic.QuadraticSqrtCoefficients
+import NumberTheory.Ostmann.Quadratic.QuadraticUniformGauss
+import NumberTheory.Ostmann.Quadratic.QuadraticSqrtCoefficients
 
 namespace OAI
 

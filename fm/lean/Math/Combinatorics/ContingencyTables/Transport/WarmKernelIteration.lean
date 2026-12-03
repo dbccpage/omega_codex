@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.RealKernelApproximation
+import Combinatorics.ContingencyTables.Transport.RealKernelApproximation
 
 namespace OAI
 

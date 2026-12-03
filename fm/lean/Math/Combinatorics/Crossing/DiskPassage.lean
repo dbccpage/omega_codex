@@ -1,5 +1,5 @@
-import combinatorics.crossing.SublevelExtrema
-import combinatorics.crossing.RoundDiskVisits
+import Combinatorics.Crossing.SublevelExtrema
+import Combinatorics.Crossing.RoundDiskVisits
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceCursorState
-import three_flat.diagonal.LaneBucketAddresses
-import three_flat.diagonal.LaneCursorPorts
+import ThreeFlat.Diagonal.TraceCursorState
+import ThreeFlat.Diagonal.LaneBucketAddresses
+import ThreeFlat.Diagonal.LaneCursorPorts
 
 namespace OAI
 /-! # The physical compression boundary is the original cursor field array -/

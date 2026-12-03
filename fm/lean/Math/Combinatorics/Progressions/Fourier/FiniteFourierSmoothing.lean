@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 import Mathlib.GroupTheory.Index
-import combinatorics.progressions.estimates.FiniteFiberTest
-import combinatorics.progressions.fourier.FiniteSpectrumCutoff
+import Combinatorics.Progressions.Estimates.FiniteFiberTest
+import Combinatorics.Progressions.Fourier.FiniteSpectrumCutoff
 
 namespace OAI
 

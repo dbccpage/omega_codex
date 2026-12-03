@@ -1,5 +1,5 @@
-import geometry.rcd.transport.QuadraticPlanIntegrability
-import geometry.rcd.coordinates.DiagonalMeanSelection
+import Geometry.RCD.Transport.QuadraticPlanIntegrability
+import Geometry.RCD.Coordinates.DiagonalMeanSelection
 
 namespace OAI
 

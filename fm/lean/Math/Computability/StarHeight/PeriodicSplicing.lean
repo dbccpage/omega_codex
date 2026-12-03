@@ -1,4 +1,4 @@
-import computability.star_height.RegularLanguages
+import Computability.StarHeight.RegularLanguages
 
 namespace OAI
 

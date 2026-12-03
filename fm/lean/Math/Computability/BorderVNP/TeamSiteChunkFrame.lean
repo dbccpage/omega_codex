@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteChunk
-import computability.border_vnp.TeamLocalClockFinish
+import Computability.BorderVNP.TeamSiteChunk
+import Computability.BorderVNP.TeamLocalClockFinish
 
 /-!
 # Greedy finite-PC chunks and the transmitted word-sized register frame

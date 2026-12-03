@@ -1,4 +1,4 @@
-import computability.type_system.Congruence
+import Computability.TypeSystem.Congruence
 
 namespace OAI
 

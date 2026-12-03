@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedDirectionError
+import Geometry.RCD.Coordinates.NormalizedDirectionError
 
 namespace OAI
 

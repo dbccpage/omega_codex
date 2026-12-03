@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.CrossingBandGeometry
-import number_theory.jacobsthal.partitions.TwoSidedThresholdGeometry
+import NumberTheory.Jacobsthal.Partitions.CrossingBandGeometry
+import NumberTheory.Jacobsthal.Partitions.TwoSidedThresholdGeometry
 
 namespace OAI
 

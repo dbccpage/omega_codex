@@ -7,12 +7,12 @@ import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.Length
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
-import number_theory.siegel_zeros.differentials.DerivativeGeneratorBridge
-import number_theory.siegel_zeros.hilbert.HomogeneousListHistory
-import number_theory.siegel_zeros.local_algebra.ConeRegularSequence
-import number_theory.siegel_zeros.local_algebra.LocalLength
-import number_theory.siegel_zeros.local_algebra.ParameterIntegration
-import number_theory.siegel_zeros.local_algebra.RegularParameterSelectionLemmas
+import NumberTheory.SiegelZeros.Differentials.DerivativeGeneratorBridge
+import NumberTheory.SiegelZeros.Hilbert.HomogeneousListHistory
+import NumberTheory.SiegelZeros.LocalAlgebra.ConeRegularSequence
+import NumberTheory.SiegelZeros.LocalAlgebra.LocalLength
+import NumberTheory.SiegelZeros.LocalAlgebra.ParameterIntegration
+import NumberTheory.SiegelZeros.LocalAlgebra.RegularParameterSelectionLemmas
 
 namespace OAI
 

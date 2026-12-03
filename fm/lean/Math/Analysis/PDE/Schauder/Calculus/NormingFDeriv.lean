@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.PointwiseDerivative
+import Analysis.PDE.Schauder.Calculus.PointwiseDerivative
 
 open Set Filter Metric
 open scoped Topology

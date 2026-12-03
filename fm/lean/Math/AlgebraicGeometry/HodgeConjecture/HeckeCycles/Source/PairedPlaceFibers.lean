@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PadicEmbeddingPlace
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicPlace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PadicEmbeddingPlace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicPlace
 
 /-! # Paired Place Fibers -/
 

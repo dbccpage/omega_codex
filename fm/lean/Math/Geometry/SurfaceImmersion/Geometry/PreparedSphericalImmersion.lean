@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FiniteSurfacePreparation
-import geometry.surface_immersion.atlas.AtlasNormalizationStability
+import Geometry.SurfaceImmersion.Geometry.FiniteSurfacePreparation
+import Geometry.SurfaceImmersion.Atlas.AtlasNormalizationStability
 
 namespace OAI
 

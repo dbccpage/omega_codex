@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CutoffErrorEstimates
+import Geometry.RCD.Sobolev.CutoffErrorEstimates
 
 namespace OAI
 

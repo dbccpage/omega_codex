@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.RawEvenMarkedHit
+import NumberTheory.Jacobsthal.Probability.RawEvenMarkedHit
 
 namespace OAI
 

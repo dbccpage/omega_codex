@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteTimedCallback
+import Computability.BorderVNP.TeamSiteTimedCallback
 
 /-! # One full timed native RAM instruction on the installed physical site -/
 

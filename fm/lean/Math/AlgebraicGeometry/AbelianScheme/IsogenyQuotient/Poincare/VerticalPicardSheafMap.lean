@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.PicardLocalSurjectivity
-import algebraic_geometry.picard.poincare_bundle.vertical.ProductParameters
-import algebraic_geometry.picard.poincare_bundle.poincare.TransverseFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.PicardLocalSurjectivity
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ProductParameters
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.TransverseFrames
 
 /-! # Vertical Picard Sheaf Map -/
 

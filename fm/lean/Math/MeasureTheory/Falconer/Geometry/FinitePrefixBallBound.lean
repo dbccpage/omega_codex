@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.PointBallCounts
-import measure_theory.falconer.estimates.RescaledConditional
+import MeasureTheory.Falconer.Geometry.PointBallCounts
+import MeasureTheory.Falconer.Estimates.RescaledConditional
 
 namespace OAI
 

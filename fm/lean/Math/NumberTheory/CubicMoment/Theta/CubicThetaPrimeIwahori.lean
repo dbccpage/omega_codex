@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeResidueImage
-import number_theory.cubic_moment.theta.CubicThetaKubotaCharacter
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeResidueImage
+import NumberTheory.CubicMoment.Theta.CubicThetaKubotaCharacter
 import Mathlib.GroupTheory.Index
 
 namespace OAI

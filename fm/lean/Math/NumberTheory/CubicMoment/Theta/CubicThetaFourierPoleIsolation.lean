@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaComplexRadialTest
-import number_theory.cubic_moment.theta.CubicThetaArithmeticPoleIsolation
-import number_theory.cubic_moment.theta.CubicThetaPrincipalPart
+import NumberTheory.CubicMoment.Theta.CubicThetaComplexRadialTest
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticPoleIsolation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrincipalPart
 
 namespace OAI
 

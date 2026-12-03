@@ -1,6 +1,6 @@
-import analysis.mass_action.TypeFamilyCertificate
-import analysis.mass_action.AffineLocalConstructor
-import analysis.mass_action.GlueLocalCertificates
+import Analysis.MassAction.TypeFamilyCertificate
+import Analysis.MassAction.AffineLocalConstructor
+import Analysis.MassAction.GlueLocalCertificates
 
 namespace OAI
 

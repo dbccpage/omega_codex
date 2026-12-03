@@ -1,6 +1,6 @@
-import hierarchy.DescentPreparedSignedTariff
-import hierarchy.DescentDatedResetPrice
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentPreparedSignedTariff
+import Hierarchy.DescentDatedResetPrice
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! The signed preparation, public matrix pages and all query columns at their actual pitches. -/

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.CochainLow
+import NumberTheory.PadicHodge.GeometricComparison.CochainLow
 
 /-! # Bicomplex Low -/
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.AdditiveBlockRelation
-import combinatorics.crossing.DetectorCrossingBound
+import Combinatorics.Crossing.AdditiveBlockRelation
+import Combinatorics.Crossing.DetectorCrossingBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterAnchorCells
-import number_theory.ostmann.characters.CharacterCellCovering
+import NumberTheory.Ostmann.Characters.CharacterAnchorCells
+import NumberTheory.Ostmann.Characters.CharacterCellCovering
 
 namespace OAI
 

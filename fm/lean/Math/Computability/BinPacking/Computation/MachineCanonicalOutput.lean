@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import computability.bin_packing.computation.MachineFiniteAlphabet
+import Computability.BinPacking.Computation.MachineFiniteAlphabet
 
 namespace OAI
 

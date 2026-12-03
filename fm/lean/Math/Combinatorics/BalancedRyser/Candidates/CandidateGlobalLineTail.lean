@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateGlobalLineModel
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceTransport
-import combinatorics.balanced_ryser.probability.FiniteMomentTail
+import Combinatorics.BalancedRyser.Candidates.CandidateGlobalLineModel
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceTransport
+import Combinatorics.BalancedRyser.Probability.FiniteMomentTail
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.Tor
-import algebraic_geometry.intersection_theory.projection_formula.parameter.Homology
-import algebraic_geometry.intersection_theory.projection_formula.tor.Euler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.Tor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.Homology
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Euler
 
 /-! # Tor Kernel -/
 

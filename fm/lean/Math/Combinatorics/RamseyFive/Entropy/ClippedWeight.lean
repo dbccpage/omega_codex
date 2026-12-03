@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.LargeValueCount
-import combinatorics.ramsey_five.iteration.Scale
+import Combinatorics.RamseyFive.Decoding.LargeValueCount
+import Combinatorics.RamseyFive.Iteration.Scale
 
 namespace OAI
 

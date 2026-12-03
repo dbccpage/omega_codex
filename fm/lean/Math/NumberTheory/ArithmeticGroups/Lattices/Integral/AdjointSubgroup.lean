@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.AdjointIntegralQuotientCompactness
-import number_theory.arithmetic_groups.lattices.finite.KernelDiscrete
-import number_theory.arithmetic_groups.lattices.compact.QuotientLattice
+import NumberTheory.ArithmeticGroups.Lattices.AdjointIntegralQuotientCompactness
+import NumberTheory.ArithmeticGroups.Lattices.Finite.KernelDiscrete
+import NumberTheory.ArithmeticGroups.Lattices.Compact.QuotientLattice
 
 /-! # Adjoint Subgroup -/
 

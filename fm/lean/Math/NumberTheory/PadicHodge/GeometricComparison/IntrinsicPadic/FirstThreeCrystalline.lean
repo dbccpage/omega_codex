@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Coefficient
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechCompletion
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Coefficient
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechCompletion
 
 /-! # First Three Crystalline -/
 

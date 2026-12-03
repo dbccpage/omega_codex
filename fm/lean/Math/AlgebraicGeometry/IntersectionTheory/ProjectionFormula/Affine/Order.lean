@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalDivisorNorm
-import algebraic_geometry.intersection_theory.projection_formula.OrderQuotientTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalDivisorNorm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.OrderQuotientTransport
 import Mathlib.AlgebraicGeometry.OrderOfVanishing
 
 /-! # Order -/

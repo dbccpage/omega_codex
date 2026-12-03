@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.elliott.RelativeErrorTendsto
+import NumberTheory.OrdinaryCorrelations.Elliott.RelativeErrorTendsto
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.EmbeddingKernelIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.EmbeddingKernelIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.Transport
 
 /-! # Reembedding -/
 

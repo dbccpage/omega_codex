@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.PlaneProductCharts
-import algebraic_geometry.divisor_class.chern.axis.ProductEquator
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicGeometry.DivisorClass.Chern.PlaneProductCharts
+import AlgebraicGeometry.DivisorClass.Chern.Axis.ProductEquator
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 
 /-! # Punctured Half Set -/
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceHighDensityForest
-import analysis.lipschitz_hilbert.packets.SourceDensityPacketGeometry
-import analysis.lipschitz_hilbert.trees.SourceReferenceMainRestriction
+import Analysis.LipschitzHilbert.Trees.SourceHighDensityForest
+import Analysis.LipschitzHilbert.Packets.SourceDensityPacketGeometry
+import Analysis.LipschitzHilbert.Trees.SourceReferenceMainRestriction
 
 namespace OAI
 

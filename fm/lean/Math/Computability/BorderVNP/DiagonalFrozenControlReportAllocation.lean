@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenPaddingControls
-import computability.border_vnp.DiagonalSameReportVisits
-import computability.border_vnp.DiagonalProposedReportSeedWords
+import Computability.BorderVNP.DiagonalFrozenPaddingControls
+import Computability.BorderVNP.DiagonalSameReportVisits
+import Computability.BorderVNP.DiagonalProposedReportSeedWords
 
 /-! # The report allocation at the frame actually read by an owned team -/
 

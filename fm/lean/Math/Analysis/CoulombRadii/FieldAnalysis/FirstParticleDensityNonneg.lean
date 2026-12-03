@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.SpinMode
-import analysis.coulomb_radii.field_analysis.Weighted
+import Analysis.CoulombRadii.FieldAnalysis.SpinMode
+import Analysis.CoulombRadii.FieldAnalysis.Weighted
 
 namespace OAI
 

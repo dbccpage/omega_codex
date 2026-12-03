@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.WeightedGradients
-import mathematical_physics.bfss.ProfileMoments
+import MathematicalPhysics.BFSS.WeightedGradients
+import MathematicalPhysics.BFSS.ProfileMoments
 
 namespace OAI
 

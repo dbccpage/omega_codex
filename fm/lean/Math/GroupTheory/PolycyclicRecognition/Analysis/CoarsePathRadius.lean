@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CoarsePathConcatenation
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathConcatenation
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

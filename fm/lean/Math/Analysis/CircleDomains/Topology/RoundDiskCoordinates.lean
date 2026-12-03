@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.MarkedDiskLimits
+import Analysis.CircleDomains.Topology.MarkedDiskLimits
 
 namespace OAI
 

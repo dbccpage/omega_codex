@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.rcd_heat.HeatEntropyPath
-import analysis.rcd_heat.NormalizedCutoff
-import analysis.rcd_heat.WeightedPlan
+import Analysis.RCDHeat.HeatEntropyPath
+import Analysis.RCDHeat.NormalizedCutoff
+import Analysis.RCDHeat.WeightedPlan
 
 namespace OAI
 

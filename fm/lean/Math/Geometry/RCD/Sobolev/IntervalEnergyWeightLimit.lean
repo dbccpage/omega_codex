@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeightedEnergyWeightLimit
-import geometry.rcd.coordinates.IntervalBilinearEnergy
+import Geometry.RCD.Sobolev.WeightedEnergyWeightLimit
+import Geometry.RCD.Coordinates.IntervalBilinearEnergy
 
 namespace OAI
 

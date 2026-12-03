@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.WeightedCandidateComparison
+import NumberTheory.JointDickman.Amplification.WeightedCandidateComparison
 
 namespace OAI
 

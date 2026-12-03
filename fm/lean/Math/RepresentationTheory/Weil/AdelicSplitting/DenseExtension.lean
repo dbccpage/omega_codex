@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.DenseHilbert
-import representation_theory.weil.adelic_splitting.NonarchimedeanFourier
+import RepresentationTheory.Weil.AdelicSplitting.DenseHilbert
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanFourier
 
 /-! # Dense Extension -/
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.MomentCoordinates
+import Combinatorics.HadwigerCounterexample.MomentCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticAlignedLargerCutTests
-import set_theory.partition_principle.forcing.GroundStoredStructuralRequestActions
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticAlignedLargerCutTests
+import SetTheory.PartitionPrinciple.Forcing.GroundStoredStructuralRequestActions
 
 namespace OAI
 

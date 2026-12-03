@@ -1,6 +1,6 @@
-import topology.coarse_assembly.ComponentRipsPreimage
-import topology.coarse_assembly.LateRipsCoarsening
-import topology.coarse_assembly.CoefficientInclusion
+import Topology.CoarseAssembly.ComponentRipsPreimage
+import Topology.CoarseAssembly.LateRipsCoarsening
+import Topology.CoarseAssembly.CoefficientInclusion
 
 namespace OAI
 

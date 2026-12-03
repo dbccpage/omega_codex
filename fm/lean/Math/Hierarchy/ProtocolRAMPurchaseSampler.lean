@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseSuccessor
-import hierarchy.ProbeStageResident
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMPurchaseSuccessor
+import Hierarchy.ProbeStageResident
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # Fixed forward and reverse sampler directories

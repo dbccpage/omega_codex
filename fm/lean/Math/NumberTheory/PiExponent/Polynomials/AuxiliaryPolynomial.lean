@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.InterpolationMatrix
-import number_theory.pi_exponent.polynomials.PolynomialFrame
-import number_theory.pi_exponent.polynomials.SimplexRational
+import NumberTheory.PiExponent.Approximation.InterpolationMatrix
+import NumberTheory.PiExponent.Polynomials.PolynomialFrame
+import NumberTheory.PiExponent.Polynomials.SimplexRational
 
 namespace OAI
 

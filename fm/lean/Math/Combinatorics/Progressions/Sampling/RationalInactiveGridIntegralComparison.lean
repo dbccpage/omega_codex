@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.RationalInactiveLatticeContraction
+import Combinatorics.Progressions.Lattices.RationalInactiveLatticeContraction
 
 namespace OAI
 

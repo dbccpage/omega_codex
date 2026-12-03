@@ -1,4 +1,4 @@
-import analysis.integral_means.LevelCurve
+import Analysis.IntegralMeans.LevelCurve
 
 namespace OAI
 

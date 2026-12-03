@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingDualPaths
+import Computability.BorderVNP.CrossingDualPaths
 
 /-!
 # Fixed-width witnesses for a variable derivative word

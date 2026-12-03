@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SupportedModeBounds
+import Geometry.SurfaceImmersion.Correction.SupportedModeBounds
 
 namespace OAI
 

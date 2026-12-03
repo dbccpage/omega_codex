@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.SequenceHypersurface
-import algebraic_geometry.resolution.blowups.ClosedTransformMap
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceHypersurface
+import AlgebraicGeometry.Resolution.Blowups.ClosedTransformMap
 
 /-! # Closed Transform Projectivity -/
 

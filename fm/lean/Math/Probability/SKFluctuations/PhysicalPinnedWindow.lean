@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.RawLossLogarithms
+import Probability.SKFluctuations.RawLossLogarithms
 
 namespace OAI
 

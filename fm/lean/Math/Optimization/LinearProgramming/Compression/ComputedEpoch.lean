@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.CommitProgram
-import optimization.linear_programming.compression.AdaptiveRequests
-import optimization.linear_programming.compression.CommitCap
+import Optimization.LinearProgramming.Compression.CommitProgram
+import Optimization.LinearProgramming.Compression.AdaptiveRequests
+import Optimization.LinearProgramming.Compression.CommitCap
 
 /-! Executing the generator commitment from bounded affine sign queries. Reindexing the
 present generator list avoids any enumeration of the universe of minors. -/

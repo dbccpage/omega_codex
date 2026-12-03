@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricIsogeny
-import arithmetic_geometry.ordinary_locus.openness.FieldMultiplicationFlat
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricIsogeny
+import ArithmeticGeometry.OrdinaryLocus.Openness.FieldMultiplicationFlat
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Ordinary Quotients -/
 

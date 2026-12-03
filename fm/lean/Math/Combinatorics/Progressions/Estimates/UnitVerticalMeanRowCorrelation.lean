@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeMeanRowCorrelation
-import combinatorics.progressions.estimates.PrescribedInvariantUnit
+import Combinatorics.Progressions.Estimates.NativeMeanRowCorrelation
+import Combinatorics.Progressions.Estimates.PrescribedInvariantUnit
 
 namespace OAI
 

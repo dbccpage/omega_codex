@@ -1,4 +1,4 @@
-import analysis.hot_spots.ClosedSolution
+import Analysis.HotSpots.ClosedSolution
 
 namespace OAI
 

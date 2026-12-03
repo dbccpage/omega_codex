@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.CubeIdentity
-import algebraic_geometry.formal_geometry.completion.endomorphism.Torsion
-import algebraic_geometry.formal_geometry.completion.endomorphism.GeometricEmbedding
+import AlgebraicGeometry.FormalGeometry.Completion.CubeIdentity
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.Torsion
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.GeometricEmbedding
 
 /-! # Positive Multiplication -/
 

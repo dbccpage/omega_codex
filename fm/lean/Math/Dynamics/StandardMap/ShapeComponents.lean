@@ -1,4 +1,4 @@
-import dynamics.standard_map.RealBridge
+import Dynamics.StandardMap.RealBridge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingFrequencyResidues
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyResidues
 
 namespace OAI
 

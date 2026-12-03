@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Polynomial.Eval.Degree
-import number_theory.catalan.second_barrier.BarrierCaseTwoDescartesY0Group0
-import number_theory.catalan.second_barrier.BarrierCaseTwoXConvolutionGroup6
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoDescartesY0Group0
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoXConvolutionGroup6
 
 namespace OAI
 

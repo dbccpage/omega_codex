@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.graphs.HonestRows
-import computability.min_uncut.analysis.GaussianPacking
-import computability.min_uncut.estimates.AlgebraicSigns
+import Computability.MinUncut.Graphs.HonestRows
+import Computability.MinUncut.Analysis.GaussianPacking
+import Computability.MinUncut.Estimates.AlgebraicSigns
 
 namespace OAI
 

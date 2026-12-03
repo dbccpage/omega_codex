@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationAtomPatterns
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationAtomPatterns
 
 namespace OAI
 

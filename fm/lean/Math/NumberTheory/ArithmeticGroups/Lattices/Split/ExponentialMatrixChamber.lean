@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.split.WeightsAsDifferences
-import number_theory.arithmetic_groups.lattices.SpectralOperatorExponential
-import number_theory.arithmetic_groups.lattices.DiagonalChamberRatios
-import number_theory.arithmetic_groups.lattices.ContinuousEndMatrixEquiv
+import NumberTheory.ArithmeticGroups.Lattices.Split.WeightsAsDifferences
+import NumberTheory.ArithmeticGroups.Lattices.SpectralOperatorExponential
+import NumberTheory.ArithmeticGroups.Lattices.DiagonalChamberRatios
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousEndMatrixEquiv
 
 /-! # Exponential Matrix Chamber -/
 

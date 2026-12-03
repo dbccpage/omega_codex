@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PlanarFrequencyPackets
-import analysis.lipschitz_hilbert.packets.ConvolutionPacketProfile
+import Analysis.LipschitzHilbert.Packets.PlanarFrequencyPackets
+import Analysis.LipschitzHilbert.Packets.ConvolutionPacketProfile
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlData
-import optimization.linear_programming.price_game.Campaign
+import Optimization.LinearProgramming.PriceGame.ControlData
+import Optimization.LinearProgramming.PriceGame.Campaign
 
 /-! # The outer campaign update on first-order lists
 

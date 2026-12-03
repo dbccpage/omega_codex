@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RectangularHilbert
+import Analysis.KadisonKastler.RectangularHilbert
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.RealizedConstruction
-import dynamics.entropy_counterexample.MapClockComponent
-import dynamics.entropy_counterexample.C1CoordinatePullback
+import Dynamics.EntropyCounterexample.RealizedConstruction
+import Dynamics.EntropyCounterexample.MapClockComponent
+import Dynamics.EntropyCounterexample.C1CoordinatePullback
 
 namespace OAI
 

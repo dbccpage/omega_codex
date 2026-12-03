@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DescriptorMasks
-import measure_theory.falconer.estimates.ReachedMasks
+import MeasureTheory.Falconer.Estimates.DescriptorMasks
+import MeasureTheory.Falconer.Estimates.ReachedMasks
 
 namespace OAI
 

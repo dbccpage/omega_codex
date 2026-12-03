@@ -1,8 +1,8 @@
-import geometry.heilbronn_triangle.LiftedBadEvent
-import geometry.heilbronn_triangle.NonzeroAuxiliaryCount
-import geometry.heilbronn_triangle.ZeroCountNormalization
-import geometry.heilbronn_triangle.ZeroRowData
-import geometry.heilbronn_triangle.AuxiliaryZeroCount
+import Geometry.HeilbronnTriangle.LiftedBadEvent
+import Geometry.HeilbronnTriangle.NonzeroAuxiliaryCount
+import Geometry.HeilbronnTriangle.ZeroCountNormalization
+import Geometry.HeilbronnTriangle.ZeroRowData
+import Geometry.HeilbronnTriangle.AuxiliaryZeroCount
 
 namespace OAI
 

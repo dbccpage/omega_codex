@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CoordinateLieBrackets
+import GroupTheory.PolycyclicRecognition.Geometry.CoordinateLieBrackets
 
 namespace OAI
 

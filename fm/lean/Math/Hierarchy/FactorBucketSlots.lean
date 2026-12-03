@@ -1,5 +1,5 @@
-import hierarchy.FactorBucketInputs
-import hierarchy.FactorPinPrefix
+import Hierarchy.FactorBucketInputs
+import Hierarchy.FactorPinPrefix
 
 namespace OAI
 /-! # Turning the native bucket base into the exact selected data pin -/

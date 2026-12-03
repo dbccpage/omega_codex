@@ -1,4 +1,4 @@
-import geometry.relativity.cks.MatrixScalarJets
+import Geometry.Relativity.CKS.MatrixScalarJets
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentMatchedPairOrdinal
+import Hierarchy.DescentMatchedPairOrdinal
 
 namespace OAI
 /-! # Bounded relative records of the exact whole-item allocator -/

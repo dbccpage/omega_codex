@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordTable
+import Computability.VPVNP.CompressorRecordTable
 import Mathlib.Data.Finset.Card
 
 /-!

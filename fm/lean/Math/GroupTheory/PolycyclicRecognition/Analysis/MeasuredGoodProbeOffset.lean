@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.MeasuredRegionOffset
-import group_theory.polycyclic_recognition.analysis.ProbeImageGeometry
-import group_theory.polycyclic_recognition.analysis.RetainedProbeAnchors
+import GroupTheory.PolycyclicRecognition.Analysis.MeasuredRegionOffset
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeImageGeometry
+import GroupTheory.PolycyclicRecognition.Analysis.RetainedProbeAnchors
 
 namespace OAI
 

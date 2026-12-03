@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.PhaseCombinatorics
+import Analysis.LipschitzHilbert.Phase.PhaseCombinatorics
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

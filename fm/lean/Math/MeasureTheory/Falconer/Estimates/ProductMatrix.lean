@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.ProductPairDegree
-import measure_theory.falconer.graphs.ProductGraphIndices
-import measure_theory.falconer.graphs.EligibleProductGraphSum
+import MeasureTheory.Falconer.Graphs.ProductPairDegree
+import MeasureTheory.Falconer.Graphs.ProductGraphIndices
+import MeasureTheory.Falconer.Graphs.EligibleProductGraphSum
 
 namespace OAI
 

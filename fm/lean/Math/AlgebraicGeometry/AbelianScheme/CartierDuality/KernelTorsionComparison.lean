@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardSheaf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardSheaf
 
 /-! # Kernel Torsion Comparison -/
 

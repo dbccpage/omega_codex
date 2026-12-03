@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepNative
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveRetain
+import Computability.NearSquareRoot.SynchronizedPermutationSweepNative
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveRetain
 
 /-! # Effective native record frames for grouped permutation kernels -/
 

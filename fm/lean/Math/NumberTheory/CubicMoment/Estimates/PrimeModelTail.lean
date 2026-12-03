@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeModelCutoff
-import number_theory.cubic_moment.estimates.HeightWindowCount
-import number_theory.cubic_moment.estimates.ShortFactorPowers
+import NumberTheory.CubicMoment.Estimates.PrimeModelCutoff
+import NumberTheory.CubicMoment.Estimates.HeightWindowCount
+import NumberTheory.CubicMoment.Estimates.ShortFactorPowers
 
 namespace OAI
 

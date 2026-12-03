@@ -1,6 +1,6 @@
-import computability.vpvnp.LivePhysicalRoutes
-import computability.vpvnp.LivePhysicalUnit
-import computability.vpvnp.LiveActiveGroupCounts
+import Computability.VPVNP.LivePhysicalRoutes
+import Computability.VPVNP.LivePhysicalUnit
+import Computability.VPVNP.LiveActiveGroupCounts
 
 /-!
 # Assembling the native local count on every physical cut assignment

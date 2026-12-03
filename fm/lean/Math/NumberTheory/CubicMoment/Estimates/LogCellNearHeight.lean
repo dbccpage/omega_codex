@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.LogCellBilinear
-import number_theory.cubic_moment.estimates.NearLogNormCells
-import number_theory.cubic_moment.estimates.HeightSquareRoot
-import number_theory.cubic_moment.estimates.HeightPoissonDyadic
+import NumberTheory.CubicMoment.Estimates.LogCellBilinear
+import NumberTheory.CubicMoment.Estimates.NearLogNormCells
+import NumberTheory.CubicMoment.Estimates.HeightSquareRoot
+import NumberTheory.CubicMoment.Estimates.HeightPoissonDyadic
 
 namespace OAI
 

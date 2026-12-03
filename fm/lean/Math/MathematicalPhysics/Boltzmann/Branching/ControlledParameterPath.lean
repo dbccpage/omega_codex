@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.FiniteParameterChain
+import MathematicalPhysics.Boltzmann.Compactness.FiniteParameterChain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.ColumnSquareMass
-import analysis.finite_factor.crossed_product.OmittedBadEvents
+import Analysis.FiniteFactor.CrossedProduct.ColumnSquareMass
+import Analysis.FiniteFactor.CrossedProduct.OmittedBadEvents
 
 namespace OAI
 

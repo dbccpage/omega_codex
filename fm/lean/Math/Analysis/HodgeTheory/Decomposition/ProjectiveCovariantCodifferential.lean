@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ProjectiveCovariantNumerator
-import analysis.hodge_theory.decomposition.ProjectiveCovectorConnection
-import analysis.hodge_theory.decomposition.AdjointLocality
+import Analysis.HodgeTheory.Decomposition.ProjectiveCovariantNumerator
+import Analysis.HodgeTheory.Decomposition.ProjectiveCovectorConnection
+import Analysis.HodgeTheory.Decomposition.AdjointLocality
 
 /-! # Projective Covariant Codifferential -/
 

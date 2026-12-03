@@ -1,6 +1,6 @@
-import computability.vpvnp.TensorPowerIncidence
-import computability.vpvnp.IncidenceReindex
-import computability.vpvnp.IncidenceProjection
+import Computability.VPVNP.TensorPowerIncidence
+import Computability.VPVNP.IncidenceReindex
+import Computability.VPVNP.IncidenceProjection
 import Mathlib.Tactic.Ring
 
 /-! # Tensor powers as projections with a near-linear input length

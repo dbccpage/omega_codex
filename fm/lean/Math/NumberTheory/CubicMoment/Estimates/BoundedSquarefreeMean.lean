@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SquarefreeNormFiber
-import number_theory.cubic_moment.estimates.ArbitraryHeightMean
+import NumberTheory.CubicMoment.Estimates.SquarefreeNormFiber
+import NumberTheory.CubicMoment.Estimates.ArbitraryHeightMean
 
 namespace OAI
 

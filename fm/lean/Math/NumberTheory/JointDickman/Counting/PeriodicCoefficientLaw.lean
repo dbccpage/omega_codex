@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.ComplexCoefficientLaw
-import number_theory.joint_dickman.probability.UnitResidueSum
+import NumberTheory.JointDickman.Counting.ComplexCoefficientLaw
+import NumberTheory.JointDickman.Probability.UnitResidueSum
 
 namespace OAI
 

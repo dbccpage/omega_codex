@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.FlatTubeChart
-import analysis.affine_bernstein.FlatFEquation
+import Analysis.AffineBernstein.FlatTubeChart
+import Analysis.AffineBernstein.FlatFEquation
 
 namespace OAI
 

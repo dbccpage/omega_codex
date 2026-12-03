@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.TreeDisk
+import Combinatorics.PlanarL1.TreeDisk
 
 namespace OAI
 

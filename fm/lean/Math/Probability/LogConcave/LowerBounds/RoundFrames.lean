@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.lower_bounds.FrameTransport
-import probability.log_concave.sampling.StateLaw
+import Probability.LogConcave.LowerBounds.FrameTransport
+import Probability.LogConcave.Sampling.StateLaw
 
 namespace OAI
 

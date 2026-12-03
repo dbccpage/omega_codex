@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphScaleRows
+import Analysis.KadisonKastler.GraphScaleRows
 
 namespace OAI
 

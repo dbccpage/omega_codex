@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.GroupPairWindows
+import LinearAlgebra.MatrixFields.Extraction.GroupPairWindows
 
 namespace OAI
 

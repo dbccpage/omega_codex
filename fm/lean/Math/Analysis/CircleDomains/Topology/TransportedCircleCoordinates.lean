@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothRealSphereMaps
+import Analysis.CircleDomains.Sobolev.SmoothRealSphereMaps
 
 namespace OAI
 

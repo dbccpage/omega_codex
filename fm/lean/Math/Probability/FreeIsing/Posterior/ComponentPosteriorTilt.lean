@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.NoisyBranchConditionalLaw
-import probability.free_ising.posterior.ComponentObservationRegression
-import probability.free_ising.posterior.StatisticTilt
+import Probability.FreeIsing.Conditioning.NoisyBranchConditionalLaw
+import Probability.FreeIsing.Posterior.ComponentObservationRegression
+import Probability.FreeIsing.Posterior.StatisticTilt
 
 namespace OAI
 

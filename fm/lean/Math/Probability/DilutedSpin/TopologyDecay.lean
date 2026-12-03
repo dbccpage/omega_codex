@@ -1,6 +1,6 @@
-import probability.diluted_spin.MeasurableEncoding
-import probability.diluted_spin.PatternComparison
-import probability.diluted_spin.QSubtreePotential
+import Probability.DilutedSpin.MeasurableEncoding
+import Probability.DilutedSpin.PatternComparison
+import Probability.DilutedSpin.QSubtreePotential
 
 namespace OAI
 

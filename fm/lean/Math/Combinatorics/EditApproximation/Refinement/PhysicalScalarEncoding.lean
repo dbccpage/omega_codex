@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.PhysicalScalarSource
-import combinatorics.edit_approximation.refinement.PhysicalNodeEncoding
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarSource
+import Combinatorics.EditApproximation.Refinement.PhysicalNodeEncoding
 import Mathlib.Data.Nat.Pairing
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

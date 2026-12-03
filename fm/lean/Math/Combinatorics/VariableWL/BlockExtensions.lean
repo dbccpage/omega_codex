@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.BlockCoordinates
+import Combinatorics.VariableWL.BlockCoordinates
 
 namespace OAI
 

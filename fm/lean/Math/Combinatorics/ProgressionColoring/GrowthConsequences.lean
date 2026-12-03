@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.GrowthRates
+import Combinatorics.ProgressionColoring.GrowthRates
 
 namespace OAI
 

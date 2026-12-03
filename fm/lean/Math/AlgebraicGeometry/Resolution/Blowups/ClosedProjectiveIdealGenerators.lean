@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ProjectiveIdealGenerators
+import AlgebraicGeometry.Resolution.Blowups.ProjectiveIdealGenerators
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-! # Closed Projective Ideal Generators -/

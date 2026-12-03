@@ -1,4 +1,4 @@
-import representation_theory.hecke.OrdinaryCharacterDiagonalizableTangents
+import RepresentationTheory.Hecke.OrdinaryCharacterDiagonalizableTangents
 
 /-! # Diagonalizable Tangent Equiv -/
 

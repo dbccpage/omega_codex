@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshNodeMachine
+import Computability.NearSquareRoot.PhysicalWalshNodeMachine
 
 /-! # A packed column gate on a compact descriptor and one flat array
 

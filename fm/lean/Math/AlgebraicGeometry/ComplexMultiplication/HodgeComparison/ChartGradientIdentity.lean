@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartTestDifferential
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartCutoffDerivative
-import algebraic_geometry.complex_multiplication.hodge_comparison.SchwartzGradient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartTestDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartCutoffDerivative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SchwartzGradient
 
 /-! # Chart Gradient Identity -/
 

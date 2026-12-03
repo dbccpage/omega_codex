@@ -1,7 +1,7 @@
-import representation_theory.weil.local.FieldFourier
-import representation_theory.weil.local.FieldCoordinates
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.unitary_splitting.FieldCoordinates
+import RepresentationTheory.Weil.Local.FieldFourier
+import RepresentationTheory.Weil.Local.FieldCoordinates
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.UnitarySplitting.FieldCoordinates
 
 /-! # Field Cayley Phase -/
 

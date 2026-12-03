@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.ScalarIndicator
+import Analysis.Commutator.ScalarIndicator
 
 namespace OAI
 

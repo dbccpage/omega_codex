@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.FrameCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernClasses
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Powers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Powers
 
 /-! # Line Frame Atlas -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothDiskGreen
+import Analysis.CircleDomains.Sobolev.SmoothDiskGreen
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ChiRadius
+import LinearAlgebra.SpectralBooks.ChiRadius
 import Mathlib.Probability.Distributions.Gaussian.Multivariate
 import Mathlib.MeasureTheory.Constructions.HaarToSphere
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace

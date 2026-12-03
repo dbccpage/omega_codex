@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.global.CenterDeformation
+import AlgebraicGeometry.Divisors.LineBundles.Global.CenterDeformation
 
 /-! # Center Deformation Charts -/
 

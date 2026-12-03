@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.Chart
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialSpecialization
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.Chart
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialSpecialization
 
 /-! # Chart Criterion -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialInnerUnipotence
-import group_theory.polycyclic_recognition.algebra.CanonicalNilpotentLogarithm
-import group_theory.polycyclic_recognition.geometry.AnalyticNilpotentExponential
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialInnerUnipotence
+import GroupTheory.PolycyclicRecognition.Algebra.CanonicalNilpotentLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticNilpotentExponential
 
 namespace OAI
 

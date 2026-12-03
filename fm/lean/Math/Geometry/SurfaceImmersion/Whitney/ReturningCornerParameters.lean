@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CornerGraphSeparation
-import geometry.surface_immersion.geometry.SmallGraphBlends
+import Geometry.SurfaceImmersion.Whitney.CornerGraphSeparation
+import Geometry.SurfaceImmersion.Geometry.SmallGraphBlends
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSupportedSourceRoster
-import computability.border_vnp.DiagonalFundedRosterOnVisits
+import Computability.BorderVNP.DiagonalSupportedSourceRoster
+import Computability.BorderVNP.DiagonalFundedRosterOnVisits
 
 /-! # The funded native roster on a restored supported prefix -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalResidueRAMReplay
-import computability.border_vnp.DiagonalResidueRAMLoad
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.DiagonalResidueRAMReplay
+import Computability.BorderVNP.DiagonalResidueRAMLoad
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-! # Exactly one native guess per actual supplemental report bit -/
 

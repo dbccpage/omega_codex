@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.BatchedLookup
+import LinearAlgebra.SpectralBooks.BatchedLookup
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Tactic
 

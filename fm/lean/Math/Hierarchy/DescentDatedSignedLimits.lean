@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedLayout
+import Hierarchy.DescentSignedLayout
 
 namespace OAI
 /-! Public scalar envelopes of the signed renderer. -/

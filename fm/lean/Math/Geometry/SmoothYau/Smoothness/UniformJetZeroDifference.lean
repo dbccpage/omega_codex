@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.SmoothFiniteWaveSum
+import Geometry.SmoothYau.Smoothness.SmoothFiniteWaveSum
 
 namespace OAI
 

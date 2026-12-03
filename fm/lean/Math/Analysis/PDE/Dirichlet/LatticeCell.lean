@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.RawCellMoore
-import analysis.pde.dirichlet.periodic.Representatives
-import analysis.pde.variational.PeriodicLocalL2
+import Analysis.PDE.Dirichlet.RawCellMoore
+import Analysis.PDE.Dirichlet.Periodic.Representatives
+import Analysis.PDE.Variational.PeriodicLocalL2
 import Mathlib.LinearAlgebra.Basis.Prod
 
 open Set Module

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.PictureContact
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.PictureContact
 
 namespace OAI
 

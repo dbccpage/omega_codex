@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAHeaderOffsets
-import computability.border_vnp.CubeISASelectorRead
+import Computability.BorderVNP.CubeISAHeaderOffsets
+import Computability.BorderVNP.CubeISASelectorRead
 
 /-! # Reading the compact cube declaration into its public word arrays
 

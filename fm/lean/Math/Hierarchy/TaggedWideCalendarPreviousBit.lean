@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideCalendarExit
-import hierarchy.TaggedWireTerminalReportBit
-import hierarchy.TaggedWideCalendarLeaf
-import hierarchy.TaggedWideLeafBits
-import hierarchy.TaggedWireTerminalAlignment
+import Hierarchy.TaggedWideCalendarExit
+import Hierarchy.TaggedWireTerminalReportBit
+import Hierarchy.TaggedWideCalendarLeaf
+import Hierarchy.TaggedWideLeafBits
+import Hierarchy.TaggedWireTerminalAlignment
 
 namespace OAI
 /-! # The final physical barrel reads the last state of its chronological path -/

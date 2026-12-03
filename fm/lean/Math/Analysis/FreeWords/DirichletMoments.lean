@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.ConjugateFree
-import analysis.free_words.DirichletCounts
+import Analysis.FreeWords.ConjugateFree
+import Analysis.FreeWords.DirichletCounts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.separable_quotients.PathRigidity
+import Analysis.SeparableQuotients.PathRigidity
 
 namespace OAI
 

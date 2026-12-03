@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PositiveFactorCorners
+import Analysis.KadisonKastler.PositiveFactorCorners
 
 namespace OAI
 

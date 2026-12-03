@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.FirstCoefficientAverage
-import number_theory.joint_dickman.probability.RegularOrientedSplit
+import NumberTheory.JointDickman.Counting.FirstCoefficientAverage
+import NumberTheory.JointDickman.Probability.RegularOrientedSplit
 
 namespace OAI
 

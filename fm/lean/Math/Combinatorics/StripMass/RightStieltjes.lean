@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.ReflectionIntegrals
-import combinatorics.strip_mass.CollisionSubstitutions
+import Combinatorics.StripMass.ReflectionIntegrals
+import Combinatorics.StripMass.CollisionSubstitutions
 
 namespace OAI
 

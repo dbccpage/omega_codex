@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.OpenEmbeddingPairExcision
-import algebraic_geometry.hodge_conjecture.degree_two.NormalSupportedCupIso
-import algebraic_geometry.hodge_conjecture.degree_two.NestedOpenPointClass
-import algebraic_geometry.hodge_conjecture.degree_two.ExteriorCupNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenEmbeddingPairExcision
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalSupportedCupIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NestedOpenPointClass
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExteriorCupNaturality
 
 /-! # Open Normal -/
 

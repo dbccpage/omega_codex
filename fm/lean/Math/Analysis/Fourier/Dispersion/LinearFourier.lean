@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.LinearKernel
-import analysis.fourier.dispersion.Frequency
+import Analysis.Fourier.WavePackets.LinearKernel
+import Analysis.Fourier.Dispersion.Frequency
 
 open OAI.Analysis.Fourier.Wave
 

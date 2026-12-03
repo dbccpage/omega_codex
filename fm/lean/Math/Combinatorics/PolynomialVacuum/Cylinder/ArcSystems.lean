@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.FiniteArcs
+import Combinatorics.PolynomialVacuum.Cylinder.FiniteArcs
 
 namespace OAI
 

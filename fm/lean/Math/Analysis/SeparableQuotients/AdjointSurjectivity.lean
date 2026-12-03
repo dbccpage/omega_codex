@@ -1,4 +1,4 @@
-import analysis.separable_quotients.QuotientPerturbation
+import Analysis.SeparableQuotients.QuotientPerturbation
 
 namespace OAI
 

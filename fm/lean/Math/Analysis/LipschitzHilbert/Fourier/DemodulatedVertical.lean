@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.DiagonalPhaseSelection
-import analysis.lipschitz_hilbert.estimates.NeighborhoodEnergy
+import Analysis.LipschitzHilbert.Phase.DiagonalPhaseSelection
+import Analysis.LipschitzHilbert.Estimates.NeighborhoodEnergy
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.Calculus.FDeriv.Measurable

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.DiagonalFrame
-import representation_theory.weil.adelic_splitting.Assembly
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.DiagonalFrame
+import RepresentationTheory.Weil.AdelicSplitting.Assembly
 
 /-! # Global Frames -/
 

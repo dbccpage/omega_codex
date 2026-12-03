@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.forms.QuadricInfinityPrimitive
-import geometry.ball_packing.forms.ManifoldFormTransport
+import Geometry.BallPacking.Forms.QuadricInfinityPrimitive
+import Geometry.BallPacking.Forms.ManifoldFormTransport
 
 namespace OAI
 

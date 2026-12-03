@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_counting.IdealPrimeMass
+import NumberTheory.DirichletL.PrimeCounting.IdealPrimeMass
 import Mathlib.NumberTheory.AbelSummation
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import Mathlib.MeasureTheory.Function.Floor

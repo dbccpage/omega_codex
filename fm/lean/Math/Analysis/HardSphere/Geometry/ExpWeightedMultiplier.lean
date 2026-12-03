@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.SpatialCloseScale
-import analysis.hard_sphere.geometry.SmoothSiteWeight
+import Analysis.HardSphere.Thermodynamics.SpatialCloseScale
+import Analysis.HardSphere.Geometry.SmoothSiteWeight
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.PullbackParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.EmbeddingPullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ClosedFamilyIntrinsicPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.BaseChangeNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.PullbackParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.EmbeddingPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ClosedFamilyIntrinsicPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.BaseChangeNaturality
 
 /-! # Projective Recovery -/
 

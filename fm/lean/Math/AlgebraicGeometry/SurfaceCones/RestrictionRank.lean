@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.ScalarPullback
+import AlgebraicGeometry.SurfaceCones.ScalarPullback
 
 namespace OAI
 

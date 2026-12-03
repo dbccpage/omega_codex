@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.SourceRadialScalar
+import Combinatorics.SharpRamsey.Geometry.SourceRadialScalar
 
 namespace OAI
 

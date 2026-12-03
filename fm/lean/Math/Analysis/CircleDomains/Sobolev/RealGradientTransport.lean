@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
-import analysis.circle_domains.transfer.RankOneFilling
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Transfer.RankOneFilling
 import Mathlib.MeasureTheory.SpecificCodomains.Pi
 
 namespace OAI

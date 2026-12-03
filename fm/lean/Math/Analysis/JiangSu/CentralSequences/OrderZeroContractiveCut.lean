@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nuclearity.CompletelyPositiveOperations
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nuclearity.CompletelyPositiveOperations
 
 namespace OAI
 

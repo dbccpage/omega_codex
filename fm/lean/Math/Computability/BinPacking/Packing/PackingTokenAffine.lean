@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.MachineHorner
+import Computability.BinPacking.Computation.MachineHorner
 
 namespace OAI
 

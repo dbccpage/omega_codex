@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewAncestry
-import computability.border_vnp.PackedSiteEpochs
+import Computability.BorderVNP.DiagonalExternalSewAncestry
+import Computability.BorderVNP.PackedSiteEpochs
 
 /-! # Iterating the site map of an actual packing factory -/
 

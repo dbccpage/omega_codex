@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.ElementaryCharacterTail
-import combinatorics.progressions.probability.LargeCokernelProbability
+import Combinatorics.Progressions.Fourier.ElementaryCharacterTail
+import Combinatorics.Progressions.Probability.LargeCokernelProbability
 
 namespace OAI
 

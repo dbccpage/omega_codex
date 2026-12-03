@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.RelaxedChain
+import Analysis.RCDHeat.RelaxedChain
 
 namespace OAI
 

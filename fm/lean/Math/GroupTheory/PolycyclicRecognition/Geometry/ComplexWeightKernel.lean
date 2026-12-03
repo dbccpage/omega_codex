@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ClosedNilpotentLinearKernel
-import group_theory.polycyclic_recognition.geometry.ComplexWeightRange
+import GroupTheory.PolycyclicRecognition.Algebra.ClosedNilpotentLinearKernel
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexWeightRange
 
 namespace OAI
 

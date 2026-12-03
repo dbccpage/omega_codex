@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.NaturalPairingFormula
+import Computability.DegreeRigidity.OrdinalCodes.NaturalPairingFormula
 
 namespace OAI
 

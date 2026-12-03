@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateArenaRelease
-import computability.near_square_root.ScheduleGeneratorSyntaxDigitArena
-import computability.near_square_root.ScheduleGeneratorSyntaxDigitFamily
+import Computability.NearSquareRoot.FixedCandidateArenaRelease
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigitArena
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigitFamily
 
 /-! # Local four-letter digit rules for the released multiplication candidate family -/
 

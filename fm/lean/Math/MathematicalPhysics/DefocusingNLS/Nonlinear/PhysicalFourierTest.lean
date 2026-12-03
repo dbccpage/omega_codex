@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzFrequencyCutoff
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalDuality
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzFrequencyCutoff
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalDuality
 
 namespace OAI
 

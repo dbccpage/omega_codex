@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.TreeFiberMajorization
+import NumberTheory.Ostmann.Tree.TreeFiberMajorization
 
 namespace OAI
 

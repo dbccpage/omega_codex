@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinFieldVariance
-import probability.sk_barriers.gaussian.BlockStein
+import Probability.SKBarriers.SpinGlass.SpinFieldVariance
+import Probability.SKBarriers.Gaussian.BlockStein
 
 namespace OAI
 

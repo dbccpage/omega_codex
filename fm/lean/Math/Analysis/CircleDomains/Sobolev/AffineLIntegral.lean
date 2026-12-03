@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.AffineLpTransport
+import Analysis.CircleDomains.Sobolev.AffineLpTransport
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 namespace OAI

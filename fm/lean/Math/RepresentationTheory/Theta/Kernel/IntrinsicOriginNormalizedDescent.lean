@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicCompactDescent
-import representation_theory.theta.kernel.IntrinsicBallTopology
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactDescent
+import RepresentationTheory.Theta.Kernel.IntrinsicBallTopology
 
 /-! # Intrinsic Origin Normalized Descent -/
 

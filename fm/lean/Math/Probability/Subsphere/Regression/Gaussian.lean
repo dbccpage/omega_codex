@@ -1,5 +1,5 @@
 import Mathlib
-import probability.subsphere.regression.Gram
+import Probability.Subsphere.Regression.Gram
 
 namespace OAI
 

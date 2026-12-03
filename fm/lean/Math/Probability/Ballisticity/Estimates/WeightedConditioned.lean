@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.coupling.WeightedAnnealed
-import probability.ballisticity.estimates.FirstHighRecord
+import Probability.Ballisticity.Coupling.WeightedAnnealed
+import Probability.Ballisticity.Estimates.FirstHighRecord
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.TotalFinite
-import number_theory.padic_hodge.geometric_comparison.TruncatedFunctorIso
-import number_theory.padic_hodge.geometric_comparison.FlatScalar
-import number_theory.padic_hodge.geometric_comparison.ScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.TotalFinite
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedFunctorIso
+import NumberTheory.PadicHodge.GeometricComparison.FlatScalar
+import NumberTheory.PadicHodge.GeometricComparison.ScalarExtension
 
 /-! # Flat Filtered -/
 

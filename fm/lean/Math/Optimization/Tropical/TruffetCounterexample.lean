@@ -1,4 +1,4 @@
-import optimization.tropical.TruffetModel
+import Optimization.Tropical.TruffetModel
 
 namespace OAI
 

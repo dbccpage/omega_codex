@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.surface.HistoryProgram
-import algebraic_geometry.resolution.blowups.surface.LogarithmicFiniteFamily
-import algebraic_geometry.resolution.blowups.uniform.ControlPrefixOpenExtension
-import algebraic_geometry.resolution.blowups.control_prefix.TransformNaturality
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhoodBoundary
+import AlgebraicGeometry.Resolution.Blowups.Surface.HistoryProgram
+import AlgebraicGeometry.Resolution.Blowups.Surface.LogarithmicFiniteFamily
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ControlPrefixOpenExtension
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.TransformNaturality
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhoodBoundary
 
 /-! # History Finite Existence -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.scalar_limits.OscillationPairwise
-import geometry.cannon.energy.Extend
+import Geometry.Cannon.ScalarLimits.OscillationPairwise
+import Geometry.Cannon.Energy.Extend
 
 namespace OAI
 

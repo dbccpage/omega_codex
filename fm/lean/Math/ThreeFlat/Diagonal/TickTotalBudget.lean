@@ -1,7 +1,7 @@
-import three_flat.diagonal.TickRuntimeBudget
-import three_flat.diagonal.TickClockAllocation
-import three_flat.diagonal.TraceVolumeArithmetic
-import three_flat.diagonal.ApproximateImage
+import ThreeFlat.Diagonal.TickRuntimeBudget
+import ThreeFlat.Diagonal.TickClockAllocation
+import ThreeFlat.Diagonal.TraceVolumeArithmetic
+import ThreeFlat.Diagonal.ApproximateImage
 
 namespace OAI
 /-! # Total fuel of the mounted tick at the paper's dyadic parameters -/

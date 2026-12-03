@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.CollisionBudget
+import Analysis.HardSphere.Bridges.CollisionBudget
 
 namespace OAI
 

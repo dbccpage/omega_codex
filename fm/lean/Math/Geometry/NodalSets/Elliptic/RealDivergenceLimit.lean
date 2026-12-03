@@ -1,6 +1,6 @@
 import Mathlib.Topology.Algebra.Ring.Basic
-import geometry.nodal_sets.elliptic.CoordinatePartialJets
-import geometry.nodal_sets.elliptic.RealWeightedElliptic
+import Geometry.NodalSets.Elliptic.CoordinatePartialJets
+import Geometry.NodalSets.Elliptic.RealWeightedElliptic
 
 namespace OAI
 

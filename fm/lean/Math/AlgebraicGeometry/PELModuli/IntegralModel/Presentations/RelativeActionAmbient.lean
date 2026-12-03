@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.StratumActionAssembly
-import algebraic_geometry.pel_moduli.integral_model.presentations.RelativeStratumActionAmbient
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.StratumActionAssembly
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.RelativeStratumActionAmbient
 
 /-! # Relative Action Ambient -/
 

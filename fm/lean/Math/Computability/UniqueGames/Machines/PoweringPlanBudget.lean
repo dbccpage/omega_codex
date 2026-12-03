@@ -1,4 +1,4 @@
-import computability.unique_games.machines.PoweringGlobalEnumerationLemmas
+import Computability.UniqueGames.Machines.PoweringGlobalEnumerationLemmas
 
 namespace OAI
 

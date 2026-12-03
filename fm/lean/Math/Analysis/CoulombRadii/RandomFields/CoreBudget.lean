@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.BinaryDeletion
-import analysis.coulomb_radii.localization.ExteriorCut
+import Analysis.CoulombRadii.RandomFields.BinaryDeletion
+import Analysis.CoulombRadii.Localization.ExteriorCut
 
 namespace OAI
 

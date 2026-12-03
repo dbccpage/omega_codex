@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.calculus.Energy
-import probability.sk_ratio.dynamics.Concentration
+import Probability.SKRatio.Calculus.Energy
+import Probability.SKRatio.Dynamics.Concentration
 
 namespace OAI
 

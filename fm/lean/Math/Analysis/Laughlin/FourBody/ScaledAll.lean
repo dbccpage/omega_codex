@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.All
-import analysis.laughlin.four_body.Scaled
+import Analysis.Laughlin.FourBody.All
+import Analysis.Laughlin.FourBody.Scaled
 
 namespace OAI
 

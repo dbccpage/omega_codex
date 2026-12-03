@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PrimeDiscardCutoff
-import number_theory.totient_asymptotic.FordCollisionCutoffs
-import number_theory.totient_asymptotic.CofactorShellDecay
+import NumberTheory.TotientAsymptotic.PrimeDiscardCutoff
+import NumberTheory.TotientAsymptotic.FordCollisionCutoffs
+import NumberTheory.TotientAsymptotic.CofactorShellDecay
 
 namespace OAI
 

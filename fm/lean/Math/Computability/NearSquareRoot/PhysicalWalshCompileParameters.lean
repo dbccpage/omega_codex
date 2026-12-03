@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshCompileEffective
+import Computability.NearSquareRoot.PhysicalWalshCompileEffective
 
 /-! # Adding and specializing a fixed parameter in generated command files -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.DerivativeEquiv
-import analysis.conductivity.variational.ContDiffClmDet
+import Analysis.Conductivity.Variational.DerivativeEquiv
+import Analysis.Conductivity.Variational.ContDiffClmDet
 
 namespace OAI
 

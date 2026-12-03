@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPenaltyObservationLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralDualWeakSubsequence
-import mathematical_physics.defocusing_nls.spectrum.SpectralOperatorNormCriterion
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPenaltyObservationLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralDualWeakSubsequence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOperatorNormCriterion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.markov_type.CoefficientBlockPartition
-import analysis.markov_type.CoefficientFunctional
+import Analysis.MarkovType.CoefficientBlockPartition
+import Analysis.MarkovType.CoefficientFunctional
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentFreshOperandSpan
-import hierarchy.DescentRegisteredBirthChip
+import Hierarchy.DescentFreshOperandSpan
+import Hierarchy.DescentRegisteredBirthChip
 
 namespace OAI
 /-! Source coordinates of the three newborn span columns in the registered W book. -/

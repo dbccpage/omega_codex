@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerIssued
+import Hierarchy.DescentResetPeerIssued
 
 namespace OAI
 /-! # Calendar-sized axes for the four genuine raw reset probes -/

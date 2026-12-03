@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.CartesianDirect
-import geometry.cylinder_covering.angular.CartesianObstruction
+import Geometry.CylinderCovering.Angular.CartesianDirect
+import Geometry.CylinderCovering.Angular.CartesianObstruction
 
 namespace OAI
 

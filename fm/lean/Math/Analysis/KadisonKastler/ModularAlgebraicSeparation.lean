@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularLocalizedAlgebra
-import analysis.kadison_kastler.ModularUnitPacketSelection
-import analysis.kadison_kastler.VectorQuadraticContinuity
+import Analysis.KadisonKastler.ModularLocalizedAlgebra
+import Analysis.KadisonKastler.ModularUnitPacketSelection
+import Analysis.KadisonKastler.VectorQuadraticContinuity
 
 namespace OAI
 

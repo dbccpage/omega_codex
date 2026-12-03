@@ -1,4 +1,4 @@
-import representation_theory.foulkes_howe.TensorPresentation
+import RepresentationTheory.FoulkesHowe.TensorPresentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.SupportEtaleOpen
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProperMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.SupportEtaleOpen
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProperMoving
 
 /-! # Point -/
 

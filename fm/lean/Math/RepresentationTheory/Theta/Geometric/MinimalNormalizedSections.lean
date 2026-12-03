@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.normalized.KernelBaseChange
-import algebraic_geometry.quotients.finite_descent.MinimalResidueSections
+import RepresentationTheory.Theta.Geometric.Normalized.KernelBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.MinimalResidueSections
 
 /-! # Minimal Normalized Sections -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMLead
+import Computability.BorderVNP.DiagonalResidueRAMLead
 
 /-! # The lead team's signed native sum and burst-accounted tick cost -/
 

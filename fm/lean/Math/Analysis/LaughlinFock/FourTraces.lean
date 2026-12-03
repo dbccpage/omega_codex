@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.CopyVectors
-import analysis.laughlin_fock.ThreeTraces
+import Analysis.LaughlinFock.CopyVectors
+import Analysis.LaughlinFock.ThreeTraces
 
 namespace OAI
 

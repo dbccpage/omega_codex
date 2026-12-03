@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.StructuredRemainder
-import number_theory.totient_asymptotic.FullPrimeGrid
+import NumberTheory.TotientAsymptotic.StructuredRemainder
+import NumberTheory.TotientAsymptotic.FullPrimeGrid
 
 namespace OAI
 

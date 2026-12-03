@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import computability.quantum_factoring.BitStackRationalDivision
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Computability.QuantumFactoring.BitStackRationalDivision
 import Mathlib.Data.Rat.Floor
 
 /-! Fixed finite bit-stack procedures for the scalar instructions of integral LLL.

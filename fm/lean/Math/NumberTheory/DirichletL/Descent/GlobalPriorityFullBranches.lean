@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityZeroPhysical
-import number_theory.dirichlet_l.descent.GlobalPriorityAggregate
-import number_theory.dirichlet_l.descent.GlobalPriorityTailPhysical
+import NumberTheory.DirichletL.Descent.GlobalPriorityZeroPhysical
+import NumberTheory.DirichletL.Descent.GlobalPriorityAggregate
+import NumberTheory.DirichletL.Descent.GlobalPriorityTailPhysical
 
 namespace OAI
 

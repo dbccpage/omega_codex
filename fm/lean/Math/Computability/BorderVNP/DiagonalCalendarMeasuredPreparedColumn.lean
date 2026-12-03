@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarNativeNext
-import computability.border_vnp.DiagonalCalendarIssuedPreparation
-import computability.border_vnp.DiagonalCalendarIssuedExecution
-import computability.border_vnp.DiagonalFrozenExecutionRange
+import Computability.BorderVNP.DiagonalCalendarNativeNext
+import Computability.BorderVNP.DiagonalCalendarIssuedPreparation
+import Computability.BorderVNP.DiagonalCalendarIssuedExecution
+import Computability.BorderVNP.DiagonalFrozenExecutionRange
 
 /-! # The measured continuation and reached preparation of a calendar column
 

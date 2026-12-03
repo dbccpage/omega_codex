@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.InvariantFrameInverse
+import Geometry.NodalSets.Charts.InvariantFrameInverse
 
 namespace OAI
 

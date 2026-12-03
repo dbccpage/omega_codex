@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.boundary.ScaledEquiv
-import analysis.pde.schauder.calculus.boundary.JetTransform
-import analysis.pde.schauder.dirichlet.HalfspaceLowerInterpolation
+import Analysis.PDE.Schauder.Calculus.Boundary.ScaledEquiv
+import Analysis.PDE.Schauder.Calculus.Boundary.JetTransform
+import Analysis.PDE.Schauder.Dirichlet.HalfspaceLowerInterpolation
 
 /-! Uniform local lower-jet estimates in boundary-normalized coordinates. -/
 

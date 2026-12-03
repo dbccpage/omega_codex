@@ -1,4 +1,4 @@
-import hierarchy.TaggedRadixFormats
+import Hierarchy.TaggedRadixFormats
 
 namespace OAI
 /-! # Volume bounds for the physical radix-pass ledger -/

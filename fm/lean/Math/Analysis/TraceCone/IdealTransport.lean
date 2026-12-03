@@ -1,4 +1,4 @@
-import analysis.trace_cone.FiniteIdeal
+import Analysis.TraceCone.FiniteIdeal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.EncodedDeterminant
+import Geometry.HeilbronnTriangle.EncodedDeterminant
 
 namespace OAI
 

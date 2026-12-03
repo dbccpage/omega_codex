@@ -1,5 +1,5 @@
-import hierarchy.DescentContactTicketRun
-import hierarchy.DescentContactPreviousEnds
+import Hierarchy.DescentContactTicketRun
+import Hierarchy.DescentContactPreviousEnds
 
 namespace OAI
 /-! # Recovering a whole installed reservation from any one of its occupied tickets -/

@@ -1,4 +1,4 @@
-import computability.depth_three.LanguageBitWord
+import Computability.DepthThree.LanguageBitWord
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.OfFn
 

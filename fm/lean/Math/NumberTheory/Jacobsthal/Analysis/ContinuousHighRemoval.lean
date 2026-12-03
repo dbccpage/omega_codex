@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.LogSquaredDecay
-import number_theory.jacobsthal.paths.HighPrefixBounds
+import NumberTheory.Jacobsthal.Estimates.LogSquaredDecay
+import NumberTheory.Jacobsthal.Paths.HighPrefixBounds
 
 namespace OAI
 

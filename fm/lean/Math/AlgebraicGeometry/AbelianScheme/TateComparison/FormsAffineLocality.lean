@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FormConstants
-import algebraic_geometry.abelian_scheme.tate_comparison.DifferentialScalarMap
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormConstants
+import AlgebraicGeometry.AbelianScheme.TateComparison.DifferentialScalarMap
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.RingTheory.LocalProperties.Submodule
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellRecordGuardsBudget
-import computability.border_vnp.CellProfileDepth
+import Computability.BorderVNP.CellRecordGuardsBudget
+import Computability.BorderVNP.CellProfileDepth
 
 /-! # A fixed generator depth for all public directory records
 

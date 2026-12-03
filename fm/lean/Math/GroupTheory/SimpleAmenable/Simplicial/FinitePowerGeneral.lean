@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ProductNatural
-import group_theory.simple_amenable.simplicial.StageCoordinateMaps
+import GroupTheory.SimpleAmenable.Homology.ProductNatural
+import GroupTheory.SimpleAmenable.Simplicial.StageCoordinateMaps
 
 namespace OAI
 

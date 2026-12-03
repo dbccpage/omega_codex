@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.PrimeComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.InitialCofinalModuli
-import algebraic_geometry.hodge_conjecture.GeometricConclusion
+import AlgebraicGeometry.HodgeConjecture.PrimeComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.InitialCofinalModuli
+import AlgebraicGeometry.HodgeConjecture.GeometricConclusion
 
 /-! # Isogeny Quotient Geometric Comparison -/
 

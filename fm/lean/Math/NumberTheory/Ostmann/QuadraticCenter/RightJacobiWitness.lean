@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.RightJacobiBasic
-import number_theory.ostmann.QuadraticSieveJacobiCharacter
+import NumberTheory.Ostmann.QuadraticCenter.RightJacobiBasic
+import NumberTheory.Ostmann.QuadraticSieveJacobiCharacter
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.IdempotentQuotientCenter
+import AlgebraicGeometry.Resolution.Blowups.IdempotentQuotientCenter
 
 /-! # General Idempotent Quotient Center -/
 

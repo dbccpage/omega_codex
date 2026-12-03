@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.SelectedResidueApproximation
+import Combinatorics.Progressions.Lattices.SelectedResidueApproximation
 
 namespace OAI
 

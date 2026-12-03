@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.LocalColumnCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalColumnBounds
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.LocalColumnCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalColumnBounds
 
 /-! # Principal Column Decomposition -/
 

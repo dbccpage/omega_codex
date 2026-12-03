@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.PoissonCloud
+import Probability.IsingPerceptron.PoissonCloud
 
 namespace OAI
 

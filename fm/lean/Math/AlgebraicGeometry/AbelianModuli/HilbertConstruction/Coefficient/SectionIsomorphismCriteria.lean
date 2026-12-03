@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionBundleTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsoCoefficientSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsoCoefficientSectionBasis
 
 /-! # Section Isomorphism Criteria -/
 

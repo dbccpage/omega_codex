@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChowPower
-import algebraic_geometry.divisors.line_bundles.closed.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.DimensionChowReindex
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChowPower
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChowReindex
 
 /-! # Chow Power Composition -/
 

@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.AssignedDeletion
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedDeletion
 
 namespace OAI
 

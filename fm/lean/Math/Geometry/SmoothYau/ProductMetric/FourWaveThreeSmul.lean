@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.geometry.BlockDiagonalInverse
-import geometry.smooth_yau.nodal_measure.SphericalNodalFinite
-import geometry.smooth_yau.smoothness.FourLiftThreeSmul
-import geometry.smooth_yau.sphere_metric.ThreeFixedFormNorm
+import Geometry.SmoothYau.Geometry.BlockDiagonalInverse
+import Geometry.SmoothYau.NodalMeasure.SphericalNodalFinite
+import Geometry.SmoothYau.Smoothness.FourLiftThreeSmul
+import Geometry.SmoothYau.SphereMetric.ThreeFixedFormNorm
 
 namespace OAI
 

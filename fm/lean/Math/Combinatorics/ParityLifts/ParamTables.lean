@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformTables
+import Combinatorics.ParityLifts.UniformTables
 
 namespace OAI
 

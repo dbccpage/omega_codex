@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshNodeHeader
+import Computability.NearSquareRoot.PhysicalWalshNodeHeader
 
 /-! # Compact pass schedule for elementary column XOR
 

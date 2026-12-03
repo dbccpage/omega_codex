@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalFiniteCoordinates
-import representation_theory.theta.AdelicTopology
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalFiniteCoordinates
+import RepresentationTheory.Theta.AdelicTopology
 import Mathlib.Topology.Algebra.Group.OpenMapping
 import Mathlib.Topology.Baire.LocallyCompactRegular
 

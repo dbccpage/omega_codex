@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.ParameterCube
-import analysis.matrix_signing.optimization.ValueObjectiveCoeffs
+import Analysis.MatrixSigning.Potential.ParameterCube
+import Analysis.MatrixSigning.Optimization.ValueObjectiveCoeffs
 
 namespace OAI
 

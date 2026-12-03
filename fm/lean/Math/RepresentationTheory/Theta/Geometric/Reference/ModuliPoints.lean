@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.PELCompatibility
-import representation_theory.theta.geometric.complex.PELClassification
-import representation_theory.theta.geometric.reference.ModelTransport
+import RepresentationTheory.Theta.Geometric.Reference.PELCompatibility
+import RepresentationTheory.Theta.Geometric.Complex.PELClassification
+import RepresentationTheory.Theta.Geometric.Reference.ModelTransport
 
 /-! # Moduli Points -/
 

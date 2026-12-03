@@ -1,5 +1,5 @@
-import probability.first_passage.Paths
-import probability.first_passage.WitnessDecomposition
+import Probability.FirstPassage.Paths
+import Probability.FirstPassage.WitnessDecomposition
 
 namespace OAI
 

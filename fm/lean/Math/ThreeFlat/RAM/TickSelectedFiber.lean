@@ -1,4 +1,4 @@
-import three_flat.ram.TickSlotLookup
+import ThreeFlat.RAM.TickSlotLookup
 import Mathlib.Data.List.NodupEquivFin
 
 namespace OAI

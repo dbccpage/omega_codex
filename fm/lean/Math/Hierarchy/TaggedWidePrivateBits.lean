@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarPrivate
-import hierarchy.TaggedWideSwitchTariff
+import Hierarchy.TaggedWideCalendarPrivate
+import Hierarchy.TaggedWideSwitchTariff
 
 namespace OAI
 /-! # Two physically shared data bits at each fixed private ordinal -/

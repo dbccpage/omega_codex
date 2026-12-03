@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.AdaptedEtaleCoordinates
-import algebraic_geometry.resolution.blowups.NeighborhoodCoefficientOrder
+import AlgebraicGeometry.Resolution.Blowups.AdaptedEtaleCoordinates
+import AlgebraicGeometry.Resolution.Blowups.NeighborhoodCoefficientOrder
 
 /-! # Adapted Derivative Neighborhood -/
 

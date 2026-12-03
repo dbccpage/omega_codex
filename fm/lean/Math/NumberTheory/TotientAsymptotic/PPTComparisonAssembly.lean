@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PPTCancelCoordinates
-import number_theory.totient_asymptotic.PPTLargePart
-import number_theory.totient_asymptotic.PPTComparisonSum
+import NumberTheory.TotientAsymptotic.PPTCancelCoordinates
+import NumberTheory.TotientAsymptotic.PPTLargePart
+import NumberTheory.TotientAsymptotic.PPTComparisonSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.OrdinaryKernelConstruction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.CountingUniformReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.OrdinaryKernelConstruction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.CountingUniformReduction
 
 /-! # Positive Neighbor Counting Reduction -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.ValueFeasible
-import analysis.matrix_signing.matrices.SandwichShiftInverse
+import Analysis.MatrixSigning.Potential.ValueFeasible
+import Analysis.MatrixSigning.Matrices.SandwichShiftInverse
 
 namespace OAI
 

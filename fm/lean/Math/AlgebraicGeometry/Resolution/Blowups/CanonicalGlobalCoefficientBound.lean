@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.BoundRestriction
-import algebraic_geometry.resolution.blowups.global_component.FiniteBound
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.BoundRestriction
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.FiniteBound
 
 /-! # Canonical Global Coefficient Bound -/
 

@@ -1,6 +1,6 @@
-import probability.switch_chain.ProposalLaplacian
-import probability.switch_chain.OrthogonalPairResampling
-import probability.switch_chain.PairPoincare
+import Probability.SwitchChain.ProposalLaplacian
+import Probability.SwitchChain.OrthogonalPairResampling
+import Probability.SwitchChain.PairPoincare
 
 namespace OAI
 

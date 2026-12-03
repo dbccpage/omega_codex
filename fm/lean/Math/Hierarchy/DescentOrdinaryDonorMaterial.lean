@@ -1,8 +1,8 @@
-import hierarchy.DescentOrdinaryRawRankFields
-import hierarchy.DescentOrdinarySignedPaths
-import hierarchy.DescentOrdinaryDonorTrims
-import hierarchy.DescentOrdinaryRawMass
-import hierarchy.DescentOrdinaryIssuedTicket
+import Hierarchy.DescentOrdinaryRawRankFields
+import Hierarchy.DescentOrdinarySignedPaths
+import Hierarchy.DescentOrdinaryDonorTrims
+import Hierarchy.DescentOrdinaryRawMass
+import Hierarchy.DescentOrdinaryIssuedTicket
 
 namespace OAI
 /-! Local endpoint and multiplicity digits read before the signed-source rendezvous. -/

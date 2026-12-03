@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.DyadicClasses
+import MeasureTheory.Falconer.Geometry.DyadicClasses
 import Mathlib.Data.Finset.Max
 import Mathlib.Tactic.FieldSimp
 

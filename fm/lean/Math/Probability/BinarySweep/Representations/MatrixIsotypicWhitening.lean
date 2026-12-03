@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.matrix_bounds.Whitening
-import probability.binary_sweep.matrix_bounds.MatrixProjection
+import Probability.BinarySweep.MatrixBounds.Whitening
+import Probability.BinarySweep.MatrixBounds.MatrixProjection
 
 namespace OAI
 

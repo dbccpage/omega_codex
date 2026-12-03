@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapBasisExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapBasisExtension
 
 /-! # Basis Isomorphisms -/
 

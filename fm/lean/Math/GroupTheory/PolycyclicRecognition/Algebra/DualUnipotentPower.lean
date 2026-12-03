@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConjugationDualSpectrum
-import group_theory.polycyclic_recognition.algebra.TorsionEigenvaluesUnipotentPower
+import GroupTheory.PolycyclicRecognition.Algebra.ConjugationDualSpectrum
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionEigenvaluesUnipotentPower
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 namespace OAI

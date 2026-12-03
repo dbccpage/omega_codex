@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityTailMass
-import number_theory.dirichlet_l.descent.GlobalPriorityTailCollapse
+import NumberTheory.DirichletL.Descent.GlobalPriorityTailMass
+import NumberTheory.DirichletL.Descent.GlobalPriorityTailCollapse
 
 namespace OAI
 

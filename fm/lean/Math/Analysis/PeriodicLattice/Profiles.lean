@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.Signals
+import Analysis.PeriodicLattice.Signals
 
 namespace OAI
 

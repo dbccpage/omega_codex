@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.MixedCoveredChartCompact
-import combinatorics.progressions.probability.AllocatedFrozenJetDensity
+import Combinatorics.Progressions.Geometry.MixedCoveredChartCompact
+import Combinatorics.Progressions.Probability.AllocatedFrozenJetDensity
 
 namespace OAI
 

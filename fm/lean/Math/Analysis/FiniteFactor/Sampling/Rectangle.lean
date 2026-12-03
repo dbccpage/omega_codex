@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.SmoothedPair
-import analysis.finite_factor.sampling.SmoothingLaw
+import Analysis.FiniteFactor.Sampling.SmoothedPair
+import Analysis.FiniteFactor.Sampling.SmoothingLaw
 
 namespace OAI
 

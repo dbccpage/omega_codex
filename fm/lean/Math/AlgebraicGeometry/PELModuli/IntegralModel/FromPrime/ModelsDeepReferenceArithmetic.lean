@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.from_prime.ModelsDeepReference
-import algebraic_geometry.pel_moduli.integral_model.ComplexSmoothProperDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.FromPrime.ModelsDeepReference
+import AlgebraicGeometry.PELModuli.IntegralModel.ComplexSmoothProperDescent
 
 /-! # Models Deep Reference Arithmetic -/
 

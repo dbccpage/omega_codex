@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderWeightedIntegration
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderLiftH2
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderWeightedIntegration
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderLiftH2
 
 namespace OAI
 

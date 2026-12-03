@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.Candidates
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.probability.VacantBins
+import Combinatorics.BalancedRyser.Candidates.Candidates
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Probability.VacantBins
 
 namespace OAI
 

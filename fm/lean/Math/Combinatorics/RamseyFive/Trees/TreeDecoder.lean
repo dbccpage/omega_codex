@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.AmbientEviction
-import combinatorics.ramsey_five.geometry.GuardedNode
-import combinatorics.ramsey_five.trees.TreeExposure
+import Combinatorics.RamseyFive.Trees.AmbientEviction
+import Combinatorics.RamseyFive.Geometry.GuardedNode
+import Combinatorics.RamseyFive.Trees.TreeExposure
 
 namespace OAI
 

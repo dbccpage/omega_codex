@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.finite.TypeDimension
+import AlgebraicGeometry.Resolution.Blowups.Finite.TypeDimension
 
 /-! # Type Embedding Dimension -/
 

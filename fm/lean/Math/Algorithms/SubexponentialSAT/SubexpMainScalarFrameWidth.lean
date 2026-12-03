@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainScalarAlphabet
-import algorithms.subexponential_sat.SubexpDenseProgram
-import algorithms.subexponential_sat.subexp.GlobalBasisEntry
-import algorithms.subexponential_sat.RegisterResetProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainScalarAlphabet
+import Algorithms.SubexponentialSAT.SubexpDenseProgram
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisEntry
+import Algorithms.SubexponentialSAT.RegisterResetProgram
 
 namespace OAI.Algorithms
 

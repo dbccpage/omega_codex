@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshTraversalMapBody
-import computability.vpvnp.CompressorRefreshTraversalRecipeReads
+import Computability.VPVNP.PairRefreshTraversalMapBody
+import Computability.VPVNP.CompressorRefreshTraversalRecipeReads
 
 /-!
 # Configuration-independent operands of the refresh traversal

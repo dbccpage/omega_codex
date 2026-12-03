@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OffDiagonalParentFrame
+import NumberTheory.Ostmann.Construction.OffDiagonalParentFrame
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ThreeOriented
-import combinatorics.ramsey_five.geometry.DimensionFourHighPublic
+import Combinatorics.RamseyFive.Geometry.ThreeOriented
+import Combinatorics.RamseyFive.Geometry.DimensionFourHighPublic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationBiasedKernelSumSelected
-import number_theory.ostmann.arithmetic.HistoryPairScaledKernelReplacementBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationBiasedKernelSumSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryPairScaledKernelReplacementBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.processes.UnitMomentMartingale
+import Probability.SKValue.Processes.UnitMomentMartingale
 
 namespace OAI
 

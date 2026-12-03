@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationBiasedKernelSum
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationBiasedKernelSum
 
 namespace OAI
 

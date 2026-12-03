@@ -1,4 +1,4 @@
-import analysis.free_entropy.CyclicSeries
+import Analysis.FreeEntropy.CyclicSeries
 
 namespace OAI
 

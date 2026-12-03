@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AnchoredSparseFamilies
-import combinatorics.progressions.linear.RankIntervalFactorization
+import Combinatorics.Progressions.Estimates.AnchoredSparseFamilies
+import Combinatorics.Progressions.Linear.RankIntervalFactorization
 
 namespace OAI
 

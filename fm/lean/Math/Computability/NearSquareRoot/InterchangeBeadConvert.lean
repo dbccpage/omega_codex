@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBeadPadding
-import computability.near_square_root.InterchangeROMTableArithmetic
+import Computability.NearSquareRoot.InterchangeBeadPadding
+import Computability.NearSquareRoot.InterchangeROMTableArithmetic
 
 /-! # Binary input rows in the native residue alphabet
 

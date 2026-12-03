@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.SpectralBlocks
+import Analysis.TracialSplitting.SpectralBlocks
 
 namespace OAI
 

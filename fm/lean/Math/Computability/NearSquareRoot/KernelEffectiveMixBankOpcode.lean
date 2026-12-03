@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelEffectiveMixBank
-import computability.near_square_root.KernelEffectiveMixBankBounds
-import computability.near_square_root.KernelEffectiveMixBankRoute
-import computability.near_square_root.KernelEffectiveMix
+import Computability.NearSquareRoot.KernelEffectiveMixBank
+import Computability.NearSquareRoot.KernelEffectiveMixBankBounds
+import Computability.NearSquareRoot.KernelEffectiveMixBankRoute
+import Computability.NearSquareRoot.KernelEffectiveMix
 
 /-! # Physical bank commands generated from literal mix instructions -/
 

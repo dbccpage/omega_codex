@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ListRegisterProgram
-import algorithms.subexponential_sat.StructuredCalls
-import algorithms.subexponential_sat.Encoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ListRegisterProgram
+import Algorithms.SubexponentialSAT.StructuredCalls
+import Algorithms.SubexponentialSAT.Encoding
 
 namespace OAI.Algorithms
 

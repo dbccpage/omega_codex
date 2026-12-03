@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.RegularWeightOrderRefinement
-import number_theory.arithmetic_groups.lattices.RegularSplitCentralizer
+import NumberTheory.ArithmeticGroups.Lattices.RegularWeightOrderRefinement
+import NumberTheory.ArithmeticGroups.Lattices.RegularSplitCentralizer
 
 /-! # Regular Weight Orderings -/
 

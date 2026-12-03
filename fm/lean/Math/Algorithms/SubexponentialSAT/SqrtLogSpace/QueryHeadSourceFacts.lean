@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorHead
-import algorithms.subexponential_sat.sqrt_log_space.QueryReadyConstruction
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleSourceAlignment
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteRows
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorHead
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryReadyConstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleSourceAlignment
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteRows
 
 /-! The actual addressed query source fixes the native layout and factor
 specification together. Its semantic facts require no independent source,

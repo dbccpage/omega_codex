@@ -1,5 +1,5 @@
-import probability.switch_chain.SliceSynthesis
-import probability.switch_chain.SliceGramAction
+import Probability.SwitchChain.SliceSynthesis
+import Probability.SwitchChain.SliceGramAction
 
 namespace OAI
 

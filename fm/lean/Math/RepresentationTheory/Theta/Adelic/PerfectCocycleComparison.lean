@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.ContinuousSquareRoot
+import RepresentationTheory.Theta.Adelic.ContinuousSquareRoot
 import Mathlib.GroupTheory.Abelianization.Defs
 
 /-! # Perfect Cocycle Comparison -/

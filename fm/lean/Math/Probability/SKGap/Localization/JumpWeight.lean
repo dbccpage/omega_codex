@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.JumpEnergy
+import Probability.SKGap.Localization.JumpEnergy
 
 namespace OAI
 

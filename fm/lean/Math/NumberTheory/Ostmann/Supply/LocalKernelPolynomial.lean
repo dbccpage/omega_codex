@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.LocalKernelCoordinates
-import number_theory.ostmann.supply.TensorOperators
+import NumberTheory.Ostmann.Supply.LocalKernelCoordinates
+import NumberTheory.Ostmann.Supply.TensorOperators
 
 namespace OAI
 

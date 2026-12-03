@@ -1,4 +1,4 @@
-import probability.signed_sweeps.UniquePaths
+import Probability.SignedSweeps.UniquePaths
 
 namespace OAI
 

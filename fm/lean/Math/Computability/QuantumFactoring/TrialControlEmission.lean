@@ -1,10 +1,10 @@
 import Mathlib
-import computability.quantum_factoring.NetworkModularPowerEmission
-import computability.quantum_factoring.RetentionEmission
-import computability.quantum_factoring.EmissionDependentLists
-import computability.quantum_factoring.PhysicalListEmission
-import computability.quantum_factoring.RetentionTemplateEmission
-import computability.quantum_factoring.GcdEmission
+import Computability.QuantumFactoring.NetworkModularPowerEmission
+import Computability.QuantumFactoring.RetentionEmission
+import Computability.QuantumFactoring.EmissionDependentLists
+import Computability.QuantumFactoring.PhysicalListEmission
+import Computability.QuantumFactoring.RetentionTemplateEmission
+import Computability.QuantumFactoring.GcdEmission
 
 namespace OAI
 

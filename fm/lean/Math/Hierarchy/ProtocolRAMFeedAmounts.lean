@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendar
-import hierarchy.ProtocolRAMFeed
+import Hierarchy.ProtocolRAMCalendar
+import Hierarchy.ProtocolRAMFeed
 
 namespace OAI
 /-! # The unclipped integer amount in each chronological commodity feed -/

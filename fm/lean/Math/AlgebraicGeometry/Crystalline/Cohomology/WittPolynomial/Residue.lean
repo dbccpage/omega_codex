@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.BaseEnvelope
-import algebraic_geometry.crystalline.cohomology.polynomial.AbsoluteFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.BaseEnvelope
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.AbsoluteFrobenius
 
 /-! # Residue -/
 

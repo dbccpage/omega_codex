@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.HypotheticalIndividualUpper
-import number_theory.jacobsthal.primes.ReferenceSourcePrimeSets
+import NumberTheory.Jacobsthal.Estimates.HypotheticalIndividualUpper
+import NumberTheory.Jacobsthal.Primes.ReferenceSourcePrimeSets
 
 namespace OAI
 

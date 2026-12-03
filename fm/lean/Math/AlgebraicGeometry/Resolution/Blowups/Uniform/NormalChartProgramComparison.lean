@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.NormalChartOverlap
-import algebraic_geometry.resolution.blowups.global.NormalChartIntrinsicData
-import algebraic_geometry.resolution.blowups.uniform.CarrierOverlapPointedComparison
+import AlgebraicGeometry.Resolution.Blowups.Global.NormalChartOverlap
+import AlgebraicGeometry.Resolution.Blowups.Global.NormalChartIntrinsicData
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CarrierOverlapPointedComparison
 
 /-! # Normal Chart Program Comparison -/
 

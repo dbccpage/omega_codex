@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.IntervalInteriorCutoff
+import Geometry.SurfaceImmersion.Atlas.IntervalInteriorCutoff
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 

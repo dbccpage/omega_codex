@@ -1,6 +1,6 @@
-import hierarchy.ProbeCatalystMenuDebit
-import hierarchy.ProbeCatalystCashRead
-import hierarchy.ProbeStripMenuLookup
+import Hierarchy.ProbeCatalystMenuDebit
+import Hierarchy.ProbeCatalystCashRead
+import Hierarchy.ProbeStripMenuLookup
 
 namespace OAI
 /-! # Signed catalyst amounts of the actually selected native ballot -/

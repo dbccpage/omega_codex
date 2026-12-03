@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.QuotientReturn
-import number_theory.duke_prime_degree.arithmetic.ExceptionalPolynomial
+import NumberTheory.DukePrimeDegree.Dynamics.QuotientReturn
+import NumberTheory.DukePrimeDegree.Arithmetic.ExceptionalPolynomial
 
 namespace OAI
 

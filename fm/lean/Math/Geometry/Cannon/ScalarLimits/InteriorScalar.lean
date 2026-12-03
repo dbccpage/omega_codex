@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.cannon.scalar_limits.LaterRecord
-import geometry.cannon.modulus.ScalarAnnularConstant
-import geometry.cannon.energy.SquareMapRange
-import geometry.cannon.scalar_limits.Osc
-import geometry.cannon.conformal.SpherePathConnected
-import geometry.cannon.energy.Interior
+import Geometry.Cannon.ScalarLimits.LaterRecord
+import Geometry.Cannon.Modulus.ScalarAnnularConstant
+import Geometry.Cannon.Energy.SquareMapRange
+import Geometry.Cannon.ScalarLimits.Osc
+import Geometry.Cannon.Conformal.SpherePathConnected
+import Geometry.Cannon.Energy.Interior
 
 namespace OAI
 

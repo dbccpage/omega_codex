@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.PoleCoordinates
-import analysis.biholder_transport.linear_algebra.PrefixActionJets
-import analysis.biholder_transport.contact.EnvelopePole
+import Analysis.BiholderTransport.Coordinates.PoleCoordinates
+import Analysis.BiholderTransport.LinearAlgebra.PrefixActionJets
+import Analysis.BiholderTransport.Contact.EnvelopePole
 
 namespace OAI
 

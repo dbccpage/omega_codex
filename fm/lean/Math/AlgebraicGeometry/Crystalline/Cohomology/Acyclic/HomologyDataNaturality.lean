@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionHomologyData
-import number_theory.padic_hodge.integral_comparison.ext.ConnectingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionHomologyData
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ConnectingNaturality
 
 /-! # Homology Data Naturality -/
 

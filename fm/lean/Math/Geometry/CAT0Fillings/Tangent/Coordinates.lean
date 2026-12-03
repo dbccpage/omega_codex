@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.HilbertAtlas
+import Geometry.CAT0Fillings.Gradient.HilbertAtlas
 
 namespace OAI
 

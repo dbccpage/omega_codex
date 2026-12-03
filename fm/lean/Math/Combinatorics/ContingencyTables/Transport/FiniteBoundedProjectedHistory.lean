@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteProjectedHistory
+import Combinatorics.ContingencyTables.Transport.FiniteProjectedHistory
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.RationalTestPath
+import Probability.SLE.Geometry.RationalTestPath
 
 namespace OAI
 

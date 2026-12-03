@@ -7,7 +7,7 @@ import Mathlib.Tactic.Common
 import Mathlib.Tactic.Finiteness.Attr
 import Mathlib.Tactic.SetLike
 import Mathlib.Util.CompileInductive
-import combinatorics.crossing.FloorArithmetic
+import Combinatorics.Crossing.FloorArithmetic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.AdaptedEtaleFrame
-import algebraic_geometry.resolution.blowups.NeighborhoodCoefficientOrder
+import AlgebraicGeometry.Resolution.Blowups.AdaptedEtaleFrame
+import AlgebraicGeometry.Resolution.Blowups.NeighborhoodCoefficientOrder
 
 /-! # Transverse Coordinates At Point -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedDivisorTailPower
-import number_theory.cubic_moment.estimates.DivisorNoncubeIdentity
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorTailPower
+import NumberTheory.CubicMoment.Estimates.DivisorNoncubeIdentity
 
 namespace OAI
 

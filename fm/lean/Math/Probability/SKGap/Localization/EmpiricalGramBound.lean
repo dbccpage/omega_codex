@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.entropy.WeightedMomentComparison
-import probability.sk_gap.gaussian.ScalarMomentGram
-import probability.sk_gap.gaussian.ConditionalGramTail
-import probability.sk_gap.localization.GramUniformRobust
+import Probability.SKGap.Entropy.WeightedMomentComparison
+import Probability.SKGap.Gaussian.ScalarMomentGram
+import Probability.SKGap.Gaussian.ConditionalGramTail
+import Probability.SKGap.Localization.GramUniformRobust
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.ProjectionStrong
+import Analysis.Commutator.ProjectionStrong
 
 namespace OAI
 

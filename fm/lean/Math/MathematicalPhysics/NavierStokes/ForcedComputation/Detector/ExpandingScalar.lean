@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingDriftSupport
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneImpulseScalar
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingDriftSupport
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneImpulseScalar
 
 namespace OAI
 

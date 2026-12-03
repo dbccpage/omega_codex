@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.local_algebra.PolynomialLinearCoefficients
-import number_theory.siegel_zeros.structure.InvariantJetMonomial
+import NumberTheory.SiegelZeros.LocalAlgebra.PolynomialLinearCoefficients
+import NumberTheory.SiegelZeros.Structure.InvariantJetMonomial
 
 namespace OAI
 

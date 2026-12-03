@@ -1,6 +1,6 @@
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 import Mathlib.LinearAlgebra.Matrix.PosDef
-import geometry.nodal_sets.elliptic.TargetEmbedding
+import Geometry.NodalSets.Elliptic.TargetEmbedding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TensorCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TensorCoefficients
 
 /-! # Algebra Map Descent -/
 

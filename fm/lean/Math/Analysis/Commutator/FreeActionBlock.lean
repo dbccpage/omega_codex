@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.Regroup
-import analysis.commutator.FreeActionCovariance
-import analysis.commutator.TracialConjugation
+import Analysis.Commutator.Regroup
+import Analysis.Commutator.FreeActionCovariance
+import Analysis.Commutator.TracialConjugation
 
 namespace OAI
 

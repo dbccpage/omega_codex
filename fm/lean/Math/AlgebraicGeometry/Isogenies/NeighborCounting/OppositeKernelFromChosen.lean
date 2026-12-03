@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.KernelOrthogonal
-import algebraic_geometry.isogenies.neighbor_counting.reference.PairingProjectors
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedKernelOf
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.KernelOrthogonal
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.PairingProjectors
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedKernelOf
 
 /-! # Opposite Kernel From Chosen -/
 

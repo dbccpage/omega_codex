@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.TensorDifferential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.TensorDifferential
 
 /-! # Tensor Complex -/
 

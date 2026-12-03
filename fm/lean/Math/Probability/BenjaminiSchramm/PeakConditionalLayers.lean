@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.SubcriticalPeakSurvival
+import Probability.BenjaminiSchramm.SubcriticalPeakSurvival
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.ModuleHomologyMaps
-import number_theory.padic_hodge.period_invariants.ZeroDifferentialHomologyMaps
+import NumberTheory.PadicHodge.PeriodInvariants.ModuleHomologyMaps
+import NumberTheory.PadicHodge.PeriodInvariants.ZeroDifferentialHomologyMaps
 
 /-! # Quasi Iso Cycle Lifts -/
 

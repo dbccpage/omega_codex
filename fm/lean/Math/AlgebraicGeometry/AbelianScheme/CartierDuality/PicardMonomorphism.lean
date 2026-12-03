@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterLineFaithfulness
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardSheaf
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafDescent
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterLineFaithfulness
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardSheaf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafDescent
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Picard Monomorphism -/

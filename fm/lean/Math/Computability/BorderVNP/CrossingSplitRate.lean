@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingRate
+import Computability.BorderVNP.CrossingRate
 
 /-!
 # Size of a balanced cut after homogeneous projection

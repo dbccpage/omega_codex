@@ -1,4 +1,4 @@
-import algebra.drinfeld.Coefficients
+import Algebra.Drinfeld.Coefficients
 
 namespace OAI
 

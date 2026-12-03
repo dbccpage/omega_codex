@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.FirstOrderCompactRepresentative
+import Geometry.RCD.Harmonic.FirstOrderCompactRepresentative
 
 namespace OAI
 

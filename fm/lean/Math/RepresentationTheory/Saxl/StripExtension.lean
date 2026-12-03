@@ -1,4 +1,4 @@
-import representation_theory.saxl.PieriRestriction
+import RepresentationTheory.Saxl.PieriRestriction
 
 namespace OAI
 

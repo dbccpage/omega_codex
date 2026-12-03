@@ -1,7 +1,7 @@
-import number_theory.ostmann.zero_density.ZetaDiskZeros
-import number_theory.ostmann.zero_density.SmallDiskLogDerivative
-import number_theory.ostmann.zero_density.FiniteZeroPolynomialLogDerivative
-import number_theory.ostmann.zero_density.FiniteZeroQuotientDisk
+import NumberTheory.Ostmann.ZeroDensity.ZetaDiskZeros
+import NumberTheory.Ostmann.ZeroDensity.SmallDiskLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.FiniteZeroPolynomialLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.FiniteZeroQuotientDisk
 
 namespace OAI
 

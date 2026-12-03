@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.RelativeLevelIso
-import algebraic_geometry.abelian_moduli.reference_family.normalized.SmoothAffineDualProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.RelativeLevelIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.SmoothAffineDualProduct
 
 /-! # Pullback Retraction -/
 

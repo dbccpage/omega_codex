@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.ScaledWindow
-import number_theory.ordinary_correlations.absolute_defect.KernelL1Concentration
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ScaledWindow
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.KernelL1Concentration
 
 namespace OAI
 

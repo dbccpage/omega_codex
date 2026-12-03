@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingIntegral
+import Computability.BorderVNP.CrossingIntegral
 
 /-!
 # Indexing the shared occupation state

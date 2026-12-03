@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.EndpointGramRanks
+import Combinatorics.HadwigerCounterexample.EndpointGramRanks
 
 namespace OAI
 

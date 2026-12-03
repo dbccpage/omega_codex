@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredSelectedBoard
-import hierarchy.DescentDonorCounterBetween
+import Hierarchy.DescentRegisteredSelectedBoard
+import Hierarchy.DescentDonorCounterBetween
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

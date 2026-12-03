@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.thermodynamics.SupplyCalibration
+import Analysis.HardSphere.Thermodynamics.SupplyCalibration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.energy.RelabeledComponentAttenuation
-import probability.free_ising.trees.NoisyPathLocality
+import Probability.FreeIsing.Energy.RelabeledComponentAttenuation
+import Probability.FreeIsing.Trees.NoisyPathLocality
 
 namespace OAI
 

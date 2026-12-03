@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.rational.DictionaryExpansionDefinitions
-import geometry.cylinder_covering.rational.DictionaryCoefficients
-import geometry.cylinder_covering.rational.CostActual
-import geometry.cylinder_covering.rational.Asymptotic
+import Geometry.CylinderCovering.Rational.DictionaryExpansionDefinitions
+import Geometry.CylinderCovering.Rational.DictionaryCoefficients
+import Geometry.CylinderCovering.Rational.CostActual
+import Geometry.CylinderCovering.Rational.Asymptotic
 
 namespace OAI
 

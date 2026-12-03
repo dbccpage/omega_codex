@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.MeasureMagneticLawInvariance
+import Probability.InvariantIsing.Spectral.MeasureMagneticLawInvariance
 
 namespace OAI
 

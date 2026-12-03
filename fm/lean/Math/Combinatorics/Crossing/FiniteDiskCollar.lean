@@ -1,5 +1,5 @@
-import combinatorics.crossing.BoundaryCollar
-import combinatorics.crossing.RoundDiskVisits
+import Combinatorics.Crossing.BoundaryCollar
+import Combinatorics.Crossing.RoundDiskVisits
 
 namespace OAI
 

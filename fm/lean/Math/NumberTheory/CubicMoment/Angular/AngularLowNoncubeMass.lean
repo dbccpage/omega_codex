@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularFullPrimeConvolution
-import number_theory.cubic_moment.estimates.LowCoreSupport
-import number_theory.cubic_moment.angular.AngularRoughNoncubeLowHeight
+import NumberTheory.CubicMoment.Angular.AngularFullPrimeConvolution
+import NumberTheory.CubicMoment.Estimates.LowCoreSupport
+import NumberTheory.CubicMoment.Angular.AngularRoughNoncubeLowHeight
 
 namespace OAI
 

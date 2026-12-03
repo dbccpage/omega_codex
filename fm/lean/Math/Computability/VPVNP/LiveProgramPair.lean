@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveProgramPairStages
+import Computability.VPVNP.LiveProgramPairStages
 
 /-!
 # The four ordinary handoffs before the first-half exponent check

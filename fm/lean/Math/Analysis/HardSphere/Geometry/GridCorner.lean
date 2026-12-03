@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.CenteredCircleLift
-import analysis.hard_sphere.geometry.StarGraph
+import Analysis.HardSphere.Geometry.CenteredCircleLift
+import Analysis.HardSphere.Geometry.StarGraph
 
 namespace OAI
 

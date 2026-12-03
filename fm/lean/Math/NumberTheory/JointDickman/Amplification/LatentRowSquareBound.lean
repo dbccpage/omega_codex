@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.LatentSquareSymmetry
+import NumberTheory.JointDickman.Amplification.LatentSquareSymmetry
 
 namespace OAI
 

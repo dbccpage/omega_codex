@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.GoodCrossings
-import analysis.vlasov_maxwell.population.ReceiverWeights
+import Analysis.VlasovMaxwell.Population.GoodCrossings
+import Analysis.VlasovMaxwell.Population.ReceiverWeights
 
 namespace OAI
 

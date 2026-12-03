@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SpectralSpace
-import linear_algebra.spectral_books.WireSymmetry
+import LinearAlgebra.SpectralBooks.SpectralSpace
+import LinearAlgebra.SpectralBooks.WireSymmetry
 import Mathlib.Tactic.FinCases
 
 /-!

@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACompactDecode
-import computability.border_vnp.TeamPrivateCall
-import computability.quantum_factoring.BitEncoding
+import Computability.BorderVNP.RoutingISACompactDecode
+import Computability.BorderVNP.TeamPrivateCall
+import Computability.QuantumFactoring.BitEncoding
 
 /-! # Word packing for the compact private cell input
 

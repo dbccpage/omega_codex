@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.OrderedBoundaryPartition
+import Combinatorics.Progressions.FixedDensity.OrderedBoundaryPartition
 
 namespace OAI
 

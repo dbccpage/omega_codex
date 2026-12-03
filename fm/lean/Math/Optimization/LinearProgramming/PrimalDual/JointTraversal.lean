@@ -1,6 +1,6 @@
-import optimization.linear_programming.primal_dual.JointCell
-import optimization.linear_programming.primal_dual.Layout
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.PrimalDual.JointCell
+import Optimization.LinearProgramming.PrimalDual.Layout
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Sequential emission of every matrix and right-hand-side word of the second feasibility call. -/
 namespace OAI

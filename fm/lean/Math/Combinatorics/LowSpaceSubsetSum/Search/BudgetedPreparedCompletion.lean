@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.search.BudgetedPreparedParent
-import combinatorics.low_space_subset_sum.search.BudgetedParentRemaining
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedPreparedParent
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedParentRemaining
 
 namespace OAI
 

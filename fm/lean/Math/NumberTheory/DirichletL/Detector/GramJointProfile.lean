@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.detector.GramLatticeDecay
-import number_theory.dirichlet_l.detector.GramAnnularLattice
-import number_theory.dirichlet_l.detector.GramJointConstruction
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.Detector.GramLatticeDecay
+import NumberTheory.DirichletL.Detector.GramAnnularLattice
+import NumberTheory.DirichletL.Detector.GramJointConstruction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.RootTrace
+import Geometry.QuadricBundles.RootTrace
 
 namespace OAI
 

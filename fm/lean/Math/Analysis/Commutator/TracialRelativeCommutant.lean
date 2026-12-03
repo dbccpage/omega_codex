@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.TracialSmallCorners
-import analysis.commutator.NormalRelativeCommutant
+import Analysis.Commutator.TracialSmallCorners
+import Analysis.Commutator.NormalRelativeCommutant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.Translations
+import Probability.SphericalField.Heat.Translations
 
 namespace OAI
 

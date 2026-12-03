@@ -1,5 +1,5 @@
 import Mathlib.Combinatorics.Hall.Basic
-import analysis.unitarizability.SparseMask
+import Analysis.Unitarizability.SparseMask
 
 namespace OAI
 

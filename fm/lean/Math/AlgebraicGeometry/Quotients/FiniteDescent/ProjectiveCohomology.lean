@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveCechAt
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechFinite
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCechAt
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechFinite
 
 /-! # Projective Cohomology -/
 

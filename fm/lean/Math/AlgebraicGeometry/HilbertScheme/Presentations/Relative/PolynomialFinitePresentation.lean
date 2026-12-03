@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.PolynomialFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.PolynomialFamily
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Polynomial Finite Presentation -/

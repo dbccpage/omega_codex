@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorLoadData
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.Compression.MinorLoadData
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Fixed-size loading of a minor-request descriptor from the address bank. -/
 

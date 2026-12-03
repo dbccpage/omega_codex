@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.continuation.CompatibleHomotopy
+import Geometry.BallPacking.Continuation.CompatibleHomotopy
 
 namespace OAI
 

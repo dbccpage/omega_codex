@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.InheritedHeightTail
-import analysis.riesz_rectifiability.kernel.HeightPairingExhaustion
-import analysis.riesz_rectifiability.kernel.LocalTestMoments
+import Analysis.RieszRectifiability.Kernel.InheritedHeightTail
+import Analysis.RieszRectifiability.Kernel.HeightPairingExhaustion
+import Analysis.RieszRectifiability.Kernel.LocalTestMoments
 
 namespace OAI
 

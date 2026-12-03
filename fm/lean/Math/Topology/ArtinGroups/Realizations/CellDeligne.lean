@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.CosetVertex
-import topology.artin_groups.harmonic.ReducedExpression
-import topology.artin_groups.coxeter.InverseParabolicMinimum
+import Topology.ArtinGroups.Harmonic.CosetVertex
+import Topology.ArtinGroups.Harmonic.ReducedExpression
+import Topology.ArtinGroups.Coxeter.InverseParabolicMinimum
 
 namespace OAI
 

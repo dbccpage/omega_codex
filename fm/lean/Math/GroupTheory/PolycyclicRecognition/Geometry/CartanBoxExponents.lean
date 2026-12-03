@@ -1,9 +1,9 @@
-import group_theory.polycyclic_recognition.geometry.CartanWordModel
-import group_theory.polycyclic_recognition.analysis.SupportTemplates
-import group_theory.polycyclic_recognition.analysis.SupportTransport
-import group_theory.polycyclic_recognition.algebra.WordBasisCoordinates
-import group_theory.polycyclic_recognition.algebra.WordExponents
-import group_theory.polycyclic_recognition.geometry.WeightedBoxVolume
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordModel
+import GroupTheory.PolycyclicRecognition.Analysis.SupportTemplates
+import GroupTheory.PolycyclicRecognition.Analysis.SupportTransport
+import GroupTheory.PolycyclicRecognition.Algebra.WordBasisCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.WordExponents
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedBoxVolume
 
 namespace OAI
 

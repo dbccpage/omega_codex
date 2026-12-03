@@ -1,4 +1,4 @@
-import number_theory.ostmann.Complete
+import NumberTheory.Ostmann.Complete
 
 namespace OAI
 

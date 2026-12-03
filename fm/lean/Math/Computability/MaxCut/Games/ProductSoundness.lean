@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.games.FinishBounds
-import computability.max_cut.machines.MachineSubdivisionCorrespondence
-import computability.max_cut.machines.MachineProductLoop
-import computability.max_cut.pcp.KernelIteration
+import Computability.MaxCut.Games.FinishBounds
+import Computability.MaxCut.Machines.MachineSubdivisionCorrespondence
+import Computability.MaxCut.Machines.MachineProductLoop
+import Computability.MaxCut.PCP.KernelIteration
 
 namespace OAI
 

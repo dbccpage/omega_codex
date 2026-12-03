@@ -1,4 +1,4 @@
-import computability.vpvnp.StructuredStacks
+import Computability.VPVNP.StructuredStacks
 
 /-! # Continuation counts after deterministic stack runs -/
 

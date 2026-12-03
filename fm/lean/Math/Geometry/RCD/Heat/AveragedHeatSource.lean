@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatMeasureEvolution
-import geometry.rcd.heat.KernelMeasureBounds
+import Geometry.RCD.Heat.HeatMeasureEvolution
+import Geometry.RCD.Heat.KernelMeasureBounds
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

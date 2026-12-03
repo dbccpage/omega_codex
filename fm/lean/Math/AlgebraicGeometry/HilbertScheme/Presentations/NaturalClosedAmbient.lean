@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.AmbientContainmentLocus
-import algebraic_geometry.hilbert_scheme.presentations.closed.AmbientContainmentLocality
-import algebraic_geometry.hilbert_scheme.presentations.RepresentedIntersectionTransfer
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.AmbientContainmentLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.AmbientContainmentLocality
+import AlgebraicGeometry.HilbertScheme.Presentations.RepresentedIntersectionTransfer
 
 /-! # Natural Closed Ambient -/
 

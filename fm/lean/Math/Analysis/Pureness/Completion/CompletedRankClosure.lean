@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedRootRank
+import Analysis.Pureness.Completion.CompletedRootRank
 
 namespace OAI
 noncomputable section

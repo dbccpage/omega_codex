@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PivotDeterminantBudget
+import Combinatorics.Progressions.Dynamics.PivotDeterminantBudget
 
 namespace OAI
 

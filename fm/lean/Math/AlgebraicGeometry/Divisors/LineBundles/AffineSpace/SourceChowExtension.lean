@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceCycleGrading
-import algebraic_geometry.divisors.line_bundles.affine_space.SourcePrincipalRelations
-import algebraic_geometry.divisors.line_bundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceCycleGrading
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourcePrincipalRelations
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
 
 /-! # Source Chow Extension -/
 

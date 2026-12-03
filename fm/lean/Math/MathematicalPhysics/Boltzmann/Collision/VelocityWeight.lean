@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.FourierL2Identification
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Collision.FourierL2Identification
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.Analysis.SpecialFunctions.Pow.Integral
 import Mathlib.MeasureTheory.Measure.Prod

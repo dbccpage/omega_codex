@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PeriodPolarizationAutomorphy
-import representation_theory.theta.geometric.DoubledPeriodLattice
+import RepresentationTheory.Theta.Geometric.PeriodPolarizationAutomorphy
+import RepresentationTheory.Theta.Geometric.DoubledPeriodLattice
 
 /-! # Double Lattice Automorphy -/
 

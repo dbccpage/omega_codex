@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealFactorSplittings
-import representation_theory.weil.unitary_splitting.RealFieldFrame
+import RepresentationTheory.Weil.UnitarySplitting.RealFactorSplittings
+import RepresentationTheory.Weil.UnitarySplitting.RealFieldFrame
 
 /-! # Archimedean -/
 

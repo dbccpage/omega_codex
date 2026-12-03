@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageMask
+import Hierarchy.ProbeStageMask
 
 namespace OAI
 /-! # Prefix counters and first saturations for the actual chronological allocation -/

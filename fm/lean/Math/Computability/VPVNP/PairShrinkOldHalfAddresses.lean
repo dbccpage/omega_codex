@@ -1,8 +1,8 @@
-import computability.vpvnp.PairTypedVertexJobs
-import computability.vpvnp.PairNodeChildPackets
-import computability.vpvnp.ShrinkStateInput
-import computability.vpvnp.ShrinkLocalMaps
-import computability.vpvnp.CompressorRecordRefreshArgumentAddress
+import Computability.VPVNP.PairTypedVertexJobs
+import Computability.VPVNP.PairNodeChildPackets
+import Computability.VPVNP.ShrinkStateInput
+import Computability.VPVNP.ShrinkLocalMaps
+import Computability.VPVNP.CompressorRecordRefreshArgumentAddress
 
 /-!
 # Stored old half-wires at the four shrink demand endpoints

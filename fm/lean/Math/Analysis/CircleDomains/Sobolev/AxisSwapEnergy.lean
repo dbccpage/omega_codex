@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.QuarterTurnEnergy
+import Analysis.CircleDomains.Sobolev.QuarterTurnEnergy
 
 namespace OAI
 

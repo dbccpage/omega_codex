@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.FiniteDimensionTorsionFree
-import group_theory.polycyclic_recognition.algebra.GroupFiniteGenerationFromFP
-import group_theory.polycyclic_recognition.finiteness.CyclicDuality
-import group_theory.polycyclic_recognition.algebra.Abelian
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteDimensionTorsionFree
+import GroupTheory.PolycyclicRecognition.Algebra.GroupFiniteGenerationFromFP
+import GroupTheory.PolycyclicRecognition.Finiteness.CyclicDuality
+import GroupTheory.PolycyclicRecognition.Algebra.Abelian
 
 namespace OAI
 

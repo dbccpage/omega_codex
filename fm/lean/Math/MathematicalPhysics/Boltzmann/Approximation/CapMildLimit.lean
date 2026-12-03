@@ -1,11 +1,11 @@
-import mathematical_physics.boltzmann.approximation.PositiveNonlinearLimit
-import mathematical_physics.boltzmann.branching.CompactCapFamily
-import mathematical_physics.boltzmann.collision.CollisionDissipation
-import mathematical_physics.boltzmann.compactness.StrongMassClip
-import mathematical_physics.boltzmann.compactness.WeakDuhamelLimit
-import mathematical_physics.boltzmann.compactness.WeakEntropyMarginal
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
-import mathematical_physics.boltzmann.jets.TorusVelocityWindowAE
+import MathematicalPhysics.Boltzmann.Approximation.PositiveNonlinearLimit
+import MathematicalPhysics.Boltzmann.Branching.CompactCapFamily
+import MathematicalPhysics.Boltzmann.Collision.CollisionDissipation
+import MathematicalPhysics.Boltzmann.Compactness.StrongMassClip
+import MathematicalPhysics.Boltzmann.Compactness.WeakDuhamelLimit
+import MathematicalPhysics.Boltzmann.Compactness.WeakEntropyMarginal
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Jets.TorusVelocityWindowAE
 
 namespace OAI
 

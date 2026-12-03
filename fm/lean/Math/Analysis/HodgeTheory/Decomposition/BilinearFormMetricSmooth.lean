@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.BilinearFormMetric
-import analysis.hodge_theory.decomposition.MetricCoefficients
+import Analysis.HodgeTheory.Decomposition.BilinearFormMetric
+import Analysis.HodgeTheory.Decomposition.MetricCoefficients
 
 /-! # Bilinear Form Metric Smooth -/
 

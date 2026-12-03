@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FinitePELHomeomorph
-import algebraic_geometry.hodge_conjecture.cm_extraction.LinearMapEvaluation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FinitePELHomeomorph
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LinearMapEvaluation
 
 /-! # CMPEL Reference Vector -/
 

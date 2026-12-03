@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPinnedBroadcastRouting
-import computability.border_vnp.DiagonalBroadcastPreparationRestore
-import computability.border_vnp.DiagonalBareOwnedHandoff
-import computability.border_vnp.DiagonalTallyGadgetReadback
+import Computability.BorderVNP.DiagonalPinnedBroadcastRouting
+import Computability.BorderVNP.DiagonalBroadcastPreparationRestore
+import Computability.BorderVNP.DiagonalBareOwnedHandoff
+import Computability.BorderVNP.DiagonalTallyGadgetReadback
 
 /-! # The selected gadget lookup in the inverse of the pinned route -/
 

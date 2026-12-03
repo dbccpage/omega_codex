@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseGridExponentProgram
-import combinatorics.contingency_tables.dense.DenseAxisWordProgram
+import Combinatorics.ContingencyTables.Dense.DenseGridExponentProgram
+import Combinatorics.ContingencyTables.Dense.DenseAxisWordProgram
 
 namespace OAI
 

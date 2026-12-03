@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.IntrinsicPhaseChartGeometry
-import geometry.surface_immersion.atlas.ChartSecondFormBounds
+import Geometry.SurfaceImmersion.Atlas.IntrinsicPhaseChartGeometry
+import Geometry.SurfaceImmersion.Atlas.ChartSecondFormBounds
 
 namespace OAI
 

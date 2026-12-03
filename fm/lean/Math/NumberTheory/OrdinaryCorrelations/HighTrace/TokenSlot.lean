@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.AllSlotMasses
-import number_theory.ordinary_correlations.high_trace.FlatSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.AllSlotMasses
+import NumberTheory.OrdinaryCorrelations.HighTrace.FlatSlot
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.IndexedAttachmentCodes
-import set_theory.partition_principle.transfinite.GroundIntervalRecursion
+import SetTheory.PartitionPrinciple.Definability.IndexedAttachmentCodes
+import SetTheory.PartitionPrinciple.Transfinite.GroundIntervalRecursion
 
 namespace OAI
 

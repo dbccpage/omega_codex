@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.TrialExecutionTypes
-import optimization.linear_programming.price_game.ChargingActualProbe
+import Optimization.LinearProgramming.PriceGame.TrialExecutionTypes
+import Optimization.LinearProgramming.PriceGame.ChargingActualProbe
 
 /-! # Allocations of the selected local experts
 

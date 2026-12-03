@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelEffectiveFamilyProduct
-import computability.near_square_root.ScheduleRegisterAlignEffectiveTask
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveTask
 
 /-! # Fixed-command contracts for linking generated scale operations -/
 

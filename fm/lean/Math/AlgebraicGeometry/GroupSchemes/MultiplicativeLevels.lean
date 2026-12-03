@@ -1,6 +1,6 @@
-import algebraic_geometry.group_schemes.FirstLevel
-import algebraic_geometry.group_schemes.EtaleTower
-import algebraic_geometry.group_schemes.LocalLifting
+import AlgebraicGeometry.GroupSchemes.FirstLevel
+import AlgebraicGeometry.GroupSchemes.EtaleTower
+import AlgebraicGeometry.GroupSchemes.LocalLifting
 
 /-! # Multiplicative Levels -/
 

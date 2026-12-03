@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.CosetMatrix
+import Algebra.OddKaplansky.CosetMatrix
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.TraceWeights
+import Analysis.TriangularHilbert.TraceWeights
 
 namespace OAI
 

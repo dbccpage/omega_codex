@@ -1,11 +1,11 @@
 import Mathlib
-import algebra.finitistic_asymmetry.derived.ModuleGeneration
-import algebra.finitistic_asymmetry.rickard.Orthogonal
-import algebra.finitistic_asymmetry.rickard.ResolutionFamily
-import algebra.finitistic_asymmetry.nakayama.Coinduction
-import algebra.finitistic_asymmetry.rickard.ReducedProducts
-import algebra.finitistic_asymmetry.rickard.OrthogonalStalks
-import algebra.finitistic_asymmetry.rickard.FiniteFamilies
+import Algebra.FinitisticAsymmetry.Derived.ModuleGeneration
+import Algebra.FinitisticAsymmetry.Rickard.Orthogonal
+import Algebra.FinitisticAsymmetry.Rickard.ResolutionFamily
+import Algebra.FinitisticAsymmetry.Nakayama.Coinduction
+import Algebra.FinitisticAsymmetry.Rickard.ReducedProducts
+import Algebra.FinitisticAsymmetry.Rickard.OrthogonalStalks
+import Algebra.FinitisticAsymmetry.Rickard.FiniteFamilies
 
 namespace OAI
 

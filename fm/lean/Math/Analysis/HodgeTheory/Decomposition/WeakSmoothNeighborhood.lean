@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.WeakAllOrders
-import analysis.hodge_theory.decomposition.CutoffExistence
-import analysis.hodge_theory.decomposition.RegularityCutoffs
-import algebraic_geometry.complex_multiplication.hodge_comparison.Smooth
+import Analysis.HodgeTheory.Decomposition.WeakAllOrders
+import Analysis.HodgeTheory.Decomposition.CutoffExistence
+import Analysis.HodgeTheory.Decomposition.RegularityCutoffs
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Smooth
 
 /-! # Weak Smooth Neighborhood -/
 

@@ -1,7 +1,7 @@
 import Complexity.Computability.Circuit.Arithmetic.Permanent
-import computability.vpvnp.complexity_lib.PermanentNumbering
-import computability.vpvnp.complexity_lib.VNPTransport
-import computability.vpvnp.PermanentHardness
+import Computability.VPVNP.ComplexityLib.PermanentNumbering
+import Computability.VPVNP.ComplexityLib.VNPTransport
+import Computability.VPVNP.PermanentHardness
 
 /-! # Valiant's completeness theorem for the generic permanent
 

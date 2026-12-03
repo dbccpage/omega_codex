@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFiniteHistory
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFiniteHistory
 import Mathlib.LinearAlgebra.Matrix.Hermitian
 
 namespace OAI

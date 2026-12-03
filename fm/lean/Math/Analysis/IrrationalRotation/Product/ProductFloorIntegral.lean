@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.irrational_rotation.rotation.CircleRepresentative
-import analysis.irrational_rotation.product.ProductSupport
+import Analysis.IrrationalRotation.Rotation.CircleRepresentative
+import Analysis.IrrationalRotation.Product.ProductSupport
 
 namespace OAI
 

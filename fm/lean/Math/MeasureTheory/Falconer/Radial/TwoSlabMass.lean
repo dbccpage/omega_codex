@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.TwoSlabGeometry
+import MeasureTheory.Falconer.Radial.TwoSlabGeometry
 
 namespace OAI
 

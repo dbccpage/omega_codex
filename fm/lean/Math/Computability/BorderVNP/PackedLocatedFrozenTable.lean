@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedFrozenPacketEmitterCharge
-import computability.border_vnp.PackedFrozenPacketDirectories
-import computability.border_vnp.PackedFrozenBundleShape
-import computability.border_vnp.DiagonalFrozenSignedScalarNumbers
-import computability.border_vnp.DiagonalFrozenSignedTask
+import Computability.BorderVNP.PackedFrozenPacketEmitterCharge
+import Computability.BorderVNP.PackedFrozenPacketDirectories
+import Computability.BorderVNP.PackedFrozenBundleShape
+import Computability.BorderVNP.DiagonalFrozenSignedScalarNumbers
+import Computability.BorderVNP.DiagonalFrozenSignedTask
 
 /-! # The signed gate table at its own absolute task and directory addresses -/
 

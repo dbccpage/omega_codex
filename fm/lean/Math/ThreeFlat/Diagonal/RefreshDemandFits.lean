@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshDemandRows
+import ThreeFlat.Diagonal.RefreshDemandRows
 
 namespace OAI
 /-! # Word and memory bounds for physical refresh demand lookup -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.Truncation
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Truncation
 import Mathlib.RingTheory.Ideal.Quotient.PowTransition
 
 /-! # Truncation Transition -/

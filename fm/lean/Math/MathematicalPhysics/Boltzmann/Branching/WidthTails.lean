@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.SlopedChart
+import MathematicalPhysics.Boltzmann.Branching.SlopedChart
 
 namespace OAI
 

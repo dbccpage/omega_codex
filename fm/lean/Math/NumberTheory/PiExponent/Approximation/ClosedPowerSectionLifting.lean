@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.ClosedImmersionSerreTransfer
-import number_theory.pi_exponent.approximation.ClosedRestrictionTensor
-import number_theory.pi_exponent.approximation.ClosedThickeningSections
+import NumberTheory.PiExponent.Approximation.ClosedImmersionSerreTransfer
+import NumberTheory.PiExponent.Approximation.ClosedRestrictionTensor
+import NumberTheory.PiExponent.Approximation.ClosedThickeningSections
 
 namespace OAI
 

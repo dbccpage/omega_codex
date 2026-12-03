@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitGateApproximation
+import NumberTheory.TwoPoint.Circuits.CircuitGateApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMUniform
-import computability.vpvnp.RAMWordBits
+import Computability.VPVNP.RAMUniform
+import Computability.VPVNP.RAMWordBits
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.FinCases
 

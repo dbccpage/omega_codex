@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseOffsetWidths
-import combinatorics.contingency_tables.machines.TranslationDecisionProgram
-import combinatorics.contingency_tables.dense.DenseSuccessCounts
+import Combinatorics.ContingencyTables.Dense.DenseOffsetWidths
+import Combinatorics.ContingencyTables.Machines.TranslationDecisionProgram
+import Combinatorics.ContingencyTables.Dense.DenseSuccessCounts
 
 namespace OAI
 

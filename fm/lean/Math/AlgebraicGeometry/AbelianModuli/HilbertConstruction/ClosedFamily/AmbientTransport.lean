@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.AmbientIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.AmbientIsomorphisms
 
 /-! # Ambient Transport -/
 

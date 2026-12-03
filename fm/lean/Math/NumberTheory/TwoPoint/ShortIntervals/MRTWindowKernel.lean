@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTWindowSubstitution
+import NumberTheory.TwoPoint.ShortIntervals.MRTWindowSubstitution
 
 namespace OAI
 

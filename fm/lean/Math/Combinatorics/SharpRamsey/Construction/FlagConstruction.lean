@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.Popular
+import Combinatorics.SharpRamsey.Marking.Popular
 
 namespace OAI
 

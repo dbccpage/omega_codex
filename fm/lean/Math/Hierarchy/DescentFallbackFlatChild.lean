@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackOperandBranch
-import hierarchy.DescentTreePrefixIntervals
+import Hierarchy.DescentFallbackOperandBranch
+import Hierarchy.DescentTreePrefixIntervals
 
 namespace OAI
 /-! # The bit extracted from a measured padded address names its actual child -/

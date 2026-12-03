@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimePowerBalanced
-import number_theory.cubic_moment.estimates.FirstShapeErrorMoment
+import NumberTheory.CubicMoment.Estimates.PrimePowerBalanced
+import NumberTheory.CubicMoment.Estimates.FirstShapeErrorMoment
 
 namespace OAI
 

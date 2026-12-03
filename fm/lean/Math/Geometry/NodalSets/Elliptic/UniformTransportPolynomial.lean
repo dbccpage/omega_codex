@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.FiniteAmplitude
-import geometry.nodal_sets.elliptic.UniformTransport
+import Geometry.NodalSets.Elliptic.FiniteAmplitude
+import Geometry.NodalSets.Elliptic.UniformTransport
 
 namespace OAI
 

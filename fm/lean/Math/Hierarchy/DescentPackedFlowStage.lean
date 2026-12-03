@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedFlowPair
-import hierarchy.DescentPackedFlowRoster
+import Hierarchy.DescentPackedFlowPair
+import Hierarchy.DescentPackedFlowRoster
 
 namespace OAI
 /-! # Old measured group traffic at the reset Walsh input -/

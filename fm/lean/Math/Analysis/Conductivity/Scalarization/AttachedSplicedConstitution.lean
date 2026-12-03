@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.conductivity.flux.VariableCollarTensor
-import analysis.conductivity.fourier.AttachedPeriodicDerivative
-import analysis.conductivity.branching.PhysicalNullTransport
-import analysis.conductivity.branching.FlatEndingSplice
-import analysis.conductivity.fourier.SpectralAffineCovector
-import analysis.conductivity.fourier.AttachedPeriodicFlux
+import Analysis.Conductivity.Flux.VariableCollarTensor
+import Analysis.Conductivity.Fourier.AttachedPeriodicDerivative
+import Analysis.Conductivity.Branching.PhysicalNullTransport
+import Analysis.Conductivity.Branching.FlatEndingSplice
+import Analysis.Conductivity.Fourier.SpectralAffineCovector
+import Analysis.Conductivity.Fourier.AttachedPeriodicFlux
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAScheduleClockTotal
+import Computability.BorderVNP.RoutingISAScheduleClockTotal
 
 /-! # Quantitative phase boundaries of the signed team execution
 

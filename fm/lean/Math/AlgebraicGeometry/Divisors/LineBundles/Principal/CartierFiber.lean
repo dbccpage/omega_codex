@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.principal.CartierCycle
-import algebraic_geometry.divisors.line_bundles.closed.SupportedCycleLift
-import algebraic_geometry.divisors.line_bundles.closed.ChowPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierCycle
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportedCycleLift
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPushforward
 
 /-! # Cartier Fiber -/
 

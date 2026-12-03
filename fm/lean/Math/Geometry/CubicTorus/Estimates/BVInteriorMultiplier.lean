@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.BVGraphNormalization
+import Geometry.CubicTorus.Regularity.BVGraphNormalization
 
 namespace OAI
 

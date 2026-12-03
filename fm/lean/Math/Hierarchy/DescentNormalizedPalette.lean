@@ -1,9 +1,9 @@
-import hierarchy.DescentPrimitiveView
-import hierarchy.DescentPrimitivePaletteCounts
-import hierarchy.DescentPrimitiveRolePrice
-import hierarchy.DescentOccurrenceAllowance
-import hierarchy.DescentNormalizedBundle
-import hierarchy.DescentArchivePalette
+import Hierarchy.DescentPrimitiveView
+import Hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentPrimitiveRolePrice
+import Hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentNormalizedBundle
+import Hierarchy.DescentArchivePalette
 
 namespace OAI
 /-! # Branch-independent primitive keys at the true terminal position -/

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ColoredGridEnergy
-import analysis.circle_domains.selection.CountableGraphCover
+import Analysis.CircleDomains.Sobolev.ColoredGridEnergy
+import Analysis.CircleDomains.Selection.CountableGraphCover
 
 namespace OAI
 

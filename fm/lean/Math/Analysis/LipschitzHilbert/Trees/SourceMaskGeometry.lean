@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceMask
+import Analysis.LipschitzHilbert.Trees.SourceReferenceMask
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

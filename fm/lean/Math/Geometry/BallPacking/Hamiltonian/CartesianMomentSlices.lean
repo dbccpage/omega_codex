@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.hamiltonian.ScaledPlanarMotion
+import Geometry.BallPacking.Hamiltonian.ScaledPlanarMotion
 
 namespace OAI
 

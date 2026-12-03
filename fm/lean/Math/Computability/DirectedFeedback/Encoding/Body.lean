@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.EmitRows
+import Computability.DirectedFeedback.Encoding.EmitRows
 
 namespace OAI
 

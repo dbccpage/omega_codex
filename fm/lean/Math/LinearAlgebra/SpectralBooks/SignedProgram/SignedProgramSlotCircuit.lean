@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramOrder
-import linear_algebra.spectral_books.signed_program.SignedProgramHotLookup
-import linear_algebra.spectral_books.signed_program.SignedProgramUnaryCircuit
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramOrder
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramHotLookup
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramUnaryCircuit
 
 /-! # Unary field signals for the signed program decoder
 

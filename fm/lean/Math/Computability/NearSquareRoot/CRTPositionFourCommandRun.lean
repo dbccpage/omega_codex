@@ -1,8 +1,8 @@
-import computability.near_square_root.CRTPositionFourCommandPrepare
-import computability.near_square_root.CRTPositionFourCommandSwaps
-import computability.near_square_root.CRTPositionRowCommandClock
-import computability.near_square_root.CRTControlledReserveCutoff
-import computability.near_square_root.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.CRTPositionFourCommandPrepare
+import Computability.NearSquareRoot.CRTPositionFourCommandSwaps
+import Computability.NearSquareRoot.CRTPositionRowCommandClock
+import Computability.NearSquareRoot.CRTControlledReserveCutoff
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
 
 /-! # Exact native action of the generated four-stage position command -/
 

@@ -1,5 +1,5 @@
-import probability.ising.EdwardsSokal
-import probability.ising.TwoSpin
+import Probability.Ising.EdwardsSokal
+import Probability.Ising.TwoSpin
 
 namespace OAI
 

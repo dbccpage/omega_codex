@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.TensorDecodedBounds
+import Geometry.SurfaceImmersion.Geometry.TensorDecodedBounds
 
 namespace OAI
 

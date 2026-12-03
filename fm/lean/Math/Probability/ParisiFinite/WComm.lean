@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ExpVector
+import Probability.ParisiFinite.ExpVector
 
 namespace OAI
 

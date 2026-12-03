@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RecoveredCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.FamilyDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RecoveredCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.FamilyDescent
 
 /-! # Coordinates -/
 

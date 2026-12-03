@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.QuadraticAntisymmetricBox
+import Combinatorics.Progressions.Geometry.QuadraticAntisymmetricBox
 
 namespace OAI
 

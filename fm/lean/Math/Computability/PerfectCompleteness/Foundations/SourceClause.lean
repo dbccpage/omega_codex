@@ -1,4 +1,4 @@
-import computability.unique_games.foundations.PinskerLemmas
+import Computability.UniqueGames.Foundations.PinskerLemmas
 
 namespace OAI
 

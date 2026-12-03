@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.IntegralPrimitiveCover
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.IntegralPrimitiveCover
 import Mathlib.Topology.Algebra.Group.Quotient
 import Mathlib.Topology.ContinuousMap.Basic
 

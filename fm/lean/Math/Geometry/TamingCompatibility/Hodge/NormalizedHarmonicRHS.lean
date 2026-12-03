@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ClosedLiftBasisBound
-import geometry.taming_compatibility.hodge.HarmonicDualBound
-import geometry.taming_compatibility.charts.LocalDDStarEstimate
+import Geometry.TamingCompatibility.DifferentialForms.ClosedLiftBasisBound
+import Geometry.TamingCompatibility.Hodge.HarmonicDualBound
+import Geometry.TamingCompatibility.Charts.LocalDDStarEstimate
 
 namespace OAI
 

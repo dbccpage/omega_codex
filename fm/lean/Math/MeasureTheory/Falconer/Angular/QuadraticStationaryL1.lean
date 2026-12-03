@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.QuadraticStationaryExpansion
-import measure_theory.falconer.fourier.SchwartzFourierMomentBounds
+import MeasureTheory.Falconer.Angular.QuadraticStationaryExpansion
+import MeasureTheory.Falconer.Fourier.SchwartzFourierMomentBounds
 
 namespace OAI
 

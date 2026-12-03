@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.ReverseMiss
-import combinatorics.ramsey_five.geometry.CoreGeometry
+import Combinatorics.RamseyFive.Marking.ReverseMiss
+import Combinatorics.RamseyFive.Geometry.CoreGeometry
 
 namespace OAI
 

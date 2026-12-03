@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueUniformizer
+import Computability.BorderVNP.ResidueUniformizer
 import Mathlib.RingTheory.AdicCompletion.LocalRing
 import Mathlib.RingTheory.AdicCompletion.Noetherian
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.MaximalAbelianNormal
-import group_theory.polycyclic_recognition.algebra.Abelian
-import group_theory.polycyclic_recognition.algebra.Extensions
-import group_theory.polycyclic_recognition.algebra.PolycyclicFiniteGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.MaximalAbelianNormal
+import GroupTheory.PolycyclicRecognition.Algebra.Abelian
+import GroupTheory.PolycyclicRecognition.Algebra.Extensions
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicFiniteGeneration
 
 namespace OAI
 

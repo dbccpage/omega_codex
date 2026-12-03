@@ -1,4 +1,4 @@
-import analysis.finite_factor.matrix.Integrals
+import Analysis.FiniteFactor.Matrix.Integrals
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 
 namespace OAI

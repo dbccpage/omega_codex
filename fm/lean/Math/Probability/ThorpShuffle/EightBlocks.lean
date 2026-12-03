@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.BlockLaws
+import Probability.ThorpShuffle.BlockLaws
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRefreshCoreHeader
-import computability.vpvnp.CompressorRefreshVerifiedStages
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorSourceScanned
+import Computability.VPVNP.CompressorRefreshCoreHeader
+import Computability.VPVNP.CompressorRefreshVerifiedStages
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorSourceScanned
 
 /-!
 # Selected native reports for the full expander-refresh window

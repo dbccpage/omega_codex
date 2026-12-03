@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.product_measure.ProductConditioning
-import probability.critical_percolation.product_measure.SourceEventLaw
-import probability.critical_percolation.gluing.RelayMoves
-import probability.critical_percolation.gluing.FreshCorridor
+import Probability.CriticalPercolation.ProductMeasure.ProductConditioning
+import Probability.CriticalPercolation.ProductMeasure.SourceEventLaw
+import Probability.CriticalPercolation.Gluing.RelayMoves
+import Probability.CriticalPercolation.Gluing.FreshCorridor
 
 namespace OAI
 

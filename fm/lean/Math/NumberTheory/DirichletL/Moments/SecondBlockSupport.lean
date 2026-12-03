@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondPhysicalBlock
+import NumberTheory.DirichletL.Moments.SecondPhysicalBlock
 
 namespace OAI
 

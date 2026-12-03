@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackSectionToOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.BilinearSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackSectionToOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.BilinearSections
 
 /-! # Ambient External Section Pairing -/
 

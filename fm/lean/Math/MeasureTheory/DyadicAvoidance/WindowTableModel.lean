@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.FiniteTableModel
-import measure_theory.dyadic_avoidance.WindowData
+import MeasureTheory.DyadicAvoidance.FiniteTableModel
+import MeasureTheory.DyadicAvoidance.WindowData
 
 namespace OAI
 

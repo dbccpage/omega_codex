@@ -1,5 +1,5 @@
-import linear_algebra.matrix_state.QuarterRoot
-import representation_theory.row_column.Sectors
+import LinearAlgebra.MatrixState.QuarterRoot
+import RepresentationTheory.RowColumn.Sectors
 
 namespace OAI
 

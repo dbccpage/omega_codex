@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.TracialInclusionFreeness
-import analysis.kadison_similarity.tracial.NormalTracialInclusionModel
+import Analysis.KadisonSimilarity.FreeProduct.TracialInclusionFreeness
+import Analysis.KadisonSimilarity.Tracial.NormalTracialInclusionModel
 
 namespace OAI
 

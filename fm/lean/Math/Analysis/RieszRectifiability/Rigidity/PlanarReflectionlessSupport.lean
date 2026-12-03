@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.IsometricRieszPairing
-import analysis.riesz_rectifiability.rigidity.ReflectionlessFullSupport
-import analysis.riesz_rectifiability.flatness.PlaneTestExtensions
+import Analysis.RieszRectifiability.Kernel.IsometricRieszPairing
+import Analysis.RieszRectifiability.Rigidity.ReflectionlessFullSupport
+import Analysis.RieszRectifiability.Flatness.PlaneTestExtensions
 
 namespace OAI
 

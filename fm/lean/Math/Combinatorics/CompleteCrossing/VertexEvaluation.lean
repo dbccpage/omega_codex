@@ -1,5 +1,5 @@
-import combinatorics.complete_crossing.OrderPairing
-import combinatorics.complete_crossing.Polynomials
+import Combinatorics.CompleteCrossing.OrderPairing
+import Combinatorics.CompleteCrossing.Polynomials
 
 namespace OAI
 

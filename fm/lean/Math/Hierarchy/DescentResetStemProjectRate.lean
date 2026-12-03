@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedAddressRate
-import hierarchy.DescentResetStemProject
+import Hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentResetStemProject
 
 namespace OAI
 /-! # A single address exponent for the dated vector stem projection -/

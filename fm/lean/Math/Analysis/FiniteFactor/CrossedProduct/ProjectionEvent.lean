@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.FiniteCoefficients
-import analysis.finite_factor.crossed_product.TagLaw
-import analysis.finite_factor.crossed_product.StagePolynomial
+import Analysis.FiniteFactor.CrossedProduct.FiniteCoefficients
+import Analysis.FiniteFactor.CrossedProduct.TagLaw
+import Analysis.FiniteFactor.CrossedProduct.StagePolynomial
 
 namespace OAI
 

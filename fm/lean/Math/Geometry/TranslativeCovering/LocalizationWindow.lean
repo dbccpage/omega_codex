@@ -1,4 +1,4 @@
-import geometry.translative_covering.LatticeAveraging
+import Geometry.TranslativeCovering.LatticeAveraging
 
 namespace OAI
 

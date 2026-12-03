@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.CenteredWordMajorant
+import NumberTheory.TwoPoint.Bounds.CenteredWordMajorant
 
 namespace OAI
 

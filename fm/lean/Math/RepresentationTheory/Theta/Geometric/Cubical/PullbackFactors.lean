@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.AutomorphyFactorOperations
-import representation_theory.theta.geometric.cubical.Automorphy
-import representation_theory.theta.geometric.period.PolarizationBundle
+import RepresentationTheory.Theta.Geometric.AutomorphyFactorOperations
+import RepresentationTheory.Theta.Geometric.Cubical.Automorphy
+import RepresentationTheory.Theta.Geometric.Period.PolarizationBundle
 
 /-! # Pullback Factors -/
 

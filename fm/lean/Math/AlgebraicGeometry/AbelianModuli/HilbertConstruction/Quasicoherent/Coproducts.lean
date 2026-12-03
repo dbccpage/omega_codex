@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ModulePresentations
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.IsoImage
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.QuasicoherenceLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ModulePresentations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.IsoImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.QuasicoherenceLocality
 
 /-! # Coproducts -/
 

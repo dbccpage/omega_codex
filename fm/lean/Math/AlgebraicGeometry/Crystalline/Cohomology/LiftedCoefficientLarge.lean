@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameSheafResolution
-import number_theory.padic_hodge.period_invariants.CrystallineTwistCohomology
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameSheafResolution
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineTwistCohomology
 
 /-! # Lifted Coefficient Large -/
 

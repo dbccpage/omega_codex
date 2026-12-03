@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamProductNaturality
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamProductNaturality
 
 /-! # De Rham Additive Product -/
 

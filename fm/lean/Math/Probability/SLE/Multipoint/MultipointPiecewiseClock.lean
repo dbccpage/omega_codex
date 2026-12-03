@@ -1,6 +1,6 @@
-import probability.sle.geometry.FiniteStopSorting
-import probability.sle.multipoint.MultipointDiscountClock
-import probability.sle.multipoint.MultipointSwitchPatterns
+import Probability.SLE.Geometry.FiniteStopSorting
+import Probability.SLE.Multipoint.MultipointDiscountClock
+import Probability.SLE.Multipoint.MultipointSwitchPatterns
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.LebesgueDifferentiationThm
 
 namespace OAI

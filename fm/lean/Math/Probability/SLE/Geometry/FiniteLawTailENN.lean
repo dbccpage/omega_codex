@@ -1,4 +1,4 @@
-import probability.sle.geometry.FiniteLawTailBounds
+import Probability.SLE.Geometry.FiniteLawTailBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.StationarityIntegrability
+import Analysis.BernoulliCone.StationarityIntegrability
 
 namespace OAI
 

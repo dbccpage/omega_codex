@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.TraceBalloonRadii
-import analysis.circle_domains.rigidity.TraceBalloonCutoff
+import Analysis.CircleDomains.Rigidity.TraceBalloonRadii
+import Analysis.CircleDomains.Rigidity.TraceBalloonCutoff
 
 namespace OAI
 

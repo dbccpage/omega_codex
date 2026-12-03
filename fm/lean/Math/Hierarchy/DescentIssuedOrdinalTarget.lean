@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandWidth
-import hierarchy.DescentSignedCableFields
+import Hierarchy.DescentOperandWidth
+import Hierarchy.DescentSignedCableFields
 
 namespace OAI
 /-! The three candidate-bearing components of a cable refer to the actual outgoing neighbor and lane. -/

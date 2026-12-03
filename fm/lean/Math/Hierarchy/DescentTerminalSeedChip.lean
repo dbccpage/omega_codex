@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSeedCircuit
-import hierarchy.DescentTerminalWeightedHost
-import hierarchy.DescentTerminalEpochEntries
+import Hierarchy.DescentTerminalSeedCircuit
+import Hierarchy.DescentTerminalWeightedHost
+import Hierarchy.DescentTerminalEpochEntries
 
 namespace OAI
 /-! # The actual seed weight at one unary gate per packed count bit -/

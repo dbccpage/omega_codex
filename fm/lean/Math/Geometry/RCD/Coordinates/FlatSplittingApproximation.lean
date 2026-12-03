@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.FirstOrderFrameConvergence
-import geometry.rcd.metric.MeasurablePointedApproximation
-import geometry.rcd.metric.PointedPhysicalScale
+import Geometry.RCD.Coordinates.FirstOrderFrameConvergence
+import Geometry.RCD.Metric.MeasurablePointedApproximation
+import Geometry.RCD.Metric.PointedPhysicalScale
 
 namespace OAI
 

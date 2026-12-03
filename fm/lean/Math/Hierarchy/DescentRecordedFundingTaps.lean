@@ -1,8 +1,8 @@
-import hierarchy.DescentPhysicalFundedProjection
-import hierarchy.DescentDatedStageVenue
-import hierarchy.DescentFundedPreviousBank
-import hierarchy.DescentResetDigits
-import hierarchy.DescentClosedReset
+import Hierarchy.DescentPhysicalFundedProjection
+import Hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentFundedPreviousBank
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentClosedReset
 
 namespace OAI
 /-! # Original remixed signed ports in the actual paid reset census -/

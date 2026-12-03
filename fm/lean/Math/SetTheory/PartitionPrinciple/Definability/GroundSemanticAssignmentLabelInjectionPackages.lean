@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticAssignmentLabelCanonicalSuccessors
-import set_theory.partition_principle.geometry.GroundCompleteProjectionRefinementTests
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticAssignmentLabelCanonicalSuccessors
+import SetTheory.PartitionPrinciple.Geometry.GroundCompleteProjectionRefinementTests
 
 namespace OAI
 

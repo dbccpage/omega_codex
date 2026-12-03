@@ -1,4 +1,4 @@
-import probability.first_passage.AttachmentGeometry
+import Probability.FirstPassage.AttachmentGeometry
 
 namespace OAI
 

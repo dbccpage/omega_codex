@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.finiteness.ChosenIntegralResolution
-import group_theory.polycyclic_recognition.analysis.IntegralRepresentationMap
-import group_theory.polycyclic_recognition.algebra.RepCofiber
-import group_theory.polycyclic_recognition.finiteness.InfiniteCyclicFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.ChosenIntegralResolution
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralRepresentationMap
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Finiteness.InfiniteCyclicFiniteness
 
 namespace OAI
 

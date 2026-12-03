@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.PrimitiveExpectedField
+import Probability.LogConcave.Sampling.PrimitiveExpectedField
 
 namespace OAI
 

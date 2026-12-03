@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coefficient.ComponentNaturality
-import algebraic_geometry.resolution.blowups.smooth.CoefficientNaturality
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ComponentNaturality
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoefficientNaturality
 
 /-! # Component Base Change -/
 

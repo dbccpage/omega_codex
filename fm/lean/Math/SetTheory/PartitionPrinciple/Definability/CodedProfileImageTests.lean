@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundFinalInsertionExceptions
+import SetTheory.PartitionPrinciple.Geometry.GroundFinalInsertionExceptions
 
 namespace OAI
 

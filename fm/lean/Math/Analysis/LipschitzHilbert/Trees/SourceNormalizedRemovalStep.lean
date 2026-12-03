@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryModelConfig
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryModelConfig
 
 namespace OAI
 

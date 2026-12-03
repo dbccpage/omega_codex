@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamOwnedVertexCount
-import computability.border_vnp.CubeTeamRowFold
+import Computability.BorderVNP.CubeTeamOwnedVertexCount
+import Computability.BorderVNP.CubeTeamRowFold
 
 /-! # Complete traversal and publication of the owned vertex directory -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorCacheProgram
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleVisitor
-import algorithms.subexponential_sat.sqrt_log_space.CommandRegisterFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorCacheProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleVisitor
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CommandRegisterFrames
 
 /-! Concrete initialization of one attained-signature tuple product. The
 multiplicative identity is built by the native cache routine, and every stale

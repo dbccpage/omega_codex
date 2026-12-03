@@ -1,7 +1,7 @@
-import probability.invariant_ising.arrays.TensorCascadeWard
-import probability.invariant_ising.arrays.TensorPrincipalBlock
-import probability.invariant_ising.spectral.SpectralWardAlgebra
-import probability.invariant_ising.arrays.TensorArrayLaw
+import Probability.InvariantIsing.Arrays.TensorCascadeWard
+import Probability.InvariantIsing.Arrays.TensorPrincipalBlock
+import Probability.InvariantIsing.Spectral.SpectralWardAlgebra
+import Probability.InvariantIsing.Arrays.TensorArrayLaw
 
 namespace OAI
 

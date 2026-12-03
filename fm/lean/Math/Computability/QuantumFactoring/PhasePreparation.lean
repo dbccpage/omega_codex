@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.SuperpositionGates
+import Computability.QuantumFactoring.SuperpositionGates
 
 namespace OAI
 

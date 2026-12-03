@@ -1,5 +1,5 @@
-import computability.integer_multiplication.Match
-import computability.integer_multiplication.net.NetworkBasic
+import Computability.IntegerMultiplication.Match
+import Computability.IntegerMultiplication.Net.NetworkBasic
 
 namespace OAI
 namespace Computability

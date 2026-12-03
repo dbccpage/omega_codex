@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.Comparison
+import AlgebraicGeometry.SheafCohomology.Cech.Comparison
 
 /-! # Comparison Naturality -/
 

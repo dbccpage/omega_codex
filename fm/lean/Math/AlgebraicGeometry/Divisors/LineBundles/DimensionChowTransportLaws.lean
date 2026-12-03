@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.closed.ChowOver
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowOver
 
 /-! # Dimension Chow Transport Laws -/
 

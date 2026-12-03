@@ -1,4 +1,4 @@
-import analysis.segment_lenses.EndpointLaws
+import Analysis.SegmentLenses.EndpointLaws
 
 namespace OAI
 

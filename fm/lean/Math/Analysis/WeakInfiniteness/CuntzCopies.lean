@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.ElementaryComparison
+import Analysis.WeakInfiniteness.ElementaryComparison
 
 namespace OAI
 

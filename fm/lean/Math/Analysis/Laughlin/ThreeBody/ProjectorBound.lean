@@ -1,4 +1,4 @@
-import analysis.laughlin.three_body.HighestFock
+import Analysis.Laughlin.ThreeBody.HighestFock
 
 namespace OAI
 

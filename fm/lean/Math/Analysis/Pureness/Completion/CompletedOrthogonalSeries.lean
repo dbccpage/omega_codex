@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedOrthogonalRanks
+import Analysis.Pureness.Completion.CompletedOrthogonalRanks
 import Mathlib.Topology.Algebra.InfiniteSum.Order
 
 namespace OAI

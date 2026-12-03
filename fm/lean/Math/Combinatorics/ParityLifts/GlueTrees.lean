@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.RootedTests
+import Combinatorics.ParityLifts.RootedTests
 
 namespace OAI
 

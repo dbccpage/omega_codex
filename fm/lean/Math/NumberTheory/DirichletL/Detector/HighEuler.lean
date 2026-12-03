@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.HighValuations
-import number_theory.dirichlet_l.detector.EulerFinsupp
-import number_theory.dirichlet_l.detector.IdealLocalEuler
+import NumberTheory.DirichletL.Detector.HighValuations
+import NumberTheory.DirichletL.Detector.EulerFinsupp
+import NumberTheory.DirichletL.Detector.IdealLocalEuler
 
 namespace OAI
 

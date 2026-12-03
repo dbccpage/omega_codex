@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.DistancePoissonLocalData
-import geometry.rcd.sobolev.CutoffLocalEnergyBound
-import geometry.rcd.harmonic.QuadraticMeanScaling
+import Geometry.RCD.Sobolev.DistancePoissonLocalData
+import Geometry.RCD.Sobolev.CutoffLocalEnergyBound
+import Geometry.RCD.Harmonic.QuadraticMeanScaling
 
 namespace OAI
 

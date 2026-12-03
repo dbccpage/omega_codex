@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.incidence.ProfileLimitIncidence
-import combinatorics.balanced_ryser.probability.NearCoverFinite
-import combinatorics.balanced_ryser.profiles.ProfileShrinkingExceptions
-import combinatorics.balanced_ryser.selection.OccupancyRowIntegral
+import Combinatorics.BalancedRyser.Incidence.ProfileLimitIncidence
+import Combinatorics.BalancedRyser.Probability.NearCoverFinite
+import Combinatorics.BalancedRyser.Profiles.ProfileShrinkingExceptions
+import Combinatorics.BalancedRyser.Selection.OccupancyRowIntegral
 
 namespace OAI
 

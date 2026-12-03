@@ -1,9 +1,9 @@
-import analysis.planar_endpoint.DualMass
-import analysis.planar_endpoint.DyadicArithmetic
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.GraphDual
-import analysis.planar_endpoint.GraphLocalization
-import analysis.planar_endpoint.TimeSeparation
+import Analysis.PlanarEndpoint.DualMass
+import Analysis.PlanarEndpoint.DyadicArithmetic
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.GraphDual
+import Analysis.PlanarEndpoint.GraphLocalization
+import Analysis.PlanarEndpoint.TimeSeparation
 
 namespace OAI
 

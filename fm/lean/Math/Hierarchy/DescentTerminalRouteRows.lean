@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRouteWords
-import hierarchy.DescentTerminalRecipeRows
-import hierarchy.DescentTerminalBinFormat
+import Hierarchy.DescentTerminalRouteWords
+import Hierarchy.DescentTerminalRecipeRows
+import Hierarchy.DescentTerminalBinFormat
 
 namespace OAI
 /-! # A fixed bin routing dictionary from the two finite word-name lists -/

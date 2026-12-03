@@ -1,14 +1,14 @@
 import Mathlib.Tactic.FinCases
-import analysis.laughlin.finite_flux.ComputeLDL00Batch20
-import analysis.laughlin.finite_flux.ComputeLDL01Batch20
-import analysis.laughlin.finite_flux.ComputeLDL02Batch20
-import analysis.laughlin.finite_flux.ComputeLDL03Batch20
-import analysis.laughlin.finite_flux.ComputeLDL04Batch20
-import analysis.laughlin.finite_flux.ComputeLDL05Batch20
-import analysis.laughlin.finite_flux.ComputeLDL06Batch20
-import analysis.laughlin.finite_flux.ComputeLDL07Batch20
-import analysis.laughlin.finite_flux.ComputeLDL08Batch20
-import analysis.laughlin.finite_flux.ComputeLDL09Batch20
+import Analysis.Laughlin.FiniteFlux.ComputeLDL00Batch20
+import Analysis.Laughlin.FiniteFlux.ComputeLDL01Batch20
+import Analysis.Laughlin.FiniteFlux.ComputeLDL02Batch20
+import Analysis.Laughlin.FiniteFlux.ComputeLDL03Batch20
+import Analysis.Laughlin.FiniteFlux.ComputeLDL04Batch20
+import Analysis.Laughlin.FiniteFlux.ComputeLDL05Batch20
+import Analysis.Laughlin.FiniteFlux.ComputeLDL06Batch20
+import Analysis.Laughlin.FiniteFlux.ComputeLDL07Batch20
+import Analysis.Laughlin.FiniteFlux.ComputeLDL08Batch20
+import Analysis.Laughlin.FiniteFlux.ComputeLDL09Batch20
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeGroupWeightRead
+import Computability.BorderVNP.CubeGroupWeightRead
 
 /-! # Counted native loops constructing the joint group weights -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.spectral_theory.BindingBump
+import Analysis.CoulombRadii.SpectralTheory.BindingBump
 
 namespace OAI
 

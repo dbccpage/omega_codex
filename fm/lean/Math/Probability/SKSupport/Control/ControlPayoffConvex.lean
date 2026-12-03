@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.control.ExpectedControlPayoff
+import Probability.SKSupport.Control.ExpectedControlPayoff
 
 namespace OAI
 

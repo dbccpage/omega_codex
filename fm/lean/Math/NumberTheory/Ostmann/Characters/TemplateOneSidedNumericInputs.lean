@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedNumericInputsAtoms
-import number_theory.ostmann.characters.TemplateOneSidedNumericInputsRows
+import NumberTheory.Ostmann.Characters.TemplateOneSidedNumericInputsAtoms
+import NumberTheory.Ostmann.Characters.TemplateOneSidedNumericInputsRows
 
 namespace OAI
 

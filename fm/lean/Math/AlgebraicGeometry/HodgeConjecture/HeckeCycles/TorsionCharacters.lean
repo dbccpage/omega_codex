@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.NeutralCharacters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.TorsionFinite
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NeutralCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.TorsionFinite
 
 /-! # Torsion Characters -/
 

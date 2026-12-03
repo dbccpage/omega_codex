@@ -1,4 +1,4 @@
-import probability.gamma_passage.OrientedProbability
+import Probability.GammaPassage.OrientedProbability
 
 namespace OAI
 

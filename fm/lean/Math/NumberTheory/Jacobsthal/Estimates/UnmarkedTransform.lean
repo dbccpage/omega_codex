@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
-import number_theory.jacobsthal.sieve.MarkedCycleFactorization
+import NumberTheory.Jacobsthal.Sieve.MarkedCycleFactorization
 
 namespace OAI
 

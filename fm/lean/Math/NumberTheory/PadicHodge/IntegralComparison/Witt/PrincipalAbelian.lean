@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.witt.PrincipalCoefficients
-import number_theory.padic_hodge.integral_comparison.independent.ExtIsomorphism
-import number_theory.padic_hodge.integral_comparison.lifted.IntegerSheaves
-import number_theory.padic_hodge.integral_comparison.AbelianSheafUniverses
+import NumberTheory.PadicHodge.IntegralComparison.Witt.PrincipalCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Independent.ExtIsomorphism
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.IntegerSheaves
+import NumberTheory.PadicHodge.IntegralComparison.AbelianSheafUniverses
 
 /-! # Principal Abelian -/
 

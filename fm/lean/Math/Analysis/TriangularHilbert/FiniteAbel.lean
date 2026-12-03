@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.IntMax
+import Analysis.TriangularHilbert.IntMax
 
 namespace OAI
 

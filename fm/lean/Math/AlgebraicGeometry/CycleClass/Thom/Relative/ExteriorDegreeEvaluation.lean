@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.relative.ExteriorCrossDegrees
-import algebraic_geometry.cycle_class.thom.relative.CrossAssociateForward
+import AlgebraicGeometry.CycleClass.Thom.Relative.ExteriorCrossDegrees
+import AlgebraicGeometry.CycleClass.Thom.Relative.CrossAssociateForward
 
 /-! # Exterior Degree Evaluation -/
 

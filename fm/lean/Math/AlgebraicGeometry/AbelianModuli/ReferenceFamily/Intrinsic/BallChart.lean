@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.family.IntrinsicChart
-import algebraic_geometry.abelian_moduli.reference_family.family.HolomorphicBallPeriods
+import RepresentationTheory.Theta.Geometric.Family.IntrinsicChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.HolomorphicBallPeriods
 
 /-! # Ball Chart -/
 

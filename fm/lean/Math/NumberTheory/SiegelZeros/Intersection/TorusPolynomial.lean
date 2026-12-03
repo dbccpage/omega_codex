@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Spectrum.Prime.Topology
-import number_theory.siegel_zeros.selection.InvariantBox
-import number_theory.siegel_zeros.structure.IdentityHeight
+import NumberTheory.SiegelZeros.Selection.InvariantBox
+import NumberTheory.SiegelZeros.Structure.IdentityHeight
 
 namespace OAI
 

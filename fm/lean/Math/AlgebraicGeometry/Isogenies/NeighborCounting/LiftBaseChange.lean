@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.Lifts
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationIntegersHenselian
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifts
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationIntegersHenselian
 
 /-! # Lift Base Change -/
 

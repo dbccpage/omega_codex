@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.LineCharacterIndependence
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LineCharacterIndependence
 
 /-! # Scalar Line Gluing -/
 

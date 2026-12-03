@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsStar
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsStar
 
 /-! # Completeness of the tree, face, and Euler checks on encoded records -/
 

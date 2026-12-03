@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.MomentTrial
+import Optimization.LinearProgramming.PriceGame.MomentTrial
 import Mathlib.Data.Nat.Size
 import Mathlib.Data.Nat.Log
 

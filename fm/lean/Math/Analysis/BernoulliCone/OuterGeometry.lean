@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.CapFoliation
+import Analysis.BernoulliCone.CapFoliation
 
 namespace OAI
 

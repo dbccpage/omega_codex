@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.global.DeformationOneParameter
-import algebraic_geometry.divisors.line_bundles.global.DeformationOneUniqueness
-import algebraic_geometry.divisors.line_bundles.deformation.ChowLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationOneParameter
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationOneUniqueness
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.ChowLocalization
 
 /-! # Deformation One Fiber -/
 

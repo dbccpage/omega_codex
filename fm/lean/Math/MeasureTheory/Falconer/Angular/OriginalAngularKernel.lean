@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.FourPointCaps
-import measure_theory.falconer.angular.VectorSphereKernel
+import MeasureTheory.Falconer.Angular.FourPointCaps
+import MeasureTheory.Falconer.Angular.VectorSphereKernel
 
 namespace OAI
 

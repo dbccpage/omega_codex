@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.CentralTransgressionHomologyExact
-import group_theory.polycyclic_recognition.algebra.CentralTransgressionRepresentation
-import group_theory.polycyclic_recognition.algebra.CharacteristicQuotientAction
+import GroupTheory.PolycyclicRecognition.Finiteness.CentralTransgressionHomologyExact
+import GroupTheory.PolycyclicRecognition.Algebra.CentralTransgressionRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.CharacteristicQuotientAction
 
 namespace OAI
 

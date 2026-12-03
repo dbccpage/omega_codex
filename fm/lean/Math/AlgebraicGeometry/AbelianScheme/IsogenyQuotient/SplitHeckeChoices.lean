@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockHeckeChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product.Cosets
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitHeckeTopology
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockHeckeChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Product.Cosets
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitHeckeTopology
 
 /-! # Split Hecke Choices -/
 

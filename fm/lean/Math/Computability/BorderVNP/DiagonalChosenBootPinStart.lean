@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.DiagonalNativeTimedArena
-import computability.border_vnp.TransmissionChosenPhysical
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalNativeTimedArena
+import Computability.BorderVNP.TransmissionChosenPhysical
 
 /-! # The signed pin state on the chosen reader's physical site table -/
 

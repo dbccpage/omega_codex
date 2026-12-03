@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.ResolutionHorizontalComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.ResolutionVerticalComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.ResolutionHorizontalComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.ResolutionVerticalComparison
 
 /-! # Sheaf Cohomology Comparison -/
 

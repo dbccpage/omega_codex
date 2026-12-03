@@ -1,6 +1,6 @@
 import Mathlib.Probability.Distributions.Uniform
-import combinatorics.balanced_ryser.probability.IndependentTrials2
-import combinatorics.balanced_ryser.probability.SlotProbability2
+import Combinatorics.BalancedRyser.Probability.IndependentTrials2
+import Combinatorics.BalancedRyser.Probability.SlotProbability2
 
 namespace OAI
 

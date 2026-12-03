@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.RieszMellinKernel
+import NumberTheory.Jacobsthal.Primes.RieszMellinKernel
 
 namespace OAI
 

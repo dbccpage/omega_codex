@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.InitialAction
+import SetTheory.PartitionPrinciple.Forcing.InitialAction
 
 namespace OAI
 

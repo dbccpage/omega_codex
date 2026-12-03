@@ -1,4 +1,4 @@
-import geometry.hirsch.Levels
+import Geometry.Hirsch.Levels
 
 noncomputable section
 

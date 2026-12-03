@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralAction
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RationalPeriods
-import algebraic_geometry.abelian_moduli.reference_family.integral.ActionExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RationalPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.ActionExtension
 import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-! # Number Field Action -/

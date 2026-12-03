@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ModuleMapLocalMono
-import algebraic_geometry.quotients.finite_descent.OverSection
+import AlgebraicGeometry.FormalGeometry.Completion.ModuleMapLocalMono
+import AlgebraicGeometry.Quotients.FiniteDescent.OverSection
 import Mathlib.AlgebraicGeometry.FunctionField
 
 /-! # Integral Section Mono -/

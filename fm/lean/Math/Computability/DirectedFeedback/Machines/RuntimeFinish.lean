@@ -1,7 +1,7 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineSubstitution
-import computability.directed_feedback.machines.MachineTransducer
-import computability.directed_feedback.games.Target
+import Computability.DirectedFeedback.Machines.MachineSubstitution
+import Computability.DirectedFeedback.Machines.MachineTransducer
+import Computability.DirectedFeedback.Games.Target
 
 namespace OAI
 

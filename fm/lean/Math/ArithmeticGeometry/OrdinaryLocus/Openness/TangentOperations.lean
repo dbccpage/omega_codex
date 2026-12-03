@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PointedTangentAt
+import ArithmeticGeometry.OrdinaryLocus.Openness.PointedTangentAt
 
 /-! # Tangent Operations -/
 

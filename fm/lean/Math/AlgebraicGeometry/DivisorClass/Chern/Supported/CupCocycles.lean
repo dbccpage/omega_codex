@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.supported.CochainUnit
-import algebraic_geometry.divisor_class.chern.GoodShiftFunctorRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.Supported.CochainUnit
+import AlgebraicGeometry.DivisorClass.Chern.GoodShiftFunctorRepresentatives
 
 /-! # Cup Cocycles -/
 

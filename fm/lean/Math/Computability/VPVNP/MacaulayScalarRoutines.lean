@@ -1,5 +1,5 @@
-import computability.vpvnp.RegisterTableRoutine
-import computability.vpvnp.MacaulayExponentQuery
+import Computability.VPVNP.RegisterTableRoutine
+import Computability.VPVNP.MacaulayExponentQuery
 
 /-! # Returning monomial-index and powered-entry routines
 

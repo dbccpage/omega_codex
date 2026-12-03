@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticHighBandGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticHighBandGrowth
 
 namespace OAI
 

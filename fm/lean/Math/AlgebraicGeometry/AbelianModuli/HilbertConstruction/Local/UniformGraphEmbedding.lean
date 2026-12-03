@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphSectionLocalBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.LocalizationSectionBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.UniformGraphBasisEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphSectionLocalBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.LocalizationSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.UniformGraphBasisEmbedding
 
 /-! # Uniform Graph Embedding -/
 

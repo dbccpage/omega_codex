@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.AlignedPrimeCongruence
+import NumberTheory.Jacobsthal.Sieve.AlignedPrimeCongruence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedPointerCases
+import Hierarchy.DescentReachedPointerCases
 
 namespace OAI
 /-! A raw cable feeding an attained public operand survives both ordinary contractions. -/

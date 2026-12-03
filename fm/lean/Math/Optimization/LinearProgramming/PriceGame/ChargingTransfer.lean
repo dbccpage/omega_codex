@@ -3,7 +3,7 @@ import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.Pi
-import optimization.linear_programming.price_game.StatesMass
+import Optimization.LinearProgramming.PriceGame.StatesMass
 
 /-! The subprobability on expert skeletons and its change under a single
 transition (Section 6). Inactive vertices have mass zero. -/

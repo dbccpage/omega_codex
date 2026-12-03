@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalRepairMass
-import combinatorics.contingency_tables.transport.WordContextVariance
+import Combinatorics.ContingencyTables.Sampling.PhysicalRepairMass
+import Combinatorics.ContingencyTables.Transport.WordContextVariance
 
 namespace OAI
 

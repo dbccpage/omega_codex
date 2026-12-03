@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedVenueDateImage
-import hierarchy.DescentResetVenuePaidSource
+import Hierarchy.DescentRecordedVenueDateImage
+import Hierarchy.DescentResetVenuePaidSource
 
 namespace OAI
 /-! # The original funded source for reset primitive and metadata reads -/

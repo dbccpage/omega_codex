@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.SmoothFamilyGlobalCorrection
-import analysis.conductivity.walls.SimpleCriticalWallRegion
+import Analysis.Conductivity.Variational.SmoothFamilyGlobalCorrection
+import Analysis.Conductivity.Walls.SimpleCriticalWallRegion
 
 namespace OAI
 

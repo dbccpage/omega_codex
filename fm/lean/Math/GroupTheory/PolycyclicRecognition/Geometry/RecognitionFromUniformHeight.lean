@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RecognitionFromPairRepresentatives
-import group_theory.polycyclic_recognition.algebra.TransferredPairRepresentatives
+import GroupTheory.PolycyclicRecognition.Algebra.RecognitionFromPairRepresentatives
+import GroupTheory.PolycyclicRecognition.Algebra.TransferredPairRepresentatives
 
 namespace OAI
 

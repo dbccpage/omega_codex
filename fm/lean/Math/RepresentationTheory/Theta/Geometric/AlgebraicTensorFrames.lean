@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.FrameGlobalIsoRestriction
-import algebraic_geometry.sheaf_cohomology.projective.TensorFrameRestriction
+import RepresentationTheory.Theta.Geometric.FrameGlobalIsoRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.TensorFrameRestriction
 
 /-! # Algebraic Tensor Frames -/
 

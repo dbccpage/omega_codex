@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedRotorBatchRoom
-import hierarchy.DescentResetRetainedCalendarWidths
-import hierarchy.DescentRotorOperandQueryROM
+import Hierarchy.DescentRecordedRotorBatchRoom
+import Hierarchy.DescentResetRetainedCalendarWidths
+import Hierarchy.DescentRotorOperandQueryROM
 
 namespace OAI
 /-! # The whole attained rotor address range fits the named date's local node strip -/

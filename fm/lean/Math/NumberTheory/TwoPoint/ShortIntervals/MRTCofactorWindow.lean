@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTWeightedPrefix
-import number_theory.two_point.short_intervals.MRTCoarseFactorization
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeightedPrefix
+import NumberTheory.TwoPoint.ShortIntervals.MRTCoarseFactorization
 
 namespace OAI
 

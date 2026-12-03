@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.ResolutionNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.ResolutionNaturality
 
 /-! # Positive Naturality -/
 

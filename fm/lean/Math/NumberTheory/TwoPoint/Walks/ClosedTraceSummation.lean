@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ClosedTraceEncoding
+import NumberTheory.TwoPoint.Walks.ClosedTraceEncoding
 
 namespace OAI
 

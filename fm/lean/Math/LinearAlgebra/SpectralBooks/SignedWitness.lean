@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.MachinePadding
-import linear_algebra.spectral_books.MachineLookup
+import LinearAlgebra.SpectralBooks.MachinePadding
+import LinearAlgebra.SpectralBooks.MachineLookup
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-! # The signed universal witness polynomial

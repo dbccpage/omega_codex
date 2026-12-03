@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.TriangleSpan
-import linear_algebra.spectral_books.TriangleWidth
-import linear_algebra.spectral_books.PriceContinuity
-import linear_algebra.spectral_books.TriangleAdditivity
+import LinearAlgebra.SpectralBooks.TriangleSpan
+import LinearAlgebra.SpectralBooks.TriangleWidth
+import LinearAlgebra.SpectralBooks.PriceContinuity
+import LinearAlgebra.SpectralBooks.TriangleAdditivity
 
 /-! # From triangle support density to the homogeneous flat diagonal law
 

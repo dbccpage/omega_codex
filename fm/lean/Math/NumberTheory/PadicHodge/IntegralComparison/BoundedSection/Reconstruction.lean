@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_section.Limit
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallineCohomology
-import number_theory.padic_hodge.integral_comparison.module.SheafLinear
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.Limit
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafLinear
 
 /-! # Reconstruction -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.BoxTestSmoothing
+import Combinatorics.Progressions.Geometry.BoxTestSmoothing
 
 namespace OAI
 

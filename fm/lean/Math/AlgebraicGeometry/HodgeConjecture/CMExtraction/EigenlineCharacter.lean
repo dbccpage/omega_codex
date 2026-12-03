@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.DenseScalarCharacter
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DenseScalarCharacter
 import Mathlib.LinearAlgebra.GeneralLinearGroup.Basic
 import Mathlib.Algebra.Module.Torsion.Field
 

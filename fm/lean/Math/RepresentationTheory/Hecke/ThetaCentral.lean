@@ -1,8 +1,8 @@
-import representation_theory.hecke.Intrinsic
-import representation_theory.hecke.IntrinsicConclusion
-import algebraic_geometry.hodge_conjecture.cm_extraction.ComparisonIntrinsicClass
-import algebraic_geometry.hodge_conjecture.cm_extraction.CanonicalActiveEquiv
-import algebraic_geometry.hodge_conjecture.cm_extraction.TateComparisonCompletion
+import RepresentationTheory.Hecke.Intrinsic
+import RepresentationTheory.Hecke.IntrinsicConclusion
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ComparisonIntrinsicClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CanonicalActiveEquiv
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TateComparisonCompletion
 
 /-! # Theta Central -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.InverseWeylPhase
-import number_theory.ostmann.SchwartzCutoff
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylPhase
+import NumberTheory.Ostmann.SchwartzCutoff
 
 namespace OAI
 

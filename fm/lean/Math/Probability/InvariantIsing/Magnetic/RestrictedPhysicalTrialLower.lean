@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedCompressionCappedLog
-import probability.invariant_ising.magnetic.RestrictedRandomPressureIncrement
-import probability.invariant_ising.magnetic.RestrictedFiniteTrialLower
+import Probability.InvariantIsing.Magnetic.RestrictedCompressionCappedLog
+import Probability.InvariantIsing.Magnetic.RestrictedRandomPressureIncrement
+import Probability.InvariantIsing.Magnetic.RestrictedFiniteTrialLower
 
 namespace OAI
 

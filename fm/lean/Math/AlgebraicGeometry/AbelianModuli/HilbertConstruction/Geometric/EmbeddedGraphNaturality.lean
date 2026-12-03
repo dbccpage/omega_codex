@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.GraphEmbeddingComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FamilyConjugation
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.GraphHilbertBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.GraphEmbeddingComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FamilyConjugation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.GraphHilbertBaseChange
 
 /-! # Embedded Graph Naturality -/
 

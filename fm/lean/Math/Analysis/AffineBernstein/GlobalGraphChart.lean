@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.SmoothGraphChart
+import Analysis.AffineBernstein.SmoothGraphChart
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.charge.Sectors
+import Analysis.Laughlin.Charge.Sectors
 
 namespace OAI
 

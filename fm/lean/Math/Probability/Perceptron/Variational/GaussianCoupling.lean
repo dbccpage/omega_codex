@@ -1,8 +1,8 @@
 import Mathlib
-import probability.perceptron.variational.EnrichedUniformBounds
-import probability.perceptron.pressure.IndexedGibbsPartition
-import probability.perceptron.variational.GaussianBoltzmann
-import probability.perceptron.brownian.GaussianFieldAlgebra
+import Probability.Perceptron.Variational.EnrichedUniformBounds
+import Probability.Perceptron.Pressure.IndexedGibbsPartition
+import Probability.Perceptron.Variational.GaussianBoltzmann
+import Probability.Perceptron.Brownian.GaussianFieldAlgebra
 
 namespace OAI
 

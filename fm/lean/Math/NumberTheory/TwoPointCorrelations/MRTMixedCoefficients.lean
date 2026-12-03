@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTPrimeMoments
-import number_theory.two_point_correlations.MRTFactoredReciprocal
+import NumberTheory.TwoPointCorrelations.MRTPrimeMoments
+import NumberTheory.TwoPointCorrelations.MRTFactoredReciprocal
 
 namespace OAI
 

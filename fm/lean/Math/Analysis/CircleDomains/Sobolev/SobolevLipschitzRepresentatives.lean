@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LocalSobolevLipschitzCover
-import analysis.circle_domains.sobolev.LipschitzPieceGradient
+import Analysis.CircleDomains.Sobolev.LocalSobolevLipschitzCover
+import Analysis.CircleDomains.Sobolev.LipschitzPieceGradient
 
 namespace OAI
 

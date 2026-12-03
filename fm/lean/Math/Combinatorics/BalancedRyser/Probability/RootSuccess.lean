@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.GlobalTupleLaw
+import Combinatorics.BalancedRyser.Probability.GlobalTupleLaw
 
 namespace OAI
 

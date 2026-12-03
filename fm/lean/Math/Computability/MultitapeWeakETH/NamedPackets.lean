@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HiddenLookup
-import computability.multitape_weak_eth.OperandSpan
-import computability.vpvnp.PairShrinkOldHalfAddresses
+import Computability.MultitapeWeakETH.HiddenLookup
+import Computability.MultitapeWeakETH.OperandSpan
+import Computability.VPVNP.PairShrinkOldHalfAddresses
 
 /-! # A bit-tape implementation of the private old-child packet memory -/
 

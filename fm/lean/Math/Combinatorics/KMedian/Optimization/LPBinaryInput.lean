@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.optimization.ApproximateFractional
-import combinatorics.k_median.compression.RationalScaling
-import combinatorics.k_median.binary.BinaryRationalHeight
-import combinatorics.k_median.optimization.LPListFacts
-import combinatorics.k_median.optimization.SubgradientTrajectoryHeight
+import Combinatorics.KMedian.Optimization.ApproximateFractional
+import Combinatorics.KMedian.Compression.RationalScaling
+import Combinatorics.KMedian.Binary.BinaryRationalHeight
+import Combinatorics.KMedian.Optimization.LPListFacts
+import Combinatorics.KMedian.Optimization.SubgradientTrajectoryHeight
 
 namespace OAI
 

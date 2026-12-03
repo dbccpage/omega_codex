@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFourierPoleIsolation
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierPoleIsolation
 import Mathlib.Analysis.Meromorphic.NormalForm
 
 namespace OAI

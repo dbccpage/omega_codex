@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SectorLocalization
+import NumberTheory.DirichletL.Moments.SectorLocalization
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Data.Int.Interval
 

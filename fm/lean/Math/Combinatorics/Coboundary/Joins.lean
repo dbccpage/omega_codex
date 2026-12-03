@@ -1,4 +1,4 @@
-import combinatorics.coboundary.Cones
+import Combinatorics.Coboundary.Cones
 
 namespace OAI
 

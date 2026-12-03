@@ -1,8 +1,8 @@
 import Mathlib
-import computability.min_uncut.search.UniformQuantifier
-import computability.min_uncut.estimates.UniformTransport
-import computability.min_uncut.encoding.SignatureEncoding
-import computability.min_uncut.search.TemplateArithmetic
+import Computability.MinUncut.Search.UniformQuantifier
+import Computability.MinUncut.Estimates.UniformTransport
+import Computability.MinUncut.Encoding.SignatureEncoding
+import Computability.MinUncut.Search.TemplateArithmetic
 
 namespace OAI
 

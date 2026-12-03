@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.GlobalSinglet
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.GlobalSinglet
 
 namespace OAI
 

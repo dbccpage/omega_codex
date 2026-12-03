@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedArms
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedLanes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedArms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedLanes
 
 namespace OAI
 

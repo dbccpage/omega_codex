@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.cancellation.SphericalPositiveCancelLeft
-import topology.artin_groups.harmonic.PositiveDegreeSublevelFinite
+import Topology.ArtinGroups.Cancellation.SphericalPositiveCancelLeft
+import Topology.ArtinGroups.Harmonic.PositiveDegreeSublevelFinite
 
 namespace OAI
 

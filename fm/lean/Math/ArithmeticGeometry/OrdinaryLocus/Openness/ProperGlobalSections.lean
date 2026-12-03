@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ConnectedGroupIntegral
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConnectedGroupIntegral
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Proper Global Sections -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupDetection
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupDetection
 
 /-! # Etale Membership Descent -/
 

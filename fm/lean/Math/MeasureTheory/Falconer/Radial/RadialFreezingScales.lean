@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.RadialBlockDepths
+import MeasureTheory.Falconer.Incidence.RadialBlockDepths
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic.FieldSimp
 

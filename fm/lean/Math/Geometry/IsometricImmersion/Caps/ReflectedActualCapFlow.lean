@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.caps.BoundedClassReflection
-import geometry.isometric_immersion.caps.VaryingMetricUpperCap
+import Geometry.IsometricImmersion.Caps.BoundedClassReflection
+import Geometry.IsometricImmersion.Caps.VaryingMetricUpperCap
 
 namespace OAI
 

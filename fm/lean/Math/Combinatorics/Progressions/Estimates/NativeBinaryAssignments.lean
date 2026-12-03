@@ -1,7 +1,7 @@
 import Mathlib.Data.Fin.Tuple.Basic
-import combinatorics.progressions.geometry.NativeFiniteSumCoordinate
-import combinatorics.progressions.geometry.NativeTernaryCoordinate
-import combinatorics.progressions.lattices.NativeIntegerEquivalenceFiniteFamily
+import Combinatorics.Progressions.Geometry.NativeFiniteSumCoordinate
+import Combinatorics.Progressions.Geometry.NativeTernaryCoordinate
+import Combinatorics.Progressions.Lattices.NativeIntegerEquivalenceFiniteFamily
 
 namespace OAI
 

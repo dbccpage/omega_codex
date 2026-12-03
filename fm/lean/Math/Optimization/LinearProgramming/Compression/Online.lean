@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.Basic
-import optimization.linear_programming.compression.SeparationBasic
+import Optimization.LinearProgramming.Compression.Basic
+import Optimization.LinearProgramming.Compression.SeparationBasic
 import Mathlib.Data.Finset.Card
 
 /-! Restart and transcript invariants for the on-demand minor procedure in §3.

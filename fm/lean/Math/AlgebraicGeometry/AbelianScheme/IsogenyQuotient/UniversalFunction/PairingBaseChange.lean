@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.WeilPointBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PulledPolarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.WeilPointBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PulledPolarization
 
 /-! # Pairing Base Change -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CheegerEnergyCongrAe
-import geometry.weak_hessian.local_bounds.SlopeApproxAntitone
+import Geometry.WeakHessian.Sobolev.CheegerEnergyCongrAe
+import Geometry.WeakHessian.LocalBounds.SlopeApproxAntitone
 
 namespace OAI
 

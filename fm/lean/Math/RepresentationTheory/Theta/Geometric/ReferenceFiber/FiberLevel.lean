@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference_fiber.LevelPoints
-import representation_theory.theta.geometric.PresentedLevelComparison
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.LevelPoints
+import RepresentationTheory.Theta.Geometric.PresentedLevelComparison
 
 /-! # Fiber Level -/
 

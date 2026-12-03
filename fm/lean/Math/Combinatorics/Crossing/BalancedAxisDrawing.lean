@@ -1,5 +1,5 @@
-import combinatorics.crossing.AxisAdmissibility
-import combinatorics.crossing.BalancedAxisIntervals
+import Combinatorics.Crossing.AxisAdmissibility
+import Combinatorics.Crossing.BalancedAxisIntervals
 
 namespace OAI
 

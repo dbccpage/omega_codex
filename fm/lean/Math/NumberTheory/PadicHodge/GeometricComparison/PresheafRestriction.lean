@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.IncomingSlice
+import NumberTheory.PadicHodge.GeometricComparison.IncomingSlice
 import Mathlib.Algebra.Homology.Functor
 import Mathlib.CategoryTheory.Abelian.FunctorCategory
 

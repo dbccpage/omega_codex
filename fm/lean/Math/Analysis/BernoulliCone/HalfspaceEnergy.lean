@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.RankOneDeterminant
+import Analysis.BernoulliCone.RankOneDeterminant
 
 namespace OAI
 

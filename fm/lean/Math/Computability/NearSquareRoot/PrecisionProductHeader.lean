@@ -1,9 +1,9 @@
-import computability.integer_multiplication.bits.Small
-import computability.integer_multiplication.code.Automata
-import computability.integer_multiplication.code.Iter
-import computability.near_square_root.BoundedProgram
-import computability.near_square_root.PrecisionProductZip
-import computability.near_square_root.PrecisionGrid
+import Computability.IntegerMultiplication.Bits.Small
+import Computability.IntegerMultiplication.Code.Automata
+import Computability.IntegerMultiplication.Code.Iter
+import Computability.NearSquareRoot.BoundedProgram
+import Computability.NearSquareRoot.PrecisionProductZip
+import Computability.NearSquareRoot.PrecisionGrid
 
 /-! # Reading the fractional precision from an operand stream
 

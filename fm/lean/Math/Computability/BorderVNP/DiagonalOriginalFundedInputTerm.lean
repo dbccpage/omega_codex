@@ -1,7 +1,7 @@
-import computability.border_vnp.FragmentRowsSparseLaunch
-import computability.border_vnp.CellSparseExteriorBudget
-import computability.border_vnp.CubeRouteEmitterInputs
-import computability.border_vnp.FiniteEvaluatorCubeHostRetention
+import Computability.BorderVNP.FragmentRowsSparseLaunch
+import Computability.BorderVNP.CellSparseExteriorBudget
+import Computability.BorderVNP.CubeRouteEmitterInputs
+import Computability.BorderVNP.FiniteEvaluatorCubeHostRetention
 
 /-! # The implicit indices of the original funded reader -/
 

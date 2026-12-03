@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.Commit
-import optimization.linear_programming.compression.ProxyOracle
-import optimization.linear_programming.lattice.Oracle
+import Optimization.LinearProgramming.Compression.Commit
+import Optimization.LinearProgramming.Compression.ProxyOracle
+import Optimization.LinearProgramming.Lattice.Oracle
 
 /-! Committing to a generator vector with exact rational sign tests on only the listed generators.
 The query count here counts the calls of the interactive rounding procedure. -/

@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshGrid
+import Computability.NearSquareRoot.PhysicalWalshGrid
 
 /-! # The four normalized-plan leaves on encoded fixed-point rows
 

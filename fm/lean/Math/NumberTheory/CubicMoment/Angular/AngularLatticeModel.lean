@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularPowerWeights
+import NumberTheory.CubicMoment.Angular.AngularPowerWeights
 
 namespace OAI
 

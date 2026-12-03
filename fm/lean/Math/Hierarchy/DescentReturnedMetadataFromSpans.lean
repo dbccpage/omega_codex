@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisteredMetadataCells
+import Hierarchy.DescentRegisteredMetadataCells
 
 namespace OAI
 /-! The ordinary metadata rows at genuine named archive positions, including unpaid nodes. -/

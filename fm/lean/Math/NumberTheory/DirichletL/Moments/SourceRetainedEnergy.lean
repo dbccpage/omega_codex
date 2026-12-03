@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SourceRectangleEnergy
+import NumberTheory.DirichletL.Moments.SourceRectangleEnergy
 
 namespace OAI
 

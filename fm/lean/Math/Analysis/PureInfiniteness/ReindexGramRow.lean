@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.UltrapowerGramCuts
+import Analysis.PureInfiniteness.UltrapowerGramCuts
 
 namespace OAI
 

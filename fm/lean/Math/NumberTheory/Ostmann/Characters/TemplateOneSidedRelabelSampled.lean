@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateConstituentActions
-import number_theory.ostmann.characters.TemplateOneSidedBudget
-import number_theory.ostmann.characters.TemplateOneSidedRelabelGuards
+import NumberTheory.Ostmann.Characters.TemplateConstituentActions
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudget
+import NumberTheory.Ostmann.Characters.TemplateOneSidedRelabelGuards
 
 namespace OAI
 

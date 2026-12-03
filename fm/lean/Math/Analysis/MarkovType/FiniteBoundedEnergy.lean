@@ -1,7 +1,7 @@
-import analysis.markov_type.FiniteSelectionCompression
-import analysis.markov_type.FiniteGeometricBands
-import analysis.markov_type.FiniteMartingaleTransport
-import analysis.markov_type.FiniteL2
+import Analysis.MarkovType.FiniteSelectionCompression
+import Analysis.MarkovType.FiniteGeometricBands
+import Analysis.MarkovType.FiniteMartingaleTransport
+import Analysis.MarkovType.FiniteL2
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

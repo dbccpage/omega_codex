@@ -1,4 +1,4 @@
-import representation_theory.weil.local.UnitaryInner
+import RepresentationTheory.Weil.Local.UnitaryInner
 
 /-! # Field Coordinates -/
 

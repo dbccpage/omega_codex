@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ProfilePoissonEnvelope
-import number_theory.cubic_moment.estimates.SmallBUnboundedTail
+import NumberTheory.CubicMoment.Estimates.ProfilePoissonEnvelope
+import NumberTheory.CubicMoment.Estimates.SmallBUnboundedTail
 
 namespace OAI
 noncomputable section

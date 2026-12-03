@@ -1,8 +1,8 @@
-import number_theory.duke_prime_degree.entropy.WholeFutureStationarity
-import number_theory.duke_prime_degree.entropy.WholeFutureSelfConditional
-import number_theory.duke_prime_degree.entropy.WholeFutureProbabilityKernel
-import number_theory.duke_prime_degree.entropy.FutureShiftBounds
-import number_theory.duke_prime_degree.entropy.BranchingSubordinateObservation
+import NumberTheory.DukePrimeDegree.Entropy.WholeFutureStationarity
+import NumberTheory.DukePrimeDegree.Entropy.WholeFutureSelfConditional
+import NumberTheory.DukePrimeDegree.Entropy.WholeFutureProbabilityKernel
+import NumberTheory.DukePrimeDegree.Entropy.FutureShiftBounds
+import NumberTheory.DukePrimeDegree.Entropy.BranchingSubordinateObservation
 
 namespace OAI
 

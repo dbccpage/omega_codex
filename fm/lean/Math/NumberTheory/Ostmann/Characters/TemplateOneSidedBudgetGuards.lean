@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedBudgetStructure
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetStructure
 
 namespace OAI
 

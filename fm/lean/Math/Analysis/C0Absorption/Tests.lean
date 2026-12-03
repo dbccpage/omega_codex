@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Triangular
+import Analysis.C0Absorption.Triangular
 
 namespace OAI
 

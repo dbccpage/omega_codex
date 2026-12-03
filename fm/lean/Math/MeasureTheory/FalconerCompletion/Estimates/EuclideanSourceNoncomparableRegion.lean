@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.EuclideanFarKernelRegionPartition
-import measure_theory.falconer_completion.measures.EuclideanFarNoncomparableIntegrated
-import measure_theory.falconer_completion.recursion.FarDepthRegimeEventually
+import MeasureTheory.FalconerCompletion.Estimates.EuclideanFarKernelRegionPartition
+import MeasureTheory.FalconerCompletion.Measures.EuclideanFarNoncomparableIntegrated
+import MeasureTheory.FalconerCompletion.Recursion.FarDepthRegimeEventually
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PivotProductFibersMass
+import NumberTheory.Ostmann.Characters.PivotProductFibersMass
 
 namespace OAI
 

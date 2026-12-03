@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageVerifyPrice
-import computability.near_square_root.InterchangeROMStageLedger
+import Computability.NearSquareRoot.InterchangeROMStageVerifyPrice
+import Computability.NearSquareRoot.InterchangeROMStageLedger
 
 /-! # Bounding the emitted native requests by the literal stage price -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.AntiholomorphicContractionVanishing
-import algebraic_geometry.comparison.betti.AntiholomorphicContractionAnticommutation
-import algebraic_geometry.comparison.betti.open.AntiholomorphicContraction
-import algebraic_geometry.divisor_class.chern.AntiOneFormBasis
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicContractionVanishing
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicContractionAnticommutation
+import AlgebraicGeometry.Comparison.Betti.Open.AntiholomorphicContraction
+import AlgebraicGeometry.DivisorClass.Chern.AntiOneFormBasis
 
 /-! # Contraction Vanishing -/
 

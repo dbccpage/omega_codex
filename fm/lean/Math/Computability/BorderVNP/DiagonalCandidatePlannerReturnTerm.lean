@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateLibraryReturn
-import computability.border_vnp.DiagonalCandidateLayoutReturn
+import Computability.BorderVNP.DiagonalCandidateLibraryReturn
+import Computability.BorderVNP.DiagonalCandidateLayoutReturn
 
 /-! # The same candidate return on the planner layout and library -/
 

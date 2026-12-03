@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.DualNumbers
-import representation_theory.theta.geometric.DerivationBaseChange
+import RepresentationTheory.Theta.Geometric.DualNumbers
+import RepresentationTheory.Theta.Geometric.DerivationBaseChange
 
 /-! # Affine Tangents -/
 

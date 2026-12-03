@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteProcessorLoopPrivate
+import Computability.BorderVNP.FiniteProcessorLoopPrivate
 
 /-! # All finite-field callbacks of the actual validator
 

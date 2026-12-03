@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialMeanPair
-import geometry.surface_immersion.atlas.CoordinateQuadraticExpansion
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanPair
+import Geometry.SurfaceImmersion.Atlas.CoordinateQuadraticExpansion
 
 namespace OAI
 

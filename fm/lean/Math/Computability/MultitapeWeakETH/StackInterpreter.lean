@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeISADispatch
-import computability.integer_multiplication.code.Iter
+import Computability.VPVNP.RAMTapeISADispatch
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Polynomial-time bounded execution of finite bit-stack tables
 

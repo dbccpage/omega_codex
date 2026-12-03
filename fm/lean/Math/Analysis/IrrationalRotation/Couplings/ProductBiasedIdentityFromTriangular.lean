@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.PrefixReferenceCompletion
-import analysis.irrational_rotation.couplings.ProductBiasedPrefixTransfer
-import analysis.irrational_rotation.couplings.BlockProductCoupling
+import Analysis.IrrationalRotation.Sampling.PrefixReferenceCompletion
+import Analysis.IrrationalRotation.Couplings.ProductBiasedPrefixTransfer
+import Analysis.IrrationalRotation.Couplings.BlockProductCoupling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.ExpanderRowControl
+import Computability.MaxCut.PCP.ExpanderRowControl
 
 namespace OAI
 

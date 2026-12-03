@@ -1,10 +1,10 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.FiniteAtlas
-import algebraic_geometry.seshadri.geometry.CurveFinite
-import algebraic_geometry.seshadri.divisors.PrincipalSectionIdeal
-import algebraic_geometry.seshadri.divisors.CartierSection
-import algebraic_geometry.seshadri.geometry.EtaleDimension
-import algebraic_geometry.seshadri.local_algebra.LocalDimension
+import AlgebraicGeometry.Seshadri.Projective.FiniteAtlas
+import AlgebraicGeometry.Seshadri.Geometry.CurveFinite
+import AlgebraicGeometry.Seshadri.Divisors.PrincipalSectionIdeal
+import AlgebraicGeometry.Seshadri.Divisors.CartierSection
+import AlgebraicGeometry.Seshadri.Geometry.EtaleDimension
+import AlgebraicGeometry.Seshadri.LocalAlgebra.LocalDimension
 
 namespace OAI
 

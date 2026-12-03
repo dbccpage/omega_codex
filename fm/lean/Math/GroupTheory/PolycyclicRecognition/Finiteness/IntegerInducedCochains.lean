@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.IntegerInducedTranslation
-import group_theory.polycyclic_recognition.finiteness.FinsuppCohomology
-import group_theory.polycyclic_recognition.finiteness.BilateralCochainShift
+import GroupTheory.PolycyclicRecognition.Algebra.IntegerInducedTranslation
+import GroupTheory.PolycyclicRecognition.Finiteness.FinsuppCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.BilateralCochainShift
 
 namespace OAI
 

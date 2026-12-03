@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedProductModel
-import number_theory.cubic_moment.estimates.MellinHeightTail
+import NumberTheory.CubicMoment.Decomposition.StoppedProductModel
+import NumberTheory.CubicMoment.Estimates.MellinHeightTail
 
 namespace OAI
 

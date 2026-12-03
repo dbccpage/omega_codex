@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireReportedPath
-import hierarchy.TaggedWireFundedCursorReplay
-import hierarchy.ProbeFixedDatedWireFits
-import hierarchy.ProbeFixedDatedWireLedger
-import hierarchy.TaggedWideWidthRoom
+import Hierarchy.TaggedWireReportedPath
+import Hierarchy.TaggedWireFundedCursorReplay
+import Hierarchy.ProbeFixedDatedWireFits
+import Hierarchy.ProbeFixedDatedWireLedger
+import Hierarchy.TaggedWideWidthRoom
 
 namespace OAI
 /-! # One parent threshold for every reported path and every original dated wire -/

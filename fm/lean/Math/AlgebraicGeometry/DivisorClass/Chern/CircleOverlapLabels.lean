@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.CircleArcWinding
+import AlgebraicGeometry.DivisorClass.Chern.CircleArcWinding
 
 /-! # Circle Overlap Labels -/
 

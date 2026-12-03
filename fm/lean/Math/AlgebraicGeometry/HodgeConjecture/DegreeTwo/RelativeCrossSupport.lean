@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.ComparisonLow
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicTopology.Kunneth.ComparisonLow
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 
 /-! # Relative Cross Support -/
 

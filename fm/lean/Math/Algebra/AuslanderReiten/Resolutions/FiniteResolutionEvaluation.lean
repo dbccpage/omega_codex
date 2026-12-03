@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.FiniteModuleEvaluation
-import algebra.auslander_reiten.duality.FiniteStableResolutionIso
+import Algebra.AuslanderReiten.Modules.FiniteModuleEvaluation
+import Algebra.AuslanderReiten.Duality.FiniteStableResolutionIso
 
 namespace OAI
 

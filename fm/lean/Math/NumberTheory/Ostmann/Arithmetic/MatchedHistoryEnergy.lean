@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.MatchedDiagonalEnergy
-import number_theory.ostmann.construction.ConstituentUniqueRootEnergy
+import NumberTheory.Ostmann.Construction.MatchedDiagonalEnergy
+import NumberTheory.Ostmann.Construction.ConstituentUniqueRootEnergy
 
 namespace OAI
 

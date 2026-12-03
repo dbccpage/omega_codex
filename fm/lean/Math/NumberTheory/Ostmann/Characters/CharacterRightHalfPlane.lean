@@ -1,7 +1,7 @@
 import Mathlib.NumberTheory.ZetaValues
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Topology.Algebra.InfiniteSum.Real
-import number_theory.ostmann.characters.CharacterPartialSum
+import NumberTheory.Ostmann.Characters.CharacterPartialSum
 
 namespace OAI
 

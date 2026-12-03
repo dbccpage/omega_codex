@@ -1,6 +1,6 @@
-import probability.sle.geometry.FiniteBoundaryRestart
-import probability.sle.geometry.BoundaryScaleLaw
-import probability.sle.gauge.CoverChangeOfLaw
+import Probability.SLE.Geometry.FiniteBoundaryRestart
+import Probability.SLE.Geometry.BoundaryScaleLaw
+import Probability.SLE.Gauge.CoverChangeOfLaw
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.LebesgueBochner
 
 namespace OAI

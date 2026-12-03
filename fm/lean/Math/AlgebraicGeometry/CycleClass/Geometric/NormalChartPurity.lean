@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.ImmersionLocalPurity
-import algebraic_topology.cohomology.singular.StalkRestrictionIso
-import algebraic_geometry.cycle_class.geometric.FiniteComplexLocalPurity
+import AlgebraicTopology.Duality.Poincare.ImmersionLocalPurity
+import AlgebraicTopology.Cohomology.Singular.StalkRestrictionIso
+import AlgebraicGeometry.CycleClass.Geometric.FiniteComplexLocalPurity
 
 /-! # Normal Chart Purity -/
 

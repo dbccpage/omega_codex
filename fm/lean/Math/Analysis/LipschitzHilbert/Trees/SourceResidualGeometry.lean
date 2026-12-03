@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualVariation
-import analysis.lipschitz_hilbert.trees.SourceTerminalScale
+import Analysis.LipschitzHilbert.Trees.SourceResidualVariation
+import Analysis.LipschitzHilbert.Trees.SourceTerminalScale
 
 namespace OAI
 

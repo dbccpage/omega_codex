@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.PositiveMaps
-import analysis.hyperbolic_cones.PencilConjugation
+import Analysis.HyperbolicCones.PositiveMaps
+import Analysis.HyperbolicCones.PencilConjugation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.sobolev.TrackedGlobalWeakLimit
-import analysis.circle_domains.topology.RecursiveCircleModels
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Sobolev.TrackedGlobalWeakLimit
+import Analysis.CircleDomains.Topology.RecursiveCircleModels
 
 namespace OAI
 

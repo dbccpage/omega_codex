@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.continuity.Method
-import analysis.pde.dirichlet.boundary.continuity.Base
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Method
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Base
 
 noncomputable section
 open Set Module

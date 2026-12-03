@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.MarkedEvaluationHeightBudget
-import combinatorics.progressions.lattices.MarkedShiftLattice
+import Combinatorics.Progressions.Dynamics.MarkedEvaluationHeightBudget
+import Combinatorics.Progressions.Lattices.MarkedShiftLattice
 
 namespace OAI
 

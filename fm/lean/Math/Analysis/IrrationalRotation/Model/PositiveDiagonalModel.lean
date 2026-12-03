@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.FieldDiagonal
+import Analysis.IrrationalRotation.Model.FieldDiagonal
 import Mathlib.Topology.Algebra.Module.Equiv
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.maximal.BRSmooth
-import analysis.fourier.square_function.maximal.BRPartition
+import Analysis.Fourier.SquareFunction.Maximal.BRSmooth
+import Analysis.Fourier.SquareFunction.Maximal.BRPartition
 
 open OAI.Analysis.Fourier.Wave
 

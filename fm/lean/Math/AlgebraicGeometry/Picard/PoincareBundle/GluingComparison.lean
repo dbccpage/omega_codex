@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.affine.Gluing
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Gluing
 
 /-! # Gluing Comparison -/
 

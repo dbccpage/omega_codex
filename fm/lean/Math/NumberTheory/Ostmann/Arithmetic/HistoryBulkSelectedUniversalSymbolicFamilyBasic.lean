@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedUniversalOperatorWeighted
-import number_theory.ostmann.arithmetic.HistoryCompensationBiasedKernelSumSymbolic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedUniversalOperatorWeighted
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationBiasedKernelSumSymbolic
 
 namespace OAI
 

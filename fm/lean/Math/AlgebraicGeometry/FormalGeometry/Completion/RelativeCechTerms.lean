@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.RelativeCechZeroCycles
+import AlgebraicGeometry.FormalGeometry.Completion.RelativeCechZeroCycles
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 /-! # Relative Cech Terms -/

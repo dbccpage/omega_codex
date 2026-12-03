@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.BicomplexCoefficientEdge
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexCoefficientEdge
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
 
 /-! # Coefficient Edge -/
 

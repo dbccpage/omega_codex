@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Machine
-import computability.near_square_root.Asymptotic
+import Computability.MultitapeWeakETH.Machine
+import Computability.NearSquareRoot.Asymptotic
 import Mathlib.Data.Nat.Bitwise
 import Mathlib.Analysis.Complex.ExponentialBounds
 

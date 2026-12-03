@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.search.DecisionRepetition
+import Combinatorics.LowSpaceSubsetSum.Search.DecisionRepetition
 
 namespace OAI
 

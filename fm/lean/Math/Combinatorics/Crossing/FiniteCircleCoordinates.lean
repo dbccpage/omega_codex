@@ -1,5 +1,5 @@
-import combinatorics.crossing.SimilarityCoordinates
-import combinatorics.crossing.RadialBoundaryPorts
+import Combinatorics.Crossing.SimilarityCoordinates
+import Combinatorics.Crossing.RadialBoundaryPorts
 
 namespace OAI
 

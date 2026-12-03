@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyReturn
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyForest
-import linear_algebra.spectral_books.port_graph.PlanarSingleOccurrence
-import linear_algebra.spectral_books.planar_patch.PlanarFaceTotals
-import linear_algebra.spectral_books.planar_patch.PlanarNamingCertificates
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyForest
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarSingleOccurrence
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarFaceTotals
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarNamingCertificates
 
 /-! # Sphericity of a replacement glued along the same external wires
 

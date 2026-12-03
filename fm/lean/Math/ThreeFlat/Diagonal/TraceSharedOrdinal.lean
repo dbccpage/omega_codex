@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMLayout
+import Computability.VPVNP.RAMLayout
 import Mathlib.Data.Fintype.Card
 import Mathlib.Logic.Equiv.Fin.Basic
 

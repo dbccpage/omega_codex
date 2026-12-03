@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripChart
-import hierarchy.ProtocolRAMCalendarScalarHistory
+import Hierarchy.ProtocolRAMCalendarStripChart
+import Hierarchy.ProtocolRAMCalendarScalarHistory
 
 namespace OAI
 /-! # Public ROM of the final paid calendar, with one physical padded port directory -/

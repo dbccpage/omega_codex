@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveFirstTailBudget
-import computability.vpvnp.LiveLayoutWordFit
+import Computability.VPVNP.LiveFirstTailBudget
+import Computability.VPVNP.LiveLayoutWordFit
 
 /-!
 # Simultaneous size bounds for every group of the fixed evaluator

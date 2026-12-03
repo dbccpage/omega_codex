@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledPositionBudget
-import hierarchy.DescentNamedProfiledNumbers
-import hierarchy.DescentRegisteredOrdinaryOperandRates
-import hierarchy.DescentRegisteredPrimitiveRoof
-import hierarchy.DescentRegisteredOrdinarySurvivors
+import Hierarchy.DescentProfiledPositionBudget
+import Hierarchy.DescentNamedProfiledNumbers
+import Hierarchy.DescentRegisteredOrdinaryOperandRates
+import Hierarchy.DescentRegisteredPrimitiveRoof
+import Hierarchy.DescentRegisteredOrdinarySurvivors
 
 namespace OAI
 /-! # An ordinary offer comes from a cut of the original named execution -/

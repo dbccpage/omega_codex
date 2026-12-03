@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.Invertibility
-import number_theory.padic_hodge.geometric_comparison.cohomology.IntrinsicNaturality
-import number_theory.padic_hodge.geometric_comparison.crystalline.Composition
-import number_theory.padic_hodge.geometric_comparison.HeckeCommutation
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.Invertibility
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.IntrinsicNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.Composition
+import NumberTheory.PadicHodge.GeometricComparison.HeckeCommutation
 
 /-! # Hecke Frobenius -/
 

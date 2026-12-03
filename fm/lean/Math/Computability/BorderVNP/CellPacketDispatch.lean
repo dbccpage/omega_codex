@@ -1,7 +1,7 @@
-import computability.border_vnp.CellPacketLoad
-import computability.border_vnp.CellPacketEncode
-import computability.border_vnp.CellPacketCopy
-import computability.border_vnp.CellPacketCopyHeader
+import Computability.BorderVNP.CellPacketLoad
+import Computability.BorderVNP.CellPacketEncode
+import Computability.BorderVNP.CellPacketCopy
+import Computability.BorderVNP.CellPacketCopyHeader
 
 /-! # Dispatch of sparse cell sources in the physical word machine -/
 

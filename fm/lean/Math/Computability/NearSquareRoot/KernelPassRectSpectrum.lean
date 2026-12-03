@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassRectPencil
-import computability.near_square_root.KernelPassFrequency
+import Computability.NearSquareRoot.KernelPassRectPencil
+import Computability.NearSquareRoot.KernelPassFrequency
 
 /-! # Frequency action of a label-diagonal row pencil
 

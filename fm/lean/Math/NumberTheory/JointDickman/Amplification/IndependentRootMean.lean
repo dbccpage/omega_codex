@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.CandidateRootKernel
-import number_theory.joint_dickman.amplification.AuxiliaryOdds
+import NumberTheory.JointDickman.Probability.CandidateRootKernel
+import NumberTheory.JointDickman.Amplification.AuxiliaryOdds
 
 namespace OAI
 

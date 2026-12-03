@@ -1,4 +1,4 @@
-import number_theory.single_fold.TuringSimulation
+import NumberTheory.SingleFold.TuringSimulation
 
 namespace OAI
 

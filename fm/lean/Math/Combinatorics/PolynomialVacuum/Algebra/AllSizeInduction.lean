@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.AllSizeConstruction
+import Combinatorics.PolynomialVacuum.Algebra.AllSizeConstruction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SumRankBounds
+import Combinatorics.HadwigerCounterexample.SumRankBounds
 
 namespace OAI
 

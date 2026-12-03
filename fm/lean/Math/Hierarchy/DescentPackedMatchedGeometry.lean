@@ -1,7 +1,7 @@
-import hierarchy.DescentMarkedNeighborToken
-import hierarchy.DescentPackedMatchedGather
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentPackedActorRaster
+import Hierarchy.DescentMarkedNeighborToken
+import Hierarchy.DescentPackedMatchedGather
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentPackedActorRaster
 
 namespace OAI
 /-! # Authentic site tickets and marked old-edge occurrences in the packed matching panel -/

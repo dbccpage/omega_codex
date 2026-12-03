@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedFrozenSharedNode
-import computability.border_vnp.PackedInheritedWorkReturn
-import computability.border_vnp.PackedNamedPortHeaders
-import computability.border_vnp.PackedFrozenProgramSchemas
-import computability.border_vnp.PackedNamedResultFields
+import Computability.BorderVNP.PackedFrozenSharedNode
+import Computability.BorderVNP.PackedInheritedWorkReturn
+import Computability.BorderVNP.PackedNamedPortHeaders
+import Computability.BorderVNP.PackedFrozenProgramSchemas
+import Computability.BorderVNP.PackedNamedResultFields
 
 /-! # The complete native record kernel for an inner shortening node
 

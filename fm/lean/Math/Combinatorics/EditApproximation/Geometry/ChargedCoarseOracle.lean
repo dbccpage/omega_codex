@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ChargedGlobalQuery
-import combinatorics.edit_approximation.probability.FiniteQueryWork
+import Combinatorics.EditApproximation.Geometry.ChargedGlobalQuery
+import Combinatorics.EditApproximation.Probability.FiniteQueryWork
 
 namespace OAI
 

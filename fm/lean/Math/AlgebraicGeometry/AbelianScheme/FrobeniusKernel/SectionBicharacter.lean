@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafBlocks
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafBlocks
 import Mathlib.Algebra.Group.Hom.Instances
 
 /-! # Section Bicharacter -/

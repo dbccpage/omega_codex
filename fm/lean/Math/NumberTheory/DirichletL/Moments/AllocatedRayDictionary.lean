@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.SlotHeight
-import number_theory.dirichlet_l.energy.Reindex
-import number_theory.dirichlet_l.moments.SlotClassTransport
+import NumberTheory.DirichletL.Energy.SlotHeight
+import NumberTheory.DirichletL.Energy.Reindex
+import NumberTheory.DirichletL.Moments.SlotClassTransport
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.open.ConnectionCurvature
-import algebraic_geometry.divisor_class.chern.holomorphic.CovariantDerivative
-import algebraic_geometry.divisor_class.chern.holomorphic_section.FormAction
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Connection
-import algebraic_geometry.divisor_class.chern.holomorphic_line.AntiForms
+import AlgebraicGeometry.DivisorClass.Chern.Open.ConnectionCurvature
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovariantDerivative
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.FormAction
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Connection
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.AntiForms
 
 /-! # Covariant Curvature -/
 

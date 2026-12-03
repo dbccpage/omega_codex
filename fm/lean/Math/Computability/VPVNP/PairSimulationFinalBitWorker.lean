@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationFinalBits
-import computability.vpvnp.PairSimulationTerminalLink
+import Computability.VPVNP.PairSimulationFinalBits
+import Computability.VPVNP.PairSimulationTerminalLink
 
 /-!
 # Final shared-bit worker on the eleven-operand pair interface

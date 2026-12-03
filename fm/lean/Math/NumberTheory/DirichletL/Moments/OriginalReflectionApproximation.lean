@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RetainedReflection
-import number_theory.dirichlet_l.moments.ReflectedNormalization
+import NumberTheory.DirichletL.Moments.RetainedReflection
+import NumberTheory.DirichletL.Moments.ReflectedNormalization
 
 namespace OAI
 

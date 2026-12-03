@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.FrameStatic
-import optimization.linear_programming.ram.Footprint
+import Optimization.LinearProgramming.RAM.FrameStatic
+import Optimization.LinearProgramming.RAM.Footprint
 
 /-! Argument headers used to start the first feasibility call of the optimization program. -/
 namespace OAI

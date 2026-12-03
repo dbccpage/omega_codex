@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.TotalResidue
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechForget
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.TotalResidue
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechForget
 
 /-! # Forget -/
 

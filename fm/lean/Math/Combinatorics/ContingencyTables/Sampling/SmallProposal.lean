@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.SmallChainBudget
+import Combinatorics.ContingencyTables.Sampling.SmallChainBudget
 import Mathlib.Data.Nat.Log
 
 namespace OAI

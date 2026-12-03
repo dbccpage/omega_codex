@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ModelOverlapCounting
+import NumberTheory.CubicMoment.Estimates.ModelOverlapCounting
 
 namespace OAI
 

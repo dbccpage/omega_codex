@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalScanReads
-import hierarchy.DescentTerminalSumExpr
-import hierarchy.DescentTerminalVertexPanels
+import Hierarchy.DescentTerminalScanReads
+import Hierarchy.DescentTerminalSumExpr
+import Hierarchy.DescentTerminalVertexPanels
 
 namespace OAI
 /-! # A single paid scan joins the eight actual primitive shelves at each common position -/

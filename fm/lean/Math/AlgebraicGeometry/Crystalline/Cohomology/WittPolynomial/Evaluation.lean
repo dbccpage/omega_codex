@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.Symbols
-import algebraic_geometry.crystalline.cohomology.OrdinaryPolynomialSymbol
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.Symbols
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryPolynomialSymbol
 
 /-! # Evaluation -/
 

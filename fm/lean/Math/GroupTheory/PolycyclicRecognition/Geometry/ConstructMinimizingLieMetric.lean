@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.MetricSegmentsFromMidpoints
-import group_theory.polycyclic_recognition.algebra.RiemannianApproximateMidpoints
-import group_theory.polycyclic_recognition.geometry.MinimizingLieMetric
+import GroupTheory.PolycyclicRecognition.Analysis.MetricSegmentsFromMidpoints
+import GroupTheory.PolycyclicRecognition.Algebra.RiemannianApproximateMidpoints
+import GroupTheory.PolycyclicRecognition.Geometry.MinimizingLieMetric
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

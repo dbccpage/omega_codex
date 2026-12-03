@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.RationalEvaluation
-import mathematical_physics.navier_stokes.velocity_detection.BurstTotal
-import mathematical_physics.navier_stokes.velocity_detection.ExpressionAlgebra
+import MathematicalPhysics.NavierStokes.VelocityDetection.RationalEvaluation
+import MathematicalPhysics.NavierStokes.VelocityDetection.BurstTotal
+import MathematicalPhysics.NavierStokes.VelocityDetection.ExpressionAlgebra
 
 namespace OAI
 

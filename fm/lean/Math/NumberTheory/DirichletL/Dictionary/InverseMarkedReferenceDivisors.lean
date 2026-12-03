@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceCoefficients
-import number_theory.dirichlet_l.inversion.InitialExcludedPolynomial
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceCoefficients
+import NumberTheory.DirichletL.Inversion.InitialExcludedPolynomial
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.NoCriticalSequence
+import Dynamics.StandardMap.NoCriticalSequence
 
 namespace OAI
 

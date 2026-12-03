@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.ReferenceCanonicalClosedForms
-import analysis.differential_forms.manifold.PurePullback
+import AlgebraicGeometry.ComplexMultiplication.ReferenceCanonicalClosedForms
+import Analysis.DifferentialForms.Manifold.PurePullback
 
 /-! # Intrinsic Purity -/
 

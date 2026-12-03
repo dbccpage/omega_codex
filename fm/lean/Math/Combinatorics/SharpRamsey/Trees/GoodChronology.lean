@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.PreparedWindows
-import combinatorics.sharp_ramsey.selection.BandCharges
+import Combinatorics.SharpRamsey.Windows.PreparedWindows
+import Combinatorics.SharpRamsey.Selection.BandCharges
 
 namespace OAI
 

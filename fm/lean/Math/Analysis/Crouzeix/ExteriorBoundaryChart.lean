@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.ConvexApproximation
-import analysis.crouzeix.ExteriorRiemann
+import Analysis.Crouzeix.ConvexApproximation
+import Analysis.Crouzeix.ExteriorRiemann
 
 namespace OAI
 

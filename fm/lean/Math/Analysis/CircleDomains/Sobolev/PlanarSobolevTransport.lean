@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
-import analysis.circle_domains.sobolev.RectangleSobolev
-import analysis.kls.sobolev.Witnesses
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Sobolev.RectangleSobolev
+import Analysis.KLS.Sobolev.Witnesses
 
 namespace OAI
 

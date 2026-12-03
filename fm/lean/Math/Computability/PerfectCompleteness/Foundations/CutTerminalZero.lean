@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.CutTerminalSplit
-import computability.perfect_completeness.sampling.CutSamplerLocality
+import Computability.PerfectCompleteness.Foundations.CutTerminalSplit
+import Computability.PerfectCompleteness.Sampling.CutSamplerLocality
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.SourceHilbertPolynomial
-import algebraic_geometry.pel_moduli.integral_model.relative.FieldGraphTwists
-import algebraic_geometry.pel_moduli.integral_model.PolarizationLineBaseChange
-import algebraic_geometry.pel_moduli.integral_model.FieldBaseCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.SourceHilbertPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FieldGraphTwists
+import AlgebraicGeometry.PELModuli.IntegralModel.PolarizationLineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldBaseCoefficients
 
 /-! # Geometric Field Graph Bounds -/
 

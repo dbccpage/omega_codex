@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.RefinementCoefficientMap
+import NumberTheory.PadicHodge.IntegralComparison.Affine.RefinementCoefficientMap
 
 /-! # Refinement Coefficient Evaluation -/
 

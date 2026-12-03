@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ProperMetricMidpoints
+import GroupTheory.PolycyclicRecognition.Analysis.ProperMetricMidpoints
 
 namespace OAI
 

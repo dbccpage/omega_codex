@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalStretchAssembly
-import computability.border_vnp.TeamContractionWireScale
+import Computability.BorderVNP.DiagonalStretchAssembly
+import Computability.BorderVNP.TeamContractionWireScale
 
 /-! # Physical sizes of the fixed diagonal processor program -/
 

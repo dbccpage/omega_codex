@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.ShrinkingJumpLimits
+import Analysis.CircleDomains.Uniformization.ShrinkingJumpLimits
 
 namespace OAI
 

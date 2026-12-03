@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernClasses
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomologyPeriods
-import algebraic_geometry.abelian_moduli.reference_family.HomologyCrossPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernClasses
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomologyPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomologyCrossPairing
 
 /-! # Chern Pairing -/
 

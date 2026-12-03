@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.PolynomialProduct
-import combinatorics.k_median_recovery.strictness.RestrictBits
+import Combinatorics.KMedianRecovery.Recovery.PolynomialProduct
+import Combinatorics.KMedianRecovery.Strictness.RestrictBits
 
 namespace OAI
 

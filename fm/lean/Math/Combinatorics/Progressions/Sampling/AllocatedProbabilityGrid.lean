@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFrozenBlockPMF
-import combinatorics.progressions.sampling.ForecastInactiveFixedSupport
+import Combinatorics.Progressions.Estimates.AllocatedFrozenBlockPMF
+import Combinatorics.Progressions.Sampling.ForecastInactiveFixedSupport
 
 namespace OAI
 

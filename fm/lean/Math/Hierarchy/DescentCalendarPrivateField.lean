@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarCandidateCapture
+import Hierarchy.DescentCalendarCandidateCapture
 
 namespace OAI
 /-! # Each private candidate read on a compact receiver is a digit of its original rooted row -/

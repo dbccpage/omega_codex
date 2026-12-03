@@ -1,7 +1,7 @@
-import analysis.brenier.AtomicPaths
-import analysis.brenier.InterceptContinuity
-import analysis.brenier.InterceptEnergy
-import analysis.brenier.PrefixSampling
+import Analysis.Brenier.AtomicPaths
+import Analysis.Brenier.InterceptContinuity
+import Analysis.Brenier.InterceptEnergy
+import Analysis.Brenier.PrefixSampling
 
 namespace OAI
 

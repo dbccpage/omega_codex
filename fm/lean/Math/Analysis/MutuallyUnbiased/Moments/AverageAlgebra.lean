@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.Ring
-import analysis.mutually_unbiased.moments.Averages
+import Analysis.MutuallyUnbiased.Moments.Averages
 
 namespace OAI
 

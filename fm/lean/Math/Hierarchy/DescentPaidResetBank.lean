@@ -1,7 +1,7 @@
-import hierarchy.DescentPaidResetTree
-import hierarchy.DescentPaidResetRotor
-import hierarchy.DescentPaidResetWindowROM
-import hierarchy.DescentPackedPrivateInput
+import Hierarchy.DescentPaidResetTree
+import Hierarchy.DescentPaidResetRotor
+import Hierarchy.DescentPaidResetWindowROM
+import Hierarchy.DescentPackedPrivateInput
 
 namespace OAI
 /-! # Reading a mixed-bank funded population from the five installed root fields -/

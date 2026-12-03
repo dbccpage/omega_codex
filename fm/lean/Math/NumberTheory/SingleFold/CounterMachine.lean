@@ -1,4 +1,4 @@
-import number_theory.single_fold.Packed
+import NumberTheory.SingleFold.Packed
 
 namespace OAI
 

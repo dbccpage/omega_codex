@@ -1,9 +1,9 @@
-import category_theory.thomason.chains.FiniteChainMesh
-import category_theory.thomason.chains.NerveFaceChains
-import category_theory.thomason.simplicial.FiniteRelativeRealizationLifting
-import category_theory.thomason.simplicial.FixedInternalPathMaps
-import category_theory.thomason.simplicial.LastVertexWeakEquivalence
-import category_theory.thomason.simplicial.PosetSubcomplexHomotopy
+import CategoryTheory.Thomason.Chains.FiniteChainMesh
+import CategoryTheory.Thomason.Chains.NerveFaceChains
+import CategoryTheory.Thomason.Simplicial.FiniteRelativeRealizationLifting
+import CategoryTheory.Thomason.Simplicial.FixedInternalPathMaps
+import CategoryTheory.Thomason.Simplicial.LastVertexWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.PosetSubcomplexHomotopy
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 
 namespace OAI

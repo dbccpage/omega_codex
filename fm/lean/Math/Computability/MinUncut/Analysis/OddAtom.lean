@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.Rest
+import Computability.MinUncut.Estimates.Rest
 
 namespace OAI
 

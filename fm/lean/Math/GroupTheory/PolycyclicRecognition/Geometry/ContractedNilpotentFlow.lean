@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.UnitaryMautner
-import group_theory.polycyclic_recognition.geometry.NilpotentFlow
+import GroupTheory.PolycyclicRecognition.Algebra.UnitaryMautner
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentFlow
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.AlphabetCorrect
+import Computability.VertexCover.Machines.AlphabetCorrect
 
 namespace OAI
 

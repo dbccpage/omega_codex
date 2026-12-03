@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.jets.NormalBasisProducts
-import number_theory.pi_exponent.local_algebra.OrdinaryMultiplicity
-import number_theory.pi_exponent.local_algebra.PrimeWeightedBezout
+import NumberTheory.PiExponent.Jets.NormalBasisProducts
+import NumberTheory.PiExponent.LocalAlgebra.OrdinaryMultiplicity
+import NumberTheory.PiExponent.LocalAlgebra.PrimeWeightedBezout
 
 namespace OAI
 

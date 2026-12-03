@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.KernelVariation
-import analysis.pde.schauder.calculus.schauder.TailIntegral
+import Analysis.PDE.Schauder.Calculus.Schauder.KernelVariation
+import Analysis.PDE.Schauder.Calculus.Schauder.TailIntegral
 
 /-! The far-field part of the Newtonian singular-integral Hölder estimate. -/
 

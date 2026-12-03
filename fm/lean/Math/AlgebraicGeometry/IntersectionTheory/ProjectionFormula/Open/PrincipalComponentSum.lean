@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.PrincipalEuler
-import algebraic_geometry.intersection_theory.projection_formula.open.PrincipalIsolation
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportGermOrder
-import algebraic_geometry.intersection_theory.projection_formula.GeometricPrincipalQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.PrincipalEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.PrincipalIsolation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportGermOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricPrincipalQuotient
 
 /-! # Principal Component Sum -/
 

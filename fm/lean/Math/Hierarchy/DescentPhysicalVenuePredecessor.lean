@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalRecordedVenueRoom
-import hierarchy.DescentPhysicalFundedRoom
+import Hierarchy.DescentPhysicalRecordedVenueRoom
+import Hierarchy.DescentPhysicalFundedRoom
 
 namespace OAI
 /-! # Directory and signed output bounds at the genuine handoff to the successor venue -/

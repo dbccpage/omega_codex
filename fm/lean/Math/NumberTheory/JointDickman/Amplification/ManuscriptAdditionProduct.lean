@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AdditionSmallBall
+import NumberTheory.JointDickman.Amplification.AdditionSmallBall
 
 namespace OAI
 

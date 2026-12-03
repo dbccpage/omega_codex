@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingCallerProgramSelect
-import algorithms.subexponential_sat.sqrt_log.PackingCallerProgramIncidence
-import algorithms.subexponential_sat.sqrt_log.PackingCallerProgramSuffix
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputAddress
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingCallerProgramSelect
+import Algorithms.SubexponentialSAT.SqrtLog.PackingCallerProgramIncidence
+import Algorithms.SubexponentialSAT.SqrtLog.PackingCallerProgramSuffix
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputAddress
 
 namespace OAI.Algorithms
 

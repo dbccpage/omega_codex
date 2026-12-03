@@ -1,6 +1,6 @@
-import computability.depth_three.TapeEncoding
-import computability.depth_three.TapeWord
-import computability.depth_three.MultiTapeMachine
+import Computability.DepthThree.TapeEncoding
+import Computability.DepthThree.TapeWord
+import Computability.DepthThree.MultiTapeMachine
 
 namespace OAI
 

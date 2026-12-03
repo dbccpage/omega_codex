@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialMatrix
-import analysis.kadison_kastler.MatrixNearInclusion
+import Analysis.KadisonKastler.SpatialMatrix
+import Analysis.KadisonKastler.MatrixNearInclusion
 
 namespace OAI
 

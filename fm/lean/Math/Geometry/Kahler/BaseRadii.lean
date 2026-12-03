@@ -1,4 +1,4 @@
-import geometry.kahler.BaseSeriesBounds
+import Geometry.Kahler.BaseSeriesBounds
 
 namespace OAI
 

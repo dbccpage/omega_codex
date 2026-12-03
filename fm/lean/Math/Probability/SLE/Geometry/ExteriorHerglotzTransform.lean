@@ -1,4 +1,4 @@
-import probability.sle.loewner.ReflectedExteriorAnalytic
+import Probability.SLE.Loewner.ReflectedExteriorAnalytic
 import Mathlib.Analysis.Complex.RemovableSingularity
 
 namespace OAI

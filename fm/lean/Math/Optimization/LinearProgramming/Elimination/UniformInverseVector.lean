@@ -1,6 +1,6 @@
-import optimization.linear_programming.elimination.UniformRebuild
-import optimization.linear_programming.elimination.UniformVectorMask
-import optimization.linear_programming.geometry.UniformInverse
+import Optimization.LinearProgramming.Elimination.UniformRebuild
+import Optimization.LinearProgramming.Elimination.UniformVectorMask
+import Optimization.LinearProgramming.Geometry.UniformInverse
 
 /-! Apply the masked inverse to the first row of the original symmetric Gram matrix,
 then clear the inactive output coordinates in place. -/

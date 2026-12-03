@@ -1,9 +1,9 @@
-import category_theory.thomason.gray.TripleGlobeCylinderSource
-import category_theory.thomason.simplicial.RealizationCellClosure
-import category_theory.thomason.simplicial.RealizationSubcomplexSemantics
-import category_theory.thomason.simplicial.SimplexCubeRetract
-import category_theory.thomason.simplicial.TruncationQuotientComposition
-import category_theory.thomason.transfer.HornAttachmentWeakEquivalences
+import CategoryTheory.Thomason.Gray.TripleGlobeCylinderSource
+import CategoryTheory.Thomason.Simplicial.RealizationCellClosure
+import CategoryTheory.Thomason.Simplicial.RealizationSubcomplexSemantics
+import CategoryTheory.Thomason.Simplicial.SimplexCubeRetract
+import CategoryTheory.Thomason.Simplicial.TruncationQuotientComposition
+import CategoryTheory.Thomason.Transfer.HornAttachmentWeakEquivalences
 import Mathlib.AlgebraicTopology.SimplicialSet.KanComplex
 import Mathlib.CategoryTheory.Functor.OfSequence
 import Mathlib.CategoryTheory.Monoidal.Closed.Braided

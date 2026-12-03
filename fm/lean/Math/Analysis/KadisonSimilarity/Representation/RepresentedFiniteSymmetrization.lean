@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.FiniteFactorSymmetrization
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorSymmetrization
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 
 namespace OAI

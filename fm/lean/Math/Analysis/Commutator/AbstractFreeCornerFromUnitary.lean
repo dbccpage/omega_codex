@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.commutator.ConjugatedFreeness
-import analysis.commutator.FreeMomentsMonotone
-import analysis.commutator.GeneratedMatrixBicommutant
-import analysis.commutator.MatrixDiffuse
-import analysis.commutator.RelativeSequenceRange
-import analysis.commutator.TraceFaithfulHomInjective
-import analysis.commutator.TracialFreePositionCriterion
+import Analysis.Commutator.ConjugatedFreeness
+import Analysis.Commutator.FreeMomentsMonotone
+import Analysis.Commutator.GeneratedMatrixBicommutant
+import Analysis.Commutator.MatrixDiffuse
+import Analysis.Commutator.RelativeSequenceRange
+import Analysis.Commutator.TraceFaithfulHomInjective
+import Analysis.Commutator.TracialFreePositionCriterion
 
 namespace OAI
 

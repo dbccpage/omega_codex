@@ -1,5 +1,5 @@
-import probability.sat_computability.SubcriticalEnergy
-import probability.sat_computability.SATVariational
+import Probability.SATComputability.SubcriticalEnergy
+import Probability.SATComputability.SATVariational
 
 namespace OAI
 

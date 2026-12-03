@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.comparison.ActualComparisonEquation
-import geometry.isometric_immersion.flows.CompactParameterIntegral
-import geometry.isometric_immersion.darboux.QSpatialJets
+import Geometry.IsometricImmersion.Comparison.ActualComparisonEquation
+import Geometry.IsometricImmersion.Flows.CompactParameterIntegral
+import Geometry.IsometricImmersion.Darboux.QSpatialJets
 import Mathlib.Topology.Compactness.Compact
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.locally.PrincipalColonFlatPullback
-import algebraic_geometry.resolution.blowups.global_blowup.EtalePullback
-import algebraic_geometry.resolution.blowups.CanonicalBoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalColonFlatPullback
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.EtalePullback
+import AlgebraicGeometry.Resolution.Blowups.CanonicalBoundaryTransform
 
 /-! # Etale Boundary -/
 

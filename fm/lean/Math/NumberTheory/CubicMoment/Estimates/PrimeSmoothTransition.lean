@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ShrinkingProfile
+import NumberTheory.CubicMoment.Estimates.ShrinkingProfile
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

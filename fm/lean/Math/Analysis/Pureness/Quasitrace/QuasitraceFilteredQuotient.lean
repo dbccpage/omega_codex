@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceFilteredNull
-import analysis.pureness.completion.ClosedStarIdealQuotientCStar
+import Analysis.Pureness.Quasitrace.QuasitraceFilteredNull
+import Analysis.Pureness.Completion.ClosedStarIdealQuotientCStar
 
 namespace OAI
 noncomputable section

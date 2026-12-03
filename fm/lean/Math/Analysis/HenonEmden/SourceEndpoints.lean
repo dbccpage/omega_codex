@@ -1,4 +1,4 @@
-import analysis.henon_emden.SpatialEndpoints
+import Analysis.HenonEmden.SpatialEndpoints
 
 namespace OAI
 

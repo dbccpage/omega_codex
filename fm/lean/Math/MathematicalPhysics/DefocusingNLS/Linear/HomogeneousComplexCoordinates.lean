@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousConjugation
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalInjective
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousConjugation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalInjective
 
 namespace OAI
 

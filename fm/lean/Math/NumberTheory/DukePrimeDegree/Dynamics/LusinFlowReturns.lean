@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.CompactFlowReturns
-import number_theory.duke_prime_degree.geometry.LeafLusin
+import NumberTheory.DukePrimeDegree.Dynamics.CompactFlowReturns
+import NumberTheory.DukePrimeDegree.Geometry.LeafLusin
 
 namespace OAI
 

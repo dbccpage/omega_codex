@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.RankTracking
+import Combinatorics.UniformKServer.RankTracking
 
 namespace OAI
 

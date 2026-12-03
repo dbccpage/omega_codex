@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningFrequencyGrowth
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBResidualIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningFrequencyGrowth
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBResidualIntegral
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

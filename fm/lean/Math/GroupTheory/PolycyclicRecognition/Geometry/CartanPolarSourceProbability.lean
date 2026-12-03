@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarSourceCells
-import group_theory.polycyclic_recognition.geometry.CartanMeasuredConeCells
-import group_theory.polycyclic_recognition.analysis.CompactProbeLift
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarSourceCells
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeasuredConeCells
+import GroupTheory.PolycyclicRecognition.Analysis.CompactProbeLift
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.ConditionalMain
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ConditionalMain
 
 namespace OAI
 

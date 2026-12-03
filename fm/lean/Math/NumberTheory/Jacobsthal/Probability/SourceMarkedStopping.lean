@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.StrongSourceFamilies
-import number_theory.jacobsthal.paths.MovingStopMargins
+import NumberTheory.Jacobsthal.Estimates.StrongSourceFamilies
+import NumberTheory.Jacobsthal.Paths.MovingStopMargins
 
 namespace OAI
 

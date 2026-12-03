@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.AffineRescalingJets
-import geometry.nodal_sets.waves.ExponentialWaveBounds
-import geometry.nodal_sets.waves.WaveSize
+import Geometry.NodalSets.Elliptic.AffineRescalingJets
+import Geometry.NodalSets.Waves.ExponentialWaveBounds
+import Geometry.NodalSets.Waves.WaveSize
 
 namespace OAI
 

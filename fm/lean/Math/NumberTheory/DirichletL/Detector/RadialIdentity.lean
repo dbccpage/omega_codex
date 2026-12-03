@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RadialExchange
-import number_theory.dirichlet_l.detector.CalibrationSupport
+import NumberTheory.DirichletL.Detector.RadialExchange
+import NumberTheory.DirichletL.Detector.CalibrationSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.MooreResidual
+import Analysis.PDE.Dirichlet.Rough.Boundary.MooreResidual
 
 noncomputable section
 open Set Filter

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FixedPivotRatioPair
-import number_theory.ostmann.construction.FixedPivotGraphEmbedding
+import NumberTheory.Ostmann.Construction.FixedPivotRatioPair
+import NumberTheory.Ostmann.Construction.FixedPivotGraphEmbedding
 
 namespace OAI
 

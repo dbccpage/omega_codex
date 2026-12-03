@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QMetricFirstErrorBound
-import geometry.isometric_immersion.immersions.ActualShearHeight
+import Geometry.IsometricImmersion.Darboux.QMetricFirstErrorBound
+import Geometry.IsometricImmersion.Immersions.ActualShearHeight
 
 namespace OAI
 

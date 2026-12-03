@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalSliceClass
-import hierarchy.DescentResetPrimitiveWords
-import hierarchy.DescentTerminalRoleChronology
-import hierarchy.DescentTerminalResetTrunkRole
-import hierarchy.DescentTerminalResetRoleWords
+import Hierarchy.DescentTerminalSliceClass
+import Hierarchy.DescentResetPrimitiveWords
+import Hierarchy.DescentTerminalRoleChronology
+import Hierarchy.DescentTerminalResetTrunkRole
+import Hierarchy.DescentTerminalResetRoleWords
 
 namespace OAI
 /-! # The primitive tag determines the partition of the operand slices along an issued path -/

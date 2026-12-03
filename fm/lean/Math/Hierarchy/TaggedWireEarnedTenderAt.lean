@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireEarnedTender
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.TaggedWireEarnedTender
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # Read an original installation at a later protected scatter memory -/

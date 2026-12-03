@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.support.DeformationDiagram
-import algebraic_geometry.divisors.line_bundles.global.DeformationProperties
+import AlgebraicGeometry.Divisors.LineBundles.Support.DeformationDiagram
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationProperties
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Support Deformation -/

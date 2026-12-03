@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.RecordPacket
-import number_theory.ordinary_correlations.high_trace.ExceptionalCodeSlot
-import number_theory.ordinary_correlations.high_trace.TaggedEdgeProduct
+import NumberTheory.OrdinaryCorrelations.HighTrace.RecordPacket
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExceptionalCodeSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.TaggedEdgeProduct
 
 namespace OAI
 

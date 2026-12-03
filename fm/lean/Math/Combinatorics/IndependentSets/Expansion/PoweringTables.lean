@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PortTables
-import combinatorics.independent_sets.expansion.PoweringEnumeration
-import combinatorics.independent_sets.expansion.PoweringOpinionTables
-import combinatorics.independent_sets.pcp.GenericGraphTables
+import Combinatorics.IndependentSets.Expansion.PortTables
+import Combinatorics.IndependentSets.Expansion.PoweringEnumeration
+import Combinatorics.IndependentSets.Expansion.PoweringOpinionTables
+import Combinatorics.IndependentSets.PCP.GenericGraphTables
 
 namespace OAI
 

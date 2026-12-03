@@ -1,4 +1,4 @@
-import computability.fourier_transform.LayoutPrograms
+import Computability.FourierTransform.LayoutPrograms
 
 namespace OAI
 

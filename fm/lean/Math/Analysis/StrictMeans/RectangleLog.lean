@@ -1,4 +1,4 @@
-import analysis.strict_means.Model
+import Analysis.StrictMeans.Model
 
 namespace OAI
 

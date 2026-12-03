@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.numerics.VectorOptimizerWork
-import combinatorics.edit_approximation.geometry.WideActions
-import combinatorics.edit_approximation.geometry.BandDimension
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Numerics.VectorOptimizerWork
+import Combinatorics.EditApproximation.Geometry.WideActions
+import Combinatorics.EditApproximation.Geometry.BandDimension
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

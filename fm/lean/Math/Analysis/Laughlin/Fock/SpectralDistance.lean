@@ -1,5 +1,5 @@
-import analysis.laughlin.fock.EigenvalueGap
-import analysis.laughlin.operators.SpectralKernelDistance
+import Analysis.Laughlin.Fock.EigenvalueGap
+import Analysis.Laughlin.Operators.SpectralKernelDistance
 
 namespace OAI
 

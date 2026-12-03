@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HarmonicGaussianFourier
+import NumberTheory.CubicMoment.Estimates.HarmonicGaussianFourier
 
 namespace OAI
 

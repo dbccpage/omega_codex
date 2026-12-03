@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.integral.FormsModules
-import number_theory.padic_hodge.geometric_comparison.forms.CoordinateCoefficientIdentity
-import number_theory.padic_hodge.geometric_comparison.integral.LowDegreeCoordinateForms
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineFormMaps
-import number_theory.padic_hodge.integral_comparison.affine.LocalizingModule
-import number_theory.padic_hodge.geometric_comparison.FormSymbol
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FormsModules
+import NumberTheory.PadicHodge.GeometricComparison.Forms.CoordinateCoefficientIdentity
+import NumberTheory.PadicHodge.GeometricComparison.Integral.LowDegreeCoordinateForms
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineFormMaps
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LocalizingModule
+import NumberTheory.PadicHodge.GeometricComparison.FormSymbol
 
 /-! # Form Modules -/
 

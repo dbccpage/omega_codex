@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.CylinderJointMass
+import Combinatorics.Progressions.Probability.CylinderJointMass
 
 namespace OAI
 

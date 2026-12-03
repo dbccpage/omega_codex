@@ -1,6 +1,6 @@
-import optimization.linear_programming.primal_dual.DecoderMath
-import optimization.linear_programming.primal_dual.InputSize
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.PrimalDual.DecoderMath
+import Optimization.LinearProgramming.PrimalDual.InputSize
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 
 /-! One polynomial in the original data bounds every scalar of the two calls and their decoders. -/
 namespace OAI

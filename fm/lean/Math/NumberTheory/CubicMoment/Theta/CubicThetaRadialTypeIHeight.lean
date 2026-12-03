@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialDyadic
-import number_theory.cubic_moment.transform.MetaplecticAngularOuter
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialDyadic
+import NumberTheory.CubicMoment.Transform.MetaplecticAngularOuter
 
 namespace OAI
 

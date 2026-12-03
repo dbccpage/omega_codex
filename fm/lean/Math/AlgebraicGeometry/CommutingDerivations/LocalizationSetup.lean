@@ -1,6 +1,6 @@
-import algebraic_geometry.commuting_derivations.ParameterBezout
-import algebraic_geometry.abhyankar_sathaye.Reconstruction
-import algebraic_geometry.abhyankar_sathaye.Quotient
+import AlgebraicGeometry.CommutingDerivations.ParameterBezout
+import AlgebraicGeometry.AbhyankarSathaye.Reconstruction
+import AlgebraicGeometry.AbhyankarSathaye.Quotient
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.Data.Fin.VecNotation

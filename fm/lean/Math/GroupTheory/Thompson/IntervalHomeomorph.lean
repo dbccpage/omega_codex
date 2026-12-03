@@ -1,4 +1,4 @@
-import group_theory.thompson.Model
+import GroupTheory.Thompson.Model
 import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Algebra.Group.Subgroup.Basic

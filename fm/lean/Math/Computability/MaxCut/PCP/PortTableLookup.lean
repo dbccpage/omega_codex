@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.PortTables
+import Computability.MaxCut.PCP.PortTables
 
 namespace OAI
 

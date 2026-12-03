@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.graphs.LabelOrder
-import combinatorics.matching_count.machines.TreeLabelTable
-import combinatorics.matching_count.machines.TreeSlotWeight
+import Combinatorics.MatchingCount.Graphs.LabelOrder
+import Combinatorics.MatchingCount.Machines.TreeLabelTable
+import Combinatorics.MatchingCount.Machines.TreeSlotWeight
 
 namespace OAI
 

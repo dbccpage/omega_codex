@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelNormalization
-import computability.near_square_root.PrecisionFlatWalshKernelAddress
-import computability.near_square_root.PhysicalWalshSemantics
-import computability.near_square_root.SynchronizedPhysicalFiber
+import Computability.NearSquareRoot.KernelNormalization
+import Computability.NearSquareRoot.PrecisionFlatWalshKernelAddress
+import Computability.NearSquareRoot.PhysicalWalshSemantics
+import Computability.NearSquareRoot.SynchronizedPhysicalFiber
 
 /-! # The exact kernel plan on a packed even-width Walsh piece
 

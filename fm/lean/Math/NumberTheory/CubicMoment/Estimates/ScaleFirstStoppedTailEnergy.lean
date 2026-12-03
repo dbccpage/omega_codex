@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LowNormalized
-import number_theory.cubic_moment.estimates.HeightEndpointProfile
-import number_theory.cubic_moment.estimates.BilinearHeightTail
+import NumberTheory.CubicMoment.Estimates.LowNormalized
+import NumberTheory.CubicMoment.Estimates.HeightEndpointProfile
+import NumberTheory.CubicMoment.Estimates.BilinearHeightTail
 
 namespace OAI
 

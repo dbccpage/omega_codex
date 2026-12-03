@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.powers.Absorption
-import geometry.cat0_fillings.powers.ClosedLimit
+import Geometry.CAT0Fillings.Powers.Absorption
+import Geometry.CAT0Fillings.Powers.ClosedLimit
 
 namespace OAI
 

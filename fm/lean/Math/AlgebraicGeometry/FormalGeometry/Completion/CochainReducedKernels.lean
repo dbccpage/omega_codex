@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.AdicReduction
+import AlgebraicGeometry.FormalGeometry.Completion.AdicReduction
 
 /-! # Cochain Reduced Kernels -/
 

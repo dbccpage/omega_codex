@@ -1,4 +1,4 @@
-import combinatorics.square_difference.FunctionalSplit
+import Combinatorics.SquareDifference.FunctionalSplit
 
 namespace OAI
 

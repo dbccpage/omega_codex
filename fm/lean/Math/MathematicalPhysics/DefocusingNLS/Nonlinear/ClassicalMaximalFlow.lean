@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.MaximalStrongSolution
+import MathematicalPhysics.DefocusingNLS.Nonlinear.MaximalStrongSolution
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

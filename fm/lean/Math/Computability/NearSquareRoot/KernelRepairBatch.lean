@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPencilSearch
+import Computability.NearSquareRoot.KernelPencilSearch
 
 /-! # Checked generation of the full binary repair batch
 

@@ -1,6 +1,6 @@
-import dynamics.smooth_obstruction.PhaseEntropy
-import dynamics.smooth_obstruction.InvariantMeasure
-import dynamics.smooth_obstruction.StandardProbability
+import Dynamics.SmoothObstruction.PhaseEntropy
+import Dynamics.SmoothObstruction.InvariantMeasure
+import Dynamics.SmoothObstruction.StandardProbability
 
 namespace OAI
 

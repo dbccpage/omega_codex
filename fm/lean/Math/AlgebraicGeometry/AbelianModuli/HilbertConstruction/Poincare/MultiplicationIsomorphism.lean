@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.RelativePicardInjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.TensorNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.PicardSmoothCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.RelativePicardInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.TensorNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.PicardSmoothCompatibility
 
 /-! # Multiplication Isomorphism -/
 

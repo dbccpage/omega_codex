@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstSecondInputGates
+import NumberTheory.DirichletL.Moments.FirstSecondInputGates
 
 namespace OAI
 

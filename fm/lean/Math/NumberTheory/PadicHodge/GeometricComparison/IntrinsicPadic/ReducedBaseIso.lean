@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.BaseIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ReducedSource
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralReducedBaseIso
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.BaseIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ReducedSource
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralReducedBaseIso
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Reduced Base Iso -/
 

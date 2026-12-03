@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ShiftedSmoothSelectedMarginal
-import combinatorics.progressions.lattices.SmoothAffinePairLaw
+import Combinatorics.Progressions.Estimates.ShiftedSmoothSelectedMarginal
+import Combinatorics.Progressions.Lattices.SmoothAffinePairLaw
 
 namespace OAI
 

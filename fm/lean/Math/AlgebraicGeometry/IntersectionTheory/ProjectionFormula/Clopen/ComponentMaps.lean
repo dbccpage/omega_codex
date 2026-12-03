@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.clopen.CycleMaps
-import algebraic_geometry.intersection_theory.projection_formula.component.Principal
-import algebraic_geometry.intersection_theory.projection_formula.ZeroComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.CycleMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ZeroComponents
 
 /-! # Component Maps -/
 

@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundLiftedRowTupleProvenance
-import set_theory.partition_principle.definability.TaggedGrowthLayerFormulas
-import set_theory.partition_principle.forcing.OwnerBirthLayerTransport
+import SetTheory.PartitionPrinciple.Definability.GroundLiftedRowTupleProvenance
+import SetTheory.PartitionPrinciple.Definability.TaggedGrowthLayerFormulas
+import SetTheory.PartitionPrinciple.Forcing.OwnerBirthLayerTransport
 
 namespace OAI
 

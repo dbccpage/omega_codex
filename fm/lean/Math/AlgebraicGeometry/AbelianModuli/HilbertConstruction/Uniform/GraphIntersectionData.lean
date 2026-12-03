@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphPowerEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.PowerIntersectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphPowerEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.PowerIntersectionData
 
 /-! # Graph Intersection Data -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsDirectory
-import computability.vpvnp.CompressorRecordsScheduleCursor
-import computability.vpvnp.CompressorRecordsCursorInit
+import Computability.VPVNP.CompressorRecordsDirectory
+import Computability.VPVNP.CompressorRecordsScheduleCursor
+import Computability.VPVNP.CompressorRecordsCursorInit
 
 /-!
 # Launching the level-zero cursor pass from an initialized directory

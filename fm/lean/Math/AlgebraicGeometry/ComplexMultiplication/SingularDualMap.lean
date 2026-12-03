@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.SingularScalars
-import algebraic_geometry.complex_multiplication.coefficient.SheafComparison
+import AlgebraicGeometry.ComplexMultiplication.SingularScalars
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.SheafComparison
 
 /-! # Singular Dual Map -/
 

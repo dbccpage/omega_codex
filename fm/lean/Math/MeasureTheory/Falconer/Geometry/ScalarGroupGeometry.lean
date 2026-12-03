@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarGridFibers
+import MeasureTheory.Falconer.Geometry.ScalarGridFibers
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
 
 namespace OAI

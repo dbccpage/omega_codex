@@ -1,4 +1,4 @@
-import analysis.pde.concentration.EscapeBarrier
+import Analysis.PDE.Concentration.EscapeBarrier
 
 namespace OAI.Analysis.PDE.Concentration
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FirstOrderHeatFrameEnergy
-import geometry.rcd.harmonic.FirstOrderCoefficientPaths
+import Geometry.RCD.Coordinates.FirstOrderHeatFrameEnergy
+import Geometry.RCD.Harmonic.FirstOrderCoefficientPaths
 
 namespace OAI
 

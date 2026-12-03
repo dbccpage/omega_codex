@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochGeodesic
+import Computability.BorderVNP.ShortenEpochGeodesic
 
 /-!
 # Oriented midpoint segments in the product host

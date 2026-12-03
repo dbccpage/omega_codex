@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ArchimedeanBases
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ArchimedeanSignMatrices
-import representation_theory.theta.adelic.BallGeometryData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ArchimedeanBases
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ArchimedeanSignMatrices
+import RepresentationTheory.Theta.Adelic.BallGeometryData
 
 /-! # Ball Arithmetic -/
 

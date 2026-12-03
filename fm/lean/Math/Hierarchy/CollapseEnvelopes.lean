@@ -1,4 +1,4 @@
-import hierarchy.GridDyadicScale
+import Hierarchy.GridDyadicScale
 
 namespace OAI
 /-! # Uniform envelopes for the finite descent iteration -/

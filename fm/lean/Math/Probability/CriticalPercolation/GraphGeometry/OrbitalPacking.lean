@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.graph_topology.OrbitalNeighborhoods
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.GraphTopology.OrbitalNeighborhoods
 
 namespace OAI
 

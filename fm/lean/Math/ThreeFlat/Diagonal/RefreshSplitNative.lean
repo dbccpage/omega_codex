@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshStageDirectory
-import three_flat.ram.HeaderPipeline
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.RefreshStageDirectory
+import ThreeFlat.RAM.HeaderPipeline
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Exact split-shift words read from predecessor adjacency columns -/

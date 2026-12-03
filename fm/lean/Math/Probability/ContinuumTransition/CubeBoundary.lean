@@ -1,4 +1,4 @@
-import probability.continuum_transition.GridBoundary
+import Probability.ContinuumTransition.GridBoundary
 
 namespace OAI
 

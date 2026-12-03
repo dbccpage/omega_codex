@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.LogCellPrimePrior
-import number_theory.ostmann.construction.PrimeSources
+import NumberTheory.Ostmann.Construction.LogCellPrimePrior
+import NumberTheory.Ostmann.Construction.PrimeSources
 
 namespace OAI
 

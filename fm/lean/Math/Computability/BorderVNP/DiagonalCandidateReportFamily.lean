@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedCandidateOwnedReports
-import computability.border_vnp.DiagonalSameReportIntervals
+import Computability.BorderVNP.DiagonalSignedCandidateOwnedReports
+import Computability.BorderVNP.DiagonalSameReportIntervals
 
 /-! # The joint private reports of a returned candidate -/
 

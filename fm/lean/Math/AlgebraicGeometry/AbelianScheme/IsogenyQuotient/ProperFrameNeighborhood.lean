@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GlobalTraceBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FiberContainment
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GlobalTraceBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FiberContainment
 import Mathlib.AlgebraicGeometry.Fiber
 
 /-! # Proper Frame Neighborhood -/

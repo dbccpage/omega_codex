@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.StrictnessGapPos
+import Combinatorics.KMedianRecovery.Strictness.StrictnessGapPos
 
 namespace OAI
 

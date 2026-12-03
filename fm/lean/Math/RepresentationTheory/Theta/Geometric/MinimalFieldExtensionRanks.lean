@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.MinimalEquationIdeal
+import RepresentationTheory.Theta.Geometric.MinimalEquationIdeal
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-! # Minimal Field Extension Ranks -/

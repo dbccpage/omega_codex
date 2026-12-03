@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorPrefixFrames
-import computability.vpvnp.CompressorWorkspaceCore
+import Computability.VPVNP.CompressorPrefixFrames
+import Computability.VPVNP.CompressorWorkspaceCore
 
 /-! # Deterministic and selecting intervals on the physical block program -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.MaskedNested
+import MeasureTheory.Falconer.Estimates.MaskedNested
 
 namespace OAI
 

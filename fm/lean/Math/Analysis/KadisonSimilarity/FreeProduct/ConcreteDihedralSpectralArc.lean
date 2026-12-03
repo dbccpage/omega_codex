@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.DihedralCutMoments
+import Analysis.KadisonSimilarity.FreeProduct.DihedralCutMoments
 
 namespace OAI
 

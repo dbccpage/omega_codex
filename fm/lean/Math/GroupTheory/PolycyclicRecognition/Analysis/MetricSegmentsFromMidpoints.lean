@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.MidpointStepPaths
-import group_theory.polycyclic_recognition.analysis.CompactSegmentLimit
+import GroupTheory.PolycyclicRecognition.Analysis.MidpointStepPaths
+import GroupTheory.PolycyclicRecognition.Analysis.CompactSegmentLimit
 
 namespace OAI
 

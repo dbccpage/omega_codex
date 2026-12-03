@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRawTemplateCostBounds
-import algorithms.subexponential_sat.SubexpRawTemplateExecution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRawTemplateCostBounds
+import Algorithms.SubexponentialSAT.SubexpRawTemplateExecution
 
 namespace OAI.Algorithms
 

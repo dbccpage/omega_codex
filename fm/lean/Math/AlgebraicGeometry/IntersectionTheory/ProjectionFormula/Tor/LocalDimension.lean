@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.LocalFree
-import algebraic_geometry.intersection_theory.projection_formula.finite.Projectives
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.LocalFree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Projectives
 
 /-! # Local Dimension -/
 

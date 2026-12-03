@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSettlement
-import hierarchy.ProtocolRAMCatalystTerminalLower
-import hierarchy.ProtocolRAMCoreRoutePaid
+import Hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProtocolRAMCatalystTerminalLower
+import Hierarchy.ProtocolRAMCoreRoutePaid
 
 namespace OAI
 /-! # The original core catalogue, permutation and directory on the paid terminal output -/

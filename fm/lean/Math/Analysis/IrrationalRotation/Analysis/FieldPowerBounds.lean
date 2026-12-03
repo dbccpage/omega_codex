@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Function.LpSpace.Basic
 import Mathlib.Analysis.Normed.Operator.Basic
 import Mathlib.Analysis.Complex.Basic
-import analysis.irrational_rotation.analysis.ExponentialDecay
+import Analysis.IrrationalRotation.Analysis.ExponentialDecay
 
 namespace OAI
 

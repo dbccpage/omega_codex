@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.FrameOperator
-import analysis.coulomb_radii.spectral_theory.EigenspaceBasisSet
+import Analysis.CoulombRadii.FieldAnalysis.FrameOperator
+import Analysis.CoulombRadii.SpectralTheory.EigenspaceBasisSet
 
 namespace OAI
 

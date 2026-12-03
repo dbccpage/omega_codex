@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.integral.CartierDivisor
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericClass
+import AlgebraicGeometry.Divisors.LineBundles.Integral.CartierDivisor
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericClass
 
 /-! # Cartier Chow Intersection -/
 

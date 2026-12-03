@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialMeanPairBounds
-import geometry.surface_immersion.geometry.ConjugatedOperatorBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanPairBounds
+import Geometry.SurfaceImmersion.Geometry.ConjugatedOperatorBounds
 
 namespace OAI
 

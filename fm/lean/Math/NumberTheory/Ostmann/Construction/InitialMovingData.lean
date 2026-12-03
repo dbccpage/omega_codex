@@ -1,6 +1,6 @@
 import Mathlib.Data.List.GetD
-import number_theory.ostmann.construction.InitialMovingCutoff
-import number_theory.ostmann.construction.InitialMovingSupport
+import NumberTheory.Ostmann.Construction.InitialMovingCutoff
+import NumberTheory.Ostmann.Construction.InitialMovingSupport
 
 namespace OAI
 

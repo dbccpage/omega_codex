@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.UniversalDualIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.MorphismEqualityParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.UniversalDualIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.MorphismEqualityParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Polarization Equality Parameters -/
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.ordinal_codes.LimitOmegaCertificates
-import computability.degree_rigidity.ordinal_codes.SuccessorOmegaCertificates
-import computability.degree_rigidity.ordinal_codes.OrdinalDecoderDomains
+import Computability.DegreeRigidity.OrdinalCodes.LimitOmegaCertificates
+import Computability.DegreeRigidity.OrdinalCodes.SuccessorOmegaCertificates
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalDecoderDomains
 
 namespace OAI
 

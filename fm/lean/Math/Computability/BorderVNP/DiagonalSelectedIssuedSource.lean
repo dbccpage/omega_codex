@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedSparseSeen
-import computability.border_vnp.DiagonalIssuedSourceCall
-import computability.border_vnp.DiagonalJointSparseReadback
+import Computability.BorderVNP.DiagonalSelectedSparseSeen
+import Computability.BorderVNP.DiagonalIssuedSourceCall
+import Computability.BorderVNP.DiagonalJointSparseReadback
 
 /-! # A retained original sparse input on the issued source's true report ordinal -/
 

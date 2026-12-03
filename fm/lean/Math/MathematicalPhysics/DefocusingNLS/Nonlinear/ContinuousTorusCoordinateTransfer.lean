@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.ContinuousTorusCoordinateData
-import mathematical_physics.defocusing_nls.nonlinear.CutoffCoordinateInverse
-import mathematical_physics.defocusing_nls.nonlinear.DiagonalRealCoordinates
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ContinuousTorusCoordinateData
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffCoordinateInverse
+import MathematicalPhysics.DefocusingNLS.Nonlinear.DiagonalRealCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PolynomialDivisionKernel
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ContourRemainderAt
+import AlgebraicGeometry.Comparison.Betti.PolynomialDivisionKernel
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ContourRemainderAt
 
 /-! # Division Formula -/
 

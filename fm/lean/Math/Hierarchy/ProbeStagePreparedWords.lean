@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageProgram
-import hierarchy.ProbeStageDirectoryWords
-import hierarchy.ProbeStageRecordPrepare
+import Hierarchy.ProbeStageProgram
+import Hierarchy.ProbeStageDirectoryWords
+import Hierarchy.ProbeStageRecordPrepare
 
 namespace OAI
 /-! # The six prepared words at a physical record ordinal -/

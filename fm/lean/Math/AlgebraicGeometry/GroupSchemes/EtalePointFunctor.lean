@@ -1,6 +1,6 @@
-import algebraic_geometry.group_schemes.ConstantPoints
-import algebraic_geometry.group_schemes.PointSpecialization
-import algebraic_geometry.group_schemes.SplitAlgebra
+import AlgebraicGeometry.GroupSchemes.ConstantPoints
+import AlgebraicGeometry.GroupSchemes.PointSpecialization
+import AlgebraicGeometry.GroupSchemes.SplitAlgebra
 
 /-! # Etale Point Functor -/
 

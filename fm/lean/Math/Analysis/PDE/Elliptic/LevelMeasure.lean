@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.Superlevel
+import Analysis.PDE.Elliptic.Superlevel
 
 open Set _root_.MeasureTheory
 noncomputable section

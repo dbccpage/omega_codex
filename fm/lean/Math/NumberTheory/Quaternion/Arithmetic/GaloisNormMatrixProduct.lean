@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.PolynomialGaloisNorm
-import number_theory.quaternion.arithmetic.ProductCurveDerivative
+import NumberTheory.Quaternion.Arithmetic.PolynomialGaloisNorm
+import NumberTheory.Quaternion.Arithmetic.ProductCurveDerivative
 
 /-! # Galois Norm Matrix Product -/
 

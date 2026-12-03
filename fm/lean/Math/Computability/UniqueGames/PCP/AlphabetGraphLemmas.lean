@@ -4,9 +4,9 @@ import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.Data.List.OfFn
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.PoweringLabelsLemmas
-import computability.unique_games.pcp.PoweringTableSemanticsLemmas
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.PoweringLabelsLemmas
+import Computability.UniqueGames.PCP.PoweringTableSemanticsLemmas
 
 namespace OAI
 

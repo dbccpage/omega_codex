@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkHiddenCode
-import computability.vpvnp.PairShrinkHiddenWidth
+import Computability.VPVNP.PairShrinkHiddenCode
+import Computability.VPVNP.PairShrinkHiddenWidth
 
 /-!
 # Reading and guessing one stored absorbed-field row

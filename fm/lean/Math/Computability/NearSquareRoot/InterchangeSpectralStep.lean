@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeProgram
-import computability.near_square_root.InterchangeSwapSpectrum
-import computability.near_square_root.InterchangeTable
+import Computability.NearSquareRoot.InterchangeProgram
+import Computability.NearSquareRoot.InterchangeSwapSpectrum
+import Computability.NearSquareRoot.InterchangeTable
 
 /-!
 # One spectral conversion on the P192 stack machine

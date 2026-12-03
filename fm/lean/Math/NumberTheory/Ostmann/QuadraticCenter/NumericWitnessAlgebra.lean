@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Exponential
-import number_theory.ostmann.quadratic_center.NumericWitnessGeometry
+import NumberTheory.Ostmann.QuadraticCenter.NumericWitnessGeometry
 
 namespace OAI
 

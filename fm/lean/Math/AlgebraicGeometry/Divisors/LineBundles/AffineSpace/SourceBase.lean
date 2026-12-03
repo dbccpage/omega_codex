@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.SpaceChartBaseChange
-import algebraic_geometry.divisors.line_bundles.integral.FiberOpen
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SpaceChartBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberOpen
 
 /-! # Source Base -/
 

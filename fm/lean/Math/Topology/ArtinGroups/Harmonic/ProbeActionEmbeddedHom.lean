@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.functors.TermwiseSplitInjection
-import topology.artin_groups.harmonic.MapPacket
-import topology.artin_groups.complexes.TotalHomDimensionReading
-import topology.artin_groups.realizations.QuotientFinrankKer
+import Topology.ArtinGroups.Functors.TermwiseSplitInjection
+import Topology.ArtinGroups.Harmonic.MapPacket
+import Topology.ArtinGroups.Complexes.TotalHomDimensionReading
+import Topology.ArtinGroups.Realizations.QuotientFinrankKer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCascadeSpectralLimit
-import probability.invariant_ising.cavity.CavityGaussianJointTest
+import Probability.InvariantIsing.Cavity.CavityCascadeSpectralLimit
+import Probability.InvariantIsing.Cavity.CavityGaussianJointTest
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionGadget
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdDecomposition
-import mathematical_physics.continuum_coulomb.quantum.QubitPhasePhysical
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionGadget
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdDecomposition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitPhasePhysical
 
 namespace OAI
 

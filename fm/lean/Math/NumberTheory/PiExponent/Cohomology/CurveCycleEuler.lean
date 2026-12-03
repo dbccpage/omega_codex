@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.cohomology.CurveTensorEuler
-import number_theory.pi_exponent.geometry.CurveCycleLengths
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Cohomology.CurveTensorEuler
+import NumberTheory.PiExponent.Geometry.CurveCycleLengths
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.TFResponseMargins
-import analysis.coulomb_radii.propagation.WeakLocality
-import analysis.coulomb_radii.radial_bounds.NearActive
+import Analysis.CoulombRadii.ThomasFermi.TFResponseMargins
+import Analysis.CoulombRadii.Propagation.WeakLocality
+import Analysis.CoulombRadii.RadialBounds.NearActive
 
 namespace OAI
 

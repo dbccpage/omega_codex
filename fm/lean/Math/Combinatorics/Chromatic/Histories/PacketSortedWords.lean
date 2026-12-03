@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.ElementaryMatrixDuality
-import combinatorics.chromatic.histories.SortedFiberPerm
+import Combinatorics.Chromatic.Walls.ElementaryMatrixDuality
+import Combinatorics.Chromatic.Histories.SortedFiberPerm
 
 namespace OAI
 

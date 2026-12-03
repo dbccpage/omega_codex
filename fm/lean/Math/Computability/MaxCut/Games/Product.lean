@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.ProductTarget
-import computability.max_cut.pcp.Product
+import Computability.MaxCut.Games.ProductTarget
+import Computability.MaxCut.PCP.Product
 
 namespace OAI
 

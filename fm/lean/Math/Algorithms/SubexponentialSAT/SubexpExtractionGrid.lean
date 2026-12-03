@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpExtractionJobProgram
-import algorithms.subexponential_sat.UnaryGridProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpExtractionJobProgram
+import Algorithms.SubexponentialSAT.UnaryGridProgram
 
 namespace OAI.Algorithms
 

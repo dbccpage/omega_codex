@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompile
-import computability.near_square_root.ScheduleGeneratorSyntax
-import computability.near_square_root.ScheduleRegisterSelect
+import Computability.NearSquareRoot.PhysicalWalshCompile
+import Computability.NearSquareRoot.ScheduleGeneratorSyntax
+import Computability.NearSquareRoot.ScheduleRegisterSelect
 
 /-! # Effectively generated bank operations
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.UnperturbedFreeModeIdentity
-import geometry.surface_immersion.correction.PolynomialLocalMeanProfile
-import geometry.surface_immersion.correction.ChartedMeanData
+import Geometry.SurfaceImmersion.Correction.UnperturbedFreeModeIdentity
+import Geometry.SurfaceImmersion.Correction.PolynomialLocalMeanProfile
+import Geometry.SurfaceImmersion.Correction.ChartedMeanData
 
 namespace OAI
 

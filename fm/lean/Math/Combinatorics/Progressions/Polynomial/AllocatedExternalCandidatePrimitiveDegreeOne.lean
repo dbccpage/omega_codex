@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateThresholdSuccessor
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateThresholdSuccessor
 
 namespace OAI
 

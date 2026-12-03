@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenCubeEnumeration
-import computability.border_vnp.ShortenPreparedLabels
+import Computability.BorderVNP.ShortenCubeEnumeration
+import Computability.BorderVNP.ShortenPreparedLabels
 
 /-!
 # Mean coverage of the actual physically fitted parallel pack

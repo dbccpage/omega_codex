@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListMerge
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListMerge
 
 namespace OAI
 

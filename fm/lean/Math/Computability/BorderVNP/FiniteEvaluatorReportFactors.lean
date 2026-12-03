@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorTaskMatrices
-import computability.border_vnp.FiniteEvaluatorPreparationWeight
+import Computability.BorderVNP.FiniteEvaluatorTaskMatrices
+import Computability.BorderVNP.FiniteEvaluatorPreparationWeight
 
 /-! # Numerical value of the actual finite field report continuations
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.cech.SectionUnit
-import algebraic_geometry.crystalline.cohomology.cech.GlobalCoefficients
-import number_theory.padic_hodge.geometric_comparison.cech.CechSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.SectionUnit
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.GlobalCoefficients
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CechSheaf
 
 /-! # Global Section Functor -/
 

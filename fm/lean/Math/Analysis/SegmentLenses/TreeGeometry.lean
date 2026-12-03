@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Basic
+import Analysis.SegmentLenses.Basic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CommonStrideCoordinates
+import Combinatorics.Progressions.Geometry.CommonStrideCoordinates
 
 namespace OAI
 

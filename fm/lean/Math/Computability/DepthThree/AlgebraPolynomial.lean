@@ -1,4 +1,4 @@
-import computability.depth_three.AlgebraBits
+import Computability.DepthThree.AlgebraBits
 import Mathlib.Algebra.Polynomial.Monic
 import Mathlib.Algebra.Polynomial.Div
 

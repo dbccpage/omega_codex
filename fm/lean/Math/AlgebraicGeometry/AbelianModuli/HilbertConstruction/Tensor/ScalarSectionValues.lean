@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.SectionGlobalValue
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.SectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorSectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.ModuleTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.SectionGlobalValue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.SectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.ModuleTensorComparison
 
 /-! # Scalar Section Values -/
 

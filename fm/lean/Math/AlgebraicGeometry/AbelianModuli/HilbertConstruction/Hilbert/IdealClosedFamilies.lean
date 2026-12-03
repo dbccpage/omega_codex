@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedFlatIdeals
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ProjectiveFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedFlatIdeals
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ProjectiveFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.Transport
 
 /-! # Ideal Closed Families -/
 

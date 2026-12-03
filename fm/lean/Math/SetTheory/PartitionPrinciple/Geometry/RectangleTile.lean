@@ -1,4 +1,4 @@
-import set_theory.partition_principle.models.CopyQuotient
+import SetTheory.PartitionPrinciple.Models.CopyQuotient
 
 namespace OAI
 

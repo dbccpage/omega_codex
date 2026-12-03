@@ -1,4 +1,4 @@
-import computability.integer_multiplication.lea.Pose
+import Computability.IntegerMultiplication.Lea.Pose
 
 namespace OAI
 namespace Computability

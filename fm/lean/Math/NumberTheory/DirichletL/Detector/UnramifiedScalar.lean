@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.ScalarTable
-import number_theory.dirichlet_l.detector.PrimeConstants
+import NumberTheory.DirichletL.Detector.ScalarTable
+import NumberTheory.DirichletL.Detector.PrimeConstants
 
 namespace OAI
 

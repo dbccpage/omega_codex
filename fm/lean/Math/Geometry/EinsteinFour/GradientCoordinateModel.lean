@@ -1,4 +1,4 @@
-import geometry.einstein_four.GradientOperator
+import Geometry.EinsteinFour.GradientOperator
 
 namespace OAI
 

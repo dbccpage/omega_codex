@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCutoffProfile
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCutoffProfile
 
 namespace OAI
 

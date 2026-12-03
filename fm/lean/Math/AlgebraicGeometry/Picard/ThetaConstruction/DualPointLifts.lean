@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.IsogenyDifferential
-import representation_theory.theta.geometric.intrinsic.DualPointLift
+import AlgebraicGeometry.Picard.ThetaConstruction.IsogenyDifferential
+import RepresentationTheory.Theta.Geometric.Intrinsic.DualPointLift
 
 /-! # Dual Point Lifts -/
 

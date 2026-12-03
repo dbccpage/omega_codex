@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedSplitSpinTest
-import probability.invariant_ising.cavity.CavityUniformTreeLimit
+import Probability.InvariantIsing.Magnetic.RestrictedSplitSpinTest
+import Probability.InvariantIsing.Cavity.CavityUniformTreeLimit
 
 namespace OAI
 

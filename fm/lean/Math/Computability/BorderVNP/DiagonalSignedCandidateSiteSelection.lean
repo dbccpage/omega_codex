@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedCandidateSite
-import computability.border_vnp.DiagonalPublishedControlReadback
+import Computability.BorderVNP.DiagonalSignedCandidateSite
+import Computability.BorderVNP.DiagonalPublishedControlReadback
 
 /-! # Choosing a real signed candidate site while retaining the deployed words and geometry -/
 

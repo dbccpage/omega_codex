@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.TupleMembers
-import number_theory.dirichlet_l.reflection.ChoiceTransport
-import number_theory.dirichlet_l.reflection.MarkedTuples
+import NumberTheory.DirichletL.Reflection.TupleMembers
+import NumberTheory.DirichletL.Reflection.ChoiceTransport
+import NumberTheory.DirichletL.Reflection.MarkedTuples
 
 namespace OAI
 

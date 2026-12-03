@@ -1,5 +1,5 @@
-import three_flat.ram.EffectStream
-import three_flat.ram.WordSegment
+import ThreeFlat.RAM.EffectStream
+import ThreeFlat.RAM.WordSegment
 
 namespace OAI
 /-! # Staging a chronological stream of two-word RAM effects -/

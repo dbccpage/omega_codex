@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.MixedDivisibleExtension
-import algebraic_geometry.seshadri.sheaves.AmpleFramedCover
+import AlgebraicGeometry.Seshadri.Cohomology.MixedDivisibleExtension
+import AlgebraicGeometry.Seshadri.Sheaves.AmpleFramedCover
 
 namespace OAI
 

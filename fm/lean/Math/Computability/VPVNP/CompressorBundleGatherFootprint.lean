@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBundleFixedGatherTable
-import computability.vpvnp.CompressorSlotScanFootprint
-import computability.vpvnp.CompressorLogAccess
+import Computability.VPVNP.CompressorBundleFixedGatherTable
+import Computability.VPVNP.CompressorSlotScanFootprint
+import Computability.VPVNP.CompressorLogAccess
 
 /-! # Physical addresses of the fixed shrinking key gather
 

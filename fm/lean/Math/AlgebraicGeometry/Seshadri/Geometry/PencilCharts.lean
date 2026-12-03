@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.ClosedEmbedding
+import AlgebraicGeometry.Seshadri.Projective.ClosedEmbedding
 
 namespace OAI
 

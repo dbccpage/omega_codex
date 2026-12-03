@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.DirectionCutoffs
-import analysis.vlasov_maxwell.retarded.SelectedConeTransfer
+import Analysis.VlasovMaxwell.Population.DirectionCutoffs
+import Analysis.VlasovMaxwell.Retarded.SelectedConeTransfer
 
 namespace OAI
 

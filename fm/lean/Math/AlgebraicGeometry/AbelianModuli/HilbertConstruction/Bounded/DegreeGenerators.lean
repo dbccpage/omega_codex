@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.IdealExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.IdealExtension
 
 /-! # Degree Generators -/
 

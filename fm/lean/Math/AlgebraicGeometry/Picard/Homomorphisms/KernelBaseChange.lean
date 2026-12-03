@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.KernelGroup
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGroup
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Equalizers
 
 /-! # Kernel Base Change -/

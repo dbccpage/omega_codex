@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszFiberHolder
-import number_theory.two_point.halasz.HalaszCollisionPartition
+import NumberTheory.TwoPoint.Halasz.HalaszFiberHolder
+import NumberTheory.TwoPoint.Halasz.HalaszCollisionPartition
 
 namespace OAI
 

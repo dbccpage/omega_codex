@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ParametricStationarity
-import analysis.affine_bernstein.GraphParametricArea
+import Analysis.AffineBernstein.ParametricStationarity
+import Analysis.AffineBernstein.GraphParametricArea
 
 namespace OAI
 

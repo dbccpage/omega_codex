@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.PreferredNormalAvoidanceGlue
-import geometry.surface_immersion.correction.SmoothCoverCutoff
+import Geometry.SurfaceImmersion.Geometry.PreferredNormalAvoidanceGlue
+import Geometry.SurfaceImmersion.Correction.SmoothCoverCutoff
 
 namespace OAI
 

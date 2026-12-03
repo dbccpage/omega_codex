@@ -1,6 +1,6 @@
-import hierarchy.DescentSignedTableDimensions
-import hierarchy.DescentParentFilterFused
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentSignedTableDimensions
+import Hierarchy.DescentParentFilterFused
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # Literal installation of the thirteen shared kernels of the streamed cable ranker -/

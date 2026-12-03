@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.EnvelopingBimodule
-import algebra.auslander_reiten.tensor.BalancedTensorMap
+import Algebra.AuslanderReiten.Tensor.EnvelopingBimodule
+import Algebra.AuslanderReiten.Tensor.BalancedTensorMap
 
 namespace OAI
 

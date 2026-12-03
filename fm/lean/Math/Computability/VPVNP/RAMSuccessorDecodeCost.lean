@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSortDecodeCost
+import Computability.VPVNP.RAMSortDecodeCost
 
 /-!
 # Word work to decode a successor message

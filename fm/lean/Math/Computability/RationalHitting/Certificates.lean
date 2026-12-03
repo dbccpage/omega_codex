@@ -1,4 +1,4 @@
-import computability.rational_hitting.CyclotomicGrid
+import Computability.RationalHitting.CyclotomicGrid
 
 namespace OAI
 

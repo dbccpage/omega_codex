@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.ControlledLinearSubspaceLift
-import combinatorics.progressions.linear.ReducedSquareFastKernel
-import combinatorics.progressions.linear.SynchronizeSplittingProjection
-import combinatorics.progressions.sampling.RealAdaptedCoefficientGrid
+import Combinatorics.Progressions.Estimates.ControlledLinearSubspaceLift
+import Combinatorics.Progressions.Linear.ReducedSquareFastKernel
+import Combinatorics.Progressions.Linear.SynchronizeSplittingProjection
+import Combinatorics.Progressions.Sampling.RealAdaptedCoefficientGrid
 
 namespace OAI
 

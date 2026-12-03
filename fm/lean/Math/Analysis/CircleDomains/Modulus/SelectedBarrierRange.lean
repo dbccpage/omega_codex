@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.SelectedBarrierTest
+import Analysis.CircleDomains.Modulus.SelectedBarrierTest
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.LiftCollisions
-import geometry.heilbronn_triangle.LiftingProbability
-import geometry.heilbronn_triangle.IntegerSampling
+import Geometry.HeilbronnTriangle.LiftCollisions
+import Geometry.HeilbronnTriangle.LiftingProbability
+import Geometry.HeilbronnTriangle.IntegerSampling
 
 namespace OAI
 

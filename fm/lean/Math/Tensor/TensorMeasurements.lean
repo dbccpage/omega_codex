@@ -1,4 +1,4 @@
-import tensor.TensorEffectCone
+import Tensor.TensorEffectCone
 
 /-! Operational measurement corollaries. `hcone` is exactly the conclusion of
 `TensorComposition.quantum_state_cone`. Effect saturation and finite-test

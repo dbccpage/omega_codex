@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanAlternatingLimit
-import group_theory.polycyclic_recognition.geometry.CartanBoxSchemes
-import group_theory.polycyclic_recognition.algebra.BundleWordCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanAlternatingLimit
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxSchemes
+import GroupTheory.PolycyclicRecognition.Algebra.BundleWordCoordinates
 
 namespace OAI
 

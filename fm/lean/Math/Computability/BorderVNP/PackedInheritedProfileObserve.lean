@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedProfileLocal
+import Computability.BorderVNP.PackedInheritedProfileLocal
 
 /-! # Intrinsic profile observations on every finite bank
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectedPackets
-import analysis.lipschitz_hilbert.packets.SourceSizeOnePacket
+import Analysis.LipschitzHilbert.Packets.SourceSelectedPackets
+import Analysis.LipschitzHilbert.Packets.SourceSizeOnePacket
 
 namespace OAI
 

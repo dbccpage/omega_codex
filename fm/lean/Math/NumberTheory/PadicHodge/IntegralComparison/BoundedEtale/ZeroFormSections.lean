@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.FrameFreeModule
-import number_theory.padic_hodge.integral_comparison.module.ProductSections
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.FrameFreeModule
+import NumberTheory.PadicHodge.IntegralComparison.Module.ProductSections
 
 /-! # Zero Form Sections -/
 

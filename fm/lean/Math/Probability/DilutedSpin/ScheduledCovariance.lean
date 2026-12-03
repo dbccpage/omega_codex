@@ -1,5 +1,5 @@
-import probability.diluted_spin.ScheduledContinuity
-import probability.diluted_spin.ScheduledFrameError
+import Probability.DilutedSpin.ScheduledContinuity
+import Probability.DilutedSpin.ScheduledFrameError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.CommonHodgeMultipliers
-import algebraic_geometry.pel_moduli.cm_points.Additivity
+import AlgebraicGeometry.PELModuli.CMPoints.CommonHodgeMultipliers
+import AlgebraicGeometry.PELModuli.CMPoints.Additivity
 
 /-! # Hodge Pi Factorization -/
 

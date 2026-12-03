@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ComplexGaussian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ComplexGaussian
 import Mathlib.LinearAlgebra.Quotient.Basic
 
 /-! # Gaussian Cokernel -/

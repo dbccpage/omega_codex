@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CharacterFourth
-import number_theory.ostmann.tree.DoubleMellinEnergy
+import NumberTheory.Ostmann.Tree.CharacterFourth
+import NumberTheory.Ostmann.Tree.DoubleMellinEnergy
 
 namespace OAI
 

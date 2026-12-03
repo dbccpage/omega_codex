@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerJointAux
+import Hierarchy.DescentResetPeerJointAux
 
 namespace OAI
 /-! # Original inverse, predecessor roster and retained numeric decoder at the auxiliary writer -/

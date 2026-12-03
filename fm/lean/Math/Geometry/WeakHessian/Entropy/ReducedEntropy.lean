@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.FisherEpsilon
+import Geometry.WeakHessian.Entropy.FisherEpsilon
 
 namespace OAI
 

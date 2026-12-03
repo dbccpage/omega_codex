@@ -1,4 +1,4 @@
-import geometry.hirsch.Switch
+import Geometry.Hirsch.Switch
 
 noncomputable section
 

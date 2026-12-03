@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.Definitions
-import combinatorics.ryser.line_cover.CountConcentration
+import Combinatorics.Ryser.LineCover.Definitions
+import Combinatorics.Ryser.LineCover.CountConcentration
 import Mathlib.Tactic.Positivity
 
 namespace OAI

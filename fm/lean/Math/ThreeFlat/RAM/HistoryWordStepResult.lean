@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryStageCharges
-import three_flat.ram.HistoryStageNumericTape
-import three_flat.ram.HistoryInheritedSources
+import ThreeFlat.Diagonal.HistoryStageCharges
+import ThreeFlat.RAM.HistoryStageNumericTape
+import ThreeFlat.RAM.HistoryInheritedSources
 
 namespace OAI
 /-! # The actual compiled target forest at a physical history site -/

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaMellinPowers
-import number_theory.cubic_moment.theta.CubicThetaDirichletIntegral
-import number_theory.cubic_moment.transform.MetaplecticKernelIntegrability
+import NumberTheory.CubicMoment.Theta.CubicThetaMellinPowers
+import NumberTheory.CubicMoment.Theta.CubicThetaDirichletIntegral
+import NumberTheory.CubicMoment.Transform.MetaplecticKernelIntegrability
 
 namespace OAI
 

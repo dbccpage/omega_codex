@@ -1,5 +1,5 @@
-import geometry.einstein_four.MetricChartDistance
-import geometry.einstein_four.RiemannianVolume
+import Geometry.EinsteinFour.MetricChartDistance
+import Geometry.EinsteinFour.RiemannianVolume
 
 namespace OAI
 

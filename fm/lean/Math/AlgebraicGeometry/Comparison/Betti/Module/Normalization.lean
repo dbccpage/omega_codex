@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.exterior.ModuleSectionNormalization
-import algebraic_geometry.comparison.betti.holomorphic.ImageForget
+import AlgebraicGeometry.Comparison.Betti.Exterior.ModuleSectionNormalization
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ImageForget
 
 /-! # Normalization -/
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.PivotBasis
-import optimization.linear_programming.geometry.GramAlgorithm
-import optimization.linear_programming.geometry.LabelBasis
+import Optimization.LinearProgramming.Geometry.PivotBasis
+import Optimization.LinearProgramming.Geometry.GramAlgorithm
+import Optimization.LinearProgramming.Geometry.LabelBasis
 
 /-! The concrete designated-coordinate minor-query program. -/
 namespace OAI

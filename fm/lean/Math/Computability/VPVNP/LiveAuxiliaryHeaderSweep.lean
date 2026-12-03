@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderSparseLayout
-import computability.vpvnp.LiveHeaderCopyDispatch
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.LiveHeaderSparseLayout
+import Computability.VPVNP.LiveHeaderCopyDispatch
+import Computability.VPVNP.RAMChain
 
 /-!
 # Copying the seven populated auxiliary header fields

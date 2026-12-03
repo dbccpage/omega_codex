@@ -1,10 +1,10 @@
 import Mathlib.Tactic.FinCases
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineLookupCore
-import computability.unique_games.machines.MachineLookupDiscard
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.machines.MachineUnaryAffineAt
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineLookupCore
+import Computability.UniqueGames.Machines.MachineLookupDiscard
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineUnaryAffineAt
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.IndexedUnit
-import combinatorics.chromatic.graded_algebra.FintypeEnergyProduct
-import combinatorics.chromatic.shuffle.HNThreshold
+import Combinatorics.Chromatic.QuantumTorus.IndexedUnit
+import Combinatorics.Chromatic.GradedAlgebra.FintypeEnergyProduct
+import Combinatorics.Chromatic.Shuffle.HNThreshold
 
 namespace OAI
 

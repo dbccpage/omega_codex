@@ -1,7 +1,7 @@
-import hierarchy.DescentIssuedNodeOrder
-import hierarchy.DescentCoalescedRecords
-import hierarchy.DescentStageAtoms
-import hierarchy.DescentSelectedHubs
+import Hierarchy.DescentIssuedNodeOrder
+import Hierarchy.DescentCoalescedRecords
+import Hierarchy.DescentStageAtoms
+import Hierarchy.DescentSelectedHubs
 
 namespace OAI
 /-! # The local record lists and hub tags issued by a native ordinary transition -/

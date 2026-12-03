@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.MaskedComparisonBudget
-import combinatorics.progressions.linear.FiniteKernelCounting
-import combinatorics.progressions.linear.ProgressionKernelBound
+import Combinatorics.Progressions.Dynamics.MaskedComparisonBudget
+import Combinatorics.Progressions.Linear.FiniteKernelCounting
+import Combinatorics.Progressions.Linear.ProgressionKernelBound
 
 namespace OAI
 

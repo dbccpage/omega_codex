@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.GenericIdentities
-import algebraic_geometry.pel_moduli.integral_model.ActionDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.GenericIdentities
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionDescent
 
 /-! # Group Map Reflection -/
 

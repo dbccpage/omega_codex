@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.reduction.RationalGreedyCompletion
-import combinatorics.k_median.programs.FinsetMaskProgram
+import Combinatorics.KMedian.Reduction.RationalGreedyCompletion
+import Combinatorics.KMedian.Programs.FinsetMaskProgram
 
 namespace OAI
 

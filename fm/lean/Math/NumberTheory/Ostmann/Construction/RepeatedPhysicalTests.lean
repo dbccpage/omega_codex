@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.RepeatedTuplePoisson
-import number_theory.ostmann.construction.PhaseGiantMean
-import number_theory.ostmann.preliminaries.WeightedNormTriangle
+import NumberTheory.Ostmann.Construction.RepeatedTuplePoisson
+import NumberTheory.Ostmann.Construction.PhaseGiantMean
+import NumberTheory.Ostmann.Preliminaries.WeightedNormTriangle
 
 namespace OAI
 

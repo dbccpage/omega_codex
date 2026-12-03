@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularGoodSplittingSets
+import Geometry.RCD.Coordinates.RegularGoodSplittingSets
 
 namespace OAI
 

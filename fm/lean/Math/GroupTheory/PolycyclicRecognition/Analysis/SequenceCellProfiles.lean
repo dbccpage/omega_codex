@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SequenceProfileSampling
-import group_theory.polycyclic_recognition.analysis.OccupationSampling
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceProfileSampling
+import GroupTheory.PolycyclicRecognition.Analysis.OccupationSampling
 
 namespace OAI
 

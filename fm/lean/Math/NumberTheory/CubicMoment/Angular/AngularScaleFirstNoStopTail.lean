@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularRestrictedNoStopWindow
-import number_theory.cubic_moment.estimates.ScaleFirstNoStopTail
-import number_theory.cubic_moment.estimates.UpperNoStopParameters
+import NumberTheory.CubicMoment.Angular.AngularRestrictedNoStopWindow
+import NumberTheory.CubicMoment.Estimates.ScaleFirstNoStopTail
+import NumberTheory.CubicMoment.Estimates.UpperNoStopParameters
 
 namespace OAI
 

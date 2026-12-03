@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeSetupSpace
-import algorithms.subexponential_sat.sqrt_log_space.CanonicalFrontend
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSStartup
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSVisit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeSetupSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CanonicalFrontend
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSStartup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSVisit
 
 /-! The actual canonical setup frame supplies the exact disjoint DFS ports.
 No declared coordinate is compressed, and the threshold is the computed

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.IndependentWeightedSmooth
+import Geometry.NodalSets.Elliptic.IndependentWeightedSmooth
 
 namespace OAI
 

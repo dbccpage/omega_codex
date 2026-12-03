@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphZNonstationary
-import measure_theory.falconer.graphs.GraphNonedgeAmplitude
+import MeasureTheory.Falconer.Graphs.GraphZNonstationary
+import MeasureTheory.Falconer.Graphs.GraphNonedgeAmplitude
 
 namespace OAI
 

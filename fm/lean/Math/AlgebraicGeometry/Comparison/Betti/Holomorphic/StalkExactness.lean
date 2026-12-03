@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.holomorphic.LocalPoincare
-import algebraic_geometry.comparison.betti.holomorphic.SheafComplex
-import algebraic_geometry.comparison.betti.SheafificationStalkComplex
-import algebraic_topology.cohomology.singular.StalkExactnessAt
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.LocalPoincare
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SheafComplex
+import AlgebraicGeometry.Comparison.Betti.SheafificationStalkComplex
+import AlgebraicTopology.Cohomology.Singular.StalkExactnessAt
 
 /-! # Stalk Exactness -/
 

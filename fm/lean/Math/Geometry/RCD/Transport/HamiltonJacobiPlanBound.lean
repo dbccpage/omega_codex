@@ -1,5 +1,5 @@
-import geometry.rcd.metric.HamiltonJacobiDensity
-import analysis.rcd_heat.SobolevTestPlan
+import Geometry.RCD.Metric.HamiltonJacobiDensity
+import Analysis.RCDHeat.SobolevTestPlan
 
 namespace OAI
 

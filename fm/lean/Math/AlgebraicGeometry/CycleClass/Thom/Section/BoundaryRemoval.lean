@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.section.ClosedSupport
-import algebraic_geometry.cycle_class.thom.normalization.PrincipalZero
-import algebraic_geometry.cycle_class.thom.scheme.OpenSupportRemoval
+import AlgebraicGeometry.CycleClass.Thom.Section.ClosedSupport
+import AlgebraicGeometry.CycleClass.Thom.Normalization.PrincipalZero
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenSupportRemoval
 
 /-! # Boundary Removal -/
 

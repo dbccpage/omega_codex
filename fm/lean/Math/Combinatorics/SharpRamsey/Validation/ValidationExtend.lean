@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.ValidationCover
+import Combinatorics.SharpRamsey.Learning.ValidationCover
 
 namespace OAI
 

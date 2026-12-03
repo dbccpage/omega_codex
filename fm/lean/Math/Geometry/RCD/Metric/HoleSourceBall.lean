@@ -1,4 +1,4 @@
-import geometry.rcd.metric.HoleImageGeometry
+import Geometry.RCD.Metric.HoleImageGeometry
 
 namespace OAI
 

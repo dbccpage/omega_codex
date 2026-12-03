@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalCalibratedRowArithmetic
-import hierarchy.DescentTerminalIntegralFrontier
-import hierarchy.DescentTerminalMaskInvoice
-import hierarchy.DescentPrivateGateScale
+import Hierarchy.DescentTerminalCalibratedRowArithmetic
+import Hierarchy.DescentTerminalIntegralFrontier
+import Hierarchy.DescentTerminalMaskInvoice
+import Hierarchy.DescentPrivateGateScale
 
 namespace OAI
 /-! # The local row quantum and the single partial terminal bin -/

@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.TorusRotation
+import Analysis.FiniteFactor.CrossedProduct.TorusRotation
 import Mathlib.Dynamics.Ergodic.Function
 import Mathlib.Analysis.InnerProductSpace.Orthogonal
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator

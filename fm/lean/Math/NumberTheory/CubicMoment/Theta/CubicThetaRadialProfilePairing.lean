@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialProfileSeries
-import number_theory.cubic_moment.theta.CubicThetaHighWindowPairing
-import number_theory.cubic_moment.theta.CubicThetaZeroWindow
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialProfileSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaHighWindowPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaZeroWindow
 
 namespace OAI
 

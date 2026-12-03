@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityCorrelation
+import NumberTheory.Ostmann.ZeroDensity.DensityCorrelation
 
 namespace OAI
 

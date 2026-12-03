@@ -1,8 +1,8 @@
-import analysis.circle_domains.probability.FullLevelNullImage
-import analysis.circle_domains.sobolev.CoareaZeroProduct
-import analysis.circle_domains.sobolev.ComplexGradientError
-import analysis.circle_domains.sobolev.BorelSobolevGradient
-import analysis.circle_domains.sobolev.SummableSobolevApproximation
+import Analysis.CircleDomains.Probability.FullLevelNullImage
+import Analysis.CircleDomains.Sobolev.CoareaZeroProduct
+import Analysis.CircleDomains.Sobolev.ComplexGradientError
+import Analysis.CircleDomains.Sobolev.BorelSobolevGradient
+import Analysis.CircleDomains.Sobolev.SummableSobolevApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.RelativeRepresentation
+import CategoryTheory.Thomason.RelativeRepresentation
 
 namespace OAI
 

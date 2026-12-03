@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.moore.Matrix
+import Analysis.PDE.Dirichlet.Moore.Matrix
 
 open Set InnerProductSpace
 open scoped Matrix Matrix.Norms.Elementwise

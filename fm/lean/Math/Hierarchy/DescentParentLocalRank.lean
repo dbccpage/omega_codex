@@ -1,4 +1,4 @@
-import hierarchy.DescentHaloPairRanks
+import Hierarchy.DescentHaloPairRanks
 
 namespace OAI
 /-! # The number of earlier distinct endpoints on a receiver's own header row -/

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.LatentRowSquareMass
+import NumberTheory.JointDickman.Amplification.LatentRowSquareMass
 
 namespace OAI
 

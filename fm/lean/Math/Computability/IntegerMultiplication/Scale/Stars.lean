@@ -1,4 +1,4 @@
-import computability.integer_multiplication.scale.Newsroom
+import Computability.IntegerMultiplication.Scale.Newsroom
 
 namespace OAI
 namespace Computability

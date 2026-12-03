@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.FreeCompressionGeometry
-import analysis.kadison_similarity.free_product.PropagationTheorem
+import Analysis.KadisonSimilarity.FreeProduct.FreeCompressionGeometry
+import Analysis.KadisonSimilarity.FreeProduct.PropagationTheorem
 
 namespace OAI
 

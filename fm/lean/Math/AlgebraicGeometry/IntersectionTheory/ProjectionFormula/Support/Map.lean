@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.CyclePushforward
-import algebraic_geometry.cycle_class.geometric.StratumClosure
-import algebraic_geometry.foundations.scheme.ImmersionComplexPoints
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CyclePushforward
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
+import AlgebraicGeometry.Foundations.Scheme.ImmersionComplexPoints
 
 /-! # Map -/
 

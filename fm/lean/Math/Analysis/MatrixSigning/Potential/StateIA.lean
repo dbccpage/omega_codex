@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.potential.LightPoint
-import analysis.matrix_signing.potential.InverseProductLeft
-import analysis.matrix_signing.potential.ResponseMatrix
-import analysis.matrix_signing.matrices.SquareShift
+import Analysis.MatrixSigning.Potential.LightPoint
+import Analysis.MatrixSigning.Potential.InverseProductLeft
+import Analysis.MatrixSigning.Potential.ResponseMatrix
+import Analysis.MatrixSigning.Matrices.SquareShift
 
 namespace OAI
 

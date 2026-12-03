@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiSymmetricKernel
-import geometry.einstein_four.JacobiDeterminantJensen
+import Geometry.EinsteinFour.JacobiSymmetricKernel
+import Geometry.EinsteinFour.JacobiDeterminantJensen
 
 namespace OAI
 

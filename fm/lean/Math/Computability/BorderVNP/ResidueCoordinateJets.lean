@@ -1,6 +1,6 @@
-import computability.border_vnp.ResidueBranchJet
-import computability.border_vnp.ResidueJetRing
-import computability.border_vnp.ResidueAmbientJet
+import Computability.BorderVNP.ResidueBranchJet
+import Computability.BorderVNP.ResidueJetRing
+import Computability.BorderVNP.ResidueAmbientJet
 
 /-!
 # Coordinates on the two successive jet algebras

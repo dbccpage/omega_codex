@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CanonicalHeightMetricModel
-import group_theory.polycyclic_recognition.analysis.TriangulableMetricChoice
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalHeightMetricModel
+import GroupTheory.PolycyclicRecognition.Analysis.TriangulableMetricChoice
 
 namespace OAI
 

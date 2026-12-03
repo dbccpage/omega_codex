@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.positive.InnerDerivationBasis
-import number_theory.arithmetic_groups.lattices.DerivationSpectralDecomposition
-import number_theory.arithmetic_groups.lattices.EigenbasisTrace
-import number_theory.arithmetic_groups.lattices.ContinuousOperatorExponentialDeterminant
+import NumberTheory.ArithmeticGroups.Lattices.Positive.InnerDerivationBasis
+import NumberTheory.ArithmeticGroups.Lattices.DerivationSpectralDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.EigenbasisTrace
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousOperatorExponentialDeterminant
 
 /-! # Derivation Trace -/
 

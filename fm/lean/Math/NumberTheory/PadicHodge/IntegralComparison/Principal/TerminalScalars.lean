@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.TerminalScalars
-import number_theory.padic_hodge.integral_comparison.principal.AtOne
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.TerminalScalars
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AtOne
 
 /-! # Terminal Scalars -/
 

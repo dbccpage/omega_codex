@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.OuterMatrixSemantics
-import combinatorics.contingency_tables.transport.ReferenceCompletionEntries
-import combinatorics.contingency_tables.transport.StateSuccessEntries
-import combinatorics.contingency_tables.sampling.FirstPaperIdealRejection
+import Combinatorics.ContingencyTables.Sampling.OuterMatrixSemantics
+import Combinatorics.ContingencyTables.Transport.ReferenceCompletionEntries
+import Combinatorics.ContingencyTables.Transport.StateSuccessEntries
+import Combinatorics.ContingencyTables.Sampling.FirstPaperIdealRejection
 
 namespace OAI
 

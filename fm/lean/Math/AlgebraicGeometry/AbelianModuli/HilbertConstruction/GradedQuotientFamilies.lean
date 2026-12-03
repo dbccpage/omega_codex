@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReconstructedClosedFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReconstructedClosedFamilies
 import Mathlib.RingTheory.Grassmannian
 
 /-! # Graded Quotient Families -/

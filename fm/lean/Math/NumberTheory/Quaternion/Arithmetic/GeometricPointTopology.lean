@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.RationalZariski
-import number_theory.arithmetic_groups.lattices.BaseChange
+import NumberTheory.ArithmeticGroups.Lattices.RationalZariski
+import NumberTheory.ArithmeticGroups.Lattices.BaseChange
 
 /-! # Geometric Point Topology -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.FiniteScaleHeatError
+import Geometry.RCD.Heat.FiniteScaleHeatError
 
 namespace OAI
 

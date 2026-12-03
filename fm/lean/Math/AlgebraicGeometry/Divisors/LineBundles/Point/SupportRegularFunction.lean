@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.Divisor
-import algebraic_geometry.divisors.line_bundles.principal.CartierCycle
-import algebraic_geometry.divisors.line_bundles.GenericRegularFunction
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.Divisor
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierCycle
+import AlgebraicGeometry.Divisors.LineBundles.GenericRegularFunction
 
 /-! # Support Regular Function -/
 

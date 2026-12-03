@@ -1,4 +1,4 @@
-import hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentSixPartyGadget
 
 namespace OAI
 /-! # Fixed local coefficient maps for the powered six-party identity -/

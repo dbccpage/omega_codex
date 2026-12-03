@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.OrderedRootElimination
+import NumberTheory.DukePrimeDegree.Geometry.OrderedRootElimination
 
 namespace OAI
 

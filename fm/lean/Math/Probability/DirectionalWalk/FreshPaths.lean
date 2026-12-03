@@ -1,4 +1,4 @@
-import probability.directional_walk.WordPosterior
+import Probability.DirectionalWalk.WordPosterior
 
 namespace OAI
 

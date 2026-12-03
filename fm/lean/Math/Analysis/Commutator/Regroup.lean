@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FreeBlockTensor2
-import analysis.commutator.HilbertTensors
-import analysis.commutator.TensorCompletion
+import Analysis.Commutator.FreeBlockTensor2
+import Analysis.Commutator.HilbertTensors
+import Analysis.Commutator.TensorCompletion
 
 namespace OAI
 

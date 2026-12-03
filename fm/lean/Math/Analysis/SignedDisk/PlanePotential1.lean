@@ -1,4 +1,4 @@
-import analysis.signed_disk.ScalarCancellation1
+import Analysis.SignedDisk.ScalarCancellation1
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.heat.ExactEntropyPower
-import geometry.rcd.coordinates.RegularizedEntropyFirstVariation
-import geometry.rcd.heat.EntropyPowerBarrier
+import Geometry.RCD.Heat.ExactEntropyPower
+import Geometry.RCD.Coordinates.RegularizedEntropyFirstVariation
+import Geometry.RCD.Heat.EntropyPowerBarrier
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFreeSubunit
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFluxSmoothness
-import mathematical_physics.defocusing_nls.spectrum.SpectralSubunitCoefficients
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFreeSubunit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFluxSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSubunitCoefficients
 
 namespace OAI
 

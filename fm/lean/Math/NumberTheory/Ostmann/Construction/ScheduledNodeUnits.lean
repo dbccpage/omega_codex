@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledNodeFrequencies
-import number_theory.ostmann.construction.FullAtomTransferWeight
+import NumberTheory.Ostmann.Construction.ScheduledNodeFrequencies
+import NumberTheory.Ostmann.Construction.FullAtomTransferWeight
 
 namespace OAI
 

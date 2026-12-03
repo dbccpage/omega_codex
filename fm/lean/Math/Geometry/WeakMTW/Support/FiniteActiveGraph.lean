@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.HopfRinow
-import geometry.weak_mtw.coordinates.TangentDiskCompact
+import Geometry.WeakMTW.Geodesics.HopfRinow
+import Geometry.WeakMTW.Coordinates.TangentDiskCompact
 
 namespace OAI
 

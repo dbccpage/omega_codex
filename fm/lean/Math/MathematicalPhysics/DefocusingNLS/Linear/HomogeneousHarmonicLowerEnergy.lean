@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLowerOrder
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicPairEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLowerOrder
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicPairEnergy
 
 namespace OAI
 

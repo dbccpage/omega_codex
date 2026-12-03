@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryTreeIdentity
-import analysis.lipschitz_hilbert.packets.SourceFrozenTreeEstimate
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryTreeIdentity
+import Analysis.LipschitzHilbert.Packets.SourceFrozenTreeEstimate
 
 namespace OAI
 

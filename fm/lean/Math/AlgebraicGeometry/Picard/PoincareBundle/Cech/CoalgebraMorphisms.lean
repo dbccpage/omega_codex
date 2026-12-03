@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.cech.GluingMorphisms
-import algebraic_geometry.picard.poincare_bundle.CoalgebraMapCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.GluingMorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.CoalgebraMapCoordinates
 
 /-! # Coalgebra Morphisms -/
 

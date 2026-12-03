@@ -1,5 +1,5 @@
-import hierarchy.ProbePaidOccupancy
-import hierarchy.ProtocolRAMCalendarFeedLayout
+import Hierarchy.ProbePaidOccupancy
+import Hierarchy.ProtocolRAMCalendarFeedLayout
 
 namespace OAI
 /-! # Adding all three native repair charges and earlier overflows at every event -/

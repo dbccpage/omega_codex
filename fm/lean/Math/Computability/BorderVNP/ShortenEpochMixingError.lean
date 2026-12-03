@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochMatching
+import Computability.BorderVNP.ShortenEpochMatching
 
 /-!
 # From finite-motion errors on individual segments to matched mean length

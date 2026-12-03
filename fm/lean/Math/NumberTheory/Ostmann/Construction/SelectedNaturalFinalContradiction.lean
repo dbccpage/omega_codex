@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedFinalPairDecay
-import number_theory.ostmann.construction.SelectedFinalNaturalEnergy
-import number_theory.ostmann.construction.ScheduledFinalContradiction
+import NumberTheory.Ostmann.Construction.SelectedFinalPairDecay
+import NumberTheory.Ostmann.Construction.SelectedFinalNaturalEnergy
+import NumberTheory.Ostmann.Construction.ScheduledFinalContradiction
 
 namespace OAI
 

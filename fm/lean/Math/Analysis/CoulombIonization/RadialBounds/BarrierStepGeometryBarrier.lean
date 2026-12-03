@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.BarrierInitialDeterministicBarrier
-import analysis.coulomb_ionization.radial_bounds.BarrierInitialLipschitzBarrier
+import Analysis.CoulombIonization.Ionization.BarrierInitialDeterministicBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierInitialLipschitzBarrier
 
 namespace OAI
 

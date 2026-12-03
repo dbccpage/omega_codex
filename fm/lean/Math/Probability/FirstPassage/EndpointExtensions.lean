@@ -1,6 +1,6 @@
-import probability.first_passage.EndpointEntrance
-import probability.first_passage.EndpointExit
-import probability.first_passage.EndpointBounds
+import Probability.FirstPassage.EndpointEntrance
+import Probability.FirstPassage.EndpointExit
+import Probability.FirstPassage.EndpointBounds
 
 namespace OAI
 

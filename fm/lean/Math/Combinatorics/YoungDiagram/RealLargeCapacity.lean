@@ -1,4 +1,4 @@
-import combinatorics.young_diagram.CapacityFloor
+import Combinatorics.YoungDiagram.CapacityFloor
 
 namespace OAI
 

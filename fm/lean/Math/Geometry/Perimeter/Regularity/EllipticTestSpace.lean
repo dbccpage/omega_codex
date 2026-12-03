@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticHilbert
-import geometry.perimeter.regularity.GradientContDiff
+import Geometry.Perimeter.Regularity.EllipticHilbert
+import Geometry.Perimeter.Regularity.GradientContDiff
 
 namespace OAI
 

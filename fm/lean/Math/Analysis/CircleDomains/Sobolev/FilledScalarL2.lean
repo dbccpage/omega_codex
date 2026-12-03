@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.FilledScalarGlobalEnergy
+import Analysis.CircleDomains.Sobolev.FilledScalarGlobalEnergy
 
 namespace OAI
 

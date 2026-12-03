@@ -1,7 +1,7 @@
-import combinatorics.complete_crossing.CircleArcs
-import combinatorics.crossing.FiniteCircleCoordinates
-import combinatorics.crossing.GenericPolynomialBox
-import combinatorics.crossing.TangentTrackIdentity
+import Combinatorics.CompleteCrossing.CircleArcs
+import Combinatorics.Crossing.FiniteCircleCoordinates
+import Combinatorics.Crossing.GenericPolynomialBox
+import Combinatorics.Crossing.TangentTrackIdentity
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Tactic.FunProp
 import Mathlib.Topology.Order.Basic

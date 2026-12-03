@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.ExecutedTrim
+import Combinatorics.SharpRamsey.Execution.ExecutedTrim
 
 namespace OAI
 

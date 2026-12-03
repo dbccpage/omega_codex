@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.PrimeLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.PrimeLocalization
 
 /-! # Unit Fractions -/
 

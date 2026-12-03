@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Exponential
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Exponential
 import Mathlib.Algebra.Category.Grp.Adjunctions
 import Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup
 import Mathlib.CategoryTheory.Sites.Whiskering

@@ -3,8 +3,8 @@ import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Powerset
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Ring
-import linear_algebra.matrix_exponent.spectral.Wire
-import linear_algebra.tensor_spectrum.CharacterPower
+import LinearAlgebra.MatrixExponent.Spectral.Wire
+import LinearAlgebra.TensorSpectrum.CharacterPower
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 section

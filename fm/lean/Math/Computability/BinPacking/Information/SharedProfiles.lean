@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Data.Fintype.Sum
-import computability.bin_packing.games.Reindexing
-import computability.bin_packing.information.TraceLaw
+import Computability.BinPacking.Games.Reindexing
+import Computability.BinPacking.Information.TraceLaw
 
 namespace OAI
 

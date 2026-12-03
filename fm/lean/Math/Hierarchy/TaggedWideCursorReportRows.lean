@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireCursorTerm
+import Hierarchy.TaggedWireCursorTerm
 
 namespace OAI
 /-! # Original report row numbering on the replayed signed calendar cursor -/

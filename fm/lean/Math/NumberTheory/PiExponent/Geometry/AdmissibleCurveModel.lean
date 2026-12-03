@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AdmissibleBlowupPolarization
-import number_theory.pi_exponent.geometry.AdmissibleCurveCoordinates
+import NumberTheory.PiExponent.Ampleness.AdmissibleBlowupPolarization
+import NumberTheory.PiExponent.Geometry.AdmissibleCurveCoordinates
 
 namespace OAI
 

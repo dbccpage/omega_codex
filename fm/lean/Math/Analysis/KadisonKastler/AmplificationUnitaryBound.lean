@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.AmplificationRowLimits
-import analysis.kadison_kastler.RandomizedQuadratic
-import analysis.kadison_kastler.RecoveryParameters
+import Analysis.KadisonKastler.AmplificationRowLimits
+import Analysis.KadisonKastler.RandomizedQuadratic
+import Analysis.KadisonKastler.RecoveryParameters
 
 namespace OAI
 

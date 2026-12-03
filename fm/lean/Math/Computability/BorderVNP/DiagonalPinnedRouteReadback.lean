@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCheckedRouteReadback
-import computability.border_vnp.DiagonalPinnedLookupSiteSelection
+import Computability.BorderVNP.DiagonalCheckedRouteReadback
+import Computability.BorderVNP.DiagonalPinnedLookupSiteSelection
 
 /-! # A checked route with the exact chosen native publication at every admitted broadcast -/
 

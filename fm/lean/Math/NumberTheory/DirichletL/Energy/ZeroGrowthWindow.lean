@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ZeroGrowthMoments
+import NumberTheory.DirichletL.Energy.ZeroGrowthMoments
 
 namespace OAI
 

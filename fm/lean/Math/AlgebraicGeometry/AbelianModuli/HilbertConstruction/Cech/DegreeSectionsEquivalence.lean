@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.FlatAugmentation
-import algebraic_geometry.hilbert_scheme.presentations.cech.ExactLeft
-import algebraic_geometry.hilbert_scheme.presentations.FiberwiseModuleCech
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.FlatAugmentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.ExactLeft
+import AlgebraicGeometry.HilbertScheme.Presentations.FiberwiseModuleCech
 
 /-! # Degree Sections Equivalence -/
 

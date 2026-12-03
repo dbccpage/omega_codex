@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.volterra.VolterraDifferentiation
+import Geometry.IsometricImmersion.Volterra.VolterraDifferentiation
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 namespace OAI

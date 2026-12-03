@@ -1,7 +1,7 @@
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 import Mathlib.Probability.Kernel.IonescuTulcea.PartialTraj
 import Mathlib.Tactic
-import number_theory.jacobsthal.probability.TransitionKernels
+import NumberTheory.Jacobsthal.Probability.TransitionKernels
 
 namespace OAI
 

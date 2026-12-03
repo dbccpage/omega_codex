@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.InverseMetricTransport
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.InverseMetricTransport
 
 /-! # Projective Inverse Transport -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedTrivalentMenu
-import hierarchy.DescentNetworkStack
-import hierarchy.ProtocolStackContraction
+import Hierarchy.DescentSeedTrivalentMenu
+import Hierarchy.DescentNetworkStack
+import Hierarchy.ProtocolStackContraction
 
 namespace OAI
 /-! # First-stage histogram menus for tensor powers of the actual local tables -/

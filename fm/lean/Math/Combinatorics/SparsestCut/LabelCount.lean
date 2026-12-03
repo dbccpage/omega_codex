@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.WeightedMetric
+import Combinatorics.SparsestCut.WeightedMetric
 
 namespace OAI
 

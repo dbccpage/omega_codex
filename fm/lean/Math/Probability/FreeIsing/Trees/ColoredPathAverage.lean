@@ -1,4 +1,4 @@
-import probability.free_ising.trees.ColoredEdgeLifts
+import Probability.FreeIsing.Trees.ColoredEdgeLifts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.LogTransition
-import algebraic_geometry.divisor_class.chern.holomorphic.LogIntegralBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LogTransition
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LogIntegralBoundary
 
 /-! # Intrinsic Log Cochains -/
 

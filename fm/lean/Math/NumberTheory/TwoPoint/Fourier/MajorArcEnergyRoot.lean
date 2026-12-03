@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszTypicalShortEnergySharp
-import number_theory.two_point.fourier.MajorArcPublishedRate
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalShortEnergySharp
+import NumberTheory.TwoPoint.Fourier.MajorArcPublishedRate
 
 namespace OAI
 

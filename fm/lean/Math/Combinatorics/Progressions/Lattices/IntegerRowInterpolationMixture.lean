@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Topology.MetricSpace.Lipschitz
-import combinatorics.progressions.estimates.InactiveShortLogBounds
-import combinatorics.progressions.probability.PMFPointMassMixture
+import Combinatorics.Progressions.Estimates.InactiveShortLogBounds
+import Combinatorics.Progressions.Probability.PMFPointMassMixture
 
 namespace OAI
 

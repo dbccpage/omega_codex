@@ -1,5 +1,5 @@
-import hierarchy.DescentAtomSchedule
-import hierarchy.DescentGroupStageData
+import Hierarchy.DescentAtomSchedule
+import Hierarchy.DescentGroupStageData
 
 namespace OAI
 /-! # Inductive bounds on a physically grouped ordinary stage -/

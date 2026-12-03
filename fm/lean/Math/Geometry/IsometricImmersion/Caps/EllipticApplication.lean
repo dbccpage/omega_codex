@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.EllipticC1
-import geometry.isometric_immersion.caps.EllipticRatio
-import geometry.isometric_immersion.caps.EllipticCutoffEdge
+import Geometry.IsometricImmersion.Caps.EllipticC1
+import Geometry.IsometricImmersion.Caps.EllipticRatio
+import Geometry.IsometricImmersion.Caps.EllipticCutoffEdge
 
 namespace OAI
 

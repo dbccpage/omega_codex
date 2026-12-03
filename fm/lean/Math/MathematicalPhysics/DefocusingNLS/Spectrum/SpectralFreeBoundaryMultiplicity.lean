@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreePhysicalBasis
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreePhysicalBasis
 
 namespace OAI
 

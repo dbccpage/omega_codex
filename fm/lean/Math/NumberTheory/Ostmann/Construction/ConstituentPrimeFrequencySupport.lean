@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentUniqueRootEnergy
-import number_theory.ostmann.construction.FullWeightFrequencies
+import NumberTheory.Ostmann.Construction.ConstituentUniqueRootEnergy
+import NumberTheory.Ostmann.Construction.FullWeightFrequencies
 
 namespace OAI
 

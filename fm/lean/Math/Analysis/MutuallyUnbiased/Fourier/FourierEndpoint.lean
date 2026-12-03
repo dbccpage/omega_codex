@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.cubic.CubicClassification
-import analysis.mutually_unbiased.fourier.Dichotomy
+import Analysis.MutuallyUnbiased.Cubic.CubicClassification
+import Analysis.MutuallyUnbiased.Fourier.Dichotomy
 
 namespace OAI
 

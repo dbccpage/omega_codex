@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.CapTransport
+import MeasureTheory.Falconer.Angular.CapTransport
 
 namespace OAI
 

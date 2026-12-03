@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.locking.NarrowGibbsGap
+import Probability.SKBarriers.Locking.NarrowGibbsGap
 
 namespace OAI
 

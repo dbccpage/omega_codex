@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMNativeLiveFormats
-import hierarchy.ProtocolRAMCalendarOccurrenceSource
-import hierarchy.ProtocolRAMCalendarScoreFormat
+import Hierarchy.ProtocolRAMNativeLiveFormats
+import Hierarchy.ProtocolRAMCalendarOccurrenceSource
+import Hierarchy.ProtocolRAMCalendarScoreFormat
 
 namespace OAI
 /-! # Resolving the preceding live stock before compiling all strip expressions -/

@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredVenuePitchBounds
-import hierarchy.DescentNamedSignedCalibrated
-import hierarchy.DescentNamedResetVenueRate
-import hierarchy.DescentSignedVenueDensity
+import Hierarchy.DescentRegisteredVenuePitchBounds
+import Hierarchy.DescentNamedSignedCalibrated
+import Hierarchy.DescentNamedResetVenueRate
+import Hierarchy.DescentSignedVenueDensity
 
 namespace OAI
 /-! # Address space of every issued ordinary successor venue -/

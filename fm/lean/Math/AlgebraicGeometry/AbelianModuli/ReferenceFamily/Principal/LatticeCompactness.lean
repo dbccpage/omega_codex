@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.principal.LatticeActionCompactness
-import number_theory.arithmetic_groups.lattices.AnisotropicCompactness
-import number_theory.arithmetic_groups.lattices.LatticeStabilizers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.LatticeActionCompactness
+import NumberTheory.ArithmeticGroups.Lattices.AnisotropicCompactness
+import NumberTheory.ArithmeticGroups.Lattices.LatticeStabilizers
 
 /-! # Lattice Compactness -/
 

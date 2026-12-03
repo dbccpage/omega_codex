@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryHornerEvaluation
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryHornerEvaluation
 import Mathlib.Algebra.Polynomial.Expand
 
 namespace OAI

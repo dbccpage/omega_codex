@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorHaar
-import probability.invariant_ising.arrays.NSpinTensorFluctuation
+import Probability.InvariantIsing.Arrays.NSpinTensorHaar
+import Probability.InvariantIsing.Arrays.NSpinTensorFluctuation
 
 namespace OAI
 

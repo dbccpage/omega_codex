@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.HeaderCounts
+import Computability.MaxCut.PCP.HeaderCounts
 
 namespace OAI
 

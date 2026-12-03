@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideActiveCost
-import hierarchy.ProbeBudget
+import Hierarchy.TaggedWideActiveCost
+import Hierarchy.ProbeBudget
 
 namespace OAI
 /-! # Moving the paid link bill to the observed, densely numbered emitter tape -/

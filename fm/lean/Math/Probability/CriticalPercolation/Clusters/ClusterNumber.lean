@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.OpenGraphIso
-import probability.critical_percolation.criticality.FiniteEnergy
-import probability.critical_percolation.clusters.FiniteClusterCover
-import probability.critical_percolation.clusters.GraphErgodicity
+import Probability.CriticalPercolation.GraphGeometry.OpenGraphIso
+import Probability.CriticalPercolation.Criticality.FiniteEnergy
+import Probability.CriticalPercolation.Clusters.FiniteClusterCover
+import Probability.CriticalPercolation.Clusters.GraphErgodicity
 
 namespace OAI
 

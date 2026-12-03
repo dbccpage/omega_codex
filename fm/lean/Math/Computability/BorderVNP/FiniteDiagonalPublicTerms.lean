@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteDiagonalOwnedCellProduct
-import computability.border_vnp.CubeScatterTransmissionRoutedValue
-import computability.border_vnp.FiniteEvaluatorCubeVisitTeams
+import Computability.BorderVNP.FiniteDiagonalOwnedCellProduct
+import Computability.BorderVNP.CubeScatterTransmissionRoutedValue
+import Computability.BorderVNP.FiniteEvaluatorCubeVisitTeams
 
 /-! # Contracting the independent private work in each received public term
 

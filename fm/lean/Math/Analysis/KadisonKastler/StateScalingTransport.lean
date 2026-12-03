@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateScalingFiniteSum
-import analysis.factor_generation.ProjectionComparison
+import Analysis.KadisonKastler.StateScalingFiniteSum
+import Analysis.FactorGeneration.ProjectionComparison
 
 namespace OAI
 

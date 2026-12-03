@@ -1,6 +1,6 @@
-import probability.trace_reconstruction.FiniteLaw
-import probability.trace_reconstruction.Kernels
-import probability.trace_reconstruction.Scales
+import Probability.TraceReconstruction.FiniteLaw
+import Probability.TraceReconstruction.Kernels
+import Probability.TraceReconstruction.Scales
 
 namespace OAI
 

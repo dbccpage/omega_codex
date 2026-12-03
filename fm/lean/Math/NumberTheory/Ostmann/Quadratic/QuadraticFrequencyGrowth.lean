@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSmallCorrectionGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallCorrectionGrowth
 
 namespace OAI
 

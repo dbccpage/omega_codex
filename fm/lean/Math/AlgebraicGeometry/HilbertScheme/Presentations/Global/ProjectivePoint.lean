@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.global.PolynomialInclusion
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.PolynomialInclusion
 
 /-! # Projective Point -/
 

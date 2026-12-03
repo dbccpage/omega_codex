@@ -1,6 +1,6 @@
-import hierarchy.GridGraph
-import hierarchy.ConnectedCut
-import hierarchy.GraphProjection
+import Hierarchy.GridGraph
+import Hierarchy.ConnectedCut
+import Hierarchy.GraphProjection
 
 namespace OAI
 /-! # Every balanced bipartition of a square grid cuts a growing number of edges -/

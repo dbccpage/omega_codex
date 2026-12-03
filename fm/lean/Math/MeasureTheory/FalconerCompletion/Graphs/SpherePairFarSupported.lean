@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.RadialCutoffMemOfNeZero
-import measure_theory.falconer_completion.sphere.SphereLSupport
+import MeasureTheory.FalconerCompletion.Graphs.RadialCutoffMemOfNeZero
+import MeasureTheory.FalconerCompletion.Sphere.SphereLSupport
 
 namespace OAI
 

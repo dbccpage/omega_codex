@@ -1,4 +1,4 @@
-import analysis.pureness.states.ScalarMatrixQuasitrace
+import Analysis.Pureness.States.ScalarMatrixQuasitrace
 
 namespace OAI
 noncomputable section

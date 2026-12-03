@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.CharacterZeroReflection
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroReflection
 
 namespace OAI
 

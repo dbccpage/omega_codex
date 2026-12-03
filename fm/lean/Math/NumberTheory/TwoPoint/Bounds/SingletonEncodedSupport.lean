@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ResidueWitnessHybrid
-import number_theory.two_point.bounds.EncodedWitnessUnion
-import number_theory.two_point.walks.WitnessRecordBounds
+import NumberTheory.TwoPoint.Bounds.ResidueWitnessHybrid
+import NumberTheory.TwoPoint.Bounds.EncodedWitnessUnion
+import NumberTheory.TwoPoint.Walks.WitnessRecordBounds
 
 namespace OAI
 

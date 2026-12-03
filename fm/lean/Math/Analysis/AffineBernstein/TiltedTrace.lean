@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.MatrixMetric
+import Analysis.AffineBernstein.MatrixMetric
 
 namespace OAI
 

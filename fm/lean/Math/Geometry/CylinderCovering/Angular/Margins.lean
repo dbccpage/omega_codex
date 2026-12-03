@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.MarginsDefinitions
-import geometry.cylinder_covering.angular.Sampling
+import Geometry.CylinderCovering.Angular.MarginsDefinitions
+import Geometry.CylinderCovering.Angular.Sampling
 
 namespace OAI
 

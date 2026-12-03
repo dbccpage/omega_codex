@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkStateAccuracy
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkRounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkStateAccuracy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkRounds
 
 namespace OAI
 

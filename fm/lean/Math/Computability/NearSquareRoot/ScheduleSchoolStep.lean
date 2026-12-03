@@ -1,5 +1,5 @@
-import computability.integer_multiplication.bits.Add
-import computability.integer_multiplication.Partial
+import Computability.IntegerMultiplication.Bits.Add
+import Computability.IntegerMultiplication.Partial
 
 /-!
 # The data transformation in the schoolbook fallback

@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.VarianceInverse
+import Probability.FreeIsing.Posterior.VarianceInverse
 
 namespace OAI
 

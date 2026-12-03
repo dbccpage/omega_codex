@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.ActualRepeatedBinStep
-import number_theory.jacobsthal.probability.SourceTransitionSupport
+import NumberTheory.Jacobsthal.Partitions.ActualRepeatedBinStep
+import NumberTheory.Jacobsthal.Probability.SourceTransitionSupport
 
 namespace OAI
 

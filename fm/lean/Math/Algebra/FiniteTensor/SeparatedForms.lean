@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.OddTensors
+import Algebra.FiniteTensor.OddTensors
 
 namespace OAI
 

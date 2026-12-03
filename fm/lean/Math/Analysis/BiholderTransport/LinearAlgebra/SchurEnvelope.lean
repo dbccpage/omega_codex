@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.HessianSmooth
-import analysis.biholder_transport.contact.UpperContactIteratedDeriv
+import Analysis.BiholderTransport.LinearAlgebra.HessianSmooth
+import Analysis.BiholderTransport.Contact.UpperContactIteratedDeriv
 
 namespace OAI
 

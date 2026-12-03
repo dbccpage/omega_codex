@@ -1,6 +1,6 @@
 import Mathlib.Probability.ProbabilityMassFunction.Integrals
-import combinatorics.progressions.linear.FixedKernelDensityProjection
-import combinatorics.progressions.linear.ShiftedMatrixCountError
+import Combinatorics.Progressions.Linear.FixedKernelDensityProjection
+import Combinatorics.Progressions.Linear.ShiftedMatrixCountError
 
 namespace OAI
 

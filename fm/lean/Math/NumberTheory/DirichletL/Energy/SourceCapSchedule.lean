@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.WidthRanges
-import number_theory.dirichlet_l.energy.FirstLiveAdmission
+import NumberTheory.DirichletL.Energy.WidthRanges
+import NumberTheory.DirichletL.Energy.FirstLiveAdmission
 
 namespace OAI
 

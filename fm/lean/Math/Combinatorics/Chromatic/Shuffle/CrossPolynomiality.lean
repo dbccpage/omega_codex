@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CrossScalar
-import combinatorics.chromatic.walls.CenterLineSpecialization
-import combinatorics.chromatic.shuffle.SymbolDetection
-import combinatorics.chromatic.graded_algebra.LaurentAffineCancellation
+import Combinatorics.Chromatic.Shuffle.CrossScalar
+import Combinatorics.Chromatic.Walls.CenterLineSpecialization
+import Combinatorics.Chromatic.Shuffle.SymbolDetection
+import Combinatorics.Chromatic.GradedAlgebra.LaurentAffineCancellation
 
 namespace OAI
 

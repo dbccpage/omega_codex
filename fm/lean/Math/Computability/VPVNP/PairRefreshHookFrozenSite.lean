@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshHookVertexPublished
-import computability.vpvnp.PairTerminalSiteDirectories
+import Computability.VPVNP.PairRefreshHookVertexPublished
+import Computability.VPVNP.PairTerminalSiteDirectories
 
 /-!
 # The refresh hook after preceding physical site calls

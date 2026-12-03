@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointNamedActiveCriteria
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntegralSpecialActiveCriteria
-import algebraic_geometry.isogenies.neighbor_counting.reference.SpecialPointIsogeny
-import algebraic_geometry.isogenies.neighbor_counting.reference.ActivePointCarrier
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointNamedActiveCriteria
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntegralSpecialActiveCriteria
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.SpecialPointIsogeny
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ActivePointCarrier
 
 /-! # Special Point Active -/
 

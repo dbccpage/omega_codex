@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.SpatialTensorArrayBound
-import probability.log_concave.jet_estimates.MatrixArray
+import Probability.LogConcave.Sampling.SpatialTensorArrayBound
+import Probability.LogConcave.JetEstimates.MatrixArray
 
 namespace OAI
 

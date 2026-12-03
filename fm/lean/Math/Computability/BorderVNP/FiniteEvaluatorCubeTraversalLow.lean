@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeGroupLow
-import computability.border_vnp.FiniteEvaluatorCubeTripleBoot
+import Computability.BorderVNP.FiniteEvaluatorCubeGroupLow
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleBoot
 
 /-! # Original geometry through the complete native field traversal
 

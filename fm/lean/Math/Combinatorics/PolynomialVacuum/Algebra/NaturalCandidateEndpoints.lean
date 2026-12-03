@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.InterpolationNodes
-import combinatorics.polynomial_vacuum.algebra.FirstCupZeroNode
+import Combinatorics.PolynomialVacuum.Algebra.InterpolationNodes
+import Combinatorics.PolynomialVacuum.Algebra.FirstCupZeroNode
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGridEquation
-import number_theory.cubic_moment.theta.CubicThetaHeightEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaGridEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaHeightEquation
 
 namespace OAI
 

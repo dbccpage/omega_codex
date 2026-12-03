@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSymmetrizedProductLower
-import number_theory.ostmann.arithmetic.MovingMaskedTemplateEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingSymmetrizedProductLower
+import NumberTheory.Ostmann.Arithmetic.MovingMaskedTemplateEnergy
 
 namespace OAI
 

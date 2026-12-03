@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.assembly.Festival
+import Analysis.FourierLLogL.Assembly.Festival
 /-! # The uniform output path -/
 
 open Function Set Filter

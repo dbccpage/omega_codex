@@ -1,4 +1,4 @@
-import representation_theory.hecke.IntrinsicDatum
+import RepresentationTheory.Hecke.IntrinsicDatum
 import Mathlib.Topology.Algebra.Group.Matrix
 
 /-! # Away Topology -/

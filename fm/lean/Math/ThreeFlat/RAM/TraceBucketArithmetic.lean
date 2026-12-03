@@ -1,4 +1,4 @@
-import three_flat.ram.TraceBucketOperands
+import ThreeFlat.RAM.TraceBucketOperands
 
 namespace OAI
 /-! # Compositional natural-number evaluation of scalar address arithmetic -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticConstrainedPressureLower
-import probability.invariant_ising.magnetic.RestrictedPressureMean
+import Probability.InvariantIsing.Magnetic.MagneticConstrainedPressureLower
+import Probability.InvariantIsing.Magnetic.RestrictedPressureMean
 
 namespace OAI
 

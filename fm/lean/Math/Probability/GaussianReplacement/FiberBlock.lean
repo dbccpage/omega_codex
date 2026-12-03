@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Hybrid
+import Probability.GaussianReplacement.Hybrid
 
 namespace OAI
 

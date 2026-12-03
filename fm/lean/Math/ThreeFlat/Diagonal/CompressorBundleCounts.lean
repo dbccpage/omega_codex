@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorIncidences
+import ThreeFlat.Diagonal.CompressorIncidences
 
 namespace OAI
 /-! # Uniform number of thin-wire demands assigned to each bundle -/

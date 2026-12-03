@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialPairSwap
-import measure_theory.falconer.fourier.OscillatoryExpansion
+import MeasureTheory.Falconer.Radial.RadialPairSwap
+import MeasureTheory.Falconer.Fourier.OscillatoryExpansion
 
 namespace OAI
 

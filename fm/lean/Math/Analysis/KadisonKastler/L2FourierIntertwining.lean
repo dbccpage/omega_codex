@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.L2GaugeStarTransport
+import Analysis.KadisonKastler.L2GaugeStarTransport
 
 namespace OAI
 

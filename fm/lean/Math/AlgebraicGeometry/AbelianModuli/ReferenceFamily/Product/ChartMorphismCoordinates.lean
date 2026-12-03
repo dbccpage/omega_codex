@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorMapCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorMapCoordinates
 
 /-! # Chart Morphism Coordinates -/
 

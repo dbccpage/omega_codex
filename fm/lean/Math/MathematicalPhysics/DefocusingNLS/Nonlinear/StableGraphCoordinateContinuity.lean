@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphContinuity
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 
 namespace OAI

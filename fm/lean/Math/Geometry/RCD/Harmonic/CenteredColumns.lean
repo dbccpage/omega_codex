@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.AffineChange
-import geometry.rcd.harmonic.TransformedColumns
+import Geometry.RCD.Harmonic.AffineChange
+import Geometry.RCD.Harmonic.TransformedColumns
 
 namespace OAI
 

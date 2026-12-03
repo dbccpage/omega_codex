@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Iteration
+import Combinatorics.ThinTrees.Iteration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.BoundedGenericSet
+import NumberTheory.DukePrimeDegree.Dynamics.BoundedGenericSet
 
 namespace OAI
 

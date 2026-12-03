@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionButterflyComputed
-import computability.near_square_root.PrecisionButterflyMatrix
+import Computability.NearSquareRoot.PrecisionButterflyComputed
+import Computability.NearSquareRoot.PrecisionButterflyMatrix
 
 /-! # Address order and the numerical result of the odd-bit pass -/
 

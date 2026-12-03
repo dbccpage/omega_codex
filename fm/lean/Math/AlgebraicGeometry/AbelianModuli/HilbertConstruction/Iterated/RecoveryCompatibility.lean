@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RecoveryComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.AffineModelRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RecoveryComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.AffineModelRecovery
 
 /-! # Recovery Compatibility -/
 

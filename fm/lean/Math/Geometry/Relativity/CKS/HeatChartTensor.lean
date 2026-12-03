@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SphericalTensorIdentity
-import geometry.relativity.cks.HeatChart
+import Geometry.Relativity.CKS.SphericalTensorIdentity
+import Geometry.Relativity.CKS.HeatChart
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.factor_generation.Main
-import analysis.relative_generation.InclusionTransport
-import analysis.relative_generation.OriginalUnitary
-import analysis.relative_generation.RepresentedLocus
+import Analysis.FactorGeneration.Main
+import Analysis.RelativeGeneration.InclusionTransport
+import Analysis.RelativeGeneration.OriginalUnitary
+import Analysis.RelativeGeneration.RepresentedLocus
 
 namespace OAI
 

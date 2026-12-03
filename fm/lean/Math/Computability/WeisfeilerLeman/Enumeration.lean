@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Padding
+import Computability.WeisfeilerLeman.Padding
 
 namespace OAI
 

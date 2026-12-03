@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Preimages
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Preimages
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
 
 /-! # Hyperplane Coordinates -/
 

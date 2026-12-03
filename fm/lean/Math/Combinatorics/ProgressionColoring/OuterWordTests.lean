@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.OuterRows
-import combinatorics.progression_coloring.OuterRowRealBound
-import combinatorics.progression_coloring.OuterIncidence
+import Combinatorics.ProgressionColoring.OuterRows
+import Combinatorics.ProgressionColoring.OuterRowRealBound
+import Combinatorics.ProgressionColoring.OuterIncidence
 
 namespace OAI
 

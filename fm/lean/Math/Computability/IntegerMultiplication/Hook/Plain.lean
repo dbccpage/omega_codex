@@ -1,4 +1,4 @@
-import computability.integer_multiplication.hook.Drive
+import Computability.IntegerMultiplication.Hook.Drive
 
 namespace OAI
 namespace Computability

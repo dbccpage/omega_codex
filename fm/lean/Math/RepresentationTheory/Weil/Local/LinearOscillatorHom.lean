@@ -1,4 +1,4 @@
-import representation_theory.weil.local.NormalizedFresnel
+import RepresentationTheory.Weil.Local.NormalizedFresnel
 
 /-! # Linear Oscillator Hom -/
 

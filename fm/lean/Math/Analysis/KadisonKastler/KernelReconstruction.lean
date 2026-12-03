@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CoreKernelOperator
-import analysis.kadison_kastler.WeakOperatorCoefficients
+import Analysis.KadisonKastler.CoreKernelOperator
+import Analysis.KadisonKastler.WeakOperatorCoefficients
 
 namespace OAI
 

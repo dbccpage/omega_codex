@@ -1,5 +1,5 @@
-import analysis.nuclearity.CommutingChoiFactor
-import analysis.weak_infiniteness.CPSchwarz
+import Analysis.Nuclearity.CommutingChoiFactor
+import Analysis.WeakInfiniteness.CPSchwarz
 
 namespace OAI
 

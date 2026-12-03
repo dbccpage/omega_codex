@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ProbePointMasses
+import Combinatorics.HadwigerCounterexample.ProbePointMasses
 
 namespace OAI
 

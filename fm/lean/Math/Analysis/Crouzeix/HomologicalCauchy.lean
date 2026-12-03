@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.Definitions
-import analysis.crouzeix.ResolventBounds
-import analysis.crouzeix.ContourExistence
+import Analysis.Crouzeix.Definitions
+import Analysis.Crouzeix.ResolventBounds
+import Analysis.Crouzeix.ContourExistence
 
 namespace OAI
 

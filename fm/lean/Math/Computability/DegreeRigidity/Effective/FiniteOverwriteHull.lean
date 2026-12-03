@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenPrefixHull
-import computability.degree_rigidity.representation.GroundPrefixOverwrite
+import Computability.DegreeRigidity.CohenForcing.CohenPrefixHull
+import Computability.DegreeRigidity.Representation.GroundPrefixOverwrite
 
 namespace OAI
 

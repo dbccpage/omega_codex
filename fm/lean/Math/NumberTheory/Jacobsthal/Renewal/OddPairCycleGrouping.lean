@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.PairBranchFullProjection
+import NumberTheory.Jacobsthal.Paths.PairBranchFullProjection
 
 namespace OAI
 

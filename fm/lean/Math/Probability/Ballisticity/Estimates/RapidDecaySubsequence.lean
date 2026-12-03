@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.RapidDecay
+import Probability.Ballisticity.Estimates.RapidDecay
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ExponentialDensityIntegrals
+import Geometry.RCD.Metric.ExponentialDensityIntegrals
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.power_free.DegreeSchedules
+import NumberTheory.PowerFree.DegreeSchedules
 
 namespace OAI
 

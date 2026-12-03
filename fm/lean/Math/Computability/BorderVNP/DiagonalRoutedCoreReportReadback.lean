@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalRoutedCoreReadback
-import computability.border_vnp.DiagonalCanonicalSameRows
+import Computability.BorderVNP.DiagonalRoutedCoreReadback
+import Computability.BorderVNP.DiagonalCanonicalSameRows
 
 /-! # Reading the original prepared inverse of a native subtotal proposal -/
 

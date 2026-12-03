@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.CochainReducedKernels
+import AlgebraicGeometry.FormalGeometry.Completion.CochainReducedKernels
 
 /-! # Finite Model Completion -/
 

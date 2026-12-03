@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialJetSmoothness
-import geometry.surface_immersion.primitive.LocalPeriodicExpansionInit
+import Geometry.SurfaceImmersion.Correction.PolynomialJetSmoothness
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicExpansionInit
 
 namespace OAI
 

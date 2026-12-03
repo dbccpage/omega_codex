@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.CodedFilterImages
+import SetTheory.PartitionPrinciple.Definability.CodedFilterImages
 
 namespace OAI
 

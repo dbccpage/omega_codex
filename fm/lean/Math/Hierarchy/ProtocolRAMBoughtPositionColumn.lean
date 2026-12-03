@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStageColumnRead
-import hierarchy.ProtocolRAMBoughtCatalogue
+import Hierarchy.ProtocolRAMStageColumnRead
+import Hierarchy.ProtocolRAMBoughtCatalogue
 
 namespace OAI
 /-! # Global column IDs at every scheduled position of a retained candidate -/

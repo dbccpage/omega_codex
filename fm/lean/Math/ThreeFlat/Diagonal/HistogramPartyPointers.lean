@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistogramPartyNetwork
-import three_flat.diagonal.HistogramBitAddresses
+import ThreeFlat.Diagonal.HistogramPartyNetwork
+import ThreeFlat.Diagonal.HistogramBitAddresses
 
 namespace OAI
 /-! # Actual data and selector pointers of one local histogram tensor -/

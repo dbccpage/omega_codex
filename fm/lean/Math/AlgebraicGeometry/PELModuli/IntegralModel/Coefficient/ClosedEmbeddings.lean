@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.FractionField
-import algebraic_geometry.pel_moduli.integral_model.ClosedImmersionDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.FractionField
+import AlgebraicGeometry.PELModuli.IntegralModel.ClosedImmersionDescent
 
 /-! # Closed Embeddings -/
 

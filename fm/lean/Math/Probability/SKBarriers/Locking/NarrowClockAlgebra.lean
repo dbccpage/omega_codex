@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleClockAlgebra
+import Probability.SKBarriers.Replicas.TripleClockAlgebra
 
 namespace OAI
 

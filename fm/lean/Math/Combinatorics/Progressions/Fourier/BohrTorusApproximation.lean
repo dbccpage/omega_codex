@@ -1,10 +1,10 @@
-import combinatorics.progressions.estimates.FiniteApproximationComparison
-import combinatorics.progressions.estimates.FiniteShellSum
-import combinatorics.progressions.estimates.LocalizedAverageScaleOrder
-import combinatorics.progressions.estimates.MonotoneRegularPoint
-import combinatorics.progressions.fourier.CyclicAffineCharacterPhase
-import combinatorics.progressions.geometry.ChordBoxCutoff
-import combinatorics.progressions.probability.MassConvolution
+import Combinatorics.Progressions.Estimates.FiniteApproximationComparison
+import Combinatorics.Progressions.Estimates.FiniteShellSum
+import Combinatorics.Progressions.Estimates.LocalizedAverageScaleOrder
+import Combinatorics.Progressions.Estimates.MonotoneRegularPoint
+import Combinatorics.Progressions.Fourier.CyclicAffineCharacterPhase
+import Combinatorics.Progressions.Geometry.ChordBoxCutoff
+import Combinatorics.Progressions.Probability.MassConvolution
 
 namespace OAI
 

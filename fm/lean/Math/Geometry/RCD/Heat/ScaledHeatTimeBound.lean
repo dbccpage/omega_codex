@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.HamiltonJacobiTimeBound
-import geometry.rcd.sobolev.ScaledHamiltonJacobiGradient
-import geometry.rcd.heat.ScaledHeatTimePairing
-import geometry.rcd.metric.FixedGaugeScaledPotential
+import Geometry.RCD.Sobolev.HamiltonJacobiTimeBound
+import Geometry.RCD.Sobolev.ScaledHamiltonJacobiGradient
+import Geometry.RCD.Heat.ScaledHeatTimePairing
+import Geometry.RCD.Metric.FixedGaugeScaledPotential
 
 namespace OAI
 

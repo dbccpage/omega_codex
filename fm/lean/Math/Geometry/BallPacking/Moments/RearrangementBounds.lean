@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.ball_packing.rigidity.CompatibleStructures
-import geometry.ball_packing.layers.PlanarRotation
-import geometry.ball_packing.moments.PolytopeSlices
+import Geometry.BallPacking.Rigidity.CompatibleStructures
+import Geometry.BallPacking.Layers.PlanarRotation
+import Geometry.BallPacking.Moments.PolytopeSlices
 
 namespace OAI
 

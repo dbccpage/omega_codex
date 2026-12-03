@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.Schur
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.Schur
 
 /-! # Translation Functional Uniqueness -/
 

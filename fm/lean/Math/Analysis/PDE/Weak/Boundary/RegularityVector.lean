@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.RegularityAlgebra
+import Analysis.PDE.Weak.Boundary.RegularityAlgebra
 
 noncomputable section
 open Set _root_.MeasureTheory Filter

@@ -1,8 +1,8 @@
-import combinatorics.matrix_removal.HostAnchorFrames
-import combinatorics.matrix_removal.HostSampledPath
-import combinatorics.matrix_removal.HostRootLeaf
-import combinatorics.matrix_removal.GuardedPath
-import combinatorics.matrix_removal.SamplingDistance
+import Combinatorics.MatrixRemoval.HostAnchorFrames
+import Combinatorics.MatrixRemoval.HostSampledPath
+import Combinatorics.MatrixRemoval.HostRootLeaf
+import Combinatorics.MatrixRemoval.GuardedPath
+import Combinatorics.MatrixRemoval.SamplingDistance
 
 namespace OAI
 

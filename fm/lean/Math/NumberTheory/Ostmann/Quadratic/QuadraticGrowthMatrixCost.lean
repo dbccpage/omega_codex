@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSieveGrowth
-import number_theory.ostmann.quadratic.QuadraticMatrixCostEnvelope
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticMatrixCostEnvelope
 
 namespace OAI
 

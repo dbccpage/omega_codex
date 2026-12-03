@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.ChartGaugeCancellation
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.CoordinateNaturality
-import algebraic_geometry.abelian_moduli.reference_family.affine.AlgebraAutomorphismNaturality
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorGaugeNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.ChartGaugeCancellation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.CoordinateNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.AlgebraAutomorphismNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorGaugeNaturality
 
 /-! # Gauge Naturality -/
 

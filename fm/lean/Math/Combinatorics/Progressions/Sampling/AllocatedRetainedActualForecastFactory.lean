@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialSlicedTargetReal
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialSlicedTargetReal
 
 namespace OAI
 

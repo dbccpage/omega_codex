@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.ModelPriorityWeakError
-import analysis.circle_domains.transfer.ModelSelectedSupport
-import analysis.circle_domains.transfer.ModelPairWorkingError
-import analysis.circle_domains.sobolev.LocalWeakBarrierBound
+import Analysis.CircleDomains.Sobolev.ModelPriorityWeakError
+import Analysis.CircleDomains.Transfer.ModelSelectedSupport
+import Analysis.CircleDomains.Transfer.ModelPairWorkingError
+import Analysis.CircleDomains.Sobolev.LocalWeakBarrierBound
 
 namespace OAI
 

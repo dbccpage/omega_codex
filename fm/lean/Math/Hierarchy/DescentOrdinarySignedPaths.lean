@@ -1,8 +1,8 @@
-import hierarchy.DescentOperandLaneRead
-import hierarchy.DescentDepotPage
-import hierarchy.DescentOrdinaryRetainedPaths
-import hierarchy.DescentSignedRoleScans
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentOperandLaneRead
+import Hierarchy.DescentDepotPage
+import Hierarchy.DescentOrdinaryRetainedPaths
+import Hierarchy.DescentSignedRoleScans
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # The two endpoint paths in all eleven roles at a fixed public age -/

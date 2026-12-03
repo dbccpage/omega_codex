@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.AnchorGraphEvolution
+import NumberTheory.Ostmann.Characters.AnchorGraphEvolution
 
 namespace OAI
 

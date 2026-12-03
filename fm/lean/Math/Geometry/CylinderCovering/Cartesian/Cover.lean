@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.cartesian.CoverEligibility
-import geometry.cylinder_covering.angular.GeneralTheorem
+import Geometry.CylinderCovering.Cartesian.CoverEligibility
+import Geometry.CylinderCovering.Angular.GeneralTheorem
 
 namespace OAI
 

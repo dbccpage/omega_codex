@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.functors.ReversibleQuiverMap
-import topology.artin_groups.harmonic.FusionFactorStep
-import topology.artin_groups.complexes.OptionSumEquiv
-import topology.artin_groups.functors.WordPacketPermAppend
+import Topology.ArtinGroups.Functors.ReversibleQuiverMap
+import Topology.ArtinGroups.Harmonic.FusionFactorStep
+import Topology.ArtinGroups.Complexes.OptionSumEquiv
+import Topology.ArtinGroups.Functors.WordPacketPermAppend
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchSpecializationHeight
-import computability.vpvnp.LogBounds
+import Computability.BorderVNP.BranchSpecializationHeight
+import Computability.VPVNP.LogBounds
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-!

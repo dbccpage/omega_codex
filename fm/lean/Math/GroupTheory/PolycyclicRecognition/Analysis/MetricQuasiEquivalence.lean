@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ProperCocompactMetric
+import GroupTheory.PolycyclicRecognition.Analysis.ProperCocompactMetric
 
 namespace OAI
 

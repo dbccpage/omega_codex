@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedBoxPhysicalLayout
-import computability.near_square_root.SynchronizedRowMembership
-import computability.near_square_root.PrecisionActualPhasePass
+import Computability.NearSquareRoot.SynchronizedBoxPhysicalLayout
+import Computability.NearSquareRoot.SynchronizedRowMembership
+import Computability.NearSquareRoot.PrecisionActualPhasePass
 
 /-! # The actual scanned phase row equals the scheduled Fourier layer -/
 

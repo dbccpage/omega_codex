@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.BinCharacterPairs
+import NumberTheory.JointDickman.Analysis.BinCharacterPairs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeWindow
+import LinearAlgebra.FiniteFourier.PrimeWindow
 
 /-! # Exceptional rows for repeated copies of each shift
 

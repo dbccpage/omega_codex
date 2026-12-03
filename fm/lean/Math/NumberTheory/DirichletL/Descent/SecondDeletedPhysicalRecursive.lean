@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.SecondDeletedPhysicalEnergy
-import number_theory.dirichlet_l.descent.SecondNormalizedEnergy
-import number_theory.dirichlet_l.descent.SecondBalancedSource
+import NumberTheory.DirichletL.Descent.SecondDeletedPhysicalEnergy
+import NumberTheory.DirichletL.Descent.SecondNormalizedEnergy
+import NumberTheory.DirichletL.Descent.SecondBalancedSource
 
 namespace OAI
 

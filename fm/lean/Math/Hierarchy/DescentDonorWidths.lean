@@ -1,7 +1,7 @@
-import hierarchy.DescentDonorShapeFields
-import hierarchy.DescentMatcherRateNumbers
-import hierarchy.DescentSignedCableFields
-import hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentDonorShapeFields
+import Hierarchy.DescentMatcherRateNumbers
+import Hierarchy.DescentSignedCableFields
+import Hierarchy.DescentHaloWalkRAM
 
 namespace OAI
 /-! # Numerical widths of the retained donor fields -/

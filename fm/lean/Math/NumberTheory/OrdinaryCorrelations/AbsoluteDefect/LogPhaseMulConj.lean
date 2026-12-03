@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.SieveTriangleKernel
-import number_theory.ordinary_correlations.absolute_defect.NatKernelSum
-import number_theory.ordinary_correlations.absolute_defect.FiniteSchur
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SieveTriangleKernel
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.NatKernelSum
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FiniteSchur
 
 namespace OAI
 

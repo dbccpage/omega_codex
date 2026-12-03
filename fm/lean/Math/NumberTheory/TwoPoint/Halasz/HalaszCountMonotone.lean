@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPrimeRecurrence
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeRecurrence
 
 namespace OAI
 

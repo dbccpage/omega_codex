@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.OrderedExtraction
+import Combinatorics.RamseyFive.Entropy.OrderedExtraction
 
 namespace OAI
 

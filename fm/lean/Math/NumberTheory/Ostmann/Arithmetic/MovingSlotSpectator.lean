@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSlotSystem
-import number_theory.ostmann.construction.SpectatorWeightFactorization
+import NumberTheory.Ostmann.Arithmetic.MovingSlotSystem
+import NumberTheory.Ostmann.Construction.SpectatorWeightFactorization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedGaussReduction
-import number_theory.cubic_moment.theta.CubicThetaPrimaryUnitTwist
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedGaussReduction
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryUnitTwist
 
 namespace OAI
 

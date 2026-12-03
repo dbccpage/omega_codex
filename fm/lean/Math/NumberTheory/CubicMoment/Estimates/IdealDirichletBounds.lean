@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealDirichletInverse
-import number_theory.cubic_moment.estimates.HeckeStripGrowth
+import NumberTheory.CubicMoment.Estimates.IdealDirichletInverse
+import NumberTheory.CubicMoment.Estimates.HeckeStripGrowth
 
 namespace OAI
 

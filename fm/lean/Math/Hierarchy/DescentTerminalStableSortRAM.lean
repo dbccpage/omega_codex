@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMEndpointSortCheap
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.DescentTerminalScanFacts
+import Hierarchy.ProtocolRAMEndpointSortCheap
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentTerminalScanFacts
 
 namespace OAI
 /-! # Guarded stable sorting of native terminal cohort ordinals -/

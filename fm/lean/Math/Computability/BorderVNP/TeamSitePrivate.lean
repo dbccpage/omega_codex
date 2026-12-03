@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSitePorts
-import computability.border_vnp.TeamSiteChoices
+import Computability.BorderVNP.TeamSitePorts
+import Computability.BorderVNP.TeamSiteChoices
 
 /-! # Private macro execution inside the signed processor
 

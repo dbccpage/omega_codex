@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPrimeOscillation
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeOscillation
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 
 namespace OAI

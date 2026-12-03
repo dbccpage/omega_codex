@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.locally.PrincipalColonFactorization
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalColonFactorization
 
 /-! # Ideal Rees Comparison -/
 

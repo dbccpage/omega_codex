@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.Data.Rat.Lemmas
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
-import number_theory.catalan.estimates.BoundaryFormulas
+import NumberTheory.Catalan.Estimates.BoundaryFormulas
 
 namespace OAI
 

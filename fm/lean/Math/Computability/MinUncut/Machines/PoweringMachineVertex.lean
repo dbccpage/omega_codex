@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.PoweringMachineRowHeaders
-import computability.min_uncut.pcp.PoweringTableLayout
+import Computability.MinUncut.Machines.PoweringMachineRowHeaders
+import Computability.MinUncut.PCP.PoweringTableLayout
 
 namespace OAI
 

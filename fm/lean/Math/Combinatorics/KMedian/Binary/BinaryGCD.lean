@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryDivision
+import Combinatorics.KMedian.Binary.BinaryDivision
 
 namespace OAI
 

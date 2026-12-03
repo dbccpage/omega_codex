@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicNumeratorConductor
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorConductor
 
 namespace OAI
 

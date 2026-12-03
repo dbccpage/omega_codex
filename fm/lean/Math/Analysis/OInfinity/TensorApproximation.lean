@@ -1,6 +1,6 @@
-import analysis.o_infinity.CPAP
-import analysis.o_infinity.TensorGram
-import analysis.jiang_su.tensor_products.FaithfulTensorCrossNorm
+import Analysis.OInfinity.CPAP
+import Analysis.OInfinity.TensorGram
+import Analysis.JiangSu.TensorProducts.FaithfulTensorCrossNorm
 
 namespace OAI
 

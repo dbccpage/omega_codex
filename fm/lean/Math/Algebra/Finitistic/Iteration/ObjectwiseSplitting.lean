@@ -1,4 +1,4 @@
-import algebra.finitistic.iteration.BinomialEvenIteration
+import Algebra.Finitistic.Iteration.BinomialEvenIteration
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits

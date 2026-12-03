@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWideTerminalRate
-import hierarchy.TaggedWireTerminalText
-import hierarchy.ProtocolRAMTurnRankTextSize
-import hierarchy.ProbeFixedWideTurnShelfText
-import hierarchy.ProtocolRAMTurnPaidCost
+import Hierarchy.ProbeFixedWideTerminalRate
+import Hierarchy.TaggedWireTerminalText
+import Hierarchy.ProtocolRAMTurnRankTextSize
+import Hierarchy.ProbeFixedWideTurnShelfText
+import Hierarchy.ProtocolRAMTurnPaidCost
 
 namespace OAI
 /-! # Full instruction classification and fixed text of the true signed terminal -/

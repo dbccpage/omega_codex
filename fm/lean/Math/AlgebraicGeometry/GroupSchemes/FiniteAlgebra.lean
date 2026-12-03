@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.CoordinatePoints
-import algebraic_geometry.group_schemes.LocalObstruction
+import AlgebraicGeometry.GroupSchemes.CoordinatePoints
+import AlgebraicGeometry.GroupSchemes.LocalObstruction
 
 /-! # Finite Algebra -/
 

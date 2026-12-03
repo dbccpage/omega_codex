@@ -1,4 +1,4 @@
-import analysis.mahler.HemisphereArea
+import Analysis.Mahler.HemisphereArea
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.OffDiagonalCenteredCross
-import probability.ballisticity.estimates.RestartSupportedBound
+import Probability.Ballisticity.Crossings.OffDiagonalCenteredCross
+import Probability.Ballisticity.Estimates.RestartSupportedBound
 
 namespace OAI
 

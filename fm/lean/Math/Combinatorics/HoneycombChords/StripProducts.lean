@@ -1,6 +1,6 @@
-import combinatorics.honeycomb_chords.Resolvents
-import combinatorics.honeycomb_chords.StripPolynomial
-import combinatorics.honeycomb_chords.FamilyGram
+import Combinatorics.HoneycombChords.Resolvents
+import Combinatorics.HoneycombChords.StripPolynomial
+import Combinatorics.HoneycombChords.FamilyGram
 
 namespace OAI
 

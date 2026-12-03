@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationStoredInitialization
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationStoredInitialization
 
 namespace OAI
 

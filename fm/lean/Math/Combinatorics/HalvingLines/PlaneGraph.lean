@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.RankCoordinates
+import Combinatorics.HalvingLines.RankCoordinates
 
 namespace OAI
 

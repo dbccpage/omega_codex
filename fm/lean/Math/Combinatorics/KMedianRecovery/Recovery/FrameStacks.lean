@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.sampling.ExtractPrefix
+import Combinatorics.KMedianRecovery.Sampling.ExtractPrefix
 
 namespace OAI
 

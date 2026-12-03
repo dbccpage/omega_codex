@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.sparse.Identity
+import Analysis.Fourier.Restriction.Sparse.Identity
 
 open OAI.Analysis.Fourier.Wave
 

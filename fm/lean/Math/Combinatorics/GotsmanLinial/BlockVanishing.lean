@@ -1,9 +1,9 @@
-import combinatorics.gotsman_linial.Statement
-import combinatorics.gotsman_linial.PolynomialDegree
-import combinatorics.gotsman_linial.CoordinateMultipliers
-import combinatorics.gotsman_linial.SignParity
-import combinatorics.gotsman_linial.WeightedGrading
-import combinatorics.gotsman_linial.ProjectionBlocks
+import Combinatorics.GotsmanLinial.Statement
+import Combinatorics.GotsmanLinial.PolynomialDegree
+import Combinatorics.GotsmanLinial.CoordinateMultipliers
+import Combinatorics.GotsmanLinial.SignParity
+import Combinatorics.GotsmanLinial.WeightedGrading
+import Combinatorics.GotsmanLinial.ProjectionBlocks
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Tactic.Ring

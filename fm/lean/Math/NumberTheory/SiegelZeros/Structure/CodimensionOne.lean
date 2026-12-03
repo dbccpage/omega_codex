@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 import Mathlib.RingTheory.Polynomial.RationalRoot
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import number_theory.siegel_zeros.intersection.TorusPolynomial
+import NumberTheory.SiegelZeros.Intersection.TorusPolynomial
 
 namespace OAI
 

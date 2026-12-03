@@ -1,4 +1,4 @@
-import analysis.planar_packing.TailHeadBounds
+import Analysis.PlanarPacking.TailHeadBounds
 
 namespace OAI
 

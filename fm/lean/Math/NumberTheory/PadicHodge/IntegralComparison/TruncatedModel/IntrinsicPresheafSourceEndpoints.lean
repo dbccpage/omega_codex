@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismIntrinsicPresheafSource
-import number_theory.padic_hodge.integral_comparison.witt.IntrinsicCechComposite
-import number_theory.padic_hodge.integral_comparison.witt.IntrinsicCechCoefficientComposite
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismIntrinsicPresheafSource
+import NumberTheory.PadicHodge.IntegralComparison.Witt.IntrinsicCechComposite
+import NumberTheory.PadicHodge.IntegralComparison.Witt.IntrinsicCechCoefficientComposite
 
 /-! # Intrinsic Presheaf Source Endpoints -/
 

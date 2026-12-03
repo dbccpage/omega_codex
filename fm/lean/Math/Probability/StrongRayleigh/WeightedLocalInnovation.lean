@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.LocalInnovation
-import probability.strong_rayleigh.InnovationCorrection
-import probability.strong_rayleigh.InnovationMean
+import Probability.StrongRayleigh.LocalInnovation
+import Probability.StrongRayleigh.InnovationCorrection
+import Probability.StrongRayleigh.InnovationMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.sphere.SpherePoleCoefficient
+import MeasureTheory.FalconerCompletion.Sphere.SpherePoleCoefficient
 
 namespace OAI
 

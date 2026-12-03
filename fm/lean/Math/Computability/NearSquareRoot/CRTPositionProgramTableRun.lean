@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionProgramTableRawRate
-import computability.near_square_root.CRTPositionProgramRowTransport
+import Computability.NearSquareRoot.CRTPositionProgramTableRawRate
+import Computability.NearSquareRoot.CRTPositionProgramRowTransport
 
 /-! # Time for a flat permutation of word positions from its image table -/
 

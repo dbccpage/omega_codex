@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedNormalFrames
-import geometry.prescribed_potential.CalabiRescue
-import geometry.prescribed_potential.CalabiResidualBound
+import Geometry.PrescribedPotential.BoundedNormalFrames
+import Geometry.PrescribedPotential.CalabiRescue
+import Geometry.PrescribedPotential.CalabiResidualBound
 
 namespace OAI
 

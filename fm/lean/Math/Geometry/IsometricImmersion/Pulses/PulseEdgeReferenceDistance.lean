@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.OffPulseMetricBounds
-import geometry.isometric_immersion.comparison.ShearFirstJetComparison
-import geometry.isometric_immersion.comparison.CurvatureFullJetComparison
+import Geometry.IsometricImmersion.Pulses.OffPulseMetricBounds
+import Geometry.IsometricImmersion.Comparison.ShearFirstJetComparison
+import Geometry.IsometricImmersion.Comparison.CurvatureFullJetComparison
 
 namespace OAI
 

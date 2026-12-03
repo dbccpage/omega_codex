@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.ComplexKernel
-import geometry.prescribed_potential.GlobalStrongEmbedding
-import geometry.prescribed_potential.MatrixHilbertCoordinates
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.ComplexKernel
+import Geometry.PrescribedPotential.GlobalStrongEmbedding
+import Geometry.PrescribedPotential.MatrixHilbertCoordinates
 
 namespace OAI
 

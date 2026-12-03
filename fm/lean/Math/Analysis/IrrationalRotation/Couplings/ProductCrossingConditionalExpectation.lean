@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.couplings.ProductConditionalThresholds
+import Analysis.IrrationalRotation.Couplings.ProductConditionalThresholds
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Indicator
 
 namespace OAI

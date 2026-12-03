@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DiscreteStalkSectionCount
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.StalkSupportTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoherentSupportCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.CoherentCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DiscreteStalkSectionCount
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.StalkSupportTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoherentSupportCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.CoherentCohomology
 
 /-! # Support Stalk Euler Bound -/
 

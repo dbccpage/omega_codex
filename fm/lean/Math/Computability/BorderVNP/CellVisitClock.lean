@@ -1,5 +1,5 @@
-import computability.border_vnp.CellAddressLength
-import computability.border_vnp.CellGeneratorMachine
+import Computability.BorderVNP.CellAddressLength
+import Computability.BorderVNP.CellGeneratorMachine
 
 /-! # Uniform binary cost of arithmetic during private command expansion
 

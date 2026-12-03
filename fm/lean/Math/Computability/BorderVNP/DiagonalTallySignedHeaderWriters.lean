@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallySignedHeaderRoute
-import computability.border_vnp.CubeRouteCompleteSchedule
+import Computability.BorderVNP.DiagonalTallySignedHeaderRoute
+import Computability.BorderVNP.CubeRouteCompleteSchedule
 
 /-! # The original signed header on the shared writer’s physical input -/
 

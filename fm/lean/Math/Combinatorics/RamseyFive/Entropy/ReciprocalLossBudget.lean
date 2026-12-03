@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.StreamGeometry
-import combinatorics.ramsey_five.marking.ReciprocalDropNumerics
-import combinatorics.ramsey_five.marking.ReciprocalRoundNumerics
+import Combinatorics.RamseyFive.Geometry.StreamGeometry
+import Combinatorics.RamseyFive.Marking.ReciprocalDropNumerics
+import Combinatorics.RamseyFive.Marking.ReciprocalRoundNumerics
 
 namespace OAI
 

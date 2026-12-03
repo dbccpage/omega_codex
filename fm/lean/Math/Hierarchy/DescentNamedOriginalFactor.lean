@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedOriginalVolume
-import hierarchy.DescentOriginalNumberStructural
-import hierarchy.DescentOriginalControlPrice
+import Hierarchy.DescentNamedOriginalVolume
+import Hierarchy.DescentOriginalNumberStructural
+import Hierarchy.DescentOriginalControlPrice
 
 namespace OAI
 /-! Uniform structural coefficient for the physically numbered parent rows. -/

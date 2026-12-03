@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ProtectedRationals
-import linear_algebra.finite_fourier.ProtectedShears
+import LinearAlgebra.FiniteFourier.ProtectedRationals
+import LinearAlgebra.FiniteFourier.ProtectedShears
 
 /-! # The cyclotomic coefficient ring with protected odd primes -/
 

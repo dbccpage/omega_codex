@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetBook
-import hierarchy.DescentEstimatorDateTariff
+import Hierarchy.DescentDatedResetBook
+import Hierarchy.DescentEstimatorDateTariff
 
 namespace OAI
 /-! # One fixed physical estimator chart at each genuine reset age -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.QuotientRankBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.QuotientRankBaseChange
 
 /-! # Noetherian Field Polynomial -/
 

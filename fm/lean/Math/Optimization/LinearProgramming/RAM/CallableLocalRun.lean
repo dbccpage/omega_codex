@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableBase
-import optimization.linear_programming.ram.CallableLocal
+import Optimization.LinearProgramming.RAM.CallableBase
+import Optimization.LinearProgramming.RAM.CallableLocal
 
 /-! Compose a verified finite address-tape initializer with a relocatable program. -/
 namespace OAI

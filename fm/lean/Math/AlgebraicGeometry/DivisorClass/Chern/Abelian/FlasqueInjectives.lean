@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.sheaf.ResolutionClasses
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.ResolutionClasses
 import Mathlib.Topology.Sheaves.Flasque
 import Mathlib.Topology.Sheaves.SheafOfFunctions
 

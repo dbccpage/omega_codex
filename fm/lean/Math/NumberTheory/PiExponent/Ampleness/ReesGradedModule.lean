@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.ReesPolynomialPresentation
-import number_theory.pi_exponent.cohomology.GradedPolynomialLaurent
-import number_theory.pi_exponent.polynomials.NatToIntGrading
+import NumberTheory.PiExponent.Ampleness.ReesPolynomialPresentation
+import NumberTheory.PiExponent.Cohomology.GradedPolynomialLaurent
+import NumberTheory.PiExponent.Polynomials.NatToIntGrading
 
 namespace OAI
 

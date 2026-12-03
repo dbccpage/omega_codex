@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.QuotientFrameIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.LocalQuotientMap
-import number_theory.padic_hodge.geometric_comparison.AlgebraicRingHomExt
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.QuotientFrameIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.LocalQuotientMap
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraicRingHomExt
 
 /-! # Quotient Frame Naturality -/
 

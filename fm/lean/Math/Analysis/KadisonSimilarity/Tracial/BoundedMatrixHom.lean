@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.similarity.CyclicSimilarity
-import analysis.kadison_similarity.similarity.SimilarityRetract
+import Analysis.KadisonSimilarity.Similarity.CyclicSimilarity
+import Analysis.KadisonSimilarity.Similarity.SimilarityRetract
 
 namespace OAI
 

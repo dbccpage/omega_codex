@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.PoweringTables
+import Computability.DirectedFeedback.Encoding.PoweringTables
 
 namespace OAI
 

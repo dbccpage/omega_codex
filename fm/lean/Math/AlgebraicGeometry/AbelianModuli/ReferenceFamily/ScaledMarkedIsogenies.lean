@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ScaledMarkedPeriodTransport
-import algebraic_geometry.abelian_moduli.reference_family.reference.IntegralHodgeMaps
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ScaledMarkedPeriodTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.IntegralHodgeMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodMaps
 
 /-! # Scaled Marked Isogenies -/
 

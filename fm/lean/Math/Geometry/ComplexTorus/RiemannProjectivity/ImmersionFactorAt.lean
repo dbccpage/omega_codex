@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.Immersion
-import geometry.complex_torus.riemann_projectivity.Fin
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.Immersion
+import Geometry.ComplexTorus.RiemannProjectivity.Fin
 
 /-! # Immersion Factor At -/
 

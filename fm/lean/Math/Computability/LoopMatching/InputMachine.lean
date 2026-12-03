@@ -1,5 +1,5 @@
-import computability.loop_matching.ExpandInput
-import computability.matching_count.BinarySolve
+import Computability.LoopMatching.ExpandInput
+import Computability.MatchingCount.BinarySolve
 
 namespace OAI
 

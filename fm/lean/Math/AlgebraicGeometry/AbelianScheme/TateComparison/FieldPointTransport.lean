@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.FieldGroupPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldGroupPoints
 
 /-! # Field Point Transport -/
 

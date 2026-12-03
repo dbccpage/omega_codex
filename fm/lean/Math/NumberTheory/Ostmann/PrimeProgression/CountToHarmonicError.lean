@@ -1,4 +1,4 @@
-import number_theory.ostmann.prime_progression.CountToHarmonicMain
+import NumberTheory.Ostmann.PrimeProgression.CountToHarmonicMain
 
 namespace OAI
 

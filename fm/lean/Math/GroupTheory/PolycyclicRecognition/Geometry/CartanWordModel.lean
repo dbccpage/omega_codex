@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSupportData
-import group_theory.polycyclic_recognition.algebra.FiniteWordBases
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSupportData
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteWordBases
 
 namespace OAI
 

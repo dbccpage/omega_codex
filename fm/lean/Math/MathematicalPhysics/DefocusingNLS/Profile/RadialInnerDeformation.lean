@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedPressureSlope
-import mathematical_physics.defocusing_nls.profile.RadialUniformTailDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedPressureSlope
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformTailDeformation
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

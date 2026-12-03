@@ -1,4 +1,4 @@
-import analysis.mahler.HorizontalForms
+import Analysis.Mahler.HorizontalForms
 
 namespace OAI
 

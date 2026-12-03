@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.BarrierTransferBarrier
-import analysis.coulomb_ionization.thomas_fermi.ScaledBarrierCorrectionBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierTransferBarrier
+import Analysis.CoulombIonization.ThomasFermi.ScaledBarrierCorrectionBarrier
 
 namespace OAI
 

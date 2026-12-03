@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.ActualPointLaw
-import geometry.heilbronn_triangle.MainDigitOrbitObstruction
-import geometry.heilbronn_triangle.DigitBadTripleAverage
-import geometry.heilbronn_triangle.PointLawBadTripleBound
+import Geometry.HeilbronnTriangle.ActualPointLaw
+import Geometry.HeilbronnTriangle.MainDigitOrbitObstruction
+import Geometry.HeilbronnTriangle.DigitBadTripleAverage
+import Geometry.HeilbronnTriangle.PointLawBadTripleBound
 
 namespace OAI
 

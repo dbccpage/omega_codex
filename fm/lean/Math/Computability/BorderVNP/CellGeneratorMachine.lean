@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGeneratorWire
-import computability.border_vnp.CellLeafBit
+import Computability.BorderVNP.CellGeneratorWire
+import Computability.BorderVNP.CellLeafBit
 
 /-! # The private sparse command generator on finite named stacks
 

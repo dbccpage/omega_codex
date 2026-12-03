@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkPartyABReads
-import computability.vpvnp.PairShrinkPhysicalSourceBounds
+import Computability.VPVNP.PairShrinkPartyABReads
+import Computability.VPVNP.PairShrinkPhysicalSourceBounds
 
 /-! # Public AB read areas of a physical shrinking party
 

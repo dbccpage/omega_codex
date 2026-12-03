@@ -1,5 +1,5 @@
-import probability.sat_computability.PacketExpressions
-import probability.sat_computability.PoissonEvaluation
+import Probability.SATComputability.PacketExpressions
+import Probability.SATComputability.PoissonEvaluation
 
 namespace OAI
 

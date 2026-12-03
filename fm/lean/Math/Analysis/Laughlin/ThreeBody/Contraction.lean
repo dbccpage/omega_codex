@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Module
-import analysis.laughlin.fock.PairNormalization
+import Analysis.Laughlin.Fock.PairNormalization
 
 namespace OAI
 

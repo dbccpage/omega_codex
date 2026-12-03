@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.MatrixBridge
-import linear_algebra.circulant_hadamard.CyclicRing
+import LinearAlgebra.CirculantHadamard.MatrixBridge
+import LinearAlgebra.CirculantHadamard.CyclicRing
 
 namespace OAI
 

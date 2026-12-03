@@ -1,4 +1,4 @@
-import analysis.rotation_weights.SamplingStage
+import Analysis.RotationWeights.SamplingStage
 
 namespace OAI
 

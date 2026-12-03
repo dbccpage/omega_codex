@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPointerReachedWidths
-import hierarchy.DescentOperandWidth
+import Hierarchy.DescentTerminalPointerReachedWidths
+import Hierarchy.DescentOperandWidth
 
 namespace OAI
 /-! # Terminal pointer source widths on the actual remixed branch -/

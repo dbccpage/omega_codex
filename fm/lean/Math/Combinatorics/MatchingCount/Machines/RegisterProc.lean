@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.ArithmeticSize
-import combinatorics.matching_count.tapes.StackLens
-import combinatorics.matching_count.tapes.WordOps
+import Combinatorics.MatchingCount.Arithmetic.ArithmeticSize
+import Combinatorics.MatchingCount.Tapes.StackLens
+import Combinatorics.MatchingCount.Tapes.WordOps
 
 namespace OAI
 

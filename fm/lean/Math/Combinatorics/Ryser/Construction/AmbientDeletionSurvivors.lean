@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.AmbientDeletionPoolLaw
-import combinatorics.ryser.construction.DeletionUnionBasic
+import Combinatorics.Ryser.Construction.AmbientDeletionPoolLaw
+import Combinatorics.Ryser.Construction.DeletionUnionBasic
 
 namespace OAI
 

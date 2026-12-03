@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ResidueSliceCountingCost
+import Combinatorics.Progressions.Lattices.ResidueSliceCountingCost
 
 namespace OAI
 

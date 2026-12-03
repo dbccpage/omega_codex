@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.QuadraticJets
-import algebraic_geometry.seshadri.jets.CenteredJetChart
+import AlgebraicGeometry.Seshadri.Jets.QuadraticJets
+import AlgebraicGeometry.Seshadri.Jets.CenteredJetChart
 
 namespace OAI
 

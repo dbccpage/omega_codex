@@ -1,5 +1,5 @@
-import computability.integer_multiplication.net.Parallel
-import computability.integer_multiplication.net.Schedule
+import Computability.IntegerMultiplication.Net.Parallel
+import Computability.IntegerMultiplication.Net.Schedule
 
 namespace OAI
 namespace Computability

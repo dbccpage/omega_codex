@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductPicard
-import representation_theory.theta.geometric.picard.PicardPullback
-import algebraic_geometry.picard.homomorphisms.RelativeGroup
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductPicard
+import RepresentationTheory.Theta.Geometric.Picard.PicardPullback
+import AlgebraicGeometry.Picard.Homomorphisms.RelativeGroup
 
 /-! # Rigidified Picard Difference -/
 

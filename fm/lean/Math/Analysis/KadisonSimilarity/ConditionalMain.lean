@@ -1,9 +1,9 @@
-import analysis.kadison_similarity.representation.CentralDecomposition
-import analysis.kadison_similarity.representation.NonseparableReduction
-import analysis.kadison_similarity.derivation.FinalDerivations
-import analysis.kadison_similarity.similarity.SimilarityUniverseTransfer
-import analysis.kadison_similarity.representation.SpectralStepDischarge
-import analysis.kadison_similarity.similarity.ArvesonDischarge
+import Analysis.KadisonSimilarity.Representation.CentralDecomposition
+import Analysis.KadisonSimilarity.Representation.NonseparableReduction
+import Analysis.KadisonSimilarity.Derivation.FinalDerivations
+import Analysis.KadisonSimilarity.Similarity.SimilarityUniverseTransfer
+import Analysis.KadisonSimilarity.Representation.SpectralStepDischarge
+import Analysis.KadisonSimilarity.Similarity.ArvesonDischarge
 
 namespace OAI
 

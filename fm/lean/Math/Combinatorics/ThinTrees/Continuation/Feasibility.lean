@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Domain
-import combinatorics.thin_trees.continuation.Gains
-import combinatorics.thin_trees.continuation.PartitionResponse
-import combinatorics.thin_trees.continuation.PartitionUncrossing
+import Combinatorics.ThinTrees.Continuation.Domain
+import Combinatorics.ThinTrees.Continuation.Gains
+import Combinatorics.ThinTrees.Continuation.PartitionResponse
+import Combinatorics.ThinTrees.Continuation.PartitionUncrossing
 
 namespace OAI
 

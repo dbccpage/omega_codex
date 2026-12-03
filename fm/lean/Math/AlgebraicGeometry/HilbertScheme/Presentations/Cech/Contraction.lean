@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.Signs
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.Signs
 
 /-! # Contraction -/
 

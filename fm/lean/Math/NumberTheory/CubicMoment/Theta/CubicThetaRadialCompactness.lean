@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialLocalCompact
-import number_theory.cubic_moment.theta.CubicThetaRadialTail
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialLocalCompact
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialTail
 import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 namespace OAI

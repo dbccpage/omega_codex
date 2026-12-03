@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.MonoFamilyGluing
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.MonoFamilyGluing
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 import Mathlib.AlgebraicGeometry.Noetherian

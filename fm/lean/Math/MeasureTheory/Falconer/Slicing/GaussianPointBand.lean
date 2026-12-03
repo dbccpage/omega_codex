@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianBox
-import measure_theory.falconer.slicing.GaussianVectorBand
-import measure_theory.falconer.slicing.GaussianSliceMean
+import MeasureTheory.Falconer.Slicing.GaussianBox
+import MeasureTheory.Falconer.Slicing.GaussianVectorBand
+import MeasureTheory.Falconer.Slicing.GaussianSliceMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelApproximationKernel
-import probability.sle.multipoint.MultipointRadiusStatus
+import Probability.SLE.Mass.LevelApproximationKernel
+import Probability.SLE.Multipoint.MultipointRadiusStatus
 
 namespace OAI
 

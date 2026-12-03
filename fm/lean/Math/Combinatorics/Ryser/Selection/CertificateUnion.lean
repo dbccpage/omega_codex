@@ -1,8 +1,8 @@
-import combinatorics.ryser.selection.PoolGraph
-import combinatorics.ryser.selection.PoolCounts
-import combinatorics.ryser.selection.SmallCertificates
-import combinatorics.ryser.selection.CertificateCount
-import combinatorics.ryser.selection.IndependentTail
+import Combinatorics.Ryser.Selection.PoolGraph
+import Combinatorics.Ryser.Selection.PoolCounts
+import Combinatorics.Ryser.Selection.SmallCertificates
+import Combinatorics.Ryser.Selection.CertificateCount
+import Combinatorics.Ryser.Selection.IndependentTail
 
 namespace OAI
 

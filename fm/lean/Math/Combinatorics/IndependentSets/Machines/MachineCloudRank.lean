@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineCloudCount
+import Combinatorics.IndependentSets.Machines.MachineCloudCount
 
 namespace OAI
 

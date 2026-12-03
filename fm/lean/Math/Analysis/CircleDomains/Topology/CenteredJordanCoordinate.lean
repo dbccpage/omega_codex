@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.DiskCenteringHomeomorph
-import analysis.circle_domains.topology.SphereJordanCoordinates
+import Analysis.CircleDomains.Topology.DiskCenteringHomeomorph
+import Analysis.CircleDomains.Topology.SphereJordanCoordinates
 import Mathlib.Topology.TietzeExtension
 
 namespace OAI

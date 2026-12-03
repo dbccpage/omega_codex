@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.LocalizedGainSmoothingAE
-import mathematical_physics.boltzmann.compactness.StrongCompactPairTests
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedGainSmoothingAE
+import MathematicalPhysics.Boltzmann.Compactness.StrongCompactPairTests
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic
 

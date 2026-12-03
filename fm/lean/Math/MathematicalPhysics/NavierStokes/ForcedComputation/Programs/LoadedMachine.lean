@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ShiftedLoader
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderAtHeight
-import mathematical_physics.navier_stokes.forced_computation.programs.InitializedBundle
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ShiftedLoader
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderAtHeight
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.InitializedBundle
 
 namespace OAI
 

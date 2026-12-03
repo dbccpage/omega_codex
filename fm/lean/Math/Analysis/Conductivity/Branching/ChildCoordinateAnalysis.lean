@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.CentralChildCollar
-import analysis.conductivity.fourier.AngularIntegratedTrace
+import Analysis.Conductivity.Branching.CentralChildCollar
+import Analysis.Conductivity.Fourier.AngularIntegratedTrace
 
 namespace OAI
 

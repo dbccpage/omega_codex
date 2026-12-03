@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.WeightedInitial
+import AlgebraicGeometry.StableCoordinate.WeightedInitial
 import Mathlib.RingTheory.Ideal.Operations
 
 namespace OAI

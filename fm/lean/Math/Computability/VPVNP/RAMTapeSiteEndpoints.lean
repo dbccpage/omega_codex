@@ -1,8 +1,8 @@
-import computability.vpvnp.RAMTapeMapWord
-import computability.vpvnp.RAMTapeSiteEndpointTrim
-import computability.vpvnp.RAMTapeSiteEndpointWords
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.RAMTapeWordOperands
+import Computability.VPVNP.RAMTapeMapWord
+import Computability.VPVNP.RAMTapeSiteEndpointTrim
+import Computability.VPVNP.RAMTapeSiteEndpointWords
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.RAMTapeWordOperands
 
 /-!
 # Computing the two physical cost endpoints from the site address

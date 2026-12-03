@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.relative_triviality.LocallyFree
-import algebraic_geometry.relative_triviality.AffinePullback
+import AlgebraicGeometry.RelativeTriviality.LocallyFree
+import AlgebraicGeometry.RelativeTriviality.AffinePullback
 
 namespace OAI
 

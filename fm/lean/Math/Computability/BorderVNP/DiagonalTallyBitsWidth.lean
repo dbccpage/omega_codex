@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyBits
+import Computability.BorderVNP.DiagonalTallyBits
 
 /-! # Native validation of the bit width for a tally broadcast -/
 

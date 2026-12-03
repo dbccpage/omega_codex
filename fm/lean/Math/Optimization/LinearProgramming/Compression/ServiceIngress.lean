@@ -1,8 +1,8 @@
 import Mathlib.Tactic.IntervalCases
-import optimization.linear_programming.compression.IngressPrefix
-import optimization.linear_programming.compression.IngressPointers
-import optimization.linear_programming.compression.IngressTail
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Compression.IngressPrefix
+import Optimization.LinearProgramming.Compression.IngressPointers
+import Optimization.LinearProgramming.Compression.IngressTail
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 /-! The fixed request-ingress program. It accepts the sealed variable-length address
 prefix verbatim and copies it above the scratch region without destroying unread words. -/

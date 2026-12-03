@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.SemialgebraicBoundaryFiniteNash
+import Analysis.SymmetricDomains.SemialgebraicBoundaryFiniteNash
 
 namespace OAI
 

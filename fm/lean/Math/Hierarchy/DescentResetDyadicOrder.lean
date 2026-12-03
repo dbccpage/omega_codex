@@ -1,4 +1,4 @@
-import hierarchy.DescentPackingOrdinals
+import Hierarchy.DescentPackingOrdinals
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

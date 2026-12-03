@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.periodic.CompactBands
+import Analysis.Calculus.SmoothExtension.Periodic.CompactBands
 
 /-! Smooth gluing over open parameter regions, with periodicity only in
 the spatial variables. -/

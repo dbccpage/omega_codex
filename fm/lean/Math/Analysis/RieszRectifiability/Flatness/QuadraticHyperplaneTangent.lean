@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.NormalHyperplaneTangent
-import analysis.riesz_rectifiability.foundations.QuadraticNormalPotential
-import analysis.riesz_rectifiability.flatness.IntrinsicHyperplaneNull
+import Analysis.RieszRectifiability.Flatness.NormalHyperplaneTangent
+import Analysis.RieszRectifiability.Foundations.QuadraticNormalPotential
+import Analysis.RieszRectifiability.Flatness.IntrinsicHyperplaneNull
 
 namespace OAI
 

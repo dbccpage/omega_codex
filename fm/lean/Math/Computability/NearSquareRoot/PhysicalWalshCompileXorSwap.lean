@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileXorRoute
-import computability.near_square_root.PhysicalWalshNodeSwapRouter
+import Computability.NearSquareRoot.PhysicalWalshCompileXorRoute
+import Computability.NearSquareRoot.PhysicalWalshNodeSwapRouter
 
 /-! # Compiling a whole-slot swap from its low and high fields -/
 

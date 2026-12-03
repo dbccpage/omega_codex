@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFTerminalStability
-import probability.sk_barriers.gaussian.LipschitzObservable
+import Probability.SKBarriers.Parisi.CDFTerminalStability
+import Probability.SKBarriers.Gaussian.LipschitzObservable
 
 namespace OAI
 

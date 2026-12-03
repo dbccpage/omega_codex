@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanDirectionalVisits
-import group_theory.polycyclic_recognition.analysis.SegmentSupportTimes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDirectionalVisits
+import GroupTheory.PolycyclicRecognition.Analysis.SegmentSupportTimes
 
 namespace OAI
 

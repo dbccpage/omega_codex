@@ -1,5 +1,5 @@
-import geometry.einstein_four.WeylDerivative
-import geometry.einstein_four.AngularGradient
+import Geometry.EinsteinFour.WeylDerivative
+import Geometry.EinsteinFour.AngularGradient
 
 namespace OAI
 

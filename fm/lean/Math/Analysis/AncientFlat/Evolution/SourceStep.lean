@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.StrongAction
+import Analysis.AncientFlat.Evolution.StrongAction
 
 namespace OAI
 noncomputable section

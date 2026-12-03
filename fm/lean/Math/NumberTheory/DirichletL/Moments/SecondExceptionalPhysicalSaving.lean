@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondExceptionalBudget
-import number_theory.dirichlet_l.moments.FirstCanonicalAllowance
+import NumberTheory.DirichletL.Moments.SecondExceptionalBudget
+import NumberTheory.DirichletL.Moments.FirstCanonicalAllowance
 
 namespace OAI
 

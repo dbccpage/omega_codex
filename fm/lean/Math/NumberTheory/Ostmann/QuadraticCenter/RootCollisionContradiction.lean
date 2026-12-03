@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic_center.RootCollisionLower
-import number_theory.ostmann.quadratic_center.RootCollisionNumerics
-import number_theory.ostmann.quadratic_center.RootCollisionRootSets
-import number_theory.ostmann.quadratic_center.RootSplitPrimeMass
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisionLower
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisionNumerics
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisionRootSets
+import NumberTheory.Ostmann.QuadraticCenter.RootSplitPrimeMass
 
 namespace OAI
 

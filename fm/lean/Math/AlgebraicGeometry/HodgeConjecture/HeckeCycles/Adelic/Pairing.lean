@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.Integrability
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.Integrability
 
 /-! # Pairing -/
 

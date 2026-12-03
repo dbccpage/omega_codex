@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.CounterpartCutoff
-import number_theory.ostmann.construction.SourceAssignmentSupportCells
-import number_theory.ostmann.construction.SourceAssignmentSupportCenters
+import NumberTheory.Ostmann.Construction.CounterpartCutoff
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupportCells
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupportCenters
 
 namespace OAI
 

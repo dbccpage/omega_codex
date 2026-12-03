@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.ClippedArcOccupation
-import analysis.circle_domains.modulus.PartialSimpleArcLength
+import Analysis.CircleDomains.Probability.ClippedArcOccupation
+import Analysis.CircleDomains.Modulus.PartialSimpleArcLength
 
 namespace OAI
 

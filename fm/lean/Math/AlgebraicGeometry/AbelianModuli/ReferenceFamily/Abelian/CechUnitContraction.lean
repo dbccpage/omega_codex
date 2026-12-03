@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.StructureCechModel
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoefficientUnitExactness
-import algebraic_geometry.abelian_moduli.reference_family.global.UnitKernelContraction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.StructureCechModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoefficientUnitExactness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.UnitKernelContraction
 
 /-! # Cech Unit Contraction -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.NullstellensatzGraph
+import Computability.VPVNP.NullstellensatzGraph
 import Mathlib.Algebra.MvPolynomial.Equiv
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 

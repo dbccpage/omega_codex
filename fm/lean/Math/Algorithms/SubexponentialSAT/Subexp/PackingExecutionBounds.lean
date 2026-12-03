@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.PackingGeneratedBounds
-import algorithms.subexponential_sat.subexp.PackingTailBounds
-import algorithms.subexponential_sat.subexp.PackingExtractionBounds
-import algorithms.subexponential_sat.subexp.PackingBucketBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.PackingGeneratedBounds
+import Algorithms.SubexponentialSAT.Subexp.PackingTailBounds
+import Algorithms.SubexponentialSAT.Subexp.PackingExtractionBounds
+import Algorithms.SubexponentialSAT.Subexp.PackingBucketBounds
 
 namespace OAI.Algorithms
 

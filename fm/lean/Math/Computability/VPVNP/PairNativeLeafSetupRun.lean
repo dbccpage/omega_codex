@@ -1,7 +1,7 @@
-import computability.vpvnp.PairNativeLeafSetupTable
-import computability.vpvnp.PairNativeCachePaper
-import computability.vpvnp.PairNativeFrameLeaf
-import computability.vpvnp.PairSimulationLeafImagePreparation
+import Computability.VPVNP.PairNativeLeafSetupTable
+import Computability.VPVNP.PairNativeCachePaper
+import Computability.VPVNP.PairNativeFrameLeaf
+import Computability.VPVNP.PairSimulationLeafImagePreparation
 
 /-! # Native geometry and auxiliary-counter cache in the same vertex burst
 

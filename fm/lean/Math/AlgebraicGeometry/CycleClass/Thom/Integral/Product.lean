@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.integral.SupportedProduct
-import algebraic_geometry.cycle_class.thom.AbsoluteProductMaps
-import algebraic_geometry.cycle_class.thom.cycle.Degree
+import AlgebraicGeometry.CycleClass.Thom.Integral.SupportedProduct
+import AlgebraicGeometry.CycleClass.Thom.AbsoluteProductMaps
+import AlgebraicGeometry.CycleClass.Thom.Cycle.Degree
 
 /-! # Product -/
 

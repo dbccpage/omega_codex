@@ -1,5 +1,5 @@
-import geometry.einstein_four.AveragedRadial
-import geometry.einstein_four.AveragedVolume
+import Geometry.EinsteinFour.AveragedRadial
+import Geometry.EinsteinFour.AveragedVolume
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.free_ising.trees.LawSpectral
+import Probability.FreeIsing.Trees.LawSpectral
 
 namespace OAI
 

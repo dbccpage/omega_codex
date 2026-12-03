@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalSiteCursorPlan
-import hierarchy.DescentTerminalRowArenaSort
+import Hierarchy.DescentTerminalSiteCursorPlan
+import Hierarchy.DescentTerminalRowArenaSort
 
 namespace OAI
 /-! # Site ownership after writing the offset, sort and relative-slot arrays -/

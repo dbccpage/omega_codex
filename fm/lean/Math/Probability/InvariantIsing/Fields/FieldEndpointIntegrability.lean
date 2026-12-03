@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldEndpointProduct
-import probability.invariant_ising.fields.FieldEndpointMoment
+import Probability.InvariantIsing.Fields.FieldEndpointProduct
+import Probability.InvariantIsing.Fields.FieldEndpointMoment
 
 namespace OAI
 

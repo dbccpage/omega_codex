@@ -1,4 +1,4 @@
-import combinatorics.crossing.ReconnectedVertexAvoidance
+import Combinatorics.Crossing.ReconnectedVertexAvoidance
 
 namespace OAI
 

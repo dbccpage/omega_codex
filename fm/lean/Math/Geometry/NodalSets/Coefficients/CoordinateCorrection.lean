@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.FDeriv.Add
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.Calculus.FDeriv.Pi
-import geometry.nodal_sets.coefficients.CorrectionAlgebra
+import Geometry.NodalSets.Coefficients.CorrectionAlgebra
 
 namespace OAI
 

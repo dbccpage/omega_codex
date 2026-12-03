@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.MajorArcFiniteSum
+import NumberTheory.JointDickman.Amplification.MajorArcFiniteSum
 
 namespace OAI
 

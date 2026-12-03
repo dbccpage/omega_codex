@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.SummandForFrobenius
-import number_theory.padic_hodge.geometric_comparison.intrinsic.WeilPolynomial
-import number_theory.padic_hodge.geometric_comparison.intrinsic.PolynomialWeights
+import NumberTheory.PadicHodge.GeometricComparison.SummandForFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.WeilPolynomial
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.PolynomialWeights
 
 /-! # For Admissible Map -/
 

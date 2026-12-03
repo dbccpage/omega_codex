@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.WordTemplateSurjective
-import probability.sk_gap.matrix.WordBaseBias
+import Probability.SKGap.Matrix.WordTemplateSurjective
+import Probability.SKGap.Matrix.WordBaseBias
 
 namespace OAI
 

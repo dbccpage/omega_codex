@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.WholeShellGeometry
-import number_theory.ostmann.construction.WholeShellMass
-import number_theory.ostmann.zero_density.BulkProgressionCutoff
+import NumberTheory.Ostmann.Arithmetic.WholeShellGeometry
+import NumberTheory.Ostmann.Construction.WholeShellMass
+import NumberTheory.Ostmann.ZeroDensity.BulkProgressionCutoff
 
 namespace OAI
 

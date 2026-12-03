@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ThinCellCutoff
-import number_theory.cubic_moment.estimates.HeightBilinear
+import NumberTheory.CubicMoment.Estimates.ThinCellCutoff
+import NumberTheory.CubicMoment.Estimates.HeightBilinear
 
 namespace OAI
 

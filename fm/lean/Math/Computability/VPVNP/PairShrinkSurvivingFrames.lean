@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkSliceSweep
-import computability.vpvnp.PairSimulationReverseSlices
+import Computability.VPVNP.CompressorShrinkSliceSweep
+import Computability.VPVNP.PairSimulationReverseSlices
 
 /-!
 # Copying one resident surviving interval back into its supply operand

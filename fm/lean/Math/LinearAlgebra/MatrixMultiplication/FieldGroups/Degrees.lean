@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.field_groups.OrbitData
-import linear_algebra.matrix_multiplication.field_construction.ActiveCapacity
-import linear_algebra.matrix_multiplication.field_groups.TargetRate
-import linear_algebra.matrix_multiplication.joint_extraction.PopulationCompatibility
-import linear_algebra.matrix_multiplication.joint_extraction.AmbientDegree
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitData
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ActiveCapacity
+import LinearAlgebra.MatrixMultiplication.FieldGroups.TargetRate
+import LinearAlgebra.MatrixMultiplication.JointExtraction.PopulationCompatibility
+import LinearAlgebra.MatrixMultiplication.JointExtraction.AmbientDegree
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.bin_packing.inventory.CurrentMatches
-import computability.bin_packing.inventory.InventoryScores
-import computability.bin_packing.inventory.LabelConservation
+import Computability.BinPacking.Inventory.CurrentMatches
+import Computability.BinPacking.Inventory.InventoryScores
+import Computability.BinPacking.Inventory.LabelConservation
 
 namespace OAI
 

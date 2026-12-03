@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.ProjectionCoincidence
-import algebraic_geometry.intersection_theory.projection_formula.finite.EtaleNeighborhoods
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.ProjectionCoincidence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.EtaleNeighborhoods
 
 /-! # Finite -/
 

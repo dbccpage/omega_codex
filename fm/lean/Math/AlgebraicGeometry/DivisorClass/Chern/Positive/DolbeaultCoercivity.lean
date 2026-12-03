@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.BaseCutoffGlobal
+import AlgebraicGeometry.DivisorClass.Chern.BaseCutoffGlobal
 
 /-! # Dolbeault Coercivity -/
 

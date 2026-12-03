@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkTermForward
-import computability.vpvnp.CompressorShrinkPublishedHeader
-import computability.vpvnp.CompressorRecordsShrinkBranch
-import computability.vpvnp.CompressorPublishedHeadWindows
-import computability.vpvnp.CompressorBlockGroups
+import Computability.VPVNP.CompressorShrinkTermForward
+import Computability.VPVNP.CompressorShrinkPublishedHeader
+import Computability.VPVNP.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorPublishedHeadWindows
+import Computability.VPVNP.CompressorBlockGroups
 
 /-!
 # Term selection in the chronological shrinking branch

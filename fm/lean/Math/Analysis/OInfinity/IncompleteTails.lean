@@ -1,4 +1,4 @@
-import analysis.o_infinity.IncompleteCocycle
+import Analysis.OInfinity.IncompleteCocycle
 
 namespace OAI
 

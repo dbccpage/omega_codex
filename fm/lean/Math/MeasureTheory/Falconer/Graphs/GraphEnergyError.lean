@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphEnergyEstimate
-import measure_theory.falconer.graphs.GraphTwoErrors
+import MeasureTheory.Falconer.Graphs.GraphEnergyEstimate
+import MeasureTheory.Falconer.Graphs.GraphTwoErrors
 
 namespace OAI
 

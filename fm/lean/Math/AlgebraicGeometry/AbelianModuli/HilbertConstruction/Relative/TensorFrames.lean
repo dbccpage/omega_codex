@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.PowerFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.PowerFrames
 
 /-! # Tensor Frames -/
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.analysis.NormalizedCollisionSmallness
-import number_theory.jacobsthal.primes.PrimeBinRationalList
+import NumberTheory.Jacobsthal.Analysis.NormalizedCollisionSmallness
+import NumberTheory.Jacobsthal.Primes.PrimeBinRationalList
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.BilinearCoordinates
-import representation_theory.theta.adelic.GeometricTracePairing
-import representation_theory.theta.adelic.IntrinsicRealPhase
+import RepresentationTheory.Theta.Adelic.BilinearCoordinates
+import RepresentationTheory.Theta.Adelic.GeometricTracePairing
+import RepresentationTheory.Theta.Adelic.IntrinsicRealPhase
 
 /-! # Complex Symplectic Pairing -/
 

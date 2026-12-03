@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.LogZeroFree
-import number_theory.ostmann.zero_density.WeightedZeros
+import NumberTheory.Ostmann.Dirichlet.LogZeroFree
+import NumberTheory.Ostmann.ZeroDensity.WeightedZeros
 
 namespace OAI
 

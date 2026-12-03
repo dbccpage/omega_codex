@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceAdjacent
+import ThreeFlat.Diagonal.TraceAdjacent
 
 namespace OAI
 /-! # The deterministic timed RAM history used by shorter-call control

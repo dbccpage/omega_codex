@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.BoundaryShuffle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.BoundaryShuffle
 
 /-! # Cup Symmetry -/
 

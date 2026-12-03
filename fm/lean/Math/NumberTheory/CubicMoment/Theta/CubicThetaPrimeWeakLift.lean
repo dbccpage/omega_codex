@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeTracePairing
-import number_theory.cubic_moment.theta.CubicThetaPrimeAtkinEnergyInvolution
-import number_theory.cubic_moment.theta.CubicThetaWeakUniqueness
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeTracePairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeAtkinEnergyInvolution
+import NumberTheory.CubicMoment.Theta.CubicThetaWeakUniqueness
 
 namespace OAI
 

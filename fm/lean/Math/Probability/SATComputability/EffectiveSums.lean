@@ -1,4 +1,4 @@
-import probability.sat_computability.EffectiveLog
+import Probability.SATComputability.EffectiveLog
 
 namespace OAI
 

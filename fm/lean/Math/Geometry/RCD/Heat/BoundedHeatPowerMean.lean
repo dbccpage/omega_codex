@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedPowerPairContinuity
-import geometry.rcd.heat.BoundedHeatOrder
+import Geometry.RCD.Sobolev.BoundedPowerPairContinuity
+import Geometry.RCD.Heat.BoundedHeatOrder
 
 namespace OAI
 

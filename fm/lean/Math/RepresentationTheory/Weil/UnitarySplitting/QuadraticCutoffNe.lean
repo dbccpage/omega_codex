@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.QuadraticCutoffTranslations
-import representation_theory.weil.unitary_splitting.FourierPairing
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticCutoffTranslations
+import RepresentationTheory.Weil.UnitarySplitting.FourierPairing
 
 /-! # Quadratic Cutoff Ne -/
 

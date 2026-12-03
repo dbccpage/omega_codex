@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CechIntersectionCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Terms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CechIntersectionCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Terms
 
 /-! # Module Cech Term Ext -/
 

@@ -1,4 +1,4 @@
-import probability.sle.gauge.DenseVisitNumerics
+import Probability.SLE.Gauge.DenseVisitNumerics
 
 namespace OAI
 

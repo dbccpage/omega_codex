@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFluxChainGauge
-import mathematical_physics.defocusing_nls.spectrum.SpectralFluxLocalSmoothness
-import mathematical_physics.defocusing_nls.profile.RadialFreeConjugate
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFluxChainGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFluxLocalSmoothness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeConjugate
 
 namespace OAI
 

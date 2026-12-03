@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixBasedMeasure
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixBasedMeasure
 
 namespace OAI
 

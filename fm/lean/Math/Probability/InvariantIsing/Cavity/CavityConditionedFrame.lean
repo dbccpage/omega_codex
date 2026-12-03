@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityGaussianRotation
-import probability.invariant_ising.cavity.CavityConditioning
-import probability.invariant_ising.cavity.CavityFrameOrbit
+import Probability.InvariantIsing.Cavity.CavityGaussianRotation
+import Probability.InvariantIsing.Cavity.CavityConditioning
+import Probability.InvariantIsing.Cavity.CavityFrameOrbit
 
 namespace OAI
 

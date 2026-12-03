@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SphericalSlicePointwise
+import Analysis.CircleDomains.Topology.SphericalSlicePointwise
 
 namespace OAI
 

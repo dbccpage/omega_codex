@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRoleTableMount
-import hierarchy.DescentTerminalSliceExecution
-import hierarchy.DescentTerminalSlicePanel
+import Hierarchy.DescentTerminalRoleTableMount
+import Hierarchy.DescentTerminalSliceExecution
+import Hierarchy.DescentTerminalSlicePanel
 
 namespace OAI
 /-! # Word width and coordinate transport for the six printed role banks -/

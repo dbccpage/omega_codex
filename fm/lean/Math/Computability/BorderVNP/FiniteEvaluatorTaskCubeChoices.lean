@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorTaskCubeRun
-import computability.border_vnp.FiniteEvaluatorPrepareReportsInverse
-import computability.border_vnp.DiagonalNativeSequence
+import Computability.BorderVNP.FiniteEvaluatorTaskCubeRun
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsInverse
+import Computability.BorderVNP.DiagonalNativeSequence
 
 /-! # Exact report tapes of the complete physical task preparation
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.TimeUniformMean
+import Geometry.RCD.Sobolev.TimeUniformMean
 
 namespace OAI
 

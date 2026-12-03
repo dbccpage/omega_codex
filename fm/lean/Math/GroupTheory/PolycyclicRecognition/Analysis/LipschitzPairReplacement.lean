@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.LipschitzReplacement
-import group_theory.polycyclic_recognition.algebra.PerturbedInversePairs
+import GroupTheory.PolycyclicRecognition.Analysis.LipschitzReplacement
+import GroupTheory.PolycyclicRecognition.Algebra.PerturbedInversePairs
 
 namespace OAI
 

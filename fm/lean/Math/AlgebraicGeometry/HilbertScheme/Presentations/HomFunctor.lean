@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Functor
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Functor
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Hom Functor -/

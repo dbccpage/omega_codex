@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnTileItemFits
-import computability.border_vnp.PackedSewnFragmentOwners
+import Computability.BorderVNP.PackedSewnTileItemFits
+import Computability.BorderVNP.PackedSewnFragmentOwners
 
 /-! # Each enabled retained-port fragment belongs to a real old site -/
 

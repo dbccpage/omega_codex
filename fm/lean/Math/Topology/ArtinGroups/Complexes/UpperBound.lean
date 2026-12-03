@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.MinimalModelEquivalence
-import topology.artin_groups.complexes.PacketTwistRaisedGenerator
-import topology.artin_groups.complexes.NegativeTwistLoweredGenerator
+import Topology.ArtinGroups.Complexes.MinimalModelEquivalence
+import Topology.ArtinGroups.Complexes.PacketTwistRaisedGenerator
+import Topology.ArtinGroups.Complexes.NegativeTwistLoweredGenerator
 
 namespace OAI
 

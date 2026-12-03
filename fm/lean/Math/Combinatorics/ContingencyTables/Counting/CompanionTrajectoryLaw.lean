@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionTrajectoryProgram
-import combinatorics.contingency_tables.rooted.RootedReturnHistoryLaw
-import combinatorics.contingency_tables.rooted.RootedPhaseExperiment
+import Combinatorics.ContingencyTables.Counting.CompanionTrajectoryProgram
+import Combinatorics.ContingencyTables.Rooted.RootedReturnHistoryLaw
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseExperiment
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyKeyGeometry
-import combinatorics.uniform_k_server.LabelParks
-import combinatorics.uniform_k_server.ParkScale
+import Combinatorics.UniformKServer.HeavyKeyGeometry
+import Combinatorics.UniformKServer.LabelParks
+import Combinatorics.UniformKServer.ParkScale
 
 namespace OAI
 

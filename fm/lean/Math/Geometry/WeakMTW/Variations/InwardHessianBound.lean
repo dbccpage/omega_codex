@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.NonconjugateBranches
-import geometry.weak_mtw.geodesics.MinimizerCompactness
-import geometry.weak_mtw.variations.BranchHessian
-import geometry.weak_mtw.coordinates.FocalCoordinates
+import Geometry.WeakMTW.Geodesics.NonconjugateBranches
+import Geometry.WeakMTW.Geodesics.MinimizerCompactness
+import Geometry.WeakMTW.Variations.BranchHessian
+import Geometry.WeakMTW.Coordinates.FocalCoordinates
 
 namespace OAI
 

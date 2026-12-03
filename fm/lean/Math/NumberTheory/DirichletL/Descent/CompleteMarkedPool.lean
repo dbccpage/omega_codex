@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CompletePool
-import number_theory.dirichlet_l.descent.ReopenedMarks
+import NumberTheory.DirichletL.Descent.CompletePool
+import NumberTheory.DirichletL.Descent.ReopenedMarks
 
 namespace OAI
 

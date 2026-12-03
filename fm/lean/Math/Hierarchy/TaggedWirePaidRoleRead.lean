@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireOriginalSocketExpr
-import hierarchy.TaggedWireOriginalTableData
-import hierarchy.TaggedWireRoleSemantics
-import hierarchy.ProtocolRAMCoreCatalogueSource
-import hierarchy.ProtocolRAMBoughtCatalogueSupport
+import Hierarchy.TaggedWireOriginalSocketExpr
+import Hierarchy.TaggedWireOriginalTableData
+import Hierarchy.TaggedWireRoleSemantics
+import Hierarchy.ProtocolRAMCoreCatalogueSource
+import Hierarchy.ProtocolRAMBoughtCatalogueSupport
 
 namespace OAI
 /-! # Role operands from the actual core and acquired positive-socket columns -/

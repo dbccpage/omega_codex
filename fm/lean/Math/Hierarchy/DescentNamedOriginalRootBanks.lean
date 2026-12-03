@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentNamedResetRootPagesFit
-import hierarchy.DescentResetPrivateRootAddress
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentNamedResetRootPagesFit
+import Hierarchy.DescentResetPrivateRootAddress
 
 namespace OAI
 /-! # The named reset reads the original physical private-page bank -/

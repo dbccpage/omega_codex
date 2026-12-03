@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.BalancedCellFibres
+import Combinatorics.ContingencyTables.Transport.BalancedCellFibres
 
 namespace OAI
 

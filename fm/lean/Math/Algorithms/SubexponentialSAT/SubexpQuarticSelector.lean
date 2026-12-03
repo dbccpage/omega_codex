@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.QuarticSearch
-import algorithms.subexponential_sat.RecordPrograms
-import algorithms.subexponential_sat.SubexpTupleRefinement
-import algorithms.subexponential_sat.SubexpEnumerationPayload
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.QuarticSearch
+import Algorithms.SubexponentialSAT.RecordPrograms
+import Algorithms.SubexponentialSAT.SubexpTupleRefinement
+import Algorithms.SubexponentialSAT.SubexpEnumerationPayload
 
 namespace OAI.Algorithms
 

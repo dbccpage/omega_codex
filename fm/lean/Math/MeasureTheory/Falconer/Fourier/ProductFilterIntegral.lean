@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.BorelProductPartition
+import MeasureTheory.Falconer.Measures.BorelProductPartition
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

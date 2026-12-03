@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.smooth.ParameterIntervalIntegral
+import AlgebraicGeometry.Comparison.Betti.Smooth.ParameterIntervalIntegral
 import Mathlib.MeasureTheory.Integral.CircleIntegral
 
 /-! # Parameter Circle Integral -/

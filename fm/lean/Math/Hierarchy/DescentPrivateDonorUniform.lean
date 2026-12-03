@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorWordScale
-import hierarchy.DescentDonorExponentBounds
+import Hierarchy.DescentDonorWordScale
+import Hierarchy.DescentDonorExponentBounds
 
 namespace OAI
 /-! # Uniform numerical exponents of the authentic ordinary donor geometry -/

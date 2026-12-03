@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CompactSourceGrid
-import mathematical_physics.continuum_coulomb.one_particle.OrbitalCellVolume
-import mathematical_physics.continuum_coulomb.nuclei.TransportedFarQuadrature
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactSourceGrid
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OrbitalCellVolume
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedFarQuadrature
 
 namespace OAI
 

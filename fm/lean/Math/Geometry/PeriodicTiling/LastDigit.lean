@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.WordRule
+import Geometry.PeriodicTiling.WordRule
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import Mathlib.Data.Int.GCD
 import Mathlib.Tactic.Ring

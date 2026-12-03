@@ -1,6 +1,6 @@
-import three_flat.diagonal.FoldTrace
-import three_flat.diagonal.NativeTrace
-import three_flat.diagonal.FoldDiagonal
+import ThreeFlat.Diagonal.FoldTrace
+import ThreeFlat.Diagonal.NativeTrace
+import ThreeFlat.Diagonal.FoldDiagonal
 
 namespace OAI
 /-! # The folded entry network for an actual native executable and public advice -/

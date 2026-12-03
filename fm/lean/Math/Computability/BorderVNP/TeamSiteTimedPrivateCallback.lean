@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteTimedBurst
-import computability.border_vnp.TeamSiteTimedBudget
-import computability.border_vnp.TeamSiteTimedFrame
+import Computability.BorderVNP.TeamSiteTimedBurst
+import Computability.BorderVNP.TeamSiteTimedBudget
+import Computability.BorderVNP.TeamSiteTimedFrame
 
 /-! # The complete metered physical burst callback, including signed resumption -/
 

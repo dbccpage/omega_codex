@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.MarginalTransport
-import number_theory.jacobsthal.partitions.SourceParentBin
+import NumberTheory.Jacobsthal.Partitions.MarginalTransport
+import NumberTheory.Jacobsthal.Partitions.SourceParentBin
 
 namespace OAI
 

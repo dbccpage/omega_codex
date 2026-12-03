@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.OrderChains
+import GroupTheory.FiniteType.OrderChains
 
 namespace OAI
 

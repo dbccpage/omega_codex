@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.MellinSeries
-import number_theory.cubic_moment.estimates.NormSeries
-import number_theory.cubic_gram.Reciprocity
+import NumberTheory.CubicMoment.Estimates.MellinSeries
+import NumberTheory.CubicMoment.Estimates.NormSeries
+import NumberTheory.CubicGram.Reciprocity
 
 namespace OAI
 

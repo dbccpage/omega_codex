@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.CanonicalGlobalCoefficientBound
-import algebraic_geometry.resolution.blowups.smooth.GlobalCoefficientEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.CanonicalGlobalCoefficientBound
+import AlgebraicGeometry.Resolution.Blowups.Smooth.GlobalCoefficientEtalePullback
 
 /-! # Bounded Choice Pullback -/
 

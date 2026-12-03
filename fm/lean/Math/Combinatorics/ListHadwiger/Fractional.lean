@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Density
+import Combinatorics.ListHadwiger.Density
 
 namespace OAI
 

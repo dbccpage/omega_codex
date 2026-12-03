@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Combinatorics.SimpleGraph.Finite
 import Mathlib.Order.Filter.AtTopBot.Basic
-import combinatorics.balanced_ryser.incidence.FiniteAffinePlane
+import Combinatorics.BalancedRyser.Incidence.FiniteAffinePlane
 
 namespace OAI
 

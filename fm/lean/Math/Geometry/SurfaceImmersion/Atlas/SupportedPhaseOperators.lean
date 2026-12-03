@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.SupportedWeightedSeminorm
-import geometry.surface_immersion.geometry.ModulatedJets
+import Geometry.SurfaceImmersion.Atlas.SupportedWeightedSeminorm
+import Geometry.SurfaceImmersion.Geometry.ModulatedJets
 
 namespace OAI
 

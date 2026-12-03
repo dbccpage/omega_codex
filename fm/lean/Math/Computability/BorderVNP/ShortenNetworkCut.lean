@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenNetworkSew
+import Computability.BorderVNP.ShortenNetworkSew
 
 /-!
 # Cutting charged cables and inserting profile networks

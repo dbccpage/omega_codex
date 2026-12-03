@@ -1,8 +1,8 @@
-import computability.near_square_root.SynchronizedBatchWord
-import computability.near_square_root.SynchronizedShortAxis
-import computability.near_square_root.SynchronizedBlocks
-import computability.near_square_root.BoxProgram
-import computability.near_square_root.BoxFin
+import Computability.NearSquareRoot.SynchronizedBatchWord
+import Computability.NearSquareRoot.SynchronizedShortAxis
+import Computability.NearSquareRoot.SynchronizedBlocks
+import Computability.NearSquareRoot.BoxProgram
+import Computability.NearSquareRoot.BoxFin
 
 /-! # Preparing the actual per-block axis/batch words from a unary box width -/
 

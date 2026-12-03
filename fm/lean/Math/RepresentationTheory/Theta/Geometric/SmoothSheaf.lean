@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.SheafTransitionSplitting
-import representation_theory.theta.geometric.SmoothCocyclePrimitive
+import RepresentationTheory.Theta.Geometric.SheafTransitionSplitting
+import RepresentationTheory.Theta.Geometric.SmoothCocyclePrimitive
 import Mathlib.Geometry.Manifold.Sheaf.Smooth
 
 /-! # Smooth Sheaf -/

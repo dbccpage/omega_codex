@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.StackInterpreter
-import algorithms.subexponential_sat.StructuredCalls
+import Computability.MultitapeWeakETH.StackInterpreter
+import Algorithms.SubexponentialSAT.StructuredCalls
 
 /-! # Calling bounded disjoint-sparsification routines on tree-encoded stacks -/
 

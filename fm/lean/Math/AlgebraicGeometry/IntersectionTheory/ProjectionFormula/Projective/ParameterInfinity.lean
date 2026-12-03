@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterGerms
-import algebraic_geometry.intersection_theory.projection_formula.FormStalkComparison
-import algebraic_geometry.intersection_theory.projection_formula.NonunitParameterShift
-import algebraic_geometry.intersection_theory.projection_formula.InverseDivisorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterGerms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FormStalkComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NonunitParameterShift
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.InverseDivisorSupport
 
 /-! # Parameter Infinity -/
 

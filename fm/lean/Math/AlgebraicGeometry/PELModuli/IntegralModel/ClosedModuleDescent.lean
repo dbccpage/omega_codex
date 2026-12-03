@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.ClosedModuleDescent
-import algebraic_geometry.pel_moduli.integral_model.CoherentAnnihilator
-import algebraic_geometry.quotients.finite_descent.OpenPullbackIs
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.ClosedModuleDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentAnnihilator
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenPullbackIs
 
 /-! # Closed Module Descent -/
 

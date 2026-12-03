@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarCompletedPacket
-import computability.border_vnp.DiagonalCalendarIssuedHistory
-import computability.border_vnp.DiagonalIssuedDecoderPackets
+import Computability.BorderVNP.DiagonalCalendarCompletedPacket
+import Computability.BorderVNP.DiagonalCalendarIssuedHistory
+import Computability.BorderVNP.DiagonalIssuedDecoderPackets
 
 /-! # The calendar completed packet on its own installed history decoder -/
 

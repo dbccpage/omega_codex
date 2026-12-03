@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.diagram.Permute
-import linear_algebra.matrix_exponent.CompareExchange
-import linear_algebra.matrix_exponent.network.Dense
+import LinearAlgebra.MatrixExponent.Diagram.Permute
+import LinearAlgebra.MatrixExponent.CompareExchange
+import LinearAlgebra.MatrixExponent.Network.Dense
 import Mathlib.Logic.Equiv.Fin.Basic
 
 section

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientRetraction
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientRetraction
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import Mathlib.LinearAlgebra.Matrix.ToLin
 

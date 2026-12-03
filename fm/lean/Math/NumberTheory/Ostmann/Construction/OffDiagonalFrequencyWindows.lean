@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsEquation48
-import number_theory.ostmann.construction.OffDiagonalFrequencyBulk
-import number_theory.ostmann.construction.RemainingRows
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsEquation48
+import NumberTheory.Ostmann.Construction.OffDiagonalFrequencyBulk
+import NumberTheory.Ostmann.Construction.RemainingRows
 
 namespace OAI
 

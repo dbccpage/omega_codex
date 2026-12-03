@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeTripleFold
-import computability.border_vnp.CubeTeamVertexDirectoryFrame
-import computability.border_vnp.CubeTeamOwnedPhysicalRoles
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleFold
+import Computability.BorderVNP.CubeTeamVertexDirectoryFrame
+import Computability.BorderVNP.CubeTeamOwnedPhysicalRoles
 
 /-! # Directory progress at the genuine allocated row endpoints -/
 

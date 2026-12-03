@@ -1,4 +1,4 @@
-import analysis.cotype.FiniteLevelTower
+import Analysis.Cotype.FiniteLevelTower
 import Mathlib.Analysis.Normed.Lp.lpSpace
 import Mathlib.Analysis.SpecificLimits.Normed
 

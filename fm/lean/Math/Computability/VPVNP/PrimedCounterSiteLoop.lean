@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterVisit
+import Computability.VPVNP.PrimedCounterVisit
 import Mathlib.Data.List.FinRange
 
 /-!

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.ProjectiveMap
-import algebraic_geometry.resolution.blowups.relative.ProductCharts
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.ProjectiveMap
+import AlgebraicGeometry.Resolution.Blowups.Relative.ProductCharts
 
 /-! # Projective Embedding -/
 

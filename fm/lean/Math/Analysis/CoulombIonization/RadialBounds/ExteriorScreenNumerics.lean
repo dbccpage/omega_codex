@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.OriginalTFScale
-import analysis.coulomb_ionization.radial_bounds.FiniteBarrier
-import analysis.coulomb_ionization.radial_bounds.MasterExteriorStatistic
-import analysis.coulomb_ionization.radial_bounds.AnnularFirst
-import analysis.coulomb_ionization.variational.OwnStateResidual
+import Analysis.CoulombIonization.Ionization.OriginalTFScale
+import Analysis.CoulombIonization.RadialBounds.FiniteBarrier
+import Analysis.CoulombIonization.RadialBounds.MasterExteriorStatistic
+import Analysis.CoulombIonization.RadialBounds.AnnularFirst
+import Analysis.CoulombIonization.Variational.OwnStateResidual
 
 namespace OAI
 

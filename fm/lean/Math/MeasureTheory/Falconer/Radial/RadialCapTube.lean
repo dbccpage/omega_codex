@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialFreezing
+import MeasureTheory.Falconer.Radial.RadialFreezing
 
 namespace OAI
 

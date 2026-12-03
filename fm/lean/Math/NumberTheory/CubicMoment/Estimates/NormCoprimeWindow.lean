@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NormCoprimeMellin
-import number_theory.cubic_moment.estimates.NormMellinMoments
+import NumberTheory.CubicMoment.Estimates.NormCoprimeMellin
+import NumberTheory.CubicMoment.Estimates.NormMellinMoments
 
 namespace OAI
 

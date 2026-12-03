@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.CheegerPositive
-import combinatorics.contingency_tables.dense.CheegerMedian
+import Combinatorics.ContingencyTables.Dense.CheegerPositive
+import Combinatorics.ContingencyTables.Dense.CheegerMedian
 
 namespace OAI
 

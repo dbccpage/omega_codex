@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualBSquareReplacementLaws
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageSelectedLawsBasic
-import number_theory.ostmann.arithmetic.HistoryBulkFixedReferenceTermSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualBSquareReplacementLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageSelectedLawsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFixedReferenceTermSelected
 
 namespace OAI
 

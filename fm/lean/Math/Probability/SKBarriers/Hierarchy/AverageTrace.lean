@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.BlockTrace
-import probability.sk_barriers.gaussian.ReciprocalSquares
+import Probability.SKBarriers.Hierarchy.BlockTrace
+import Probability.SKBarriers.Gaussian.ReciprocalSquares
 
 namespace OAI
 

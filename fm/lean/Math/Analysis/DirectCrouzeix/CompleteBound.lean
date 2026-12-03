@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.DomainBound
+import Analysis.DirectCrouzeix.DomainBound
 
 namespace OAI
 

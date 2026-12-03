@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedPriorDyadic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPriorDyadic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.PatternAllowedGate
-import combinatorics.balanced_ryser.probability.PatternSourceTails
+import Combinatorics.BalancedRyser.Probability.PatternAllowedGate
+import Combinatorics.BalancedRyser.Probability.PatternSourceTails
 
 namespace OAI
 

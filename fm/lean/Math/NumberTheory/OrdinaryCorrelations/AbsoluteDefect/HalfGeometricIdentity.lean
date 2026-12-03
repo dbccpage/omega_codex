@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.FirstSampleConstant
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FirstSampleConstant
 
 namespace OAI
 

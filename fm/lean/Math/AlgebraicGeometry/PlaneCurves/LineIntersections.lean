@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Polynomial.Degree.Monomial
 import Mathlib.Algebra.Polynomial.Derivative
-import algebraic_geometry.plane_curves.MovingConfigurations
+import AlgebraicGeometry.PlaneCurves.MovingConfigurations
 
 namespace OAI
 

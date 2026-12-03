@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.Finite
-import algebraic_geometry.intersection_theory.projection_formula.projection.CoordinateNormalForm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.Finite
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.CoordinateNormalForm
 
 /-! # Coordinate Data -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.RAMProgram
 
 /-!
 # Linear-scan private memory

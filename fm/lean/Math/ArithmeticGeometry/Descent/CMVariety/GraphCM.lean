@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.StableGraphScheme
-import algebraic_geometry.complex_multiplication.DecompositionEmbeddingBasis
-import algebraic_geometry.complex_multiplication.CommonCMField
+import ArithmeticGeometry.Descent.CMVariety.StableGraphScheme
+import AlgebraicGeometry.ComplexMultiplication.DecompositionEmbeddingBasis
+import AlgebraicGeometry.ComplexMultiplication.CommonCMField
 
 /-! # Graph CM -/
 

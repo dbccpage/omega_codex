@@ -1,7 +1,7 @@
-import geometry.nodal_sets.coefficients.GaussianCoefficientTail
-import geometry.nodal_sets.elliptic.NetDecay
-import geometry.nodal_sets.waves.LatticeCount
-import geometry.nodal_sets.waves.LatticeNetSmallBall
+import Geometry.NodalSets.Coefficients.GaussianCoefficientTail
+import Geometry.NodalSets.Elliptic.NetDecay
+import Geometry.NodalSets.Waves.LatticeCount
+import Geometry.NodalSets.Waves.LatticeNetSmallBall
 
 namespace OAI
 

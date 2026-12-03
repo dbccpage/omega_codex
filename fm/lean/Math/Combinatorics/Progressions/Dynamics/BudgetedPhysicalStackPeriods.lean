@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalStabilityParameters
+import Combinatorics.Progressions.Estimates.PhysicalStabilityParameters
 
 namespace OAI
 

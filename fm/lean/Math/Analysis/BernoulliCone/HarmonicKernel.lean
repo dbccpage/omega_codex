@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HarmonicRadial
+import Analysis.BernoulliCone.HarmonicRadial
 
 namespace OAI
 

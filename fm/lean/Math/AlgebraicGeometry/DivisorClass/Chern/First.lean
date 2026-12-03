@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.BundleLogarithms
-import algebraic_geometry.divisor_class.chern.LogRefinement
-import algebraic_geometry.divisor_class.chern.AtlasIndependence
-import algebraic_geometry.betti.ProjectivePresentationCohomology
+import AlgebraicGeometry.DivisorClass.Chern.BundleLogarithms
+import AlgebraicGeometry.DivisorClass.Chern.LogRefinement
+import AlgebraicGeometry.DivisorClass.Chern.AtlasIndependence
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
 
 /-! # First -/
 

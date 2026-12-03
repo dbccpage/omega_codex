@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.TwoByTwoPositive
-import analysis.commutator.MatrixScalar
+import Analysis.Commutator.TwoByTwoPositive
+import Analysis.Commutator.MatrixScalar
 
 namespace OAI
 

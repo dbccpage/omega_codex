@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedGuardPages
-import hierarchy.ProbeFixedStripSizes
-import hierarchy.DiscrepancyPaddedCap
-import hierarchy.TaggedWireCalendarShelf
+import Hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProbeFixedStripSizes
+import Hierarchy.DiscrepancyPaddedCap
+import Hierarchy.TaggedWireCalendarShelf
 
 namespace OAI
 /-! # The original menu and its two recommendation bounds at the native ballot -/

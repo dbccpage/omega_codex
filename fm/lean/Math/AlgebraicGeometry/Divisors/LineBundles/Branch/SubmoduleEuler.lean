@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.branch.SubmoduleAnnihilator
-import algebraic_geometry.divisors.line_bundles.branch.EquationFiniteness
+import AlgebraicGeometry.Divisors.LineBundles.Branch.SubmoduleAnnihilator
+import AlgebraicGeometry.Divisors.LineBundles.Branch.EquationFiniteness
 
 /-! # Submodule Euler -/
 

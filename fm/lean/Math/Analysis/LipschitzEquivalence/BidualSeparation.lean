@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.MolecularApproximation
+import Analysis.LipschitzEquivalence.MolecularApproximation
 
 namespace OAI
 

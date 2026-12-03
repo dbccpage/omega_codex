@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkSliceHeads
-import computability.vpvnp.CompressorShrinkABSliceTable
-import computability.vpvnp.CompressorShrinkTermPhases
+import Computability.VPVNP.CompressorShrinkSliceHeads
+import Computability.VPVNP.CompressorShrinkABSliceTable
+import Computability.VPVNP.CompressorShrinkTermPhases
 
 /-!
 # Interval tables of an admitted shrinking branch

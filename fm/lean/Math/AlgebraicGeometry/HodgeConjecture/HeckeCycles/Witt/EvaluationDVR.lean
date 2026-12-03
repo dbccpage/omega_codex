@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.ArithmeticBase
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationDVRLifts
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.ArithmeticBase
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationDVRLifts
 
 /-! # Evaluation DVR -/
 

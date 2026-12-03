@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.IsomorphismKernelCokernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.VanishingOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictionPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.IsomorphismKernelCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.VanishingOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictionPushforward
 
 /-! # Supported Modules -/
 

@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.InnovationInverse
-import probability.strong_rayleigh.PathSamplerTransfer
-import probability.strong_rayleigh.BrownianSublinear
+import Probability.StrongRayleigh.InnovationInverse
+import Probability.StrongRayleigh.PathSamplerTransfer
+import Probability.StrongRayleigh.BrownianSublinear
 
 namespace OAI
 

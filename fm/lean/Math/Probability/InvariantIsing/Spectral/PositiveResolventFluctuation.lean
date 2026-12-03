@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.PositiveResolventVariance
-import probability.invariant_ising.magnetic.RestrictedPressureFluctuation
+import Probability.InvariantIsing.Spectral.PositiveResolventVariance
+import Probability.InvariantIsing.Magnetic.RestrictedPressureFluctuation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeStackScan
+import Computability.VPVNP.RAMTapeStackScan
 
 /-!
 # A literal stack operation at any address

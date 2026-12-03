@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhasePrefixMatching
-import number_theory.ostmann.characters.TemplateOneSidedPhasePrefixSource
-import number_theory.ostmann.characters.TemplateOneSidedPhaseVariables
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePrefixMatching
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePrefixSource
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseVariables
 
 namespace OAI
 

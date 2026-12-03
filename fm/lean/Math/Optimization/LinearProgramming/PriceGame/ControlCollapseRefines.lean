@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCollapseMachine
-import optimization.linear_programming.price_game.ControlFeedback
+import Optimization.LinearProgramming.PriceGame.ControlCollapseMachine
+import Optimization.LinearProgramming.PriceGame.ControlFeedback
 
 /-! The index-and-row stack code computes the same root designation and prices
 as the semantic lifting proof on every actual path. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ParameterChoices
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ChosenCharacters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ParameterChoices
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ChosenCharacters
 
 /-! # Lifted Restriction -/
 

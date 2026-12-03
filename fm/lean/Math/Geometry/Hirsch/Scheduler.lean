@@ -1,5 +1,5 @@
-import geometry.hirsch.Restriction
-import geometry.hirsch.Scales
+import Geometry.Hirsch.Restriction
+import Geometry.Hirsch.Scales
 
 noncomputable section
 

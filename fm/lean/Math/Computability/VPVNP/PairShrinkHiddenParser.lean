@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkHiddenSlots
+import Computability.VPVNP.PairShrinkHiddenSlots
 
 /-!
 # The private hidden rows consumed by the selected shrinking kernel

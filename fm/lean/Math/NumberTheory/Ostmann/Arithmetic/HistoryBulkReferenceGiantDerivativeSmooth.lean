@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsRegularity
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsRegularity
 
 namespace OAI
 

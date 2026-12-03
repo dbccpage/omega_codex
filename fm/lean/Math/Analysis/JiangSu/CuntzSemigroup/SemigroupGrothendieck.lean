@@ -4,8 +4,8 @@ The source copyright header and license information are preserved below.
 -/
 
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.Model
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Model
 
 namespace OAI
 

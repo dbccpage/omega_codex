@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.NaturalHistoryEnergy
-import number_theory.ostmann.construction.SelectedAnchorProductBound
-import number_theory.ostmann.construction.ScheduledRootIndex
+import NumberTheory.Ostmann.Arithmetic.NaturalHistoryEnergy
+import NumberTheory.Ostmann.Construction.SelectedAnchorProductBound
+import NumberTheory.Ostmann.Construction.ScheduledRootIndex
 
 namespace OAI
 

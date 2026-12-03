@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_exponent.upper.tensor.Semiring
-import linear_algebra.matrix_exponent.upper.tensor.Rank
-import linear_algebra.matrix_exponent.upper.tensor.Flattening
-import linear_algebra.matrix_multiplication.tensor.ComplexMatrixTensor
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixExponent.Upper.Tensor.Semiring
+import LinearAlgebra.MatrixExponent.Upper.Tensor.Rank
+import LinearAlgebra.MatrixExponent.Upper.Tensor.Flattening
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexMatrixTensor
 import Mathlib.Logic.Equiv.Fin.Basic
 
 open OAI.LinearAlgebra.MatrixExponent OAI.LinearAlgebra.TensorSpectrum

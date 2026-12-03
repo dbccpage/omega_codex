@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.UniversalTransport
+import Algebra.FormalGroup.Honda.UniversalTransport
 
 namespace OAI
 

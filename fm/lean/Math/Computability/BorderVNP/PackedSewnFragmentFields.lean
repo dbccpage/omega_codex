@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnWireRoute
+import Computability.BorderVNP.PackedSewnWireRoute
 
 /-! # Physical input shared by the two terminal interval directories -/
 

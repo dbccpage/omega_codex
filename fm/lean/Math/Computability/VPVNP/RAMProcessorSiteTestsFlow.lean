@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMProcessorSiteTests
-import computability.vpvnp.RAMProcessorFlow
+import Computability.VPVNP.RAMProcessorSiteTests
+import Computability.VPVNP.RAMProcessorFlow
 
 /-!
 # Typed exits of the site checks

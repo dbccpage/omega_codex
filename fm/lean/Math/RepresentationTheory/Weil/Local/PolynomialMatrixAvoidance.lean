@@ -1,4 +1,4 @@
-import representation_theory.weil.local.GenerationSymplectic
+import RepresentationTheory.Weil.Local.GenerationSymplectic
 import Mathlib.Algebra.Polynomial.Roots
 
 /-! # Polynomial Matrix Avoidance -/

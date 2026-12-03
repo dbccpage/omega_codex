@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.TensorCoordinates
-import algebraic_geometry.divisor_class.chern.FramesFrame
+import AlgebraicGeometry.SheafCohomology.TensorCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.FramesFrame
 
 /-! # Section Frames -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.LocalizationScalarRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.LocalizationScalarRestriction
 
 /-! # Restriction Torsion -/
 

@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.CreationBoundaryDerivative
+import RepresentationTheory.VertexAlgebra.CreationBoundaryDerivative
 
 namespace OAI
 

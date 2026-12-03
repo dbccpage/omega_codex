@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.GradedRealSelection
+import Analysis.CircleDomains.Selection.GradedRealSelection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.CoefficientSmoothness
-import arithmetic_geometry.models.BaseChange
+import ArithmeticGeometry.Models.SpreadingOut.CoefficientSmoothness
+import ArithmeticGeometry.Models.BaseChange
 
 /-! # Coefficient -/
 

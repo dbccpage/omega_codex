@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.FinalAssemblyCertifiedBands
+import NumberTheory.DirichletL.Detector.FinalAssemblyCertifiedBands
 
 namespace OAI
 

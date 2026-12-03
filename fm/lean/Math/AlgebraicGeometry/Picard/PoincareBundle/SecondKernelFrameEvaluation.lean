@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.UniversalKernelFrameEvaluation
-import algebraic_geometry.picard.poincare_bundle.KernelFrameSymmetryValue
-import algebraic_geometry.picard.poincare_bundle.isotropic.FramePointSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.UniversalKernelFrameEvaluation
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrameSymmetryValue
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.FramePointSymmetry
 
 /-! # Second Kernel Frame Evaluation -/
 

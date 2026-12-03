@@ -1,5 +1,5 @@
-import hierarchy.DescentOverlapRAM
-import hierarchy.DescentResetShelfRuns
+import Hierarchy.DescentOverlapRAM
+import Hierarchy.DescentResetShelfRuns
 
 namespace OAI
 /-! # Changing all predecessor book pitches in one chronological procedure -/

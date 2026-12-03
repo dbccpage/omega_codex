@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLagrangeInversePrelude
-import algorithms.subexponential_sat.SubexpQuarticFlatInverse
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLagrangeInversePrelude
+import Algorithms.SubexponentialSAT.SubexpQuarticFlatInverse
 
 namespace OAI.Algorithms
 

@@ -1,11 +1,11 @@
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.search.ExtensionAgreementMachine
-import computability.bin_packing.search.ExtensionCapacityBounds
-import computability.bin_packing.search.ExtensionMachineSpace
-import computability.bin_packing.search.ExtensionPairMachine
-import computability.bin_packing.search.ExtensionShapeMachine
-import computability.bin_packing.search.ExtensionValidationMachine
-import computability.bin_packing.search.ExtensionVerifierMachine
+import Computability.BinPacking.Search.ExtensionAgreementMachine
+import Computability.BinPacking.Search.ExtensionCapacityBounds
+import Computability.BinPacking.Search.ExtensionMachineSpace
+import Computability.BinPacking.Search.ExtensionPairMachine
+import Computability.BinPacking.Search.ExtensionShapeMachine
+import Computability.BinPacking.Search.ExtensionValidationMachine
+import Computability.BinPacking.Search.ExtensionVerifierMachine
 
 namespace OAI
 

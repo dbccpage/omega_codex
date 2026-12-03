@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteSewnFieldCopyCover
+import Computability.BorderVNP.FiniteSewnFieldCopyCover
 
 /-! # Uniqueness of source lanes under concatenation of sparse staging descriptors -/
 

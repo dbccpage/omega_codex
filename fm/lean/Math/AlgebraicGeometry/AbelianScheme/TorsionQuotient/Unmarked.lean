@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.MarkingActionOn
-import algebraic_geometry.abelian_scheme.torsion_quotient.Action
-import algebraic_geometry.abelian_scheme.torsion_quotient.Finite
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.MarkingActionOn
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Action
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Finite
 
 /-! # Unmarked -/
 

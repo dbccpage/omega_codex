@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ActualScalarBandBounds
+import Analysis.LipschitzHilbert.Fourier.ActualScalarBandBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.ising.PinnedMarginal
+import Probability.Ising.PinnedMarginal
 
 namespace OAI
 

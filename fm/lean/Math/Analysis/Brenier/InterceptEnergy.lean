@@ -1,7 +1,7 @@
-import analysis.brenier.CellEnergy
-import analysis.brenier.FixedMass
-import analysis.brenier.MassDerivative
-import analysis.brenier.StationaryMoment
+import Analysis.Brenier.CellEnergy
+import Analysis.Brenier.FixedMass
+import Analysis.Brenier.MassDerivative
+import Analysis.Brenier.StationaryMoment
 
 namespace OAI
 

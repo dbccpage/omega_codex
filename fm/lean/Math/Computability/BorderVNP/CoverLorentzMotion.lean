@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzSurface
-import computability.border_vnp.CoverHeckeDenominators
+import Computability.BorderVNP.CoverLorentzSurface
+import Computability.BorderVNP.CoverHeckeDenominators
 
 /-!
 # The induced motion on quotient surfaces

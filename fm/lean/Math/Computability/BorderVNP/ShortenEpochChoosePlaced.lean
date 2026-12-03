@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenCubeEnumeration
-import computability.border_vnp.ShortenEpochPlacedVariance
-import computability.border_vnp.ShortenPreparedChildren
+import Computability.BorderVNP.ShortenCubeEnumeration
+import Computability.BorderVNP.ShortenEpochPlacedVariance
+import Computability.BorderVNP.ShortenPreparedChildren
 
 /-! # One joint motion choice for the actual child packs -/
 

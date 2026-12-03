@@ -1,5 +1,5 @@
-import analysis.nuclearity.MinimalTensorAlgebraic
-import analysis.weak_infiniteness.CrossUniverseTensorBound
+import Analysis.Nuclearity.MinimalTensorAlgebraic
+import Analysis.WeakInfiniteness.CrossUniverseTensorBound
 
 namespace OAI
 

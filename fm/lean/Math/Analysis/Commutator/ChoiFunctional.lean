@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CyclicMatrix
-import analysis.commutator.OperatorSystem
-import analysis.commutator.PositiveExtensionComplex
+import Analysis.Commutator.CyclicMatrix
+import Analysis.Commutator.OperatorSystem
+import Analysis.Commutator.PositiveExtensionComplex
 
 namespace OAI
 

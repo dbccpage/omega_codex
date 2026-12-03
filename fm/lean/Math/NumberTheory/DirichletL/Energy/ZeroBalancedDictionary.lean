@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.ZeroReferencePhysical
-import number_theory.dirichlet_l.energy.PositiveHighParameters
-import number_theory.dirichlet_l.moments.FirstAnnularInput
+import NumberTheory.DirichletL.Energy.ZeroReferencePhysical
+import NumberTheory.DirichletL.Energy.PositiveHighParameters
+import NumberTheory.DirichletL.Moments.FirstAnnularInput
 
 namespace OAI
 

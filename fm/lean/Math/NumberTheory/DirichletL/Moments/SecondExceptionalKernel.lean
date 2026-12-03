@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ExceptionalKernel
-import number_theory.dirichlet_l.moments.SecondIdealBlockBound
+import NumberTheory.DirichletL.Moments.ExceptionalKernel
+import NumberTheory.DirichletL.Moments.SecondIdealBlockBound
 
 namespace OAI
 

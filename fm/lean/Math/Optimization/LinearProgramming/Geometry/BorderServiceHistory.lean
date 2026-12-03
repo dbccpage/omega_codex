@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.BorderService
+import Optimization.LinearProgramming.Geometry.BorderService
 
 /-! A scalar-oracle view of the persistent online compressor. Actual scalar exchanges
 recover the same unique typed replies, restarting epochs, and common clipped assignment. -/

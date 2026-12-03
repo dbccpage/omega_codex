@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CanonicalHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalHeight
 import Mathlib.Algebra.Lie.Engel
 import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 

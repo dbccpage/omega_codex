@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.SmoothTests
+import NumberTheory.DirichletL.Eisenstein.SmoothTests
 
 namespace OAI
 

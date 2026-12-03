@@ -1,5 +1,5 @@
-import analysis.ancient_flat.weighted.ExactSourceSpace
-import analysis.ancient_flat.profile.ProfileData
+import Analysis.AncientFlat.Weighted.ExactSourceSpace
+import Analysis.AncientFlat.Profile.ProfileData
 
 namespace OAI
 noncomputable section

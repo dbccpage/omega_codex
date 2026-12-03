@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMSchedule
-import hierarchy.ProbeFailedCount
+import Hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProbeFailedCount
 
 namespace OAI
 /-! # Native failure bits on the disjoint strip test rows -/

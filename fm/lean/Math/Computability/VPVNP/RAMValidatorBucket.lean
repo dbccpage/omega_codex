@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMValidatorControl
-import computability.vpvnp.RAMSiteRun
-import computability.vpvnp.RAMWork
+import Computability.VPVNP.RAMValidatorControl
+import Computability.VPVNP.RAMSiteRun
+import Computability.VPVNP.RAMWork
 
 /-!
 # Bounded machine simulation in a transcript bucket

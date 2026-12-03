@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.LevelComparison
-import arithmetic_geometry.descent.cm_variety.IntrinsicDerivativeConjugation
-import arithmetic_geometry.descent.cm_variety.MarkedAbelianPeriods
+import ArithmeticGeometry.Descent.CMVariety.LevelComparison
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicDerivativeConjugation
+import ArithmeticGeometry.Descent.CMVariety.MarkedAbelianPeriods
 
 /-! # Presented Level -/
 

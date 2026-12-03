@@ -4,8 +4,8 @@ import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.RingTheory.Length
 import Mathlib.RingTheory.MvPolynomial.Ideal
 import Mathlib.SetTheory.Cardinal.Finite
-import number_theory.siegel_zeros.estimates.RectangleNumerics
-import number_theory.siegel_zeros.structure.SelectedComponentTaylor
+import NumberTheory.SiegelZeros.Estimates.RectangleNumerics
+import NumberTheory.SiegelZeros.Structure.SelectedComponentTaylor
 
 namespace OAI
 

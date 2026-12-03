@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.ScalarBunchPruning
+import MeasureTheory.Falconer.Measures.ScalarBunchPruning
 import Mathlib.Data.List.GetD
 
 namespace OAI

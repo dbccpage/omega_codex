@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.InMeasureDifference
-import mathematical_physics.boltzmann.collision.CollisionConservation
-import mathematical_physics.boltzmann.compactness.NormalizedGainCompactness
-import mathematical_physics.boltzmann.compactness.RenormalizedIntegrability
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Branching.InMeasureDifference
+import MathematicalPhysics.Boltzmann.Collision.CollisionConservation
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedGainCompactness
+import MathematicalPhysics.Boltzmann.Compactness.RenormalizedIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.FirstHeightPeakWalk
-import probability.benjamini_schramm.FiniteEnergyObservable
+import Probability.BenjaminiSchramm.FirstHeightPeakWalk
+import Probability.BenjaminiSchramm.FiniteEnergyObservable
 
 namespace OAI
 

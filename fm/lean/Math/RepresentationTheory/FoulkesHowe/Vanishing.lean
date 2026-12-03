@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.VanishingOne
-import representation_theory.foulkes_howe.VanishingInduction
+import RepresentationTheory.FoulkesHowe.VanishingOne
+import RepresentationTheory.FoulkesHowe.VanishingInduction
 
 namespace OAI
 

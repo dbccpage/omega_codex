@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSewnTileFragments
-import computability.border_vnp.PackedRoutingWideFields
-import computability.border_vnp.PackedInheritedEndpointViews
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.PackedSewnTileFragments
+import Computability.BorderVNP.PackedRoutingWideFields
+import Computability.BorderVNP.PackedInheritedEndpointViews
+import Computability.BorderVNP.CrossingParallelFrame
 
 /-! # Real singleton incidence columns for the six tile fragment slots
 

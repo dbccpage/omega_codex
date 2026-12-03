@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FieldAlgebra
+import Analysis.Commutator.FieldAlgebra
 
 namespace OAI
 

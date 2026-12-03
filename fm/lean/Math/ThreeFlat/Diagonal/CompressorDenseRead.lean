@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorDenseMotifs
-import three_flat.diagonal.CompressorDemandROM
-import three_flat.diagonal.CompressorShrinkWidthWriter
+import ThreeFlat.Diagonal.CompressorDenseMotifs
+import ThreeFlat.Diagonal.CompressorDemandROM
+import ThreeFlat.Diagonal.CompressorShrinkWidthWriter
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TripleEmbedding
-import representation_theory.theta.geometric.PowerAlgebraization
+import RepresentationTheory.Theta.Geometric.TripleEmbedding
+import RepresentationTheory.Theta.Geometric.PowerAlgebraization
 
 /-! # Common Cubical Embedding -/
 

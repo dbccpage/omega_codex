@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.ChartedEnvelope
-import geometry.nodal_sets.elliptic.UniformTripleBounds
-import geometry.nodal_sets.waves.TripleWaveParameters
+import Geometry.NodalSets.Charts.ChartedEnvelope
+import Geometry.NodalSets.Elliptic.UniformTripleBounds
+import Geometry.NodalSets.Waves.TripleWaveParameters
 
 namespace OAI
 

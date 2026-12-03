@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowSeparated
-import number_theory.dirichlet_l.moments.Cauchy
+import NumberTheory.DirichletL.Detector.LowSeparated
+import NumberTheory.DirichletL.Moments.Cauchy
 
 namespace OAI
 

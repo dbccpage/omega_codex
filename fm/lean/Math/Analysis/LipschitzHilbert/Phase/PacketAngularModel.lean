@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.OrdinaryModelConstruction
-import analysis.lipschitz_hilbert.phase.PacketAngularAssignment
+import Analysis.LipschitzHilbert.Estimates.OrdinaryModelConstruction
+import Analysis.LipschitzHilbert.Phase.PacketAngularAssignment
 
 namespace OAI
 

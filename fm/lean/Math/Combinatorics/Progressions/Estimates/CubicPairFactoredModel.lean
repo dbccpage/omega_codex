@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.CubicKernelCorrelatedModel
-import combinatorics.progressions.polynomial.CubicPairPolynomial
+import Combinatorics.Progressions.Linear.CubicKernelCorrelatedModel
+import Combinatorics.Progressions.Polynomial.CubicPairPolynomial
 
 namespace OAI
 

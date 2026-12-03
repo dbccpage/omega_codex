@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealSupportedWeakGlobal
-import geometry.nodal_sets.elliptic.RealWeakJetLeibniz
+import Geometry.NodalSets.Elliptic.RealSupportedWeakGlobal
+import Geometry.NodalSets.Elliptic.RealWeakJetLeibniz
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavityLabelArray
-import probability.perceptron.cavity.CavityResidualFormula
-import probability.perceptron.cascade.CascadeTransport
+import Probability.Perceptron.Cavity.CavityLabelArray
+import Probability.Perceptron.Cavity.CavityResidualFormula
+import Probability.Perceptron.Cascade.CascadeTransport
 
 namespace OAI
 

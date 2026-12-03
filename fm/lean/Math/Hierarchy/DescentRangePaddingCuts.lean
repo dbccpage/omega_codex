@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedCountPadding
+import Hierarchy.DescentReachedCountPadding
 
 namespace OAI
 /-! # Dated count padding from the individual cuts of the selected history -/

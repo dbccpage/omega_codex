@@ -1,4 +1,4 @@
-import analysis.trace_cone.Basic
+import Analysis.TraceCone.Basic
 import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 import Mathlib.Tactic.NoncommRing

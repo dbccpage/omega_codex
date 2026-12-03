@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.JetWordDecomposition
+import Geometry.SurfaceImmersion.Geometry.JetWordDecomposition
 
 namespace OAI
 

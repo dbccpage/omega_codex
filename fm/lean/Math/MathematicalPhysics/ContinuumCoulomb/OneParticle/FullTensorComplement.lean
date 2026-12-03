@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.FullSpinTensorCoefficients
-import mathematical_physics.continuum_coulomb.many_body.FiniteOrbitalComplement
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.FullSpinTensorCoefficients
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteOrbitalComplement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorGate
-import computability.near_square_root.NamedPackedRate
+import Computability.NearSquareRoot.PhysicalWalshXorGate
+import Computability.NearSquareRoot.NamedPackedRate
 
 /-! # Actual prefix rows and local data of an elementary Walsh address instruction -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.KernelTorsor
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.Isogeny
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.DiagonalComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.KernelTorsor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.Isogeny
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.DiagonalComparison
 
 /-! # Kernel Torsor -/
 

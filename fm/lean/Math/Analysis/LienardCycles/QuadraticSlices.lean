@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.EndpointComparison
+import Analysis.LienardCycles.EndpointComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.EndomorphismDivisibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PreservingUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.EndomorphismDivisibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PreservingUnits
 
 /-! # Unit Congruence -/
 

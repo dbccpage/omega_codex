@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameComplexFunctor
-import number_theory.padic_hodge.integral_comparison.OrdinaryDeRhamFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameComplexFunctor
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryDeRhamFunctor
 
 /-! # Frame Ring Functor -/
 

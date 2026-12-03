@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverFrameDisintegration
+import Computability.BorderVNP.CoverFrameDisintegration
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 
 /-! # Physical unit tangent angle and its Haar law in the frame coordinates -/

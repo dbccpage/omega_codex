@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state.Update
+import Probability.ThreeState.Update
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.proper.ProductOpen
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ProductOpen
 
 /-! # Proper Product Open Geometry -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReducedOpenFrameConverse
-import algebraic_geometry.abelian_moduli.reference_family.ReducedFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedOpenFrameConverse
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedFrame
 
 /-! # Pullback Tensor Frame -/
 

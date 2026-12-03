@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticPoleIsolation
-import number_theory.cubic_moment.theta.CubicThetaArithmeticPole
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticPoleIsolation
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticPole
 
 namespace OAI
 

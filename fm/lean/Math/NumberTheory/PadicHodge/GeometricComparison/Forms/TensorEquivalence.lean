@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.ExteriorPowerBaseChange
-import number_theory.padic_hodge.geometric_comparison.ExteriorPowerCongr
-import number_theory.padic_hodge.geometric_comparison.OneFormsBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.ExteriorPowerBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.ExteriorPowerCongr
+import NumberTheory.PadicHodge.GeometricComparison.OneFormsBaseChange
 
 /-! # Tensor Equivalence -/
 

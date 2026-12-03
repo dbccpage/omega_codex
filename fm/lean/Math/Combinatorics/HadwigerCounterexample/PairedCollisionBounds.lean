@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PairedOptions
+import Combinatorics.HadwigerCounterexample.PairedOptions
 
 namespace OAI
 

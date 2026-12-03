@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.PairingTransport
+import RepresentationTheory.Hecke.RadialDilation.PairingTransport
 
 /-! # Paired Symplectic -/
 

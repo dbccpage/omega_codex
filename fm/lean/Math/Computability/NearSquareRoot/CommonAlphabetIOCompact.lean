@@ -1,6 +1,6 @@
-import computability.near_square_root.CommonAlphabetIO
-import computability.near_square_root.CommonAlphabetLoaded
-import computability.near_square_root.ScheduleInterpreterCopy
+import Computability.NearSquareRoot.CommonAlphabetIO
+import Computability.NearSquareRoot.CommonAlphabetLoaded
+import Computability.NearSquareRoot.ScheduleInterpreterCopy
 
 /-! # Exact time and tape contents of output compaction
 

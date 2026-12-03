@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalLevelCaps
-import three_flat.diagonal.PhysicalShrinkLocalWork
-import three_flat.diagonal.PhysicalRefreshLocalPrices
-import three_flat.diagonal.PhysicalProgramAssembly
+import ThreeFlat.Diagonal.PhysicalLevelCaps
+import ThreeFlat.Diagonal.PhysicalShrinkLocalWork
+import ThreeFlat.Diagonal.PhysicalRefreshLocalPrices
+import ThreeFlat.Diagonal.PhysicalProgramAssembly
 
 namespace OAI
 /-! # A fresh-resource certificate for each history of any supported program -/

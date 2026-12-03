@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularDivisorNoncubeTotal
-import number_theory.cubic_moment.angular.AngularHeightDivisorBounds
-import number_theory.cubic_moment.angular.AngularDivisorFullModel
-import number_theory.cubic_moment.estimates.SieveTruncationScale
+import NumberTheory.CubicMoment.Angular.AngularDivisorNoncubeTotal
+import NumberTheory.CubicMoment.Angular.AngularHeightDivisorBounds
+import NumberTheory.CubicMoment.Angular.AngularDivisorFullModel
+import NumberTheory.CubicMoment.Estimates.SieveTruncationScale
 
 namespace OAI
 

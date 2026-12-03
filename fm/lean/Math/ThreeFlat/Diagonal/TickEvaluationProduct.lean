@@ -1,6 +1,6 @@
-import three_flat.diagonal.TickRangeChronology
-import three_flat.diagonal.TickSlotForest
-import three_flat.ram.TickMemoryLayout
+import ThreeFlat.Diagonal.TickRangeChronology
+import ThreeFlat.Diagonal.TickSlotForest
+import ThreeFlat.RAM.TickMemoryLayout
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 namespace OAI

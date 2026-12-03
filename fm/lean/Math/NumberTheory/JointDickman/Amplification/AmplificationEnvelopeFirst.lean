@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AmplificationEnvelope
-import number_theory.joint_dickman.probability.SitePairFirstLaw
+import NumberTheory.JointDickman.Amplification.AmplificationEnvelope
+import NumberTheory.JointDickman.Probability.SitePairFirstLaw
 
 namespace OAI
 

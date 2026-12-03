@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMReservePrefixReplay
-import hierarchy.ProtocolRAMCatalystArchiveDirectory
+import Hierarchy.ProtocolRAMReservePrefixReplay
+import Hierarchy.ProtocolRAMCatalystArchiveDirectory
 
 namespace OAI
 /-! # Reusing the literal chronological owner and amount pointers after settlement -/

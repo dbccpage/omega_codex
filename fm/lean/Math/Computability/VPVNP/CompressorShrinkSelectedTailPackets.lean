@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkSelectedScans
-import computability.vpvnp.CompressorShrinkSelectedPlan
-import computability.vpvnp.CompressorRecordsSelectedFinish
-import computability.vpvnp.CompressorHeaderOperands
+import Computability.VPVNP.CompressorShrinkSelectedScans
+import Computability.VPVNP.CompressorShrinkSelectedPlan
+import Computability.VPVNP.CompressorRecordsSelectedFinish
+import Computability.VPVNP.CompressorHeaderOperands
 
 /-! # The four chronological placement, role and child-directory packets -/
 

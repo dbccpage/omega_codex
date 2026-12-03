@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.surface.HistoryProgram
-import algebraic_geometry.resolution.blowups.ideal.ComplementEtalePullback
-import algebraic_geometry.resolution.blowups.SameEtalePullbackExistence
+import AlgebraicGeometry.Resolution.Blowups.Surface.HistoryProgram
+import AlgebraicGeometry.Resolution.Blowups.Ideal.ComplementEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.SameEtalePullbackExistence
 
 /-! # History Program Naturality -/
 

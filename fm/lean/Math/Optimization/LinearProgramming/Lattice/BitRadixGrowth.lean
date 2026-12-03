@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitDriverRows
+import Optimization.LinearProgramming.Lattice.BitDriverRows
 
 /-! Bit-length bound for Horner's vector recurrence at every prefix of the digit list. -/
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialCommutingTensor
+import Analysis.Pureness.Tensor.SpatialCommutingTensor
 
 namespace OAI
 noncomputable section

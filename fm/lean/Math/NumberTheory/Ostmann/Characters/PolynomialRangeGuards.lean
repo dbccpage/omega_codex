@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PolynomialWeightPair
+import NumberTheory.Ostmann.Characters.PolynomialWeightPair
 
 namespace OAI
 

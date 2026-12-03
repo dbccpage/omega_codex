@@ -1,5 +1,5 @@
-import probability.spanning_forest.PicardNonnegativeTime
-import probability.spanning_forest.PicardSamplerLaw
+import Probability.SpanningForest.PicardNonnegativeTime
+import Probability.SpanningForest.PicardSamplerLaw
 
 namespace OAI
 

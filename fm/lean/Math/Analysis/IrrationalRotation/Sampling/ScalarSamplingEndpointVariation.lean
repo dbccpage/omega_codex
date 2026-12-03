@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.ScalarSamplingShear
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingShear
 
 namespace OAI
 

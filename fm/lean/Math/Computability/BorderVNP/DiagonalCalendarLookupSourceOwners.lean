@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarLookupOwnerReadback
-import computability.border_vnp.DiagonalCalendarCanonicalReportSource
+import Computability.BorderVNP.DiagonalCalendarLookupOwnerReadback
+import Computability.BorderVNP.DiagonalCalendarCanonicalReportSource
 
 /-! # The owner allocation of the selected writer and the published report source -/
 

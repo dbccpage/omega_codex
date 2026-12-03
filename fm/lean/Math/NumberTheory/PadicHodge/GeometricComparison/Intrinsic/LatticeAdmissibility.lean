@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.Newton
-import number_theory.padic_hodge.geometric_comparison.StableLattice
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.Newton
+import NumberTheory.PadicHodge.GeometricComparison.StableLattice
 
 /-! # Lattice Admissibility -/
 

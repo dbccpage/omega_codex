@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.intersection.TorusEvalOne
-import number_theory.siegel_zeros.local_algebra.NormalizationPresentationLocalEquiv
+import NumberTheory.SiegelZeros.Intersection.TorusEvalOne
+import NumberTheory.SiegelZeros.LocalAlgebra.NormalizationPresentationLocalEquiv
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.DeterministicMean
-import number_theory.egyptian_fractions.DeterministicMeanDecay
-import number_theory.egyptian_fractions.HighResidueDistribution
+import NumberTheory.EgyptianFractions.DeterministicMean
+import NumberTheory.EgyptianFractions.DeterministicMeanDecay
+import NumberTheory.EgyptianFractions.HighResidueDistribution
 
 namespace OAI
 noncomputable section

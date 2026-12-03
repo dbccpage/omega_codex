@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.DyadicQueryWindow
-import combinatorics.edit_approximation.geometry.SeedFactorSchedule
+import Combinatorics.EditApproximation.Geometry.DyadicQueryWindow
+import Combinatorics.EditApproximation.Geometry.SeedFactorSchedule
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.JumpSetFormula
-import computability.degree_rigidity.set_models.ModelIterationFormula
+import Computability.DegreeRigidity.Computability.JumpSetFormula
+import Computability.DegreeRigidity.SetModels.ModelIterationFormula
 
 namespace OAI
 

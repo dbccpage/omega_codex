@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.ComparableRadiusNormalization
-import geometry.rcd.coordinates.NormalizedOuterDirectionError
-import geometry.rcd.sobolev.HarmonicL1GradientBound
-import geometry.rcd.harmonic.DirectionalToGramError
-import geometry.rcd.harmonic.ColumnRepresentatives
+import Geometry.RCD.Coordinates.ComparableRadiusNormalization
+import Geometry.RCD.Coordinates.NormalizedOuterDirectionError
+import Geometry.RCD.Sobolev.HarmonicL1GradientBound
+import Geometry.RCD.Harmonic.DirectionalToGramError
+import Geometry.RCD.Harmonic.ColumnRepresentatives
 
 namespace OAI
 

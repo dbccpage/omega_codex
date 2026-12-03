@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedNormalizedChart
-import hierarchy.DescentPackedEpochCountReads
+import Hierarchy.DescentNamedNormalizedChart
+import Hierarchy.DescentPackedEpochCountReads
 
 namespace OAI
 /-! # Measured counts at the named path’s actual ordinal registers -/

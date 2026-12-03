@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.RawPair
-import probability.ballisticity.estimates.ProtectionLoss
+import Probability.Ballisticity.Estimates.RawPair
+import Probability.Ballisticity.Estimates.ProtectionLoss
 
 namespace OAI
 

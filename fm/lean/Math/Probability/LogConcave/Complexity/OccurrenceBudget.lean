@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.LogMeshCountRate
+import Probability.LogConcave.Sampling.LogMeshCountRate
 
 namespace OAI
 

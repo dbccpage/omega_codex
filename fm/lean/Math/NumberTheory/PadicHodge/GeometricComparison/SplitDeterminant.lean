@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.WeakAdmissibilityTransport
+import NumberTheory.PadicHodge.GeometricComparison.WeakAdmissibilityTransport
 
 /-! # Split Determinant -/
 

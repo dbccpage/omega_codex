@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedFixedPathSlicedJointComparison
-import combinatorics.progressions.lattices.AllocatedAffineFixedPathRationalReference
+import Combinatorics.Progressions.Dynamics.AllocatedFixedPathSlicedJointComparison
+import Combinatorics.Progressions.Lattices.AllocatedAffineFixedPathRationalReference
 
 namespace OAI
 

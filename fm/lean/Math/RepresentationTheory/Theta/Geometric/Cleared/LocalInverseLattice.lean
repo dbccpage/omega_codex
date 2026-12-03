@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.cleared.ReferenceTateLattice
-import algebraic_geometry.abelian_scheme.tate_comparison.BlockCosetLatticeAction
+import RepresentationTheory.Theta.Geometric.Cleared.ReferenceTateLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.BlockCosetLatticeAction
 
 /-! # Local Inverse Lattice -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.RieszHeatKernel
+import NumberTheory.CubicMoment.Estimates.RieszHeatKernel
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

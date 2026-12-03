@@ -1,4 +1,4 @@
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # Shared finite digit tables for SIMD-projected physical node archives -/

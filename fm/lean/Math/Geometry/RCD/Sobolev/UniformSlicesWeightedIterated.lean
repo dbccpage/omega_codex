@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.UniformSlicesWeightedLimit
+import Geometry.RCD.Sobolev.UniformSlicesWeightedLimit
 
 namespace OAI
 

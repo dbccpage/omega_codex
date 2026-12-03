@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ExtendingEndomorphisms
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ExtendingEndomorphisms
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
 
 /-! # Presentation -/
 

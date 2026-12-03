@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularCutoffJets
-import geometry.rcd.coordinates.FrozenCutoffDerivatives
+import Geometry.RCD.Coordinates.RegularCutoffJets
+import Geometry.RCD.Coordinates.FrozenCutoffDerivatives
 
 namespace OAI
 

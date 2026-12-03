@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.chord_graph.BoundedPatchReplacementWiring
-import linear_algebra.spectral_books.TableProduct
+import LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementWiring
+import LinearAlgebra.SpectralBooks.TableProduct
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

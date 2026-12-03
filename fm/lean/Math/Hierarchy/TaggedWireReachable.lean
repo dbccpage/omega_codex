@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireMatrixTrace
+import Hierarchy.TaggedWireMatrixTrace
 
 namespace OAI
 /-! # Signed chronological expansion proved only at actual reachable prefixes -/

@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMProcessorReportPrefix
-import computability.vpvnp.CompressorRefreshMapRoute
-import computability.vpvnp.PairSimulationResidentDispatchImage
-import computability.vpvnp.PairNodeChildLoop
+import Computability.VPVNP.RAMProcessorReportPrefix
+import Computability.VPVNP.CompressorRefreshMapRoute
+import Computability.VPVNP.PairSimulationResidentDispatchImage
+import Computability.VPVNP.PairNodeChildLoop
 import Mathlib.Data.List.NodupEquivFin
 
 /-!

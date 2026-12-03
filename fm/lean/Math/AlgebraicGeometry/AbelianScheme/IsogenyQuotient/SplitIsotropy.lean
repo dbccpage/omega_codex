@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product.Annihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitPairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairedProjectors
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ProjectorKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Product.Annihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairedProjectors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProjectorKernel
 
 /-! # Split Isotropy -/
 

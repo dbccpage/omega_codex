@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.closed.OpenCohomology
-import algebraic_geometry.comparison.betti.closed_immersion.Module
-import algebraic_geometry.comparison.betti.cech.AcyclicShortExact
+import AlgebraicGeometry.Comparison.Betti.Closed.OpenCohomology
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.Module
+import AlgebraicGeometry.Comparison.Betti.Cech.AcyclicShortExact
 
 /-! # Analytification Cech Acyclicity -/
 

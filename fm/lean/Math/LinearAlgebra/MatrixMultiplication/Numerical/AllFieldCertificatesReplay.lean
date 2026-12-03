@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.numerical.AllFieldCertificates
+import LinearAlgebra.MatrixMultiplication.Numerical.AllFieldCertificates
 
 namespace OAI
 

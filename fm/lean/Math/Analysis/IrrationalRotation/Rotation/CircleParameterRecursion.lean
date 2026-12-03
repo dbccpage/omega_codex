@@ -1,10 +1,10 @@
-import analysis.irrational_rotation.model.CircleSamplingStage
-import analysis.irrational_rotation.analysis.FrequencyTower
-import analysis.irrational_rotation.sampling.SamplingHorizon
-import analysis.irrational_rotation.analysis.LaurentNoncancellation
-import analysis.irrational_rotation.analysis.OrbitPartition
-import analysis.irrational_rotation.rotation.CircleParameterBlocks
-import analysis.irrational_rotation.sampling.PhaseRanges
+import Analysis.IrrationalRotation.Model.CircleSamplingStage
+import Analysis.IrrationalRotation.Analysis.FrequencyTower
+import Analysis.IrrationalRotation.Sampling.SamplingHorizon
+import Analysis.IrrationalRotation.Analysis.LaurentNoncancellation
+import Analysis.IrrationalRotation.Analysis.OrbitPartition
+import Analysis.IrrationalRotation.Rotation.CircleParameterBlocks
+import Analysis.IrrationalRotation.Sampling.PhaseRanges
 
 namespace OAI
 

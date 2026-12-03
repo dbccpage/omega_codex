@@ -1,4 +1,4 @@
-import computability.wl_identification.RowOffsets
+import Computability.WLIdentification.RowOffsets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.calculus.GibbsMeanCLM
+import Probability.SKRatio.Calculus.GibbsMeanCLM
 
 namespace OAI
 

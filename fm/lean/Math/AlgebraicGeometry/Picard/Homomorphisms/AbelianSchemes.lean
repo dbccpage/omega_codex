@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.GeometricPoints
+import AlgebraicGeometry.Picard.Homomorphisms.GeometricPoints
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth

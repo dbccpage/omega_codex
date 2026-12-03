@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrobeniusAdditiveCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrobeniusLiftedCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrobeniusAdditiveCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrobeniusLiftedCoordinates
 
 /-! # Frobenius Lifted Additive Coordinates -/
 

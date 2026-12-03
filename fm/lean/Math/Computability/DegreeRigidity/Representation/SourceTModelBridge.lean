@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.SourceTPersistentDecoding
-import computability.degree_rigidity.representation.SetAutomorphismReconstruction
+import Computability.DegreeRigidity.Representation.SourceTPersistentDecoding
+import Computability.DegreeRigidity.Representation.SetAutomorphismReconstruction
 
 namespace OAI
 

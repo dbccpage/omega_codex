@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorCommonFrequency
-import number_theory.dirichlet_l.hecke.DetectorDyadicCutoff
+import NumberTheory.DirichletL.Hecke.DetectorCommonFrequency
+import NumberTheory.DirichletL.Hecke.DetectorDyadicCutoff
 
 namespace OAI
 

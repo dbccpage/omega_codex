@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.TwoPublic
+import Combinatorics.RamseyFive.Geometry.TwoPublic
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechSheafResolution
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionHomotopy
-import number_theory.padic_hodge.integral_comparison.bounded.SheafInjectives
-import number_theory.padic_hodge.geometric_comparison.AugmentedInjective
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechSheafResolution
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SheafInjectives
+import NumberTheory.PadicHodge.GeometricComparison.AugmentedInjective
 
 /-! # Cech Injective -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.JetStateFarKernel
+import MeasureTheory.Falconer.Fourier.JetStateFarKernel
 
 namespace OAI
 

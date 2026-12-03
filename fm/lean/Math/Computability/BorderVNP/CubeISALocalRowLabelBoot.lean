@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISALocalRowPinnedBoot
-import computability.border_vnp.CubeISALocalRowLabelPrefix
-import computability.border_vnp.RoutingISABlockAppend
+import Computability.BorderVNP.CubeISALocalRowPinnedBoot
+import Computability.BorderVNP.CubeISALocalRowLabelPrefix
+import Computability.BorderVNP.RoutingISABlockAppend
 
 /-! # The native label, interval, powers and declaration prefix on the pinned cube
 

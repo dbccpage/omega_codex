@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.Degrees
+import Computability.DegreeRigidity.SetModels.Degrees
 import Mathlib.Tactic.DeriveEncodable
 import Mathlib.Data.Set.Countable
 

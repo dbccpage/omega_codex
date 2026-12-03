@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocalCoordinateMetric
+import Analysis.CircleDomains.Sobolev.LocalCoordinateMetric
 
 namespace OAI
 

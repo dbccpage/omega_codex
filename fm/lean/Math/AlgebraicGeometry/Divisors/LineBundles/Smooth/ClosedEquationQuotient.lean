@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.point.SupportDimension
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportDimension
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
 import Mathlib.RingTheory.Smooth.Basic
 
 /-! # Closed Equation Quotient -/

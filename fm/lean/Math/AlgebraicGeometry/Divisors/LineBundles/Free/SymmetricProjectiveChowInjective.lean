@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.free.SymmetricProjectiveChow
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowRetraction
+import AlgebraicGeometry.Divisors.LineBundles.Free.SymmetricProjectiveChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowRetraction
 
 /-! # Symmetric Projective Chow Injective -/
 

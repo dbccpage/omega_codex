@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedPoisson
-import geometry.prescribed_potential.RealPoisson
+import Geometry.PrescribedPotential.BoundedPoisson
+import Geometry.PrescribedPotential.RealPoisson
 
 namespace OAI
 

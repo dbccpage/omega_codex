@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ConeIdealFlowTiling
-import group_theory.polycyclic_recognition.algebra.ConeIdealGroupConjugation
-import group_theory.polycyclic_recognition.analysis.ConeProbeIntrinsicTiles
+import GroupTheory.PolycyclicRecognition.Geometry.ConeIdealFlowTiling
+import GroupTheory.PolycyclicRecognition.Algebra.ConeIdealGroupConjugation
+import GroupTheory.PolycyclicRecognition.Analysis.ConeProbeIntrinsicTiles
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.FullnessFrame
+import Analysis.Pureness.Comparison.FullnessFrame
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.OfFn

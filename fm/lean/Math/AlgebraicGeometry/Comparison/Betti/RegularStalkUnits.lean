@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.AffineIsoEvaluation
-import representation_theory.theta.geometric.complex.SectionEvaluation
+import AlgebraicGeometry.Comparison.Betti.Open.AffineIsoEvaluation
+import RepresentationTheory.Theta.Geometric.Complex.SectionEvaluation
 
 /-! # Regular Stalk Units -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Driver
+import Combinatorics.IndependentSets.PCP.Driver
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.ruled.ZeroDiagonal
+import Geometry.CylinderCovering.Ruled.ZeroDiagonal
 
 namespace OAI
 

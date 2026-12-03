@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.taylor.ScalarChainExpansion
-import geometry.isometric_immersion.energy.FiniteSumL2
+import Geometry.IsometricImmersion.Taylor.ScalarChainExpansion
+import Geometry.IsometricImmersion.Energy.FiniteSumL2
 import Mathlib.MeasureTheory.Integral.IntegrableOn
 
 namespace OAI

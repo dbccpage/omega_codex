@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.PictureUnderlyingGraph
-import geometry.hyperbolic_groups.PictureDual
-import geometry.hyperbolic_groups.PictureBoundaryHull
-import geometry.hyperbolic_groups.TreePathHull
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.PictureUnderlyingGraph
+import Geometry.HyperbolicGroups.PictureDual
+import Geometry.HyperbolicGroups.PictureBoundaryHull
+import Geometry.HyperbolicGroups.TreePathHull
 
 namespace OAI
 

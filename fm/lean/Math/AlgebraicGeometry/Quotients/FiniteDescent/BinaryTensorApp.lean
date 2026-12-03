@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.BinaryTensorPrecomp
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Units
+import AlgebraicGeometry.Quotients.FiniteDescent.BinaryTensorPrecomp
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Units
 
 /-! # Binary Tensor App -/
 

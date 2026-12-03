@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSampledMaterialValues
-import hierarchy.DescentDatedPhysicalMatcherIndex
-import hierarchy.DescentDatedOperandOriginalHeads
-import hierarchy.DescentDatedPriorHeaderPorts
+import Hierarchy.DescentDatedSampledMaterialValues
+import Hierarchy.DescentDatedPhysicalMatcherIndex
+import Hierarchy.DescentDatedOperandOriginalHeads
+import Hierarchy.DescentDatedPriorHeaderPorts
 
 namespace OAI
 /-! # Recover the original matcher and both directions of the anchor on every real source page -/

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileVariation
-import probability.sk_barriers.scalar.ScalarCDFLimit
-import probability.sk_barriers.scalar.ScalarMomentSquare
-import probability.sk_barriers.scalar.OneSiteScalar
+import Probability.SKBarriers.Parisi.QuantileVariation
+import Probability.SKBarriers.Scalar.ScalarCDFLimit
+import Probability.SKBarriers.Scalar.ScalarMomentSquare
+import Probability.SKBarriers.Scalar.OneSiteScalar
 
 namespace OAI
 

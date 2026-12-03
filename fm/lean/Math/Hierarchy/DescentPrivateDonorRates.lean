@@ -1,5 +1,5 @@
-import hierarchy.DescentStageLedger
-import hierarchy.DescentPrivateDonorBillNumbers
+import Hierarchy.DescentStageLedger
+import Hierarchy.DescentPrivateDonorBillNumbers
 
 namespace OAI
 /-! # Age-independent exponents for the ordinary private-counter program -/

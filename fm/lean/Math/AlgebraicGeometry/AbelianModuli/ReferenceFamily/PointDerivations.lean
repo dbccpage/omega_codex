@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.PresentedAlgebra
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.PresentedAlgebra
 
 /-! # Point Derivations -/
 

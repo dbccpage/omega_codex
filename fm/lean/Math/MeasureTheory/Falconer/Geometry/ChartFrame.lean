@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ChartCoordinates
+import MeasureTheory.Falconer.Geometry.ChartCoordinates
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.PrefixDescriptor
+import Combinatorics.VariableWL.PrefixDescriptor
 
 namespace OAI
 

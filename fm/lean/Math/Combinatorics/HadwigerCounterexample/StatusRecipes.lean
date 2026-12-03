@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ExplicitStatusEquations
+import Combinatorics.HadwigerCounterexample.ExplicitStatusEquations
 
 namespace OAI
 

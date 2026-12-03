@@ -1,11 +1,11 @@
-import geometry.surface_immersion.correction.RestoredQuadratureMean
-import geometry.surface_immersion.correction.AtlasGlobalFreeModes
-import geometry.surface_immersion.geometry.TensorRestoreFinite
-import geometry.surface_immersion.correction.UnperturbedMeanIdentity
-import geometry.surface_immersion.correction.RestoredPolynomialModeMean
-import geometry.surface_immersion.correction.AtlasGlobalPolynomialMean
-import geometry.surface_immersion.correction.AtlasPolynomialLinearity
-import geometry.surface_immersion.correction.AtlasFreeMetricSplit
+import Geometry.SurfaceImmersion.Correction.RestoredQuadratureMean
+import Geometry.SurfaceImmersion.Correction.AtlasGlobalFreeModes
+import Geometry.SurfaceImmersion.Geometry.TensorRestoreFinite
+import Geometry.SurfaceImmersion.Correction.UnperturbedMeanIdentity
+import Geometry.SurfaceImmersion.Correction.RestoredPolynomialModeMean
+import Geometry.SurfaceImmersion.Correction.AtlasGlobalPolynomialMean
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialLinearity
+import Geometry.SurfaceImmersion.Correction.AtlasFreeMetricSplit
 
 namespace OAI
 

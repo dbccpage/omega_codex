@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.FieldAdelicCharacter
-import representation_theory.theta.adelic.RationalGraph
-import representation_theory.theta.adelic.ExactLevi
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FieldAdelicCharacter
+import RepresentationTheory.Theta.Adelic.RationalGraph
+import RepresentationTheory.Theta.Adelic.ExactLevi
 
 /-! # Rational Oscillator -/
 

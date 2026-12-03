@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.chord_graph.BoundedPatchReplacementWiring
-import linear_algebra.spectral_books.port_graph.PortWiringClass
+import LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementWiring
+import LinearAlgebra.SpectralBooks.PortGraph.PortWiringClass
 
 /-! # The coordinate representative of a width-weighted chord graph -/
 

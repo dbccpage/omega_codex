@@ -1,4 +1,4 @@
-import analysis.triangular.construction.SpectralJetBridge
+import Analysis.Triangular.Construction.SpectralJetBridge
 
 namespace OAI
 

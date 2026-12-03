@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.BareGenerators
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.CoverFields
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.ConstructedAdelicGroup
-import algebraic_geometry.hodge_conjecture.hecke_cycles.QuadraticProjection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.BareGenerators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.CoverFields
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.ConstructedAdelicGroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.QuadraticProjection
 
 /-! # Quadratic -/
 

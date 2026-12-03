@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.Results
+import Combinatorics.BalancedRyser.Results
 
 namespace OAI
 

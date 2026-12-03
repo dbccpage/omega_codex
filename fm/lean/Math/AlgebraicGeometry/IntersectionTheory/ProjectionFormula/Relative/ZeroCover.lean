@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.ZeroCover
-import algebraic_geometry.intersection_theory.projection_formula.generic.FiberFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.ZeroCover
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.FiberFields
 
 /-! # Zero Cover -/
 

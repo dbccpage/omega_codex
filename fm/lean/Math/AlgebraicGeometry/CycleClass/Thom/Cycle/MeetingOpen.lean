@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
-import algebraic_geometry.cycle_class.thom.scheme.SectionEvaluation
-import algebraic_geometry.complex_points.analytic.SupportRegularBoundary
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.SupportRegularBoundary
 
 /-! # Meeting Open -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireElectedTender
-import hierarchy.TaggedWidePacketAway
+import Hierarchy.TaggedWireElectedTender
+import Hierarchy.TaggedWidePacketAway
 
 namespace OAI
 /-! # The signed site operator of a physically elected calendar row -/

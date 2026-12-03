@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkVertexStage
-import computability.vpvnp.PairShrinkCallABI
-import computability.vpvnp.PairSimulationShrinkGatherImage
-import computability.vpvnp.CompressorLevelCounts
+import Computability.VPVNP.PairShrinkVertexStage
+import Computability.VPVNP.PairShrinkCallABI
+import Computability.VPVNP.PairSimulationShrinkGatherImage
+import Computability.VPVNP.CompressorLevelCounts
 
 /-!
 # The fixed finite image of a shrinking vertex visit

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionLocalStabilization
-import analysis.riesz_rectifiability.restart.ActiveRegionZeroSetCapture
-import analysis.riesz_rectifiability.restart.ActiveRegionSurfaceModel
+import Analysis.RieszRectifiability.Restart.ActiveRegionLocalStabilization
+import Analysis.RieszRectifiability.Restart.ActiveRegionZeroSetCapture
+import Analysis.RieszRectifiability.Restart.ActiveRegionSurfaceModel
 
 namespace OAI
 

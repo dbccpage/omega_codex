@@ -1,8 +1,8 @@
-import hierarchy.DescentIssuedGoodHeaders
-import hierarchy.DescentRotorWindowArchive
-import hierarchy.DescentPackedResetRotorRoles
-import hierarchy.DescentRecordedRotorLayers
-import hierarchy.DescentRotorInstalledRun
+import Hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentRotorWindowArchive
+import Hierarchy.DescentPackedResetRotorRoles
+import Hierarchy.DescentRecordedRotorLayers
+import Hierarchy.DescentRotorInstalledRun
 
 namespace OAI
 /-! # Issuing the installed scheduler's gate role directly from earlier traffic and capacity -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalShapeData
-import hierarchy.DescentTerminalPublicRows
-import hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentTerminalShapeData
+import Hierarchy.DescentTerminalPublicRows
+import Hierarchy.DescentNativeSocketScale
 
 namespace OAI
 /-! # The whole-bin capacities of the genuine terminal at the selected public schedule -/

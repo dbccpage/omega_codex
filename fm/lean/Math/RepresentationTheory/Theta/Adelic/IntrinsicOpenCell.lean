@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.QuadraticFieldFrame
-import representation_theory.theta.adelic.FixedDeterminant
-import representation_theory.weil.unitary_splitting.FormScaling
+import RepresentationTheory.Theta.Adelic.QuadraticFieldFrame
+import RepresentationTheory.Theta.Adelic.FixedDeterminant
+import RepresentationTheory.Weil.UnitarySplitting.FormScaling
 
 /-! # Intrinsic Open Cell -/
 

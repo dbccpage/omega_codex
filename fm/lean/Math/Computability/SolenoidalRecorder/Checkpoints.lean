@@ -1,5 +1,5 @@
 import Mathlib
-import computability.solenoidal_recorder.Scans
+import Computability.SolenoidalRecorder.Scans
 
 namespace OAI
 

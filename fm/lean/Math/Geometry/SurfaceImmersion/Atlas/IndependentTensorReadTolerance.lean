@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CrossAtlasTensorBounds
-import geometry.surface_immersion.geometry.FiniteScalarBounds
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasTensorBounds
+import Geometry.SurfaceImmersion.Geometry.FiniteScalarBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.MetricFrequencyBounds
-import geometry.nodal_sets.waves.LatticeFullPlaneWaveApprox
-import geometry.nodal_sets.waves.PlaneWaveCovariance
+import Geometry.NodalSets.Charts.MetricFrequencyBounds
+import Geometry.NodalSets.Waves.LatticeFullPlaneWaveApprox
+import Geometry.NodalSets.Waves.PlaneWaveCovariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CenteredFiniteEventSupport
-import combinatorics.progressions.lattices.AllocatedCenteredBadPrimeSurrogate
+import Combinatorics.Progressions.Geometry.CenteredFiniteEventSupport
+import Combinatorics.Progressions.Lattices.AllocatedCenteredBadPrimeSurrogate
 
 namespace OAI
 

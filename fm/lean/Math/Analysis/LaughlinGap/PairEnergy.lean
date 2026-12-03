@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.Occupation
-import analysis.laughlin_gap.SpectralBound
+import Analysis.LaughlinGap.Occupation
+import Analysis.LaughlinGap.SpectralBound
 
 namespace OAI
 

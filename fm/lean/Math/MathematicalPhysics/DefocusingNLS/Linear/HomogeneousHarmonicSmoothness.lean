@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicEigenmode
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalCoupling
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicEigenmode
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalCoupling
 import Mathlib.Analysis.ODE.PicardLindelof
 
 namespace OAI

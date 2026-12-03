@@ -1,4 +1,4 @@
-import combinatorics.ryser.field.ExtensionSubfields
+import Combinatorics.Ryser.Field.ExtensionSubfields
 import Mathlib.Algebra.Ring.Parity
 import Lean.Elab.Tactic.Omega
 

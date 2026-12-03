@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.RationalRootBisection
+import Combinatorics.ContingencyTables.Transport.RationalRootBisection
 import Mathlib.Data.Rat.Floor
 
 namespace OAI

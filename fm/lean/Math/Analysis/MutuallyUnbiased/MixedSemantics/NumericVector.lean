@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.mixed_semantics.Coordinates
-import analysis.mutually_unbiased.mixed_semantics.KeyMap
-import analysis.mutually_unbiased.pair_moments.PairAverage
+import Analysis.MutuallyUnbiased.MixedSemantics.Coordinates
+import Analysis.MutuallyUnbiased.MixedSemantics.KeyMap
+import Analysis.MutuallyUnbiased.PairMoments.PairAverage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConcreteAffineSurjectionModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConcreteAffineSurjectionModels
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Concrete Affine Closed Models -/

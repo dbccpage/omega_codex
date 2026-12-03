@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.NearPrefixOccurrence
-import number_theory.jacobsthal.probability.CompletedMarkEvents
+import NumberTheory.Jacobsthal.Paths.NearPrefixOccurrence
+import NumberTheory.Jacobsthal.Probability.CompletedMarkEvents
 
 namespace OAI
 

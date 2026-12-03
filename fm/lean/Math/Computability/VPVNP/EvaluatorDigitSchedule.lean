@@ -1,5 +1,5 @@
-import computability.vpvnp.Evaluator
-import computability.vpvnp.EvaluatorDigitRepeat
+import Computability.VPVNP.Evaluator
+import Computability.VPVNP.EvaluatorDigitRepeat
 import Mathlib.Data.List.FinRange
 
 /-! # The compact digit schedule of the finite-algebra evaluator

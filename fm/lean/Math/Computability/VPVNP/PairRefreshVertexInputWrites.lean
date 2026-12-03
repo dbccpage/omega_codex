@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshVertexPrefix
-import computability.vpvnp.CompressorFlowFootprint
+import Computability.VPVNP.PairRefreshVertexPrefix
+import Computability.VPVNP.CompressorFlowFootprint
 
 /-!
 # External write footprint of the refresh vertex inputs

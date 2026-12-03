@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingCompleteCells
-import number_theory.ostmann.arithmetic.MovingIntegerCells
+import NumberTheory.Ostmann.Arithmetic.MovingCompleteCells
+import NumberTheory.Ostmann.Arithmetic.MovingIntegerCells
 
 namespace OAI
 

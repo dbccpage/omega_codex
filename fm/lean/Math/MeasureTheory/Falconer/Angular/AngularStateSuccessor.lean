@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularStateData
-import measure_theory.falconer.recursion.MinimalDescriptorLength
+import MeasureTheory.Falconer.Angular.AngularStateData
+import MeasureTheory.Falconer.Recursion.MinimalDescriptorLength
 
 namespace OAI
 

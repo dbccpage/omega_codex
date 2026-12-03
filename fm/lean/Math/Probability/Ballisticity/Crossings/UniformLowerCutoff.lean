@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.LayerPairTruthEventMono
+import Probability.Ballisticity.Estimates.LayerPairTruthEventMono
 
 namespace OAI
 

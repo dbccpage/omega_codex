@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.finite.Quadratic
+import Analysis.FourierLLogL.Finite.Quadratic
 
 /-! # More estimates on event probabilities -/
 open Function Set Filter

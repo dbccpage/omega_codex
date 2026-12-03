@@ -1,5 +1,5 @@
-import analysis.unitarizability.SignMatrix
-import analysis.unitarizability.FrameParameters
+import Analysis.Unitarizability.SignMatrix
+import Analysis.Unitarizability.FrameParameters
 
 namespace OAI
 

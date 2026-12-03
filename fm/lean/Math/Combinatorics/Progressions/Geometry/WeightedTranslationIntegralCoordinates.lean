@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.WeightedTranslationBasisHeight
+import Combinatorics.Progressions.Linear.WeightedTranslationBasisHeight
 
 namespace OAI
 

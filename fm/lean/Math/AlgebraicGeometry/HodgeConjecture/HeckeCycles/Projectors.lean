@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ScalarConjugate
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ScalarConjugate
 
 /-! # Projectors -/
 

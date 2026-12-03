@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.FourierSecondMoment
+import NumberTheory.EgyptianFractions.FourierSecondMoment

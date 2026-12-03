@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationTraversalShrink
-import three_flat.diagonal.NavigationTraversalRefresh
+import ThreeFlat.Diagonal.NavigationTraversalShrink
+import ThreeFlat.Diagonal.NavigationTraversalRefresh
 
 namespace OAI
 namespace ThreeFlat.Diagonal.NavigationPass

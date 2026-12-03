@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.balanced_transport.MachineHalting
-import mathematical_physics.navier_stokes.balanced_transport.EffectiveGluing
+import MathematicalPhysics.NavierStokes.BalancedTransport.MachineHalting
+import MathematicalPhysics.NavierStokes.BalancedTransport.EffectiveGluing
 
 namespace OAI
 

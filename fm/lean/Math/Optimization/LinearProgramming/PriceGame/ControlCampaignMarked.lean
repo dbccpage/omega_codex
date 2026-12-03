@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlCampaignNative
-import optimization.linear_programming.price_game.ControlCampaignTrialMarks
-import optimization.linear_programming.price_game.ControlCampaignGuardIntersection
+import Optimization.LinearProgramming.PriceGame.ControlCampaignNative
+import Optimization.LinearProgramming.PriceGame.ControlCampaignTrialMarks
+import Optimization.LinearProgramming.PriceGame.ControlCampaignGuardIntersection
 
 /-! # History-indexed invariants for a whole adaptive finite-state campaign -/
 namespace OAI

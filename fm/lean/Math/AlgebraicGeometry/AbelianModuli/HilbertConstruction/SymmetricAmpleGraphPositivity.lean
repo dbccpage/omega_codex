@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SymmetricGraphDescentCancellation
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineTranslation
-import algebraic_geometry.picard.poincare_bundle.finite.KernelLineTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SymmetricKernelAmpleDescent
-import algebraic_geometry.formal_geometry.completion.Multiplication
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.AmpleLineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SymmetricGraphDescentCancellation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineTranslation
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.KernelLineTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SymmetricKernelAmpleDescent
+import AlgebraicGeometry.FormalGeometry.Completion.Multiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.AmpleLineBundles
 
 /-! # Symmetric Ample Graph Positivity -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashMassStaged
-import algorithms.subexponential_sat.sqrt_log_space.HashMassSpace
-import algorithms.subexponential_sat.sqrt_log_space.HashMassBounds
-import algorithms.subexponential_sat.sqrt_log_space.HighQuerySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassStaged
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQuerySpace
 
 /-! Physical staging, all marked counts, and actual source cleanup share one
 prefix bound. Cleanup only removes bits, so it does not amplify the query's

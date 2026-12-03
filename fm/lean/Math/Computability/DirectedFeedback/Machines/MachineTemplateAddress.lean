@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.CanonicalAddress
+import Computability.DirectedFeedback.Games.CanonicalAddress
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BoundaryIndexMean
+import Analysis.CircleDomains.Topology.BoundaryIndexMean
 
 namespace OAI
 

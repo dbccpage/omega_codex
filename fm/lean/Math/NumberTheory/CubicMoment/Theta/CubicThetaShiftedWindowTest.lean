@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedWindow
-import number_theory.cubic_moment.theta.CubicThetaCompactShiftedObservation
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedWindow
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactShiftedObservation
 
 namespace OAI
 

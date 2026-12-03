@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingMildEnergyBalance
-import mathematical_physics.defocusing_nls.linear.ExpandingProfilePropagator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMildEnergyBalance
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfilePropagator
 
 namespace OAI
 

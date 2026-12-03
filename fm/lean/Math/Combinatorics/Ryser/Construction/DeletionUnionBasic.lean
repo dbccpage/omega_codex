@@ -1,4 +1,4 @@
-import combinatorics.ryser.construction.DeletionIntersection
+import Combinatorics.Ryser.Construction.DeletionIntersection
 
 namespace OAI
 

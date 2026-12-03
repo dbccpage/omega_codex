@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSignedRounding
-import combinatorics.k_median.sparse.SparseTable
-import combinatorics.k_median.rounding.SignedTerminalProgram
+import Combinatorics.KMedian.Sparse.SparseSignedRounding
+import Combinatorics.KMedian.Sparse.SparseTable
+import Combinatorics.KMedian.Rounding.SignedTerminalProgram
 
 namespace OAI
 

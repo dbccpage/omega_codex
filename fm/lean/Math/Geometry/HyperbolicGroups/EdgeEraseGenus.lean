@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureEuler
-import geometry.hyperbolic_groups.MappedPicture
-import geometry.hyperbolic_groups.PermErasePair
-import geometry.hyperbolic_groups.EdgeErase
-import geometry.hyperbolic_groups.EdgeEraseComponents
-import geometry.hyperbolic_groups.PictureMapFurther
+import Geometry.HyperbolicGroups.PictureEuler
+import Geometry.HyperbolicGroups.MappedPicture
+import Geometry.HyperbolicGroups.PermErasePair
+import Geometry.HyperbolicGroups.EdgeErase
+import Geometry.HyperbolicGroups.EdgeEraseComponents
+import Geometry.HyperbolicGroups.PictureMapFurther
 
 namespace OAI
 

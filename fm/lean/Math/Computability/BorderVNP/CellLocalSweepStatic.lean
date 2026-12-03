@@ -1,5 +1,5 @@
-import computability.border_vnp.CellLocalSweepWidth
-import computability.border_vnp.CellLocalSweepRows
+import Computability.BorderVNP.CellLocalSweepWidth
+import Computability.BorderVNP.CellLocalSweepRows
 
 /-! # Mixed local-load and global-width clock for an entire private box sweep
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.Group
-import algebraic_geometry.picard.homomorphisms.GroupDescent
+import AlgebraicGeometry.Picard.Homomorphisms.Group
+import AlgebraicGeometry.Picard.Homomorphisms.GroupDescent
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Pasting
 
 /-! # Frobenius Base Change -/

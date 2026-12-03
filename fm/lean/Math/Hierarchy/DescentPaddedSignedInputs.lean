@@ -1,5 +1,5 @@
-import hierarchy.DescentPaddedFlowChips
-import hierarchy.DescentPackedMatchSenderPins
+import Hierarchy.DescentPaddedFlowChips
+import Hierarchy.DescentPackedMatchSenderPins
 
 namespace OAI
 /-! # Decoding directed reset chips from the original packed signed aperture -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FactorCorners
-import analysis.free_words.TupleHull
+import Analysis.FreeWords.FactorCorners
+import Analysis.FreeWords.TupleHull
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryRankBanks
-import hierarchy.DescentPackedParentFilterRAM
-import hierarchy.DescentPackedHostLookupROM
+import Hierarchy.DescentOrdinaryRankBanks
+import Hierarchy.DescentPackedParentFilterRAM
+import Hierarchy.DescentPackedHostLookupROM
 
 namespace OAI
 /-! The dynamic header for the ordinary receiver has three scalar directories.

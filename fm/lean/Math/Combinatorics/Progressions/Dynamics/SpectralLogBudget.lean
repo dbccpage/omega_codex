@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.LocalSamplingBudget
+import Combinatorics.Progressions.Sampling.LocalSamplingBudget
 
 namespace OAI
 

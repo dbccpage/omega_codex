@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryCellGrid
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryCellGrid
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

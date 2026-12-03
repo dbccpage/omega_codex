@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.ProjectiveEmbedding
-import algebraic_geometry.pel_moduli.integral_model.fixed.CoefficientModels
-import algebraic_geometry.pel_moduli.integral_model.projective.CoefficientModels
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Morphisms
-import arithmetic_geometry.models.spreading_out.Diagram
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.ProjectiveEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.CoefficientModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.CoefficientModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Morphisms
+import ArithmeticGeometry.Models.SpreadingOut.Diagram
 
 /-! # Projective Embedding Descent -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.OpenInjectiveResolution
-import number_theory.padic_hodge.integral_comparison.CohomologyConcentration
-import algebraic_geometry.comparison.betti.complex.Extension
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.OpenInjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.CohomologyConcentration
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
 
 /-! # Shifted Open Injective Resolution -/
 

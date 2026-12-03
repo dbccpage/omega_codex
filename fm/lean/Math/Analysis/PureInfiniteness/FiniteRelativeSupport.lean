@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.UltrapowerCopiesExact
-import analysis.pure_infiniteness.RelativeSupportAction
+import Analysis.PureInfiniteness.UltrapowerCopiesExact
+import Analysis.PureInfiniteness.RelativeSupportAction
 
 namespace OAI
 

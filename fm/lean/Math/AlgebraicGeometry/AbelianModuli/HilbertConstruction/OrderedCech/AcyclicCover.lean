@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.AcyclicCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.CohomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.AcyclicCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.CohomologyNaturality
 
 /-! # Acyclic Cover -/
 

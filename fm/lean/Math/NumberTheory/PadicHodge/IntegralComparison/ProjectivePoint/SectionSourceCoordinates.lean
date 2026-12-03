@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.SectionCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_source.ClassCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.SectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.ClassCoordinates
 
 /-! # Section Source Coordinates -/
 

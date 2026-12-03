@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.Algebra
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 namespace OAI

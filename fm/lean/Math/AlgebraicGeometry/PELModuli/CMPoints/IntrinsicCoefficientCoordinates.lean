@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PELMarking
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.EmbeddingChernMatrix
-import algebraic_geometry.pel_moduli.cm_points.PeriodCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PELMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.EmbeddingChernMatrix
+import AlgebraicGeometry.PELModuli.CMPoints.PeriodCoordinates
 
 /-! # Intrinsic Coefficient Coordinates -/
 

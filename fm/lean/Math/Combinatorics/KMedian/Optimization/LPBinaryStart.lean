@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.optimization.TruncatedListCompiler
-import combinatorics.k_median.optimization.LPBinaryInput
+import Combinatorics.KMedian.Optimization.TruncatedListCompiler
+import Combinatorics.KMedian.Optimization.LPBinaryInput
 
 namespace OAI
 

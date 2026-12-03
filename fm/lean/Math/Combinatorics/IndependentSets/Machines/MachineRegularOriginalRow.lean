@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingRegularTables
-import combinatorics.independent_sets.machines.MachineStateEquiv
-import combinatorics.independent_sets.machines.Block
-import combinatorics.independent_sets.machines.MachineAffineLookup
-import combinatorics.independent_sets.machines.MachineTableRows
+import Combinatorics.IndependentSets.Expansion.PreprocessingRegularTables
+import Combinatorics.IndependentSets.Machines.MachineStateEquiv
+import Combinatorics.IndependentSets.Machines.Block
+import Combinatorics.IndependentSets.Machines.MachineAffineLookup
+import Combinatorics.IndependentSets.Machines.MachineTableRows
 
 namespace OAI
 

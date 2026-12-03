@@ -2,9 +2,9 @@ import Mathlib.Algebra.BigOperators.Expect
 import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.LinearAlgebra.Projection
-import computability.unique_games.gadgets.ActualGadgetLemmas
-import computability.unique_games.reduction.ActualCanonicalLemmas
-import computability.unique_games.reduction.BinaryLinear
+import Computability.UniqueGames.Gadgets.ActualGadgetLemmas
+import Computability.UniqueGames.Reduction.ActualCanonicalLemmas
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

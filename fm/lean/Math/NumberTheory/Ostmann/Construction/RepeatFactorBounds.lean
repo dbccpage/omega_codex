@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.construction.HarmonicInitialAmplitude
+import NumberTheory.Ostmann.Construction.HarmonicInitialAmplitude
 
 namespace OAI
 

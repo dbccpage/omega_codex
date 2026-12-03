@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.transcript.protocol.Machine
-import linear_algebra.matrix_exponent.transcript.protocol.OrderSpec
-import linear_algebra.matrix_exponent.transcript.ram.Calls
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.Machine
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.OrderSpec
+import LinearAlgebra.MatrixExponent.Transcript.RAM.Calls
 
 section
 /-! # Input-dependent addresses and gated uploads to zero-initialized memory -/

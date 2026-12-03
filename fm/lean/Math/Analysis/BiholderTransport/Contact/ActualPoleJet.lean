@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.calculus.SecondDerivativeTaylor
-import analysis.biholder_transport.cost_geometry.ActualPole
-import analysis.biholder_transport.calculus.PoleJetAlgebra
+import Analysis.BiholderTransport.Calculus.SecondDerivativeTaylor
+import Analysis.BiholderTransport.CostGeometry.ActualPole
+import Analysis.BiholderTransport.Calculus.PoleJetAlgebra
 
 namespace OAI
 

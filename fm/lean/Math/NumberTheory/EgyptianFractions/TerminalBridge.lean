@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.BackwardExpansions
+import NumberTheory.EgyptianFractions.BackwardExpansions
 
 namespace OAI
 noncomputable section

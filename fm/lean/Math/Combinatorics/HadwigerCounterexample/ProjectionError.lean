@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ResidualRegularity
+import Combinatorics.HadwigerCounterexample.ResidualRegularity
 
 namespace OAI
 

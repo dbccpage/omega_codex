@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.DeterministicLists
+import NumberTheory.ShortEgyptian.DeterministicLists
 
 namespace OAI
 

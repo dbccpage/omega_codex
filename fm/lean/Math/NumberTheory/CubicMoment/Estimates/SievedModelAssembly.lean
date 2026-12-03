@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SievedDispersion
-import number_theory.cubic_moment.estimates.SieveResidue
+import NumberTheory.CubicMoment.Estimates.SievedDispersion
+import NumberTheory.CubicMoment.Estimates.SieveResidue
 
 namespace OAI
 

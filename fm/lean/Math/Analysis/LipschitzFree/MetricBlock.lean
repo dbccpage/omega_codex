@@ -1,6 +1,6 @@
-import analysis.lipschitz_free.BoxLabels
-import analysis.lipschitz_free.PortGraphs
-import analysis.lipschitz_free.MetricClosure
+import Analysis.LipschitzFree.BoxLabels
+import Analysis.LipschitzFree.PortGraphs
+import Analysis.LipschitzFree.MetricClosure
 
 namespace OAI
 

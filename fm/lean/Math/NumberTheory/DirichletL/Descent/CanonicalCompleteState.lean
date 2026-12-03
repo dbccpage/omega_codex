@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalShortFinite
-import number_theory.dirichlet_l.descent.CanonicalLongTotal
+import NumberTheory.DirichletL.Descent.CanonicalShortFinite
+import NumberTheory.DirichletL.Descent.CanonicalLongTotal
 
 namespace OAI
 

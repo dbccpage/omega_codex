@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledLift
-import computability.near_square_root.CRTControlledFlat
+import Computability.NearSquareRoot.CRTControlledLift
+import Computability.NearSquareRoot.CRTControlledFlat
 
 /-! # Applying a flat address pass below a binary prefix -/
 

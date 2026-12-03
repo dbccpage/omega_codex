@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.ArithmeticEncodingSize
-import analysis.matrix_signing.matrices.DenseRatMatrix
+import Analysis.MatrixSigning.Arithmetic.ArithmeticEncodingSize
+import Analysis.MatrixSigning.Matrices.DenseRatMatrix
 
 namespace OAI
 

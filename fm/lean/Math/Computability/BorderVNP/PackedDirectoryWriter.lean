@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDirectoryISA
-import computability.border_vnp.DiagonalResidueRAMFrame
+import Computability.BorderVNP.PackedDirectoryISA
+import Computability.BorderVNP.DiagonalResidueRAMFrame
 
 /-! # Native stores for the seven-word placement directory -/
 

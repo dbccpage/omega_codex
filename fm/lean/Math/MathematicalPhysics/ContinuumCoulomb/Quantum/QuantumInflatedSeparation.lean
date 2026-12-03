@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumInflatedPath
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumInflatedPath
 
 namespace OAI
 

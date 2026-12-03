@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixVonNeumann
-import analysis.kadison_kastler.ScalarMatrixTrace
+import Analysis.KadisonKastler.MatrixVonNeumann
+import Analysis.KadisonKastler.ScalarMatrixTrace
 
 namespace OAI
 

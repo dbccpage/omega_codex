@@ -1,5 +1,5 @@
-import computability.integer_multiplication.net.Beat
-import computability.integer_multiplication.net.Itinerary
+import Computability.IntegerMultiplication.Net.Beat
+import Computability.IntegerMultiplication.Net.Itinerary
 
 namespace OAI
 namespace Computability

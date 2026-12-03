@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CoordinatePacking
+import GroupTheory.PolycyclicRecognition.Analysis.CoordinatePacking
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Topology.MetricSpace.IsometricSMul
 import Mathlib.Topology.Maps.Basic

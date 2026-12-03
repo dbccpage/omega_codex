@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPreflightEarlier
-import hierarchy.DescentTerminalPreflightChronology
-import hierarchy.DescentTerminalIncomingBooks
+import Hierarchy.DescentTerminalPreflightEarlier
+import Hierarchy.DescentTerminalPreflightChronology
+import Hierarchy.DescentTerminalIncomingBooks
 
 namespace OAI
 /-! # Six-column input records and the three allocator tables after the final exterior reel -/

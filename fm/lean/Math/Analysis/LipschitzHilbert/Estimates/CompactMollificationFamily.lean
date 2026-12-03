@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.CompactMollification
+import Analysis.LipschitzHilbert.Estimates.CompactMollification
 
 namespace OAI
 

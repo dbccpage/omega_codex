@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPassNames
-import hierarchy.DescentTerminalActorRepack
+import Hierarchy.DescentTerminalPassNames
+import Hierarchy.DescentTerminalActorRepack
 
 namespace OAI
 /-! # Exact instruction and clock costs of the population and occupation passes -/

@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryListWork
-import combinatorics.edit_approximation.binary.BinaryRefinementLists
-import combinatorics.edit_approximation.geometry.LocalOnlineSourceQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryListWork
+import Combinatorics.EditApproximation.Binary.BinaryRefinementLists
+import Combinatorics.EditApproximation.Geometry.LocalOnlineSourceQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

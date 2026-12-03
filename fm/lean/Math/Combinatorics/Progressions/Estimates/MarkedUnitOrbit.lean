@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.MultidegreeOrbitTransport
-import combinatorics.progressions.lattices.CommonAffineOrbitEvaluation
+import Combinatorics.Progressions.Geometry.MultidegreeOrbitTransport
+import Combinatorics.Progressions.Lattices.CommonAffineOrbitEvaluation
 
 namespace OAI
 

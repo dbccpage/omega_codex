@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityBoundedReweighting
-import probability.invariant_ising.cavity.CavityFullTilt
+import Probability.InvariantIsing.Cavity.CavityBoundedReweighting
+import Probability.InvariantIsing.Cavity.CavityFullTilt
 
 namespace OAI
 

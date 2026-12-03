@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.LipschitzTests
-import analysis.riesz_rectifiability.limits.LocalLimitUniqueness
+import Analysis.RieszRectifiability.Kernel.LipschitzTests
+import Analysis.RieszRectifiability.Limits.LocalLimitUniqueness
 
 namespace OAI
 

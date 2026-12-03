@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedComputedEstimator
-import combinatorics.contingency_tables.rooted.RootedEstimatorRange
+import Combinatorics.ContingencyTables.Rooted.RootedComputedEstimator
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorRange
 
 namespace OAI
 

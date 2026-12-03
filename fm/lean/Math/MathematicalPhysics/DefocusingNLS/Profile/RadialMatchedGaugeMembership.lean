@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedEvenProfile
-import mathematical_physics.defocusing_nls.spectrum.SpectralC1HarmonicMembership
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalGaugePair
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedEvenProfile
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralC1HarmonicMembership
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalGaugePair
 
 namespace OAI
 

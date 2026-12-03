@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OrderedTriangularCompatibility
-import number_theory.arithmetic_groups.lattices.split.ChamberIntegrability
+import NumberTheory.ArithmeticGroups.Lattices.OrderedTriangularCompatibility
+import NumberTheory.ArithmeticGroups.Lattices.Split.ChamberIntegrability
 
 /-! # Weights As Differences -/
 

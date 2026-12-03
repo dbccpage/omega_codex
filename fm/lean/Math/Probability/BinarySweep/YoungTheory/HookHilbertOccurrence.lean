@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.GroupedLogBounds
-import probability.binary_sweep.young_theory.HookWord
+import Probability.BinarySweep.GridBounds.GroupedLogBounds
+import Probability.BinarySweep.YoungTheory.HookWord
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.RelativeChainSupport
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainSupport
 
 /-! # Subspace Operation Locality -/
 

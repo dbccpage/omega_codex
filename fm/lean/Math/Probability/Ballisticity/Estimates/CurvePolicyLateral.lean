@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.CurvePolicy
-import probability.ballisticity.walk.SelectedKernelMap
+import Probability.Ballisticity.Estimates.CurvePolicy
+import Probability.Ballisticity.Walk.SelectedKernelMap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import information_theory.entanglement.WeakStateSupport
-import information_theory.entanglement.PhysicalConditionalUpdate
+import InformationTheory.Entanglement.WeakStateSupport
+import InformationTheory.Entanglement.PhysicalConditionalUpdate
 
 namespace OAI
 

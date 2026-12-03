@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.TensorCompletion
+import Analysis.Commutator.TensorCompletion
 
 namespace OAI
 

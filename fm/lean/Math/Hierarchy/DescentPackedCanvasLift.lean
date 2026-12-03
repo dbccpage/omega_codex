@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredHeaderRAM
-import hierarchy.DescentPaddedEstimatorRows
+import Hierarchy.DescentMeasuredHeaderRAM
+import Hierarchy.DescentPaddedEstimatorRows
 
 namespace OAI
 /-! # Exact zero extension across the variable genuine population of a public reset canvas -/

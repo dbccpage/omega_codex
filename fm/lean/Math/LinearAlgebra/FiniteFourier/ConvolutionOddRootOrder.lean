@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ConvolutionSmoothPacking
+import LinearAlgebra.FiniteFourier.ConvolutionSmoothPacking
 import Mathlib.Algebra.GCDMonoid.Finset
 
 /-! # The odd common root order for packing at characteristic two

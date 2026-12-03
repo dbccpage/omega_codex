@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.ChartCocycle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.ChartCocycle
 
 /-! # Chart Inverses -/
 

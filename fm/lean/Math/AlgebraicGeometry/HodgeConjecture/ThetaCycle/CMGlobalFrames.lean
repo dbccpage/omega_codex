@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.GlobalFrames
-import algebraic_geometry.hodge_conjecture.theta_cycle.UnitaryFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.GlobalFrames
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.UnitaryFrame
 
 /-! # CM Global Frames -/
 

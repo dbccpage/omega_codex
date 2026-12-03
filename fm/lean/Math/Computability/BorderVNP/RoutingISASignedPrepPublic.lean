@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepCoupling
-import computability.border_vnp.GeometryAdvicePipeline
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.GeometryAdvicePipeline
 
 /-! # Recovering the public profile from every native signed preparation -/
 

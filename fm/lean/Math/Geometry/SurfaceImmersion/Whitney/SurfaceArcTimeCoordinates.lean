@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.TriangularTimeCoordinates
-import geometry.surface_immersion.whitney.SmoothArcTimeDerivative
+import Geometry.SurfaceImmersion.Atlas.TriangularTimeCoordinates
+import Geometry.SurfaceImmersion.Whitney.SmoothArcTimeDerivative
 
 namespace OAI
 

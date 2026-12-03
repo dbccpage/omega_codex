@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.TransverseConcavity
-import analysis.biholder_transport.regularity.ContDiffUncurryIterated
-import analysis.biholder_transport.cost_geometry.BranchCost
+import Analysis.BiholderTransport.LinearAlgebra.TransverseConcavity
+import Analysis.BiholderTransport.Regularity.ContDiffUncurryIterated
+import Analysis.BiholderTransport.CostGeometry.BranchCost
 
 namespace OAI
 

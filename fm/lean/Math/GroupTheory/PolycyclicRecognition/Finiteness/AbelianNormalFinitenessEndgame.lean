@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.AbelianNormalTorsion
-import group_theory.polycyclic_recognition.algebra.AbelianNormalFiniteDimension
-import group_theory.polycyclic_recognition.algebra.FiniteIndexKernelQuotient
-import group_theory.polycyclic_recognition.algebra.FiniteKernelAbelianQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianNormalTorsion
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianNormalFiniteDimension
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIndexKernelQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteKernelAbelianQuotient
 
 namespace OAI
 

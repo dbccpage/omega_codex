@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Density
+import Combinatorics.ThinTrees.Density
 
 namespace OAI
 

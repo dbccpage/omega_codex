@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_groups.Degrees
-import linear_algebra.matrix_multiplication.field_groups.NativeLaws
-import linear_algebra.matrix_multiplication.field_groups.AmbientDegree
+import LinearAlgebra.MatrixMultiplication.FieldGroups.Degrees
+import LinearAlgebra.MatrixMultiplication.FieldGroups.NativeLaws
+import LinearAlgebra.MatrixMultiplication.FieldGroups.AmbientDegree
 
 namespace OAI
 

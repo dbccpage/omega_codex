@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ReferenceLowBands
+import NumberTheory.DirichletL.Energy.ReferenceLowBands
 
 namespace OAI
 

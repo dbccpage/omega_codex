@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.HyperplaneLocal
+import AlgebraicTopology.IntegralHomology.HyperplaneLocal
 import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 

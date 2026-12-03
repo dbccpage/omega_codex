@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCatalogueCoreMount
-import hierarchy.ProtocolRAMCatalystOwnerLedger
-import hierarchy.ProtocolRAMCatalystTerminalLayout
-import hierarchy.ProtocolRAMCoreRouteDirectory
-import hierarchy.ProtocolRAMPaidCatalogueBoard
+import Hierarchy.ProtocolRAMCatalogueCoreMount
+import Hierarchy.ProtocolRAMCatalystOwnerLedger
+import Hierarchy.ProtocolRAMCatalystTerminalLayout
+import Hierarchy.ProtocolRAMCoreRouteDirectory
+import Hierarchy.ProtocolRAMPaidCatalogueBoard
 
 namespace OAI
 /-! # Checkout geometry at the allocated signed terminal -/

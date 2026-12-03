@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.BaseChange
+import AlgebraicGeometry.Resolution.Blowups.Blowup.BaseChange
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 import Mathlib.AlgebraicGeometry.RelativeGluing
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.SectionMorphismBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
-import algebraic_geometry.quotients.finite_descent.ProjectivePresentation
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionMorphismBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectivePresentation
 
 /-! # Ample Embedding Power -/
 

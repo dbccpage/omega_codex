@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationLeafRoleHandler
-import computability.vpvnp.PairSimulationLeafImageWork
-import computability.vpvnp.PairNativeFrameLeaf
-import computability.vpvnp.PairVertexSiteSegments
+import Computability.VPVNP.PairSimulationLeafRoleHandler
+import Computability.VPVNP.PairSimulationLeafImageWork
+import Computability.VPVNP.PairNativeFrameLeaf
+import Computability.VPVNP.PairVertexSiteSegments
 
 /-! # Installing the cursor leaf in the actual terminal vertex image -/
 

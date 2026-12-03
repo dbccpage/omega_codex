@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! The bit and ROM bounds for the six measured terminal role fields on the chosen common scale. -/

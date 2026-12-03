@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RescaledProductEnvelope
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledProductEnvelope
 
 namespace OAI
 

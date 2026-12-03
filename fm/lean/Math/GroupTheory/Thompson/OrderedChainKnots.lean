@@ -1,6 +1,6 @@
-import group_theory.thompson.DyadicGapChain
-import group_theory.thompson.DyadicArithmetic
-import group_theory.thompson.SortedSubdivision
+import GroupTheory.Thompson.DyadicGapChain
+import GroupTheory.Thompson.DyadicArithmetic
+import GroupTheory.Thompson.SortedSubdivision
 import Mathlib.Order.Fin.Basic
 
 namespace OAI

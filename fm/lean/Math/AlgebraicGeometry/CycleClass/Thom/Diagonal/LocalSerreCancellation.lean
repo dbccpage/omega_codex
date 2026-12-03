@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.diagonal.SerreClassFormula
-import algebraic_geometry.cycle_class.thom.diagonal.Cup
-import algebraic_geometry.cycle_class.thom.diagonal.Gysin
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.SerreClassFormula
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.Cup
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.Gysin
 
 /-! # Local Serre Cancellation -/
 

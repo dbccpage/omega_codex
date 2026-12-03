@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordRegisterSetup
+import Computability.VPVNP.CompressorRecordRegisterSetup
 
 /-!
 # The event log of register setup

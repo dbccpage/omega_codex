@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.FramedFunctionDescent
-import representation_theory.theta.geometric.DominantLocalDescent
-import algebraic_geometry.pel_moduli.integral_model.picard.OpenDescentComparison
+import RepresentationTheory.Theta.Geometric.FramedFunctionDescent
+import RepresentationTheory.Theta.Geometric.DominantLocalDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.OpenDescentComparison
 
 /-! # Function Line Descent -/
 

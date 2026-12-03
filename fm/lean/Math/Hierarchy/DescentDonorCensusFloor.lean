@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorCensusScale
-import hierarchy.DescentDateLaneAmount
+import Hierarchy.DescentDonorCensusScale
+import Hierarchy.DescentDateLaneAmount
 
 namespace OAI
 /-! # The authentic native matcher pitch accommodates the current signed census field -/

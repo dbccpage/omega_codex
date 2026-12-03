@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRawQuartic
-import algorithms.subexponential_sat.SubexpRowExpression
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRawQuartic
+import Algorithms.SubexponentialSAT.SubexpRowExpression
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.TreeHistoryAccess
-import computability.quantum_factoring.NodeVerifiedCircuit
+import Computability.QuantumFactoring.TreeHistoryAccess
+import Computability.QuantumFactoring.NodeVerifiedCircuit
 
 namespace OAI
 

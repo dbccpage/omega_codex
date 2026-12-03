@@ -1,4 +1,4 @@
-import computability.bin_packing.inventory.LocalCompletionCoverage
+import Computability.BinPacking.Inventory.LocalCompletionCoverage
 
 namespace OAI
 

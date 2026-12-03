@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.AugmentationExtension
+import AlgebraicGeometry.Comparison.Betti.AugmentationExtension
 
 /-! # Nonnegative Extension Normalization -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.SmoothDimensionOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.RelativeDimensionUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.SmoothDimensionOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.RelativeDimensionUniqueness
 
 /-! # Dimension Local Charts -/
 

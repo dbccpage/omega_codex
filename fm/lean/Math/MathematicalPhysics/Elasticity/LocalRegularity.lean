@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.Solvability
+import MathematicalPhysics.Elasticity.Solvability
 
 namespace OAI
 

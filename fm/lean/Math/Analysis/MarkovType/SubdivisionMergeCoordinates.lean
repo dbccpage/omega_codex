@@ -1,5 +1,5 @@
-import analysis.markov_type.SubdivisionProfileExpansion
-import analysis.markov_type.C00FiniteCoordinates
+import Analysis.MarkovType.SubdivisionProfileExpansion
+import Analysis.MarkovType.C00FiniteCoordinates
 import Mathlib.Data.List.TakeDrop
 import Mathlib.Tactic.Abel
 

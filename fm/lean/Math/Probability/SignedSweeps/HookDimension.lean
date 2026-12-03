@@ -1,5 +1,5 @@
-import probability.signed_sweeps.ExactRowDimension
-import probability.signed_sweeps.BetaNumbers
+import Probability.SignedSweeps.ExactRowDimension
+import Probability.SignedSweeps.BetaNumbers
 
 namespace OAI
 

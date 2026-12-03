@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.Total
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseProjectivity
-import algebraic_geometry.abelian_variety.PowerImage
-import algebraic_topology.cohomology.singular.ChartLocalContractible
+import AlgebraicGeometry.PELModuli.IntegralModel.Total
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseProjectivity
+import AlgebraicGeometry.AbelianVariety.PowerImage
+import AlgebraicTopology.Cohomology.Singular.ChartLocalContractible
 
 /-! # Component Albanese Betti -/
 

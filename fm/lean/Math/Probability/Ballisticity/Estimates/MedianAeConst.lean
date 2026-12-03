@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.walk.TransverseFirstHitSinglePathLimit
-import probability.ballisticity.geometry.CenteredHeightAdditiveUniform
+import Probability.Ballisticity.Walk.TransverseFirstHitSinglePathLimit
+import Probability.Ballisticity.Geometry.CenteredHeightAdditiveUniform
 
 namespace OAI
 

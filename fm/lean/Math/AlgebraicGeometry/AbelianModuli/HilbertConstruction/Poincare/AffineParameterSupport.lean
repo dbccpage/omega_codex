@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.FieldSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ParameterVanishingIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatCochainSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.FieldSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ParameterVanishingIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatCochainSupport
 
 /-! # Affine Parameter Support -/
 

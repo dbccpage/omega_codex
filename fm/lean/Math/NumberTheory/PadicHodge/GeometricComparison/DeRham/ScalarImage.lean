@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.ScalarChange
-import number_theory.padic_hodge.geometric_comparison.de_rham.Int
-import number_theory.padic_hodge.geometric_comparison.SheafCoefficientEquivalence
-import algebraic_geometry.comparison.betti.AdjunctionComplexUniqueness
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.ScalarChange
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Int
+import NumberTheory.PadicHodge.GeometricComparison.SheafCoefficientEquivalence
+import AlgebraicGeometry.Comparison.Betti.AdjunctionComplexUniqueness
 
 /-! # Scalar Image -/
 

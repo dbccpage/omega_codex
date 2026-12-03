@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.ContinuousCopyImmersion
-import probability.free_ising.ising.CanonicalMartingales
-import probability.free_ising.ising.CopyBrownian
+import Probability.FreeIsing.Conditioning.ContinuousCopyImmersion
+import Probability.FreeIsing.Ising.CanonicalMartingales
+import Probability.FreeIsing.Ising.CopyBrownian
 
 namespace OAI
 

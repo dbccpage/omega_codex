@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.KernelSmooth
-import analysis.hyperbolic_cones.TangentBasic
+import Analysis.HyperbolicCones.KernelSmooth
+import Analysis.HyperbolicCones.TangentBasic
 
 namespace OAI
 

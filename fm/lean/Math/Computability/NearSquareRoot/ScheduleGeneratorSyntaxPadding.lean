@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonRegisters
-import computability.near_square_root.ScheduleGeneratorSyntaxPack
+import Computability.NearSquareRoot.CommonRegisters
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPack
 
 /-! # Packed transition rows on a fixed register bank
 

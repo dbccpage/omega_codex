@@ -1,6 +1,6 @@
-import hierarchy.DescentResetBranchRead
-import hierarchy.DescentMeasuredDoubling
-import hierarchy.DescentNativeInputRow
+import Hierarchy.DescentResetBranchRead
+import Hierarchy.DescentMeasuredDoubling
+import Hierarchy.DescentNativeInputRow
 import Mathlib.Algebra.Order.Floor.Div
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Localization
+import Analysis.C0Absorption.Localization
 
 namespace OAI
 

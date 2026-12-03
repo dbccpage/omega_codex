@@ -1,10 +1,10 @@
-import hierarchy.DescentNamedPrimeRoom
-import hierarchy.DescentNamedStencilRoom
-import hierarchy.DescentStencilOperandGeometry
-import hierarchy.DescentNamedStencilPacking
-import hierarchy.DescentNamedPreparedRootRoom
-import hierarchy.DescentNamedSceneStemRoom
-import hierarchy.DescentNamedActorReady
+import Hierarchy.DescentNamedPrimeRoom
+import Hierarchy.DescentNamedStencilRoom
+import Hierarchy.DescentStencilOperandGeometry
+import Hierarchy.DescentNamedStencilPacking
+import Hierarchy.DescentNamedPreparedRootRoom
+import Hierarchy.DescentNamedSceneStemRoom
+import Hierarchy.DescentNamedActorReady
 
 namespace OAI
 /-! Published machine bounds through the actor directory on an original fixed reset date. -/

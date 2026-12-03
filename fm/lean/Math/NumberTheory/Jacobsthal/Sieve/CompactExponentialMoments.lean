@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.RegenerationDrift
+import NumberTheory.Jacobsthal.Renewal.RegenerationDrift
 
 namespace OAI
 

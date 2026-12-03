@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PadicSubgroups
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Superlattice
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PadicSubgroups
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Superlattice
 
 /-! # Intermediate Lattices -/
 

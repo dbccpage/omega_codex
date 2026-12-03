@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.parameter.ImageComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.ImageComparison
 
 /-! # Kernel Products -/
 

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.State
-import number_theory.dirichlet_l.moments.FirstSourceReduction
-import number_theory.dirichlet_l.moments.DetectorPlainSource
-import number_theory.dirichlet_l.moments.AmplificationChildInput
+import NumberTheory.DirichletL.Energy.State
+import NumberTheory.DirichletL.Moments.FirstSourceReduction
+import NumberTheory.DirichletL.Moments.DetectorPlainSource
+import NumberTheory.DirichletL.Moments.AmplificationChildInput
 
 namespace OAI
 

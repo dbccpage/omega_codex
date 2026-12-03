@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConeIdealStrictWidth
-import group_theory.polycyclic_recognition.algebra.GeneratorConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.ConeIdealStrictWidth
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorConjugation
 
 namespace OAI
 

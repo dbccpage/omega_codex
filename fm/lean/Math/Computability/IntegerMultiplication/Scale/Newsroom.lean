@@ -1,4 +1,4 @@
-import computability.integer_multiplication.scale.Deeds
+import Computability.IntegerMultiplication.Scale.Deeds
 
 namespace OAI
 namespace Computability

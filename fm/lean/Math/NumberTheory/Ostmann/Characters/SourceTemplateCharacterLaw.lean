@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSourceAmplitudeData
-import number_theory.ostmann.characters.SourceTemplatePhaseDefs
-import number_theory.ostmann.characters.SourceTemplatePriors
+import NumberTheory.Ostmann.Characters.HigherBiasSourceAmplitudeData
+import NumberTheory.Ostmann.Characters.SourceTemplatePhaseDefs
+import NumberTheory.Ostmann.Characters.SourceTemplatePriors
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.TemplateRelators
-import group_theory.simple_amenable.central_covers.FormalLaws
+import GroupTheory.SimpleAmenable.CentralCovers.TemplateRelators
+import GroupTheory.SimpleAmenable.CentralCovers.FormalLaws
 
 namespace OAI
 

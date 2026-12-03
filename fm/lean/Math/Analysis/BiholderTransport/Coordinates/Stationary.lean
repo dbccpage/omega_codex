@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.Taylor
-import analysis.biholder_transport.coordinates.Inner
+import Analysis.BiholderTransport.Coordinates.Taylor
+import Analysis.BiholderTransport.Coordinates.Inner
 
 namespace OAI
 

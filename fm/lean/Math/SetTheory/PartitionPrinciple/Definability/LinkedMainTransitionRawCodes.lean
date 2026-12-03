@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundLinkedMainStageCodeLaws
+import SetTheory.PartitionPrinciple.Transfinite.GroundLinkedMainStageCodeLaws
 
 namespace OAI
 

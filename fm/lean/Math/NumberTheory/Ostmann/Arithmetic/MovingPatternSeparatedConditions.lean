@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.MovingPatternGiantConditions
-import number_theory.ostmann.arithmetic.MovingPatternGiantSupport
-import number_theory.ostmann.arithmetic.MovingPatternUniformBudget
-import number_theory.ostmann.arithmetic.MovingPatternRegularSupport
-import number_theory.ostmann.arithmetic.MovingSeparatedModulusRange
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantConditions
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantSupport
+import NumberTheory.Ostmann.Arithmetic.MovingPatternUniformBudget
+import NumberTheory.Ostmann.Arithmetic.MovingPatternRegularSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedModulusRange
 
 namespace OAI
 

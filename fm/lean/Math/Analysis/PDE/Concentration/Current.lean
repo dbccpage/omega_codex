@@ -1,5 +1,5 @@
-import analysis.calculus.current.AmplitudeBounds
-import analysis.calculus.current.Regularized
+import Analysis.Calculus.Current.AmplitudeBounds
+import Analysis.Calculus.Current.Regularized
 
 namespace OAI.Analysis.PDE.Concentration
 

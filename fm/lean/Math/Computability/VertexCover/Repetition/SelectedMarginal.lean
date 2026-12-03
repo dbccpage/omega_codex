@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.repetition.SelectedJoint
-import computability.vertex_cover.repetition.PartialReveal
+import Computability.VertexCover.Repetition.SelectedJoint
+import Computability.VertexCover.Repetition.PartialReveal
 
 namespace OAI
 

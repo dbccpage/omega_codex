@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalTreeQueue
-import computability.quantum_factoring.PhysicalTreeMass
-import computability.quantum_factoring.TreeHistoryAccess
+import Computability.QuantumFactoring.PhysicalTreeQueue
+import Computability.QuantumFactoring.PhysicalTreeMass
+import Computability.QuantumFactoring.TreeHistoryAccess
 
 namespace OAI
 

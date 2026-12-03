@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeCellTarget
-import geometry.hyperbolic_groups.Shape
+import Geometry.HyperbolicGroups.ConeCellTarget
+import Geometry.HyperbolicGroups.Shape
 
 namespace OAI
 

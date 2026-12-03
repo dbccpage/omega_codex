@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.HomOpenCoverDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.AffineTestMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.HomOpenCoverDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.AffineTestMorphisms
 
 /-! # Iso Cocycle Detection -/
 

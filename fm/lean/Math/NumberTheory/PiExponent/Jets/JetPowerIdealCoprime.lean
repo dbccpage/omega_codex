@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Coprime.Lemmas
-import number_theory.pi_exponent.jets.CompactJetPolynomial
+import NumberTheory.PiExponent.Jets.CompactJetPolynomial
 
 namespace OAI
 

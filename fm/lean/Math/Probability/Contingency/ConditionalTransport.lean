@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.ConcreteContexts
+import Probability.Contingency.ConcreteContexts
 
 namespace OAI
 

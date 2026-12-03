@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeProductIntervalLaw
+import NumberTheory.JointDickman.Arithmetic.PrimeProductIntervalLaw
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 
 namespace OAI

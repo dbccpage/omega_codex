@@ -1,5 +1,5 @@
-import analysis.brenier.Atomic
-import analysis.brenier.Wasserstein
+import Analysis.Brenier.Atomic
+import Analysis.Brenier.Wasserstein
 
 namespace OAI
 

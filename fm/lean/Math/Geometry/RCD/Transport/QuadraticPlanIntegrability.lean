@@ -1,5 +1,5 @@
-import geometry.rcd.transport.QuadraticMidpointError
-import geometry.rcd.transport.BoundedGeodesicPlan
+import Geometry.RCD.Transport.QuadraticMidpointError
+import Geometry.RCD.Transport.BoundedGeodesicPlan
 
 namespace OAI
 

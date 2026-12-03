@@ -1,7 +1,7 @@
-import probability.sle.gauge.FiniteStoppedThreshold
-import probability.sle.mass.CanonicalMassRemaining
-import probability.sle.mass.CanonicalPhysicalMass
-import probability.sle.gauge.PrescribedCandidateCover
+import Probability.SLE.Gauge.FiniteStoppedThreshold
+import Probability.SLE.Mass.CanonicalMassRemaining
+import Probability.SLE.Mass.CanonicalPhysicalMass
+import Probability.SLE.Gauge.PrescribedCandidateCover
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.FiniteProjectivePresentations
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteProjectivePresentations
 import Mathlib.RepresentationTheory.Homological.GroupHomology.Basic
 import Mathlib.RingTheory.Noetherian.Basic
 

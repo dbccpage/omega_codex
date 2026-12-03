@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.PolynomialEnvelope
-import analysis.lipschitz_hilbert.fourier.LineTiling
+import Analysis.LipschitzHilbert.Estimates.PolynomialEnvelope
+import Analysis.LipschitzHilbert.Fourier.LineTiling
 
 namespace OAI
 

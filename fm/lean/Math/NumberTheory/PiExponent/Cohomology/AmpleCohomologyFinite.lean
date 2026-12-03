@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.NoetherianAmpleProjectiveSections
-import number_theory.pi_exponent.geometry.ProjectiveFiniteCoordinates
+import NumberTheory.PiExponent.Ampleness.NoetherianAmpleProjectiveSections
+import NumberTheory.PiExponent.Geometry.ProjectiveFiniteCoordinates
 
 namespace OAI
 

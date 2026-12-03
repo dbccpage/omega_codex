@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.Core
+import Analysis.HodgeTheory.Decomposition.Core
 import Mathlib.LinearAlgebra.Eigenspace.Pi
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.Calculus.Deriv.Pow

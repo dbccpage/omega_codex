@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.BoundedHarmonicStrongRecovery
-import geometry.rcd.sobolev.BoundedHarmonicScaledEnergy
-import geometry.rcd.sobolev.CutoffEnergyCoreConvergence
+import Geometry.RCD.Harmonic.BoundedHarmonicStrongRecovery
+import Geometry.RCD.Sobolev.BoundedHarmonicScaledEnergy
+import Geometry.RCD.Sobolev.CutoffEnergyCoreConvergence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.AntiEnergy
+import Geometry.TamingCompatibility.DifferentialForms.AntiEnergy
 
 namespace OAI
 

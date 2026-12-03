@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseFiniteTransition
-import combinatorics.contingency_tables.transport.RationalWalks
+import Combinatorics.ContingencyTables.Dense.DenseFiniteTransition
+import Combinatorics.ContingencyTables.Transport.RationalWalks
 
 namespace OAI
 

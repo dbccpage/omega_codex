@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaScalarGaussian
-import number_theory.cubic_moment.theta.CubicThetaGaussianTail
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarGaussian
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussianTail
 
 namespace OAI
 

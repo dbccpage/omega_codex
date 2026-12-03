@@ -1,2 +1,2 @@
 import Mathlib
-import number_theory.ostmann.Defs
+import NumberTheory.Ostmann.Defs

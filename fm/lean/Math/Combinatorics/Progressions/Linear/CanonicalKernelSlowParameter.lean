@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedNarrowSpatialCanonicalComparison
+import Combinatorics.Progressions.Geometry.AllocatedNarrowSpatialCanonicalComparison
 
 namespace OAI
 

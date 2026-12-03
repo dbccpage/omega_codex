@@ -1,4 +1,4 @@
-import dynamics.standard_map.GridAtomBound
+import Dynamics.StandardMap.GridAtomBound
 
 namespace OAI
 

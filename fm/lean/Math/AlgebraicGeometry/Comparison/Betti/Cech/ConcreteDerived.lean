@@ -1,10 +1,10 @@
-import algebraic_geometry.comparison.betti.godement.CechImage
-import algebraic_geometry.comparison.betti.IntegerImageQuasiIso
-import algebraic_geometry.comparison.betti.FlasqueDerived
-import algebraic_geometry.comparison.betti.DerivedQuasiIsoSquare
-import algebraic_geometry.comparison.betti.ImageExtensionSquare
-import algebraic_geometry.comparison.betti.ImageAdjointNaturality
-import algebraic_geometry.comparison.betti.godement.Hypercohomology
+import AlgebraicGeometry.Comparison.Betti.Godement.CechImage
+import AlgebraicGeometry.Comparison.Betti.IntegerImageQuasiIso
+import AlgebraicGeometry.Comparison.Betti.FlasqueDerived
+import AlgebraicGeometry.Comparison.Betti.DerivedQuasiIsoSquare
+import AlgebraicGeometry.Comparison.Betti.ImageExtensionSquare
+import AlgebraicGeometry.Comparison.Betti.ImageAdjointNaturality
+import AlgebraicGeometry.Comparison.Betti.Godement.Hypercohomology
 
 /-! # Concrete Derived -/
 

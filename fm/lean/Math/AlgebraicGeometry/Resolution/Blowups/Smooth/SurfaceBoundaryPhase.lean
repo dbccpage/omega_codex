@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.ControlPhaseTree
-import algebraic_geometry.resolution.blowups.smooth.SurfaceOrderTree
-import algebraic_geometry.resolution.blowups.relative.MaximumOrderTransform
+import AlgebraicGeometry.Resolution.Blowups.Boundary.ControlPhaseTree
+import AlgebraicGeometry.Resolution.Blowups.Smooth.SurfaceOrderTree
+import AlgebraicGeometry.Resolution.Blowups.Relative.MaximumOrderTransform
 
 /-! # Surface Boundary Phase -/
 

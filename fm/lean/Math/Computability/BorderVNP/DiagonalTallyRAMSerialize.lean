@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyUnpack
+import Computability.BorderVNP.DiagonalTallyUnpack
 
 /-! # Passing the computed subtotals to the Fourier query
 

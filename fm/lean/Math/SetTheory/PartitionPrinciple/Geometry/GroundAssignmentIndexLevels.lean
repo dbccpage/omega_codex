@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.StageTwoAssignmentSplices
+import SetTheory.PartitionPrinciple.Transfinite.StageTwoAssignmentSplices
 
 namespace OAI
 

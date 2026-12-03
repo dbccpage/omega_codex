@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketEncodeRecord
+import Computability.BorderVNP.CellPacketEncodeRecord
 
 /-! # End-to-end native serialization of the sparse generator input
 

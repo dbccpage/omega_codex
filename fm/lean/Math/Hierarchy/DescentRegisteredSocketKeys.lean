@@ -1,6 +1,6 @@
-import hierarchy.DescentResetArgumentAtSocket
-import hierarchy.DescentClosedResetSlotCount
-import hierarchy.DescentCalendarRelaySockets
+import Hierarchy.DescentResetArgumentAtSocket
+import Hierarchy.DescentClosedResetSlotCount
+import Hierarchy.DescentCalendarRelaySockets
 
 namespace OAI
 /-! # Reading a published socket from the original installed recipe key -/

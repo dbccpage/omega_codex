@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.PureModeWall
-import analysis.conductivity.walls.CriticalWallRegion
+import Analysis.Conductivity.Fourier.PureModeWall
+import Analysis.Conductivity.Walls.CriticalWallRegion
 
 namespace OAI
 

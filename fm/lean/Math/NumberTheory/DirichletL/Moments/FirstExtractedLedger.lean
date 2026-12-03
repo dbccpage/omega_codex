@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstCanonicalAllowance
-import number_theory.dirichlet_l.moments.DescentLedger
+import NumberTheory.DirichletL.Moments.FirstCanonicalAllowance
+import NumberTheory.DirichletL.Moments.DescentLedger
 
 namespace OAI
 

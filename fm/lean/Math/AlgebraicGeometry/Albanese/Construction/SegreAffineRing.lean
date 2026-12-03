@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.SegreCoordinates
-import algebraic_geometry.foundations.scheme.ProjectiveChart
+import AlgebraicGeometry.Albanese.Construction.SegreCoordinates
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Segre Affine Ring -/

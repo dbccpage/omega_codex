@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryLeafProducts
-import number_theory.ostmann.arithmetic.HistoryTreeParameters
+import NumberTheory.Ostmann.Arithmetic.HistoryLeafProducts
+import NumberTheory.Ostmann.Arithmetic.HistoryTreeParameters
 
 namespace OAI
 

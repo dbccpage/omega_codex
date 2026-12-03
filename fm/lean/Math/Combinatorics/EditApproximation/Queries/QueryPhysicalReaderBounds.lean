@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryPhysicalReaders
+import Combinatorics.EditApproximation.Queries.QueryPhysicalReaders
 
 namespace OAI
 

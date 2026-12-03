@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.SurvivingEnergy
+import NumberTheory.DirichletL.Reflection.SurvivingEnergy
 
 namespace OAI
 

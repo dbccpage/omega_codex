@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SampledCommonBox
-import combinatorics.progressions.probability.ProductSliceAxisDensity
+import Combinatorics.Progressions.Geometry.SampledCommonBox
+import Combinatorics.Progressions.Probability.ProductSliceAxisDensity
 
 namespace OAI
 

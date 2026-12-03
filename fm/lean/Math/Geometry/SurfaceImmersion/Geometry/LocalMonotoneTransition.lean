@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.MonotoneGermDiffeomorphism
+import Geometry.SurfaceImmersion.Geometry.MonotoneGermDiffeomorphism
 
 namespace OAI
 

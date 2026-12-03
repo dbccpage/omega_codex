@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.CurvedHolder
-import analysis.pde.elliptic.boundary.FieldBounds
+import Analysis.PDE.Elliptic.Boundary.CurvedHolder
+import Analysis.PDE.Elliptic.Boundary.FieldBounds
 
 /-! Boundary Hölder control of a genuine tangent derivative of a solution
 of the quaternionic Monge–Ampère equation. -/

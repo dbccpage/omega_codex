@@ -1,9 +1,9 @@
-import optimization.linear_programming.recovery.WitnessSolveSize
-import optimization.linear_programming.elimination.UniformSolve
-import optimization.linear_programming.recovery.WitnessExportCore
-import optimization.linear_programming.ram.CallableReentrant
-import optimization.linear_programming.ram.CallableOddCalls
-import optimization.linear_programming.ram.CallableScopedAccess
+import Optimization.LinearProgramming.Recovery.WitnessSolveSize
+import Optimization.LinearProgramming.Elimination.UniformSolve
+import Optimization.LinearProgramming.Recovery.WitnessExportCore
+import Optimization.LinearProgramming.RAM.CallableReentrant
+import Optimization.LinearProgramming.RAM.CallableOddCalls
+import Optimization.LinearProgramming.RAM.CallableScopedAccess
 
 /-! The fixed rectangular solver fragment and its physical caller-window export. -/
 

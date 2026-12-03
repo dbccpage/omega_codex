@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalCentralLayers
-import group_theory.polycyclic_recognition.algebra.EquivariantCommutatorFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.RationalCentralLayers
+import GroupTheory.PolycyclicRecognition.Algebra.EquivariantCommutatorFiltration
 
 namespace OAI
 

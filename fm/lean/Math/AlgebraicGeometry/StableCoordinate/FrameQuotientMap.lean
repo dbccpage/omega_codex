@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.FrameLiftUniqueness
-import algebraic_geometry.stable_coordinate.ObstructionDefinitions
-import algebraic_geometry.stable_coordinate.BundleCharts
+import AlgebraicGeometry.StableCoordinate.FrameLiftUniqueness
+import AlgebraicGeometry.StableCoordinate.ObstructionDefinitions
+import AlgebraicGeometry.StableCoordinate.BundleCharts
 
 namespace OAI
 

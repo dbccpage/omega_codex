@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularRawMassSmallness
-import geometry.rcd.heat.UniformHeatBase
+import Geometry.RCD.Coordinates.RegularRawMassSmallness
+import Geometry.RCD.Heat.UniformHeatBase
 
 namespace OAI
 

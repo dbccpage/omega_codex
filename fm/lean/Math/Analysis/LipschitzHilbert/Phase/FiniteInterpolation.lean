@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.InterpolationFamily
+import Analysis.LipschitzHilbert.Phase.InterpolationFamily
 
 namespace OAI
 

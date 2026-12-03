@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.ConnectedEmbeddedCoefficients
+import ArithmeticGeometry.Descent.CMVariety.ConnectedEmbeddedCoefficients
 
 /-! # Group Model -/
 

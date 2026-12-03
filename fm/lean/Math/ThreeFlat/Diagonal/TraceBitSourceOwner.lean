@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceStaticSourceOwner
-import three_flat.diagonal.TraceBucketReverse
-import three_flat.diagonal.LaneBucketAddresses
-import three_flat.bit_network.RectangularHidden
+import ThreeFlat.Diagonal.TraceStaticSourceOwner
+import ThreeFlat.Diagonal.TraceBucketReverse
+import ThreeFlat.Diagonal.LaneBucketAddresses
+import ThreeFlat.BitNetwork.RectangularHidden
 
 namespace OAI
 /-! # Physical hidden reservations and pin ordinals of the compressed bit-header trace -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.VeroneseProjectivePresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.veronese.ProjectiveBaseCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.VeroneseProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Veronese.ProjectiveBaseCompatibility
 
 /-! # Determinant Projectivity -/
 

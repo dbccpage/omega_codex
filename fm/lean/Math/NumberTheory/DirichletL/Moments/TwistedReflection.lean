@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalReflection
-import number_theory.dirichlet_l.hecke.DetectorDyadicBridge
+import NumberTheory.DirichletL.Moments.NaturalReflection
+import NumberTheory.DirichletL.Hecke.DetectorDyadicBridge
 
 namespace OAI
 

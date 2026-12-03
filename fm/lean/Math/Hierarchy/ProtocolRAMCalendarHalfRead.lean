@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarHalfROM
-import hierarchy.ProtocolRAMCalendarPurchaseStock
+import Hierarchy.ProtocolRAMCalendarHalfROM
+import Hierarchy.ProtocolRAMCalendarPurchaseStock
 
 namespace OAI
 /-! # The integral half read on the native label-and-seed purchase commit -/

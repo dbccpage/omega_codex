@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSlotSelectedAccess
+import Computability.VPVNP.CompressorSlotSelectedAccess
 
 /-! # Persistence of sorted endpoint records in a distinct descriptor level
 

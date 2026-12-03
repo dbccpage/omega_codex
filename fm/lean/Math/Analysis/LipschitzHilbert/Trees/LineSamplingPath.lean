@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineSamplingSchwartz
+import Analysis.LipschitzHilbert.Fourier.LineSamplingSchwartz
 
 namespace OAI
 

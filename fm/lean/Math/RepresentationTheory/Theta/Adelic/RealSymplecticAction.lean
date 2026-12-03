@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.BilinearCoordinates
-import representation_theory.theta.adelic.PhaseCoordinates
-import representation_theory.weil.local.FieldFourier
-import representation_theory.weil.adelic_splitting.SchrodingerPairing
+import RepresentationTheory.Theta.Adelic.BilinearCoordinates
+import RepresentationTheory.Theta.Adelic.PhaseCoordinates
+import RepresentationTheory.Weil.Local.FieldFourier
+import RepresentationTheory.Weil.AdelicSplitting.SchrodingerPairing
 
 /-! # Real Symplectic Action -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.QuotientResolutionHomology
-import group_theory.polycyclic_recognition.algebra.AutomorphismCoinvariants
-import group_theory.polycyclic_recognition.algebra.NormalBarConjugation
+import GroupTheory.PolycyclicRecognition.Finiteness.QuotientResolutionHomology
+import GroupTheory.PolycyclicRecognition.Algebra.AutomorphismCoinvariants
+import GroupTheory.PolycyclicRecognition.Algebra.NormalBarConjugation
 
 namespace OAI
 

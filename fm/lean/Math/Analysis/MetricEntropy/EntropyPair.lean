@@ -1,5 +1,5 @@
-import analysis.metric_entropy.Basic
-import analysis.metric_entropy.Parameters
+import Analysis.MetricEntropy.Basic
+import Analysis.MetricEntropy.Parameters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.SignScalePacking
-import geometry.nodal_sets.persistence.FiniteSignPersistence
+import Geometry.NodalSets.Elliptic.SignScalePacking
+import Geometry.NodalSets.Persistence.FiniteSignPersistence
 
 namespace OAI
 

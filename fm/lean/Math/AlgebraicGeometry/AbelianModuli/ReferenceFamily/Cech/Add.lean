@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.cech.DegreeOneBoundary
-import algebraic_geometry.divisor_class.chern.cech.LocalSections
-import algebraic_geometry.divisor_class.chern.ResolutionQuotient
+import AlgebraicGeometry.DivisorClass.Chern.Cech.DegreeOneBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Cech.LocalSections
+import AlgebraicGeometry.DivisorClass.Chern.ResolutionQuotient
 
 /-! # Add -/
 

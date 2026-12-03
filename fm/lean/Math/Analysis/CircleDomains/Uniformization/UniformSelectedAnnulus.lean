@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.UniformSelectedCollar
+import Analysis.CircleDomains.Topology.UniformSelectedCollar
 
 namespace OAI
 

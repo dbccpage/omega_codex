@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.FullPatternCongruences
+import NumberTheory.Jacobsthal.Sieve.FullPatternCongruences
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.unique_games.analysis.ParityLemmas
-import computability.unique_games.decoding.AdviceFibersLemmas
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.UniqueGames.Analysis.ParityLemmas
+import Computability.UniqueGames.Decoding.AdviceFibersLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

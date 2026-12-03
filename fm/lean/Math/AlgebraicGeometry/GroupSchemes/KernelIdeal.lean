@@ -1,4 +1,4 @@
-import algebraic_geometry.group_schemes.LocalObstruction
+import AlgebraicGeometry.GroupSchemes.LocalObstruction
 
 /-! # Kernel Ideal -/
 

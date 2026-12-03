@@ -1,8 +1,8 @@
-import computability.depth_three.HardSliceExistence
-import computability.depth_three.HardSliceParameters
-import computability.depth_three.FinalParameterBounds
-import computability.depth_three.IrreducibleEncoding
-import computability.depth_three.LanguageSlice
+import Computability.DepthThree.HardSliceExistence
+import Computability.DepthThree.HardSliceParameters
+import Computability.DepthThree.FinalParameterBounds
+import Computability.DepthThree.IrreducibleEncoding
+import Computability.DepthThree.LanguageSlice
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleChunkWhole
+import Computability.NearSquareRoot.ScheduleChunkWhole
 
 /-!
 # A clean output tape for the initialized chunk machine

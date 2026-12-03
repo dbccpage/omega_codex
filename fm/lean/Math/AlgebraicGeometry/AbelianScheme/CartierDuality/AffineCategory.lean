@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.Characters
-import algebraic_geometry.abelian_scheme.cartier_duality.DualMaps
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Characters
+import AlgebraicGeometry.AbelianScheme.CartierDuality.DualMaps
 import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 
 /-! # Affine Category -/

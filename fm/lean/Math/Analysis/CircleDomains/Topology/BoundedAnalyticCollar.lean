@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.AnalyticConfigurationCollar
+import Analysis.CircleDomains.Reflection.AnalyticConfigurationCollar
 
 namespace OAI
 

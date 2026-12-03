@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Fintype
-import analysis.laughlin.polynomial.SymmetricTensorCoordinates
+import Analysis.Laughlin.Polynomial.SymmetricTensorCoordinates
 
 namespace OAI
 

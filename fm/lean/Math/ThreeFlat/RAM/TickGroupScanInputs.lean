@@ -1,6 +1,6 @@
-import three_flat.ram.TickGroupScanBank
-import three_flat.ram.TickChunkMountedReads
-import three_flat.ram.TickScanColumns
+import ThreeFlat.RAM.TickGroupScanBank
+import ThreeFlat.RAM.TickChunkMountedReads
+import ThreeFlat.RAM.TickScanColumns
 
 namespace OAI
 /-! # The native history scan from the naturally addressed navigator cache -/

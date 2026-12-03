@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.MovingAction
-import geometry.cat0_fillings.currents.CycleDifference
+import Geometry.CAT0Fillings.Currents.MovingAction
+import Geometry.CAT0Fillings.Currents.CycleDifference
 
 namespace OAI
 

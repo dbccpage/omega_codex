@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationAggregate
-import number_theory.dirichlet_l.moments.PrimePool
+import NumberTheory.DirichletL.Hecke.InverseAmplificationAggregate
+import NumberTheory.DirichletL.Moments.PrimePool
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSourcePathPages
-import hierarchy.DescentSharedLeafImage
+import Hierarchy.DescentDatedSourcePathPages
+import Hierarchy.DescentSharedLeafImage
 
 namespace OAI
 /-! # A single physical broadcast header serves every old-source path -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFundedReportAddresses
+import Computability.BorderVNP.DiagonalFundedReportAddresses
 
 /-! # Coordinates, layout and payload of an original funded report -/
 

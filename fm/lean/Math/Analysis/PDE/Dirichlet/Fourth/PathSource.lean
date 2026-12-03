@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.fourth.SourceUniform
-import analysis.pde.dirichlet.fourth.LowerJets
-import analysis.pde.dirichlet.fourth.FieldData
-import analysis.pde.dirichlet.fourth.Density
+import Analysis.PDE.Dirichlet.Fourth.SourceUniform
+import Analysis.PDE.Dirichlet.Fourth.LowerJets
+import Analysis.PDE.Dirichlet.Fourth.FieldData
+import Analysis.PDE.Dirichlet.Fourth.Density
 
 noncomputable section
 open Set Module

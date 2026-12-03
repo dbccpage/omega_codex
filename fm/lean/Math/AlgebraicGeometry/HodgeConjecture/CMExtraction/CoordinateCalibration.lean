@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ScalarCalibration
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ScalarCalibration
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalTest
 
 /-! # Coordinate Calibration -/
 

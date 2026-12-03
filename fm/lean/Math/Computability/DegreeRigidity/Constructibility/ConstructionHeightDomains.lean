@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.InternalHeightDomains
-import computability.degree_rigidity.ordinal_codes.OrdinalConstruction
+import Computability.DegreeRigidity.Constructibility.InternalHeightDomains
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalConstruction
 
 namespace OAI
 

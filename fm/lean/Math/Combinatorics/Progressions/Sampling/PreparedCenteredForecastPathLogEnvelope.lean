@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.JointExceptionalGainBudget
-import combinatorics.progressions.lattices.ModularCoefficientBadPrimeProduct
+import Combinatorics.Progressions.Dynamics.JointExceptionalGainBudget
+import Combinatorics.Progressions.Lattices.ModularCoefficientBadPrimeProduct
 
 namespace OAI
 

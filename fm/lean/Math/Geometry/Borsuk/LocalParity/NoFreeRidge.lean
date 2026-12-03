@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.local_parity.MatrixParity
-import geometry.borsuk.local_parity.SphereParity
+import Geometry.Borsuk.LocalParity.MatrixParity
+import Geometry.Borsuk.LocalParity.SphereParity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallPrepared
-import optimization.linear_programming.primal_dual.DecoderExit
-import optimization.linear_programming.ram.EvalWeaken
+import Optimization.LinearProgramming.RAM.CallPrepared
+import Optimization.LinearProgramming.PrimalDual.DecoderExit
+import Optimization.LinearProgramming.RAM.EvalWeaken
 
 /-! Count complete executions of installed feasibility subroutines. The comparison
 uses their normal input, actual return tag, restored caller bank, and returned

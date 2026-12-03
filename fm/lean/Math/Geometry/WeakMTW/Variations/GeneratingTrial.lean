@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.variations.ActionHessian
-import geometry.weak_mtw.variations.MajorantHessian
-import geometry.weak_mtw.variations.GeneratingHessian
+import Geometry.WeakMTW.Variations.ActionHessian
+import Geometry.WeakMTW.Variations.MajorantHessian
+import Geometry.WeakMTW.Variations.GeneratingHessian
 
 namespace OAI
 

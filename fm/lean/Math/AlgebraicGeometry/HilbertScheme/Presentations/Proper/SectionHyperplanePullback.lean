@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.section.FrameGluing
-import algebraic_geometry.hilbert_scheme.presentations.proper.SectionHyperplaneFrameMatch
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.FrameGluing
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.SectionHyperplaneFrameMatch
 
 /-! # Section Hyperplane Pullback -/
 

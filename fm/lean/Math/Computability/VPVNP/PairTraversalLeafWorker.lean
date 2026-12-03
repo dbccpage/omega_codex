@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTraversalRows
-import computability.vpvnp.PrimedCounterAdminExec
-import computability.vpvnp.PrimedScheduleRAM
-import computability.vpvnp.RAMProcessorReportPrefix
+import Computability.VPVNP.PairTraversalRows
+import Computability.VPVNP.PrimedCounterAdminExec
+import Computability.VPVNP.PrimedScheduleRAM
+import Computability.VPVNP.RAMProcessorReportPrefix
 
 /-!
 # Writing the source-free leaf headers

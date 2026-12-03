@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.ProductModelCycleLifting
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ResidueModelCycle
-import algebraic_geometry.quotients.finite_descent.LocalCoefficientFrameNeighborhood
-import algebraic_geometry.quotients.finite_descent.SectionPair
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.ProductModelCycleLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ResidueModelCycle
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalCoefficientFrameNeighborhood
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionPair
 
 /-! # Product Frame -/
 

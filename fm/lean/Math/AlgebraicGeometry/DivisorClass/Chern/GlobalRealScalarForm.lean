@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ScalarPotentialFunctions
-import analysis.differential_forms.manifold.ManifoldSheaf
+import AlgebraicGeometry.DivisorClass.Chern.ScalarPotentialFunctions
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
 
 /-! # Global Real Scalar Form -/
 

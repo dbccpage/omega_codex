@@ -1,8 +1,8 @@
-import analysis.circle_domains.selection.ProtrusionTestAvailability
-import analysis.circle_domains.selection.ReanchoredExclusions
-import analysis.circle_domains.selection.RelevelledExclusions
-import analysis.circle_domains.selection.ProtrusionAnchors
-import analysis.circle_domains.selection.RankedSelectedLevels
+import Analysis.CircleDomains.Selection.ProtrusionTestAvailability
+import Analysis.CircleDomains.Selection.ReanchoredExclusions
+import Analysis.CircleDomains.Selection.RelevelledExclusions
+import Analysis.CircleDomains.Selection.ProtrusionAnchors
+import Analysis.CircleDomains.Selection.RankedSelectedLevels
 
 namespace OAI
 

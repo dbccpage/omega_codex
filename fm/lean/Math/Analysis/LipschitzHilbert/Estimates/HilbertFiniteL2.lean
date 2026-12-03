@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.HilbertFiniteSymbol
-import analysis.lipschitz_hilbert.fourier.LineProjectionKernel
+import Analysis.LipschitzHilbert.Fourier.HilbertFiniteSymbol
+import Analysis.LipschitzHilbert.Fourier.LineProjectionKernel
 
 namespace OAI
 

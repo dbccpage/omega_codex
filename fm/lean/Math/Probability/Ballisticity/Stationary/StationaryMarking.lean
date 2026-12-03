@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayFull
-import probability.ballisticity.walk.UniformFinsetKernel
+import Probability.Ballisticity.Stationary.ArrayFull
+import Probability.Ballisticity.Walk.UniformFinsetKernel
 
 namespace OAI
 

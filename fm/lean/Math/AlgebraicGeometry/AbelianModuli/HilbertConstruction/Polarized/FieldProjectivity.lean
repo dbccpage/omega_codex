@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.GeometricAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Ampleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.GeometricAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Ampleness
 
 /-! # Field Projectivity -/
 

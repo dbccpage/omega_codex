@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.MotifGrid
+import Computability.MultitapeWeakETH.MotifGrid
 
 /-! # A bit-time interpreter for both fixed motif blocks -/
 

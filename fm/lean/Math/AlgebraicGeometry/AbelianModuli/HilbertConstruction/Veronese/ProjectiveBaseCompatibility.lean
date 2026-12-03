@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.veronese.ProjectiveIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.MapOverBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Veronese.ProjectiveIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.MapOverBase
 
 /-! # Projective Base Compatibility -/
 

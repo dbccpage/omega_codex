@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.CoordinateGoodCover
-import dynamics.entropy_counterexample.RawSpectrumFactor
-import dynamics.entropy_counterexample.ClockModel
-import dynamics.entropy_counterexample.SphereCharts
+import Dynamics.EntropyCounterexample.CoordinateGoodCover
+import Dynamics.EntropyCounterexample.RawSpectrumFactor
+import Dynamics.EntropyCounterexample.ClockModel
+import Dynamics.EntropyCounterexample.SphereCharts
 
 namespace OAI
 

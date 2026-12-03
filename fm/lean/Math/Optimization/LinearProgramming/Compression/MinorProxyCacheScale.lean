@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.MinorProxyInputsStep
+import Optimization.LinearProgramming.Compression.MinorProxyInputsStep
 
 /-! Construct the shared denominator 2^(precision+2) using exactly one scalar doubling per bit. -/
 namespace OAI

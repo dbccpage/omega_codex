@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.PDInverseLimitExact
-import algebraic_geometry.crystalline.cohomology.affine.EnvelopeFrames
+import AlgebraicGeometry.Crystalline.Cohomology.PDInverseLimitExact
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.EnvelopeFrames
 
 /-! # Envelope Limit Exact -/
 

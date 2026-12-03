@@ -1,6 +1,6 @@
-import probability.sle.geometry.RootExteriorRadius
-import probability.sle.geometry.ConformalLaplacianIntegral
-import probability.sle.geometry.ExteriorCompactFlux
+import Probability.SLE.Geometry.RootExteriorRadius
+import Probability.SLE.Geometry.ConformalLaplacianIntegral
+import Probability.SLE.Geometry.ExteriorCompactFlux
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.character_criterion.UltrapowerSaturation
+import Analysis.CharacterCriterion.UltrapowerSaturation
 
 namespace OAI
 

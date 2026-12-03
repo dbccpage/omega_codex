@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.PoweredKernels
-import algebraic_geometry.abelian_scheme.central_action.GeometricQuotients
+import AlgebraicGeometry.AbelianScheme.CentralAction.PoweredKernels
+import AlgebraicGeometry.AbelianScheme.CentralAction.GeometricQuotients
 
 /-! # Powered Quotients -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.SlowProgram
-import mathematical_physics.navier_stokes.forced_computation.programs.ForceGerm
-import mathematical_physics.navier_stokes.forced_computation.programs.BoundedProfiles
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SlowProgram
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ForceGerm
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BoundedProfiles
 
 namespace OAI
 

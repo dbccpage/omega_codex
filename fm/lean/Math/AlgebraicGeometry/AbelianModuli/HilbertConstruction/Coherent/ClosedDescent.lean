@@ -1,8 +1,8 @@
 import Mathlib.AlgebraicGeometry.IdealSheaf.Subscheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ModuleDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.PullbackFiniteType
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdealSheafNilpotence
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.MorphismQuasicoherentPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ModuleDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.PullbackFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdealSheafNilpotence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.MorphismQuasicoherentPullback
 
 /-! # Closed Descent -/
 

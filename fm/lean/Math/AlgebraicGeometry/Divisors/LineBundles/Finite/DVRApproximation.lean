@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.DVRAbsoluteValue
-import algebraic_geometry.divisors.line_bundles.FractionOrderLaws
-import algebraic_geometry.divisors.line_bundles.DVRMultiplicity
+import AlgebraicGeometry.Divisors.LineBundles.DVRAbsoluteValue
+import AlgebraicGeometry.Divisors.LineBundles.FractionOrderLaws
+import AlgebraicGeometry.Divisors.LineBundles.DVRMultiplicity
 
 /-! # DVR Approximation -/
 

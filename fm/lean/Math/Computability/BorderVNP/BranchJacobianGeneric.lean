@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchJacobianDegree
+import Computability.BorderVNP.BranchJacobianDegree
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.RingTheory.Localization.FractionRing
 

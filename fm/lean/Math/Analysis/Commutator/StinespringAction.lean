@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.StinespringKernel
+import Analysis.Commutator.StinespringKernel
 
 namespace OAI
 

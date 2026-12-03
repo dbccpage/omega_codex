@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GenerationCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.QuotientClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.RankAffineCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.HomogeneousGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GenerationCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.QuotientClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.RankAffineCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.HomogeneousGenerators
 
 /-! # Chart Relations -/
 

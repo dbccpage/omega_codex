@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.ProperlyInfiniteEstimate
+import Analysis.KadisonSimilarity.Representation.ProperlyInfiniteEstimate
 
 namespace OAI
 

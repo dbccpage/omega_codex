@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.HoneycombTiles
+import Combinatorics.StripMass.HoneycombTiles
 
 namespace OAI
 

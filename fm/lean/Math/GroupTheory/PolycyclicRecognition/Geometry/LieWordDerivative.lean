@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.LieWordDifferential
-import group_theory.polycyclic_recognition.geometry.RealNormedLieAlgebra
+import GroupTheory.PolycyclicRecognition.Geometry.LieWordDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.RealNormedLieAlgebra
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Calculus.FDeriv.Bilinear
 import Mathlib.Analysis.Calculus.FDeriv.Add

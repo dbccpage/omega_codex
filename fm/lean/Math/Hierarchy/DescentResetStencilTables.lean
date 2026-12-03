@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentPackedSchedulePins
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentPackedSchedulePins
 
 namespace OAI
 /-! # One immutable public image for a finite list of packed field insertions -/

@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshSelectedPass
-import computability.near_square_root.PhysicalWalshSparseCutoff
+import Computability.NearSquareRoot.PhysicalWalshSelectedPass
+import Computability.NearSquareRoot.PhysicalWalshSparseCutoff
 
 /-! # Computable cutoff for the original-order physical Walsh command -/
 

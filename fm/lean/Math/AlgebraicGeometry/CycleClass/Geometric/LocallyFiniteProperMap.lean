@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.SpatialPushforward
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteComplex
+import AlgebraicGeometry.CycleClass.Geometric.SpatialPushforward
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteComplex
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 import Mathlib.Topology.Compactness.LocallyFinite

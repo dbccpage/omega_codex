@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstDyadicLiveRadius
-import number_theory.dirichlet_l.descent.FirstLiveNorms
+import NumberTheory.DirichletL.Descent.FirstDyadicLiveRadius
+import NumberTheory.DirichletL.Descent.FirstLiveNorms
 
 namespace OAI
 

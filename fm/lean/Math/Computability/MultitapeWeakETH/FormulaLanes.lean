@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.RoutedFormula
-import computability.multitape_weak_eth.SwitchContraction
+import Computability.MultitapeWeakETH.RoutedFormula
+import Computability.MultitapeWeakETH.SwitchContraction
 
 /-! # Formula validation at the input and output banks of the packed lanes -/
 

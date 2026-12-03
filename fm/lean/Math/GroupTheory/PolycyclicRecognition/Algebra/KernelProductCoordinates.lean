@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.KernelLinearSplitting
-import group_theory.polycyclic_recognition.geometry.ManifoldLocalCoordinates
-import group_theory.polycyclic_recognition.geometry.LieProductDifferential
+import GroupTheory.PolycyclicRecognition.Algebra.KernelLinearSplitting
+import GroupTheory.PolycyclicRecognition.Geometry.ManifoldLocalCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.LieProductDifferential
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FrameTestPlanVelocityDefect
-import geometry.rcd.coordinates.FrameVelocityErrorLocality
+import Geometry.RCD.Coordinates.FrameTestPlanVelocityDefect
+import Geometry.RCD.Coordinates.FrameVelocityErrorLocality
 
 namespace OAI
 

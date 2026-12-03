@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Prices
+import Analysis.DiskMaximal.Prices
 
 namespace OAI
 

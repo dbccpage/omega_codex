@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphericalSlicePointwise
-import analysis.circle_domains.topology.PlanarAxisSwap
+import Analysis.CircleDomains.Topology.SphericalSlicePointwise
+import Analysis.CircleDomains.Topology.PlanarAxisSwap
 
 namespace OAI
 

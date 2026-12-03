@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.HereditaryRank
+import Analysis.Pureness.Divisibility.HereditaryRank
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi
 import Mathlib.RingTheory.Adjoin.Singleton
 

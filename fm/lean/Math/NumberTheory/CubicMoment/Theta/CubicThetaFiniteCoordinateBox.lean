@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteExponential
-import number_theory.cubic_moment.theta.CubicThetaCoordinateProfile
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteExponential
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateProfile
 
 namespace OAI
 

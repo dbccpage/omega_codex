@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkScanCoefficient
-import computability.vpvnp.PairShrinkRowBudget
-import computability.vpvnp.PairShrinkNodeClock
-import computability.vpvnp.PairShrinkRoleMapActions
-import computability.vpvnp.ShrinkFieldBounds
+import Computability.VPVNP.PairShrinkScanCoefficient
+import Computability.VPVNP.PairShrinkRowBudget
+import Computability.VPVNP.PairShrinkNodeClock
+import Computability.VPVNP.PairShrinkRoleMapActions
+import Computability.VPVNP.ShrinkFieldBounds
 
 /-! # Cost of the shrinking vertex's real resident map scan
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.PredictorReverseCap
-import combinatorics.ramsey_five.entropy.OptionComposition
-import combinatorics.ramsey_five.entropy.TwoCapCost
-import combinatorics.ramsey_five.entropy.FreshPublicFamily
+import Combinatorics.RamseyFive.Geometry.PredictorReverseCap
+import Combinatorics.RamseyFive.Entropy.OptionComposition
+import Combinatorics.RamseyFive.Entropy.TwoCapCost
+import Combinatorics.RamseyFive.Entropy.FreshPublicFamily
 
 namespace OAI
 

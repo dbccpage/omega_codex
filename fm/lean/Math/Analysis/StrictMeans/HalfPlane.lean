@@ -1,4 +1,4 @@
-import analysis.strict_means.CompactFamily
+import Analysis.StrictMeans.CompactFamily
 
 namespace OAI
 

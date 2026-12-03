@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.PreparedCrosscapNeighborhoods
-import geometry.surface_immersion.whitney.CrosscapFiberIsolation
-import geometry.surface_immersion.whitney.CleanSurfacePairs
+import Geometry.SurfaceImmersion.Whitney.PreparedCrosscapNeighborhoods
+import Geometry.SurfaceImmersion.Whitney.CrosscapFiberIsolation
+import Geometry.SurfaceImmersion.Whitney.CleanSurfacePairs
 
 namespace OAI
 

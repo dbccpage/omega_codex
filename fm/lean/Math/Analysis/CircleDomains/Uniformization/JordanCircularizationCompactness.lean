@@ -1,8 +1,8 @@
-import analysis.circle_domains.uniformization.JordanConfigurationExterior
-import analysis.circle_domains.sobolev.ExteriorCoefficientAreaProof
-import analysis.circle_domains.topology.FiniteCircleGreenProof
-import analysis.circle_domains.uniformization.MontelProof
-import analysis.circle_domains.uniformization.HurwitzUnivalentProof
+import Analysis.CircleDomains.Uniformization.JordanConfigurationExterior
+import Analysis.CircleDomains.Sobolev.ExteriorCoefficientAreaProof
+import Analysis.CircleDomains.Topology.FiniteCircleGreenProof
+import Analysis.CircleDomains.Uniformization.MontelProof
+import Analysis.CircleDomains.Uniformization.HurwitzUnivalentProof
 
 namespace OAI
 

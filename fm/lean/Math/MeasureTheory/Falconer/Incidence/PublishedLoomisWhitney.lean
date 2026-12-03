@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.IntegerRectangle
+import MeasureTheory.Falconer.Geometry.IntegerRectangle
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

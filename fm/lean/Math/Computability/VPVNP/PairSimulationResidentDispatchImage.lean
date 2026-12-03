@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationResidentDispatchCode
+import Computability.VPVNP.PairSimulationResidentDispatchCode
 
 /-!
 # A relocatable finite image for resident map dispatch

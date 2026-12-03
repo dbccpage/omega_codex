@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.StripGram
-import combinatorics.honeycomb_chords.PolynomialKernels
+import Combinatorics.HoneycombChords.StripGram
+import Combinatorics.HoneycombChords.PolynomialKernels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeCellReplacementBounds
+import NumberTheory.Ostmann.Arithmetic.PrimeCellReplacementBounds
 
 namespace OAI
 

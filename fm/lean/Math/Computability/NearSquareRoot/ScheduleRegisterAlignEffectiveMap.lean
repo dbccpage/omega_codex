@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterAlignEffectiveTask
-import computability.near_square_root.KernelEffectiveFamilyProduct
-import computability.integer_multiplication.code.Fold
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveTask
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
+import Computability.IntegerMultiplication.Code.Fold
 
 /-! # Effective map on a forest with an elementwise promise
 

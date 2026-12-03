@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitProbeTypes
-import computability.quantum_factoring.BitStackSums
-import computability.quantum_factoring.BitStackNaturals
+import Optimization.LinearProgramming.Lattice.BitProbeTypes
+import Computability.QuantumFactoring.BitStackSums
+import Computability.QuantumFactoring.BitStackNaturals
 
 /-! Raw encodings of the finite probe continuations and outgoing actions. -/
 namespace OAI

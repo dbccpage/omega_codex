@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAScheduleClockProducedInput
+import Computability.BorderVNP.RoutingISAScheduleClockProducedInput
 
 /-! # Occupied task rows on the physical signed sparse argument source -/
 

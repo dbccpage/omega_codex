@@ -1,4 +1,4 @@
-import hierarchy.TaggedShorterFields
+import Hierarchy.TaggedShorterFields
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.Fintype.Pi
 

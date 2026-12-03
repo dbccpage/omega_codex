@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialArrays
-import analysis.matrix_signing.complexity.PolynomialLists
-import analysis.matrix_signing.realization.SearchRealization
-import analysis.matrix_signing.realization.FilterRealization
-import analysis.matrix_signing.realization.ScheduleRealization
-import analysis.matrix_signing.realization.DependentRealization
-import analysis.matrix_signing.realization.SelectionRealization
+import Analysis.MatrixSigning.Complexity.PolynomialArrays
+import Analysis.MatrixSigning.Complexity.PolynomialLists
+import Analysis.MatrixSigning.Realization.SearchRealization
+import Analysis.MatrixSigning.Realization.FilterRealization
+import Analysis.MatrixSigning.Realization.ScheduleRealization
+import Analysis.MatrixSigning.Realization.DependentRealization
+import Analysis.MatrixSigning.Realization.SelectionRealization
 
 namespace OAI
 

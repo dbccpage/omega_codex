@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CommonRefilteredMappedOrbitFactors
-import combinatorics.progressions.estimates.ControlledRefilteredRecoveredExpansion
+import Combinatorics.Progressions.Estimates.CommonRefilteredMappedOrbitFactors
+import Combinatorics.Progressions.Estimates.ControlledRefilteredRecoveredExpansion
 
 namespace OAI
 

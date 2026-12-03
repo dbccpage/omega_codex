@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPaidEconomicRows
-import hierarchy.ProbeFixedCatalystStaticEnd
-import hierarchy.ProtocolRAMPaidRouteCard
+import Hierarchy.ProbeFixedPaidEconomicRows
+import Hierarchy.ProbeFixedCatalystStaticEnd
+import Hierarchy.ProtocolRAMPaidRouteCard
 
 namespace OAI
 /-! # Ordinary and catalyst width slices use physically bounded pre-calendar pair pages -/

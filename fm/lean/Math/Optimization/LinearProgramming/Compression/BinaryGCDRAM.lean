@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BinaryGCD
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.BinaryGCD
+import Optimization.LinearProgramming.RAM.Array
 import Mathlib.Tactic
 
 /-! # Calling a quotient/remainder block from Euclid's algorithm

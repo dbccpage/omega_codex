@@ -1,5 +1,5 @@
-import analysis.mahler.EuclideanSpecialMap
-import analysis.mahler.StripRegularLevels
+import Analysis.Mahler.EuclideanSpecialMap
+import Analysis.Mahler.StripRegularLevels
 
 namespace OAI
 

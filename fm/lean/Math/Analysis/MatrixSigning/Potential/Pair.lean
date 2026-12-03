@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.LagrangianObjective
-import analysis.matrix_signing.matrices.SandwichCLM
+import Analysis.MatrixSigning.Potential.LagrangianObjective
+import Analysis.MatrixSigning.Matrices.SandwichCLM
 
 namespace OAI
 

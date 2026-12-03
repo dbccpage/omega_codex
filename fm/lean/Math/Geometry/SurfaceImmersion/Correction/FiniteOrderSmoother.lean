@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothingResidualOperator
-import geometry.surface_immersion.correction.SmoothingGain
+import Geometry.SurfaceImmersion.Correction.SmoothingResidualOperator
+import Geometry.SurfaceImmersion.Correction.SmoothingGain
 
 namespace OAI
 

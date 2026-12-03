@@ -1,5 +1,5 @@
 import Std
-import computability.perfect_completeness.Model
+import Computability.PerfectCompleteness.Model
 
 namespace OAI
 

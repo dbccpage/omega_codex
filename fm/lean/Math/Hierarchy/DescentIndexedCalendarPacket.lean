@@ -1,4 +1,4 @@
-import hierarchy.DescentIssuedCalendarPacket
+import Hierarchy.DescentIssuedCalendarPacket
 
 namespace OAI
 /-! # Consuming the original fixed packet from the reindexed public catalog -/

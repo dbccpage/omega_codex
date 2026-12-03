@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.proper.BirationalPrincipalDivisor
-import algebraic_geometry.divisors.line_bundles.proper.NormalizationFactors
-import algebraic_geometry.divisors.line_bundles.relative.NormalizationDivisor
-import algebraic_geometry.divisors.line_bundles.NormalizationDivisorPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Proper.BirationalPrincipalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Proper.NormalizationFactors
+import AlgebraicGeometry.Divisors.LineBundles.Relative.NormalizationDivisor
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationDivisorPushforward
 
 /-! # Divisor Norm -/
 

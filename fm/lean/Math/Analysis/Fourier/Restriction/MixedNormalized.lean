@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.WeakMixedPower
-import analysis.fourier.restriction.WeakStrong
-import analysis.fourier.restriction.TruncationL1
+import Analysis.Fourier.Restriction.WeakMixedPower
+import Analysis.Fourier.Restriction.WeakStrong
+import Analysis.Fourier.Restriction.TruncationL1
 
 open OAI.Analysis.Fourier.Wave
 

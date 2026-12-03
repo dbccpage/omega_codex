@@ -1,7 +1,7 @@
-import geometry.surface_immersion.whitney.ReturningCornerArc
-import geometry.surface_immersion.whitney.AdvancingCornerArc
-import geometry.surface_immersion.whitney.CornerChartReflection
-import geometry.surface_immersion.whitney.CornerParameterOrientation
+import Geometry.SurfaceImmersion.Whitney.ReturningCornerArc
+import Geometry.SurfaceImmersion.Whitney.AdvancingCornerArc
+import Geometry.SurfaceImmersion.Whitney.CornerChartReflection
+import Geometry.SurfaceImmersion.Whitney.CornerParameterOrientation
 
 namespace OAI
 

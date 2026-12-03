@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticEnergyExponent
+import NumberTheory.Ostmann.Quadratic.QuadraticEnergyExponent
 
 namespace OAI
 

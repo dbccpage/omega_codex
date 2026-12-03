@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.FamilyForcing
+import Analysis.PDE.Dirichlet.FamilyForcing
 
 open Set Filter
 open scoped Topology Matrix ComplexOrder MatrixOrder Matrix.Norms.L2Operator

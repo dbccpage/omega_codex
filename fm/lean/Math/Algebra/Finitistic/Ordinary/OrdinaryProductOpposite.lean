@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryProductSecondDimension
+import Algebra.Finitistic.Ordinary.OrdinaryProductSecondDimension
 import Mathlib.Algebra.Algebra.Opposite
 
 namespace OAI

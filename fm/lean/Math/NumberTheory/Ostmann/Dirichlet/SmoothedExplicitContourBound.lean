@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.SmoothedExplicitEdgeBounds
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitEdgeBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PositivePacketSquare
+import Analysis.LipschitzHilbert.Packets.PositivePacketSquare
 
 namespace OAI
 

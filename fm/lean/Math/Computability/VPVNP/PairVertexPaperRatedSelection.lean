@@ -1,7 +1,7 @@
-import computability.vpvnp.PairVertexRatedBoundarySelection
-import computability.vpvnp.PairVertexRatedRoles
-import computability.vpvnp.PairVirtualDescriptorHistory
-import computability.vpvnp.LiveVirtualPairQuietPrelude
+import Computability.VPVNP.PairVertexRatedBoundarySelection
+import Computability.VPVNP.PairVertexRatedRoles
+import Computability.VPVNP.PairVirtualDescriptorHistory
+import Computability.VPVNP.LiveVirtualPairQuietPrelude
 
 /-! # The rated terminal branch of the actual finite-model descriptor -/
 

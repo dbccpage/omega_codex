@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyBounds
-import optimization.linear_programming.compression.PowerBits
+import Optimization.LinearProgramming.Compression.ProxyBounds
+import Optimization.LinearProgramming.Compression.PowerBits
 
 namespace OAI
 namespace Optimization

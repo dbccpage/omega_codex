@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SpineConditioning
-import linear_algebra.spectral_books.PatchIncrement
+import LinearAlgebra.SpectralBooks.SpineConditioning
+import LinearAlgebra.SpectralBooks.PatchIncrement
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 import Mathlib.Topology.MetricSpace.Pseudo.Constructions
 import Mathlib.Topology.Instances.Real.Lemmas

@@ -1,4 +1,4 @@
-import projection_obstruction.caqd.ErrorBound
+import ProjectionObstruction.CAQD.ErrorBound
 
 namespace ProjectionObstruction.CAQD
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileIntervalChain
+import MeasureTheory.Falconer.Recursion.ProfileIntervalChain
 
 namespace OAI
 

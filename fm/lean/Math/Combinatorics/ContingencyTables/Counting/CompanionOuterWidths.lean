@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionRestartContinuation
-import combinatorics.contingency_tables.rooted.RootedPhaseHistory
+import Combinatorics.ContingencyTables.Counting.CompanionRestartContinuation
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseHistory
 
 namespace OAI
 

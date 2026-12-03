@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeMultilinearityCorrelation
+import Combinatorics.Progressions.Estimates.NativeMultilinearityCorrelation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.CircleFourier
+import Analysis.DirectCrouzeix.CircleFourier
 
 namespace OAI
 

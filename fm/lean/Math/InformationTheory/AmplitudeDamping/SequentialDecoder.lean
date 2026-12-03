@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.TypicalProjectors
+import InformationTheory.AmplitudeDamping.TypicalProjectors
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.UnitOperations
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.UnitOperations
 
 /-! # Reduction -/
 

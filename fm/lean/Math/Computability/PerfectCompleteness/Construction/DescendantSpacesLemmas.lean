@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.FactoredFunctionsLemmas
-import computability.perfect_completeness.foundations.PartitionsLemmas
-import computability.perfect_completeness.foundations.RecursiveSpaces
+import Computability.PerfectCompleteness.Construction.FactoredFunctionsLemmas
+import Computability.PerfectCompleteness.Foundations.PartitionsLemmas
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaces
 
 namespace OAI
 

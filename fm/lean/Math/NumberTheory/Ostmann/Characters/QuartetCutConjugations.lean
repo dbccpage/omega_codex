@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TreeTupleProfiles
+import NumberTheory.Ostmann.Characters.TreeTupleProfiles
 
 namespace OAI
 

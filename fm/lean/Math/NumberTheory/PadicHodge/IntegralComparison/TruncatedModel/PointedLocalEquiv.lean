@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.LocalEquiv
-import number_theory.padic_hodge.integral_comparison.PointedSmoothCommonResidue
-import number_theory.padic_hodge.integral_comparison.intrinsic.SectionPointedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.LocalEquiv
+import NumberTheory.PadicHodge.IntegralComparison.PointedSmoothCommonResidue
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SectionPointedCoordinates
 
 /-! # Pointed Local Equiv -/
 

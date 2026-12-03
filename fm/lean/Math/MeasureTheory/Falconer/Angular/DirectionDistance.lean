@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ProjectedSeparation
+import MeasureTheory.Falconer.Geometry.ProjectedSeparation
 
 namespace OAI
 

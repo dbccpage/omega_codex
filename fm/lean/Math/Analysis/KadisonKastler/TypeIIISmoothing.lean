@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.NormalizedPolarPath
-import analysis.kadison_kastler.SmoothedNormalizerPaths
-import analysis.kadison_kastler.SmoothingProductComparison
+import Analysis.KadisonKastler.NormalizedPolarPath
+import Analysis.KadisonKastler.SmoothedNormalizerPaths
+import Analysis.KadisonKastler.SmoothingProductComparison
 
 namespace OAI
 

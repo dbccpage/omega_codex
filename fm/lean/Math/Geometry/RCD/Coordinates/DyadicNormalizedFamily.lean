@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.BoundedRegularNormalization
+import Geometry.RCD.Coordinates.BoundedRegularNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.DescentRestriction
+import AlgebraicGeometry.Picard.PoincareBundle.DescentRestriction
 import Mathlib.CategoryTheory.Monad.Comonadicity
 import Mathlib.CategoryTheory.Limits.Preserves.Finite
 

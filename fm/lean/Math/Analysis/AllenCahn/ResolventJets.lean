@@ -1,4 +1,4 @@
-import analysis.allen_cahn.Resolvent
+import Analysis.AllenCahn.Resolvent
 
 namespace OAI
 

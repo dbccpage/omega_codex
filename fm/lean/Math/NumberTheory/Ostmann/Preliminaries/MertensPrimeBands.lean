@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Floor.Ring
-import number_theory.ostmann.zero_density.PrimeSumInputs
+import NumberTheory.Ostmann.ZeroDensity.PrimeSumInputs
 
 namespace OAI
 

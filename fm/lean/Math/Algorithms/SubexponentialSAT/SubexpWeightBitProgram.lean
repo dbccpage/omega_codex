@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpWeightControl
-import algorithms.subexponential_sat.SubexpNegationProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpWeightControl
+import Algorithms.SubexponentialSAT.SubexpNegationProgram
 
 namespace OAI.Algorithms
 

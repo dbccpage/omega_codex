@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.CanonicalLocalDual
-import algebraic_geometry.cycle_class.thom.relative.ExteriorCrossDegrees
+import AlgebraicGeometry.CycleClass.Thom.CanonicalLocalDual
+import AlgebraicGeometry.CycleClass.Thom.Relative.ExteriorCrossDegrees
 
 /-! # Compact Point Integration -/
 

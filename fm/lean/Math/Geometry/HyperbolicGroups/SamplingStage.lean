@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.DiagonalSampling
+import Geometry.HyperbolicGroups.DiagonalSampling
 
 namespace OAI
 

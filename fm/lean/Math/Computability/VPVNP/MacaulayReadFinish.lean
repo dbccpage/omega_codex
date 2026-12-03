@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayReadArms
-import computability.vpvnp.MacaulayPairEntries
+import Computability.VPVNP.MacaulayReadArms
+import Computability.VPVNP.MacaulayPairEntries
 
 /-! # Selecting a matrix entry and reclaiming its temporary buffers
 

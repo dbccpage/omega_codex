@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometrySort
+import Computability.BorderVNP.CellPacketGeometrySort
 
 /-! # Compact intervals of the public cell directory
 

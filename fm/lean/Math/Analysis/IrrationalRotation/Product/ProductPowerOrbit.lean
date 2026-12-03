@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.product.ProductPowerIdentity
-import analysis.irrational_rotation.spectral.ProductDeterminant
-import analysis.irrational_rotation.analysis.OrbitInvariance
+import Analysis.IrrationalRotation.Product.ProductPowerIdentity
+import Analysis.IrrationalRotation.Spectral.ProductDeterminant
+import Analysis.IrrationalRotation.Analysis.OrbitInvariance
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

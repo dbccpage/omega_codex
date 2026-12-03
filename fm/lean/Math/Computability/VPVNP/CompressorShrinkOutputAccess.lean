@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkOutputBuild
-import computability.vpvnp.CompressorSlotSelectedAccess
+import Computability.VPVNP.CompressorRecordsShrinkOutputBuild
+import Computability.VPVNP.CompressorSlotSelectedAccess
 
 /-!
 # The bounded source walk on the actual shrinking allocation

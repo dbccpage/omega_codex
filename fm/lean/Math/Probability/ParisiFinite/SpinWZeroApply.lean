@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ActualCenterPhase
+import Probability.ParisiFinite.ActualCenterPhase
 
 namespace OAI
 

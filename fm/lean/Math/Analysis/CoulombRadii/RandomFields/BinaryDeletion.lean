@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.localization.TotalDeletion
-import analysis.coulomb_radii.field_analysis.ColoredObservable
+import Analysis.CoulombRadii.Localization.TotalDeletion
+import Analysis.CoulombRadii.FieldAnalysis.ColoredObservable
 
 namespace OAI
 

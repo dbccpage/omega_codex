@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketInitializeMachine
-import optimization.linear_programming.price_game.MarketFlowMachineModel
+import Optimization.LinearProgramming.PriceGame.MarketInitializeMachine
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineModel
 
 /-! Agreement of serialized rational preparation with the initial state used
 by the typed capacitated augmentation algorithm, including its exact cost grid. -/

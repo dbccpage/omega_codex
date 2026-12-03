@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldHeightInteriorOrder
+import Probability.InvariantIsing.Fields.FieldHeightInteriorOrder
 
 namespace OAI
 

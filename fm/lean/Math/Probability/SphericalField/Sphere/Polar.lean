@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.sphere.RadialBands
+import Probability.SphericalField.Sphere.RadialBands
 
 namespace OAI
 

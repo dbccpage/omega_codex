@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.PrincipalFinish
-import optimization.linear_programming.recovery.PhysicalSupport
-import optimization.linear_programming.recovery.InitialOrientationCost
+import Optimization.LinearProgramming.Recovery.PrincipalFinish
+import Optimization.LinearProgramming.Recovery.PhysicalSupport
+import Optimization.LinearProgramming.Recovery.InitialOrientationCost
 
 /-! A single clock chosen before the LP input. Heights of selected complementary
 bases are always at most m+1, including during all m support-deletion calls. -/

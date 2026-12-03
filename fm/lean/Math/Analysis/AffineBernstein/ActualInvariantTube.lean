@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.FlatTubePositive
-import analysis.affine_bernstein.TubeInvariantSmooth
+import Analysis.AffineBernstein.FlatTubePositive
+import Analysis.AffineBernstein.TubeInvariantSmooth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.RequestDyadic
-import optimization.linear_programming.compression.RequestQueries
+import Optimization.LinearProgramming.Compression.RequestDyadic
+import Optimization.LinearProgramming.Compression.RequestQueries
 
 /-! A dimension-only bound on every homogeneous grid row physically sent to the
 mixed-sign comparator. This includes the powers of two in the RAM midpoint. -/

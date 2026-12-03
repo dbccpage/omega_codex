@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideRankedRows
+import Hierarchy.TaggedWideRankedRows
 
 namespace OAI
 /-! # Cut and mask observations at a native row rank -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.support.Projection
-import algebraic_geometry.divisors.line_bundles.deformation.FiniteType
+import AlgebraicGeometry.Divisors.LineBundles.Support.Projection
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.FiniteType
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Deformation Finite Type -/

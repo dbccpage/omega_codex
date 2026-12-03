@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.ConsecutiveRationalSubsequenceTrial
-import probability.invariant_ising.magnetic.MagneticTrialBarrier
+import Probability.InvariantIsing.Cavity.ConsecutiveRationalSubsequenceTrial
+import Probability.InvariantIsing.Magnetic.MagneticTrialBarrier
 
 namespace OAI
 

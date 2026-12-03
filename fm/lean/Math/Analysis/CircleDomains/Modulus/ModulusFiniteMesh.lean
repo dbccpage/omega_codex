@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.ModulusFiniteBallCut
-import analysis.circle_domains.topology.FiniteMeshCompactIntersection
+import Analysis.CircleDomains.Modulus.ModulusFiniteBallCut
+import Analysis.CircleDomains.Topology.FiniteMeshCompactIntersection
 
 namespace OAI
 

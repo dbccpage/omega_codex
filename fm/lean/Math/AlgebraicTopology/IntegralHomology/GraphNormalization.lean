@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.GraphCover
-import algebraic_topology.integral_homology.LineNormalization
+import AlgebraicTopology.IntegralHomology.GraphCover
+import AlgebraicTopology.IntegralHomology.LineNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DyadicCenters
-import measure_theory.falconer.graphs.GraphSchur
+import MeasureTheory.Falconer.Estimates.DyadicCenters
+import MeasureTheory.Falconer.Graphs.GraphSchur
 
 namespace OAI
 

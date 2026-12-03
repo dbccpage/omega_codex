@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianColumnDeletion
-import probability.invariant_ising.spectral.PositiveResolventBounds
+import Probability.InvariantIsing.Gaussian.GaussianColumnDeletion
+import Probability.InvariantIsing.Spectral.PositiveResolventBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPatternLogIntegrand
-import number_theory.ostmann.arithmetic.MovingPatternBulkArithmetic
-import number_theory.ostmann.construction.OriginalAbsoluteBulkBound
-import number_theory.ostmann.arithmetic.MovingPatternNormKernel
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLogIntegrand
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkArithmetic
+import NumberTheory.Ostmann.Construction.OriginalAbsoluteBulkBound
+import NumberTheory.Ostmann.Arithmetic.MovingPatternNormKernel
 
 namespace OAI
 

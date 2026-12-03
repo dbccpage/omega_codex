@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRotationArray
-import probability.invariant_ising.magnetic.RestrictedRotationProbability
+import Probability.InvariantIsing.Cavity.CavityRotationArray
+import Probability.InvariantIsing.Magnetic.RestrictedRotationProbability
 
 namespace OAI
 

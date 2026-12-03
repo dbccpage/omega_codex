@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CompactTimeWeakEquation
+import Geometry.RCD.Sobolev.CompactTimeWeakEquation
 
 namespace OAI
 

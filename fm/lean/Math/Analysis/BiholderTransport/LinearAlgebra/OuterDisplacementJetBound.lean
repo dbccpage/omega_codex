@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.Calculus
-import analysis.biholder_transport.regularity.StationaryPullback
-import analysis.biholder_transport.linear_algebra.LocalMountains
+import Analysis.BiholderTransport.LinearAlgebra.Calculus
+import Analysis.BiholderTransport.Regularity.StationaryPullback
+import Analysis.BiholderTransport.LinearAlgebra.LocalMountains
 
 namespace OAI
 

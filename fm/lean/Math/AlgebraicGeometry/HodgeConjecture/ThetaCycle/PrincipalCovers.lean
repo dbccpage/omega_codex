@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.QuotientSheets
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallConnected
-import algebraic_geometry.hodge_conjecture.theta_cycle.FiniteCover
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.QuotientSheets
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallConnected
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FiniteCover
 
 /-! # Principal Covers -/
 

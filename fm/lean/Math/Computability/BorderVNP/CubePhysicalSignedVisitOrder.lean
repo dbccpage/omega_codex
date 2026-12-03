@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalReportLedger
-import computability.border_vnp.FiniteEvaluatorCubeTripleNative
+import Computability.BorderVNP.CubePhysicalReportLedger
+import Computability.BorderVNP.FiniteEvaluatorCubeTripleNative
 
 /-! # Actual owned-cube triple ranks for the signed path tally -/
 

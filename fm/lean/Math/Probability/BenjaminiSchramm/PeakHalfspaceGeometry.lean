@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.CeilingBandTransport
-import probability.benjamini_schramm.FreshSlabConcatenation
+import Probability.BenjaminiSchramm.CeilingBandTransport
+import Probability.BenjaminiSchramm.FreshSlabConcatenation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ObservableProducts
-import group_theory.simple_amenable.random_fields.TransportEstimate
+import GroupTheory.SimpleAmenable.PolygonGeometry.ObservableProducts
+import GroupTheory.SimpleAmenable.RandomFields.TransportEstimate
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLiftRing
-import algorithms.subexponential_sat.QuarticSearch
-import algorithms.subexponential_sat.SubexpBaseNegation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLiftRing
+import Algorithms.SubexponentialSAT.QuarticSearch
+import Algorithms.SubexponentialSAT.SubexpBaseNegation
 
 namespace OAI.Algorithms
 

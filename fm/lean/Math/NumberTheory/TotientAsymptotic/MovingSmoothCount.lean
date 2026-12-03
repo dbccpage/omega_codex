@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.MovingSmoothDecay
-import number_theory.totient_asymptotic.MertensProduct
+import NumberTheory.TotientAsymptotic.MovingSmoothDecay
+import NumberTheory.TotientAsymptotic.MertensProduct
 
 namespace OAI
 

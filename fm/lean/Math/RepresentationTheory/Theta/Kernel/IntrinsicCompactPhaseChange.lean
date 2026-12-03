@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicCompactOne
-import representation_theory.theta.kernel.IntrinsicCompactLinear
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactOne
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactLinear
 
 /-! # Intrinsic Compact Phase Change -/
 

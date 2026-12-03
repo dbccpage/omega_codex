@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ScalarPlancherel
-import representation_theory.weil.adelic_splitting.Annihilator
+import RepresentationTheory.Weil.AdelicSplitting.ScalarPlancherel
+import RepresentationTheory.Weil.AdelicSplitting.Annihilator
 
 /-! # Fourier Character Scaling -/
 

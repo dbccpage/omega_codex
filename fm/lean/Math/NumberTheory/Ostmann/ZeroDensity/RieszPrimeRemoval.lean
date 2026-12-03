@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ArithmeticRieszMean
-import number_theory.ostmann.zero_density.SmoothPrimePowerRemoval
+import NumberTheory.Ostmann.ZeroDensity.ArithmeticRieszMean
+import NumberTheory.Ostmann.ZeroDensity.SmoothPrimePowerRemoval
 
 namespace OAI
 

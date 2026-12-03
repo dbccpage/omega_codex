@@ -1,5 +1,5 @@
-import hierarchy.ProbeTerminalCircuit
-import hierarchy.TaggedWidePacketScale
+import Hierarchy.ProbeTerminalCircuit
+import Hierarchy.TaggedWidePacketScale
 
 namespace OAI
 /-! # Cubic-logarithmic tariff of the physically installed signed packet -/

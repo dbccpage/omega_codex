@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.NormalizedOnes
-import combinatorics.triangle_removal.spectral.RealTraceAdjMatrix
+import Combinatorics.TriangleRemoval.Spectral.NormalizedOnes
+import Combinatorics.TriangleRemoval.Spectral.RealTraceAdjMatrix
 
 namespace OAI
 

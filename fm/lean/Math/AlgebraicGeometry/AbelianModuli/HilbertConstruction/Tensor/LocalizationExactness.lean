@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.BaseChangeComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.BaseChangeComplex
 import Mathlib.RingTheory.LocalProperties.Exactness
 import Mathlib.RingTheory.Localization.BaseChange
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.StrongAbstractSpan
-import probability.critical_percolation.linear_groups.InvariantSubspaceDensity
-import probability.critical_percolation.linear_groups.InvariantBlockSolvability
-import probability.critical_percolation.nilpotent.CharacteristicNilpotentCore
+import Probability.CriticalPercolation.LinearGroups.StrongAbstractSpan
+import Probability.CriticalPercolation.LinearGroups.InvariantSubspaceDensity
+import Probability.CriticalPercolation.LinearGroups.InvariantBlockSolvability
+import Probability.CriticalPercolation.Nilpotent.CharacteristicNilpotentCore
 
 namespace OAI
 

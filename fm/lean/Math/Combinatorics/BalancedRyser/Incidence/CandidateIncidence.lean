@@ -1,7 +1,7 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.candidates.CandidateBasics
-import combinatorics.balanced_ryser.candidates.CandidateRetention
-import combinatorics.balanced_ryser.incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Candidates.CandidateBasics
+import Combinatorics.BalancedRyser.Candidates.CandidateRetention
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
 
 namespace OAI
 

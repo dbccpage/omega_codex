@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMGeneratedWriteCheap
-import hierarchy.ProtocolRAMRowText
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMGeneratedWriteCheap
+import Hierarchy.ProtocolRAMRowText
 
 namespace OAI
 /-! # Converting exposed source tags into the inverse permutation consumed by the CT -/

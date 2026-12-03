@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.AlphabetGraph
+import Combinatorics.IndependentSets.PCP.AlphabetGraph
 
 namespace OAI
 

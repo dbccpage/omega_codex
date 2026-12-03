@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PowerDominantEigenlines
+import GroupTheory.PolycyclicRecognition.Algebra.PowerDominantEigenlines
 import Mathlib.Algebra.Group.Conj
 
 namespace OAI

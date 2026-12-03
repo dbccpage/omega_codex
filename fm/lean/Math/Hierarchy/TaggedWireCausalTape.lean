@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireChosenTape
-import hierarchy.TaggedWireAttemptReads
-import hierarchy.ProtocolRAMCalendarSegments
+import Hierarchy.TaggedWireChosenTape
+import Hierarchy.TaggedWireAttemptReads
+import Hierarchy.ProtocolRAMCalendarSegments
 
 namespace OAI
 /-! # Online reconstruction of a canonical histogram history from immutable input -/

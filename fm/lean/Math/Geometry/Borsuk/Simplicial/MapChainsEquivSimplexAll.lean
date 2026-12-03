@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.SimplexMemDegreeAll
+import Geometry.Borsuk.Simplicial.SimplexMemDegreeAll
 
 namespace OAI
 

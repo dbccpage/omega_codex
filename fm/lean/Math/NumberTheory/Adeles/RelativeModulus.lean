@@ -1,5 +1,5 @@
-import number_theory.adeles.RelativePrincipal
-import number_theory.adeles.FiniteCharacter
+import NumberTheory.Adeles.RelativePrincipal
+import NumberTheory.Adeles.FiniteCharacter
 
 /-! # Relative Modulus -/
 

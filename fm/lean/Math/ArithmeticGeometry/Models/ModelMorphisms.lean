@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.Descent
+import ArithmeticGeometry.Models.Descent
 
 /-! # Model Morphisms -/
 

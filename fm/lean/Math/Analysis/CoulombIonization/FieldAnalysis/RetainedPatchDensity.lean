@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.RetainedSmear
-import analysis.coulomb_ionization.variational.PatchTranslatedDensity
+import Analysis.CoulombIonization.FieldAnalysis.RetainedSmear
+import Analysis.CoulombIonization.Variational.PatchTranslatedDensity
 
 namespace OAI
 

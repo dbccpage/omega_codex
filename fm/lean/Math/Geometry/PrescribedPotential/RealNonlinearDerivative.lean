@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.RealVolume
+import Geometry.PrescribedPotential.RealVolume
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCentralScaleFirstCentralNegligible
-import number_theory.cubic_moment.theta.CubicThetaCentralAngularScaleFirstCentralNegligible
-import number_theory.cubic_moment.theta.CubicThetaActualGaussTails
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralScaleFirstCentralNegligible
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralAngularScaleFirstCentralNegligible
+import NumberTheory.CubicMoment.Theta.CubicThetaActualGaussTails
 
 namespace OAI
 

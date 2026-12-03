@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.RecoveryOptionMachine
-import combinatorics.k_median_recovery.sampling.SamplerTraceMachine
-import combinatorics.k_median_recovery.sampling.SamplerParameters
+import Combinatorics.KMedianRecovery.Machines.RecoveryOptionMachine
+import Combinatorics.KMedianRecovery.Sampling.SamplerTraceMachine
+import Combinatorics.KMedianRecovery.Sampling.SamplerParameters
 
 namespace OAI
 

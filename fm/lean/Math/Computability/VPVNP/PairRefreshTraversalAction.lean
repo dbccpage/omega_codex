@@ -1,7 +1,7 @@
-import computability.vpvnp.PairRefreshTraversalCanonical
-import computability.vpvnp.PairRefreshResidentReads
-import computability.vpvnp.PairRefreshResidentMapExact
-import computability.vpvnp.PairSimulationFieldReadSafety
+import Computability.VPVNP.PairRefreshTraversalCanonical
+import Computability.VPVNP.PairRefreshResidentReads
+import Computability.VPVNP.PairRefreshResidentMapExact
+import Computability.VPVNP.PairSimulationFieldReadSafety
 
 /-!
 # The chronological refresh action and its upper scratch state

@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.HoleSelection
+import RingTheory.DirectFiniteness.HoleSelection
 
 namespace OAI
 

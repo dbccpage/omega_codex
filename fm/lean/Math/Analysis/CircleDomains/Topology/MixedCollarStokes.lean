@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.SourceCollarStokes
-import analysis.circle_domains.topology.MixedCollarBound
-import analysis.circle_domains.uniformization.MixedStokesLimit
+import Analysis.CircleDomains.Topology.SourceCollarStokes
+import Analysis.CircleDomains.Topology.MixedCollarBound
+import Analysis.CircleDomains.Uniformization.MixedStokesLimit
 
 namespace OAI
 

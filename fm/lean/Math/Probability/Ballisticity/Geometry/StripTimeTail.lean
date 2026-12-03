@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.StripExitBound
-import probability.ballisticity.crossings.CrossingGapDecay
+import Probability.Ballisticity.Crossings.StripExitBound
+import Probability.Ballisticity.Crossings.CrossingGapDecay
 
 namespace OAI
 

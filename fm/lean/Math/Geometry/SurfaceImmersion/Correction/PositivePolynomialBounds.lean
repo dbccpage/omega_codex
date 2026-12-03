@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialFreeNormal
-import geometry.surface_immersion.correction.PolynomialRealReconstruction
+import Geometry.SurfaceImmersion.Correction.PolynomialFreeNormal
+import Geometry.SurfaceImmersion.Correction.PolynomialRealReconstruction
 
 namespace OAI
 

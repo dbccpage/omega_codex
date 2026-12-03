@@ -1,7 +1,7 @@
-import hierarchy.ProbeStripMenu
-import hierarchy.ProtocolRAMCommonCopies
-import hierarchy.ProtocolRAMLocalCharge
-import hierarchy.ProtocolRAMPrices
+import Hierarchy.ProbeStripMenu
+import Hierarchy.ProtocolRAMCommonCopies
+import Hierarchy.ProtocolRAMLocalCharge
+import Hierarchy.ProtocolRAMPrices
 
 namespace OAI
 /-! # Funding each occurrence at a genuine stock-priced option before histogram validation -/

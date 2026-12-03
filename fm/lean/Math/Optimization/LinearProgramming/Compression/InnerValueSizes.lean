@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.InnerSessionTransport
-import optimization.linear_programming.compression.InnerPackets
-import optimization.linear_programming.games.RecoveryMachineHeight
+import Optimization.LinearProgramming.Compression.InnerSessionTransport
+import Optimization.LinearProgramming.Compression.InnerPackets
+import Optimization.LinearProgramming.Games.RecoveryMachineHeight
 
 /-! Output size of the normalized rounding vector and of the reduced tagged result in
 the very same codes consumed by the subprograms. -/

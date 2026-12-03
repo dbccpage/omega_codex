@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryCorrect
-import computability.border_vnp.ShortenAdaptiveFlatten
+import Computability.BorderVNP.PackedHistoryCorrect
+import Computability.BorderVNP.ShortenAdaptiveFlatten
 
 /-! # An inner shortening tree as the next outer epoch's local profile circuit
 

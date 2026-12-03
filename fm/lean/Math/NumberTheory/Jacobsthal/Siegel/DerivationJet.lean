@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.RectangleThreshold
+import NumberTheory.Jacobsthal.Siegel.RectangleThreshold
 
 namespace OAI
 

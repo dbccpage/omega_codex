@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.FourierLimit
-import analysis.fourier.square_function.ConvolutionDensity
+import Analysis.Fourier.BochnerRiesz.FourierLimit
+import Analysis.Fourier.SquareFunction.ConvolutionDensity
 
 open _root_.MeasureTheory
 open scoped ENNReal

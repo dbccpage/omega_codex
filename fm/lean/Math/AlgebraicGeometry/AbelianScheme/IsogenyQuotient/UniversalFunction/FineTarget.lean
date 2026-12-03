@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PolarizationCancellation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.Products
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PolarizationCancellation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.Products
 
 /-! # Fine Target -/
 

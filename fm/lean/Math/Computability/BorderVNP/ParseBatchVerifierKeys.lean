@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierHistogram
-import computability.border_vnp.ParseBatchBitCounts
+import Computability.BorderVNP.ParseBatchVerifierHistogram
+import Computability.BorderVNP.ParseBatchBitCounts
 import Mathlib.Data.Fin.Rev
 
 /-!

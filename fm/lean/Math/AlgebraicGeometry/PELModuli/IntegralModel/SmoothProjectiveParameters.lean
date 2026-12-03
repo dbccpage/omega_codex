@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.CoefficientModels
-import algebraic_geometry.pel_moduli.integral_model.proper.CoefficientReplacement
-import algebraic_geometry.pel_moduli.integral_model.coefficient.SmoothModels
-import algebraic_geometry.pel_moduli.integral_model.coefficient.GeneralModels
-import arithmetic_geometry.models.spreading_out.Diagram
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.CoefficientModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.CoefficientReplacement
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.SmoothModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.GeneralModels
+import ArithmeticGeometry.Models.SpreadingOut.Diagram
 
 /-! # Smooth Projective Parameters -/
 

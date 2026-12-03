@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMPaidCatalogueBoard
-import hierarchy.ProtocolRAMCoreCatalogueNative
-import hierarchy.ProtocolRAMCoreCatalogueLocated
-import hierarchy.ProtocolRAMBoughtCatalogueSupport
-import hierarchy.ProtocolRAMCataloguePositiveWidth
+import Hierarchy.ProtocolRAMPaidCatalogueBoard
+import Hierarchy.ProtocolRAMCoreCatalogueNative
+import Hierarchy.ProtocolRAMCoreCatalogueLocated
+import Hierarchy.ProtocolRAMBoughtCatalogueSupport
+import Hierarchy.ProtocolRAMCataloguePositiveWidth
 
 namespace OAI
 /-! # Physical pruning from the actual CT core and dated acquired-row serializers -/

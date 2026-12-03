@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TreeReadout
+import Computability.QuantumFactoring.TreeReadout
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.ConstructedCollarFamily
-import geometry.surface_immersion.geometry.SupportedJetDomain
+import Geometry.SurfaceImmersion.Whitney.ConstructedCollarFamily
+import Geometry.SurfaceImmersion.Geometry.SupportedJetDomain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import category_theory.thomason.gray.PrismSimplexNaturality
-import category_theory.thomason.gray.TopologicalConePrism
+import CategoryTheory.Thomason.Gray.PrismSimplexNaturality
+import CategoryTheory.Thomason.Gray.TopologicalConePrism
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.Model
+import Combinatorics.MatchingCount.Model
 
 namespace OAI
 

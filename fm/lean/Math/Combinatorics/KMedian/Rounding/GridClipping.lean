@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationDeficits
+import Combinatorics.KMedian.Preparation.PreparationDeficits
 
 namespace OAI
 

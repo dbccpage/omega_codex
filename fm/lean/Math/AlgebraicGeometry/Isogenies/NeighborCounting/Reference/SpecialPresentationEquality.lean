@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntegralSpecialActiveCriteria
-import algebraic_geometry.isogenies.neighbor_counting.kernel.PresentationComposition
-import algebraic_geometry.isogenies.neighbor_counting.lifted.SpecialActiveKernel
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntegralKernelPresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntegralSpecialActiveCriteria
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.PresentationComposition
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.SpecialActiveKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntegralKernelPresentation
 
 /-! # Special Presentation Equality -/
 

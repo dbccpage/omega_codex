@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProductIdealCutoff
+import Combinatorics.Progressions.Estimates.AllocatedProductIdealCutoff
 
 namespace OAI
 

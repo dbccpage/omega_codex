@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeTemplateReindex
+import LinearAlgebra.FiniteFourier.PrimeTemplateReindex
 
 /-! # Free coordinate permutations around a shared query
 

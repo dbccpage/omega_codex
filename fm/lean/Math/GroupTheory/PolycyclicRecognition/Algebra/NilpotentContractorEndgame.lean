@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CyclicJoinHeight
-import group_theory.polycyclic_recognition.algebra.NilpotentAscendingBase
-import group_theory.polycyclic_recognition.finiteness.AscendingFinitenessEndgame
-import group_theory.polycyclic_recognition.algebra.FiniteOrderAscendingBase
+import GroupTheory.PolycyclicRecognition.Geometry.CyclicJoinHeight
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentAscendingBase
+import GroupTheory.PolycyclicRecognition.Finiteness.AscendingFinitenessEndgame
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteOrderAscendingBase
 
 namespace OAI
 

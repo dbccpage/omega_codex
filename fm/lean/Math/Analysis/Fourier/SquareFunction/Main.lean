@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.Main
-import analysis.fourier.square_function.LocalSmoothing
-import analysis.fourier.square_function.square.ExtensionLocalSmoothing
+import Analysis.Fourier.LocalSmoothing.Main
+import Analysis.Fourier.SquareFunction.LocalSmoothing
+import Analysis.Fourier.SquareFunction.Square.ExtensionLocalSmoothing
 
 /-! # Stein square-function estimates and their full Lp extension -/
 

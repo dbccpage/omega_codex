@@ -1,7 +1,7 @@
-import hierarchy.DescentNativeBankLookup
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # True host counts and rectangular bank cleanup for every native round -/

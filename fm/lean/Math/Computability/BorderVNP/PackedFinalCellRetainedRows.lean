@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFinalCellRetainedGuard
+import Computability.BorderVNP.PackedFinalCellRetainedGuard
 
 /-! # The complete cell guard on the retained sites in their native row order -/
 

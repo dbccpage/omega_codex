@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ConductivityGlobalEnergy
-import analysis.circle_domains.sobolev.WeakPairEnergy
+import Analysis.CircleDomains.Rigidity.ConductivityGlobalEnergy
+import Analysis.CircleDomains.Sobolev.WeakPairEnergy
 
 namespace OAI
 

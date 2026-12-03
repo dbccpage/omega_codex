@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.ExpressionResources
-import computability.quantum_factoring.NetworkAt
-import computability.quantum_factoring.RetentionCircuit
+import Computability.QuantumFactoring.ExpressionResources
+import Computability.QuantumFactoring.NetworkAt
+import Computability.QuantumFactoring.RetentionCircuit
 
 namespace OAI
 

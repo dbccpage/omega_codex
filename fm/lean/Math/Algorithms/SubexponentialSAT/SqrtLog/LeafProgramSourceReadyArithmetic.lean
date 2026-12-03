@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramSourceReadyCore
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyInputReady
-import algorithms.subexponential_sat.sqrt_log.LayoutSourceRowsProgramReadiness
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramSourceReadyCore
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyInputReady
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSourceRowsProgramReadiness
 
 namespace OAI.Algorithms
 

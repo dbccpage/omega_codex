@@ -1,4 +1,4 @@
-import analysis.fourier.radial.Asymptotic
+import Analysis.Fourier.Radial.Asymptotic
 
 /-! Conversion of the radial Bessel equation into an inverse-square
 perturbation of the harmonic oscillator. -/

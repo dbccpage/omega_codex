@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SourceArea
-import analysis.circle_domains.modulus.FiniteGapPayment
+import Analysis.CircleDomains.Sobolev.SourceArea
+import Analysis.CircleDomains.Modulus.FiniteGapPayment
 
 namespace OAI
 

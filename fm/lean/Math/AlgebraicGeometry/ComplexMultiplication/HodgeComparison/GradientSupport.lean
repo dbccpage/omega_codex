@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevInv
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpComponents
-import algebraic_geometry.complex_multiplication.hodge_comparison.CoerciveKernelSolver
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevInv
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpComponents
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CoerciveKernelSolver
 
 /-! # Gradient Support -/
 

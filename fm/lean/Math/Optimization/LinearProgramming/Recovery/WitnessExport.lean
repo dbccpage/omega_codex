@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.WitnessExportCore
-import optimization.linear_programming.elimination.UniformSolve
+import Optimization.LinearProgramming.Recovery.WitnessExportCore
+import Optimization.LinearProgramming.Elimination.UniformSolve
 
 /-! The native rectangular solver's public result header supplies precisely the
 coordinates copied by the witness export. -/

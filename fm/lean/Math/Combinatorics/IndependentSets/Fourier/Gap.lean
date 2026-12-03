@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.FinalBooleanVerifier
-import combinatorics.independent_sets.fourier.NumberedStorage
-import combinatorics.independent_sets.encoding.Bounds
-import combinatorics.independent_sets.reduction.Parameters
+import Combinatorics.IndependentSets.PCP.FinalBooleanVerifier
+import Combinatorics.IndependentSets.Fourier.NumberedStorage
+import Combinatorics.IndependentSets.Encoding.Bounds
+import Combinatorics.IndependentSets.Reduction.Parameters
 
 namespace OAI
 

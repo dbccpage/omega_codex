@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.RandomSecondMoment
-import number_theory.egyptian_fractions.FourierCommonRealization
+import NumberTheory.EgyptianFractions.RandomSecondMoment
+import NumberTheory.EgyptianFractions.FourierCommonRealization
 
 namespace OAI
 noncomputable section

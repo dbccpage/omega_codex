@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.TopSupportSubstitution
-import combinatorics.progressions.polynomial.AffineShiftPolynomial
+import Combinatorics.Progressions.Geometry.TopSupportSubstitution
+import Combinatorics.Progressions.Polynomial.AffineShiftPolynomial
 
 namespace OAI
 

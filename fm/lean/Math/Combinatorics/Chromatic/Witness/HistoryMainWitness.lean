@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.witness.ElementaryProductDegree
+import Combinatorics.Chromatic.Witness.ElementaryProductDegree
 
 namespace OAI
 

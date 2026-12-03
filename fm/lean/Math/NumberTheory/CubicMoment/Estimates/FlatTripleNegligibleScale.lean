@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeModelLogTail
-import number_theory.cubic_moment.estimates.OverlapScale
+import NumberTheory.CubicMoment.Estimates.PrimeModelLogTail
+import NumberTheory.CubicMoment.Estimates.OverlapScale
 
 namespace OAI
 

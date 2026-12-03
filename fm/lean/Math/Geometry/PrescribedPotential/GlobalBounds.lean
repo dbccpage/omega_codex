@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CutoffHigher
-import geometry.prescribed_potential.GlobalCompletion
-import geometry.prescribed_potential.GlobalError
-import geometry.prescribed_potential.GlobalParametrixEquation
+import Geometry.PrescribedPotential.CutoffHigher
+import Geometry.PrescribedPotential.GlobalCompletion
+import Geometry.PrescribedPotential.GlobalError
+import Geometry.PrescribedPotential.GlobalParametrixEquation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.depth_three.AlgebraQuotient
-import computability.depth_three.Language
+import Computability.DepthThree.AlgebraQuotient
+import Computability.DepthThree.Language
 
 namespace OAI
 

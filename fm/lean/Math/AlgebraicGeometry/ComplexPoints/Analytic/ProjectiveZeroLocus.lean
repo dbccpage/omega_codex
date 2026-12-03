@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.ProjectiveZeroLocus
-import algebraic_geometry.complex_points.analytic.PolynomialZeroLocus
-import algebraic_geometry.complex_points.analytic.ProjectiveCompactness
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveZeroLocus
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialZeroLocus
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCompactness
 import Mathlib.Topology.Algebra.MulAction
 import Mathlib.Topology.Separation.Hausdorff
 

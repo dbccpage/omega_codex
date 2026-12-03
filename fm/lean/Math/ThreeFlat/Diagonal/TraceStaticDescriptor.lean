@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceStaticTable
-import three_flat.diagonal.TraceGuardless
+import ThreeFlat.Diagonal.TraceStaticTable
+import ThreeFlat.Diagonal.TraceGuardless
 
 namespace OAI
 /-! # Dense record descriptors for a row of the universal trace -/

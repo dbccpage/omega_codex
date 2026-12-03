@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.NonemptyFiniteProducts
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyFiniteProducts
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
 
 /-! # Nonempty Cech Nerve -/

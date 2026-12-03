@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.TopHomologyNaturality
-import group_theory.polycyclic_recognition.algebra.RankOneRepresentation
+import GroupTheory.PolycyclicRecognition.Finiteness.TopHomologyNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.RankOneRepresentation
 
 namespace OAI
 

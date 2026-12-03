@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.SignedRows
+import Combinatorics.EuclideanRamsey.SignedRows
 
 namespace OAI
 

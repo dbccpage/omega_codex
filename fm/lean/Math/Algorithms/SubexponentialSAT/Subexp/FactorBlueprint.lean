@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LagrangePacketBinary
-import algorithms.subexponential_sat.SubexpProgramBuilder
-import algorithms.subexponential_sat.SubexpTableSource
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LagrangePacketBinary
+import Algorithms.SubexponentialSAT.SubexpProgramBuilder
+import Algorithms.SubexponentialSAT.SubexpTableSource
 
 namespace OAI.Algorithms
 

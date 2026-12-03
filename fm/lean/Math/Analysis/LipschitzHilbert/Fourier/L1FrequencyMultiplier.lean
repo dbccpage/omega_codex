@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.BoundedFrequencyMultiplier
-import analysis.lipschitz_hilbert.fourier.L1FourierConvolution
+import Analysis.LipschitzHilbert.Fourier.BoundedFrequencyMultiplier
+import Analysis.LipschitzHilbert.Fourier.L1FourierConvolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.RankHorizontalSymbol
-import combinatorics.progressions.nilpotent.LinearBCHAbelian
+import Combinatorics.Progressions.Linear.RankHorizontalSymbol
+import Combinatorics.Progressions.Nilpotent.LinearBCHAbelian
 
 namespace OAI
 

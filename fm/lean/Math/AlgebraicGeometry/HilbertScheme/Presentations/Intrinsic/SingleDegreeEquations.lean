@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.ProjectiveFamilyEquations
-import algebraic_geometry.hilbert_scheme.presentations.SingleDegreeProjectiveEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ProjectiveFamilyEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.SingleDegreeProjectiveEquations
 
 /-! # Single Degree Equations -/
 

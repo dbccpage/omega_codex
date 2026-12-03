@@ -1,4 +1,4 @@
-import combinatorics.gotsman_linial.ScalarIncrements
+import Combinatorics.GotsmanLinial.ScalarIncrements
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Ring
 

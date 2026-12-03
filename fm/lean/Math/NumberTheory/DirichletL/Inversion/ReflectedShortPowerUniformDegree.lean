@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ShortReflectedPower
-import number_theory.dirichlet_l.inversion.ReflectedShortUniformDegree
+import NumberTheory.DirichletL.Descent.ShortReflectedPower
+import NumberTheory.DirichletL.Inversion.ReflectedShortUniformDegree
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.CylinderModels
-import dynamics.entropy_counterexample.EntropyLocalization
+import Dynamics.EntropyCounterexample.CylinderModels
+import Dynamics.EntropyCounterexample.EntropyLocalization
 
 namespace OAI
 

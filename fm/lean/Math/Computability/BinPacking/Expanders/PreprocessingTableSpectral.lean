@@ -1,5 +1,5 @@
 import Mathlib.Tactic.NormNum
-import computability.bin_packing.pcp.PreprocessingLazyWords
+import Computability.BinPacking.PCP.PreprocessingLazyWords
 
 namespace OAI
 

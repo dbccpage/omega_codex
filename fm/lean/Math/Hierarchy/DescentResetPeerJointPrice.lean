@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerJointRAM
+import Hierarchy.DescentResetPeerJointRAM
 
 namespace OAI
 /-! Exact linear old-degree tariff of the current four shared physical coordinates. -/

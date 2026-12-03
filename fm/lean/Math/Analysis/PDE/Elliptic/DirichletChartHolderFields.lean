@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.ConvexExtension
-import analysis.pde.elliptic.boundary.schauder.DriftHolder
+import Analysis.PDE.Elliptic.Boundary.ConvexExtension
+import Analysis.PDE.Elliptic.Boundary.Schauder.DriftHolder
 
 open Set InnerProductSpace
 open scoped BoundedContinuousFunction

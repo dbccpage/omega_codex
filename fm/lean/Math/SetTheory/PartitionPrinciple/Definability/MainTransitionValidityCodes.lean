@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundMainTransitionLaws
-import set_theory.partition_principle.geometry.RectangleFulfillmentAtBound
+import SetTheory.PartitionPrinciple.Geometry.GroundMainTransitionLaws
+import SetTheory.PartitionPrinciple.Geometry.RectangleFulfillmentAtBound
 
 namespace OAI
 

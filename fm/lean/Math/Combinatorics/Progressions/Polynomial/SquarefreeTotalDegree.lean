@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.SquarefreeBracketCoefficients
+import Combinatorics.Progressions.Nilpotent.SquarefreeBracketCoefficients
 
 namespace OAI
 

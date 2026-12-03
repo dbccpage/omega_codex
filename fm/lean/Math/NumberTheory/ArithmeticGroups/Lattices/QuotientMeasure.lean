@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.IntegralLattice
+import NumberTheory.ArithmeticGroups.Lattices.IntegralLattice
 
 /-! # Quotient Measure -/
 

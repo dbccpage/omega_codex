@@ -1,6 +1,6 @@
-import computability.border_vnp.FragmentBucketArena
-import computability.border_vnp.FragmentRowsBucketInput
-import computability.border_vnp.FragmentBucketProgram
+import Computability.BorderVNP.FragmentBucketArena
+import Computability.BorderVNP.FragmentRowsBucketInput
+import Computability.BorderVNP.FragmentBucketProgram
 
 /-! # The native sparse emitter and stable bucketer on one physical memory image -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.fourier.TupleWeights
+import NumberTheory.DirichletL.Fourier.TupleWeights
 
 namespace OAI
 

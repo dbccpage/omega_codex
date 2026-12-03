@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.UniformPrefactor
-import number_theory.totient_asymptotic.SimplexShell
+import NumberTheory.TotientAsymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.SimplexShell
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ReturnConditioning
+import MathematicalPhysics.Heisenberg.ReturnConditioning
 
 namespace OAI
 

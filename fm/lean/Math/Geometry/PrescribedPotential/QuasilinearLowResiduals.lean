@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.DirectionalJetEnergy
-import geometry.prescribed_potential.QuasilinearJetBasics
-import geometry.prescribed_potential.QuasilinearResidualAlgebra
-import geometry.prescribed_potential.SecondJetComposition
+import Geometry.PrescribedPotential.DirectionalJetEnergy
+import Geometry.PrescribedPotential.QuasilinearJetBasics
+import Geometry.PrescribedPotential.QuasilinearResidualAlgebra
+import Geometry.PrescribedPotential.SecondJetComposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveCertificateAssembly
-import computability.vpvnp.LiveNativePairContinuation
+import Computability.VPVNP.LiveCertificateAssembly
+import Computability.VPVNP.LiveNativePairContinuation
 
 /-!
 # First-half continuation for the fixed program's virtual pair witness

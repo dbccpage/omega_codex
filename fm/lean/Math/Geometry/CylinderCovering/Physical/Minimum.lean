@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.physical.MinimumDefinitions
-import geometry.cylinder_covering.radial.TetraGeometry
-import geometry.cylinder_covering.convexity.CylinderSimilarity
+import Geometry.CylinderCovering.Physical.MinimumDefinitions
+import Geometry.CylinderCovering.Radial.TetraGeometry
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
 
 namespace OAI
 

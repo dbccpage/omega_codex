@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.GlobalCoreExtension
-import analysis.circle_domains.uniformization.CircularizationPhaseLimit
-import analysis.circle_domains.topology.SphereCompactFrontier
+import Analysis.CircleDomains.Transfer.GlobalCoreExtension
+import Analysis.CircleDomains.Uniformization.CircularizationPhaseLimit
+import Analysis.CircleDomains.Topology.SphereCompactFrontier
 
 namespace OAI
 

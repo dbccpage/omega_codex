@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitCoordinates
-import representation_theory.hecke.radial_dilation.SplitScalarSymplectic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitCoordinates
+import RepresentationTheory.Hecke.RadialDilation.SplitScalarSymplectic
 
 /-! # Local Phase -/
 

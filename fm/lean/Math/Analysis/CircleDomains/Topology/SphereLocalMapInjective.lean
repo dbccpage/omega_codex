@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphereLocalMapContinuity
-import analysis.circle_domains.sobolev.HolomorphicInjOnDerivative
+import Analysis.CircleDomains.Topology.SphereLocalMapContinuity
+import Analysis.CircleDomains.Sobolev.HolomorphicInjOnDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PlanarAffineRescale
-import analysis.kls.sobolev.WeakDerivatives
+import Analysis.CircleDomains.Topology.PlanarAffineRescale
+import Analysis.KLS.Sobolev.WeakDerivatives
 
 namespace OAI
 

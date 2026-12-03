@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MeasureFamilyBoundedSequence
-import analysis.circle_domains.sobolev.ExtendedDensityL2
+import Analysis.CircleDomains.Probability.MeasureFamilyBoundedSequence
+import Analysis.CircleDomains.Sobolev.ExtendedDensityL2
 
 namespace OAI
 

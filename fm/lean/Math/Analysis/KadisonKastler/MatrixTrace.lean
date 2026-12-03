@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TracialCauchySchwarz
-import analysis.kadison_kastler.FiniteAveraging
-import analysis.factor_generation.MatrixUnits
+import Analysis.KadisonKastler.TracialCauchySchwarz
+import Analysis.KadisonKastler.FiniteAveraging
+import Analysis.FactorGeneration.MatrixUnits
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 
 namespace OAI

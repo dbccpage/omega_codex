@@ -1,4 +1,4 @@
-import computability.wl_identification.StackCommands
+import Computability.WLIdentification.StackCommands
 
 namespace OAI
 

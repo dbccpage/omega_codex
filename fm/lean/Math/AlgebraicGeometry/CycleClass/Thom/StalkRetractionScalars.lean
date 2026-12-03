@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.StalkRetraction
-import algebraic_geometry.cycle_class.thom.FormalSmoothRetract
+import AlgebraicGeometry.CycleClass.Thom.StalkRetraction
+import AlgebraicGeometry.CycleClass.Thom.FormalSmoothRetract
 
 /-! # Stalk Retraction Scalars -/
 

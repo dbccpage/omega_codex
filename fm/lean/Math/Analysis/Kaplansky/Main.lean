@@ -1,5 +1,5 @@
-import analysis.cuntz.Quasitrace
-import analysis.kaplansky.ActualAlgebra
+import Analysis.Cuntz.Quasitrace
+import Analysis.Kaplansky.ActualAlgebra
 
 namespace OAI
 

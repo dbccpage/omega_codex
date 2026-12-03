@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.CRTConfigurationTorus
+import Combinatorics.Progressions.Fourier.CRTConfigurationTorus
 
 namespace OAI
 

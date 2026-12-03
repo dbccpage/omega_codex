@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.CutoffEquation
-import analysis.pde.schauder.calculus.schauder.Cutoff
+import Analysis.PDE.Schauder.Calculus.Schauder.CutoffEquation
+import Analysis.PDE.Schauder.Calculus.Schauder.Cutoff
 
 /-! Quantitative Hölder bounds for localization; the coefficient seminorm shrinks under dilation. -/
 

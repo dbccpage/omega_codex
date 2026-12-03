@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticFullFieldUpper
-import probability.invariant_ising.cavity.CavityOrientedFamily
-import probability.invariant_ising.cavity.CavityGroupPartition
+import Probability.InvariantIsing.Magnetic.MagneticFullFieldUpper
+import Probability.InvariantIsing.Cavity.CavityOrientedFamily
+import Probability.InvariantIsing.Cavity.CavityGroupPartition
 
 namespace OAI
 

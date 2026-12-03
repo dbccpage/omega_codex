@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RegularizationClasses
+import MeasureTheory.Falconer.Estimates.RegularizationClasses
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

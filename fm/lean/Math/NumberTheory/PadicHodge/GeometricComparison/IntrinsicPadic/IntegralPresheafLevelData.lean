@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralInjectiveLevelHomotopy
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveLevelMapCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralInjectiveLevelHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveLevelMapCoordinates
 
 /-! # Integral Presheaf Level Data -/
 

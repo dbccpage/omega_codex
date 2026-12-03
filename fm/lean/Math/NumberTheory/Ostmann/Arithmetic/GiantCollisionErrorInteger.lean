@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.GiantCollisionErrorBasic
-import number_theory.ostmann.arithmetic.IntegerCellTests
-import number_theory.ostmann.construction.DiagonalExternalMeasure
+import NumberTheory.Ostmann.Arithmetic.GiantCollisionErrorBasic
+import NumberTheory.Ostmann.Arithmetic.IntegerCellTests
+import NumberTheory.Ostmann.Construction.DiagonalExternalMeasure
 
 namespace OAI
 

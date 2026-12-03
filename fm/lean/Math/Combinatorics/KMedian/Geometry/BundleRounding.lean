@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.rounding.GridRounding
+import Combinatorics.KMedian.Rounding.GridRounding
 
 namespace OAI
 

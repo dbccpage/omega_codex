@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSpinTransition
-import probability.invariant_ising.fields.FieldRadialBackward
+import Probability.InvariantIsing.Fields.FieldSpinTransition
+import Probability.InvariantIsing.Fields.FieldRadialBackward
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PolynomialKernelCoordinates
+import NumberTheory.Ostmann.Characters.PolynomialKernelCoordinates
 
 namespace OAI
 

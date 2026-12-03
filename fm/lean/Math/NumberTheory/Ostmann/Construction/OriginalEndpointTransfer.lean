@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OriginalProductScale
+import NumberTheory.Ostmann.Construction.OriginalProductScale
 
 namespace OAI
 

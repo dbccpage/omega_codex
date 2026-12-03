@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedPairTies
+import Probability.InvariantIsing.Magnetic.RestrictedPairTies
 
 namespace OAI
 

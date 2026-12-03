@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstWholeCanonicalTail
-import number_theory.dirichlet_l.descent.CubeSupportNorm
+import NumberTheory.DirichletL.Descent.FirstWholeCanonicalTail
+import NumberTheory.DirichletL.Descent.CubeSupportNorm
 
 namespace OAI
 

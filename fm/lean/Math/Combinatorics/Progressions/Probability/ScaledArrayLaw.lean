@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.MixedArrayReference
-import combinatorics.progressions.geometry.QuantitativeProjectedChart
-import combinatorics.progressions.polynomial.MixedPolynomialChart
-import combinatorics.progressions.probability.ScaledCoefficientLaw
+import Combinatorics.Progressions.Estimates.MixedArrayReference
+import Combinatorics.Progressions.Geometry.QuantitativeProjectedChart
+import Combinatorics.Progressions.Polynomial.MixedPolynomialChart
+import Combinatorics.Progressions.Probability.ScaledCoefficientLaw
 
 namespace OAI
 

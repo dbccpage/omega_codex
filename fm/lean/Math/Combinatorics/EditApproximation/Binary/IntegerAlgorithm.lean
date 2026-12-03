@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedExecutionLaw
-import combinatorics.edit_approximation.binary.IntegerSymbols
+import Combinatorics.EditApproximation.Refinement.ComputedExecutionLaw
+import Combinatorics.EditApproximation.Binary.IntegerSymbols
 
 namespace OAI
 

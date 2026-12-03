@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.PencilCompression
+import Analysis.HyperbolicCones.PencilCompression
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryTransposeValue
-import hierarchy.DescentDatedPreviousPageValue
+import Hierarchy.DescentOrdinaryTransposeValue
+import Hierarchy.DescentDatedPreviousPageValue
 
 namespace OAI
 /-! # The integer in an ordinary operand column after its native host and group transpose -/

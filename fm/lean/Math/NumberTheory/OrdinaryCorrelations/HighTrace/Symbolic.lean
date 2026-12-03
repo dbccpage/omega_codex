@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.Test
-import number_theory.ordinary_correlations.high_trace.ZeroExpression
-import number_theory.ordinary_correlations.high_trace.EdgeAt
-import number_theory.ordinary_correlations.high_trace.LinearCoeffZeroOfNot
+import NumberTheory.OrdinaryCorrelations.HighTrace.Test
+import NumberTheory.OrdinaryCorrelations.HighTrace.ZeroExpression
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeAt
+import NumberTheory.OrdinaryCorrelations.HighTrace.LinearCoeffZeroOfNot
 
 namespace OAI
 

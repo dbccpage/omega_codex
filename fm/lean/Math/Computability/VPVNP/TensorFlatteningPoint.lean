@@ -1,6 +1,6 @@
-import computability.vpvnp.FlatteningKronecker
-import computability.vpvnp.TensorFlatteningSum
-import computability.vpvnp.TensorRestrictionSpectrum
+import Computability.VPVNP.FlatteningKronecker
+import Computability.VPVNP.TensorFlatteningSum
+import Computability.VPVNP.TensorRestrictionSpectrum
 
 /-!
 # Flattening rank as a tensor spectral point

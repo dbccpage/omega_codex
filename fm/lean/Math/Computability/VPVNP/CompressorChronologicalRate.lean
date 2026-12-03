@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorInitialBoundary
-import computability.vpvnp.CompressorInitialTraceEquiv
-import computability.vpvnp.CompressorNativePassRates
+import Computability.VPVNP.CompressorInitialBoundary
+import Computability.VPVNP.CompressorInitialTraceEquiv
+import Computability.VPVNP.CompressorNativePassRates
 
 /-! # A single communication rate for the selected chronological descriptor run -/
 

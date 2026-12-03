@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_construction.NativeCapacity
-import linear_algebra.matrix_multiplication.field_construction.ShapeEncoding
-import linear_algebra.matrix_multiplication.separation.ComplexRationalTypes
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.NativeCapacity
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ShapeEncoding
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexRationalTypes
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.KoszulHomotopy
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamTensor
-import algebraic_geometry.crystalline.cohomology.koszul.TensorEquivalence
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamEquivalence
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.KoszulHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamTensor
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.TensorEquivalence
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamEquivalence
 import Mathlib.Algebra.Homology.SingleHomology
 
 /-! # Poincare -/

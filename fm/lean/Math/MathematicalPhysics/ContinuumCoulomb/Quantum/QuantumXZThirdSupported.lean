@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZReduction
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZSupportFactors
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZEnvelopes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZReduction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZSupportFactors
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZEnvelopes
 
 namespace OAI
 

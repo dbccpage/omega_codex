@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorChipLookup
-import hierarchy.DescentDonorSupplyRead
+import Hierarchy.DescentDonorChipLookup
+import Hierarchy.DescentDonorSupplyRead
 
 namespace OAI
 /-! # Decode fixed old source seats into the eleven-role donor slab -/

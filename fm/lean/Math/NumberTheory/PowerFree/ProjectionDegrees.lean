@@ -1,4 +1,4 @@
-import number_theory.power_free.PairProjections
+import NumberTheory.PowerFree.PairProjections
 
 namespace OAI
 

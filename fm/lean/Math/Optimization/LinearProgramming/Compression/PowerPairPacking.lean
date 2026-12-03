@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.PowerTapeEncoder
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.PowerTapeEncoder
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Scan consecutive integer scalar exponents and materialize their concatenated literal
 signed bits. The single-word emitter is called once per input, on reusable digit scratch. -/

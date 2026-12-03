@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OpenNaturality
-import algebraic_geometry.divisor_class.chern.Component
+import AlgebraicGeometry.DivisorClass.Chern.OpenNaturality
+import AlgebraicGeometry.DivisorClass.Chern.Component
 
 /-! # Components -/
 

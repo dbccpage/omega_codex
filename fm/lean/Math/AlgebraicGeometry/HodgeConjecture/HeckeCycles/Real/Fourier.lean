@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.SchwartzComparison
-import representation_theory.weil.local.RealFourierLp
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.SchwartzComparison
+import RepresentationTheory.Weil.Local.RealFourierLp
 
 /-! # Fourier -/
 

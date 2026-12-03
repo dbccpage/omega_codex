@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.row_completion.CubicReopening
-import number_theory.dirichlet_l.row_completion.CompletedEnergy
+import NumberTheory.DirichletL.RowCompletion.CubicReopening
+import NumberTheory.DirichletL.RowCompletion.CompletedEnergy
 
 namespace OAI
 

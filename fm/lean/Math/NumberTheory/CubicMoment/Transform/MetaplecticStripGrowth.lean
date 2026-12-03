@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticGaussGrowth
+import NumberTheory.CubicMoment.Transform.MetaplecticGaussGrowth
 
 namespace OAI
 

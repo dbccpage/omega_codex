@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PacketParameterBounds
-import measure_theory.falconer.geometry.ProjectionSampleBudget
+import MeasureTheory.Falconer.Estimates.PacketParameterBounds
+import MeasureTheory.Falconer.Geometry.ProjectionSampleBudget
 
 namespace OAI
 

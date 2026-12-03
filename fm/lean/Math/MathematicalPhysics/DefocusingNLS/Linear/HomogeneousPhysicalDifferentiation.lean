@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalInjective
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalInjective
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

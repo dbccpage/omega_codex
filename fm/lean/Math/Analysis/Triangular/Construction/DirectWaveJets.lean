@@ -1,7 +1,7 @@
-import analysis.triangular.construction.TailEnumeration
-import analysis.triangular.taylor.WaveFunction
-import analysis.triangular.construction.NodeJets
-import analysis.triangular.construction.FiniteJets
+import Analysis.Triangular.Construction.TailEnumeration
+import Analysis.Triangular.Taylor.WaveFunction
+import Analysis.Triangular.Construction.NodeJets
+import Analysis.Triangular.Construction.FiniteJets
 
 namespace OAI
 

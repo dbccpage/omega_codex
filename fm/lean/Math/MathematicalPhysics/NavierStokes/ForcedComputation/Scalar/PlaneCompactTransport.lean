@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCompactIntegration
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCompactIntegration
 
 namespace OAI
 

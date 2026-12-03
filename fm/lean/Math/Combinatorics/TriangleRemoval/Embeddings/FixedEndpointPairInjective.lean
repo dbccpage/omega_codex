@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.RelativeSafeCopyIncrement
+import Combinatorics.TriangleRemoval.Process.RelativeSafeCopyIncrement
 
 namespace OAI
 

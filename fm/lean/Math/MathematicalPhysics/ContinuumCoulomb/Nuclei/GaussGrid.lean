@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.GaussPhysicalCell
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.GaussPhysicalCell
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.scheme.PointProduct
-import algebraic_geometry.cycle_class.thom.affine.GraphScheme
-import algebraic_geometry.cycle_class.thom.affine.PresentationImmersion
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PointProduct
+import AlgebraicGeometry.CycleClass.Thom.Affine.GraphScheme
+import AlgebraicGeometry.CycleClass.Thom.Affine.PresentationImmersion
 
 /-! # Tensor Point Homeomorph -/
 

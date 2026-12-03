@@ -1,11 +1,11 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
-import algebraic_geometry.crystalline.cohomology.HodgeFiltrationD
-import algebraic_geometry.crystalline.cohomology.Site
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
-import algebraic_geometry.formal_geometry.completion.Endomorphisms
-import number_theory.padic_hodge.geometric_comparison.crystalline.CoefficientAdapter
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
+import AlgebraicGeometry.Crystalline.Cohomology.HodgeFiltrationD
+import AlgebraicGeometry.Crystalline.Cohomology.Site
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphisms
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.CoefficientAdapter
+import AlgebraicGeometry.Betti.Scheme
 import Mathlib.NumberTheory.Padics.RingHoms
 
 /-! # Geometry -/

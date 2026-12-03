@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeFrozenComparison
-import combinatorics.progressions.geometry.AntisymmetricPairCoordinateTest
-import combinatorics.progressions.linear.AntisymmetricPairProjections
+import Combinatorics.Progressions.Estimates.NativeFrozenComparison
+import Combinatorics.Progressions.Geometry.AntisymmetricPairCoordinateTest
+import Combinatorics.Progressions.Linear.AntisymmetricPairProjections
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.ScalarTapeCardinality
-import computability.perfect_completeness.sampling.PreliminarySampler
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Machines.ScalarTapeCardinality
+import Computability.PerfectCompleteness.Sampling.PreliminarySampler
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ProjectedRegularLevelArcs
-import analysis.circle_domains.modulus.InterleavedCollarCost
-import analysis.circle_domains.probability.DomainPhysicalOccupation
+import Analysis.CircleDomains.Topology.ProjectedRegularLevelArcs
+import Analysis.CircleDomains.Modulus.InterleavedCollarCost
+import Analysis.CircleDomains.Probability.DomainPhysicalOccupation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CenteredSubtypeLaw
-import analysis.circle_domains.topology.QuotientLocalChart
+import Analysis.CircleDomains.Probability.CenteredSubtypeLaw
+import Analysis.CircleDomains.Topology.QuotientLocalChart
 
 namespace OAI
 

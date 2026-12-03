@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.DeRhamSheafPullback
-import algebraic_geometry.complex_multiplication.reference.AnalyticInverseImage
+import AlgebraicGeometry.ComplexMultiplication.Reference.DeRhamSheafPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.AnalyticInverseImage
 
 /-! # Constant Pullback -/
 

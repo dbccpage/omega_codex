@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.ResidueSupports
-import number_theory.ostmann.supply.Fourier
-import number_theory.ostmann.tree.Fourier
+import NumberTheory.Ostmann.Preliminaries.ResidueSupports
+import NumberTheory.Ostmann.Supply.Fourier
+import NumberTheory.Ostmann.Tree.Fourier
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSortedPathSocket
-import hierarchy.DescentDatedDenseRankColumns
-import hierarchy.DescentDatedSourcePathMount
-import hierarchy.DescentDatedPriorDonorWord
+import Hierarchy.DescentDatedSortedPathSocket
+import Hierarchy.DescentDatedDenseRankColumns
+import Hierarchy.DescentDatedSourcePathMount
+import Hierarchy.DescentDatedPriorDonorWord
 
 namespace OAI
 /-! # Dense rank columns and the complete ordinary source-path mount -/

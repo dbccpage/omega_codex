@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.segre.ChartRatioIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProjectionPreimages
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.ChartRatioIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProjectionPreimages
 
 /-! # Open Ratio Sections -/
 

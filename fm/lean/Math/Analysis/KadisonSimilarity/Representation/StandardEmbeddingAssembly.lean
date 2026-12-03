@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.CountableCyclicDecomposition
-import analysis.kadison_similarity.representation.CountableAmplification
+import Analysis.KadisonSimilarity.Derivation.CountableCyclicDecomposition
+import Analysis.KadisonSimilarity.Representation.CountableAmplification
 
 namespace OAI
 

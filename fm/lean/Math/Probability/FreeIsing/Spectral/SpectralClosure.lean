@@ -1,4 +1,4 @@
-import probability.free_ising.spectral.SpectralTransfer
+import Probability.FreeIsing.Spectral.SpectralTransfer
 
 namespace OAI
 

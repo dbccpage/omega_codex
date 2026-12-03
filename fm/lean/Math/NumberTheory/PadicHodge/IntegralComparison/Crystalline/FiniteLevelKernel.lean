@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_section.CohomologyDifference
-import number_theory.padic_hodge.integral_comparison.ShortExactHomologyKernel
-import number_theory.padic_hodge.integral_comparison.crystalline.BoundedCohomologySequence
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.CohomologyDifference
+import NumberTheory.PadicHodge.IntegralComparison.ShortExactHomologyKernel
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.BoundedCohomologySequence
 
 /-! # Finite Level Kernel -/
 

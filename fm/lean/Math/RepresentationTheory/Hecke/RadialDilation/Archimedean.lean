@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.Cm
-import geometry.complex_ball.PrescribedSignsB
+import RepresentationTheory.Hecke.RadialDilation.Cm
+import Geometry.ComplexBall.PrescribedSignsB
 
 /-! # Archimedean -/
 

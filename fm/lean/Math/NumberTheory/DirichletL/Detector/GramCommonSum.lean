@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramCommonParam
+import NumberTheory.DirichletL.Detector.GramCommonParam
 
 namespace OAI
 

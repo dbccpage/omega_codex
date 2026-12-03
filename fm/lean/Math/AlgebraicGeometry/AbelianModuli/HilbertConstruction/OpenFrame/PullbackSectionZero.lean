@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.PullbackIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.SectionCoordinateValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.EqualityAndPullbackValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConstructedCompatibleFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.PullbackIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.SectionCoordinateValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.EqualityAndPullbackValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstructedCompatibleFrames
 
 /-! # Pullback Section Zero -/
 

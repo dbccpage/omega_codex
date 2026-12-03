@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnText
-import hierarchy.ProtocolRAMTurnCost
+import Hierarchy.ProtocolRAMTurnText
+import Hierarchy.ProtocolRAMTurnCost
 
 namespace OAI
 /-! # Physical text and instruction alphabet of the chronological terminal shelf -/

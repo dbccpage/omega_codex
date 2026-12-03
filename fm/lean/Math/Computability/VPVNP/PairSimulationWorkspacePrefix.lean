@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationWorkspaceWorkerCut
-import computability.vpvnp.CompressorPrefixFrames
+import Computability.VPVNP.PairSimulationWorkspaceWorkerCut
+import Computability.VPVNP.CompressorPrefixFrames
 
 /-! # Protected addresses on arbitrary partial terminal-selector tapes
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothPlaneSobolev
+import Analysis.CircleDomains.Sobolev.SmoothPlaneSobolev
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Topology.MetricSpace.Thickening
 

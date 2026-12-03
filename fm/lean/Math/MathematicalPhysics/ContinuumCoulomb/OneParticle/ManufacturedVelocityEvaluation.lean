@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedFieldEvaluation
-import mathematical_physics.continuum_coulomb.nuclei.MoserDifferenceBudget
-import mathematical_physics.continuum_coulomb.nuclei.MoserVelocityNumerics
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedFieldEvaluation
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserDifferenceBudget
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserVelocityNumerics
 
 namespace OAI
 

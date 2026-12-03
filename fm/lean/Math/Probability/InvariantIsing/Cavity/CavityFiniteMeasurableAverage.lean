@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteCascadeBlock
-import probability.invariant_ising.cavity.CavityGaussianKernel
+import Probability.InvariantIsing.Cavity.CavityFiniteCascadeBlock
+import Probability.InvariantIsing.Cavity.CavityGaussianKernel
 
 namespace OAI
 

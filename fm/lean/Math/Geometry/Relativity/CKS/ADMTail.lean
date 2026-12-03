@@ -1,5 +1,5 @@
-import geometry.relativity.cks.ADMFlux
-import geometry.relativity.cks.ADMAverage
+import Geometry.Relativity.CKS.ADMFlux
+import Geometry.Relativity.CKS.ADMAverage
 
 namespace OAI
 

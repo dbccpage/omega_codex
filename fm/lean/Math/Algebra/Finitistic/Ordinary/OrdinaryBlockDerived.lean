@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryBlockComplexes
-import algebra.finitistic.ordinary.OrdinaryRestrictionHomology
+import Algebra.Finitistic.Ordinary.OrdinaryBlockComplexes
+import Algebra.Finitistic.Ordinary.OrdinaryRestrictionHomology
 import Mathlib.Algebra.Homology.DerivedCategory.Basic
 
 namespace OAI

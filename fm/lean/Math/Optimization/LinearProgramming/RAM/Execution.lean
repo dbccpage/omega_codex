@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.RAM.Basic
 import Mathlib.Data.Fin.Basic
 
 /-! Composing counted executions while retaining the size invariant at *every* state. -/

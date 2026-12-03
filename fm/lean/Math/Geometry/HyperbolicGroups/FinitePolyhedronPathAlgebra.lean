@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.FinitePolyhedronMonodromy
+import Geometry.HyperbolicGroups.FinitePolyhedronMonodromy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteTimedRowCoverage
-import computability.border_vnp.TeamSiteTimedRowLive
-import computability.border_vnp.TeamSiteTimedRowHalt
+import Computability.BorderVNP.TeamSiteTimedRowCoverage
+import Computability.BorderVNP.TeamSiteTimedRowLive
+import Computability.BorderVNP.TeamSiteTimedRowHalt
 
 /-! # The timed processor realizes the complete signed endpoint relation -/
 

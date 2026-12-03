@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.InactiveCollars
-import analysis.circle_domains.selection.OuterContours
+import Analysis.CircleDomains.Topology.InactiveCollars
+import Analysis.CircleDomains.Selection.OuterContours
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

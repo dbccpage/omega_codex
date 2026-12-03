@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.Schur
+import Analysis.Laughlin.Spin.Schur
 
 namespace OAI
 

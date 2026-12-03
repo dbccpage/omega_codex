@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FrobeniusKernelLifts
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.FieldPoint
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FrobeniusKernelLifts
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.FieldPoint
 
 /-! # Lift Recovery -/
 

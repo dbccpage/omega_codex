@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.SphericalNoChain
-import topology.artin_groups.parabolic_intersections.PointedBoundaryZero
-import topology.artin_groups.harmonic.ArtinActionWordArtin
+import Topology.ArtinGroups.ParabolicIntersections.SphericalNoChain
+import Topology.ArtinGroups.ParabolicIntersections.PointedBoundaryZero
+import Topology.ArtinGroups.Harmonic.ArtinActionWordArtin
 
 namespace OAI
 

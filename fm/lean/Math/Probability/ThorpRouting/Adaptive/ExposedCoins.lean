@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.adaptive.Coins
+import Probability.ThorpRouting.Adaptive.Coins
 
 namespace OAI
 

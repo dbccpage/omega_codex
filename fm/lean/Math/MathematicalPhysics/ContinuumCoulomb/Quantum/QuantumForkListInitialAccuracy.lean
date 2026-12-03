@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListInitialCalibration
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListInitialCalibration
 
 namespace OAI
 

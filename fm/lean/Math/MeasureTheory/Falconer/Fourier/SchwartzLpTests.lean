@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.ShellErrorSummability
-import measure_theory.falconer.fourier.LowFrequencyKernel
+import MeasureTheory.Falconer.Shells.ShellErrorSummability
+import MeasureTheory.Falconer.Fourier.LowFrequencyKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.CechTermEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.ChartNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresheafRestrictionTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.CechTermEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.ChartNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresheafRestrictionTransport
 
 /-! # Cech Factor Restriction -/
 

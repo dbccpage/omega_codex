@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.pulled.LineSection
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.LineSection
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplication
 
 /-! # Unit Contraction -/
 

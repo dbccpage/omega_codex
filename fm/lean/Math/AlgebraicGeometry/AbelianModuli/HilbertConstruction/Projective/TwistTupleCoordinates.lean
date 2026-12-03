@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.TwistPairAgreement
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.SingletonCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.TwistPairAgreement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.SingletonCoordinates
 
 /-! # Twist Tuple Coordinates -/
 

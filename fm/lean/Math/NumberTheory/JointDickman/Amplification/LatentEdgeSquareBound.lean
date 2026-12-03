@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CandidateSquareMoment
+import NumberTheory.JointDickman.Probability.CandidateSquareMoment
 
 namespace OAI
 

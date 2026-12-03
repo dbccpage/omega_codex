@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.MatrixAverageTrace
-import analysis.free_words.RankOneCompression
+import Analysis.FreeWords.MatrixAverageTrace
+import Analysis.FreeWords.RankOneCompression
 
 namespace OAI
 

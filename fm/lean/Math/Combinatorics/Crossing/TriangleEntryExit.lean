@@ -1,6 +1,6 @@
-import combinatorics.crossing.TriangleSideEvent
-import combinatorics.crossing.SortedSideEvents
-import combinatorics.crossing.PolygonalWalks
+import Combinatorics.Crossing.TriangleSideEvent
+import Combinatorics.Crossing.SortedSideEvents
+import Combinatorics.Crossing.PolygonalWalks
 import Mathlib.Tactic.FinCases
 
 namespace OAI

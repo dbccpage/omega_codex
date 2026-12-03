@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.ProjectiveComplexNaturality
-import number_theory.padic_hodge.geometric_comparison.AbelianComparisonNaturality
-import number_theory.padic_hodge.geometric_comparison.finite.FiniteScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.ProjectiveComplexNaturality
+import NumberTheory.PadicHodge.GeometricComparison.AbelianComparisonNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Finite.FiniteScalarExtension
 
 /-! # Projective Abelian -/
 

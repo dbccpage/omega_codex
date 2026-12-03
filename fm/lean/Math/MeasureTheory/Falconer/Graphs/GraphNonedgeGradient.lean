@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphNonedgePerturbation
-import measure_theory.falconer.graphs.GraphAmplitudeScale
+import MeasureTheory.Falconer.Graphs.GraphNonedgePerturbation
+import MeasureTheory.Falconer.Graphs.GraphAmplitudeScale
 
 namespace OAI
 

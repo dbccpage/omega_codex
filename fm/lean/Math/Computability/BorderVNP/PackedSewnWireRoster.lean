@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSewnWireFragments
-import computability.border_vnp.FiniteSewnFieldPortCover
-import computability.border_vnp.DiagonalExternalSewFieldFrame
+import Computability.BorderVNP.PackedSewnWireFragments
+import Computability.BorderVNP.FiniteSewnFieldPortCover
+import Computability.BorderVNP.DiagonalExternalSewFieldFrame
 
 /-! # The true old-wire incidence roster in the exterior sewing fragment rectangle -/
 

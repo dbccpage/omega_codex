@@ -1,5 +1,5 @@
-import geometry.nikodym.IsometryKoszul
-import geometry.nikodym.ParallelMetric
+import Geometry.Nikodym.IsometryKoszul
+import Geometry.Nikodym.ParallelMetric
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.SmoothCoordinateMetric

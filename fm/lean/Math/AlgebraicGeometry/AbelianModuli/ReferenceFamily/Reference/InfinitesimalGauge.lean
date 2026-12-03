@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizationFactor
-import algebraic_geometry.abelian_moduli.reference_family.reference.Lattice
-import representation_theory.theta.geometric.InfinitesimalPolarizationGauge
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizationFactor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Lattice
+import RepresentationTheory.Theta.Geometric.InfinitesimalPolarizationGauge
 import Mathlib.RingTheory.DualNumber
 
 /-! # Infinitesimal Gauge -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalAmbientRN
-import analysis.hard_sphere.allocation.PhysicalFamilyLikelihood
+import Analysis.HardSphere.Allocation.PhysicalAmbientRN
+import Analysis.HardSphere.Allocation.PhysicalFamilyLikelihood
 
 namespace OAI
 

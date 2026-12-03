@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityLogMeanBound
-import probability.invariant_ising.cavity.CavityRotationMeasurability
-import probability.invariant_ising.pressure.ThermalPressure
-import probability.invariant_ising.magnetic.RestrictedSpinPrior
+import Probability.InvariantIsing.Cavity.CavityLogMeanBound
+import Probability.InvariantIsing.Cavity.CavityRotationMeasurability
+import Probability.InvariantIsing.Pressure.ThermalPressure
+import Probability.InvariantIsing.Magnetic.RestrictedSpinPrior
 
 namespace OAI
 

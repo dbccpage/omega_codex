@@ -1,7 +1,7 @@
-import hierarchy.DescentResetCanvasIngressRead
-import hierarchy.DescentStageVenuePeers
-import hierarchy.DescentPublishedHubBits
-import hierarchy.DescentResetFlowColumns
+import Hierarchy.DescentResetCanvasIngressRead
+import Hierarchy.DescentStageVenuePeers
+import Hierarchy.DescentPublishedHubBits
+import Hierarchy.DescentResetFlowColumns
 
 namespace OAI
 /-! # The counted predecessor roster remains the physical reset roster after intake -/

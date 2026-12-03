@@ -1,7 +1,7 @@
-import hierarchy.DescentFallbackPacket
-import hierarchy.DescentPackedLocalLookup
-import hierarchy.DescentLocalRotorTicket
-import hierarchy.DescentResetPackedOrder
+import Hierarchy.DescentFallbackPacket
+import Hierarchy.DescentPackedLocalLookup
+import Hierarchy.DescentLocalRotorTicket
+import Hierarchy.DescentResetPackedOrder
 
 namespace OAI
 /-! # One finite packed rotor scoreboard over real signed chips, reusing the inverse-GL order bits -/

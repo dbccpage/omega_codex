@@ -1,5 +1,5 @@
-import combinatorics.euclidean_ramsey.NineGeometry
-import combinatorics.euclidean_ramsey.IndependentTensor
+import Combinatorics.EuclideanRamsey.NineGeometry
+import Combinatorics.EuclideanRamsey.IndependentTensor
 import Mathlib.RingTheory.AlgebraicIndependent.Adjoin
 
 namespace OAI

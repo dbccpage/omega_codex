@@ -1,4 +1,4 @@
-import probability.diluted_spin.TerminalInterior
+import Probability.DilutedSpin.TerminalInterior
 
 namespace OAI
 

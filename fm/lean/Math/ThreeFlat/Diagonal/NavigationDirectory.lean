@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorNodeDimensions
-import three_flat.diagonal.RefreshStageLayout
+import ThreeFlat.Diagonal.CompressorNodeDimensions
+import ThreeFlat.Diagonal.RefreshStageLayout
 
 namespace OAI
 /-! # Static address allocation for the chronological compressor sweeps

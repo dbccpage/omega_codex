@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsShrinkBranch
-import computability.vpvnp.CompressorShrinkAllocatedTables
-import computability.vpvnp.CompressorShrinkResidentFinal
+import Computability.VPVNP.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorShrinkAllocatedTables
+import Computability.VPVNP.CompressorShrinkResidentFinal
 
 /-! # Selected demand pairs and term rows in the final shrinking memory
 

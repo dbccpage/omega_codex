@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.PhysicalSmoothChart
-import analysis.calculus.smooth_extension.periodic.ChartFiniteFields
-import analysis.pde.elliptic.boundary.HalfPatchClosure
+import Analysis.PDE.Elliptic.Boundary.PhysicalSmoothChart
+import Analysis.Calculus.SmoothExtension.Periodic.ChartFiniteFields
+import Analysis.PDE.Elliptic.Boundary.HalfPatchClosure
 
 noncomputable section
 open Set Filter Metric Module

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubterminalRelativeChart
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubterminalRelativeChart
 import Mathlib.CategoryTheory.Limits.Types.Pullbacks
 
 /-! # Subterminal Open Chart Representation -/

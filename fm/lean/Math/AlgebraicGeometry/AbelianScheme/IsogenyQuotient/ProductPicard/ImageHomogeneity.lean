@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageLineValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.HomogeneousPicardDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageLineValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.HomogeneousPicardDescent
 
 /-! # Image Homogeneity -/
 

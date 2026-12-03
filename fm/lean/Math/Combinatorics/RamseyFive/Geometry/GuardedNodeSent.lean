@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.GuardedNodeEncoder
-import combinatorics.ramsey_five.trees.FiniteNodeSent
+import Combinatorics.RamseyFive.Geometry.GuardedNodeEncoder
+import Combinatorics.RamseyFive.Trees.FiniteNodeSent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.CommFlatDescent
+import AlgebraicGeometry.FormalGeometry.Completion.CommFlatDescent
 
 /-! # Comm Descent Object -/
 

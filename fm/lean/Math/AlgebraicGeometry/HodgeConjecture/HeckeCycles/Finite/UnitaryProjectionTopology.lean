@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.UnitarySymplectic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.SymplecticTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.UnitarySymplectic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.SymplecticTopology
 
 /-! # Unitary Projection Topology -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.SourceKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardImageSourceGroup
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Finite
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.FlatKernelCartierRepresentation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.DualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.SourceKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardImageSourceGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Finite
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.FlatKernelCartierRepresentation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.DualData
 
 /-! # Canonical Picard Source -/
 

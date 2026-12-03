@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.PacketPermPreservesOpen
-import topology.artin_groups.harmonic.FusionPacketLayerExterior
-import topology.artin_groups.harmonic.IsolatedIterationData
-import topology.artin_groups.harmonic.IntegerUpward
+import Topology.ArtinGroups.Complexes.PacketPermPreservesOpen
+import Topology.ArtinGroups.Harmonic.FusionPacketLayerExterior
+import Topology.ArtinGroups.Harmonic.IsolatedIterationData
+import Topology.ArtinGroups.Harmonic.IntegerUpward
 
 namespace OAI
 

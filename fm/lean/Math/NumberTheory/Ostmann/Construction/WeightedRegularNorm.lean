@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RegularResidueNorm
-import number_theory.ostmann.construction.PrimeCellPriors
+import NumberTheory.Ostmann.Construction.RegularResidueNorm
+import NumberTheory.Ostmann.Construction.PrimeCellPriors
 
 namespace OAI
 

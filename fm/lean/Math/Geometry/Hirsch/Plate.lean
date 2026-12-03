@@ -1,4 +1,4 @@
-import geometry.hirsch.LocalRows
+import Geometry.Hirsch.LocalRows
 
 noncomputable section
 

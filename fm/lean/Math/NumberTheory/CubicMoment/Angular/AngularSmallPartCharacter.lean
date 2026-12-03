@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallPartCharacter
-import number_theory.cubic_moment.angular.AngularLogSmallTwist
+import NumberTheory.CubicMoment.Estimates.SmallPartCharacter
+import NumberTheory.CubicMoment.Angular.AngularLogSmallTwist
 
 namespace OAI
 

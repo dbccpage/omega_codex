@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionActualPhasePass
-import computability.near_square_root.WalshPadding
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.NearSquareRoot.PrecisionActualPhasePass
+import Computability.NearSquareRoot.WalshPadding
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-! # Time and visited cells of the released canonical phase pass -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
 
 /-! # Picard Map Base Change -/
 

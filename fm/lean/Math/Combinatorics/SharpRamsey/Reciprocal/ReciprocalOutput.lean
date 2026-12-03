@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.ContextOutput
+import Combinatorics.SharpRamsey.Execution.ContextOutput
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalLattice
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalLattice
 
 namespace OAI
 

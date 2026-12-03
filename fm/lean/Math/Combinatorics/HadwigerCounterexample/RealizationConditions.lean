@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.KeyDirections
+import Combinatorics.HadwigerCounterexample.KeyDirections
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.TorsionCongruence
-import algebraic_geometry.hodge_conjecture.degree_two.AbelianUniformizationEq
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveGraph
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionCongruence
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AbelianUniformizationEq
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveGraph
 
 /-! # Torsion -/
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveEvaluatorReindexPrepare
-import computability.vpvnp.LiveEvaluatorReindexSkeleton
-import computability.vpvnp.LiveEvaluatorReindexSweep
-import computability.vpvnp.LiveHeaderUnique
+import Computability.VPVNP.LiveEvaluatorReindexPrepare
+import Computability.VPVNP.LiveEvaluatorReindexSkeleton
+import Computability.VPVNP.LiveEvaluatorReindexSweep
+import Computability.VPVNP.LiveHeaderUnique
 
 /-!
 # Native preparation of the midpoint evaluator input

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOperandRendered
-import hierarchy.DescentResetRetainedFields
-import hierarchy.DescentOperandFieldJoin
+import Hierarchy.DescentResetOperandRendered
+import Hierarchy.DescentResetRetainedFields
+import Hierarchy.DescentOperandFieldJoin
 
 namespace OAI
 /-! # The seven actual values read across a reset at a cable, original pin, or private operand -/

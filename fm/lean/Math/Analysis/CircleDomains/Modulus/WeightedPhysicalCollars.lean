@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.WeightedJordanCovers
-import analysis.circle_domains.topology.SinglePhysicalDisk
+import Analysis.CircleDomains.Modulus.WeightedJordanCovers
+import Analysis.CircleDomains.Topology.SinglePhysicalDisk
 
 namespace OAI
 

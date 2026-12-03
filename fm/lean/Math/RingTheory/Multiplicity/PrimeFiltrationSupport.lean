@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.IdealGradedLengthPiece
+import RingTheory.Multiplicity.IdealGradedLengthPiece
 
 namespace OAI
 

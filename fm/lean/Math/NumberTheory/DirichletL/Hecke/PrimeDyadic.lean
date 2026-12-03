@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DyadicMellin
-import number_theory.dirichlet_l.hecke.LogDerivative
+import NumberTheory.DirichletL.Hecke.DyadicMellin
+import NumberTheory.DirichletL.Hecke.LogDerivative
 
 namespace OAI
 

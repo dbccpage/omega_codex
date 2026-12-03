@@ -1,5 +1,5 @@
-import hierarchy.ABPFirstCutCoeff
-import hierarchy.DegreeBorder
+import Hierarchy.ABPFirstCutCoeff
+import Hierarchy.DegreeBorder
 
 namespace OAI
 /-! # Coordinate projections of a degree-component closure -/

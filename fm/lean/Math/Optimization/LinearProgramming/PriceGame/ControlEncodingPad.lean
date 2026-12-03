@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlEncoding
+import Optimization.LinearProgramming.PriceGame.ControlEncoding
 
 /-! The inner procedure receives a unary copy of the dimension before the immutable public
 header. The one-time bootstrap obtains it from the original binary input. -/

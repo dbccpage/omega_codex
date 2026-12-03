@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.MatchedInnerCircleFlux
+import Analysis.CircleDomains.Rigidity.MatchedInnerCircleFlux
 import Mathlib.Analysis.Complex.MeanValue
 
 namespace OAI

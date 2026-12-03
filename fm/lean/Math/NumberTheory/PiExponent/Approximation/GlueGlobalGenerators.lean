@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.CoherentAffineFinite
-import number_theory.pi_exponent.approximation.CoherentTwistPresentation
-import number_theory.pi_exponent.approximation.FrameSections
+import NumberTheory.PiExponent.Ampleness.CoherentAffineFinite
+import NumberTheory.PiExponent.Approximation.CoherentTwistPresentation
+import NumberTheory.PiExponent.Approximation.FrameSections
 
 namespace OAI
 

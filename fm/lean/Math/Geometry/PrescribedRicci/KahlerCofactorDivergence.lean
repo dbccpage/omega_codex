@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.MatrixDifferentialNew
+import Geometry.PrescribedRicci.MatrixDifferentialNew
 
 namespace OAI
 

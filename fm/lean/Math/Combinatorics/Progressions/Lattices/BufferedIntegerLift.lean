@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.FlatPatchReset
+import Combinatorics.Progressions.Dynamics.FlatPatchReset
 
 namespace OAI
 

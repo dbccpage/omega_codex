@@ -1,5 +1,5 @@
-import geometry.ruled_covering.ConeVolume
-import geometry.ruled_covering.SingularOverlap
+import Geometry.RuledCovering.ConeVolume
+import Geometry.RuledCovering.SingularOverlap
 
 namespace OAI
 

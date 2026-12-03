@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.QuantitativeTupleBins
-import number_theory.two_point.bounds.PartialCenteringSum
-import number_theory.two_point.walks.CanonicalPartialWindows
-import number_theory.two_point.bounds.PaddingDivisorEncoding
+import NumberTheory.TwoPoint.Bounds.QuantitativeTupleBins
+import NumberTheory.TwoPoint.Bounds.PartialCenteringSum
+import NumberTheory.TwoPoint.Walks.CanonicalPartialWindows
+import NumberTheory.TwoPoint.Bounds.PaddingDivisorEncoding
 
 namespace OAI
 

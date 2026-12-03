@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteChunkRun
-import computability.border_vnp.TeamSiteSupplyBank
-import computability.border_vnp.TeamSiteSupplyChunk
+import Computability.BorderVNP.TeamSiteChunkRun
+import Computability.BorderVNP.TeamSiteSupplyBank
+import Computability.BorderVNP.TeamSiteSupplyChunk
 
 /-! # Exact physical outcomes of a stopped processor instruction loop
 

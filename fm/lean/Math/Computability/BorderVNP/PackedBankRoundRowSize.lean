@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankRoundSchema
-import computability.border_vnp.PackedBankProfileRowSize
+import Computability.BorderVNP.PackedBankRoundSchema
+import Computability.BorderVNP.PackedBankProfileRowSize
 
 /-! # Scalar field count of every stored row throughout a crossing round
 

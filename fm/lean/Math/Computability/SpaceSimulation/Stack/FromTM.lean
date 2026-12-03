@@ -1,5 +1,5 @@
-import computability.space_simulation.stack.Views
-import computability.space_simulation.stack.Edit
+import Computability.SpaceSimulation.Stack.Views
+import Computability.SpaceSimulation.Stack.Edit
 
 namespace OAI
 

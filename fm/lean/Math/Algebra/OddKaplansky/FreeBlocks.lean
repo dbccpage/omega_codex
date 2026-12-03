@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.WreathMultiply
+import Algebra.OddKaplansky.WreathMultiply
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.LintegralGammaKernel
+import Probability.IsingPerceptron.LintegralGammaKernel
 
 namespace OAI
 

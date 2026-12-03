@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.ProductProjectors
+import Probability.ThorpShuffle.ProductProjectors
 
 namespace OAI
 

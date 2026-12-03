@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.calculus.SecondFderivScalarComp
-import analysis.biholder_transport.coordinates.ScalarExpansion
+import Analysis.BiholderTransport.Calculus.SecondFderivScalarComp
+import Analysis.BiholderTransport.Coordinates.ScalarExpansion
 
 namespace OAI
 

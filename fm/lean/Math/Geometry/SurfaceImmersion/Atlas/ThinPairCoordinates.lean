@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PairModelCoordinates
+import Geometry.SurfaceImmersion.Correction.PairModelCoordinates
 
 namespace OAI
 

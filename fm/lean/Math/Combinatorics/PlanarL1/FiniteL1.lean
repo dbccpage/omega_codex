@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.Cuts
-import combinatorics.planar_l1.Execution
+import Combinatorics.PlanarL1.Cuts
+import Combinatorics.PlanarL1.Execution
 
 namespace OAI
 

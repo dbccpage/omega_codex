@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceSeedPriceTerm
-import three_flat.diagonal.TraceDiagonalBudget
-import three_flat.ram.TraceStrideBound
+import ThreeFlat.Diagonal.TraceSeedPriceTerm
+import ThreeFlat.Diagonal.TraceDiagonalBudget
+import ThreeFlat.RAM.TraceStrideBound
 
 namespace OAI
 /-! # A fixed polynomial multiplier for the true H leaf resource charge -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.QuarterPowerBound
-import number_theory.ostmann.tree.TreeComparisonSquared
+import NumberTheory.Ostmann.Tree.QuarterPowerBound
+import NumberTheory.Ostmann.Tree.TreeComparisonSquared
 
 namespace OAI
 

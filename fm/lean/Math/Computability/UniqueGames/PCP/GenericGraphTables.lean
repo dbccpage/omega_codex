@@ -1,4 +1,4 @@
-import computability.unique_games.pcp.GraphTables
+import Computability.UniqueGames.PCP.GraphTables
 
 namespace OAI
 

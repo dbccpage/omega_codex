@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.LocalReindexComponents
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.LocalReindexComponents
 
 /-! # Local Reindex -/
 

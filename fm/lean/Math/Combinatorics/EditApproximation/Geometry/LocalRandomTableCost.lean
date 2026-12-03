@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.LocalRandomSourceCost
+import Combinatorics.EditApproximation.Geometry.LocalRandomSourceCost
 
 namespace OAI
 

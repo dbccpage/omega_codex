@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.FormAction
-import geometry.weak_hessian.entropy.SmoothDensity
-import geometry.weak_hessian.transport.PlanIncrement
+import Geometry.WeakHessian.Transport.FormAction
+import Geometry.WeakHessian.Entropy.SmoothDensity
+import Geometry.WeakHessian.Transport.PlanIncrement
 
 namespace OAI
 

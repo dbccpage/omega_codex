@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FiniteCircleStokes
-import analysis.circle_domains.modulus.CircleBoundaryOscillation
+import Analysis.CircleDomains.Topology.FiniteCircleStokes
+import Analysis.CircleDomains.Modulus.CircleBoundaryOscillation
 import Mathlib.Analysis.Normed.MulAction
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 

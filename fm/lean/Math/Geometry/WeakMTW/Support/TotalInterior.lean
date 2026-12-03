@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.InteriorCost
+import Geometry.WeakMTW.Coordinates.InteriorCost
 
 namespace OAI
 

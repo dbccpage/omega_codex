@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.GraphProjection
-import algebraic_geometry.cycle_class.thom.PolynomialGraphDimension
-import algebraic_geometry.cycle_class.thom.open.PrimeSupport
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.GraphProjection
+import AlgebraicGeometry.CycleClass.Thom.PolynomialGraphDimension
+import AlgebraicGeometry.CycleClass.Thom.Open.PrimeSupport
 
 /-! # Graph Dimension -/
 

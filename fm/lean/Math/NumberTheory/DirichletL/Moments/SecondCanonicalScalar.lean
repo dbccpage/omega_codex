@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondCanonicalLedger
-import number_theory.dirichlet_l.moments.SectorLocalization
+import NumberTheory.DirichletL.Moments.SecondCanonicalLedger
+import NumberTheory.DirichletL.Moments.SectorLocalization
 
 namespace OAI
 

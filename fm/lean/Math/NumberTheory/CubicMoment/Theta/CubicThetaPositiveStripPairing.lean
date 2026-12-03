@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveStripRepresentative
-import number_theory.cubic_moment.theta.CubicThetaPositiveFourierMass
-import number_theory.cubic_moment.theta.CubicThetaPositiveModelObservation
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveStripRepresentative
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveFourierMass
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveModelObservation
 
 namespace OAI
 

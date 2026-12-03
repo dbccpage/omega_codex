@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteBaseExpectation
-import analysis.kadison_kastler.TraceSeparableAdjoin
+import Analysis.KadisonKastler.FiniteBaseExpectation
+import Analysis.KadisonKastler.TraceSeparableAdjoin
 
 namespace OAI
 

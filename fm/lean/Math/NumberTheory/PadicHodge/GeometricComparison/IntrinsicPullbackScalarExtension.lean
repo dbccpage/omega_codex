@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.GlobalFilteredScalarExtension
-import number_theory.padic_hodge.geometric_comparison.finite.AffineCover
+import NumberTheory.PadicHodge.GeometricComparison.GlobalFilteredScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.Finite.AffineCover
 
 /-! # Intrinsic Pullback Scalar Extension -/
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RelativeChildSliceGeometry
-import combinatorics.progressions.geometry.AllocatedEnormousProfileSupport
-import combinatorics.progressions.probability.AllocatedSlicedIdealDensity
+import Combinatorics.Progressions.Estimates.RelativeChildSliceGeometry
+import Combinatorics.Progressions.Geometry.AllocatedEnormousProfileSupport
+import Combinatorics.Progressions.Probability.AllocatedSlicedIdealDensity
 
 namespace OAI
 

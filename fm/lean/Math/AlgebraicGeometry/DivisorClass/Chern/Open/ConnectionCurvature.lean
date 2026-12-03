@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.open.OneFormProduct
-import algebraic_geometry.divisor_class.chern.SmoothScalarExterior
+import AlgebraicGeometry.DivisorClass.Chern.Open.OneFormProduct
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarExterior
 
 /-! # Connection Curvature -/
 

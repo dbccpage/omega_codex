@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCup
-import algebraic_geometry.cycle_class.geometric.CocycleBilinearDescent
-import algebraic_topology.products.CupCohomology
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCup
+import AlgebraicGeometry.CycleClass.Geometric.CocycleBilinearDescent
+import AlgebraicTopology.Products.CupCohomology
 
 /-! # Relative Cup Cohomology -/
 

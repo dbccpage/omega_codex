@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorLabeled
-import probability.invariant_ising.fields.CascadeTilt
+import Probability.InvariantIsing.Arrays.NSpinTensorLabeled
+import Probability.InvariantIsing.Fields.CascadeTilt
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeConfiguredBank
-import computability.near_square_root.InterchangeBQuestAddress
-import computability.near_square_root.InterchangeBoundedRows
+import Computability.NearSquareRoot.InterchangeConfiguredBank
+import Computability.NearSquareRoot.InterchangeBQuestAddress
+import Computability.NearSquareRoot.InterchangeBoundedRows
 
 /-!
 # Bounded physical input and output for one packed Hamming batch

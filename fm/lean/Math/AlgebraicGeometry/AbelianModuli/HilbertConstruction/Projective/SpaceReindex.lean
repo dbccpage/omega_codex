@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.Reindex
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.MapOverBase
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectivePresentations
-import algebraic_geometry.hilbert_scheme.presentations.relative.GrassmannianProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.Reindex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.MapOverBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectivePresentations
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.GrassmannianProjectivity
 
 /-! # Space Reindex -/
 

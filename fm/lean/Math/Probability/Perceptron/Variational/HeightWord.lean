@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.pressure.HeightPartition
+import Probability.Perceptron.Pressure.HeightPartition
 
 namespace OAI
 

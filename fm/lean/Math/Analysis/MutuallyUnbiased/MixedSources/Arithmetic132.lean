@@ -1,10 +1,10 @@
-import analysis.mutually_unbiased.mixed_data.Source16
-import analysis.mutually_unbiased.mixed_semantics.NumericVector
-import analysis.mutually_unbiased.mixed_semantics.Values10
-import analysis.mutually_unbiased.mixed_semantics.Values23
-import analysis.mutually_unbiased.mixed_semantics.Values24
-import analysis.mutually_unbiased.mixed_semantics.Values63
-import analysis.mutually_unbiased.mixed_sources.Basic
+import Analysis.MutuallyUnbiased.MixedData.Source16
+import Analysis.MutuallyUnbiased.MixedSemantics.NumericVector
+import Analysis.MutuallyUnbiased.MixedSemantics.Values10
+import Analysis.MutuallyUnbiased.MixedSemantics.Values23
+import Analysis.MutuallyUnbiased.MixedSemantics.Values24
+import Analysis.MutuallyUnbiased.MixedSemantics.Values63
+import Analysis.MutuallyUnbiased.MixedSources.Basic
 
 namespace OAI
 

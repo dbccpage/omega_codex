@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelSourceChain
+import Geometry.EinsteinFour.ScalarPoissonKernelSourceChain
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 
 namespace OAI

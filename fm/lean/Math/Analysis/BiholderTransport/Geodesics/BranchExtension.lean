@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MetricDefinitions
-import analysis.biholder_transport.coordinates.RadialIdentity
+import Analysis.BiholderTransport.Regularity.MetricDefinitions
+import Analysis.BiholderTransport.Coordinates.RadialIdentity
 
 namespace OAI
 

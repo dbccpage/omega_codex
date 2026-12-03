@@ -1,4 +1,4 @@
-import computability.fourier_circuit.CascadeWord
+import Computability.FourierCircuit.CascadeWord
 
 namespace OAI
 

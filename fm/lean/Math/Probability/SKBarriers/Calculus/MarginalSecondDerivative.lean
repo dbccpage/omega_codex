@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.gaussian.ExponentialGrowth
-import probability.sk_barriers.calculus.MarginalDerivatives
+import Probability.SKBarriers.Gaussian.ExponentialGrowth
+import Probability.SKBarriers.Calculus.MarginalDerivatives
 
 namespace OAI
 

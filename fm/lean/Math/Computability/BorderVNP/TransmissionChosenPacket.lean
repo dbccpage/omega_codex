@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalStretchAssembly
-import computability.border_vnp.TransmissionJointRate
-import computability.border_vnp.TransmissionJointProgram
+import Computability.BorderVNP.DiagonalStretchAssembly
+import Computability.BorderVNP.TransmissionJointRate
+import Computability.BorderVNP.TransmissionJointProgram
 
 /-! # Deploying the chosen curve's reader and distinguished index in the actual literals -/
 

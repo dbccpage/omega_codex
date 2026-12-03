@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.RationalRectangleProgram
-import mathematical_physics.continuum_coulomb.many_body.FiniteCubeQuadrature
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalRectangleProgram
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteCubeQuadrature
 
 namespace OAI
 

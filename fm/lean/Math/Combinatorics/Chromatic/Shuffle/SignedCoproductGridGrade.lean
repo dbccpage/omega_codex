@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.DimensionGrid
-import combinatorics.chromatic.shuffle.CellLeadingSum
-import combinatorics.chromatic.shuffle.UnitalGrade
+import Combinatorics.Chromatic.Shuffle.DimensionGrid
+import Combinatorics.Chromatic.Shuffle.CellLeadingSum
+import Combinatorics.Chromatic.Shuffle.UnitalGrade
 
 namespace OAI
 

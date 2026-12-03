@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import number_theory.ostmann.tree.ComponentFibers
+import NumberTheory.Ostmann.Tree.ComponentFibers
 
 namespace OAI
 

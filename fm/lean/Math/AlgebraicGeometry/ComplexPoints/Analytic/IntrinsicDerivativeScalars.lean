@@ -1,6 +1,6 @@
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
-import analysis.differential_forms.manifold.Holomorphic
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
+import Analysis.DifferentialForms.Manifold.Holomorphic
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
 
 /-! # Intrinsic Derivative Scalars -/

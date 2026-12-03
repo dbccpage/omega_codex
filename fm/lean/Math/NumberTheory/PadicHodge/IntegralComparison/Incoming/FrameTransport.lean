@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.incoming.FrameHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.FrameHomotopy
 
 /-! # Frame Transport -/
 

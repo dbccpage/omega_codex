@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ResidueSweep
-import computability.multitape_weak_eth.RetainedBranches
-import computability.multitape_weak_eth.TerminalContraction
+import Computability.MultitapeWeakETH.ResidueSweep
+import Computability.MultitapeWeakETH.RetainedBranches
+import Computability.MultitapeWeakETH.TerminalContraction
 
 /-! # A uniform modular count for a bounded-occurrence width-three input -/
 

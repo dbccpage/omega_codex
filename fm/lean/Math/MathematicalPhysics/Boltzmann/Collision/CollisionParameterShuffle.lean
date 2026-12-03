@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.PhysicalEvolution
-import mathematical_physics.boltzmann.branching.ThreeCollisionTimes
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEvolution
+import MathematicalPhysics.Boltzmann.Branching.ThreeCollisionTimes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.Approximation
+import Geometry.Borsuk.Simplicial.Approximation
 
 namespace OAI
 

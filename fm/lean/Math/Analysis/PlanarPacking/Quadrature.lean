@@ -4,8 +4,8 @@ import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.Complex.TaylorSeries
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Chebyshev.Orthogonality
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-import analysis.planar_packing.Cardinal
-import analysis.planar_packing.Fejer
+import Analysis.PlanarPacking.Cardinal
+import Analysis.PlanarPacking.Fejer
 
 namespace OAI
 

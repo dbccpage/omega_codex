@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.RankDefinability
+import Computability.DegreeRigidity.OrdinalCodes.RankDefinability
 import Mathlib.SetTheory.ZFC.Ordinal
 
 namespace OAI

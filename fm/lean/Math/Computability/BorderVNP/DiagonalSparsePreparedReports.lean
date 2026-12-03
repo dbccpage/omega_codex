@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSparseReportSources
-import computability.border_vnp.DiagonalCanonicalReportDirectory
-import computability.border_vnp.RoutingISASignedPrepSourceRows
+import Computability.BorderVNP.DiagonalSparseReportSources
+import Computability.BorderVNP.DiagonalCanonicalReportDirectory
+import Computability.BorderVNP.RoutingISASignedPrepSourceRows
 
 /-! # The charged report scanner on the selected global source-cell order -/
 

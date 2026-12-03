@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.FlatAnnularAlternativeEvents
-import analysis.riesz_rectifiability.flatness.FlatCellGeometry
+import Analysis.RieszRectifiability.Flatness.FlatAnnularAlternativeEvents
+import Analysis.RieszRectifiability.Flatness.FlatCellGeometry
 
 namespace OAI
 

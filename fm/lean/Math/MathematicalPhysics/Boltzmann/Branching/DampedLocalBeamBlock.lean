@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.DampedBranchingBlocks
-import mathematical_physics.boltzmann.jets.BeamNormalOutgoing
+import MathematicalPhysics.Boltzmann.Branching.DampedBranchingBlocks
+import MathematicalPhysics.Boltzmann.Jets.BeamNormalOutgoing
 
 namespace OAI
 

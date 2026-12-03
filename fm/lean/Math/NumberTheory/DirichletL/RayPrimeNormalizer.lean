@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.RayPrimes
-import number_theory.dirichlet_l.prime_counting.AnnularPrimeMass
+import NumberTheory.DirichletL.Hecke.RayPrimes
+import NumberTheory.DirichletL.PrimeCounting.AnnularPrimeMass
 
 namespace OAI
 

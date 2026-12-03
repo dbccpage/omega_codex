@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedOrdinaryCountRoof
-import hierarchy.DescentDatedPhysicalOrdinary
-import hierarchy.DescentDatedResetScalarRoom
-import hierarchy.DescentDatedTerminalRate
-import hierarchy.DescentDatedInitialArea
-import hierarchy.DescentDatedRetainedExceptions
+import Hierarchy.DescentDatedOrdinaryCountRoof
+import Hierarchy.DescentDatedPhysicalOrdinary
+import Hierarchy.DescentDatedResetScalarRoom
+import Hierarchy.DescentDatedTerminalRate
+import Hierarchy.DescentDatedInitialArea
+import Hierarchy.DescentDatedRetainedExceptions
 
 namespace OAI
 /-! # One native calendar uses the actual compiled branch at each legitimate date -/

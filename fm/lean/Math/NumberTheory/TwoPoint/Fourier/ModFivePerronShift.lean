@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveRectangleShift
+import NumberTheory.TwoPoint.Fourier.ModFiveRectangleShift
 
 namespace OAI
 

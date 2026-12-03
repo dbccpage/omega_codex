@@ -1,4 +1,4 @@
-import analysis.laughlin.operators.TruncatedConjugation
+import Analysis.Laughlin.Operators.TruncatedConjugation
 
 namespace OAI
 

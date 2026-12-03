@@ -1,8 +1,8 @@
-import hierarchy.DescentColonyLoads
-import hierarchy.DescentPackedColonyRun
-import hierarchy.DescentColonyScorePermutation
-import hierarchy.DescentResidueMultiplication
-import hierarchy.DescentResetSuffixSplit
+import Hierarchy.DescentColonyLoads
+import Hierarchy.DescentPackedColonyRun
+import Hierarchy.DescentColonyScorePermutation
+import Hierarchy.DescentResidueMultiplication
+import Hierarchy.DescentResetSuffixSplit
 
 namespace OAI
 /-! # Computing reset flags physically on the remixed suffix with the identity multiplier -/

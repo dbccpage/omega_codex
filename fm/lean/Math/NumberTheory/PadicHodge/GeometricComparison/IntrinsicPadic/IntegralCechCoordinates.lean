@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechCompletion
-import number_theory.padic_hodge.geometric_comparison.integral.EtaleAffineCover
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechCompletion
+import NumberTheory.PadicHodge.GeometricComparison.Integral.EtaleAffineCover
 
 /-! # Integral Cech Coordinates -/
 

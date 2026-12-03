@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.AlbaneseTower
-import algebraic_geometry.pel_moduli.integral_model.PointedDiagramTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.AlbaneseTower
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedDiagramTransport
 
 /-! # Effective Albanese Descent -/
 

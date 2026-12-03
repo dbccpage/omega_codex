@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.LargestOrdinalSyntax
+import Computability.DegreeRigidity.OrdinalCodes.LargestOrdinalSyntax
 
 namespace OAI
 

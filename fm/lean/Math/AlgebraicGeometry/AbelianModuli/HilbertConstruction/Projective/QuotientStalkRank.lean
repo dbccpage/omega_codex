@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProjectiveQuotientRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProjectiveQuotientRank
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 
 /-! # Quotient Stalk Rank -/

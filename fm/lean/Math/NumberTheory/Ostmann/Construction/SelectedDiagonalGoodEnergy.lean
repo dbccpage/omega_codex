@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedDiagonalGoodSum
-import number_theory.ostmann.construction.SelectedDiagonalNormalizer
+import NumberTheory.Ostmann.Construction.SelectedDiagonalGoodSum
+import NumberTheory.Ostmann.Construction.SelectedDiagonalNormalizer
 
 namespace OAI
 

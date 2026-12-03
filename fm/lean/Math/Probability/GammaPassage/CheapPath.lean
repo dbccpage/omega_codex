@@ -1,5 +1,5 @@
-import probability.gamma_passage.FiniteTails
-import probability.first_passage.PathWitnesses
+import Probability.GammaPassage.FiniteTails
+import Probability.FirstPassage.PathWitnesses
 
 namespace OAI
 

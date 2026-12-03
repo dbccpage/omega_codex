@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.DensityDerivative
-import probability.perceptron.variational.StepDual
-import probability.perceptron.cascade.CascadeHeat
+import Probability.Perceptron.Variational.DensityDerivative
+import Probability.Perceptron.Variational.StepDual
+import Probability.Perceptron.Cascade.CascadeHeat
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.DegreePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.DegreePieces
 import Mathlib.LinearAlgebra.TensorProduct.Decomposition
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 

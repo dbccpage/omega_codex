@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BooleanLabels
+import Combinatorics.HadwigerCounterexample.BooleanLabels
 
 namespace OAI
 

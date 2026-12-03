@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularPatchCumulative
+import Geometry.RCD.Coordinates.RegularPatchCumulative
 
 namespace OAI
 

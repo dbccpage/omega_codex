@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AdmissibleBlowupAmple
-import number_theory.pi_exponent.ampleness.GlobalBlowupJetSurjectivity
+import NumberTheory.PiExponent.Ampleness.AdmissibleBlowupAmple
+import NumberTheory.PiExponent.Ampleness.GlobalBlowupJetSurjectivity
 
 namespace OAI
 

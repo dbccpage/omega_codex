@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.SourceQuestionCutSplit
-import computability.perfect_completeness.repetition.CleanPhysicalReplay
-import computability.perfect_completeness.sampling.CutSamplerReplayTransportLemmas
+import Computability.PerfectCompleteness.Construction.SourceQuestionCutSplit
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalReplay
+import Computability.PerfectCompleteness.Sampling.CutSamplerReplayTransportLemmas
 
 namespace OAI
 

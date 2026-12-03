@@ -1,10 +1,10 @@
 import Mathlib
-import probability.log_concave.sampling.TerminalBackward
-import probability.log_concave.numerics.ParametricFDeriv
-import probability.log_concave.sampling.JointU
-import probability.log_concave.sampling.ConditionalPositionMoment
-import probability.log_concave.sampling.JointConditionalLawProperties
-import probability.log_concave.jet_estimates.JetNormalizedLaplaceMoments
+import Probability.LogConcave.Sampling.TerminalBackward
+import Probability.LogConcave.Numerics.ParametricFDeriv
+import Probability.LogConcave.Sampling.JointU
+import Probability.LogConcave.Sampling.ConditionalPositionMoment
+import Probability.LogConcave.Sampling.JointConditionalLawProperties
+import Probability.LogConcave.JetEstimates.JetNormalizedLaplaceMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.MetricUpperGradient
-import analysis.rcd_heat.ProbabilityCutoff
+import Analysis.RCDHeat.MetricUpperGradient
+import Analysis.RCDHeat.ProbabilityCutoff
 
 namespace OAI
 

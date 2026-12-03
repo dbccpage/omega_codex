@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.base_affine.OrdinaryFormGlobal
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateFormBasis
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.OrdinaryFormGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateFormBasis
 import Mathlib.RingTheory.Flat.Stability
 import Mathlib.RingTheory.Flat.TorsionFree
 

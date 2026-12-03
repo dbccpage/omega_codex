@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzSubdivision
-import computability.border_vnp.ShortenEpochLocality
+import Computability.BorderVNP.CoverLorentzSubdivision
+import Computability.BorderVNP.ShortenEpochLocality
 
 /-!
 # Site loads during geodesic subdivision

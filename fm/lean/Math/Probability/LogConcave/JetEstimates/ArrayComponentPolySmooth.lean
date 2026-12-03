@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.MatrixArrayAdjoint
+import Probability.LogConcave.Sampling.MatrixArrayAdjoint
 
 namespace OAI
 

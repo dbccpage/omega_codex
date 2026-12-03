@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarPlaneSandwich
+import Probability.InvariantIsing.Haar.HaarPlaneSandwich
 
 namespace OAI
 

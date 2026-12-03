@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.PositiveFrequencySquare
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencySquare
 
 namespace OAI
 

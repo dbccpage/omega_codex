@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.AffineProfileIncidence
-import combinatorics.balanced_ryser.incidence.FiniteProfileIncidence
-import combinatorics.balanced_ryser.profiles.Profile
+import Combinatorics.BalancedRyser.Incidence.AffineProfileIncidence
+import Combinatorics.BalancedRyser.Incidence.FiniteProfileIncidence
+import Combinatorics.BalancedRyser.Profiles.Profile
 
 namespace OAI
 

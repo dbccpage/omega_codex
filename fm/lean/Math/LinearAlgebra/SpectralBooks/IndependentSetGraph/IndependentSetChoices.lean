@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.independent_set_graph.TourMarkerCancellation
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.TourMarkerCancellation
 
 /-! # A finite table of local options as an independent-set projection
 

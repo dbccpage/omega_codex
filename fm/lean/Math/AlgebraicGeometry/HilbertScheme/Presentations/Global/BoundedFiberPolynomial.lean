@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.global.PolynomialPointEmbedding
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialFiberPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Global.PolynomialPointEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialFiberPolynomial
 
 /-! # Bounded Fiber Polynomial -/
 

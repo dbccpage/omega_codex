@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeClassCount
-import analysis.lipschitz_hilbert.estimates.AmplitudeNormalizedEnergy
+import Analysis.LipschitzHilbert.Estimates.AmplitudeClassCount
+import Analysis.LipschitzHilbert.Estimates.AmplitudeNormalizedEnergy
 
 namespace OAI
 

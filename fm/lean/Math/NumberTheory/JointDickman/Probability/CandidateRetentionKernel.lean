@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateFairArithmetic
-import number_theory.joint_dickman.probability.RemainderKernelEstimate
+import NumberTheory.JointDickman.Amplification.CandidateFairArithmetic
+import NumberTheory.JointDickman.Probability.RemainderKernelEstimate
 
 namespace OAI
 

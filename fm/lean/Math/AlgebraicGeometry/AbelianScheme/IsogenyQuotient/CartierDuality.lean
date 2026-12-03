@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.Checks
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Checks
 
 /-! # Cartier Duality -/
 

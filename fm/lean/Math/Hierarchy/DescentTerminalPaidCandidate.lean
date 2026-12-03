@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPaidBoot
-import hierarchy.DescentTerminalAddressPlan
-import hierarchy.DescentTerminalEmitterFront
+import Hierarchy.DescentTerminalPaidBoot
+import Hierarchy.DescentTerminalAddressPlan
+import Hierarchy.DescentTerminalEmitterFront
 
 namespace OAI
 /-! # The terminal exterior flight and public scan preserve the original paid raw rows -/

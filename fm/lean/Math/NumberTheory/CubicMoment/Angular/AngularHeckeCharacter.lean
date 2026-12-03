@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ResidueIdealCharacters
-import number_theory.cubic_moment.angular.AngularAlgebra
+import NumberTheory.CubicMoment.Estimates.ResidueIdealCharacters
+import NumberTheory.CubicMoment.Angular.AngularAlgebra
 
 namespace OAI
 

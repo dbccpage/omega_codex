@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanIntervalDenominator
-import group_theory.polycyclic_recognition.analysis.ScaleExtension
-import group_theory.polycyclic_recognition.geometry.CartanRootIntervalSlack
-import group_theory.polycyclic_recognition.geometry.CartanRecurrenceBoxes
-import group_theory.polycyclic_recognition.geometry.RootIntervalSupports
+import GroupTheory.PolycyclicRecognition.Geometry.CartanIntervalDenominator
+import GroupTheory.PolycyclicRecognition.Analysis.ScaleExtension
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRootIntervalSlack
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRecurrenceBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.RootIntervalSupports
 
 namespace OAI
 

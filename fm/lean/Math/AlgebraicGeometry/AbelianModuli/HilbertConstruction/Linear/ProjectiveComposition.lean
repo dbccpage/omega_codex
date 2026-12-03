@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.LinearProjectiveIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.LinearProjectiveIdentity
 
 /-! # Projective Composition -/
 

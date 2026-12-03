@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideControlProjection
-import hierarchy.ProbeFixedWideCorrectedControl
-import hierarchy.ProtocolRAMDateSpillControlEndpoint
-import hierarchy.ProtocolRAMDateSpillSectorRead
-import hierarchy.TaggedWideCalendarSpillAddress
+import Hierarchy.TaggedWideControlProjection
+import Hierarchy.ProbeFixedWideCorrectedControl
+import Hierarchy.ProtocolRAMDateSpillControlEndpoint
+import Hierarchy.ProtocolRAMDateSpillSectorRead
+import Hierarchy.TaggedWideCalendarSpillAddress
 
 namespace OAI
 /-! # All native spill output words at their actual physical issued addresses -/

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.HighExceptions
-import combinatorics.ramsey_five.probability.HighOrSmall
-import combinatorics.ramsey_five.geometry.RadialAlternatives
+import Combinatorics.RamseyFive.Entropy.HighExceptions
+import Combinatorics.RamseyFive.Probability.HighOrSmall
+import Combinatorics.RamseyFive.Geometry.RadialAlternatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.SwapCoords
+import Combinatorics.IndependentSets.Reduction.SwapCoords
 
 namespace OAI
 

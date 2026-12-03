@@ -1,7 +1,7 @@
 import Mathlib
-import probability.unimodular_percolation.escape.Labels
-import probability.unimodular_percolation.graph.Topology
-import probability.unimodular_percolation.transport.Haar
+import Probability.UnimodularPercolation.Escape.Labels
+import Probability.UnimodularPercolation.Graph.Topology
+import Probability.UnimodularPercolation.Transport.Haar
 
 namespace OAI
 

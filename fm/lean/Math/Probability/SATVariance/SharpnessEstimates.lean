@@ -1,4 +1,4 @@
-import probability.sat_variance.Subcube
+import Probability.SATVariance.Subcube
 
 namespace OAI
 

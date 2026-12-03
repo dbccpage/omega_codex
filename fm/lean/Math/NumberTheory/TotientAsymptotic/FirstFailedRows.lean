@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FirstFailedRowBound
-import number_theory.totient_asymptotic.GaussianTail
+import NumberTheory.TotientAsymptotic.FirstFailedRowBound
+import NumberTheory.TotientAsymptotic.GaussianTail
 
 namespace OAI
 

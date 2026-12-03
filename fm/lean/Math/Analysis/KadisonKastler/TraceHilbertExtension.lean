@@ -1,6 +1,6 @@
-import analysis.tracial_splitting.StateExtension
-import analysis.factor_generation.TraceTransport
-import analysis.kadison_kastler.InjectivityTransport
+import Analysis.TracialSplitting.StateExtension
+import Analysis.FactorGeneration.TraceTransport
+import Analysis.KadisonKastler.InjectivityTransport
 
 namespace OAI
 

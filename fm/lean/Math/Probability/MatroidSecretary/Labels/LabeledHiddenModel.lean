@@ -1,4 +1,4 @@
-import probability.matroid_secretary.labels.FiniteLabelingModel
+import Probability.MatroidSecretary.Labels.FiniteLabelingModel
 
 namespace OAI
 

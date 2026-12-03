@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPrimePatternBulkMean
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternBulkMean
 
 namespace OAI
 

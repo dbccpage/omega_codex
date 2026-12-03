@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.joint.BoundarySmooth
-import analysis.pde.dirichlet.rough.joint.SmoothExtension
+import Analysis.PDE.Dirichlet.Rough.Joint.BoundarySmooth
+import Analysis.PDE.Dirichlet.Rough.Joint.SmoothExtension
 
 noncomputable section
 open Set

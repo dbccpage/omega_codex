@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.MatrixExponentialVelocity
-import number_theory.duke_prime_degree.dynamics.KernelStabilizerMeasurable
+import NumberTheory.DukePrimeDegree.Dynamics.MatrixExponentialVelocity
+import NumberTheory.DukePrimeDegree.Dynamics.KernelStabilizerMeasurable
 
 namespace OAI
 

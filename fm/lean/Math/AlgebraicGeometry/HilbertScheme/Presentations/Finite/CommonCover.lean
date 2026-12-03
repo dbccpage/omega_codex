@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.PolynomialCoverExpansion
-import algebraic_geometry.hilbert_scheme.presentations.finite.CoverCombinatorics
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.PolynomialCoverExpansion
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.CoverCombinatorics
 
 /-! # Common Cover -/
 

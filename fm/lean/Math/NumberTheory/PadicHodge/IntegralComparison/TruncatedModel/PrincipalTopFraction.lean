@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopSingle
-import number_theory.padic_hodge.integral_comparison.truncated_model.SheafSupportedFraction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopSingle
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SheafSupportedFraction
 
 /-! # Principal Top Fraction -/
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.ShortenEpochFramedSegments
-import computability.border_vnp.ShortenCatalogBounds
-import computability.border_vnp.CoverPackBins
-import computability.border_vnp.ShortenCanonicalChart
+import Computability.BorderVNP.ShortenEpochFramedSegments
+import Computability.BorderVNP.ShortenCatalogBounds
+import Computability.BorderVNP.CoverPackBins
+import Computability.BorderVNP.ShortenCanonicalChart
 
 /-!
 # A common pack motion acts on actual framed segment endpoints

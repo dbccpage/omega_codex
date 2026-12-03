@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalUnitTest
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicIntegralSymplectic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalUnitTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicIntegralSymplectic
 
 /-! # Local Unit Lift -/
 

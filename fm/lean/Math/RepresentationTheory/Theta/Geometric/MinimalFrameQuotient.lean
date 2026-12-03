@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.MinimalQuotientFrame
-import representation_theory.theta.geometric.NormalizationUnit
-import representation_theory.theta.geometric.affine.TestMonomorphisms
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameMonomorphism
+import RepresentationTheory.Theta.Geometric.MinimalQuotientFrame
+import RepresentationTheory.Theta.Geometric.NormalizationUnit
+import RepresentationTheory.Theta.Geometric.Affine.TestMonomorphisms
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameMonomorphism
 
 /-! # Minimal Frame Quotient -/
 

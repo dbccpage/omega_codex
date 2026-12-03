@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.InitialMaskedAffineComparison
+import Combinatorics.Progressions.Lattices.InitialMaskedAffineComparison
 
 namespace OAI
 

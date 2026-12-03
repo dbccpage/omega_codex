@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseExteriorRestore
-import computability.border_vnp.RoutingISATypedPrivateClock
+import Computability.BorderVNP.CellSparseExteriorRestore
+import Computability.BorderVNP.RoutingISATypedPrivateClock
 
 /-! # Actual private path sum for an RLE cell burst on the original dense logical bank -/
 

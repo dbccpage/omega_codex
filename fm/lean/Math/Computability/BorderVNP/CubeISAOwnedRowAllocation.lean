@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterPaddingBanksSide
-import computability.border_vnp.CubeTeamRowPrepare
+import Computability.BorderVNP.CubeScatterPaddingBanksSide
+import Computability.BorderVNP.CubeTeamRowPrepare
 
 /-! # Address bounds shared by all owned views of the native team loop
 

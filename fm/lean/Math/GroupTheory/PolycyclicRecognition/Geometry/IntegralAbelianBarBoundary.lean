@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.IntegralBarNaturality
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralBarNaturality
 
 namespace OAI
 

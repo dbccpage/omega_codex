@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ScalarDegree
+import Combinatorics.StripMass.ScalarDegree
 
 namespace OAI
 

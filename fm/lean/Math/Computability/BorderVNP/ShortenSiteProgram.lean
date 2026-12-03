@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochRoundClosure
-import computability.border_vnp.ShortenEpochRoundInputGeometry
-import computability.border_vnp.ShortenCatalogEpoch
+import Computability.BorderVNP.ShortenEpochRoundClosure
+import Computability.BorderVNP.ShortenEpochRoundInputGeometry
+import Computability.BorderVNP.ShortenCatalogEpoch
 
 /-!
 # Initial states and the terminal catalog of a prepared site epoch

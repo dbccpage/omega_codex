@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.UniformTailBounds
+import NumberTheory.DirichletL.QuadraticSieve.UniformTailBounds
 
 namespace OAI
 

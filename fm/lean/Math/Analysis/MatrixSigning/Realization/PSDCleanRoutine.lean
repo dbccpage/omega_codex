@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.realization.CleanRoutine
-import analysis.matrix_signing.realization.RoutineLength
-import analysis.matrix_signing.complexity.PSDControllerPolynomial
+import Analysis.MatrixSigning.Realization.CleanRoutine
+import Analysis.MatrixSigning.Realization.RoutineLength
+import Analysis.MatrixSigning.Complexity.PSDControllerPolynomial
 
 namespace OAI
 

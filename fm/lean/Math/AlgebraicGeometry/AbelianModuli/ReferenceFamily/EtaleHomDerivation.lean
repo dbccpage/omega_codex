@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.EtaleTransitionDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleTransitionDerivation
 import Mathlib.RingTheory.RingHom.Etale
 
 /-! # Etale Hom Derivation -/

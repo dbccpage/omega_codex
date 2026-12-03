@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.BundleLogarithms
-import algebraic_geometry.divisor_class.chern.ContinuousGauge
+import AlgebraicGeometry.DivisorClass.Chern.BundleLogarithms
+import AlgebraicGeometry.DivisorClass.Chern.ContinuousGauge
 
 /-! # Atlas Independence -/
 

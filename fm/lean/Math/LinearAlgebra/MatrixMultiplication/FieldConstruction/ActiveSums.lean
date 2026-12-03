@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.Priority
-import linear_algebra.matrix_multiplication.field_history.Sums
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Priority
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Sums
 
 namespace OAI
 

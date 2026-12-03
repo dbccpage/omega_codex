@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.matrix.WordDiag
-import probability.sk_gap.stability.UniformOrdinary
-import probability.sk_gap.localization.UniformRecipeClass
-import probability.sk_gap.localization.CoefficientInputBridge
+import Probability.SKGap.Matrix.WordDiag
+import Probability.SKGap.Stability.UniformOrdinary
+import Probability.SKGap.Localization.UniformRecipeClass
+import Probability.SKGap.Localization.CoefficientInputBridge
 
 namespace OAI
 

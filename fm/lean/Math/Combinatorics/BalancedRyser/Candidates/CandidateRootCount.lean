@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateConditionalMean
-import combinatorics.balanced_ryser.probability.RootSuccessAsymptotics
+import Combinatorics.BalancedRyser.Candidates.CandidateConditionalMean
+import Combinatorics.BalancedRyser.Probability.RootSuccessAsymptotics
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.matching_count.OddCutParity
+import Computability.MatchingCount.OddCutParity
 
 namespace OAI
 

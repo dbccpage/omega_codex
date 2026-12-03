@@ -1,8 +1,8 @@
-import probability.diluted_spin.AveragedRootBounds
-import probability.diluted_spin.CompoundSample
-import probability.diluted_spin.ConcentrationRate
-import probability.diluted_spin.PhysicalInsertionIdentity
-import probability.diluted_spin.RootMapLaw
+import Probability.DilutedSpin.AveragedRootBounds
+import Probability.DilutedSpin.CompoundSample
+import Probability.DilutedSpin.ConcentrationRate
+import Probability.DilutedSpin.PhysicalInsertionIdentity
+import Probability.DilutedSpin.RootMapLaw
 
 namespace OAI
 

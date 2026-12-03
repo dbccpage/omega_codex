@@ -3,7 +3,7 @@ import Mathlib.Analysis.SpecialFunctions.Pow.NthRootLemmas
 import Mathlib.NumberTheory.Harmonic.Bounds
 import Mathlib.NumberTheory.SelbergSieve
 import Mathlib.Tactic
-import number_theory.jacobsthal.sieve.IntervalBoundingSieve
+import NumberTheory.Jacobsthal.Sieve.IntervalBoundingSieve
 
 namespace OAI
 

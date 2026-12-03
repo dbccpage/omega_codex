@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.SourceQueryLoopLemmas
-import computability.unique_games.reduction.AddressMachineSpace
+import Computability.UniqueGames.PCP.SourceQueryLoopLemmas
+import Computability.UniqueGames.Reduction.AddressMachineSpace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.FiniteStepEvolution
+import Probability.SKValue.Evolution.FiniteStepEvolution
 
 namespace OAI
 

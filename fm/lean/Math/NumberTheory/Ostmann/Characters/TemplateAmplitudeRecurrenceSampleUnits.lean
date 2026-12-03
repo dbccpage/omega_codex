@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePrimeSupport
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceSamplePairMaps
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceSupportPropagationBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePrimeSupport
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceSamplePairMaps
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceSupportPropagationBasic
 
 namespace OAI
 

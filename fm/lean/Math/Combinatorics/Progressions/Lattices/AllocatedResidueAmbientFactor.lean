@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedMaskedFactorBounds
+import Combinatorics.Progressions.Estimates.AllocatedMaskedFactorBounds
 
 namespace OAI
 

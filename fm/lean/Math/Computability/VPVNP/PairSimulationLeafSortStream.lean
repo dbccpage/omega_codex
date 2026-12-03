@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafSortWalk
-import computability.vpvnp.RAMTapeSortScheduleFields
+import Computability.VPVNP.PairSimulationLeafSortWalk
+import Computability.VPVNP.RAMTapeSortScheduleFields
 
 /-!
 # Identifying the native sort-field stream with the local cursor decoder

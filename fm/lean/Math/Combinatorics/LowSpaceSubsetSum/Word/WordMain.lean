@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.word.WordFinalDecision
+import Combinatorics.LowSpaceSubsetSum.Word.WordFinalDecision
 
 namespace OAI
 

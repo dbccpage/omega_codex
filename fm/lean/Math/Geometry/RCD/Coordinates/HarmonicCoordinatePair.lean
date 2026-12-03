@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.UnitCoordinateDirections
-import geometry.rcd.harmonic.FiniteMeasuredHarmonicSequence
+import Geometry.RCD.Coordinates.UnitCoordinateDirections
+import Geometry.RCD.Harmonic.FiniteMeasuredHarmonicSequence
 
 namespace OAI
 

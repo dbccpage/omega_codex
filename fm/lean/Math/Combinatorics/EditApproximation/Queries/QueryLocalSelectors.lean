@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryLocalSourceValues
-import combinatorics.edit_approximation.queries.QueryDataBuffers
+import Combinatorics.EditApproximation.Binary.BinaryLocalSourceValues
+import Combinatorics.EditApproximation.Queries.QueryDataBuffers
 
 namespace OAI
 

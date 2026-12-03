@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedGoodOperatorCorrected
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedGoodOperatorPlain
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedGoodOperatorCorrected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedGoodOperatorPlain
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.DeterminantOrder
-import geometry.prescribed_potential.GlobalSobolev
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedPotential.DeterminantOrder
+import Geometry.PrescribedPotential.GlobalSobolev
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

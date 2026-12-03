@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeUnitDual
+import Geometry.TamingCompatibility.Hodge.HodgeUnitDual
 
 namespace OAI
 

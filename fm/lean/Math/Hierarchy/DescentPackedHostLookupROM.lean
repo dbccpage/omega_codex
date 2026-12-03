@@ -1,6 +1,6 @@
-import hierarchy.DescentSignedTableDimensions
-import hierarchy.DescentPackedHostLookup
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentSignedTableDimensions
+import Hierarchy.DescentPackedHostLookup
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Shared integer ROM and issued header for a packed successor-neighbor pass -/

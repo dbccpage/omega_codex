@@ -1,4 +1,4 @@
-import analysis.separable_quotients.NormingBounds
+import Analysis.SeparableQuotients.NormingBounds
 
 namespace OAI
 

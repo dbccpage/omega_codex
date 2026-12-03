@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.transform.MetaplecticHeight
-import number_theory.cubic_moment.estimates.PrimaryPrimeEstimateTransfer
-import number_theory.cubic_moment.estimates.IdealDirichletInverse
-import number_theory.cubic_moment.estimates.IdealDirichletHolomorphic
+import NumberTheory.CubicMoment.Transform.MetaplecticHeight
+import NumberTheory.CubicMoment.Estimates.PrimaryPrimeEstimateTransfer
+import NumberTheory.CubicMoment.Estimates.IdealDirichletInverse
+import NumberTheory.CubicMoment.Estimates.IdealDirichletHolomorphic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.FiniteSymmetrization
-import analysis.kadison_similarity.representation.SpectralSteps
+import Analysis.KadisonSimilarity.Representation.FiniteSymmetrization
+import Analysis.KadisonSimilarity.Representation.SpectralSteps
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import Mathlib.GroupTheory.NoncommPiCoprod

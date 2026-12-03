@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.profiles.ProfileCompactness
-import combinatorics.balanced_ryser.profiles.ProfileEmpiricalSupport
-import combinatorics.balanced_ryser.profiles.ProfileMarginalContinuity
+import Combinatorics.BalancedRyser.Profiles.ProfileCompactness
+import Combinatorics.BalancedRyser.Profiles.ProfileEmpiricalSupport
+import Combinatorics.BalancedRyser.Profiles.ProfileMarginalContinuity
 
 namespace OAI
 

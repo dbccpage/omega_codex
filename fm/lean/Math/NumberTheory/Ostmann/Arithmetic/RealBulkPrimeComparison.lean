@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkPrimeComparison
+import NumberTheory.Ostmann.Arithmetic.BulkPrimeComparison
 
 namespace OAI
 

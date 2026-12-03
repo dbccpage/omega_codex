@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.OrdinalSumClosure
-import computability.degree_rigidity.ordinal_codes.OrdinalOrderTypeLevels
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalSumClosure
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalOrderTypeLevels
 
 namespace OAI
 

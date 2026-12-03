@@ -1,5 +1,5 @@
-import probability.gamma_passage.SpatialBadPathCover
-import probability.gamma_passage.Environment
+import Probability.GammaPassage.SpatialBadPathCover
+import Probability.GammaPassage.Environment
 
 namespace OAI
 

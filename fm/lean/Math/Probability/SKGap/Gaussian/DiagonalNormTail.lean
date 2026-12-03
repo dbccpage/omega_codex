@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.GOEDiagonalSquare
-import probability.sk_gap.matrix.GOESubmatrix
+import Probability.SKGap.Matrix.GOEDiagonalSquare
+import Probability.SKGap.Matrix.GOESubmatrix
 
 namespace OAI
 

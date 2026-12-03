@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.OrdinaryCechRegularity
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.QuotientProjection
-import number_theory.padic_hodge.geometric_comparison.integral_cech.CechQuotientTotal
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.OrdinaryCechRegularity
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.QuotientProjection
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.CechQuotientTotal
 
 /-! # Ordinary Reduction -/
 

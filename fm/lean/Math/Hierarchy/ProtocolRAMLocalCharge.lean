@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalogue
-import hierarchy.ProbeReplacementLedger
+import Hierarchy.ProtocolRAMCatalogue
+import Hierarchy.ProbeReplacementLedger
 
 namespace OAI
 /-! # The price charged by the physical width words of one local operation -/

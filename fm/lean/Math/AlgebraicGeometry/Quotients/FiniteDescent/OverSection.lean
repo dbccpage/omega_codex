@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.OverScalarRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
+import AlgebraicGeometry.SheafCohomology.Projective.OverScalarRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
 
 /-! # Over Section -/
 

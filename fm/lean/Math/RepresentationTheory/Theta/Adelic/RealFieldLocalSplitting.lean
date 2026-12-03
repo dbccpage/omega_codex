@@ -1,8 +1,8 @@
-import representation_theory.theta.adelic.RealLocalSplitting
-import representation_theory.theta.adelic.FieldTensorTransport
-import representation_theory.theta.adelic.FieldNormalizingScalars
-import representation_theory.theta.adelic.FieldCoverNormalization
-import representation_theory.weil.local.RealFieldEq
+import RepresentationTheory.Theta.Adelic.RealLocalSplitting
+import RepresentationTheory.Theta.Adelic.FieldTensorTransport
+import RepresentationTheory.Theta.Adelic.FieldNormalizingScalars
+import RepresentationTheory.Theta.Adelic.FieldCoverNormalization
+import RepresentationTheory.Weil.Local.RealFieldEq
 
 /-! # Real Field Local Splitting -/
 

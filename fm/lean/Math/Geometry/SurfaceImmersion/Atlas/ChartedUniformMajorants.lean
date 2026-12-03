@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ChartedUniformTrialMean
+import Geometry.SurfaceImmersion.Correction.ChartedUniformTrialMean
 
 namespace OAI
 

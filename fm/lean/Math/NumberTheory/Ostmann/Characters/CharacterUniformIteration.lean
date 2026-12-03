@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterIterationContradiction
+import NumberTheory.Ostmann.Characters.CharacterIterationContradiction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.PreparedErgodic
-import analysis.finite_factor.crossed_product.NoMinimalProjection
+import Analysis.FiniteFactor.CrossedProduct.PreparedErgodic
+import Analysis.FiniteFactor.CrossedProduct.NoMinimalProjection
 
 namespace OAI
 

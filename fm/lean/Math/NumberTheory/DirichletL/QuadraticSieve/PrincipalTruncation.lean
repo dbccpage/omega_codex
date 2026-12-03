@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.RamifiedNormWeights
+import NumberTheory.DirichletL.Eisenstein.RamifiedNormWeights
 
 namespace OAI
 

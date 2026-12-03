@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.DiagramAugmentationCoordinates
-import number_theory.padic_hodge.integral_comparison.presheaf.TotalCup
+import NumberTheory.PadicHodge.IntegralComparison.Cech.DiagramAugmentationCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.TotalCup
 
 /-! # Diagram Augmentation Product -/
 

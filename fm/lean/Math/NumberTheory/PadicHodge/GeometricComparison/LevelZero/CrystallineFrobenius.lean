@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.CharacteristicDividedFrobenius
-import number_theory.padic_hodge.geometric_comparison.WittPrime
-import number_theory.padic_hodge.geometric_comparison.PrimeZero
-import number_theory.padic_hodge.geometric_comparison.PrimeFieldSchemeFrobenius
-import number_theory.padic_hodge.integral_comparison.bounded_open.Equivalence
+import NumberTheory.PadicHodge.GeometricComparison.CharacteristicDividedFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.WittPrime
+import NumberTheory.PadicHodge.GeometricComparison.PrimeZero
+import NumberTheory.PadicHodge.GeometricComparison.PrimeFieldSchemeFrobenius
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Equivalence
 
 /-! # Crystalline Frobenius -/
 

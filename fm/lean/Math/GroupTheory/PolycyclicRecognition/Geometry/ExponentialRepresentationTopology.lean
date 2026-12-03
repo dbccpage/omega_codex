@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialLocalSeparation
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialLocalSeparation
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.Topology.Algebra.Group.Units

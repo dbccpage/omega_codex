@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACheckLoop
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.RoutingISACheckLoop
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Native ordered-pair scan of both cable padding intervals
 

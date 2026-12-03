@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.bridge.VisitNestingComparison
-import combinatorics.honeycomb_corridor.VisitRecursion
+import Combinatorics.PolynomialVacuum.Bridge.VisitNestingComparison
+import Combinatorics.HoneycombCorridor.VisitRecursion
 
 namespace OAI
 

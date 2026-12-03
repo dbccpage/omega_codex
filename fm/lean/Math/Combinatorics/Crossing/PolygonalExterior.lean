@@ -1,5 +1,5 @@
-import combinatorics.crossing.DrawingExteriorReplacement
-import combinatorics.crossing.DiskFillingContainment
+import Combinatorics.Crossing.DrawingExteriorReplacement
+import Combinatorics.Crossing.DiskFillingContainment
 
 namespace OAI
 

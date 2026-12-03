@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialSmoothRampBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSmoothRampBounds
 
 namespace OAI
 

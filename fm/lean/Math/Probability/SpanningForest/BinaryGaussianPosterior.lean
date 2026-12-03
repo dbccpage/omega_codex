@@ -1,4 +1,4 @@
-import probability.spanning_forest.FiniteGaussianPosterior
+import Probability.SpanningForest.FiniteGaussianPosterior
 
 namespace OAI
 

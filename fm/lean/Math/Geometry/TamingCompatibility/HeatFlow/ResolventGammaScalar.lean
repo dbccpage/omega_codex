@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.HodgeSpectralHeat
+import Geometry.TamingCompatibility.HeatFlow.HodgeSpectralHeat
 
 namespace OAI
 

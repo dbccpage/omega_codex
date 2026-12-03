@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.AutomaticCalibrationParameters
+import MathematicalPhysics.ContinuumCoulomb.Reduction.AutomaticCalibrationParameters
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorTransferredStartupFootprint
-import computability.vpvnp.LiveCompressedPairCursorStartup
-import computability.vpvnp.LiveCompressedPairProtection
+import Computability.VPVNP.CompressorTransferredStartupFootprint
+import Computability.VPVNP.LiveCompressedPairCursorStartup
+import Computability.VPVNP.LiveCompressedPairProtection
 
 /-!
 # Address protection for the actual eight linked pair-startup reports

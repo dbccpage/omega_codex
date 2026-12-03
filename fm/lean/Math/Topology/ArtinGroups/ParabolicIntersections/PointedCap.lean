@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.harmonic.UnfoldedInclusionRangeMono
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusionRangeMono
 import Mathlib
-import topology.artin_groups.realizations.FrameFamilyWeightedLevel
+import Topology.ArtinGroups.Realizations.FrameFamilyWeightedLevel
 
 namespace OAI
 

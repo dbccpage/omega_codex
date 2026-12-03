@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshOriginLevelMemory
-import computability.vpvnp.PairRefreshSelectedGuardRows
-import computability.vpvnp.PairRefreshSelectedPublished
+import Computability.VPVNP.PairRefreshOriginLevelMemory
+import Computability.VPVNP.PairRefreshSelectedGuardRows
+import Computability.VPVNP.PairRefreshSelectedPublished
 
 /-!
 # All refresh level operands at the actual terminal vertex

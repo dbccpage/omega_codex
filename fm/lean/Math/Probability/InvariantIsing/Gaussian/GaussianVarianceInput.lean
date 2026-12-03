@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianConeCutoff
+import Probability.InvariantIsing.Gaussian.GaussianConeCutoff
 
 namespace OAI
 

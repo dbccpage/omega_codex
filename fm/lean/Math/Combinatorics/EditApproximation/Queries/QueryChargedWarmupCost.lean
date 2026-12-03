@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryPhysicalInitialCost
-import combinatorics.edit_approximation.queries.QueryChargedWarmup
-import combinatorics.edit_approximation.queries.QueryWarmupProgramCost
+import Combinatorics.EditApproximation.Queries.QueryPhysicalInitialCost
+import Combinatorics.EditApproximation.Queries.QueryChargedWarmup
+import Combinatorics.EditApproximation.Queries.QueryWarmupProgramCost
 
 namespace OAI
 

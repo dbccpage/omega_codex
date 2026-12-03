@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanNeighborSamplingRow
-import group_theory.polycyclic_recognition.analysis.AffineProfileConcentration
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNeighborSamplingRow
+import GroupTheory.PolycyclicRecognition.Analysis.AffineProfileConcentration
 
 namespace OAI
 

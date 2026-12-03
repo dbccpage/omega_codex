@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.PfaffianIntegration
+import Combinatorics.StripMass.PfaffianIntegration
 
 namespace OAI
 

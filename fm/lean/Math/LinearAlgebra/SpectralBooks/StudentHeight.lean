@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.NormalHinge
-import linear_algebra.spectral_books.StudentEndpoints
-import linear_algebra.spectral_books.StudentOptimizer
-import linear_algebra.spectral_books.StudentTail
+import LinearAlgebra.SpectralBooks.NormalHinge
+import LinearAlgebra.SpectralBooks.StudentEndpoints
+import LinearAlgebra.SpectralBooks.StudentOptimizer
+import LinearAlgebra.SpectralBooks.StudentTail
 
 /-! # The Student bound from the spine-ball price inequality
 

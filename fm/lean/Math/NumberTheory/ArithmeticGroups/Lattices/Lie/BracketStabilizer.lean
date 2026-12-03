@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.minkowski.LieBracket
-import number_theory.arithmetic_groups.lattices.integral.TensorStabilizer
-import number_theory.arithmetic_groups.lattices.AdjointMatrixTopology
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieBracket
+import NumberTheory.ArithmeticGroups.Lattices.Integral.TensorStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.AdjointMatrixTopology
 
 /-! # Bracket Stabilizer -/
 

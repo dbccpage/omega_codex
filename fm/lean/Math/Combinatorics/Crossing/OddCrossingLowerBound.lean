@@ -1,5 +1,5 @@
-import combinatorics.crossing.OddNormalizedLowerBound
-import combinatorics.crossing.ExpectedTrackGeometry
+import Combinatorics.Crossing.OddNormalizedLowerBound
+import Combinatorics.Crossing.ExpectedTrackGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.relativity.cks.LogPhysicalCoefficients
+import Geometry.Relativity.CKS.LogPhysicalCoefficients
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CubicDerivativeModel
+import Combinatorics.Progressions.Estimates.CubicDerivativeModel
 
 namespace OAI
 

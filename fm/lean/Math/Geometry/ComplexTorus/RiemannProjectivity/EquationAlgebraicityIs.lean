@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.JacobianLocalizationAt
+import Geometry.ComplexTorus.RiemannProjectivity.JacobianLocalizationAt
 
 /-! # Equation Algebraicity Is -/
 

@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.FreeSplit
-import number_theory.ordinary_correlations.high_trace.TiltedListLocalMean
-import number_theory.ordinary_correlations.high_trace.GoodGapTemplate
-import number_theory.ordinary_correlations.high_trace.GapFilling
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeSplit
+import NumberTheory.OrdinaryCorrelations.HighTrace.TiltedListLocalMean
+import NumberTheory.OrdinaryCorrelations.HighTrace.GoodGapTemplate
+import NumberTheory.OrdinaryCorrelations.HighTrace.GapFilling
 
 namespace OAI
 

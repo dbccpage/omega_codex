@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.RecursiveLawLevelEstimates
-import analysis.circle_domains.sobolev.SmoothMeanPeriodConsequences
+import Analysis.CircleDomains.Probability.RecursiveLawLevelEstimates
+import Analysis.CircleDomains.Sobolev.SmoothMeanPeriodConsequences
 
 namespace OAI
 

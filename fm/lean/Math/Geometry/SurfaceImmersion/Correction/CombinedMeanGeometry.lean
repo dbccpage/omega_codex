@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CombinedSeedMean
+import Geometry.SurfaceImmersion.Correction.CombinedSeedMean
 
 namespace OAI
 

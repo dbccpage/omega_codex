@@ -1,5 +1,5 @@
-import three_flat.diagonal.NavigationDirectory
-import three_flat.ram.TerminalWireHeader
+import ThreeFlat.Diagonal.NavigationDirectory
+import ThreeFlat.RAM.TerminalWireHeader
 
 namespace OAI
 /-! # The original archive address space and its public chronological directory -/

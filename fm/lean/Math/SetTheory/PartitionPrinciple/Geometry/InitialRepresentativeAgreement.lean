@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundEligibleActionStep
-import set_theory.partition_principle.geometry.GroundBatchEmbeddingRecognition
+import SetTheory.PartitionPrinciple.Forcing.GroundEligibleActionStep
+import SetTheory.PartitionPrinciple.Geometry.GroundBatchEmbeddingRecognition
 
 namespace OAI
 

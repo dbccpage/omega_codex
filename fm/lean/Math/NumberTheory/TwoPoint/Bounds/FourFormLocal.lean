@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ResidueBox
+import NumberTheory.TwoPoint.Bounds.ResidueBox
 
 namespace OAI
 

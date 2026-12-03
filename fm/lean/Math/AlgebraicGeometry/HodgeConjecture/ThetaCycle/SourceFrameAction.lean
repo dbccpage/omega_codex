@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallFrameMatrices
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoefficientPeriods
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallFrameMatrices
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoefficientPeriods
 
 /-! # Source Frame Action -/
 

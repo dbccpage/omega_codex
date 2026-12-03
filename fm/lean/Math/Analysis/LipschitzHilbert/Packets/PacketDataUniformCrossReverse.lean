@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataUniformReverseDisparity
-import analysis.lipschitz_hilbert.packets.PacketDataCrossPairingBound
-import analysis.lipschitz_hilbert.packets.PacketDataReverseCost
+import Analysis.LipschitzHilbert.Packets.PacketDataUniformReverseDisparity
+import Analysis.LipschitzHilbert.Packets.PacketDataCrossPairingBound
+import Analysis.LipschitzHilbert.Packets.PacketDataReverseCost
 
 namespace OAI
 

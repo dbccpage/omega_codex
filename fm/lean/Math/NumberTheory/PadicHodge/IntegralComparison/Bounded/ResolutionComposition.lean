@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded.StructureTransportComposition
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransportComposition
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricResolution
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.StructureTransportComposition
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransportComposition
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricResolution
 
 /-! # Resolution Composition -/
 

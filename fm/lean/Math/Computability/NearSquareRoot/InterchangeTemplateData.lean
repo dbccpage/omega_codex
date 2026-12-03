@@ -1,8 +1,8 @@
-import computability.near_square_root.InterchangeTemplateMasks
-import computability.near_square_root.InterchangeTemplateCost
-import computability.near_square_root.InterchangeFlatAtlasCheck
-import computability.near_square_root.InterchangeROMRepairCompiler
-import computability.near_square_root.ScheduleGeneratorCharacteristic
+import Computability.NearSquareRoot.InterchangeTemplateMasks
+import Computability.NearSquareRoot.InterchangeTemplateCost
+import Computability.NearSquareRoot.InterchangeFlatAtlasCheck
+import Computability.NearSquareRoot.InterchangeROMRepairCompiler
+import Computability.NearSquareRoot.ScheduleGeneratorCharacteristic
 
 /-!
 # Finite ROM for a recursive interchange node

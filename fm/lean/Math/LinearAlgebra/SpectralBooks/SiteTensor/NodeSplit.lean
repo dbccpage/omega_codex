@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.site_tensor.EndpointPrices
-import linear_algebra.spectral_books.Levels
-import linear_algebra.spectral_books.site_tensor.NodeChild
-import linear_algebra.spectral_books.endpoint_table.Recursion
-import linear_algebra.spectral_books.site_tensor.Select
+import LinearAlgebra.SpectralBooks.SiteTensor.EndpointPrices
+import LinearAlgebra.SpectralBooks.Levels
+import LinearAlgebra.SpectralBooks.SiteTensor.NodeChild
+import LinearAlgebra.SpectralBooks.EndpointTable.Recursion
+import LinearAlgebra.SpectralBooks.SiteTensor.Select
 
 /-! # A splitting step for actual spectral prices
 

@@ -1,7 +1,7 @@
-import analysis.markov_type.AlternatingNorm
-import analysis.markov_type.NormCompression
-import analysis.markov_type.NormedC00
-import analysis.markov_type.FiniteCubeBound
+import Analysis.MarkovType.AlternatingNorm
+import Analysis.MarkovType.NormCompression
+import Analysis.MarkovType.NormedC00
+import Analysis.MarkovType.FiniteCubeBound
 import Mathlib.Data.Finset.Sort
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

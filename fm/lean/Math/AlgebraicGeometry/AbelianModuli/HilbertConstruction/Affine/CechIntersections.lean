@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.SectionCechIndices
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.SectionCechIndices
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Cech Intersections -/

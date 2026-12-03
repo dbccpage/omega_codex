@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.EnvelopingEvaluationCoefficient
-import algebra.auslander_reiten.ext.ExternalEvaluationTerms
+import Algebra.AuslanderReiten.Tensor.EnvelopingEvaluationCoefficient
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationTerms
 
 namespace OAI
 

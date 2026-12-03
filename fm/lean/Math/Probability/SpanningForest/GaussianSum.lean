@@ -1,4 +1,4 @@
-import probability.spanning_forest.GaussianMomentScaling
+import Probability.SpanningForest.GaussianMomentScaling
 
 namespace OAI
 

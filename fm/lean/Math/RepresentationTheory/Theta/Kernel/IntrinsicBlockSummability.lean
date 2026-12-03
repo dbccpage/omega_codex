@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicBlockCompletion
+import RepresentationTheory.Theta.Kernel.IntrinsicBlockCompletion
 
 /-! # Intrinsic Block Summability -/
 

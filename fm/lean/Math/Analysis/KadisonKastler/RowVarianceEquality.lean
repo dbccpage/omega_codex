@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RowEnergy
-import analysis.kadison_kastler.ProjectionModuleMaps
+import Analysis.KadisonKastler.RowEnergy
+import Analysis.KadisonKastler.ProjectionModuleMaps
 
 namespace OAI
 

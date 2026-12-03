@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.CurvatureActionOperators
-import algebraic_geometry.divisor_class.chern.OperatorCurvatureSmooth
-import algebraic_geometry.divisor_class.chern.GradientTensorSmooth
+import AlgebraicGeometry.DivisorClass.Chern.CurvatureActionOperators
+import AlgebraicGeometry.DivisorClass.Chern.OperatorCurvatureSmooth
+import AlgebraicGeometry.DivisorClass.Chern.GradientTensorSmooth
 
 /-! # Curvature Action Smooth -/
 

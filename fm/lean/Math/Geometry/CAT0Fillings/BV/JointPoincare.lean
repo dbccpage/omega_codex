@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.calculus.Smoothing
-import geometry.cat0_fillings.bv.WeakCalculus
-import geometry.cat0_fillings.bv.Oscillation
+import Geometry.CAT0Fillings.Calculus.Smoothing
+import Geometry.CAT0Fillings.BV.WeakCalculus
+import Geometry.CAT0Fillings.BV.Oscillation
 
 namespace OAI
 

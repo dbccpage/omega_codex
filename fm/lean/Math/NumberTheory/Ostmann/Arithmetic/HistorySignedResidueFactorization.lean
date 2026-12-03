@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationBasic
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationIntegral
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationRoot
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorSupport
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationIntegral
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationRoot
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorSupport
 
 namespace OAI
 

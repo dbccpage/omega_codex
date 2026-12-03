@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.jets.PrimeNormalCotangent
+import NumberTheory.PiExponent.Jets.PrimeNormalCotangent
 
 namespace OAI
 

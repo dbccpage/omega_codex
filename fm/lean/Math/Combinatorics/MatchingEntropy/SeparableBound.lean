@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.EdgeReduction
+import Combinatorics.MatchingEntropy.EdgeReduction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteProcessorWeight
+import Computability.BorderVNP.FiniteProcessorWeight
 
 /-! # Neutral loader, track sweeps and cleanup in the field processor
 

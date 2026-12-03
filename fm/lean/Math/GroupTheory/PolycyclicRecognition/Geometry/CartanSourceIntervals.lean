@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanGroupBoxes
-import group_theory.polycyclic_recognition.geometry.RescaledLieFamily
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGroupBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.RescaledLieFamily
 
 namespace OAI
 

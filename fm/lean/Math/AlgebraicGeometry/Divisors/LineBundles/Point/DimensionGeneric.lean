@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImage
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImage
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 
 /-! # Dimension Generic -/
 

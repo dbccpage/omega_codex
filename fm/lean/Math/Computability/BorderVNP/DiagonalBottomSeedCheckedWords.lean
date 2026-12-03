@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalBottomSeedLaneRead
+import Computability.BorderVNP.DiagonalBottomSeedLaneRead
 
 /-! # True supplied cable and exterior words of the original passing site -/
 

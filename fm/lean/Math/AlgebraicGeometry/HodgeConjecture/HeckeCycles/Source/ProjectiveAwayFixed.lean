@@ -1,10 +1,10 @@
 import Lean.LibrarySuggestions.Basic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ProjectiveLevel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.Principal
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ScalarCalibration
-import algebraic_geometry.hodge_conjecture.cm_extraction.DenseAwayFixed
-import algebraic_geometry.hodge_conjecture.cm_extraction.Commutators
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralOpen
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ProjectiveLevel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.Principal
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ScalarCalibration
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DenseAwayFixed
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Commutators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralOpen
 
 /-! # Projective Away Fixed -/
 

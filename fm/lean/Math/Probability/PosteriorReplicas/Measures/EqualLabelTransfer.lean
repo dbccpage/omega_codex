@@ -1,4 +1,4 @@
-import probability.posterior_replicas.measures.EqualLabelIdentity
+import Probability.PosteriorReplicas.Measures.EqualLabelIdentity
 
 namespace OAI
 

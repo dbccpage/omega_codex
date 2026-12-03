@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.affine.ClosedNormalCovectors
-import algebraic_geometry.comparison.betti.finite.SpanningSubfamily
-import algebraic_geometry.comparison.betti.LinearNormalCoordinates
+import AlgebraicGeometry.Comparison.Betti.Affine.ClosedNormalCovectors
+import AlgebraicGeometry.Comparison.Betti.Finite.SpanningSubfamily
+import AlgebraicGeometry.Comparison.Betti.LinearNormalCoordinates
 
 /-! # Closed Normal Coordinates -/
 

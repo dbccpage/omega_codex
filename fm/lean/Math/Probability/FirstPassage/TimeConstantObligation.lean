@@ -1,4 +1,4 @@
-import probability.first_passage.ProbabilityFoundations
+import Probability.FirstPassage.ProbabilityFoundations
 
 namespace OAI
 

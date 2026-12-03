@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternCoefficientMass
-import number_theory.ostmann.arithmetic.MovingPrimePatternProducts
-import number_theory.ostmann.characters.MixedPairIntegral
+import NumberTheory.Ostmann.Arithmetic.MovingPatternCoefficientMass
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternProducts
+import NumberTheory.Ostmann.Characters.MixedPairIntegral
 
 namespace OAI
 

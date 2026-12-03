@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.FreshBlockCollision
+import Combinatorics.SharpRamsey.Exposure.FreshBlockCollision
 
 namespace OAI
 

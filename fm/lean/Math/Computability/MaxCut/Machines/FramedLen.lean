@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.estimates.Divides
+import Computability.MaxCut.Estimates.Divides
 
 namespace OAI
 

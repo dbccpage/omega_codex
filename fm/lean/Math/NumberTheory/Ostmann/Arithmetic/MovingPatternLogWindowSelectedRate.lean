@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternLogWindowInitialRate
-import number_theory.ostmann.arithmetic.MovingPatternLogPrimeObservable
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLogWindowInitialRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLogPrimeObservable
 
 namespace OAI
 

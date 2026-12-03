@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.BlockCubeDensity
+import Combinatorics.Progressions.Probability.BlockCubeDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.compact_factors.ConditionalLimits
+import MeasureTheory.CompactFactors.ConditionalLimits
 
 namespace OAI
 

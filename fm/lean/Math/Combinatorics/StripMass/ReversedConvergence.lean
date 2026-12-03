@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.DeformationWeights
+import Combinatorics.StripMass.DeformationWeights
 
 namespace OAI
 

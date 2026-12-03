@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverLocalM
-import analysis.differential_forms.manifold.PurePullback
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverLocalM
+import Analysis.DifferentialForms.Manifold.PurePullback
 
 /-! # Cover Pure -/
 

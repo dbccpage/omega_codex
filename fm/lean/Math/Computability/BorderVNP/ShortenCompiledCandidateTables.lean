@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicPopulationCandidates
-import computability.border_vnp.CoverDeckPackSequence
+import Computability.BorderVNP.ShortenPublicPopulationCandidates
+import Computability.BorderVNP.CoverDeckPackSequence
 
 /-! # Compiling all input packs' candidate population tables
 

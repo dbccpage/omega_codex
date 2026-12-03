@@ -1,4 +1,4 @@
-import probability.sle.mass.SimultaneousConvexTails
+import Probability.SLE.Mass.SimultaneousConvexTails
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Function.LpSpace.InfiniteSum
 

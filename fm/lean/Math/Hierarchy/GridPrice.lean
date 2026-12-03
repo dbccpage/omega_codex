@@ -1,7 +1,7 @@
-import hierarchy.GridLensWiring
-import hierarchy.GridSum
-import hierarchy.GridIdentity
-import hierarchy.GridLensWeights
+import Hierarchy.GridLensWiring
+import Hierarchy.GridSum
+import Hierarchy.GridIdentity
+import Hierarchy.GridLensWeights
 
 namespace OAI
 /-! # Pricing the two evaluations of the same selected wirings -/

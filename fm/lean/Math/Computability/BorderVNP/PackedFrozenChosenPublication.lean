@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenChosenPacket
-import computability.border_vnp.PackedFrozenDirectoryPublication
-import computability.border_vnp.DiagonalNativeTimedArena
+import Computability.BorderVNP.PackedFrozenChosenPacket
+import Computability.BorderVNP.PackedFrozenDirectoryPublication
+import Computability.BorderVNP.DiagonalNativeTimedArena
 
 /-! # Publishing the chosen frozen packet on its original signed physical pin -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.DyadicWeakL1
-import analysis.lipschitz_hilbert.trees.SourceAllDyadicMaximal
+import Analysis.LipschitzHilbert.Estimates.DyadicWeakL1
+import Analysis.LipschitzHilbert.Trees.SourceAllDyadicMaximal
 
 namespace OAI
 

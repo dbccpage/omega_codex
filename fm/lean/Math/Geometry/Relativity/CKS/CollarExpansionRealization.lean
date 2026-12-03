@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarExpansionWeighted
+import Geometry.Relativity.CKS.CollarExpansionWeighted
 
 namespace OAI
 

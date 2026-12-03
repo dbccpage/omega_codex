@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingBadDiagonalRate
-import number_theory.ostmann.construction.WholeShellRetainedLinearMass
-import number_theory.ostmann.construction.HarmonicFamilyBounds
+import NumberTheory.Ostmann.Arithmetic.MovingBadDiagonalRate
+import NumberTheory.Ostmann.Construction.WholeShellRetainedLinearMass
+import NumberTheory.Ostmann.Construction.HarmonicFamilyBounds
 
 namespace OAI
 

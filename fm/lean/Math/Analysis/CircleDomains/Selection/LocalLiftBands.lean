@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CirclePartitionBands
+import Analysis.CircleDomains.Topology.CirclePartitionBands
 import Mathlib.Topology.Order.LiminfLimsup
 
 namespace OAI

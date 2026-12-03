@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TracePullbackFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.BundlePullbackNormalization
-import algebraic_geometry.picard.homomorphisms.ProperGroupFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TracePullbackFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BundlePullbackNormalization
+import AlgebraicGeometry.Picard.Homomorphisms.ProperGroupFunctions
 
 /-! # Trace Trivial Line Frame -/
 

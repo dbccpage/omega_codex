@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.Reduction
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Reduction
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 
 /-! # Support Map -/
 

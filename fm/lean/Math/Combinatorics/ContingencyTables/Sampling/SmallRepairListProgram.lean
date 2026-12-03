@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.SmallDefectCodeTest
+import Combinatorics.ContingencyTables.Sampling.SmallDefectCodeTest
 
 namespace OAI
 

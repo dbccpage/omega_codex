@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.DualQuotientRowsLemmas
-import computability.perfect_completeness.reduction.HierarchicalFixedAdviceFamilyLemmas
+import Computability.PerfectCompleteness.Foundations.DualQuotientRowsLemmas
+import Computability.PerfectCompleteness.Reduction.HierarchicalFixedAdviceFamilyLemmas
 
 namespace OAI
 

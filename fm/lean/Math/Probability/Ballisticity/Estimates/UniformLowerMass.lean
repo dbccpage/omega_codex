@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.renewal.CurvePositiveScale
+import Probability.Ballisticity.Renewal.CurvePositiveScale
 
 namespace OAI
 

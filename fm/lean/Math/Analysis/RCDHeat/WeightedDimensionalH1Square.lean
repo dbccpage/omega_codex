@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.DimensionalH1
-import analysis.rcd_heat.WeightedMidpointEndpoint
+import Analysis.RCDHeat.DimensionalH1
+import Analysis.RCDHeat.WeightedMidpointEndpoint
 
 namespace OAI
 

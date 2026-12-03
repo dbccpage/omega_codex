@@ -1,5 +1,5 @@
-import computability.border_vnp.CellDirectoryLexical
-import computability.border_vnp.CellLiteralLoops
+import Computability.BorderVNP.CellDirectoryLexical
+import Computability.BorderVNP.CellLiteralLoops
 
 /-! # Literal loop trip counts in the full sparse directory
 

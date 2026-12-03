@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.NormalPotential
+import MathematicalPhysics.BFSS.NormalPotential
 
 namespace OAI
 

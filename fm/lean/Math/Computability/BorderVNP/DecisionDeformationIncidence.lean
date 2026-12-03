@@ -1,4 +1,4 @@
-import computability.border_vnp.GeneratorNormalization
+import Computability.BorderVNP.GeneratorNormalization
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import Mathlib.RingTheory.Algebraic.Basic
 

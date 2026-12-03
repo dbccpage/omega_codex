@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.coupling.UnitTime
-import combinatorics.triangle_removal.process.TripleFactorBounds
-import combinatorics.triangle_removal.process.VariationConstants
+import Combinatorics.TriangleRemoval.Coupling.UnitTime
+import Combinatorics.TriangleRemoval.Process.TripleFactorBounds
+import Combinatorics.TriangleRemoval.Process.VariationConstants
 
 namespace OAI
 

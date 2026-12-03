@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Ring
-import three_flat.diagonal.TraceClockSites
-import three_flat.diagonal.TraceMemoryControl
+import ThreeFlat.Diagonal.TraceClockSites
+import ThreeFlat.Diagonal.TraceMemoryControl
 
 namespace OAI
 /-! # Public controls of the common physical memory-check circuit -/

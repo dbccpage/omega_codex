@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.InstructionRectangles
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.InstructionRectangles
 
 namespace OAI
 

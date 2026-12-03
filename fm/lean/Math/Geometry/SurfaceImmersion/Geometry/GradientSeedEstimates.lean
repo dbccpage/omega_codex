@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.MeanError
+import Geometry.Immersion.ClosedSurface.MeanError
 
 namespace OAI
 

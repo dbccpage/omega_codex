@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistogram
+import Computability.BorderVNP.PackedHistogram
 
 /-! # Stable weighted offsets restored to public row order
 

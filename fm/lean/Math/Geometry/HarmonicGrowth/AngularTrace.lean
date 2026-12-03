@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.Angular
+import Geometry.HarmonicGrowth.Angular
 
 namespace OAI
 

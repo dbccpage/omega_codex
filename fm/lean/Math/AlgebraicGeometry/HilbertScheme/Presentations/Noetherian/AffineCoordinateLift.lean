@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.local.ParameterCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.AffineGrassmannianNaturality
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.StalkFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.ParameterCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.AffineGrassmannianNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.StalkFactorization
 
 /-! # Affine Coordinate Lift -/
 

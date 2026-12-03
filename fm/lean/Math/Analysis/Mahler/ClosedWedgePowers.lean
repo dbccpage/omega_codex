@@ -1,5 +1,5 @@
-import analysis.mahler.ExteriorLeibnizTwo
-import analysis.mahler.HomogeneousSmoothForms
+import Analysis.Mahler.ExteriorLeibnizTwo
+import Analysis.Mahler.HomogeneousSmoothForms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GaussianRapidDecay
+import NumberTheory.CubicMoment.Estimates.GaussianRapidDecay
 
 namespace OAI
 

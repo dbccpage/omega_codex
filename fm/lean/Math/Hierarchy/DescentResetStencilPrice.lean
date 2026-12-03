@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStencilGather
-import hierarchy.DescentGLPackedBlocks
-import hierarchy.DescentGLPackedScale
+import Hierarchy.DescentResetStencilGather
+import Hierarchy.DescentGLPackedBlocks
+import Hierarchy.DescentGLPackedScale
 
 namespace OAI
 /-! # A single dyadic lane pitch for the basis shuffle and reset stencil -/

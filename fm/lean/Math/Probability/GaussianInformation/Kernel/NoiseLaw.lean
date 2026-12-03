@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.Reweighting
+import Probability.GaussianInformation.Kernel.Reweighting
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

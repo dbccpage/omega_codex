@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticGroupParameterBound
+import Probability.InvariantIsing.Magnetic.MagneticGroupParameterBound
 
 namespace OAI
 

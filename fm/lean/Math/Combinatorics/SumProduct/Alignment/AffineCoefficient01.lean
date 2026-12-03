@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.DensePolynomial01
-import combinatorics.sum_product.alignment.FiniteCover01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.DensePolynomial01
+import Combinatorics.SumProduct.Alignment.FiniteCover01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

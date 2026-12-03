@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.AsymptoticLayoutFeasibility
-import algorithms.subexponential_sat.sqrt_log.AsymptoticLayoutLabels
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.AsymptoticLayoutFeasibility
+import Algorithms.SubexponentialSAT.SqrtLog.AsymptoticLayoutLabels
 
 namespace OAI.Algorithms
 

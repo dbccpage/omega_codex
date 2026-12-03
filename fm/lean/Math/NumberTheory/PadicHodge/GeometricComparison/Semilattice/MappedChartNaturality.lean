@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.MappedChartTotal
-import number_theory.padic_hodge.geometric_comparison.semilattice.ChartTotalNaturality
-import number_theory.padic_hodge.geometric_comparison.cech_cone.CoefficientComposition
-import number_theory.padic_hodge.geometric_comparison.cech_cone.CoefficientTransformation
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.MappedChartTotal
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.ChartTotalNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.CoefficientComposition
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.CoefficientTransformation
 
 /-! # Mapped Chart Naturality -/
 

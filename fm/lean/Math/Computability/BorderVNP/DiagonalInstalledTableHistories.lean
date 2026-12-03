@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalDeployedSupportedHistories
+import Computability.BorderVNP.DiagonalDeployedSupportedHistories
 
 /-! # Decoding with the original installed gate table -/
 

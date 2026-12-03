@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FinCases
-import analysis.mutually_unbiased.mixed_moments.MixedLabelEmbedding
-import analysis.mutually_unbiased.mixed_moments.MixedAlpha
-import analysis.mutually_unbiased.moments.OrderedPairs
+import Analysis.MutuallyUnbiased.MixedMoments.MixedLabelEmbedding
+import Analysis.MutuallyUnbiased.MixedMoments.MixedAlpha
+import Analysis.MutuallyUnbiased.Moments.OrderedPairs
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.history.State
-import linear_algebra.matrix_exponent.assembly.history.Guard
-import linear_algebra.matrix_exponent.assembly.history.Prefix
-import linear_algebra.matrix_exponent.packing.Projection
-import linear_algebra.matrix_exponent.assembly.history.Radius
-import linear_algebra.matrix_exponent.assembly.history.Checks
-import linear_algebra.matrix_exponent.assembly.template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.History.State
+import LinearAlgebra.MatrixExponent.Assembly.History.Guard
+import LinearAlgebra.MatrixExponent.Assembly.History.Prefix
+import LinearAlgebra.MatrixExponent.Packing.Projection
+import LinearAlgebra.MatrixExponent.Assembly.History.Radius
+import LinearAlgebra.MatrixExponent.Assembly.History.Checks
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
 
 /-!
 # The opposite end of an emitted wire

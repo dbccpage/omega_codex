@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.UnitaryAlgebra
-import representation_theory.weil.adelic_splitting.Integral
+import RepresentationTheory.Weil.AdelicSplitting.UnitaryAlgebra
+import RepresentationTheory.Weil.AdelicSplitting.Integral
 
 /-! # Integral Scalar Family -/
 

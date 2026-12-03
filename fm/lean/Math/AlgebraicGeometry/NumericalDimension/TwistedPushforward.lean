@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.MultiplierDescent
+import AlgebraicGeometry.NumericalDimension.MultiplierDescent
 
 namespace OAI
 

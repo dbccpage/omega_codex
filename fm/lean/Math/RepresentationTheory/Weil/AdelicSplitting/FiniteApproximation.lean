@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.LocalCompact
+import RepresentationTheory.Weil.AdelicSplitting.LocalCompact
 
 /-! # Finite Approximation -/
 

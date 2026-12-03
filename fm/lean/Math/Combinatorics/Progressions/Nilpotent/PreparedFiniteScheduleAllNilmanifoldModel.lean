@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PreparedFiniteScheduleUniversalDegreeModel
+import Combinatorics.Progressions.Polynomial.PreparedFiniteScheduleUniversalDegreeModel
 
 namespace OAI
 

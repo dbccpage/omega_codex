@@ -1,4 +1,4 @@
-import probability.sle.geometry.LongitudinalCrossing
+import Probability.SLE.Geometry.LongitudinalCrossing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedLocalL2
+import Geometry.RCD.Coordinates.NormalizedLocalL2
 
 namespace OAI
 

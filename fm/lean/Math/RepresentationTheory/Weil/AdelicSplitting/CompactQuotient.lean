@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.StrongApproximation
-import representation_theory.weil.adelic_splitting.ArchimedeanAdeles
+import RepresentationTheory.Weil.AdelicSplitting.StrongApproximation
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanAdeles
 
 /-! # Compact Quotient -/
 

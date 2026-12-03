@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamPrivateKeysRows
-import computability.border_vnp.CubeScatterGlobalCrossKeys
-import computability.border_vnp.CubeTeamRowDispatch
+import Computability.BorderVNP.CubeTeamPrivateKeysRows
+import Computability.BorderVNP.CubeScatterGlobalCrossKeys
+import Computability.BorderVNP.CubeTeamRowDispatch
 
 /-! # Bijection from physical private bits to the actual ordered team words
 

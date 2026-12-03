@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.Candidate
+import Combinatorics.PolynomialVacuum.Algebra.Candidate
 
 namespace OAI
 

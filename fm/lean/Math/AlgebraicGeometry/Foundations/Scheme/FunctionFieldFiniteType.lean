@@ -1,5 +1,5 @@
-import algebraic_geometry.betti.AffineDimension
-import algebraic_geometry.foundations.scheme.FunctionFieldScalar
+import AlgebraicGeometry.Betti.AffineDimension
+import AlgebraicGeometry.Foundations.Scheme.FunctionFieldScalar
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 import Mathlib.FieldTheory.FinTrdeg
 

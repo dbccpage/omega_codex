@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalSourceReindexMeanBackgroundLiteral
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalSourceReindexMeanDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalSourceReindexMeanBackgroundLiteral
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalSourceReindexMeanDefs
 
 namespace OAI
 

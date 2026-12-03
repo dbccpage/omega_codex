@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.seams.AllSeams
-import algebraic_geometry.character_varieties.seams.ProducedEquations
+import AlgebraicGeometry.CharacterVarieties.Seams.AllSeams
+import AlgebraicGeometry.CharacterVarieties.Seams.ProducedEquations
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.energy.Attenuation
-import probability.free_ising.posterior.SelectedPosteriorStationarity
+import Probability.FreeIsing.Energy.Attenuation
+import Probability.FreeIsing.Posterior.SelectedPosteriorStationarity
 
 namespace OAI
 

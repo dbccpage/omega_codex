@@ -1,4 +1,4 @@
-import analysis.lp_dimension.Discretization
+import Analysis.LpDimension.Discretization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeEulerAtOne
+import NumberTheory.JointDickman.Arithmetic.SquarefreeEulerAtOne
 
 namespace OAI
 

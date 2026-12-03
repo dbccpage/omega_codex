@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.PointBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.PointBaseChange
 
 /-! # Point Base Change Iso -/
 

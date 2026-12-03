@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SubadditiveSpectralBound
+import LinearAlgebra.SpectralBooks.SubadditiveSpectralBound
 
 /-! # Normalized spectral evaluations on a subset of sites
 

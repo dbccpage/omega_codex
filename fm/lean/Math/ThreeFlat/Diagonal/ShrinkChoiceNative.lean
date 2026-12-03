@@ -1,7 +1,7 @@
-import three_flat.diagonal.ShrinkStageWordValues
-import three_flat.diagonal.RefreshChoiceFits
-import three_flat.diagonal.RefreshWidthFits
-import three_flat.diagonal.RefreshSplitNative
+import ThreeFlat.Diagonal.ShrinkStageWordValues
+import ThreeFlat.Diagonal.RefreshChoiceFits
+import ThreeFlat.Diagonal.RefreshWidthFits
+import ThreeFlat.Diagonal.RefreshSplitNative
 
 namespace OAI
 /-! # Exact native words at the shrink choice and supply scan entries -/

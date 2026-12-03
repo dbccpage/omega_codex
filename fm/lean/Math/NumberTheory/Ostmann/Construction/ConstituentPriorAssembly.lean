@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentPartitionAssignment
-import number_theory.ostmann.construction.FullCopiedWeight
+import NumberTheory.Ostmann.Construction.ConstituentPartitionAssignment
+import NumberTheory.Ostmann.Construction.FullCopiedWeight
 
 namespace OAI
 

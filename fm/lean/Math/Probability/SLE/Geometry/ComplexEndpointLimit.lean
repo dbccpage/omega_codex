@@ -1,4 +1,4 @@
-import probability.sle.geometry.ComplexEndpointCluster
+import Probability.SLE.Geometry.ComplexEndpointCluster
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.PartitionEndomorphisms
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.PartitionEndomorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionScheme
 
 /-! # Partition Actions -/
 

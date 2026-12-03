@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.Straight
-import geometry.cannon.planar_graphs.GraphShear
+import Geometry.Cannon.PlaneTopology.Straight
+import Geometry.Cannon.PlanarGraphs.GraphShear
 
 namespace OAI
 

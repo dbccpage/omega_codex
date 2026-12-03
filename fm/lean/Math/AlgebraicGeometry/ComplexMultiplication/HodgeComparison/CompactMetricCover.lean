@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartMeasure
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartMeasure
 
 /-! # Compact Metric Cover -/
 

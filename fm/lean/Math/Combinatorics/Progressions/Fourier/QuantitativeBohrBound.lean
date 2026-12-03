@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FixedBilinearRefinement
+import Combinatorics.Progressions.Estimates.FixedBilinearRefinement
 
 namespace OAI
 

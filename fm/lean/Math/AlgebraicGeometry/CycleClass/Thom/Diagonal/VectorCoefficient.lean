@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.GeometricDiagonalEuler
-import algebraic_geometry.cycle_class.thom.ProjectiveDiagonalEquations
-import algebraic_geometry.cycle_class.thom.local.Euler
+import AlgebraicGeometry.CycleClass.Thom.GeometricDiagonalEuler
+import AlgebraicGeometry.CycleClass.Thom.ProjectiveDiagonalEquations
+import AlgebraicGeometry.CycleClass.Thom.Local.Euler
 
 /-! # Vector Coefficient -/
 

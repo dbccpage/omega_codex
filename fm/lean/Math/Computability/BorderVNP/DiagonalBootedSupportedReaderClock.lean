@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSupportedReaderClock
-import computability.border_vnp.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalSupportedReaderClock
+import Computability.BorderVNP.DiagonalNativeBootPinStart
 
 /-! # The charged lead reader on a booted positive prefix and returning private calls -/
 

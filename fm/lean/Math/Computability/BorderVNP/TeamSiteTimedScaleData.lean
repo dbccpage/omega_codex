@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteTimedGeometry
-import computability.border_vnp.TeamSiteTimedDispatch
+import Computability.BorderVNP.TeamSiteTimedGeometry
+import Computability.BorderVNP.TeamSiteTimedDispatch
 
 /-! # The manuscript's literal, exterior and native rows for the timed signed processor -/
 

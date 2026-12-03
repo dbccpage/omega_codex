@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Basic
-import number_theory.ostmann.dirichlet.FiniteContourAvoidance
+import NumberTheory.Ostmann.Dirichlet.FiniteContourAvoidance
 
 namespace OAI
 

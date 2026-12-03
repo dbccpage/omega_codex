@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.QuotientField
+import RingTheory.DirectFiniteness.QuotientField
 
 namespace OAI
 

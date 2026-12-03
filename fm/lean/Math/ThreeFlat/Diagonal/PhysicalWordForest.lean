@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.PhysicalWordAssembly
 
 namespace OAI
 /-! # The terminal forest in the physical stage coordinates -/

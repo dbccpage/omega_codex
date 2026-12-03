@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BooleanCubeGoodTest
-import combinatorics.progressions.probability.SlicedRemainderDensityFamily
+import Combinatorics.Progressions.Estimates.BooleanCubeGoodTest
+import Combinatorics.Progressions.Probability.SlicedRemainderDensityFamily
 
 namespace OAI
 

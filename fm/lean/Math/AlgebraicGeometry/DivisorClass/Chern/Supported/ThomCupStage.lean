@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.ClosedSupportIntersection
-import algebraic_geometry.divisor_class.chern.supported.FlasqueExactness
-import algebraic_geometry.divisor_class.chern.supported.ThomSourceComparison
-import algebraic_geometry.complex_points.analytic.RegularCycleFundamentalClass
+import AlgebraicGeometry.DivisorClass.Chern.ClosedSupportIntersection
+import AlgebraicGeometry.DivisorClass.Chern.Supported.FlasqueExactness
+import AlgebraicGeometry.DivisorClass.Chern.Supported.ThomSourceComparison
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularCycleFundamentalClass
 
 /-! # Thom Cup Stage -/
 

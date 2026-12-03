@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafBootRows
-import computability.vpvnp.PairSimulationLeafIncidentFootprint
-import computability.vpvnp.PairSimulationLeafScalarWrites
+import Computability.VPVNP.PairSimulationLeafBootRows
+import Computability.VPVNP.PairSimulationLeafIncidentFootprint
+import Computability.VPVNP.PairSimulationLeafScalarWrites
 
 /-! # Register destinations of the complete virtual leaf bootstrap -/
 

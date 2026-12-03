@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ReducedCorrespondence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ReducedCorrespondence
 
 /-! # Reduced Correspondence Squares -/
 

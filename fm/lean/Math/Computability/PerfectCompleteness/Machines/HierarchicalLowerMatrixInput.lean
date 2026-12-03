@@ -1,4 +1,4 @@
-import computability.perfect_completeness.decoding.HierarchicalAllDecoderTables
+import Computability.PerfectCompleteness.Decoding.HierarchicalAllDecoderTables
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.saxl.Polytabloid
+import RepresentationTheory.Saxl.Polytabloid
 
 namespace OAI
 

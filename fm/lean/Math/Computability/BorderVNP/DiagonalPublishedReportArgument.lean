@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPublishedReachedRows
+import Computability.BorderVNP.DiagonalPublishedReachedRows
 
 /-! # A signed argument preparation from a published packet and a bare report return -/
 

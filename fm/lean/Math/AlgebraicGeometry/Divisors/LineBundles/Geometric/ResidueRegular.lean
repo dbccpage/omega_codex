@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.geometric.ResidueFunction
-import algebraic_geometry.divisors.line_bundles.point.SupportResidueEvaluation
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.ResidueFunction
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportResidueEvaluation
 
 /-! # Residue Regular -/
 

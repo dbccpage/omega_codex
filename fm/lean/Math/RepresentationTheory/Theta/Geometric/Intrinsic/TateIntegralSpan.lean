@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalPeriodNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalPeriodNaturality
 
 /-! # Tate Integral Span -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.SequentialLimitSimplicity
-import analysis.jiang_su.dimension_drop.DimensionDropHom
-import analysis.jiang_su.central_sequences.CentralSaturation
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.SequentialLimitSimplicity
+import Analysis.JiangSu.DimensionDrop.DimensionDropHom
+import Analysis.JiangSu.CentralSequences.CentralSaturation
 
 namespace OAI
 

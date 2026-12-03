@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.StampacchiaDecay
+import Geometry.RCD.Sobolev.StampacchiaDecay
 
 namespace OAI
 

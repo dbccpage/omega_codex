@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.BadNonprincipalConvolution
-import number_theory.ostmann.tree.BadPrincipalConvolution
-import number_theory.ostmann.tree.CorrelationSymmetry
+import NumberTheory.Ostmann.Tree.BadNonprincipalConvolution
+import NumberTheory.Ostmann.Tree.BadPrincipalConvolution
+import NumberTheory.Ostmann.Tree.CorrelationSymmetry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.QuartetCrossBound
-import number_theory.ostmann.tree.QuartetPairMeasure
+import NumberTheory.Ostmann.Tree.QuartetCrossBound
+import NumberTheory.Ostmann.Tree.QuartetPairMeasure
 
 namespace OAI
 

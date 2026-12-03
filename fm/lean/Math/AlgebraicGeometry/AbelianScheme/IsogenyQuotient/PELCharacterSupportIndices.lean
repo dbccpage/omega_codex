@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.ConormalCharacterBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.ConormalCharacterBasis
 
 /-! # PEL Character Support Indices -/
 

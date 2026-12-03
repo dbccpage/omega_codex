@@ -1,6 +1,6 @@
-import analysis.markov_type.WalkLabels
-import analysis.markov_type.WalkTransport
-import analysis.markov_type.TwoLevels
+import Analysis.MarkovType.WalkLabels
+import Analysis.MarkovType.WalkTransport
+import Analysis.MarkovType.TwoLevels
 
 namespace OAI
 

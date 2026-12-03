@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.ConditionalTolerance
+import Probability.SKGap.Localization.ConditionalTolerance
 
 namespace OAI
 

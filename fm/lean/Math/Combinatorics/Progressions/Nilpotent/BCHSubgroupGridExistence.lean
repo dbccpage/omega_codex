@@ -2,7 +2,7 @@ import Mathlib.Algebra.Group.End
 import Mathlib.Algebra.Group.Submonoid.BigOperators
 import Mathlib.GroupTheory.QuotientGroup.Basic
 import Mathlib.LinearAlgebra.Basis.VectorSpace
-import combinatorics.progressions.estimates.RationalLieSubalgebra
+import Combinatorics.Progressions.Estimates.RationalLieSubalgebra
 
 namespace OAI
 

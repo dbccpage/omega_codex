@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.RingProgramTableInitial
-import algorithms.subexponential_sat.sqrt_log.RingProgramTablePowers
-import algorithms.subexponential_sat.sqrt_log.IrreducibleSearchCompanionList
-import algorithms.subexponential_sat.sqrt_log.RingProgramSerialization
-import algorithms.subexponential_sat.sqrt_log.RingProgramCompanion
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramTableInitial
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramTablePowers
+import Algorithms.SubexponentialSAT.SqrtLog.IrreducibleSearchCompanionList
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramSerialization
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramCompanion
 
 namespace OAI.Algorithms
 

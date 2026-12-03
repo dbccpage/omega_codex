@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.GoodCrossings
-import analysis.vlasov_maxwell.population.TransportRemainder
+import Analysis.VlasovMaxwell.Population.GoodCrossings
+import Analysis.VlasovMaxwell.Population.TransportRemainder
 
 namespace OAI
 

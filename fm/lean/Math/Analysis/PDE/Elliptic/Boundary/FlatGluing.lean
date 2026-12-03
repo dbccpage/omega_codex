@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.ProjectionGluing
-import analysis.pde.elliptic.boundary.SlopeFromGradient
+import Analysis.PDE.Elliptic.Boundary.ProjectionGluing
+import Analysis.PDE.Elliptic.Boundary.SlopeFromGradient
 
 /-! Full closed-half-ball Hölder control from boundary traces, normal
 approach, and relative interior estimates. -/

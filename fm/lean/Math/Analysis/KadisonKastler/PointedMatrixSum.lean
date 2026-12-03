@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.PublishedPointedOperations
-import analysis.kadison_kastler.SpatialAssociatorAlgebra
-import analysis.kadison_kastler.SpatialProductSeparating
-import analysis.kadison_kastler.KaplanskyDensity
-import analysis.factor_generation.HilbertLimits
+import Analysis.KadisonKastler.PublishedPointedOperations
+import Analysis.KadisonKastler.SpatialAssociatorAlgebra
+import Analysis.KadisonKastler.SpatialProductSeparating
+import Analysis.KadisonKastler.KaplanskyDensity
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

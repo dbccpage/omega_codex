@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualAffineTesting
-import number_theory.two_point.bounds.PaddingPolarization
+import NumberTheory.TwoPoint.Bounds.ActualAffineTesting
+import NumberTheory.TwoPoint.Bounds.PaddingPolarization
 
 namespace OAI
 

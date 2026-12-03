@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ForgetModuleComplexHomology
-import algebraic_geometry.comparison.betti.projective.LaurentComplex
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentHomology
+import AlgebraicGeometry.Comparison.Betti.ForgetModuleComplexHomology
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentComplex
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentHomology
 
 /-! # Positive Vanishing -/
 

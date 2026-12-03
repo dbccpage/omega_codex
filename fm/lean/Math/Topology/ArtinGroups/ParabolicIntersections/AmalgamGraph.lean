@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.Basic
+import Topology.ArtinGroups.ParabolicIntersections.Basic
 import Mathlib.GroupTheory.PushoutI
 import Mathlib.GroupTheory.GroupAction.Quotient
 import Mathlib.Combinatorics.SimpleGraph.Acyclic

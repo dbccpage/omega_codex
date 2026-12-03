@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.CountableParameters
-import algebraic_geometry.pel_moduli.integral_model.Base
+import AlgebraicGeometry.PELModuli.IntegralModel.CountableParameters
+import AlgebraicGeometry.PELModuli.IntegralModel.Base
 
 /-! # Parameters -/
 

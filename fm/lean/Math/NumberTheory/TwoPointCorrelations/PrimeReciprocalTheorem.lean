@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MertensScale
+import NumberTheory.TwoPointCorrelations.MertensScale
 import PrimeNumberTheoremAnd.Erdos970.MertensClassical
 
 namespace OAI

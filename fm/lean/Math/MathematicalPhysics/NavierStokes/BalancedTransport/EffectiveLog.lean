@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.RhoAlgorithms
+import MathematicalPhysics.NavierStokes.BalancedTransport.RhoAlgorithms
 
 namespace OAI
 

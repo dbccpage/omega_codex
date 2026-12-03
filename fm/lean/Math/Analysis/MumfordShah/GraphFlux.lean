@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.GraphCalculus
+import Analysis.MumfordShah.GraphCalculus
 
 namespace OAI
 

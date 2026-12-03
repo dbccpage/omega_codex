@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.section_fields.GaloisAction
+import AlgebraicGeometry.SectionFields.GaloisAction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.Open
+import ArithmeticGeometry.Models.Open
 
 /-! # Open Immersion -/
 

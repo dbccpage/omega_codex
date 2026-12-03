@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.Taylor
-import mathematical_physics.transonic.exterior.BarrierCoeff
+import MathematicalPhysics.Transonic.Exterior.BarrierCoeff
 
 namespace OAI
 

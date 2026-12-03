@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularWeightOperator
-import number_theory.cubic_moment.angular.AngularPrimaryLattice
+import NumberTheory.CubicMoment.Angular.AngularWeightOperator
+import NumberTheory.CubicMoment.Angular.AngularPrimaryLattice
 
 namespace OAI
 

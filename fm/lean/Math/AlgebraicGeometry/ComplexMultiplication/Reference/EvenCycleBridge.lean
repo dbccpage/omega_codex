@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.ConstantDegreeBridge
-import algebraic_geometry.complex_multiplication.reference.SupportedCycle
-import algebraic_geometry.complex_multiplication.reference.CycleRelativeAbsolute
-import algebraic_geometry.complex_multiplication.reference.EvenHodgeClasses
+import AlgebraicGeometry.ComplexMultiplication.Reference.ConstantDegreeBridge
+import AlgebraicGeometry.ComplexMultiplication.Reference.SupportedCycle
+import AlgebraicGeometry.ComplexMultiplication.Reference.CycleRelativeAbsolute
+import AlgebraicGeometry.ComplexMultiplication.Reference.EvenHodgeClasses
 
 /-! # Even Cycle Bridge -/
 

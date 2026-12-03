@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralDuhamelEstimate
-import mathematical_physics.defocusing_nls.spectrum.SpectralActionError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralDuhamelEstimate
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralActionError
 
 namespace OAI
 

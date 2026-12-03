@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.independent_set_graph.IndependentSetChoices
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetChoices
 import Mathlib.Order.Filter.AtTopBot.Basic
 
 /-! # Polynomial-size local choices for a weighted verifier

@@ -1,4 +1,4 @@
-import probability.matroid_prophet.RankAccounting
+import Probability.MatroidProphet.RankAccounting
 import Mathlib.Data.Finset.Max
 
 namespace OAI

@@ -1,15 +1,15 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import linear_algebra.matrix_exponent.rectangle.border.Price
-import linear_algebra.matrix_exponent.rectangle.speedup.Dense
-import linear_algebra.matrix_exponent.rectangle.speedup.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Price
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Model
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import Mathlib.Analysis.SpecificLimits.Basic
-import linear_algebra.matrix_exponent.rectangle.Dual
-import linear_algebra.matrix_exponent.rectangle.speedup.Directions
+import LinearAlgebra.MatrixExponent.Rectangle.Dual
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Directions
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Topology.Order.Monotone
-import linear_algebra.matrix_exponent.rectangle.border.Surplus
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Surplus
 
 universe u
 

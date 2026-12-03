@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.TAPVectorTaylor
-import probability.sk_gap.entropy.ConditionalBadSet
+import Probability.SKGap.Localization.TAPVectorTaylor
+import Probability.SKGap.Entropy.ConditionalBadSet
 
 namespace OAI
 

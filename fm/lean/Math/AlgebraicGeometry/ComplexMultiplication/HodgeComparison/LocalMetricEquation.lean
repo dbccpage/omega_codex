@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricDirichlet
-import algebraic_geometry.complex_multiplication.hodge_comparison.GradientSupport
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricDirichlet
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GradientSupport
 
 /-! # Local Metric Equation -/
 

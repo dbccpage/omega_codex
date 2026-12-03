@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.MatchedSubsetChart
+import Geometry.SurfaceImmersion.Atlas.MatchedSubsetChart
 
 namespace OAI
 

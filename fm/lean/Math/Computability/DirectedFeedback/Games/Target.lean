@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineEmbedding
+import Computability.DirectedFeedback.Machines.MachineEmbedding
 
 namespace OAI
 

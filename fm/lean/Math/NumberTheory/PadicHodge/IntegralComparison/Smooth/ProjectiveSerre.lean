@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.InternalHomTotal
-import number_theory.padic_hodge.integral_comparison.projective.SmoothDualPurity
-import number_theory.padic_hodge.integral_comparison.ConcentratedSerre
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedDimension
+import NumberTheory.PadicHodge.IntegralComparison.Projective.InternalHomTotal
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SmoothDualPurity
+import NumberTheory.PadicHodge.IntegralComparison.ConcentratedSerre
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedDimension
 
 /-! # Projective Serre -/
 

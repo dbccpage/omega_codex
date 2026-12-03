@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NormalizedMinorBounds
-import combinatorics.progressions.geometry.CoordinateMinorCovolume
+import Combinatorics.Progressions.Estimates.NormalizedMinorBounds
+import Combinatorics.Progressions.Geometry.CoordinateMinorCovolume
 
 namespace OAI
 

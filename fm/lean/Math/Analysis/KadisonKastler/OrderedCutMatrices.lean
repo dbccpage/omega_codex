@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.OrderedTuples
-import analysis.kadison_kastler.TupleMatrices
+import Analysis.KadisonKastler.OrderedTuples
+import Analysis.KadisonKastler.TupleMatrices
 
 namespace OAI
 

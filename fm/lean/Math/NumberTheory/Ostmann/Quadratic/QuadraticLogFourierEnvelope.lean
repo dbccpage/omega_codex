@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticLogFourierBound
+import NumberTheory.Ostmann.Quadratic.QuadraticLogFourierBound
 
 namespace OAI
 

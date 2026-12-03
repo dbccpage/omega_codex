@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveCoreReceived
-import computability.border_vnp.RoutingISASignedPrepOwnedReports
+import Computability.BorderVNP.DiagonalPositiveCoreReceived
+import Computability.BorderVNP.RoutingISASignedPrepOwnedReports
 
 /-! # The native received report rows are independent of the original private choices -/
 

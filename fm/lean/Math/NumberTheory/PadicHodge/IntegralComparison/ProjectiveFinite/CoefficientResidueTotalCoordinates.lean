@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientResidueTotal
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientResidueTotal
 
 /-! # Coefficient Residue Total Coordinates -/
 

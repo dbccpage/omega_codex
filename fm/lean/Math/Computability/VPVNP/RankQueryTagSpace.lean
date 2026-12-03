@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryTagRouter
-import computability.vpvnp.RankQueryGramReadSpace
+import Computability.VPVNP.RankQueryTagRouter
+import Computability.VPVNP.RankQueryGramReadSpace
 
 /-! # Tag dispatch reuses the selected branch's live storage -/
 

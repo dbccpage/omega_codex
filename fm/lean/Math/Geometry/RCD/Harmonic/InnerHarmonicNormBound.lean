@@ -1,6 +1,6 @@
-import geometry.rcd.metric.MeasuredAnnularMass
-import geometry.rcd.harmonic.HarmonicAffineImprovement
-import geometry.rcd.sobolev.DirichletPoincare
+import Geometry.RCD.Metric.MeasuredAnnularMass
+import Geometry.RCD.Harmonic.HarmonicAffineImprovement
+import Geometry.RCD.Sobolev.DirichletPoincare
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.WeakDirectionalDerivative
+import Analysis.CoulombIonization.FormDomain.WeakDirectionalDerivative
 
 namespace OAI
 

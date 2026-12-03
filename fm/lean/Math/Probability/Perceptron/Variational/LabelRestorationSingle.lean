@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.CompactRestorationWitness
-import probability.perceptron.variational.CountableSingleRestoration
+import Probability.Perceptron.Variational.CompactRestorationWitness
+import Probability.Perceptron.Variational.CountableSingleRestoration
 
 namespace OAI
 

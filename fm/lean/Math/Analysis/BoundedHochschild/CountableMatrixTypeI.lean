@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CountableMatrixCorners
-import analysis.bounded_hochschild.TypeICentralSupport
+import Analysis.BoundedHochschild.CountableMatrixCorners
+import Analysis.BoundedHochschild.TypeICentralSupport
 
 namespace OAI
 

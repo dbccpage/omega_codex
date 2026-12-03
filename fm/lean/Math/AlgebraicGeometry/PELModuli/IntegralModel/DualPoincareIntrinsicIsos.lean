@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.DualRepresentingTransport
-import algebraic_geometry.pel_moduli.integral_model.PairBaseChangeProjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.FamilyTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.DualRepresentingTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.PairBaseChangeProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.FamilyTransport
 
 /-! # Dual Poincare Intrinsic Isos -/
 

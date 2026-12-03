@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularPair
+import MeasureTheory.Falconer.Angular.AngularPair
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalSelectionProgram
+import Combinatorics.EditApproximation.Refinement.PhysicalSelectionProgram
 
 namespace OAI
 

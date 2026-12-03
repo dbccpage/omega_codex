@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.ActiveTorsionChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TateChoices
-import algebraic_geometry.picard.homomorphisms.FiniteGeometricPoints
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActiveTorsionChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TateChoices
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteGeometricPoints
 
 /-! # Active Choices -/
 

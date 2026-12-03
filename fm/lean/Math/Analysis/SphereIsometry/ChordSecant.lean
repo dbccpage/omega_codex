@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.AlignedConfiguration
-import analysis.sphere_isometry.Supports
+import Analysis.SphereIsometry.AlignedConfiguration
+import Analysis.SphereIsometry.Supports
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Module

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ProductRestriction
+import NumberTheory.Jacobsthal.Estimates.ProductRestriction
 
 namespace OAI
 

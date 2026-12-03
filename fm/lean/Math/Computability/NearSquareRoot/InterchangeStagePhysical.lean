@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeStageFamily
-import computability.near_square_root.InterchangeStagePrepare
+import Computability.NearSquareRoot.InterchangeStageFamily
+import Computability.NearSquareRoot.InterchangeStagePrepare
 
 /-!
 # The rectangle address layout on the entire tape

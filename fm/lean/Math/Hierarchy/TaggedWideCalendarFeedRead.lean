@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFeedAtCarry
-import hierarchy.TaggedWireFeedTransferCongr
+import Hierarchy.TaggedWideFeedAtCarry
+import Hierarchy.TaggedWireFeedTransferCongr
 
 namespace OAI
 /-! # The carried hardware entry at a presented chronological feed -/

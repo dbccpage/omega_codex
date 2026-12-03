@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.Initial
-import topology.artin_groups.quivers.Iso
-import topology.artin_groups.complexes.BasedComplexComplex
-import topology.artin_groups.functors.ReversibleQuiverMap
+import Topology.ArtinGroups.Complexes.Initial
+import Topology.ArtinGroups.Quivers.Iso
+import Topology.ArtinGroups.Complexes.BasedComplexComplex
+import Topology.ArtinGroups.Functors.ReversibleQuiverMap
 
 namespace OAI
 

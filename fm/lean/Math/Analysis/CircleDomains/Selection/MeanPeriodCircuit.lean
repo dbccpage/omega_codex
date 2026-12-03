@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.MeanIndexCircle
-import analysis.circle_domains.transfer.PeriodicFilling
+import Analysis.CircleDomains.Topology.MeanIndexCircle
+import Analysis.CircleDomains.Transfer.PeriodicFilling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.ActualErrorSource
-import analysis.lipschitz_hilbert.fourier.VerticalErrorSources
-import analysis.lipschitz_hilbert.trees.SourceParameters
+import Analysis.LipschitzHilbert.Estimates.ActualErrorSource
+import Analysis.LipschitzHilbert.Fourier.VerticalErrorSources
+import Analysis.LipschitzHilbert.Trees.SourceParameters
 
 namespace OAI
 

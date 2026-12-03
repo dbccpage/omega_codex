@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FirstThreeCrystalline
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralReductionCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FirstThreeCrystalline
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralReductionCoordinates
 
 /-! # Small Reduction Coordinates -/
 

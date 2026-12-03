@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeQuadDistinct
+import Combinatorics.MatchingCount.Machines.TreeQuadDistinct
 
 namespace OAI
 

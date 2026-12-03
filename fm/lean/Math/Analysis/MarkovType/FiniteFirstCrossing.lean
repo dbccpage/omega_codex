@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteStoppingTime
+import Analysis.MarkovType.FiniteStoppingTime
 import Mathlib.Analysis.Normed.Group.Basic
 import Mathlib.Data.Nat.Find
 

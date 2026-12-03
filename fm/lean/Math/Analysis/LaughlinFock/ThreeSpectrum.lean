@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_fock.CopyNormalization
-import analysis.laughlin_fock.ExchangeSpectrum
-import analysis.laughlin_fock.ThreeGram
+import Analysis.LaughlinFock.CopyNormalization
+import Analysis.LaughlinFock.ExchangeSpectrum
+import Analysis.LaughlinFock.ThreeGram
 
 namespace OAI
 

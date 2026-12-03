@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.ConformalRestartMap
-import probability.sle_gauge.StoppedMassMeasurability
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.ConformalRestartMap
+import Probability.SLEGauge.StoppedMassMeasurability
 
 namespace OAI
 

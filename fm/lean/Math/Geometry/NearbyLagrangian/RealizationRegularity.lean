@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.GeneratingEmbeddings
-import geometry.nearby_lagrangian.RealizationFamilies
+import Geometry.NearbyLagrangian.GeneratingEmbeddings
+import Geometry.NearbyLagrangian.RealizationFamilies
 
 namespace OAI
 

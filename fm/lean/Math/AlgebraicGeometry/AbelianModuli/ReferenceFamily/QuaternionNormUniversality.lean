@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.QuaternionNormSymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.QuaternionNormSymmetry
 
 /-! # Quaternion Norm Universality -/
 

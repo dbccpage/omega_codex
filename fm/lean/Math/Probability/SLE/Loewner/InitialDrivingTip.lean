@@ -1,5 +1,5 @@
-import probability.sle.loewner.CapacityLoewnerIntegral
-import probability.sle.loewner.SlitChartBoundaryExtension
+import Probability.SLE.Loewner.CapacityLoewnerIntegral
+import Probability.SLE.Loewner.SlitChartBoundaryExtension
 
 namespace OAI
 

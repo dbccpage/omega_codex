@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOrdinaryPhase
-import hierarchy.DescentCensusIngressAnyFrame
-import hierarchy.DescentPackedPhaseAnyFrame
-import hierarchy.DescentPreparedAnyFrame
+import Hierarchy.DescentDatedOrdinaryPhase
+import Hierarchy.DescentCensusIngressAnyFrame
+import Hierarchy.DescentPackedPhaseAnyFrame
+import Hierarchy.DescentPreparedAnyFrame
 
 namespace OAI
 /-! # The physical write interval of an ordinary calendar date on arbitrary RAM words -/

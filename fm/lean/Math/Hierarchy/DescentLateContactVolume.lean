@@ -1,7 +1,7 @@
-import hierarchy.DescentContactOutputPrice
-import hierarchy.DescentContactOutputWork
-import hierarchy.DescentResetReceivedVolume
-import hierarchy.DescentResetQuantityFunded
+import Hierarchy.DescentContactOutputPrice
+import Hierarchy.DescentContactOutputWork
+import Hierarchy.DescentResetReceivedVolume
+import Hierarchy.DescentResetQuantityFunded
 
 namespace OAI
 /-! # The complete measured contact publication before the signed candidate scan -/

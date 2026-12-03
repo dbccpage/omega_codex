@@ -1,13 +1,13 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Layout
-import algorithms.subexponential_sat.MulticolorTypes
-import algorithms.subexponential_sat.SubexpBlockPacking
-import algorithms.subexponential_sat.SubexpLayoutSpec
-import algorithms.subexponential_sat.SubexpTypeVariance
-import algorithms.subexponential_sat.SubexpAnnihilation
-import algorithms.subexponential_sat.subexp.SpectralRank
-import algorithms.subexponential_sat.subexp.LocalExpectation
-import algorithms.subexponential_sat.subexp.CoefficientSearch
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Layout
+import Algorithms.SubexponentialSAT.MulticolorTypes
+import Algorithms.SubexponentialSAT.SubexpBlockPacking
+import Algorithms.SubexponentialSAT.SubexpLayoutSpec
+import Algorithms.SubexponentialSAT.SubexpTypeVariance
+import Algorithms.SubexponentialSAT.SubexpAnnihilation
+import Algorithms.SubexponentialSAT.Subexp.SpectralRank
+import Algorithms.SubexponentialSAT.Subexp.LocalExpectation
+import Algorithms.SubexponentialSAT.Subexp.CoefficientSearch
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicFormsScalarMap
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicFormsScalarMap
 
 /-! # Intrinsic Presheaf Scalar Complex -/
 

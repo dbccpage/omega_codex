@@ -1,6 +1,6 @@
-import analysis.pde.weak.elliptic.InteriorRegularity
-import analysis.pde.weak.elliptic.SmoothExtension
-import analysis.pde.weak.elliptic.SmoothRegularity
+import Analysis.PDE.Weak.Elliptic.InteriorRegularity
+import Analysis.PDE.Weak.Elliptic.SmoothExtension
+import Analysis.PDE.Weak.Elliptic.SmoothRegularity
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

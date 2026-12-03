@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.Tournament
+import Combinatorics.Sensitivity.Tournament
 import Mathlib.Algebra.Group.Fin.Basic
 import Mathlib.Algebra.Group.Units.Equiv
 import Mathlib.Order.Interval.Finset.Fin

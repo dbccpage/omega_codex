@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.FiniteSymmetrization
+import Analysis.KadisonSimilarity.Representation.FiniteSymmetrization
 import Mathlib.MeasureTheory.Group.Integral
 
 namespace OAI

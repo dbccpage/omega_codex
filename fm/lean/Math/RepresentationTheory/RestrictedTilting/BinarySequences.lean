@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.restricted_tilting.ExtensionSplitting
-import representation_theory.restricted_tilting.TensorLimits
+import RepresentationTheory.RestrictedTilting.ExtensionSplitting
+import RepresentationTheory.RestrictedTilting.TensorLimits
 
 namespace OAI
 

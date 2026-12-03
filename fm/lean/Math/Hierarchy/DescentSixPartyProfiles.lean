@@ -1,4 +1,4 @@
-import computability.vpvnp.MotifBase
+import Computability.VPVNP.MotifBase
 
 namespace OAI
 /-! # Bounded bundle profiles for a powered finite wire identity -/

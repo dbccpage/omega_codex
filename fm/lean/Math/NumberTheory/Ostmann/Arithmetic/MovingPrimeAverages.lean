@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeFrequencyAverage
-import number_theory.ostmann.arithmetic.FrozenSpectatorAbsolute
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeFrequencyAverage
+import NumberTheory.Ostmann.Arithmetic.FrozenSpectatorAbsolute
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.CatalystSubstitutionTrace
-import hierarchy.TaggedSharedWiring
+import Hierarchy.CatalystSubstitutionTrace
+import Hierarchy.TaggedSharedWiring
 
 namespace OAI
 /-! # Products of catalyst-bearing tests with shared exposed data

@@ -1,6 +1,6 @@
-import analysis.pureness.quasitrace.PositiveQuasitraceScaling
-import analysis.pureness.quasitrace.QuasitraceUltraproductAWEmbedding
-import analysis.pureness.quasitrace.QuasitraceScaledRank
+import Analysis.Pureness.Quasitrace.PositiveQuasitraceScaling
+import Analysis.Pureness.Quasitrace.QuasitraceUltraproductAWEmbedding
+import Analysis.Pureness.Quasitrace.QuasitraceScaledRank
 
 namespace OAI
 noncomputable section

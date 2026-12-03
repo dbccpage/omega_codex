@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplatePrimeWeight
-import number_theory.ostmann.characters.TemplateUnitSupport
+import NumberTheory.Ostmann.Characters.TemplatePrimeWeight
+import NumberTheory.Ostmann.Characters.TemplateUnitSupport
 
 namespace OAI
 

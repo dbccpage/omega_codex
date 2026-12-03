@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.CechBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.CechBaseChange
 
 /-! # Cech Tensor Exactness -/
 

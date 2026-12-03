@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.Extraction
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Extraction
 
 namespace OAI
 

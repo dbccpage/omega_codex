@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.LineDescent
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.SheafMap
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.VerticalProduct
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.Product
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.LineDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.SheafMap
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.VerticalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.Product
 
 /-! # Isotropic Picard Sheaf -/
 

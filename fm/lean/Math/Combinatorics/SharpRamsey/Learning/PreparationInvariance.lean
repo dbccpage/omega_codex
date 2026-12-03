@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.PreparedGeometry
+import Combinatorics.SharpRamsey.Learning.PreparedGeometry
 
 namespace OAI
 

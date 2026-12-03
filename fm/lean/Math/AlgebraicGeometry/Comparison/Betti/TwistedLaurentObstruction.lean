@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.TwistedLaurentSplitting
-import algebraic_geometry.comparison.betti.laurent.ProjectionNaturality
-import algebraic_geometry.comparison.betti.holomorphic.RemainderMultiples
+import AlgebraicGeometry.Comparison.Betti.TwistedLaurentSplitting
+import AlgebraicGeometry.Comparison.Betti.Laurent.ProjectionNaturality
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.RemainderMultiples
 
 /-! # Twisted Laurent Obstruction -/
 

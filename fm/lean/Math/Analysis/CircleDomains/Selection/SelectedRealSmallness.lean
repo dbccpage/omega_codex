@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RealTestCoordinateFamily
-import analysis.circle_domains.selection.GradedRealSelection
+import Analysis.CircleDomains.Selection.RealTestCoordinateFamily
+import Analysis.CircleDomains.Selection.GradedRealSelection
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

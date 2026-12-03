@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalBookNative
-import hierarchy.DescentTerminalCableWidthTape
-import hierarchy.DescentTerminalPointerPrice
-import hierarchy.DescentTerminalPrimitiveSpace
+import Hierarchy.DescentTerminalBookNative
+import Hierarchy.DescentTerminalCableWidthTape
+import Hierarchy.DescentTerminalPointerPrice
+import Hierarchy.DescentTerminalPrimitiveSpace
 
 namespace OAI
 /-! # Charging the earlier six geometry lookups and the private width counter -/

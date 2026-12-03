@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPassingSeedCopy
-import computability.border_vnp.PackedBottomBoxLocality
+import Computability.BorderVNP.DiagonalPassingSeedCopy
+import Computability.BorderVNP.PackedBottomBoxLocality
 
 /-! # The reported suffix after an original birth bank
 

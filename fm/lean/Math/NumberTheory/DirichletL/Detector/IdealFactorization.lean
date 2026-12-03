@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.IdealMultiplicative
+import NumberTheory.DirichletL.Detector.IdealMultiplicative
 import Mathlib.RingTheory.UniqueFactorizationDomain.Finsupp
 
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.posterior_replicas.regression.Fubini
-import probability.posterior_replicas.regression.LearnerBasics
+import Probability.PosteriorReplicas.Regression.Fubini
+import Probability.PosteriorReplicas.Regression.LearnerBasics
 
 namespace OAI
 

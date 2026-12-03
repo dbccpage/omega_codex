@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.ChartTransportHigher
-import geometry.prescribed_potential.ParameterCoreBounds
+import Geometry.PrescribedPotential.ChartTransportHigher
+import Geometry.PrescribedPotential.ParameterCoreBounds
 
 namespace OAI
 

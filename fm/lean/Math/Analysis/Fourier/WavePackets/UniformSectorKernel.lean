@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.SectorMultiplier
-import analysis.fourier.bochner_riesz.Multiplier
+import Analysis.Fourier.WavePackets.SectorMultiplier
+import Analysis.Fourier.BochnerRiesz.Multiplier
 
 open OAI.Analysis.Fourier.Wave
 

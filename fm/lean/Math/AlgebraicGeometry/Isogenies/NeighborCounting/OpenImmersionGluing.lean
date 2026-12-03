@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.DisjointOpenGluing
-import algebraic_geometry.isogenies.neighbor_counting.FramedPullback
-import algebraic_geometry.picard.poincare_bundle.IsoDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.DisjointOpenGluing
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedPullback
+import AlgebraicGeometry.Picard.PoincareBundle.IsoDescent
 
 /-! # Open Immersion Gluing -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.FiniteVariance
-import combinatorics.k_median.preparation.PreparationMoments
+import Combinatorics.KMedian.Probability.FiniteVariance
+import Combinatorics.KMedian.Preparation.PreparationMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkResidentMemory
-import computability.vpvnp.PairSimulationShrinkLiveOperands
-import computability.vpvnp.PairShrinkVertexImage
+import Computability.VPVNP.PairShrinkResidentMemory
+import Computability.VPVNP.PairSimulationShrinkLiveOperands
+import Computability.VPVNP.PairShrinkVertexImage
 
 /-!
 # Live resident operands for one physical shrinking map

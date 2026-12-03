@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CanonicalHistoryLeafBulkHaar
-import number_theory.ostmann.construction.DiagonalBadPairInversionComponents
+import NumberTheory.Ostmann.Arithmetic.CanonicalHistoryLeafBulkHaar
+import NumberTheory.Ostmann.Construction.DiagonalBadPairInversionComponents
 
 namespace OAI
 

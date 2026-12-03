@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.CylindricalIndependence
-import probability.strong_rayleigh.FiniteGaussianCharacteristic
+import Probability.StrongRayleigh.CylindricalIndependence
+import Probability.StrongRayleigh.FiniteGaussianCharacteristic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateLocalRoster
-import hierarchy.DescentResetLocalRoster
+import Hierarchy.DescentPrivateLocalRoster
+import Hierarchy.DescentResetLocalRoster
 
 namespace OAI
 /-! # A concrete local roster on the named and reblocked reset graph -/

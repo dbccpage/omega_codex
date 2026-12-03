@@ -1,9 +1,9 @@
-import algebraic_geometry.foundations.scheme.ProjectiveComplexPoints
-import algebraic_geometry.foundations.scheme.ProjectiveZeroLocus
-import algebraic_geometry.foundations.scheme.ImmersionComplexPoints
-import algebraic_geometry.foundations.scheme.ClosedProjective
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
-import algebraic_geometry.cycle_class.geometric.ReducedClosed
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveComplexPoints
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveZeroLocus
+import AlgebraicGeometry.Foundations.Scheme.ImmersionComplexPoints
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.CycleClass.Geometric.ReducedClosed
 
 /-! # Projective Subscheme -/
 

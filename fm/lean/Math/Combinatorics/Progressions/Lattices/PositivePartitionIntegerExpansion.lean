@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PositiveWeightedExpansion
+import Combinatorics.Progressions.Estimates.PositiveWeightedExpansion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.kahler.BaseChartNormalization
+import Geometry.Kahler.BaseChartNormalization
 
 namespace OAI
 

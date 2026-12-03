@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.AdaptiveRequests
-import optimization.linear_programming.compression.RequestProxy
+import Optimization.LinearProgramming.Compression.AdaptiveRequests
+import Optimization.LinearProgramming.Compression.RequestProxy
 
 /-! The truthful family of local affine rows produced by the graph-lattice request
 supplies the hypotheses used for the online common extension. -/

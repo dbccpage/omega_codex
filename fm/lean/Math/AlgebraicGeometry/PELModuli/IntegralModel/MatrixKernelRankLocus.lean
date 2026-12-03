@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrescribedMatrixRankLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrescribedMatrixRankLoci
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-! # Matrix Kernel Rank Locus -/

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.StableIsomorphism
-import algebra.auslander_reiten.hom_complex.FullHomComparison
+import Algebra.AuslanderReiten.Stable.StableIsomorphism
+import Algebra.AuslanderReiten.HomComplex.FullHomComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fix.Permit
+import Computability.IntegerMultiplication.Fix.Permit
 
 namespace OAI
 namespace Computability

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic_frame.TransportGroup
-import representation_theory.theta.geometric.intrinsic_frame.ChernMaps
-import representation_theory.theta.geometric.RealChernPairing
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TransportGroup
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.ChernMaps
+import RepresentationTheory.Theta.Geometric.RealChernPairing
 
 /-! # Rational Transport -/
 

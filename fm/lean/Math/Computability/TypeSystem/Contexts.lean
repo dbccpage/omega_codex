@@ -1,4 +1,4 @@
-import computability.type_system.Typing
+import Computability.TypeSystem.Typing
 
 namespace OAI
 

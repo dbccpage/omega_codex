@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.FiniteCharts
-import algebra.finite_tensor.FormalEvaluation
+import Algebra.FiniteTensor.FiniteCharts
+import Algebra.FiniteTensor.FormalEvaluation
 
 namespace OAI
 

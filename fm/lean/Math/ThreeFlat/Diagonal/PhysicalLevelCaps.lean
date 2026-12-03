@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalArchiveRows
+import ThreeFlat.Diagonal.PhysicalArchiveRows
 
 namespace OAI
 /-! # The terminal charge bounds the charge at every selected level -/

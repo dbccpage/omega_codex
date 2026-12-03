@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoCornerStrictContraction
-import analysis.kadison_kastler.BlockMatrices
+import Analysis.KadisonKastler.TwoCornerStrictContraction
+import Analysis.KadisonKastler.BlockMatrices
 
 namespace OAI
 

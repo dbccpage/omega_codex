@@ -1,8 +1,8 @@
-import hierarchy.GraphVNPArity
-import hierarchy.GraphVNPDegree
-import hierarchy.GraphVNPIdentity
-import hierarchy.GraphVNPSize
-import hierarchy.GraphFamilyBounds
+import Hierarchy.GraphVNPArity
+import Hierarchy.GraphVNPDegree
+import Hierarchy.GraphVNPIdentity
+import Hierarchy.GraphVNPSize
+import Hierarchy.GraphFamilyBounds
 
 namespace OAI
 /-! # VNP membership of bounded-degree graph contractions over every field -/

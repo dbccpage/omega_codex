@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.BoundedCalibration
+import Analysis.BernoulliCone.BoundedCalibration
 
 namespace OAI
 

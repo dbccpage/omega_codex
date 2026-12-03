@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.finitistic_asymmetry.transport.InjectiveGeneration
-import algebra.finitistic_asymmetry.triangular.Generation
-import algebra.finitistic_asymmetry.rickard.NonGeneration
+import Algebra.FinitisticAsymmetry.Transport.InjectiveGeneration
+import Algebra.FinitisticAsymmetry.Triangular.Generation
+import Algebra.FinitisticAsymmetry.Rickard.NonGeneration
 
 namespace OAI
 

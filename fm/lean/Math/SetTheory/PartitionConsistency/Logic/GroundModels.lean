@@ -1,8 +1,8 @@
 import Mathlib
-import set_theory.partition_consistency.logic.Proofs
-import set_theory.partition_consistency.logic.SetLanguage
-import set_theory.partition_consistency.logic.CountableModels
-import set_theory.partition_consistency.logic.Completeness
+import SetTheory.PartitionConsistency.Logic.Proofs
+import SetTheory.PartitionConsistency.Logic.SetLanguage
+import SetTheory.PartitionConsistency.Logic.CountableModels
+import SetTheory.PartitionConsistency.Logic.Completeness
 
 namespace OAI
 

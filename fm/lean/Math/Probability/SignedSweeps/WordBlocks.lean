@@ -1,4 +1,4 @@
-import probability.signed_sweeps.WordAllocations
+import Probability.SignedSweeps.WordAllocations
 
 namespace OAI
 

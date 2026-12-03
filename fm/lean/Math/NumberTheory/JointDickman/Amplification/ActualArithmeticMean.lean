@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ActualArithmeticFluctuation
-import number_theory.joint_dickman.counting.CoefficientErrorScale
+import NumberTheory.JointDickman.Amplification.ActualArithmeticFluctuation
+import NumberTheory.JointDickman.Counting.CoefficientErrorScale
 
 namespace OAI
 

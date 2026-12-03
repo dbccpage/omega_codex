@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.SourceDensityFractionalEquation
+import Analysis.RieszRectifiability.Rigidity.SourceDensityFractionalEquation
 
 namespace OAI
 

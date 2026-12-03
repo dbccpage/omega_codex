@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.DetBarrierPhase
-import analysis.affine_bernstein.DualDetBound
+import Analysis.AffineBernstein.DetBarrierPhase
+import Analysis.AffineBernstein.DualDetBound
 
 namespace OAI
 

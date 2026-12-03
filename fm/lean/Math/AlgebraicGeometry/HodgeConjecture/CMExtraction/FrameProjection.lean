@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodMatrixFamilies
-import representation_theory.hecke.radial_dilation.GeometricTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodMatrixFamilies
+import RepresentationTheory.Hecke.RadialDilation.GeometricTheta
 
 /-! # Frame Projection -/
 

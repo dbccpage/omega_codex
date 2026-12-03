@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.UniformSymbolScale
+import MeasureTheory.Falconer.Fourier.UniformSymbolScale
 
 namespace OAI
 

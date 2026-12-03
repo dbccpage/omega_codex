@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeBoundaryRecord
-import computability.vpvnp.RAMSortCompareCost
-import computability.vpvnp.RAMTapeSuccessorTags
+import Computability.VPVNP.RAMTapeBoundaryRecord
+import Computability.VPVNP.RAMSortCompareCost
+import Computability.VPVNP.RAMTapeSuccessorTags
 
 /-!
 # Finite bit summaries for physical record comparison

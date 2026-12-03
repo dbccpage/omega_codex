@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.ProbabilityColors
+import Combinatorics.ExpectationThreshold.ProbabilityColors
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Data.Nat.Find

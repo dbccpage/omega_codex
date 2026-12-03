@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.ImmersionSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.ImmersionSupport
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Closed Support -/

@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.probability.FiniteQueryRestriction
-import combinatorics.edit_approximation.refinement.PhysicalRefinementDataRequest
-import combinatorics.edit_approximation.refinement.PhysicalMedianQuery
-import combinatorics.edit_approximation.geometry.LocalSeedSequence
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Probability.FiniteQueryRestriction
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinementDataRequest
+import Combinatorics.EditApproximation.Refinement.PhysicalMedianQuery
+import Combinatorics.EditApproximation.Geometry.LocalSeedSequence
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

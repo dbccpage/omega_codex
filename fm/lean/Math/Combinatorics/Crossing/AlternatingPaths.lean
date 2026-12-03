@@ -1,4 +1,4 @@
-import combinatorics.crossing.FinitePathChain
+import Combinatorics.Crossing.FinitePathChain
 
 namespace OAI
 

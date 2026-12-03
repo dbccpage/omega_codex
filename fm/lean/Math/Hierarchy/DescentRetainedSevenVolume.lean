@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedSevenTariff
-import hierarchy.DescentRetainedMovementBits
-import hierarchy.DescentPrimitiveVolumeTariff
+import Hierarchy.DescentRetainedSevenTariff
+import Hierarchy.DescentRetainedMovementBits
+import Hierarchy.DescentPrimitiveVolumeTariff
 
 namespace OAI
 /-! # End-to-end packed-row cost of issuing the seven retained operand fields -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalNativeRows
-import computability.vpvnp.PairTraversalLayerExecution
+import Computability.VPVNP.PairTraversalNativeRows
+import Computability.VPVNP.PairTraversalLayerExecution
 
 /-!
 # Translating the complete preimage directory of a selected term

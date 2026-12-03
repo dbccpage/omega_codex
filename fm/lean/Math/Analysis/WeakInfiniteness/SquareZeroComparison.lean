@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CuntzCopies
-import analysis.weak_infiniteness.FiniteComparison
+import Analysis.WeakInfiniteness.CuntzCopies
+import Analysis.WeakInfiniteness.FiniteComparison
 
 namespace OAI
 

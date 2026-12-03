@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.TensorMultiplier
-import analysis.weak_infiniteness.UniformKernelConvergence
+import Analysis.WeakInfiniteness.TensorMultiplier
+import Analysis.WeakInfiniteness.UniformKernelConvergence
 
 namespace OAI
 

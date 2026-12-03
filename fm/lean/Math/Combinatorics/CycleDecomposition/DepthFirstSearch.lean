@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.CoupledResolution
+import Combinatorics.CycleDecomposition.CoupledResolution
 
 namespace OAI
 

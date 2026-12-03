@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.Sharpness
+import Analysis.DirectCrouzeix.Sharpness
 
 namespace OAI
 

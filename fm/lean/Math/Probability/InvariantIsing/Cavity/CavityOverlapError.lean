@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.OverlapBounds
+import Probability.InvariantIsing.Arrays.OverlapBounds
 
 namespace OAI
 

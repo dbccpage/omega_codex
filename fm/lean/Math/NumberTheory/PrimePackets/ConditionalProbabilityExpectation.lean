@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ObservationSigmaAlgebra
+import NumberTheory.PrimePackets.ObservationSigmaAlgebra
 
 namespace OAI
 

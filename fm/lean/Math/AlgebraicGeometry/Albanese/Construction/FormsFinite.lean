@@ -1,7 +1,7 @@
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
-import algebraic_topology.de_rham.comparison.Projective
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicPrimitive
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
+import AlgebraicTopology.DeRham.Comparison.Projective
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicPrimitive
 
 /-! # Forms Finite -/
 

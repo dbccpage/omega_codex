@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.FlowVariationInjective
-import geometry.weak_mtw.geodesics.LocalFanVariation
+import Geometry.WeakMTW.Geodesics.FlowVariationInjective
+import Geometry.WeakMTW.Geodesics.LocalFanVariation
 
 namespace OAI
 

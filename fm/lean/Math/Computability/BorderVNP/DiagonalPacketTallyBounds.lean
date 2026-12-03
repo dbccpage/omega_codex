@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPayloadBound
-import computability.border_vnp.DiagonalNumberedTallies
-import computability.border_vnp.CubePhysicalTally
-import computability.border_vnp.DiagonalTallyPacketRecipe
+import Computability.BorderVNP.DiagonalPayloadBound
+import Computability.BorderVNP.DiagonalNumberedTallies
+import Computability.BorderVNP.CubePhysicalTally
+import Computability.BorderVNP.DiagonalTallyPacketRecipe
 
 /-! # Counting all scalar occurrences on an assigned packet path -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedBranch
-import hierarchy.DescentEdgeTapePrefix
+import Hierarchy.DescentRecordedBranch
+import Hierarchy.DescentEdgeTapePrefix
 
 namespace OAI
 /-! # The exact two integer sums compared by the common layout controller -/

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialTotalRows
-import number_theory.dirichlet_l.inversion.InitialOverlapHeight
-import number_theory.dirichlet_l.inversion.InitialMarkedInputEnergy
+import NumberTheory.DirichletL.Inversion.InitialTotalRows
+import NumberTheory.DirichletL.Inversion.InitialOverlapHeight
+import NumberTheory.DirichletL.Inversion.InitialMarkedInputEnergy
 
 namespace OAI
 

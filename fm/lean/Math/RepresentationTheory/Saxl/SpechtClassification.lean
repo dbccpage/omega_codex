@@ -1,4 +1,4 @@
-import representation_theory.saxl.ShapeRigidity
+import RepresentationTheory.Saxl.ShapeRigidity
 
 namespace OAI
 

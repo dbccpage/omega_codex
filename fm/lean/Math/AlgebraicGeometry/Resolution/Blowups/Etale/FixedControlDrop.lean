@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialNaturality
-import algebraic_geometry.resolution.blowups.global.DifferentialProductBound
-import algebraic_geometry.resolution.blowups.IsomorphicBlowupChartEtale
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialNaturality
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialProductBound
+import AlgebraicGeometry.Resolution.Blowups.IsomorphicBlowupChartEtale
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 
 /-! # Fixed Control Drop -/
 

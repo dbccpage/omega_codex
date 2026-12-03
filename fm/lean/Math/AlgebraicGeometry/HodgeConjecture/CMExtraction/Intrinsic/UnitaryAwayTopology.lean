@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AwayRationalEquiv
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FiniteAway
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AwayRationalEquiv
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FiniteAway
 
 /-! # Unitary Away Topology -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.GreatestAttachments
+import CategoryTheory.Thomason.GreatestAttachments
 
 namespace OAI
 

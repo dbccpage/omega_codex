@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlBoundedFeedback
-import optimization.linear_programming.price_game.ControlCollapseRefines
-import optimization.linear_programming.price_game.ControlFeedbackOrder
+import Optimization.LinearProgramming.PriceGame.ControlBoundedFeedback
+import Optimization.LinearProgramming.PriceGame.ControlCollapseRefines
+import Optimization.LinearProgramming.PriceGame.ControlFeedbackOrder
 
 /-! Correctness of the physical feedback scan for all chronological replies. -/
 

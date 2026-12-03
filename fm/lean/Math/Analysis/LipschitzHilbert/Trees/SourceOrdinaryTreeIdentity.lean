@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLongErrorGlobal
-import analysis.lipschitz_hilbert.packets.SourceFrozenTreeGlobal
+import Analysis.LipschitzHilbert.Trees.SourceLongErrorGlobal
+import Analysis.LipschitzHilbert.Packets.SourceFrozenTreeGlobal
 
 namespace OAI
 

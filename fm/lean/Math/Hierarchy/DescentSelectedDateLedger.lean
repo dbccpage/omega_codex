@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterTimelineCore
-import hierarchy.DescentOrdinarySharedLedger
+import Hierarchy.DescentRegisterTimelineCore
+import Hierarchy.DescentOrdinarySharedLedger
 
 namespace OAI
 /-! Sum the actual register-selected instruction prices and keep the single

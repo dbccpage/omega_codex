@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CompactOrbitalDensity
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedCompactQuadrature
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactOrbitalDensity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedCompactQuadrature
 
 namespace OAI
 

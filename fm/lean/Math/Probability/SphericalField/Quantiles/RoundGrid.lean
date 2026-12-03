@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.fields.UniformGrid
+import Probability.SphericalField.Fields.UniformGrid
 
 namespace OAI
 

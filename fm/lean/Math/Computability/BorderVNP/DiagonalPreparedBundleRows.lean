@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSparsePreparedReports
-import computability.border_vnp.DiagonalLocalTapeDirectory
+import Computability.BorderVNP.DiagonalSparsePreparedReports
+import Computability.BorderVNP.DiagonalLocalTapeDirectory
 
 /-! # The bundle inputs of each actual row of a prepared native report scan -/
 

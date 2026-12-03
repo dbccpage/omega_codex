@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.TermwiseSplitInjection
-import topology.artin_groups.complexes.MinimalModelEquivalence
-import topology.artin_groups.functors.ProbeEmbeddingMap
+import Topology.ArtinGroups.Complexes.TermwiseSplitInjection
+import Topology.ArtinGroups.Complexes.MinimalModelEquivalence
+import Topology.ArtinGroups.Functors.ProbeEmbeddingMap
 
 namespace OAI
 

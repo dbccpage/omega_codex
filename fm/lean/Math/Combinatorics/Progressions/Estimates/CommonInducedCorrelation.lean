@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PhaseBandCoordinateLifts
+import Combinatorics.Progressions.Polynomial.PhaseBandCoordinateLifts
 
 namespace OAI
 

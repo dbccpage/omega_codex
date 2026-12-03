@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.support.PuncturedFunctionField
-import algebraic_geometry.divisors.line_bundles.laurent.DivisorPullback
-import algebraic_geometry.divisors.line_bundles.support.SpecializationLocality
+import AlgebraicGeometry.Divisors.LineBundles.Support.PuncturedFunctionField
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.DivisorPullback
+import AlgebraicGeometry.Divisors.LineBundles.Support.SpecializationLocality
 
 /-! # Punctured Divisor -/
 

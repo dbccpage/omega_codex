@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PositiveConeProjectionSupport
-import analysis.kadison_kastler.StandardTypeIIIVector
+import Analysis.KadisonKastler.PositiveConeProjectionSupport
+import Analysis.KadisonKastler.StandardTypeIIIVector
 
 namespace OAI
 

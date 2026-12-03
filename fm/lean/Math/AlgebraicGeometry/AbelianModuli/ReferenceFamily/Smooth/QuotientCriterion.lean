@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EtaleCotangentCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EtaleCotangentCriterion
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.Filtration
 import Mathlib.LinearAlgebra.Dimension.Free

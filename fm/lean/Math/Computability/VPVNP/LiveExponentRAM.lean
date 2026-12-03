@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveExponentDigits
-import computability.vpvnp.PrimedStackRAMCode
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.LiveExponentDigits
+import Computability.VPVNP.PrimedStackRAMCode
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Native burst RAM digit calls for the live exponent update

@@ -1,5 +1,5 @@
-import analysis.pde.concentration.packet.PeriodBasis
-import analysis.pde.concentration.LocalLatticeExtension
+import Analysis.PDE.Concentration.Packet.PeriodBasis
+import Analysis.PDE.Concentration.LocalLatticeExtension
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

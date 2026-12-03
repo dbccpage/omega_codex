@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELKernelTypeInvariance
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELSourceIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELKernelTypeInvariance
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELSourceIso
 
 /-! # PEL Source Transport -/
 

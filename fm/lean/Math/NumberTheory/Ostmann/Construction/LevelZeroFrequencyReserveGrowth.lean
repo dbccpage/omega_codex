@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.LevelZeroFrequencyReserve
+import NumberTheory.Ostmann.Construction.LevelZeroFrequencyReserve
 
 namespace OAI
 

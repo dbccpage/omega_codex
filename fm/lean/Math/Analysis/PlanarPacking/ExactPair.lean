@@ -1,4 +1,4 @@
-import analysis.planar_packing.FourierPairSupport
+import Analysis.PlanarPacking.FourierPairSupport
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationMomentSources
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsFinite
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationMomentSources
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsFinite
 
 namespace OAI
 

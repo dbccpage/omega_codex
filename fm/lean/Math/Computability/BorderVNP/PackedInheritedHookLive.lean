@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedHookPhysical
-import computability.border_vnp.PackedOldDirectory
+import Computability.BorderVNP.PackedInheritedHookPhysical
+import Computability.BorderVNP.PackedOldDirectory
 
 /-! # Immutable terminal hook compilation on the actual saved dense pack
 

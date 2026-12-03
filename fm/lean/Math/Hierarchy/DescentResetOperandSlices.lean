@@ -1,5 +1,5 @@
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentOperandStateCodec
 
 namespace OAI
 /-! # Issuing the new cable serial and its in-child operand chunk from the reached reset -/

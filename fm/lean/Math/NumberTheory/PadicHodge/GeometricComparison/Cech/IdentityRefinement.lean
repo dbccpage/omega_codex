@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.PullbackProjection
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.Cech.PullbackProjection
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Refinement
 
 /-! # Identity Refinement -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ChartedVectorFieldBracket
-import group_theory.polycyclic_recognition.geometry.SmoothExponentialCurve
+import GroupTheory.PolycyclicRecognition.Algebra.ChartedVectorFieldBracket
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothExponentialCurve
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

@@ -1,6 +1,6 @@
-import combinatorics.matrix_removal.OrderedHost
-import combinatorics.matrix_removal.HostSampledSelection
-import combinatorics.matrix_removal.SampledPathOrder
+import Combinatorics.MatrixRemoval.OrderedHost
+import Combinatorics.MatrixRemoval.HostSampledSelection
+import Combinatorics.MatrixRemoval.SampledPathOrder
 
 namespace OAI
 

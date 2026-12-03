@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.Model
+import Geometry.KahlerSplitting.Model
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.FrameReducedPair
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.FrameOpenTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.PicardPairClass
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProjectionReducedCover
-import algebraic_geometry.abelian_moduli.reference_family.dual.AffineDiagonal
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.FrameReducedPair
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.FrameOpenTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.PicardPairClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProjectionReducedCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.AffineDiagonal
 
 /-! # Intrinsic Chart Range -/
 

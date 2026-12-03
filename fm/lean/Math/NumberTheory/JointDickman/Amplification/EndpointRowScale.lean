@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.EndpointCoefficientTest
+import NumberTheory.JointDickman.Counting.EndpointCoefficientTest
 
 namespace OAI
 

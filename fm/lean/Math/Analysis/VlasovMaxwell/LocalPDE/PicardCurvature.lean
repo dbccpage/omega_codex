@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.MixedJets
-import analysis.vlasov_maxwell.retarded.VolterraMajorant
-import analysis.vlasov_maxwell.regularity.CurvatureInterpolation
-import analysis.vlasov_maxwell.regularity.MomentLimit
+import Analysis.VlasovMaxwell.Regularity.MixedJets
+import Analysis.VlasovMaxwell.Retarded.VolterraMajorant
+import Analysis.VlasovMaxwell.Regularity.CurvatureInterpolation
+import Analysis.VlasovMaxwell.Regularity.MomentLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.rcd_heat.Density
+import Analysis.RCDHeat.Density
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 
 namespace OAI

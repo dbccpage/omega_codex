@@ -1,15 +1,15 @@
 import Mathlib
-import geometry.split_tangent.FoliationLeaves
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PositiveTangentCurves
-import geometry.split_tangent.RationalCurveFrames
-import geometry.split_tangent.LeafPlaques
-import geometry.split_tangent.ProjectiveLinearCoordinates
-import geometry.split_tangent.LeafRank
-import geometry.split_tangent.LeafAffineRelations
-import geometry.split_tangent.RationalVariation
+import Geometry.SplitTangent.FoliationLeaves
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PositiveTangentCurves
+import Geometry.SplitTangent.RationalCurveFrames
+import Geometry.SplitTangent.LeafPlaques
+import Geometry.SplitTangent.ProjectiveLinearCoordinates
+import Geometry.SplitTangent.LeafRank
+import Geometry.SplitTangent.LeafAffineRelations
+import Geometry.SplitTangent.RationalVariation
 
 namespace OAI
 

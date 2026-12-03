@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeNamed
-import computability.vpvnp.RAMTapeSpace
-import computability.vpvnp.RAMTapeSpaceLiteral
+import Computability.VPVNP.RAMTapeNamed
+import Computability.VPVNP.RAMTapeSpace
+import Computability.VPVNP.RAMTapeSpaceLiteral
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

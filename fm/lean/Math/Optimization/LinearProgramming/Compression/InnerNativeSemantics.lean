@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.InnerNativeRound
-import optimization.linear_programming.compression.InnerValueSizes
-import optimization.linear_programming.compression.InnerSession
-import optimization.linear_programming.compression.RequestGraphPaper
-import optimization.linear_programming.compression.ServiceNumericSpec
+import Optimization.LinearProgramming.Compression.InnerNativeRound
+import Optimization.LinearProgramming.Compression.InnerValueSizes
+import Optimization.LinearProgramming.Compression.InnerSession
+import Optimization.LinearProgramming.Compression.RequestGraphPaper
+import Optimization.LinearProgramming.Compression.ServiceNumericSpec
 
 /-! Exact numerical and observable-query semantics of the persistent binary controller.
 The field oracle is constrained only on well-formed signed rows inside the global budget. -/

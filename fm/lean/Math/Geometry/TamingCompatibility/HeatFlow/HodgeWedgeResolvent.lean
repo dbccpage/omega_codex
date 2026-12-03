@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.HodgeActualResolvent
-import geometry.taming_compatibility.hodge.HodgeUnitDual
-import geometry.taming_compatibility.hodge.HodgePairingStar
-import geometry.taming_compatibility.heat_flow.HodgePairingHeatStar
-import geometry.taming_compatibility.hodge.HodgeWedgeTail
+import Geometry.TamingCompatibility.HeatFlow.HodgeActualResolvent
+import Geometry.TamingCompatibility.Hodge.HodgeUnitDual
+import Geometry.TamingCompatibility.Hodge.HodgePairingStar
+import Geometry.TamingCompatibility.HeatFlow.HodgePairingHeatStar
+import Geometry.TamingCompatibility.Hodge.HodgeWedgeTail
 
 namespace OAI
 

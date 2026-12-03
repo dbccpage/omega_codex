@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineCeilingPower
-import computability.unique_games.machines.MachineCloudCount
+import Computability.UniqueGames.Machines.MachineCeilingPower
+import Computability.UniqueGames.Machines.MachineCloudCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.pinned_distances.ExtremalFractions
+import Geometry.PinnedDistances.ExtremalFractions
 
 namespace OAI
 

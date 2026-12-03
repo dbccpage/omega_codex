@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.TotalComplexUpNat
+import AlgebraicGeometry.SheafCohomology.Cech.TotalComplexUpNat
 import Mathlib.Algebra.Homology.QuasiIso
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 

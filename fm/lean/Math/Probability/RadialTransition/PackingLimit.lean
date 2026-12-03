@@ -1,4 +1,4 @@
-import probability.radial_transition.EnvelopeSupport
+import Probability.RadialTransition.EnvelopeSupport
 
 namespace OAI
 

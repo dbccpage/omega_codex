@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.AnchoredAtlasPhases
-import geometry.immersion.closed_surface.DenominatorBounds
-import geometry.immersion.closed_surface.PhaseWeights
+import Geometry.SurfaceImmersion.Atlas.AnchoredAtlasPhases
+import Geometry.Immersion.ClosedSurface.DenominatorBounds
+import Geometry.Immersion.ClosedSurface.PhaseWeights
 
 namespace OAI
 

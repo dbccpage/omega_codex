@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.Metric
-import geometry.isometric_immersion.immersions.FiniteHeight
+import Geometry.IsometricImmersion.Metric
+import Geometry.IsometricImmersion.Immersions.FiniteHeight
 
 namespace OAI
 

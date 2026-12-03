@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.L1FactoredConvolution
-import analysis.lipschitz_hilbert.fourier.ModulatedInverseL1
-import analysis.lipschitz_hilbert.fourier.UnitConvolutionParameter
+import Analysis.LipschitzHilbert.Fourier.L1FactoredConvolution
+import Analysis.LipschitzHilbert.Fourier.ModulatedInverseL1
+import Analysis.LipschitzHilbert.Fourier.UnitConvolutionParameter
 
 namespace OAI
 

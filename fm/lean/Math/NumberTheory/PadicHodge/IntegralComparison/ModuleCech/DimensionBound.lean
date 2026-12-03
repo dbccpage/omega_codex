@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.affine.HomologyPresheaf
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.CechComparison
-import algebraic_geometry.sheaf_cohomology.VanishingGrothendieckVanishing
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomologyPresheaf
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.CechComparison
+import AlgebraicGeometry.SheafCohomology.VanishingGrothendieckVanishing
 
 /-! # Dimension Bound -/
 

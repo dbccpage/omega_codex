@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairCursorStartup
-import computability.vpvnp.LiveCompressedPairStartupInputs
-import computability.vpvnp.LiveCompressedPairInitialTag
+import Computability.VPVNP.LiveCompressedPairCursorStartup
+import Computability.VPVNP.LiveCompressedPairStartupInputs
+import Computability.VPVNP.LiveCompressedPairInitialTag
 
 /-!
 # Physical cursor startup at the paper's dimensions

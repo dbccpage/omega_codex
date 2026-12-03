@@ -1,4 +1,4 @@
-import probability.directional_walk.ContactJoins
+import Probability.DirectionalWalk.ContactJoins
 
 namespace OAI
 

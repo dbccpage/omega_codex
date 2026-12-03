@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenCoordinateIdentity
-import algebraic_geometry.divisors.line_bundles.line_bundle.DivisorChow
-import algebraic_geometry.divisors.line_bundles.line_bundle.IsoDivisor
-import algebraic_geometry.divisors.line_bundles.open.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenCoordinateIdentity
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DivisorChow
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.IsoDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowPointClass
 
 /-! # Open Divisor -/
 

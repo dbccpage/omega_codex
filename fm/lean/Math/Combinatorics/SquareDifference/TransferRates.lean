@@ -1,4 +1,4 @@
-import combinatorics.square_difference.TransferParameters
+import Combinatorics.SquareDifference.TransferParameters
 
 namespace OAI
 

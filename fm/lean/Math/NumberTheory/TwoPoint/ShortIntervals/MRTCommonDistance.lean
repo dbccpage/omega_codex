@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszDistanceCutoff
+import NumberTheory.TwoPoint.Halasz.HalaszDistanceCutoff
 
 namespace OAI
 

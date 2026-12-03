@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.Block
-import number_theory.ordinary_correlations.high_trace.WalkBetweenSupport
-import number_theory.ordinary_correlations.high_trace.WalkVertices
-import number_theory.ordinary_correlations.high_trace.Edges
-import number_theory.ordinary_correlations.high_trace.ActivityGapIndices
+import NumberTheory.OrdinaryCorrelations.HighTrace.Block
+import NumberTheory.OrdinaryCorrelations.HighTrace.WalkBetweenSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.WalkVertices
+import NumberTheory.OrdinaryCorrelations.HighTrace.Edges
+import NumberTheory.OrdinaryCorrelations.HighTrace.ActivityGapIndices
 
 namespace OAI
 

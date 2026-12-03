@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.homology.RelativeHomology
+import GroupTheory.PeriodicGroups.Homology.RelativeHomology
 
 namespace OAI
 

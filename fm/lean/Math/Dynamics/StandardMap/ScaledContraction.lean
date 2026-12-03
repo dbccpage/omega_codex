@@ -1,4 +1,4 @@
-import dynamics.standard_map.FixedPointContinuity
+import Dynamics.StandardMap.FixedPointContinuity
 
 namespace OAI
 

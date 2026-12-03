@@ -1,4 +1,4 @@
-import analysis.planar_packing.TailSplit
+import Analysis.PlanarPacking.TailSplit
 
 namespace OAI
 

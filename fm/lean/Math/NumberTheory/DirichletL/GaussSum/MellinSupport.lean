@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.BesselReflection
+import NumberTheory.DirichletL.GaussSum.BesselReflection
 
 namespace OAI
 

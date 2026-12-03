@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.RationalStart
-import combinatorics.matching_count.machines.TreeRefreshTables
-import combinatorics.matching_count.graphs.TreeHeight
+import Combinatorics.MatchingCount.Algorithm.RationalStart
+import Combinatorics.MatchingCount.Machines.TreeRefreshTables
+import Combinatorics.MatchingCount.Graphs.TreeHeight
 
 namespace OAI
 

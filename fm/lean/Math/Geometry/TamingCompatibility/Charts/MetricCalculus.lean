@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.MetricDensity
-import geometry.taming_compatibility.differential_forms.MetricTensor
+import Geometry.TamingCompatibility.DifferentialForms.MetricDensity
+import Geometry.TamingCompatibility.DifferentialForms.MetricTensor
 
 namespace OAI
 

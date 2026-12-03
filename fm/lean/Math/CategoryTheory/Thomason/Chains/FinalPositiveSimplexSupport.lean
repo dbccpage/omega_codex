@@ -1,5 +1,5 @@
-import category_theory.thomason.chains.DirectedComplex
-import category_theory.thomason.strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.Chains.DirectedComplex
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Finset.Max
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination

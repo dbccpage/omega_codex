@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshLiteralBill
+import Hierarchy.DescentPackedWalshLiteralBill
 
 namespace OAI
 /-! # Address space of the packed estimator's complete immutable image -/

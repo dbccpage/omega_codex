@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.gaussian.BoundedPrimitive
-import probability.sk_barriers.scalar.GeneralCDFStability
+import Probability.SKBarriers.Gaussian.BoundedPrimitive
+import Probability.SKBarriers.Scalar.GeneralCDFStability
 
 namespace OAI
 

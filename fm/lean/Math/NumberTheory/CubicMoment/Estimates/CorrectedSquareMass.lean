@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CorrectedSquareExpansion
-import number_theory.cubic_moment.estimates.FiniteDispersionWeights
+import NumberTheory.CubicMoment.Estimates.CorrectedSquareExpansion
+import NumberTheory.CubicMoment.Estimates.FiniteDispersionWeights
 
 namespace OAI
 

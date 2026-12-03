@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankEpochFactors
-import computability.border_vnp.PackedSeedSelectedCaps
-import computability.border_vnp.DiagonalEpochScales
-import computability.border_vnp.CellVisitWidth
+import Computability.BorderVNP.PackedBankEpochFactors
+import Computability.BorderVNP.PackedSeedSelectedCaps
+import Computability.BorderVNP.DiagonalEpochScales
+import Computability.BorderVNP.CellVisitWidth
 
 /-! # Word room for the actual subdivided and stored banks at selected epochs -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyLayout
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentColonyLayout
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # A binary row operation pulls each packed output from at most two packed inputs -/

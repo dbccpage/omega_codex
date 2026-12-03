@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HilbertMatrix
-import analysis.kadison_kastler.CompletelyPositive
+import Analysis.KadisonKastler.HilbertMatrix
+import Analysis.KadisonKastler.CompletelyPositive
 import Mathlib.Analysis.InnerProductSpace.StarOrder
 
 namespace OAI

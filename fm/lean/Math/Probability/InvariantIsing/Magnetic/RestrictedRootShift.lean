@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedKernelShift
-import probability.invariant_ising.magnetic.MagneticPairConvergence
+import Probability.InvariantIsing.Magnetic.RestrictedKernelShift
+import Probability.InvariantIsing.Magnetic.MagneticPairConvergence
 
 namespace OAI
 

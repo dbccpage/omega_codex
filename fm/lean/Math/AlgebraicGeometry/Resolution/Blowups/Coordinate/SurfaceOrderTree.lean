@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.CurveCoefficient
-import algebraic_geometry.resolution.blowups.coordinate.RetractionDimension
-import algebraic_geometry.resolution.blowups.coordinate.RetractionCoverage
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CurveCoefficient
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.RetractionDimension
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.RetractionCoverage
 
 /-! # Surface Order Tree -/
 

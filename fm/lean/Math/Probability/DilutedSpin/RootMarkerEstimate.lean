@@ -1,4 +1,4 @@
-import probability.diluted_spin.RootOverlapVariance
+import Probability.DilutedSpin.RootOverlapVariance
 
 namespace OAI
 

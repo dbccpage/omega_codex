@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.symmetric.SecondDescent
-import algebraic_geometry.picard.poincare_bundle.AxisDataOfOrdinary
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.SecondDescent
+import AlgebraicGeometry.Picard.PoincareBundle.AxisDataOfOrdinary
 
 /-! # Biextension Axes -/
 

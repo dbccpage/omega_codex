@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.BaseChangeMapEquality
-import arithmetic_geometry.descent.cm_variety.MonoidalGroupEquations
+import ArithmeticGeometry.Descent.CMVariety.BaseChangeMapEquality
+import ArithmeticGeometry.Descent.CMVariety.MonoidalGroupEquations
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Finite Coefficient Group Laws -/

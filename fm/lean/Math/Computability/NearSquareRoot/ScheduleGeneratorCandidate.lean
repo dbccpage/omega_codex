@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorIndexed
-import computability.near_square_root.ScheduleUniversalReflect
+import Computability.NearSquareRoot.ScheduleGeneratorIndexed
+import Computability.NearSquareRoot.ScheduleUniversalReflect
 
 /-! # The literal unary executor of an effective family of staged candidate programs -/
 

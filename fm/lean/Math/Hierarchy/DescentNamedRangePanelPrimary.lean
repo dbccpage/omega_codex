@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPrimaryPacketRows
-import hierarchy.DescentCalendarInheritedMenuRange
-import hierarchy.DescentScheduledPrimaryDonorRead
+import Hierarchy.DescentNamedPrimaryPacketRows
+import Hierarchy.DescentCalendarInheritedMenuRange
+import Hierarchy.DescentScheduledPrimaryDonorRead
 
 namespace OAI
 /-! # The three inherited span cells in the actual seven-field reset return -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.AffineDerivationRestriction
-import algebraic_geometry.abelian_moduli.reference_family.FiberCoefficientDerivationKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.AffineDerivationRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FiberCoefficientDerivationKernel
 
 /-! # Common Open Tangent Differences -/
 

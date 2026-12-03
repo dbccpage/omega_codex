@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageTableTerms
+import Computability.NearSquareRoot.InterchangeROMStageTableTerms
 
 /-! # Numerical matrix files for the five interchangeable stage gates -/
 

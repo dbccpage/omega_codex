@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.complex.FactorCrossCycle
-import algebraic_geometry.hodge_conjecture.degree_two.LocalProductGenerator
+import AlgebraicGeometry.DivisorClass.Chern.Complex.FactorCrossCycle
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalProductGenerator
 
 /-! # Named Local Cross Generator -/
 

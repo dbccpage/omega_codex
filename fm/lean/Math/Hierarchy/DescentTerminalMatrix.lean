@@ -1,5 +1,5 @@
-import hierarchy.DescentInputTerminals
-import hierarchy.DescentOutputSlots
+import Hierarchy.DescentInputTerminals
+import Hierarchy.DescentOutputSlots
 
 namespace OAI
 /-! # The integer bundle routing matrix of a populated good base -/

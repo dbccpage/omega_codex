@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentReferenceTermTests
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSelectedInputs
-import number_theory.ostmann.conclusion.BulkPositionPermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentReferenceTermTests
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSelectedInputs
+import NumberTheory.Ostmann.Conclusion.BulkPositionPermutation
 
 namespace OAI
 

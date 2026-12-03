@@ -1,9 +1,9 @@
 import Mathlib.Analysis.SpecialFunctions.Complex.Log
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import number_theory.catalan.analysis.RealEnergyLogSeries
-import number_theory.catalan.energy.BarrierFinitePotentialRat
-import number_theory.catalan.estimates.RealEnergyChebyshev
+import NumberTheory.Catalan.Analysis.RealEnergyLogSeries
+import NumberTheory.Catalan.Energy.BarrierFinitePotentialRat
+import NumberTheory.Catalan.Estimates.RealEnergyChebyshev
 
 namespace OAI
 

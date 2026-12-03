@@ -1,8 +1,8 @@
 import Mathlib
-import computability.min_uncut.graphs.DemandOrder
-import computability.min_uncut.machines.ArenaMachineProgram
-import computability.min_uncut.machines.CodeFiniteMachine
-import computability.min_uncut.graphs.GraphWordCodec
+import Computability.MinUncut.Graphs.DemandOrder
+import Computability.MinUncut.Machines.ArenaMachineProgram
+import Computability.MinUncut.Machines.CodeFiniteMachine
+import Computability.MinUncut.Graphs.GraphWordCodec
 
 namespace OAI
 

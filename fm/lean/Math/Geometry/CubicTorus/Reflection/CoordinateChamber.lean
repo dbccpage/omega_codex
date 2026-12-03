@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.TorusCylinders
+import Geometry.CubicTorus.Reflection.TorusCylinders
 
 namespace OAI
 

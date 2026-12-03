@@ -1,6 +1,6 @@
-import analysis.pde.concentration.physical.Lipschitz
-import analysis.pde.concentration.output.Threshold
-import analysis.pde.concentration.packet.Coordinates
+import Analysis.PDE.Concentration.Physical.Lipschitz
+import Analysis.PDE.Concentration.Output.Threshold
+import Analysis.PDE.Concentration.Packet.Coordinates
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

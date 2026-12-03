@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelTorsionComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelTorsionComparison
 
 /-! # Multiplication Character Sheaf -/
 

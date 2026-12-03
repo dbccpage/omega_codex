@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.InteriorLimits
-import analysis.affine_bernstein.AffineFamily
+import Analysis.AffineBernstein.InteriorLimits
+import Analysis.AffineBernstein.AffineFamily
 
 namespace OAI
 

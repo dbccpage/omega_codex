@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenSiteProgram
-import computability.border_vnp.ShortenEpochRoundFlatSites
-import computability.border_vnp.ShortenActualRecordTemplate
+import Computability.BorderVNP.ShortenSiteProgram
+import Computability.BorderVNP.ShortenEpochRoundFlatSites
+import Computability.BorderVNP.ShortenActualRecordTemplate
 
 /-!
 # The execution underlying the physical site epoch

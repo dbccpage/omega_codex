@@ -1,4 +1,4 @@
-import geometry.rcd.transport.MaximalMidpointCompression
+import Geometry.RCD.Transport.MaximalMidpointCompression
 
 namespace OAI
 

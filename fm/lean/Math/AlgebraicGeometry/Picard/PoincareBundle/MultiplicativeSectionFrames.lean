@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.SectionFrames
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeLineData
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.SectionFrames
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeLineData
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
 
 /-! # Multiplicative Section Frames -/
 

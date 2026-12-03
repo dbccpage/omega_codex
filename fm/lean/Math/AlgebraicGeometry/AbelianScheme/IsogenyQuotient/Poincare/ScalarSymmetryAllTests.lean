@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarDiagonalSymmetry
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberPointTransportNaturality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarDiagonalSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberPointTransportNaturality
 
 /-! # Scalar Symmetry All Tests -/
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ConjugateCartanWeights
+import GroupTheory.PolycyclicRecognition.Geometry.ConjugateCartanWeights
 
 namespace OAI
 

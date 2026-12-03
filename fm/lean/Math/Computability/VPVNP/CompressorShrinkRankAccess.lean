@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBundleGatherFootprint
-import computability.vpvnp.CompressorBundleRankFootprint
-import computability.vpvnp.CompressorShrinkSetupFootprint
+import Computability.VPVNP.CompressorBundleGatherFootprint
+import Computability.VPVNP.CompressorBundleRankFootprint
+import Computability.VPVNP.CompressorShrinkSetupFootprint
 
 /-! # Physical read and write regions for bundle gather and rank
 

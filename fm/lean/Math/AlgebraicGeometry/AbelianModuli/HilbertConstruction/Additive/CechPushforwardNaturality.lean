@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.CechPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.CechPushforward
 
 /-! # Cech Pushforward Naturality -/
 

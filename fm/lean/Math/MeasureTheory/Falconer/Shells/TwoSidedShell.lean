@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.ShellMixtures
+import MeasureTheory.Falconer.Shells.ShellMixtures
 import Mathlib.MeasureTheory.Measure.Lebesgue.Integral
 
 namespace OAI

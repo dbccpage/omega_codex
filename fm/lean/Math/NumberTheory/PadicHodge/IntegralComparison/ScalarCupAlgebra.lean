@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.GradedCupTransport
-import number_theory.padic_hodge.integral_comparison.BilinearScalarExtension
+import NumberTheory.PadicHodge.IntegralComparison.GradedCupTransport
+import NumberTheory.PadicHodge.IntegralComparison.BilinearScalarExtension
 
 /-! # Scalar Cup Algebra -/
 

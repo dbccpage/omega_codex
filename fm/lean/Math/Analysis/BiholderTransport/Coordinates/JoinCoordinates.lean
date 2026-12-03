@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ContactDifferential
-import analysis.biholder_transport.coordinates.SplitLogInjective
-import analysis.biholder_transport.linear_algebra.CompactQuadratic
+import Analysis.BiholderTransport.LinearAlgebra.ContactDifferential
+import Analysis.BiholderTransport.Coordinates.SplitLogInjective
+import Analysis.BiholderTransport.LinearAlgebra.CompactQuadratic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeIntegerBatch
-import hierarchy.ProbeBatchReplacement
+import Hierarchy.ProbeIntegerBatch
+import Hierarchy.ProbeBatchReplacement
 
 namespace OAI
 /-! # Exact integer perturbation bounds for a finite repair catalogue -/

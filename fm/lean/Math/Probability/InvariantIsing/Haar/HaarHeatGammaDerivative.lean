@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarHeatLinear
-import probability.invariant_ising.haar.HaarPolynomialGamma
+import Probability.InvariantIsing.Haar.HaarHeatLinear
+import Probability.InvariantIsing.Haar.HaarPolynomialGamma
 
 namespace OAI
 

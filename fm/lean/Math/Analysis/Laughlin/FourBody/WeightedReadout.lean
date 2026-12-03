@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.LimitCARReadout
+import Analysis.Laughlin.FourBody.LimitCARReadout
 
 namespace OAI
 

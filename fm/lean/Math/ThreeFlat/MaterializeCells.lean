@@ -1,4 +1,4 @@
-import three_flat.RepeatedCells
+import ThreeFlat.RepeatedCells
 import Mathlib.Data.List.OfFn
 
 namespace OAI

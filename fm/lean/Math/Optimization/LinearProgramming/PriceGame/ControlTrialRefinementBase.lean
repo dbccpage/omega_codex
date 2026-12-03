@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlTrialMachine
-import optimization.linear_programming.price_game.ControlTrialScan
-import optimization.linear_programming.price_game.ControlTrialSchedule
-import optimization.linear_programming.price_game.ControlTrialAssemble
+import Optimization.LinearProgramming.PriceGame.ControlTrialMachine
+import Optimization.LinearProgramming.PriceGame.ControlTrialScan
+import Optimization.LinearProgramming.PriceGame.ControlTrialSchedule
+import Optimization.LinearProgramming.PriceGame.ControlTrialAssemble
 
 /-! The concrete first-order control machine implements the actual recursive price trial. -/
 

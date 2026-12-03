@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.ComputedCoarseBitParameters
-import combinatorics.edit_approximation.coarse.CoarseNumericalUnit
-import combinatorics.edit_approximation.coarse.CoarseRootBounds
-import combinatorics.edit_approximation.coarse.CoarseInitialCost
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseBitParameters
+import Combinatorics.EditApproximation.Coarse.CoarseNumericalUnit
+import Combinatorics.EditApproximation.Coarse.CoarseRootBounds
+import Combinatorics.EditApproximation.Coarse.CoarseInitialCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedNodeOrder
-import hierarchy.DescentGroupStage
+import Hierarchy.DescentIssuedNodeOrder
+import Hierarchy.DescentGroupStage
 
 namespace OAI
 /-! # Physical key-major matching source ordinals before any branch profiles -/

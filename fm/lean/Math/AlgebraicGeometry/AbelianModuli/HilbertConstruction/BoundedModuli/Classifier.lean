@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.IsomorphismFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.IsomorphismUniversalPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.IsomorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.IsomorphismUniversalPoints
 
 /-! # Classifier -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.TateAction
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
+import AlgebraicGeometry.AbelianScheme.TateComparison.TateAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
 
 /-! # Split Action -/
 

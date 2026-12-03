@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelClock
-import computability.near_square_root.KernelPencilAction
-import computability.near_square_root.KernelRepairBatch
-import linear_algebra.finite_fourier.PrimeCyclotomicRepair
+import Computability.NearSquareRoot.KernelClock
+import Computability.NearSquareRoot.KernelPencilAction
+import Computability.NearSquareRoot.KernelRepairBatch
+import LinearAlgebra.FiniteFourier.PrimeCyclotomicRepair
 
 /-! # One generated binary pencil and correction table for all column counts
 

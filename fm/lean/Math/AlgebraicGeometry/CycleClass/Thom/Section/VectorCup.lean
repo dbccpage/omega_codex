@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normal.CupDegrees
-import algebraic_geometry.cycle_class.thom.HeadTailCoordinates
-import algebraic_geometry.cycle_class.thom.section.VectorHeadChange
+import AlgebraicGeometry.CycleClass.Thom.Normal.CupDegrees
+import AlgebraicGeometry.CycleClass.Thom.HeadTailCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Section.VectorHeadChange
 
 /-! # Vector Cup -/
 

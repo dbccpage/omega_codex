@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.classification.WeakGromovMainBoundary
-import probability.critical_percolation.harmonic.WeakGromovHarmonic
+import Probability.CriticalPercolation.Classification.WeakGromovMainBoundary
+import Probability.CriticalPercolation.Harmonic.WeakGromovHarmonic
 
 namespace OAI
 

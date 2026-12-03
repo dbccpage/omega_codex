@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedNamedBoxRoster
+import Computability.BorderVNP.PackedNamedBoxRoster
 
 /-! # The complete factor roster on a selected named inner history -/
 

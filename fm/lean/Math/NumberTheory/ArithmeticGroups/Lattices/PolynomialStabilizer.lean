@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.VanishingIdeal
+import NumberTheory.ArithmeticGroups.Lattices.VanishingIdeal
 
 /-! # Polynomial Stabilizer -/
 

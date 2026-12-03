@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.SupportedCycleRelativeClass
-import algebraic_geometry.complex_multiplication.RelativeClassOpenRestriction
+import AlgebraicGeometry.ComplexMultiplication.Reference.SupportedCycleRelativeClass
+import AlgebraicGeometry.ComplexMultiplication.RelativeClassOpenRestriction
 
 /-! # Supported Cycle Smooth Section -/
 

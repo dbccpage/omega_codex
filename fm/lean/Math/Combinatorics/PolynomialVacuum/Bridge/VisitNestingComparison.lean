@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_corridor.VisitRecursion
-import combinatorics.polynomial_vacuum.geometry.IncidentNesting
+import Combinatorics.HoneycombCorridor.VisitRecursion
+import Combinatorics.PolynomialVacuum.Geometry.IncidentNesting
 
 namespace OAI
 

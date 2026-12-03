@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ArithmeticSplitWeights
+import NumberTheory.JointDickman.Probability.ArithmeticSplitWeights
 
 namespace OAI
 

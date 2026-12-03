@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.LabelProfilePairReference
-import probability.perceptron.variational.RoundedMarkedSelection
+import Probability.Perceptron.Variational.LabelProfilePairReference
+import Probability.Perceptron.Variational.RoundedMarkedSelection
 
 namespace OAI
 

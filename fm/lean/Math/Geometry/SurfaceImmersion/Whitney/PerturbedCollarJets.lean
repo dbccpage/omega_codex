@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CompactCollarJet
+import Geometry.SurfaceImmersion.Whitney.CompactCollarJet
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.RationalCoefficientHypercohomology
-import algebraic_geometry.complex_multiplication.reference.BettiBridge
+import AlgebraicGeometry.ComplexMultiplication.Reference.RationalCoefficientHypercohomology
+import AlgebraicGeometry.ComplexMultiplication.Reference.BettiBridge
 
 /-! # Rational Coefficient Comparison -/
 

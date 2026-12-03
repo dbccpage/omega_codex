@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFiniteDescent
+import NumberTheory.Ostmann.Quadratic.QuadraticFiniteDescent
 
 namespace OAI
 

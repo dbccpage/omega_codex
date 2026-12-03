@@ -1,5 +1,5 @@
-import hierarchy.DescentChronologicalGrains
-import hierarchy.DescentRecordedPeriod
+import Hierarchy.DescentChronologicalGrains
+import Hierarchy.DescentRecordedPeriod
 
 namespace OAI
 /-! # Reading the reset at the end of an issued branch -/

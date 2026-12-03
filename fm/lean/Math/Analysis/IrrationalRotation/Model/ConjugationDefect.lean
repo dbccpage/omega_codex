@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.Conjugation
+import Analysis.IrrationalRotation.Model.Conjugation
 import Mathlib.Analysis.InnerProductSpace.Adjoint
-import analysis.irrational_rotation.model.Analytic
+import Analysis.IrrationalRotation.Model.Analytic
 
 namespace OAI
 

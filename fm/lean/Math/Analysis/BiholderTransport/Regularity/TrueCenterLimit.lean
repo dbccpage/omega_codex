@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.regularity.CenterRayLimit
-import analysis.biholder_transport.coordinates.ExpJacContinuity
-import analysis.biholder_transport.calculus.TrueCenterJet
-import analysis.biholder_transport.linear_algebra.BilinearGainLimit
+import Analysis.BiholderTransport.Regularity.CenterRayLimit
+import Analysis.BiholderTransport.Coordinates.ExpJacContinuity
+import Analysis.BiholderTransport.Calculus.TrueCenterJet
+import Analysis.BiholderTransport.LinearAlgebra.BilinearGainLimit
 
 namespace OAI
 

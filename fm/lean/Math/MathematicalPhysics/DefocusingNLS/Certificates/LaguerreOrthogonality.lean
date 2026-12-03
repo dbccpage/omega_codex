@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.LaguerrePolynomial
+import MathematicalPhysics.DefocusingNLS.Certificates.LaguerrePolynomial
 
 namespace OAI
 

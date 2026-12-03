@@ -1,7 +1,7 @@
 import Mathlib
-import number_theory.prime_packets.AdelicDiagonalizerDefinitions
-import number_theory.prime_packets.AdelicHaarExistence
-import number_theory.prime_packets.AdelicProbability
+import NumberTheory.PrimePackets.AdelicDiagonalizerDefinitions
+import NumberTheory.PrimePackets.AdelicHaarExistence
+import NumberTheory.PrimePackets.AdelicProbability
 
 namespace OAI
 

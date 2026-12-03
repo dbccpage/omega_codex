@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeProduct
-import number_theory.padic_hodge.geometric_comparison.CechTopConeCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeProduct
+import NumberTheory.PadicHodge.GeometricComparison.CechTopConeCoordinates
 
 /-! # Flasque Cech Indexed Global -/
 

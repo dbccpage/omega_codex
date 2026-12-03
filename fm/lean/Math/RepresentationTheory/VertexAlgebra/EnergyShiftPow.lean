@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.vertex_algebra.BlockGrowth
-import representation_theory.vertex_algebra.VirasoroLinearEnergy
+import RepresentationTheory.VertexAlgebra.BlockGrowth
+import RepresentationTheory.VertexAlgebra.VirasoroLinearEnergy
 
 namespace OAI
 

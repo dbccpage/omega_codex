@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.KernelCharacterDetection
-import algebraic_geometry.picard.homomorphisms.LineMorphismDescent
+import AlgebraicGeometry.Picard.Homomorphisms.KernelCharacterDetection
+import AlgebraicGeometry.Picard.Homomorphisms.LineMorphismDescent
 
 /-! # Kernel Characters -/
 

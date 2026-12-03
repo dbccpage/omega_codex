@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.TraceCompression
+import Analysis.CircleDomains.Rigidity.TraceCompression
 
 namespace OAI
 

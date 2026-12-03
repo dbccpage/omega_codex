@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.minkowski.Ellipsoid
-import number_theory.arithmetic_groups.lattices.BoundedBasis
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.Ellipsoid
+import NumberTheory.ArithmeticGroups.Lattices.BoundedBasis
 
 /-! # Uniform Short Span -/
 

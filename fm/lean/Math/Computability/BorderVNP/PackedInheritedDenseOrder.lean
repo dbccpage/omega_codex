@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankInheritedValue
+import Computability.BorderVNP.PackedBankInheritedValue
 
 /-! # Virtual-site incidence order under a dense cable save
 

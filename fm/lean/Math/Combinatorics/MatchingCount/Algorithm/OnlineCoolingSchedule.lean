@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.EmpiricalDenom
-import combinatorics.matching_count.complexity.TreeNumericCosts
-import combinatorics.matching_count.algorithm.OnlinePowerSearch
-import combinatorics.matching_count.arithmetic.OnlineFractionParam
+import Combinatorics.MatchingCount.Algorithm.EmpiricalDenom
+import Combinatorics.MatchingCount.Complexity.TreeNumericCosts
+import Combinatorics.MatchingCount.Algorithm.OnlinePowerSearch
+import Combinatorics.MatchingCount.Arithmetic.OnlineFractionParam
 
 namespace OAI
 

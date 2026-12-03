@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorProjection
 
 /-! # Tensor Projection Naturality -/
 

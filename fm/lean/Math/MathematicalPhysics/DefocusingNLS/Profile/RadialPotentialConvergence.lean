@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPotentialParameter
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPotentialParameter
 import Mathlib.Topology.MetricSpace.UniformConvergence
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Floor.Ring
-import number_theory.ostmann.construction.GoodCellSums
+import NumberTheory.Ostmann.Construction.GoodCellSums
 
 namespace OAI
 

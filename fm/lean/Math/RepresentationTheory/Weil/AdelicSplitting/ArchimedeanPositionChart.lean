@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanRapid
-import representation_theory.weil.adelic_splitting.ArchimedeanAdeles
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanRapid
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanAdeles
 
 /-! # Archimedean Position Chart -/
 

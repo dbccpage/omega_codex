@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.DeficiencyPenalty
+import Analysis.HardSphere.Geometry.DeficiencyPenalty
 
 namespace OAI
 

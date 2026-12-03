@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.WholePriorityRays
-import number_theory.dirichlet_l.descent.WholePriorityPrincipal
-import number_theory.dirichlet_l.inversion.WholePriorityRapidTail
+import NumberTheory.DirichletL.Descent.WholePriorityRays
+import NumberTheory.DirichletL.Descent.WholePriorityPrincipal
+import NumberTheory.DirichletL.Inversion.WholePriorityRapidTail
 
 namespace OAI
 

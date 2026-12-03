@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import number_theory.siegel_zeros.structure.FiberCount
+import NumberTheory.SiegelZeros.Structure.FiberCount
 
 namespace OAI
 

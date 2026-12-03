@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.PositiveCyclicCorrelation
-import combinatorics.progressions.geometry.NestedBoxReindex
-import combinatorics.progressions.geometry.SymbolFactorizationTransport
-import combinatorics.progressions.nilpotent.NiltestProbabilityProjection
-import combinatorics.progressions.polynomial.PolynomialSymbolBounds
+import Combinatorics.Progressions.Estimates.PositiveCyclicCorrelation
+import Combinatorics.Progressions.Geometry.NestedBoxReindex
+import Combinatorics.Progressions.Geometry.SymbolFactorizationTransport
+import Combinatorics.Progressions.Nilpotent.NiltestProbabilityProjection
+import Combinatorics.Progressions.Polynomial.PolynomialSymbolBounds
 
 namespace OAI
 

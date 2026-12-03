@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MinimalSpatialImplementer
+import Analysis.KadisonKastler.MinimalSpatialImplementer
 
 namespace OAI
 

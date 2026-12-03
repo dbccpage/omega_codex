@@ -1,4 +1,4 @@
-import computability.integer_multiplication.scale.Season
+import Computability.IntegerMultiplication.Scale.Season
 import Mathlib.Data.Nat.GCD.BigOperators
 
 namespace OAI

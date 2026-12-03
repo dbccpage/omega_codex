@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.CurrentQueryInputs
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.CurrentQueryInputs
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

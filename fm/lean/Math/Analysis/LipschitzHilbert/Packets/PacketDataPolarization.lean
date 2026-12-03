@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataModelConfig
-import analysis.lipschitz_hilbert.packets.PacketLatticeRestriction
-import analysis.lipschitz_hilbert.trees.SourceLatticePolarizationSpectrum
+import Analysis.LipschitzHilbert.Packets.PacketDataModelConfig
+import Analysis.LipschitzHilbert.Packets.PacketLatticeRestriction
+import Analysis.LipschitzHilbert.Trees.SourceLatticePolarizationSpectrum
 
 namespace OAI
 

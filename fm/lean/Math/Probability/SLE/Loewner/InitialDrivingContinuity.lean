@@ -1,4 +1,4 @@
-import probability.sle.stochastic.DrivingLeftCluster
+import Probability.SLE.Stochastic.DrivingLeftCluster
 
 namespace OAI
 

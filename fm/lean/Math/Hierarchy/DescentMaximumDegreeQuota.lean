@@ -1,4 +1,4 @@
-import hierarchy.DescentRoundQuota
+import Hierarchy.DescentRoundQuota
 
 namespace OAI
 /-! The full register degree bound fits the reservation quota at the end of a period. -/

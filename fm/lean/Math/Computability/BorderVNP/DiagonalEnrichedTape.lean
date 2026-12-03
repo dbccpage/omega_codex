@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNumberedTape
-import computability.border_vnp.DiagonalExternalSewEnrichedSum
+import Computability.BorderVNP.DiagonalNumberedTape
+import Computability.BorderVNP.DiagonalExternalSewEnrichedSum
 
 /-! # The wired polynomial row on the histories of the physical bit-frame machine -/
 

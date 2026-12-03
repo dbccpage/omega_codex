@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.StructuredResidualFrequencies
-import number_theory.cubic_moment.angular.AngularFullPrimeConvolution
-import number_theory.cubic_moment.estimates.NoncubeOrdinaryBounds
-import number_theory.cubic_gram.MixedPoisson
+import NumberTheory.CubicMoment.Estimates.StructuredResidualFrequencies
+import NumberTheory.CubicMoment.Angular.AngularFullPrimeConvolution
+import NumberTheory.CubicMoment.Estimates.NoncubeOrdinaryBounds
+import NumberTheory.CubicGram.MixedPoisson
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.Tape
+import Analysis.PeriodicLattice.Tape
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.OddBoundary
-import optimization.linear_programming.recovery.OddEpochControl
-import optimization.linear_programming.bit_ram.DispatchPrefixFacts
+import Optimization.LinearProgramming.Recovery.OddBoundary
+import Optimization.LinearProgramming.Recovery.OddEpochControl
+import Optimization.LinearProgramming.BitRAM.DispatchPrefixFacts
 
 /-! First-restart receipts for a packed bit-PCG epoch. A successful service supplies the
 actual next bit, while an interruption returns the observed request and the resulting

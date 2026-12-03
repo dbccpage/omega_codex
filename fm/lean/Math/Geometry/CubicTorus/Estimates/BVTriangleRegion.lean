@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.compactness.BVWeyl
+import Geometry.CubicTorus.Compactness.BVWeyl
 
 namespace OAI
 

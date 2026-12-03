@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaDistinguishedBasis
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaCompactComponents
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ThetaCriterion
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaComplexFrame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaDistinguishedBasis
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaCompactComponents
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ThetaCriterion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaComplexFrame
 
 /-! # Theta Comparison -/
 

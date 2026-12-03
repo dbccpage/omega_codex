@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ScaleBudget
-import number_theory.ostmann.conclusion.Scales
+import NumberTheory.Ostmann.Arithmetic.ScaleBudget
+import NumberTheory.Ostmann.Conclusion.Scales
 
 namespace OAI
 

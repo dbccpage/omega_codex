@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionSurfaceApproximation
+import Analysis.RieszRectifiability.Restart.ActiveRegionSurfaceApproximation
 
 namespace OAI
 

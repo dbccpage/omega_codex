@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.AffineDirectionCounting
-import combinatorics.balanced_ryser.probability.TupleExposure
+import Combinatorics.BalancedRyser.Incidence.AffineDirectionCounting
+import Combinatorics.BalancedRyser.Probability.TupleExposure
 
 namespace OAI
 

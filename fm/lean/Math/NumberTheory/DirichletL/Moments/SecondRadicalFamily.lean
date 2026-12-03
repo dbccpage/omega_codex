@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondSixthSource
-import number_theory.dirichlet_l.moments.SecondHeightFamily
-import number_theory.dirichlet_l.moments.RadicalFamily
+import NumberTheory.DirichletL.Moments.SecondSixthSource
+import NumberTheory.DirichletL.Moments.SecondHeightFamily
+import NumberTheory.DirichletL.Moments.RadicalFamily
 
 namespace OAI
 

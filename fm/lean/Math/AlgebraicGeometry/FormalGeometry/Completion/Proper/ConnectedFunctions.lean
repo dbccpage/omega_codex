@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.proper.Affinization
-import algebraic_geometry.formal_geometry.completion.NoetherianClosedPoints
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.Affinization
+import AlgebraicGeometry.FormalGeometry.Completion.NoetherianClosedPoints
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.RingTheory.Ideal.GoingUp
 

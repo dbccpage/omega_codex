@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.TangentBasePoint
-import algebraic_geometry.abelian_moduli.reference_family.OverPullbackCartesianMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TangentBasePoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverPullbackCartesianMap
 
 /-! # Product Functor -/
 

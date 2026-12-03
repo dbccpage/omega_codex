@@ -1,7 +1,7 @@
-import hierarchy.DescentNativeDonorROM
-import hierarchy.DescentPackedDonorEncoding
-import hierarchy.DescentPackedTrimOwner
-import hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentNativeDonorROM
+import Hierarchy.DescentPackedDonorEncoding
+import Hierarchy.DescentPackedTrimOwner
+import Hierarchy.DescentPackedCensusRAM
 
 namespace OAI
 /-! # Short ordinary-cable records before and after hub contraction -/

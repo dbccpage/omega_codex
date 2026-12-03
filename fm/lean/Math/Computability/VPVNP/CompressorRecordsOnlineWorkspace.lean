@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordsOnline
-import computability.vpvnp.CompressorRecordsWorkspace
-import computability.vpvnp.CompressorDescriptorStride
-import computability.vpvnp.CompressorCalendarRows
+import Computability.VPVNP.CompressorRecordsOnline
+import Computability.VPVNP.CompressorRecordsWorkspace
+import Computability.VPVNP.CompressorDescriptorStride
+import Computability.VPVNP.CompressorCalendarRows
 
 /-!
 # The online descriptor scheduler on the pair program's native ABI

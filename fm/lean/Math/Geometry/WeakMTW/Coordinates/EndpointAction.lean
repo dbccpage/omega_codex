@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.NormalNeighborhood
-import geometry.weak_mtw.coordinates.NormalAction
+import Geometry.WeakMTW.Coordinates.NormalNeighborhood
+import Geometry.WeakMTW.Coordinates.NormalAction
 
 namespace OAI
 

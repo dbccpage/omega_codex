@@ -1,7 +1,7 @@
-import hierarchy.DescentStageCablePorts
-import hierarchy.DescentPackedCensusRAM
-import hierarchy.DescentPackedCensusRows
-import hierarchy.DescentIssuedReset
+import Hierarchy.DescentStageCablePorts
+import Hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentPackedCensusRows
+import Hierarchy.DescentIssuedReset
 
 namespace OAI
 /-! # Fixed-capacity SIMD census at a genuine selected group stage -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.FirstCyclesSplitting
-import algebraic_geometry.abelian_moduli.hilbert_construction.SplitSubmoduleQuotientProjective
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.FirstCyclesSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SplitSubmoduleQuotientProjective
 
 /-! # First Cycles Quotient Free -/
 

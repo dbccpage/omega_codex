@@ -1,8 +1,8 @@
-import computability.unique_games.machines.MachineTupleOdometer
-import computability.unique_games.pcp.SourceAddressArithmeticLemmas
-import computability.unique_games.pcp.SourceContextLoad
-import computability.unique_games.pcp.SourceSignaturePrepareLemmas
-import computability.unique_games.reduction.MachineReverse
+import Computability.UniqueGames.Machines.MachineTupleOdometer
+import Computability.UniqueGames.PCP.SourceAddressArithmeticLemmas
+import Computability.UniqueGames.PCP.SourceContextLoad
+import Computability.UniqueGames.PCP.SourceSignaturePrepareLemmas
+import Computability.UniqueGames.Reduction.MachineReverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Module.FiniteDimension
-import geometry.nodal_sets.elliptic.AdmissibleDirectionTriple
+import Geometry.NodalSets.Elliptic.AdmissibleDirectionTriple
 
 namespace OAI
 

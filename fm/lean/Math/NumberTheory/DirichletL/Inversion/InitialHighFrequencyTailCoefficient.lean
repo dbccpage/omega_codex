@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialHighFrequencyTailSource
-import number_theory.dirichlet_l.inversion.InitialHighFrequencyTailGeometry
-import number_theory.dirichlet_l.descent.FirstWholeMarkedColumns
+import NumberTheory.DirichletL.Inversion.InitialHighFrequencyTailSource
+import NumberTheory.DirichletL.Inversion.InitialHighFrequencyTailGeometry
+import NumberTheory.DirichletL.Descent.FirstWholeMarkedColumns
 
 namespace OAI
 

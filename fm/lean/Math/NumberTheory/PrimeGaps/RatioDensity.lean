@@ -1,7 +1,7 @@
-import number_theory.prime_gaps.RatioReduction
-import number_theory.prime_gaps.PrimeGrowth
-import number_theory.prime_gaps.DensityBounds
-import number_theory.prime_gaps.DensityTransport
+import NumberTheory.PrimeGaps.RatioReduction
+import NumberTheory.PrimeGaps.PrimeGrowth
+import NumberTheory.PrimeGaps.DensityBounds
+import NumberTheory.PrimeGaps.DensityTransport
 
 namespace OAI
 

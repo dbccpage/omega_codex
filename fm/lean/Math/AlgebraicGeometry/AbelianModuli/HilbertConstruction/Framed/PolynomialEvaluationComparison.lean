@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.PolynomialCoordinateFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.SurjectiveFunctionalKernelComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.PolynomialCoordinateFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SurjectiveFunctionalKernelComparison
 
 /-! # Polynomial Evaluation Comparison -/
 

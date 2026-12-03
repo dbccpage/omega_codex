@@ -1,4 +1,4 @@
-import model_theory.categoricity.ArrayMaps
+import ModelTheory.Categoricity.ArrayMaps
 
 namespace OAI
 

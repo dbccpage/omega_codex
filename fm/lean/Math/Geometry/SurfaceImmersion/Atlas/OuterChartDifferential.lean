@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.VectorReadDifferential
+import Geometry.SurfaceImmersion.Geometry.VectorReadDifferential
 
 namespace OAI
 

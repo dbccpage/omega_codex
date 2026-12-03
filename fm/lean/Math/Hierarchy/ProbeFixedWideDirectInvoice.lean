@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedCatalystUpper
-import hierarchy.ProbeFixedWideFunded
-import hierarchy.ProbeFixedWideRowBoards
-import hierarchy.ProbeFixedTerminalMask
+import Hierarchy.ProbeFixedCatalystUpper
+import Hierarchy.ProbeFixedWideFunded
+import Hierarchy.ProbeFixedWideRowBoards
+import Hierarchy.ProbeFixedTerminalMask
 
 namespace OAI
 /-! Per-attempt upper invoice from the actual settled native RAM words and their

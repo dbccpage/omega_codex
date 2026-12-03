@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralMultiplicity
+import Probability.InvariantIsing.Spectral.SpectralMultiplicity
 
 namespace OAI
 

@@ -3,10 +3,10 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.support.DerivedSectionsOn
-import algebraic_topology.sheaf.InjectiveFlasque
-import algebra.homology.DerivedCategoryMapOf
+import Algebra.Homology.Notation
+import AlgebraicTopology.Support.DerivedSectionsOn
+import AlgebraicTopology.Sheaf.InjectiveFlasque
+import Algebra.Homology.DerivedCategoryMapOf
 
 /-! # Derived Sections Localization -/
 

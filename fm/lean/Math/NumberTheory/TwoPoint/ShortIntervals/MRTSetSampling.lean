@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTFrequencyCover
+import NumberTheory.TwoPoint.ShortIntervals.MRTFrequencyCover
 
 namespace OAI
 

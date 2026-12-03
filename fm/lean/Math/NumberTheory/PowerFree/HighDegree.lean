@@ -1,4 +1,4 @@
-import number_theory.power_free.SurfaceCounting
+import NumberTheory.PowerFree.SurfaceCounting
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.schauder.dirichlet.AffineDrift
+import Analysis.PDE.Schauder.Dirichlet.AffineDrift
 
 noncomputable section
 namespace OAI.Analysis.PDE.Schauder

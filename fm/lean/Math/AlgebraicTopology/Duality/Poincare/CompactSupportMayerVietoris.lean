@@ -1,7 +1,7 @@
-import algebraic_topology.duality.poincare.CompactSupportPairDiagram
-import algebraic_topology.duality.poincare.SupportCohomologyMayerVietoris
-import algebraic_topology.duality.poincare.CohomologyMayerVietorisNaturality
-import algebraic_topology.duality.poincare.CompactSupportOpen
+import AlgebraicTopology.Duality.Poincare.CompactSupportPairDiagram
+import AlgebraicTopology.Duality.Poincare.SupportCohomologyMayerVietoris
+import AlgebraicTopology.Duality.Poincare.CohomologyMayerVietorisNaturality
+import AlgebraicTopology.Duality.Poincare.CompactSupportOpen
 import Mathlib.Algebra.Category.ModuleCat.AB
 import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Colim
 

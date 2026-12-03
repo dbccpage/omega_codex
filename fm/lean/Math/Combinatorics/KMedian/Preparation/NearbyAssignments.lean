@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationParameters
-import combinatorics.k_median.preparation.NearbyBall
-import combinatorics.k_median.process.PhysicalOldMass
-import combinatorics.k_median.preparation.SupportRepair
+import Combinatorics.KMedian.Preparation.PreparationParameters
+import Combinatorics.KMedian.Preparation.NearbyBall
+import Combinatorics.KMedian.Process.PhysicalOldMass
+import Combinatorics.KMedian.Preparation.SupportRepair
 
 namespace OAI
 

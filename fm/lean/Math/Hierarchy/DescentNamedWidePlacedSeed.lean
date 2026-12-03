@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedExteriorVerdict
-import hierarchy.DescentNamedSeedCounted
-import hierarchy.DescentPlacedHistoryCount
-import hierarchy.DescentExteriorRelocate
-import hierarchy.DescentPackedEpochRebased
-import hierarchy.DescentWideFullPins
+import Hierarchy.DescentNamedExteriorVerdict
+import Hierarchy.DescentNamedSeedCounted
+import Hierarchy.DescentPlacedHistoryCount
+import Hierarchy.DescentExteriorRelocate
+import Hierarchy.DescentPackedEpochRebased
+import Hierarchy.DescentWideFullPins
 
 namespace OAI
 /-! # A short seed on the original named paid history machine at wider physical word size -/

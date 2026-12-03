@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.endomorphism.FiniteSumTensor
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.FiniteSumTensor
 import Mathlib.Algebra.MvPolynomial.Degrees
 
 /-! # Finite Sum Weights -/

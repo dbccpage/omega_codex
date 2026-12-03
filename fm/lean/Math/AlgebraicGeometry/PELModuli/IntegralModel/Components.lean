@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.Base
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectivePresentations
+import AlgebraicGeometry.PELModuli.IntegralModel.Base
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectivePresentations
 import Mathlib.CategoryTheory.Monoidal.CommGrp_
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 import Mathlib.AlgebraicGeometry.Limits

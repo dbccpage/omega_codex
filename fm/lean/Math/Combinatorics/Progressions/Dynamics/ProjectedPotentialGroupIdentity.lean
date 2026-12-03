@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProjectedTranslationGroup
-import combinatorics.progressions.estimates.WeightedTranslationBaseGrading
+import Combinatorics.Progressions.Estimates.ProjectedTranslationGroup
+import Combinatorics.Progressions.Estimates.WeightedTranslationBaseGrading
 
 namespace OAI
 

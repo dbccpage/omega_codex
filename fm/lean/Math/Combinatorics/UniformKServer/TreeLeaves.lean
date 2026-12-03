@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.TreeAncestry
+import Combinatorics.UniformKServer.TreeAncestry
 
 namespace OAI
 

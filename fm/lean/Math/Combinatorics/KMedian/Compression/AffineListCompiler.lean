@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryListIndices
-import combinatorics.k_median.compression.AffineListOperations
+import Combinatorics.KMedian.Binary.BinaryListIndices
+import Combinatorics.KMedian.Compression.AffineListOperations
 
 namespace OAI
 

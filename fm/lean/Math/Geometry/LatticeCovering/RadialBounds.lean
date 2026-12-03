@@ -1,4 +1,4 @@
-import geometry.lattice_covering.LogConcavity
+import Geometry.LatticeCovering.LogConcavity
 
 namespace OAI
 

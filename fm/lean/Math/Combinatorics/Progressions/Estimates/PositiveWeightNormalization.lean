@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.NormalizedExpectationWeights
+import Combinatorics.Progressions.Probability.NormalizedExpectationWeights
 
 namespace OAI
 

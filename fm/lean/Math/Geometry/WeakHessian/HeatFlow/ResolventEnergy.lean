@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.ScaledResolventCfc
+import Geometry.WeakHessian.HeatFlow.ScaledResolventCfc
 
 namespace OAI
 

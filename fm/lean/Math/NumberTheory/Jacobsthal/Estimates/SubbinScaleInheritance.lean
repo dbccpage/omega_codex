@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.CanonicalTagPrimePartition
+import NumberTheory.Jacobsthal.Primes.CanonicalTagPrimePartition
 
 namespace OAI
 

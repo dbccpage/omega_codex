@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.MovingHyperbolicEnergy
+import Geometry.IsometricImmersion.Energy.MovingHyperbolicEnergy
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

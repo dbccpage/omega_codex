@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TracePhaseCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TensorAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.GlobalFrames
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TracePhaseCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TensorAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.GlobalFrames
 
 /-! # Trace Frame -/
 

@@ -1,4 +1,4 @@
-import representation_theory.saxl.SignEquivalence
+import RepresentationTheory.Saxl.SignEquivalence
 
 namespace OAI
 

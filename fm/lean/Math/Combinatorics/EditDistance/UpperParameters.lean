@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.DepthInversion
-import combinatorics.edit_distance.UpperRecursion
+import Combinatorics.EditDistance.DepthInversion
+import Combinatorics.EditDistance.UpperRecursion
 
 namespace OAI
 

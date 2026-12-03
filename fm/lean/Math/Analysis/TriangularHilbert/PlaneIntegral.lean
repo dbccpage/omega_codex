@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.HeatContinuous
+import Analysis.TriangularHilbert.HeatContinuous
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SmoothTimeTestOrder
-import geometry.rcd.heat.LipschitzTimePairing
+import Geometry.RCD.Sobolev.SmoothTimeTestOrder
+import Geometry.RCD.Heat.LipschitzTimePairing
 
 namespace OAI
 

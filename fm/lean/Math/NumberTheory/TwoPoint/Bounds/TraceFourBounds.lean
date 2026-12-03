@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.TraceClassPartition
+import NumberTheory.TwoPoint.Bounds.TraceClassPartition
 
 namespace OAI
 

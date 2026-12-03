@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.functors.Path
-import topology.artin_groups.functors.Placement
-import topology.artin_groups.quivers.OrthogonalVertices
-import topology.artin_groups.quivers.Iso
+import Topology.ArtinGroups.Functors.Path
+import Topology.ArtinGroups.Functors.Placement
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
+import Topology.ArtinGroups.Quivers.Iso
 
 namespace OAI
 

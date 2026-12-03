@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneComponentScales
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneBallCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ArchFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneComponentScales
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneBallCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ArchFrame
 
 /-! # One Frame Comparison -/
 

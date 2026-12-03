@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.Model
+import Analysis.BiholderTransport.Model
 
 namespace OAI
 

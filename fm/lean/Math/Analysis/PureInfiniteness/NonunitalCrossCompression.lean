@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.CrossCompressionEstimate
+import Analysis.PureInfiniteness.CrossCompressionEstimate
 
 namespace OAI
 

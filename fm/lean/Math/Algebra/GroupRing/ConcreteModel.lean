@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.SplitModel
-import algebra.group_ring.ConcreteTorsion
+import Algebra.GroupRing.SplitModel
+import Algebra.GroupRing.ConcreteTorsion
 
 namespace OAI
 

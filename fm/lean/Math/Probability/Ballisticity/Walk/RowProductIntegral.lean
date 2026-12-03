@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.IndependentRandomTestBound
+import Probability.Ballisticity.Estimates.IndependentRandomTestBound
 
 namespace OAI
 

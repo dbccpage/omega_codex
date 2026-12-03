@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech_tuple.SectionHomotopyIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CechTuple.SectionHomotopyIdentity
 
 /-! # Section Homotopy Degrees -/
 

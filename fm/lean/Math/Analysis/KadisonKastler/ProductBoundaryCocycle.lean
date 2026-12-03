@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StandardTracialPosition
-import analysis.kadison_kastler.CommonRightProjection
-import analysis.kadison_kastler.NonsingularBoundary
+import Analysis.KadisonKastler.StandardTracialPosition
+import Analysis.KadisonKastler.CommonRightProjection
+import Analysis.KadisonKastler.NonsingularBoundary
 
 namespace OAI
 

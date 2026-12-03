@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ResidualPrimeOrder
-import algebraic_geometry.cycle_class.thom.SurjectiveModuleSupport
+import AlgebraicGeometry.CycleClass.Thom.ResidualPrimeOrder
+import AlgebraicGeometry.CycleClass.Thom.SurjectiveModuleSupport
 
 /-! # Residual Source Prime -/
 

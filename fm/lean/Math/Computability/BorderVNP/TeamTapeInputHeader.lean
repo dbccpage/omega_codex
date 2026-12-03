@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeInputRoutines
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.EvaluatorInputBank
-import computability.vpvnp.AffinePinIndex
+import Computability.VPVNP.RAMTapeInputRoutines
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.EvaluatorInputBank
+import Computability.VPVNP.AffinePinIndex
 
 /-! # Public field lengths in the processor literal
 

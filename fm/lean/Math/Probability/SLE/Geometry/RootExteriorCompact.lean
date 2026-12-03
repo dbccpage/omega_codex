@@ -1,4 +1,4 @@
-import probability.sle.geometry.RootExteriorChart
+import Probability.SLE.Geometry.RootExteriorChart
 
 namespace OAI
 

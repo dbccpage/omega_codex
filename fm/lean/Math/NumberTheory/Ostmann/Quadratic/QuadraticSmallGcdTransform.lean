@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticRoughGcdDescent
-import number_theory.ostmann.quadratic.QuadraticRoughSecondAssembly
+import NumberTheory.Ostmann.Quadratic.QuadraticRoughGcdDescent
+import NumberTheory.Ostmann.Quadratic.QuadraticRoughSecondAssembly
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.Coordinates
-import number_theory.arithmetic_groups.Lattice
+import NumberTheory.ArithmeticGroups.Coordinates
+import NumberTheory.ArithmeticGroups.Lattice
 
 /-! # Embedding Lattice -/
 

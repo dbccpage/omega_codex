@@ -1,8 +1,8 @@
-import hierarchy.DescentContactOutputShape
-import hierarchy.DescentContactMaskPeriod
-import hierarchy.DescentResetDonorBook
-import hierarchy.DescentContactWidthPage
-import hierarchy.DescentContactMarkerShape
+import Hierarchy.DescentContactOutputShape
+import Hierarchy.DescentContactMaskPeriod
+import Hierarchy.DescentResetDonorBook
+import Hierarchy.DescentContactWidthPage
+import Hierarchy.DescentContactMarkerShape
 
 namespace OAI
 /-! # Shared source, target, count and selector tables for the positive contact fields -/

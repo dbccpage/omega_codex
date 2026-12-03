@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.CallableReentrant
-import optimization.linear_programming.ram.CallableOddCalls
-import optimization.linear_programming.ram.CallableWindow
-import optimization.linear_programming.geometry.GramEncoding
+import Optimization.LinearProgramming.RAM.CallableReentrant
+import Optimization.LinearProgramming.RAM.CallableOddCalls
+import Optimization.LinearProgramming.RAM.CallableWindow
+import Optimization.LinearProgramming.Geometry.GramEncoding
 
 /-! Stage a dynamic dense matrix and run its normal ROM while preserving the logical LP caller. -/
 namespace OAI

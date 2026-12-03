@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FixedCoordinateValueStrip
-import number_theory.totient_asymptotic.TerminalSliceCount
+import NumberTheory.TotientAsymptotic.FixedCoordinateValueStrip
+import NumberTheory.TotientAsymptotic.TerminalSliceCount
 
 namespace OAI
 

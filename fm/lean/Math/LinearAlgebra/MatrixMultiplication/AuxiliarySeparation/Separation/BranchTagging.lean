@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.separation.Basic
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.SupportExtension
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Separation.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.SupportExtension
 
 namespace OAI
 

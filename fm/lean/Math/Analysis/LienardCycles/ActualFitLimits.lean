@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CurvatureTransport
+import Analysis.LienardCycles.CurvatureTransport
 
 namespace OAI
 

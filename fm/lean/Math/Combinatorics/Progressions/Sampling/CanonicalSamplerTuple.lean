@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.BooleanSelectedDerivativeBound
-import combinatorics.progressions.estimates.SigmaAxisOperator
-import combinatorics.progressions.polynomial.MonomialArrayJet
+import Combinatorics.Progressions.Estimates.BooleanSelectedDerivativeBound
+import Combinatorics.Progressions.Estimates.SigmaAxisOperator
+import Combinatorics.Progressions.Polynomial.MonomialArrayJet
 
 namespace OAI
 

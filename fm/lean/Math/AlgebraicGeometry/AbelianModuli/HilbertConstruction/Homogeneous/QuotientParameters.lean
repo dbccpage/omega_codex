@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.LinearCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Coordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.LinearCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Coordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ProjectivePresentation
 
 /-! # Quotient Parameters -/
 

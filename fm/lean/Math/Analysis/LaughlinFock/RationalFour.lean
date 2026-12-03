@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.RationalThree
+import Analysis.LaughlinFock.RationalThree
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.AmplificationPartition
+import Analysis.KadisonKastler.AmplificationPartition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CountableUncoveredSeededEnds
-import analysis.circle_domains.selection.FiniteSeededRealFamily
+import Analysis.CircleDomains.Selection.CountableUncoveredSeededEnds
+import Analysis.CircleDomains.Selection.FiniteSeededRealFamily
 
 namespace OAI
 

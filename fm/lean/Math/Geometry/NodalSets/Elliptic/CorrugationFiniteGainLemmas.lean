@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationGainStage
+import Geometry.NodalSets.Elliptic.CorrugationGainStage
 
 namespace OAI
 

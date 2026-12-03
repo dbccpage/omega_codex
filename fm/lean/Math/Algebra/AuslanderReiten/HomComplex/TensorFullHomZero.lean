@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.hom_complex.FiniteFullHomZero
-import algebra.auslander_reiten.stable.TensorStableEnd
-import algebra.auslander_reiten.cones.ConcreteTwoConeEvaluation
+import Algebra.AuslanderReiten.HomComplex.FiniteFullHomZero
+import Algebra.AuslanderReiten.Stable.TensorStableEnd
+import Algebra.AuslanderReiten.Cones.ConcreteTwoConeEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.CocycleTensorIso
-import number_theory.pi_exponent.geometry.LineBundleFrameCocycle
+import NumberTheory.PiExponent.Approximation.CocycleTensorIso
+import NumberTheory.PiExponent.Geometry.LineBundleFrameCocycle
 
 namespace OAI
 

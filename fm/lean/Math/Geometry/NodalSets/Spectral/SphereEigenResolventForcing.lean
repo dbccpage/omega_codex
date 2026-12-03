@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartDivergenceData
-import geometry.nodal_sets.charts.SphereChartWeakDerivative
-import geometry.nodal_sets.elliptic.RealInteriorWeakProduct
+import Geometry.NodalSets.Charts.SphereChartDivergenceData
+import Geometry.NodalSets.Charts.SphereChartWeakDerivative
+import Geometry.NodalSets.Elliptic.RealInteriorWeakProduct
 
 namespace OAI
 

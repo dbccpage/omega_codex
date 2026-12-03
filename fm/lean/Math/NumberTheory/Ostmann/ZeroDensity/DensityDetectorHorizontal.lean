@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityDetectorVertical
-import number_theory.ostmann.zero_density.RectangleVerticalLimit
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorVertical
+import NumberTheory.Ostmann.ZeroDensity.RectangleVerticalLimit
 
 namespace OAI
 

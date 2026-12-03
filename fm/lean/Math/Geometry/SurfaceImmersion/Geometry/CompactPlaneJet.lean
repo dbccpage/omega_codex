@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PlaneDerivativeInjectivity
+import Geometry.SurfaceImmersion.Geometry.PlaneDerivativeInjectivity
 
 namespace OAI
 

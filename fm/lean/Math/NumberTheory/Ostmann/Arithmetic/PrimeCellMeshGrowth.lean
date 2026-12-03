@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeCellMeshCounts
+import NumberTheory.Ostmann.Arithmetic.PrimeCellMeshCounts
 
 namespace OAI
 

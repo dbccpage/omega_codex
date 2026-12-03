@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreeActionCovariance
-import analysis.commutator.HilbertStrong
+import Analysis.Commutator.FreeActionCovariance
+import Analysis.Commutator.HilbertStrong
 
 namespace OAI
 

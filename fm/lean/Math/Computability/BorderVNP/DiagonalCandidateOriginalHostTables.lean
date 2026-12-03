@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
 
 /-! # Host-source arguments on a returned processor's own published directory -/
 

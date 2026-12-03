@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.PrimitiveBlockRows
-import combinatorics.chromatic.walls.ThresholdWords
-import combinatorics.chromatic.graded_algebra.EnergyLaurentFinite
+import Combinatorics.Chromatic.Shuffle.PrimitiveBlockRows
+import Combinatorics.Chromatic.Walls.ThresholdWords
+import Combinatorics.Chromatic.GradedAlgebra.EnergyLaurentFinite
 
 namespace OAI
 

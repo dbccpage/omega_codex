@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.finite.RepresentativePullback
-import number_theory.padic_hodge.integral_comparison.CoverCharacterNaturality
-import number_theory.padic_hodge.integral_comparison.InjectivePresentationMorphism
-import number_theory.padic_hodge.integral_comparison.finite.CoverCharacter
+import NumberTheory.PadicHodge.IntegralComparison.Finite.RepresentativePullback
+import NumberTheory.PadicHodge.IntegralComparison.CoverCharacterNaturality
+import NumberTheory.PadicHodge.IntegralComparison.InjectivePresentationMorphism
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CoverCharacter
 
 /-! # Pullback Character -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverSiteFiniteMotions
-import computability.border_vnp.ShortenEpochConcentration
+import Computability.BorderVNP.CoverSiteFiniteMotions
+import Computability.BorderVNP.ShortenEpochConcentration
 
 /-!
 # Choosing the final rounding motion of an epoch

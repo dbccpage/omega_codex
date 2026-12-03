@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.HermitianPair
+import Geometry.PrescribedRicci.HermitianPair
 
 namespace OAI
 

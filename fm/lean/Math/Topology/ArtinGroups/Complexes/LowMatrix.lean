@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.Level
-import topology.artin_groups.complexes.DownClosed
+import Topology.ArtinGroups.Quivers.Level
+import Topology.ArtinGroups.Complexes.DownClosed
 
 namespace OAI
 

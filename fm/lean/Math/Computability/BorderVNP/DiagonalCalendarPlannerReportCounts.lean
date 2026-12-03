@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarIssuedCellDirectory
-import computability.border_vnp.DiagonalCalendarReturnedMarkers
-import computability.border_vnp.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarIssuedCellDirectory
+import Computability.BorderVNP.DiagonalCalendarReturnedMarkers
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
 
 /-! # The original count fields on each planner receiving cell -/
 

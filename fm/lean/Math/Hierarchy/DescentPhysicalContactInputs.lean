@@ -1,4 +1,4 @@
-import hierarchy.DescentContactHaloRoom
+import Hierarchy.DescentContactHaloRoom
 
 namespace OAI
 /-! # Direct observations before retile on the actual occupied donor, halo and mass RAM -/

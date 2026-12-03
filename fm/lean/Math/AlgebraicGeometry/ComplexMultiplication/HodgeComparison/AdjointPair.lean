@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.AdjointPointPair
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricEnergyInvariant
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AdjointPointPair
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricEnergyInvariant
 
 /-! # Adjoint Pair -/
 

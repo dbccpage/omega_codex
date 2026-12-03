@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.ProjectiveModelComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.HomotopyBoundaryDetection
-import algebraic_geometry.quotients.finite_descent.ShortComplexEndpointHomotopy
-import algebraic_geometry.quotients.finite_descent.TensorProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.ProjectiveModelComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HomotopyBoundaryDetection
+import AlgebraicGeometry.Quotients.FiniteDescent.ShortComplexEndpointHomotopy
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorProducts
 
 /-! # Model Comparison Detection -/
 

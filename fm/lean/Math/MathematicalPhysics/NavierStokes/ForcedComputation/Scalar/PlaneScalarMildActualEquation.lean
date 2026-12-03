@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildJetTime
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarDuhamelCoefficients
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildJetTime
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarDuhamelCoefficients
 
 namespace OAI
 

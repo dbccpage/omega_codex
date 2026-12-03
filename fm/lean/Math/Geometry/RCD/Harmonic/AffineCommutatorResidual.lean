@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.AffineCommutatorIdentity
-import geometry.rcd.harmonic.RadialDerivativeNorms
-import geometry.rcd.harmonic.RadialLinearRepresentatives
+import Geometry.RCD.Harmonic.AffineCommutatorIdentity
+import Geometry.RCD.Harmonic.RadialDerivativeNorms
+import Geometry.RCD.Harmonic.RadialLinearRepresentatives
 
 namespace OAI
 

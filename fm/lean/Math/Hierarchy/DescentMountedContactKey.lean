@@ -1,5 +1,5 @@
-import hierarchy.DescentMountedGoodKeys
-import hierarchy.DescentInstalledRotorContact
+import Hierarchy.DescentMountedGoodKeys
+import Hierarchy.DescentInstalledRotorContact
 
 namespace OAI
 /-! # The original installed tap and every word in its occupied contact lane -/

@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.fourth.OperatorRecovery
-import analysis.pde.schauder.boundary.FourthCoordinateSource
-import analysis.pde.schauder.calculus.FourthHolderTransport
+import Analysis.PDE.Elliptic.Boundary.Fourth.OperatorRecovery
+import Analysis.PDE.Schauder.Boundary.FourthCoordinateSource
+import Analysis.PDE.Schauder.Calculus.FourthHolderTransport
 
 noncomputable section
 open Set

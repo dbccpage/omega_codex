@@ -1,8 +1,8 @@
-import hierarchy.DescentPrivateMeterClock
-import hierarchy.DescentDatedAddressRate
-import hierarchy.DescentPackedMatchROMGeometry
+import Hierarchy.DescentPrivateMeterClock
+import Hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentPackedMatchROMGeometry
 
-import hierarchy.DescentPublicObservedWordRoom
+import Hierarchy.DescentPublicObservedWordRoom
 
 namespace OAI
 /-! # Address rates for the chronological schedule and matcher -/

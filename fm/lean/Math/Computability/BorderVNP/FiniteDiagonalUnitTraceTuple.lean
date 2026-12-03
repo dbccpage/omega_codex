@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalNativeBranches
-import computability.border_vnp.FiniteDiagonalUnitTracePacket
+import Computability.BorderVNP.FiniteDiagonalNativeBranches
+import Computability.BorderVNP.FiniteDiagonalUnitTracePacket
 
 /-! # The unit tag indexes exactly the accepted physical unit tuple
 

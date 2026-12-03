@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CentralRectangle
-import number_theory.dirichlet_l.prime_rows.CentralZTail
+import NumberTheory.DirichletL.PrimeRows.CentralRectangle
+import NumberTheory.DirichletL.PrimeRows.CentralZTail
 
 namespace OAI
 

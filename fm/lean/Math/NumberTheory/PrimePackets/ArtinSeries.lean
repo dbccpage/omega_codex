@@ -1,7 +1,7 @@
 import Mathlib
-import number_theory.prime_packets.ArtinEuler
-import number_theory.prime_packets.FrobeniusConductor
-import number_theory.prime_packets.SplitEuler
+import NumberTheory.PrimePackets.ArtinEuler
+import NumberTheory.PrimePackets.FrobeniusConductor
+import NumberTheory.PrimePackets.SplitEuler
 
 namespace OAI
 

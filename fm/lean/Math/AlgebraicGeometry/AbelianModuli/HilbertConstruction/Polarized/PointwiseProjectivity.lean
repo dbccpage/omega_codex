@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointwiseGeometricProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Ampleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointwiseGeometricProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Ampleness
 
 /-! # Pointwise Projectivity -/
 

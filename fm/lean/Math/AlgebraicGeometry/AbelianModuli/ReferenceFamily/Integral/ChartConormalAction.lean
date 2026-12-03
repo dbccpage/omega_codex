@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.CoefficientChartIntegralAction
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoefficientPoints
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientDualAction
-import algebraic_geometry.abelian_moduli.reference_family.integral.BasisLocalDualRelations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.CoefficientChartIntegralAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoefficientPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientDualAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.BasisLocalDualRelations
 
 /-! # Chart Conormal Action -/
 

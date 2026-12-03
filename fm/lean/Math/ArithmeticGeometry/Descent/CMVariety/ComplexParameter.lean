@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.SmoothArithmetic
-import arithmetic_geometry.descent.cm_variety.AlgebraicPoints
-import arithmetic_geometry.descent.cm_variety.IntrinsicIsolatedPoint
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import ArithmeticGeometry.Descent.CMVariety.SmoothArithmetic
+import ArithmeticGeometry.Descent.CMVariety.AlgebraicPoints
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicIsolatedPoint
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Complex Parameter -/
 

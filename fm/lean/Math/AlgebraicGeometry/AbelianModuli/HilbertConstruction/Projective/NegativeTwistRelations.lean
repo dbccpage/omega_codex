@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.NegativeTwistCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.QuasicoherentKernels
-import algebraic_geometry.hilbert_scheme.presentations.projective.Properness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.NegativeTwistCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.QuasicoherentKernels
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Properness
 import Mathlib.CategoryTheory.Abelian.Exact
 
 /-! # Negative Twist Relations -/

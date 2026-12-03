@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ResidueBoxSliceSubtypeSites
-import combinatorics.progressions.nilpotent.LocalMajorDenseSliceNiltest
+import Combinatorics.Progressions.Lattices.ResidueBoxSliceSubtypeSites
+import Combinatorics.Progressions.Nilpotent.LocalMajorDenseSliceNiltest
 
 namespace OAI
 

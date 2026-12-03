@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.SequentialDecoder
+import InformationTheory.AmplitudeDamping.SequentialDecoder
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.HierarchyResponse
+import Combinatorics.ThinTrees.HierarchyResponse
 
 namespace OAI
 

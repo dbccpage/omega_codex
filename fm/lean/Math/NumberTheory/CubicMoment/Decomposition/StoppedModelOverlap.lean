@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedCubeRoughness
-import number_theory.cubic_moment.estimates.CubeModelOverlap
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeRoughness
+import NumberTheory.CubicMoment.Estimates.CubeModelOverlap
 
 namespace OAI
 

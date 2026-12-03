@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.DicksonAdjoint
+import Analysis.KadisonSimilarity.Derivation.DicksonAdjoint
 import Mathlib.Analysis.CStarAlgebra.PositiveLinearMap
 
 namespace OAI

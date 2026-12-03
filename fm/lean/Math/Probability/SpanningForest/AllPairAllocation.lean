@@ -1,6 +1,6 @@
-import probability.spanning_forest.GraphBalls
-import probability.spanning_forest.GraphDomain
-import probability.spanning_forest.EdgeAllocationMeasurable
+import Probability.SpanningForest.GraphBalls
+import Probability.SpanningForest.GraphDomain
+import Probability.SpanningForest.EdgeAllocationMeasurable
 
 namespace OAI
 

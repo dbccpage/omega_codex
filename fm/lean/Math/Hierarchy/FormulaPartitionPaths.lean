@@ -1,5 +1,5 @@
-import hierarchy.FormulaPartitionStep
-import hierarchy.FormulaDepth
+import Hierarchy.FormulaPartitionStep
+import Hierarchy.FormulaDepth
 import Mathlib.Data.Finsupp.Weight
 
 namespace OAI

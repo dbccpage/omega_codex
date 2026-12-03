@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.PlaneHeightDistribution
+import Analysis.RieszRectifiability.Rigidity.PlaneHeightDistribution
 
 namespace OAI
 

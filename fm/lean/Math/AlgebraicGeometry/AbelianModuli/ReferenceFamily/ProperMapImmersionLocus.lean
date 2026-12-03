@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.FiberwiseOpenLocus
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FiberwiseOpenLocus
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion

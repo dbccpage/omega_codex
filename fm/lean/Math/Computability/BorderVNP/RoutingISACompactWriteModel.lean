@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATableState
-import computability.border_vnp.RoutingISAHeader
+import Computability.BorderVNP.RoutingISATableState
+import Computability.BorderVNP.RoutingISAHeader
 
 /-! # Fixed native instructions for packing a private descriptor
 

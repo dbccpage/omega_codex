@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ChartOverlaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ChartOverlaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveCharts
 import Mathlib.AlgebraicGeometry.Gluing
 
 /-! # Sections Projective Morphism -/

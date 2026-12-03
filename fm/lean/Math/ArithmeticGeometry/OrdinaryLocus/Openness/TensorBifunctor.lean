@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorUnit
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorUnit
 import Mathlib.CategoryTheory.Adjunction.Mates
 import Mathlib.CategoryTheory.Products.Basic
 

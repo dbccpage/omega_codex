@@ -1,4 +1,4 @@
-import hierarchy.DescentIssuedRootRoom
+import Hierarchy.DescentIssuedRootRoom
 
 namespace OAI
 /-! # The root catalogue preserves the matrix operands used by the sender -/

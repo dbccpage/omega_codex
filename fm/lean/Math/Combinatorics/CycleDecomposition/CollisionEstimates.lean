@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.Pairing
+import Combinatorics.CycleDecomposition.Pairing
 
 namespace OAI
 

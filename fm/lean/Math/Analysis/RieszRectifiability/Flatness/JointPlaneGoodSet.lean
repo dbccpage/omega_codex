@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.LeastSquaredExcess
+import Analysis.RieszRectifiability.Kernel.LeastSquaredExcess
 
 namespace OAI
 

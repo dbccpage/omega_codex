@@ -1,4 +1,4 @@
-import linear_algebra.moore.Blocks
+import LinearAlgebra.Moore.Blocks
 
 /-! Signed Schur complementation with an arbitrary positive quaternionic spatial block. -/
 

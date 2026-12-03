@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRoutingSewn
-import computability.border_vnp.PackedRoutingOwnedArrays
+import Computability.BorderVNP.PackedRoutingSewn
+import Computability.BorderVNP.PackedRoutingOwnedArrays
 
 /-! # Publishing the secondary task controls from the geometry advice
 

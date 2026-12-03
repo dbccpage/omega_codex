@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.SpinWork
+import Analysis.LaughlinGap.SpinWork
 
 namespace OAI
 

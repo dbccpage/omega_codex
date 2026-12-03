@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMWeightedOrder
+import Hierarchy.ProtocolRAMWeightedOrder
 import Mathlib.Tactic
 
 namespace OAI

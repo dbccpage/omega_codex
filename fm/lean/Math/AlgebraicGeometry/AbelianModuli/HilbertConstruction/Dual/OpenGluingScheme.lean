@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.CoverRepresentability
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.BaseChange
-import algebraic_geometry.picard.homomorphisms.GroupFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.CoverRepresentability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.BaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.GroupFunctor
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 

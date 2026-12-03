@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.CartierEuler
-import algebraic_geometry.seshadri.intersection.AmbientCurveDegree
-import algebraic_geometry.seshadri.divisors.CoprimeDivisor
-import algebraic_geometry.seshadri.intersection.QuadraticSequence
+import AlgebraicGeometry.Seshadri.Intersection.CartierEuler
+import AlgebraicGeometry.Seshadri.Intersection.AmbientCurveDegree
+import AlgebraicGeometry.Seshadri.Divisors.CoprimeDivisor
+import AlgebraicGeometry.Seshadri.Intersection.QuadraticSequence
 
 namespace OAI
 

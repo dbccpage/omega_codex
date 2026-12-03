@@ -1,5 +1,5 @@
-import hierarchy.DescentDepotSetup
-import hierarchy.DescentPrivateDepotNames
+import Hierarchy.DescentDepotSetup
+import Hierarchy.DescentPrivateDepotNames
 
 namespace OAI
 /-! # Shared fully mounted ordinary date and the actual budgeted lane width -/

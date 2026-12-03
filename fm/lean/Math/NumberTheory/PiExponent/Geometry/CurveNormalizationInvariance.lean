@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.cohomology.CurveFinitePushforwardCohomology
-import number_theory.pi_exponent.cohomology.CurveNormalizationEuler
-import number_theory.pi_exponent.geometry.BirationalOpenIso
-import number_theory.pi_exponent.geometry.CurveFinitePushforwardCoherent
-import number_theory.pi_exponent.geometry.CurveNormalizationUnit
+import NumberTheory.PiExponent.Cohomology.CurveFinitePushforwardCohomology
+import NumberTheory.PiExponent.Cohomology.CurveNormalizationEuler
+import NumberTheory.PiExponent.Geometry.BirationalOpenIso
+import NumberTheory.PiExponent.Geometry.CurveFinitePushforwardCoherent
+import NumberTheory.PiExponent.Geometry.CurveNormalizationUnit
 
 namespace OAI
 

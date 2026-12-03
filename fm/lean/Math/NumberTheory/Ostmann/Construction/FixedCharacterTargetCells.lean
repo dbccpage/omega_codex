@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterTargetCode
-import number_theory.ostmann.characters.CharacterMeanRotation
+import NumberTheory.Ostmann.Characters.CharacterTargetCode
+import NumberTheory.Ostmann.Characters.CharacterMeanRotation
 
 namespace OAI
 

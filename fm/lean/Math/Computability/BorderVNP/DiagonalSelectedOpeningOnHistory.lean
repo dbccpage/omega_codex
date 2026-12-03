@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateBankReportTests
+import Computability.BorderVNP.DiagonalCandidateBankReportTests
 
 /-! # Return the observed opener to its original registered lookup -/
 

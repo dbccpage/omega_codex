@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionInverseRow
+import Computability.BorderVNP.TransmissionInverseRow
 
 /-! # Recovering the permitted bit assignment from a returning transmission program -/
 

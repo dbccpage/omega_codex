@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedBlockSpinEvaluation
+import Probability.InvariantIsing.Magnetic.RestrictedBlockSpinEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineTransducerCopy
+import Combinatorics.IndependentSets.Machines.MachineTransducerCopy
 
 namespace OAI
 

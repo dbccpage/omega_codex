@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.reflection.OriginalCellBounds
-import number_theory.dirichlet_l.reflection.PoolArithmetic
-import number_theory.dirichlet_l.reflection.MarkedLevel
-import number_theory.dirichlet_l.reflection.ChoiceTransport
-import number_theory.dirichlet_l.reflection.TupleSectors
+import NumberTheory.DirichletL.Reflection.OriginalCellBounds
+import NumberTheory.DirichletL.Reflection.PoolArithmetic
+import NumberTheory.DirichletL.Reflection.MarkedLevel
+import NumberTheory.DirichletL.Reflection.ChoiceTransport
+import NumberTheory.DirichletL.Reflection.TupleSectors
 
 namespace OAI
 

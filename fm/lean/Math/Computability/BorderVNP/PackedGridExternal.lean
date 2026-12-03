@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridRepeat
-import computability.border_vnp.DiagonalTaggedStep
+import Computability.BorderVNP.PackedGridRepeat
+import Computability.BorderVNP.DiagonalTaggedStep
 
 /-! # Public external port intervals for the bottom bundle
 

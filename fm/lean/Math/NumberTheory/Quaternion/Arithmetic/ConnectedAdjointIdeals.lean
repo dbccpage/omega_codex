@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.AdjointClosed
-import number_theory.quaternion.arithmetic.LieIdealOrbit
-import number_theory.arithmetic_groups.lattices.ExponentialNormal
+import NumberTheory.Quaternion.Arithmetic.AdjointClosed
+import NumberTheory.Quaternion.Arithmetic.LieIdealOrbit
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialNormal
 
 /-! # Connected Adjoint Ideals -/
 

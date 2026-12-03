@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.RestrictLabel
+import Combinatorics.TriangleRemoval.Embeddings.RestrictLabel
 
 namespace OAI
 

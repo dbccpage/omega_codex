@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.physical.PairedDefinitions
-import geometry.cylinder_covering.physical.Cost
-import geometry.cylinder_covering.convexity.TriangularSimilarity
+import Geometry.CylinderCovering.Physical.PairedDefinitions
+import Geometry.CylinderCovering.Physical.Cost
+import Geometry.CylinderCovering.Convexity.TriangularSimilarity
 
 namespace OAI
 

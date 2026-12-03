@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryRefreshElectedJobs
-import three_flat.ram.HistoryRefreshPairRoom
+import ThreeFlat.RAM.HistoryRefreshElectedJobs
+import ThreeFlat.RAM.HistoryRefreshPairRoom
 
 namespace OAI
 /-! # Published memory, cost and address bounds of an elected refresh party -/

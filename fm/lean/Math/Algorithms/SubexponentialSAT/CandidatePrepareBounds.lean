@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.CandidatePrepareProgram
-import algorithms.subexponential_sat.ExecSelectedFamilySize
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.CandidatePrepareProgram
+import Algorithms.SubexponentialSAT.ExecSelectedFamilySize
 
 namespace OAI.Algorithms
 

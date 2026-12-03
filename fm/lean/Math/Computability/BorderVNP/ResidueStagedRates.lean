@@ -1,6 +1,6 @@
-import computability.border_vnp.ResiduePinRates
-import computability.border_vnp.ResidueReaderRates
-import computability.border_vnp.DiagonalResidueRAMRealization
+import Computability.BorderVNP.ResiduePinRates
+import Computability.BorderVNP.ResidueReaderRates
+import Computability.BorderVNP.DiagonalResidueRAMRealization
 
 /-!
 # One uniform bound on the actual staged residue-entry circuit

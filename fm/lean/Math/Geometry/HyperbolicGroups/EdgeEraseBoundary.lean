@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.BoundaryList
-import geometry.hyperbolic_groups.BoundaryRotation
-import geometry.hyperbolic_groups.BoundarySplice
-import geometry.hyperbolic_groups.BoundaryEraseList
-import geometry.hyperbolic_groups.EdgeErase
+import Geometry.HyperbolicGroups.BoundaryList
+import Geometry.HyperbolicGroups.BoundaryRotation
+import Geometry.HyperbolicGroups.BoundarySplice
+import Geometry.HyperbolicGroups.BoundaryEraseList
+import Geometry.HyperbolicGroups.EdgeErase
 
 namespace OAI
 

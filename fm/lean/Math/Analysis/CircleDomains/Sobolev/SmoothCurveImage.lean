@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothCurveCoarea
+import Analysis.CircleDomains.Sobolev.SmoothCurveCoarea
 
 namespace OAI
 

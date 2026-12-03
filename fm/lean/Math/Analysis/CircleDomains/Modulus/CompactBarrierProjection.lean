@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SobolevBarrierCollapse
-import analysis.circle_domains.topology.PhysicalFrontierCrossings
+import Analysis.CircleDomains.Sobolev.SobolevBarrierCollapse
+import Analysis.CircleDomains.Topology.PhysicalFrontierCrossings
 
 namespace OAI
 

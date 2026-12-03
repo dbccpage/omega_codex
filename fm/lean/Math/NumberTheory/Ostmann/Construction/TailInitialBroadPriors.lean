@@ -1,8 +1,8 @@
-import number_theory.ostmann.construction.TailSpectatorPool
-import number_theory.ostmann.construction.TailBroadPriorBalance
-import number_theory.ostmann.construction.InitialHalfListWeights
-import number_theory.ostmann.construction.SupportedInitialLogSum
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Construction.TailSpectatorPool
+import NumberTheory.Ostmann.Construction.TailBroadPriorBalance
+import NumberTheory.Ostmann.Construction.InitialHalfListWeights
+import NumberTheory.Ostmann.Construction.SupportedInitialLogSum
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

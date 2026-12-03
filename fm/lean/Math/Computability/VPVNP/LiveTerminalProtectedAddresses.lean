@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveCompressedPairStartupInputs
-import computability.vpvnp.LiveProgramCompressedPairPaths
+import Computability.VPVNP.LiveCompressedPairStartupInputs
+import Computability.VPVNP.LiveProgramCompressedPairPaths
 
 /-!
 # The live addresses protected by the compressed pair terminal traversal

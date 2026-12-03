@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.CompletedInverse
-import combinatorics.chromatic.walls.WeightedRay
-import combinatorics.chromatic.walls.HNTorusFactor
+import Combinatorics.Chromatic.Walls.CompletedInverse
+import Combinatorics.Chromatic.Walls.WeightedRay
+import Combinatorics.Chromatic.Walls.HNTorusFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRelaySavedPacket
-import hierarchy.DescentMeasuredBankBadge
+import Hierarchy.DescentRelaySavedPacket
+import Hierarchy.DescentMeasuredBankBadge
 
 namespace OAI
 /-! # The saved old packet at a real reblocked bank site -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszMovingHankel
-import number_theory.joint_dickman.analysis.ZetaPerronScale
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszMovingHankel
+import NumberTheory.JointDickman.Analysis.ZetaPerronScale
 
 namespace OAI
 

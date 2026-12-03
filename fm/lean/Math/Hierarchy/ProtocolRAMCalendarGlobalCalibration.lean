@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarGlobalTests
-import hierarchy.ProtocolRAMCalendarInventory
-import hierarchy.ProbeCommodityBounds
+import Hierarchy.ProtocolRAMCalendarGlobalTests
+import Hierarchy.ProtocolRAMCalendarInventory
+import Hierarchy.ProbeCommodityBounds
 
 namespace OAI
 /-! # Closing the chronological score calibration using the actual resident price banks -/

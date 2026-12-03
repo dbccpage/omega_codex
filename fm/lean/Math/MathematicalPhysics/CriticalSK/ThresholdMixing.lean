@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.VariationalDefinitions
-import mathematical_physics.critical_sk.ThresholdContraction
+import MathematicalPhysics.CriticalSK.VariationalDefinitions
+import MathematicalPhysics.CriticalSK.ThresholdContraction
 
 namespace OAI
 

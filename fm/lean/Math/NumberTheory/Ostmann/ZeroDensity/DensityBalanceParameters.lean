@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityMomentCutoff
+import NumberTheory.Ostmann.ZeroDensity.DensityMomentCutoff
 
 namespace OAI
 

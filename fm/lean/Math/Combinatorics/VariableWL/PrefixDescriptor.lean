@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.PrefixAlphabet
+import Combinatorics.VariableWL.PrefixAlphabet
 
 namespace OAI
 

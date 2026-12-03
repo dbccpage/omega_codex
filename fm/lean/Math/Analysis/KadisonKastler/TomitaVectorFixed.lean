@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaVectorProjection
+import Analysis.KadisonKastler.TomitaVectorProjection
 
 namespace OAI
 

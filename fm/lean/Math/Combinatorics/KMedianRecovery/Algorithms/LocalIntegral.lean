@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.LocalBest
-import combinatorics.k_median_recovery.geometry.LocalTransport
+import Combinatorics.KMedianRecovery.Geometry.LocalBest
+import Combinatorics.KMedianRecovery.Geometry.LocalTransport
 
 namespace OAI
 

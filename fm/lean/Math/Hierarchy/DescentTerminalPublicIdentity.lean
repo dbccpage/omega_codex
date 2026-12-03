@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalAppendixNumbers
-import hierarchy.DescentTerminalPaidBoot
+import Hierarchy.DescentTerminalAppendixNumbers
+import Hierarchy.DescentTerminalPaidBoot
 
 namespace OAI
 /-! # The immutable last column of the terminal input and its literal pins -/

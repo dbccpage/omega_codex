@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.PullbackReembedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.ProjectedGraphRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.PullbackReembedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.ProjectedGraphRecovery
 
 /-! # Pullback Graph Embedding -/
 

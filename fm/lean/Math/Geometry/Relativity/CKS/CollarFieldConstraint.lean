@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarFieldTensor
-import geometry.relativity.cks.CollarFieldBounded
+import Geometry.Relativity.CKS.CollarFieldTensor
+import Geometry.Relativity.CKS.CollarFieldBounded
 
 namespace OAI
 

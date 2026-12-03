@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PairedScheduledHistory
+import NumberTheory.Ostmann.Construction.PairedScheduledHistory
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsShrinkGreedy
+import Computability.VPVNP.CompressorRecordsShrinkGreedy
 
 /-!
 # Addresses stored in the color and offset operand records

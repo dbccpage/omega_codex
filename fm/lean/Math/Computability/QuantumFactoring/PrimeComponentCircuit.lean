@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.FactorVerifierBounds
-import computability.quantum_factoring.GcdCircuit
+import Computability.QuantumFactoring.FactorVerifierBounds
+import Computability.QuantumFactoring.GcdCircuit
 
 namespace OAI
 

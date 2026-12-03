@@ -1,4 +1,4 @@
-import representation_theory.foulkes_howe.Functoriality
+import RepresentationTheory.FoulkesHowe.Functoriality
 
 namespace OAI
 

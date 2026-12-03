@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGlobalLocalRellich
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalLocalRellich
 
 namespace OAI
 

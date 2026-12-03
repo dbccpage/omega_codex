@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ConvexPhaseDecomposition
+import Geometry.SurfaceImmersion.Atlas.ConvexPhaseDecomposition
 
 namespace OAI
 

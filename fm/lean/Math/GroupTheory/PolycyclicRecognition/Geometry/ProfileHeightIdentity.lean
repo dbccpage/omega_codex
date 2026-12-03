@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.RescaledProfiles
-import group_theory.polycyclic_recognition.analysis.PairChartSampling
-import group_theory.polycyclic_recognition.geometry.PairHeightCocycle
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledProfiles
+import GroupTheory.PolycyclicRecognition.Analysis.PairChartSampling
+import GroupTheory.PolycyclicRecognition.Geometry.PairHeightCocycle
 
 namespace OAI
 

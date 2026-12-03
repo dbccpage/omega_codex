@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.OriginalBochner
-import geometry.weak_hessian.heat_flow.HeatSobolevTime
-import geometry.weak_hessian.sobolev.WeightedGradientLoss
-import geometry.weak_hessian.heat_flow.HeatEnergyQuotient
+import Geometry.WeakHessian.Sobolev.OriginalBochner
+import Geometry.WeakHessian.HeatFlow.HeatSobolevTime
+import Geometry.WeakHessian.Sobolev.WeightedGradientLoss
+import Geometry.WeakHessian.HeatFlow.HeatEnergyQuotient
 
 namespace OAI
 

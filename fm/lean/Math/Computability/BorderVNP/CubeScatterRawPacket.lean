@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterRawCopy
-import computability.border_vnp.CubeScatterRawFrame
+import Computability.BorderVNP.CubeScatterRawCopy
+import Computability.BorderVNP.CubeScatterRawFrame
 
 /-! # A returning packet validates its raw selector independently of the crossing data -/
 

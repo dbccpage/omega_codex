@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.subgroup.DefectCoordinates
-import algebraic_geometry.picard.poincare_bundle.subgroup.DefectParameters
-import algebraic_geometry.picard.poincare_bundle.FiberIsomorphismRatios
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.DefectCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.DefectParameters
+import AlgebraicGeometry.Picard.PoincareBundle.FiberIsomorphismRatios
 
 /-! # Origin Path Defect Symmetry -/
 

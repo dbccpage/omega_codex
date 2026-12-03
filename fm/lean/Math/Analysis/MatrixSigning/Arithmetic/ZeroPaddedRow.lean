@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.RowDotBounds
+import Analysis.MatrixSigning.Matrices.RowDotBounds
 
 namespace OAI
 

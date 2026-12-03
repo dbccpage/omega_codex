@@ -1,6 +1,6 @@
 import Mathlib
-import computability.finite_compiler.Quotients
-import group_theory.simple_overgroups.ContextualTables
+import Computability.FiniteCompiler.Quotients
+import GroupTheory.SimpleOvergroups.ContextualTables
 
 namespace OAI
 

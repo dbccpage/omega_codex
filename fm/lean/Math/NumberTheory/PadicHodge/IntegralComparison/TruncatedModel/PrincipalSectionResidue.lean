@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFractionGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedResidue
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedSection
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFractionGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedResidue
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedSection
 
 /-! # Principal Section Residue -/
 

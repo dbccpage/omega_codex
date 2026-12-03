@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterTagCodedArithmetic
-import computability.near_square_root.InterchangeROMTableSpelling
+import Computability.NearSquareRoot.ScheduleRegisterTagCodedArithmetic
+import Computability.NearSquareRoot.InterchangeROMTableSpelling
 
 /-! # Literal spellings of the scale-pass registers
 

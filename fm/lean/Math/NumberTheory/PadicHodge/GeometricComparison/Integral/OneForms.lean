@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.FormsEquivalenceD
-import number_theory.padic_hodge.geometric_comparison.FrobeniusDifferential
+import AlgebraicGeometry.Crystalline.Cohomology.FormsEquivalenceD
+import NumberTheory.PadicHodge.GeometricComparison.FrobeniusDifferential
 
 /-! # One Forms -/
 

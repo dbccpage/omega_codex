@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeTailProductMellin
-import number_theory.cubic_moment.estimates.TypeIProductWindow
-import number_theory.cubic_moment.estimates.SharpHeightMultiplier
+import NumberTheory.CubicMoment.Estimates.PrimeTailProductMellin
+import NumberTheory.CubicMoment.Estimates.TypeIProductWindow
+import NumberTheory.CubicMoment.Estimates.SharpHeightMultiplier
 
 namespace OAI
 

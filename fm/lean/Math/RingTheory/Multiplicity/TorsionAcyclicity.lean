@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechHomologyProp
+import RingTheory.Multiplicity.LechHomologyProp
 
 namespace OAI
 

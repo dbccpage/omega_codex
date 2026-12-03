@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.CellVariance
+import Analysis.RieszRectifiability.Nets.CellVariance
 
 namespace OAI
 

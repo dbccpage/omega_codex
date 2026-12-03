@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireTapeAdmission
+import Hierarchy.TaggedWireTapeAdmission
 
 namespace OAI
 /-! # The original immutable binary tape, read at the true chronology -/

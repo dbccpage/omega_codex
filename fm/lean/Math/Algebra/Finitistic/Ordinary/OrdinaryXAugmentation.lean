@@ -1,7 +1,7 @@
-import algebra.finitistic.ordinary.OrdinaryXResolution
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalForget
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalSingle
-import algebra.finitistic.ordinary.OrdinaryRetainedCongruence
+import Algebra.Finitistic.Ordinary.OrdinaryXResolution
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalForget
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalSingle
+import Algebra.Finitistic.Ordinary.OrdinaryRetainedCongruence
 
 namespace OAI
 noncomputable section

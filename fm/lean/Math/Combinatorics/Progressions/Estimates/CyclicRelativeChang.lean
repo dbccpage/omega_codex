@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Complex.ExponentialBounds
 import Mathlib.Combinatorics.Additive.Randomisation
-import combinatorics.progressions.fourier.RelativeSpectrumDimension
-import combinatorics.progressions.fourier.TranslatedBohrDifference
+import Combinatorics.Progressions.Fourier.RelativeSpectrumDimension
+import Combinatorics.Progressions.Fourier.TranslatedBohrDifference
 
 namespace OAI
 

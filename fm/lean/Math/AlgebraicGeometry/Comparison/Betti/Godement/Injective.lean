@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.godement.Resolution
-import algebraic_geometry.comparison.betti.ResolutionExactImage
-import algebraic_geometry.comparison.betti.InjectiveFlasque
-import algebraic_geometry.comparison.betti.FlasqueNatQuasiIso
+import AlgebraicGeometry.Comparison.Betti.Godement.Resolution
+import AlgebraicGeometry.Comparison.Betti.ResolutionExactImage
+import AlgebraicGeometry.Comparison.Betti.InjectiveFlasque
+import AlgebraicGeometry.Comparison.Betti.FlasqueNatQuasiIso
 
 /-! # Injective -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformationSplit
-import linear_algebra.finite_fourier.Cyclic
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformationSplit
+import LinearAlgebra.FiniteFourier.Cyclic
 
 /-! # Fourier factors of the split endpoint
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseCapacity
-import hierarchy.ProtocolRAMCalendarMarketShape
-import hierarchy.ProbeStageTemplateSize
+import Hierarchy.ProtocolRAMPurchaseCapacity
+import Hierarchy.ProtocolRAMCalendarMarketShape
+import Hierarchy.ProbeStageTemplateSize
 
 namespace OAI
 /-! # Readiness of the sampler on its actual calendar shelf -/

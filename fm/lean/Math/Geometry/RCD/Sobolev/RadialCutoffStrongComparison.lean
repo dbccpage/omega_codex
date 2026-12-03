@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.RadialCutoffEnergyIdentity
-import geometry.rcd.sobolev.ScaledRadialCutoffSobolev
-import geometry.rcd.sobolev.ContainingMassPoissonComparison
+import Geometry.RCD.Sobolev.RadialCutoffEnergyIdentity
+import Geometry.RCD.Sobolev.ScaledRadialCutoffSobolev
+import Geometry.RCD.Sobolev.ContainingMassPoissonComparison
 
 namespace OAI
 

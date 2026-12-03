@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicScalarPairing
-import mathematical_physics.defocusing_nls.spectrum.SpectralSmoothPairTesting
-import mathematical_physics.defocusing_nls.spectrum.SpectralObservationZero
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicScalarPairing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSmoothPairTesting
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralObservationZero
 
 namespace OAI
 

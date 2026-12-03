@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.PointedBlockBoundary
-import topology.artin_groups.harmonic.NullPatch2
+import Topology.ArtinGroups.ParabolicIntersections.PointedBlockBoundary
+import Topology.ArtinGroups.Harmonic.NullPatch2
 
 namespace OAI
 

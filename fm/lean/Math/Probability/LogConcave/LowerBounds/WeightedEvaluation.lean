@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.lower_bounds.Theta
+import Probability.LogConcave.LowerBounds.Theta
 
 namespace OAI
 

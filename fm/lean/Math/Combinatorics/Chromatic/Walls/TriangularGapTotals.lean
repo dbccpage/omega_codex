@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularGaps
-import combinatorics.chromatic.walls.TriangularGapPairing
+import Combinatorics.Chromatic.Walls.TriangularGaps
+import Combinatorics.Chromatic.Walls.TriangularGapPairing
 
 namespace OAI
 

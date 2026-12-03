@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RootGeneratorHomExt
+import GroupTheory.PolycyclicRecognition.Geometry.RootGeneratorHomExt
 
 namespace OAI
 

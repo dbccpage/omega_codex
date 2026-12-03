@@ -1,8 +1,8 @@
-import analysis.pde.dirichlet.rough.parameter.Base
-import analysis.pde.dirichlet.rough.moore.DerivativeShift
-import analysis.pde.schauder.calculus.parameter.Inverse
-import analysis.fourier.wave_packets.ParameterBaseAlgebra
-import analysis.normed.function.holder.C2HolderEquationLimit
+import Analysis.PDE.Dirichlet.Rough.Parameter.Base
+import Analysis.PDE.Dirichlet.Rough.Moore.DerivativeShift
+import Analysis.PDE.Schauder.Calculus.Parameter.Inverse
+import Analysis.Fourier.WavePackets.ParameterBaseAlgebra
+import Analysis.Normed.Function.Holder.C2HolderEquationLimit
 
 noncomputable section
 open Set Filter Module Metric

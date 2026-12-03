@@ -1,6 +1,6 @@
-import algebraic_geometry.character_varieties.frames.MarkedFrames
-import algebraic_geometry.character_varieties.frames.FrameTransport
-import algebraic_geometry.character_varieties.frames.SeamCoordinates
+import AlgebraicGeometry.CharacterVarieties.Frames.MarkedFrames
+import AlgebraicGeometry.CharacterVarieties.Frames.FrameTransport
+import AlgebraicGeometry.CharacterVarieties.Frames.SeamCoordinates
 
 namespace OAI
 

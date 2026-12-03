@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialFamilies
-import group_theory.polycyclic_recognition.geometry.PolynomialMinorDifferential
-import group_theory.polycyclic_recognition.analysis.SubexponentialPolynomialImage
-import group_theory.polycyclic_recognition.geometry.CompactDerivativeBounds
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialFamilies
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialMinorDifferential
+import GroupTheory.PolycyclicRecognition.Analysis.SubexponentialPolynomialImage
+import GroupTheory.PolycyclicRecognition.Geometry.CompactDerivativeBounds
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 namespace OAI

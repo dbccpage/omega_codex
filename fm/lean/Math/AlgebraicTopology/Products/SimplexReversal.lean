@@ -1,4 +1,4 @@
-import algebraic_topology.products.SimplexFaceIdentities
+import AlgebraicTopology.Products.SimplexFaceIdentities
 import Mathlib.Data.Fin.Rev
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Basic
 

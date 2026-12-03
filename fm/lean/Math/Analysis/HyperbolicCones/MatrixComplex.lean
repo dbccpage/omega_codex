@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.MatrixLinear
-import analysis.hyperbolic_cones.PolynomialEvaluation
+import Analysis.HyperbolicCones.MatrixLinear
+import Analysis.HyperbolicCones.PolynomialEvaluation
 
 namespace OAI
 

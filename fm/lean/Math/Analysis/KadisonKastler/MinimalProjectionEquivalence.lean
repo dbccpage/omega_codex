@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedTypeIInjectivity
-import analysis.kadison_kastler.ProjectionSemifiniteness
-import analysis.kadison_kastler.SemifiniteIsomorphism
+import Analysis.KadisonKastler.PublishedTypeIInjectivity
+import Analysis.KadisonKastler.ProjectionSemifiniteness
+import Analysis.KadisonKastler.SemifiniteIsomorphism
 
 namespace OAI
 

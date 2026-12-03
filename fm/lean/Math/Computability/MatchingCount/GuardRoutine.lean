@@ -1,4 +1,4 @@
-import computability.matching_count.ScaledState
+import Computability.MatchingCount.ScaledState
 
 namespace OAI
 

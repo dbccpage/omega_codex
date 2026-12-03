@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.InverseFifthGrid
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.InverseFifthGrid
 
 namespace OAI
 

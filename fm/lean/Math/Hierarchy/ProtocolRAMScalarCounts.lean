@@ -1,5 +1,5 @@
-import three_flat.ram.OrdinalOpLoop
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.OrdinalOpLoop
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Native histogram of scalar-table requests -/

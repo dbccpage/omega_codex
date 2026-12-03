@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveAbelBounds
+import NumberTheory.TwoPointCorrelations.ModFiveAbelBounds
 import Mathlib.Analysis.MellinTransform
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Convex.Topology

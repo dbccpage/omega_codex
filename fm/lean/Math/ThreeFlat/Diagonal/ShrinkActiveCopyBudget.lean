@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkActiveSites
-import three_flat.diagonal.PhysicalShrinkCopyBudget
+import ThreeFlat.Diagonal.ShrinkActiveSites
+import ThreeFlat.Diagonal.PhysicalShrinkCopyBudget
 
 namespace OAI
 /-! # Charging the copies in the actual occupied shrink-site records -/

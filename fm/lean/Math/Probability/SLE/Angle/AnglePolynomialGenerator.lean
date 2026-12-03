@@ -1,4 +1,4 @@
-import probability.sle.angle.CanonicalAngleSemigroup
+import Probability.SLE.Angle.CanonicalAngleSemigroup
 
 namespace OAI
 

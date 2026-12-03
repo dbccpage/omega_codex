@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ConstantSequenceRange
-import analysis.commutator.TraceEquivGNS
+import Analysis.Commutator.ConstantSequenceRange
+import Analysis.Commutator.TraceEquivGNS
 
 namespace OAI
 

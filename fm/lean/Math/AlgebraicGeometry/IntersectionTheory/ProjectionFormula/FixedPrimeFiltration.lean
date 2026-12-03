@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.MinimalPrimeFiltration
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MinimalPrimeFiltration
 
 /-! # Fixed Prime Filtration -/
 

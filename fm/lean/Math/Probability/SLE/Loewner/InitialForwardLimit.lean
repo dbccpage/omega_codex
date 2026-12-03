@@ -1,6 +1,6 @@
-import probability.sle.loewner.InitialForwardNormalFamily
-import probability.sle.loewner.InitialForwardBaseBounds
-import probability.sle.geometry.HolomorphicDiskInterior
+import Probability.SLE.Loewner.InitialForwardNormalFamily
+import Probability.SLE.Loewner.InitialForwardBaseBounds
+import Probability.SLE.Geometry.HolomorphicDiskInterior
 
 namespace OAI
 

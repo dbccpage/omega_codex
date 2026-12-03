@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.EnergyEstimates
+import Analysis.LipschitzEquivalence.EnergyEstimates
 
 namespace OAI
 

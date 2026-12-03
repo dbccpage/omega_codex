@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.Integral
+import RepresentationTheory.Weil.AdelicSplitting.Integral
 import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 import Mathlib.Topology.Algebra.Valued.WithZeroMulInt
 

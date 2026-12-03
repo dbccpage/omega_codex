@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.Fields
-import probability.free_ising.trees.FinitePathGibbs
+import Probability.FreeIsing.Posterior.Fields
+import Probability.FreeIsing.Trees.FinitePathGibbs
 
 namespace OAI
 

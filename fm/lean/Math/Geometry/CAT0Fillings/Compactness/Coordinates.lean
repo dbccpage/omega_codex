@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.compactness.ChartDensity
+import Geometry.CAT0Fillings.Compactness.ChartDensity
 
 namespace OAI
 

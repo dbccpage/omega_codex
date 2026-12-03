@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.FiniteMarkedTrapping
-import analysis.circle_domains.modulus.NormalizedMarkedModels
-import analysis.circle_domains.selection.TerminalContainment
+import Analysis.CircleDomains.Selection.FiniteMarkedTrapping
+import Analysis.CircleDomains.Modulus.NormalizedMarkedModels
+import Analysis.CircleDomains.Selection.TerminalContainment
 
 namespace OAI
 

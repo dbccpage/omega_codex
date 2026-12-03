@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarOriginalHostCoordinate
-import computability.border_vnp.DiagonalOriginalHostSourceReplay
+import Computability.BorderVNP.DiagonalCalendarOriginalHostCoordinate
+import Computability.BorderVNP.DiagonalOriginalHostSourceReplay
 
 /-! # The source reading at an original calendar owner's returned scan -/
 

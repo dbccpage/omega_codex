@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.CauchyApproximation
+import Analysis.LipschitzEquivalence.CauchyApproximation
 
 namespace OAI
 

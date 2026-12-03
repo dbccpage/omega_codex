@@ -1,7 +1,7 @@
 import Mathlib.Data.Nat.Log
 import Mathlib.NumberTheory.Harmonic.Bounds
-import number_theory.ostmann.zero_density.PrimeSumInputs
-import number_theory.ostmann.supply.SquarefreeEulerBound
+import NumberTheory.Ostmann.ZeroDensity.PrimeSumInputs
+import NumberTheory.Ostmann.Supply.SquarefreeEulerBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.InverseDerivative
+import Geometry.RCD.Coordinates.InverseDerivative
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

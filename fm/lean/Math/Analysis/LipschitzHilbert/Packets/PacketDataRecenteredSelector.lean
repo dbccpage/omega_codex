@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataParentReference
+import Analysis.LipschitzHilbert.Packets.PacketDataParentReference
 
 namespace OAI
 

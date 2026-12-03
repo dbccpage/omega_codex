@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.SmoothAffineRefinement
-import algebraic_geometry.seshadri.intersection.SchematicIntersection
-import algebraic_geometry.seshadri.local_algebra.ClosedColength
+import AlgebraicGeometry.Seshadri.Geometry.SmoothAffineRefinement
+import AlgebraicGeometry.Seshadri.Intersection.SchematicIntersection
+import AlgebraicGeometry.Seshadri.LocalAlgebra.ClosedColength
 
 namespace OAI
 

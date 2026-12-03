@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.control_prefix.CanonicalLabels
-import algebraic_geometry.resolution.blowups.control_prefix.Bounds
-import algebraic_geometry.resolution.blowups.global_boundary.Labels
-import algebraic_geometry.resolution.blowups.global.HistorySurjective
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CanonicalLabels
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.Bounds
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Labels
+import AlgebraicGeometry.Resolution.Blowups.Global.HistorySurjective
 
 /-! # Canonical Boundary Atlas -/
 

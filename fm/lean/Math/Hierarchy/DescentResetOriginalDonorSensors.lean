@@ -1,6 +1,6 @@
-import hierarchy.DescentContactOutputFits
-import hierarchy.DescentContactOutputWork
-import hierarchy.DescentResetOriginalDonors
+import Hierarchy.DescentContactOutputFits
+import Hierarchy.DescentContactOutputWork
+import Hierarchy.DescentResetOriginalDonors
 
 namespace OAI
 /-! Original numbering reads the sender's own label, the actual left label after

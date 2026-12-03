@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FactorPositiveNorm
+import Analysis.KadisonKastler.FactorPositiveNorm
 
 namespace OAI
 

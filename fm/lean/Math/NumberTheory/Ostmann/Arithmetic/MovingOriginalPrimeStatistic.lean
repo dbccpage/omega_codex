@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingGiantPhase
-import number_theory.ostmann.construction.PrimeExternalAverage
+import NumberTheory.Ostmann.Arithmetic.MovingGiantPhase
+import NumberTheory.Ostmann.Construction.PrimeExternalAverage
 
 namespace OAI
 

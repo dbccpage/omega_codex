@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.gram_assembly.Block0Data
+import Analysis.MutuallyUnbiased.GramAssembly.Block0Data
 
 namespace OAI
 

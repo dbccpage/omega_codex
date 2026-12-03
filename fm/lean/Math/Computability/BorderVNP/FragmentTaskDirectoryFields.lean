@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentDirectoryReturn
-import computability.border_vnp.FiniteEvaluatorCubeOpenRoom
+import Computability.BorderVNP.FragmentDirectoryReturn
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenRoom
 
 /-! # Physical task-frame readback after native emission and stable bucketing -/
 

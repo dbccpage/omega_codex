@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.CoshCone
+import Probability.ParisiFinite.CoshCone
 
 namespace OAI
 

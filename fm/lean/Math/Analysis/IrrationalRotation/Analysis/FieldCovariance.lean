@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.analysis.FieldVectorState
-import analysis.irrational_rotation.operators.HilbertModelSize
-import analysis.irrational_rotation.model.ShiftedPullback
+import Analysis.IrrationalRotation.Analysis.FieldVectorState
+import Analysis.IrrationalRotation.Operators.HilbertModelSize
+import Analysis.IrrationalRotation.Model.ShiftedPullback
 
 namespace OAI
 

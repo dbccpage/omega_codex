@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedCounterGuessFlow
-import computability.vpvnp.CompressorRecordScores
-import computability.vpvnp.PrimedInputRAMFlowEval
-import computability.vpvnp.CompressorRecordChoices
+import Computability.VPVNP.PrimedCounterGuessFlow
+import Computability.VPVNP.CompressorRecordScores
+import Computability.VPVNP.PrimedInputRAMFlowEval
+import Computability.VPVNP.CompressorRecordChoices
 
 /-!
 # Native RAM admission for a compressor motif

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPinchingField
-import geometry.rcd.coordinates.PatchCoverData
+import Geometry.RCD.Coordinates.RegularPinchingField
+import Geometry.RCD.Coordinates.PatchCoverData
 
 namespace OAI
 

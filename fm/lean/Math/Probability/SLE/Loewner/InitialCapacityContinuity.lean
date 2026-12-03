@@ -1,6 +1,6 @@
-import probability.sle.loewner.InitialCapacityTerminal
-import probability.sle.loewner.InitialForwardComparison
-import probability.sle.mass.VerticalDisplacementMass
+import Probability.SLE.Loewner.InitialCapacityTerminal
+import Probability.SLE.Loewner.InitialForwardComparison
+import Probability.SLE.Mass.VerticalDisplacementMass
 
 namespace OAI
 

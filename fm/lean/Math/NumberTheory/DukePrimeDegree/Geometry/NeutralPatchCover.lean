@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NeutralSmallRectangles
+import NumberTheory.DukePrimeDegree.Geometry.NeutralSmallRectangles
 
 namespace OAI
 

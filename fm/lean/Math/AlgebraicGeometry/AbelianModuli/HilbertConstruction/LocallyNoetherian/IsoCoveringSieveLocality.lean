@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.IsoOpenLocality
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointedFamilyMapLocality
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.PointedHom
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ZariskiOpenCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Recovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.IsoOpenLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointedFamilyMapLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.PointedHom
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ZariskiOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Recovery
 
 /-! # Iso Covering Sieve Locality -/
 

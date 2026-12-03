@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.split.WeightsAsDifferences
+import NumberTheory.ArithmeticGroups.Lattices.Split.WeightsAsDifferences
 import Mathlib.Order.Fin.Basic
 
 /-! # Adjacent Weight Bounds -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.LatticeMassPacking
-import analysis.riesz_rectifiability.packing.CellHaarPairGeometry
+import Analysis.RieszRectifiability.Packing.LatticeMassPacking
+import Analysis.RieszRectifiability.Packing.CellHaarPairGeometry
 
 namespace OAI
 

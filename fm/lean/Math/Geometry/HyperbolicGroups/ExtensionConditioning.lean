@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarVariance
-import geometry.hyperbolic_groups.Conditioning
+import Geometry.HyperbolicGroups.StarVariance
+import Geometry.HyperbolicGroups.Conditioning
 
 namespace OAI
 

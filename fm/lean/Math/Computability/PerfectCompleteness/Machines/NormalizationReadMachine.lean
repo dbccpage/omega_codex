@@ -1,5 +1,5 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.unique_games.pcp.SourceMachine
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

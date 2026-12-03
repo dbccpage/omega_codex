@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarReportedPriceRows
-import hierarchy.ProtocolRAMCalendarSignedHistory
+import Hierarchy.ProtocolRAMCalendarReportedPriceRows
+import Hierarchy.ProtocolRAMCalendarSignedHistory
 
 namespace OAI
 /-! # Positive installed-width bill, opening fees and released catalyst bits in one native event -/

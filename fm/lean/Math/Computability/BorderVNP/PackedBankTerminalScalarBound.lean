@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankBirthScalarLimits
+import Computability.BorderVNP.PackedBankBirthScalarLimits
 
 /-! # Magnitudes of all frozen and cable-dependent terminal operands
 

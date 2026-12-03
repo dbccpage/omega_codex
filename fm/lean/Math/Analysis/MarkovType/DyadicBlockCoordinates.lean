@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteDyadicProbability
+import Analysis.MarkovType.FiniteDyadicProbability
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

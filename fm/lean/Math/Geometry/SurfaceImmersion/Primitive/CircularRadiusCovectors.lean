@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothCircularRadius
-import geometry.surface_immersion.geometry.SurfaceRegularPair
+import Geometry.SurfaceImmersion.Correction.SmoothCircularRadius
+import Geometry.SurfaceImmersion.Geometry.SurfaceRegularPair
 
 namespace OAI
 

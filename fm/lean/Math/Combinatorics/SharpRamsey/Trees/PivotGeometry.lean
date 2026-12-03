@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.ProducedSupportLoss
+import Combinatorics.SharpRamsey.Selection.ProducedSupportLoss
 
 namespace OAI
 

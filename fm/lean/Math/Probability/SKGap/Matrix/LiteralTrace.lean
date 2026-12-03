@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.stability.LiteralStableControl
-import probability.sk_gap.localization.LiteralRegularity
-import probability.sk_gap.stability.ImplicitTraceControl
-import probability.sk_gap.localization.LiteralPartial
+import Probability.SKGap.Stability.LiteralStableControl
+import Probability.SKGap.Localization.LiteralRegularity
+import Probability.SKGap.Stability.ImplicitTraceControl
+import Probability.SKGap.Localization.LiteralPartial
 
 namespace OAI
 

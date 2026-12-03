@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeSupplyGeometry
+import NumberTheory.TwoPoint.Bounds.PrimeSupplyGeometry
 
 namespace OAI
 

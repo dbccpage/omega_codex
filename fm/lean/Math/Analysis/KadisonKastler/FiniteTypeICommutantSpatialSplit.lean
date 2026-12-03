@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixCommutantSpatialSplit
-import analysis.kadison_kastler.FiniteFactorDixmier
+import Analysis.KadisonKastler.MatrixCommutantSpatialSplit
+import Analysis.KadisonKastler.FiniteFactorDixmier
 
 namespace OAI
 

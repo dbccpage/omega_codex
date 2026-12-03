@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerRanges
-import number_theory.dirichlet_l.inversion.SecondChildWindows
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerRanges
+import NumberTheory.DirichletL.Inversion.SecondChildWindows
 
 namespace OAI
 

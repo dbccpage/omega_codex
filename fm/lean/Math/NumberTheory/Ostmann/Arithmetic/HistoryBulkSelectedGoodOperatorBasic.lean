@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedIntegralReplacementMeans
-import number_theory.ostmann.arithmetic.HistorySelectedGoodMainBudgetRoot
-import number_theory.ostmann.arithmetic.HistorySelectedJointIntegralBoundsDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedIntegralReplacementMeans
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedGoodMainBudgetRoot
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedJointIntegralBoundsDefs
 
 namespace OAI
 

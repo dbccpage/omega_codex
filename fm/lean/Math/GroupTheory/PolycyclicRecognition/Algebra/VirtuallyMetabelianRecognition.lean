@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.VirtuallyMetabelianFiniteness
-import group_theory.polycyclic_recognition.finiteness.CoarseFiniteness
-import group_theory.polycyclic_recognition.finiteness.SolvablePoincareFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.VirtuallyMetabelianFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.CoarseFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.SolvablePoincareFiniteness
 
 namespace OAI
 

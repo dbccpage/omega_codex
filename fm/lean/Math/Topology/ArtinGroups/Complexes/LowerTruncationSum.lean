@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.Sum
-import topology.artin_groups.complexes.LowerTruncation
-import topology.artin_groups.complexes.SumTruncationEquiv
+import Topology.ArtinGroups.Complexes.Sum
+import Topology.ArtinGroups.Complexes.LowerTruncation
+import Topology.ArtinGroups.Complexes.SumTruncationEquiv
 
 namespace OAI
 

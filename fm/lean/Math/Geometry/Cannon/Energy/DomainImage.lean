@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.flows.Domain
+import Geometry.Cannon.Flows.Domain
 
 namespace OAI
 

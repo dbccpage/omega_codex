@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.RawCoulombSampleProgram
-import mathematical_physics.continuum_coulomb.one_particle.CoulombCubeModulus
+import MathematicalPhysics.ContinuumCoulomb.Programs.RawCoulombSampleProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombCubeModulus
 
 namespace OAI
 

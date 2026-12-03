@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.WindowBounds
+import Probability.SLE.WindowBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.MultiscaleCollisionMass
-import measure_theory.falconer.radial.RadialCollisionMass
+import MeasureTheory.Falconer.Measures.MultiscaleCollisionMass
+import MeasureTheory.Falconer.Radial.RadialCollisionMass
 import Mathlib.Probability.ConditionalProbability
 
 namespace OAI

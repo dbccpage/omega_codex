@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConditionalStar
-import geometry.hyperbolic_groups.Graph
+import Geometry.HyperbolicGroups.ConditionalStar
+import Geometry.HyperbolicGroups.Graph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.HomologyKernelCokernel
-import algebraic_geometry.cycle_class.thom.tor_algebra.SecondShift
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.HomologyKernelCokernel
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.SecondShift
 
 /-! # One Second -/
 

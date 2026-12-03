@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MajorRationalLiftInputScale
-import combinatorics.progressions.nilpotent.WeightedTranslationTwistedNiltest
+import Combinatorics.Progressions.Estimates.MajorRationalLiftInputScale
+import Combinatorics.Progressions.Nilpotent.WeightedTranslationTwistedNiltest
 
 namespace OAI
 

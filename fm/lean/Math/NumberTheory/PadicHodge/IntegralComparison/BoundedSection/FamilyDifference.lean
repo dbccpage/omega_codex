@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_section.Family
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.Family
 
 /-! # Family Difference -/
 

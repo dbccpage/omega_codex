@@ -1,4 +1,4 @@
-import analysis.separable_quotients.RamseyThinning
+import Analysis.SeparableQuotients.RamseyThinning
 
 namespace OAI
 

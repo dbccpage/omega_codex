@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.conformal.Center
+import Geometry.Cannon.Conformal.Center
 
 namespace OAI
 

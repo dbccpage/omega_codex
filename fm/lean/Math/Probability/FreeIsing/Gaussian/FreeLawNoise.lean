@@ -1,4 +1,4 @@
-import probability.free_ising.trees.WeightEncoding
+import Probability.FreeIsing.Trees.WeightEncoding
 
 namespace OAI
 

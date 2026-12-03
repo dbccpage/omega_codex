@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionPlanNode
-import computability.near_square_root.PrecisionFlatWalshNodeIdeal
-import computability.near_square_root.PhysicalWalshNodeBaseNorm
+import Computability.NearSquareRoot.PrecisionPlanNode
+import Computability.NearSquareRoot.PrecisionFlatWalshNodeIdeal
+import Computability.NearSquareRoot.PhysicalWalshNodeBaseNorm
 
 /-! # Exact flat Walsh target of a terminal node
 

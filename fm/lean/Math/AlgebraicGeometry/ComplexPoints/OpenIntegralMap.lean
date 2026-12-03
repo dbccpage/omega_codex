@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.IntegralCharacters
+import AlgebraicGeometry.ComplexPoints.IntegralCharacters
 import Mathlib.Analysis.Normed.Field.Approximation
 
 /-! # Open Integral Map -/

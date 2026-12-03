@@ -1,5 +1,5 @@
-import analysis.normed.function.sobolev.PiEmbedding
-import analysis.pde.weak.elliptic.LocalFamily
+import Analysis.Normed.Function.Sobolev.PiEmbedding
+import Analysis.PDE.Weak.Elliptic.LocalFamily
 
 open Set _root_.MeasureTheory Filter
 open scoped ContDiff

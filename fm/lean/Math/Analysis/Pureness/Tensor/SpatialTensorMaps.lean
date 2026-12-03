@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialTensorIntertwining
+import Analysis.Pureness.Tensor.SpatialTensorIntertwining
 
 namespace OAI
 noncomputable section

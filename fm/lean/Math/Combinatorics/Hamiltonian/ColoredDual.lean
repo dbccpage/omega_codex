@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.TriangleSystem
+import Combinatorics.Hamiltonian.TriangleSystem
 
 namespace OAI
 

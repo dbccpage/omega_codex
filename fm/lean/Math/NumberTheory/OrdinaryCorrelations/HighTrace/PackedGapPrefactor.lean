@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.EventuallyConstPowLeExp
-import number_theory.ordinary_correlations.high_trace.GoodGapTemplate
-import number_theory.ordinary_correlations.high_trace.PackedGapSum
+import NumberTheory.OrdinaryCorrelations.HighTrace.EventuallyConstPowLeExp
+import NumberTheory.OrdinaryCorrelations.HighTrace.GoodGapTemplate
+import NumberTheory.OrdinaryCorrelations.HighTrace.PackedGapSum
 
 namespace OAI
 

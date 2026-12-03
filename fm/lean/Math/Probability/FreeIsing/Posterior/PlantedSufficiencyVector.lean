@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.PlantedBridgeInfinite
-import probability.free_ising.posterior.PlantedSufficiency
+import Probability.FreeIsing.Posterior.PlantedBridgeInfinite
+import Probability.FreeIsing.Posterior.PlantedSufficiency
 
 namespace OAI
 

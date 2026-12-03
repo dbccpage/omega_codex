@@ -1,7 +1,7 @@
-import algebraic_geometry.group_schemes.LocalSurjectivity
-import algebraic_geometry.group_schemes.Surjective
-import algebraic_geometry.group_schemes.DualMaps
-import algebraic_geometry.group_schemes.LocalObstruction
+import AlgebraicGeometry.GroupSchemes.LocalSurjectivity
+import AlgebraicGeometry.GroupSchemes.Surjective
+import AlgebraicGeometry.GroupSchemes.DualMaps
+import AlgebraicGeometry.GroupSchemes.LocalObstruction
 
 /-! # Local Lifting -/
 

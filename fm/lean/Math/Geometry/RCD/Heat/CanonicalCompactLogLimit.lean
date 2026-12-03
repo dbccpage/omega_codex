@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CanonicalCompactLogLower
-import geometry.rcd.heat.CanonicalCompactLogUpper
+import Geometry.RCD.Heat.CanonicalCompactLogLower
+import Geometry.RCD.Heat.CanonicalCompactLogUpper
 
 namespace OAI
 

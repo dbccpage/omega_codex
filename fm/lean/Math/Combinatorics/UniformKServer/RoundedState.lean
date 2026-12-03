@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.IntegerParks
-import combinatorics.uniform_k_server.FiniteProbability
+import Combinatorics.UniformKServer.IntegerParks
+import Combinatorics.UniformKServer.FiniteProbability
 
 namespace OAI
 

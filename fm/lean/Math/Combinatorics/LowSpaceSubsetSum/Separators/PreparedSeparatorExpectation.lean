@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.separators.PreparedSeparatorContext
-import combinatorics.low_space_subset_sum.separators.SeparatorSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Separators.PreparedSeparatorContext
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorSamplerCoupling
 
 namespace OAI
 

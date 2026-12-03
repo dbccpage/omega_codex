@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixCodegreeDriftTerm
-import combinatorics.triangle_removal.process.ExtendedLinkMulVec
-import combinatorics.triangle_removal.stability.EdgeStabilityRate
+import Combinatorics.TriangleRemoval.Tracking.PrefixCodegreeDriftTerm
+import Combinatorics.TriangleRemoval.Process.ExtendedLinkMulVec
+import Combinatorics.TriangleRemoval.Stability.EdgeStabilityRate
 
 namespace OAI
 

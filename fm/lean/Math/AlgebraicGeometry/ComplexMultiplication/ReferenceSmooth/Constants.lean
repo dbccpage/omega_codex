@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.FormSheaf
-import analysis.differential_forms.manifold.DeRhamResolution
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.FormSheaf
+import Analysis.DifferentialForms.Manifold.DeRhamResolution
 import Mathlib.CategoryTheory.Sites.PreservesSheafification
 
 /-! # Constants -/

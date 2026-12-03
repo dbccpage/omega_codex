@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPriorGridMass
-import number_theory.ostmann.arithmetic.LogCellPartitionTuples
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorGridMass
+import NumberTheory.Ostmann.Arithmetic.LogCellPartitionTuples
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import number_theory.ordinary_correlations.high_trace.Splice
-import number_theory.ordinary_correlations.high_trace.ZeroExpression
-import number_theory.ordinary_correlations.high_trace.Constant
-import number_theory.ordinary_correlations.high_trace.DisconnectedWitness
-import number_theory.ordinary_correlations.high_trace.BlockGateExists
-import number_theory.ordinary_correlations.high_trace.GateSelection
+import NumberTheory.OrdinaryCorrelations.HighTrace.Splice
+import NumberTheory.OrdinaryCorrelations.HighTrace.ZeroExpression
+import NumberTheory.OrdinaryCorrelations.HighTrace.Constant
+import NumberTheory.OrdinaryCorrelations.HighTrace.DisconnectedWitness
+import NumberTheory.OrdinaryCorrelations.HighTrace.BlockGateExists
+import NumberTheory.OrdinaryCorrelations.HighTrace.GateSelection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.SharedSeedInverse
+import Geometry.PeriodicTiling.SharedSeedInverse
 
 namespace OAI
 

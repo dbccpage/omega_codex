@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.RemainingEmbedding
+import Combinatorics.SharpRamsey.Exposure.RemainingEmbedding
 
 namespace OAI
 

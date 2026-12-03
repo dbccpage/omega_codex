@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.CandidateConstant
-import analysis.hard_sphere.geometry.EndpointDanger
+import Analysis.HardSphere.Geometry.CandidateConstant
+import Analysis.HardSphere.Geometry.EndpointDanger
 
 namespace OAI
 

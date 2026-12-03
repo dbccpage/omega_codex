@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.smooth.SheafMap
-import algebraic_geometry.comparison.betti.OpenForms
+import AlgebraicGeometry.Comparison.Betti.Smooth.SheafMap
+import AlgebraicGeometry.Comparison.Betti.OpenForms
 
 /-! # Hypercohomology Map -/
 

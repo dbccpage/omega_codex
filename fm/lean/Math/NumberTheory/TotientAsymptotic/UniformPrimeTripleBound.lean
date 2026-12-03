@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.AllPrimeTriples
-import number_theory.totient_asymptotic.TripleSieveCutoff
-import number_theory.totient_asymptotic.AllShiftedPrimePairs
+import NumberTheory.TotientAsymptotic.AllPrimeTriples
+import NumberTheory.TotientAsymptotic.TripleSieveCutoff
+import NumberTheory.TotientAsymptotic.AllShiftedPrimePairs
 
 namespace OAI
 

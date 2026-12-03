@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.GeometricKernel
+import AlgebraicGeometry.Picard.Homomorphisms.GeometricKernel
 
 /-! # Kernel Transport -/
 

@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.reduction.MachineSubstitution
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Reduction.MachineSubstitution
 
 namespace OAI
 

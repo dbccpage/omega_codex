@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.KernelStabilizerMeasurable
+import NumberTheory.DukePrimeDegree.Dynamics.KernelStabilizerMeasurable
 
 namespace OAI
 

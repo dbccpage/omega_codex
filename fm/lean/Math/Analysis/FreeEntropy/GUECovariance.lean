@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUEStein
+import Analysis.FreeEntropy.GUEStein
 
 namespace OAI
 

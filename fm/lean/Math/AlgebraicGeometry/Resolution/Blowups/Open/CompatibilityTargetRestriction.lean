@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.open.ComparisonAt
+import AlgebraicGeometry.Resolution.Blowups.Open.ComparisonAt
 
 /-! # Compatibility Target Restriction -/
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.Entropy
-import combinatorics.low_space_subset_sum.separators.SeparatorIncidence
+import Combinatorics.LowSpaceSubsetSum.Counting.Entropy
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorIncidence
 
 namespace OAI
 

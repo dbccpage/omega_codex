@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSelectedSignedApertures
-import hierarchy.TaggedWireFundedInputNumbered
-import hierarchy.TaggedWireActualRoutedSchedule
+import Hierarchy.TaggedWideSelectedSignedApertures
+import Hierarchy.TaggedWireFundedInputNumbered
+import Hierarchy.TaggedWireActualRoutedSchedule
 
 namespace OAI
 /-! # Both source and offered tensor widths on the authentic selected date -/

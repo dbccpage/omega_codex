@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_variety.AveragePeriods
-import algebraic_geometry.abelian_variety.TranslationCohomology
-import algebraic_geometry.abelian_variety.InvariantCohomology
-import algebraic_topology.de_rham.comparison.Manifold
-import algebraic_topology.cohomology.singular.UniversalCoefficient
-import algebraic_topology.de_rham.comparison.SmoothSimplexClass
+import AlgebraicGeometry.AbelianVariety.AveragePeriods
+import AlgebraicGeometry.AbelianVariety.TranslationCohomology
+import AlgebraicGeometry.AbelianVariety.InvariantCohomology
+import AlgebraicTopology.DeRham.Comparison.Manifold
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexClass
 
 /-! # Cycle Periods -/
 

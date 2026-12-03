@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothRadialShrink
+import Analysis.CircleDomains.Sobolev.SmoothRadialShrink
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Calculus.ContDiff.Operations

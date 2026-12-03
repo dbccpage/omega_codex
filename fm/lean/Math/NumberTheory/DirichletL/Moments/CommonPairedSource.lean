@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.CommonLinearNormalization
+import NumberTheory.DirichletL.Moments.CommonLinearNormalization
 
 namespace OAI
 

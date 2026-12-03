@@ -1,4 +1,4 @@
-import probability.diluted_spin.AnchorExtension
+import Probability.DilutedSpin.AnchorExtension
 
 namespace OAI
 

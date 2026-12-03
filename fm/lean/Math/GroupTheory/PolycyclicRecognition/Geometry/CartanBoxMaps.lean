@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanRootWidths
-import group_theory.polycyclic_recognition.geometry.FiniteLieNorm
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRootWidths
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteLieNorm
 
 namespace OAI
 

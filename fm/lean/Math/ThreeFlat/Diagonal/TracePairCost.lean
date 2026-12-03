@@ -1,5 +1,5 @@
-import three_flat.diagonal.TracePairInputs
-import three_flat.diagonal.TraceIssue
+import ThreeFlat.Diagonal.TracePairInputs
+import ThreeFlat.Diagonal.TraceIssue
 
 namespace OAI
 /-! # Size of the circuit checking two packed RAM rows -/

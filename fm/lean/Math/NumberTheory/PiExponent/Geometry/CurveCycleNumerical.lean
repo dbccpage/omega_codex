@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleCurveDegreePositive
-import number_theory.pi_exponent.cohomology.CurveCycleEuler
-import number_theory.pi_exponent.geometry.CurveComponentsDimension
+import NumberTheory.PiExponent.Ampleness.AmpleCurveDegreePositive
+import NumberTheory.PiExponent.Cohomology.CurveCycleEuler
+import NumberTheory.PiExponent.Geometry.CurveComponentsDimension
 
 namespace OAI
 

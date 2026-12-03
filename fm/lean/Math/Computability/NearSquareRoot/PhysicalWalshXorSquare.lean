@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshFrontSelector
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshFrontSelector
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # A computable reserve independent of the native interpreter degree
 

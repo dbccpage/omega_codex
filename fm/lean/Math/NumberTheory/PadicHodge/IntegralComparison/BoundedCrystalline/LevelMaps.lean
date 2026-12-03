@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallineCohomology
 
 /-! # Level Maps -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.EtaleLocalDomain
+import AlgebraicGeometry.Foundations.Scheme.EtaleLocalDomain
 import Mathlib.RingTheory.Unramified.LocalStructure
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 import Mathlib.RingTheory.Polynomial.UniqueFactorization

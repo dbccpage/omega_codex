@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.PoincareClasses
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.FiberComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.PoincareClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.FiberComparison
 
 /-! # Biextension Poincare Point -/
 

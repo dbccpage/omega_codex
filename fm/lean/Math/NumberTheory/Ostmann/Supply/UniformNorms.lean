@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.UniformDecomposition
+import NumberTheory.Ostmann.Supply.UniformDecomposition
 
 namespace OAI
 

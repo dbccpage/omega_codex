@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedAwayComparison
-import algebraic_geometry.hodge_conjecture.cm_extraction.RestrictedInsert
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedAwayComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RestrictedInsert
 
 /-! # Restricted Away Homeomorph -/
 

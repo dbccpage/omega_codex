@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixGNS
+import Analysis.Commutator.MatrixGNS
 
 namespace OAI
 

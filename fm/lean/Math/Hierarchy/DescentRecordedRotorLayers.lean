@@ -1,6 +1,6 @@
-import hierarchy.DescentRecipeClosedReset
-import hierarchy.DescentPackedZip
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.DescentRecipeClosedReset
+import Hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # The rotor layer word is a single integer from the actual preceding stage capacity -/

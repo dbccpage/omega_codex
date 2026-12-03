@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularHeightCoprimeDispersion
-import number_theory.cubic_moment.estimates.HeightGramContinuity
+import NumberTheory.CubicMoment.Angular.AngularHeightCoprimeDispersion
+import NumberTheory.CubicMoment.Estimates.HeightGramContinuity
 
 namespace OAI
 

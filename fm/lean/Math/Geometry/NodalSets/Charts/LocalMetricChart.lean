@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import geometry.nodal_sets.spectral.NormalOrthonormalChart
+import Geometry.NodalSets.Spectral.NormalOrthonormalChart
 
 namespace OAI
 

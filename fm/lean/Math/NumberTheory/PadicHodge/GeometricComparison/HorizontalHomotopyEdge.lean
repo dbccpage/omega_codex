@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.HorizontalHomotopyAt
-import number_theory.padic_hodge.geometric_comparison.PresheafTotal
+import NumberTheory.PadicHodge.GeometricComparison.HorizontalHomotopyAt
+import NumberTheory.PadicHodge.GeometricComparison.PresheafTotal
 
 /-! # Horizontal Homotopy Edge -/
 

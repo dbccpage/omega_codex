@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeometricGraphEmbedding
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.DegreeRankProfile
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeometricGraphEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.DegreeRankProfile
 
 /-! # Rank Realization -/
 

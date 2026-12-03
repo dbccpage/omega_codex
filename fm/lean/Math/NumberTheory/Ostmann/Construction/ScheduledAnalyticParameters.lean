@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFrequencyRateMonotone
-import number_theory.ostmann.construction.ScheduledIterationThresholds
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyRateMonotone
+import NumberTheory.Ostmann.Construction.ScheduledIterationThresholds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochPhysicalMidpoints
-import computability.border_vnp.ShortenEpochRecordCap
+import Computability.BorderVNP.ShortenEpochPhysicalMidpoints
+import Computability.BorderVNP.ShortenEpochRecordCap
 
 /-! # Uniform tile caps for the quotient-sewn physical layout -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.LayeredWhiskers
-import category_theory.thomason.RankedExchange
+import CategoryTheory.Thomason.LayeredWhiskers
+import CategoryTheory.Thomason.RankedExchange
 
 namespace OAI
 

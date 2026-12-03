@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryReservedExecute
-import computability.border_vnp.PackedHistoryGeometryBranch
+import Computability.BorderVNP.PackedHistoryReservedExecute
+import Computability.BorderVNP.PackedHistoryGeometryBranch
 
 /-! # Actual pin-to-geometry entry at a fixed circuit reservation -/
 

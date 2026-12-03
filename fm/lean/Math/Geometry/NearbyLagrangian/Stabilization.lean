@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.JetTopology
+import Geometry.NearbyLagrangian.JetTopology
 
 namespace OAI
 

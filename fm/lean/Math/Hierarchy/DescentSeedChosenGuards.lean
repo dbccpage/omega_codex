@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedGuardRoom
-import hierarchy.DescentSeedPriorWordWidths
-import hierarchy.DescentNativeSocketScale
-import hierarchy.DescentOpenSplitStageCount
+import Hierarchy.DescentSeedGuardRoom
+import Hierarchy.DescentSeedPriorWordWidths
+import Hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentOpenSplitStageCount
 
 namespace OAI
 /-! # All non-address word checks for genuine whole-program initialization at the chosen terminal socket -/

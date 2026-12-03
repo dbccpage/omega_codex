@@ -1,6 +1,6 @@
-import hierarchy.DescentResetFieldShuffle
-import hierarchy.DescentFallbackPeriodBanks
-import hierarchy.DescentPackedMaskedData
+import Hierarchy.DescentResetFieldShuffle
+import Hierarchy.DescentFallbackPeriodBanks
+import Hierarchy.DescentPackedMaskedData
 
 namespace OAI
 /-! # Low-coordinate readback of signed controls from the measured global GL shuffle -/

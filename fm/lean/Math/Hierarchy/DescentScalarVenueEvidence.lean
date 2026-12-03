@@ -1,6 +1,6 @@
-import hierarchy.DescentScalarVenueFields
-import hierarchy.DescentScalarVenueLanding
-import hierarchy.DescentIssuedDonorChart
+import Hierarchy.DescentScalarVenueFields
+import Hierarchy.DescentScalarVenueLanding
+import Hierarchy.DescentIssuedDonorChart
 
 namespace OAI
 /-! # Connecting finite incidence tickets to the seven actual actor venue tests -/

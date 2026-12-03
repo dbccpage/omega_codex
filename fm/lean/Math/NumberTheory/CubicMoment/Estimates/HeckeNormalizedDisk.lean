@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeUniformGrowth
-import number_theory.cubic_moment.estimates.IdealLogDerivativeTwist
+import NumberTheory.CubicMoment.Estimates.HeckeUniformGrowth
+import NumberTheory.CubicMoment.Estimates.IdealLogDerivativeTwist
 
 namespace OAI
 

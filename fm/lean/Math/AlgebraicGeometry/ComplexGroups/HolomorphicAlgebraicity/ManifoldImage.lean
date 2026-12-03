@@ -1,5 +1,5 @@
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.Immersion
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.Immersion
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 

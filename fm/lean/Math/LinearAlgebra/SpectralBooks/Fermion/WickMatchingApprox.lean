@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.WickMatchingProduct
-import linear_algebra.spectral_books.fermion.WickContractionApprox
+import LinearAlgebra.SpectralBooks.Fermion.WickMatchingProduct
+import LinearAlgebra.SpectralBooks.Fermion.WickContractionApprox
 
 /-!
 # Laurent approximations for individual Wick matchings

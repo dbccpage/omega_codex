@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CompactCharacter
-import representation_theory.weil.adelic_splitting.NonarchimedeanNormalization
+import RepresentationTheory.Weil.AdelicSplitting.CompactCharacter
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanNormalization
 
 /-! # Self Dual Lattice -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.CapEntropyMoments
-import mathematical_physics.boltzmann.approximation.MildLocalAdmissibility
+import MathematicalPhysics.Boltzmann.Approximation.CapEntropyMoments
+import MathematicalPhysics.Boltzmann.Approximation.MildLocalAdmissibility
 
 namespace OAI
 

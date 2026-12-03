@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameCover
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.LocalProduct
-import number_theory.padic_hodge.geometric_comparison.frame.ChangeOnSubcategoryMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PresheafSliceDiagram
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameCover
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.LocalProduct
+import NumberTheory.PadicHodge.GeometricComparison.Frame.ChangeOnSubcategoryMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PresheafSliceDiagram
 
 /-! # Slice Diagram -/
 

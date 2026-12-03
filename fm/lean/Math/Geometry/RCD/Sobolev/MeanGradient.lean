@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.GramNormalization
-import geometry.rcd.coordinates.PositiveForms
+import Geometry.RCD.Coordinates.GramNormalization
+import Geometry.RCD.Coordinates.PositiveForms
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.ModelBoxTranslation
-import group_theory.polycyclic_recognition.analysis.CellOccupationError
-import group_theory.polycyclic_recognition.algebra.UniformSelection
+import GroupTheory.PolycyclicRecognition.Analysis.ModelBoxTranslation
+import GroupTheory.PolycyclicRecognition.Analysis.CellOccupationError
+import GroupTheory.PolycyclicRecognition.Algebra.UniformSelection
 
 namespace OAI
 

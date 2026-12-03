@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.GroundCompressionSerializationTransport
-import set_theory.partition_principle.geometry.GroundInitialSeedMatchedSerialization
-import set_theory.partition_principle.transfinite.GroundExternalSerializedChronology
+import SetTheory.PartitionPrinciple.Forcing.GroundCompressionSerializationTransport
+import SetTheory.PartitionPrinciple.Geometry.GroundInitialSeedMatchedSerialization
+import SetTheory.PartitionPrinciple.Transfinite.GroundExternalSerializedChronology
 
 namespace OAI
 

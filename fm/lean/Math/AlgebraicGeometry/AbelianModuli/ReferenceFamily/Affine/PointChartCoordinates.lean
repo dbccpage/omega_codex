@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.RationalPointChart
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineSchemeModels
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.RationalPointChart
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineSchemeModels
 
 /-! # Point Chart Coordinates -/
 

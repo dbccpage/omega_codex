@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.RegularSelfAdjointCombination
-import number_theory.arithmetic_groups.lattices.EndomorphismHilbertSchmidt
+import NumberTheory.ArithmeticGroups.Lattices.RegularSelfAdjointCombination
+import NumberTheory.ArithmeticGroups.Lattices.EndomorphismHilbertSchmidt
 
 /-! # Regular Commuting Centralizer -/
 

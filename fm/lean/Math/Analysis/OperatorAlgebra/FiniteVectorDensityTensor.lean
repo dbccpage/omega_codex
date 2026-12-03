@@ -1,5 +1,5 @@
-import analysis.operator_algebra.ReducedDensityPredual
-import analysis.operator_algebra.HypertraceFiniteDensity
+import Analysis.OperatorAlgebra.ReducedDensityPredual
+import Analysis.OperatorAlgebra.HypertraceFiniteDensity
 
 namespace OAI
 

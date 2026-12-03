@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Projection
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Projection
 import Mathlib.Analysis.Normed.Operator.Extend
 
 /-! # Anti One Hilbert -/

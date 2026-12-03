@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ListedReservedDraw
-import combinatorics.contingency_tables.sampling.FirstPaperImplementedLaw
+import Combinatorics.ContingencyTables.Transport.ListedReservedDraw
+import Combinatorics.ContingencyTables.Sampling.FirstPaperImplementedLaw
 
 namespace OAI
 

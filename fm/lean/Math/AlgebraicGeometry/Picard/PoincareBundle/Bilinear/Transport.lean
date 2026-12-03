@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.ContractionPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.ContractionPullback
 
 /-! # Transport -/
 

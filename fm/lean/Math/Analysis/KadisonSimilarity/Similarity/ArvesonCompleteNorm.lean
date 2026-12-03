@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.similarity.ArvesonLowerBound
-import analysis.kadison_similarity.similarity.SharpCompletelyBoundedDerivation
+import Analysis.KadisonSimilarity.Similarity.ArvesonLowerBound
+import Analysis.KadisonSimilarity.Similarity.SharpCompletelyBoundedDerivation
 
 namespace OAI
 

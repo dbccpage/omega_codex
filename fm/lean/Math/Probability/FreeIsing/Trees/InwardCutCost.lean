@@ -1,5 +1,5 @@
-import probability.free_ising.trees.ConeComplementField
-import probability.free_ising.trees.InwardCutFields
+import Probability.FreeIsing.Trees.ConeComplementField
+import Probability.FreeIsing.Trees.InwardCutFields
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.TransportNaturality
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.TransportNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
 
 /-! # Iso Transport Naturality -/
 

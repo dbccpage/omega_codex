@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.RankLimit
+import LinearAlgebra.SpectralBooks.RankLimit
 import Mathlib.LinearAlgebra.Dimension.Free
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 

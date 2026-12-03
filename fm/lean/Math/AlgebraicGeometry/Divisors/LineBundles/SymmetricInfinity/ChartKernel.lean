@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Inclusion
-import algebraic_geometry.divisors.line_bundles.graded.PrincipalChartKernel
-import algebraic_geometry.divisors.line_bundles.symmetric.HyperplaneCharts
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Inclusion
+import AlgebraicGeometry.Divisors.LineBundles.Graded.PrincipalChartKernel
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.HyperplaneCharts
 
 /-! # Chart Kernel -/
 

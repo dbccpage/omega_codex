@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.CoordinateIntegral
+import MeasureTheory.Falconer.Fourier.CoordinateIntegral
 
 namespace OAI
 

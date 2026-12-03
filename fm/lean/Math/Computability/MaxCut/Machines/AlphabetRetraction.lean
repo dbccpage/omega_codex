@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.PoweringTableSemantics
-import computability.max_cut.pcp.InitialGraph
+import Computability.MaxCut.PCP.PoweringTableSemantics
+import Computability.MaxCut.PCP.InitialGraph
 
 namespace OAI
 

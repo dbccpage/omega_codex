@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.local.PolynomialDiagonalRegular
+import AlgebraicGeometry.CycleClass.Thom.Local.PolynomialDiagonalRegular
 import Mathlib.RingTheory.Unramified.LocalStructure
 import Mathlib.RingTheory.Smooth.Flat
 

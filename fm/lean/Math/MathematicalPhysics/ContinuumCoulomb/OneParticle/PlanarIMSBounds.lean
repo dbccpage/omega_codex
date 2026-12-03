@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarSiteCutoffs
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarSiteCutoffs
 
 namespace OAI
 

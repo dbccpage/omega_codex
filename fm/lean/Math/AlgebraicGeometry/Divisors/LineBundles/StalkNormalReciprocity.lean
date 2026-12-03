@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.StalkRationalOrder
-import algebraic_geometry.divisors.line_bundles.affine.NormalReciprocity
+import AlgebraicGeometry.Divisors.LineBundles.StalkRationalOrder
+import AlgebraicGeometry.Divisors.LineBundles.Affine.NormalReciprocity
 
 /-! # Stalk Normal Reciprocity -/
 

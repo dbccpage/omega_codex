@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.finite.FactoredPicardKernel
-import representation_theory.theta.geometric.OpenRegularFunctionValues
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Lifts
+import RepresentationTheory.Theta.Geometric.Finite.FactoredPicardKernel
+import RepresentationTheory.Theta.Geometric.OpenRegularFunctionValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Lifts
 
 /-! # Arbitrary Test Picard Kernel -/
 

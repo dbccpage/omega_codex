@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.retracted.RefinementCoverage
+import AlgebraicGeometry.Resolution.Blowups.Retracted.RefinementCoverage
 
 /-! # Refinement Helpers -/
 

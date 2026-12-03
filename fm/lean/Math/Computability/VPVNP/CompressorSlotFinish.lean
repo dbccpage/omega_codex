@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSlotMateColumns
-import computability.vpvnp.CompressorSlotWidthState
+import Computability.VPVNP.CompressorSlotMateColumns
+import Computability.VPVNP.CompressorSlotWidthState
 
 /-!
 # Building the selected shrinking state's incidence directory

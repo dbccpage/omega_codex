@@ -1,6 +1,6 @@
-import geometry.rcd.heat.BoundedHeatPowerMean
-import geometry.rcd.heat.CompactHeatInitialProduct
-import geometry.rcd.heat.CompactHeatPowerDerivative
+import Geometry.RCD.Heat.BoundedHeatPowerMean
+import Geometry.RCD.Heat.CompactHeatInitialProduct
+import Geometry.RCD.Heat.CompactHeatPowerDerivative
 
 namespace OAI
 

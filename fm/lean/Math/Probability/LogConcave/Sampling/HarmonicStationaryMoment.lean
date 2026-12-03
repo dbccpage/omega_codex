@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.HarmonicMeanDefect
+import Probability.LogConcave.Sampling.HarmonicMeanDefect
 
 namespace OAI
 

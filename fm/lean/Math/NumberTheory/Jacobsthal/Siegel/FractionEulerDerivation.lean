@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.InvariantJetLinearMap
-import number_theory.jacobsthal.siegel.LocalizeInvariantDerivationLogCoordinate
+import NumberTheory.Jacobsthal.Siegel.InvariantJetLinearMap
+import NumberTheory.Jacobsthal.Siegel.LocalizeInvariantDerivationLogCoordinate
 
 namespace OAI
 

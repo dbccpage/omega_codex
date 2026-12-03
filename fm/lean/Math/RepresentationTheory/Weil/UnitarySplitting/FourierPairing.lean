@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.FourierInvolution
-import representation_theory.weil.unitary_splitting.Weak
+import RepresentationTheory.Weil.UnitarySplitting.FourierInvolution
+import RepresentationTheory.Weil.UnitarySplitting.Weak
 
 /-! # Fourier Pairing -/
 

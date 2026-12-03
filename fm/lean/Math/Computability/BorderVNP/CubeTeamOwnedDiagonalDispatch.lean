@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedDiagonalRole
-import computability.border_vnp.CubeISAOwnedPreparedDiagonal
-import computability.border_vnp.CubeTeamPrivateKeysNative
+import Computability.BorderVNP.CubeTeamOwnedDiagonalRole
+import Computability.BorderVNP.CubeISAOwnedPreparedDiagonal
+import Computability.BorderVNP.CubeTeamPrivateKeysNative
 
 /-! # The prepared equal-symbol callback in the real outer team scan -/
 

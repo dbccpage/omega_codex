@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseSourceLayout
-import hierarchy.ProtocolRAMPurchaseGateColumns
+import Hierarchy.ProtocolRAMPurchaseSourceLayout
+import Hierarchy.ProtocolRAMPurchaseGateColumns
 
 namespace OAI
 /-! # The fixed sampler, path and gate words installed in a purchase-stage input -/

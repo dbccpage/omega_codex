@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import combinatorics.progressions.estimates.FiniteAssignmentPartition
-import combinatorics.progressions.geometry.MissingCoordinateProducts
-import combinatorics.progressions.sampling.MixedAssignmentSampling
+import Combinatorics.Progressions.Estimates.FiniteAssignmentPartition
+import Combinatorics.Progressions.Geometry.MissingCoordinateProducts
+import Combinatorics.Progressions.Sampling.MixedAssignmentSampling
 
 namespace OAI
 

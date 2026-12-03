@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.SeparableModelConstruction
+import Analysis.KadisonSimilarity.Representation.SeparableModelConstruction
 
 namespace OAI
 

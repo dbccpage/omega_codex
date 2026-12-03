@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPrimitiveCharge
-import hierarchy.DescentProfiledOfferInvoice
+import Hierarchy.DescentNamedPrimitiveCharge
+import Hierarchy.DescentProfiledOfferInvoice
 
 namespace OAI
 /-! Exact primitive invoice at a concrete profiled ordinary offer. -/

@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.CountedReplay
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedReplay
 
 namespace OAI
 

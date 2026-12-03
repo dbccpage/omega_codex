@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMMarkTape
-import hierarchy.ProbePathScan
+import Hierarchy.ProtocolRAMMarkTape
+import Hierarchy.ProbePathScan
 
 namespace OAI
 /-! # The native mark-scan tape for the ordered sampler paths -/

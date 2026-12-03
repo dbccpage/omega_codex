@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.MultiplicationCoverRefinement
-import number_theory.padic_hodge.integral_comparison.CoverCharacterNaturality
-import number_theory.padic_hodge.integral_comparison.InjectivePresentationMorphism
-import algebraic_geometry.formal_geometry.completion.CoefficientSheafLimit
+import NumberTheory.PadicHodge.IntegralComparison.MultiplicationCoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.CoverCharacterNaturality
+import NumberTheory.PadicHodge.IntegralComparison.InjectivePresentationMorphism
+import AlgebraicGeometry.FormalGeometry.Completion.CoefficientSheafLimit
 
 /-! # Compatibility -/
 

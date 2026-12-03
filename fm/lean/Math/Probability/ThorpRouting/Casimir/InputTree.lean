@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.PalindromeFamilyCost
+import Probability.ThorpRouting.Casimir.PalindromeFamilyCost
 
 namespace OAI
 

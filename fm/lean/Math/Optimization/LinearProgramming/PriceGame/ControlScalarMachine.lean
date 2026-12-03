@@ -1,8 +1,8 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import optimization.linear_programming.price_game.States
-import computability.quantum_factoring.BitStackTabulate
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackListLength
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Optimization.LinearProgramming.PriceGame.States
+import Computability.QuantumFactoring.BitStackTabulate
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackListLength
 
 /-! Actual finite Boolean-stack procedures for a duplicated price row. Each procedure
 comes with a kernel-checked polynomial running time and a clean input/output convention. -/

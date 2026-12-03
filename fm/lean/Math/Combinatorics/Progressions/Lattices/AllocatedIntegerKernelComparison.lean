@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.JointPrincipalCoefficientComparison
-import combinatorics.progressions.linear.AllocatedKernelScaleWithCutoff
+import Combinatorics.Progressions.Estimates.JointPrincipalCoefficientComparison
+import Combinatorics.Progressions.Linear.AllocatedKernelScaleWithCutoff
 
 namespace OAI
 

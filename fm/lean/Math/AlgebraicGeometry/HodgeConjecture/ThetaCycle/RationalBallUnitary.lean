@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CMOrthonormalFrames
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallActionMatrix
-import representation_theory.theta.adelic.SpecialUnitary
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CMOrthonormalFrames
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallActionMatrix
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
 
 /-! # Rational Ball Unitary -/
 

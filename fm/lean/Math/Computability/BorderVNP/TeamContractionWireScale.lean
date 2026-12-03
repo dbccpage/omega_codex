@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamContractionWires
+import Computability.BorderVNP.TeamContractionWires
 
 /-! # Sublinear interior width of the actual successor and paired-record topology
 

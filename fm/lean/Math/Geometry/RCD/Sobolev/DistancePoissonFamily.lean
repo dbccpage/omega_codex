@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DistancePoissonConstruction
-import geometry.rcd.coordinates.NormalizedDirichletError
+import Geometry.RCD.Sobolev.DistancePoissonConstruction
+import Geometry.RCD.Coordinates.NormalizedDirichletError
 
 namespace OAI
 

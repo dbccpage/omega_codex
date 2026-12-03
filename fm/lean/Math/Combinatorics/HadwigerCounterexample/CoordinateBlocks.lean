@@ -1,6 +1,6 @@
-import combinatorics.hadwiger_counterexample.BooleanLabels
-import combinatorics.hadwiger_counterexample.QuadraticTesters
-import combinatorics.hadwiger_counterexample.CoordinateEmbeddings
+import Combinatorics.HadwigerCounterexample.BooleanLabels
+import Combinatorics.HadwigerCounterexample.QuadraticTesters
+import Combinatorics.HadwigerCounterexample.CoordinateEmbeddings
 
 namespace OAI
 

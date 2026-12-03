@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.CompatibleTableEvents
+import Combinatorics.HadwigerCounterexample.CompatibleTableEvents
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.LogDeriv
-import number_theory.ostmann.zero_density.FiniteAnalyticZeroFactors
+import NumberTheory.Ostmann.ZeroDensity.FiniteAnalyticZeroFactors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedNativeStockRun
-import hierarchy.ProtocolRAMCalendarFeedStock
+import Hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProtocolRAMCalendarFeedStock
 
 namespace OAI
 /-! # No reserve feed or charge after an observed non-purchase -/

@@ -1,4 +1,4 @@
-import analysis.strict_means.GridLink
+import Analysis.StrictMeans.GridLink
 
 namespace OAI
 

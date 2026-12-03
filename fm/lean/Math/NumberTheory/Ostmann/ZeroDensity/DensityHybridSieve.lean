@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityHybridIntegral
+import NumberTheory.Ostmann.ZeroDensity.DensityHybridIntegral
 
 namespace OAI
 

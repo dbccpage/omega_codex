@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ProtrusionGeometry
-import analysis.circle_domains.modulus.RotatedLocalizedPayment
+import Analysis.CircleDomains.Selection.ProtrusionGeometry
+import Analysis.CircleDomains.Modulus.RotatedLocalizedPayment
 
 namespace OAI
 

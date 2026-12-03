@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.duality.SymmetricHomology
-import algebra.auslander_reiten.homology.LinearRetractEquiv
+import Algebra.AuslanderReiten.Duality.SymmetricHomology
+import Algebra.AuslanderReiten.Homology.LinearRetractEquiv
 
 namespace OAI
 

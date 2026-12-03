@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.biholder_transport.convexity.AlexandrovDerivative
-import analysis.biholder_transport.contact.AEContacts
-import analysis.biholder_transport.contact.ContactSelection
-import analysis.biholder_transport.convexity.CoordinateSemiconvex
-import analysis.biholder_transport.calculus.Gradient
-import analysis.biholder_transport.linear_algebra.Aggregate
+import Analysis.BiholderTransport.Convexity.AlexandrovDerivative
+import Analysis.BiholderTransport.Contact.AEContacts
+import Analysis.BiholderTransport.Contact.ContactSelection
+import Analysis.BiholderTransport.Convexity.CoordinateSemiconvex
+import Analysis.BiholderTransport.Calculus.Gradient
+import Analysis.BiholderTransport.LinearAlgebra.Aggregate
 
 namespace OAI
 

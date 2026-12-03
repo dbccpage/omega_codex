@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.StandardCompletedLawIsOpenPos
+import Probability.SKFluctuations.StandardCompletedLawIsOpenPos
 
 namespace OAI
 

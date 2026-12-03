@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionAtTwoProgression
-import linear_algebra.finite_fourier.ConvolutionOddRootOrder
+import LinearAlgebra.FiniteFourier.ConvolutionAtTwoProgression
+import LinearAlgebra.FiniteFourier.ConvolutionOddRootOrder
 
 /-! # Selection and packing of the prime axes at two
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicModuleSheaf
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicModuleSheaf
 
 /-! # Ringed Map -/
 

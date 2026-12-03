@@ -1,4 +1,4 @@
-import probability.gaussian_regression.AffineTubes
+import Probability.GaussianRegression.AffineTubes
 
 namespace OAI
 

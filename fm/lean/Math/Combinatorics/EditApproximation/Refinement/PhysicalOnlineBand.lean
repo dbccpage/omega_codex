@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ListBandRegret
-import combinatorics.edit_approximation.refinement.PhysicalRefinementSpatial
-import combinatorics.edit_approximation.geometry.BandGroupSampling
+import Combinatorics.EditApproximation.Geometry.ListBandRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinementSpatial
+import Combinatorics.EditApproximation.Geometry.BandGroupSampling
 
 namespace OAI
 

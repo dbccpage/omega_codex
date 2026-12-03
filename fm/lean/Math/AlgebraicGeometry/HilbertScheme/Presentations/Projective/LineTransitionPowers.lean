@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapSectionUnits
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapSectionUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
 
 /-! # Line Transition Powers -/
 

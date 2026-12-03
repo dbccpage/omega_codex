@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryActualComparisonDecayArithmetic
-import number_theory.ostmann.conclusion.Scales
+import NumberTheory.Ostmann.Arithmetic.HistoryActualComparisonDecayArithmetic
+import NumberTheory.Ostmann.Conclusion.Scales
 
 namespace OAI
 

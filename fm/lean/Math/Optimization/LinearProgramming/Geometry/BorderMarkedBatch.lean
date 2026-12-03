@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.PivotMarkedPrefix
-import optimization.linear_programming.geometry.BorderBatchRAM
-import optimization.linear_programming.geometry.BorderScanMarked
+import Optimization.LinearProgramming.Geometry.PivotMarkedPrefix
+import Optimization.LinearProgramming.Geometry.BorderBatchRAM
+import Optimization.LinearProgramming.Geometry.BorderScanMarked
 
 /-! Actual logical RAM memory at every physical named-minor exchange of the prefix. -/
 namespace OAI

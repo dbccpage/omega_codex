@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementRecoverChoices
-import linear_algebra.spectral_books.port_graph.ReplacementOldRoot
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoverChoices
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldRoot
 
 /-! # Recovering the chosen old terms from the smaller map
 

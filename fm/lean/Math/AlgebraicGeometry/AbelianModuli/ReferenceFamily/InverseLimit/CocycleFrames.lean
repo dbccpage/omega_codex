@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.CocycleMaps
-import algebraic_geometry.abelian_moduli.reference_family.SquareFrameTransitionRecovery
-import algebraic_geometry.abelian_moduli.reference_family.regular.CechFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.CocycleMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SquareFrameTransitionRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CechFrame
 
 /-! # Cocycle Frames -/
 

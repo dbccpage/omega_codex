@@ -1,5 +1,5 @@
-import hierarchy.DescentCanonicalDonorProgram
-import hierarchy.DescentPhysicalPeerProbe
+import Hierarchy.DescentCanonicalDonorProgram
+import Hierarchy.DescentPhysicalPeerProbe
 
 namespace OAI
 /-! # Equality of the complete calendar peer scan and the reached four-family catalogue -/

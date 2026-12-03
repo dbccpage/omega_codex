@@ -1,4 +1,4 @@
-import analysis.lp_dimension.StableIntensity
+import Analysis.LpDimension.StableIntensity
 
 namespace OAI
 

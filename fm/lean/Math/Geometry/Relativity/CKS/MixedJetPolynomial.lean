@@ -1,6 +1,6 @@
-import geometry.relativity.cks.JetPolynomial
-import geometry.relativity.cks.CollarShiftJet
-import geometry.relativity.cks.MixedThreeJets
+import Geometry.Relativity.CKS.JetPolynomial
+import Geometry.Relativity.CKS.CollarShiftJet
+import Geometry.Relativity.CKS.MixedThreeJets
 
 namespace OAI
 

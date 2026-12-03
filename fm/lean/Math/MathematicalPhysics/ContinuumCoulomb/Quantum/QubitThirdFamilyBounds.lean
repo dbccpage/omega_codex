@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdNormBudget
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorSeriesMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdNormBudget
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorSeriesMatrix
 
 namespace OAI
 

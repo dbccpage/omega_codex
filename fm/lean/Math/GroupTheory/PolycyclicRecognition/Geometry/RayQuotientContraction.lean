@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ConeQuotientBounds
-import group_theory.polycyclic_recognition.geometry.PositiveWeightCones
-import group_theory.polycyclic_recognition.geometry.BoundaryLimits
+import GroupTheory.PolycyclicRecognition.Algebra.ConeQuotientBounds
+import GroupTheory.PolycyclicRecognition.Geometry.PositiveWeightCones
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryLimits
 
 namespace OAI
 

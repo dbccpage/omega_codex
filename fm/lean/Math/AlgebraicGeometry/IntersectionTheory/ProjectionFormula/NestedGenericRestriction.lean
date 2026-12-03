@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupport
-import algebraic_geometry.intersection_theory.projection_formula.support.LocalFraction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.LocalFraction
 
 /-! # Nested Generic Restriction -/
 

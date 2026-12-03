@@ -1,8 +1,8 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.SignedPlacement
-import probability.binary_sweep.sparse_bounds.FewSparseBases
-import probability.binary_sweep.sparse_bounds.FewSparseNumerics
-import probability.binary_sweep.trajectories.EndpointGood
+import Probability.BinarySweep.TensorBounds.SignedPlacement
+import Probability.BinarySweep.SparseBounds.FewSparseBases
+import Probability.BinarySweep.SparseBounds.FewSparseNumerics
+import Probability.BinarySweep.Trajectories.EndpointGood
 
 namespace OAI
 

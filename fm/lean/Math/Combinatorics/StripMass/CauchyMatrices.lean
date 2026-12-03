@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.DeficitBounds
+import Combinatorics.StripMass.DeficitBounds
 
 namespace OAI
 

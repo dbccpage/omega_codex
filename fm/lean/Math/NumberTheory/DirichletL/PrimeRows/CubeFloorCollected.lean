@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CubeFloorSaving
-import number_theory.dirichlet_l.prime_rows.CubeBinPartition
+import NumberTheory.DirichletL.PrimeRows.CubeFloorSaving
+import NumberTheory.DirichletL.PrimeRows.CubeBinPartition
 
 namespace OAI
 

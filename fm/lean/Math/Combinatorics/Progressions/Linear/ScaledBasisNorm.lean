@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.EuclideanGraphNorm
+import Combinatorics.Progressions.Estimates.EuclideanGraphNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.TwoEquationSymmetry
-import algebraic_geometry.divisors.line_bundles.EquationFiniteLength
+import AlgebraicGeometry.Divisors.LineBundles.TwoEquationSymmetry
+import AlgebraicGeometry.Divisors.LineBundles.EquationFiniteLength
 import Mathlib.RingTheory.Ideal.Operations
 
 /-! # Local Intersection Length -/

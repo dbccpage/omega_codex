@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.UniformArithmetic
+import Computability.DegreeRigidity.Computability.UniformArithmetic
 
 namespace OAI
 

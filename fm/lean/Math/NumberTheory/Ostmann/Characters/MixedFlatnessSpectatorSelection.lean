@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.MixedFlatnessSpectatorHarmonic
+import NumberTheory.Ostmann.Characters.MixedFlatnessSpectatorHarmonic
 
 namespace OAI
 

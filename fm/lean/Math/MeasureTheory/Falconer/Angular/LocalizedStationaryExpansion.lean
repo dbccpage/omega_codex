@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.StationaryChartIntegral
-import measure_theory.falconer.geometry.CompactQuadraticExpansion
+import MeasureTheory.Falconer.Angular.StationaryChartIntegral
+import MeasureTheory.Falconer.Geometry.CompactQuadraticExpansion
 
 namespace OAI
 

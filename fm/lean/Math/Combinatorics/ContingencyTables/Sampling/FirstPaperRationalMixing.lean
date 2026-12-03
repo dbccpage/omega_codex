@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.FirstPaperSmallKernel
+import Combinatorics.ContingencyTables.Sampling.FirstPaperSmallKernel
 
 namespace OAI
 

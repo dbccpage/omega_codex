@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PhaseGiantTest
+import NumberTheory.Ostmann.Construction.PhaseGiantTest
 
 namespace OAI
 

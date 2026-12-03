@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.RepeatedBlockProjection
-import probability.invariant_ising.magnetic.RestrictedFullTail
-import probability.invariant_ising.cavity.CavityFullTightness
+import Probability.InvariantIsing.Cavity.RepeatedBlockProjection
+import Probability.InvariantIsing.Magnetic.RestrictedFullTail
+import Probability.InvariantIsing.Cavity.CavityFullTightness
 
 namespace OAI
 

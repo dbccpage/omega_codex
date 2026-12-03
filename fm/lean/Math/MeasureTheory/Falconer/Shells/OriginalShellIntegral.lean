@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialDistanceError
+import MeasureTheory.Falconer.Radial.RadialDistanceError
 
 namespace OAI
 

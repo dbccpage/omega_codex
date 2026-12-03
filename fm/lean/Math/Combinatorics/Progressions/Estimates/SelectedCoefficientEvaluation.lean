@@ -1,7 +1,7 @@
 import Mathlib.Data.Matrix.ColumnRowPartitioned
-import combinatorics.progressions.estimates.SplitSmoothProductProfile
-import combinatorics.progressions.geometry.SpatialPivotNormalization
-import combinatorics.progressions.probability.PivotDensityCap
+import Combinatorics.Progressions.Estimates.SplitSmoothProductProfile
+import Combinatorics.Progressions.Geometry.SpatialPivotNormalization
+import Combinatorics.Progressions.Probability.PivotDensityCap
 
 namespace OAI
 

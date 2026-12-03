@@ -1,4 +1,4 @@
-import group_theory.universal_group.SimplicialProducts
+import GroupTheory.UniversalGroup.SimplicialProducts
 
 namespace OAI
 

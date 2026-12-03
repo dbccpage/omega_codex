@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataPhysicalResidualNorm
-import analysis.lipschitz_hilbert.packets.PacketDataParentResidualSquare
-import analysis.lipschitz_hilbert.trees.SourceResidualSplit
+import Analysis.LipschitzHilbert.Packets.PacketDataPhysicalResidualNorm
+import Analysis.LipschitzHilbert.Packets.PacketDataParentResidualSquare
+import Analysis.LipschitzHilbert.Trees.SourceResidualSplit
 
 namespace OAI
 

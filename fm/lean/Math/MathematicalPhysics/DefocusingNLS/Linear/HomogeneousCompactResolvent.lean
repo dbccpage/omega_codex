@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousResolventCircle
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousResolventCircle
 import Mathlib.Analysis.Normed.Operator.Compact.Basic
 
 namespace OAI

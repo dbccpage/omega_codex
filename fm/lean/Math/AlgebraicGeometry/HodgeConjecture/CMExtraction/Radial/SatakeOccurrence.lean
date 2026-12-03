@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.RadialSatake
-import algebraic_geometry.hodge_conjecture.cm_extraction.QuotientRadial
-import algebraic_geometry.hodge_conjecture.cm_extraction.Parameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RadialSatake
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.QuotientRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Parameters
 
 /-! # Satake Occurrence -/
 

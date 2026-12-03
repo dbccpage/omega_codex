@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryMarkedNative
-import algorithms.subexponential_sat.sqrt_log.LeafProgramResidualNativeBounds
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyPolynomial
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryMarkedNative
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramResidualNativeBounds
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyPolynomial
 
 namespace OAI.Algorithms
 

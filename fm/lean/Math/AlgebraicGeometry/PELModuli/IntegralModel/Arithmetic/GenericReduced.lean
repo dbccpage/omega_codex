@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.FlatPreimmersionReduced
-import algebraic_geometry.pel_moduli.integral_model.Base
+import AlgebraicGeometry.PELModuli.IntegralModel.FlatPreimmersionReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.Base
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-! # Generic Reduced -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GroupFieldBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GroupFieldBaseChange
 
 /-! # Field Base Change Maps -/
 

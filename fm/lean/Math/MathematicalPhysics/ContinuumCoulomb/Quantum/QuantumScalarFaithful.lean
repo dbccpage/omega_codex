@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumAlgebraicScalar
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAlgebraicScalar
 import Mathlib.NumberTheory.Real.Irrational
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Aharoni
+import Analysis.C0Absorption.Aharoni
 
 namespace OAI
 

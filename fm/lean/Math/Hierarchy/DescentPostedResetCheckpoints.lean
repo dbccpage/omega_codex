@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredResetStep
-import hierarchy.DescentPhysicalDateHistory
+import Hierarchy.DescentRegisteredResetStep
+import Hierarchy.DescentPhysicalDateHistory
 
 namespace OAI
 /-! # Checkpoints of the actual posted reset on the common native date history -/

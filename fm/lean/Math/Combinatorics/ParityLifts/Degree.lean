@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.LeafProducer
+import Combinatorics.ParityLifts.LeafProducer
 
 namespace OAI
 

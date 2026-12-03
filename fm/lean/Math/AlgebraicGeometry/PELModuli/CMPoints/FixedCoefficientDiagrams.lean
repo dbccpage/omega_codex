@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.FixedCoefficientModels
-import algebraic_geometry.pel_moduli.integral_model.coefficient.CommonStage
+import AlgebraicGeometry.PELModuli.CMPoints.FixedCoefficientModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.CommonStage
 
 /-! # Fixed Coefficient Diagrams -/
 

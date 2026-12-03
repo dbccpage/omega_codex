@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.UnitaryReducedVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.UnitaryReducedVanishing
 
 namespace OAI
 

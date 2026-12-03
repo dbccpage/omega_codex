@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.RealFieldCoordinates
-import representation_theory.theta.adelic.LocalNormCharacter
-import representation_theory.theta.adelic.ModelSplittingCharacters
-import representation_theory.weil.unitary_splitting.RealFourierUnitary
+import RepresentationTheory.Theta.Adelic.RealFieldCoordinates
+import RepresentationTheory.Theta.Adelic.LocalNormCharacter
+import RepresentationTheory.Theta.Adelic.ModelSplittingCharacters
+import RepresentationTheory.Weil.UnitarySplitting.RealFourierUnitary
 
 /-! # Real Field Characters -/
 

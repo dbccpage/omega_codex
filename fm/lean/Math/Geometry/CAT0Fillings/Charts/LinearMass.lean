@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Extensions
+import Geometry.CAT0Fillings.Charts.Extensions
 
 namespace OAI
 

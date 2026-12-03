@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.WeightedAnnularCollars
-import analysis.circle_domains.modulus.WeightedCollarNeighborhoods
+import Analysis.CircleDomains.Modulus.WeightedAnnularCollars
+import Analysis.CircleDomains.Modulus.WeightedCollarNeighborhoods
 
 namespace OAI
 

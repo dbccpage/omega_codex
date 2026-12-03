@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaScalarGaussianReal
-import number_theory.cubic_moment.theta.CubicThetaScalarFactorization
-import number_theory.cubic_moment.estimates.ThetaHeatKernelBound
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarGaussianReal
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarFactorization
+import NumberTheory.CubicMoment.Estimates.ThetaHeatKernelBound
 
 namespace OAI
 

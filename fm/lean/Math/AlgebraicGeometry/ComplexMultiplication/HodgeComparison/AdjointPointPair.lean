@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CovectorPair
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalMetricCoefficient
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneFormFrameChange
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CovectorPair
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalMetricCoefficient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneFormFrameChange
 
 /-! # Adjoint Point Pair -/
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.SixVariableDarboux
+import Geometry.IsometricImmersion.Darboux.SixVariableDarboux
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.ContainedSupportedProgressionJetLaw
+import Combinatorics.Progressions.Probability.ContainedSupportedProgressionJetLaw
 
 namespace OAI
 

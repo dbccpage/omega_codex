@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.PrimitiveDual
-import algebraic_geometry.picard.theta_construction.IntegralDualIsogenyType
-import algebraic_geometry.abelian_moduli.reference_family.complex.ComplexLevel
+import AlgebraicGeometry.Picard.ThetaConstruction.PrimitiveDual
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualIsogenyType
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.ComplexLevel
 
 /-! # Concrete Polarized Period Model -/
 

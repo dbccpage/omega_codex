@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ConeCells
+import Algebra.GroupRing.ConeCells
 
 namespace OAI
 

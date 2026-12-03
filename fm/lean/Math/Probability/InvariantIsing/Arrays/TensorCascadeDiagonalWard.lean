@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorCountableDiagonalWard
-import probability.invariant_ising.arrays.TensorCascadeReplicaAverage
-import probability.invariant_ising.arrays.CountableWardMixture
+import Probability.InvariantIsing.Arrays.TensorCountableDiagonalWard
+import Probability.InvariantIsing.Arrays.TensorCascadeReplicaAverage
+import Probability.InvariantIsing.Arrays.CountableWardMixture
 
 namespace OAI
 

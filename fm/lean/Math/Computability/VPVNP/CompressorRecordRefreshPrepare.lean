@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordRefreshDemandScan
-import computability.vpvnp.CompressorRecordRefreshInputs
+import Computability.VPVNP.CompressorRecordRefreshDemandScan
+import Computability.VPVNP.CompressorRecordRefreshInputs
 
 /-!
 # Preparing the external fields and internal demands of a refresh

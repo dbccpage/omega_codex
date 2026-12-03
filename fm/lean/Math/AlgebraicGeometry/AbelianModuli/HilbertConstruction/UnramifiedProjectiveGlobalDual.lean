@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.BoundProjectiveGlobalDual
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.EtaleTranslationKernelQuotient
-import algebraic_geometry.abelian_moduli.hilbert_construction.TranslationKernelProper
-import algebraic_geometry.picard.theta_construction.TranslationZeroBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.BoundProjectiveGlobalDual
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.EtaleTranslationKernelQuotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TranslationKernelProper
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationZeroBaseChange
 
 /-! # Unramified Projective Global Dual -/
 

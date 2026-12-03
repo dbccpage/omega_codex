@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.LNDExponential
-import algebraic_geometry.stable_coordinate.CoactionAction
-import algebraic_geometry.stable_coordinate.LNDExponentialLaw
+import AlgebraicGeometry.StableCoordinate.LNDExponential
+import AlgebraicGeometry.StableCoordinate.CoactionAction
+import AlgebraicGeometry.StableCoordinate.LNDExponentialLaw
 
 namespace OAI
 

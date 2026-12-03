@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszCollisionPartition
-import number_theory.two_point.halasz.HalaszZeroRepresentation
+import NumberTheory.TwoPoint.Halasz.HalaszCollisionPartition
+import NumberTheory.TwoPoint.Halasz.HalaszZeroRepresentation
 
 namespace OAI
 

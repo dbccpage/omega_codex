@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CountingTerminalSchedule
-import combinatorics.contingency_tables.machines.OffsetCountProgram
-import combinatorics.contingency_tables.dense.DenseWordProgram
-import combinatorics.matching_count.complexity.TreeFractionCosts
+import Combinatorics.ContingencyTables.Counting.CountingTerminalSchedule
+import Combinatorics.ContingencyTables.Machines.OffsetCountProgram
+import Combinatorics.ContingencyTables.Dense.DenseWordProgram
+import Combinatorics.MatchingCount.Complexity.TreeFractionCosts
 
 namespace OAI
 

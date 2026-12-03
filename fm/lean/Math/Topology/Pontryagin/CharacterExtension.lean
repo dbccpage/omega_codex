@@ -1,6 +1,6 @@
-import topology.pontryagin.Compact
-import topology.pontryagin.Pushout
-import topology.pontryagin.Separation
+import Topology.Pontryagin.Compact
+import Topology.Pontryagin.Pushout
+import Topology.Pontryagin.Separation
 import Lean.Util.CollectAxioms
 
 /-! # Character Extension -/

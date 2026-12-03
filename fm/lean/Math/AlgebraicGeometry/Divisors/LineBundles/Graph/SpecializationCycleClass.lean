@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.principal.FiberOpenCycleClass
-import algebraic_geometry.divisors.line_bundles.graph.SpecialFiberSection
-import algebraic_geometry.divisors.line_bundles.global.SpecializationComparison
+import AlgebraicGeometry.Divisors.LineBundles.Principal.FiberOpenCycleClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.SpecialFiberSection
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecializationComparison
 
 /-! # Specialization Cycle Class -/
 

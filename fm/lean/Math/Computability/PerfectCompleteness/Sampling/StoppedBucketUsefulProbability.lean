@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.HiddenBucketBias
-import computability.perfect_completeness.reduction.PreliminaryAveraging
-import computability.perfect_completeness.sampling.StoppedUsefulPairLaw
+import Computability.PerfectCompleteness.Construction.HiddenBucketBias
+import Computability.PerfectCompleteness.Reduction.PreliminaryAveraging
+import Computability.PerfectCompleteness.Sampling.StoppedUsefulPairLaw
 
 namespace OAI
 

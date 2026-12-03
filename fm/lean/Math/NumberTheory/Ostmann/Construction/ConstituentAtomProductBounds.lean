@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentIntervalSupport
-import number_theory.ostmann.construction.ConstituentPriorBounds
+import NumberTheory.Ostmann.Construction.ConstituentIntervalSupport
+import NumberTheory.Ostmann.Construction.ConstituentPriorBounds
 
 namespace OAI
 

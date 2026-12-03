@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.AffineValuePairings
+import Geometry.RCD.Harmonic.AffineValuePairings
 
 namespace OAI
 

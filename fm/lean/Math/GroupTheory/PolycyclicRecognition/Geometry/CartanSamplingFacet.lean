@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.WeightSamplingSupport
-import group_theory.polycyclic_recognition.geometry.CartanTemplateSupports
+import GroupTheory.PolycyclicRecognition.Geometry.WeightSamplingSupport
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTemplateSupports
 
 namespace OAI
 

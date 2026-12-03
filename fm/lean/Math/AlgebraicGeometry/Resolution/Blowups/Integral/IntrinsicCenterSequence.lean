@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.finite.DisjointCenterSequence
-import algebraic_geometry.resolution.blowups.smooth.CenterComponents
+import AlgebraicGeometry.Resolution.Blowups.Finite.DisjointCenterSequence
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterComponents
 
 /-! # Intrinsic Center Sequence -/
 

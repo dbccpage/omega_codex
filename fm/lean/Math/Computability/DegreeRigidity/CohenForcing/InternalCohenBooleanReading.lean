@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.InternalBooleanIntermediate
-import computability.degree_rigidity.set_models.InternalColumnExtension
-import computability.degree_rigidity.cohen_forcing.InternalCohenColumnReading
+import Computability.DegreeRigidity.SetModels.InternalBooleanIntermediate
+import Computability.DegreeRigidity.SetModels.InternalColumnExtension
+import Computability.DegreeRigidity.CohenForcing.InternalCohenColumnReading
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedCoarseHistory
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseHistory
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

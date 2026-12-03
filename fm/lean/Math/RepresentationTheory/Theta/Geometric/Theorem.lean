@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.Covariance
-import representation_theory.theta.geometric.CanonicalExistence
-import representation_theory.theta.geometric.reference.Quotient
+import RepresentationTheory.Theta.Geometric.Covariance
+import RepresentationTheory.Theta.Geometric.CanonicalExistence
+import RepresentationTheory.Theta.Geometric.Reference.Quotient
 
 /-! # Theorem -/
 

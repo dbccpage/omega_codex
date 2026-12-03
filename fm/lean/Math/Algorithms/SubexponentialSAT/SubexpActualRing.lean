@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.QuarticSearch
-import algorithms.subexponential_sat.LiftRing
-import algorithms.subexponential_sat.TableInterpolation
-import algorithms.subexponential_sat.CosetInvariance
-import algorithms.subexponential_sat.NilpotentDefect
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.QuarticSearch
+import Algorithms.SubexponentialSAT.LiftRing
+import Algorithms.SubexponentialSAT.TableInterpolation
+import Algorithms.SubexponentialSAT.CosetInvariance
+import Algorithms.SubexponentialSAT.NilpotentDefect
 
 namespace OAI.Algorithms
 

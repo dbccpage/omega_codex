@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.NormalizedPicardInjection
-import algebraic_geometry.pel_moduli.integral_model.DualPoincareBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.NormalizedPicardInjection
+import AlgebraicGeometry.PELModuli.IntegralModel.DualPoincareBaseChange
 
 /-! # Dual Poincare -/
 

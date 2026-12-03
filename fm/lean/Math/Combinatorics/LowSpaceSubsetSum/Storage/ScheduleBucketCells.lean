@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.storage.ConcretePrefixCells
-import combinatorics.low_space_subset_sum.storage.PreparedCheckerCells
-import combinatorics.low_space_subset_sum.counting.LiveSequence
-import combinatorics.low_space_subset_sum.search.BudgetedPreparedBucket
+import Combinatorics.LowSpaceSubsetSum.Storage.ConcretePrefixCells
+import Combinatorics.LowSpaceSubsetSum.Storage.PreparedCheckerCells
+import Combinatorics.LowSpaceSubsetSum.Counting.LiveSequence
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedPreparedBucket
 
 namespace OAI
 

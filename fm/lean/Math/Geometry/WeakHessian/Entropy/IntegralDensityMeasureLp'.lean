@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.TestPlanCostReference
-import geometry.weak_hessian.sobolev.EndpointPairingBoundGlobal
+import Geometry.WeakHessian.Transport.TestPlanCostReference
+import Geometry.WeakHessian.Sobolev.EndpointPairingBoundGlobal
 
 namespace OAI
 

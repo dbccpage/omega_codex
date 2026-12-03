@@ -1,4 +1,4 @@
-import combinatorics.boolean_functions.SoftEvent
+import Combinatorics.BooleanFunctions.SoftEvent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.o_infinity.FixedComplementPaths
+import Analysis.OInfinity.FixedComplementPaths
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.RationalRankOneHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalRankOneHomology
 import Mathlib.RepresentationTheory.Rep.Basic
 
 namespace OAI

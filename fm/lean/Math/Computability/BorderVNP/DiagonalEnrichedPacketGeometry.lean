@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalEnrichedTape
+import Computability.BorderVNP.DiagonalEnrichedTape
 
 /-! # The sewn packet geometry precedes the literal tails of its actual wiring -/
 

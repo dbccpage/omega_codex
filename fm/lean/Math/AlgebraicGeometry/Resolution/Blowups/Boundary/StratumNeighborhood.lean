@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.CountClosedStrata
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CountClosedStrata
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.Data.Finset.Powerset
 

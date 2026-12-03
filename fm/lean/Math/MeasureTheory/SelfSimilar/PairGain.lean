@@ -1,4 +1,4 @@
-import measure_theory.self_similar.Conditioning
+import MeasureTheory.SelfSimilar.Conditioning
 
 namespace OAI
 

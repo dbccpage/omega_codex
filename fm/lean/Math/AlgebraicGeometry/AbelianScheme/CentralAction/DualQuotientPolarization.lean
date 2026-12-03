@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.DualFactorization
-import algebraic_geometry.abelian_scheme.central_action.EtaleCancellation
-import algebraic_geometry.abelian_scheme.central_action.Quotient
+import AlgebraicGeometry.AbelianScheme.CentralAction.DualFactorization
+import AlgebraicGeometry.AbelianScheme.CentralAction.EtaleCancellation
+import AlgebraicGeometry.AbelianScheme.CentralAction.Quotient
 
 /-! # Dual Quotient Polarization -/
 

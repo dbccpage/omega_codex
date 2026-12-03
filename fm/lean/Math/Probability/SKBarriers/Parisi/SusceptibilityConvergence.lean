@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.SuffixPartitionSusceptibility
-import probability.sk_barriers.gaussian.LipschitzTerminalStability
-import probability.sk_barriers.parisi.CDFIntervalConvergence
+import Probability.SKBarriers.Scalar.SuffixPartitionSusceptibility
+import Probability.SKBarriers.Gaussian.LipschitzTerminalStability
+import Probability.SKBarriers.Parisi.CDFIntervalConvergence
 
 namespace OAI
 

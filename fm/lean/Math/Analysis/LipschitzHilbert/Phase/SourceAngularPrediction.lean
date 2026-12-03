@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularSupport
-import analysis.lipschitz_hilbert.phase.SourceAngularScales
+import Analysis.LipschitzHilbert.Phase.SourceAngularSupport
+import Analysis.LipschitzHilbert.Phase.SourceAngularScales
 
 namespace OAI
 

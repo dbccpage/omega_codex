@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.PublishedCoarseChannel
-import number_theory.joint_dickman.amplification.CoarseGrid
+import NumberTheory.JointDickman.Probability.PublishedCoarseChannel
+import NumberTheory.JointDickman.Amplification.CoarseGrid
 
 namespace OAI
 

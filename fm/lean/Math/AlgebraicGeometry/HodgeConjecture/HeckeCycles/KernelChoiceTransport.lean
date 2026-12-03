@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitSubgroups
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitSubgroups
 
 /-! # Kernel Choice Transport -/
 

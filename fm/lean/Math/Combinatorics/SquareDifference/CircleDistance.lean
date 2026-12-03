@@ -1,4 +1,4 @@
-import combinatorics.square_difference.CompleteWeights
+import Combinatorics.SquareDifference.CompleteWeights
 
 namespace OAI
 

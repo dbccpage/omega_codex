@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTMeanSquareKernel
-import number_theory.two_point_correlations.MRTMeanSquareRows
+import NumberTheory.TwoPointCorrelations.MRTMeanSquareKernel
+import NumberTheory.TwoPointCorrelations.MRTMeanSquareRows
 
 namespace OAI
 

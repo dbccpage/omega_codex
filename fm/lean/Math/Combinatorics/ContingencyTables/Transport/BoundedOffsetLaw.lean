@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.RationalProducts
-import combinatorics.contingency_tables.machines.FairBits
+import Combinatorics.ContingencyTables.Transport.RationalProducts
+import Combinatorics.ContingencyTables.Machines.FairBits
 import Mathlib.Data.Nat.Log
 
 namespace OAI

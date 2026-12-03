@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MarkedConfigurations
-import analysis.circle_domains.modulus.ConfigurationNorm
+import Analysis.CircleDomains.Selection.MarkedConfigurations
+import Analysis.CircleDomains.Modulus.ConfigurationNorm
 import Mathlib.Topology.MetricSpace.Infsep
 
 namespace OAI

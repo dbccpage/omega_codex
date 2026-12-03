@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedCatalystHeaders
-import hierarchy.ProtocolRAMCatalystStripAllocated
+import Hierarchy.ProbeFixedCatalystHeaders
+import Hierarchy.ProtocolRAMCatalystStripAllocated
 
 namespace OAI
 /-! # Signed settlement for the two menus and the input tape of the fixed protocol -/

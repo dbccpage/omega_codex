@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatSmoothingCoefficient
-import geometry.weak_hessian.sobolev.LipschitzBochnerIntegral
-import geometry.weak_hessian.calculus.InverseSqrtIntegral
+import Geometry.WeakHessian.HeatFlow.HeatSmoothingCoefficient
+import Geometry.WeakHessian.Sobolev.LipschitzBochnerIntegral
+import Geometry.WeakHessian.Calculus.InverseSqrtIntegral
 
 namespace OAI
 

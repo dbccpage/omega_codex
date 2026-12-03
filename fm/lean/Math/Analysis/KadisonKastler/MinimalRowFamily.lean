@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeakRowOrbit
+import Analysis.KadisonKastler.WeakRowOrbit
 import Mathlib.Order.Zorn
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.SideResidues
-import algebraic_geometry.abelian_scheme.central_action.IdealConjugation
+import AlgebraicGeometry.AbelianScheme.CentralAction.SideResidues
+import AlgebraicGeometry.AbelianScheme.CentralAction.IdealConjugation
 
 /-! # Generators -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.GlobalZero
-import combinatorics.k_median_recovery.encoding.MaskOutput
+import Combinatorics.KMedianRecovery.Algorithms.GlobalZero
+import Combinatorics.KMedianRecovery.Encoding.MaskOutput
 
 namespace OAI
 

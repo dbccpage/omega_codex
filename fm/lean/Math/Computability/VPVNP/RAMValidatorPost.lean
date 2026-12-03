@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMValidatorRecords
-import computability.vpvnp.RAMValidatorSuccessor
-import computability.vpvnp.RAMValidatorBoundary
-import computability.vpvnp.RAMSortScanMessages
+import Computability.VPVNP.RAMValidatorRecords
+import Computability.VPVNP.RAMValidatorSuccessor
+import Computability.VPVNP.RAMValidatorBoundary
+import Computability.VPVNP.RAMSortScanMessages
 
 /-!
 # Deterministic memory pass of the site validator

@@ -1,4 +1,4 @@
-import analysis.allen_cahn.NormalizedJets
+import Analysis.AllenCahn.NormalizedJets
 
 namespace OAI
 

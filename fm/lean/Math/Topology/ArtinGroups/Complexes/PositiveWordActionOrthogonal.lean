@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.PacketPermEnumeration
+import Topology.ArtinGroups.Complexes.PacketPermEnumeration
 
 namespace OAI
 

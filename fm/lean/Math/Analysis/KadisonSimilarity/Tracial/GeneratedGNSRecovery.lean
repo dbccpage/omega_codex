@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialSubalgebraModels
+import Analysis.KadisonSimilarity.Tracial.TracialSubalgebraModels
 
 namespace OAI
 

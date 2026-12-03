@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicRegularityAt
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicRegularityAt
 import Mathlib.Topology.MetricSpace.HausdorffDimension
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional

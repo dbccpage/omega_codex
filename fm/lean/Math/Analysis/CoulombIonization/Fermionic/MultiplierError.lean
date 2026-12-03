@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Multiplier
+import Analysis.CoulombIonization.Fermionic.Multiplier
 
 namespace OAI
 

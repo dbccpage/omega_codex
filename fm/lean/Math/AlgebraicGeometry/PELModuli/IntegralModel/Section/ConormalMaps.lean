@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.section.ConormalFinite
+import AlgebraicGeometry.Divisors.LineBundles.Section.ConormalFinite
 import Mathlib.LinearAlgebra.Dual.Defs
 
 /-! # Conormal Maps -/

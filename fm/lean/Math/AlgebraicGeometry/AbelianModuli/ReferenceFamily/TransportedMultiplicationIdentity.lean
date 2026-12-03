@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.ReducedGroupMap
-import algebraic_geometry.abelian_moduli.reference_family.PointedTensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.ReducedGroupMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointedTensorIsomorphism
 
 /-! # Transported Multiplication Identity -/
 

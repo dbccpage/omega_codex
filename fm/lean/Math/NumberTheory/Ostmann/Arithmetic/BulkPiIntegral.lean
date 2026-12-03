@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Pi
 import Mathlib.Data.List.FinRange
-import number_theory.ostmann.arithmetic.BulkIntegrands
+import NumberTheory.Ostmann.Arithmetic.BulkIntegrands
 
 namespace OAI
 

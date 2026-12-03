@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.ResolventMoments
+import Analysis.Crouzeix.ResolventMoments
 
 namespace OAI
 

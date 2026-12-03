@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SuccessfulWordPaths
-import group_theory.polycyclic_recognition.analysis.SupportVisitImage
+import GroupTheory.PolycyclicRecognition.Analysis.SuccessfulWordPaths
+import GroupTheory.PolycyclicRecognition.Analysis.SupportVisitImage
 
 namespace OAI
 

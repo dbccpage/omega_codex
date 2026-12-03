@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.FrozenCircularData
-import geometry.surface_immersion.geometry.LocalFlatExtension
+import Geometry.SurfaceImmersion.Primitive.FrozenCircularData
+import Geometry.SurfaceImmersion.Geometry.LocalFlatExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.WeightedPlancherel
-import analysis.hodge_theory.decomposition.CoordinateLp
+import Analysis.HodgeTheory.Decomposition.WeightedPlancherel
+import Analysis.HodgeTheory.Decomposition.CoordinateLp
 
 /-! # Gradient Energy -/
 

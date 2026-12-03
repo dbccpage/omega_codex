@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.FavorablePairFraction
-import probability.ballisticity.estimates.WeakTailTransfer
+import Probability.Ballisticity.Estimates.FavorablePairFraction
+import Probability.Ballisticity.Estimates.WeakTailTransfer
 
 namespace OAI
 

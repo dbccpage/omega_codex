@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
-import analysis.laughlin.spin.PolynomialDegree
+import Analysis.Laughlin.Spin.PolynomialDegree
 
 namespace OAI
 

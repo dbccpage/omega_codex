@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.CountSumDimension
-import combinatorics.chromatic.walls.StringPositiveFactor
+import Combinatorics.Chromatic.Walls.CountSumDimension
+import Combinatorics.Chromatic.Walls.StringPositiveFactor
 
 namespace OAI
 

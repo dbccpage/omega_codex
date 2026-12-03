@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitMatrix
+import Optimization.LinearProgramming.Lattice.BitMatrix
 
 /-! Row-major packing commutes with adjacent row swaps and single vector writes. -/
 

@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.PlacedMemory
+import Computability.MultitapeWeakETH.PlacedMemory
 
 /-! # Bit ranges from an addressable bank of placed packets -/
 

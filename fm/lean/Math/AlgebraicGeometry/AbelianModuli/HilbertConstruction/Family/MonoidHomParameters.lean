@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.MonoidHomEquations
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProperEquationParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.MonoidHomEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProperEquationParameters
 
 /-! # Monoid Hom Parameters -/
 

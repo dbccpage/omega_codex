@@ -1,5 +1,5 @@
-import analysis.pde.green.EuclideanCell
-import analysis.pde.green.PencilIntegral
+import Analysis.PDE.Green.EuclideanCell
+import Analysis.PDE.Green.PencilIntegral
 
 /-! Quaternionic second Green identities on periodic cells. -/
 

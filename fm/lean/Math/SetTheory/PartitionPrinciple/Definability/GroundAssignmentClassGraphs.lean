@@ -1,4 +1,4 @@
-import set_theory.partition_principle.models.GroundRefinementQuotientNames
+import SetTheory.PartitionPrinciple.Models.GroundRefinementQuotientNames
 
 namespace OAI
 

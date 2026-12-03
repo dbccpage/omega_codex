@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.RayOrthogonality
+import NumberTheory.DirichletL.RayOrthogonality
 
 namespace OAI
 

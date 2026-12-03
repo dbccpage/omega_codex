@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedMovedRange
-import hierarchy.DescentRetainedPacketMask
+import Hierarchy.DescentRetainedMovedRange
+import Hierarchy.DescentRetainedPacketMask
 
 namespace OAI
 /-! # The actual home and original-order controls of each retained operand -/

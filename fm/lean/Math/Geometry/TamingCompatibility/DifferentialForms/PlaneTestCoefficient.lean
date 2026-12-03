@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.currents.PlaneTest
-import geometry.taming_compatibility.functional.TestNorm
-import geometry.taming_compatibility.functional.CompactPairingBound
+import Geometry.TamingCompatibility.Currents.PlaneTest
+import Geometry.TamingCompatibility.Functional.TestNorm
+import Geometry.TamingCompatibility.Functional.CompactPairingBound
 
 namespace OAI
 

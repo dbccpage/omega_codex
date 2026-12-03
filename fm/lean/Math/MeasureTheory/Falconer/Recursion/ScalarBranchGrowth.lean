@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarSwitchProgression
+import MeasureTheory.Falconer.Estimates.ScalarSwitchProgression
 
 namespace OAI
 

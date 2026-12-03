@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordLargePrimeCount
+import NumberTheory.TotientAsymptotic.FordLargePrimeCount
 
 namespace OAI
 

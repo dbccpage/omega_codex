@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.Potential
-import analysis.matrix_signing.matrices.OperatorNorm
+import Analysis.MatrixSigning.Potential.Potential
+import Analysis.MatrixSigning.Matrices.OperatorNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Spans
+import Combinatorics.Sidorenko.Spans
 
 namespace OAI
 

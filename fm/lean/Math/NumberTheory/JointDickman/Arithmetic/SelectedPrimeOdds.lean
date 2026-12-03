@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeHarmonicWeights
-import number_theory.joint_dickman.amplification.LogProductBounds
+import NumberTheory.JointDickman.Arithmetic.PrimeHarmonicWeights
+import NumberTheory.JointDickman.Amplification.LogProductBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.signed_sweeps.BlockTraceBudget
+import Probability.SignedSweeps.BlockTraceBudget
 
 namespace OAI
 

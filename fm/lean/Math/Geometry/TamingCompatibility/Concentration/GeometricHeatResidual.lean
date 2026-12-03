@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.GaugedNormalJets
-import geometry.taming_compatibility.differential_forms.End
+import Geometry.TamingCompatibility.Functional.GaugedNormalJets
+import Geometry.TamingCompatibility.DifferentialForms.End
 
 namespace OAI
 

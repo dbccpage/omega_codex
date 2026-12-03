@@ -1,4 +1,4 @@
-import computability.integer_multiplication.packed.Route
+import Computability.IntegerMultiplication.Packed.Route
 
 namespace OAI
 namespace Computability

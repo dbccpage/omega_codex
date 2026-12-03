@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.AnalyticCharts
+import Analysis.PathSelection.AnalyticCharts
 
 namespace OAI
 

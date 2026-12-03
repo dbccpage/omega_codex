@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteSewnFieldRuns
-import computability.border_vnp.ParseBatchSortCompare
+import Computability.BorderVNP.FiniteSewnFieldRuns
+import Computability.BorderVNP.ParseBatchSortCompare
 
 /-! # Public interval fragments in the exterior sewing frame
 

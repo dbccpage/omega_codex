@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.HeckeKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.HeckeKernel
 import Mathlib.Data.Finsupp.Indicator
 
 /-! # Hecke -/

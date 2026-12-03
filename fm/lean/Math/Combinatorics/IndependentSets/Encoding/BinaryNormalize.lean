@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.BinaryEvents
-import combinatorics.independent_sets.encoding.BinaryNameTables
+import Combinatorics.IndependentSets.Encoding.BinaryEvents
+import Combinatorics.IndependentSets.Encoding.BinaryNameTables
 
 namespace OAI
 

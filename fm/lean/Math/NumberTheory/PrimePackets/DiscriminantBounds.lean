@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.CharacterPairs
-import number_theory.prime_packets.RadialIntegrals
+import NumberTheory.PrimePackets.CharacterPairs
+import NumberTheory.PrimePackets.RadialIntegrals
 
 namespace OAI
 

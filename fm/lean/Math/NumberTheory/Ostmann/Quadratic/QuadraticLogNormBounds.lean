@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticLogDecay
+import NumberTheory.Ostmann.Quadratic.QuadraticLogDecay
 
 namespace OAI
 

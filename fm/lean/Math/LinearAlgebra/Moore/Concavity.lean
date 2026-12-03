@@ -1,4 +1,4 @@
-import linear_algebra.moore.Square
+import LinearAlgebra.Moore.Square
 
 /-! Inverse variation and concavity of the logarithmic Moore determinant. -/
 

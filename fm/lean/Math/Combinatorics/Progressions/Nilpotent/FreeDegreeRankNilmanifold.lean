@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.NativeRankQuotientOrbit
-import combinatorics.progressions.sampling.ControlledIntegralGrid
+import Combinatorics.Progressions.Linear.NativeRankQuotientOrbit
+import Combinatorics.Progressions.Sampling.ControlledIntegralGrid
 
 namespace OAI
 

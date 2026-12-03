@@ -1,4 +1,4 @@
-import dynamics.standard_map.LimitCancellation
+import Dynamics.StandardMap.LimitCancellation
 
 namespace OAI
 

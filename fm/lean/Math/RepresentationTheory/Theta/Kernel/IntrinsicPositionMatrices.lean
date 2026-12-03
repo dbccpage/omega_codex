@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicSymplecticComparison
-import representation_theory.theta.kernel.IntrinsicCoordinateAgreement
+import RepresentationTheory.Theta.Kernel.IntrinsicSymplecticComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicCoordinateAgreement
 
 /-! # Intrinsic Position Matrices -/
 

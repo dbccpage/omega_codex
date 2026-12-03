@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPatternSelectedNormRate
-import number_theory.ostmann.arithmetic.MovingPatternSupportedArithmetic
-import number_theory.ostmann.arithmetic.MovingPatternObservableCost
-import number_theory.ostmann.arithmetic.MovingInternalErrorRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSelectedNormRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSupportedArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternObservableCost
+import NumberTheory.Ostmann.Arithmetic.MovingInternalErrorRate
 
 namespace OAI
 

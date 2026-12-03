@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternLogPrimeBulk
-import number_theory.ostmann.arithmetic.MovingPatternLogSeparatedBound
-import number_theory.ostmann.arithmetic.FrozenSpectatorNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLogPrimeBulk
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLogSeparatedBound
+import NumberTheory.Ostmann.Arithmetic.FrozenSpectatorNorm
 
 namespace OAI
 

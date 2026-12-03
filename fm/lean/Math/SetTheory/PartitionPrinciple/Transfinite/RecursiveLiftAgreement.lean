@@ -1,8 +1,8 @@
-import set_theory.partition_principle.definability.CodedBatchDecoding
-import set_theory.partition_principle.definability.GroundPushFilterFamilyFormulas
-import set_theory.partition_principle.forcing.GroundVaryingFamilyEvaluation
-import set_theory.partition_principle.geometry.DecodedMeetMaps
-import set_theory.partition_principle.geometry.LiftedCompressionFunctions
+import SetTheory.PartitionPrinciple.Definability.CodedBatchDecoding
+import SetTheory.PartitionPrinciple.Definability.GroundPushFilterFamilyFormulas
+import SetTheory.PartitionPrinciple.Forcing.GroundVaryingFamilyEvaluation
+import SetTheory.PartitionPrinciple.Geometry.DecodedMeetMaps
+import SetTheory.PartitionPrinciple.Geometry.LiftedCompressionFunctions
 
 namespace OAI
 

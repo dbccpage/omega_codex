@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorAlphabetRows
-import computability.near_square_root.ScheduleGeneratorReadStart
+import Computability.NearSquareRoot.ScheduleGeneratorAlphabetRows
+import Computability.NearSquareRoot.ScheduleGeneratorReadStart
 
 /-! # Computable ROM emission for a one-hot-serialized machine family -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.GlobalSections
-import number_theory.padic_hodge.integral_comparison.BicomplexHorizontalEdge
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.GlobalSections
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexHorizontalEdge
 
 /-! # Ordered Cech Edge -/
 

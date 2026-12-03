@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.WeightedGram
-import number_theory.cubic_gram.CharacterGram
-import number_theory.cubic_gram.SieveMajorant
+import NumberTheory.CubicMoment.Estimates.WeightedGram
+import NumberTheory.CubicGram.CharacterGram
+import NumberTheory.CubicGram.SieveMajorant
 
 namespace OAI
 

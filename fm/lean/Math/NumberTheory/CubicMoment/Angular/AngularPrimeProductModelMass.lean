@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.PrimeProductSharpMoments
-import number_theory.cubic_moment.angular.AngularPrimeProductCentered
+import NumberTheory.CubicMoment.Decomposition.PrimeProductSharpMoments
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductCentered
 
 namespace OAI
 

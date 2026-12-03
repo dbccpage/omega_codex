@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.AcyclicIntersectionColumns
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ZariskiVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CechIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.AcyclicIntersectionColumns
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ZariskiVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CechIntersections
 
 /-! # Cover Cech Acyclicity -/
 

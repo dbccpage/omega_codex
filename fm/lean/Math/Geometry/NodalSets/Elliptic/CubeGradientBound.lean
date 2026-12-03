@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.BallGeometry
-import geometry.nodal_sets.elliptic.CoordinatePartialJets
+import Geometry.NodalSets.Charts.BallGeometry
+import Geometry.NodalSets.Elliptic.CoordinatePartialJets
 
 namespace OAI
 

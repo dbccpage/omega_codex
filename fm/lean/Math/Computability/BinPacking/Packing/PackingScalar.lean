@@ -14,8 +14,8 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.bin_packing.packing.FractionWidth
-import computability.bin_packing.packing.PrimaryLoss
+import Computability.BinPacking.Packing.FractionWidth
+import Computability.BinPacking.Packing.PrimaryLoss
 
 namespace OAI
 

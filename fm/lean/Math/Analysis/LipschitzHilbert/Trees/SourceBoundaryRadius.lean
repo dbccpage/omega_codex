@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceBoundaryRadial
-import analysis.lipschitz_hilbert.trees.SourceBoundaryScales
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryRadial
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryScales
 
 namespace OAI
 

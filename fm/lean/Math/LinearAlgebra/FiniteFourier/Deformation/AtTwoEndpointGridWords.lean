@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.AtTwoEndpointWords
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointSplit
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointTransport
+import LinearAlgebra.FiniteFourier.AtTwoEndpointWords
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointSplit
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointTransport
 
 /-! # Synchronized words for the split and transport endpoint matrices
 

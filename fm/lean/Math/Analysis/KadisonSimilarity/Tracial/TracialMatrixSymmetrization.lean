@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.TracialEmbeddedWordStructure
-import analysis.kadison_similarity.free_product.FreeProductMatrixContinuity
-import analysis.kadison_similarity.free_product.CompactHaarIntegrability
+import Analysis.KadisonSimilarity.FreeProduct.TracialEmbeddedWordStructure
+import Analysis.KadisonSimilarity.FreeProduct.FreeProductMatrixContinuity
+import Analysis.KadisonSimilarity.FreeProduct.CompactHaarIntegrability
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 import Mathlib.Topology.Algebra.Star.Unitary
 import Mathlib.Topology.Instances.Matrix

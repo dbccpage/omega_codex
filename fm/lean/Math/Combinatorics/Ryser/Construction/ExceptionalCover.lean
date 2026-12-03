@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.CoordinateCompatibility
-import combinatorics.ryser.construction.OrdinaryCover
+import Combinatorics.Ryser.Construction.CoordinateCompatibility
+import Combinatorics.Ryser.Construction.OrdinaryCover
 
 namespace OAI
 

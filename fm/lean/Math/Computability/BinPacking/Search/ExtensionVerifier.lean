@@ -1,4 +1,4 @@
-import computability.bin_packing.search.ExtensionVerifierPipeline
+import Computability.BinPacking.Search.ExtensionVerifierPipeline
 
 namespace OAI
 

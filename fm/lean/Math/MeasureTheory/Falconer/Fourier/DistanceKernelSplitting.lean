@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DistanceFormFubini
+import MeasureTheory.Falconer.Estimates.DistanceFormFubini
 
 namespace OAI
 

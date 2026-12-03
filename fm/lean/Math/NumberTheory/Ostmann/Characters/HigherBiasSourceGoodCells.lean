@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSourceCellsBounded
-import number_theory.ostmann.characters.HigherBiasSourceFamily
-import number_theory.ostmann.characters.HigherBiasSourcePrimeSets
+import NumberTheory.Ostmann.Characters.HigherBiasSourceCellsBounded
+import NumberTheory.Ostmann.Characters.HigherBiasSourceFamily
+import NumberTheory.Ostmann.Characters.HigherBiasSourcePrimeSets
 
 namespace OAI
 

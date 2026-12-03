@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DegreeMatrices
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrescribedMatrixRankLoci
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.DegreeFlatRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DegreeMatrices
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrescribedMatrixRankLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.DegreeFlatRank
 
 /-! # Generated Rank Loci -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketConvolution
-import analysis.lipschitz_hilbert.estimates.SlicedIntegral
+import Analysis.LipschitzHilbert.Packets.PacketConvolution
+import Analysis.LipschitzHilbert.Estimates.SlicedIntegral
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Algebra.Group.Subgroup.Ker

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.SeedEnergyBudget
+import Computability.VertexCover.Analysis.SeedEnergyBudget
 
 namespace OAI
 

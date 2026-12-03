@@ -1,6 +1,6 @@
-import computability.border_vnp.ResidueBoxIndex
-import computability.border_vnp.ResiduePinsBasis
-import computability.vpvnp.RAMSerialization
+import Computability.BorderVNP.ResidueBoxIndex
+import Computability.BorderVNP.ResiduePinsBasis
+import Computability.VPVNP.RAMSerialization
 
 /-!
 # Binary pin fields and padded residue indices

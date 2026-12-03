@@ -1,5 +1,5 @@
-import analysis.fourier.radial.sphere.Derivatives
-import analysis.fourier.radial.Curve
+import Analysis.Fourier.Radial.Sphere.Derivatives
+import Analysis.Fourier.Radial.Curve
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.ConstantTrivialization
-import algebraic_geometry.formal_geometry.completion.ConnectedConstantCover
-import algebraic_geometry.formal_geometry.completion.PullbackCompositionMap
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.ConstantTrivialization
+import AlgebraicGeometry.FormalGeometry.Completion.ConnectedConstantCover
+import AlgebraicGeometry.FormalGeometry.Completion.PullbackCompositionMap
 
 /-! # Subcover Degree One -/
 

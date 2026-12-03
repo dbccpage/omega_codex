@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedSeriesIdentity
-import number_theory.cubic_moment.theta.CubicThetaArithmeticModelInversion
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedSeriesIdentity
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticModelInversion
 
 namespace OAI
 

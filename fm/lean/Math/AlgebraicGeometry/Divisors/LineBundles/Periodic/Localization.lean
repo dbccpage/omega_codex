@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.periodic.Exact
-import algebraic_geometry.divisors.line_bundles.closed.SupportLength
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.Exact
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportLength
 
 /-! # Localization -/
 

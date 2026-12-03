@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveOutsideTailCount
-import computability.vpvnp.LiveOutsideAllCaps
-import computability.vpvnp.LiveLinkedEvaluatorGeometry
-import computability.vpvnp.LiveProgramHeader
+import Computability.VPVNP.LiveOutsideTailCount
+import Computability.VPVNP.LiveOutsideAllCaps
+import Computability.VPVNP.LiveLinkedEvaluatorGeometry
+import Computability.VPVNP.LiveProgramHeader
 
 /-!
 # The transcript budget of the initialized first tail group

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Slice
+import Computability.IntegerMultiplication.Code.Slice
 import Mathlib.Data.List.OfFn
 
 /-! # Bank layout for parallel Walsh programs

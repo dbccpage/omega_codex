@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.AffinePairIdentity
-import number_theory.ostmann.tree.QuartetDiagram
+import NumberTheory.Ostmann.Tree.AffinePairIdentity
+import NumberTheory.Ostmann.Tree.QuartetDiagram
 
 namespace OAI
 

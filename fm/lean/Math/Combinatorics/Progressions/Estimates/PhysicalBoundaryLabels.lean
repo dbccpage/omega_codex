@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.PhysicalBoxPartition
+import Combinatorics.Progressions.Geometry.PhysicalBoxPartition
 
 namespace OAI
 

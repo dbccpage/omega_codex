@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.frames.PortValues
+import AlgebraicGeometry.CharacterVarieties.Frames.PortValues
 
 namespace OAI
 

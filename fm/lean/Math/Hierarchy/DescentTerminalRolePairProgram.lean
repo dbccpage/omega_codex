@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRoleNumerals
+import Hierarchy.DescentTerminalRoleNumerals
 
 namespace OAI
 /-! # One pair of measured primitive-row outputs, with both results in the same RAM state -/

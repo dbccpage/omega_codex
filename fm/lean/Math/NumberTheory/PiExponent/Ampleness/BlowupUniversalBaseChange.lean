@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.GlobalInvertibleIdeal
+import NumberTheory.PiExponent.LocalAlgebra.GlobalInvertibleIdeal
 
 namespace OAI
 

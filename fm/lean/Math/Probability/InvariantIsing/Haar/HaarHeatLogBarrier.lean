@@ -1,6 +1,6 @@
-import probability.invariant_ising.haar.HaarLogBarrier
-import probability.invariant_ising.haar.HaarHeatOperator
-import probability.invariant_ising.haar.HaarHeatGammaDerivative
+import Probability.InvariantIsing.Haar.HaarLogBarrier
+import Probability.InvariantIsing.Haar.HaarHeatOperator
+import Probability.InvariantIsing.Haar.HaarHeatGammaDerivative
 
 namespace OAI
 

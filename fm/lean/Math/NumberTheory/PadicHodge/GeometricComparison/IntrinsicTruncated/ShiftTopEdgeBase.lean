@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ShiftCohomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTopEdgeBase
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ShiftCohomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTopEdgeBase
 
 /-! # Shift Top Edge Base -/
 

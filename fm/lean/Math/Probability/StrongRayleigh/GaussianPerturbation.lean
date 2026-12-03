@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.GaussianMomentBounds
-import probability.strong_rayleigh.PerturbedMoments
+import Probability.StrongRayleigh.GaussianMomentBounds
+import Probability.StrongRayleigh.PerturbedMoments
 
 namespace OAI
 

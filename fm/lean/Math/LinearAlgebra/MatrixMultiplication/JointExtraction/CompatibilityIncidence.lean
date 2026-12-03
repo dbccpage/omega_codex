@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.TypeCounts
+import LinearAlgebra.MatrixMultiplication.JointExtraction.TypeCounts
 import Mathlib.Logic.Equiv.Option
 
 namespace OAI

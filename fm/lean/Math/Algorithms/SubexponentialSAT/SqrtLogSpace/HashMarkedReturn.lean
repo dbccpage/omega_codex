@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashMarkedQueryAdapter
-import algorithms.subexponential_sat.sqrt_log_space.HighMarkedCleanup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMarkedQueryAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighMarkedCleanup
 
 /-! Concrete return from a completed marked high-assignment count. All fresh
 query workspace is reclaimed, the complete count is moved to323, and the

@@ -1,5 +1,5 @@
-import geometry.einstein_four.AngularSixth
-import geometry.einstein_four.AngularClifford
+import Geometry.EinsteinFour.AngularSixth
+import Geometry.EinsteinFour.AngularClifford
 
 namespace OAI
 

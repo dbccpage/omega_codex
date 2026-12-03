@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RestrictedNoStopWindow
-import number_theory.cubic_moment.estimates.FixedScalePowers
+import NumberTheory.CubicMoment.Estimates.RestrictedNoStopWindow
+import NumberTheory.CubicMoment.Estimates.FixedScalePowers
 
 namespace OAI
 

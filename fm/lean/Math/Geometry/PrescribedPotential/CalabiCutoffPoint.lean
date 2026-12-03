@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiCutoffAlgebra
-import geometry.prescribed_potential.CalabiPointInequalities
-import geometry.prescribed_potential.CalabiRescue
-import geometry.prescribed_potential.CalabiResidualBound
-import geometry.prescribed_potential.PotentialLinearCalculus
-import geometry.prescribed_potential.ScalarProductLaplacian
+import Geometry.PrescribedPotential.CalabiCutoffAlgebra
+import Geometry.PrescribedPotential.CalabiPointInequalities
+import Geometry.PrescribedPotential.CalabiRescue
+import Geometry.PrescribedPotential.CalabiResidualBound
+import Geometry.PrescribedPotential.PotentialLinearCalculus
+import Geometry.PrescribedPotential.ScalarProductLaplacian
 
 namespace OAI
 

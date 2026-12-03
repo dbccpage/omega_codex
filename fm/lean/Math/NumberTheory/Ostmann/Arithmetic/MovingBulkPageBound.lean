@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkSlotFieldBridge
-import number_theory.ostmann.arithmetic.BulkSpectatorPageBound
-import number_theory.ostmann.zero_density.BulkHaarDensity
+import NumberTheory.Ostmann.Arithmetic.BulkSlotFieldBridge
+import NumberTheory.Ostmann.Arithmetic.BulkSpectatorPageBound
+import NumberTheory.Ostmann.ZeroDensity.BulkHaarDensity
 
 namespace OAI
 

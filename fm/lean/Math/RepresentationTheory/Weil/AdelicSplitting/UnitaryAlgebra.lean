@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.UnitaryBase
+import RepresentationTheory.Weil.AdelicSplitting.UnitaryBase
 
 /-! # Unitary Algebra -/
 

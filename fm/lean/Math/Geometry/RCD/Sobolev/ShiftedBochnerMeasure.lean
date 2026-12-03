@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.WeightedBilinearMeasure
+import Geometry.RCD.Coordinates.WeightedBilinearMeasure
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 namespace OAI

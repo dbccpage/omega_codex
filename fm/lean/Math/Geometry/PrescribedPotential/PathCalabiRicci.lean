@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiConnection
-import geometry.prescribed_potential.CalabiCovariant
-import geometry.prescribed_potential.CalabiTensorAlgebra
-import geometry.prescribed_potential.MatrixTensorCalculus
-import geometry.prescribed_potential.PathRicci
+import Geometry.PrescribedPotential.CalabiConnection
+import Geometry.PrescribedPotential.CalabiCovariant
+import Geometry.PrescribedPotential.CalabiTensorAlgebra
+import Geometry.PrescribedPotential.MatrixTensorCalculus
+import Geometry.PrescribedPotential.PathRicci
 
 namespace OAI
 

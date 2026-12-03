@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.EffectiveNumerator
+import NumberTheory.Jacobsthal.Estimates.EffectiveNumerator
 
 namespace OAI
 

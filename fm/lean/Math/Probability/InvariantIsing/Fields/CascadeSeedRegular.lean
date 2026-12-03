@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.CascadeSeedTree
-import probability.ising_perceptron.NoiseGibbsRegular
+import Probability.InvariantIsing.Fields.CascadeSeedTree
+import Probability.IsingPerceptron.NoiseGibbsRegular
 
 namespace OAI
 

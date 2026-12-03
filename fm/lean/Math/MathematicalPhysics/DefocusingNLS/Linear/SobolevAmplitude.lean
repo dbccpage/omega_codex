@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevPhase
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevPhase
 
 namespace OAI
 

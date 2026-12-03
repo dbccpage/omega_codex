@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.CanonicalHorizontal
-import combinatorics.matrix_removal.HostVerticalLocalization
+import Combinatorics.MatrixRemoval.CanonicalHorizontal
+import Combinatorics.MatrixRemoval.HostVerticalLocalization
 
 namespace OAI
 

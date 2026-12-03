@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedPorts
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedPorts
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Packed actor descriptor selection from a row of public endpoint keys -/

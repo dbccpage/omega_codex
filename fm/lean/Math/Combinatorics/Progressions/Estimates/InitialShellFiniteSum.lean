@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.InitialConditioningBudget
+import Combinatorics.Progressions.Dynamics.InitialConditioningBudget
 
 namespace OAI
 

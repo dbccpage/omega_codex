@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.AmbientPurity
-import algebraic_geometry.cycle_class.thom.integral.SchemeProper
-import algebraic_geometry.cycle_class.thom.SeparatedSchemeTopology
+import AlgebraicGeometry.CycleClass.Thom.Normalization.AmbientPurity
+import AlgebraicGeometry.CycleClass.Thom.Integral.SchemeProper
+import AlgebraicGeometry.CycleClass.Thom.SeparatedSchemeTopology
 
 /-! # Ambient Map -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.AmplifiedRepeatScalesBasic
+import NumberTheory.Ostmann.QuadraticCenter.AmplifiedRepeatScalesBasic
 
 namespace OAI
 

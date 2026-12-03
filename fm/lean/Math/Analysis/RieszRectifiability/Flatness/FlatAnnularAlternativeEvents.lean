@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.LocalAnnularFlatBall
+import Analysis.RieszRectifiability.Flatness.LocalAnnularFlatBall
 
 namespace OAI
 

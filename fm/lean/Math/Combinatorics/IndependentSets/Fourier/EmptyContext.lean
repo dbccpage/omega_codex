@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.FoldedEquation
+import Combinatorics.IndependentSets.Fourier.FoldedEquation
 
 namespace OAI
 

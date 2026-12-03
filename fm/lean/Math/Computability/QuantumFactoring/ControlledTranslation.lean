@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.BitArithmeticDivision
+import Computability.QuantumFactoring.BitArithmeticDivision
 
 namespace OAI
 

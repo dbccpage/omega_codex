@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityCoefficientProbability
+import Probability.InvariantIsing.Cavity.CavityCoefficientProbability
 
 namespace OAI
 

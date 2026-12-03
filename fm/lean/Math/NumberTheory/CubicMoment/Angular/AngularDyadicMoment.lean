@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularDualMoment
+import NumberTheory.CubicMoment.Angular.AngularDualMoment
 
 namespace OAI
 

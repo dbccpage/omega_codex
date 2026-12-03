@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NonsingularBoundary
+import Analysis.KadisonKastler.NonsingularBoundary
 
 namespace OAI
 

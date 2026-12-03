@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.AffineTangents
-import representation_theory.theta.geometric.LieFieldTests
-import representation_theory.theta.geometric.TangentSourcesBased
-import representation_theory.theta.geometric.TangentNeighborhoods
+import RepresentationTheory.Theta.Geometric.AffineTangents
+import RepresentationTheory.Theta.Geometric.LieFieldTests
+import RepresentationTheory.Theta.Geometric.TangentSourcesBased
+import RepresentationTheory.Theta.Geometric.TangentNeighborhoods
 
 /-! # Tangent Sources -/
 

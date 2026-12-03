@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionPhaseAddress
-import computability.near_square_root.BoxRank
+import Computability.NearSquareRoot.PrecisionPhaseAddress
+import Computability.NearSquareRoot.BoxRank
 
 /-! # Address order of the generated phase table
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneFormChartLocalization
-import algebraic_geometry.complex_multiplication.hodge_comparison.FrameIdentity
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartAlmostEverywhere
-import algebraic_geometry.complex_multiplication.hodge_comparison.FiniteMetricCutoffs
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneFormChartLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.FrameIdentity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartAlmostEverywhere
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.FiniteMetricCutoffs
 
 /-! # One Form Localization Faithful -/
 

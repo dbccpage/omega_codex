@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.ProjectiveLaurentTransitions
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateFiniteValues
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateRatios
+import NumberTheory.PiExponent.Cohomology.ProjectiveLaurentTransitions
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateFiniteValues
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateRatios
 
 namespace OAI
 

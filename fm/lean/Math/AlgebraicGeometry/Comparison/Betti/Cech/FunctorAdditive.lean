@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.sheaf.OpenSectionsExact
+import AlgebraicGeometry.Comparison.Betti.Sheaf.OpenSectionsExact
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Functor Additive -/

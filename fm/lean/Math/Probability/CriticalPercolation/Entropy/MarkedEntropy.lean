@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.modular.PushMass
+import Probability.CriticalPercolation.Modular.PushMass
 
 namespace OAI
 

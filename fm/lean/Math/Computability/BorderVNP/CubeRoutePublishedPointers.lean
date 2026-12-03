@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRoutePinnedFrame
-import computability.border_vnp.CubeRouteProfileInputs
+import Computability.BorderVNP.CubeRoutePinnedFrame
+import Computability.BorderVNP.CubeRouteProfileInputs
 
 /-! # Pinned scheduler pointers after the actual delivery-directory publication -/
 

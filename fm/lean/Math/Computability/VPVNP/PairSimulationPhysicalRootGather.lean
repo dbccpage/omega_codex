@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationPhysicalScanData
-import computability.vpvnp.PairTerminalGatherNative
-import computability.vpvnp.PairTerminalGatherReadSafety
+import Computability.VPVNP.PairSimulationPhysicalScanData
+import Computability.VPVNP.PairTerminalGatherNative
+import Computability.VPVNP.PairTerminalGatherReadSafety
 
 /-!
 # Gathering the chosen terminal payload into the private root packet

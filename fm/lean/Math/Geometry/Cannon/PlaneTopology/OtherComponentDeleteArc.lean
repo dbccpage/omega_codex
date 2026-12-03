@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.planar_graphs.ComponentRegion
-import geometry.cannon.plane_topology.RadialStable
-import geometry.cannon.planar_graphs.HomeomorphComponents
+import Geometry.Cannon.PlanarGraphs.ComponentRegion
+import Geometry.Cannon.PlaneTopology.RadialStable
+import Geometry.Cannon.PlanarGraphs.HomeomorphComponents
 
 namespace OAI
 

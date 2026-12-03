@@ -1,4 +1,4 @@
-import probability.random_sat.CenterBounds
+import Probability.RandomSAT.CenterBounds
 
 namespace OAI
 

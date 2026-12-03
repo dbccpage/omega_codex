@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.intrinsic.CechCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.CechCocycle
 
 /-! # Triple Condition -/
 

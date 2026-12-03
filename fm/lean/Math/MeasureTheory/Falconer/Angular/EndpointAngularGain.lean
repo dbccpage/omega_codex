@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.EndpointOrientedGain
-import measure_theory.falconer.geometry.EndpointChartRadius
+import MeasureTheory.Falconer.Estimates.EndpointOrientedGain
+import MeasureTheory.Falconer.Geometry.EndpointChartRadius
 
 namespace OAI
 

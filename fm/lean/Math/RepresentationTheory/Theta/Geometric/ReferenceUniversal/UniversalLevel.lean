@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference_universal.RationalMarking
-import representation_theory.theta.geometric.intrinsic.LevelTransport
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.RationalMarking
+import RepresentationTheory.Theta.Geometric.Intrinsic.LevelTransport
 
 /-! # Universal Level -/
 

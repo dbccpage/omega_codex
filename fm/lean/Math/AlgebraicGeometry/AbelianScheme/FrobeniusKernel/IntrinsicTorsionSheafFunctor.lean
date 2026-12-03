@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafTorsionMaps
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafTorsionMaps
 
 /-! # Intrinsic Torsion Sheaf Functor -/
 

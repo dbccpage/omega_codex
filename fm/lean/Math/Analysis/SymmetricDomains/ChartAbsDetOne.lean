@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ChartDensityPreservedBy
+import Analysis.SymmetricDomains.ChartDensityPreservedBy
 
 namespace OAI
 

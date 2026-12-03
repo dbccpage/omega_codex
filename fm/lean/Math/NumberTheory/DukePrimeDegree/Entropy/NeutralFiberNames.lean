@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.CompactNeutralFibers
-import number_theory.duke_prime_degree.entropy.ConditionalNameCovers
+import NumberTheory.DukePrimeDegree.Geometry.CompactNeutralFibers
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalNameCovers
 
 namespace OAI
 

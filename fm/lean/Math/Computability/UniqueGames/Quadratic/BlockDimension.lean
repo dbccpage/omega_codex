@@ -4,7 +4,7 @@ import Mathlib.Algebra.Module.Submodule.RestrictScalars
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.Dimension.Free
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import computability.unique_games.quadratic.Block
+import Computability.UniqueGames.Quadratic.Block
 
 namespace OAI
 

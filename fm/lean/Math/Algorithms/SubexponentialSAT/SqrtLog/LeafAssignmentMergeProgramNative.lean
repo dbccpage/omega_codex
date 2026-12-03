@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafAssignmentMergeProgram
-import algorithms.subexponential_sat.sqrt_log.LeafWeightProgramNative
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafAssignmentMergeProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafWeightProgramNative
 
 namespace OAI.Algorithms
 

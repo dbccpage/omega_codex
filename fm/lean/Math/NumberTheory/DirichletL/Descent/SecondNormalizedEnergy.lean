@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondModeEnergy
-import number_theory.dirichlet_l.inversion.InitialClippedColumns
+import NumberTheory.DirichletL.Descent.SecondModeEnergy
+import NumberTheory.DirichletL.Inversion.InitialClippedColumns
 
 namespace OAI
 

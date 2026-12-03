@@ -1,7 +1,7 @@
-import hierarchy.DescentResidentDonorNames
-import hierarchy.DescentIssuedChronology
-import hierarchy.DescentPackedCensusInvoice
-import hierarchy.DescentChronologicalGrains
+import Hierarchy.DescentResidentDonorNames
+import Hierarchy.DescentIssuedChronology
+import Hierarchy.DescentPackedCensusInvoice
+import Hierarchy.DescentChronologicalGrains
 
 namespace OAI
 /-! # Names, selector choice and counter values at the actual incoming ordinary stage -/

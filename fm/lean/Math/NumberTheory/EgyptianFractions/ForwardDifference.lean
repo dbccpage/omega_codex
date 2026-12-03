@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.ReciprocalDerivatives
+import NumberTheory.EgyptianFractions.ReciprocalDerivatives
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrimeOrderPrimeCongruence
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PrimeDepth
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.CoprimeUnitCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrimeOrderPrimeCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PrimeDepth
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.CoprimeUnitCongruence
 
 /-! # Prime Order Congruence -/
 

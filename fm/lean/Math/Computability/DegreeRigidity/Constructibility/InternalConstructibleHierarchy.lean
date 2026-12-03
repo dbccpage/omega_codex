@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.InternalHierarchyRecursion
-import computability.degree_rigidity.set_models.InternalContainer
-import computability.degree_rigidity.constructibility.ConstructibleGroundReals
+import Computability.DegreeRigidity.Constructibility.InternalHierarchyRecursion
+import Computability.DegreeRigidity.SetModels.InternalContainer
+import Computability.DegreeRigidity.Constructibility.ConstructibleGroundReals
 
 namespace OAI
 

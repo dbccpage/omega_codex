@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.SquarefreePerronBounds
+import NumberTheory.JointDickman.Analysis.SquarefreePerronBounds
 import Mathlib.NumberTheory.LSeries.Deriv
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals

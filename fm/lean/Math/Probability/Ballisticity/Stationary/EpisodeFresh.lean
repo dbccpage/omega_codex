@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.stationary.EpisodeCharts
-import probability.ballisticity.stationary.EpisodeAdapted
-import probability.ballisticity.estimates.StageClassification
-import probability.ballisticity.coupling.FreshStages
+import Probability.Ballisticity.Stationary.EpisodeCharts
+import Probability.Ballisticity.Stationary.EpisodeAdapted
+import Probability.Ballisticity.Estimates.StageClassification
+import Probability.Ballisticity.Coupling.FreshStages
 
 namespace OAI
 

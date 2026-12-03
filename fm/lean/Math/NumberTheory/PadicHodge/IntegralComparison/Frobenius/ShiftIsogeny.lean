@@ -1,8 +1,8 @@
-import algebraic_geometry.formal_geometry.completion.endomorphism.FiniteGeneration
-import algebraic_geometry.formal_geometry.completion.PositiveMultiplication
-import algebraic_geometry.formal_geometry.completion.finite.GroupHomFlat
-import arithmetic_geometry.ordinary_locus.openness.FiniteEndomorphism
-import algebraic_geometry.formal_geometry.completion.PolynomialPositivity
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.FiniteGeneration
+import AlgebraicGeometry.FormalGeometry.Completion.PositiveMultiplication
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.GroupHomFlat
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteEndomorphism
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialPositivity
 import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 import Mathlib.Algebra.Polynomial.Div
 

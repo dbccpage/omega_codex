@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.DiagonalEstimateSourceEnergy
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceEnergy
 
 namespace OAI
 

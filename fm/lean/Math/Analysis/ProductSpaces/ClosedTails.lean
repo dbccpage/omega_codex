@@ -1,4 +1,4 @@
-import analysis.product_spaces.Resampling
+import Analysis.ProductSpaces.Resampling
 
 namespace OAI
 

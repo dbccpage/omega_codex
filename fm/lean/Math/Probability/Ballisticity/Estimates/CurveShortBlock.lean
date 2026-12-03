@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.CurvePolicyLateral
+import Probability.Ballisticity.Estimates.CurvePolicyLateral
 
 namespace OAI
 

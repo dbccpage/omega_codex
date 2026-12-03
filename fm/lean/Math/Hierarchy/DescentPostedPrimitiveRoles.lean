@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedPrimitiveArchiveFromRoot
-import hierarchy.DescentResetArchiveCertificate
-import hierarchy.DescentRetainedResetRangeOrigin
-import hierarchy.DescentRootPrimitivePaidRead
+import Hierarchy.DescentDatedPrimitiveArchiveFromRoot
+import Hierarchy.DescentResetArchiveCertificate
+import Hierarchy.DescentRetainedResetRangeOrigin
+import Hierarchy.DescentRootPrimitivePaidRead
 
 namespace OAI
 /-! # Primitive role and funded rows on the reached reset archive -/

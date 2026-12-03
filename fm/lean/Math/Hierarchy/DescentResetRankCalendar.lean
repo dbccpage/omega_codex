@@ -1,6 +1,6 @@
-import hierarchy.DescentResetLocalRosterPrice
-import hierarchy.DescentResetRankFunctions
-import hierarchy.DescentResetActualSourcePull
+import Hierarchy.DescentResetLocalRosterPrice
+import Hierarchy.DescentResetRankFunctions
+import Hierarchy.DescentResetActualSourcePull
 
 namespace OAI
 /-! # Original cable key and source-slot programs of the public reset calendar -/

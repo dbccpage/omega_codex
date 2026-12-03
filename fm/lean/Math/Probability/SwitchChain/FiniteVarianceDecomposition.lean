@@ -1,4 +1,4 @@
-import probability.switch_chain.FixedBlockMarginal
+import Probability.SwitchChain.FixedBlockMarginal
 
 namespace OAI
 

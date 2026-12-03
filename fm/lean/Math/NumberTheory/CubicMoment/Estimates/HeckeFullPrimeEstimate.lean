@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeDyadicPrimeEstimate
-import number_theory.cubic_moment.estimates.IdealMangoldtFullFromDyadic
+import NumberTheory.CubicMoment.Estimates.HeckeDyadicPrimeEstimate
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtFullFromDyadic
 
 namespace OAI
 

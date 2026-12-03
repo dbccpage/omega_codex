@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.independent_set_graph.RootedHamiltonian
-import linear_algebra.spectral_books.independent_set_graph.TourMarkerCancellation
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.RootedHamiltonian
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.TourMarkerCancellation
 
 /-! # The option-and-marker graph projects onto Hamiltonian cycle
 

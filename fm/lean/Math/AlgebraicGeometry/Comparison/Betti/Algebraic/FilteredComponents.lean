@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.TruncatedOpenCohomology
-import algebraic_geometry.comparison.betti.algebraic.Components
+import AlgebraicGeometry.Comparison.Betti.Algebraic.TruncatedOpenCohomology
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Components
 
 /-! # Filtered Components -/
 

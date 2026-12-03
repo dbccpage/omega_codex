@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialExpectationKernel
-import analysis.pureness.tensor.SpatialGroupPolynomialMap
+import Analysis.Pureness.Tensor.SpatialExpectationKernel
+import Analysis.Pureness.Tensor.SpatialGroupPolynomialMap
 
 namespace OAI
 noncomputable section

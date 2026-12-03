@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallRightCup
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupCochain
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallRightCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupCochain
 
 /-! # Support Cup Associativity -/
 

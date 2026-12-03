@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CoreTraceScalarGauge
-import analysis.kadison_kastler.CyclicGaugeSwap
-import analysis.kadison_kastler.DirectIntegralUnitary
+import Analysis.KadisonKastler.CoreTraceScalarGauge
+import Analysis.KadisonKastler.CyclicGaugeSwap
+import Analysis.KadisonKastler.DirectIntegralUnitary
 
 namespace OAI
 

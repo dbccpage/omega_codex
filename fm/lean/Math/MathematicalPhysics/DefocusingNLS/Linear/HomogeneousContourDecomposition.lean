@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCircleIdentity
-import mathematical_physics.defocusing_nls.linear.HomogeneousCircleProjection
-import mathematical_physics.defocusing_nls.linear.HomogeneousCompactResolvent
-import mathematical_physics.defocusing_nls.linear.HomogeneousFiniteRankDiscrete
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCircleIdentity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCircleProjection
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCompactResolvent
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFiniteRankDiscrete
 
 namespace OAI
 

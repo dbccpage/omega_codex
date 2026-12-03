@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentBoundary
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentBoundary
 
 /-! The actual initializer, source-context cache, dispatcher, specialized
 incidence producer and factor arithmetic instantiate the stored-ID fold.

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.TupleRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.TupleRestrictions
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Tuple Sheaf -/

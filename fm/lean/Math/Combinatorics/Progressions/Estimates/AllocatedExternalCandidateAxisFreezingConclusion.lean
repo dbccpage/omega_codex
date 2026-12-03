@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.NativePairChartSymbol
-import combinatorics.progressions.probability.AllocatedExternalLocalSliceLaw
+import Combinatorics.Progressions.Geometry.NativePairChartSymbol
+import Combinatorics.Progressions.Probability.AllocatedExternalLocalSliceLaw
 
 namespace OAI
 

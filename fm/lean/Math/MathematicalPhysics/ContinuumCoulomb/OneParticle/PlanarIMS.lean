@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarGroundTransform
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarGroundTransform
 
 namespace OAI
 

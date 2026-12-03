@@ -1,6 +1,6 @@
-import analysis.pde.concentration.lattice.SmallCurrent
-import analysis.pde.concentration.lattice.LocalLaplacian
-import analysis.pde.green.WeakPropagation
+import Analysis.PDE.Concentration.Lattice.SmallCurrent
+import Analysis.PDE.Concentration.Lattice.LocalLaplacian
+import Analysis.PDE.Green.WeakPropagation
 
 /-! Weak propagation localized to the time test, including both the current
 and determinant terms and the actual moving-fiber integral. -/

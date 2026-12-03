@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.field_quotient.DualPointTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldQuotient.DualPointTransport
 
 /-! # Dual Point Naturality -/
 

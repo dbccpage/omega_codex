@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.GoodMomentConstant
+import NumberTheory.TwoPoint.Bounds.GoodMomentConstant
 
 namespace OAI
 

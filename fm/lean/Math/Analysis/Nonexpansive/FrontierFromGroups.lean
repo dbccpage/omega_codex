@@ -1,5 +1,5 @@
-import analysis.nonexpansive.OrderedGroupConcat
-import analysis.nonexpansive.TreeFrontier
+import Analysis.Nonexpansive.OrderedGroupConcat
+import Analysis.Nonexpansive.TreeFrontier
 
 namespace OAI
 

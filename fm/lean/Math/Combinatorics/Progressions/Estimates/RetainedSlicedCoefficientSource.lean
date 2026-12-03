@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.JointAffinePolynomialSource
+import Combinatorics.Progressions.Polynomial.JointAffinePolynomialSource
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.RawIdRenaming
-import algorithms.subexponential_sat.SubexpNodeIndexProgram
-import algorithms.subexponential_sat.subexp.FactorPacketRows
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.RawIdRenaming
+import Algorithms.SubexponentialSAT.SubexpNodeIndexProgram
+import Algorithms.SubexponentialSAT.Subexp.FactorPacketRows
 
 namespace OAI.Algorithms
 

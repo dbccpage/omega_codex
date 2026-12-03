@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Tableau
+import Computability.WeisfeilerLeman.Tableau
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReducedComponentFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReducedComponentFiniteness
 
 /-! # Component Constant Finite Image -/
 

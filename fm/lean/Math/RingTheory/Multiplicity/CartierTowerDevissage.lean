@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.BicomplexImageLift
-import ring_theory.multiplicity.TotalExact
+import RingTheory.Multiplicity.BicomplexImageLift
+import RingTheory.Multiplicity.TotalExact
 
 namespace OAI
 

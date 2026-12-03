@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexHierarchyEntropy
-import combinatorics.ramsey_five.entropy.EntropyCrossEntropy
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexHierarchyEntropy
+import Combinatorics.RamseyFive.Entropy.EntropyCrossEntropy
 import Mathlib.Analysis.SpecialFunctions.BinaryEntropy
 
 /-! # Charging blockwise error masks by their marginal entropies -/

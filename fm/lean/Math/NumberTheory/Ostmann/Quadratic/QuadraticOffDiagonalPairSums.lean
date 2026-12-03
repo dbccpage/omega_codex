@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticRoughDiagonal
-import number_theory.ostmann.quadratic.QuadraticSmallMomentMain
+import NumberTheory.Ostmann.Quadratic.QuadraticRoughDiagonal
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallMomentMain
 
 namespace OAI
 

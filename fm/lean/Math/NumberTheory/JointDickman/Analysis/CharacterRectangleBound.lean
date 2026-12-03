@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterContourBounds
+import NumberTheory.JointDickman.Analysis.CharacterContourBounds
 
 namespace OAI
 

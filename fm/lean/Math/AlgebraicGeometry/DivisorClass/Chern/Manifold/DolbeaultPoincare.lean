@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultCharts
-import algebraic_geometry.divisor_class.chern.CoordinatePolydiscDolbeaultPoincare
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultCharts
+import AlgebraicGeometry.DivisorClass.Chern.CoordinatePolydiscDolbeaultPoincare
 
 /-! # Dolbeault Poincare -/
 

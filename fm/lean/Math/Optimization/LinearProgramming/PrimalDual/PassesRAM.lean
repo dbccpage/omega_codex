@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.ArrayRAM
-import optimization.linear_programming.primal_dual.DecoderMath
+import Optimization.LinearProgramming.PrimalDual.ArrayRAM
+import Optimization.LinearProgramming.PrimalDual.DecoderMath
 
 /-! Certified dot, difference, and normalization passes with concrete rational register bounds. -/
 namespace OAI

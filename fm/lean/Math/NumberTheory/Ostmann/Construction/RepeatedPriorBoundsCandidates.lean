@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.BalancedCellScale
-import number_theory.ostmann.construction.LogLogPrimeBands
+import NumberTheory.Ostmann.Construction.BalancedCellScale
+import NumberTheory.Ostmann.Construction.LogLogPrimeBands
 
 namespace OAI
 

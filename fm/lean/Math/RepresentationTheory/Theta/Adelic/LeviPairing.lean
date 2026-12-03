@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.NormalizationLevi
-import representation_theory.weil.local.LinearIntertwiner
-import representation_theory.weil.unitary_splitting.WeylMatrixCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.NormalizationLevi
+import RepresentationTheory.Weil.Local.LinearIntertwiner
+import RepresentationTheory.Weil.UnitarySplitting.WeylMatrixCoefficients
 
 /-! # Levi Pairing -/
 

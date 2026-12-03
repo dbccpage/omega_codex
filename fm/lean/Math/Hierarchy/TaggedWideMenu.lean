@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControl
-import hierarchy.TaggedWidthSlices
+import Hierarchy.TaggedWideControl
+import Hierarchy.TaggedWidthSlices
 
 namespace OAI
 /-! # The integer menu of shorter tagged formats -/

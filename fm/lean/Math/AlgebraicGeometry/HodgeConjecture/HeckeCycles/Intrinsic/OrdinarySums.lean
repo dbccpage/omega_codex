@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.OrdinaryImage
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.OperatorTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.OrdinaryImage
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.OperatorTransport
 
 /-! # Ordinary Sums -/
 

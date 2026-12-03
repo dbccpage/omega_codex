@@ -1,4 +1,4 @@
-import analysis.nodal_length.MetricFlux
+import Analysis.NodalLength.MetricFlux
 
 namespace OAI
 

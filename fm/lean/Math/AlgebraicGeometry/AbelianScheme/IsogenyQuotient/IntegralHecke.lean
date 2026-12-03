@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELUniversalFunctions
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.Correspondence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELUniversalFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.Correspondence
 
 /-! # Integral Hecke -/
 

@@ -1,6 +1,6 @@
-import geometry.nikodym.Majorant
-import measure_theory.kakeya.Volume
-import geometry.nikodym.Measurability
+import Geometry.Nikodym.Majorant
+import MeasureTheory.Kakeya.Volume
+import Geometry.Nikodym.Measurability
 
 open OAI.Analysis.Fourier.Wave
 

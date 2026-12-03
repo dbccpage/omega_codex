@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSitePostBank
-import computability.vpvnp.RAMTapeSortStartup
-import computability.vpvnp.RAMTapeSortReplayInput
+import Computability.VPVNP.RAMTapeSitePostBank
+import Computability.VPVNP.RAMTapeSortStartup
+import Computability.VPVNP.RAMTapeSortReplayInput
 
 /-!
 # Entering the sorting pass on a completed local record buffer

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughDensityLimit
+import NumberTheory.JointDickman.Arithmetic.RoughDensityLimit
 
 namespace OAI
 

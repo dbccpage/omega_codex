@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.GlobalInputRecurrence
-import geometry.surface_immersion.geometry.ExactInputRecurrenceBound
-import geometry.surface_immersion.geometry.ExactScaleOrdering
+import Geometry.SurfaceImmersion.Geometry.GlobalInputRecurrence
+import Geometry.SurfaceImmersion.Geometry.ExactInputRecurrenceBound
+import Geometry.SurfaceImmersion.Geometry.ExactScaleOrdering
 
 namespace OAI
 

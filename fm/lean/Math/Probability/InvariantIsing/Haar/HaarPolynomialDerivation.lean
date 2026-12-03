@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarFrobeniusBracket
+import Probability.InvariantIsing.Haar.HaarFrobeniusBracket
 import Mathlib.Algebra.MvPolynomial.Derivation
 import Mathlib.RingTheory.Derivation.Lie
 

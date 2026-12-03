@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.InitialFactorialLaw
+import Combinatorics.ContingencyTables.Transport.InitialFactorialLaw
 
 namespace OAI
 

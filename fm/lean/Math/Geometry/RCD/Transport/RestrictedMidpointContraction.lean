@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MetricLimitLocalContraction
+import Geometry.RCD.Metric.MetricLimitLocalContraction
 
 namespace OAI
 

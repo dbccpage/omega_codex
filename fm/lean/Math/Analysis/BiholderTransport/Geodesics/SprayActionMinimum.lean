@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.MinimizingSubinterval
-import analysis.biholder_transport.geodesics.ShortGradient
-import analysis.biholder_transport.regularity.ActionKernel
+import Analysis.BiholderTransport.Geodesics.MinimizingSubinterval
+import Analysis.BiholderTransport.Geodesics.ShortGradient
+import Analysis.BiholderTransport.Regularity.ActionKernel
 
 namespace OAI
 

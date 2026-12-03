@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalResetDateOperands
-import hierarchy.DescentPhysicalJointRoom
-import hierarchy.DescentPhysicalStemOperand
-import hierarchy.DescentPhysicalTrunkRoom
+import Hierarchy.DescentPhysicalResetDateOperands
+import Hierarchy.DescentPhysicalJointRoom
+import Hierarchy.DescentPhysicalStemOperand
+import Hierarchy.DescentPhysicalTrunkRoom
 
 namespace OAI
 /-! # Space for the measured candidate metadata and the original ordinal columns -/

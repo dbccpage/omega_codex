@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundInaccessibleConditions
+import SetTheory.PartitionPrinciple.Forcing.GroundInaccessibleConditions
 
 namespace OAI
 

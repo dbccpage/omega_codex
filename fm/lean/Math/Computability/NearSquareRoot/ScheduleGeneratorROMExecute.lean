@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorROMPipeline
-import computability.near_square_root.CommonAlphabetROMCells
+import Computability.NearSquareRoot.ScheduleGeneratorROMPipeline
+import Computability.NearSquareRoot.CommonAlphabetROMCells
 
 /-! # Uniform generation and interpretation of finite transition tables -/
 

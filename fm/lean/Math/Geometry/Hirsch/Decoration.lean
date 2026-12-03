@@ -1,4 +1,4 @@
-import geometry.hirsch.Names
+import Geometry.Hirsch.Names
 
 noncomputable section
 

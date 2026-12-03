@@ -1,5 +1,5 @@
-import algebra.finitistic.tensor.IdempotentTensor
-import algebra.finitistic.encoding.DirectedBound
+import Algebra.Finitistic.Tensor.IdempotentTensor
+import Algebra.Finitistic.Encoding.DirectedBound
 
 namespace OAI
 noncomputable section

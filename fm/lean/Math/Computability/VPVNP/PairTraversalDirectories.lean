@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTraversalBuildExecution
-import computability.vpvnp.PairTraversalNativeLayer
-import computability.vpvnp.PairTraversalSelectedOrder
-import computability.vpvnp.PairTraversalStageSize
+import Computability.VPVNP.PairTraversalBuildExecution
+import Computability.VPVNP.PairTraversalNativeLayer
+import Computability.VPVNP.PairTraversalSelectedOrder
+import Computability.VPVNP.PairTraversalStageSize
 
 /-!
 # Connecting the placement directories to the native traversal table

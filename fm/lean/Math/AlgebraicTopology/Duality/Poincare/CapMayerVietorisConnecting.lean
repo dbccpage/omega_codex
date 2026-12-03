@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.CapConnecting
-import algebraic_topology.duality.poincare.RationalHomologyMayerVietoris
+import AlgebraicTopology.Duality.Poincare.CapConnecting
+import AlgebraicTopology.Duality.Poincare.RationalHomologyMayerVietoris
 
 /-! # Cap Mayer Vietoris Connecting -/
 

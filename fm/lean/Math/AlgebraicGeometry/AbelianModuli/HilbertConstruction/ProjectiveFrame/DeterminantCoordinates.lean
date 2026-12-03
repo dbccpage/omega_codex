@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.HomogeneousCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.HomogeneousCoordinates
 import Mathlib.LinearAlgebra.Determinant
 
 /-! # Determinant Coordinates -/

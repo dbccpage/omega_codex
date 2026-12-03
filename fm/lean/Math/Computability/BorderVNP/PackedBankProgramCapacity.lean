@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankPublicReplay
+import Computability.BorderVNP.PackedBankPublicReplay
 
 /-! # Descriptor and expanded capacity of the same genuine site program -/
 

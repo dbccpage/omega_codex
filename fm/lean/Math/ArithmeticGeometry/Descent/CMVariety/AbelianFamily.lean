@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.ConnectedEmbeddedCoefficients
-import arithmetic_geometry.descent.cm_variety.GroupFamilyDimension
-import arithmetic_geometry.descent.cm_variety.StandardModuli
+import ArithmeticGeometry.Descent.CMVariety.ConnectedEmbeddedCoefficients
+import ArithmeticGeometry.Descent.CMVariety.GroupFamilyDimension
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
 
 /-! # Abelian Family -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedNamedEndpointTransport
-import computability.border_vnp.PackedInheritedWorkNames
+import Computability.BorderVNP.PackedNamedEndpointTransport
+import Computability.BorderVNP.PackedInheritedWorkNames
 
 /-! # Stable result rows of the actual named combining step -/
 

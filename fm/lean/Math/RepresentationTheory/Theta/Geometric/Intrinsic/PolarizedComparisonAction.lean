@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.PolarizedComparison
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.NumberFieldAction
+import RepresentationTheory.Theta.Geometric.Intrinsic.PolarizedComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.NumberFieldAction
 
 /-! # Polarized Comparison Action -/
 

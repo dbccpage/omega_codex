@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedEarnedMaskSweep
-import hierarchy.DescentTerminalEarnedTables
+import Hierarchy.DescentNamedEarnedMaskSweep
+import Hierarchy.DescentTerminalEarnedTables
 
 namespace OAI
 /-! # The attained terminal clock, code and chip on each calibrated open host -/

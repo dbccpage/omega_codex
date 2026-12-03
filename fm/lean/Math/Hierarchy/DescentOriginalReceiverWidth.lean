@@ -1,7 +1,7 @@
-import hierarchy.DescentResetUniformLocalWidth
-import hierarchy.DescentResetRootOutputScale
-import hierarchy.DescentScheduledResetChart
-import hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentResetUniformLocalWidth
+import Hierarchy.DescentResetRootOutputScale
+import Hierarchy.DescentScheduledResetChart
+import Hierarchy.DescentPrimitivePaletteCounts
 
 namespace OAI
 /-! # Calibrating the common reset register width on the original cap and rotor calendars -/

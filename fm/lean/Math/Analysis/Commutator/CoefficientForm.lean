@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MultilinearTensors
+import Analysis.Commutator.MultilinearTensors
 
 namespace OAI
 

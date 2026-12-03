@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.ExponentMatrices
+import AlgebraicGeometry.PlaneCurves.ExponentMatrices
 
 namespace OAI
 

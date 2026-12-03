@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPackedEpochBill
+import Hierarchy.DescentTerminalPackedEpochBill
 
 namespace OAI
 /-! # Authentic chronological count words in the packed validator's fixed directory -/

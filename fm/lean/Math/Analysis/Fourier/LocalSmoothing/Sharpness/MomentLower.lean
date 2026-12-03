@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.sharpness.FocusingMoment
-import analysis.fourier.local_smoothing.sharpness.MomentPowers
-import measure_theory.kakeya.Hausdorff
+import Analysis.Fourier.LocalSmoothing.Sharpness.FocusingMoment
+import Analysis.Fourier.LocalSmoothing.Sharpness.MomentPowers
+import MeasureTheory.Kakeya.Hausdorff
 
 open OAI.Analysis.Fourier.Wave
 

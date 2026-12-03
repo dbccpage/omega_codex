@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeDetector
+import NumberTheory.CubicMoment.Estimates.PrimeDetector
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

@@ -1,4 +1,4 @@
-import information_theory.entanglement.DensityPositivity
+import InformationTheory.Entanglement.DensityPositivity
 
 namespace OAI
 

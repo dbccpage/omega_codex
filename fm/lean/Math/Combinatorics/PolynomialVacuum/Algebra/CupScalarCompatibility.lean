@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.CupTransport
-import combinatorics.polynomial_vacuum.algebra.FusionScalars
+import Combinatorics.PolynomialVacuum.Algebra.CupTransport
+import Combinatorics.PolynomialVacuum.Algebra.FusionScalars
 
 namespace OAI
 

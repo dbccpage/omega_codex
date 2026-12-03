@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedAtomHaloRAM
-import hierarchy.DescentPackedNodeDigit
+import Hierarchy.DescentReachedAtomHaloRAM
+import Hierarchy.DescentPackedNodeDigit
 
 namespace OAI
 /-! # Native scalar operands from a whole previous book or an actual born-field bank -/

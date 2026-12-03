@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.FactoringCircuit
-import computability.quantum_factoring.TreeReadoutResources
-import computability.quantum_factoring.RetainedQuarterPolynomial
+import Computability.QuantumFactoring.FactoringCircuit
+import Computability.QuantumFactoring.TreeReadoutResources
+import Computability.QuantumFactoring.RetainedQuarterPolynomial
 
 namespace OAI
 

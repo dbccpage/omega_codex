@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCableTriples
-import computability.border_vnp.CubeMeanPhysicalTables
+import Computability.BorderVNP.PackedCableTriples
+import Computability.BorderVNP.CubeMeanPhysicalTables
 
 /-! # Cable triples on the final adaptive network
 

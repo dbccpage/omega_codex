@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.reduction.RationalThreshold
-import combinatorics.k_median.reduction.Sparsification
+import Combinatorics.KMedian.Reduction.RationalThreshold
+import Combinatorics.KMedian.Reduction.Sparsification
 
 namespace OAI
 

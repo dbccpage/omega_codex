@@ -1,8 +1,8 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedCandidateCapped
-import topology.artin_groups.harmonic.FoldedSphericalPos
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedCandidateCapped
+import Topology.ArtinGroups.Harmonic.FoldedSphericalPos
 import Mathlib
-import topology.artin_groups.harmonic.CandidateCapped
+import Topology.ArtinGroups.Harmonic.CandidateCapped
 
 namespace OAI
 

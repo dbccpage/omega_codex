@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalCrossing
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathScaleProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalCrossing
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathScaleProgram
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.relativity.cks.Main
+import Geometry.Relativity.CKS.Main
 
 namespace OAI
 noncomputable section

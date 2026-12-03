@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.HopfObjective
-import geometry.weak_hessian.transport.UpperEnvelope
-import geometry.weak_hessian.transport.CcConst
+import Geometry.WeakHessian.Transport.HopfObjective
+import Geometry.WeakHessian.Transport.UpperEnvelope
+import Geometry.WeakHessian.Transport.CcConst
 
 namespace OAI
 

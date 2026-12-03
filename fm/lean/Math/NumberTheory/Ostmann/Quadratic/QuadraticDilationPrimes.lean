@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticWideRows
-import number_theory.ostmann.preliminaries.SummandSizePrimeBand
+import NumberTheory.Ostmann.Quadratic.QuadraticWideRows
+import NumberTheory.Ostmann.Preliminaries.SummandSizePrimeBand
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebra.depth_five.FockPaths
-import algebra.depth_five.PathInjectivity
-import algebra.depth_five.LayeredFourPath
-import algebra.depth_five.ImmFockMatrix
+import Algebra.DepthFive.FockPaths
+import Algebra.DepthFive.PathInjectivity
+import Algebra.DepthFive.LayeredFourPath
+import Algebra.DepthFive.ImmFockMatrix
 
 namespace OAI
 

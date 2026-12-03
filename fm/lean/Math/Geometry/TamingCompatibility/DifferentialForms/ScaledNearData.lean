@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.NormalizedHarmonicRHS
+import Geometry.TamingCompatibility.Hodge.NormalizedHarmonicRHS
 
 namespace OAI
 

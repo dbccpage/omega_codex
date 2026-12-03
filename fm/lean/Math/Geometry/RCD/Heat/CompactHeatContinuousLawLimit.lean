@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatLawLimits
-import geometry.rcd.heat.CompactHeatTestTimeBound
-import geometry.rcd.sobolev.FiniteDominatedCurveLimit
+import Geometry.RCD.Heat.CompactHeatLawLimits
+import Geometry.RCD.Heat.CompactHeatTestTimeBound
+import Geometry.RCD.Sobolev.FiniteDominatedCurveLimit
 
 namespace OAI
 

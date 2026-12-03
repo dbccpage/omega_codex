@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteProjectionEquivalence
+import Analysis.BoundedHochschild.FiniteProjectionEquivalence
 
 namespace OAI
 

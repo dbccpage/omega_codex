@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.positive.TranslatedTangent
-import number_theory.arithmetic_groups.lattices.NilpotentExponentialPolynomial
+import NumberTheory.ArithmeticGroups.Lattices.Positive.TranslatedTangent
+import NumberTheory.ArithmeticGroups.Lattices.NilpotentExponentialPolynomial
 
 /-! # Derivative Factorization -/
 

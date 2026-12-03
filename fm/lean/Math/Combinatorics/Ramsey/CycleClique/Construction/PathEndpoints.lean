@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.PathRotation
-import combinatorics.ramsey.cycle_clique.construction.DenseSubgraph
+import Combinatorics.Ramsey.CycleClique.Construction.PathRotation
+import Combinatorics.Ramsey.CycleClique.Construction.DenseSubgraph
 
 namespace OAI
 

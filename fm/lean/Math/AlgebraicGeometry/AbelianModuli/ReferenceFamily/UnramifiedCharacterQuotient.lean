@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.ConormalEigenquotient
+import AlgebraicGeometry.PELModuli.IntegralModel.ConormalEigenquotient
 import Mathlib.RingTheory.Unramified.Finite
 
 /-! # Unramified Character Quotient -/

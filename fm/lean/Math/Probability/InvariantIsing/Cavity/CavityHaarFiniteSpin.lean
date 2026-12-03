@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarFiniteCutoff
-import probability.invariant_ising.cavity.CavityStrictFiniteSpin
+import Probability.InvariantIsing.Cavity.CavityHaarFiniteCutoff
+import Probability.InvariantIsing.Cavity.CavityStrictFiniteSpin
 
 namespace OAI
 

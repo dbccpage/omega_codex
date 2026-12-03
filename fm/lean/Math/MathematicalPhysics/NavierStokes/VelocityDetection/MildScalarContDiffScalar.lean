@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailEvaluation
-import mathematical_physics.navier_stokes.velocity_detection.ClmDerivWithin
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailEvaluation
+import MathematicalPhysics.NavierStokes.VelocityDetection.ClmDerivWithin
 
 namespace OAI
 

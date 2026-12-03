@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.boundary.MonomialProgram
-import algebraic_geometry.resolution.blowups.boundary.MonomialProgramNaturality
-import algebraic_geometry.resolution.blowups.etale.BoundaryAtlasPullback
-import algebraic_geometry.resolution.blowups.ResidualNeighborhoodEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialProgram
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialProgramNaturality
+import AlgebraicGeometry.Resolution.Blowups.Etale.BoundaryAtlasPullback
+import AlgebraicGeometry.Resolution.Blowups.ResidualNeighborhoodEtalePullback
 
 /-! # Monomial Program Etale Pullback -/
 

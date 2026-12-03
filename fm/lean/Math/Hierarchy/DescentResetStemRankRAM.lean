@@ -1,6 +1,6 @@
-import hierarchy.DescentPeerRankWork
-import hierarchy.DescentResetSourceClassRAM
-import hierarchy.DescentResetStemCompactOrder
+import Hierarchy.DescentPeerRankWork
+import Hierarchy.DescentResetSourceClassRAM
+import Hierarchy.DescentResetStemCompactOrder
 
 namespace OAI
 /-! # Computing the genuine group and host ordinals for stem chronology -/

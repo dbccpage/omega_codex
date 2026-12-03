@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.AllMaskProductAdmissible2
-import measure_theory.falconer_completion.recursion.MaskScale2
-import measure_theory.falconer_completion.shells.ShellEffectiveScale
+import MeasureTheory.FalconerCompletion.Graphs.AllMaskProductAdmissible2
+import MeasureTheory.FalconerCompletion.Recursion.MaskScale2
+import MeasureTheory.FalconerCompletion.Shells.ShellEffectiveScale
 
 namespace OAI
 

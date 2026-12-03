@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.HorizontalMeanIndexBound
-import analysis.circle_domains.sobolev.RationalLineDerivative
+import Analysis.CircleDomains.Selection.HorizontalMeanIndexBound
+import Analysis.CircleDomains.Sobolev.RationalLineDerivative
 
 namespace OAI
 

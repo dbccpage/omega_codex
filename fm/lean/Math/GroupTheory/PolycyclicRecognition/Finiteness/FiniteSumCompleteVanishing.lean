@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RepresentationSumExact
-import group_theory.polycyclic_recognition.finiteness.CompleteCohomologyStableMaps
+import GroupTheory.PolycyclicRecognition.Algebra.RepresentationSumExact
+import GroupTheory.PolycyclicRecognition.Finiteness.CompleteCohomologyStableMaps
 
 namespace OAI
 

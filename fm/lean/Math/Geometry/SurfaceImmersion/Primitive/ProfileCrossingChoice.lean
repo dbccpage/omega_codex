@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.BoundaryProfileFrame
-import geometry.surface_immersion.primitive.ActualProfileCrossing
-import geometry.surface_immersion.primitive.ActualCrossingPath
+import Geometry.SurfaceImmersion.Primitive.BoundaryProfileFrame
+import Geometry.SurfaceImmersion.Primitive.ActualProfileCrossing
+import Geometry.SurfaceImmersion.Primitive.ActualCrossingPath
 
 namespace OAI
 

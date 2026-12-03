@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularNearNeighbors
+import MeasureTheory.Falconer.Angular.AngularNearNeighbors
 
 namespace OAI
 

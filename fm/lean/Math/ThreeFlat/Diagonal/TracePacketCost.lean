@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceMemoryPacketInputs
+import ThreeFlat.Diagonal.TraceMemoryPacketInputs
 
 namespace OAI
 /-! # Resource bound for a physical memory-check packet -/

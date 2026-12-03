@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicAwayRationals
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeCoordinates
-import representation_theory.theta.geometric.AwayLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicAwayRationals
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeCoordinates
+import RepresentationTheory.Theta.Geometric.AwayLattice
 
 /-! # Away Lattice Coordinates -/
 

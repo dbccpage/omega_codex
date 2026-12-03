@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InfiniteCyclicDifference
-import group_theory.polycyclic_recognition.analysis.FiniteIntegralRepresentations
+import GroupTheory.PolycyclicRecognition.Algebra.InfiniteCyclicDifference
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteIntegralRepresentations
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 namespace OAI

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.AffineBundleFinite
-import algebraic_geometry.seshadri.divisors.OpenSectionsLinear
+import AlgebraicGeometry.Seshadri.Geometry.AffineBundleFinite
+import AlgebraicGeometry.Seshadri.Divisors.OpenSectionsLinear
 
 namespace OAI
 

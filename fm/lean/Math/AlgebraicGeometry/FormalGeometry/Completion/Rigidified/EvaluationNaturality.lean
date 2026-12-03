@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductEvaluation
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductEvaluation
 
 /-! # Evaluation Naturality -/
 

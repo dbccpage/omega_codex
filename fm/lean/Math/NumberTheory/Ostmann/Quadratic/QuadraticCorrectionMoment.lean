@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticCorrectionEnvelope
-import number_theory.ostmann.quadratic.QuadraticGcdTwistMoment
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionEnvelope
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdTwistMoment
 
 namespace OAI
 

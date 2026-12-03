@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticGaussMultiplier
-import number_theory.ostmann.quadratic.QuadraticBilinearComparison
+import NumberTheory.Ostmann.Quadratic.QuadraticGaussMultiplier
+import NumberTheory.Ostmann.Quadratic.QuadraticBilinearComparison
 
 namespace OAI
 

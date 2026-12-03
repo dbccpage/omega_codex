@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryReferences
+import Computability.BorderVNP.CellPacketGeometryReferences
 
 /-! # Static geometry ordinal formulas
 

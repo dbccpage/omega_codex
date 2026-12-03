@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ProductFiltration
-import number_theory.padic_hodge.geometric_comparison.FirstHodgeNumber
+import NumberTheory.PadicHodge.GeometricComparison.ProductFiltration
+import NumberTheory.PadicHodge.GeometricComparison.FirstHodgeNumber
 
 /-! # Filtration Bounds -/
 

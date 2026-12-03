@@ -1,4 +1,4 @@
-import computability.border_vnp.ResiduePins
+import Computability.BorderVNP.ResiduePins
 
 /-! # Residue pins for an ordinary input polynomial
 

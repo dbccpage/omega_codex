@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedCanvas
-import hierarchy.DescentPackedCanvasMounted
-import hierarchy.DescentMeasuredResetArena
+import Hierarchy.DescentRecordedCanvas
+import Hierarchy.DescentPackedCanvasMounted
+import Hierarchy.DescentMeasuredResetArena
 
 namespace OAI
 /-! # Physically prime a recorded reset from the protected preceding stage -/

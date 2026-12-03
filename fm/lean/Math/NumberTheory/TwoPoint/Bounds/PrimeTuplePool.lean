@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeTupleMass
+import NumberTheory.TwoPoint.Bounds.PrimeTupleMass
 
 namespace OAI
 

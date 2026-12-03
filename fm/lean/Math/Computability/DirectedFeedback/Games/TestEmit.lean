@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineUnaryAdd
-import computability.directed_feedback.games.LocalEquation
+import Computability.DirectedFeedback.Machines.MachineUnaryAdd
+import Computability.DirectedFeedback.Games.LocalEquation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Data.Fintype.Sum
-import computability.perfect_completeness.machines.BoundedExecution
-import computability.perfect_completeness.machines.CircuitLemmas
-import computability.perfect_completeness.machines.ProducerBootstrapLemmas
+import Computability.PerfectCompleteness.Machines.BoundedExecution
+import Computability.PerfectCompleteness.Machines.CircuitLemmas
+import Computability.PerfectCompleteness.Machines.ProducerBootstrapLemmas
 
 namespace OAI
 

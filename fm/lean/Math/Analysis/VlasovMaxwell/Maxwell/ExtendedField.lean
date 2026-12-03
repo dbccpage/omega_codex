@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.flow.FlowDerivative
-import analysis.vlasov_maxwell.flow.LorentzPhase
+import Analysis.VlasovMaxwell.Flow.FlowDerivative
+import Analysis.VlasovMaxwell.Flow.LorentzPhase
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.SelectedRawComparison
+import NumberTheory.TwoPoint.Walks.SelectedRawComparison
 
 namespace OAI
 

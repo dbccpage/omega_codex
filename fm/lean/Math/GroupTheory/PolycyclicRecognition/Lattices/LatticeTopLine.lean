@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.lattices.LatticeNormalFlag
-import group_theory.polycyclic_recognition.algebra.NormalCyclicTopStep
-import group_theory.polycyclic_recognition.finiteness.IntegerExtensionHomologyBound
-import group_theory.polycyclic_recognition.algebra.RationalInvariantTopClass
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeNormalFlag
+import GroupTheory.PolycyclicRecognition.Algebra.NormalCyclicTopStep
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegerExtensionHomologyBound
+import GroupTheory.PolycyclicRecognition.Algebra.RationalInvariantTopClass
 
 namespace OAI
 

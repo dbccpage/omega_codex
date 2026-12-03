@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorArrayLaw
-import probability.invariant_ising.arrays.TensorFiniteGG
-import probability.ising_perceptron.EnrichedGGFinite
+import Probability.InvariantIsing.Arrays.TensorArrayLaw
+import Probability.InvariantIsing.Arrays.TensorFiniteGG
+import Probability.IsingPerceptron.EnrichedGGFinite
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.BoundaryCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.BoundaryCoordinates
 import Mathlib.Algebra.Category.Grp.Preadditive
 
 /-! # Element Coordinates -/

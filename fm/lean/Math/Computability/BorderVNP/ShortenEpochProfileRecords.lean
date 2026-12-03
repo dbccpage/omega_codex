@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochLocalRecords
+import Computability.BorderVNP.ShortenEpochLocalRecords
 
 /-! # Descriptor and expanded costs of a seed's histogram network -/
 

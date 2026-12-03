@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityInnovationKernel
-import probability.invariant_ising.cavity.CavityQuadraticNormalizer
-import probability.ising_perceptron.SamplingIndependent
+import Probability.InvariantIsing.Cavity.CavityInnovationKernel
+import Probability.InvariantIsing.Cavity.CavityQuadraticNormalizer
+import Probability.IsingPerceptron.SamplingIndependent
 
 namespace OAI
 

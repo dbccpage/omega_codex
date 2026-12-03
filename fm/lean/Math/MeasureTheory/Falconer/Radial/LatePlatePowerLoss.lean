@@ -1,7 +1,7 @@
-import measure_theory.falconer.radial.PlatePairLoss
-import measure_theory.falconer.radial.PlatePowerBudget
-import measure_theory.falconer.radial.PlateScales
-import measure_theory.falconer.estimates.FirstExclusionShift
+import MeasureTheory.Falconer.Radial.PlatePairLoss
+import MeasureTheory.Falconer.Radial.PlatePowerBudget
+import MeasureTheory.Falconer.Radial.PlateScales
+import MeasureTheory.Falconer.Estimates.FirstExclusionShift
 
 namespace OAI
 

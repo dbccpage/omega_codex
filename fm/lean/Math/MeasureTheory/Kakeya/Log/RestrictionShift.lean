@@ -1,4 +1,4 @@
-import measure_theory.kakeya.log.RestrictionWindow
+import MeasureTheory.Kakeya.Log.RestrictionWindow
 
 open OAI.Analysis.Fourier.Wave
 

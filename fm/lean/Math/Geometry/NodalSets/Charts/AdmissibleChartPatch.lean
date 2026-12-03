@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.ChartedEnvelope
-import geometry.nodal_sets.elliptic.LocalDirection
+import Geometry.NodalSets.Charts.ChartedEnvelope
+import Geometry.NodalSets.Elliptic.LocalDirection
 
 namespace OAI
 

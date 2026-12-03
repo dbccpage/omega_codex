@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.CircleMean
-import algebraic_geometry.divisor_class.chern.UnitRotationBallIntegral
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.CircleMean
+import AlgebraicGeometry.DivisorClass.Chern.UnitRotationBallIntegral
 import Mathlib.MeasureTheory.Integral.Prod
 
 /-! # Ball Mean -/

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ComponentLocalization
+import Analysis.CircleDomains.Topology.ComponentLocalization
 
 namespace OAI
 

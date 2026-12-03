@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.RegularBoundary
-import algebraic_geometry.abelian_moduli.reference_family.RectangleBoundaryShuffle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.RegularBoundary
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RectangleBoundaryShuffle
 
 /-! # Rectangle Class Detection -/
 

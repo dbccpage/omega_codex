@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CrosscutAvoidingContinuum
-import analysis.circle_domains.topology.CrosscutBoundarySeparation
-import analysis.circle_domains.topology.AlternatingBoundaryCoordinates
+import Analysis.CircleDomains.Topology.CrosscutAvoidingContinuum
+import Analysis.CircleDomains.Topology.CrosscutBoundarySeparation
+import Analysis.CircleDomains.Topology.AlternatingBoundaryCoordinates
 
 namespace OAI
 

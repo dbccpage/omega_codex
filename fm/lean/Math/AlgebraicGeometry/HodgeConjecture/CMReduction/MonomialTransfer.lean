@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.CanonicalTuple
-import algebraic_geometry.hodge_conjecture.cm_reduction.BasisNormalization
-import algebraic_geometry.hodge_conjecture.cm_reduction.LineTransfer
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CanonicalTuple
+import AlgebraicGeometry.HodgeConjecture.CMReduction.BasisNormalization
+import AlgebraicGeometry.HodgeConjecture.CMReduction.LineTransfer
 
 /-! # Monomial Transfer -/
 

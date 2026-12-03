@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticDivisorRectangle
+import NumberTheory.Ostmann.Quadratic.QuadraticDivisorRectangle
 
 namespace OAI
 

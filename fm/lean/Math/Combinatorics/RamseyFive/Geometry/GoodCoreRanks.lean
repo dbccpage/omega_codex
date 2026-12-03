@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.Cores
-import combinatorics.ramsey_five.entropy.GoodEndpoints
+import Combinatorics.RamseyFive.Geometry.Cores
+import Combinatorics.RamseyFive.Entropy.GoodEndpoints
 
 namespace OAI
 

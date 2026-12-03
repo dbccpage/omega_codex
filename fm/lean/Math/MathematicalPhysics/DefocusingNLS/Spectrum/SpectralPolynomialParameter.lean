@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralBoundedPolynomialAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBoundedPolynomialAnalytic
 
 namespace OAI
 

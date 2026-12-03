@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonGrid
+import GroupTheory.SimpleAmenable.Configurations.PolygonGrid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.nonexpansive.SwitchingBlocks
-import analysis.nonexpansive.WeightedDeficit
+import Analysis.Nonexpansive.SwitchingBlocks
+import Analysis.Nonexpansive.WeightedDeficit
 
 namespace OAI
 

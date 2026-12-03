@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorSource
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorSource
 import Mathlib.Topology.MetricSpace.Contracting
 
 namespace OAI

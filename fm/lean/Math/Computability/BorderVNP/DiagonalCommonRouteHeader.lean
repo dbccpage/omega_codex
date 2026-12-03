@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSeedRouteHeader
-import computability.border_vnp.DiagonalPositiveHeaderSyntax
-import computability.border_vnp.TransmissionChosenPacket
-import computability.border_vnp.CubeCommonVolume
+import Computability.BorderVNP.DiagonalSeedRouteHeader
+import Computability.BorderVNP.DiagonalPositiveHeaderSyntax
+import Computability.BorderVNP.TransmissionChosenPacket
+import Computability.BorderVNP.CubeCommonVolume
 
 /-! # A single physically parsed broadcast width before choosing a terminal history
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.RegularCurvePieces
+import Geometry.SurfaceImmersion.Geometry.RegularCurvePieces
 
 namespace OAI
 

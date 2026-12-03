@@ -1,8 +1,8 @@
-import arithmetic_geometry.ordinary_locus.openness.NegativeTwistPresentationRange
-import arithmetic_geometry.ordinary_locus.openness.NegativeTwistColumnRange
-import arithmetic_geometry.ordinary_locus.openness.NegativeTwistLocalGenerators
-import arithmetic_geometry.ordinary_locus.openness.HomogeneousGeneratorImage
-import algebraic_geometry.sheaf_cohomology.projective.GlobalSectionsSurjective
+import ArithmeticGeometry.OrdinaryLocus.Openness.NegativeTwistPresentationRange
+import ArithmeticGeometry.OrdinaryLocus.Openness.NegativeTwistColumnRange
+import ArithmeticGeometry.OrdinaryLocus.Openness.NegativeTwistLocalGenerators
+import ArithmeticGeometry.OrdinaryLocus.Openness.HomogeneousGeneratorImage
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalSectionsSurjective
 
 /-! # Projective Module Section Filtration -/
 

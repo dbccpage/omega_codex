@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityBaseGroups
-import probability.invariant_ising.cavity.CavityPhysicalGram
-import probability.invariant_ising.cavity.CavityGroupCovariancePositive
-import probability.invariant_ising.spectral.SpectralReplicaLaw
+import Probability.InvariantIsing.Cavity.CavityBaseGroups
+import Probability.InvariantIsing.Cavity.CavityPhysicalGram
+import Probability.InvariantIsing.Cavity.CavityGroupCovariancePositive
+import Probability.InvariantIsing.Spectral.SpectralReplicaLaw
 
 namespace OAI
 

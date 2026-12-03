@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicSchwartz
-import representation_theory.theta.DerivativeFactorizationPrerequisites
+import RepresentationTheory.Theta.Kernel.IntrinsicSchwartz
+import RepresentationTheory.Theta.DerivativeFactorizationPrerequisites
 
 /-! # Intrinsic Decomposition -/
 

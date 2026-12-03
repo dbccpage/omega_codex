@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeakDensityDomination
+import Geometry.RCD.Sobolev.WeakDensityDomination
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 
 namespace OAI

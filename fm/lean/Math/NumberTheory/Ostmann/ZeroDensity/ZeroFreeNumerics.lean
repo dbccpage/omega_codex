@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.RealZeroKernel
+import NumberTheory.Ostmann.ZeroDensity.RealZeroKernel
 
 namespace OAI
 

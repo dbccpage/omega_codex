@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinarySignedRanks
-import hierarchy.DescentResetWindowFields
-import hierarchy.DescentOrdinaryMetaRAM
+import Hierarchy.DescentOrdinarySignedRanks
+import Hierarchy.DescentResetWindowFields
+import Hierarchy.DescentOrdinaryMetaRAM
 
 namespace OAI
 /-! # The two signed views of the positive ordinary parent at one resident ordinal -/

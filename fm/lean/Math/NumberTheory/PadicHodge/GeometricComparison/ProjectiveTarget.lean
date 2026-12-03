@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.ProjectiveSummand
-import number_theory.padic_hodge.geometric_comparison.ProjectiveIntrinsicAdmissibility
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.Naturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_constructed.NaturalityCriterion
-import number_theory.padic_hodge.geometric_comparison.WeilFrobeniusInvertibility
+import NumberTheory.PadicHodge.GeometricComparison.ProjectiveSummand
+import NumberTheory.PadicHodge.GeometricComparison.ProjectiveIntrinsicAdmissibility
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.Naturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicConstructed.NaturalityCriterion
+import NumberTheory.PadicHodge.GeometricComparison.WeilFrobeniusInvertibility
 
 /-! # Projective Target -/
 

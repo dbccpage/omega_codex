@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.CapDensityBounds
+import Geometry.IsometricImmersion.Caps.CapDensityBounds
 
 namespace OAI
 

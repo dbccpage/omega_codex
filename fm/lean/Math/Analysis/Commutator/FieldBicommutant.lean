@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DecomposableDenseLimit
-import analysis.commutator.FieldNormClosure
-import analysis.commutator.KaplanskyFull
+import Analysis.Commutator.DecomposableDenseLimit
+import Analysis.Commutator.FieldNormClosure
+import Analysis.Commutator.KaplanskyFull
 
 namespace OAI
 

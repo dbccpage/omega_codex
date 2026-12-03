@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.UnaryPropagation
+import Analysis.LipschitzHilbert.Trees.UnaryPropagation
 
 namespace OAI
 

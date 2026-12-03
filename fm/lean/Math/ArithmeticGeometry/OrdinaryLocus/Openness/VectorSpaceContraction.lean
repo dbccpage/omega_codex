@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorCocycles
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorCocycles
 import Mathlib.LinearAlgebra.Isomorphisms
 import Mathlib.Algebra.Exact.Basic
 

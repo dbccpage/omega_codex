@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.integral.OpenIdealSupport
+import AlgebraicGeometry.Resolution.Blowups.Integral.OpenIdealSupport
 
 /-! # Zero Or Unit Ideal -/
 

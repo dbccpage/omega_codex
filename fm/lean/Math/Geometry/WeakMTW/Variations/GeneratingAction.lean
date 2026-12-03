@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.ShortChartAction
-import geometry.weak_mtw.coordinates.ChartGlobalVariation
+import Geometry.WeakMTW.Geodesics.ShortChartAction
+import Geometry.WeakMTW.Coordinates.ChartGlobalVariation
 
 namespace OAI
 

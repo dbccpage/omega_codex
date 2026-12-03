@@ -1,5 +1,5 @@
-import probability.signed_sweeps.HilbertBlockNorm
-import probability.signed_sweeps.PairTwirlLift
+import Probability.SignedSweeps.HilbertBlockNorm
+import Probability.SignedSweeps.PairTwirlLift
 
 namespace OAI
 

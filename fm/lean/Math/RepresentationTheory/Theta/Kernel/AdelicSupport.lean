@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.Definitions
+import RepresentationTheory.Theta.Kernel.Definitions
 import Mathlib.Algebra.Module.ZLattice.Basic
 
 /-! # Adelic Support -/

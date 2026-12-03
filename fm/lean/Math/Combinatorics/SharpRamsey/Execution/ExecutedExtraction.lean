@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.ExecutedConditioning
+import Combinatorics.SharpRamsey.Execution.ExecutedConditioning
 
 namespace OAI
 

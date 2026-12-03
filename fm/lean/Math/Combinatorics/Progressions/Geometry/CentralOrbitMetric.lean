@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.LogCharacterBudget
+import Combinatorics.Progressions.Fourier.LogCharacterBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWirePaidChronology
-import hierarchy.ProtocolRAMDateSpillBilled
-import hierarchy.TaggedWireWideGoodsChange
+import Hierarchy.ProbeFixedWirePaidChronology
+import Hierarchy.ProtocolRAMDateSpillBilled
+import Hierarchy.TaggedWireWideGoodsChange
 
 namespace OAI
 /-! # Original paid edges of one native attempt -/

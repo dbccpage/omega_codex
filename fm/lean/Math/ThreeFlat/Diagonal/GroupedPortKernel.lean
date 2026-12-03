@@ -1,5 +1,5 @@
-import three_flat.diagonal.MotifKernel
-import linear_algebra.spectral_books.PortWiring
+import ThreeFlat.Diagonal.MotifKernel
+import LinearAlgebra.SpectralBooks.PortWiring
 
 namespace OAI
 /-! # Regroup local motif factors after the common layout has been chosen

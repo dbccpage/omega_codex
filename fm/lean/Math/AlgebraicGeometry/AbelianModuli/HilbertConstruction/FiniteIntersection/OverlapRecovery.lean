@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.Comparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.CartesianArrows
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.Pullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.Comparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.CartesianArrows
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.Pullbacks
 
 /-! # Overlap Recovery -/
 

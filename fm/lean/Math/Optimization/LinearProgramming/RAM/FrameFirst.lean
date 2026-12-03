@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.FrameFirstHeader
-import optimization.linear_programming.ram.FrameReady
+import Optimization.LinearProgramming.RAM.FrameFirstHeader
+import Optimization.LinearProgramming.RAM.FrameReady
 
 /-! Normal input of the first feasibility call in the two-call optimization reduction. -/
 namespace OAI

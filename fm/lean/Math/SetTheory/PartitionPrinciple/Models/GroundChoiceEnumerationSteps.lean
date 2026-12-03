@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundIntervalRecursion
+import SetTheory.PartitionPrinciple.Transfinite.GroundIntervalRecursion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduledBitHistory
-import hierarchy.DescentPickedAtomCount
+import Hierarchy.DescentScheduledBitHistory
+import Hierarchy.DescentPickedAtomCount
 
 namespace OAI
 /-! # The actual selected bit histories add one scalar node per installed gadget party -/

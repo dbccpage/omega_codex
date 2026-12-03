@@ -1,5 +1,5 @@
-import hierarchy.DescentCommonBlockAddress
-import hierarchy.DescentReentryLoad
+import Hierarchy.DescentCommonBlockAddress
+import Hierarchy.DescentReentryLoad
 
 namespace OAI
 /-! # Coarse coordinates, actor load, and saturated hubs in the new common host -/

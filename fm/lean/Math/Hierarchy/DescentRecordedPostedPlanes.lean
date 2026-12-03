@@ -1,7 +1,7 @@
-import hierarchy.DescentRecordedResetHeldPlanes
-import hierarchy.DescentNamedIngressCode
-import hierarchy.DescentPriorArchiveDate
-import hierarchy.DescentPhysicalDateHistory
+import Hierarchy.DescentRecordedResetHeldPlanes
+import Hierarchy.DescentNamedIngressCode
+import Hierarchy.DescentPriorArchiveDate
+import Hierarchy.DescentPhysicalDateHistory
 
 namespace OAI
 /-! # The final paid venue and actor bitmap in the shared dated RAM -/

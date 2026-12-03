@@ -1,5 +1,5 @@
-import geometry.rcd.heat.WeightedSourceSquare
-import geometry.rcd.coordinates.RegularizedFisherInterpolation
+import Geometry.RCD.Heat.WeightedSourceSquare
+import Geometry.RCD.Coordinates.RegularizedFisherInterpolation
 
 namespace OAI
 

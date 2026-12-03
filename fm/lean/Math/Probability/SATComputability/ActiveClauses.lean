@@ -1,4 +1,4 @@
-import probability.sat_computability.ClassMasks
+import Probability.SATComputability.ClassMasks
 
 namespace OAI
 

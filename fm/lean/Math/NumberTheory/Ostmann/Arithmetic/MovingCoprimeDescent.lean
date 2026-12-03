@@ -1,7 +1,7 @@
 import Mathlib.Data.Nat.GCD.BigOperators
 import Mathlib.Data.Nat.Squarefree
-import number_theory.ostmann.arithmetic.MovingSlotSystem
-import number_theory.ostmann.arithmetic.ArithmeticSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSlotSystem
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSupport
 
 namespace OAI
 

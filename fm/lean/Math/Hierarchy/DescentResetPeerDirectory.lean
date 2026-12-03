@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerCalibration
-import hierarchy.DescentContactDonorFront
+import Hierarchy.DescentResetPeerCalibration
+import Hierarchy.DescentContactDonorFront
 
 namespace OAI
 /-! # The native three-port reset neighbor directory from original predecessor words -/

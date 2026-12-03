@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.Support
-import algebraic_geometry.cycle_class.thom.proper_image.RationalCompactFundamental
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Support
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.RationalCompactFundamental
 
 /-! # Projection -/
 

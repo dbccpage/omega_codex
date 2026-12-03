@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GnomonicSliceLaw
-import measure_theory.falconer.slicing.GaussianPruningSets
+import MeasureTheory.Falconer.Slicing.GnomonicSliceLaw
+import MeasureTheory.Falconer.Slicing.GaussianPruningSets
 
 namespace OAI
 

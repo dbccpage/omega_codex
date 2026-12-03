@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableAddressImage
+import Computability.BorderVNP.RoutingISATableAddressImage
 
 /-! # The physical ordinal table partitions each unordered demand list
 

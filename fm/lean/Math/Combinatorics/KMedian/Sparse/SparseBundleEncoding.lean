@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.PushforwardLaw
-import combinatorics.k_median.sparse.SparseRescaledInner
+import Combinatorics.KMedian.Probability.PushforwardLaw
+import Combinatorics.KMedian.Sparse.SparseRescaledInner
 
 namespace OAI
 

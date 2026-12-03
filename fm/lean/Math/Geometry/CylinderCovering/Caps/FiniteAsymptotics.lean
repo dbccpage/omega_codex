@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.caps.FiniteDefinitions
-import geometry.cylinder_covering.radial.CapCosts
+import Geometry.CylinderCovering.Caps.FiniteDefinitions
+import Geometry.CylinderCovering.Radial.CapCosts
 
 namespace OAI
 

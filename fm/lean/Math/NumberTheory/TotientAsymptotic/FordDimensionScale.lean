@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.UniformPrefactor
-import number_theory.totient_asymptotic.CollisionScale
-import number_theory.totient_asymptotic.RenewalInput
-import number_theory.totient_asymptotic.RowModelScale
+import NumberTheory.TotientAsymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.CollisionScale
+import NumberTheory.TotientAsymptotic.RenewalInput
+import NumberTheory.TotientAsymptotic.RowModelScale
 
 namespace OAI
 

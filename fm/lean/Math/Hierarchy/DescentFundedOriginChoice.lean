@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedWOriginPrice
-import hierarchy.DescentOrdinaryOriginBounds
-import hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentDatedWOriginPrice
+import Hierarchy.DescentOrdinaryOriginBounds
+import Hierarchy.DescentOrdinaryWordTariff
 
 namespace OAI
 /-! # Add the original actor width to the dated ingress purchase and charge its true selector -/

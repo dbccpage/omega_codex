@@ -1,5 +1,5 @@
-import hierarchy.DescentResetActorCPU
-import hierarchy.DescentZipBook
+import Hierarchy.DescentResetActorCPU
+import Hierarchy.DescentZipBook
 
 namespace OAI
 /-! # Mounting all public occupancy gates against physical predecessor sources -/

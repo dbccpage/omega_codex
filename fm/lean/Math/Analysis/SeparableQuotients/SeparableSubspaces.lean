@@ -1,4 +1,4 @@
-import analysis.separable_quotients.PerturbationOperator
+import Analysis.SeparableQuotients.PerturbationOperator
 
 namespace OAI
 

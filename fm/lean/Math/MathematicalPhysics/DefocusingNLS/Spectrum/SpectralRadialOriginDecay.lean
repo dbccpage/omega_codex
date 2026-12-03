@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialRepresentative
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialPrimitiveEvaluation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialRepresentative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialPrimitiveEvaluation
 
 namespace OAI
 

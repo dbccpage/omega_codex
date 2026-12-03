@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.harmonic.OperatorQuadraticDerivative
-import geometry.rcd.coordinates.RegularHeatCutoff
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Harmonic.OperatorQuadraticDerivative
+import Geometry.RCD.Coordinates.RegularHeatCutoff
 import Mathlib.Topology.Order.LeftRightNhds
 
 namespace OAI

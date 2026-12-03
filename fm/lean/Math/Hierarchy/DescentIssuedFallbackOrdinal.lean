@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackLeafScan
-import hierarchy.DescentResetSourceFrame
+import Hierarchy.DescentFallbackLeafScan
+import Hierarchy.DescentResetSourceFrame
 
 namespace OAI
 /-! # Reading the installed book's bit index by scanning the previous host aperture -/

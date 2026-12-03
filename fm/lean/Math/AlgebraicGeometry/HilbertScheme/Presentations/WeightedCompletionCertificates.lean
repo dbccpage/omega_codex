@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ControlledCompletionCertificates
-import algebraic_geometry.hilbert_scheme.presentations.WeightedPolynomials
+import AlgebraicGeometry.HilbertScheme.Presentations.ControlledCompletionCertificates
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedPolynomials
 
 /-! # Weighted Completion Certificates -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.AnalyticSupport
-import geometry.prescribed_ricci.GlobalKahlerEnergy
-import geometry.prescribed_ricci.KahlerCauchySchwarz
-import geometry.prescribed_ricci.KahlerGreenIdentity
-import geometry.prescribed_ricci.KahlerPoissonL2
+import Geometry.PrescribedPotential.AnalyticSupport
+import Geometry.PrescribedRicci.GlobalKahlerEnergy
+import Geometry.PrescribedRicci.KahlerCauchySchwarz
+import Geometry.PrescribedRicci.KahlerGreenIdentity
+import Geometry.PrescribedRicci.KahlerPoissonL2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.capture.Criterion
+import Analysis.FourierLLogL.Capture.Criterion
 /-! # Entropy relative to the adaptive product -/
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

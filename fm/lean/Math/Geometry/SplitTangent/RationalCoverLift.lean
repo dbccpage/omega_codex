@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.split_tangent.Basic
+import Geometry.SplitTangent.Basic
 
 namespace OAI
 

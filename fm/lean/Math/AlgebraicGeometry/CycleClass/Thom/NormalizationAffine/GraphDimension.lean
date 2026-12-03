@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.PolynomialGraphDimension
-import algebraic_geometry.cycle_class.thom.normalization.GenericFibers
-import algebraic_geometry.cycle_class.thom.normalization_divisor.GraphOpen
-import algebraic_geometry.cycle_class.thom.open.PrimeSupport
+import AlgebraicGeometry.CycleClass.Thom.PolynomialGraphDimension
+import AlgebraicGeometry.CycleClass.Thom.Normalization.GenericFibers
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.GraphOpen
+import AlgebraicGeometry.CycleClass.Thom.Open.PrimeSupport
 
 /-! # Graph Dimension -/
 

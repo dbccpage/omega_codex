@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.Automorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.Automorphisms
 
 /-! # Relative Relabel Maps -/
 

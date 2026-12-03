@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailWide
-import number_theory.cubic_moment.estimates.PrimeGroupTailWindow
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedTailEnvelope
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailWide
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailWindow
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedTailEnvelope
 
 namespace OAI
 

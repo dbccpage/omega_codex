@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.BufferAllHeightRetention
+import Probability.Ballisticity.Geometry.BufferAllHeightRetention
 
 namespace OAI
 

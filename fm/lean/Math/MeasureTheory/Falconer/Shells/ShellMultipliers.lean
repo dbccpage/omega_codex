@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.ListWeightedShell
+import MeasureTheory.Falconer.Shells.ListWeightedShell
 
 namespace OAI
 

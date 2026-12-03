@@ -1,4 +1,4 @@
-import analysis.fourier.Estimates
+import Analysis.Fourier.Estimates
 import Mathlib.MeasureTheory.Measure.Hausdorff
 
 open OAI.Analysis.Fourier.Wave

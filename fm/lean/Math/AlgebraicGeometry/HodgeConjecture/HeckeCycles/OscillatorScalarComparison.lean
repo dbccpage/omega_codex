@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.BareNe
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.BareGenerators
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.RealCover
-import representation_theory.weil.local.OscillatorSchur
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.BareNe
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.BareGenerators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.RealCover
+import RepresentationTheory.Weil.Local.OscillatorSchur
 
 /-! # Oscillator Scalar Comparison -/
 

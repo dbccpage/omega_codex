@@ -1,6 +1,6 @@
-import probability.matroid_secretary.labels.LabeledHiddenModel
-import probability.matroid_secretary.labels.FiniteLabelTransport
-import probability.matroid_prophet.Main
+import Probability.MatroidSecretary.Labels.LabeledHiddenModel
+import Probability.MatroidSecretary.Labels.FiniteLabelTransport
+import Probability.MatroidProphet.Main
 
 namespace OAI
 

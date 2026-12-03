@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.RefinedReturnPartition
+import NumberTheory.DukePrimeDegree.Entropy.RefinedReturnPartition
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.Data.Finset.Max
 

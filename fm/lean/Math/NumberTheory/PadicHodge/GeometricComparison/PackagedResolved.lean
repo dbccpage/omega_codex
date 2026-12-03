@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.ResolvedCoefficient
-import number_theory.padic_hodge.geometric_comparison.NaturalDerived
+import NumberTheory.PadicHodge.GeometricComparison.ResolvedCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.NaturalDerived
 
 /-! # Packaged Resolved -/
 

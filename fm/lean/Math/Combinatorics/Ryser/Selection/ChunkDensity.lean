@@ -1,6 +1,6 @@
-import combinatorics.ryser.selection.ChunkTail
-import combinatorics.ryser.selection.ChunkConditioning
-import combinatorics.ryser.selection.ChunkPartition
+import Combinatorics.Ryser.Selection.ChunkTail
+import Combinatorics.Ryser.Selection.ChunkConditioning
+import Combinatorics.Ryser.Selection.ChunkPartition
 
 namespace OAI
 

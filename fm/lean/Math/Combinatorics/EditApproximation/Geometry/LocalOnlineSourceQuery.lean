@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.RefinementDataQuery
-import combinatorics.edit_approximation.refinement.PhysicalRawOnlineProgram
-import combinatorics.edit_approximation.probability.FiniteQueryWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.RefinementDataQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalRawOnlineProgram
+import Combinatorics.EditApproximation.Probability.FiniteQueryWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

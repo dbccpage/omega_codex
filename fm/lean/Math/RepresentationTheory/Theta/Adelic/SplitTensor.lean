@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.SplitUnitary
-import representation_theory.weil.adelic_splitting.TensorSpace
-import representation_theory.weil.local.Generators
+import RepresentationTheory.Theta.Adelic.SplitUnitary
+import RepresentationTheory.Weil.AdelicSplitting.TensorSpace
+import RepresentationTheory.Weil.Local.Generators
 
 /-! # Split Tensor -/
 

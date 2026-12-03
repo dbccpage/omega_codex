@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.book.BookTangentLimit
+import LinearAlgebra.SpectralBooks.Book.BookTangentLimit
 
 /-! # A spectral plane from a nonhorizontal tangent direction
 

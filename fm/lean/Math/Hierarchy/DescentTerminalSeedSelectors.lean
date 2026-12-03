@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedChoiceBits
-import hierarchy.DescentSeedRawBallot
-import hierarchy.DescentSeedRootHeader
+import Hierarchy.DescentSeedChoiceBits
+import Hierarchy.DescentSeedRawBallot
+import Hierarchy.DescentSeedRootHeader
 
 namespace OAI
 /-! # Exact bit selectors and old-site scalar weights at the actual copy-network input -/

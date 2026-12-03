@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.PermutationDigitsExecution
-import combinatorics.low_space_subset_sum.storage.SignMaskExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.PermutationDigitsExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.SignMaskExecution
 
 namespace OAI
 

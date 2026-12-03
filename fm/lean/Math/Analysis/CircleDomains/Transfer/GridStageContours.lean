@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.FiniteDustCover
-import analysis.circle_domains.topology.QuotientDiskTopology
-import analysis.circle_domains.topology.CompactComponentContours
+import Analysis.CircleDomains.Selection.FiniteDustCover
+import Analysis.CircleDomains.Topology.QuotientDiskTopology
+import Analysis.CircleDomains.Topology.CompactComponentContours
 
 namespace OAI
 

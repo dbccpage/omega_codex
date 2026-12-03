@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalJointReceivedArguments
-import computability.border_vnp.CubeHostScatterScheduledRows
-import computability.border_vnp.CubeScatterReturnedPadding
+import Computability.BorderVNP.DiagonalJointReceivedArguments
+import Computability.BorderVNP.CubeHostScatterScheduledRows
+import Computability.BorderVNP.CubeScatterReturnedPadding
 
 /-! # The occupied cable and padding rows on a jointly supported preparation -/
 

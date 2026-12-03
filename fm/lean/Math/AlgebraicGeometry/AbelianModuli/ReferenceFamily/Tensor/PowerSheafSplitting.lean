@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.PowerPresheafSplitting
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.PowerSheaf
-import algebraic_geometry.sheaf_cohomology.projective.PullbackTensorObj
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.PowerPresheafSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.PowerSheaf
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackTensorObj
 
 /-! # Power Sheaf Splitting -/
 

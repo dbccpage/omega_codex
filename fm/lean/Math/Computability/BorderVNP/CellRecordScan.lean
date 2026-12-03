@@ -1,4 +1,4 @@
-import computability.border_vnp.CellFragmentWords
+import Computability.BorderVNP.CellFragmentWords
 
 /-! # Reading sparse generator records once, in order
 

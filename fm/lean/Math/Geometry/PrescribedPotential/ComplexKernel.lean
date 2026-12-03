@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.ComplexOperator
+import Geometry.PrescribedPotential.ComplexOperator
 
 namespace OAI
 

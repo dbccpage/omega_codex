@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.CompletedChart
-import analysis.circle_domains.transfer.GridCoordinateFilling
-import analysis.circle_domains.transfer.CofiniteTransfer
+import Analysis.CircleDomains.Transfer.CompletedChart
+import Analysis.CircleDomains.Transfer.GridCoordinateFilling
+import Analysis.CircleDomains.Transfer.CofiniteTransfer
 
 namespace OAI
 

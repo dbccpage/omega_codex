@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.Translation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TranslationLineKernelCongruence
-import algebraic_geometry.abelian_moduli.reference_family.polarization.GraphTranslationKernel
-import algebraic_geometry.abelian_moduli.reference_family.abelian.TangentIntegralAction
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.Translation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TranslationLineKernelCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.GraphTranslationKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.TangentIntegralAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
 
 /-! # Polarization Graph Log -/
 

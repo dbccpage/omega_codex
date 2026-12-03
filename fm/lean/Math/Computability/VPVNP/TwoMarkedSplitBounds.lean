@@ -1,5 +1,5 @@
-import computability.vpvnp.MarkedEndpointOperation
-import computability.vpvnp.MarkedSplitBound
+import Computability.VPVNP.MarkedEndpointOperation
+import Computability.VPVNP.MarkedSplitBound
 
 /-!
 # Endpoint estimates for the children of an exterior split

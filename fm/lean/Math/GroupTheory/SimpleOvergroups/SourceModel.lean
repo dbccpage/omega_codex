@@ -1,9 +1,9 @@
 import Mathlib
-import group_theory.simple_overgroups.CodeEmbedding
-import group_theory.simple_overgroups.CompilerSemantics
-import group_theory.simple_overgroups.ContextualCompiler
-import group_theory.simple_overgroups.SemanticProduct
-import group_theory.simple_overgroups.SemanticTests
+import GroupTheory.SimpleOvergroups.CodeEmbedding
+import GroupTheory.SimpleOvergroups.CompilerSemantics
+import GroupTheory.SimpleOvergroups.ContextualCompiler
+import GroupTheory.SimpleOvergroups.SemanticProduct
+import GroupTheory.SimpleOvergroups.SemanticTests
 
 namespace OAI
 

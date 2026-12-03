@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMFrozenWindowROM
-import hierarchy.TaggedWideFrozenSeries
-import hierarchy.TaggedWideWindowLayout
+import Hierarchy.ProtocolRAMFrozenWindowROM
+import Hierarchy.TaggedWideFrozenSeries
+import Hierarchy.TaggedWideWindowLayout
 
 namespace OAI
 /-! # Immutable bank bounds of each purchased format -/

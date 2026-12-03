@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.TestIndex
-import topology.artin_groups.quivers.CotestPlacement
-import topology.artin_groups.complexes.ConePlacement
+import Topology.ArtinGroups.Quivers.TestIndex
+import Topology.ArtinGroups.Quivers.CotestPlacement
+import Topology.ArtinGroups.Complexes.ConePlacement
 
 namespace OAI
 

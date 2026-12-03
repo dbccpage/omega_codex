@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionRowRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionRowRestriction
 
 /-! # Row Restriction -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchrodingerInteraction
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerInteraction
 import Mathlib.Analysis.ODE.ExistUnique
 
 namespace OAI

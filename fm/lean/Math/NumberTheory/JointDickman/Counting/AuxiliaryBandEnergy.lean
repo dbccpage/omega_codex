@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MultiscaleMellinEnergy
-import number_theory.joint_dickman.analysis.MellinRestrictionRestore
+import NumberTheory.JointDickman.Analysis.MultiscaleMellinEnergy
+import NumberTheory.JointDickman.Analysis.MellinRestrictionRestore
 
 namespace OAI
 

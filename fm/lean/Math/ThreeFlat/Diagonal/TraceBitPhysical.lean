@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBitAddresses
-import three_flat.diagonal.TraceBitNetwork
-import three_flat.ram.RawTickStartup
+import ThreeFlat.Diagonal.TraceBitAddresses
+import ThreeFlat.Diagonal.TraceBitNetwork
+import ThreeFlat.RAM.RawTickStartup
 
 namespace OAI
 /-! # Native startup for the same one-bit trace network used by the diagonal rank proof -/

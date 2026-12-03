@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.recorder_radix.Tape
+import Analysis.RecorderRadix.Tape
 
 namespace OAI
 

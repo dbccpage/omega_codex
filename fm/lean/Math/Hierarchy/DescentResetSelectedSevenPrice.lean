@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSelectedPrimitivePrice
-import hierarchy.DescentRetainedSevenLedger
+import Hierarchy.DescentResetSelectedPrimitivePrice
+import Hierarchy.DescentRetainedSevenLedger
 
 namespace OAI
 /-! # A single registered seven-field operand transfer on the selected reset date -/

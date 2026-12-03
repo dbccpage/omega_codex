@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.ScheduledResiduals
+import MathematicalPhysics.Heisenberg.ScheduledResiduals
 
 namespace OAI
 

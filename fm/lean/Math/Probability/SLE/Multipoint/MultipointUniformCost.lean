@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointDiscountCost
+import Probability.SLE.Multipoint.MultipointDiscountCost
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.classical_on.TorusFourier
+import Probability.ClassicalON.TorusFourier
 
 namespace OAI
 

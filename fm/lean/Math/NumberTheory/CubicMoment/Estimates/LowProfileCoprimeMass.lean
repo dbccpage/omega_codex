@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PoissonProfileBudget
-import number_theory.cubic_moment.estimates.DivisorLowAllFrequency
+import NumberTheory.CubicMoment.Estimates.PoissonProfileBudget
+import NumberTheory.CubicMoment.Estimates.DivisorLowAllFrequency
 
 namespace OAI
 

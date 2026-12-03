@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.complete.FiniteCompleteResolution
-import algebra.auslander_reiten.cones.CochainCokernel
+import Algebra.AuslanderReiten.Complete.FiniteCompleteResolution
+import Algebra.AuslanderReiten.Cones.CochainCokernel
 import Mathlib.Algebra.Homology.Embedding.Restriction
 
 namespace OAI

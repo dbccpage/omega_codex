@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.normal.PointResidue
-import algebraic_geometry.divisors.line_bundles.support.PrincipalLaws
-import algebraic_geometry.divisors.line_bundles.principal.CartierCycle
+import AlgebraicGeometry.Divisors.LineBundles.Normal.PointResidue
+import AlgebraicGeometry.Divisors.LineBundles.Support.PrincipalLaws
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierCycle
 
 /-! # Residue Cartier -/
 

@@ -1,7 +1,7 @@
-import combinatorics.expectation_threshold.SelectorGroupCost
-import combinatorics.expectation_threshold.SelectorGlobalCostProfiles
-import combinatorics.expectation_threshold.SelectorFeasibility
-import combinatorics.expectation_threshold.SelectorProfile
+import Combinatorics.ExpectationThreshold.SelectorGroupCost
+import Combinatorics.ExpectationThreshold.SelectorGlobalCostProfiles
+import Combinatorics.ExpectationThreshold.SelectorFeasibility
+import Combinatorics.ExpectationThreshold.SelectorProfile
 
 namespace OAI
 

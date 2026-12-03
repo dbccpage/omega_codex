@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryHeadSourceSlots
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteQueryLiterals
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryHeadSourceSlots
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteQueryLiterals
 
 /-! Every actual hash and marked factor is retained, and every low literal
 in its interpreted source has its real ambient-address incidence. This uses

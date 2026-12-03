@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CyclicGaugeIdentity
-import analysis.kadison_kastler.L2FourierIntertwining
+import Analysis.KadisonKastler.CyclicGaugeIdentity
+import Analysis.KadisonKastler.L2FourierIntertwining
 
 namespace OAI
 

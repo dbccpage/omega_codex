@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorDiagonalPrincipalWard
-import probability.invariant_ising.arrays.TensorCountableHamiltonian
+import Probability.InvariantIsing.Arrays.TensorDiagonalPrincipalWard
+import Probability.InvariantIsing.Arrays.TensorCountableHamiltonian
 
 namespace OAI
 

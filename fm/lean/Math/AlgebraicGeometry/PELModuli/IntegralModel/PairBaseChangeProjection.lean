@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.BaseChange
-import algebraic_geometry.pel_moduli.integral_model.cartesian.FamilyMorphismComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.FamilyMorphismComparison
 
 /-! # Pair Base Change Projection -/
 

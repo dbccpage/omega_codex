@@ -1,6 +1,6 @@
-import hierarchy.DescentHostRosterOrder
-import hierarchy.DescentPackedMatchRoster
-import hierarchy.DescentFallbackSignedPeer
+import Hierarchy.DescentHostRosterOrder
+import Hierarchy.DescentPackedMatchRoster
+import Hierarchy.DescentFallbackSignedPeer
 
 namespace OAI
 /-! # The same old neighbor ordinal in every external group and local block -/

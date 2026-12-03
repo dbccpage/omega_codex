@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapCoverEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GlobalSectionsDetectMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapCoverEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GlobalSectionsDetectMaps
 
 /-! # Epimorphism Cover -/
 

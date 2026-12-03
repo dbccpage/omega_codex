@@ -1,4 +1,4 @@
-import probability.diluted_spin.ReservoirShapeLimit
+import Probability.DilutedSpin.ReservoirShapeLimit
 
 namespace OAI
 

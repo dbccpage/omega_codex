@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCellAddressCircuit
+import Computability.BorderVNP.PackedCellAddressCircuit
 import Lean
 
 /-! # Applying a returned writer to its recorded circuit geometry -/

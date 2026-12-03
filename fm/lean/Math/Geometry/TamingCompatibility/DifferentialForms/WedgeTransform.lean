@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.PlaneNormalization
+import Geometry.TamingCompatibility.Functional.PlaneNormalization
 
 namespace OAI
 

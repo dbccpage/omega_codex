@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceSourceFactorDefs
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsCopied
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceSourceFactorDefs
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsCopied
 
 namespace OAI
 

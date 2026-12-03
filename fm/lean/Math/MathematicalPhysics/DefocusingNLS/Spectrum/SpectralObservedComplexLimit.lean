@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPenaltyComplex
-import mathematical_physics.defocusing_nls.spectrum.SpectralPenaltyNormLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPenaltyComplex
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPenaltyNormLimit
 
 namespace OAI
 

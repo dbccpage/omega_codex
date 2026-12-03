@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.CoefficientLieSpace
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.CoefficientLieSpace
 
 /-! # Coefficient Lie Conormal -/
 

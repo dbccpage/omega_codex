@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.InteriorCell
-import mathematical_physics.boltzmann.collision.VelocitySmoothingError
-import mathematical_physics.boltzmann.approximation.CapPairMoments
+import MathematicalPhysics.Boltzmann.Branching.InteriorCell
+import MathematicalPhysics.Boltzmann.Collision.VelocitySmoothingError
+import MathematicalPhysics.Boltzmann.Approximation.CapPairMoments
 
 namespace OAI
 

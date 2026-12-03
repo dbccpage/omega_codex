@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_overgroups.ActionMonoid
+import GroupTheory.SimpleOvergroups.ActionMonoid
 
 namespace OAI
 

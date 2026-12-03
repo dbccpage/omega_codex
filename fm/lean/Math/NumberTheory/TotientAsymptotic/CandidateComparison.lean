@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LeastPrefix
-import number_theory.totient_asymptotic.ValueLower
+import NumberTheory.TotientAsymptotic.LeastPrefix
+import NumberTheory.TotientAsymptotic.ValueLower
 
 namespace OAI
 

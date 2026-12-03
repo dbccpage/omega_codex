@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Intervals
-import number_theory.ostmann.zero_density.UniformPrimeProgressions
-import number_theory.ostmann.characters.WeightedPhaseExtraction
+import NumberTheory.Ostmann.ZeroDensity.UniformPrimeProgressions
+import NumberTheory.Ostmann.Characters.WeightedPhaseExtraction
 
 namespace OAI
 

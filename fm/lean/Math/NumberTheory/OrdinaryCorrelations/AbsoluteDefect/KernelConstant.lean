@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.KernelWeight
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.KernelWeight
 
 namespace OAI
 

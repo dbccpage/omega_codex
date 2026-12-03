@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.BaseImageRestriction
-import algebraic_geometry.cycle_class.thom.open.SupportedLift
+import AlgebraicGeometry.CycleClass.Thom.BaseImageRestriction
+import AlgebraicGeometry.CycleClass.Thom.Open.SupportedLift
 
 /-! # Base Image Enlargement -/
 

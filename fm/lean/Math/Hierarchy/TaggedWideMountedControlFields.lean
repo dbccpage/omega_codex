@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideControlOperands
-import hierarchy.TaggedWideBallotShape
-import hierarchy.TaggedWireRolePageCore
-import hierarchy.ProtocolRAMHistogram
+import Hierarchy.TaggedWideControlOperands
+import Hierarchy.TaggedWideBallotShape
+import Hierarchy.TaggedWireRolePageCore
+import Hierarchy.ProtocolRAMHistogram
 
 namespace OAI
 /-! # Flatten the two true dated role pages into the fixed gate control page -/

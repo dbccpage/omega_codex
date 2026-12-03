@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeDiscardedSum
-import analysis.lipschitz_hilbert.estimates.RetainedAmplitudeMatrix
+import Analysis.LipschitzHilbert.Estimates.AmplitudeDiscardedSum
+import Analysis.LipschitzHilbert.Estimates.RetainedAmplitudeMatrix
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPackedLayout
+import Hierarchy.ProtocolRAMPackedLayout
 
 namespace OAI
 /-! # A forward, disjoint address allocation for one entire reported format -/

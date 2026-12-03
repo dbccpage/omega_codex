@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.periodic.ProductHomology
-import algebraic_geometry.divisors.line_bundles.periodic.FactorEuler
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.ProductHomology
+import AlgebraicGeometry.Divisors.LineBundles.Periodic.FactorEuler
 import Mathlib.Data.ENat.BigOperators
 
 /-! # Product Length -/

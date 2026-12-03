@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ScalingExpanding
-import analysis.symmetric_domains.Pair
+import Analysis.SymmetricDomains.ScalingExpanding
+import Analysis.SymmetricDomains.Pair
 
 namespace OAI
 

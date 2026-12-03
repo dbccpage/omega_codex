@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.FlasqueSectionComparison
+import AlgebraicGeometry.CycleClass.Geometric.FlasqueSectionComparison
 
 /-! # Flasque Comparison -/
 

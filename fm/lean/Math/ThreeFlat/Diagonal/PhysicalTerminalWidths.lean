@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalRepeatEnergy
-import three_flat.diagonal.PhysicalReadHistory
-import three_flat.diagonal.TraceCursorState
+import ThreeFlat.Diagonal.PhysicalRepeatEnergy
+import ThreeFlat.Diagonal.PhysicalReadHistory
+import ThreeFlat.Diagonal.TraceCursorState
 
 namespace OAI
 /-! # Terminal edge labels of the repeated physical program -/

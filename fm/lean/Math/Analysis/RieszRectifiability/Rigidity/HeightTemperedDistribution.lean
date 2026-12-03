@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.TemperedHeightWeights
+import Analysis.RieszRectifiability.Rigidity.TemperedHeightWeights
 
 namespace OAI
 

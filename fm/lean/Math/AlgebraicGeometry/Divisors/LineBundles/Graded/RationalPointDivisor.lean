@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.normal.PointResidue
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Normal.PointResidue
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 
 /-! # Rational Point Divisor -/
 

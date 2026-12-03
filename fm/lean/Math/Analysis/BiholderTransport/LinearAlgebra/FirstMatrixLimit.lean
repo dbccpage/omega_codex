@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.MovingHessianLimit
+import Analysis.BiholderTransport.LinearAlgebra.MovingHessianLimit
 
 namespace OAI
 

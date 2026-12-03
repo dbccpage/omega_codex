@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighFrontendMask
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedFactorBase
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedBranchCount
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteQueryPlan
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryPackingInput
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteSpecTarget
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighFrontendMask
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedFactorBase
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedBranchCount
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteQueryPlan
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryPackingInput
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteSpecTarget
 
 /-! The actual produced factor constructor and physical high odometer use
 one source predicate and one descending rank order. Arithmetic witnesses and

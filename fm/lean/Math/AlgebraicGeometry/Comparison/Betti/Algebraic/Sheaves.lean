@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.algebraic.Forms
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Forms
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
+import AlgebraicGeometry.Betti.Scheme
 
 /-! # Sheaves -/
 

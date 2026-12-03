@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceFixedEnergy
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceBound
-import number_theory.dirichlet_l.moments.SecondIdealBlockBound
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceFixedEnergy
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceBound
+import NumberTheory.DirichletL.Moments.SecondIdealBlockBound
 
 namespace OAI
 

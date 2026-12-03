@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorReceiverOperand
+import Hierarchy.DescentRotorReceiverOperand
 
 namespace OAI
 /-! # The zero-preserving full receiver query as an actual preceding-bank source -/

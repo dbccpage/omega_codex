@@ -1,4 +1,4 @@
-import computability.integer_multiplication.bureau.Alcove
+import Computability.IntegerMultiplication.Bureau.Alcove
 
 namespace OAI
 namespace Computability

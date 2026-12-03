@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlCampaignDriver
+import Optimization.LinearProgramming.PriceGame.ControlCampaignDriver
 
 /-! # Live predicates on the outer and recursive program counters -/
 namespace OAI

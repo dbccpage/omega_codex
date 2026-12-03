@@ -1,4 +1,4 @@
-import hierarchy.DescentPreparedPrivateRoots
+import Hierarchy.DescentPreparedPrivateRoots
 
 namespace OAI
 /-! # Concrete upper price of the complete public root bank, including all input gates -/

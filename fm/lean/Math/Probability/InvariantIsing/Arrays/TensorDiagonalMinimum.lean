@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorDiagonalCGF
-import probability.invariant_ising.pressure.PressureCoordinateMinimum
+import Probability.InvariantIsing.Arrays.TensorDiagonalCGF
+import Probability.InvariantIsing.Pressure.PressureCoordinateMinimum
 
 namespace OAI
 

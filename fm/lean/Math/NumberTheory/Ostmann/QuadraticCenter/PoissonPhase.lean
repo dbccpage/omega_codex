@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.InverseWeylPhase
-import number_theory.ostmann.quadratic_center.WeightedPoisson
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylPhase
+import NumberTheory.Ostmann.QuadraticCenter.WeightedPoisson
 
 namespace OAI
 

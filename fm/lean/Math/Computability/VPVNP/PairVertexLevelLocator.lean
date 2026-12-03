@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexLevelBoot
-import computability.vpvnp.PairVertexLevelFinish
-import computability.vpvnp.PairVertexImage
+import Computability.VPVNP.PairVertexLevelBoot
+import Computability.VPVNP.PairVertexLevelFinish
+import Computability.VPVNP.PairVertexImage
 
 /-!
 # The hosted level locator for a nonleaf visit

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.CurvePowerDisplacement
+import Analysis.SymmetricDomains.CurvePowerDisplacement
 
 namespace OAI
 

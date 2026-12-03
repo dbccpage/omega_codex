@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BilinearContractionInjectivity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberBilinearRigidity
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplication
-import algebraic_geometry.picard.poincare_bundle.bilinear.ActionLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BilinearContractionInjectivity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberBilinearRigidity
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.ActionLaws
 
 /-! # Multiplication Origin Comparison -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.jet_estimates.ArrayComponentPolySmooth
-import probability.log_concave.analysis.ProductPotentialMeasurable
-import probability.log_concave.sampling.IterTensorLie
+import Probability.LogConcave.JetEstimates.ArrayComponentPolySmooth
+import Probability.LogConcave.Analysis.ProductPotentialMeasurable
+import Probability.LogConcave.Sampling.IterTensorLie
 
 namespace OAI
 

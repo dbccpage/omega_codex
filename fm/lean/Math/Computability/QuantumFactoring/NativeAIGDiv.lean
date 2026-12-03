@@ -1,10 +1,10 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGShift
-import computability.quantum_factoring.NativeAIGIf
-import computability.quantum_factoring.NativeAIGCarry
-import computability.quantum_factoring.NativeAIGSub
-import computability.quantum_factoring.NativeAIGExtend
-import computability.quantum_factoring.NativeAIGZipFold
+import Computability.QuantumFactoring.NativeAIGShift
+import Computability.QuantumFactoring.NativeAIGIf
+import Computability.QuantumFactoring.NativeAIGCarry
+import Computability.QuantumFactoring.NativeAIGSub
+import Computability.QuantumFactoring.NativeAIGExtend
+import Computability.QuantumFactoring.NativeAIGZipFold
 
 namespace OAI
 

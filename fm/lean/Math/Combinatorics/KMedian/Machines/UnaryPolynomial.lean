@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.machines.FiniteCompiler
-import combinatorics.k_median.machines.ListCompiler
+import Combinatorics.KMedian.Machines.FiniteCompiler
+import Combinatorics.KMedian.Machines.ListCompiler
 
 namespace OAI
 

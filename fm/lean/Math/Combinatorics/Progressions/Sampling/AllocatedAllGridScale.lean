@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedKernelScaleWithCutoff
+import Combinatorics.Progressions.Linear.AllocatedKernelScaleWithCutoff
 
 namespace OAI
 

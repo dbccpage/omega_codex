@@ -1,5 +1,5 @@
-import algebra.finitistic.selection.GroupAlgebraPresentation
-import algebra.finitistic.selection.FinitePresentation
+import Algebra.Finitistic.Selection.GroupAlgebraPresentation
+import Algebra.Finitistic.Selection.FinitePresentation
 
 namespace OAI
 noncomputable section

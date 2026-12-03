@@ -1,8 +1,8 @@
-import combinatorics.matrix_removal.Host
-import combinatorics.matrix_removal.AnchorRigidityFixed
-import combinatorics.matrix_removal.HostTwins
-import combinatorics.matrix_removal.AnchorProperties
-import combinatorics.matrix_removal.AnchorRigidity
+import Combinatorics.MatrixRemoval.Host
+import Combinatorics.MatrixRemoval.AnchorRigidityFixed
+import Combinatorics.MatrixRemoval.HostTwins
+import Combinatorics.MatrixRemoval.AnchorProperties
+import Combinatorics.MatrixRemoval.AnchorRigidity
 
 namespace OAI
 

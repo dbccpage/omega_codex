@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointPairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointPairing
 
 /-! # Pair Naturality -/
 

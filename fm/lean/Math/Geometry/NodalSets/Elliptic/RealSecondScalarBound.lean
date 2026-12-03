@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import geometry.nodal_sets.coefficients.RealFintypeCoefficientBound
-import geometry.nodal_sets.elliptic.RealWeakSecondForcing
+import Geometry.NodalSets.Coefficients.RealFintypeCoefficientBound
+import Geometry.NodalSets.Elliptic.RealWeakSecondForcing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.ComplexNormalizedIntegration
-import algebraic_topology.de_rham.comparison.ComplexStokes
-import algebraic_topology.de_rham.comparison.StokesF
+import AlgebraicTopology.DeRham.Comparison.ComplexNormalizedIntegration
+import AlgebraicTopology.DeRham.Comparison.ComplexStokes
+import AlgebraicTopology.DeRham.Comparison.StokesF
 import Mathlib.Basic.Complex.BigOperators
 
 /-! # Complex Chain Stokes -/

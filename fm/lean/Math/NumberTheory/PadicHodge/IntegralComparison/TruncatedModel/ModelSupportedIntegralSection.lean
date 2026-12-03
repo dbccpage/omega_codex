@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedFraction
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedSection
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedFraction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedSection
 
 /-! # Model Supported Integral Section -/
 

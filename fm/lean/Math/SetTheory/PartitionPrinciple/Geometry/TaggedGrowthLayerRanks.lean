@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.TaggedGrowthLayerFormulas
-import set_theory.partition_principle.models.LiteralQuotientRankBounds
+import SetTheory.PartitionPrinciple.Definability.TaggedGrowthLayerFormulas
+import SetTheory.PartitionPrinciple.Models.LiteralQuotientRankBounds
 
 namespace OAI
 

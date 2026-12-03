@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.IndependentEmbeddedMixture
+import Combinatorics.Progressions.Probability.IndependentEmbeddedMixture
 
 namespace OAI
 

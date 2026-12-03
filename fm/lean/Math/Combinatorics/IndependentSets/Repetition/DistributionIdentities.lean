@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.KernelSampling
-import combinatorics.independent_sets.repetition.Mixture
-import combinatorics.independent_sets.repetition.SharedSampling
+import Combinatorics.IndependentSets.Repetition.KernelSampling
+import Combinatorics.IndependentSets.Repetition.Mixture
+import Combinatorics.IndependentSets.Repetition.SharedSampling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCellsCube
-import computability.border_vnp.FiniteEvaluatorCellsNative
+import Computability.BorderVNP.FiniteEvaluatorCellsCube
+import Computability.BorderVNP.FiniteEvaluatorCellsNative
 
 /-! # Charged field path sum of the sparse-cell and cube evaluator
 

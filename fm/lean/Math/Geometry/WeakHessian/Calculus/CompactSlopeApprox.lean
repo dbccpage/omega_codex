@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.measure.RadialCutoff
-import geometry.weak_hessian.local_bounds.BoundedMulLpTendsto
-import geometry.weak_hessian.sobolev.UpperGradientNormTendsto
+import Geometry.WeakHessian.Measure.RadialCutoff
+import Geometry.WeakHessian.LocalBounds.BoundedMulLpTendsto
+import Geometry.WeakHessian.Sobolev.UpperGradientNormTendsto
 
 namespace OAI
 

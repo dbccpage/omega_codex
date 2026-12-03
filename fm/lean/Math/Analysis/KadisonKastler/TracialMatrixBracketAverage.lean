@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TracialMatrixAverage
-import analysis.kadison_kastler.FiniteOrderAveraging
-import analysis.kadison_kastler.TypeIIIDixmier
+import Analysis.KadisonKastler.TracialMatrixAverage
+import Analysis.KadisonKastler.FiniteOrderAveraging
+import Analysis.KadisonKastler.TypeIIIDixmier
 
 namespace OAI
 

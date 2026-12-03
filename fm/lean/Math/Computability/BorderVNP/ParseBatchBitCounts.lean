@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchBitSum
-import computability.border_vnp.ParseBatchVerifierCountRanks
+import Computability.BorderVNP.ParseBatchBitSum
+import Computability.BorderVNP.ParseBatchVerifierCountRanks
 
 /-! # Identifying the sorted-key counts with the raw bit contraction -/
 

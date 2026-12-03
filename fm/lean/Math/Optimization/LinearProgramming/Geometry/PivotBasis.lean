@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.Pivot
-import optimization.linear_programming.geometry.FrameControl
-import optimization.linear_programming.geometry.MinorKeys
+import Optimization.LinearProgramming.Geometry.Pivot
+import Optimization.LinearProgramming.Geometry.FrameControl
+import Optimization.LinearProgramming.Geometry.MinorKeys
 
 /-! The rational triangular output and the full compressed assignments used in its proof. -/
 namespace OAI

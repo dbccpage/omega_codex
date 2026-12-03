@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.GenericNormalizedLadder
+import Analysis.Laughlin.Spin.GenericNormalizedLadder
 
 namespace OAI
 

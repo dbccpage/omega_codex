@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.FiniteObservableTransport
-import combinatorics.contingency_tables.transport.FiniteLawMoments
+import Combinatorics.ContingencyTables.Transport.FiniteObservableTransport
+import Combinatorics.ContingencyTables.Transport.FiniteLawMoments
 
 namespace OAI
 

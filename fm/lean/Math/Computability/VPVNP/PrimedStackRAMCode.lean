@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMUniform
+import Computability.VPVNP.RAMUniform
 
 /-!
 # Straight-line word code for the preorder counter

@@ -1,4 +1,4 @@
-import category_theory.globular.FrameMaps
+import CategoryTheory.Globular.FrameMaps
 
 namespace OAI
 

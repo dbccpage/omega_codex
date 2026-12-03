@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.SignWireAddressEnvelope
-import optimization.linear_programming.compression.NumericROMSetup
-import optimization.linear_programming.compression.ProxyResidentInstall
-import optimization.linear_programming.compression.SignWirePublicPorts
+import Optimization.LinearProgramming.Compression.SignWireAddressEnvelope
+import Optimization.LinearProgramming.Compression.NumericROMSetup
+import Optimization.LinearProgramming.Compression.ProxyResidentInstall
+import Optimization.LinearProgramming.Compression.SignWirePublicPorts
 
 /-! Install the computed cache in the live even cells of the outer interpreter, keeping
 sufficient room for every future request in the actual terminating bit computation. -/

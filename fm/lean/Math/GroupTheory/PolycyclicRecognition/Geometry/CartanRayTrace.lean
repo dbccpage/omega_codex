@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ConeHeightMultiplier
-import group_theory.polycyclic_recognition.geometry.PositiveWeightCones
+import GroupTheory.PolycyclicRecognition.Geometry.ConeHeightMultiplier
+import GroupTheory.PolycyclicRecognition.Geometry.PositiveWeightCones
 
 namespace OAI
 

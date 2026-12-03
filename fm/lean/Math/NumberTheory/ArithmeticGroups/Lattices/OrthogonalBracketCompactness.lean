@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.KillingBracketCartanRealization
+import NumberTheory.ArithmeticGroups.Lattices.KillingBracketCartanRealization
 
 /-! # Orthogonal Bracket Compactness -/
 

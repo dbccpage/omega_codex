@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreAlgebra
+import Analysis.KadisonKastler.RegularCoreAlgebra
 
 namespace OAI
 

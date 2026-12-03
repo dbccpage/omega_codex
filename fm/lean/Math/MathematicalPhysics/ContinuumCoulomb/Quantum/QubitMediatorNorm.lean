@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorMatrix
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliAlgebra
-import mathematical_physics.continuum_coulomb.many_body.SpinMatrixNorm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliAlgebra
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SpinMatrixNorm
 
 namespace OAI
 

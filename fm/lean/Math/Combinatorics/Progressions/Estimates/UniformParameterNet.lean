@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.NormalizedRealBoxHalfGrid
+import Combinatorics.Progressions.Sampling.NormalizedRealBoxHalfGrid
 
 namespace OAI
 

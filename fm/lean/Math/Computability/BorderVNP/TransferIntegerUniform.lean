@@ -1,4 +1,4 @@
-import computability.border_vnp.TransferIntegerGraph
+import Computability.BorderVNP.TransferIntegerGraph
 
 /-!
 # Common source matrix orders in every characteristic

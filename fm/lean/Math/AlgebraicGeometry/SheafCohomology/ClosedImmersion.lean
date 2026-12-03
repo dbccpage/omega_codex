@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.Vanishing
+import AlgebraicGeometry.SheafCohomology.Vanishing
 import Mathlib.Algebra.Category.Grp.AB
 import Mathlib.Algebra.Category.Grp.EpiMono
 import Mathlib.Algebra.Category.Grp.FilteredColimits

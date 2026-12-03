@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.DVRResidueOf
-import algebraic_geometry.divisors.line_bundles.geometric.ResidueRegular
-import algebraic_geometry.divisors.line_bundles.principal.CartierCycle
+import AlgebraicGeometry.Divisors.LineBundles.DVRResidueOf
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.ResidueRegular
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierCycle
 
 /-! # Factored Residue -/
 

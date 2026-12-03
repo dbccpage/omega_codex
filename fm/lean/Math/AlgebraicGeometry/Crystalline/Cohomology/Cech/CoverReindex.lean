@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.NonemptyCechNerve
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechNerve
 
 /-! # Cover Reindex -/
 

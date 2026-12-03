@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.LowTaggedPolynomialCoordinates
+import Combinatorics.Progressions.Polynomial.LowTaggedPolynomialCoordinates
 
 namespace OAI
 

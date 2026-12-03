@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.ConnectionSymbols
-import analysis.hodge_theory.decomposition.CovectorSymbolAction
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionSymbols
+import Analysis.HodgeTheory.Decomposition.CovectorSymbolAction
 
 /-! # Covector Alternation Action -/
 

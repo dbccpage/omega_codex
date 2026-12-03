@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedSocketOccupation
-import hierarchy.DescentNamedTerminalPreflight
-import hierarchy.DescentTerminalPreflightReelFrame
+import Hierarchy.DescentNamedSocketOccupation
+import Hierarchy.DescentNamedTerminalPreflight
+import Hierarchy.DescentTerminalPreflightReelFrame
 
 namespace OAI
 /-! # Named primitive readbacks at the end of the physical preprocessing schedule -/

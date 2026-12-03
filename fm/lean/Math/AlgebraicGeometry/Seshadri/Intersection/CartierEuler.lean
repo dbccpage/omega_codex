@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.CartierSequence
-import algebraic_geometry.seshadri.intersection.SurfaceEuler
+import AlgebraicGeometry.Seshadri.Divisors.CartierSequence
+import AlgebraicGeometry.Seshadri.Intersection.SurfaceEuler
 
 namespace OAI
 

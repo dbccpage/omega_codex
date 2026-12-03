@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.CanonicalCapNaturality
-import algebraic_topology.duality.poincare.CompactSupportPairIndex
-import algebraic_topology.duality.poincare.CompactOpenIndex
+import AlgebraicTopology.Duality.Poincare.CanonicalCapNaturality
+import AlgebraicTopology.Duality.Poincare.CompactSupportPairIndex
+import AlgebraicTopology.Duality.Poincare.CompactOpenIndex
 
 /-! # Canonical Cap Excision Class -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.HullComponents
+import MathematicalPhysics.Heisenberg.HullComponents
 
 namespace OAI
 

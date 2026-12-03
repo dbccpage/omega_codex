@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveScaleContraction
-import analysis.riesz_rectifiability.restart.ActiveRegionLowScaleContraction
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveScaleContraction
+import Analysis.RieszRectifiability.Restart.ActiveRegionLowScaleContraction
 
 namespace OAI
 

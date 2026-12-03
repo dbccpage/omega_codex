@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FreeSheafSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentEpimorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FreeSheafSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentEpimorphisms
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.LocallyFree
 
 /-! # Generating Section Finiteness -/

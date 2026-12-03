@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.BooleanChunkProgram
-import combinatorics.contingency_tables.dense.DenseMetropolisSemantics
+import Combinatorics.ContingencyTables.Machines.BooleanChunkProgram
+import Combinatorics.ContingencyTables.Dense.DenseMetropolisSemantics
 
 namespace OAI
 

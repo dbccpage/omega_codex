@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.NonTreePlane
-import linear_algebra.spectral_books.Theorem
-import linear_algebra.spectral_books.GeodesicExtension
-import linear_algebra.spectral_books.ConvexOnPrice
+import LinearAlgebra.SpectralBooks.NonTreePlane
+import LinearAlgebra.SpectralBooks.Theorem
+import LinearAlgebra.SpectralBooks.GeodesicExtension
+import LinearAlgebra.SpectralBooks.ConvexOnPrice
 
 /-!
 # The plane side of the spectral tree-or-plane alternative

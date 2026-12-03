@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SurfaceTopologyTransport
-import algebraic_geometry.hodge_conjecture.theta_cycle.Persistence
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SurfaceTopologyTransport
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Persistence
 
 /-! # Concrete Surface Persistence -/
 

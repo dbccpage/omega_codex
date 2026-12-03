@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.optimization.ApproximateLPSelection
+import Combinatorics.KMedian.Optimization.ApproximateLPSelection
 
 namespace OAI
 

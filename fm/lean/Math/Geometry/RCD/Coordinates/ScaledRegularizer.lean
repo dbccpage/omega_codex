@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatGramRebase
+import Geometry.RCD.Heat.HeatGramRebase
 
 namespace OAI
 

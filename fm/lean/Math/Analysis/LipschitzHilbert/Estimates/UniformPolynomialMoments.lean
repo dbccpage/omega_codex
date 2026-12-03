@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PolynomialMomentBound
+import Analysis.LipschitzHilbert.Estimates.PolynomialMomentBound
 
 namespace OAI
 

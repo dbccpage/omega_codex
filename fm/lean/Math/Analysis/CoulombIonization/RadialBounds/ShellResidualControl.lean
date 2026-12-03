@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ShellTelescoping
-import analysis.coulomb_ionization.radial_bounds.ShellAbsorptionNumerics
+import Analysis.CoulombIonization.RadialBounds.ShellTelescoping
+import Analysis.CoulombIonization.RadialBounds.ShellAbsorptionNumerics
 
 namespace OAI
 

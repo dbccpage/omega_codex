@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.QuadraticDoubleTransverse
+import Geometry.SurfaceImmersion.Whitney.QuadraticDoubleTransverse
 import Mathlib.LinearAlgebra.Projection
 
 namespace OAI

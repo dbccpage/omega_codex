@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.FiniteTypePressure
-import probability.invariant_ising.spectral.PositiveSpectralPartition
+import Probability.InvariantIsing.Core.FiniteTypePressure
+import Probability.InvariantIsing.Spectral.PositiveSpectralPartition
 
 namespace OAI
 

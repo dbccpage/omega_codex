@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ModularMultilinearAmbientSublevel
+import Combinatorics.Progressions.Estimates.ModularMultilinearAmbientSublevel
 
 namespace OAI
 

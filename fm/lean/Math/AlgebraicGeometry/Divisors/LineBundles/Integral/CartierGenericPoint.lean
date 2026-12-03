@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.closed.ImmersionStalkKernel
-import algebraic_geometry.divisors.line_bundles.cartier.IdealBundle
-import algebraic_geometry.divisors.line_bundles.affine.PrincipalPrimeDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ImmersionStalkKernel
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealBundle
+import AlgebraicGeometry.Divisors.LineBundles.Affine.PrincipalPrimeDivisor
 
 /-! # Cartier Generic Point -/
 

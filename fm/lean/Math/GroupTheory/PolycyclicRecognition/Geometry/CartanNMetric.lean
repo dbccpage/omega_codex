@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformGeneration
-import group_theory.polycyclic_recognition.geometry.PublishedRootDistortion
-import group_theory.polycyclic_recognition.analysis.NilpotentWordMetric
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxRadius
-import group_theory.polycyclic_recognition.algebra.WordExponentBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformGeneration
+import GroupTheory.PolycyclicRecognition.Geometry.PublishedRootDistortion
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentWordMetric
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxRadius
+import GroupTheory.PolycyclicRecognition.Algebra.WordExponentBounds
 
 namespace OAI
 

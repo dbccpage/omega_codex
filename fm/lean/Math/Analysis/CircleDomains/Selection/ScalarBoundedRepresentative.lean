@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ScalarEnergySaturation
-import analysis.circle_domains.sobolev.ScalarSobolevLimit
+import Analysis.CircleDomains.Sobolev.ScalarEnergySaturation
+import Analysis.CircleDomains.Sobolev.ScalarSobolevLimit
 
 namespace OAI
 

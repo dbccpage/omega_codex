@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BufferStageSuccess
-import probability.ballisticity.estimates.RawPairLocality
+import Probability.Ballisticity.Estimates.BufferStageSuccess
+import Probability.Ballisticity.Estimates.RawPairLocality
 
 namespace OAI
 

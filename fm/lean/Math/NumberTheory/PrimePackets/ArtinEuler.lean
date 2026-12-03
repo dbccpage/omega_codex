@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.FrobeniusOrder
-import number_theory.prime_packets.RayFrobenius
+import NumberTheory.PrimePackets.FrobeniusOrder
+import NumberTheory.PrimePackets.RayFrobenius
 
 namespace OAI
 

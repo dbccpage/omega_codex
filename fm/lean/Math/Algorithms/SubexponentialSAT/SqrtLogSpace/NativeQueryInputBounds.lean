@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryVisibleSpace
-import algorithms.subexponential_sat.sqrt_log_space.HashQueryParameterBounds
-import algorithms.subexponential_sat.sqrt_log_space.HighQuerySetup
-import algorithms.subexponential_sat.sqrt_log_space.LeafPreparationBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryVisibleSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashQueryParameterBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQuerySetup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.LeafPreparationBudgets
 
 /-! Fixed input-length bounds for the literal trial and accepted query
 preparations. The common bound is produced before the greedy loop; none of

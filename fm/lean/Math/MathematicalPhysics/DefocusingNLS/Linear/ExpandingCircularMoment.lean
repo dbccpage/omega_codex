@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPolynomialMoment
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPolynomialMoment
 
 namespace OAI
 

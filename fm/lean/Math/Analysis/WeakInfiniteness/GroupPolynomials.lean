@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.FullGroupDensity
+import Analysis.WeakInfiniteness.FullGroupDensity
 
 namespace OAI
 

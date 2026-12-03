@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatGlobalHessianLimit
-import geometry.rcd.heat.CompactHeatScaledHessian
+import Geometry.RCD.Heat.CompactHeatGlobalHessianLimit
+import Geometry.RCD.Heat.CompactHeatScaledHessian
 
 namespace OAI
 /-! # Convergence of the actual second derivative of heat interpolation -/

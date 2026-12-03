@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFeedMatrix
-import hierarchy.ProtocolRAMCalendarCommitPrice
+import Hierarchy.TaggedWireFeedMatrix
+import Hierarchy.ProtocolRAMCalendarCommitPrice
 
 namespace OAI
 /-! # Every attempt's actual clipped, bought or untouched commodity words -/

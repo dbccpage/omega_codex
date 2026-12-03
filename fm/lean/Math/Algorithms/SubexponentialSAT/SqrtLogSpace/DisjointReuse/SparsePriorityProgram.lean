@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparsePriority
-import algorithms.subexponential_sat.ExecClauseRelationsProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparsePriorityPrimitives
-import algorithms.subexponential_sat.CoreMaskProgram
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.PowerPrograms
-import algorithms.subexponential_sat.ArithmeticExpressionSupport
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseControllerProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparsePriority
+import Algorithms.SubexponentialSAT.ExecClauseRelationsProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparsePriorityPrimitives
+import Algorithms.SubexponentialSAT.CoreMaskProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.PowerPrograms
+import Algorithms.SubexponentialSAT.ArithmeticExpressionSupport
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseControllerProgram
 
 /-! Concrete components of the sharp clause/core search from Appendix A.
 The guard counts actual framed literals and executes the preserving subset tester.

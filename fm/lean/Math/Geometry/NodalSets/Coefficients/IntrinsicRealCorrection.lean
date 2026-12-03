@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.IntrinsicCorrectionResidual
-import geometry.nodal_sets.coefficients.RoundSupportedCorrection
+import Geometry.NodalSets.Coefficients.IntrinsicCorrectionResidual
+import Geometry.NodalSets.Coefficients.RoundSupportedCorrection
 
 namespace OAI
 

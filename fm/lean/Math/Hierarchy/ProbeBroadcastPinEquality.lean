@@ -1,5 +1,5 @@
-import hierarchy.ProbeBroadcastReadout
-import hierarchy.TaggedWireEquality
+import Hierarchy.ProbeBroadcastReadout
+import Hierarchy.TaggedWireEquality
 
 namespace OAI
 /-! # A linear trivalent check of the actual incident selector sockets -/

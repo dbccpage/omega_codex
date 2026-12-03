@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.ScalarIso
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.OriginFrame
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.SquareFrame
-import algebraic_geometry.pel_moduli.integral_model.scalar.Line
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.ScalarIso
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.OriginFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.SquareFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.Scalar.Line
 
 /-! # Dual Frame -/
 

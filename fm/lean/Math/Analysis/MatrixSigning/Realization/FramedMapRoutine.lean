@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.Model
-import analysis.matrix_signing.machines.FiniteControl
-import analysis.matrix_signing.realization.CleanRoutine
+import Analysis.MatrixSigning.Model
+import Analysis.MatrixSigning.Machines.FiniteControl
+import Analysis.MatrixSigning.Realization.CleanRoutine
 
 namespace OAI
 

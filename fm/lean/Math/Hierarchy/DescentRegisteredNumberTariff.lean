@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredNumberCharge
-import hierarchy.DescentResetReceiptControls
-import hierarchy.DescentResetRootHeaderScale
+import Hierarchy.DescentRegisteredNumberCharge
+import Hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentResetRootHeaderScale
 
 namespace OAI
 /-! Uniform cofinal price of the authentic ranked numberer, including the

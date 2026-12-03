@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.MatrixNormConversion
-import geometry.rcd.coordinates.PositiveForms
+import Geometry.RCD.Coordinates.MatrixNormConversion
+import Geometry.RCD.Coordinates.PositiveForms
 import Mathlib.MeasureTheory.VectorMeasure.Order
 
 namespace OAI

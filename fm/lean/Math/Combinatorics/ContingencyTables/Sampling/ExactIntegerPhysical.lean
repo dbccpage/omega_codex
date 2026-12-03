@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.OnlineRetryRuntime
-import combinatorics.contingency_tables.sampling.ExactIntegerOnline
+import Combinatorics.ContingencyTables.Machines.OnlineRetryRuntime
+import Combinatorics.ContingencyTables.Sampling.ExactIntegerOnline
 
 namespace OAI
 

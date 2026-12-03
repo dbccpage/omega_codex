@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceCommonData
-import number_theory.padic_hodge.integral_comparison.truncated_model.TargetCommonReferenceIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceCommonData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TargetCommonReferenceIso
 
 /-! # Target Common Reference Coordinates -/
 

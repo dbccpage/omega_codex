@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.UniversalRigidificationScalar
-import algebraic_geometry.formal_geometry.completion.ScalarEquationFamilyPoints
+import AlgebraicGeometry.FormalGeometry.Completion.UniversalRigidificationScalar
+import AlgebraicGeometry.FormalGeometry.Completion.ScalarEquationFamilyPoints
 
 /-! # Frame Scheme -/
 

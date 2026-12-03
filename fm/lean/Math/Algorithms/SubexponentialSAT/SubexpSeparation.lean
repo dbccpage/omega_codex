@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Moments
-import algorithms.subexponential_sat.SubexpDirectSums
-import algorithms.subexponential_sat.SubexpCosetCount
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Moments
+import Algorithms.SubexponentialSAT.SubexpDirectSums
+import Algorithms.SubexponentialSAT.SubexpCosetCount
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.LocalPeriodicPrimitive
-import geometry.surface_immersion.primitive.LocalPeriodicCalculus
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicPrimitive
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicCalculus
 
 namespace OAI
 

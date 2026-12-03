@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.SpecialResidueRank
-import topology.artin_groups.harmonic.NullPatch2
-import topology.artin_groups.harmonic.EligibleLeftNonempty
+import Topology.ArtinGroups.Harmonic.SpecialResidueRank
+import Topology.ArtinGroups.Harmonic.NullPatch2
+import Topology.ArtinGroups.Harmonic.EligibleLeftNonempty
 
 namespace OAI
 

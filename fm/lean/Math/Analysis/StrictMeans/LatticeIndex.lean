@@ -1,4 +1,4 @@
-import analysis.strict_means.IndexLocality
+import Analysis.StrictMeans.IndexLocality
 
 namespace OAI
 

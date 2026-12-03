@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.modeled.MixedBoundaryPreservation
+import AlgebraicGeometry.Resolution.Blowups.Modeled.MixedBoundaryPreservation
 
 /-! # Named Modeled Mixed Center -/
 

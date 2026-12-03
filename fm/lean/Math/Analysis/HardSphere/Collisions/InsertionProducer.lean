@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.LocalCheck
+import Analysis.HardSphere.Geometry.LocalCheck
 
 namespace OAI
 

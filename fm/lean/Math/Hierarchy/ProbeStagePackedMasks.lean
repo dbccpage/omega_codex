@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageMask
+import Hierarchy.ProbeStageMask
 import Mathlib.Combinatorics.Colex
 
 namespace OAI

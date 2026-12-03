@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.CollapseRelation
+import Analysis.CircleDomains.Selection.CollapseRelation
 
 namespace OAI
 

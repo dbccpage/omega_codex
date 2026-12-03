@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.ContourPreparation
+import Analysis.PathSelection.ContourPreparation
 
 namespace OAI
 

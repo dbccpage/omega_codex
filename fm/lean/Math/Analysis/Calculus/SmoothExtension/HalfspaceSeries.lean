@@ -1,5 +1,5 @@
-import analysis.calculus.smooth_extension.HalfspaceReflection
-import analysis.calculus.finite_extension.halfspace.Extension
+import Analysis.Calculus.SmoothExtension.HalfspaceReflection
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension
 
 /-! Differentiation of the single Seeley reflection series to every finite order. -/
 noncomputable section

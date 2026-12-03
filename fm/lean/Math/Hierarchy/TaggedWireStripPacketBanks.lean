@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireStripPacketReads
-import hierarchy.TaggedWirePacketBanks
+import Hierarchy.TaggedWireStripPacketReads
+import Hierarchy.TaggedWirePacketBanks
 
 namespace OAI
 /-! # Source-bank fit propagates through the physical ballot menu for one or two radii -/

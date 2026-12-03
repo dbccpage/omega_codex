@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.ComposedGammaVariation
-import geometry.rcd.harmonic.BoundedScalarProduct
+import Geometry.RCD.Sobolev.ComposedGammaVariation
+import Geometry.RCD.Harmonic.BoundedScalarProduct
 
 namespace OAI
 

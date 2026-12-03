@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.MapConstantReduction
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.MapConstantReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftReduction
 
 /-! # Dual Constant Lift Pullback -/
 

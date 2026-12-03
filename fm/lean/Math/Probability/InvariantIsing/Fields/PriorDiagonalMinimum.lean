@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorDiagonalStatistics
-import probability.invariant_ising.pressure.PressureCoordinateMinimum
+import Probability.InvariantIsing.Fields.PriorDiagonalStatistics
+import Probability.InvariantIsing.Pressure.PressureCoordinateMinimum
 
 namespace OAI
 

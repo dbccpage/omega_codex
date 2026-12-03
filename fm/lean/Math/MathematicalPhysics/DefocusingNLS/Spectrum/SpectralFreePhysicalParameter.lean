@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeParameterEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreePhysicalShear
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeParameterEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreePhysicalShear
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramCount
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramState
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramReady
-import algorithms.subexponential_sat.BankRoutines
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramCount
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramState
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramReady
+import Algorithms.SubexponentialSAT.BankRoutines
 
 namespace OAI.Algorithms
 

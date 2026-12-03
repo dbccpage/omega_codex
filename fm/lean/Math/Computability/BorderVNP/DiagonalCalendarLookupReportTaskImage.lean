@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalCalendarPlannerReportAtSite
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalInstalledReturnMemory
-import computability.border_vnp.DiagonalSelectedLookupFrameFields
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalCalendarPlannerReportAtSite
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalInstalledReturnMemory
+import Computability.BorderVNP.DiagonalSelectedLookupFrameFields
 
 /-! # The physical report compiler's inputs at the selected lookup site -/
 

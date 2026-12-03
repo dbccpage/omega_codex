@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceOriginalData
-import number_theory.dirichlet_l.moments.SecondSectorColumns
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceOriginalData
+import NumberTheory.DirichletL.Moments.SecondSectorColumns
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FullPrimeGrid
+import NumberTheory.TotientAsymptotic.FullPrimeGrid
 
 namespace OAI
 

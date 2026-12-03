@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.hopf.DegreeRelativeShell
+import Geometry.BallPacking.Hopf.DegreeRelativeShell
 
 namespace OAI
 

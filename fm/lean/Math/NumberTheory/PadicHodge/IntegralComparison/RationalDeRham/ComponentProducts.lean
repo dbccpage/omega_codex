@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.TotalComponents
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.TotalComponents
 
 /-! # Component Products -/
 

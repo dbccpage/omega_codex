@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizationGraphLog
-import algebraic_geometry.abelian_moduli.reference_family.polarized.ConormalBilinear
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizationGraphLog
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.ConormalBilinear
 
 /-! # Polarization Graph Pairing -/
 

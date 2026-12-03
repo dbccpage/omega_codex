@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.cones.BimoduleTwoConeSides
-import algebra.auslander_reiten.tensor.TwistedTensorResolution
-import algebra.auslander_reiten.cones.TwoConeShiftedMap
-import algebra.auslander_reiten.fibers.BimoduleFiber
+import Algebra.AuslanderReiten.Cones.BimoduleTwoConeSides
+import Algebra.AuslanderReiten.Tensor.TwistedTensorResolution
+import Algebra.AuslanderReiten.Cones.TwoConeShiftedMap
+import Algebra.AuslanderReiten.Fibers.BimoduleFiber
 
 namespace OAI
 

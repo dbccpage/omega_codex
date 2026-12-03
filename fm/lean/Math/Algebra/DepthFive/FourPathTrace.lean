@@ -1,4 +1,4 @@
-import algebra.depth_five.TraceComplexification
+import Algebra.DepthFive.TraceComplexification
 
 namespace OAI
 

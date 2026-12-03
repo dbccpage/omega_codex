@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.LocalizedNearLabels
-import analysis.hard_sphere.geometry.SqTwiceSqAbs
+import Analysis.HardSphere.Geometry.LocalizedNearLabels
+import Analysis.HardSphere.Geometry.SqTwiceSqAbs
 
 namespace OAI
 

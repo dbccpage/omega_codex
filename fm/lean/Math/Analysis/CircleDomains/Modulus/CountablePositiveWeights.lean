@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.PositiveCountableWeights
+import Analysis.CircleDomains.Modulus.PositiveCountableWeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.AffineBaseChangeChart
-import algebraic_geometry.abelian_moduli.hilbert_construction.TranslationBaseChange
+import RepresentationTheory.Theta.Geometric.Dual.AffineBaseChangeChart
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TranslationBaseChange
 
 /-! # Family Translation Points -/
 

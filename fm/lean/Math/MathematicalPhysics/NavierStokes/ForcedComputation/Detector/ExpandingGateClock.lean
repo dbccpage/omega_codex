@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateGeometry
-import mathematical_physics.navier_stokes.shear_flows.Profiles
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateGeometry
+import MathematicalPhysics.NavierStokes.ShearFlows.Profiles
 
 namespace OAI
 

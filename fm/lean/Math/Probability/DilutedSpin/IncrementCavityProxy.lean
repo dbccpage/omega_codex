@@ -1,4 +1,4 @@
-import probability.diluted_spin.GridIncrementSupport
+import Probability.DilutedSpin.GridIncrementSupport
 
 namespace OAI
 

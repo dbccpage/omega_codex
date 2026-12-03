@@ -1,8 +1,8 @@
-import geometry.relativity.cks.SourceGeometry
-import geometry.relativity.cks.SourceBalancedChart
-import geometry.relativity.cks.SourceTopology
-import geometry.relativity.cks.IntrinsicReplacementWithChart
-import geometry.relativity.cks.SourceReplacementDefinitions
+import Geometry.Relativity.CKS.SourceGeometry
+import Geometry.Relativity.CKS.SourceBalancedChart
+import Geometry.Relativity.CKS.SourceTopology
+import Geometry.Relativity.CKS.IntrinsicReplacementWithChart
+import Geometry.Relativity.CKS.SourceReplacementDefinitions
 
 namespace OAI
 

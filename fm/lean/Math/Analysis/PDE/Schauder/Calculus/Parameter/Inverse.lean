@@ -1,7 +1,7 @@
-import analysis.pde.schauder.calculus.LatticeLinearization
-import analysis.pde.schauder.calculus.parameter.Zero
-import analysis.pde.schauder.calculus.parameter.SliceDerivative
-import analysis.pde.dirichlet.C2HolderPeriodicDerivative
+import Analysis.PDE.Schauder.Calculus.LatticeLinearization
+import Analysis.PDE.Schauder.Calculus.Parameter.Zero
+import Analysis.PDE.Schauder.Calculus.Parameter.SliceDerivative
+import Analysis.PDE.Dirichlet.C2HolderPeriodicDerivative
 
 open Set Module
 open scoped ContDiff Matrix.Norms.Elementwise

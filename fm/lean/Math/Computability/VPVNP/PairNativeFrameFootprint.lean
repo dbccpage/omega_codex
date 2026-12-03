@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeFrameRun
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PairNativeFrameRun
+import Computability.VPVNP.CompressorSourceTransport
 
 /-! # External-memory footprint of the terminal vertex's geometry setup -/
 

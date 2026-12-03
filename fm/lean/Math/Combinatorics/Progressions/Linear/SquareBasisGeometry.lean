@@ -1,9 +1,9 @@
 import Mathlib.LinearAlgebra.Basis.Prod
-import combinatorics.progressions.estimates.QuotientTopSymbol
-import combinatorics.progressions.estimates.ReducedSquareSymbol
-import combinatorics.progressions.estimates.SquareSymbolRelative
-import combinatorics.progressions.geometry.FilteredSymbolMapCoordinates
-import combinatorics.progressions.geometry.SupportedLieQuotient
+import Combinatorics.Progressions.Estimates.QuotientTopSymbol
+import Combinatorics.Progressions.Estimates.ReducedSquareSymbol
+import Combinatorics.Progressions.Estimates.SquareSymbolRelative
+import Combinatorics.Progressions.Geometry.FilteredSymbolMapCoordinates
+import Combinatorics.Progressions.Geometry.SupportedLieQuotient
 
 namespace OAI
 

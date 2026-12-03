@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ProjectedChartConjugationDifferential
-import analysis.symmetric_domains.AutChartUnimodularJacobian
+import Analysis.SymmetricDomains.ProjectedChartConjugationDifferential
+import Analysis.SymmetricDomains.AutChartUnimodularJacobian
 
 namespace OAI
 

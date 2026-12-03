@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.PlanarPortViews
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPortViews
 
 /-! # Numbered darts in vertex face certificates
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPeerActorChart
-import hierarchy.DescentCompactRankPeers
-import hierarchy.DescentPhysicalOrder
-import hierarchy.DescentResetPeerUnionRAM
+import Hierarchy.DescentResetPeerActorChart
+import Hierarchy.DescentCompactRankPeers
+import Hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentResetPeerUnionRAM
 
 namespace OAI
 /-! # The four physical rank ports in the actual reached reset placement -/

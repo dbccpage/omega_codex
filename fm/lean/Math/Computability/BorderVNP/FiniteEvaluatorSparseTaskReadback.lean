@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorSparseTaskReturns
-import computability.border_vnp.FragmentRowsBucketProgram
-import computability.border_vnp.DiagonalNativeSparseProtection
+import Computability.BorderVNP.FiniteEvaluatorSparseTaskReturns
+import Computability.BorderVNP.FragmentRowsBucketProgram
+import Computability.BorderVNP.DiagonalNativeSparseProtection
 
 /-! # The actual physical words across sparse finite task preparation
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticOracles
-import computability.degree_rigidity.effective.FiniteShuffleComputation
+import Computability.DegreeRigidity.Computability.ArithmeticOracles
+import Computability.DegreeRigidity.Effective.FiniteShuffleComputation
 
 namespace OAI
 

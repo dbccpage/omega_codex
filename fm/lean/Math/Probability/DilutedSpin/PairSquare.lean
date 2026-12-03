@@ -1,6 +1,6 @@
-import probability.diluted_spin.GlobalSelectedAverage
-import probability.diluted_spin.ParameterProduct
-import probability.diluted_spin.ParameterScoreMeasurable
+import Probability.DilutedSpin.GlobalSelectedAverage
+import Probability.DilutedSpin.ParameterProduct
+import Probability.DilutedSpin.ParameterScoreMeasurable
 
 namespace OAI
 

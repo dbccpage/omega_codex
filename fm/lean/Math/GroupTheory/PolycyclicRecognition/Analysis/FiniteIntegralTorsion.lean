@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.NoetherianIntegralTorsion
-import group_theory.polycyclic_recognition.algebra.FiniteIntegerReductions
+import GroupTheory.PolycyclicRecognition.Analysis.NoetherianIntegralTorsion
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIntegerReductions
 
 namespace OAI
 

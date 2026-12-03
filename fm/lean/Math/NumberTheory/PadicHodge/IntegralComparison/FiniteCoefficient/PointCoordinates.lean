@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite.FlatCoefficientSections
-import number_theory.padic_hodge.integral_comparison.cech.SectionCoefficientUnit
-import number_theory.padic_hodge.integral_comparison.closed.PointQuotientSquare
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FlatCoefficientSections
+import NumberTheory.PadicHodge.IntegralComparison.Cech.SectionCoefficientUnit
+import NumberTheory.PadicHodge.IntegralComparison.Closed.PointQuotientSquare
 
 /-! # Point Coordinates -/
 

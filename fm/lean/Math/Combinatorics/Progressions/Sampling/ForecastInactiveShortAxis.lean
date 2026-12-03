@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.InactiveShortHeightBudget
-import combinatorics.progressions.sampling.ForecastInactiveFixedSupport
+import Combinatorics.Progressions.Dynamics.InactiveShortHeightBudget
+import Combinatorics.Progressions.Sampling.ForecastInactiveFixedSupport
 
 namespace OAI
 

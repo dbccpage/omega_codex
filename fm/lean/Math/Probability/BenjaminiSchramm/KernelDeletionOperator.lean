@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.KernelDeletionDiagram
-import probability.unimodular_percolation.kernel.ContactTrace
+import Probability.BenjaminiSchramm.KernelDeletionDiagram
+import Probability.UnimodularPercolation.Kernel.ContactTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedVenueOrdinals
-import hierarchy.DescentRosterOrder
+import Hierarchy.DescentPackedVenueOrdinals
+import Hierarchy.DescentRosterOrder
 import Mathlib.Order.Interval.Finset.Fin
 
 namespace OAI

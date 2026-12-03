@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.Coordinates
+import NumberTheory.ArithmeticGroups.Coordinates
 
 /-! # Action -/
 

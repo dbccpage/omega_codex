@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarRegularizedGrowth
+import MeasureTheory.Falconer.Estimates.ScalarRegularizedGrowth
 
 namespace OAI
 

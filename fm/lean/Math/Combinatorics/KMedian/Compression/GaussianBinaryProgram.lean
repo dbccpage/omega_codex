@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BooleanLoopFrom
-import combinatorics.k_median.compression.GaussianListRun
-import combinatorics.k_median.compression.GaussianInputBounds
+import Combinatorics.KMedian.Binary.BooleanLoopFrom
+import Combinatorics.KMedian.Compression.GaussianListRun
+import Combinatorics.KMedian.Compression.GaussianInputBounds
 
 namespace OAI
 

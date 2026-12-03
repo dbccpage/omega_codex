@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundMainTransitionCodes
+import SetTheory.PartitionPrinciple.Definability.GroundMainTransitionCodes
 
 namespace OAI
 

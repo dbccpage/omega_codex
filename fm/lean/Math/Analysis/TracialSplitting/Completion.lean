@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.TensorNorms
+import Analysis.TracialSplitting.TensorNorms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScaledCentralProjectionCut
-import analysis.factor_generation.LocalizedStates
+import Analysis.KadisonKastler.ScaledCentralProjectionCut
+import Analysis.FactorGeneration.LocalizedStates
 
 namespace OAI
 

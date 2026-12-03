@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderCandidate
-import optimization.linear_programming.geometry.BorderMarkedExchange
-import optimization.linear_programming.geometry.OracleUnique
+import Optimization.LinearProgramming.Geometry.BorderCandidate
+import Optimization.LinearProgramming.Geometry.BorderMarkedExchange
+import Optimization.LinearProgramming.Geometry.OracleUnique
 
 /-! The physical ABI certificate at the live query of a complete candidate
 iteration. The ordinary theorem supplies the cost and all geometric postconditions. -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarWeakConstant
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarWeakConstant
 
 namespace OAI
 

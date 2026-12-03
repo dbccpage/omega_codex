@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.collision.AxialFlow
-import mathematical_physics.boltzmann.collision.GaussianEstimates
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Collision.AxialFlow
+import MathematicalPhysics.Boltzmann.Collision.GaussianEstimates
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
 import Mathlib.Analysis.Convex.Jensen
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Integral

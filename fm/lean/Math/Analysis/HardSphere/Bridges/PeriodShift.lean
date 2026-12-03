@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.path_bounds.InteractingVisits
-import analysis.hard_sphere.bridges.ConfinedLift
-import analysis.hard_sphere.conditioning.ConditionTransport
-import analysis.hard_sphere.bridges.PairSubtype
+import Analysis.HardSphere.PathBounds.InteractingVisits
+import Analysis.HardSphere.Bridges.ConfinedLift
+import Analysis.HardSphere.Conditioning.ConditionTransport
+import Analysis.HardSphere.Bridges.PairSubtype
 
 namespace OAI
 

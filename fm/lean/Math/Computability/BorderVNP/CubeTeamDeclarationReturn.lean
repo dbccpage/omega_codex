@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamDeclarationChecks
-import computability.border_vnp.CubeTeamPublicMinimumReturn
+import Computability.BorderVNP.CubeTeamDeclarationChecks
+import Computability.BorderVNP.CubeTeamPublicMinimumReturn
 
 /-! # Recovering the unique declaration from the distributed native verifiers -/
 

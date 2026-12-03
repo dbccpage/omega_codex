@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverSiteRoundingResult
+import Computability.BorderVNP.CoverSiteRoundingResult
 
 /-!
 # Final rounding on any finite product of congruence surfaces

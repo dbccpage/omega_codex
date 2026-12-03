@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.plane_topology.Consecutive
+import Geometry.Cannon.PlaneTopology.Consecutive
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FinitePairings
-import analysis.commutator.FinitePairings2
-import analysis.commutator.HilbertTensors
+import Analysis.Commutator.FinitePairings
+import Analysis.Commutator.FinitePairings2
+import Analysis.Commutator.HilbertTensors
 
 namespace OAI
 

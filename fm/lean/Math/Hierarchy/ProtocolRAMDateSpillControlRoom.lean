@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCarriedRoom
-import hierarchy.ProbeFixedWideSpillControlFields
-import hierarchy.ProbeFixedWideSpillFieldRoom
+import Hierarchy.TaggedWideCarriedRoom
+import Hierarchy.ProbeFixedWideSpillControlFields
+import Hierarchy.ProbeFixedWideSpillFieldRoom
 
 namespace OAI
 /-! # Native word room for the two overlap accumulators at a spill turn -/

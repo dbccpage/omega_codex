@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SupportSpanNorm
-import analysis.kadison_kastler.LocalizedFactorNorm
+import Analysis.KadisonKastler.SupportSpanNorm
+import Analysis.KadisonKastler.LocalizedFactorNorm
 
 namespace OAI
 

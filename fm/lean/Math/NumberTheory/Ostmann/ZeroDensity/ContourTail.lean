@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FieldSimp
-import number_theory.ostmann.zero_density.RemainderDecay
+import NumberTheory.Ostmann.ZeroDensity.RemainderDecay
 
 namespace OAI
 

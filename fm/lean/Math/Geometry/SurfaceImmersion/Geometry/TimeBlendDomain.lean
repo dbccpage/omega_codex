@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SurfaceBlendExterior
+import Geometry.SurfaceImmersion.Geometry.SurfaceBlendExterior
 
 namespace OAI
 

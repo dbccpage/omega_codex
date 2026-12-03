@@ -1,5 +1,5 @@
-import geometry.singular_homology.BarycentricSubdivision
-import geometry.singular_homology.SubdivisionSupportMesh
+import Geometry.SingularHomology.BarycentricSubdivision
+import Geometry.SingularHomology.SubdivisionSupportMesh
 
 namespace OAI
 

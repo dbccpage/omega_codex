@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ScaleFirstNoStopTail
-import number_theory.cubic_moment.estimates.HeightWindowSum
-import number_theory.cubic_moment.estimates.ScaleFirstEarlyNegligible
+import NumberTheory.CubicMoment.Estimates.ScaleFirstNoStopTail
+import NumberTheory.CubicMoment.Estimates.HeightWindowSum
+import NumberTheory.CubicMoment.Estimates.ScaleFirstEarlyNegligible
 
 namespace OAI
 

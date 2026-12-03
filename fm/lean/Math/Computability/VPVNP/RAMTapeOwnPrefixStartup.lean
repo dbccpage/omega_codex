@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeOwnPrefix
-import computability.vpvnp.RAMTapePublicGeometryStartup
-import computability.vpvnp.RAMTapePublicInputOperands
-import computability.vpvnp.LivePublicCounterOperands
+import Computability.VPVNP.RAMTapeOwnPrefix
+import Computability.VPVNP.RAMTapePublicGeometryStartup
+import Computability.VPVNP.RAMTapePublicInputOperands
+import Computability.VPVNP.LivePublicCounterOperands
 
 /-!
 # The six live public inputs from the original site tape

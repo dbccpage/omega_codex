@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstTailAggregation
-import number_theory.dirichlet_l.descent.FirstSourceTail
+import NumberTheory.DirichletL.Descent.FirstTailAggregation
+import NumberTheory.DirichletL.Descent.FirstSourceTail
 
 namespace OAI
 

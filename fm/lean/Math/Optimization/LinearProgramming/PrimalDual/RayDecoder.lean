@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.PassesRAM
-import optimization.linear_programming.primal_dual.Raw
+import Optimization.LinearProgramming.PrimalDual.PassesRAM
+import Optimization.LinearProgramming.PrimalDual.Raw
 
 /-! Physical RAM output decoder for the unbounded branch of Corollary 1.2. -/
 namespace OAI

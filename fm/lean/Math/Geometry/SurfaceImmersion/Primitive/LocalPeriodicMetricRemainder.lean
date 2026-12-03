@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.LocalPeriodicPolynomialExpansion
+import Geometry.SurfaceImmersion.Correction.LocalPeriodicPolynomialExpansion
 
 namespace OAI
 

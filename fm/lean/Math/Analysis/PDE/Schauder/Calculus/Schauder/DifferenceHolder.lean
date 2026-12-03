@@ -1,4 +1,4 @@
-import analysis.pde.weak.CalculusWeakDifference
+import Analysis.PDE.Weak.CalculusWeakDifference
 
 /-! Difference quotients preserve the Hölder exponent with a derivative-controlled norm. -/
 

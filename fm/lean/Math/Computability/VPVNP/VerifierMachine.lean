@@ -1,8 +1,8 @@
-import computability.vpvnp.VerifierMachineDecodeNetwork
-import computability.vpvnp.VerifierMachineInitial
-import computability.vpvnp.VerifierMachineIteration
-import computability.vpvnp.VerifierMachineSplice
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.VerifierMachineDecodeNetwork
+import Computability.VPVNP.VerifierMachineInitial
+import Computability.VPVNP.VerifierMachineIteration
+import Computability.VPVNP.VerifierMachineSplice
+import Computability.VPVNP.PolynomialBounds
 
 /-!
 # Boolean circuits for the coefficient verifier

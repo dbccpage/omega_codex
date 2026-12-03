@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgram
-import algorithms.subexponential_sat.ExecCNFTupleEnumeration
-import algorithms.subexponential_sat.subexp.UnaryTally
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgram
+import Algorithms.SubexponentialSAT.ExecCNFTupleEnumeration
+import Algorithms.SubexponentialSAT.Subexp.UnaryTally
 
 namespace OAI.Algorithms
 

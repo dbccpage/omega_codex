@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.CutoffEquation
+import Analysis.PDE.Schauder.Calculus.Schauder.CutoffEquation
 
 /-! A concrete Hölder-space representative of the localized forcing. -/
 

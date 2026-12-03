@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.central_action.Flags
-import algebraic_geometry.abelian_scheme.central_action.Graph
-import algebraic_geometry.abelian_scheme.central_action.Interface
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.AbelianScheme.CentralAction.Flags
+import AlgebraicGeometry.AbelianScheme.CentralAction.Graph
+import AlgebraicGeometry.AbelianScheme.CentralAction.Interface
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 
 /-! # PEL -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PositiveLocalAverages
+import Analysis.CircleDomains.Sobolev.PositiveLocalAverages
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
 
 namespace OAI

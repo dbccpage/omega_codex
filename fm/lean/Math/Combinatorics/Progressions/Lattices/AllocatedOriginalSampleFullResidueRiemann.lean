@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.AllocatedOriginalSampleResiduePolynomialAlmostSure
+import Combinatorics.Progressions.Polynomial.AllocatedOriginalSampleResiduePolynomialAlmostSure
 
 namespace OAI
 

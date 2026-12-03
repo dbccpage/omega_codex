@@ -1,4 +1,4 @@
-import probability.radial_transition.BadRemoval
+import Probability.RadialTransition.BadRemoval
 
 namespace OAI
 

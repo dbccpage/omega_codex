@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.UpperRootChart
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootChart
 
 namespace OAI
 

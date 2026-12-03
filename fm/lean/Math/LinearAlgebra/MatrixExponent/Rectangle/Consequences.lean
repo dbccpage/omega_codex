@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.FieldFormula
-import linear_algebra.matrix_exponent.Rectangle
+import LinearAlgebra.MatrixExponent.FieldFormula
+import LinearAlgebra.MatrixExponent.Rectangle
 
 /-! # Dual exponents and finite rank bounds over every field -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.ScalarDensityRadius
+import MeasureTheory.Falconer.Measures.ScalarDensityRadius
 
 namespace OAI
 

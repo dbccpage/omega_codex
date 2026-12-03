@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.FiniteExpectation
+import Probability.ThorpShuffle.FiniteExpectation
 
 namespace OAI
 

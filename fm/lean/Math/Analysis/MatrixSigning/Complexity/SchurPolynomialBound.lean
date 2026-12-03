@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.SchurTablePorts
+import Analysis.MatrixSigning.Machines.SchurTablePorts
 
 namespace OAI
 

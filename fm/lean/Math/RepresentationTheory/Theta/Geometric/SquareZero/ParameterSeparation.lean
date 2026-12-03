@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.square_zero.ParameterReflection
-import representation_theory.theta.geometric.square_zero.PicardInjectivity
+import RepresentationTheory.Theta.Geometric.SquareZero.ParameterReflection
+import RepresentationTheory.Theta.Geometric.SquareZero.PicardInjectivity
 
 /-! # Parameter Separation -/
 

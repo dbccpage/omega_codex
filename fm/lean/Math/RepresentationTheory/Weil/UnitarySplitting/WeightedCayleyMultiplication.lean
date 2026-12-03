@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.WeightedCayleyLifts
-import representation_theory.weil.unitary_splitting.CayleyMatrixCoordinates
+import RepresentationTheory.Weil.UnitarySplitting.WeightedCayleyLifts
+import RepresentationTheory.Weil.UnitarySplitting.CayleyMatrixCoordinates
 
 /-! # Weighted Cayley Multiplication -/
 

@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Pairings
+import Analysis.C0Absorption.Pairings
 
 namespace OAI
 

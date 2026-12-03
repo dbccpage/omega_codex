@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.CoefficientChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.TwistingBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.Charts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.CoefficientChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.TwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.Charts
 
 /-! # Twisting Affine Pullback -/
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.RetainedHistory
-import probability.diluted_spin.SizeSpinRoot
+import Probability.DilutedSpin.RetainedHistory
+import Probability.DilutedSpin.SizeSpinRoot
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.affine.TensorPointHomeomorph
-import algebraic_geometry.cycle_class.thom.affine.EvaluationAnalytic
-import algebraic_geometry.cycle_class.thom.product.Immersion
+import AlgebraicGeometry.CycleClass.Thom.Affine.TensorPointHomeomorph
+import AlgebraicGeometry.CycleClass.Thom.Affine.EvaluationAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Product.Immersion
 
 /-! # Graph Ambient Analytic -/
 

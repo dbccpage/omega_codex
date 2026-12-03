@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Pins
-import computability.vpvnp.WireSpectrum
+import Computability.MultitapeWeakETH.Pins
+import Computability.VPVNP.WireSpectrum
 
 /-! # Implementing the pin stream source as a star of equality wires -/
 

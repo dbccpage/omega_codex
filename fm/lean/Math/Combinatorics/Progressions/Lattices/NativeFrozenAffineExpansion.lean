@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeTwoVariableSplitFreezing
+import Combinatorics.Progressions.Estimates.NativeTwoVariableSplitFreezing
 
 namespace OAI
 

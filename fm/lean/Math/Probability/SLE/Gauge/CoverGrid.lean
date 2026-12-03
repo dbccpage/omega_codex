@@ -1,4 +1,4 @@
-import probability.sle.gauge.CoverEvents
+import Probability.SLE.Gauge.CoverEvents
 
 namespace OAI
 

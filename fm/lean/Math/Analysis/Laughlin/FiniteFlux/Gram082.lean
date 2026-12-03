@@ -1,5 +1,5 @@
-import analysis.laughlin.finite_flux.Quadruples08
-import analysis.laughlin.four_body.FastChoose
+import Analysis.Laughlin.FiniteFlux.Quadruples08
+import Analysis.Laughlin.FourBody.FastChoose
 
 namespace OAI
 

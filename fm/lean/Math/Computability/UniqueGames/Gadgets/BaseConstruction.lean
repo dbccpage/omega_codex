@@ -1,8 +1,8 @@
-import computability.unique_games.gadgets.AdaptivePathsLemmas
-import computability.unique_games.gadgets.BlockDescentLemmas
-import computability.unique_games.gadgets.NonlinearRecurrenceLemmas
-import computability.unique_games.gadgets.QuadraticStageNoise
-import computability.unique_games.quadratic.GenericFieldChoice
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Gadgets.BlockDescentLemmas
+import Computability.UniqueGames.Gadgets.NonlinearRecurrenceLemmas
+import Computability.UniqueGames.Gadgets.QuadraticStageNoise
+import Computability.UniqueGames.Quadratic.GenericFieldChoice
 
 namespace OAI
 

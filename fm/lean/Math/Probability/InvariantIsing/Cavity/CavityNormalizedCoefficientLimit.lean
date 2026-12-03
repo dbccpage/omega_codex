@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectorCoefficientError
-import probability.invariant_ising.cavity.CavityCoefficientValueLimit
+import Probability.InvariantIsing.Cavity.CavityProjectorCoefficientError
+import Probability.InvariantIsing.Cavity.CavityCoefficientValueLimit
 
 namespace OAI
 

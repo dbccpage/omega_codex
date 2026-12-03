@@ -1,5 +1,5 @@
-import three_flat.ram.TickAuxRequestGen
-import three_flat.ram.TickCheckedBank
+import ThreeFlat.RAM.TickAuxRequestGen
+import ThreeFlat.RAM.TickCheckedBank
 
 namespace OAI
 /-! # Running the assembled auxiliary guard in its actual continuation ROM -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.PositiveFormulaPowers
-import algebraic_geometry.picard.poincare_bundle.PositiveFormulaIsomorphism
-import algebraic_geometry.picard.poincare_bundle.poincare.PowerLineIso
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveFormulaPowers
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveFormulaIsomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.PowerLineIso
 
 /-! # Positive Poincare Multiple -/
 

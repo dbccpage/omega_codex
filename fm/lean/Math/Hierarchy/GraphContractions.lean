@@ -1,4 +1,4 @@
-import computability.vpvnp.Classes
+import Computability.VPVNP.Classes
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Logic.Function.Iterate

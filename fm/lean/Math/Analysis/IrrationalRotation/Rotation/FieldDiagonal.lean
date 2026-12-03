@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.FieldDiagonal
-import analysis.irrational_rotation.rotation.WeightedShiftAlgebra
+import Analysis.IrrationalRotation.Model.FieldDiagonal
+import Analysis.IrrationalRotation.Rotation.WeightedShiftAlgebra
 import Mathlib.Tactic
 
 namespace OAI

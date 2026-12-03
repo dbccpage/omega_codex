@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RationalComplexCore
+import Analysis.KadisonKastler.RationalComplexCore
 import Mathlib.Analysis.Normed.Operator.Extend
 import Mathlib.Topology.Instances.RealVectorSpace
 import Mathlib.Analysis.Complex.Basic

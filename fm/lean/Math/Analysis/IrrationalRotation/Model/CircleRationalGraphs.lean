@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ParameterCircleWeights
-import analysis.irrational_rotation.model.CompactTransfer
+import Analysis.IrrationalRotation.Model.ParameterCircleWeights
+import Analysis.IrrationalRotation.Model.CompactTransfer
 import Mathlib.MeasureTheory.Measure.FiniteMeasure
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.foundations.Finite
+import Probability.SKSupport.Foundations.Finite
 
 namespace OAI
 

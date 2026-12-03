@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstLabelCellStepChildren
-import number_theory.dirichlet_l.descent.ActualDepthBudget
+import NumberTheory.DirichletL.Descent.FirstLabelCellStepChildren
+import NumberTheory.DirichletL.Descent.ActualDepthBudget
 
 namespace OAI
 

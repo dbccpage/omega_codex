@@ -1,4 +1,4 @@
-import computability.integer_multiplication.atoll.Shuffle
+import Computability.IntegerMultiplication.Atoll.Shuffle
 
 namespace OAI
 namespace Computability

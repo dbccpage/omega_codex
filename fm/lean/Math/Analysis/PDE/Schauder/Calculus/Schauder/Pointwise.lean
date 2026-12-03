@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Freeze
-import analysis.pde.schauder.calculus.schauder.Unscale
+import Analysis.PDE.Schauder.Calculus.Schauder.Freeze
+import Analysis.PDE.Schauder.Calculus.Schauder.Unscale
 
 /-! A normalized elliptic equation with Hölder coefficients improves every C² solution locally. -/
 

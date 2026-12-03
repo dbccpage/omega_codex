@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.PrimePartialSummation
-import number_theory.two_point_correlations.ThetaLogError
+import NumberTheory.TwoPointCorrelations.PrimePartialSummation
+import NumberTheory.TwoPointCorrelations.ThetaLogError
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

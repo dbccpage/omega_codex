@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.ResidueAllDimensions
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.ModelCohomologyLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.ResidueAllDimensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.ModelCohomologyLinearity
 
 /-! # Residue All Cohomology Dimensions -/
 

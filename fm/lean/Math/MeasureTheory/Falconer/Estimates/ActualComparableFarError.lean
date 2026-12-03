@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ActualFarSpatialError
-import measure_theory.falconer.angular.AngularComparableCarrier
-import measure_theory.falconer.estimates.ProfileMassError
+import MeasureTheory.Falconer.Estimates.ActualFarSpatialError
+import MeasureTheory.Falconer.Angular.AngularComparableCarrier
+import MeasureTheory.Falconer.Estimates.ProfileMassError
 
 namespace OAI
 

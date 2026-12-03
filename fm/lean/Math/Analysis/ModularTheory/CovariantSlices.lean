@@ -1,4 +1,4 @@
-import analysis.modular_theory.AmplifiedModularAction
+import Analysis.ModularTheory.AmplifiedModularAction
 
 namespace OAI
 

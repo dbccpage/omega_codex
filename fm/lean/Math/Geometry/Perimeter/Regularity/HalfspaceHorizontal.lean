@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.GeoComposition
-import geometry.perimeter.regularity.NormalCoordinates
+import Geometry.Perimeter.Regularity.GeoComposition
+import Geometry.Perimeter.Regularity.NormalCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedLatticeQuotients
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientCokernelType
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedLatticeQuotients
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientCokernelType
 
 /-! # Quotient Framed Lattice Type -/
 

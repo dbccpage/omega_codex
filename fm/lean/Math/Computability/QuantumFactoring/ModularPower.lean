@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.ModularMultiply
+import Computability.QuantumFactoring.ModularMultiply
 
 namespace OAI
 

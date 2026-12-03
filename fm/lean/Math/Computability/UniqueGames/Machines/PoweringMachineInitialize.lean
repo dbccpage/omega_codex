@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.machines.PoweringMachineRelationLemmas
-import computability.unique_games.machines.PoweringMasterState
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.PoweringMachineRelationLemmas
+import Computability.UniqueGames.Machines.PoweringMasterState
 
 namespace OAI
 

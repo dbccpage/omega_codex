@@ -1,4 +1,4 @@
-import analysis.rcd_heat.HeatTest
+import Analysis.RCDHeat.HeatTest
 
 namespace OAI
 

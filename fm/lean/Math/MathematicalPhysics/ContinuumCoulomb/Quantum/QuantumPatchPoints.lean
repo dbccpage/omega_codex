@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPatch
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPatch
 import Mathlib.Data.List.GetD
 
 namespace OAI

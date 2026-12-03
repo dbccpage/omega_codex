@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.AnchoredCellGeometry
-import geometry.immersion.closed_surface.GridPhases
+import Geometry.SurfaceImmersion.Geometry.AnchoredCellGeometry
+import Geometry.Immersion.ClosedSurface.GridPhases
 
 namespace OAI
 

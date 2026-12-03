@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.PictureGenus
-import geometry.hyperbolic_groups.ColoredApex
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.PictureGenus
+import Geometry.HyperbolicGroups.ColoredApex
 
 namespace OAI
 

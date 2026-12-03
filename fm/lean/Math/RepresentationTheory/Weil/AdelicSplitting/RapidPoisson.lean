@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.RapidFunctions
-import representation_theory.theta.RealPoisson
+import RepresentationTheory.Weil.AdelicSplitting.RapidFunctions
+import RepresentationTheory.Theta.RealPoisson
 
 /-! # Rapid Poisson -/
 

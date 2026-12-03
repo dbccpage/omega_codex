@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshRoundedCommand
-import computability.near_square_root.PhysicalWalshNodeRate
+import Computability.NearSquareRoot.PhysicalWalshRoundedCommand
+import Computability.NearSquareRoot.PhysicalWalshNodeRate
 
 /-! # Termination of the generated agenda with input-dependent piece budgets
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.pd.TruncationTransition
+import NumberTheory.PadicHodge.IntegralComparison.PD.TruncationTransition
 
 /-! # Prime Power Transition Kernel -/
 

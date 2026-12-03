@@ -1,5 +1,5 @@
-import representation_theory.weil.local.ComplexBareKernel
-import representation_theory.weil.local.ComplexLevi
+import RepresentationTheory.Weil.Local.ComplexBareKernel
+import RepresentationTheory.Weil.Local.ComplexLevi
 
 /-! # Complex Theorem -/
 

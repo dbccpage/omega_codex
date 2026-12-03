@@ -1,5 +1,5 @@
-import analysis.pde.concentration.FullSplit
-import analysis.pde.green.physical.JointExtension
+import Analysis.PDE.Concentration.FullSplit
+import Analysis.PDE.Green.Physical.JointExtension
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

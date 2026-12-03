@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.CanonicalAdditionSyntax
+import Computability.DegreeRigidity.OrdinalCodes.CanonicalAdditionSyntax
 
 namespace OAI
 

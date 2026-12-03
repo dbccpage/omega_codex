@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismBase
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismRefinement
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.RefinedIso
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.TotalFunctor
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
-import number_theory.padic_hodge.integral_comparison.cech.AssemblyIsoNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismBase
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismRefinement
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.RefinedIso
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.TotalFunctor
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.IntegralComparison.Cech.AssemblyIsoNaturality
 
 /-! # Morphism Ordinary Cech -/
 

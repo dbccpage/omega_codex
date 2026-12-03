@@ -1,5 +1,5 @@
-import analysis.cotype.CubeCoordinateProjections
-import analysis.cotype.ProjectionEigenvectors
+import Analysis.Cotype.CubeCoordinateProjections
+import Analysis.Cotype.ProjectionEigenvectors
 
 namespace OAI
 

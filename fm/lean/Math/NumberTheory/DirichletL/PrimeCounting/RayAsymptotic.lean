@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.RayQuotient
-import number_theory.dirichlet_l.IdealLogDerivative
+import NumberTheory.DirichletL.RayQuotient
+import NumberTheory.DirichletL.IdealLogDerivative
 
 namespace OAI
 

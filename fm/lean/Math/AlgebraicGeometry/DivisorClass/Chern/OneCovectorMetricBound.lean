@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OneCovectorMetricSharp
-import algebraic_geometry.divisor_class.chern.OneCovectorProjectionNorm
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorMetricSharp
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorProjectionNorm
 
 /-! # One Covector Metric Bound -/
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveOutsideTraces
-import computability.vpvnp.LiveLinkedEvaluatorRoutes
-import computability.vpvnp.LiveLinkedEvaluatorTransition
-import computability.vpvnp.LiveProgramAdviceRun
-import computability.vpvnp.LiveLinkedEvaluatorSuffix
+import Computability.VPVNP.LiveOutsideTraces
+import Computability.VPVNP.LiveLinkedEvaluatorRoutes
+import Computability.VPVNP.LiveLinkedEvaluatorTransition
+import Computability.VPVNP.LiveProgramAdviceRun
+import Computability.VPVNP.LiveLinkedEvaluatorSuffix
 
 /-! # Resource bounds for the reports of the native tail stages
 

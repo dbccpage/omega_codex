@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.ParameterIntrinsicDescent
-import algebraic_geometry.picard.poincare_bundle.pulled.FiberIsoNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ParameterIntrinsicDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.FiberIsoNaturality
 
 /-! # Parameter Intrinsic Compatibility -/
 

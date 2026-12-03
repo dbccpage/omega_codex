@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalRootBook
-import hierarchy.DescentResetPrefixRoom
+import Hierarchy.DescentPhysicalRootBook
+import Hierarchy.DescentResetPrefixRoom
 
 namespace OAI
 /-! # Operand-bank bounds for the four physical reset root programs -/

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.spectral.MetricProjectionBounds
+import Geometry.NodalSets.Spectral.MetricProjectionBounds
 
 namespace OAI
 

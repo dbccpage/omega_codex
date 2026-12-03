@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowMixedCalculus
+import Probability.JammingConcavity.RowMixedCalculus
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.JointCoarseReorder
-import linear_algebra.matrix_fields.histories.HistorySourceAssignment
-import linear_algebra.matrix_fields.parameters.JointPopulationMixedCompatibility
+import LinearAlgebra.MatrixFields.Construction.JointCoarseReorder
+import LinearAlgebra.MatrixFields.Histories.HistorySourceAssignment
+import LinearAlgebra.MatrixFields.Parameters.JointPopulationMixedCompatibility
 
 namespace OAI
 

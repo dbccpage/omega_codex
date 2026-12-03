@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.SectionSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SectionSheaf
 import Mathlib.Algebra.Category.Ring.Limits
 
 /-! # Function Sheaf -/

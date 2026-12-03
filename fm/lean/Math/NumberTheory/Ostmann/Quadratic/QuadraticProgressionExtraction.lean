@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticProgressionPhase
-import number_theory.ostmann.quadratic.QuadraticResidueExtraction
+import NumberTheory.Ostmann.Quadratic.QuadraticProgressionPhase
+import NumberTheory.Ostmann.Quadratic.QuadraticResidueExtraction
 
 namespace OAI
 

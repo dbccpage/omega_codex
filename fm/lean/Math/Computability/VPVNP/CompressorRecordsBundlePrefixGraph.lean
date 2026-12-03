@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsBundlePrefixRAM
-import computability.vpvnp.CompressorBundleSortedWidths
-import computability.vpvnp.SlotDemandSlices
+import Computability.VPVNP.CompressorRecordsBundlePrefixRAM
+import Computability.VPVNP.CompressorBundleSortedWidths
+import Computability.VPVNP.SlotDemandSlices
 
 /-!
 # Field starts and totals in the two sorted rows of a packed bundle

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.affine.PrincipalSchemeOrder
-import algebraic_geometry.cycle_class.thom.GenericFieldComposition
+import AlgebraicGeometry.CycleClass.Thom.Affine.PrincipalSchemeOrder
+import AlgebraicGeometry.CycleClass.Thom.GenericFieldComposition
 
 /-! # Function Order Transport -/
 

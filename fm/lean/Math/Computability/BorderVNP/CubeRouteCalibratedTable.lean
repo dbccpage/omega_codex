@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeRouteScheduledGuard
+import Computability.BorderVNP.CubeRouteScheduledGuard
 
 /-! # Physical table widths and link capacity from the native group-prefix return -/
 

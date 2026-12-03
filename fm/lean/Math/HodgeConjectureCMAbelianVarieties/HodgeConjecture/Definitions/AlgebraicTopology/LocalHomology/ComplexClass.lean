@@ -16,9 +16,9 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_topology.local_homology.FundamentalClass
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.linear_algebra.ComplexOrientation
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.topology.category.TopPair
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicTopology.LocalHomology.FundamentalClass
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.LinearAlgebra.ComplexOrientation
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Topology.Category.TopPair
 import Mathlib.Analysis.Complex.Basic
 
 namespace OAI.AlgebraicTopology.LocalHomology.ComplexClass

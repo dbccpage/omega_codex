@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAScheduleClockRawRows
-import computability.border_vnp.RoutingISAScheduleClockRowFold
-import computability.border_vnp.CubeTeamOwnedReplaySetup
+import Computability.BorderVNP.RoutingISAScheduleClockRawRows
+import Computability.BorderVNP.RoutingISAScheduleClockRowFold
+import Computability.BorderVNP.CubeTeamOwnedReplaySetup
 
 /-! # The native owned-group clock on one processor's actual receiving intervals -/
 

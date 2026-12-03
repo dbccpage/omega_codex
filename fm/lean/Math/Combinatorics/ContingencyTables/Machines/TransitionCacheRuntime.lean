@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.PreparedTransitionCache
+import Combinatorics.ContingencyTables.Machines.PreparedTransitionCache
 
 namespace OAI
 

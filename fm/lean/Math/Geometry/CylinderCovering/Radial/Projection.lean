@@ -1,5 +1,5 @@
-import geometry.triangular_covering.Main
-import geometry.cylinder_covering.radial.Triangle
+import Geometry.TriangularCovering.Main
+import Geometry.CylinderCovering.Radial.Triangle
 
 namespace OAI
 

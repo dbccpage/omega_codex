@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntrinsicKernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelSourceComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntrinsicKernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelSourceComparison
 
 /-! # Generic Same Kernel -/
 

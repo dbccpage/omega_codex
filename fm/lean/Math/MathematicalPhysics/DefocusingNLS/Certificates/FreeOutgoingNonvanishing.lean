@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.FreeOutgoingSpectrum
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeOutgoingSpectrum
 import Mathlib.Topology.Algebra.InfiniteSum.Order
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.ResolutionSectionCoordinates
-import algebraic_geometry.divisor_class.chern.intrinsic.SectionCohomologyMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.ResolutionSectionCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.SectionCohomologyMap
 
 /-! # Resolution Class Pullback -/
 

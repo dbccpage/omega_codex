@@ -1,4 +1,4 @@
-import probability.free_ising.energy.DiscrepancyRowEnergy
+import Probability.FreeIsing.Energy.DiscrepancyRowEnergy
 
 namespace OAI
 

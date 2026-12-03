@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticTruncatedPoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticTruncatedPoisson
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CoreTraceWeightShift
-import analysis.kadison_kastler.CharacterContinuity
+import Analysis.KadisonKastler.CoreTraceWeightShift
+import Analysis.KadisonKastler.CharacterContinuity
 
 namespace OAI
 

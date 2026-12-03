@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.RelativeSubgroupProductCoordinates
-import number_theory.arithmetic_groups.lattices.compact.SplitFilteredDisjoint
-import number_theory.arithmetic_groups.lattices.WeightedGlobalIwasawa
+import NumberTheory.ArithmeticGroups.Lattices.RelativeSubgroupProductCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Compact.SplitFilteredDisjoint
+import NumberTheory.ArithmeticGroups.Lattices.WeightedGlobalIwasawa
 
 /-! # Filtered Product Coordinates -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityNumericsScales
+import NumberTheory.Ostmann.ZeroDensity.DensityNumericsScales
 
 namespace OAI
 

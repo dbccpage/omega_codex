@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.GNSVectorEmbedding
+import Analysis.Commutator.GNSVectorEmbedding
 
 namespace OAI
 

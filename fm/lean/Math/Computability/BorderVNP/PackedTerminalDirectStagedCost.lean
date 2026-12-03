@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedTerminalSewnSelectedAux
+import Computability.BorderVNP.PackedTerminalSewnSelectedAux
 
 /-! # Gate cost of the bare frozen route used by the original-bundle sorter -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.RankCoordinateArgumentStage
-import computability.vpvnp.RankCoordinateSelectedMinor
-import computability.vpvnp.RankCoordinateTargetRead
+import Computability.VPVNP.RankCoordinateArgumentStage
+import Computability.VPVNP.RankCoordinateSelectedMinor
+import Computability.VPVNP.RankCoordinateTargetRead
 
 /-! # Dynamic input ports of the selected Cramer minors
 

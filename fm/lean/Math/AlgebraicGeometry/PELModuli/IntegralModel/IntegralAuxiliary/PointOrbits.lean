@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.ActionPoints
-import algebraic_geometry.quotients.finite_descent.Invariant
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.ActionPoints
+import AlgebraicGeometry.Quotients.FiniteDescent.Invariant
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Point Orbits -/

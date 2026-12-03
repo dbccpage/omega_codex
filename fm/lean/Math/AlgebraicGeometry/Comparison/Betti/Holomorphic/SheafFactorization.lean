@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.algebraic.HolomorphicSheafMap
+import AlgebraicGeometry.Comparison.Betti.Algebraic.HolomorphicSheafMap
 
 /-! # Sheaf Factorization -/
 

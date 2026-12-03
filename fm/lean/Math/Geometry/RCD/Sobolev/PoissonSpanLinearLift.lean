@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PoissonSpanLift
+import Geometry.RCD.Sobolev.PoissonSpanLift
 
 namespace OAI
 

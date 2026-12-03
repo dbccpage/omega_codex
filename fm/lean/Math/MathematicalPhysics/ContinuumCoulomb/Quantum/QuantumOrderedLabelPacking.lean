@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelOutput
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedRawBlock
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialReindex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelOutput
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedRawBlock
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialReindex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PlainGlobalEnergy
-import number_theory.dirichlet_l.moments.NaturalRowSourceFamily
+import NumberTheory.DirichletL.Moments.PlainGlobalEnergy
+import NumberTheory.DirichletL.Moments.NaturalRowSourceFamily
 
 namespace OAI
 

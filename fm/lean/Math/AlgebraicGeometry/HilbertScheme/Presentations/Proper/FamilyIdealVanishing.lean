@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.AffineParameterLocus
-import algebraic_geometry.hilbert_scheme.presentations.closed.ParameterAffineGluing
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.AffineParameterLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.ParameterAffineGluing
 
 /-! # Family Ideal Vanishing -/
 

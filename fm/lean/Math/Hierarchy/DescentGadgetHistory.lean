@@ -1,8 +1,8 @@
-import hierarchy.DescentGadgetRolePorts
-import hierarchy.DescentFiniteWordRead
-import hierarchy.DescentPrimitivePaletteLabels
-import hierarchy.DescentQuotientHistory
-import hierarchy.DescentRecordedBranch
+import Hierarchy.DescentGadgetRolePorts
+import Hierarchy.DescentFiniteWordRead
+import Hierarchy.DescentPrimitivePaletteLabels
+import Hierarchy.DescentQuotientHistory
+import Hierarchy.DescentRecordedBranch
 import Mathlib.Data.List.GetD
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.FiniteKernelBilinear
-import number_theory.joint_dickman.arithmetic.LogarithmicMarginal
+import NumberTheory.JointDickman.Probability.FiniteKernelBilinear
+import NumberTheory.JointDickman.Arithmetic.LogarithmicMarginal
 
 namespace OAI
 

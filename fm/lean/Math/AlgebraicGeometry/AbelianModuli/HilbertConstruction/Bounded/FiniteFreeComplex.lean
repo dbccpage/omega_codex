@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FlatModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FlatModel
 
 /-! # Finite Free Complex -/
 

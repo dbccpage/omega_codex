@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.mixing.BinaryLineDisk
-import probability.binary_sweep.finite_laws.IndependentOperator
+import Probability.BinarySweep.Mixing.BinaryLineDisk
+import Probability.BinarySweep.FiniteLaws.IndependentOperator
 
 namespace OAI
 

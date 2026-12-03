@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationScheduleWitness
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationScheduleWitness
 
 namespace OAI
 

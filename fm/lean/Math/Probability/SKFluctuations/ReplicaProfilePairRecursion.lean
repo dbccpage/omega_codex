@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.CavityGraphParity
+import Probability.SKFluctuations.CavityGraphParity
 
 namespace OAI
 

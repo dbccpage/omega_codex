@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.ForestGreedySemantics
-import combinatorics.contingency_tables.rooted.ForestCapacity
+import Combinatorics.ContingencyTables.Rooted.ForestGreedySemantics
+import Combinatorics.ContingencyTables.Rooted.ForestCapacity
 
 namespace OAI
 

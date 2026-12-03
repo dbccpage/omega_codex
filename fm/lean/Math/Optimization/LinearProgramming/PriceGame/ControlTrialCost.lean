@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlTrialCore
-import optimization.linear_programming.price_game.TrialQueryTraces
-import optimization.linear_programming.price_game.TrialExecutionComplexity
+import Optimization.LinearProgramming.PriceGame.ControlTrialCore
+import Optimization.LinearProgramming.PriceGame.TrialQueryTraces
+import Optimization.LinearProgramming.PriceGame.TrialExecutionComplexity
 
 /-! The polynomial number of first-order control instructions, with each query
 counted separately. Arithmetic inside a phase, and time spent replaying the local

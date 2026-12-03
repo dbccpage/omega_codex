@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothSimplexComposition
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSimplexComposition
 import Mathlib.AlgebraicTopology.SingularHomology.Basic
 
 /-! # Smooth Simplex Models -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.BigEtaleCohomology
-import number_theory.padic_hodge.period_invariants.ConstantRestrictionCoherence
-import number_theory.padic_hodge.period_invariants.ExtTransport
+import NumberTheory.PadicHodge.PeriodInvariants.BigEtaleCohomology
+import NumberTheory.PadicHodge.PeriodInvariants.ConstantRestrictionCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.ExtTransport
 
 /-! # Big Etale Coherence -/
 

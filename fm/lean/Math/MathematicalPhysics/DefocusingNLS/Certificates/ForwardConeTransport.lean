@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.MatchingHomotopy
+import MathematicalPhysics.DefocusingNLS.Certificates.MatchingHomotopy
 
 namespace OAI
 

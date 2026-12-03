@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedTicketOccurrence
-import hierarchy.DescentDatedOperandCoordinateBooks
-import hierarchy.DescentDatedMatcherRead
-import hierarchy.DescentResetStemMux
+import Hierarchy.DescentDatedTicketOccurrence
+import Hierarchy.DescentDatedOperandCoordinateBooks
+import Hierarchy.DescentDatedMatcherRead
+import Hierarchy.DescentResetStemMux
 
 namespace OAI
 /-! # Ordinary operand tickets at the physical path, donor, and role selected by the matcher -/

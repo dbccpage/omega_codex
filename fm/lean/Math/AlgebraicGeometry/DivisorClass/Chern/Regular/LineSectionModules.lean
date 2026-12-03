@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.regular.LineSections
+import AlgebraicGeometry.DivisorClass.Chern.Regular.LineSections
 
 /-! # Line Section Modules -/
 

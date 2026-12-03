@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.KernelPairing
-import algebraic_geometry.picard.poincare_bundle.NaturalPairingOrthogonal
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.KernelPairing
+import AlgebraicGeometry.Picard.PoincareBundle.NaturalPairingOrthogonal
 
 /-! # Torsion Pairing -/
 

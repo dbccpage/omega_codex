@@ -1,4 +1,4 @@
-import geometry.polar_products.SmoothDegree
+import Geometry.PolarProducts.SmoothDegree
 
 namespace OAI
 

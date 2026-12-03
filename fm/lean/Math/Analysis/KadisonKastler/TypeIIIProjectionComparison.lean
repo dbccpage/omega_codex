@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.InfiniteFactorProperInfiniteness
-import analysis.kadison_kastler.ProjectionSchroederBernstein
+import Analysis.KadisonKastler.InfiniteFactorProperInfiniteness
+import Analysis.KadisonKastler.ProjectionSchroederBernstein
 
 namespace OAI
 

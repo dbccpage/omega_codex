@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.operators.VectorTraceNormality
-import analysis.irrational_rotation.operators.VectorProjectionNormality
-import analysis.irrational_rotation.operators.AffiliatedTransportSupplement
+import Analysis.IrrationalRotation.Operators.VectorTraceNormality
+import Analysis.IrrationalRotation.Operators.VectorProjectionNormality
+import Analysis.IrrationalRotation.Operators.AffiliatedTransportSupplement
 
 namespace OAI
 

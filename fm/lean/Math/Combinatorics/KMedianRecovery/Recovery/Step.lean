@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Pack3
+import Combinatorics.KMedianRecovery.Recovery.Pack3
 
 namespace OAI
 

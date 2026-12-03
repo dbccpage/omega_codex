@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSupportedIssuedFacts
+import Computability.BorderVNP.DiagonalSupportedIssuedFacts
 
 /-! # Lead pin digits on the fixed source decoder -/
 

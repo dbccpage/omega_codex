@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.AttackCutDecomposition
+import Combinatorics.HadwigerCounterexample.AttackCutDecomposition
 
 namespace OAI
 

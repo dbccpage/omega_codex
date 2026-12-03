@@ -1,8 +1,8 @@
-import probability.switch_chain.PairEqualityRestriction
-import probability.switch_chain.PairFiberEqualityTransport
-import probability.switch_chain.PairFiberEnergy
-import probability.switch_chain.SliceCardEncoding
-import probability.switch_chain.PairSwapFlipProjection
+import Probability.SwitchChain.PairEqualityRestriction
+import Probability.SwitchChain.PairFiberEqualityTransport
+import Probability.SwitchChain.PairFiberEnergy
+import Probability.SwitchChain.SliceCardEncoding
+import Probability.SwitchChain.PairSwapFlipProjection
 
 namespace OAI
 

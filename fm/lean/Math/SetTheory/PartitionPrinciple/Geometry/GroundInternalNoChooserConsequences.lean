@@ -1,5 +1,5 @@
-import set_theory.partition_principle.models.GroundInternalRowChoice
-import set_theory.partition_principle.models.GroundSupportedEqualityChoices
+import SetTheory.PartitionPrinciple.Models.GroundInternalRowChoice
+import SetTheory.PartitionPrinciple.Models.GroundSupportedEqualityChoices
 
 namespace OAI
 

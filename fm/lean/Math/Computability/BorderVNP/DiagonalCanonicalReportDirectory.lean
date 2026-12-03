@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReportOrder
-import computability.border_vnp.DiagonalTallyAllocatedInputsDirectory
+import Computability.BorderVNP.DiagonalReportOrder
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsDirectory
 
 /-! # Original report cells from the mathematical owner and width arrays -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.FourierEnergy
+import MeasureTheory.Falconer.Fourier.FourierEnergy
 
 namespace OAI
 

@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SubdivisionBarycentricAllDegrees
+import AlgebraicTopology.Singular.SubdivisionBarycentricAllDegrees
 import Mathlib.Logic.Equiv.PartialEquiv
 
 /-! # Subdivision Barycentric Outer Faces -/

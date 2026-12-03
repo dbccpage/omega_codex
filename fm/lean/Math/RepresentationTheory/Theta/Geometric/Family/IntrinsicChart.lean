@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.affine.ParameterHolomorphic
-import representation_theory.theta.geometric.ManifoldChartInverse
+import RepresentationTheory.Theta.Geometric.Affine.ParameterHolomorphic
+import RepresentationTheory.Theta.Geometric.ManifoldChartInverse
 
 /-! # Intrinsic Chart -/
 

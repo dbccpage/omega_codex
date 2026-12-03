@@ -1,5 +1,5 @@
 import Mathlib.Data.Fin.Tuple.Basic
-import number_theory.ostmann.construction.AtomAncestorSources
+import NumberTheory.Ostmann.Construction.AtomAncestorSources
 
 namespace OAI
 

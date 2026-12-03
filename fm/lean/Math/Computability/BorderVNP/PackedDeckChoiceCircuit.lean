@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDeckChoice
-import computability.border_vnp.PackedDeckScore
+import Computability.BorderVNP.PackedDeckChoice
+import Computability.BorderVNP.PackedDeckScore
 
 /-! # First exact conditional minimum in a bounded list of translated candidates -/
 

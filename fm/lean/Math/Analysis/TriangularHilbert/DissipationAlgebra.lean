@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.PlaneTime
+import Analysis.TriangularHilbert.PlaneTime
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.param.Axis
+import Computability.IntegerMultiplication.Param.Axis
 
 namespace OAI
 namespace Computability

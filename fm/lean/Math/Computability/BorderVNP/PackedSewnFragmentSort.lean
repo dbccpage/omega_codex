@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnFragmentSource
-import computability.border_vnp.PackedCellAddressCircuit
+import Computability.BorderVNP.PackedSewnFragmentSource
+import Computability.BorderVNP.PackedCellAddressCircuit
 
 /-! # Sorting sparse exterior fragments by site and predecessor offset
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMBankReindex
-import computability.near_square_root.ScheduleRegisterLoomBlend
+import Computability.NearSquareRoot.InterchangeROMBankReindex
+import Computability.NearSquareRoot.ScheduleRegisterLoomBlend
 
 /-! # Extracting the genuine digits from a padded bank
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricPolynomial
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricPolynomial
 import Mathlib.Algebra.Polynomial.Coeff
 
 /-! # Symmetric Regular -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.FiniteArithmeticKernel
-import number_theory.joint_dickman.counting.PeriodicProfileMeans
+import NumberTheory.JointDickman.Probability.FiniteArithmeticKernel
+import NumberTheory.JointDickman.Counting.PeriodicProfileMeans
 
 namespace OAI
 

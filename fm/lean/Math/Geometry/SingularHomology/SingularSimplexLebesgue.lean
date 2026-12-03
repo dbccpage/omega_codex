@@ -1,4 +1,4 @@
-import geometry.singular_homology.SimplexCoordinates
+import Geometry.SingularHomology.SimplexCoordinates
 import Mathlib.AlgebraicTopology.SingularSet
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 import Mathlib.Analysis.SpecificLimits.Basic

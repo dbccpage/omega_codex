@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PopularTopMask
+import Analysis.LipschitzHilbert.Estimates.PopularTopMask
 
 namespace OAI
 

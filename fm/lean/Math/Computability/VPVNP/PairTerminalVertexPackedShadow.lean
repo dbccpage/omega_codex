@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTerminalVertexPackedHeaders
-import computability.vpvnp.PairNativeFramePrepared
+import Computability.VPVNP.PairTerminalVertexPackedHeaders
+import Computability.VPVNP.PairNativeFramePrepared
 
 /-!
 # Auxiliary reset memory through the physical terminal stages

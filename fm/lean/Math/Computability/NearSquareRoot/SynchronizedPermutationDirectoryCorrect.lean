@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedPermutationDirectory
-import computability.near_square_root.SynchronizedPermutationCases
-import computability.near_square_root.SynchronizedBoxPhysicalLayout
-import computability.near_square_root.SynchronizedPackedPermutation
+import Computability.NearSquareRoot.SynchronizedPermutationDirectory
+import Computability.NearSquareRoot.SynchronizedPermutationCases
+import Computability.NearSquareRoot.SynchronizedBoxPhysicalLayout
+import Computability.NearSquareRoot.SynchronizedPackedPermutation
 
 /-! # Correctness of the computed per-row permutation directory -/
 

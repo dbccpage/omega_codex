@@ -1,5 +1,5 @@
-import probability.diluted_spin.ConcentrationRate
-import probability.diluted_spin.RegularNodeAverage
+import Probability.DilutedSpin.ConcentrationRate
+import Probability.DilutedSpin.RegularNodeAverage
 
 namespace OAI
 

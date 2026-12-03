@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.HistorySelectedCovarianceCauchyBasic
+import NumberTheory.Ostmann.Conclusion.HistorySelectedCovarianceCauchyBasic
 
 namespace OAI
 

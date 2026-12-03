@@ -6,11 +6,11 @@ import Mathlib.Topology.Algebra.InfiniteSum.Order
 import Mathlib.Topology.MetricSpace.Bounded
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Tactic.Module
-import linear_algebra.matrix_exponent.routing.GeometryTerms
+import LinearAlgebra.MatrixExponent.Routing.GeometryTerms
 import Mathlib.Algebra.Order.Monoid.Prod
-import linear_algebra.matrix_exponent.sphere.Block
-import linear_algebra.matrix_exponent.spectral.Placements
-import linear_algebra.matrix_exponent.spectral.Span
+import LinearAlgebra.MatrixExponent.Sphere.Block
+import LinearAlgebra.MatrixExponent.Spectral.Placements
+import LinearAlgebra.MatrixExponent.Spectral.Span
 
 section
 /-!

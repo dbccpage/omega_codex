@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.SeedChains
-import algebraic_topology.integral.Contraction
+import Topology.EilenbergGanea.SeedChains
+import AlgebraicTopology.Integral.Contraction
 
 namespace OAI
 

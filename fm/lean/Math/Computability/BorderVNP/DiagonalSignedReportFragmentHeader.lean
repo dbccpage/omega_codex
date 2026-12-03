@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeOwnerBank
-import computability.border_vnp.DiagonalSourceReturnedInputs
-import computability.border_vnp.FiniteEvaluatorCubeOwnedOpen
-import computability.border_vnp.FiniteEvaluatorCubeOpenProfile
+import Computability.BorderVNP.DiagonalNativeOwnerBank
+import Computability.BorderVNP.DiagonalSourceReturnedInputs
+import Computability.BorderVNP.FiniteEvaluatorCubeOwnedOpen
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenProfile
 
 /-! # The occupied fragment frame on the signed report return -/
 

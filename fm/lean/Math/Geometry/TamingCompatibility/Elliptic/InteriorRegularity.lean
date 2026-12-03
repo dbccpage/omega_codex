@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.MatrixH1Smooth
+import Geometry.TamingCompatibility.Elliptic.MatrixH1Smooth
 
 namespace OAI
 

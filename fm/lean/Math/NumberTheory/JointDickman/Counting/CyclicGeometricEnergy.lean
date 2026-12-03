@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.BilinearEnergy
-import number_theory.joint_dickman.counting.PeriodicAverages
-import number_theory.joint_dickman.probability.ResidueFourierParseval
+import NumberTheory.JointDickman.Counting.BilinearEnergy
+import NumberTheory.JointDickman.Counting.PeriodicAverages
+import NumberTheory.JointDickman.Probability.ResidueFourierParseval
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentResetPeerActorChart
-import hierarchy.DescentResetSignedHaloQuery
-import hierarchy.DescentResetPublicShapeSelf
-import hierarchy.DescentResetPublicDonorRead
-import hierarchy.DescentReachedOldSenderWords
-import hierarchy.DescentResetTrunkCompactActors
+import Hierarchy.DescentResetPeerActorChart
+import Hierarchy.DescentResetSignedHaloQuery
+import Hierarchy.DescentResetPublicShapeSelf
+import Hierarchy.DescentResetPublicDonorRead
+import Hierarchy.DescentReachedOldSenderWords
+import Hierarchy.DescentResetTrunkCompactActors
 
 namespace OAI
 /-! # The positive halo cargo on the two previous signed grain rows -/

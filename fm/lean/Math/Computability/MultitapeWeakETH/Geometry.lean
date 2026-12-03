@@ -1,5 +1,5 @@
-import computability.vpvnp.Barycenter
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.Barycenter
+import Computability.VPVNP.WireSpectrum
 import Mathlib.Analysis.Real.Sqrt
 
 /-! # Wire costs and the central advice source -/

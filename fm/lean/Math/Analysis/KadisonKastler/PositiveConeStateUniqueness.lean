@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.PositiveConeOrbitUniqueness
-import analysis.kadison_kastler.StatePreservingSpatial
-import analysis.kadison_kastler.CanonicalPositiveCone
-import analysis.kadison_kastler.ConstructedModularData
+import Analysis.KadisonKastler.PositiveConeOrbitUniqueness
+import Analysis.KadisonKastler.StatePreservingSpatial
+import Analysis.KadisonKastler.CanonicalPositiveCone
+import Analysis.KadisonKastler.ConstructedModularData
 
 namespace OAI
 

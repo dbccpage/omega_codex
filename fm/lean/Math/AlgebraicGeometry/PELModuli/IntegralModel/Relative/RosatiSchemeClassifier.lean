@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.RosatiLocus
-import algebraic_geometry.pel_moduli.integral_model.UniqueOverHom
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.RosatiLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.UniqueOverHom
 
 /-! # Rosati Scheme Classifier -/
 

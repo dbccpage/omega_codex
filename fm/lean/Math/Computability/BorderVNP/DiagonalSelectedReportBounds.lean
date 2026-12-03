@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalSignedReceivedBounds
-import computability.border_vnp.DiagonalSignedReceivedSupplyRoom
-import computability.border_vnp.PackedFinalReportTemplate
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalSignedReceivedBounds
+import Computability.BorderVNP.DiagonalSignedReceivedSupplyRoom
+import Computability.BorderVNP.PackedFinalReportTemplate
 
 /-! # Local bounds on the selected signed report rows -/
 

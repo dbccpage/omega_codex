@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldCapEstimate
-import probability.ising_perceptron.TimeIncrement
+import Probability.InvariantIsing.Fields.FieldCapEstimate
+import Probability.IsingPerceptron.TimeIncrement
 
 namespace OAI
 

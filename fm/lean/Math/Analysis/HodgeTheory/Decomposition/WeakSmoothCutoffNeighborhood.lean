@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.WeakSmoothNeighborhood
-import analysis.hodge_theory.decomposition.CompactRepresentative
-import analysis.hodge_theory.decomposition.SmoothLocalizedRepresentative
+import Analysis.HodgeTheory.Decomposition.WeakSmoothNeighborhood
+import Analysis.HodgeTheory.Decomposition.CompactRepresentative
+import Analysis.HodgeTheory.Decomposition.SmoothLocalizedRepresentative
 
 /-! # Weak Smooth Cutoff Neighborhood -/
 

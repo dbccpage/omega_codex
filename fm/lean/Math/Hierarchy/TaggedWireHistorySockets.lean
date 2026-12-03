@@ -1,7 +1,7 @@
-import hierarchy.TaggedWirePublicCount
-import hierarchy.TaggedWireIncidentDegree
-import hierarchy.TaggedWireRowGraph
-import hierarchy.TaggedWireGoodsDistinct
+import Hierarchy.TaggedWirePublicCount
+import Hierarchy.TaggedWireIncidentDegree
+import Hierarchy.TaggedWireRowGraph
+import Hierarchy.TaggedWireGoodsDistinct
 
 namespace OAI
 /-! # The fixed sockets of every paid, live commodity, and catalyst half-edge -/

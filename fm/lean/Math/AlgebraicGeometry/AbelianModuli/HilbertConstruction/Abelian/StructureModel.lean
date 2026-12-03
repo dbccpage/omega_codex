@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.UnitCycleLifting
-import algebraic_geometry.quotients.finite_descent.AffineCoverModel
-import algebraic_geometry.quotients.finite_descent.CechModelBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.UnitCycleLifting
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineCoverModel
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelBaseChange
 
 /-! # Structure Model -/
 

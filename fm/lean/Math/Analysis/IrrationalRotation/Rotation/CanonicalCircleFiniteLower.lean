@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.CanonicalCircleCoefficients
-import analysis.irrational_rotation.rotation.ProjectionCocycleWindow
-import analysis.irrational_rotation.analysis.FiniteWindowIntegralLower
+import Analysis.IrrationalRotation.Rotation.CanonicalCircleCoefficients
+import Analysis.IrrationalRotation.Rotation.ProjectionCocycleWindow
+import Analysis.IrrationalRotation.Analysis.FiniteWindowIntegralLower
 
 namespace OAI
 

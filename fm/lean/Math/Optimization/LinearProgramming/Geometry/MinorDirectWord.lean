@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableOddBase
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.CallableOddBase
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Convert one scalar word directly into the even native address representation.
 Both geometric zero scratch registers are restored; the surrounding caller is unchanged. -/

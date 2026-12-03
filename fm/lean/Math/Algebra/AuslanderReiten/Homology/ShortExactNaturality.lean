@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cones.MappingConeNaturality
+import Algebra.AuslanderReiten.Cones.MappingConeNaturality
 
 namespace OAI
 

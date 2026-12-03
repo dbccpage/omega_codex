@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ChartedFreeSeed
-import geometry.surface_immersion.correction.NormalizedPolynomialSupport
+import Geometry.SurfaceImmersion.Correction.ChartedFreeSeed
+import Geometry.SurfaceImmersion.Correction.NormalizedPolynomialSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.ProfileMasks
-import combinatorics.ramsey.cycle_clique.construction.RawEmbedding
+import Combinatorics.Ramsey.CycleClique.Construction.ProfileMasks
+import Combinatorics.Ramsey.CycleClique.Construction.RawEmbedding
 import Mathlib.Data.List.OfFn
 
 namespace OAI

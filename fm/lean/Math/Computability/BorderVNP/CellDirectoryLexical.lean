@@ -1,6 +1,6 @@
-import computability.border_vnp.CellBoxLexical
-import computability.border_vnp.CellDirectoryDepth
-import computability.border_vnp.CellProfileLexical
+import Computability.BorderVNP.CellBoxLexical
+import Computability.BorderVNP.CellDirectoryDepth
+import Computability.BorderVNP.CellProfileLexical
 
 /-! # Lexical index bound for the complete sparse cell generator
 

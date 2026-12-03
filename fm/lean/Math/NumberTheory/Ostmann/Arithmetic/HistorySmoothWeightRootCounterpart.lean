@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightArchimedeanDeriv
-import number_theory.ostmann.arithmetic.HistorySmoothWeightPivot
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightArchimedeanDeriv
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightPivot
 
 namespace OAI
 

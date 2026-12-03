@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialOddPowerBound
-import mathematical_physics.defocusing_nls.profile.RadialTruncatedNonlinearity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialOddPowerBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTruncatedNonlinearity
 
 namespace OAI
 

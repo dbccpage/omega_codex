@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.OneElectronCoordinates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OneElectronCoordinates
 
 namespace OAI
 

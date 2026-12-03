@@ -1,4 +1,4 @@
-import geometry.nikodym.riemannian.Distance
+import Geometry.Nikodym.Riemannian.Distance
 
 noncomputable section
 open Set Bundle Manifold

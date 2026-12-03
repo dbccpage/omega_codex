@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.matrix.OpNormDiagonal
-import probability.sk_gap.matrix.MatrixSeminorm
-import probability.sk_gap.gaussian.SquaredGaussianFourth
-import probability.sk_gap.localization.PreparationGrowth
+import Probability.SKGap.Matrix.OpNormDiagonal
+import Probability.SKGap.Matrix.MatrixSeminorm
+import Probability.SKGap.Gaussian.SquaredGaussianFourth
+import Probability.SKGap.Localization.PreparationGrowth
 
 namespace OAI
 

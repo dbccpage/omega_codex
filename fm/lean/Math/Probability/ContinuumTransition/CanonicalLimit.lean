@@ -1,4 +1,4 @@
-import probability.continuum_transition.DensityLimit
+import Probability.ContinuumTransition.DensityLimit
 
 namespace OAI
 

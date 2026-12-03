@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.radial.SqrtRealizationDefinitions
-import geometry.cylinder_covering.radial.PairedActualDefinitions
-import geometry.cylinder_covering.radial.TetraGeometryDefinitions
+import Geometry.CylinderCovering.Radial.SqrtRealizationDefinitions
+import Geometry.CylinderCovering.Radial.PairedActualDefinitions
+import Geometry.CylinderCovering.Radial.TetraGeometryDefinitions
 
 namespace OAI
 

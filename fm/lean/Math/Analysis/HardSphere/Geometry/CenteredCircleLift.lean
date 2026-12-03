@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.EuclideanTorus
-import analysis.hard_sphere.allocation.NormalizedNearestSeparated
+import Analysis.HardSphere.Geometry.EuclideanTorus
+import Analysis.HardSphere.Allocation.NormalizedNearestSeparated
 
 namespace OAI
 

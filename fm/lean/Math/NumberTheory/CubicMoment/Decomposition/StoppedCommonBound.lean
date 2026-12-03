@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedCommonPointwise
-import number_theory.cubic_moment.decomposition.StoppedCommonTail
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonPointwise
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonTail
 
 namespace OAI
 

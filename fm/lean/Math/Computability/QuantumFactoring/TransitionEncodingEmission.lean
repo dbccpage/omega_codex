@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.DescendingFilterEmission
+import Computability.QuantumFactoring.DescendingFilterEmission
 
 namespace OAI
 

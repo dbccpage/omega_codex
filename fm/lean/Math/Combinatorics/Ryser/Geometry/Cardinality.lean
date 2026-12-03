@@ -1,4 +1,4 @@
-import combinatorics.ryser.geometry.Basic
+import Combinatorics.Ryser.Geometry.Basic
 import Mathlib.Data.Finset.Option
 import Mathlib.Data.Finset.Sum
 import Mathlib.Data.Fintype.Card

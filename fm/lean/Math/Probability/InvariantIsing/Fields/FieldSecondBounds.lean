@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSecondFamily
+import Probability.InvariantIsing.Fields.FieldSecondFamily
 
 namespace OAI
 

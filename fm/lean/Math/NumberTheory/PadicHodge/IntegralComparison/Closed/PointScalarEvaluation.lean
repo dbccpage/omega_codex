@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.SectionEquationQuotientCoordinates
-import number_theory.padic_hodge.integral_comparison.closed.PointQuotientSquare
-import number_theory.padic_hodge.integral_comparison.koszul_point.SectionQuotient
+import NumberTheory.PadicHodge.IntegralComparison.SectionEquationQuotientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Closed.PointQuotientSquare
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.SectionQuotient
 
 /-! # Point Scalar Evaluation -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.StrongMildRepresentative
+import MathematicalPhysics.Boltzmann.Compactness.StrongMildRepresentative
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 namespace OAI

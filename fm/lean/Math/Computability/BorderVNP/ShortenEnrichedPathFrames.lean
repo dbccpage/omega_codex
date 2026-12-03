@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEnrichedNodeEnvelope
-import computability.border_vnp.ShortenEnrichedNamedPath
+import Computability.BorderVNP.ShortenEnrichedNodeEnvelope
+import Computability.BorderVNP.ShortenEnrichedNamedPath
 
 /-! # Selecting the actual frame family of a prepared shortening path
 

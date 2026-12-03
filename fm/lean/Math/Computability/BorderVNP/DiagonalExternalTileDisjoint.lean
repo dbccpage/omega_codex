@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalTileRows
+import Computability.BorderVNP.DiagonalExternalTileRows
 
 /-! # Nonoverlap of the frozen positive old-word fragments within a retained tile -/
 

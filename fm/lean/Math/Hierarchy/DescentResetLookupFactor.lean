@@ -1,4 +1,4 @@
-import hierarchy.DescentResetSelectedLookupVolume
+import Hierarchy.DescentResetSelectedLookupVolume
 
 namespace OAI
 /-! A uniform polynomial for the processes controlled by local operand and node counts. -/

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.plateau.Thread
+import Analysis.FourierLLogL.Plateau.Thread
 
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

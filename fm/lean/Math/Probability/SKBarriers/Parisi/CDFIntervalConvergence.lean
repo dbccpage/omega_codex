@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFDerivativeConvergence
-import probability.sk_barriers.gaussian.LipschitzCDFStability
+import Probability.SKBarriers.Parisi.CDFDerivativeConvergence
+import Probability.SKBarriers.Gaussian.LipschitzCDFStability
 
 namespace OAI
 

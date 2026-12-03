@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.BorderCircuitProjection
-import linear_algebra.spectral_books.ProjectionGrowth
-import linear_algebra.spectral_books.SignedWitnessBorder
-import linear_algebra.spectral_books.independent_set_graph.ChoiceTable
-import linear_algebra.spectral_books.independent_set_graph.IndependentSetCompleteGraphs
+import LinearAlgebra.SpectralBooks.BorderCircuitProjection
+import LinearAlgebra.SpectralBooks.ProjectionGrowth
+import LinearAlgebra.SpectralBooks.SignedWitnessBorder
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.ChoiceTable
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.IndependentSetCompleteGraphs
 
 /-! # Stretched-exponential hardness of subcubic bipartite independent-set grids
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.TensorFrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.TensorFrameSections
 
 /-! # Tensor Triple Naturality -/
 

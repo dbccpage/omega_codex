@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedCorePreparation
-import analysis.circle_domains.transfer.GridPreparation
+import Analysis.CircleDomains.Rigidity.MaskedCorePreparation
+import Analysis.CircleDomains.Transfer.GridPreparation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.splicing.ReferenceLaws
+import Probability.UnimodularPercolation.Splicing.ReferenceLaws
 
 namespace OAI
 

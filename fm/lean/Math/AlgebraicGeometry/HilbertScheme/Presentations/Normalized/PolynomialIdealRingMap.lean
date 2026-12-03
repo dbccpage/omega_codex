@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialSpecialization
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.GeneratorsRingMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialSpecialization
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.GeneratorsRingMap
 
 /-! # Polynomial Ideal Ring Map -/
 

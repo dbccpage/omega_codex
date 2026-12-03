@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.TracialCoverReduction
-import analysis.bounded_hochschild.FiniteNormalState
-import analysis.bounded_hochschild.CentralTypeIIInheritance
+import Analysis.BoundedHochschild.TracialCoverReduction
+import Analysis.BoundedHochschild.FiniteNormalState
+import Analysis.BoundedHochschild.CentralTypeIIInheritance
 
 namespace OAI
 

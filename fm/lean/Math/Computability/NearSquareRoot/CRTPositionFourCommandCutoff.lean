@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledReserveCutoff
-import computability.near_square_root.PhysicalWalshParamLiterals
+import Computability.NearSquareRoot.CRTControlledReserveCutoff
+import Computability.NearSquareRoot.PhysicalWalshParamLiterals
 
 /-! # A named width guard for the position commands
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.CoefficientCechComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.CoefficientCechComparison
 import Mathlib.Algebra.Algebra.Tower
 
 /-! # Coefficient Composition -/

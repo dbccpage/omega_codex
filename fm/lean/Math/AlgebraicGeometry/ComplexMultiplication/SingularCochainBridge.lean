@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.InjectiveChainDual
-import algebraic_topology.singular.CohomologyTo
+import AlgebraicTopology.Cohomology.Singular.InjectiveChainDual
+import AlgebraicTopology.Singular.CohomologyTo
 
 /-! # Singular Cochain Bridge -/
 

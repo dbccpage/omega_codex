@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualRetainedPrefix
-import number_theory.two_point.bounds.ProgressionGateOnEdge
+import NumberTheory.TwoPoint.Bounds.ActualRetainedPrefix
+import NumberTheory.TwoPoint.Bounds.ProgressionGateOnEdge
 
 namespace OAI
 

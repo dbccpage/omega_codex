@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.MonomialCharacterMean
+import Combinatorics.Progressions.Fourier.MonomialCharacterMean
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.switch_chain.PairAssignmentMoves
-import probability.switch_chain.PairFiberEnergy
-import probability.switch_chain.PairSquaredEnergy
+import Probability.SwitchChain.PairAssignmentMoves
+import Probability.SwitchChain.PairFiberEnergy
+import Probability.SwitchChain.PairSquaredEnergy
 
 namespace OAI
 

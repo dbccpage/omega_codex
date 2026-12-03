@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedRoughSupport
+import NumberTheory.CubicMoment.Decomposition.StoppedRoughSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.completion.ClosedStarIdealQuotientNorm
+import Analysis.Pureness.Completion.ClosedStarIdealQuotientNorm
 
 namespace OAI
 noncomputable section

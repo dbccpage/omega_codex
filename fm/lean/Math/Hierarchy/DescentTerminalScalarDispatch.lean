@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalScalarTransposes
-import hierarchy.DescentTerminalBankRead
+import Hierarchy.DescentTerminalScalarTransposes
+import Hierarchy.DescentTerminalBankRead
 
 namespace OAI
 /-! # One native scalar-key issue per common paid row -/

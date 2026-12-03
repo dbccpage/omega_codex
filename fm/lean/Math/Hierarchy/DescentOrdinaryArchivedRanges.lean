@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOrdinaryRangeExit
-import hierarchy.DescentOrdinaryIssuedRange
-import hierarchy.DescentArchiveOriginalSlot
-import hierarchy.DescentOriginalRangeSlots
+import Hierarchy.DescentDatedOrdinaryRangeExit
+import Hierarchy.DescentOrdinaryIssuedRange
+import Hierarchy.DescentArchiveOriginalSlot
+import Hierarchy.DescentOriginalRangeSlots
 
 namespace OAI
 /-! # Reading the semantic operand interval after both ordinary counters have run -/

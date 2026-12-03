@@ -1,4 +1,4 @@
-import analysis.numerical_range.ConformalGluing
+import Analysis.NumericalRange.ConformalGluing
 
 namespace OAI
 

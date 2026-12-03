@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Stability
+import Analysis.SegmentLenses.Stability
 
 namespace OAI
 

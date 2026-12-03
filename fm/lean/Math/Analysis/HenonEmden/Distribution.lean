@@ -1,4 +1,4 @@
-import analysis.henon_emden.OriginBounds
+import Analysis.HenonEmden.OriginBounds
 
 namespace OAI
 

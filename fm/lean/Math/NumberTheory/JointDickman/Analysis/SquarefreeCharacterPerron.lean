@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreeCharacterFactorization
-import number_theory.joint_dickman.analysis.SquarefreePerronAll
+import NumberTheory.JointDickman.Analysis.SquarefreeCharacterFactorization
+import NumberTheory.JointDickman.Analysis.SquarefreePerronAll
 
 namespace OAI
 

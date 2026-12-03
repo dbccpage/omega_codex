@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFirstUseProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedTable
-import computability.quantum_factoring.BitStackListIndex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFirstUseProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedTable
+import Computability.QuantumFactoring.BitStackListIndex
 
 namespace OAI
 

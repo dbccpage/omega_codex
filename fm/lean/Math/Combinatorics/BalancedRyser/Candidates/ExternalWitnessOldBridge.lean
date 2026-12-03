@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateOldExternalOverlap
-import combinatorics.balanced_ryser.construction.ExternalWitnessPartition
+import Combinatorics.BalancedRyser.Candidates.CandidateOldExternalOverlap
+import Combinatorics.BalancedRyser.Construction.ExternalWitnessPartition
 
 namespace OAI
 

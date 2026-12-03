@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.MixedExternalSupportedEnergy
-import number_theory.ostmann.arithmetic.MovingTemplateLogNorm
-import number_theory.ostmann.arithmetic.MovingTemplateMaskedSymmetrization
-import number_theory.ostmann.arithmetic.MovingBulkOriginalCoefficient
+import NumberTheory.Ostmann.Characters.MixedExternalSupportedEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLogNorm
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateMaskedSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingBulkOriginalCoefficient
 
 namespace OAI
 

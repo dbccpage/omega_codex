@@ -1,9 +1,9 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularStoppedLongBinSaving
-import number_theory.cubic_moment.angular.AngularStoppedShortBinSaving
-import number_theory.cubic_moment.decomposition.StoppedSequenceSW
-import number_theory.cubic_moment.decomposition.StoppedLongBinSaving
-import number_theory.cubic_moment.decomposition.StoppedShortBinSaving
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularStoppedLongBinSaving
+import NumberTheory.CubicMoment.Angular.AngularStoppedShortBinSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedSequenceSW
+import NumberTheory.CubicMoment.Decomposition.StoppedLongBinSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedShortBinSaving
 
 namespace OAI
 

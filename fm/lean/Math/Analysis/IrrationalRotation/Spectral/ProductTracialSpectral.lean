@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.product.ProductTracialVector
-import analysis.irrational_rotation.spectral.ProductSpectralBundle
-import analysis.irrational_rotation.spectral.ProductDeterminantBounds
-import analysis.irrational_rotation.spectral.VectorSpectral
+import Analysis.IrrationalRotation.Product.ProductTracialVector
+import Analysis.IrrationalRotation.Spectral.ProductSpectralBundle
+import Analysis.IrrationalRotation.Spectral.ProductDeterminantBounds
+import Analysis.IrrationalRotation.Spectral.VectorSpectral
 
 namespace OAI
 

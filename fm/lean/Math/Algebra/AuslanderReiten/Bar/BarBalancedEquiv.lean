@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.BarBalancedModule
+import Algebra.AuslanderReiten.Bar.BarBalancedModule
 
 namespace OAI
 

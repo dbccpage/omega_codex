@@ -1,5 +1,5 @@
-import hierarchy.DescentClosedStemRoster
-import hierarchy.DescentResetContactLocalRoster
+import Hierarchy.DescentClosedStemRoster
+import Hierarchy.DescentResetContactLocalRoster
 
 namespace OAI
 /-! # Bounded original, public and private reset parents at each reached receiver -/

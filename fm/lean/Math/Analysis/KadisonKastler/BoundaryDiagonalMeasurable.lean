@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BoundaryDiagonal
-import analysis.kadison_kastler.ConcreteTraceHilbert
+import Analysis.KadisonKastler.BoundaryDiagonal
+import Analysis.KadisonKastler.ConcreteTraceHilbert
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
 import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order

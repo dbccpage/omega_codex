@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTailPowerBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTailPowerBounds
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

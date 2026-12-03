@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingInputProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawFamilyProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingInputProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawFamilyProgram
 
 namespace OAI
 

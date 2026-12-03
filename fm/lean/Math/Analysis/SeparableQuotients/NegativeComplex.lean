@@ -1,4 +1,4 @@
-import analysis.separable_quotients.ProductQuotients
+import Analysis.SeparableQuotients.ProductQuotients
 
 namespace OAI
 

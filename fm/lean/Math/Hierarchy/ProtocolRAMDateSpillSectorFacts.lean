@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideChronologicalOrder
-import hierarchy.TaggedWideRoleSheetRun
-import hierarchy.TaggedWireRolePageCore
+import Hierarchy.TaggedWideChronologicalOrder
+import Hierarchy.TaggedWideRoleSheetRun
+import Hierarchy.TaggedWireRolePageCore
 
 namespace OAI
 /-! # The two mounted chronological role sheets and their stride table -/

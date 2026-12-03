@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.NormalizedHomogeneousPolynomials
+import AlgebraicGeometry.Comparison.Betti.NormalizedHomogeneousPolynomials
 
 /-! # Negative Polynomial Coefficient Equiv -/
 

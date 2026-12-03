@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.caps.Symmetry
-import geometry.cylinder_covering.footprints.Footprints
-import geometry.cylinder_covering.radial.SetProjection
+import Geometry.CylinderCovering.Caps.Symmetry
+import Geometry.CylinderCovering.Footprints.Footprints
+import Geometry.CylinderCovering.Radial.SetProjection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverDeckFrameOperations
-import computability.border_vnp.CoverDeckLookupFrame
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.CoverDeckFrameOperations
+import Computability.BorderVNP.CoverDeckLookupFrame
+import Computability.BorderVNP.CrossingParallelFrame
 
 /-!
 # Relative metadata selected by low product-tile addresses

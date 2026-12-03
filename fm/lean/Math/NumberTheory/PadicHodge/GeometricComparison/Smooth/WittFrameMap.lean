@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.WittDividedPowerNaturality
-import number_theory.padic_hodge.geometric_comparison.PDTruncationFunctor
-import number_theory.padic_hodge.integral_comparison.smooth_witt.WittFrame
-import number_theory.padic_hodge.integral_comparison.bounded_open.Equivalence
+import NumberTheory.PadicHodge.GeometricComparison.WittDividedPowerNaturality
+import NumberTheory.PadicHodge.GeometricComparison.PDTruncationFunctor
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.WittFrame
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Equivalence
 
 /-! # Witt Frame Map -/
 

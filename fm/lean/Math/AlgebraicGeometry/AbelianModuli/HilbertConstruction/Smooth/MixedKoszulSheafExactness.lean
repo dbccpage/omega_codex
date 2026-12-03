@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.MixedKoszulStalkExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.LineBundleCommonFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.StalkOpenRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PointStalkRegularParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.MixedKoszulStalkExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.LineBundleCommonFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.StalkOpenRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PointStalkRegularParameters
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 
 /-! # Mixed Koszul Sheaf Exactness -/

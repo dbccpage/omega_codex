@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.ReturnEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SegreOver
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.ReturnEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SegreOver
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
 
 /-! # Products -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.OrderProgramEtalePullback
-import algebraic_geometry.resolution.blowups.MonomialProgramEtalePullback
-import algebraic_geometry.resolution.blowups.surface.ResidualProgramNaturality
-import algebraic_geometry.resolution.blowups.SameEtalePullbackExistence
-import algebraic_geometry.resolution.blowups.ideal.ComplementEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.OrderProgramEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.MonomialProgramEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Surface.ResidualProgramNaturality
+import AlgebraicGeometry.Resolution.Blowups.SameEtalePullbackExistence
+import AlgebraicGeometry.Resolution.Blowups.Ideal.ComplementEtalePullback
 
 /-! # Residual Program Etale Pullback -/
 

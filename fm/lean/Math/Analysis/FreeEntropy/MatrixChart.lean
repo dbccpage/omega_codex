@@ -1,4 +1,4 @@
-import analysis.free_entropy.CoordinateMask
+import Analysis.FreeEntropy.CoordinateMask
 
 namespace OAI
 

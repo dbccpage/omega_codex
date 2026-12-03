@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.LocallyFinite
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.LocallyFinite
 import Mathlib.Data.Finsupp.Basic
 import Mathlib.Topology.Instances.Real.Lemmas
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.geometry.ProfileTraceAdd
-import geometry.smooth_yau.geometry.PulledGradientNorm
-import geometry.smooth_yau.geometry.QuadraticRemainderSecondBound
+import Geometry.SmoothYau.Geometry.ProfileTraceAdd
+import Geometry.SmoothYau.Geometry.PulledGradientNorm
+import Geometry.SmoothYau.Geometry.QuadraticRemainderSecondBound
 
 namespace OAI
 

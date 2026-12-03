@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorAdviceSerialization
-import computability.vpvnp.PerronBounds
+import Computability.VPVNP.EvaluatorAdviceSerialization
+import Computability.VPVNP.PerronBounds
 
 /-!
 # Size of the advice and indices of the finite slice evaluator

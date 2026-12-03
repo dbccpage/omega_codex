@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.IndependentLinearCut
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IndependentLinearCut
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Cut Away From Point -/

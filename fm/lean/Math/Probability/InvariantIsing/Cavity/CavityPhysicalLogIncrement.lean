@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityPhysicalCutoffComparison
-import probability.invariant_ising.cavity.CavityFiniteCappedIncrement
-import probability.invariant_ising.cavity.CavityProjectorLog
-import probability.invariant_ising.cavity.CavityLogMap
+import Probability.InvariantIsing.Cavity.CavityPhysicalCutoffComparison
+import Probability.InvariantIsing.Cavity.CavityFiniteCappedIncrement
+import Probability.InvariantIsing.Cavity.CavityProjectorLog
+import Probability.InvariantIsing.Cavity.CavityLogMap
 
 namespace OAI
 

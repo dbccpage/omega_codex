@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaWeightedTest
+import NumberTheory.CubicMoment.Theta.CubicThetaWeightedTest
 
 namespace OAI
 

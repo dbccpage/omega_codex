@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.Supports
-import algebraic_geometry.intersection_theory.projection_formula.ProperCycleLinearity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProperCycleLinearity
 
 /-! # Cycle Support -/
 

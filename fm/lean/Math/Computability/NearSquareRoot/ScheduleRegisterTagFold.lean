@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleRegisterAlignEffectiveTask
-import computability.near_square_root.ScheduleRegisterLookup
-import computability.near_square_root.KernelSelectorAlign
-import computability.near_square_root.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveTask
+import Computability.NearSquareRoot.ScheduleRegisterLookup
+import Computability.NearSquareRoot.KernelSelectorAlign
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
 
 /-! # Emitting the fold over an arity-dependent alphabet and state set -/
 

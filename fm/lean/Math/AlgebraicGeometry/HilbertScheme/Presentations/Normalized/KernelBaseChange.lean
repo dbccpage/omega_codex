@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.OverlapEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.OverlapEquations
 
 /-! # Kernel Base Change -/
 

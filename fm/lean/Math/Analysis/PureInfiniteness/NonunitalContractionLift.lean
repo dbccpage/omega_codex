@@ -1,5 +1,5 @@
-import analysis.jiang_su.c_star_algebras.ContractionLift
-import analysis.weak_infiniteness.NuclearTensorMap
+import Analysis.JiangSu.CStarAlgebras.ContractionLift
+import Analysis.WeakInfiniteness.NuclearTensorMap
 
 namespace OAI
 

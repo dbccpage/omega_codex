@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseActual
-import number_theory.ostmann.construction.SourceFrequencyBounds
-import number_theory.ostmann.construction.SourceRangeSeparation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseActual
+import NumberTheory.Ostmann.Construction.SourceFrequencyBounds
+import NumberTheory.Ostmann.Construction.SourceRangeSeparation
 
 namespace OAI
 

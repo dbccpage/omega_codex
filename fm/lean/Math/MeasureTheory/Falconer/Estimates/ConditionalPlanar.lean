@@ -1,8 +1,8 @@
-import measure_theory.falconer.estimates.AllDimensions
-import measure_theory.falconer.shells.TwoRootApproximations
-import measure_theory.falconer.estimates.SourceAssemblyParameters
-import measure_theory.falconer.estimates.Published
-import measure_theory.falconer.shells.ShellReconstruction
+import MeasureTheory.Falconer.Estimates.AllDimensions
+import MeasureTheory.Falconer.Shells.TwoRootApproximations
+import MeasureTheory.Falconer.Estimates.SourceAssemblyParameters
+import MeasureTheory.Falconer.Estimates.Published
+import MeasureTheory.Falconer.Shells.ShellReconstruction
 
 namespace OAI
 

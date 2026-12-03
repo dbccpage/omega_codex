@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.affine.FlasqueVanishing
-import number_theory.padic_hodge.geometric_comparison.module.AcyclicResolutionSections
+import NumberTheory.PadicHodge.GeometricComparison.Affine.FlasqueVanishing
+import NumberTheory.PadicHodge.GeometricComparison.Module.AcyclicResolutionSections
 
 /-! # Restricted Resolution -/
 

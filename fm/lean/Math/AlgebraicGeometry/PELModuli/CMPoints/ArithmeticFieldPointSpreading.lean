@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.ArithmeticPointSpreading
-import algebraic_geometry.pel_moduli.cm_points.ArithmeticBaseMaps
+import AlgebraicGeometry.PELModuli.CMPoints.ArithmeticPointSpreading
+import AlgebraicGeometry.PELModuli.CMPoints.ArithmeticBaseMaps
 
 /-! # Arithmetic Field Point Spreading -/
 

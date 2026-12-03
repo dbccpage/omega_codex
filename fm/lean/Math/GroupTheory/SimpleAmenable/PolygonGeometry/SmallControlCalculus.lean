@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.OperationalControl
-import group_theory.simple_amenable.central_covers.FullAlphabetGeneration
+import GroupTheory.SimpleAmenable.PolygonGeometry.OperationalControl
+import GroupTheory.SimpleAmenable.CentralCovers.FullAlphabetGeneration
 
 namespace OAI
 

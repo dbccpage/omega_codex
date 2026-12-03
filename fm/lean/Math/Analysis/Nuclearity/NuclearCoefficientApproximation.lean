@@ -1,5 +1,5 @@
-import analysis.nuclearity.CommutantNullCone
-import analysis.pure_infiniteness.CoefficientConeClosure
+import Analysis.Nuclearity.CommutantNullCone
+import Analysis.PureInfiniteness.CoefficientConeClosure
 
 namespace OAI
 

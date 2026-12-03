@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinaryGeometry
-import hierarchy.DescentNamedRegisteredStaticCore
+import Hierarchy.DescentRegisteredOrdinaryGeometry
+import Hierarchy.DescentNamedRegisteredStaticCore
 
 namespace OAI
 /-! # Size of the actual ordinary donor's epoch shelf conversion -/

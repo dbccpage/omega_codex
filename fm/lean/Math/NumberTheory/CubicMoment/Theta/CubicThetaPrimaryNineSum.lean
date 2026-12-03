@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimaryResidueNine
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryResidueNine
 
 namespace OAI
 

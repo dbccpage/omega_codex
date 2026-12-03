@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleTensorVertexBridge
-import algebra.finitistic.localization.NativeArrowBridge
+import Algebra.Finitistic.Bimodule.BimoduleTensorVertexBridge
+import Algebra.Finitistic.Localization.NativeArrowBridge
 
 namespace OAI
 noncomputable section

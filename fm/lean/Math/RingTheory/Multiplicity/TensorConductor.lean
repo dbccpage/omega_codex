@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.PerfectDomainStagesTensorTo
+import RingTheory.Multiplicity.PerfectDomainStagesTensorTo
 
 namespace OAI
 

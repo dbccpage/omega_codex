@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fourier.Window
+import Computability.IntegerMultiplication.Fourier.Window
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.IdealMultiplicative
-import number_theory.dirichlet_l.detector.SourcePrime
+import NumberTheory.DirichletL.Detector.IdealMultiplicative
+import NumberTheory.DirichletL.Detector.SourcePrime
 
 namespace OAI
 

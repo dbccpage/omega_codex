@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.Transport
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.Intrinsic
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.FineClassification
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.FineProjectors
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.KernelBlocks
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.TransportWitness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.Transport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.Intrinsic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.FineClassification
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.FineProjectors
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.KernelBlocks
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.TransportWitness
 
 /-! # Intrinsic Classification -/
 

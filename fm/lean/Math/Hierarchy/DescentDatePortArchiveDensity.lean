@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRegisterState
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentDatedRegisterState
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # The two actual incoming pitches on the chronological ports -/

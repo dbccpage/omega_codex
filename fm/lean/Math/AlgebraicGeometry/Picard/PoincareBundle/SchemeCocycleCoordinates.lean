@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.NaturalSchemeCocycle
-import algebraic_geometry.picard.poincare_bundle.NaturalAlgebraCocycle
-import algebraic_geometry.picard.poincare_bundle.affine.CocyclePoints
-import algebraic_geometry.abelian_scheme.cartier_duality.HopfScalarsOf
+import AlgebraicGeometry.Picard.PoincareBundle.NaturalSchemeCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.NaturalAlgebraCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CocyclePoints
+import AlgebraicGeometry.AbelianScheme.CartierDuality.HopfScalarsOf
 
 /-! # Scheme Cocycle Coordinates -/
 

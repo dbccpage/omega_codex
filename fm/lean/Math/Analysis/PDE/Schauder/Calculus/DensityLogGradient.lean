@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.periodic.HigherJet
-import analysis.pde.schauder.calculus.DensityGradientHolder
-import analysis.normed.function.holder.boundary.LogCoefficient
+import Analysis.PDE.Dirichlet.Periodic.HigherJet
+import Analysis.PDE.Schauder.Calculus.DensityGradientHolder
+import Analysis.Normed.Function.Holder.Boundary.LogCoefficient
 
 noncomputable section
 open Set Module

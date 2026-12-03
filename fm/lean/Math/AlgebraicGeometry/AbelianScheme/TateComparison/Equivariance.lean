@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.TateAction
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedComposites
+import AlgebraicGeometry.AbelianScheme.TateComparison.TateAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedComposites
 
 /-! # Equivariance -/
 

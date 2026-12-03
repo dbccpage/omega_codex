@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedOriginalArchive
-import hierarchy.DescentSeedLocalEnumeration
+import Hierarchy.DescentNamedOriginalArchive
+import Hierarchy.DescentSeedLocalEnumeration
 
 namespace OAI
 /-! The original per-site seed order, transported through the physically named first world. -/

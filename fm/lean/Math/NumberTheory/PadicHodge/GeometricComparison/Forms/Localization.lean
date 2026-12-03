@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.forms.CoordinateLinearity
-import number_theory.padic_hodge.geometric_comparison.forms.EtaleEquivalence
+import NumberTheory.PadicHodge.GeometricComparison.Forms.CoordinateLinearity
+import NumberTheory.PadicHodge.GeometricComparison.Forms.EtaleEquivalence
 
 /-! # Localization -/
 

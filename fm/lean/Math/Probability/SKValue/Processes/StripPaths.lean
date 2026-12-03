@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.equations.Cutoff
-import probability.sk_value.equations.LipschitzCompMemLpFinite
-import probability.sk_value.processes.Measurable
+import Probability.SKValue.Equations.Cutoff
+import Probability.SKValue.Equations.LipschitzCompMemLpFinite
+import Probability.SKValue.Processes.Measurable
 
 namespace OAI
 

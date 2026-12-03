@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.AffineDirectionCounting
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.probability.UniformRestriction
+import Combinatorics.BalancedRyser.Incidence.AffineDirectionCounting
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Probability.UniformRestriction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.CoefficientBaseChangeConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.GlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.CoefficientBaseChangeConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.GlobalFunctions
 
 /-! # Local Ring Pullback Constants -/
 

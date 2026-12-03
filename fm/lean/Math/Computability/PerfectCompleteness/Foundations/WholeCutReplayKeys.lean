@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.WholeCutLocalityLemmas
-import computability.perfect_completeness.foundations.RetainedKeyTransport
-import computability.perfect_completeness.foundations.WholeCutReplayLemmas
+import Computability.PerfectCompleteness.Construction.WholeCutLocalityLemmas
+import Computability.PerfectCompleteness.Foundations.RetainedKeyTransport
+import Computability.PerfectCompleteness.Foundations.WholeCutReplayLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.BackwardRecurrenceSets
-import group_theory.polycyclic_recognition.analysis.BackwardSwitchProbability
+import GroupTheory.PolycyclicRecognition.Algebra.BackwardRecurrenceSets
+import GroupTheory.PolycyclicRecognition.Analysis.BackwardSwitchProbability
 
 namespace OAI
 

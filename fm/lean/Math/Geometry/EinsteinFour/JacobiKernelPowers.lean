@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiTraceProducts
-import geometry.einstein_four.JacobiCompression
+import Geometry.EinsteinFour.JacobiTraceProducts
+import Geometry.EinsteinFour.JacobiCompression
 
 namespace OAI
 

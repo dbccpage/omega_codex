@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenOriginalGeometryData
+import Computability.BorderVNP.PackedFrozenOriginalGeometryData
 
 /-! # Transporting evidence on the original cell directory -/
 

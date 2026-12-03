@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedEpochRetained
+import Hierarchy.DescentPackedEpochRetained
 
 namespace OAI
 /-! # Exact memory image of the packed epoch verifier, including rejected transcripts -/

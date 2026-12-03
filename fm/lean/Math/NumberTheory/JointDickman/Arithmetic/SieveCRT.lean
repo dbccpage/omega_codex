@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.PeriodicNonnegative
+import NumberTheory.JointDickman.Counting.PeriodicNonnegative
 import Mathlib.Data.ZMod.QuotientRing
 
 namespace OAI

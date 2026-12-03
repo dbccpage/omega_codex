@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CompleteCohomologyFiniteResolution
-import group_theory.polycyclic_recognition.finiteness.SubgroupInductionDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.CompleteCohomologyFiniteResolution
+import GroupTheory.PolycyclicRecognition.Finiteness.SubgroupInductionDimension
 
 namespace OAI
 

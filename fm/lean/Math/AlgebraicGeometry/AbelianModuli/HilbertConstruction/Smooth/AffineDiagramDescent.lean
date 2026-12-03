@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineDiagramAssembly
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConcreteAffineImmersionModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineDiagramAssembly
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConcreteAffineImmersionModels
 
 /-! # Affine Diagram Descent -/
 

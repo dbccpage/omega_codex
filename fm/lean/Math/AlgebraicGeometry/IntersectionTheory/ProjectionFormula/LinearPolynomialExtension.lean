@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.CoordinateNormalForm
-import algebraic_geometry.intersection_theory.projection_formula.RenamePolynomialExtension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.CoordinateNormalForm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.RenamePolynomialExtension
 
 /-! # Linear Polynomial Extension -/
 

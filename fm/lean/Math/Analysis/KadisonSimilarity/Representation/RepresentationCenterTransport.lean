@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.MatrixVonNeumannRange
-import analysis.kadison_similarity.representation.CentralDecomposition
+import Analysis.KadisonSimilarity.Tracial.MatrixVonNeumannRange
+import Analysis.KadisonSimilarity.Representation.CentralDecomposition
 
 namespace OAI
 

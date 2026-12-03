@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.Euler
-import algebraic_geometry.cycle_class.thom.tor_algebra.FiniteLength
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Euler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.FiniteLength
 
 /-! # Isolated Euler -/
 

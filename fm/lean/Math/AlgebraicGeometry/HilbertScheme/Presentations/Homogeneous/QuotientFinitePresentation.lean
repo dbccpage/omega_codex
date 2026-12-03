@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.PresentationBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.PresentationBaseChange
 import Mathlib.Algebra.Module.FinitePresentation
 
 /-! # Quotient Finite Presentation -/

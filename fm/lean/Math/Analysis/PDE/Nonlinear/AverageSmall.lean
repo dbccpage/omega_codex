@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.AverageHolder
+import Analysis.PDE.Nonlinear.AverageHolder
 
 /-! Smallness of the averaged coefficient from small endpoint oscillations. -/
 

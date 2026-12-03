@@ -1,4 +1,4 @@
-import analysis.cotype.Target
+import Analysis.Cotype.Target
 import Mathlib.Analysis.MeanInequalities
 
 namespace OAI

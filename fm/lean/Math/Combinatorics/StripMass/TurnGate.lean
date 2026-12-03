@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.CollisionLeaf
+import Combinatorics.StripMass.CollisionLeaf
 
 namespace OAI
 

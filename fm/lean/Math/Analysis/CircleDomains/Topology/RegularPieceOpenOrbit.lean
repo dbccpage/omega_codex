@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PieceFlowCoordinate
+import Analysis.CircleDomains.Selection.PieceFlowCoordinate
 
 namespace OAI
 

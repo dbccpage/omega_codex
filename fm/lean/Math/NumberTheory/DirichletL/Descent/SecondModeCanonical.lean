@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondSectorAssembly
-import number_theory.dirichlet_l.descent.SecondInheritedEnergy
+import NumberTheory.DirichletL.Descent.SecondSectorAssembly
+import NumberTheory.DirichletL.Descent.SecondInheritedEnergy
 
 namespace OAI
 

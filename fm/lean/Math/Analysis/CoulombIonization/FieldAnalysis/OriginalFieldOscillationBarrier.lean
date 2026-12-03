@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.BoundedL1PoissonBarrier
-import analysis.coulomb_ionization.localization.PosteriorSubmeanBarrier
-import analysis.coulomb_ionization.field_analysis.WeakPoissonOscillationBarrier
+import Analysis.CoulombIonization.FieldAnalysis.BoundedL1PoissonBarrier
+import Analysis.CoulombIonization.Localization.PosteriorSubmeanBarrier
+import Analysis.CoulombIonization.FieldAnalysis.WeakPoissonOscillationBarrier
 
 namespace OAI
 

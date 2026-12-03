@@ -1,13 +1,13 @@
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
-import algebraic_geometry.complex_points.analytic.OpenImmersion
-import algebraic_geometry.complex_points.analytic.ProjectiveCountability
-import algebraic_geometry.complex_points.analytic.PolynomialEvaluation
-import algebraic_geometry.complex_points.analytic.ProjectiveCharts
-import algebraic_geometry.foundations.scheme.ProjectiveChart
-import algebraic_geometry.foundations.scheme.ProjectiveChartPoint
-import algebraic_geometry.foundations.scheme.ProjectivePointInjective
-import algebraic_geometry.foundations.scheme.ProjectivePointSurjective
-import algebraic_geometry.foundations.scheme.ProjectiveComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCountability
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCharts
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChartPoint
+import AlgebraicGeometry.Foundations.Scheme.ProjectivePointInjective
+import AlgebraicGeometry.Foundations.Scheme.ProjectivePointSurjective
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveComplexPoints
 
 /-! # Projective Scheme -/
 

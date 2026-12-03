@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.Model
-import combinatorics.sharp_threshold.SupportDegree
+import Combinatorics.SharpThreshold.Model
+import Combinatorics.SharpThreshold.SupportDegree
 
 namespace OAI
 

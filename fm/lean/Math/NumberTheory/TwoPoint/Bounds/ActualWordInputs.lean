@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ProhibitedWordCircuit
-import number_theory.two_point.bounds.ActualWordStateIdentity
+import NumberTheory.TwoPoint.Walks.ProhibitedWordCircuit
+import NumberTheory.TwoPoint.Bounds.ActualWordStateIdentity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicBesselDerivativeBounds
-import number_theory.cubic_moment.estimates.CubicWhittakerBounds
+import NumberTheory.CubicMoment.Estimates.CubicBesselDerivativeBounds
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerBounds
 
 namespace OAI
 

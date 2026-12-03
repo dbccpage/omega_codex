@@ -1,4 +1,4 @@
-import geometry.polar_products.PlanarSquare
+import Geometry.PolarProducts.PlanarSquare
 
 namespace OAI
 

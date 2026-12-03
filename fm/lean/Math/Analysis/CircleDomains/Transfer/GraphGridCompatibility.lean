@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.OrderedGridCompatibility
+import Analysis.CircleDomains.Transfer.OrderedGridCompatibility
 
 namespace OAI
 

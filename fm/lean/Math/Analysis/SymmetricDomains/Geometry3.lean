@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.EulerSpectrum
-import analysis.symmetric_domains.ModelComplexField
-import analysis.symmetric_domains.Geometry2
+import Analysis.SymmetricDomains.EulerSpectrum
+import Analysis.SymmetricDomains.ModelComplexField
+import Analysis.SymmetricDomains.Geometry2
 
 namespace OAI
 

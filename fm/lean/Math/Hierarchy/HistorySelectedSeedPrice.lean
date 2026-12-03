@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedArchitecture
-import hierarchy.HistorySelectedSeedRun
-import three_flat.diagonal.PhysicalVisitRates
+import Hierarchy.HistorySelectedArchitecture
+import Hierarchy.HistorySelectedSeedRun
+import ThreeFlat.Diagonal.PhysicalVisitRates
 
 namespace OAI
 /-! # Charging the actual receiver seed instructions to the archive tariff -/

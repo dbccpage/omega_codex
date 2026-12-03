@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
-import analysis.hodge_theory.decomposition.Constructions
-import number_theory.padic_hodge.geometric_comparison.DegreeOne
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
+import Analysis.HodgeTheory.Decomposition.Constructions
+import NumberTheory.PadicHodge.GeometricComparison.DegreeOne
 
 /-! # Betti Filtration -/
 

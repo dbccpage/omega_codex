@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransport
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionToInjective
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransport
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionToInjective
 
 /-! # Exact Resolution Transport -/
 

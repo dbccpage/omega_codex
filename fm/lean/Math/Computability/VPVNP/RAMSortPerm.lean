@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSortNetwork
+import Computability.VPVNP.RAMSortNetwork
 import Mathlib.Data.List.OfFn
 
 /-!

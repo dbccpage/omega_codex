@@ -1,7 +1,7 @@
-import geometry.isometric_immersion.coordinates.OrientedPatchSquares
-import geometry.isometric_immersion.coordinates.AffinePushforward
-import geometry.isometric_immersion.metrics.ModelProfile
-import geometry.isometric_immersion.caps.EllipticCutoff
+import Geometry.IsometricImmersion.Coordinates.OrientedPatchSquares
+import Geometry.IsometricImmersion.Coordinates.AffinePushforward
+import Geometry.IsometricImmersion.Metrics.ModelProfile
+import Geometry.IsometricImmersion.Caps.EllipticCutoff
 
 namespace OAI
 

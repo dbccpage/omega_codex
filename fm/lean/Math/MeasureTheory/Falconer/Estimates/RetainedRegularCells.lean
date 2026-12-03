@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.RetainedCoarseIncidences
-import measure_theory.falconer.measures.CellRefinementMass
+import MeasureTheory.Falconer.Incidence.RetainedCoarseIncidences
+import MeasureTheory.Falconer.Measures.CellRefinementMass
 
 namespace OAI
 

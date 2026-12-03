@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialInclusionModel
+import Analysis.KadisonSimilarity.Tracial.TracialInclusionModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackSelectionTrace
+import Hierarchy.DescentPackSelectionTrace
 
 namespace OAI
 /-! # Turning first-fit receipts into the actual dense and raw pair-number counters -/

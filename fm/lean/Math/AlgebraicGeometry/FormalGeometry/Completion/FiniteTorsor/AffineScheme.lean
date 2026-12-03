@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.AffineRepresentation
-import algebraic_geometry.formal_geometry.completion.affine.SiteDensity
-import algebraic_geometry.formal_geometry.completion.DenseRepresentation
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.AffineRepresentation
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.SiteDensity
+import AlgebraicGeometry.FormalGeometry.Completion.DenseRepresentation
 
 /-! # Affine Scheme -/
 

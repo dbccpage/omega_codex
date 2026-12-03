@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.coupling.SeedOptions
+import Probability.Ballisticity.Coupling.SeedOptions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.radial.OverlapDefinitions
+import Geometry.CylinderCovering.Radial.OverlapDefinitions
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.HistorySelectedReached
-import hierarchy.HistorySelectedPublisher
-import hierarchy.HistorySelectedSeedPrice
-import three_flat.diagonal.HistoryCursorVisits
+import Hierarchy.HistorySelectedReached
+import Hierarchy.HistorySelectedPublisher
+import Hierarchy.HistorySelectedSeedPrice
+import ThreeFlat.Diagonal.HistoryCursorVisits
 
 namespace OAI
 /-! # A funded, originally issued seed arm at a reached receiver cursor -/

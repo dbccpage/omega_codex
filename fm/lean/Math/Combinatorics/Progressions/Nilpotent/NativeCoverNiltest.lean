@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SplitCoverProjection
+import Combinatorics.Progressions.Linear.SplitCoverProjection
 
 namespace OAI
 

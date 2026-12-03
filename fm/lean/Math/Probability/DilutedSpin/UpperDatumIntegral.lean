@@ -1,4 +1,4 @@
-import probability.diluted_spin.UpperCountMean
+import Probability.DilutedSpin.UpperCountMean
 
 namespace OAI
 

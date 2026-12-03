@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.CheckedUnionSymmetry
-import representation_theory.universal_square.finite.DegreeLeaves37
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.CheckedUnionSymmetry
+import RepresentationTheory.UniversalSquare.Finite.DegreeLeaves37
 
 namespace OAI
 

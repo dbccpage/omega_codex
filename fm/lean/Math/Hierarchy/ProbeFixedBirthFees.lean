@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedReceipts
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProtocolRAMCalendarLiveFee
-import hierarchy.ProtocolRAMCalendarRemainders
+import Hierarchy.ProbeFixedReceipts
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProtocolRAMCalendarLiveFee
+import Hierarchy.ProtocolRAMCalendarRemainders
 
 namespace OAI
 /-! # The active capacity bill of the fixed native calendar -/

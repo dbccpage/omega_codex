@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.BoundaryNormalMatch
-import geometry.surface_immersion.whitney.BoundaryInvariantCollar
+import Geometry.SurfaceImmersion.Geometry.BoundaryNormalMatch
+import Geometry.SurfaceImmersion.Whitney.BoundaryInvariantCollar
 
 namespace OAI
 

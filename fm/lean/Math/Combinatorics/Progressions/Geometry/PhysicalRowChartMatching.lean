@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.PhysicalSiteProjection
+import Combinatorics.Progressions.Linear.PhysicalSiteProjection
 
 namespace OAI
 

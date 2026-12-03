@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CyclicSpectralNorm
-import analysis.commutator.DecomposableOperator
+import Analysis.Commutator.CyclicSpectralNorm
+import Analysis.Commutator.DecomposableOperator
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailJets
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailJets
 
 namespace OAI
 

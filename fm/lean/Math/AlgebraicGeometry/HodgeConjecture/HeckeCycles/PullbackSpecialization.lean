@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ValuativePoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BaseChangeEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ValuativePoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BaseChangeEvaluation
 
 /-! # Pullback Specialization -/
 

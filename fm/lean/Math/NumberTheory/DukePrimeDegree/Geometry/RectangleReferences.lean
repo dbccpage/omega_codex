@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootRectangleMeasures
+import NumberTheory.DukePrimeDegree.Geometry.RootRectangleMeasures
 
 namespace OAI
 

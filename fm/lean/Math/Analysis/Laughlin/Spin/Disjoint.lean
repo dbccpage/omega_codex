@@ -1,6 +1,6 @@
 import Mathlib.Analysis.RCLike.Basic
 import Mathlib.LinearAlgebra.Matrix.DotProduct
-import analysis.laughlin.spin.Schur
+import Analysis.Laughlin.Spin.Schur
 
 namespace OAI
 

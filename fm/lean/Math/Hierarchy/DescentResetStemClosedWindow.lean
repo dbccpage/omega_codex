@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemPhysical
-import hierarchy.DescentResetStemTicketBook
-import hierarchy.DescentResetStemWindowIssuer
+import Hierarchy.DescentResetStemPhysical
+import Hierarchy.DescentResetStemTicketBook
+import Hierarchy.DescentResetStemWindowIssuer
 
 namespace OAI
 /-! # Reading closed reset stem tickets from the original signed RAM window -/

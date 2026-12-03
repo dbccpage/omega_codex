@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleSl2Bound
+import RepresentationTheory.VertexAlgebra.ModuleSl2Bound
 
 namespace OAI
 

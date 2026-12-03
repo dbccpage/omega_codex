@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondExceptionalFamilyUniform
+import NumberTheory.DirichletL.Moments.SecondExceptionalFamilyUniform
 
 namespace OAI
 

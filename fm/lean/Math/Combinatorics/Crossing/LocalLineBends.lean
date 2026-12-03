@@ -1,5 +1,5 @@
-import combinatorics.crossing.ParallelDirection
-import combinatorics.crossing.FiniteEventualRadius
+import Combinatorics.Crossing.ParallelDirection
+import Combinatorics.Crossing.FiniteEventualRadius
 import Mathlib.Analysis.Convex.PathConnected
 
 namespace OAI

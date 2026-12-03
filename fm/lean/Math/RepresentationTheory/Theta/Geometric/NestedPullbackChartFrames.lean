@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.OpenFramesFactored
-import representation_theory.theta.geometric.pullback.SquareFrames
+import RepresentationTheory.Theta.Geometric.OpenFramesFactored
+import RepresentationTheory.Theta.Geometric.Pullback.SquareFrames
 
 /-! # Nested Pullback Chart Frames -/
 

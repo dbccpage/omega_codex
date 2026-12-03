@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProjectionCramer
-import optimization.linear_programming.compression.ProjectionCuts
+import Optimization.LinearProgramming.Compression.ProjectionCramer
+import Optimization.LinearProgramming.Compression.ProjectionCuts
 
 /-! # Clearing projected systems row by row
 

@@ -2,7 +2,7 @@ import Mathlib.Algebra.Module.Submodule.Equiv
 import Mathlib.Algebra.Regular.Defs
 import Mathlib.RingTheory.GradedAlgebra.Homogeneous.Ideal
 import Mathlib.RingTheory.Ideal.Quotient.Operations
-import number_theory.siegel_zeros.hilbert.HomogeneousSections
+import NumberTheory.SiegelZeros.Hilbert.HomogeneousSections
 
 namespace OAI
 

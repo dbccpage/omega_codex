@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.BlockDiagonalAlgebra
+import NumberTheory.DukePrimeDegree.Dynamics.BlockDiagonalAlgebra
 import Mathlib.Dynamics.Ergodic.Conservative
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Analysis.SpecificLimits.Basic

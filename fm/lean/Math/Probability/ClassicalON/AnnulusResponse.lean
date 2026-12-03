@@ -1,4 +1,4 @@
-import probability.classical_on.RotationInequality
+import Probability.ClassicalON.RotationInequality
 
 namespace OAI
 

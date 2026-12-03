@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.NativeIteratedDifferencing
-import combinatorics.progressions.estimates.NativeRetainedInverseIntervals
-import combinatorics.progressions.nilpotent.QuadraticPrimitiveNiltest
-import combinatorics.progressions.polynomial.StepOneScalarPhase
+import Combinatorics.Progressions.Estimates.NativeIteratedDifferencing
+import Combinatorics.Progressions.Estimates.NativeRetainedInverseIntervals
+import Combinatorics.Progressions.Nilpotent.QuadraticPrimitiveNiltest
+import Combinatorics.Progressions.Polynomial.StepOneScalarPhase
 
 namespace OAI
 

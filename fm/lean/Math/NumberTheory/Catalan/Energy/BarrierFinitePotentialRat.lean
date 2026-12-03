@@ -10,8 +10,8 @@ import Mathlib.Tactic.Ring
 import Mathlib.Topology.Algebra.InfiniteSum.Order
 import Mathlib.Topology.Algebra.InfiniteSum.Ring
 import Mathlib.Topology.Algebra.Polynomial
-import number_theory.catalan.energy.BarrierChebyshevUSeries
-import number_theory.catalan.energy.BarrierTailPairRational
+import NumberTheory.Catalan.Energy.BarrierChebyshevUSeries
+import NumberTheory.Catalan.Energy.BarrierTailPairRational
 
 namespace OAI
 

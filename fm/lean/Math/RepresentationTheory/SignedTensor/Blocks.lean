@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.signed_tensor.Domination
+import RepresentationTheory.SignedTensor.Domination
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleGroupKernel
-import number_theory.cubic_moment.theta.CubicThetaCentralLargeTupleRestrictedSmoothed
+import NumberTheory.CubicMoment.Estimates.LargeTupleGroupKernel
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralLargeTupleRestrictedSmoothed
 
 namespace OAI
 

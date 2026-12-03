@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.processes.CrossMesh
-import probability.sk_value.equations.TestGenerator
+import Probability.SKValue.Processes.CrossMesh
+import Probability.SKValue.Equations.TestGenerator
 
 namespace OAI
 

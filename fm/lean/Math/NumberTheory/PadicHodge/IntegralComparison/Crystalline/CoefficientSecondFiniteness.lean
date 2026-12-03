@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DeRhamSecondFiniteness
-import number_theory.padic_hodge.integral_comparison.crystalline.CoefficientCechFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DeRhamSecondFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CoefficientCechFiniteness
 
 /-! # Coefficient Second Finiteness -/
 

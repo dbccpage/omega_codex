@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ShortConvolutionTypeILow
-import number_theory.cubic_moment.estimates.TypeIHeightRanges
+import NumberTheory.CubicMoment.Estimates.ShortConvolutionTypeILow
+import NumberTheory.CubicMoment.Estimates.TypeIHeightRanges
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.segment_lenses.ConeNorms
+import Analysis.SegmentLenses.ConeNorms
 
 namespace OAI
 

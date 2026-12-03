@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CandidateHeadSeparation
+import NumberTheory.TotientAsymptotic.CandidateHeadSeparation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Model
+import GroupTheory.Hyperbolic.Model
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramCommonSource
-import number_theory.dirichlet_l.detector.GramSourceBlock
+import NumberTheory.DirichletL.Detector.GramCommonSource
+import NumberTheory.DirichletL.Detector.GramSourceBlock
 
 namespace OAI
 

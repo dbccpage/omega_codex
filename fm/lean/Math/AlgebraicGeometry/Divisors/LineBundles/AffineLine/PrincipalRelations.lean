@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.Support
-import algebraic_geometry.divisors.line_bundles.affine_line.DivisorPullback
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.Support
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.DivisorPullback
 
 /-! # Principal Relations -/
 

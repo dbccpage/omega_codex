@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.SubexponentialPolynomialValues
-import group_theory.polycyclic_recognition.algebra.SubexponentialSections
-import group_theory.polycyclic_recognition.analysis.SubexponentialCompactImage
-import group_theory.polycyclic_recognition.algebra.ParameterSplit
+import GroupTheory.PolycyclicRecognition.Algebra.SubexponentialPolynomialValues
+import GroupTheory.PolycyclicRecognition.Algebra.SubexponentialSections
+import GroupTheory.PolycyclicRecognition.Analysis.SubexponentialCompactImage
+import GroupTheory.PolycyclicRecognition.Algebra.ParameterSplit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.PlantedFixedTime
+import Probability.SKGap.Localization.PlantedFixedTime
 
 namespace OAI
 

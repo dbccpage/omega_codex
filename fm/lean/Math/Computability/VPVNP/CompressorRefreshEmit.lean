@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRefreshEmitBranchOrder
-import computability.vpvnp.CompressorRefreshEmitSources
-import computability.vpvnp.CompressorRefreshEmitAfter
-import computability.vpvnp.CompressorRefreshResidentAdvance
-import computability.vpvnp.CompressorRefreshGroupSplit
+import Computability.VPVNP.CompressorRefreshEmitBranchOrder
+import Computability.VPVNP.CompressorRefreshEmitSources
+import Computability.VPVNP.CompressorRefreshEmitAfter
+import Computability.VPVNP.CompressorRefreshResidentAdvance
+import Computability.VPVNP.CompressorRefreshGroupSplit
 
 /-! # All seven windows of the physical degree refresh -/
 

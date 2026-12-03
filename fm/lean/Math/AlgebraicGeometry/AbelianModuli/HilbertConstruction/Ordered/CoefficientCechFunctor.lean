@@ -4,9 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.FormalCoproductEvaluationAdditive
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PresheafAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FormalCoproductEvaluationAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PresheafAdditive
 
 /-! # Coefficient Cech Functor -/
 

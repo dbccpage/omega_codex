@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementWeightedBudget
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementWeightedGuardedSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementWeightedBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementWeightedGuardedSelected
 
 namespace OAI
 

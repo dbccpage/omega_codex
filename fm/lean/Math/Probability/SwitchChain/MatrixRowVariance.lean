@@ -1,5 +1,5 @@
-import probability.switch_chain.ForcedColumns
-import probability.switch_chain.BalancedBlockVariance
+import Probability.SwitchChain.ForcedColumns
+import Probability.SwitchChain.BalancedBlockVariance
 
 namespace OAI
 

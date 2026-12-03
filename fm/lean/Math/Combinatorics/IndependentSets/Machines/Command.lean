@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.TableIterationFiniteAlphabet
+import Combinatorics.IndependentSets.Machines.TableIterationFiniteAlphabet
 
 namespace OAI
 

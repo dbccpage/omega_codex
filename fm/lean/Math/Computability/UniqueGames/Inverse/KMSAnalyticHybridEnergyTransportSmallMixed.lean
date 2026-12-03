@@ -1,5 +1,5 @@
-import computability.unique_games.inverse.KMSAnalyticHybridEnergyTransportSmall
-import computability.unique_games.inverse.KMSFourthMomentMixedEnergyLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridEnergyTransportSmall
+import Computability.UniqueGames.Inverse.KMSFourthMomentMixedEnergyLemmas
 
 namespace OAI
 

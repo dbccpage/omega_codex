@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Threshold
+import Geometry.Convex.GeneralMahler.Threshold
 
 namespace OAI
 /-! Primitive identities and notation for layer to spectral comparisons. -/

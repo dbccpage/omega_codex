@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.closed_immersion.Module
-import algebraic_geometry.comparison.betti.module.AnalytificationAdditiveUnit
+import AlgebraicGeometry.Comparison.Betti.ClosedImmersion.Module
+import AlgebraicGeometry.Comparison.Betti.Module.AnalytificationAdditiveUnit
 
 /-! # Analytification Pushforward Additive Square -/
 

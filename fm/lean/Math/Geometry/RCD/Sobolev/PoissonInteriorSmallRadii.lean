@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.SmallScalePoissonGradient
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.SmallScalePoissonGradient
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
 import Mathlib.Topology.Compactness.Lindelof
 
 namespace OAI

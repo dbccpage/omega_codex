@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.RankedRealCodeLevels
-import analysis.circle_domains.probability.ExactBandMeasure
-import analysis.circle_domains.sobolev.PhysicalCoordinateCoarea
+import Analysis.CircleDomains.Selection.RankedRealCodeLevels
+import Analysis.CircleDomains.Probability.ExactBandMeasure
+import Analysis.CircleDomains.Sobolev.PhysicalCoordinateCoarea
 
 namespace OAI
 

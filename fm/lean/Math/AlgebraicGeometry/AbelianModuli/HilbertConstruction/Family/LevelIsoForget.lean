@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.LevelIsoFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.IsoFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.LevelIsoFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.IsoFunctor
 
 /-! # Level Iso Forget -/
 

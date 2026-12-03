@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyPowerOperands
-import optimization.linear_programming.compression.ProxyCost
+import Optimization.LinearProgramming.Compression.ProxyPowerOperands
+import Optimization.LinearProgramming.Compression.ProxyCost
 
 namespace OAI
 namespace Optimization

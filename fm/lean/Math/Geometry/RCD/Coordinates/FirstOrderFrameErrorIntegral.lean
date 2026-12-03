@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FrameEnergyError
+import Geometry.RCD.Coordinates.FrameEnergyError
 
 namespace OAI
 

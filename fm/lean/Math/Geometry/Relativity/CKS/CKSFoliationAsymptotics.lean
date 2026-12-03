@@ -1,7 +1,7 @@
-import geometry.relativity.cks.LogPhysicalFoliation
-import geometry.relativity.cks.CKSTensorMixed
-import geometry.relativity.cks.CKSFoliationLeadingFields
-import geometry.relativity.cks.CKSSourceMass
+import Geometry.Relativity.CKS.LogPhysicalFoliation
+import Geometry.Relativity.CKS.CKSTensorMixed
+import Geometry.Relativity.CKS.CKSFoliationLeadingFields
+import Geometry.Relativity.CKS.CKSSourceMass
 
 namespace OAI
 

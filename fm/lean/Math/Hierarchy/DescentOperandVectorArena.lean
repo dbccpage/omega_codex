@@ -1,5 +1,5 @@
-import hierarchy.DescentGatheredVectorReshape
-import hierarchy.DescentOperandStateWrite
+import Hierarchy.DescentGatheredVectorReshape
+import Hierarchy.DescentOperandStateWrite
 
 namespace OAI
 /-! # Contiguous physical allocation for state normalization, all donor gathers and the vector return -/

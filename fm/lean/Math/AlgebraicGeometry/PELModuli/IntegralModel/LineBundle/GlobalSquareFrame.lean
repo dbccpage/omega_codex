@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.SquareFrame
-import representation_theory.theta.geometric.pullback.SquareComposition
-import representation_theory.theta.geometric.pullback.SquareNaturality
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.SquareFrame
+import RepresentationTheory.Theta.Geometric.Pullback.SquareComposition
+import RepresentationTheory.Theta.Geometric.Pullback.SquareNaturality
 
 /-! # Global Square Frame -/
 

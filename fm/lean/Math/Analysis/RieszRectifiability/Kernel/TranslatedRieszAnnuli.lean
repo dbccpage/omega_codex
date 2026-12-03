@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.BlowupMeasure
-import analysis.riesz_rectifiability.kernel.NormalAnnularKernel
+import Analysis.RieszRectifiability.Foundations.BlowupMeasure
+import Analysis.RieszRectifiability.Kernel.NormalAnnularKernel
 
 namespace OAI
 

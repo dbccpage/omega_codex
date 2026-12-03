@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.StalkMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.StalkMap
 
 /-! # Stalk Fiber -/
 

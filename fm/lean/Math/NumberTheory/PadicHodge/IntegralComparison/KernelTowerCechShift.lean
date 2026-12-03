@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.KernelTowerResolution
-import number_theory.padic_hodge.integral_comparison.TopCechRightExact
+import NumberTheory.PadicHodge.IntegralComparison.KernelTowerResolution
+import NumberTheory.PadicHodge.IntegralComparison.TopCechRightExact
 
 /-! # Kernel Tower Cech Shift -/
 

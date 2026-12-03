@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsBundleScan
-import computability.vpvnp.CompressorRecordsBundleWords
-import computability.vpvnp.CompressorRecordsBundleLists
+import Computability.VPVNP.CompressorRecordsBundleScan
+import Computability.VPVNP.CompressorRecordsBundleWords
+import Computability.VPVNP.CompressorRecordsBundleLists
 
 /-!
 # Classification of all actual old arcs in a shrinking pass

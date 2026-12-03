@@ -1,4 +1,4 @@
-import geometry.nikodym.BorelChart
+import Geometry.Nikodym.BorelChart
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

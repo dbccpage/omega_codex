@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransform
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import Mathlib.Algebra.Polynomial.Derivative
 

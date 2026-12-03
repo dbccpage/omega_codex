@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataUniformReverseModel
-import analysis.lipschitz_hilbert.trees.SourceBoundedInputEnergy
-import analysis.lipschitz_hilbert.packets.PacketDataModelDegenerateCases
-import analysis.lipschitz_hilbert.packets.PacketDataUniversalEstimate
+import Analysis.LipschitzHilbert.Packets.PacketDataUniformReverseModel
+import Analysis.LipschitzHilbert.Trees.SourceBoundedInputEnergy
+import Analysis.LipschitzHilbert.Packets.PacketDataModelDegenerateCases
+import Analysis.LipschitzHilbert.Packets.PacketDataUniversalEstimate
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.estimates.ChartPullback
-import analysis.lipschitz_hilbert.estimates.ConditionalVariableEndpoints
-import analysis.lipschitz_hilbert.geometry.FiniteOutputCover
-import analysis.lipschitz_hilbert.estimates.ShortTransformMeasurable
+import Analysis.LipschitzHilbert.Estimates.ChartPullback
+import Analysis.LipschitzHilbert.Estimates.ConditionalVariableEndpoints
+import Analysis.LipschitzHilbert.Geometry.FiniteOutputCover
+import Analysis.LipschitzHilbert.Estimates.ShortTransformMeasurable
 
 namespace OAI
 

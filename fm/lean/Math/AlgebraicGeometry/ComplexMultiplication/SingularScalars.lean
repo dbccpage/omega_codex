@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.coefficient.ScalarCompatibility
-import algebraic_geometry.complex_multiplication.coefficient.Singular
-import algebraic_topology.singular.GlobalRestriction
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.ScalarCompatibility
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.Singular
+import AlgebraicTopology.Singular.GlobalRestriction
 import Mathlib.Algebra.Homology.Linear
 import Mathlib.Algebra.Homology.ShortComplex.Linear
 

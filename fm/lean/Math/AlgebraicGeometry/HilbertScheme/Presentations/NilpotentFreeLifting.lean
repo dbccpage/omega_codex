@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.NilpotentLinearMapLifting
+import AlgebraicGeometry.HilbertScheme.Presentations.NilpotentLinearMapLifting
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Nilpotent Free Lifting -/

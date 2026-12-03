@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.compact.FamilyGap
-import number_theory.arithmetic_groups.lattices.finite.WordMinors
+import NumberTheory.ArithmeticGroups.Lattices.Compact.FamilyGap
+import NumberTheory.ArithmeticGroups.Lattices.Finite.WordMinors
 
 /-! # Word Minor Gap -/
 

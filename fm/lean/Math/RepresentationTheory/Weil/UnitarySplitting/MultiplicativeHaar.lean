@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ModulusMeasure
-import representation_theory.weil.unitary_splitting.DensityPushforward
+import RepresentationTheory.Weil.UnitarySplitting.ModulusMeasure
+import RepresentationTheory.Weil.UnitarySplitting.DensityPushforward
 
 /-! # Multiplicative Haar -/
 

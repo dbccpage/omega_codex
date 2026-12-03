@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Partition
+import NumberTheory.DirichletL.Reflection.Partition
 
 namespace OAI
 

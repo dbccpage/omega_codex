@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalMaskReady
-import hierarchy.DescentPrivateMaskPrice
+import Hierarchy.DescentTerminalMaskReady
+import Hierarchy.DescentPrivateMaskPrice
 
 namespace OAI
 /-! # From actual issued physical fields and the held path sum to the terminal field exponent -/

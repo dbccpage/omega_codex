@@ -1,4 +1,4 @@
-import hierarchy.TaggedRadixPins
+import Hierarchy.TaggedRadixPins
 
 namespace OAI
 /-! # Physical cell count of reindexed pins -/

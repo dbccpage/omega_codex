@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_topology.kunneth.ProductModelsAs
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicTopology.Kunneth.ProductModelsAs
 
 /-! # Homology Commuting Square -/
 

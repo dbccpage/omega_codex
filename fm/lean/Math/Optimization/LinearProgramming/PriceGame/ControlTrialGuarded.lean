@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialCore
+import Optimization.LinearProgramming.PriceGame.ControlTrialCore
 
 /-! Certificates attached to every visited phase of the explicit trial stack. -/
 namespace OAI

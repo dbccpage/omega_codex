@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.DegreeZeroLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.DegreeZeroLinearity
 import Mathlib.RingTheory.Flat.CategoryTheory
 
 /-! # First Differential Injectivity -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ComplexCartanQuotient
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexCartanQuotient
 
 namespace OAI
 

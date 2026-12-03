@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.SplittingStability
-import dynamics.smooth_obstruction.SmoothScales
+import Dynamics.SmoothObstruction.SplittingStability
+import Dynamics.SmoothObstruction.SmoothScales
 
 namespace OAI
 

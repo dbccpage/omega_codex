@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelComputableDyadic
-import computability.near_square_root.KernelPass
+import Computability.NearSquareRoot.KernelComputableDyadic
+import Computability.NearSquareRoot.KernelPass
 
 /-! # Exact conversion between finite-validator and pass coefficients -/
 

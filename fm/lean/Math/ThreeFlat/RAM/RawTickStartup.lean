@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.PhysicalTraceSource
-import three_flat.ram.RawTickSpace
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalTraceSource
+import ThreeFlat.RAM.RawTickSpace
 
 namespace OAI
 /-! # Three native preprocessing loops from short metadata bits to a trivalent trace layout -/

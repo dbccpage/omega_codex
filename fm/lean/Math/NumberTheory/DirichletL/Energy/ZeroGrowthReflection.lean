@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ZeroGrowthWindow
-import number_theory.dirichlet_l.energy.ReferenceHomogeneous
+import NumberTheory.DirichletL.Energy.ZeroGrowthWindow
+import NumberTheory.DirichletL.Energy.ReferenceHomogeneous
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWirePaidEnds
-import hierarchy.ProbeFixedWideHistorySupported
+import Hierarchy.ProbeFixedWirePaidEnds
+import Hierarchy.ProbeFixedWideHistorySupported
 
 namespace OAI
 /-! # Earlier positive birth and surviving flag of an original paid edge -/

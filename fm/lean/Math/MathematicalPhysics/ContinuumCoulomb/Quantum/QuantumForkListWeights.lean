@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListEnvelope
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListSize
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListEnvelope
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListSize
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative.PureRefinement
-import number_theory.padic_hodge.integral_comparison.PushforwardRelativeAdditiveCech
+import NumberTheory.PadicHodge.IntegralComparison.Relative.PureRefinement
+import NumberTheory.PadicHodge.IntegralComparison.PushforwardRelativeAdditiveCech
 
 /-! # Pure Pushforward Refinement -/
 

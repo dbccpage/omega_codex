@@ -1,8 +1,8 @@
-import three_flat.ram.TickSlotKeep
-import three_flat.diagonal.TickCursorSetup
-import three_flat.diagonal.TickTerminalPins
-import three_flat.ram.HistorySelectedInterior
-import three_flat.diagonal.TraceCursorSlotControl
+import ThreeFlat.RAM.TickSlotKeep
+import ThreeFlat.Diagonal.TickCursorSetup
+import ThreeFlat.Diagonal.TickTerminalPins
+import ThreeFlat.RAM.HistorySelectedInterior
+import ThreeFlat.Diagonal.TraceCursorSlotControl
 
 namespace OAI
 /-! # Reading the actual selected chronological caches during terminal emission -/

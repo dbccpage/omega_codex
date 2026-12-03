@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.curve.IntrinsicStep
+import AlgebraicGeometry.Resolution.Blowups.Curve.IntrinsicStep
 
 /-! # Center Local Frame -/
 

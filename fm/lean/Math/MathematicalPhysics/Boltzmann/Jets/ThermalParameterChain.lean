@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.FiveGainPullback
-import mathematical_physics.boltzmann.branching.RescaledParameterSlab
-import mathematical_physics.boltzmann.branching.StageParameterIntegration
-import mathematical_physics.boltzmann.compactness.FiniteParameterChain
-import mathematical_physics.boltzmann.jets.CoreJointParameterDensity
+import MathematicalPhysics.Boltzmann.Branching.FiveGainPullback
+import MathematicalPhysics.Boltzmann.Branching.RescaledParameterSlab
+import MathematicalPhysics.Boltzmann.Branching.StageParameterIntegration
+import MathematicalPhysics.Boltzmann.Compactness.FiniteParameterChain
+import MathematicalPhysics.Boltzmann.Jets.CoreJointParameterDensity
 
 namespace OAI
 

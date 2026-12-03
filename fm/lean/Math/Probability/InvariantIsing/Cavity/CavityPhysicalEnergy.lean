@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityQuadraticCompression
-import probability.invariant_ising.cavity.CavitySpecialPythagoras
-import probability.invariant_ising.cavity.CavityFiniteIncrement
+import Probability.InvariantIsing.Cavity.CavityQuadraticCompression
+import Probability.InvariantIsing.Cavity.CavitySpecialPythagoras
+import Probability.InvariantIsing.Cavity.CavityFiniteIncrement
 
 namespace OAI
 

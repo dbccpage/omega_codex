@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module.ConstantSections
-import number_theory.padic_hodge.integral_comparison.ext.ZeroPresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.Module.ConstantSections
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroPresheafSections
 
 /-! # Coordinates -/
 

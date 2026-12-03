@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerSerreVanishingStep
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConcreteModuleTensorAssociativity
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Addition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerSerreVanishingStep
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConcreteModuleTensorAssociativity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Addition
 
 /-! # Serre Vanishing -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.ConfigurationWeightedDefect
+import Combinatorics.Progressions.FixedDensity.ConfigurationWeightedDefect
 
 namespace OAI
 

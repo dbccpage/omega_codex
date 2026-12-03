@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorPhase
-import computability.near_square_root.ScheduleGeneratorPhaseLists
+import Computability.NearSquareRoot.ScheduleGeneratorPhase
+import Computability.NearSquareRoot.ScheduleGeneratorPhaseLists
 
 /-! # Computability of the entry address of the alphabet simulator -/
 

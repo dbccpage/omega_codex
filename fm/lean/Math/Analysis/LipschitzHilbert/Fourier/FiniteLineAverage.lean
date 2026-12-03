@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.FiniteLineGrid
-import analysis.lipschitz_hilbert.estimates.NestedPerturbation
+import Analysis.LipschitzHilbert.Trees.FiniteLineGrid
+import Analysis.LipschitzHilbert.Estimates.NestedPerturbation
 
 namespace OAI
 

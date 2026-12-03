@@ -1,5 +1,5 @@
-import computability.border_vnp.CellLocalBlockCost
-import computability.border_vnp.CellLocalFactorLength
+import Computability.BorderVNP.CellLocalBlockCost
+import Computability.BorderVNP.CellLocalFactorLength
 
 /-! # Native per-box factor-template costs on the actual local packet
 

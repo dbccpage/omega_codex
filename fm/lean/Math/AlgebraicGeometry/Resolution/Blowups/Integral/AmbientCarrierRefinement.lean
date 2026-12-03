@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CarrierBaseChange
-import algebraic_geometry.resolution.blowups.smooth.CenterComponents
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CarrierBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterComponents
 
 /-! # Ambient Carrier Refinement -/
 

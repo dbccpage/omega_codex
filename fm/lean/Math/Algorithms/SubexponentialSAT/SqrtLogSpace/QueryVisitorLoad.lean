@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadLoader
-import algorithms.subexponential_sat.sqrt_log_space.HeadLoaderBudgets
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleState
-import algorithms.subexponential_sat.sqrt_log.HeadIdentifierProgramSupport
-import algorithms.subexponential_sat.sqrt_log_space.HeadRepresentativeSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadLoader
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadLoaderBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleState
+import Algorithms.SubexponentialSAT.SqrtLog.HeadIdentifierProgramSupport
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadRepresentativeSemantics
 
 /-! Paid reverse-head reload for the two-pass query visitor. The same native
 run returns every integer row, preserves the suspended query data, and restores

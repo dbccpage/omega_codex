@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.HorizontalFamilyFiber
-import algebraic_geometry.intersection_theory.projection_formula.GlobalWeightSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HorizontalFamilyFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalWeightSupport
 
 /-! # Global Horizontal Cycle -/
 

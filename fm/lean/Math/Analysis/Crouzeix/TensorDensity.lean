@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.Compression
-import analysis.crouzeix.DiskCalculus
-import analysis.crouzeix.MatrixContours
+import Analysis.Crouzeix.Compression
+import Analysis.Crouzeix.DiskCalculus
+import Analysis.Crouzeix.MatrixContours
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPostOperandsFromFeasibility
-import computability.border_vnp.DiagonalCalendarWriterFeasible
+import Computability.BorderVNP.DiagonalCalendarPostOperandsFromFeasibility
+import Computability.BorderVNP.DiagonalCalendarWriterFeasible
 
 /-! # The deployed native post request at the chosen physical calendar -/
 

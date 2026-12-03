@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.GraphCompletionUnique
-import combinatorics.contingency_tables.transport.FiniteGraphRoots
+import Combinatorics.ContingencyTables.Transport.GraphCompletionUnique
+import Combinatorics.ContingencyTables.Transport.FiniteGraphRoots
 
 namespace OAI
 

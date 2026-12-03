@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ScalarFlatteningApproximation
-import analysis.circle_domains.sobolev.LocalBoundedSobolevChain
+import Analysis.CircleDomains.Sobolev.ScalarFlatteningApproximation
+import Analysis.CircleDomains.Sobolev.LocalBoundedSobolevChain
 
 namespace OAI
 

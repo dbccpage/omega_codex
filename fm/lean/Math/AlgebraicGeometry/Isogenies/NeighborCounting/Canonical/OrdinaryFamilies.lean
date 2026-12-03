@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.IntrinsicKernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.OrdinaryKernelFamilies
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.IntrinsicKernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.OrdinaryKernelFamilies
 
 /-! # Ordinary Families -/
 

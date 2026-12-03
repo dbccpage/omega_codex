@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredOrdinaryMemories
-import hierarchy.DescentRegisteredReturnedVenue
-import hierarchy.DescentRegisteredOrdinaryPeerRoom
-import hierarchy.DescentSelectedOrdinaryReturn
-import hierarchy.DescentRegisteredSignedReturn
+import Hierarchy.DescentRegisteredOrdinaryMemories
+import Hierarchy.DescentRegisteredReturnedVenue
+import Hierarchy.DescentRegisteredOrdinaryPeerRoom
+import Hierarchy.DescentSelectedOrdinaryReturn
+import Hierarchy.DescentRegisteredSignedReturn
 
 namespace OAI
 /-! # The returned venue on the same registered ordinary date as the original selected donor board -/

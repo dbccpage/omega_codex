@@ -1,4 +1,4 @@
-import geometry.hirsch.Statements
+import Geometry.Hirsch.Statements
 
 noncomputable section
 

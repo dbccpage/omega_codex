@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.FrameMetric
-import analysis.biholder_transport.linear_algebra.OuterActiveMatrix
+import Analysis.BiholderTransport.Regularity.FrameMetric
+import Analysis.BiholderTransport.LinearAlgebra.OuterActiveMatrix
 
 namespace OAI
 

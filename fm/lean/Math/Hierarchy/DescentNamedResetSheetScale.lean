@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedLocalScale
-import hierarchy.DescentNamedResetSheets
-import hierarchy.DescentNamedFundedScale
+import Hierarchy.DescentDatedLocalScale
+import Hierarchy.DescentNamedResetSheets
+import Hierarchy.DescentNamedFundedScale
 
 namespace OAI
 /-! # Every original candidate slot and short field at a calibrated reset date -/

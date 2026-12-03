@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkVertexLinks
-import computability.vpvnp.PairSimulationShrinkGatherSource
-import computability.vpvnp.PairShrinkRoleExact
+import Computability.VPVNP.PairShrinkVertexLinks
+import Computability.VPVNP.PairSimulationShrinkGatherSource
+import Computability.VPVNP.PairShrinkRoleExact
 
 /-!
 # Entering the map-list loop in the actual shrinking role

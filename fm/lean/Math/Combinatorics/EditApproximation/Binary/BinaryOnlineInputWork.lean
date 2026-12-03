@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryOnlineInputs
-import combinatorics.edit_approximation.binary.BinaryBandInputWork
+import Combinatorics.EditApproximation.Binary.BinaryOnlineInputs
+import Combinatorics.EditApproximation.Binary.BinaryBandInputWork
 
 namespace OAI
 

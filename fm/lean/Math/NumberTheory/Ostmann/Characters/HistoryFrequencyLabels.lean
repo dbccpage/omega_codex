@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryFrequencyLabelsBasic
-import number_theory.ostmann.characters.ReducedFrequencyTree
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabelsBasic
+import NumberTheory.Ostmann.Characters.ReducedFrequencyTree
 
 namespace OAI
 

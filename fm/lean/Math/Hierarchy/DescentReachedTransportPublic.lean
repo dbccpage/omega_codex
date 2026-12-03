@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedSignedPublicPointer
+import Hierarchy.DescentReachedSignedPublicPointer
 
 namespace OAI
 /-! Transport the first public bit-block pointer from the graph on the issued

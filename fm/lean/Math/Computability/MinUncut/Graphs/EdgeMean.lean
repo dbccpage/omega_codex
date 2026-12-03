@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.games.JointHintSampling
+import Computability.MinUncut.Games.JointHintSampling
 
 namespace OAI
 

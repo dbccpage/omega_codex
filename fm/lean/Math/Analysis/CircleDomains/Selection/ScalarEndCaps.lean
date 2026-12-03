@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ScalarTerminalRange
-import analysis.circle_domains.modulus.RealSourceBarriers
+import Analysis.CircleDomains.Selection.ScalarTerminalRange
+import Analysis.CircleDomains.Modulus.RealSourceBarriers
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.analysis.FormalLogTruncation
-import number_theory.pi_exponent.jets.AuxiliaryJetMap
-import number_theory.pi_exponent.polynomials.NestedPolynomialSwap
+import NumberTheory.PiExponent.Analysis.FormalLogTruncation
+import NumberTheory.PiExponent.Jets.AuxiliaryJetMap
+import NumberTheory.PiExponent.Polynomials.NestedPolynomialSwap
 
 namespace OAI
 

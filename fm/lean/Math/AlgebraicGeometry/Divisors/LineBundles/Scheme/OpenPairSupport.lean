@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.OpenPairRestriction
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedClassOpenPullback
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenPairRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedClassOpenPullback
 
 /-! # Open Pair Support -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.measures.PathIndex
+import MeasureTheory.FalconerCompletion.Measures.PathIndex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Matrix.ColumnRowPartitioned
-import geometry.nodal_sets.elliptic.RadialVolumeMatrix
+import Geometry.NodalSets.Elliptic.RadialVolumeMatrix
 
 namespace OAI
 

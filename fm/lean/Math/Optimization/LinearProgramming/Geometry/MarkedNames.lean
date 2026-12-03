@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.OracleQueryHistory
-import optimization.linear_programming.geometry.MarkedSegments
+import Optimization.LinearProgramming.Geometry.OracleQueryHistory
+import Optimization.LinearProgramming.Geometry.MarkedSegments
 
 /-! Attach a public nonzero minor index to every individual marked scalar exchange. -/
 namespace OAI

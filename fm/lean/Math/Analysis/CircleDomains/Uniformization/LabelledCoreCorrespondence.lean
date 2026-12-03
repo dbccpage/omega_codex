@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.CircularizationBoundaryImages
+import Analysis.CircleDomains.Uniformization.CircularizationBoundaryImages
 
 namespace OAI
 

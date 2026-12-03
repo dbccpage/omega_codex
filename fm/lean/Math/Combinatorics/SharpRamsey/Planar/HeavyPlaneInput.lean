@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialPrepared
-import combinatorics.sharp_ramsey.planar.HeavyPlaneCurrent
+import Combinatorics.SharpRamsey.Spatial.SpatialPrepared
+import Combinatorics.SharpRamsey.Planar.HeavyPlaneCurrent
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionPreparation
-import computability.near_square_root.CRTPositionReadRows
-import computability.near_square_root.CRTPositionRoundAction
+import Computability.NearSquareRoot.CRTPositionPreparation
+import Computability.NearSquareRoot.CRTPositionReadRows
+import Computability.NearSquareRoot.CRTPositionRoundAction
 
 /-! # Running a serialized round of position switches
 

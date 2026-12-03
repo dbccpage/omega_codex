@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.GeometricGaussians
+import RepresentationTheory.Theta.Adelic.GeometricGaussians
 
 /-! # Local Gaussian Values -/
 

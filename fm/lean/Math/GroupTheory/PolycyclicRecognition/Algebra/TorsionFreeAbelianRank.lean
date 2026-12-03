@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.FreeAbelianDuality
-import group_theory.polycyclic_recognition.algebra.FiniteDimensionTorsionFree
+import GroupTheory.PolycyclicRecognition.Finiteness.FreeAbelianDuality
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteDimensionTorsionFree
 import Mathlib.LinearAlgebra.FreeModule.PID
 
 namespace OAI

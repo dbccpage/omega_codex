@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.group.HomEquations
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.HomEquations
 
 /-! # Hom Evaluation -/
 

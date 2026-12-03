@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.JointStationaryGeometry
+import MeasureTheory.Falconer.Fourier.JointStationaryGeometry
 
 namespace OAI
 

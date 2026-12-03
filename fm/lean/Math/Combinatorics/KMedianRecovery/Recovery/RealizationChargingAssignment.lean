@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.RealCost
+import Combinatorics.KMedianRecovery.Geometry.RealCost
 
 namespace OAI
 

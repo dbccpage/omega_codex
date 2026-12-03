@@ -1,7 +1,7 @@
-import three_flat.diagonal.HistorySupplyRequest
-import three_flat.diagonal.ShrinkHistoryWires
-import three_flat.diagonal.CompressorSupplyPhysicalRead
-import three_flat.diagonal.CompressorHalfPorts
+import ThreeFlat.Diagonal.HistorySupplyRequest
+import ThreeFlat.Diagonal.ShrinkHistoryWires
+import ThreeFlat.Diagonal.CompressorSupplyPhysicalRead
+import ThreeFlat.Diagonal.CompressorHalfPorts
 
 namespace OAI
 /-! # The outgoing callback of an occupied shrink motif in actual half-slot order -/

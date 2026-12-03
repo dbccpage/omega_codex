@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcParameters
+import NumberTheory.TwoPoint.Fourier.MinorArcParameters
 import Mathlib.NumberTheory.Harmonic.Bounds
 import Mathlib.Data.Nat.Log
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.MeanLimit
+import Probability.GammaPassage.MeanLimit
 
 namespace OAI
 

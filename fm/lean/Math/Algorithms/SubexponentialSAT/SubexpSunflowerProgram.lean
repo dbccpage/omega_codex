@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFSubset
-import algorithms.subexponential_sat.BitProgramCompile
-import algorithms.subexponential_sat.ProgramEncoding
-import algorithms.subexponential_sat.ParserProgram
-import algorithms.subexponential_sat.StructuredCalls
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFSubset
+import Algorithms.SubexponentialSAT.BitProgramCompile
+import Algorithms.SubexponentialSAT.ProgramEncoding
+import Algorithms.SubexponentialSAT.ParserProgram
+import Algorithms.SubexponentialSAT.StructuredCalls
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.EightBlocks
+import Probability.ThorpShuffle.EightBlocks
 
 namespace OAI
 

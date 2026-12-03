@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeMixedDerivativeResiduals
-import combinatorics.progressions.estimates.QuarticNativeMixed
+import Combinatorics.Progressions.Estimates.NativeMixedDerivativeResiduals
+import Combinatorics.Progressions.Estimates.QuarticNativeMixed
 
 namespace OAI
 

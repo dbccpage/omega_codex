@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RepeatedErrorScalePolynomial
+import NumberTheory.Ostmann.Construction.RepeatedErrorScalePolynomial
 
 namespace OAI
 

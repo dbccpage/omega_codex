@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CurvatureD
-import algebraic_geometry.complex_multiplication.hodge_comparison.IntegrationCechTotal
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCechClass
-import algebraic_topology.cohomology.singular.ManifoldSmoothCechComparison
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CurvatureD
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.IntegrationCechTotal
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCechClass
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothCechComparison
 
 /-! # Curvature Integration -/
 

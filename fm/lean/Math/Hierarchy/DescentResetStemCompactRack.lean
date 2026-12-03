@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemStoredChart
-import hierarchy.DescentResetPeerUnionRAM
+import Hierarchy.DescentResetStemStoredChart
+import Hierarchy.DescentResetPeerUnionRAM
 
 namespace OAI
 /-! # The occupied compact register addresses resolve to their original graph actors -/

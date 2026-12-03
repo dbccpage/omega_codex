@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.construction.MonoidRounds
-import set_theory.partition_consistency.algebra.ProbePresentations
+import SetTheory.PartitionConsistency.Construction.MonoidRounds
+import SetTheory.PartitionConsistency.Algebra.ProbePresentations
 
 namespace OAI
 

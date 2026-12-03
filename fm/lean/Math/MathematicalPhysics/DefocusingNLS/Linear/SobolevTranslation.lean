@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SobolevNonlinearity
-import mathematical_physics.defocusing_nls.linear.SchrodingerInteraction
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerInteraction
 
 namespace OAI
 

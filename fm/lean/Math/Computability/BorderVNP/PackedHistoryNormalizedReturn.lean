@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNormalizedTransport
-import computability.border_vnp.PackedTerminalEnriched
+import Computability.BorderVNP.PackedHistoryNormalizedTransport
+import Computability.BorderVNP.PackedTerminalEnriched
 
 /-! # The compiled terminal frame on the attained outer successor -/
 

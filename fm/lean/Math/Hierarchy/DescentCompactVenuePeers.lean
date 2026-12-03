@@ -1,7 +1,7 @@
-import hierarchy.DescentRosterExpressionPrice
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentStaticWordCheap
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentRosterExpressionPrice
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Publishing compact sorted peer and hub columns from the actual reset directory -/

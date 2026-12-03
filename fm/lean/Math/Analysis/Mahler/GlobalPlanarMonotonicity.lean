@@ -1,4 +1,4 @@
-import analysis.mahler.GlobalPlanarBound
+import Analysis.Mahler.GlobalPlanarBound
 
 namespace OAI
 

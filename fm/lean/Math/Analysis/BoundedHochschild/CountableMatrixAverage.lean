@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.MatrixSectionAveraging
-import analysis.bounded_hochschild.MatrixAverageLimits
-import analysis.bounded_hochschild.AlgebraicMatrixPrimitives
+import Analysis.BoundedHochschild.MatrixSectionAveraging
+import Analysis.BoundedHochschild.MatrixAverageLimits
+import Analysis.BoundedHochschild.AlgebraicMatrixPrimitives
 
 namespace OAI
 

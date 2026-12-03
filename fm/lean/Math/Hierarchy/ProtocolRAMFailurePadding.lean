@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMFailurePrices
-import hierarchy.ProbePaddedFailure
+import Hierarchy.ProtocolRAMFailurePrices
+import Hierarchy.ProbePaddedFailure
 
 namespace OAI
 /-! # The true row population in the padded machine test arrays -/

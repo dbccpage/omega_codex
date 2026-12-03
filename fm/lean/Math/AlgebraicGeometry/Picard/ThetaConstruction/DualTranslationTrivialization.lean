@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.TranslationDolbeaultSub
-import algebraic_geometry.picard.theta_construction.IntegralDualLe
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicIsoClass
-import representation_theory.theta.geometric.HermitianTranslationCharacter
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationDolbeaultSub
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualLe
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicIsoClass
+import RepresentationTheory.Theta.Geometric.HermitianTranslationCharacter
 
 /-! # Dual Translation Trivialization -/
 

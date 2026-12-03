@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.TwoConeFiltration
-import algebra.auslander_reiten.complete.TateKoszul
+import Algebra.AuslanderReiten.Cones.TwoConeFiltration
+import Algebra.AuslanderReiten.Complete.TateKoszul
 
 namespace OAI
 

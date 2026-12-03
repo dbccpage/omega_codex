@@ -1,4 +1,4 @@
-import analysis.planar_packing.HalfGapCore
+import Analysis.PlanarPacking.HalfGapCore
 
 namespace OAI
 

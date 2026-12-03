@@ -1,6 +1,6 @@
-import set_theory.partition_principle.transfinite.GroundFlatSuccessorAtomicTransfer
-import set_theory.partition_principle.transfinite.GroundFlatSuccessorProjectedFilters
-import set_theory.partition_principle.transfinite.GroundMainFinalStageThreeSupport
+import SetTheory.PartitionPrinciple.Transfinite.GroundFlatSuccessorAtomicTransfer
+import SetTheory.PartitionPrinciple.Transfinite.GroundFlatSuccessorProjectedFilters
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainFinalStageThreeSupport
 
 namespace OAI
 

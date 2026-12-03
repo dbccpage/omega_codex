@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.sheaf_cohomology.API
+import AlgebraicGeometry.SheafCohomology.API
 
 /-! # Zero Outside -/
 

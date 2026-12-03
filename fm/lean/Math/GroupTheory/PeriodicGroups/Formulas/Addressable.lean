@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.periodic_groups.rules.WordComponents
-import group_theory.periodic_groups.formulas.Tableaux
+import GroupTheory.PeriodicGroups.Rules.WordComponents
+import GroupTheory.PeriodicGroups.Formulas.Tableaux
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExterior
-import computability.border_vnp.CellPacketCopy
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.CellSparseExterior
+import Computability.BorderVNP.CellPacketCopy
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-! # Native serialization of a cell's sorted live exterior intervals
 

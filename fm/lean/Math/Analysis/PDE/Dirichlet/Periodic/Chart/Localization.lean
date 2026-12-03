@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.periodic.chart.LocalizationJets
-import analysis.pde.dirichlet.periodic.chart.LocalizationSupport
-import analysis.pde.schauder.calculus.boundary.SupportBounds
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationJets
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationSupport
+import Analysis.PDE.Schauder.Calculus.Boundary.SupportBounds
 
 open Set Metric
 open scoped Topology

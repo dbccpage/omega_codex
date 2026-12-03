@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.ParameterGeometricRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.ParameterGeometricRecovery
 
 /-! # Parameter Geometric Naturality -/
 

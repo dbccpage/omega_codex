@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPinnedRouteReadback
+import Computability.BorderVNP.DiagonalPinnedRouteReadback
 
 /-! # Recovering the native decoder operands from returned pinned builders -/
 

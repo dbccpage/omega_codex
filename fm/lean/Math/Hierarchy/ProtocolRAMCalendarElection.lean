@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarFrozen
-import hierarchy.ProtocolRAMBelow
+import Hierarchy.ProtocolRAMCalendarFrozen
+import Hierarchy.ProtocolRAMBelow
 
 namespace OAI
 /-! # A strip's native repair ballot is determined before its current private selector -/

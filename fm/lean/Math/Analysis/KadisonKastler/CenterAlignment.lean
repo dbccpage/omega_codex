@@ -1,9 +1,9 @@
-import analysis.kadison_kastler.AbelianEmbedding
-import analysis.kadison_kastler.CenterGap
-import analysis.kadison_kastler.PublishedCenterInjectivity
-import analysis.kadison_kastler.AmenableEmbedding
-import analysis.kadison_kastler.CenterTransport
-import analysis.kadison_kastler.InjectiveStability
+import Analysis.KadisonKastler.AbelianEmbedding
+import Analysis.KadisonKastler.CenterGap
+import Analysis.KadisonKastler.PublishedCenterInjectivity
+import Analysis.KadisonKastler.AmenableEmbedding
+import Analysis.KadisonKastler.CenterTransport
+import Analysis.KadisonKastler.InjectiveStability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.singular_homology.HomologyNaturality
+import Geometry.SingularHomology.HomologyNaturality
 
 namespace OAI
 

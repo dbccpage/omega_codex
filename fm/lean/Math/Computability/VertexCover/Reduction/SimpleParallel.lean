@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.reduction.RejectionCount
+import Computability.VertexCover.Reduction.RejectionCount
 
 namespace OAI
 

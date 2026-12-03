@@ -1,5 +1,5 @@
-import analysis.factor_generation.NormalDimension
-import analysis.factor_generation.SpectralApproximation
+import Analysis.FactorGeneration.NormalDimension
+import Analysis.FactorGeneration.SpectralApproximation
 
 namespace OAI
 

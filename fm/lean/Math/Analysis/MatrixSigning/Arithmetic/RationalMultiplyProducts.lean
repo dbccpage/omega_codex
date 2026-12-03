@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.StackTransferSpecs
-import analysis.matrix_signing.arithmetic.RationalCompareProgram
-import analysis.matrix_signing.arithmetic.RationalMagnitudeMachine
+import Analysis.MatrixSigning.Machines.StackTransferSpecs
+import Analysis.MatrixSigning.Arithmetic.RationalCompareProgram
+import Analysis.MatrixSigning.Arithmetic.RationalMagnitudeMachine
 
 namespace OAI
 

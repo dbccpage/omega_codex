@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.Word
-import probability.sk_gap.matrix.MatrixWordIncrement
-import probability.sk_gap.brownian.PathParameter
+import Probability.SKGap.Matrix.Word
+import Probability.SKGap.Matrix.MatrixWordIncrement
+import Probability.SKGap.Brownian.PathParameter
 
 namespace OAI
 

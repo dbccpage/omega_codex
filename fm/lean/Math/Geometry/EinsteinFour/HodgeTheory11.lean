@@ -1,11 +1,11 @@
-import geometry.einstein_four.CurvatureTensors02
-import geometry.einstein_four.GeodesicGeometry05
-import geometry.einstein_four.HeatForcedScalar
-import geometry.einstein_four.HeatKernels10
-import geometry.einstein_four.HodgeTheory08
-import geometry.einstein_four.HodgeTheory09
-import geometry.einstein_four.ScalarRegularity07
-import geometry.einstein_four.WeylEstimates03
+import Geometry.EinsteinFour.CurvatureTensors02
+import Geometry.EinsteinFour.GeodesicGeometry05
+import Geometry.EinsteinFour.HeatForcedScalar
+import Geometry.EinsteinFour.HeatKernels10
+import Geometry.EinsteinFour.HodgeTheory08
+import Geometry.EinsteinFour.HodgeTheory09
+import Geometry.EinsteinFour.ScalarRegularity07
+import Geometry.EinsteinFour.WeylEstimates03
 import Mathlib.MeasureTheory.Constructions.Polish.StronglyMeasurable
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 

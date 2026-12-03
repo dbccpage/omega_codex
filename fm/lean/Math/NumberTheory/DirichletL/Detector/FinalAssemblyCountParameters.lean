@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.NonfloorCount
+import NumberTheory.DirichletL.PrimeRows.NonfloorCount
 
 namespace OAI
 

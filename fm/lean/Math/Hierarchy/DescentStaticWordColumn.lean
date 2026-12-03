@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Mounting fixed integer tables with one private store per public literal -/

@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonMiddleMass
-import probability.sle.gauge.RandomPassageBounds
+import Probability.SLE.Gauge.RibbonMiddleMass
+import Probability.SLE.Gauge.RandomPassageBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkHiddenInputs
-import computability.vpvnp.CompressorRegisterSetupTrace
+import Computability.VPVNP.PairShrinkHiddenInputs
+import Computability.VPVNP.CompressorRegisterSetupTrace
 
 /-!
 # External addresses read by the absorbed-field scan

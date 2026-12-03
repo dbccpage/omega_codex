@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.symmetric.ProductOriginTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.ProductOriginTransport
 
 /-! # Equal Origin Ratios Commutation -/
 

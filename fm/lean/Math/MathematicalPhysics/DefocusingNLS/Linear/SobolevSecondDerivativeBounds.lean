@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevPolynomialBounds
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevPolynomialBounds
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Calculus.MeanValue
 

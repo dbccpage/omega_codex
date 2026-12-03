@@ -1,5 +1,5 @@
-import probability.unimodular_percolation.exploration.Marked
-import probability.unimodular_percolation.criticality.Susceptibility
+import Probability.UnimodularPercolation.Exploration.Marked
+import Probability.UnimodularPercolation.Criticality.Susceptibility
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceConvergence
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceBounds
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceConvergence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceBounds
 
 /-! # Sobolev Derivative Coordinates -/
 

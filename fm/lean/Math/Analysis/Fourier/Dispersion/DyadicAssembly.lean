@@ -1,5 +1,5 @@
-import analysis.fourier.dispersion.Dyadic
-import analysis.fourier.local_smoothing.DyadicWeights
+import Analysis.Fourier.Dispersion.Dyadic
+import Analysis.Fourier.LocalSmoothing.DyadicWeights
 
 open OAI.Analysis.Fourier.Wave
 

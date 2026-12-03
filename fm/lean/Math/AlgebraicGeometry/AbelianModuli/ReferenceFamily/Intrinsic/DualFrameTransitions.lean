@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.TensorTransition
-import algebraic_geometry.sheaf_cohomology.projective.DualFrameTransition
-import algebraic_geometry.abelian_moduli.reference_family.LineBundleIsoFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.TensorTransition
+import AlgebraicGeometry.SheafCohomology.Projective.DualFrameTransition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineBundleIsoFrames
 
 /-! # Dual Frame Transitions -/
 

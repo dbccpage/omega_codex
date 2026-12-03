@@ -1,7 +1,7 @@
-import representation_theory.theta.kernel.IntrinsicCompact
-import representation_theory.theta.kernel.IntrinsicCompactHalfComparison
-import representation_theory.theta.kernel.IntrinsicOriginNormalizedDescent
-import representation_theory.theta.kernel.IntrinsicChartSections
+import RepresentationTheory.Theta.Kernel.IntrinsicCompact
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactHalfComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicOriginNormalizedDescent
+import RepresentationTheory.Theta.Kernel.IntrinsicChartSections
 
 /-! # Intrinsic Compact Tensor Match -/
 

@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPrefixAgreement
-import hierarchy.TaggedWireEarnedCoordinate
-import hierarchy.TaggedWireMeasuredPaid
-import hierarchy.TaggedWireMeasuredCredits
+import Hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.TaggedWireEarnedCoordinate
+import Hierarchy.TaggedWireMeasuredPaid
+import Hierarchy.TaggedWireMeasuredCredits
 
 namespace OAI
 /-! # One elected packet measured in the same stock and paid banks as the controller -/

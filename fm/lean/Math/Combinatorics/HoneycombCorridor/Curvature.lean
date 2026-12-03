@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.PotentialSupport
+import Combinatorics.HoneycombCorridor.PotentialSupport
 
 namespace OAI
 

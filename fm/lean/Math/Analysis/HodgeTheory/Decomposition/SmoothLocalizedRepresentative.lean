@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.ChartReconstruction
-import analysis.hodge_theory.decomposition.ChartTestAbsorption
-import analysis.hodge_theory.decomposition.ChartReconstructionSmooth
-import analysis.hodge_theory.decomposition.SmoothGlobal
+import Analysis.HodgeTheory.Decomposition.ChartReconstruction
+import Analysis.HodgeTheory.Decomposition.ChartTestAbsorption
+import Analysis.HodgeTheory.Decomposition.ChartReconstructionSmooth
+import Analysis.HodgeTheory.Decomposition.SmoothGlobal
 
 /-! # Smooth Localized Representative -/
 

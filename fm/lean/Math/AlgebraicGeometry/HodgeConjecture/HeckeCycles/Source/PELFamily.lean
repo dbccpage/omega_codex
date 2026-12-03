@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ActionFamilyComparison
-import algebraic_geometry.abelian_scheme.tate_comparison.PELCoherence
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionFamilyComparison
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELCoherence
 
 /-! # PEL Family -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.SmoothApproxBounds
-import probability.sk_value.equations.StripIntegralLimit
+import Probability.SKValue.Evolution.SmoothApproxBounds
+import Probability.SKValue.Equations.StripIntegralLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.MinimumChainVertexPieces
-import combinatorics.crossing.MarkedCurveDisks
+import Combinatorics.Crossing.MinimumChainVertexPieces
+import Combinatorics.Crossing.MarkedCurveDisks
 
 namespace OAI
 

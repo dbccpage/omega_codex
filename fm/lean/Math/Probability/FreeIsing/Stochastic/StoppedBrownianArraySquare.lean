@@ -1,4 +1,4 @@
-import probability.free_ising.stochastic.StoppedBrownianCross
+import Probability.FreeIsing.Stochastic.StoppedBrownianCross
 
 namespace OAI
 

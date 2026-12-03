@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.level.PullbackInjection
-import algebraic_geometry.abelian_moduli.reference_family.level.IsoCalculus
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.PullbackInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.IsoCalculus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
 
 /-! # Preservation Descent -/
 

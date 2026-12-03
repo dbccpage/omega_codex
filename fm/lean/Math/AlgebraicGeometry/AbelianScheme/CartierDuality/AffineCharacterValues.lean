@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.AffineProduct
-import algebraic_geometry.abelian_scheme.cartier_duality.LaurentNaturality
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffineProduct
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LaurentNaturality
 
 /-! # Affine Character Values -/
 

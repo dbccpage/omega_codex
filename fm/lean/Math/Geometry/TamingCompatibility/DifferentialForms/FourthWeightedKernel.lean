@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.CompactProfilePoint
-import geometry.taming_compatibility.differential_forms.EuclideanAngularNearPoint
+import Geometry.TamingCompatibility.Functional.CompactProfilePoint
+import Geometry.TamingCompatibility.DifferentialForms.EuclideanAngularNearPoint
 
 namespace OAI
 

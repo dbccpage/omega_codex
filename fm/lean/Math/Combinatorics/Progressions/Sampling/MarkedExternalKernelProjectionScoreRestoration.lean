@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FormalMarkedOrbitTranslation
+import Combinatorics.Progressions.Estimates.FormalMarkedOrbitTranslation
 
 namespace OAI
 

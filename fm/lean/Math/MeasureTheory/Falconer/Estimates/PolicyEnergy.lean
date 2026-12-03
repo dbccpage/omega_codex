@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.PolicyFarSuccessors
-import measure_theory.falconer.estimates.PolicyCommonBudgets
+import MeasureTheory.Falconer.Recursion.PolicyFarSuccessors
+import MeasureTheory.Falconer.Estimates.PolicyCommonBudgets
 
 namespace OAI
 

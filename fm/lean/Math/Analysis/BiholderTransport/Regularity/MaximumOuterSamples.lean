@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MaximumDiagonal
-import analysis.biholder_transport.linear_algebra.MaximumPolePositive
-import analysis.biholder_transport.regularity.MaximumPoleSymmetric
+import Analysis.BiholderTransport.Regularity.MaximumDiagonal
+import Analysis.BiholderTransport.LinearAlgebra.MaximumPolePositive
+import Analysis.BiholderTransport.Regularity.MaximumPoleSymmetric
 
 namespace OAI
 

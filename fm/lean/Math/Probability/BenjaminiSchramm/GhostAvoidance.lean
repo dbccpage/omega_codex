@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.GhostField
-import probability.benjamini_schramm.BlockExposure
+import Probability.BenjaminiSchramm.GhostField
+import Probability.BenjaminiSchramm.BlockExposure
 
 namespace OAI
 

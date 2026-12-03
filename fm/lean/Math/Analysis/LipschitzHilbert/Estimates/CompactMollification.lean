@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.KernelPairing
+import Analysis.LipschitzHilbert.Fourier.KernelPairing
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.period.Lattice
-import representation_theory.theta.geometric.reference.Action
+import RepresentationTheory.Theta.Geometric.Period.Lattice
+import RepresentationTheory.Theta.Geometric.Reference.Action
 
 /-! # Hermitian -/
 

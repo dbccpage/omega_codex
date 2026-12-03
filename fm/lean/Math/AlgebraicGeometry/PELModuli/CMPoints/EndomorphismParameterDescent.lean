@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.EndomorphismBridge
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.PointedLifts
-import algebraic_geometry.pel_moduli.integral_model.finite.ParameterDescent
-import arithmetic_geometry.descent.cm_variety.CountableGroupMaps
-import algebraic_geometry.pel_moduli.integral_model.group.BaseChangeComparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.EndomorphismBridge
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.PointedLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ParameterDescent
+import ArithmeticGeometry.Descent.CMVariety.CountableGroupMaps
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.BaseChangeComparisons
 
 /-! # Endomorphism Parameter Descent -/
 

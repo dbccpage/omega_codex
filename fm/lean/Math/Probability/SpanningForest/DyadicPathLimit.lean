@@ -1,5 +1,5 @@
-import probability.spanning_forest.DyadicInterpolation
-import probability.spanning_forest.ContinuousPathLimit
+import Probability.SpanningForest.DyadicInterpolation
+import Probability.SpanningForest.ContinuousPathLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATypedTaskMemory
+import Computability.BorderVNP.RoutingISATypedTaskMemory
 
 /-! # Compact local task ordinals and the full set of owned cells -/
 

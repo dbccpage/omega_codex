@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.IsoOpenChart
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.IsoMorphismProperty
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.IsoOpenChart
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.IsoMorphismProperty
 
 /-! # Iso Chart Recovery -/
 

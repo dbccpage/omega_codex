@@ -1,6 +1,6 @@
-import topology.coarse_assembly.RegularizedRipsFamily
-import topology.coarse_assembly.CycleDirectSumNormalization
-import topology.coarse_assembly.DegenerateRegularization
+import Topology.CoarseAssembly.RegularizedRipsFamily
+import Topology.CoarseAssembly.CycleDirectSumNormalization
+import Topology.CoarseAssembly.DegenerateRegularization
 
 namespace OAI
 

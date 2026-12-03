@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarGapWeighted
+import Probability.SKFluctuations.ScalarGapWeighted
 
 namespace OAI
 

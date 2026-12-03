@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorCascadeReplicaAverage
-import probability.ising_perceptron.VarianceDerivative
+import Probability.InvariantIsing.Arrays.TensorCascadeReplicaAverage
+import Probability.IsingPerceptron.VarianceDerivative
 
 namespace OAI
 

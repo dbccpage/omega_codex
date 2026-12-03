@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedSupportedMaskedAmbientFactor
-import combinatorics.progressions.sampling.AllocatedFiniteModelGridCover
+import Combinatorics.Progressions.Geometry.AllocatedSupportedMaskedAmbientFactor
+import Combinatorics.Progressions.Sampling.AllocatedFiniteModelGridCover
 
 namespace OAI
 

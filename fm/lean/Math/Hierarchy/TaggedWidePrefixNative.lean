@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideLocalPrefix
-import hierarchy.ProtocolRAMScan
+import Hierarchy.TaggedWideLocalPrefix
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # The RAM computes local bond starts using constant-degree opposite-side comparisons -/

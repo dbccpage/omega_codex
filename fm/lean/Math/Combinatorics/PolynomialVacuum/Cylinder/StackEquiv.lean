@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.StackRecovery
+import Combinatorics.PolynomialVacuum.Cylinder.StackRecovery
 
 namespace OAI
 

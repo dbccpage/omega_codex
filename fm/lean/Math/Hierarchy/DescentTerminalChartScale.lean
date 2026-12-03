@@ -1,4 +1,4 @@
-import hierarchy.DescentStackScale
+import Hierarchy.DescentStackScale
 
 namespace OAI
 /-! # A single dyadic residual population pays for common hosts and fits the short terminal lookup -/

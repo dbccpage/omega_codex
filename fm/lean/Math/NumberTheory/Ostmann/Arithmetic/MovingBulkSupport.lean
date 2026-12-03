@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkSlotNodup
+import NumberTheory.Ostmann.Arithmetic.BulkSlotNodup
 
 namespace OAI
 

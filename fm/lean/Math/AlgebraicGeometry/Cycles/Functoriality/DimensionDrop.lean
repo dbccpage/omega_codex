@@ -1,6 +1,6 @@
-import algebraic_geometry.cycles.functoriality.CycleSupport
-import algebraic_geometry.cycles.functoriality.SupportFields
-import algebraic_geometry.cycles.functoriality.Reduction
+import AlgebraicGeometry.Cycles.Functoriality.CycleSupport
+import AlgebraicGeometry.Cycles.Functoriality.SupportFields
+import AlgebraicGeometry.Cycles.Functoriality.Reduction
 
 /-! # Dimension Drop -/
 

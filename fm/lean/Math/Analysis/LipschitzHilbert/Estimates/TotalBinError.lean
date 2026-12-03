@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.FiniteBinCommutator
-import analysis.lipschitz_hilbert.fourier.VerticalBinEnergy
+import Analysis.LipschitzHilbert.Estimates.FiniteBinCommutator
+import Analysis.LipschitzHilbert.Fourier.VerticalBinEnergy
 
 namespace OAI
 

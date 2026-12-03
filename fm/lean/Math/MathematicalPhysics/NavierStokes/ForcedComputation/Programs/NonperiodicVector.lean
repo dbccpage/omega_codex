@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NonperiodicEvaluation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NonperiodicEvaluation
 
 namespace OAI
 

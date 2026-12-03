@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.DualWaveCoefficient
-import geometry.nodal_sets.elliptic.PairedJetControl
+import Geometry.NodalSets.Coefficients.DualWaveCoefficient
+import Geometry.NodalSets.Elliptic.PairedJetControl
 
 namespace OAI
 

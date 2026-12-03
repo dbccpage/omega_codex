@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.cech.Intersections
+import AlgebraicGeometry.Comparison.Betti.Cech.Intersections
 import Mathlib.Algebra.Category.ModuleCat.Products
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
 

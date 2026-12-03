@@ -1,4 +1,4 @@
-import analysis.pde.concentration.physical.Periodicity
+import Analysis.PDE.Concentration.Physical.Periodicity
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

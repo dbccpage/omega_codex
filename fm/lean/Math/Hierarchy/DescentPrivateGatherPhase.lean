@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorGatherRAM
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentDonorGatherRAM
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # Complete native donor geometry on all input registers -/

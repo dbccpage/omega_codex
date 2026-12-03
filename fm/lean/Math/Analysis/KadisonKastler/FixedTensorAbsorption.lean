@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FixedProductAbsorption
-import analysis.kadison_kastler.SpatialAssociatorTransport
-import analysis.kadison_kastler.SpatialAssociatorAlgebra
+import Analysis.KadisonKastler.FixedProductAbsorption
+import Analysis.KadisonKastler.SpatialAssociatorTransport
+import Analysis.KadisonKastler.SpatialAssociatorAlgebra
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialRationalApproximationMono
+import Combinatorics.Progressions.Polynomial.PolynomialRationalApproximationMono
 
 namespace OAI
 

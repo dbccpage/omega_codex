@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.DyadicBalanceConstant
-import analysis.vlasov_maxwell.geometry.PhysicalGeometryCutoffDensity
+import Analysis.VlasovMaxwell.Population.DyadicBalanceConstant
+import Analysis.VlasovMaxwell.Geometry.PhysicalGeometryCutoffDensity
 
 namespace OAI
 

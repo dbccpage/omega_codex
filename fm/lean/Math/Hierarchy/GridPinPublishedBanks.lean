@@ -1,5 +1,5 @@
-import hierarchy.GridPinAddressImage
-import hierarchy.GridPinLiteralImage
+import Hierarchy.GridPinAddressImage
+import Hierarchy.GridPinLiteralImage
 
 namespace OAI
 /-! # Simultaneous readback of filled literals and labelled endpoint address words -/

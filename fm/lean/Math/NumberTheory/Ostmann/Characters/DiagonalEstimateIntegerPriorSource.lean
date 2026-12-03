@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateHistoryRatio
-import number_theory.ostmann.characters.DiagonalEstimateIntegerPrior
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinFullSourceDefs
+import NumberTheory.Ostmann.Characters.DiagonalEstimateHistoryRatio
+import NumberTheory.Ostmann.Characters.DiagonalEstimateIntegerPrior
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinFullSourceDefs
 
 namespace OAI
 

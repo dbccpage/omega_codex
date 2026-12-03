@@ -1,5 +1,5 @@
-import combinatorics.crossing.RoundCircleChords
-import combinatorics.crossing.RoundDiskClearance
+import Combinatorics.Crossing.RoundCircleChords
+import Combinatorics.Crossing.RoundDiskClearance
 
 namespace OAI
 

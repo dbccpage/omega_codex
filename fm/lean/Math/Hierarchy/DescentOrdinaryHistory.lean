@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedGroupHistory
-import hierarchy.DescentSeedRootRows
-import hierarchy.DescentRecordedHistory
-import hierarchy.DescentHistoryLanes
-import hierarchy.DescentNormalize
-import hierarchy.DescentNamedBoundary
+import Hierarchy.DescentSeedGroupHistory
+import Hierarchy.DescentSeedRootRows
+import Hierarchy.DescentRecordedHistory
+import Hierarchy.DescentHistoryLanes
+import Hierarchy.DescentNormalize
+import Hierarchy.DescentNamedBoundary
 
 namespace OAI
 /-! # Typed scalar history for every branch of the actual normalized shrink step -/

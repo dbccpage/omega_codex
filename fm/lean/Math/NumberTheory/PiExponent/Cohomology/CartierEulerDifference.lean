@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.ClosedPushforwardLinear
-import number_theory.pi_exponent.geometry.CartierSequence
+import NumberTheory.PiExponent.Approximation.ClosedPushforwardLinear
+import NumberTheory.PiExponent.Geometry.CartierSequence
 
 namespace OAI
 

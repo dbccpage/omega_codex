@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_construction.OrderedLimits
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.OrderedLimits
 
 namespace OAI
 

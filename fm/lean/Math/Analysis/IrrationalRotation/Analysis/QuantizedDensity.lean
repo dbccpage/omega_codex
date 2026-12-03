@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.UniformQuantization
-import analysis.irrational_rotation.sampling.DigitAveraging
+import Analysis.IrrationalRotation.Analysis.UniformQuantization
+import Analysis.IrrationalRotation.Sampling.DigitAveraging
 
 namespace OAI
 

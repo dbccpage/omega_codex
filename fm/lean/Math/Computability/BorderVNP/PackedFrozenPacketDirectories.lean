@@ -1,7 +1,7 @@
-import computability.border_vnp.FragmentTaskPublishedRanks
-import computability.border_vnp.PackedTerminalSignedGridEmitterCost
-import computability.border_vnp.DiagonalSignedBundleBankRoom
-import computability.border_vnp.PackedRetainedProfileImage
+import Computability.BorderVNP.FragmentTaskPublishedRanks
+import Computability.BorderVNP.PackedTerminalSignedGridEmitterCost
+import Computability.BorderVNP.DiagonalSignedBundleBankRoom
+import Computability.BorderVNP.PackedRetainedProfileImage
 
 /-! # Fixed descriptor and original-bundle addresses of the signed geometry -/
 

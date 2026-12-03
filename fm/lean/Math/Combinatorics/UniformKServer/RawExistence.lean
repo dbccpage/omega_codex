@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawMetric
-import combinatorics.uniform_k_server.OffsetInstance
-import combinatorics.uniform_k_server.RawTableWitness
+import Combinatorics.UniformKServer.RawMetric
+import Combinatorics.UniformKServer.OffsetInstance
+import Combinatorics.UniformKServer.RawTableWitness
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.CompactContDiffOnDerivativeBound3
-import measure_theory.falconer_completion.fourier.DerivativeIntegralBoundOfSupport2
-import measure_theory.falconer_completion.sphere.SphereAreaAeNorm2
+import MeasureTheory.FalconerCompletion.Angular.CompactContDiffOnDerivativeBound3
+import MeasureTheory.FalconerCompletion.Fourier.DerivativeIntegralBoundOfSupport2
+import MeasureTheory.FalconerCompletion.Sphere.SphereAreaAeNorm2
 
 namespace OAI
 

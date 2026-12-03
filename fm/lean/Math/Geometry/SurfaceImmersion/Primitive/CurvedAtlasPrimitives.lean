@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.SpatialPhaseBasis
-import geometry.surface_immersion.atlas.SupportedCoordinateChange
-import geometry.surface_immersion.primitive.PositiveAtlasPrimitives
+import Geometry.SurfaceImmersion.Atlas.SpatialPhaseBasis
+import Geometry.SurfaceImmersion.Atlas.SupportedCoordinateChange
+import Geometry.SurfaceImmersion.Primitive.PositiveAtlasPrimitives
 
 namespace OAI
 

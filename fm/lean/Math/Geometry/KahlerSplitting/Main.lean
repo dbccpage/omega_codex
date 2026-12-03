@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.Biholomorphism
+import Geometry.KahlerSplitting.Biholomorphism
 
 namespace OAI
 

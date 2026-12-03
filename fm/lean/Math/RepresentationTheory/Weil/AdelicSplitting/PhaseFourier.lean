@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.PhaseMeasure
-import representation_theory.weil.adelic_splitting.FourierIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.PhaseMeasure
+import RepresentationTheory.Weil.AdelicSplitting.FourierIntertwiner
 
 /-! # Phase Fourier -/
 

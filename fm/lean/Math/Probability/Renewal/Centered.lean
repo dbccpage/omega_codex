@@ -1,4 +1,4 @@
-import probability.renewal.Moments
+import Probability.Renewal.Moments
 
 namespace OAI
 

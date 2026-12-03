@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarDiskImage
+import Probability.SLE.Stochastic.PlanarDiskImage
 
 namespace OAI
 

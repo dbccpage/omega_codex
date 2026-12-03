@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.RankOneFactorCriterion
-import analysis.kadison_similarity.representation.BoundedMeasurableField
+import Analysis.KadisonSimilarity.Representation.RankOneFactorCriterion
+import Analysis.KadisonSimilarity.Representation.BoundedMeasurableField
 
 namespace OAI
 

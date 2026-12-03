@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryStoredCost
+import Computability.BorderVNP.CellPacketGeometryStoredCost
 
 /-! # Arithmetic width of the positional frozen-row decoder -/
 

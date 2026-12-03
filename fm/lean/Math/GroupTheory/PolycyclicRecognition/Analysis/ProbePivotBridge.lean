@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConeProbeEndpoints
-import group_theory.polycyclic_recognition.algebra.FactorBridgeComposition
+import GroupTheory.PolycyclicRecognition.Analysis.ConeProbeEndpoints
+import GroupTheory.PolycyclicRecognition.Algebra.FactorBridgeComposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.NestedFrameCutoff
-import algebraic_geometry.divisor_class.chern.holomorphic.SchwartzTestCutoff
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.NestedFrameCutoff
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SchwartzTestCutoff
 
 /-! # Outer Cutoff Neighborhood -/
 

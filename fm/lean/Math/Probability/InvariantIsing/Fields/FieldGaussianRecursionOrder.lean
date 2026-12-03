@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldGaussianOrdinaryOrder
+import Probability.InvariantIsing.Fields.FieldGaussianOrdinaryOrder
 
 namespace OAI
 

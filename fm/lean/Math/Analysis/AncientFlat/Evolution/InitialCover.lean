@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.InitialCore
-import analysis.ancient_flat.geometry.WindowHolderCover
+import Analysis.AncientFlat.Evolution.InitialCore
+import Analysis.AncientFlat.Geometry.WindowHolderCover
 
 namespace OAI
 noncomputable section

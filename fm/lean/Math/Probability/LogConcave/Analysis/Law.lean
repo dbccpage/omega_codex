@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.complexity.KernelAnalyticNormalizedBudget
-import probability.log_concave.dynamics.DistanceCoupled
+import Probability.LogConcave.Complexity.KernelAnalyticNormalizedBudget
+import Probability.LogConcave.Dynamics.DistanceCoupled
 
 namespace OAI
 

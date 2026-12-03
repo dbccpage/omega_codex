@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.SpectralLayers
+import Analysis.TracialSplitting.SpectralLayers
 
 namespace OAI
 

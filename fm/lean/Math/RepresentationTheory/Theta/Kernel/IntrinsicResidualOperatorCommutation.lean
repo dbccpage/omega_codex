@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicLocalResidualAction
-import representation_theory.theta.kernel.IntrinsicLocalResidualField
-import representation_theory.theta.kernel.IntrinsicArchimedeanCentralizer
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalResidualAction
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalResidualField
+import RepresentationTheory.Theta.Kernel.IntrinsicArchimedeanCentralizer
 
 /-! # Intrinsic Residual Operator Commutation -/
 

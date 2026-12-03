@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.SplitComponents
-import arithmetic_geometry.models.spreading_out.ProperCoproducts
+import AlgebraicGeometry.PELModuli.IntegralModel.SplitComponents
+import ArithmeticGeometry.Models.SpreadingOut.ProperCoproducts
 
 /-! # Component Coproduct -/
 

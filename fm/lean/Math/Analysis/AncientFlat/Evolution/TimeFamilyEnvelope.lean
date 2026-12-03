@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.FamilyCancellation
+import Analysis.AncientFlat.Evolution.FamilyCancellation
 
 namespace OAI
 noncomputable section

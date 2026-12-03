@@ -1,8 +1,8 @@
-import computability.near_square_root.CommonAlphabetIOPipelineRoute
-import computability.near_square_root.CommonAlphabetPublic
-import computability.near_square_root.CommonAlphabetIOCompact
-import computability.near_square_root.InterchangeSplitVisits
-import computability.near_square_root.ScheduleProgramLoaderRun
+import Computability.NearSquareRoot.CommonAlphabetIOPipelineRoute
+import Computability.NearSquareRoot.CommonAlphabetPublic
+import Computability.NearSquareRoot.CommonAlphabetIOCompact
+import Computability.NearSquareRoot.InterchangeSplitVisits
+import Computability.NearSquareRoot.ScheduleProgramLoaderRun
 
 /-! # A single physical rule for expansion, simulation and compaction
 

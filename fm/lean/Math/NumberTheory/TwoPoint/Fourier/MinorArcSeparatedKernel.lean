@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcPhaseRepresentatives
+import NumberTheory.TwoPoint.Fourier.MinorArcPhaseRepresentatives
 
 namespace OAI
 

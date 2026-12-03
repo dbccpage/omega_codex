@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.Principal
 import Mathlib.AlgebraicGeometry.FunctionField
 
 /-! # Local Fraction -/

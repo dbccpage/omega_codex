@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleChunkSetup
-import computability.near_square_root.ShortWordCall
+import Computability.NearSquareRoot.ScheduleChunkSetup
+import Computability.NearSquareRoot.ShortWordCall
 
 /-!
 # Variable-split multiplication as a physical subroutine

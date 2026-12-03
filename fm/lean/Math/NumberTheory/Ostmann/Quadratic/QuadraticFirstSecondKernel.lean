@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSecondSignedCore
+import NumberTheory.Ostmann.Quadratic.QuadraticSecondSignedCore
 
 namespace OAI
 

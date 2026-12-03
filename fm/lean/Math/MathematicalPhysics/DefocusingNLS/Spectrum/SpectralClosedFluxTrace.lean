@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralClosedFluxPrimitive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClosedFluxPrimitive
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import Mathlib.Analysis.Calculus.Deriv.Star
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv

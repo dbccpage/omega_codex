@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalCompiledNames
-import computability.border_vnp.PackedTerminalSewnHistory
+import Computability.BorderVNP.PackedTerminalCompiledNames
+import Computability.BorderVNP.PackedTerminalSewnHistory
 
 /-! # Native geometry export of the selected outer machine above the true wired grid
 

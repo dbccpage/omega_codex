@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeFlatAtlasCheck
+import Computability.NearSquareRoot.InterchangeFlatAtlasCheck
 
 /-! # Primitive recursion of flat chart lookups -/
 

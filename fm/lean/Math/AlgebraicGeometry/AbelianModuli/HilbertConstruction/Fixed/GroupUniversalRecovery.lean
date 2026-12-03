@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.GroupPointData
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.GroupUniversalFamilyRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.GroupPointData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.GroupUniversalFamilyRecovery
 
 /-! # Group Universal Recovery -/
 

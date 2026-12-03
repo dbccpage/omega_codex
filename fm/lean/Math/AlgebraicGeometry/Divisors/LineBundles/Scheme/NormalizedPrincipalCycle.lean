@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.NormalizedFunction
-import algebraic_geometry.divisors.line_bundles.IsomorphismDivisorPushforward
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.NormalizedFunction
+import AlgebraicGeometry.Divisors.LineBundles.IsomorphismDivisorPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
 
 /-! # Normalized Principal Cycle -/
 

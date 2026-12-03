@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.FunctionLimit
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.FiniteSplitting
-import algebraic_geometry.crystalline.cohomology.finite.TensorSheaf
-import algebraic_geometry.crystalline.cohomology.module.ConeSections
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.FunctionLimit
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.FiniteSplitting
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TensorSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.Module.ConeSections
 
 /-! # Term Limit -/
 

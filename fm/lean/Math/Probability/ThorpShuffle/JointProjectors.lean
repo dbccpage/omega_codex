@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.FourierFamilies
+import Probability.ThorpShuffle.FourierFamilies
 
 namespace OAI
 

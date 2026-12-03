@@ -1,8 +1,8 @@
 import Mathlib.AlgebraicGeometry.FunctionField
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 import Mathlib.AlgebraicGeometry.Stalk
-import number_theory.pi_exponent.cohomology.EulerSupportDimension
-import number_theory.pi_exponent.local_algebra.AffineTranscendenceDimension
+import NumberTheory.PiExponent.Cohomology.EulerSupportDimension
+import NumberTheory.PiExponent.LocalAlgebra.AffineTranscendenceDimension
 
 namespace OAI
 

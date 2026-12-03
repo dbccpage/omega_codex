@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.CommonMaskEnergy
-import number_theory.dirichlet_l.moments.UniformRadialComparison
+import NumberTheory.DirichletL.Moments.CommonMaskEnergy
+import NumberTheory.DirichletL.Moments.UniformRadialComparison
 
 namespace OAI
 

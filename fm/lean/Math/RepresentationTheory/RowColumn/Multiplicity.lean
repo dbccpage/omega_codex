@@ -1,4 +1,4 @@
-import representation_theory.row_column.HookModel
+import RepresentationTheory.RowColumn.HookModel
 
 namespace OAI
 

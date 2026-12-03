@@ -1,11 +1,11 @@
-import hierarchy.DescentNamedOriginalInitialPrice
-import hierarchy.DescentEarnedPostRowLimits
-import hierarchy.DescentFixedISATariff
-import hierarchy.DescentOriginalStageFeeAxes
-import hierarchy.DescentNamedSeedCompleteInvoice
-import hierarchy.DescentNamedWideFoldTariff
-import hierarchy.DescentNamedEarnedAppendixPrice
-import hierarchy.DescentMountedPostAt
+import Hierarchy.DescentNamedOriginalInitialPrice
+import Hierarchy.DescentEarnedPostRowLimits
+import Hierarchy.DescentFixedISATariff
+import Hierarchy.DescentOriginalStageFeeAxes
+import Hierarchy.DescentNamedSeedCompleteInvoice
+import Hierarchy.DescentNamedWideFoldTariff
+import Hierarchy.DescentNamedEarnedAppendixPrice
+import Hierarchy.DescentMountedPostAt
 
 namespace OAI
 /-! # One purchase threshold for every physical portion of the original finite host -/

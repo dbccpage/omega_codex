@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderJointWithinBase
-import analysis.normed.function.holder.C2HolderJointLinear
+import Analysis.Normed.Function.Holder.C2HolderJointWithinBase
+import Analysis.Normed.Function.Holder.C2HolderJointLinear
 
 noncomputable section
 open Set

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.currents.GeneralPush
+import Geometry.CAT0Fillings.Currents.GeneralPush
 
 namespace OAI
 

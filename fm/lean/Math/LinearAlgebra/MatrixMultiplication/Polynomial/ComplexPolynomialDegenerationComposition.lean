@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialApproximation
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorSymmetrization
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialApproximation
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorSymmetrization
 import Mathlib.Algebra.Polynomial.Expand
 import Lean.Elab.Tactic.Omega
 

@@ -1,7 +1,7 @@
-import computability.depth_three.MomentBounds
-import computability.depth_three.FiniteProbabilityBounds
-import computability.depth_three.SparseTestCodes
-import computability.depth_three.InterpolationSigns
+import Computability.DepthThree.MomentBounds
+import Computability.DepthThree.FiniteProbabilityBounds
+import Computability.DepthThree.SparseTestCodes
+import Computability.DepthThree.InterpolationSigns
 
 namespace OAI
 

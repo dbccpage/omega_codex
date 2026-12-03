@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedComponents
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicBlockSourceIso
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicBlockBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedComponents
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicBlockSourceIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicBlockBaseChange
 
 /-! # Equivariant Block Iso -/
 

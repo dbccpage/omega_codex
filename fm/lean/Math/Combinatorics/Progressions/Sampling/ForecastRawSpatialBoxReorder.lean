@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.Expect
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Probability.ProbabilityMassFunction.Integrals
-import combinatorics.progressions.estimates.ComplexDiagonalVolumeIntegral
-import combinatorics.progressions.lattices.ForecastIntegerAxisSplit
-import combinatorics.progressions.sampling.ForecastFiniteSpatialFamily
+import Combinatorics.Progressions.Estimates.ComplexDiagonalVolumeIntegral
+import Combinatorics.Progressions.Lattices.ForecastIntegerAxisSplit
+import Combinatorics.Progressions.Sampling.ForecastFiniteSpatialFamily
 
 namespace OAI
 

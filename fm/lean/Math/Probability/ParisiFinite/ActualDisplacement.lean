@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.UnitaryUp
+import Probability.ParisiFinite.UnitaryUp
 
 namespace OAI
 

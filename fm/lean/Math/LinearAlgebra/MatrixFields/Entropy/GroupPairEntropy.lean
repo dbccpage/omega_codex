@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.GroupPairWindows
-import linear_algebra.matrix_fields.parameters.GroupSelectionParameters
+import LinearAlgebra.MatrixFields.Extraction.GroupPairWindows
+import LinearAlgebra.MatrixFields.Parameters.GroupSelectionParameters
 
 namespace OAI
 

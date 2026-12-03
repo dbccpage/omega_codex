@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.IntegralMatrixFiniteOrder
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralMatrixFiniteOrder
 import Mathlib.Algebra.Module.Lattice
 import Mathlib.LinearAlgebra.Matrix.ToLin
 

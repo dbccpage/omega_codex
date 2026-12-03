@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.EvaluationNaturality
-import algebraic_geometry.comparison.betti.open.SmoothForms
-import topology.euclidean.OpenCoordinateTransport
+import AlgebraicGeometry.Comparison.Betti.Open.EvaluationNaturality
+import AlgebraicGeometry.Comparison.Betti.Open.SmoothForms
+import Topology.Euclidean.OpenCoordinateTransport
 
 /-! # Smooth Naturality -/
 

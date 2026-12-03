@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Loops
-import optimization.linear_programming.compression.PowerBits
+import Optimization.LinearProgramming.RAM.Loops
+import Optimization.LinearProgramming.Compression.PowerBits
 import Mathlib.Algebra.Order.Floor.Ring
 
 /-! A fixed comparison RAM program for quantizing a clipped rational on a dyadic grid. -/

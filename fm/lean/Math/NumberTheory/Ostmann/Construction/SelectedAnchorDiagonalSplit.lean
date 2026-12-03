@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledDiagonalDecomposition
-import number_theory.ostmann.construction.SelectedAnchorMatchingCount
+import NumberTheory.Ostmann.Construction.ScheduledDiagonalDecomposition
+import NumberTheory.Ostmann.Construction.SelectedAnchorMatchingCount
 
 namespace OAI
 

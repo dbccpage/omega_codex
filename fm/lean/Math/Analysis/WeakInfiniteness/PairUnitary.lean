@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.FiniteUnitaryLog
+import Analysis.WeakInfiniteness.FiniteUnitaryLog
 
 namespace OAI
 

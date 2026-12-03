@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.EnergyBochnerTest
-import algebraic_geometry.divisor_class.chern.holomorphic.LocalizedGreenSchwartz
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.EnergyBochnerTest
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LocalizedGreenSchwartz
 
 /-! # Bochner Transport -/
 

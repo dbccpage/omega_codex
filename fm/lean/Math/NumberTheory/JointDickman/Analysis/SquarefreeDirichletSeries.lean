@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeEulerProduct
+import NumberTheory.JointDickman.Arithmetic.SquarefreeEulerProduct
 import Mathlib.NumberTheory.EulerProduct.DirichletLSeries
 
 namespace OAI

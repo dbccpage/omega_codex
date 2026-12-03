@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.machines.RuntimeModel
-import computability.min_uncut.pcp.ContextClear
-import computability.min_uncut.machines.MachineTupleOdometer
+import Computability.MinUncut.Machines.RuntimeModel
+import Computability.MinUncut.PCP.ContextClear
+import Computability.MinUncut.Machines.MachineTupleOdometer
 
 namespace OAI
 

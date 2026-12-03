@@ -1,11 +1,11 @@
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarWriterDestinations
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalCalendarHeaderCopies
-import computability.border_vnp.DiagonalCalendarHeaderBoot
-import computability.border_vnp.DiagonalCalendarWriterTopology
-import computability.border_vnp.DiagonalCalendarPublicationRoom
-import computability.border_vnp.DiagonalSignedSelectedCandidates
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarWriterDestinations
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCalendarHeaderCopies
+import Computability.BorderVNP.DiagonalCalendarHeaderBoot
+import Computability.BorderVNP.DiagonalCalendarWriterTopology
+import Computability.BorderVNP.DiagonalCalendarPublicationRoom
+import Computability.BorderVNP.DiagonalSignedSelectedCandidates
 
 /-! # The calibrated common planner frame from its returned native sites -/
 

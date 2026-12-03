@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.EnvelopingTruncation
+import GroupTheory.PolycyclicRecognition.Algebra.EnvelopingTruncation
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 namespace OAI

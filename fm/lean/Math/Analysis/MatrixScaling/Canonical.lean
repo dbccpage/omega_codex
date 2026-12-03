@@ -1,4 +1,4 @@
-import analysis.matrix_scaling.Continuous
+import Analysis.MatrixScaling.Continuous
 import Mathlib.Topology.Compactness.LocallyCompact
 
 namespace OAI

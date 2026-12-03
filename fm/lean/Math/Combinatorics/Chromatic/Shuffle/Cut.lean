@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.RenameFraction
+import Combinatorics.Chromatic.Shuffle.RenameFraction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.markov_type.MarkovFiniteRepresentability
-import analysis.markov_type.LatticeCosts
+import Analysis.MarkovType.MarkovFiniteRepresentability
+import Analysis.MarkovType.LatticeCosts
 
 namespace OAI
 

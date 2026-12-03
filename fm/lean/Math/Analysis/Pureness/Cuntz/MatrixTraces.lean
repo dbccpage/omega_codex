@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.SourceRankLimit
+import Analysis.Pureness.Divisibility.SourceRankLimit
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 
 namespace OAI

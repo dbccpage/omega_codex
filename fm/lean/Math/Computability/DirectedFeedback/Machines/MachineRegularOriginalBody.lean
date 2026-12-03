@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.PreprocessingRegularWords
+import Computability.DirectedFeedback.Encoding.PreprocessingRegularWords
 
 namespace OAI
 

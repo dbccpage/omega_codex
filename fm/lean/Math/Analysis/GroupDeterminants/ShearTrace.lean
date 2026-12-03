@@ -1,4 +1,4 @@
-import analysis.group_determinants.WeightedTrace
+import Analysis.GroupDeterminants.WeightedTrace
 
 namespace OAI
 

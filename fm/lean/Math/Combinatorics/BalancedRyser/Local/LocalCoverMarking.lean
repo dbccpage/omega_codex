@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.LocalFourEvents
-import combinatorics.balanced_ryser.local.LocalSurplus
-import combinatorics.balanced_ryser.probability.PurposefulIndices
+import Combinatorics.BalancedRyser.Local.LocalFourEvents
+import Combinatorics.BalancedRyser.Local.LocalSurplus
+import Combinatorics.BalancedRyser.Probability.PurposefulIndices
 
 namespace OAI
 

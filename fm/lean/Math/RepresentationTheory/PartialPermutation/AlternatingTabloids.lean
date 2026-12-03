@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.ColumnSorting
+import RepresentationTheory.PartialPermutation.ColumnSorting
 
 namespace OAI
 

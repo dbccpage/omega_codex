@@ -1,9 +1,9 @@
-import number_theory.totient_asymptotic.PrefixResidualCount
-import number_theory.totient_asymptotic.SmallTerminalPrefix
-import number_theory.totient_asymptotic.ProjectedGaussian
-import number_theory.totient_asymptotic.UniformPrefactor
-import number_theory.totient_asymptotic.RenewalInput
-import number_theory.totient_asymptotic.CollisionScale
+import NumberTheory.TotientAsymptotic.PrefixResidualCount
+import NumberTheory.TotientAsymptotic.SmallTerminalPrefix
+import NumberTheory.TotientAsymptotic.ProjectedGaussian
+import NumberTheory.TotientAsymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.RenewalInput
+import NumberTheory.TotientAsymptotic.CollisionScale
 
 namespace OAI
 

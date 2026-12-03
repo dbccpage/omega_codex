@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.MertensEuler
-import number_theory.totient_asymptotic.MertensFactor
+import NumberTheory.TotientAsymptotic.MertensEuler
+import NumberTheory.TotientAsymptotic.MertensFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RamifiedCubicValues
-import number_theory.cubic_gram.CubeExtraction
+import NumberTheory.CubicMoment.Estimates.RamifiedCubicValues
+import NumberTheory.CubicGram.CubeExtraction
 
 namespace OAI
 

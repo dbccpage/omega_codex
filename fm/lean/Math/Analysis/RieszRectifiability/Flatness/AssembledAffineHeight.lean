@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.AmbientAffineHeight
+import Analysis.RieszRectifiability.Flatness.AmbientAffineHeight
 
 namespace OAI
 

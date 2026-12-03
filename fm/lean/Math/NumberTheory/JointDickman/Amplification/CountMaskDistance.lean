@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszLocalWindow
-import number_theory.two_point_correlations.HalaszNearRenormalization
+import NumberTheory.TwoPointCorrelations.HalaszLocalWindow
+import NumberTheory.TwoPointCorrelations.HalaszNearRenormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Powers
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Nonvanishing
 
 /-! # Powers -/
 

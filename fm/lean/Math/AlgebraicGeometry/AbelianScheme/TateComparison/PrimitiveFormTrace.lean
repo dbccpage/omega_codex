@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FormConstants
-import algebraic_geometry.abelian_scheme.tate_comparison.TraceAllTests
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormConstants
+import AlgebraicGeometry.AbelianScheme.TateComparison.TraceAllTests
 
 /-! # Primitive Form Trace -/
 

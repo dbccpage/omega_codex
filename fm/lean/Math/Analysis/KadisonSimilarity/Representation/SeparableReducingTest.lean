@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.CyclicFactorization
+import Analysis.KadisonSimilarity.Derivation.CyclicFactorization
 import Mathlib.Topology.Algebra.Module.Basic
 import Mathlib.Topology.Metrizable.Basic
 

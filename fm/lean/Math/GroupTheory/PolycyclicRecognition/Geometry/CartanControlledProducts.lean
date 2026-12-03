@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanControlledAction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanControlledAction
 
 namespace OAI
 

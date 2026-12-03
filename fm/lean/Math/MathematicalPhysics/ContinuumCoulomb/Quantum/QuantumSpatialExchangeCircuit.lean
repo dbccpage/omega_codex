@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialExchangeModel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialExchangeModel
 
 namespace OAI
 

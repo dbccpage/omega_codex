@@ -1,9 +1,9 @@
-import hierarchy.DescentVenueQuantityPrice
-import hierarchy.DescentOrdinaryOverlapReserve
-import hierarchy.DescentPackedRegroup
-import hierarchy.DescentPackedChunkWork
-import hierarchy.DescentRasterPlaneRows
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentVenueQuantityPrice
+import Hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentPackedRegroup
+import Hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentRasterPlaneRows
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Cost of the compact old-to-new funded census and actor quantities -/

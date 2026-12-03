@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingOuterSlices
+import NumberTheory.Ostmann.Arithmetic.MovingOuterSlices
 
 namespace OAI
 

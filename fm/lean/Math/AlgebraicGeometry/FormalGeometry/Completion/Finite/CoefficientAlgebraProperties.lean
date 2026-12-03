@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.Slice
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.Slice
 import Mathlib.RingTheory.Etale.Descent
 
 /-! # Coefficient Algebra Properties -/

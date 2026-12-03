@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.TreeResponsePlanted
-import probability.free_ising.trees.ResponseSourceInvariance
+import Probability.FreeIsing.Gaussian.TreeResponsePlanted
+import Probability.FreeIsing.Trees.ResponseSourceInvariance
 
 namespace OAI
 

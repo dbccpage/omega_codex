@@ -1,4 +1,4 @@
-import number_theory.single_fold.Torsion
+import NumberTheory.SingleFold.Torsion
 
 namespace OAI
 

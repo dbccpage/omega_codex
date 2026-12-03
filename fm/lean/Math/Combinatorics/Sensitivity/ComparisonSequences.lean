@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.ScalarBounds
+import Combinatorics.Sensitivity.ScalarBounds
 
 namespace OAI
 

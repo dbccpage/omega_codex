@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.MarkedReflection
+import NumberTheory.DirichletL.Descent.MarkedReflection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.CycleForms
-import algebraic_topology.kunneth.ProjectiveCupPurity
+import AlgebraicGeometry.HodgeConjecture.CMVariety.CycleForms
+import AlgebraicTopology.Kunneth.ProjectiveCupPurity
 
 /-! # Cup Purity -/
 

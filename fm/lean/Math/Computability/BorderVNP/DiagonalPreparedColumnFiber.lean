@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAcceptedGuardedCores
-import computability.border_vnp.DiagonalJointFiberColumn
+import Computability.BorderVNP.DiagonalAcceptedGuardedCores
+import Computability.BorderVNP.DiagonalJointFiberColumn
 
 /-! # The live column on the original exterior and the decoded guarded paths -/
 

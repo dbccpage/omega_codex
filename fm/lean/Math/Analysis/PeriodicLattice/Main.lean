@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.EffectiveForcing
+import Analysis.PeriodicLattice.EffectiveForcing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.smooth.SurfaceBoundaryPhase
+import AlgebraicGeometry.Resolution.Blowups.Smooth.SurfaceBoundaryPhase
 
 /-! # Framed Boundary Clearance -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.Kernel
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.canonical.CoefficientPerfection
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.Kernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.CoefficientPerfection
 
 /-! # Intrinsic Kernel Comparison -/
 

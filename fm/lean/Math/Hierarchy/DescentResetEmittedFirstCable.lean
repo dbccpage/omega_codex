@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarPublicSocketField
-import hierarchy.DescentPostedSignedNames
-import hierarchy.DescentReachedSignedPublicPointer
+import Hierarchy.DescentCalendarPublicSocketField
+import Hierarchy.DescentPostedSignedNames
+import Hierarchy.DescentReachedSignedPublicPointer
 
 namespace OAI
 /-! The peer and first serial of every emitted reset grain are the reached argument pointer on its original edge. -/

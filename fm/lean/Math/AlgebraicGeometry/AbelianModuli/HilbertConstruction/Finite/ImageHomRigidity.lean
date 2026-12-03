@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ClosedConnectedImages
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.ConnectedReducedConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.Support
-import algebraic_geometry.abelian_moduli.hilbert_construction.EndomorphismScalarMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ClosedConnectedImages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.ConnectedReducedConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.Support
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EndomorphismScalarMorphisms
 
 /-! # Image Hom Rigidity -/
 

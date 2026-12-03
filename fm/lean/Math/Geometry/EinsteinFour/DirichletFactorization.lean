@@ -1,4 +1,4 @@
-import geometry.einstein_four.DirichletMatrix
+import Geometry.EinsteinFour.DirichletMatrix
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperResidueOpen
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperResidueSupport
-import algebraic_geometry.divisors.line_bundles.finite.FamilyReindex
-import algebraic_geometry.divisors.line_bundles.finite.FamilyMap
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperResidueOpen
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperResidueSupport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.FamilyReindex
+import AlgebraicGeometry.Divisors.LineBundles.Finite.FamilyMap
 
 /-! # Proper Residue Open Family -/
 

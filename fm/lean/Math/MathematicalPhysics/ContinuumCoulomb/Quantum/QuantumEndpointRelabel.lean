@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLatticeSource
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLatticeSource
 
 namespace OAI
 

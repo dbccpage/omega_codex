@@ -1,7 +1,7 @@
-import analysis.mahler.BoundaryJet
-import analysis.mahler.SphereNormalization
-import analysis.mahler.NormExteriorPower
-import analysis.mahler.LogUniform
+import Analysis.Mahler.BoundaryJet
+import Analysis.Mahler.SphereNormalization
+import Analysis.Mahler.NormExteriorPower
+import Analysis.Mahler.LogUniform
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

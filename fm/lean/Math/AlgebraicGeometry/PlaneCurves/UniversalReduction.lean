@@ -2,8 +2,8 @@ import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Group.Units.Equiv
-import algebraic_geometry.plane_curves.ArithmeticReduction
-import algebraic_geometry.plane_curves.Avoidance
+import AlgebraicGeometry.PlaneCurves.ArithmeticReduction
+import AlgebraicGeometry.PlaneCurves.Avoidance
 
 namespace OAI
 

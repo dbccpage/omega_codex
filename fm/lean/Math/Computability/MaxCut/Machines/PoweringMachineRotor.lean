@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.PoweringMasterState
-import computability.max_cut.pcp.PortTableLookup
+import Computability.MaxCut.Games.PoweringMasterState
+import Computability.MaxCut.PCP.PortTableLookup
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.CoordinateIntegralVector
-import number_theory.arithmetic_groups.lattices.AdeleCoordinateLattice
+import NumberTheory.ArithmeticGroups.Lattices.CoordinateIntegralVector
+import NumberTheory.ArithmeticGroups.Lattices.AdeleCoordinateLattice
 
 /-! # Exterior Action -/
 

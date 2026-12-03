@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.HilbertSum
-import topology.coarse_assembly.FiberEmbedding
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.HilbertSum
+import Topology.CoarseAssembly.FiberEmbedding
 import Mathlib.Topology.Algebra.InfiniteSum.Basic
 
 namespace OAI

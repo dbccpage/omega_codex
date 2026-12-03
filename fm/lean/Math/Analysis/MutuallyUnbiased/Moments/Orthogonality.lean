@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.matrix.Hadamard
+import Analysis.MutuallyUnbiased.Matrix.Hadamard
 
 namespace OAI
 

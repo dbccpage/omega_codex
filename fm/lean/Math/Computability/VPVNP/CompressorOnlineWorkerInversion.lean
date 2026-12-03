@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsOnline
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.CompressorRecordsOnline
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-! # Recovering a scheduled worker call on its actual choice stream
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.PatternTotalCoding
+import Algebra.GroupRing.PatternTotalCoding
 
 namespace OAI
 

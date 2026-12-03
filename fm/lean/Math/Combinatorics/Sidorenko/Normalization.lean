@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Restrictions
+import Combinatorics.Sidorenko.Restrictions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.cotype.Target
+import Analysis.Cotype.Target
 import Mathlib.Tactic.Linarith
 
 namespace OAI

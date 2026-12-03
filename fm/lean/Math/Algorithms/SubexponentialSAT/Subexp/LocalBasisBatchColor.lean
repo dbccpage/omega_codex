@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalBasisBatchColorCore
-import algorithms.subexponential_sat.subexp.LocalBasisBatchPrepared
-import algorithms.subexponential_sat.subexp.LocalBasisBatchLoop
-import algorithms.subexponential_sat.subexp.MatrixEntryBudgetBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchColorCore
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchPrepared
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchLoop
+import Algorithms.SubexponentialSAT.Subexp.MatrixEntryBudgetBounds
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.ChiRadius
-import linear_algebra.spectral_books.NormalTail
+import LinearAlgebra.SpectralBooks.ChiRadius
+import LinearAlgebra.SpectralBooks.NormalTail
 
 /-! # Student upper tail as a Gaussian scale mixture
 

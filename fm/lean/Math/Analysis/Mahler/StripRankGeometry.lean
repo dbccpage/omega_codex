@@ -1,4 +1,4 @@
-import analysis.mahler.ActualFiniteStrips
+import Analysis.Mahler.ActualFiniteStrips
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 namespace OAI

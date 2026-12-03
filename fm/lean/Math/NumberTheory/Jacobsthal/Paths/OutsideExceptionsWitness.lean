@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.EndpointSoftConclusion
-import number_theory.jacobsthal.partitions.EligibleBoxLists
+import NumberTheory.Jacobsthal.Estimates.EndpointSoftConclusion
+import NumberTheory.Jacobsthal.Partitions.EligibleBoxLists
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.Experts
-import optimization.linear_programming.price_game.LearningConstraints
+import Optimization.LinearProgramming.PriceGame.Experts
+import Optimization.LinearProgramming.PriceGame.LearningConstraints
 import Mathlib.Data.Finset.Sort
 import Mathlib.Data.Nat.Size
 

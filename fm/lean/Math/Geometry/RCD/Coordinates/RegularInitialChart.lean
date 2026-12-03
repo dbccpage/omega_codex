@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularOpenCoordinates
+import Geometry.RCD.Coordinates.RegularOpenCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.AbelianHomologyFinite
+import GroupTheory.SimpleAmenable.Homology.AbelianHomologyFinite
 
 namespace OAI
 

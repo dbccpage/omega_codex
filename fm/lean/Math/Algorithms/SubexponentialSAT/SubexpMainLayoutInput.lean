@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainParameterValues
-import algorithms.subexponential_sat.SubexpMainAssembly
-import algorithms.subexponential_sat.SubexpMainLayoutExecution
-import algorithms.subexponential_sat.subexp.LocalBasisBatchScheduledExecution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainParameterValues
+import Algorithms.SubexponentialSAT.SubexpMainAssembly
+import Algorithms.SubexponentialSAT.SubexpMainLayoutExecution
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchScheduledExecution
 
 namespace OAI.Algorithms
 

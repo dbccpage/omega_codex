@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.complexity.TreePolynomialGrid
-import combinatorics.matching_count.machines.TreeQuad
-import combinatorics.matching_count.machines.TreeSum
+import Combinatorics.MatchingCount.Complexity.TreePolynomialGrid
+import Combinatorics.MatchingCount.Machines.TreeQuad
+import Combinatorics.MatchingCount.Machines.TreeSum
 
 namespace OAI
 

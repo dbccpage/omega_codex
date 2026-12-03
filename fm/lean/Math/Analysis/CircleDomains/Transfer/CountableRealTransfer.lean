@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.transfer.RealTransferStage
-import analysis.circle_domains.selection.CountableMarks
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Transfer.RealTransferStage
+import Analysis.CircleDomains.Selection.CountableMarks
 
 namespace OAI
 

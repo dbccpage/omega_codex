@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.counting.FiniteKernels
-import combinatorics.low_space_subset_sum.representation.RepresentationFamilies
-import combinatorics.low_space_subset_sum.counting.NestedOccupancy
-import combinatorics.low_space_subset_sum.counting.Magnitudes
+import Combinatorics.LowSpaceSubsetSum.Counting.FiniteKernels
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationFamilies
+import Combinatorics.LowSpaceSubsetSum.Counting.NestedOccupancy
+import Combinatorics.LowSpaceSubsetSum.Counting.Magnitudes
 import Mathlib.Data.Fin.Tuple.Sort
 
 namespace OAI

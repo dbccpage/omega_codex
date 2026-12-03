@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ObservableVariance
+import Combinatorics.ContingencyTables.Transport.ObservableVariance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentCallbackNative
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleState
-import algorithms.subexponential_sat.sqrt_log.DensePolynomialProgramZero
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentCallbackNative
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleState
+import Algorithms.SubexponentialSAT.SqrtLog.DensePolynomialProgramZero
 
 /-! The real initializer and paid cache setup establish the physical boundary
 for the actual stored-ID fold. Bounds are fixed before that fold; the current

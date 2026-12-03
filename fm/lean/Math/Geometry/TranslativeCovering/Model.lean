@@ -1,1 +1,1 @@
-import geometry.covering_density.Model
+import Geometry.CoveringDensity.Model

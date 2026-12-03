@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalHomeProgram
-import hierarchy.DescentTerminalPositionPrice
-import hierarchy.DescentTerminalEmitterPrice
+import Hierarchy.DescentTerminalHomeProgram
+import Hierarchy.DescentTerminalPositionPrice
+import Hierarchy.DescentTerminalEmitterPrice
 
 namespace OAI
 /-! # Timing the complete measured terminal procedure on its literal row capacities -/

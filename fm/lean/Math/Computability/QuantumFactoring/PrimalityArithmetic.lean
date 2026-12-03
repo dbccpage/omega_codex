@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PrimalityRootCount
+import Computability.QuantumFactoring.PrimalityRootCount
 
 namespace OAI
 

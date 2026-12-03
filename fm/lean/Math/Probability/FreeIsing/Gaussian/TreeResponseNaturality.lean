@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.TreeResponse
-import probability.free_ising.trees.ResponseAutomorphism
+import Probability.FreeIsing.Gaussian.TreeResponse
+import Probability.FreeIsing.Trees.ResponseAutomorphism
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterResources
-import computability.vpvnp.PrimedCounterData
+import Computability.VPVNP.PrimedCounterResources
+import Computability.VPVNP.PrimedCounterData
 
 /-!
 # Instantiating the primed parser with the paper's word widths

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.DeterministicMean
+import NumberTheory.ShortEgyptian.DeterministicMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedArithmeticFeatures
-import number_theory.joint_dickman.probability.TensorCutoff
+import NumberTheory.JointDickman.Amplification.WeightedArithmeticFeatures
+import NumberTheory.JointDickman.Probability.TensorCutoff
 
 namespace OAI
 

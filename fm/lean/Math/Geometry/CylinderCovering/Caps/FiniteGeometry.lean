@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.caps.FiniteDefinitions
-import geometry.cylinder_covering.caps.Caps
-import geometry.cylinder_covering.radial.Riemann
-import geometry.cylinder_covering.radial.PartitionCover
+import Geometry.CylinderCovering.Caps.FiniteDefinitions
+import Geometry.CylinderCovering.Caps.Caps
+import Geometry.CylinderCovering.Radial.Riemann
+import Geometry.CylinderCovering.Radial.PartitionCover
 
 namespace OAI
 

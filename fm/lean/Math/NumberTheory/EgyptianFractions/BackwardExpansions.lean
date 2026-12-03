@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.ResidueStep
+import NumberTheory.EgyptianFractions.ResidueStep
 
 namespace OAI
 open scoped BigOperators

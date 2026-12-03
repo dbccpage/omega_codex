@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCompactExponential
-import number_theory.cubic_moment.theta.CubicThetaFourierStripSupport
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactExponential
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierStripSupport
 
 namespace OAI
 

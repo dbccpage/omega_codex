@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdLocality
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdLocality
 
 namespace OAI
 

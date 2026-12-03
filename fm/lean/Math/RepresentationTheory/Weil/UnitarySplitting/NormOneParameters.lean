@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.TracePairing
+import RepresentationTheory.Weil.UnitarySplitting.TracePairing
 
 /-! # Norm One Parameters -/
 

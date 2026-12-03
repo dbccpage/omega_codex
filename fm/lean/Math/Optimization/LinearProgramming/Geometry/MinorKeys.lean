@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorIndex
-import optimization.linear_programming.geometry.Circuits
+import Optimization.LinearProgramming.Compression.MinorIndex
+import Optimization.LinearProgramming.Geometry.Circuits
 import Mathlib.Data.Finset.Sort
 
 /-! Canonical indices for querying signed prefix minors by their unordered column sets. -/

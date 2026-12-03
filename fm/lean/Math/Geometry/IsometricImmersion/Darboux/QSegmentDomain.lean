@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QPrincipal
-import geometry.isometric_immersion.calculus.StateJetSegment
+import Geometry.IsometricImmersion.Darboux.QPrincipal
+import Geometry.IsometricImmersion.Calculus.StateJetSegment
 import Mathlib.Analysis.Calculus.Deriv.AffineMap
 
 namespace OAI

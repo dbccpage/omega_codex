@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.MatrixJordanDecomposition
-import number_theory.arithmetic_groups.lattices.infinitesimal.JordanDescent
-import number_theory.arithmetic_groups.lattices.JordanScaling
+import NumberTheory.ArithmeticGroups.Lattices.MatrixJordanDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.JordanDescent
+import NumberTheory.ArithmeticGroups.Lattices.JordanScaling
 
 /-! # Semisimple Scaling Element -/
 

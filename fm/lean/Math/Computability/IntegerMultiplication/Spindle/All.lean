@@ -1,4 +1,4 @@
-import computability.integer_multiplication.spindle.Cycle
+import Computability.IntegerMultiplication.Spindle.Cycle
 
 namespace OAI
 namespace Computability

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.BranchFiniteEnding
+import Analysis.Conductivity.Branching.BranchFiniteEnding
 
 namespace OAI
 

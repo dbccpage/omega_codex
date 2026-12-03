@@ -1,5 +1,5 @@
-import analysis.kaplansky.Shift
-import geometry.complex_bundle.Tuples
+import Analysis.Kaplansky.Shift
+import Geometry.ComplexBundle.Tuples
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.Module.LinearMap.End
 import Mathlib.Algebra.Module.Submodule.Basic

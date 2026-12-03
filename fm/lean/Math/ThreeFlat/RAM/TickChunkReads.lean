@@ -1,7 +1,7 @@
-import three_flat.ram.TickChunkPredicate
-import three_flat.ram.TickIntervalScan
-import three_flat.ram.TickBitRelation
-import three_flat.ram.ExpressionScan
+import ThreeFlat.RAM.TickChunkPredicate
+import ThreeFlat.RAM.TickIntervalScan
+import ThreeFlat.RAM.TickBitRelation
+import ThreeFlat.RAM.ExpressionScan
 
 namespace OAI
 /-! # Word addresses and pair values read from the interval map -/

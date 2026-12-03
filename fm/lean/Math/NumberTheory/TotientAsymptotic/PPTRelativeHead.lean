@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PPTResidualSmallness
-import number_theory.totient_asymptotic.PPTGridSeparation
-import number_theory.totient_asymptotic.PrimeMassSplit
+import NumberTheory.TotientAsymptotic.PPTResidualSmallness
+import NumberTheory.TotientAsymptotic.PPTGridSeparation
+import NumberTheory.TotientAsymptotic.PrimeMassSplit
 
 namespace OAI
 

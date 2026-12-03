@@ -1,5 +1,5 @@
 import Mathlib.Topology.ContinuousMap.Compact
-import geometry.nodal_sets.elliptic.RescaledDerivativeMoments
+import Geometry.NodalSets.Elliptic.RescaledDerivativeMoments
 
 namespace OAI
 

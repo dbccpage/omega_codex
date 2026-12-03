@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.BlockedProjectionWindow
-import analysis.irrational_rotation.product.ProductOrbitPair
+import Analysis.IrrationalRotation.Operators.BlockedProjectionWindow
+import Analysis.IrrationalRotation.Product.ProductOrbitPair
 
 namespace OAI
 

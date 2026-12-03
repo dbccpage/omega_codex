@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.AllocatedModularRankAffineProbability
-import combinatorics.progressions.linear.AllocatedModularRankActualRefreshBad
-import combinatorics.progressions.probability.MixedSelectedCoefficientProbability
+import Combinatorics.Progressions.Lattices.AllocatedModularRankAffineProbability
+import Combinatorics.Progressions.Linear.AllocatedModularRankActualRefreshBad
+import Combinatorics.Progressions.Probability.MixedSelectedCoefficientProbability
 
 namespace OAI
 

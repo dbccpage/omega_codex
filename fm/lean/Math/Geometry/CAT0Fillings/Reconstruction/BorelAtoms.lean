@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.reconstruction.LipschitzPieces
-import geometry.cat0_fillings.reconstruction.GraphAssembly
+import Geometry.CAT0Fillings.Reconstruction.LipschitzPieces
+import Geometry.CAT0Fillings.Reconstruction.GraphAssembly
 
 namespace OAI
 

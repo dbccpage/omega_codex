@@ -1,5 +1,5 @@
-import representation_theory.hecke.GaloisValuationCm
-import number_theory.padic_hodge.Newton
+import RepresentationTheory.Hecke.GaloisValuationCm
+import NumberTheory.PadicHodge.Newton
 
 /-! # Arithmetic -/
 

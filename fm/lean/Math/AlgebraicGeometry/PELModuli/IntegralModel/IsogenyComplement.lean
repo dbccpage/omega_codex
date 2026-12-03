@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.CountableParameters
-import algebraic_geometry.pel_moduli.integral_model.IsogenyFactorizationIs
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
-import arithmetic_geometry.models.spreading_out.SmoothComponents
+import AlgebraicGeometry.PELModuli.IntegralModel.CountableParameters
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyFactorizationIs
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
+import ArithmeticGeometry.Models.SpreadingOut.SmoothComponents
 import Mathlib.GroupTheory.OrderOfElement
 
 /-! # Isogeny Complement -/

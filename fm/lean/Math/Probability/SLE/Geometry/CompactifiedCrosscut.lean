@@ -1,4 +1,4 @@
-import probability.sle.geometry.HalfPlaneCayleyCompactification
+import Probability.SLE.Geometry.HalfPlaneCayleyCompactification
 
 namespace OAI
 

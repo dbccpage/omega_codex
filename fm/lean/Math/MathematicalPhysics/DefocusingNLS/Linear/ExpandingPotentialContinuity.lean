@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingNonlinearityTransport
-import mathematical_physics.defocusing_nls.linear.ExpandingMildContraction
-import mathematical_physics.defocusing_nls.linear.ExpandingLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonlinearityTransport
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMildContraction
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLinearization
 
 namespace OAI
 

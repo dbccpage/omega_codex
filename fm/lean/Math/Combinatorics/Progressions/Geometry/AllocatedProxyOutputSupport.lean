@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedProxyOutputBounds
-import combinatorics.progressions.linear.AllocatedKernelSupport
+import Combinatorics.Progressions.Estimates.AllocatedProxyOutputBounds
+import Combinatorics.Progressions.Linear.AllocatedKernelSupport
 
 namespace OAI
 

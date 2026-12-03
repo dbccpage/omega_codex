@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarClusterWeights
+import MeasureTheory.Falconer.Estimates.ScalarClusterWeights
 
 namespace OAI
 

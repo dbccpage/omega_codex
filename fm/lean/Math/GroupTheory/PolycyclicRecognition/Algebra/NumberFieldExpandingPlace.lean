@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.AlgebraicExpandingEmbedding
+import GroupTheory.PolycyclicRecognition.Algebra.AlgebraicExpandingEmbedding
 import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 
 namespace OAI

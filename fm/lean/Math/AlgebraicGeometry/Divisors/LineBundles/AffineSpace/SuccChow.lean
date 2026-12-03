@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.CycleCoordinates
-import algebraic_geometry.divisors.line_bundles.finite_affine.SpaceProperties
-import algebraic_geometry.divisors.line_bundles.affine_line.IsoChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.CycleCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.SpaceProperties
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.IsoChow
 
 /-! # Succ Chow -/
 

@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMDateSpillPaidOrder
-import hierarchy.TaggedWireArchiveAperture
-import hierarchy.TaggedWireStockOrdinals
-import hierarchy.TaggedWireFeedRebase
+import Hierarchy.ProtocolRAMDateSpillPaidOrder
+import Hierarchy.TaggedWireArchiveAperture
+import Hierarchy.TaggedWireStockOrdinals
+import Hierarchy.TaggedWireFeedRebase
 
 namespace OAI
 /-! # Both sparse spill-role sheets have the measured physical chord widths. -/

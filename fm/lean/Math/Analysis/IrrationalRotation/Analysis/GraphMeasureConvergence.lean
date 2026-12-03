@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.irrational_rotation.analysis.DensityMeasureConvergence
-import analysis.irrational_rotation.analysis.UniformAbsoluteContinuityLimits
+import Analysis.IrrationalRotation.Analysis.DensityMeasureConvergence
+import Analysis.IrrationalRotation.Analysis.UniformAbsoluteContinuityLimits
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ActualFitLimits
+import Analysis.LienardCycles.ActualFitLimits
 
 namespace OAI
 

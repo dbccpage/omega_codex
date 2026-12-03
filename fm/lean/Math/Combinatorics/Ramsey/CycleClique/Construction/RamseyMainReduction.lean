@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.RamseyReduction
-import combinatorics.ramsey.cycle_clique.construction.LowerBound
+import Combinatorics.Ramsey.CycleClique.Construction.RamseyReduction
+import Combinatorics.Ramsey.CycleClique.Construction.LowerBound
 
 namespace OAI
 

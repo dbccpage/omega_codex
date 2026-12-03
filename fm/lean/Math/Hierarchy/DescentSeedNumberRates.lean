@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicDegreeNumbers
-import hierarchy.DescentGrainCalendar
-import hierarchy.DescentStageLedger
+import Hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentGrainCalendar
+import Hierarchy.DescentStageLedger
 
 namespace OAI
 /-! # Uniform first-stage rates before the terminal cutoff is selected -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CutCoreNumber
-import analysis.coulomb_ionization.variational.BlockSwap
+import Analysis.CoulombIonization.Variational.CutCoreNumber
+import Analysis.CoulombIonization.Variational.BlockSwap
 
 namespace OAI
 

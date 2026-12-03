@@ -1,6 +1,6 @@
-import computability.border_vnp.CellDirectoryTyped
-import computability.border_vnp.CellEmitRange
-import computability.quantum_factoring.BitStackBoundedUnary
+import Computability.BorderVNP.CellDirectoryTyped
+import Computability.BorderVNP.CellEmitRange
+import Computability.QuantumFactoring.BitStackBoundedUnary
 
 /-! # Decoding the typed payload of a profile record
 

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.FiniteCoreError
-import analysis.ancient_flat.evolution.FiniteCoreScaling
+import Analysis.AncientFlat.Evolution.FiniteCoreError
+import Analysis.AncientFlat.Evolution.FiniteCoreScaling
 
 namespace OAI
 noncomputable section

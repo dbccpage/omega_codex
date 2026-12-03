@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedLayerTensor
+import Computability.NearSquareRoot.SynchronizedLayerTensor
 import Mathlib.Tactic
 
 /-! # Synchronized layers for independent address blocks

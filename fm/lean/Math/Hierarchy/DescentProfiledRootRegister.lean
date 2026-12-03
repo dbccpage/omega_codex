@@ -1,6 +1,6 @@
-import hierarchy.DescentPostedResetCheckpoints
-import hierarchy.DescentProfiledOriginalMeasures
-import hierarchy.DescentNamedArchivePrefix
+import Hierarchy.DescentPostedResetCheckpoints
+import Hierarchy.DescentProfiledOriginalMeasures
+import Hierarchy.DescentNamedArchivePrefix
 
 namespace OAI
 /-! # Original physical root selectors on the named reset archive -/

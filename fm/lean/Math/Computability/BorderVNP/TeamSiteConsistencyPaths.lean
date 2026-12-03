@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteConsistency
-import computability.border_vnp.TeamContractionReadout
+import Computability.BorderVNP.TeamSiteConsistency
+import Computability.BorderVNP.TeamContractionReadout
 
 /-! # Weight-preserving bijection between genuine native paths and team histories
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationSamplerExecution
-import combinatorics.low_space_subset_sum.compression.CompressionSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSamplerExecution
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionSamplerCoupling
 
 namespace OAI
 

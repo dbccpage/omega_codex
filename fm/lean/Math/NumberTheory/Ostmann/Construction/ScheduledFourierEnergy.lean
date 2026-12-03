@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledHistoryEmbedding
-import number_theory.ostmann.construction.FullWeightFrequencies
-import number_theory.ostmann.construction.ConstituentAmplitudeEnergy
+import NumberTheory.Ostmann.Construction.ScheduledHistoryEmbedding
+import NumberTheory.Ostmann.Construction.FullWeightFrequencies
+import NumberTheory.Ostmann.Construction.ConstituentAmplitudeEnergy
 
 namespace OAI
 

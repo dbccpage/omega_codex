@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.AlternatingProductImage
-import group_theory.polycyclic_recognition.analysis.BoxCoordinateChanges
-import group_theory.polycyclic_recognition.analysis.RescaledWordEndpoints
-import group_theory.polycyclic_recognition.analysis.CoordinateChartSampling
+import GroupTheory.PolycyclicRecognition.Algebra.AlternatingProductImage
+import GroupTheory.PolycyclicRecognition.Analysis.BoxCoordinateChanges
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledWordEndpoints
+import GroupTheory.PolycyclicRecognition.Analysis.CoordinateChartSampling
 
 namespace OAI
 

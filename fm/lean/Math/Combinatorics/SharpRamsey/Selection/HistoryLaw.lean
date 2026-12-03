@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.NullFreeLaw
+import Combinatorics.SharpRamsey.Selection.NullFreeLaw
 
 namespace OAI
 

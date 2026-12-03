@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.CentralPhysicalRegion
+import Analysis.Conductivity.Sobolev.CentralPhysicalRegion
 
 namespace OAI
 

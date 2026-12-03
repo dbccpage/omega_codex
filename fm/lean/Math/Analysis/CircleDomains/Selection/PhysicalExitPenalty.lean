@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.FullDomainPhysicalLift
-import analysis.circle_domains.topology.IndicatorPathPenalty
-import analysis.circle_domains.selection.FirstEntryRestriction
+import Analysis.CircleDomains.Selection.FullDomainPhysicalLift
+import Analysis.CircleDomains.Topology.IndicatorPathPenalty
+import Analysis.CircleDomains.Selection.FirstEntryRestriction
 
 namespace OAI
 

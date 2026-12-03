@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.minkowski.RealQuotientEmbedding
-import number_theory.arithmetic_groups.lattices.StandardEmbedding
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.RealQuotientEmbedding
+import NumberTheory.ArithmeticGroups.Lattices.StandardEmbedding
 
 /-! # Embedding Representatives -/
 

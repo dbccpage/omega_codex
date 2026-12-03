@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialCurvature
-import analysis.matrix_signing.complexity.PolynomialExplicit
-import analysis.matrix_signing.complexity.PolynomialFind
-import analysis.matrix_signing.complexity.PolynomialMatrixFold
-import analysis.matrix_signing.complexity.PolynomialValueQuery
-import analysis.matrix_signing.realization.VarianceRealization
-import combinatorics.thin_trees.normalization.Algorithm
+import Analysis.MatrixSigning.Complexity.PolynomialCurvature
+import Analysis.MatrixSigning.Complexity.PolynomialExplicit
+import Analysis.MatrixSigning.Complexity.PolynomialFind
+import Analysis.MatrixSigning.Complexity.PolynomialMatrixFold
+import Analysis.MatrixSigning.Complexity.PolynomialValueQuery
+import Analysis.MatrixSigning.Realization.VarianceRealization
+import Combinatorics.ThinTrees.Normalization.Algorithm
 
 namespace OAI
 

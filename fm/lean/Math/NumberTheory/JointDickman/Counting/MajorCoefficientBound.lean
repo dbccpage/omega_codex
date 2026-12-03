@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CoefficientDensityBound
-import number_theory.joint_dickman.counting.OscillatoryCoefficientLaw
-import number_theory.joint_dickman.counting.EndpointScaleWindow
+import NumberTheory.JointDickman.Counting.CoefficientDensityBound
+import NumberTheory.JointDickman.Counting.OscillatoryCoefficientLaw
+import NumberTheory.JointDickman.Counting.EndpointScaleWindow
 
 namespace OAI
 

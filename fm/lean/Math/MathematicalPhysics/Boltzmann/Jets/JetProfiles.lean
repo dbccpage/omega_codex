@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.DatumBounds
-import mathematical_physics.boltzmann.collision.AxialFlow
-import mathematical_physics.boltzmann.collision.TransverseAverage
-import mathematical_physics.boltzmann.collision.VelocityWeight
+import MathematicalPhysics.Boltzmann.Branching.DatumBounds
+import MathematicalPhysics.Boltzmann.Collision.AxialFlow
+import MathematicalPhysics.Boltzmann.Collision.TransverseAverage
+import MathematicalPhysics.Boltzmann.Collision.VelocityWeight
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper

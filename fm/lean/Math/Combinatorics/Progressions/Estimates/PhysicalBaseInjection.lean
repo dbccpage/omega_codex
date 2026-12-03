@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineOneSiteNormalizedLaw
+import Combinatorics.Progressions.Lattices.AffineOneSiteNormalizedLaw
 
 namespace OAI
 

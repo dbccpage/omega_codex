@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FactorizationParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsomorphismOpenParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FactorizationParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsomorphismOpenParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
 
 /-! # Parameter Quasi Projectivity -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.energy.PuncturedBallConnected
-import geometry.cannon.planar_graphs.RegionBoundaryHitsOpen
-import geometry.cannon.planar_graphs.IncidentSubsetPatch
+import Geometry.Cannon.Energy.PuncturedBallConnected
+import Geometry.Cannon.PlanarGraphs.RegionBoundaryHitsOpen
+import Geometry.Cannon.PlanarGraphs.IncidentSubsetPatch
 
 namespace OAI
 

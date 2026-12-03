@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Prime
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Prime
 
 /-! # Arithmetic Package -/
 

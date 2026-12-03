@@ -1,9 +1,9 @@
 import Mathlib
-import computability.vertex_cover.machines.ParseFormula
-import computability.vertex_cover.machines.Cloud
-import computability.vertex_cover.machines.AlphabetFrame
-import computability.vertex_cover.machines.InitialTable
-import computability.vertex_cover.machines.FinalCNFBase
+import Computability.VertexCover.Machines.ParseFormula
+import Computability.VertexCover.Machines.Cloud
+import Computability.VertexCover.Machines.AlphabetFrame
+import Computability.VertexCover.Machines.InitialTable
+import Computability.VertexCover.Machines.FinalCNFBase
 
 namespace OAI
 

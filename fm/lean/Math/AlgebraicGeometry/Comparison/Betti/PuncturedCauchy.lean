@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.VectorDbarHolomorphicPullback
-import algebraic_geometry.comparison.betti.open.ParametricDbarKernels
+import AlgebraicGeometry.Comparison.Betti.VectorDbarHolomorphicPullback
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricDbarKernels
 
 /-! # Punctured Cauchy -/
 

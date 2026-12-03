@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenTapeRows
+import Computability.BorderVNP.PackedFrozenTapeRows
 
 /-! # Immutable public row frames at the leaves of the pack history
 

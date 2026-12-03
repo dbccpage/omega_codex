@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.LocalBranchMeasure
-import analysis.coulomb_transport.SplittingConstruction
+import Analysis.CoulombTransport.LocalBranchMeasure
+import Analysis.CoulombTransport.SplittingConstruction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.transport.WeakLengthCompression
+import Geometry.RCD.Transport.WeakLengthCompression
 
 namespace OAI
 

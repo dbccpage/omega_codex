@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective.ModuleTopDegree
-import algebraic_geometry.divisors.line_bundles.affine_source.ChartsPullback
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ModuleTopDegree
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChartsPullback
 
 /-! # Module Chart Top Degree -/
 

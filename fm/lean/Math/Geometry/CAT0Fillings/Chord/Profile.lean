@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.conformal.Closed
+import Geometry.CAT0Fillings.Conformal.Closed
 
 namespace OAI
 

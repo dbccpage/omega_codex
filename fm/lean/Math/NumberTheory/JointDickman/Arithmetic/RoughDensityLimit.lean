@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.ScaledRoughCoefficients
+import NumberTheory.JointDickman.Arithmetic.ScaledRoughCoefficients
 import Mathlib.Topology.Algebra.IsUniformGroup.Basic
 
 namespace OAI

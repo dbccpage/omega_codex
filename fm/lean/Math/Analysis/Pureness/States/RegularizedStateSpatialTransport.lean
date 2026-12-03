@@ -1,6 +1,6 @@
-import analysis.pureness.cuntz.MatrixStateAWPositive
-import analysis.pureness.states.OriginalFreeGroupQuasitrace
-import analysis.pureness.tensor.CauchySpatialExtension
+import Analysis.Pureness.Cuntz.MatrixStateAWPositive
+import Analysis.Pureness.States.OriginalFreeGroupQuasitrace
+import Analysis.Pureness.Tensor.CauchySpatialExtension
 
 namespace OAI
 noncomputable section

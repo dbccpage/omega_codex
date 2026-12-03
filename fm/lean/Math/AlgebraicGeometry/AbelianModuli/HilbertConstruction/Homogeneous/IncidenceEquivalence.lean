@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.IncidenceEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.IncidenceLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.IncidenceEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.IncidenceLifting
 
 /-! # Incidence Equivalence -/
 

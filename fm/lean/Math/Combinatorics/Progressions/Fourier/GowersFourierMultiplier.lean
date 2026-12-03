@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BooleanCubeProduct
-import combinatorics.progressions.estimates.FiniteConvolution
+import Combinatorics.Progressions.Estimates.BooleanCubeProduct
+import Combinatorics.Progressions.Estimates.FiniteConvolution
 
 namespace OAI
 

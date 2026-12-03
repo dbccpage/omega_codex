@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamFrames
-import algorithms.subexponential_sat.sqrt_log_space.QuerySelectorControlFrames
-import algorithms.subexponential_sat.sqrt_log_space.QuerySelectorFactorFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QuerySelectorControlFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QuerySelectorFactorFrames
 
 /-! The conditioned query also excludes the entire retained selector bank.
 This accounts for arbitrary incumbent and remaining-round words in the

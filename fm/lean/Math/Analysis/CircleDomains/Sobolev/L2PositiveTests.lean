@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.BoundedContinuousL2Dual
+import Analysis.CircleDomains.Sobolev.BoundedContinuousL2Dual
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 
 namespace OAI

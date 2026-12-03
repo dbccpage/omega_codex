@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.ComparisonField
+import Geometry.ComplexTorus.RiemannProjectivity.ComparisonField
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 
 /-! # Pure Primitive Eq -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CommonPositivePartitionRefinement
-import combinatorics.progressions.lattices.NativeIntegerAffinePullbackHom
+import Combinatorics.Progressions.Estimates.CommonPositivePartitionRefinement
+import Combinatorics.Progressions.Lattices.NativeIntegerAffinePullbackHom
 
 namespace OAI
 

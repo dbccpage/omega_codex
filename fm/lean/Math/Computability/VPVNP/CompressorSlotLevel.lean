@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotPipeline
-import computability.vpvnp.CompressorSlotOwnerDirectory
-import computability.vpvnp.CompressorSlotBaseScan
+import Computability.VPVNP.CompressorSlotPipeline
+import Computability.VPVNP.CompressorSlotOwnerDirectory
+import Computability.VPVNP.CompressorSlotBaseScan
 
 /-!
 # The shrinking level's slot directory

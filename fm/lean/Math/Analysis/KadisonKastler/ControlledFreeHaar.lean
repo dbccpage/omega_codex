@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.MatrixQuotientLifts
-import analysis.kadison_kastler.FiniteBaseConjugation
-import analysis.kadison_kastler.QuotientSeparability
-import analysis.kadison_kastler.MatrixUnitsExistence
-import analysis.kadison_kastler.NormalizedUltrapower
+import Analysis.KadisonKastler.MatrixQuotientLifts
+import Analysis.KadisonKastler.FiniteBaseConjugation
+import Analysis.KadisonKastler.QuotientSeparability
+import Analysis.KadisonKastler.MatrixUnitsExistence
+import Analysis.KadisonKastler.NormalizedUltrapower
 
 namespace OAI
 

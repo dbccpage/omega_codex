@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.probability.SignedPartial
-import combinatorics.k_median.probability.NegativeStars
-import combinatorics.k_median.probability.FiniteClipping
+import Combinatorics.KMedian.Probability.SignedPartial
+import Combinatorics.KMedian.Probability.NegativeStars
+import Combinatorics.KMedian.Probability.FiniteClipping
 
 namespace OAI
 

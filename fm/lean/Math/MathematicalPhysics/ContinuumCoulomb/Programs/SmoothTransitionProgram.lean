@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalSmoothTransition
-import mathematical_physics.continuum_coulomb.programs.RationalExponentialProgram
-import computability.quantum_factoring.BitStackRationalDivision
-import computability.quantum_factoring.BitStackUnary
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalSmoothTransition
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalExponentialProgram
+import Computability.QuantumFactoring.BitStackRationalDivision
+import Computability.QuantumFactoring.BitStackUnary
 
 namespace OAI
 

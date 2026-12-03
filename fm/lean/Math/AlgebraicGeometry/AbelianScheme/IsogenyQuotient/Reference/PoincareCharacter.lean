@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ParameterCharacterSection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PositiveMultiplication
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardHomomorphism
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ParameterCharacterSection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PositiveMultiplication
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardHomomorphism
 
 /-! # Poincare Character -/
 

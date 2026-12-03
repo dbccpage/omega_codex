@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.SmoothMetricJet
-import geometry.isometric_immersion.darboux.SixVariableDarboux
+import Geometry.IsometricImmersion.Calculus.SmoothMetricJet
+import Geometry.IsometricImmersion.Darboux.SixVariableDarboux
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.Analysis.Matrix.Normed
 

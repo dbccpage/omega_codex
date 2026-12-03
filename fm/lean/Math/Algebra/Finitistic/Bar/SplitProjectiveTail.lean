@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.ProjectiveTail
+import Algebra.Finitistic.Bar.ProjectiveTail
 
 namespace OAI
 noncomputable section

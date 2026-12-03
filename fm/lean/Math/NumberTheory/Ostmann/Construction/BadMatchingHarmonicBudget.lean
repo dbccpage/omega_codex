@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SeparatedMatchingCount
-import number_theory.ostmann.construction.FactorialExponential
+import NumberTheory.Ostmann.Construction.SeparatedMatchingCount
+import NumberTheory.Ostmann.Construction.FactorialExponential
 
 namespace OAI
 

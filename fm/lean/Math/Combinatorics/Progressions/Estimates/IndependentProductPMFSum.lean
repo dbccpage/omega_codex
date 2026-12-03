@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.BigOperators
-import combinatorics.progressions.geometry.IndependentProductTransport
+import Combinatorics.Progressions.Geometry.IndependentProductTransport
 
 namespace OAI
 

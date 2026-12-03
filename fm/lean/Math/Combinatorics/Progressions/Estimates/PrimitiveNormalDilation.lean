@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.SchmidtShortDualVector
+import Combinatorics.Progressions.Polynomial.SchmidtShortDualVector
 
 namespace OAI
 

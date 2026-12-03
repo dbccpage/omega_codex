@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CanonicalRayCube
-import number_theory.dirichlet_l.hecke.PrimeAmplitudeScale
+import NumberTheory.DirichletL.PrimeRows.CanonicalRayCube
+import NumberTheory.DirichletL.Hecke.PrimeAmplitudeScale
 
 namespace OAI
 

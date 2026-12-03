@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.CanonicalSheafComparison
-import algebraic_geometry.complex_multiplication.SingularBaseChangeFinite
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSheafComparison
+import AlgebraicGeometry.ComplexMultiplication.SingularBaseChangeFinite
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import algebra.homology.Notation
+import Algebra.Homology.Notation
 
 /-! # Finite Comparison -/
 

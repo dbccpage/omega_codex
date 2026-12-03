@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.games.Value
+import Computability.VertexCover.Games.Value
 
 namespace OAI
 

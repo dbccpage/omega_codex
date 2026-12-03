@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkInputTerms
-import computability.vpvnp.CompressorRecordsSelectedArena
+import Computability.VPVNP.CompressorShrinkInputTerms
+import Computability.VPVNP.CompressorRecordsSelectedArena
 
 /-!
 # Old directories available when a shrinking layout has been selected

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SlowPositiveSelection
+import GroupTheory.PolycyclicRecognition.Algebra.SlowPositiveSelection
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import Mathlib.MeasureTheory.Measure.Support
 

@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.MeasuredFields
-import mathematical_physics.bfss.OrbitCutoffs
+import MathematicalPhysics.BFSS.MeasuredFields
+import MathematicalPhysics.BFSS.OrbitCutoffs
 
 namespace OAI
 

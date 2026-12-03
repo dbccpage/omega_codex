@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.FamilyCoordinateBound
-import algebraic_geometry.hilbert_scheme.presentations.relative.Coordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.FamilyCoordinateBound
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.Coordinates
 
 /-! # Family Coordinates -/
 

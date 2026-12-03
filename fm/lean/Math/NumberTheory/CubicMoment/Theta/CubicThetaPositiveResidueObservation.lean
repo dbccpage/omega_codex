@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveRadialMellin
-import number_theory.cubic_moment.theta.CubicThetaFrequencyResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveRadialMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaFrequencyResidue
 
 namespace OAI
 

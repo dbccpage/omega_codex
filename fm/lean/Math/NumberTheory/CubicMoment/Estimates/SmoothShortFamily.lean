@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.BalancedFullSmoothFactor
-import number_theory.cubic_moment.estimates.AllShortMoments
+import NumberTheory.CubicMoment.Estimates.BalancedFullSmoothFactor
+import NumberTheory.CubicMoment.Estimates.AllShortMoments
 
 namespace OAI
 

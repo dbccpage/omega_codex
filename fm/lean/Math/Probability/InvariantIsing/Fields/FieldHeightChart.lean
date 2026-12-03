@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldCoordinateDerivative
-import probability.invariant_ising.fields.FieldMagnetization
+import Probability.InvariantIsing.Fields.FieldCoordinateDerivative
+import Probability.InvariantIsing.Fields.FieldMagnetization
 
 namespace OAI
 

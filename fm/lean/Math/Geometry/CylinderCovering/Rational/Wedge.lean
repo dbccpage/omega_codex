@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.rational.Inversion
-import geometry.cylinder_covering.rational.Field
+import Geometry.CylinderCovering.Rational.Inversion
+import Geometry.CylinderCovering.Rational.Field
 
 namespace OAI
 

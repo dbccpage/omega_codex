@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.general.family.Geometry
-import analysis.pde.dirichlet.rough.parameter.InverseJets
-import analysis.pde.concentration.packet.PeriodBasis
+import Analysis.Fourier.WavePackets.General.Family.Geometry
+import Analysis.PDE.Dirichlet.Rough.Parameter.InverseJets
+import Analysis.PDE.Concentration.Packet.PeriodBasis
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

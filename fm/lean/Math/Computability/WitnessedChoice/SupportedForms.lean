@@ -1,4 +1,4 @@
-import computability.witnessed_choice.Homogeneity
+import Computability.WitnessedChoice.Homogeneity
 
 namespace OAI
 

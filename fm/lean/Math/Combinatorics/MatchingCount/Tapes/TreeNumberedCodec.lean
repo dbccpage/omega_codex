@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeSum
-import combinatorics.matching_count.machines.TreeClosureReindex
+import Combinatorics.MatchingCount.Machines.TreeSum
+import Combinatorics.MatchingCount.Machines.TreeClosureReindex
 
 namespace OAI
 

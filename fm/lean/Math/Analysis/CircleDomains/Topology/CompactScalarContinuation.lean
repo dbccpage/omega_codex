@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ContinuousScalarSobolev
-import analysis.circle_domains.rigidity.MatchedSourceProjection
+import Analysis.CircleDomains.Sobolev.ContinuousScalarSobolev
+import Analysis.CircleDomains.Rigidity.MatchedSourceProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.active.Cosets
+import RepresentationTheory.Theta.Geometric.Active.Cosets
 
 /-! # Cosets Kernel -/
 

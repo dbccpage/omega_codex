@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.OpenPullbackIs
-import algebraic_geometry.quotients.finite_descent.StructurePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ModuleIsomorphisms
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenPullbackIs
+import AlgebraicGeometry.Quotients.FiniteDescent.StructurePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ModuleIsomorphisms
 
 /-! # Open Counit -/
 

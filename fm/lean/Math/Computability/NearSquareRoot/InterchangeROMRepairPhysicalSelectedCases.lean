@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSelected
-import computability.near_square_root.InterchangeROMRepairPhysicalRealize
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelected
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalRealize
 
 /-! # The four routed transitions of a selected native repair command -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.NativeMarkedPolynomialFreezing
+import Combinatorics.Progressions.Polynomial.NativeMarkedPolynomialFreezing
 
 namespace OAI
 

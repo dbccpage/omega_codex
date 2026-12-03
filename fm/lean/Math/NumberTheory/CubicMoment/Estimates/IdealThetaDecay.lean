@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HuxleyGaussianRows
-import number_theory.cubic_moment.estimates.IdealMellinSeries
+import NumberTheory.CubicMoment.Estimates.HuxleyGaussianRows
+import NumberTheory.CubicMoment.Estimates.IdealMellinSeries
 
 namespace OAI
 

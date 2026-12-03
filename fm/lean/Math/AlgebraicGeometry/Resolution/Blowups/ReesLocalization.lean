@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ReesMap
+import AlgebraicGeometry.Resolution.Blowups.ReesMap
 
 /-! # Rees Localization -/
 

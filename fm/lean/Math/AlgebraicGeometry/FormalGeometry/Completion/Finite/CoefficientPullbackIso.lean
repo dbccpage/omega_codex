@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientConstant
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientPullback
-import algebraic_geometry.formal_geometry.completion.ConstantCoherence
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientConstant
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientPullback
+import AlgebraicGeometry.FormalGeometry.Completion.ConstantCoherence
 
 /-! # Coefficient Pullback Iso -/
 

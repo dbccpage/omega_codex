@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.SiegelReflectionBound
-import number_theory.arithmetic_groups.lattices.integral.RealCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.SiegelReflectionBound
+import NumberTheory.ArithmeticGroups.Lattices.Integral.RealCoordinates
 
 /-! # Finite Tensor Siegel Cover -/
 

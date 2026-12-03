@@ -1,5 +1,5 @@
-import hierarchy.DescentBundleHistory
-import hierarchy.DescentGranularBitHistory
+import Hierarchy.DescentBundleHistory
+import Hierarchy.DescentGranularBitHistory
 
 namespace OAI
 /-! # Aligned payloads through the two native cable-splitting operations -/

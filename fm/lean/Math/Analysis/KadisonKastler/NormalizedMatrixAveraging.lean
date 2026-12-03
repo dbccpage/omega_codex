@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RelativeCentralStandardSpace
-import analysis.kadison_kastler.NormalizedPositivePinching
+import Analysis.KadisonKastler.RelativeCentralStandardSpace
+import Analysis.KadisonKastler.NormalizedPositivePinching
 
 namespace OAI
 

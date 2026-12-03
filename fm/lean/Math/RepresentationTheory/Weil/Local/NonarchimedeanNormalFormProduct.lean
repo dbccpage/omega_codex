@@ -1,7 +1,7 @@
-import representation_theory.weil.local.TestFourierNormalForm
-import representation_theory.weil.local.FourierNormalFormMultiplication
-import representation_theory.weil.local.GeneralFresnelOperator
-import representation_theory.weil.local.GaussianNormalFormFactors
+import RepresentationTheory.Weil.Local.TestFourierNormalForm
+import RepresentationTheory.Weil.Local.FourierNormalFormMultiplication
+import RepresentationTheory.Weil.Local.GeneralFresnelOperator
+import RepresentationTheory.Weil.Local.GaussianNormalFormFactors
 
 /-! # Nonarchimedean Normal Form Product -/
 

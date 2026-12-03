@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.FiniteRows
+import Analysis.LipschitzEquivalence.FiniteRows
 
 namespace OAI
 

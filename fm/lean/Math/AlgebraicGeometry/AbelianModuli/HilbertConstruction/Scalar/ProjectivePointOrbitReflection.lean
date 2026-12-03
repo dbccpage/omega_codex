@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.ProjectiveCoordinateAction
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveMorphismBundleComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.ProjectiveTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.ProjectiveCoordinateAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveMorphismBundleComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.ProjectiveTransport
 
 /-! # Projective Point Orbit Reflection -/
 

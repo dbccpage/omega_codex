@@ -1,4 +1,4 @@
-import dynamics.standard_map.TorusObservations
+import Dynamics.StandardMap.TorusObservations
 
 namespace OAI
 

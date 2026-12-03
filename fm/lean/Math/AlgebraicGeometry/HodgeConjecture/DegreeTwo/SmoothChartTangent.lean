@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.AnalyticDerivation
-import algebraic_geometry.hodge_conjecture.degree_two.EtaleDerivation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AnalyticDerivation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.EtaleDerivation
 
 /-! # Smooth Chart Tangent -/
 

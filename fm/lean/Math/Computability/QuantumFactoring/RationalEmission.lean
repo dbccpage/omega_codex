@@ -1,10 +1,10 @@
 import Mathlib
-import computability.quantum_factoring.QuarterPreparation
-import computability.quantum_factoring.EmissionLists
-import computability.quantum_factoring.EmissionPolynomialUnary
-import computability.quantum_factoring.BitStackRationalDivision
-import computability.quantum_factoring.BitStackRationalFloor
-import computability.quantum_factoring.BitStackRationalPower
+import Computability.QuantumFactoring.QuarterPreparation
+import Computability.QuantumFactoring.EmissionLists
+import Computability.QuantumFactoring.EmissionPolynomialUnary
+import Computability.QuantumFactoring.BitStackRationalDivision
+import Computability.QuantumFactoring.BitStackRationalFloor
+import Computability.QuantumFactoring.BitStackRationalPower
 
 namespace OAI
 

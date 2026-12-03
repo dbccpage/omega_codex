@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.DiagonalDominantElement
-import group_theory.polycyclic_recognition.algebra.ValuedIrreducibleFreePair
+import GroupTheory.PolycyclicRecognition.Algebra.DiagonalDominantElement
+import GroupTheory.PolycyclicRecognition.Algebra.ValuedIrreducibleFreePair
 
 namespace OAI
 

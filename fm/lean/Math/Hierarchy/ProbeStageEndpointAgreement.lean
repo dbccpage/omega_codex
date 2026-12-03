@@ -1,4 +1,4 @@
-import hierarchy.ProbeStagePhysicalOrdinal
+import Hierarchy.ProbeStagePhysicalOrdinal
 
 namespace OAI
 /-! # Dependence of a genuine endpoint commit on the original CT allocation -/

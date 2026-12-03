@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerDifferential
-import analysis.hodge_theory.decomposition.KahlerMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerDifferential
+import Analysis.HodgeTheory.Decomposition.KahlerMetric
 
 /-! # Metric Derivative -/
 

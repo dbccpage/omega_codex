@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.OutgoingWeightedKernelNorm
-import measure_theory.falconer_completion.shells.ContinuousCoefficientMeasurableSquare
-import measure_theory.falconer_completion.shells.ShellPolynomialSubpower
+import MeasureTheory.FalconerCompletion.Graphs.OutgoingWeightedKernelNorm
+import MeasureTheory.FalconerCompletion.Shells.ContinuousCoefficientMeasurableSquare
+import MeasureTheory.FalconerCompletion.Shells.ShellPolynomialSubpower
 
 namespace OAI
 

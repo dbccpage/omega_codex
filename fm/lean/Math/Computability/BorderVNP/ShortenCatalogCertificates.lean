@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenCatalogEpoch
+import Computability.BorderVNP.ShortenCatalogEpoch
 
 /-!
 # Keeping additional certificates for the same selected physical operations

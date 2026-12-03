@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.CenteredJetChart
+import AlgebraicGeometry.Seshadri.Jets.CenteredJetChart
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.JetStateChildren
-import measure_theory.falconer.recursion.ProfileExcess
+import MeasureTheory.Falconer.Fourier.JetStateChildren
+import MeasureTheory.Falconer.Recursion.ProfileExcess
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingReducedSupport
-import number_theory.ostmann.arithmetic.MovingDenominators
+import NumberTheory.Ostmann.Arithmetic.MovingReducedSupport
+import NumberTheory.Ostmann.Arithmetic.MovingDenominators
 
 namespace OAI
 

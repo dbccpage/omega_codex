@@ -1,6 +1,6 @@
-import hierarchy.TaggedShorterBank
-import hierarchy.TaggedShorterLinks
-import hierarchy.TaggedShorterPairIdle
+import Hierarchy.TaggedShorterBank
+import Hierarchy.TaggedShorterLinks
+import Hierarchy.TaggedShorterPairIdle
 
 namespace OAI
 /-! # Physical positive-scale link networks

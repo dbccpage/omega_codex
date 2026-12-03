@@ -1,4 +1,4 @@
-import computability.depth_three.LanguageBitEvaluator
+import Computability.DepthThree.LanguageBitEvaluator
 
 namespace OAI
 

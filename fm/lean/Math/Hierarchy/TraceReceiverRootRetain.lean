@@ -1,9 +1,9 @@
-import three_flat.diagonal.TickWorkspace
-import three_flat.diagonal.PhysicalStateHalfRows
-import three_flat.ram.HistoryNodeValueRetain
-import three_flat.ram.HistoryNodeDirectoryFields
-import three_flat.ram.TickPhysicalABI
-import three_flat.ram.TerminalWireArchive
+import ThreeFlat.Diagonal.TickWorkspace
+import ThreeFlat.Diagonal.PhysicalStateHalfRows
+import ThreeFlat.RAM.HistoryNodeValueRetain
+import ThreeFlat.RAM.HistoryNodeDirectoryFields
+import ThreeFlat.RAM.TickPhysicalABI
+import ThreeFlat.RAM.TerminalWireArchive
 
 namespace OAI
 /-! # Transporting the original root publications into each map iteration -/

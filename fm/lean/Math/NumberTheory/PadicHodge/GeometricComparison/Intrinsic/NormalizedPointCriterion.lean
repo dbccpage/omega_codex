@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ScalarCriterion
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ShiftTrace
-import number_theory.padic_hodge.geometric_comparison.intrinsic.FromTopDegree
-import number_theory.padic_hodge.geometric_comparison.ProjectiveTarget
-import number_theory.padic_hodge.geometric_comparison.CompletionIntrinsic
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ScalarCriterion
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ShiftTrace
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.FromTopDegree
+import NumberTheory.PadicHodge.GeometricComparison.ProjectiveTarget
+import NumberTheory.PadicHodge.GeometricComparison.CompletionIntrinsic
 
 /-! # Normalized Point Criterion -/
 

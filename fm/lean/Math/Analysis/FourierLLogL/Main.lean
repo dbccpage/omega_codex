@@ -1,7 +1,7 @@
-import analysis.fourier_l_log_l.weak.Endpoint
-import analysis.fourier_l_log_l.assembly.Endpoint
-import analysis.fourier_l_log_l.dyadic.Lift
-import analysis.fourier_l_log_l.fourier.Good
+import Analysis.FourierLLogL.Weak.Endpoint
+import Analysis.FourierLLogL.Assembly.Endpoint
+import Analysis.FourierLLogL.Dyadic.Lift
+import Analysis.FourierLLogL.Fourier.Good
 
 /-!
 # Almost everywhere Fourier convergence in L log L

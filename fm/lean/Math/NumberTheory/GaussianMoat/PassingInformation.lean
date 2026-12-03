@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.EntropyBand
+import NumberTheory.GaussianMoat.EntropyBand
 
 namespace OAI
 

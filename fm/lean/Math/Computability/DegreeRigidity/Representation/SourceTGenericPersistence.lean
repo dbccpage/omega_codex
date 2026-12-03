@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.SourceTAbsolutenessEndpoint
-import computability.degree_rigidity.representation.SourceTGenericExistence
+import Computability.DegreeRigidity.Representation.SourceTAbsolutenessEndpoint
+import Computability.DegreeRigidity.Representation.SourceTGenericExistence
 
 namespace OAI
 

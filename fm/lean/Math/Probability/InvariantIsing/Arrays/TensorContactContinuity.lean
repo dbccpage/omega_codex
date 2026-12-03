@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorContactRegion
-import probability.invariant_ising.arrays.TensorTemperatureModulus
-import probability.invariant_ising.arrays.TensorFieldModulus
+import Probability.InvariantIsing.Arrays.TensorContactRegion
+import Probability.InvariantIsing.Arrays.TensorTemperatureModulus
+import Probability.InvariantIsing.Arrays.TensorFieldModulus
 
 namespace OAI
 

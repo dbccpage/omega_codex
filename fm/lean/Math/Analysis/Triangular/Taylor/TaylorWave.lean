@@ -1,5 +1,5 @@
-import analysis.triangular.certificate.WaveExpData
-import analysis.triangular.taylor.TaylorExp
+import Analysis.Triangular.Certificate.WaveExpData
+import Analysis.Triangular.Taylor.TaylorExp
 
 namespace OAI
 

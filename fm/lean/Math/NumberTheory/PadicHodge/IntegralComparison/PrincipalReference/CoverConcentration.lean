@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.CoverTransfer
-import number_theory.padic_hodge.integral_comparison.relative.CommonConcentration
-import number_theory.padic_hodge.integral_comparison.additive.OrderedCoverConcentration
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.CoverTransfer
+import NumberTheory.PadicHodge.IntegralComparison.Relative.CommonConcentration
+import NumberTheory.PadicHodge.IntegralComparison.Additive.OrderedCoverConcentration
 
 /-! # Cover Concentration -/
 

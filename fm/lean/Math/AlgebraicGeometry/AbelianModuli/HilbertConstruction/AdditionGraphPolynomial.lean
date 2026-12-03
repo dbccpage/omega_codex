@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.GraphPresentationTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.EulerSectionPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.AdditionEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.GraphPresentationTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.EulerSectionPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.AdditionEuler
 
 /-! # Addition Graph Polynomial -/
 

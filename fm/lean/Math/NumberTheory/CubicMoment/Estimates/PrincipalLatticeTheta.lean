@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ResidueGaussianScale
+import NumberTheory.CubicMoment.Estimates.ResidueGaussianScale
 
 namespace OAI
 

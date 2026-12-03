@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.AnisotropicCount
-import geometry.heilbronn_triangle.FullIntegralLattice
-import geometry.heilbronn_triangle.OrbitRowLattice
-import geometry.heilbronn_triangle.HomogeneousGeometry
+import Geometry.HeilbronnTriangle.AnisotropicCount
+import Geometry.HeilbronnTriangle.FullIntegralLattice
+import Geometry.HeilbronnTriangle.OrbitRowLattice
+import Geometry.HeilbronnTriangle.HomogeneousGeometry
 
 namespace OAI
 

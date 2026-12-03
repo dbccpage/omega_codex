@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.RelativeModelSyntax
-import computability.degree_rigidity.ordinal_codes.RankOrdinal
+import Computability.DegreeRigidity.Constructibility.RelativeModelSyntax
+import Computability.DegreeRigidity.OrdinalCodes.RankOrdinal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Basic
-import analysis.fourier.restriction.Interpolation
+import Analysis.Fourier.Restriction.Basic
+import Analysis.Fourier.Restriction.Interpolation
 
 open OAI.Analysis.Fourier.Wave
 

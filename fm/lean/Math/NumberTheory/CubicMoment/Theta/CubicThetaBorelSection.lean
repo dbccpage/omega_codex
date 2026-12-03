@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaQuotientCharts
+import NumberTheory.CubicMoment.Theta.CubicThetaQuotientCharts
 import Mathlib.Topology.Compactness.Lindelof
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 

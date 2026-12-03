@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.Envelope
-import algebraic_geometry.crystalline.cohomology.polynomial.EnvelopeForms
-import algebraic_geometry.crystalline.cohomology.pd.DerivationTransport
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Envelope
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.EnvelopeForms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DerivationTransport
 
 /-! # Derivation -/
 

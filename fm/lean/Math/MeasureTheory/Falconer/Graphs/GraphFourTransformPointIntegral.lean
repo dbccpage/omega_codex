@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphPointIntegralChart
-import measure_theory.falconer.graphs.GraphInheritedTransformChart
+import MeasureTheory.Falconer.Graphs.GraphPointIntegralChart
+import MeasureTheory.Falconer.Graphs.GraphInheritedTransformChart
 
 namespace OAI
 

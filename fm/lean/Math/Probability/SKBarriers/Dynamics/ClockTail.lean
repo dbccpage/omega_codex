@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.dynamics.Uniformization
+import Probability.SKBarriers.Dynamics.Uniformization
 
 namespace OAI
 

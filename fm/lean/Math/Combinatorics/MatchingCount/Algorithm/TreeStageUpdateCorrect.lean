@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.TreeNumericStage
-import combinatorics.matching_count.algorithm.TreeNumericSummaries
+import Combinatorics.MatchingCount.Algorithm.TreeNumericStage
+import Combinatorics.MatchingCount.Algorithm.TreeNumericSummaries
 
 namespace OAI
 

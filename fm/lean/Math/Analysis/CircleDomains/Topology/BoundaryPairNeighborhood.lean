@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleBoundaryPersistence
-import analysis.circle_domains.probability.PathHitLaws
+import Analysis.CircleDomains.Topology.CircleBoundaryPersistence
+import Analysis.CircleDomains.Probability.PathHitLaws
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.Topology.Order.ProjIcc
 

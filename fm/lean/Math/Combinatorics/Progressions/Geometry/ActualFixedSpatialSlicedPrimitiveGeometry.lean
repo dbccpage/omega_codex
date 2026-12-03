@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedExternalLocalGoodForecastPath
+import Combinatorics.Progressions.Sampling.AllocatedExternalLocalGoodForecastPath
 
 namespace OAI
 

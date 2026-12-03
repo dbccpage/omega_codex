@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.ConcreteExpressionResources
+import Computability.QuantumFactoring.ConcreteExpressionResources
 
 namespace OAI
 

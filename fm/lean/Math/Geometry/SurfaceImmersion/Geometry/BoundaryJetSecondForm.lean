@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.BoundaryProfileFrame
-import geometry.surface_immersion.geometry.OrderedBoundaryInvariant
-import geometry.immersion.closed_surface.ProjectionBounds
+import Geometry.SurfaceImmersion.Primitive.BoundaryProfileFrame
+import Geometry.SurfaceImmersion.Geometry.OrderedBoundaryInvariant
+import Geometry.Immersion.ClosedSurface.ProjectionBounds
 
 namespace OAI
 

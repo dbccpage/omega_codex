@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.godement.Cech
-import algebraic_geometry.comparison.betti.godement.Hypercohomology
+import AlgebraicGeometry.Comparison.Betti.Godement.Cech
+import AlgebraicGeometry.Comparison.Betti.Godement.Hypercohomology
 
 /-! # Global Normalization -/
 

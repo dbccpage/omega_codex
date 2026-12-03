@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSiteCutBank
-import computability.vpvnp.RAMTapePublicOperandPorts
-import computability.vpvnp.RAMTapeSitePostBank
+import Computability.VPVNP.RAMTapeSiteCutBank
+import Computability.VPVNP.RAMTapePublicOperandPorts
+import Computability.VPVNP.RAMTapeSitePostBank
 
 /-!
 # Physical port names shared by the live processor passes

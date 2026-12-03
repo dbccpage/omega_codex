@@ -1,9 +1,9 @@
-import analysis.mutually_unbiased.gram_assembly.Block0
-import analysis.mutually_unbiased.gram_assembly.Block1
-import analysis.mutually_unbiased.gram_assembly.Block2
-import analysis.mutually_unbiased.gram_assembly.Block3
-import analysis.mutually_unbiased.gram_assembly.Block4
-import analysis.mutually_unbiased.gram_assembly.Block5
+import Analysis.MutuallyUnbiased.GramAssembly.Block0
+import Analysis.MutuallyUnbiased.GramAssembly.Block1
+import Analysis.MutuallyUnbiased.GramAssembly.Block2
+import Analysis.MutuallyUnbiased.GramAssembly.Block3
+import Analysis.MutuallyUnbiased.GramAssembly.Block4
+import Analysis.MutuallyUnbiased.GramAssembly.Block5
 
 namespace OAI
 

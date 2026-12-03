@@ -1,4 +1,4 @@
-import probability.entangled_games.TestMoments
+import Probability.EntangledGames.TestMoments
 
 namespace OAI
 

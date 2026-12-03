@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszGeneralMean
-import number_theory.two_point.halasz.HalaszTwistedMean
+import NumberTheory.TwoPoint.Halasz.HalaszGeneralMean
+import NumberTheory.TwoPoint.Halasz.HalaszTwistedMean
 
 namespace OAI
 

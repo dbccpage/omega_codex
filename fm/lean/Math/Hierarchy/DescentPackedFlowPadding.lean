@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedFlowStage
+import Hierarchy.DescentPackedFlowStage
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

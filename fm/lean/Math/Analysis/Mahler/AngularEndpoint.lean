@@ -1,4 +1,4 @@
-import analysis.mahler.AngularIntegrals
+import Analysis.Mahler.AngularIntegrals
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

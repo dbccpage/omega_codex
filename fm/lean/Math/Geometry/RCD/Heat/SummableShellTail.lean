@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatMassTail
+import Geometry.RCD.Heat.HeatMassTail
 import Mathlib.Topology.UniformSpace.UniformConvergence
 
 namespace OAI

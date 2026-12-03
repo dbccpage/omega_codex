@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference_universal.RationalMarking
-import representation_theory.theta.geometric.family.PELCoordinates
-import representation_theory.theta.geometric.rational.CMLinearity
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.RationalMarking
+import RepresentationTheory.Theta.Geometric.Family.PELCoordinates
+import RepresentationTheory.Theta.Geometric.Rational.CMLinearity
 
 /-! # Field Marking -/
 

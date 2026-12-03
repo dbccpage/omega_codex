@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.routing.algorithm.Inverse
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Inverse
 
 section
 /-! # A word program for pairing neighbors in sorted order -/

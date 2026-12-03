@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.budget.Eq23
+import Geometry.Convex.GeneralMahler.Budget.Eq23
 
 namespace OAI
 /-! §06 Gaussian spectral averaging functional. Eq24 in normalized trace pairing. -/

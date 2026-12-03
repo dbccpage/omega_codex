@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.CountableFutureCodes
-import number_theory.duke_prime_degree.entropy.FutureSigmaAlgebra
+import NumberTheory.DukePrimeDegree.Entropy.CountableFutureCodes
+import NumberTheory.DukePrimeDegree.Entropy.FutureSigmaAlgebra
 
 namespace OAI
 

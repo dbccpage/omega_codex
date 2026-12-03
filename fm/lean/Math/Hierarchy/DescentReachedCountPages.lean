@@ -1,8 +1,8 @@
-import hierarchy.DescentReachedCountPageLayout
-import hierarchy.DescentScalarRoleCounts
-import hierarchy.DescentPackedColumnHardware
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentReachedCountPageLayout
+import Hierarchy.DescentScalarRoleCounts
+import Hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! Snapshots of the dated atom populations and their sorted donor count vector. -/

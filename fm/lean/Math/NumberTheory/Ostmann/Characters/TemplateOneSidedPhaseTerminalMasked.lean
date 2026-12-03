@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinPointwise
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalSplit
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinPointwise
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalSplit
 
 namespace OAI
 

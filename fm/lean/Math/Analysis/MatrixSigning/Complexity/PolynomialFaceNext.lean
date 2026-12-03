@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.realization.FaceRunRealization
-import analysis.matrix_signing.complexity.PolynomialFaceChoice
-import analysis.matrix_signing.complexity.PolynomialBranchFamilies
+import Analysis.MatrixSigning.Realization.FaceRunRealization
+import Analysis.MatrixSigning.Complexity.PolynomialFaceChoice
+import Analysis.MatrixSigning.Complexity.PolynomialBranchFamilies
 
 namespace OAI
 

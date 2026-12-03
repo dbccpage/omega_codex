@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootFourierL2Products
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootLiftL2
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootWeylFormula
-import number_theory.cubic_moment.theta.CubicThetaInversionSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootFourierL2Products
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootLiftL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootWeylFormula
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionSmooth
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import three_flat.diagonal.CompressorIncidentVisits
-import three_flat.diagonal.CompressorIncidentMask
-import three_flat.diagonal.CompressorOpsMap
-import three_flat.diagonal.CompressorCandidateCode
-import three_flat.diagonal.CompressorDemandROM
+import ThreeFlat.Diagonal.CompressorIncidentVisits
+import ThreeFlat.Diagonal.CompressorIncidentMask
+import ThreeFlat.Diagonal.CompressorOpsMap
+import ThreeFlat.Diagonal.CompressorCandidateCode
+import ThreeFlat.Diagonal.CompressorDemandROM
 
 namespace OAI
 /-! # Each native incident probe follows its actual old arc and six party sites -/

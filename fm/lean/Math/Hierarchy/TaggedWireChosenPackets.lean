@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePlacedBroadcast
-import hierarchy.TaggedWireNativePassMatrix
-import hierarchy.TaggedWireChosenTape
+import Hierarchy.TaggedWirePlacedBroadcast
+import Hierarchy.TaggedWireNativePassMatrix
+import Hierarchy.TaggedWireChosenTape
 
 namespace OAI
 /-! # The actual histogram choice is the signed operator's branch index -/

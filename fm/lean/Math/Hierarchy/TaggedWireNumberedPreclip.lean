@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideNumberedDate
-import hierarchy.TaggedWireDatedMiddle
+import Hierarchy.TaggedWideNumberedDate
+import Hierarchy.TaggedWireDatedMiddle
 
 namespace OAI
 /-! # Original sparse terminal catalogue naming for the intermediate clipping widths -/

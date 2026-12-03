@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ShiftedIntegerPaths
-import number_theory.two_point.walks.ReversedSegments
+import NumberTheory.TwoPoint.Bounds.ShiftedIntegerPaths
+import NumberTheory.TwoPoint.Walks.ReversedSegments
 
 namespace OAI
 

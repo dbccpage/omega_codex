@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonInteriorValues
-import geometry.rcd.harmonic.RadialQuadraticL2Limit
+import Geometry.RCD.Sobolev.PoissonInteriorValues
+import Geometry.RCD.Harmonic.RadialQuadraticL2Limit
 
 namespace OAI
 

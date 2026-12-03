@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedCanvasHeader
-import hierarchy.DescentPackedSiteZero
+import Hierarchy.DescentPackedCanvasHeader
+import Hierarchy.DescentPackedSiteZero
 
 namespace OAI
 /-! # Relative append-only address space for all raw reset operands and pre-estimator outputs -/

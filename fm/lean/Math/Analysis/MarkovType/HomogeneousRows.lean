@@ -1,5 +1,5 @@
-import analysis.markov_type.CoefficientGrid
-import analysis.markov_type.FiniteRamsey
+import Analysis.MarkovType.CoefficientGrid
+import Analysis.MarkovType.FiniteRamsey
 import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Pi

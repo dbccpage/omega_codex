@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.PrefixCoding
+import MathematicalPhysics.NavierStokes.BalancedTransport.PrefixCoding
 
 namespace OAI
 

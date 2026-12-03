@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.NoetherianResolutionHomology
-import group_theory.polycyclic_recognition.algebra.FiniteRepresentationQuotients
-import group_theory.polycyclic_recognition.algebra.RepresentationFiniteDescent
+import GroupTheory.PolycyclicRecognition.Finiteness.NoetherianResolutionHomology
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteRepresentationQuotients
+import GroupTheory.PolycyclicRecognition.Algebra.RepresentationFiniteDescent
 import Mathlib.RepresentationTheory.Coinvariants
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 

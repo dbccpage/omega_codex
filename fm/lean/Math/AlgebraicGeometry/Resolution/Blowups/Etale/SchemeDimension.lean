@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.Dimension
-import algebraic_geometry.resolution.blowups.open.CoverDimension
-import algebraic_geometry.resolution.blowups.ideal_sheaf.AffinePullback
+import AlgebraicGeometry.Resolution.Blowups.Etale.Dimension
+import AlgebraicGeometry.Resolution.Blowups.Open.CoverDimension
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.AffinePullback
 
 /-! # Scheme Dimension -/
 

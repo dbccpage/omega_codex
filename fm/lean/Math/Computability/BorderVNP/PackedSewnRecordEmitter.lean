@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSewnFragmentSource
-import computability.border_vnp.FiniteSewnFieldStaging
-import computability.border_vnp.PackedInheritedLayerEmit
-import computability.border_vnp.PackedFrozenTapeSections
+import Computability.BorderVNP.PackedSewnFragmentSource
+import Computability.BorderVNP.FiniteSewnFieldStaging
+import Computability.BorderVNP.PackedInheritedLayerEmit
+import Computability.BorderVNP.PackedFrozenTapeSections
 
 /-! # Immutable numeric records of the exterior sewing stage
 

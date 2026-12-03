@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InfiniteAbelianIntegerQuotient
-import group_theory.polycyclic_recognition.algebra.Solvable
+import GroupTheory.PolycyclicRecognition.Algebra.InfiniteAbelianIntegerQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.Solvable
 import Mathlib.GroupTheory.Schreier
 
 namespace OAI

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetCanvasIngress
-import hierarchy.DescentResetCanvasAmountRead
-import hierarchy.DescentResetSignedTokenVenue
-import hierarchy.DescentCanvasIngressValue
+import Hierarchy.DescentResetCanvasIngress
+import Hierarchy.DescentResetCanvasAmountRead
+import Hierarchy.DescentResetSignedTokenVenue
+import Hierarchy.DescentCanvasIngressValue
 
 namespace OAI
 /-! # The reached predecessor supplies the full measured reset canvas -/

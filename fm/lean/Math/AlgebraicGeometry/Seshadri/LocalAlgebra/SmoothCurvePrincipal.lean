@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.local_algebra.LocalBinaryPrime
-import algebraic_geometry.seshadri.geometry.EtalePointChart
+import AlgebraicGeometry.Seshadri.LocalAlgebra.LocalBinaryPrime
+import AlgebraicGeometry.Seshadri.Geometry.EtalePointChart
 
 namespace OAI
 

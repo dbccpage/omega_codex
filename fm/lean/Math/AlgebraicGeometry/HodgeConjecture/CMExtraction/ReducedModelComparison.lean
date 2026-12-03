@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.Reduction
-import algebraic_geometry.abelian_scheme.tate_comparison.CorrespondencePointBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduction
+import AlgebraicGeometry.AbelianScheme.TateComparison.CorrespondencePointBaseChange
 
 /-! # Reduced Model Comparison -/
 

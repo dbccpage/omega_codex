@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FiniteGapMultiplicity
-import analysis.circle_domains.rigidity.TypicalAxialDiskTolls
+import Analysis.CircleDomains.Selection.FiniteGapMultiplicity
+import Analysis.CircleDomains.Rigidity.TypicalAxialDiskTolls
 
 namespace OAI
 

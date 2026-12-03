@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.OriginalCellTransform
-import measure_theory.falconer_completion.measures.OriginalFarLabels
+import MeasureTheory.FalconerCompletion.Estimates.OriginalCellTransform
+import MeasureTheory.FalconerCompletion.Measures.OriginalFarLabels
 
 namespace OAI
 

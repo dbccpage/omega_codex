@@ -1,4 +1,4 @@
-import algebra.determinantal.ConditionalBound
+import Algebra.Determinantal.ConditionalBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.BoundedCech
-import number_theory.padic_hodge.integral_comparison.balanced.IntrinsicBijective
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.BoundedCech
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.IntrinsicBijective
 
 /-! # Balanced -/
 

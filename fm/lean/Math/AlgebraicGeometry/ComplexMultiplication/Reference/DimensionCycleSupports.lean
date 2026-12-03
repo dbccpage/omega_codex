@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.CycleCodimension
-import algebraic_geometry.complex_multiplication.reference.CycleClassMap
-import algebraic_geometry.complex_multiplication.BundledAbelianBridge
+import AlgebraicGeometry.ComplexMultiplication.Reference.CycleCodimension
+import AlgebraicGeometry.ComplexMultiplication.Reference.CycleClassMap
+import AlgebraicGeometry.ComplexMultiplication.BundledAbelianBridge
 
 /-! # Dimension Cycle Supports -/
 

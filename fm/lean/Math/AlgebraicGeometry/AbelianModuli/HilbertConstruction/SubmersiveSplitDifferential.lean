@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubmersivePolynomialSplit
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubmersivePolynomialSplit
 
 /-! # Submersive Split Differential -/
 

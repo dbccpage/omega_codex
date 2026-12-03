@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteTracialDixmier
-import analysis.kadison_kastler.SelfAdjointAveraging
+import Analysis.KadisonKastler.FiniteTracialDixmier
+import Analysis.KadisonKastler.SelfAdjointAveraging
 
 namespace OAI
 

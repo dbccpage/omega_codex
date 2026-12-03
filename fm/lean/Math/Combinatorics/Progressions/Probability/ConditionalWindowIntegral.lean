@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SelectedWindowIndicator
-import combinatorics.progressions.geometry.SupportedFiberApproximation
+import Combinatorics.Progressions.Estimates.SelectedWindowIndicator
+import Combinatorics.Progressions.Geometry.SupportedFiberApproximation
 
 namespace OAI
 

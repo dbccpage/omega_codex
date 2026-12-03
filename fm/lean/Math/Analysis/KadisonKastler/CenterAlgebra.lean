@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FiniteCenter
-import analysis.kadison_kastler.FiniteNeighbor
-import analysis.factor_generation.Subfactors
+import Analysis.KadisonKastler.FiniteCenter
+import Analysis.KadisonKastler.FiniteNeighbor
+import Analysis.FactorGeneration.Subfactors
 
 namespace OAI
 

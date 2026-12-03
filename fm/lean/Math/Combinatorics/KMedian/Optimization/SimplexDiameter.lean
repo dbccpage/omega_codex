@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.optimization.ProjectedSubgradient
+import Combinatorics.KMedian.Optimization.ProjectedSubgradient
 
 namespace OAI
 

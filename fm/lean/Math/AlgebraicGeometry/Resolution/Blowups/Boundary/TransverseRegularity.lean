@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.TransverseBoundaryFlatTransform
-import algebraic_geometry.resolution.blowups.etale.BoundaryModel
-import algebraic_geometry.resolution.blowups.LocalBoundaryProperty
-import algebraic_geometry.resolution.blowups.pointed.FlatContainment
+import AlgebraicGeometry.Resolution.Blowups.TransverseBoundaryFlatTransform
+import AlgebraicGeometry.Resolution.Blowups.Etale.BoundaryModel
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryProperty
+import AlgebraicGeometry.Resolution.Blowups.Pointed.FlatContainment
 
 /-! # Transverse Regularity -/
 

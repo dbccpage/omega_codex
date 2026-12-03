@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.MediatorListProgram
-import mathematical_physics.continuum_coulomb.reduction.SourceMatrix
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorListProgram
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceMatrix
 
 namespace OAI
 

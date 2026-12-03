@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFamilyIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.SmallFrameOpens
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSections
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFamilyIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SmallFrameOpens
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSections
 
 /-! # Principal Opens Iso -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.ResidueEmbedding
-import number_theory.padic_hodge.period_invariants.TiltConstants
-import number_theory.padic_hodge.period_invariants.ResidueCoefficients
+import NumberTheory.PadicHodge.PeriodInvariants.ResidueEmbedding
+import NumberTheory.PadicHodge.PeriodInvariants.TiltConstants
+import NumberTheory.PadicHodge.PeriodInvariants.ResidueCoefficients
 
 /-! # Embedding -/
 

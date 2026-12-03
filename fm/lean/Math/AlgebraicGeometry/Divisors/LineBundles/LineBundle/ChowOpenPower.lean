@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenIntersection
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChowPower
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenIntersection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChowPower
 
 /-! # Chow Open Power -/
 

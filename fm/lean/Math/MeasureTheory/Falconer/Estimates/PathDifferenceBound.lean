@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.IntegerFourPaths
+import MeasureTheory.Falconer.Geometry.IntegerFourPaths
 import Mathlib.Algebra.Group.Pointwise.Finset.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.ModuleHomSections
+import AlgebraicGeometry.Picard.Homomorphisms.ModuleHomSections
 
 /-! # Internal Hom -/
 

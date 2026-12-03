@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.reference.StandardWeilValue
-import algebraic_geometry.picard.poincare_bundle.StandardWeilTypedDescent
-import algebraic_geometry.picard.poincare_bundle.PolarizationTorsionPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.StandardWeilValue
+import AlgebraicGeometry.Picard.PoincareBundle.StandardWeilTypedDescent
+import AlgebraicGeometry.Picard.PoincareBundle.PolarizationTorsionPairing
 
 /-! # Standard Weil Polarized Descent -/
 

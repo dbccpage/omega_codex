@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.FoldedGeometry
-import computability.multitape_weak_eth.FoldSize
-import computability.multitape_weak_eth.Capacity
+import Computability.MultitapeWeakETH.FoldedGeometry
+import Computability.MultitapeWeakETH.FoldSize
+import Computability.MultitapeWeakETH.Capacity
 
 /-! # The characteristic-zero field-table lower bound for multiplication -/
 

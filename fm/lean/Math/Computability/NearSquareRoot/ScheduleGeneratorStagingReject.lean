@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorStagingOutput
-import computability.near_square_root.ScheduleStagingReject
+import Computability.NearSquareRoot.ScheduleGeneratorStagingOutput
+import Computability.NearSquareRoot.ScheduleStagingReject
 
 /-! # Effective rows for the retry-on-rejection rule -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.WeightedPeriodicPrimitive
-import geometry.surface_immersion.correction.SmoothPeriodicCalculus
+import Geometry.SurfaceImmersion.Primitive.WeightedPeriodicPrimitive
+import Geometry.SurfaceImmersion.Correction.SmoothPeriodicCalculus
 
 namespace OAI
 

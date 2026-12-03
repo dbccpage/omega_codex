@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSpinLipschitz
-import probability.invariant_ising.fields.FieldGaussianTiltMoments
+import Probability.InvariantIsing.Fields.FieldSpinLipschitz
+import Probability.InvariantIsing.Fields.FieldGaussianTiltMoments
 
 namespace OAI
 

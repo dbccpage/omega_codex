@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.Model
+import Combinatorics.FiniteCircle.Model
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.TupleIndexEmitterLemmas
-import computability.unique_games.machines.MachineTupleOdometer
+import Computability.PerfectCompleteness.Foundations.TupleIndexEmitterLemmas
+import Computability.UniqueGames.Machines.MachineTupleOdometer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.VerifierMachineDecodeFinish
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.VPVNP.VerifierMachineDecodeFinish
+import Computability.VPVNP.VerifierMachineNetwork
 
 /-!
 # Boolean circuit for decoding a literal transition table

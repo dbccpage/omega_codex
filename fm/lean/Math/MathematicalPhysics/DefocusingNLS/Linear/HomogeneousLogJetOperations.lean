@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLogJetBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralRobinMatrix
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLogJetBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRobinMatrix
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.LocalizedDampedBalance
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedDampedBalance
 
 namespace OAI
 

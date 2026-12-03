@@ -1,6 +1,6 @@
-import probability.sle.gauge.ActualRibbonStoppedMass
-import probability.sle.gauge.SerpentineInitialPrefix
-import probability.sle.gauge.SerpentineRetentionCount
+import Probability.SLE.Gauge.ActualRibbonStoppedMass
+import Probability.SLE.Gauge.SerpentineInitialPrefix
+import Probability.SLE.Gauge.SerpentineRetentionCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.SliceCursor
+import Combinatorics.LowSpaceSubsetSum.Streams.SliceCursor
 
 namespace OAI
 

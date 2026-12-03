@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerRecursiveFlow
+import Combinatorics.ContingencyTables.Transport.IntegerRecursiveFlow
 
 namespace OAI
 

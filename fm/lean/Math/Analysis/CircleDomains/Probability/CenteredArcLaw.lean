@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CenteredJordanCoordinate
-import analysis.circle_domains.probability.CompactArcLaw
-import analysis.circle_domains.topology.MeanArcIndex
+import Analysis.CircleDomains.Topology.CenteredJordanCoordinate
+import Analysis.CircleDomains.Probability.CompactArcLaw
+import Analysis.CircleDomains.Topology.MeanArcIndex
 
 namespace OAI
 

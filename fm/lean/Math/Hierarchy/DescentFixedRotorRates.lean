@@ -1,6 +1,6 @@
-import hierarchy.DescentFixedEpochRotor
-import hierarchy.DescentStageRates
-import hierarchy.DescentResetRateData
+import Hierarchy.DescentFixedEpochRotor
+import Hierarchy.DescentStageRates
+import Hierarchy.DescentResetRateData
 
 namespace OAI
 /-! # The original ordinary and reset rates on a single fixed rotor at every epoch scale -/

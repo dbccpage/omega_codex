@@ -1,9 +1,9 @@
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.OfFn
 import Mathlib.Tactic.DeriveFintype
-import computability.bin_packing.computation.MachineFiniteTable
-import computability.bin_packing.computation.MachineInitialHeaders
-import computability.bin_packing.computation.PoweringMasterState
+import Computability.BinPacking.Computation.MachineFiniteTable
+import Computability.BinPacking.Computation.MachineInitialHeaders
+import Computability.BinPacking.Computation.PoweringMasterState
 
 namespace OAI
 

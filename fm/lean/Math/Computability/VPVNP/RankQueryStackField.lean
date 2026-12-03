@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryStackScan
-import computability.vpvnp.SliceArithmeticPower
-import computability.vpvnp.SliceArithmeticWork
+import Computability.VPVNP.RankQueryStackScan
+import Computability.VPVNP.SliceArithmeticPower
+import Computability.VPVNP.SliceArithmeticWork
 
 /-!
 # Native coefficients for the determinant stack

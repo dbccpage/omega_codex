@@ -14,17 +14,17 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.sheaf.Constant
-import algebraic_geometry.cohomology.SingularSheafComparison
-import algebraic_topology.sheaf.FlasqueQuasiIso
-import algebraic_topology.sheaf.InjectiveFlasque
-import algebraic_topology.singular.SheafSubdivisionCochain
-import algebra.homology.MapExtend
+import Algebra.Homology.Notation
+import AlgebraicTopology.Sheaf.Constant
+import AlgebraicGeometry.Cohomology.SingularSheafComparison
+import AlgebraicTopology.Sheaf.FlasqueQuasiIso
+import AlgebraicTopology.Sheaf.InjectiveFlasque
+import AlgebraicTopology.Singular.SheafSubdivisionCochain
+import Algebra.Homology.MapExtend
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective
 import Mathlib.Algebra.Homology.Factorizations.CM5a
-import algebra.homology.HomComplexSingle
-import category_theory.concrete_category.Notation
+import Algebra.Homology.HomComplexSingle
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Global Sections -/
 

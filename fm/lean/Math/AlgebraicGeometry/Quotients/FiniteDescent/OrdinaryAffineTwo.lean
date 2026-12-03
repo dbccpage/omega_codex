@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.PiExtensionIterated
-import algebraic_geometry.quotients.finite_descent.AffineOpen
-import algebraic_geometry.quotients.finite_descent.CechShort
+import AlgebraicGeometry.Quotients.FiniteDescent.PiExtensionIterated
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.CechShort
 
 /-! # Ordinary Affine Two -/
 

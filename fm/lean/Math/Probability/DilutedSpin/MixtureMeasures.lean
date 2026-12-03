@@ -1,4 +1,4 @@
-import probability.diluted_spin.Perturbations
+import Probability.DilutedSpin.Perturbations
 
 namespace OAI
 

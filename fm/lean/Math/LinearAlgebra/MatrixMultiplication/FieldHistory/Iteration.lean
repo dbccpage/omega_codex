@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_history.Tick
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Tick
 
 namespace OAI
 

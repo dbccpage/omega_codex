@@ -1,6 +1,6 @@
-import analysis.operator_algebra.CyclicGNSUnitary
-import analysis.weak_infiniteness.TensorFoundations
-import analysis.operator_algebra.IsometricCornerOperators
+import Analysis.OperatorAlgebra.CyclicGNSUnitary
+import Analysis.WeakInfiniteness.TensorFoundations
+import Analysis.OperatorAlgebra.IsometricCornerOperators
 
 namespace OAI
 

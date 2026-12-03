@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.operators.HyperfiniteCriterion
-import analysis.irrational_rotation.operators.BicommutantDensity
-import analysis.irrational_rotation.model.Rotation
+import Analysis.IrrationalRotation.Operators.HyperfiniteCriterion
+import Analysis.IrrationalRotation.Operators.BicommutantDensity
+import Analysis.IrrationalRotation.Model.Rotation
 
 namespace OAI
 

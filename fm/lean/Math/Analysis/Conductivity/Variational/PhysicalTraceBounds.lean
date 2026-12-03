@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalBlockEnergy
-import analysis.conductivity.variational.PhysicalSmoothTest
+import Analysis.Conductivity.Branching.PhysicalBlockEnergy
+import Analysis.Conductivity.Variational.PhysicalSmoothTest
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.TensorCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.BaseTangentTensor
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenProducts
-import algebraic_geometry.abelian_moduli.reference_family.product.ChartMorphismCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.TensorCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BaseTangentTensor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenProducts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ChartMorphismCoordinates
 
 /-! # Product Coordinates -/
 

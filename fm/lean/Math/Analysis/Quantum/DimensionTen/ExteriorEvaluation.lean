@@ -1,6 +1,6 @@
-import analysis.quantum.dimension_ten.ChoiPairing
-import analysis.quantum.dimension_ten.CompoundTrace
-import analysis.quantum.dimension_ten.ExteriorMaps
+import Analysis.Quantum.DimensionTen.ChoiPairing
+import Analysis.Quantum.DimensionTen.CompoundTrace
+import Analysis.Quantum.DimensionTen.ExteriorMaps
 
 namespace OAI
 

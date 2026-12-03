@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.DominantLinePullback
-import algebraic_geometry.pel_moduli.integral_model.picard.LocalDescentGluing
+import RepresentationTheory.Theta.Geometric.DominantLinePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.LocalDescentGluing
 
 /-! # Dominant Local Descent -/
 

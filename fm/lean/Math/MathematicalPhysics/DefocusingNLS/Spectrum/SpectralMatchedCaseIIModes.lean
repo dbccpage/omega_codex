@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseIIExclusion
-import mathematical_physics.defocusing_nls.profile.RadialSpectralNormalization
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseIIExclusion
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralNormalization
 
 namespace OAI
 

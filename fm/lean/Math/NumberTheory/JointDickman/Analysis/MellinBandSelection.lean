@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CanonicalTypicalDensity
+import NumberTheory.JointDickman.Amplification.CanonicalTypicalDensity
 
 namespace OAI
 

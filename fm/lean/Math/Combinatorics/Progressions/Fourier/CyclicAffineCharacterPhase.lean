@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.ExponentialBohrVolume
-import combinatorics.progressions.fourier.RectangularGridCharacter
-import combinatorics.progressions.lattices.IntegerAffineSubstitution
+import Combinatorics.Progressions.Fourier.ExponentialBohrVolume
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Lattices.IntegerAffineSubstitution
 
 namespace OAI
 

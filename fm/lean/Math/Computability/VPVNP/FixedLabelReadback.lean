@@ -1,7 +1,7 @@
-import computability.vpvnp.JointLabelSystem
-import computability.vpvnp.GradedMonomialIndex
-import computability.vpvnp.PrimedStackRAMLayout
-import computability.vpvnp.RAMSerialization
+import Computability.VPVNP.JointLabelSystem
+import Computability.VPVNP.GradedMonomialIndex
+import Computability.VPVNP.PrimedStackRAMLayout
+import Computability.VPVNP.RAMSerialization
 
 /-!
 # Reading a scalar from the joint integer label system

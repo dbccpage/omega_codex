@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.SpectralTrials
+import Analysis.LiebThirring.SpectralTrials
 
 namespace OAI
 

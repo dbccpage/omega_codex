@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointPiecewiseClock
+import Probability.SLE.Multipoint.MultipointPiecewiseClock
 
 namespace OAI
 

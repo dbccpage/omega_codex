@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.siegel.NormLogDerivLFunctionNegLogDerivZeta
+import NumberTheory.Jacobsthal.Siegel.NormLogDerivLFunctionNegLogDerivZeta
 import PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.LocallyUniformLimit
 
 namespace OAI

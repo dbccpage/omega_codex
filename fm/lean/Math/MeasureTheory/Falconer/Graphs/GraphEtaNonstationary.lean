@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.PlaneFourierNonstationary
-import measure_theory.falconer.graphs.GraphZIntegratedNonedge
+import MeasureTheory.Falconer.Fourier.PlaneFourierNonstationary
+import MeasureTheory.Falconer.Graphs.GraphZIntegratedNonedge
 
 namespace OAI
 

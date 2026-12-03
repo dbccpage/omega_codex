@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.QuantumTorusWallLeading
+import Combinatorics.Chromatic.Walls.QuantumTorusWallLeading
 
 namespace OAI
 

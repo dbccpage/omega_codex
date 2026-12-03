@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.DivisorProductMean
-import number_theory.joint_dickman.amplification.ReciprocalTail
+import NumberTheory.JointDickman.Arithmetic.DivisorProductMean
+import NumberTheory.JointDickman.Amplification.ReciprocalTail
 import Mathlib.NumberTheory.PrimeCounting
 
 namespace OAI

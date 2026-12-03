@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReferencePhysicalIdentity
-import analysis.lipschitz_hilbert.trees.SourceSlopeLabels
+import Analysis.LipschitzHilbert.Trees.SourceReferencePhysicalIdentity
+import Analysis.LipschitzHilbert.Trees.SourceSlopeLabels
 
 namespace OAI
 

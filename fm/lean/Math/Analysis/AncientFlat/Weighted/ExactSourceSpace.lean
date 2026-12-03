@@ -1,6 +1,6 @@
-import analysis.ancient_flat.weighted.WeightedSource
-import analysis.ancient_flat.weighted.ExactXNorm
-import analysis.ancient_flat.profile.RadialRealCore
+import Analysis.AncientFlat.Weighted.WeightedSource
+import Analysis.AncientFlat.Weighted.ExactXNorm
+import Analysis.AncientFlat.Profile.RadialRealCore
 
 namespace OAI
 noncomputable section

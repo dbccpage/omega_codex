@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMOpcodeExecution
+import Computability.VPVNP.PrimedInputRAMOpcodeExecution
 
 /-!
 # The finite table for the two-pass input RAM

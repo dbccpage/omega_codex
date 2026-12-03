@@ -1,4 +1,4 @@
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # Testing a receiver against its three physical raw neighbor words -/

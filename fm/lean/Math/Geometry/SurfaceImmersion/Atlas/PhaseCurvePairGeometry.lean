@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PhaseCurveCrossings
+import Geometry.SurfaceImmersion.Primitive.PhaseCurveCrossings
 
 namespace OAI
 

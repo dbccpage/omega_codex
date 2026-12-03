@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Category.ModuleCat.Projective
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.LocalDualResolutionExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.DualCokernelResidue
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ResolutionBasic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.LocalDualResolutionExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.DualCokernelResidue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ResolutionBasic
 
 /-! # Augmented Dual Projective Resolution -/
 

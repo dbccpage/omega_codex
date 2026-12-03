@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.duality.IdealDualComparison
-import algebra.auslander_reiten.homology.DerivedSingle
+import Algebra.AuslanderReiten.Duality.IdealDualComparison
+import Algebra.AuslanderReiten.Homology.DerivedSingle
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 namespace OAI

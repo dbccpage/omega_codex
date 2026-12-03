@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.CauchySpatialOriginalAgreement
-import analysis.pureness.tensor.SpatialFreeGroupFaithful
+import Analysis.Pureness.Tensor.CauchySpatialOriginalAgreement
+import Analysis.Pureness.Tensor.SpatialFreeGroupFaithful
 
 namespace OAI
 noncomputable section

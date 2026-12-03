@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.ScheduleCells
-import combinatorics.low_space_subset_sum.search.BudgetedPreparedSchedule
+import Combinatorics.LowSpaceSubsetSum.Storage.ScheduleCells
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedPreparedSchedule
 
 namespace OAI
 

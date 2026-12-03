@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.CartesianFiberComparison
-import algebraic_geometry.abelian_moduli.reference_family.CartesianMixedProduct
-import algebraic_geometry.abelian_moduli.reference_family.PicardSquareComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianFiberComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianMixedProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PicardSquareComparison
 
 /-! # Polarization Formula Recovery -/
 

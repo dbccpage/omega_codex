@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ElementaryDivisors
-import algebraic_geometry.abelian_scheme.tate_comparison.Duality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ElementaryDivisors
+import AlgebraicGeometry.AbelianScheme.TateComparison.Duality
 
 /-! # Elementary Divisors -/
 

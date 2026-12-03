@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.LocalScan
+import Computability.DegreeRigidity.Effective.LocalScan
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.MatrixReflectionEmbedding
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionScaling
-import algebraic_geometry.abelian_moduli.reference_family.integral.CoefficientClearing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.MatrixReflectionEmbedding
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionScaling
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.CoefficientClearing
 
 /-! # Matrix Form Scaling -/
 

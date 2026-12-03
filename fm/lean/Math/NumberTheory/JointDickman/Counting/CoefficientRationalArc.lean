@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.LargeMajorCoefficient
-import number_theory.joint_dickman.amplification.RationalUnitRepresentatives
-import number_theory.joint_dickman.counting.ArcCoefficientIdentity
+import NumberTheory.JointDickman.Counting.LargeMajorCoefficient
+import NumberTheory.JointDickman.Amplification.RationalUnitRepresentatives
+import NumberTheory.JointDickman.Counting.ArcCoefficientIdentity
 
 namespace OAI
 

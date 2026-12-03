@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CommonPositionSpatial
-import analysis.kadison_kastler.ConjugateFactor
-import analysis.kadison_kastler.PublishedIncreasingMatrixInjectivity
+import Analysis.KadisonKastler.CommonPositionSpatial
+import Analysis.KadisonKastler.ConjugateFactor
+import Analysis.KadisonKastler.PublishedIncreasingMatrixInjectivity
 
 namespace OAI
 

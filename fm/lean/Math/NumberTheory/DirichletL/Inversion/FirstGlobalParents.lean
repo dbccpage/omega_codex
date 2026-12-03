@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstGlobalSourceEnergy
-import number_theory.dirichlet_l.descent.GlobalParentEnergy
+import NumberTheory.DirichletL.Descent.FirstGlobalSourceEnergy
+import NumberTheory.DirichletL.Descent.GlobalParentEnergy
 
 namespace OAI
 

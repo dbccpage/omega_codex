@@ -1,5 +1,5 @@
-import geometry.rcd.metric.LocalSignedMeasureOrder
-import geometry.rcd.metric.SignedSourceDensity
+import Geometry.RCD.Metric.LocalSignedMeasureOrder
+import Geometry.RCD.Metric.SignedSourceDensity
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 namespace OAI

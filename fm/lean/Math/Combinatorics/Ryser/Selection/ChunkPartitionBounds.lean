@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.ChunkPartition
+import Combinatorics.Ryser.Selection.ChunkPartition
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Data.Nat.Cast.Order.Field

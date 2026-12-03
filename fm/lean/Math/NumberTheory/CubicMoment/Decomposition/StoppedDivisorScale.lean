@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedFilteredCore
+import NumberTheory.CubicMoment.Decomposition.StoppedFilteredCore
 
 namespace OAI
 

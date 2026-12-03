@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.TransportBlocks
+import Analysis.FreeWords.TransportBlocks
 
 namespace OAI
 

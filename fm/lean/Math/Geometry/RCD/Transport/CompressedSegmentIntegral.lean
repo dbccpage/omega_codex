@@ -1,4 +1,4 @@
-import geometry.rcd.transport.LocalizedPlanEnergy
+import Geometry.RCD.Transport.LocalizedPlanEnergy
 import Mathlib.MeasureTheory.Integral.Average
 
 namespace OAI

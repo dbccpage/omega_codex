@@ -1,4 +1,4 @@
-import probability.matroid_prophet.density.Path
+import Probability.MatroidProphet.Density.Path
 
 namespace OAI
 

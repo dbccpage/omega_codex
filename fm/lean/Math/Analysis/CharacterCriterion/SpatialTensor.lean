@@ -1,4 +1,4 @@
-import analysis.character_criterion.SignObstruction
+import Analysis.CharacterCriterion.SignObstruction
 
 namespace OAI
 

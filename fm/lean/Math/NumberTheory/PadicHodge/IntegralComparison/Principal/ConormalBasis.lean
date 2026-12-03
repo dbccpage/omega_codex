@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.LocalizedConormalBasisTransport
-import number_theory.padic_hodge.integral_comparison.IdealSheafPrincipalEquations
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedConormalBasisTransport
+import NumberTheory.PadicHodge.IntegralComparison.IdealSheafPrincipalEquations
 
 /-! # Conormal Basis -/
 

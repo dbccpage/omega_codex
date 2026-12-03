@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.States
-import analysis.weak_infiniteness.TensorFoundations
+import Analysis.WeakInfiniteness.States
+import Analysis.WeakInfiniteness.TensorFoundations
 
 namespace OAI
 

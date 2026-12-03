@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.KMSAnalyticRestrictionTransport
+import Computability.MaxCut.Games.KMSAnalyticRestrictionTransport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredResetStep
-import hierarchy.DescentResetEnteredCharges
-import hierarchy.DescentNamedResetTailSizes
+import Hierarchy.DescentRegisteredResetStep
+import Hierarchy.DescentResetEnteredCharges
+import Hierarchy.DescentNamedResetTailSizes
 
 namespace OAI
 /-! The price of the public scheduled opcode uses the predecessor's recorded

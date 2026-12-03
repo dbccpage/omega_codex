@@ -1,5 +1,5 @@
-import computability.space_simulation.evaluation.Local
-import computability.space_simulation.register.Flow
+import Computability.SpaceSimulation.Evaluation.Local
+import Computability.SpaceSimulation.Register.Flow
 
 namespace OAI
 

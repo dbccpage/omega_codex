@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Forms
+import Geometry.Convex.GeneralMahler.Forms
 
 namespace OAI
 /-! Integrating functionals; ext modulo constants. -/

@@ -1,4 +1,4 @@
-import dynamics.three_torus.Stages
+import Dynamics.ThreeTorus.Stages
 
 namespace OAI
 

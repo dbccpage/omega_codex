@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PairedComparisonGrid
-import number_theory.totient_asymptotic.PPTNormalizedParameters
+import NumberTheory.TotientAsymptotic.PairedComparisonGrid
+import NumberTheory.TotientAsymptotic.PPTNormalizedParameters
 
 namespace OAI
 

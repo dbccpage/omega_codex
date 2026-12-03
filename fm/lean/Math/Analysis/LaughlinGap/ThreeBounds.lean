@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.IntertwinerAveraging
-import analysis.laughlin_gap.RealPositivity
+import Analysis.LaughlinGap.IntertwinerAveraging
+import Analysis.LaughlinGap.RealPositivity
 
 namespace OAI
 

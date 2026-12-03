@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelBinaryQueryLift
-import computability.near_square_root.KernelPassLabelRepair
+import Computability.NearSquareRoot.KernelBinaryQueryLift
+import Computability.NearSquareRoot.KernelPassLabelRepair
 
 /-! # Restoring the normalized Walsh transform after the binary query product -/
 

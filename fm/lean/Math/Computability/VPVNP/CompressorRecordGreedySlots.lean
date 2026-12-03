@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordGreedy
-import computability.vpvnp.SlotGreedyScan
-import computability.vpvnp.BitSlotXor
+import Computability.VPVNP.CompressorRecordGreedy
+import Computability.VPVNP.SlotGreedyScan
+import Computability.VPVNP.BitSlotXor
 
 /-!
 # Descriptor rows for the greedy vertex scan

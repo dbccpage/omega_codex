@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.RegularStripBound
-import number_theory.jacobsthal.estimates.SortedRealGaps
+import NumberTheory.Jacobsthal.Estimates.RegularStripBound
+import NumberTheory.Jacobsthal.Estimates.SortedRealGaps
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ExceptionalPowerSections
-import number_theory.pi_exponent.geometry.IdealSheafPowers
+import NumberTheory.PiExponent.Ampleness.ExceptionalPowerSections
+import NumberTheory.PiExponent.Geometry.IdealSheafPowers
 
 namespace OAI
 

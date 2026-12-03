@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCanonicalSynchronization
-import probability.invariant_ising.cavity.CavityCascadeSpectralLimit
+import Probability.InvariantIsing.Cavity.CavityCanonicalSynchronization
+import Probability.InvariantIsing.Cavity.CavityCascadeSpectralLimit
 
 namespace OAI
 

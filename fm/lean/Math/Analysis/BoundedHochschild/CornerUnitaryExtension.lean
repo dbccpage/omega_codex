@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.Corners
+import Analysis.BoundedHochschild.Corners
 
 namespace OAI
 

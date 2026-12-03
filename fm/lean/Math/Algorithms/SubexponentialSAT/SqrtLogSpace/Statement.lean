@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.Asymptotics
-import algorithms.subexponential_sat.sqrt_log_space.EncodingBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Asymptotics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.EncodingBounds
 
 /-! Numerical transport for the frozen endpoint signatures in `specification/main-theorem.md`.
 The existence of the required finite counting program is not asserted in this module. -/

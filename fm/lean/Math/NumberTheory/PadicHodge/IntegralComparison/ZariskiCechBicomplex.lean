@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.mixed_cech.Functor
-import algebraic_geometry.crystalline.cohomology.large_zariski.Colimits
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.Colimits
 
 /-! # Zariski Cech Bicomplex -/
 

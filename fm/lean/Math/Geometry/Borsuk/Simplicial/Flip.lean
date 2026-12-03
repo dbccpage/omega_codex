@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.simplicial.LinearMapSupport
-import geometry.borsuk.simplicial.Coefficients
+import Geometry.Borsuk.Simplicial.LinearMapSupport
+import Geometry.Borsuk.Simplicial.Coefficients
 
 namespace OAI
 

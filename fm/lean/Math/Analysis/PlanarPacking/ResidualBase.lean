@@ -1,5 +1,5 @@
-import analysis.planar_packing.ExactJets
-import analysis.planar_packing.TableKBridge
+import Analysis.PlanarPacking.ExactJets
+import Analysis.PlanarPacking.TableKBridge
 
 namespace OAI
 

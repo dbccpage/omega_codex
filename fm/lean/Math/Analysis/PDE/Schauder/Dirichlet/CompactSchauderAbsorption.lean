@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.schauder.Compact
-import analysis.normed.function.holder.banach.Norm
+import Analysis.PDE.Elliptic.Boundary.Schauder.Compact
+import Analysis.Normed.Function.Holder.Banach.Norm
 
 open Set Metric
 noncomputable section

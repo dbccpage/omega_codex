@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.periodic_groups.rules.LocalSyntax
-import group_theory.periodic_groups.rules.Palette
+import GroupTheory.PeriodicGroups.Rules.LocalSyntax
+import GroupTheory.PeriodicGroups.Rules.Palette
 
 namespace OAI
 

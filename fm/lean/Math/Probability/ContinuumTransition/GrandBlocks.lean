@@ -1,4 +1,4 @@
-import probability.continuum_transition.ProductEquality
+import Probability.ContinuumTransition.ProductEquality
 
 namespace OAI
 

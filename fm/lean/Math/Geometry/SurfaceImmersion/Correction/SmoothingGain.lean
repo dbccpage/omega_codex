@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ConvolutionDerivativeBounds
+import Geometry.SurfaceImmersion.Geometry.ConvolutionDerivativeBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Route
-import computability.near_square_root.BoundedProgram
+import Computability.IntegerMultiplication.Strip.Route
+import Computability.NearSquareRoot.BoundedProgram
 
 /-! # Routing one color class by its Boolean masks
 

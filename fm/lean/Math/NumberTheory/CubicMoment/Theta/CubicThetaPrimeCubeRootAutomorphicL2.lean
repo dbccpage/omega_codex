@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootL2
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

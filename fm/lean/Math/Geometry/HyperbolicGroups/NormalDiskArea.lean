@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.WordPicture
-import geometry.hyperbolic_groups.NormalFaceFilling
-import geometry.hyperbolic_groups.WordPictureArea
+import Geometry.HyperbolicGroups.WordPicture
+import Geometry.HyperbolicGroups.NormalFaceFilling
+import Geometry.HyperbolicGroups.WordPictureArea
 
 namespace OAI
 

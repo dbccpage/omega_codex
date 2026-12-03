@@ -1,4 +1,4 @@
-import algebraic_geometry.cartier_sections.Weights
+import AlgebraicGeometry.CartierSections.Weights
 import Mathlib.Analysis.Real.Cardinality
 import Mathlib.LinearAlgebra.Countable
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas

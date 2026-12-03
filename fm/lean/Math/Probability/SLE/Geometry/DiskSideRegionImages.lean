@@ -1,4 +1,4 @@
-import probability.sle.geometry.DiskCrosscutClosedRegions
+import Probability.SLE.Geometry.DiskCrosscutClosedRegions
 
 namespace OAI
 

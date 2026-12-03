@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.TorusOrderedEnergy
-import mathematical_physics.defocusing_nls.linear.ExpandingEnergyInner
-import mathematical_physics.defocusing_nls.linear.ExpandingLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.TorusOrderedEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingEnergyInner
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLinearization
 
 namespace OAI
 

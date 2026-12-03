@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MatchedFlatDecay
-import combinatorics.progressions.fourier.BohrNiltestBudget
+import Combinatorics.Progressions.Estimates.MatchedFlatDecay
+import Combinatorics.Progressions.Fourier.BohrNiltestBudget
 
 namespace OAI
 

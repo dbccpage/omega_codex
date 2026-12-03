@@ -1,4 +1,4 @@
-import hierarchy.DescentPreparedPrivateRoots
+import Hierarchy.DescentPreparedPrivateRoots
 
 namespace OAI
 /-! # The physically saved reset permutation word remains addressable past all root pages -/

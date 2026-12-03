@@ -1,6 +1,6 @@
-import computability.near_square_root.CommonRegisters
-import computability.near_square_root.BoundedBranch
-import computability.integer_multiplication.strip.Rails
+import Computability.NearSquareRoot.CommonRegisters
+import Computability.NearSquareRoot.BoundedBranch
+import Computability.IntegerMultiplication.Strip.Rails
 
 /-!
 # Fixed-register selection in a P192 finite series

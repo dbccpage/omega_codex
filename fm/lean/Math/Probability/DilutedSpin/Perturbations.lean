@@ -1,4 +1,4 @@
-import probability.diluted_spin.PoissonVariance
+import Probability.DilutedSpin.PoissonVariance
 
 namespace OAI
 

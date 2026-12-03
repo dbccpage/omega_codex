@@ -1,6 +1,6 @@
 import Mathlib
-import probability.thorp_compatibility.HeavyEntries
-import probability.thorp_compatibility.UniformSupport
+import Probability.ThorpCompatibility.HeavyEntries
+import Probability.ThorpCompatibility.UniformSupport
 
 namespace OAI
 

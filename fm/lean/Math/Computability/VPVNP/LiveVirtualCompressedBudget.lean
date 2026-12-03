@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramCompressedPair
-import computability.vpvnp.LiveNativePairContinuation
+import Computability.VPVNP.LiveProgramCompressedPair
+import Computability.VPVNP.LiveNativePairContinuation
 
 /-!
 # Accounting for all linked calls of the compressed pair

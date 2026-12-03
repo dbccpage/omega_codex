@@ -1,11 +1,11 @@
-import analysis.mutually_unbiased.mixed_data.Sources
-import analysis.mutually_unbiased.mixed_sources.Arithmetic132
-import analysis.mutually_unbiased.mixed_semantics.Sound10
-import analysis.mutually_unbiased.mixed_semantics.Sound23
-import analysis.mutually_unbiased.mixed_semantics.Sound24
-import analysis.mutually_unbiased.mixed_semantics.Sound63
-import analysis.mutually_unbiased.mixed_semantics.Sources82
-import analysis.mutually_unbiased.mixed_semantics.Sources83
+import Analysis.MutuallyUnbiased.MixedData.Sources
+import Analysis.MutuallyUnbiased.MixedSources.Arithmetic132
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound10
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound23
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound24
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound63
+import Analysis.MutuallyUnbiased.MixedSemantics.Sources82
+import Analysis.MutuallyUnbiased.MixedSemantics.Sources83
 
 namespace OAI
 

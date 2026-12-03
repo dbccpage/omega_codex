@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageRecord
-import hierarchy.ProbeStageFastRefinement
-import hierarchy.ProbeStageFallbackRefinement
+import Hierarchy.ProbeStageRecord
+import Hierarchy.ProbeStageFastRefinement
+import Hierarchy.ProbeStageFallbackRefinement
 
 namespace OAI
 /-! # The physical record chooses precisely its mask-greedy color -/

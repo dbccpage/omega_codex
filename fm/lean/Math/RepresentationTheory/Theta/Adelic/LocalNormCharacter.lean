@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.RealNormGaussian
-import representation_theory.theta.adelic.QuadraticNormTransport
-import representation_theory.weil.local.ArchimedeanClassification
+import RepresentationTheory.Theta.Adelic.RealNormGaussian
+import RepresentationTheory.Theta.Adelic.QuadraticNormTransport
+import RepresentationTheory.Weil.Local.ArchimedeanClassification
 
 /-! # Local Norm Character -/
 

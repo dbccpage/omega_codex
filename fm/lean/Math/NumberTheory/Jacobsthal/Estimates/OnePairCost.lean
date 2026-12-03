@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import number_theory.jacobsthal.analysis.DeficitIntegralValues
-import number_theory.jacobsthal.renewal.OccupationAge
+import NumberTheory.Jacobsthal.Analysis.DeficitIntegralValues
+import NumberTheory.Jacobsthal.Renewal.OccupationAge
 
 namespace OAI
 

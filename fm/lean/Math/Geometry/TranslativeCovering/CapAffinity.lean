@@ -1,4 +1,4 @@
-import geometry.translative_covering.ProjectiveCaps
+import Geometry.TranslativeCovering.ProjectiveCaps
 
 namespace OAI
 

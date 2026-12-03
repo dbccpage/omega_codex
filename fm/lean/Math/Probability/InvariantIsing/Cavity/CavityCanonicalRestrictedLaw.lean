@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityRotationRestrictedIntegral
-import probability.invariant_ising.cavity.CavityOriginalGroupCutoffLimit
-import probability.invariant_ising.cavity.CavityFactorScaling
+import Probability.InvariantIsing.Cavity.CavityRotationRestrictedIntegral
+import Probability.InvariantIsing.Cavity.CavityOriginalGroupCutoffLimit
+import Probability.InvariantIsing.Cavity.CavityFactorScaling
 
 namespace OAI
 

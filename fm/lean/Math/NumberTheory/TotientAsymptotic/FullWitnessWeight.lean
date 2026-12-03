@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.RestrictedWitnessCount
+import NumberTheory.TotientAsymptotic.RestrictedWitnessCount
 
 namespace OAI
 

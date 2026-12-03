@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.LoopOrder
-import computability.max_cut.machines.RuntimeModel
+import Computability.MaxCut.PCP.LoopOrder
+import Computability.MaxCut.Machines.RuntimeModel
 
 namespace OAI
 

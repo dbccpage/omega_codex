@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalScalarFamily
-import combinatorics.edit_approximation.probability.FiniteQueryCostOrder
+import Combinatorics.EditApproximation.Refinement.PhysicalScalarFamily
+import Combinatorics.EditApproximation.Probability.FiniteQueryCostOrder
 
 namespace OAI
 

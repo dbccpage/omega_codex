@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.AffineProductRank
-import algebraic_geometry.abelian_scheme.cartier_duality.Rank
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.NeutralGroup
+import AlgebraicGeometry.Isogenies.NeighborCounting.AffineProductRank
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Rank
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.NeutralGroup
 
 /-! # Group Rank -/
 

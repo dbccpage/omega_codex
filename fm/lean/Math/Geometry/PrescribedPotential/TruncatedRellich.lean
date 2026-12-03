@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.FourierKernel
-import geometry.prescribed_potential.KernelCompact
-import geometry.prescribed_potential.LocalizedCompact
+import Geometry.PrescribedPotential.FourierKernel
+import Geometry.PrescribedPotential.KernelCompact
+import Geometry.PrescribedPotential.LocalizedCompact
 
 namespace OAI
 

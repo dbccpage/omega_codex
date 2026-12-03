@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedLowerWord
+import Computability.NearSquareRoot.SynchronizedLowerWord
 
 /-! # Routing every butterfly to the same physical bit -/
 

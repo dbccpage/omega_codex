@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.TentMatrixPositivity
-import group_theory.simple_amenable.polygon_geometry.FlagSiteCounts
+import GroupTheory.SimpleAmenable.PolygonGeometry.TentMatrixPositivity
+import GroupTheory.SimpleAmenable.PolygonGeometry.FlagSiteCounts
 
 namespace OAI
 

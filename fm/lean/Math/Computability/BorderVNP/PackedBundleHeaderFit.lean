@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBundleBankConfig
+import Computability.BorderVNP.PackedBundleBankConfig
 
 /-! # Word fit from the true capacity of each physical receive bank
 

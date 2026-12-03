@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedCoreBlocks
-import number_theory.cubic_moment.decomposition.StoppedCoreScale
+import NumberTheory.CubicMoment.Decomposition.StoppedCoreBlocks
+import NumberTheory.CubicMoment.Decomposition.StoppedCoreScale
 
 namespace OAI
 

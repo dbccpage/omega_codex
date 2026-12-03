@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveLocalOrder
-import number_theory.pi_exponent.local_algebra.SectionZeroIdeal
+import NumberTheory.PiExponent.Geometry.CurveLocalOrder
+import NumberTheory.PiExponent.LocalAlgebra.SectionZeroIdeal
 
 namespace OAI
 

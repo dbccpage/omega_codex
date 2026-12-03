@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.banach.Polynomial
-import analysis.pde.elliptic.boundary.ChainRule
+import Analysis.Normed.Function.Holder.Banach.Polynomial
+import Analysis.PDE.Elliptic.Boundary.ChainRule
 
 /-! Polynomial action of the first two derivatives of a coordinate map
 on an unknown function's first two jets. All fields are evaluated at the

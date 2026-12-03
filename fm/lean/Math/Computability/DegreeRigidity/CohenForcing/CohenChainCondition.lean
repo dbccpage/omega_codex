@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CohenCoordinates
+import Computability.DegreeRigidity.CohenForcing.CohenCoordinates
 import Mathlib.Data.Set.Countable
 import Mathlib.Data.Set.Finite.Lattice
 

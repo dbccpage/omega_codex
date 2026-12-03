@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.LiftedRankStrata
-import analysis.kadison_kastler.CommonRankSourceModel
-import analysis.kadison_kastler.FieldCoordinateTransport
-import analysis.kadison_kastler.SpatialCoordinateComposition
+import Analysis.KadisonKastler.LiftedRankStrata
+import Analysis.KadisonKastler.CommonRankSourceModel
+import Analysis.KadisonKastler.FieldCoordinateTransport
+import Analysis.KadisonKastler.SpatialCoordinateComposition
 
 namespace OAI
 

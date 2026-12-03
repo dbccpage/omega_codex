@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.XYActiveKernel
-import algebraic_geometry.isogenies.neighbor_counting.ExhaustiveFrobeniusLine
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.XYActiveKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.ExhaustiveFrobeniusLine
 
 /-! # XZ Active Kernel -/
 

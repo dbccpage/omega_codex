@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.StateCompactness
+import MathematicalPhysics.Heisenberg.StateCompactness
 
 namespace OAI
 

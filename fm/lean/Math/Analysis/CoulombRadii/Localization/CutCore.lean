@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.PermuteJoinBlock
-import analysis.coulomb_radii.field_analysis.CorePerm
-import analysis.coulomb_radii.localization.CutCombinatorics
+import Analysis.CoulombRadii.FieldAnalysis.PermuteJoinBlock
+import Analysis.CoulombRadii.FieldAnalysis.CorePerm
+import Analysis.CoulombRadii.Localization.CutCombinatorics
 
 namespace OAI
 

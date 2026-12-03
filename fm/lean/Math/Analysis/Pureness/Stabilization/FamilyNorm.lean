@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.FamilyQuotient
+import Analysis.Pureness.Stabilization.FamilyQuotient
 
 namespace OAI
 noncomputable section

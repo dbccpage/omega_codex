@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.quotient.CoordinateIdeal
+import AlgebraicGeometry.Resolution.Blowups.Quotient.CoordinateIdeal
 import Mathlib.RingTheory.Localization.Algebra
 
 /-! # Principal Open Lift -/

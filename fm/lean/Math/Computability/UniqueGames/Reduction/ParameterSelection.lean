@@ -1,5 +1,5 @@
-import computability.unique_games.games.FinishBoundsLemmas
-import computability.unique_games.repetition.AnalyticCheegerLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
+import Computability.UniqueGames.Repetition.AnalyticCheegerLemmas
 
 namespace OAI
 

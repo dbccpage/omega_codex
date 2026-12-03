@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MovingCrossing
-import analysis.biholder_transport.geodesics.MinimizingChartParameters
-import analysis.biholder_transport.volume.UniformExpJacobian
+import Analysis.BiholderTransport.Regularity.MovingCrossing
+import Analysis.BiholderTransport.Geodesics.MinimizingChartParameters
+import Analysis.BiholderTransport.Volume.UniformExpJacobian
 
 namespace OAI
 

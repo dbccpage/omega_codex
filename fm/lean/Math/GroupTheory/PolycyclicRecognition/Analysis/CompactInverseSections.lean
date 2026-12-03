@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ParametricInverseSection
-import group_theory.polycyclic_recognition.analysis.CompactSubmersionFamily
+import GroupTheory.PolycyclicRecognition.Algebra.ParametricInverseSection
+import GroupTheory.PolycyclicRecognition.Analysis.CompactSubmersionFamily
 
 namespace OAI
 

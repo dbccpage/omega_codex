@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TreeAmplified
+import Computability.QuantumFactoring.TreeAmplified
 
 namespace OAI
 

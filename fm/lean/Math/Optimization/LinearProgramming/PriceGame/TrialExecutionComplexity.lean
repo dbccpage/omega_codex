@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialExecutionSize
-import optimization.linear_programming.price_game.LearningPolynomial
-import optimization.linear_programming.price_game.TrialQueryArithmetic
+import Optimization.LinearProgramming.PriceGame.TrialExecutionSize
+import Optimization.LinearProgramming.PriceGame.LearningPolynomial
+import Optimization.LinearProgramming.PriceGame.TrialQueryArithmetic
 
 /-! Bounds for all branches of the executable recursive trial, including inconsistent replies. -/
 namespace OAI

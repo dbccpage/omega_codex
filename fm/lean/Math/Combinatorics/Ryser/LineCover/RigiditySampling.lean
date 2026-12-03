@@ -1,8 +1,8 @@
-import combinatorics.ryser.line_cover.HeavyIncidence
-import combinatorics.ryser.line_cover.MaxConcurrency
-import combinatorics.ryser.line_cover.LowConcurrency
-import combinatorics.ryser.line_cover.HighConcurrency
-import combinatorics.ryser.line_cover.RigidityParameters
+import Combinatorics.Ryser.LineCover.HeavyIncidence
+import Combinatorics.Ryser.LineCover.MaxConcurrency
+import Combinatorics.Ryser.LineCover.LowConcurrency
+import Combinatorics.Ryser.LineCover.HighConcurrency
+import Combinatorics.Ryser.LineCover.RigidityParameters
 
 namespace OAI
 

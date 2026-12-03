@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorPassTimeline
-import computability.vpvnp.CompressorPrefixFrames
-import computability.vpvnp.CompressorWorkspaceCore
+import Computability.VPVNP.CompressorPassTimeline
+import Computability.VPVNP.CompressorPrefixFrames
+import Computability.VPVNP.CompressorWorkspaceCore
 
 /-! # Threading the physical descriptor program through the selected execution
 

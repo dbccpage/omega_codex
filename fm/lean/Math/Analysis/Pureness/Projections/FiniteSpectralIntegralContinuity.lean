@@ -1,4 +1,4 @@
-import analysis.pureness.projections.FiniteSpectralIntegralRootLimit
+import Analysis.Pureness.Projections.FiniteSpectralIntegralRootLimit
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Continuity
 
 namespace OAI

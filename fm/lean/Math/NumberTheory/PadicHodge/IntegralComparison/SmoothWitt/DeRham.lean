@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittFrameDeRhamIso
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittFrameDeRhamIso
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameComplex
 
 /-! # De Rham -/
 

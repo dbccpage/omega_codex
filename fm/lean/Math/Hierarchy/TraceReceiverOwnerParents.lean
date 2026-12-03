@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalIndividualCharge
+import ThreeFlat.Diagonal.PhysicalIndividualCharge
 
 namespace OAI
 /-! # Reading the selected run's chronological parent from its published word -/

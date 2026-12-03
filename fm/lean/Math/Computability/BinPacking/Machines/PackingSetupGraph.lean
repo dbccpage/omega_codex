@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Tactic.DeriveFintype
-import computability.bin_packing.arithmetic.BinaryToTallyMachine
-import computability.bin_packing.arithmetic.ResetExpressionCompiler
-import computability.bin_packing.inventory.InventoryScores
+import Computability.BinPacking.Arithmetic.BinaryToTallyMachine
+import Computability.BinPacking.Arithmetic.ResetExpressionCompiler
+import Computability.BinPacking.Inventory.InventoryScores
 
 namespace OAI
 

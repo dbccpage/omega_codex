@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.IntegerQuotientCoordinates
-import group_theory.polycyclic_recognition.algebra.BilateralDifference
+import GroupTheory.PolycyclicRecognition.Algebra.IntegerQuotientCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.BilateralDifference
 import Mathlib.RepresentationTheory.Rep.Res
 
 namespace OAI

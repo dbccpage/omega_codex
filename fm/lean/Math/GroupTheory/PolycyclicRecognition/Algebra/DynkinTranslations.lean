@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialGroupLaws
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGroupLaws
 
 namespace OAI
 

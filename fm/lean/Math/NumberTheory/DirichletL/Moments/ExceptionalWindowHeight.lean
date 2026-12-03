@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.ExceptionalHeight
+import NumberTheory.DirichletL.Moments.ExceptionalHeight
 
 namespace OAI
 

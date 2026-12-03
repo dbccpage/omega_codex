@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleCentralDecomposition
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleCentralDecomposition
 
 namespace OAI
 

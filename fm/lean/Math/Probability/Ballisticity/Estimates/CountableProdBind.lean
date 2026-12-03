@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BufferStageCount
-import probability.ballisticity.walk.CoordinateKernelComp
+import Probability.Ballisticity.Estimates.BufferStageCount
+import Probability.Ballisticity.Walk.CoordinateKernelComp
 
 namespace OAI
 

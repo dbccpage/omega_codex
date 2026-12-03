@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimitiveAction
-import number_theory.cubic_moment.theta.CubicThetaScalarRankinKernel
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimitiveAction
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarRankinKernel
 
 namespace OAI
 

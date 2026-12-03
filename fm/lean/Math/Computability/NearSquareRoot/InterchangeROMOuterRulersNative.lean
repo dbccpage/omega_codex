@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMOuterRulersCommand
-import computability.near_square_root.InterchangeROMOuterRulersBuffers
-import computability.near_square_root.InterchangeROMBankNative
-import computability.near_square_root.InterchangeROMBankMain
+import Computability.NearSquareRoot.InterchangeROMOuterRulersCommand
+import Computability.NearSquareRoot.InterchangeROMOuterRulersBuffers
+import Computability.NearSquareRoot.InterchangeROMBankNative
+import Computability.NearSquareRoot.InterchangeROMBankMain
 
 /-! # Banking and unbanking the exact exposed native rows -/
 

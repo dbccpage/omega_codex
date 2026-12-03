@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Annihilation
-import algorithms.subexponential_sat.MulticolorTypes
-import algorithms.subexponential_sat.SubexpRowInterpolation
-import algorithms.subexponential_sat.subexp.SubspaceDimension
-import algorithms.subexponential_sat.subexp.MatrixSupport
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Annihilation
+import Algorithms.SubexponentialSAT.MulticolorTypes
+import Algorithms.SubexponentialSAT.SubexpRowInterpolation
+import Algorithms.SubexponentialSAT.Subexp.SubspaceDimension
+import Algorithms.SubexponentialSAT.Subexp.MatrixSupport
 
 namespace OAI.Algorithms
 

@@ -1,7 +1,7 @@
-import representation_theory.hecke.ThetaCentral
-import representation_theory.hecke.IntrinsicConclusion
-import representation_theory.hecke.SphericalAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryCoordinate
+import RepresentationTheory.Hecke.ThetaCentral
+import RepresentationTheory.Hecke.IntrinsicConclusion
+import RepresentationTheory.Hecke.SphericalAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryCoordinate
 
 /-! # Theta -/
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.duality.DualResolution
+import Algebra.AuslanderReiten.Duality.DualResolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DivisorPrefixCounting
-import number_theory.egyptian_fractions.SmallPrimeRankin
+import NumberTheory.EgyptianFractions.DivisorPrefixCounting
+import NumberTheory.EgyptianFractions.SmallPrimeRankin
 
 namespace OAI
 noncomputable section

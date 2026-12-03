@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.RestrictedSectionsIso
-import number_theory.padic_hodge.geometric_comparison.bounded.ChartGlobalRestriction
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.RestrictedSectionsIso
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.ChartGlobalRestriction
 
 /-! # Image Sections Iso -/
 

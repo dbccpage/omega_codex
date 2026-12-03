@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.LayoutParameters
-import algorithms.subexponential_sat.SubexpPackingParameters
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.LayoutParameters
+import Algorithms.SubexponentialSAT.SubexpPackingParameters
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.VectorCutoffGradient
-import analysis.hodge_theory.decomposition.VectorElliptic
-import algebraic_geometry.complex_multiplication.hodge_comparison.WeakEquationLocalization
+import Analysis.HodgeTheory.Decomposition.VectorCutoffGradient
+import Analysis.HodgeTheory.Decomposition.VectorElliptic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.WeakEquationLocalization
 
 /-! # Vector Weak Cutoff -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.RankOneMapCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.RankOneMapCoordinates
 
 /-! # Map Restriction -/
 

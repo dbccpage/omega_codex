@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.operators.DenseOperatorRange
-import analysis.irrational_rotation.rotation.RotationMeasurableLaws
-import analysis.irrational_rotation.model.ParameterCircleOperator
+import Analysis.IrrationalRotation.Operators.DenseOperatorRange
+import Analysis.IrrationalRotation.Rotation.RotationMeasurableLaws
+import Analysis.IrrationalRotation.Model.ParameterCircleOperator
 
 namespace OAI
 

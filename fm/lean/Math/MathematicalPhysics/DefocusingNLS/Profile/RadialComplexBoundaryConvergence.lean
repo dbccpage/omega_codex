@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialReconstructionConvergence
-import mathematical_physics.defocusing_nls.profile.RadialCorePolarIdentification
-import mathematical_physics.defocusing_nls.profile.RadialPressureStepConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialReconstructionConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCorePolarIdentification
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureStepConvergence
 
 namespace OAI
 

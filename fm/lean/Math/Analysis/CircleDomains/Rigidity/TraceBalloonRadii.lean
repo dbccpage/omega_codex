@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.TraceBalloonDensity
+import Analysis.CircleDomains.Rigidity.TraceBalloonDensity
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

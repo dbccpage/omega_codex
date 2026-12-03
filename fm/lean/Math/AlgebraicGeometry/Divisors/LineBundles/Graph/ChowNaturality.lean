@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph.ComponentPullbackPreimage
-import algebraic_geometry.divisors.line_bundles.PresentationComponentCycles
-import algebraic_geometry.divisors.line_bundles.graph.ChowFamilyClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ComponentPullbackPreimage
+import AlgebraicGeometry.Divisors.LineBundles.PresentationComponentCycles
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ChowFamilyClass
 
 /-! # Chow Naturality -/
 

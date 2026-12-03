@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.BlockPaths
+import Analysis.LipschitzFree.BlockPaths
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicWhittakerBounds
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerBounds
 
 namespace OAI
 

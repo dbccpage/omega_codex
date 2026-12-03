@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowJointSmooth
+import Geometry.IsometricImmersion.Flows.FlowJointSmooth
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 namespace OAI

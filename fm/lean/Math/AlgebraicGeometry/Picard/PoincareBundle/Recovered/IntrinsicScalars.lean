@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.DescentComponentIsomorphisms
-import algebraic_geometry.abelian_scheme.cartier_duality.FramedRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.DescentComponentIsomorphisms
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FramedRecovery
 
 /-! # Intrinsic Scalars -/
 

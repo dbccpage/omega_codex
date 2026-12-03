@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.GermCoefficientRealization
-import algebraic_geometry.comparison.betti.GermPolynomialCoefficients
+import AlgebraicGeometry.Comparison.Betti.GermCoefficientRealization
+import AlgebraicGeometry.Comparison.Betti.GermPolynomialCoefficients
 
 /-! # Monic Germ Representative -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.MellinSquare
-import number_theory.ostmann.tree.PairMobius
+import NumberTheory.Ostmann.Tree.MellinSquare
+import NumberTheory.Ostmann.Tree.PairMobius
 
 namespace OAI
 

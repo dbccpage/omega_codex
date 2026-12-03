@@ -1,7 +1,7 @@
-import combinatorics.progressions.fourier.NiltestConjugateFrequency
-import combinatorics.progressions.linear.ShiftFailurePositiveBasis
-import combinatorics.progressions.nilpotent.CommonProductNiltestFamily
-import combinatorics.progressions.nilpotent.SumNilmanifoldFactors
+import Combinatorics.Progressions.Fourier.NiltestConjugateFrequency
+import Combinatorics.Progressions.Linear.ShiftFailurePositiveBasis
+import Combinatorics.Progressions.Nilpotent.CommonProductNiltestFamily
+import Combinatorics.Progressions.Nilpotent.SumNilmanifoldFactors
 
 namespace OAI
 

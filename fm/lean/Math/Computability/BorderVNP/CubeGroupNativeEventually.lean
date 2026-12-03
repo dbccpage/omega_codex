@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeGroupPacketFormat
-import computability.border_vnp.CubeGroupNativeRoom
-import computability.border_vnp.CubeGroupChargeRoom
-import computability.border_vnp.CubeGroupWeightCheckedSchedule
+import Computability.BorderVNP.CubeGroupPacketFormat
+import Computability.BorderVNP.CubeGroupNativeRoom
+import Computability.BorderVNP.CubeGroupChargeRoom
+import Computability.BorderVNP.CubeGroupWeightCheckedSchedule
 
 /-! # Eventual acceptance of the physical team-weight guard
 

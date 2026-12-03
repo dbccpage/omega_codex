@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.potentials.PotentialActiveLogs
-import geometry.weak_mtw.potentials.FiniteGlobalSupport
-import geometry.weak_mtw.potentials.LiftedSectionDefinitions
+import Geometry.WeakMTW.Potentials.PotentialActiveLogs
+import Geometry.WeakMTW.Potentials.FiniteGlobalSupport
+import Geometry.WeakMTW.Potentials.LiftedSectionDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.diagonal.OpenEquations
-import algebraic_geometry.cycle_class.thom.EtaleProjectiveNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.OpenEquations
+import AlgebraicGeometry.CycleClass.Thom.EtaleProjectiveNeighborhood
 
 /-! # Projective Diagonal Equations -/
 

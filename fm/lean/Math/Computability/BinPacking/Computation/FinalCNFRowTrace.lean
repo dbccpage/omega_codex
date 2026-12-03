@@ -1,5 +1,5 @@
-import computability.bin_packing.pcp.FinalBooleanVerifier
-import computability.bin_packing.pcp.Lookup
+import Computability.BinPacking.PCP.FinalBooleanVerifier
+import Computability.BinPacking.PCP.Lookup
 
 namespace OAI
 

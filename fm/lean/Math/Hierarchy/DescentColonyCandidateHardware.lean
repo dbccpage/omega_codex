@@ -1,4 +1,4 @@
-import hierarchy.DescentColonyCandidateRAM
+import Hierarchy.DescentColonyCandidateRAM
 
 namespace OAI
 /-! # Instruction and hardware bounds for the native multiplier scorer -/

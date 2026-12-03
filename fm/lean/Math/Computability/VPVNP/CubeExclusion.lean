@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannCompactness
+import Computability.VPVNP.GrassmannCompactness
 import Mathlib.Data.Finset.SymmDiff
 import Mathlib.Topology.MetricSpace.Pseudo.Constructions
 

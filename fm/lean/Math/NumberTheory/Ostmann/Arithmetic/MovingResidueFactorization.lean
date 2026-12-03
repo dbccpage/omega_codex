@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingRealResidues
-import number_theory.ostmann.arithmetic.MovingSignedSpectator
-import number_theory.ostmann.arithmetic.MovingSupportWeight
+import NumberTheory.Ostmann.Arithmetic.MovingRealResidues
+import NumberTheory.Ostmann.Arithmetic.MovingSignedSpectator
+import NumberTheory.Ostmann.Arithmetic.MovingSupportWeight
 
 namespace OAI
 

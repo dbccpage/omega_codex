@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.CodedMainPrefixSystems
+import SetTheory.PartitionPrinciple.Transfinite.CodedMainPrefixSystems
 
 namespace OAI
 

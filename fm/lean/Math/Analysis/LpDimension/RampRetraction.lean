@@ -1,4 +1,4 @@
-import analysis.lp_dimension.RampError
+import Analysis.LpDimension.RampError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.SelectedOriginDeletion
-import mathematical_physics.boltzmann.collision.CollisionParameterShuffle
+import MathematicalPhysics.Boltzmann.Compactness.SelectedOriginDeletion
+import MathematicalPhysics.Boltzmann.Collision.CollisionParameterShuffle
 
 namespace OAI
 

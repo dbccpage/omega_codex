@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NormalizedJetMeasurability
-import combinatorics.progressions.polynomial.PolynomialDensityRiemann
+import Combinatorics.Progressions.Estimates.NormalizedJetMeasurability
+import Combinatorics.Progressions.Polynomial.PolynomialDensityRiemann
 
 namespace OAI
 

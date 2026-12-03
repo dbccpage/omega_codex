@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.Bounds
-import linear_algebra.finite_fourier.GroupReindex
-import linear_algebra.finite_fourier.PlaneLower
-import linear_algebra.finite_fourier.RadialPlaneLaws
-import linear_algebra.spectral_books.ConvexOnPrice
+import LinearAlgebra.FiniteFourier.Bounds
+import LinearAlgebra.FiniteFourier.GroupReindex
+import LinearAlgebra.FiniteFourier.PlaneLower
+import LinearAlgebra.FiniteFourier.RadialPlaneLaws
+import LinearAlgebra.SpectralBooks.ConvexOnPrice
 
 /-! # Uniform Fourier lower bounds for finite groups in any universe
 

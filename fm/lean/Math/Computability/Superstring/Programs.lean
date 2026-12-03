@@ -1,4 +1,4 @@
-import computability.superstring.Instructions
+import Computability.Superstring.Instructions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.JointFrozenSamplerLaw
+import Combinatorics.Progressions.Sampling.JointFrozenSamplerLaw
 
 namespace OAI
 

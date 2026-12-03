@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.Descent
+import Analysis.DiamondDistortion.Descent
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.finite_type.CoveringCellGeometryHausdorff
-import group_theory.finite_type.CubeDisk
-import group_theory.finite_type.SequentialColimitRangeInclMono
+import GroupTheory.FiniteType.CoveringCellGeometryHausdorff
+import GroupTheory.FiniteType.CubeDisk
+import GroupTheory.FiniteType.SequentialColimitRangeInclMono
 
 namespace OAI
 

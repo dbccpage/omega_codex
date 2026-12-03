@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.SommerfeldCoefficient
+import Analysis.CoulombIonization.ThomasFermi.SommerfeldCoefficient
 
 namespace OAI
 

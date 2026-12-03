@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.AlbaneseProjectivity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BettiEndAdditivity
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalAlgebra
+import AlgebraicGeometry.AbelianScheme.TateComparison.AlbaneseProjectivity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BettiEndAdditivity
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalAlgebra
 
 /-! # Concrete Additivity -/
 

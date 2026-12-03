@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.CechCoordinateChange
-import algebraic_geometry.picard.poincare_bundle.geometric.OverlapInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechCoordinateChange
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.OverlapInvariant
 
 /-! # Overlap Presentation -/
 

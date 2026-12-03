@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramStorage
-import algorithms.subexponential_sat.subexp.TupleProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramStorage
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
 
 /-! Exact finite staging extracted from `SqrtLog.LeafOuterNativeStage` for the
 space-aware hash pipeline. Semantic query provenance remains in the original

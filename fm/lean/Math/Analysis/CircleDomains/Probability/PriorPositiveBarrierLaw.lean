@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.PriorBarrierCodeLaw
-import analysis.circle_domains.probability.BarrierCodeLaw
-import analysis.circle_domains.probability.CountableExtractionFusion
-import analysis.circle_domains.modulus.CountablePositiveWeights
+import Analysis.CircleDomains.Probability.PriorBarrierCodeLaw
+import Analysis.CircleDomains.Probability.BarrierCodeLaw
+import Analysis.CircleDomains.Probability.CountableExtractionFusion
+import Analysis.CircleDomains.Modulus.CountablePositiveWeights
 
 namespace OAI
 

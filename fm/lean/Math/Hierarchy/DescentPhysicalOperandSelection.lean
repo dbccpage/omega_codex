@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalPublicOperandInputs
-import hierarchy.DescentResetControlRegisterWords
-import hierarchy.DescentResetOperandMovedSources
-import hierarchy.DescentDatedResetOperands
+import Hierarchy.DescentPhysicalPublicOperandInputs
+import Hierarchy.DescentResetControlRegisterWords
+import Hierarchy.DescentResetOperandMovedSources
+import Hierarchy.DescentDatedResetOperands
 
 namespace OAI
 /-! Operand requests for the successor's compact argument slots. -/

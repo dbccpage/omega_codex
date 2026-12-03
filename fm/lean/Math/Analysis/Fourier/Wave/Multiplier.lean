@@ -1,4 +1,4 @@
-import analysis.fourier.wave.Continuity
+import Analysis.Fourier.Wave.Continuity
 
 open _root_.MeasureTheory
 noncomputable section

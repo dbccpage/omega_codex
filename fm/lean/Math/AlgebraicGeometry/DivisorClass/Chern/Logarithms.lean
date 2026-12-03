@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.AnalyticTransitions
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticTransitions
 import Mathlib.Analysis.SpecialFunctions.Complex.Log
 import Mathlib.Topology.LocallyConstant.Basic
 import Mathlib.Tactic.Ring

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.PeriodicCandidateCutoff
-import number_theory.joint_dickman.amplification.CandidateCutoffNorm
+import NumberTheory.JointDickman.Counting.PeriodicCandidateCutoff
+import NumberTheory.JointDickman.Amplification.CandidateCutoffNorm
 
 namespace OAI
 

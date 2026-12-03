@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.pulses.OffPulseMetricBounds
-import geometry.isometric_immersion.calculus.ShearMetricJets
+import Geometry.IsometricImmersion.Pulses.OffPulseMetricBounds
+import Geometry.IsometricImmersion.Calculus.ShearMetricJets
 
 namespace OAI
 

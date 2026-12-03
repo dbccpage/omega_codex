@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineLazyTable
+import Computability.MinUncut.Machines.MachineLazyTable
 
 namespace OAI
 

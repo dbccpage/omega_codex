@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ArithmeticCoefficientLocalization
-import algebraic_geometry.pel_moduli.integral_model.GlobalReducedPolarizedRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.ArithmeticCoefficientLocalization
+import AlgebraicGeometry.PELModuli.IntegralModel.GlobalReducedPolarizedRigidity
 
 /-! # Polarized Rigidity -/
 

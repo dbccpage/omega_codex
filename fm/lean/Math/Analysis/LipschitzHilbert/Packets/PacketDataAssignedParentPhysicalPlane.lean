@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedPlaneIntegral
-import analysis.lipschitz_hilbert.packets.PacketDataPathRegularity
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedParentMarkedBound
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedPlaneIntegral
+import Analysis.LipschitzHilbert.Packets.PacketDataPathRegularity
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedParentMarkedBound
 
 namespace OAI
 /-! Literal physical reference events imply the original per-top plane bound.

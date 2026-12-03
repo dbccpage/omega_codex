@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.PrimePowerRelations
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Site
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.PrimePowerRelations
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Site
 
 /-! # Level Reduction -/
 

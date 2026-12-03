@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.Completion
+import Combinatorics.PerfectMatching.Completion
 
 namespace OAI
 

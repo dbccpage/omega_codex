@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.IncidenceRouting
-import computability.vpvnp.CompressionHistory
-import computability.vpvnp.RAMSerialization
+import Computability.MultitapeWeakETH.IncidenceRouting
+import Computability.VPVNP.CompressionHistory
+import Computability.VPVNP.RAMSerialization
 
 /-! # A packed Beneš stage as a lifted slot graph
 

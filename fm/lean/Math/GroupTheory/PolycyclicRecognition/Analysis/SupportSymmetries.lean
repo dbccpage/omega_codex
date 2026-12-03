@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SupportPolytope
-import group_theory.polycyclic_recognition.algebra.PolyhedralSymmetries
+import GroupTheory.PolycyclicRecognition.Analysis.SupportPolytope
+import GroupTheory.PolycyclicRecognition.Algebra.PolyhedralSymmetries
 import Mathlib.Topology.Algebra.Module.Spaces.ContinuousLinearMap
 
 namespace OAI

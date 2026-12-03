@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleChunkMachine
-import computability.near_square_root.ScheduleChunkGuard
-import computability.near_square_root.ScheduleChunkProduct
+import Computability.NearSquareRoot.ScheduleChunkMachine
+import Computability.NearSquareRoot.ScheduleChunkGuard
+import Computability.NearSquareRoot.ScheduleChunkProduct
 
 /-!
 # The guarded chunk controller on finite tapes

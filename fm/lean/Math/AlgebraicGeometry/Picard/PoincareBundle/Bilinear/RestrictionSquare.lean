@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.RestrictionComposition
-import algebraic_geometry.picard.poincare_bundle.GlobalPullbackFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.RestrictionComposition
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalPullbackFrame
 
 /-! # Restriction Square -/
 

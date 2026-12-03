@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.BlockLawAc
-import computability.vertex_cover.analysis.LawNegInvariant
+import Computability.VertexCover.Analysis.BlockLawAc
+import Computability.VertexCover.Analysis.LawNegInvariant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.DeRhamOneCech
-import number_theory.padic_hodge.geometric_comparison.first_three.Image
+import NumberTheory.PadicHodge.GeometricComparison.Integral.DeRhamOneCech
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.Image
 
 /-! # Sections -/
 

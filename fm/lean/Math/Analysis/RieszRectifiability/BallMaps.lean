@@ -1,4 +1,4 @@
-import analysis.riesz_rectifiability.PerMeasure
+import Analysis.RieszRectifiability.PerMeasure
 
 namespace OAI
 

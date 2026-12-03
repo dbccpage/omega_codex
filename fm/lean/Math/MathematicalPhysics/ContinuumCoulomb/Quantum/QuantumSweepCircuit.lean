@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRowStageBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumNearestCircuit
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRowStageBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumNearestCircuit
 import Mathlib.Data.Fin.Rev
 
 namespace OAI

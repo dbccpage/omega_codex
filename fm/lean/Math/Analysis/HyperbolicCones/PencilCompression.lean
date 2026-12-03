@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.PencilConjugation
-import analysis.hyperbolic_cones.PencilKernel
+import Analysis.HyperbolicCones.PencilConjugation
+import Analysis.HyperbolicCones.PencilKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.MellinBoundary
-import number_theory.dirichlet_l.hecke.LogarithmicInput
-import number_theory.dirichlet_l.hecke.DeletionBounds
+import NumberTheory.DirichletL.Detector.MellinBoundary
+import NumberTheory.DirichletL.Hecke.LogarithmicInput
+import NumberTheory.DirichletL.Hecke.DeletionBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceSmallUnitDataSource
-import number_theory.ostmann.construction.SourceFrequencyBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceSmallUnitDataSource
+import NumberTheory.Ostmann.Construction.SourceFrequencyBounds
 
 namespace OAI
 

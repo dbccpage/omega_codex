@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Feedback
+import LinearAlgebra.FiniteFourier.Feedback
 import Mathlib.FieldTheory.RatFunc.AsPolynomial
 
 /-! # The rational transfer and its specializations

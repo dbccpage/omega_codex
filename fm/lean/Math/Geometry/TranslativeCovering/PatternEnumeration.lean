@@ -1,4 +1,4 @@
-import geometry.translative_covering.WeightedVolume
+import Geometry.TranslativeCovering.WeightedVolume
 
 namespace OAI
 

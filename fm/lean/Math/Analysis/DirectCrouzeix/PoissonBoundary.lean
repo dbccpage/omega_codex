@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.DiskMapping
+import Analysis.DirectCrouzeix.DiskMapping
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DescriptorPairBudget
+import MeasureTheory.Falconer.Estimates.DescriptorPairBudget
 
 namespace OAI
 

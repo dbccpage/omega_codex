@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankPrice
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankPrice
 
 /-! # Open execution on the exact recursive ledger of a spectral sweep -/
 

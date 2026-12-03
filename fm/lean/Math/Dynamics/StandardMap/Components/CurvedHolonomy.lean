@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.components.FineChartGraph
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Components.FineChartGraph
 
 namespace OAI
 

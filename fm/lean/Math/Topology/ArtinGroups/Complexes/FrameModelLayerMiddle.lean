@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.MinimalModel
-import topology.artin_groups.complexes.DifferentialMulExtendLayer
-import topology.artin_groups.complexes.RestrictLayer
+import Topology.ArtinGroups.Complexes.MinimalModel
+import Topology.ArtinGroups.Complexes.DifferentialMulExtendLayer
+import Topology.ArtinGroups.Complexes.RestrictLayer
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalIssuedBook
-import hierarchy.DescentTerminalScanFacts
-import hierarchy.DescentTerminalBookRowCount
-import hierarchy.DescentTerminalUniversalWrite
+import Hierarchy.DescentTerminalIssuedBook
+import Hierarchy.DescentTerminalScanFacts
+import Hierarchy.DescentTerminalBookRowCount
+import Hierarchy.DescentTerminalUniversalWrite
 
 namespace OAI
 /-! # Computing the number of paid rows from the same short primitive word lists -/

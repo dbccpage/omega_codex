@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.BoxHeightBudget
+import NumberTheory.Jacobsthal.Partitions.BoxHeightBudget
 
 namespace OAI
 

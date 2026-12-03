@@ -1,4 +1,4 @@
-import hierarchy.ABPCopy
+import Hierarchy.ABPCopy
 
 namespace OAI
 /-! # Linear combinations of affine branching programs

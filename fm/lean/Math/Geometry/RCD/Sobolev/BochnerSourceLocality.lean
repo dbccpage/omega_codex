@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerGramSource
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Sobolev.BochnerGramSource
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
 
 namespace OAI
 

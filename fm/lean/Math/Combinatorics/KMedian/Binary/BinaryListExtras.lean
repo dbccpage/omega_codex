@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryListFold
-import combinatorics.k_median.binary.BinaryListMap
-import combinatorics.k_median.binary.BinaryListContext
+import Combinatorics.KMedian.Binary.BinaryListFold
+import Combinatorics.KMedian.Binary.BinaryListMap
+import Combinatorics.KMedian.Binary.BinaryListContext
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.FieldRelativePELAction
-import algebraic_geometry.abelian_moduli.reference_family.pure.PullbackIsoUniqueness
-import algebraic_geometry.pel_moduli.integral_model.relative.FamilyUniqueness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FieldRelativePELAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.PullbackIsoUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FamilyUniqueness
 
 /-! # PEL Parameter Uniqueness -/
 

@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.DeterminantCalculus
+import Combinatorics.ThinTrees.DeterminantCalculus
 
 namespace OAI
 

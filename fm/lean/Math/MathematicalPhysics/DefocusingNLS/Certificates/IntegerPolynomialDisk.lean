@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.PolynomialDisk
-import mathematical_physics.defocusing_nls.certificates.RootDiskArithmetic
+import MathematicalPhysics.DefocusingNLS.Certificates.PolynomialDisk
+import MathematicalPhysics.DefocusingNLS.Certificates.RootDiskArithmetic
 
 namespace OAI
 

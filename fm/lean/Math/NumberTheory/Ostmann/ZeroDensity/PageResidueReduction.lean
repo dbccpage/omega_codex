@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ExternalResidueReduction
-import number_theory.ostmann.zero_density.GiantHaarDensity
-import number_theory.ostmann.zero_density.PageConductorProjection
+import NumberTheory.Ostmann.Construction.ExternalResidueReduction
+import NumberTheory.Ostmann.ZeroDensity.GiantHaarDensity
+import NumberTheory.Ostmann.ZeroDensity.PageConductorProjection
 
 namespace OAI
 

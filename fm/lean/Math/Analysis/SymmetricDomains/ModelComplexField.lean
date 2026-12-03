@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.CoordinateFieldLinear
-import analysis.symmetric_domains.InnerExp
+import Analysis.SymmetricDomains.CoordinateFieldLinear
+import Analysis.SymmetricDomains.InnerExp
 
 namespace OAI
 

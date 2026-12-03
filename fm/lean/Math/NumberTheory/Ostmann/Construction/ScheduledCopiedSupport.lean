@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TransferPhaseSupport
-import number_theory.ostmann.construction.CopiedPriorFubini
+import NumberTheory.Ostmann.Construction.TransferPhaseSupport
+import NumberTheory.Ostmann.Construction.CopiedPriorFubini
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeKernel
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeKernel
 import Mathlib.Topology.Algebra.Group.Units
 import Mathlib.Topology.Algebra.Group.Quotient
 import Mathlib.NumberTheory.Padics.ProperSpace

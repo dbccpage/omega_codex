@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialBicentralizer
-import analysis.kadison_kastler.IsometricRestriction
+import Analysis.KadisonKastler.SpatialBicentralizer
+import Analysis.KadisonKastler.IsometricRestriction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramHot
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramHot
 
 /-! # From the physical coordinates to the parser slot order -/
 

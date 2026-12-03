@@ -1,5 +1,5 @@
-import hierarchy.DescentAtomSchedule
-import hierarchy.DescentCopyLog
+import Hierarchy.DescentAtomSchedule
+import Hierarchy.DescentCopyLog
 
 namespace OAI
 /-! # The logarithmic copy bound including the terminal group of a physical schedule -/

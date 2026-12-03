@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.RigidityRestrictionOn
+import AlgebraicGeometry.Quotients.FiniteDescent.RigidityRestrictionOn
 
 /-! # Relative Functions Is -/
 

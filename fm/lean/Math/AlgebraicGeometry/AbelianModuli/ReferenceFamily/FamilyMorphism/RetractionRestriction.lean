@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.ProductRestrictionSquare
-import algebraic_geometry.abelian_moduli.reference_family.family.GroupRetractionRestriction
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.GroupRetractions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.ProductRestrictionSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.GroupRetractionRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.GroupRetractions
 
 /-! # Retraction Restriction -/
 

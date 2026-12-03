@@ -1,6 +1,6 @@
-import topology.coarse_assembly.ComponentRestrictionNaturality
-import topology.coarse_assembly.RipsFamilyInclusion
-import topology.coarse_assembly.SeparatedIndexCoarsening
+import Topology.CoarseAssembly.ComponentRestrictionNaturality
+import Topology.CoarseAssembly.RipsFamilyInclusion
+import Topology.CoarseAssembly.SeparatedIndexCoarsening
 
 namespace OAI
 

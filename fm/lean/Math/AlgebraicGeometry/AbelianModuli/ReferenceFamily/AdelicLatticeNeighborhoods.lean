@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.AdelicNeighborhoods
-import algebraic_geometry.abelian_moduli.reference_family.AdelicCoefficientTopology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdelicNeighborhoods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdelicCoefficientTopology
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Adelic Lattice Neighborhoods -/

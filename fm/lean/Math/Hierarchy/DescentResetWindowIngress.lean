@@ -1,7 +1,7 @@
-import hierarchy.DescentStageSignedGL
-import hierarchy.DescentSignedGLTotal
-import hierarchy.DescentResetWindowColumns
-import hierarchy.DescentResetMeasuredStencil
+import Hierarchy.DescentStageSignedGL
+import Hierarchy.DescentSignedGLTotal
+import Hierarchy.DescentResetWindowColumns
+import Hierarchy.DescentResetMeasuredStencil
 
 namespace OAI
 /-! # One reached image for the selected stencil and old signed cable receiver windows -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NeighborhoodAdjunction
-import number_theory.padic_hodge.integral_comparison.bounded.ZariskiInverseImage
+import NumberTheory.PadicHodge.IntegralComparison.NeighborhoodAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ZariskiInverseImage
 import Mathlib.CategoryTheory.Adjunction.Restrict
 
 /-! # Zariski Adjunction -/

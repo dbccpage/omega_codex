@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.DifferentialNaturality
+import RepresentationTheory.Theta.Geometric.DifferentialNaturality
 import Mathlib.RingTheory.DualNumber
 
 /-! # Period Jets -/

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.integral.TensorStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.Integral.TensorStabilizer
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 /-! # Continuous Frame Operator -/

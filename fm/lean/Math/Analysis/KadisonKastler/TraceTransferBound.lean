@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TraceUnitaryImages
+import Analysis.KadisonKastler.TraceUnitaryImages
 
 namespace OAI
 

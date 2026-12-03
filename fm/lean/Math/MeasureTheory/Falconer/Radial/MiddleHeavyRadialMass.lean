@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.BoundedFrozenHeavyCover
-import measure_theory.falconer.angular.GoodDirectionMass
-import measure_theory.falconer.radial.RadialCollisionMass
+import MeasureTheory.Falconer.Incidence.BoundedFrozenHeavyCover
+import MeasureTheory.Falconer.Angular.GoodDirectionMass
+import MeasureTheory.Falconer.Radial.RadialCollisionMass
 
 namespace OAI
 

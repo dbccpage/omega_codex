@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.LoopDensityMoments
-import geometry.surface_immersion.primitive.PositiveDensityTurns
+import Geometry.SurfaceImmersion.Primitive.LoopDensityMoments
+import Geometry.SurfaceImmersion.Primitive.PositiveDensityTurns
 
 namespace OAI
 

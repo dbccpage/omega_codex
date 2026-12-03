@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.ControlledNormalization
-import geometry.rcd.harmonic.FirstOrderLocalization
-import geometry.rcd.metric.UniformVolumeRatio
+import Geometry.RCD.Coordinates.ControlledNormalization
+import Geometry.RCD.Harmonic.FirstOrderLocalization
+import Geometry.RCD.Metric.UniformVolumeRatio
 
 namespace OAI
 

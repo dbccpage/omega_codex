@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedCellAddressViews
-import computability.border_vnp.PackedBankReferences
-import computability.border_vnp.PackedBankEmit
+import Computability.BorderVNP.PackedCellAddressViews
+import Computability.BorderVNP.PackedBankReferences
+import Computability.BorderVNP.PackedBankEmit
 
 /-! # Selecting the true physical fields for every seed packet
 

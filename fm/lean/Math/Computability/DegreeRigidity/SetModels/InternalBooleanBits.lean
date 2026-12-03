@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalBooleanProjection
-import computability.degree_rigidity.set_models.InternalRealQuotient
+import Computability.DegreeRigidity.SetModels.InternalBooleanProjection
+import Computability.DegreeRigidity.SetModels.InternalRealQuotient
 
 namespace OAI
 

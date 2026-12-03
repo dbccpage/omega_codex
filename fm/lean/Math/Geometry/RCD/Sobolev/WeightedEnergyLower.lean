@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.UniformEnergyDensity
-import geometry.rcd.sobolev.PointedEnergyCompactness
-import geometry.rcd.sobolev.WeightedGradientDensity
-import geometry.rcd.sobolev.WeightedEnergyMap
+import Geometry.RCD.Sobolev.UniformEnergyDensity
+import Geometry.RCD.Sobolev.PointedEnergyCompactness
+import Geometry.RCD.Sobolev.WeightedGradientDensity
+import Geometry.RCD.Sobolev.WeightedEnergyMap
 
 namespace OAI
 

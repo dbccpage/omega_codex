@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.Generating
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Map
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Fin
+import AlgebraicGeometry.DivisorClass.Chern.Generating
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Map
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Fin
 
 /-! # Globally Generated -/
 

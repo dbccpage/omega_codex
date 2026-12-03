@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Scalar
+import Probability.GaussianPropeller.Scalar
 
 namespace OAI
 

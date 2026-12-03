@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEnrichedSiteEpoch
+import Computability.BorderVNP.ShortenEnrichedSiteEpoch
 
 /-!
 # Site shortening on the actual public rows and chosen terminal motions

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TailPrimeOrdinaryBounds
+import NumberTheory.CubicMoment.Estimates.TailPrimeOrdinaryBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.InitialCoverSystem
-import group_theory.simple_amenable.central_covers.CanonicalSlotStars
-import group_theory.simple_amenable.polygon_geometry.PeriodicSlotStars
+import GroupTheory.SimpleAmenable.CentralCovers.InitialCoverSystem
+import GroupTheory.SimpleAmenable.CentralCovers.CanonicalSlotStars
+import GroupTheory.SimpleAmenable.PolygonGeometry.PeriodicSlotStars
 
 namespace OAI
 

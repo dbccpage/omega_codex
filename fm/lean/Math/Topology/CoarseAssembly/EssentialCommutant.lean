@@ -1,5 +1,5 @@
-import topology.coarse_assembly.CircleSequenceRepresentation
-import topology.coarse_assembly.ToeplitzProductIndex
+import Topology.CoarseAssembly.CircleSequenceRepresentation
+import Topology.CoarseAssembly.ToeplitzProductIndex
 import Mathlib.Topology.ContinuousMap.StoneWeierstrass
 
 namespace OAI

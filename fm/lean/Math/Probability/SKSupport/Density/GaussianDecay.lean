@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.backward.BackwardRescale
+import Probability.SKSupport.Backward.BackwardRescale
 
 namespace OAI
 

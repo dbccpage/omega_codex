@@ -1,4 +1,4 @@
-import computability.logspace.DyadicArithmetic
+import Computability.Logspace.DyadicArithmetic
 
 namespace OAI
 

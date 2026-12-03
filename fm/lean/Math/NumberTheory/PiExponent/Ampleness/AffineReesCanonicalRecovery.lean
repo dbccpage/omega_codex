@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.ReesSheafCanonicalValue
-import number_theory.pi_exponent.approximation.CanonicalAffineRecovery
-import number_theory.pi_exponent.local_algebra.IdealFiniteGenerators
+import NumberTheory.PiExponent.Ampleness.ReesSheafCanonicalValue
+import NumberTheory.PiExponent.Approximation.CanonicalAffineRecovery
+import NumberTheory.PiExponent.LocalAlgebra.IdealFiniteGenerators
 
 namespace OAI
 

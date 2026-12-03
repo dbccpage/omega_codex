@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeHostScatterPreparedColumns
+import Computability.BorderVNP.CubeHostScatterPreparedColumns
 
 /-! # The real physical cable numbering at a returning label and interval computation -/
 

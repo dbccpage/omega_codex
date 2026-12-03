@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepair
-import computability.near_square_root.KernelSwapRepair
+import Computability.NearSquareRoot.InterchangeROMRepair
+import Computability.NearSquareRoot.KernelSwapRepair
 
 /-!
 # Ordinary-coordinate execution of a ground-ring repair table

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.CovectorNeg
-import algebraic_geometry.divisor_class.chern.holomorphic.IntrinsicKahlerAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.Line.CovectorNeg
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.IntrinsicKahlerAdjoint
 
 /-! # Adjoint Derivative -/
 

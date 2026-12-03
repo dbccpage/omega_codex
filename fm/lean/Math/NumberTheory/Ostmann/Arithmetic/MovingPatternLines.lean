@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SamplePatternCoordinates
-import number_theory.ostmann.arithmetic.MovingOccurrenceRelabel
-import number_theory.ostmann.arithmetic.MovingSampledIndexedProbability
+import NumberTheory.Ostmann.Construction.SamplePatternCoordinates
+import NumberTheory.Ostmann.Arithmetic.MovingOccurrenceRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingSampledIndexedProbability
 
 namespace OAI
 

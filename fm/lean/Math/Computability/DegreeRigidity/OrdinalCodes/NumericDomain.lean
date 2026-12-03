@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.NumericDefSystem
-import computability.degree_rigidity.constructibility.DomainSyntaxClosure
+import Computability.DegreeRigidity.OrdinalCodes.NumericDefSystem
+import Computability.DegreeRigidity.Constructibility.DomainSyntaxClosure
 
 namespace OAI
 

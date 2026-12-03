@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.EvaluationBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterUnitValues
+import AlgebraicGeometry.AbelianScheme.CartierDuality.EvaluationBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterUnitValues
 
 /-! # Multiplicative Unit Base Change -/
 

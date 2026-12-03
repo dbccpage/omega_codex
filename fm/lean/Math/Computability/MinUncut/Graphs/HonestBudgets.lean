@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.graphs.HonestComparisons
-import computability.min_uncut.estimates.ComparisonSoundness
+import Computability.MinUncut.Graphs.HonestComparisons
+import Computability.MinUncut.Estimates.ComparisonSoundness
 
 namespace OAI
 

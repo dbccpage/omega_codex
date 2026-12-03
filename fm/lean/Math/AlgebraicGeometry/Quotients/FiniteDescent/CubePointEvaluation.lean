@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubeSectionsAsAlgebra
-import algebraic_geometry.quotients.finite_descent.CubeProperCechAugmentation
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeSectionsAsAlgebra
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProperCechAugmentation
 
 /-! # Cube Point Evaluation -/
 

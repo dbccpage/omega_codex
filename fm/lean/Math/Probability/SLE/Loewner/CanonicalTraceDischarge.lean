@@ -1,6 +1,6 @@
-import probability.sle.loewner.CanonicalCapacityWitness
-import probability.sle.angle.TargetPathNormalization
-import probability.sle.geometry.PublishedInputs
+import Probability.SLE.Loewner.CanonicalCapacityWitness
+import Probability.SLE.Angle.TargetPathNormalization
+import Probability.SLE.Geometry.PublishedInputs
 
 namespace OAI
 

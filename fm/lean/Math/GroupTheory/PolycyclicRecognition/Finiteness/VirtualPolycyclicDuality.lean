@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.PolyZDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.PolyZDuality
 
 namespace OAI
 

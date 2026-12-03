@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowSelectedSum
+import NumberTheory.DirichletL.Detector.LowSelectedSum
 
 namespace OAI
 

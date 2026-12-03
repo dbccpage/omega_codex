@@ -1,7 +1,7 @@
-import probability.invariant_ising.arrays.TensorGrowingDepthGG
-import probability.invariant_ising.arrays.TensorGrowingDepthDiagonal
-import probability.invariant_ising.cavity.CavityDepthRatePair
-import probability.invariant_ising.arrays.TensorObjectiveContinuity
+import Probability.InvariantIsing.Arrays.TensorGrowingDepthGG
+import Probability.InvariantIsing.Arrays.TensorGrowingDepthDiagonal
+import Probability.InvariantIsing.Cavity.CavityDepthRatePair
+import Probability.InvariantIsing.Arrays.TensorObjectiveContinuity
 
 namespace OAI
 

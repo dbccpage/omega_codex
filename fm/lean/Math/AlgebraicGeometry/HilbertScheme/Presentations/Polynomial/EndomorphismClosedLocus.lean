@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.NaturalEndomorphismClosedLocus
-import algebraic_geometry.hilbert_scheme.presentations.EndomorphismPolynomialSubfunctors
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.HomExactSubfunctors
-import algebraic_geometry.hilbert_scheme.presentations.RepresentedSubfunctorRange
+import AlgebraicGeometry.HilbertScheme.Presentations.NaturalEndomorphismClosedLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.EndomorphismPolynomialSubfunctors
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.HomExactSubfunctors
+import AlgebraicGeometry.HilbertScheme.Presentations.RepresentedSubfunctorRange
 
 /-! # Endomorphism Closed Locus -/
 

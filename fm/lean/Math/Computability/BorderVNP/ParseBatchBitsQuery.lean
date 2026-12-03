@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchRecordBits
-import computability.border_vnp.ParseBatchRecordsQuery
+import Computability.BorderVNP.ParseBatchRecordBits
+import Computability.BorderVNP.ParseBatchRecordsQuery
 
 /-! # Bijection of bit assignments with the parses counted by a coefficient query -/
 

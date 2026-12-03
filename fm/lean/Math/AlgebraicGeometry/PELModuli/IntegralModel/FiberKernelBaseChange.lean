@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ConcreteFiberCycleLifting
-import algebraic_geometry.pel_moduli.integral_model.FaithfulScalarExactness
+import AlgebraicGeometry.PELModuli.IntegralModel.ConcreteFiberCycleLifting
+import AlgebraicGeometry.PELModuli.IntegralModel.FaithfulScalarExactness
 
 /-! # Fiber Kernel Base Change -/
 

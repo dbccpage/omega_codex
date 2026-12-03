@@ -1,6 +1,6 @@
-import probability.sle.geometry.FirstHeightBounded
-import probability.sle.geometry.RandomBoundaryTubes
-import probability.sle.StripProbabilities
+import Probability.SLE.Geometry.FirstHeightBounded
+import Probability.SLE.Geometry.RandomBoundaryTubes
+import Probability.SLE.StripProbabilities
 
 namespace OAI
 

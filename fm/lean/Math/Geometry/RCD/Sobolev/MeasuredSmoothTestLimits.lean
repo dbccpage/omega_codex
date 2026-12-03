@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.InteriorSmoothTestBounds
-import geometry.rcd.sobolev.MeasuredTestScaling
+import Geometry.RCD.Sobolev.InteriorSmoothTestBounds
+import Geometry.RCD.Sobolev.MeasuredTestScaling
 
 namespace OAI
 

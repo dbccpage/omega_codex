@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TupleTotients
+import NumberTheory.TotientAsymptotic.TupleTotients
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleTensor
+import Algebra.Finitistic.Bimodule.BimoduleTensor
 
 namespace OAI
 open scoped TensorProduct

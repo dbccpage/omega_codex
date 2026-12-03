@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.InverseJetSupport
-import measure_theory.falconer.estimates.RotatedInverse
+import MeasureTheory.Falconer.Fourier.InverseJetSupport
+import MeasureTheory.Falconer.Estimates.RotatedInverse
 
 namespace OAI
 

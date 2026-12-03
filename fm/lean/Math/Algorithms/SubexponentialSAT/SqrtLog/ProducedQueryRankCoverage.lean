@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryRankProvenance
-import algorithms.subexponential_sat.sqrt_log.LayoutProducedHeadsScope
-import algorithms.subexponential_sat.sqrt_log.PackingConcrete
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryRankProvenance
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProducedHeadsScope
+import Algorithms.SubexponentialSAT.SqrtLog.PackingConcrete
 
 namespace OAI.Algorithms
 

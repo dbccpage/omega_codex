@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FiniteCharacterMass
-import number_theory.cubic_moment.estimates.DivisorRowEnergy
-import number_theory.cubic_moment.estimates.HeightCoprimeContinuity
+import NumberTheory.CubicMoment.Estimates.FiniteCharacterMass
+import NumberTheory.CubicMoment.Estimates.DivisorRowEnergy
+import NumberTheory.CubicMoment.Estimates.HeightCoprimeContinuity
 
 namespace OAI
 

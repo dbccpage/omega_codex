@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireSpillRowOrder
-import hierarchy.TaggedWireCoreMatrix
-import hierarchy.TaggedWireReportOrder
-import hierarchy.TaggedWireWidthRebase
-import hierarchy.TaggedWireRepairStock
+import Hierarchy.TaggedWireSpillRowOrder
+import Hierarchy.TaggedWireCoreMatrix
+import Hierarchy.TaggedWireReportOrder
+import Hierarchy.TaggedWireWidthRebase
+import Hierarchy.TaggedWireRepairStock
 
 namespace OAI
 /-! # The deterministic equality gates for the cap and escrow transfer -/

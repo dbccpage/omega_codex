@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AmplificationBoxSupport
-import number_theory.joint_dickman.counting.DyadicScaleWindow
+import NumberTheory.JointDickman.Amplification.AmplificationBoxSupport
+import NumberTheory.JointDickman.Counting.DyadicScaleWindow
 
 namespace OAI
 

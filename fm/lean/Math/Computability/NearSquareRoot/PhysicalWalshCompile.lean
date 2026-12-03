@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshChecked
-import computability.near_square_root.KernelPassComputablePacked
+import Computability.NearSquareRoot.PhysicalWalshChecked
+import Computability.NearSquareRoot.KernelPassComputablePacked
 
 /-! # Explicit structured commands generated from the verified template encoding
 

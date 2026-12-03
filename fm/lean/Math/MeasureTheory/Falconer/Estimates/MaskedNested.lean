@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.MaskedDistanceBounds
-import measure_theory.falconer.estimates.DominatedBand
+import MeasureTheory.Falconer.Shells.MaskedDistanceBounds
+import MeasureTheory.Falconer.Estimates.DominatedBand
 
 namespace OAI
 

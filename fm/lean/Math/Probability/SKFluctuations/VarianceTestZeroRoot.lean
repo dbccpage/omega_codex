@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.OrderedSKCumulativeChord
+import Probability.SKFluctuations.OrderedSKCumulativeChord
 
 namespace OAI
 

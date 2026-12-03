@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.modulus.BoundaryNormalizedAnnularCarriers
-import geometry.cannon.conformal.FinitePackingVertex
+import Geometry.Cannon.Modulus.BoundaryNormalizedAnnularCarriers
+import Geometry.Cannon.Conformal.FinitePackingVertex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTPlancherel
-import number_theory.two_point.short_intervals.MRTWindowIdentity
+import NumberTheory.TwoPoint.ShortIntervals.MRTPlancherel
+import NumberTheory.TwoPoint.ShortIntervals.MRTWindowIdentity
 
 namespace OAI
 

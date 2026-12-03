@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.MomentWeight
-import number_theory.ostmann.quadratic_center.WeightedRepeat
+import NumberTheory.Ostmann.QuadraticCenter.MomentWeight
+import NumberTheory.Ostmann.QuadraticCenter.WeightedRepeat
 
 namespace OAI
 

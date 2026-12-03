@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortSelectionProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumFirstUseProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortChainProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortSelectionProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFirstUseProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortChainProgram
 
 namespace OAI
 

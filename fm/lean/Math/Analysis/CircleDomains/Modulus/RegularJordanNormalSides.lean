@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.NormalChartJordanSides
-import analysis.circle_domains.transfer.LevelChartBox
+import Analysis.CircleDomains.Modulus.NormalChartJordanSides
+import Analysis.CircleDomains.Transfer.LevelChartBox
 
 namespace OAI
 

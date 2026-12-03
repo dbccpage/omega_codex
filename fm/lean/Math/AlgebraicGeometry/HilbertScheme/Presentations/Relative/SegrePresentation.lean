@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.ConstructionProjectivePresentationComparison
-import algebraic_geometry.hilbert_scheme.presentations.OverProductTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
-import algebraic_geometry.hilbert_scheme.presentations.segre.Open
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.ConstructionProjectivePresentationComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.OverProductTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.Open
 
 /-! # Segre Presentation -/
 

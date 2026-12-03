@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.FiltrationDescent
-import analysis.differential_forms.manifold.ManifoldSheaf
+import AlgebraicGeometry.Comparison.Betti.Open.FiltrationDescent
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
 
 /-! # Global Filtered Sections -/
 

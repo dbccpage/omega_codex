@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingWeightedMatchedMean
-import number_theory.ostmann.arithmetic.MovingWeightedDiagonalRelabel
-import number_theory.ostmann.arithmetic.MovingPatternMatchedObservable
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedMatchedMean
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedDiagonalRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingPatternMatchedObservable
 
 namespace OAI
 

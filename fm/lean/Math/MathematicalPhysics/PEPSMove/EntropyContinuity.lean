@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.PureEntropy
+import MathematicalPhysics.PEPSMove.PureEntropy
 
 namespace OAI
 

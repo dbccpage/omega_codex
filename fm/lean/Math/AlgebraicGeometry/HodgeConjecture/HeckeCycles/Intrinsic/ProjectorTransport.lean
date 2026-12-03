@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.Comap
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BettiComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.Comap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BettiComparison
 
 /-! # Projector Transport -/
 

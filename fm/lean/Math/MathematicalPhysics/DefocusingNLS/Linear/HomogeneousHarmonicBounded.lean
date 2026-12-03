@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicWeakLaplacian
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalMap
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicWeakLaplacian
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalMap
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.FibreNonfocal
-import geometry.weak_mtw.variations.ActionHessian
-import geometry.weak_mtw.variations.MajorantHessian
+import Geometry.WeakMTW.Geodesics.FibreNonfocal
+import Geometry.WeakMTW.Variations.ActionHessian
+import Geometry.WeakMTW.Variations.MajorantHessian
 
 namespace OAI
 

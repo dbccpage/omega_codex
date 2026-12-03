@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.SchemeDescent
-import algebraic_geometry.pel_moduli.integral_model.ChangedDescentAffineCover
-import algebraic_geometry.pel_moduli.integral_model.ChangedPolarizedTotalSpace
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ComplexCover
-import algebraic_geometry.pel_moduli.integral_model.group.BaseChangeComparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.SchemeDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.ChangedDescentAffineCover
+import AlgebraicGeometry.PELModuli.IntegralModel.ChangedPolarizedTotalSpace
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ComplexCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.BaseChangeComparisons
 
 /-! # Family Complex Cover -/
 

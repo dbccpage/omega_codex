@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldQuantizer
-import probability.invariant_ising.spectral.EmpiricalFieldMoment
-import probability.invariant_ising.fields.PhysicalFieldComparison
+import Probability.InvariantIsing.Fields.FieldQuantizer
+import Probability.InvariantIsing.Spectral.EmpiricalFieldMoment
+import Probability.InvariantIsing.Fields.PhysicalFieldComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import category_theory.globular.Whisker
+import CategoryTheory.Globular.Whisker
 
 namespace OAI
 

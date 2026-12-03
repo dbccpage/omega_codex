@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.HarmonicLevelMoment
-import geometry.rcd.sobolev.LevelSetHolderStep
-import geometry.rcd.sobolev.NestedBallCutoff
+import Geometry.RCD.Harmonic.HarmonicLevelMoment
+import Geometry.RCD.Sobolev.LevelSetHolderStep
+import Geometry.RCD.Sobolev.NestedBallCutoff
 
 namespace OAI
 

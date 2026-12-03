@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.BudgetBound
-import combinatorics.k_median_recovery.sampling.PrefixData
+import Combinatorics.KMedianRecovery.Algorithms.BudgetBound
+import Combinatorics.KMedianRecovery.Sampling.PrefixData
 
 namespace OAI
 

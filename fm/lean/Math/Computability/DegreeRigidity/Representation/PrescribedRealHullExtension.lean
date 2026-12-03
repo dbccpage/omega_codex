@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.OriginalRealUniformExtension
-import computability.degree_rigidity.representation.OwnDegreeExtensionMeaning
-import computability.degree_rigidity.representation.PrescribedOneRealNames
+import Computability.DegreeRigidity.Representation.OriginalRealUniformExtension
+import Computability.DegreeRigidity.Representation.OwnDegreeExtensionMeaning
+import Computability.DegreeRigidity.Representation.PrescribedOneRealNames
 
 namespace OAI
 

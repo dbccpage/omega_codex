@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedProjectiveOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedProjectiveOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveBaseChange
 
 /-! # Balanced Affine Cover -/
 

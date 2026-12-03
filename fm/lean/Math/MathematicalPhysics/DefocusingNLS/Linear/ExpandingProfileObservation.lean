@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileEnergyDerivative
-import mathematical_physics.defocusing_nls.linear.ExpandingContinuousRealization
-import mathematical_physics.defocusing_nls.nonlinear.WeightedEnergyEstimate
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileEnergyDerivative
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingContinuousRealization
+import MathematicalPhysics.DefocusingNLS.Nonlinear.WeightedEnergyEstimate
 
 namespace OAI
 

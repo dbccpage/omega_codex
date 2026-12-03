@@ -1,4 +1,4 @@
-import tensor.TensorCountermodelWitnesses
+import Tensor.TensorCountermodelWitnesses
 
 /-! Embed the two-qubit separations into every pair of finite local systems
 with two distinct levels. The local embedding maps, and their left inverses,

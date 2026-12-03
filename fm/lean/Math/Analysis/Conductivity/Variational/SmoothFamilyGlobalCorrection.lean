@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.QuantitativeGlobalCorrection
-import analysis.conductivity.branching.SmoothFamilyCorrectionTransport
+import Analysis.Conductivity.Variational.QuantitativeGlobalCorrection
+import Analysis.Conductivity.Branching.SmoothFamilyCorrectionTransport
 
 namespace OAI
 

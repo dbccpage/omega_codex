@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.L2DominatingSubsequence
-import analysis.circle_domains.probability.PhysicalLineFubini
-import analysis.circle_domains.sobolev.SobolevConformalTransport
-import analysis.circle_domains.sobolev.SmoothCutoffLinePayment
+import Analysis.CircleDomains.Sobolev.L2DominatingSubsequence
+import Analysis.CircleDomains.Probability.PhysicalLineFubini
+import Analysis.CircleDomains.Sobolev.SobolevConformalTransport
+import Analysis.CircleDomains.Sobolev.SmoothCutoffLinePayment
 
 namespace OAI
 

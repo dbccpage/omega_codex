@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ModelFrame
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelFrame
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Field Model Frame Neighborhood -/

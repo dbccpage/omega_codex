@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLRowOrigin
-import optimization.linear_programming.lattice.NativeRowHeight
+import Optimization.LinearProgramming.Lattice.LLLRowOrigin
+import Optimization.LinearProgramming.Lattice.NativeRowHeight
 
 /-! Bounds for the basis entries at all reachable native LLL cursors. -/
 

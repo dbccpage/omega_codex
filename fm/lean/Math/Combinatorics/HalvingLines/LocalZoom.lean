@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.SeparatedWindows
+import Combinatorics.HalvingLines.SeparatedWindows
 
 namespace OAI
 

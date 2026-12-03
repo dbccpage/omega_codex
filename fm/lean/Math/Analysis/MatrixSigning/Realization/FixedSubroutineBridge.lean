@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedSequential
-import analysis.matrix_signing.machines.Sequential
+import Analysis.MatrixSigning.Machines.FixedSequential
+import Analysis.MatrixSigning.Machines.Sequential
 
 namespace OAI
 

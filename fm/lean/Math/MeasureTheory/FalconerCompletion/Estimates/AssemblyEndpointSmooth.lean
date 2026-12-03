@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.recursion.AssemblyDescriptorList
-import measure_theory.falconer_completion.shells.WeightedMaskTransform
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Recursion.AssemblyDescriptorList
+import MeasureTheory.FalconerCompletion.Shells.WeightedMaskTransform
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseMarks
-import hierarchy.ProbeExcess
+import Hierarchy.ProtocolRAMPurchaseMarks
+import Hierarchy.ProbeExcess
 
 namespace OAI
 /-! # Addressing the actual payload and signed-altimeter stock

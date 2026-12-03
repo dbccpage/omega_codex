@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameMaps
-import number_theory.padic_hodge.integral_comparison.BigCrystallineCohomology
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameMaps
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineCohomology
 
 /-! # Frame Functor -/
 

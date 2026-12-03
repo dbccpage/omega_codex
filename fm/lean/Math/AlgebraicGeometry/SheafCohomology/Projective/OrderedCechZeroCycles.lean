@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechSupportContraction
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechSupportContraction
 
 /-! # Ordered Cech Zero Cycles -/
 

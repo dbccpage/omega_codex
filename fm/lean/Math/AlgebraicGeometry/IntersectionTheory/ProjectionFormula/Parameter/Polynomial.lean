@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.FamilyIs
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.FamilyIs
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-! # Polynomial -/

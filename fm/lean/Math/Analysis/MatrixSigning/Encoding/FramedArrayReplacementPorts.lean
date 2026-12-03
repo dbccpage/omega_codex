@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.encoding.FramedArrayReplacement
+import Analysis.MatrixSigning.Encoding.FramedArrayReplacement
 
 namespace OAI
 

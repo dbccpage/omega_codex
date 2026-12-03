@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ProjectedGraphTesting
-import number_theory.two_point.walks.RetainedLiouvilleEdges
+import NumberTheory.TwoPoint.Bounds.ProjectedGraphTesting
+import NumberTheory.TwoPoint.Walks.RetainedLiouvilleEdges
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedSelectedRow
-import number_theory.cubic_moment.decomposition.StoppedComplementMass
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedRow
+import NumberTheory.CubicMoment.Decomposition.StoppedComplementMass
 
 namespace OAI
 

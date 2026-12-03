@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.open.SupportOver
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportOver
 
 /-! # Support Square -/
 

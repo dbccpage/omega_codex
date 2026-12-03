@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationSamplerExecution
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSamplerExecution
 
 namespace OAI
 

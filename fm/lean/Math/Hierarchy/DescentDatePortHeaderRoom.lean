@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisterTypes
+import Hierarchy.DescentRegisterTypes
 
 namespace OAI
 /-! # Finite extents of the preceding chronology's actual host header -/

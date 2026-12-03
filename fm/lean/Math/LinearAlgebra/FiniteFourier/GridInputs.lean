@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.Circuit
-import linear_algebra.finite_fourier.LayerSynchronization
-import computability.fourier_circuit.Triangular
+import LinearAlgebra.FiniteFourier.Circuit
+import LinearAlgebra.FiniteFourier.LayerSynchronization
+import Computability.FourierCircuit.Triangular
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-! # The two companion circuit estimates used by the grid theorem

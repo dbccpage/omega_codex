@@ -1,12 +1,12 @@
-import category_theory.thomason.chains.NerveFaceChains
-import category_theory.thomason.gray.SimplicialHomotopyWhiskering
-import category_theory.thomason.gray.SubdivisionPrismNaturality
-import category_theory.thomason.simplicial.BarycentricSupportInclusion
-import category_theory.thomason.simplicial.CanonicalExtensionImageLattice
-import category_theory.thomason.simplicial.InfiniteExtensionKan
-import category_theory.thomason.simplicial.LastVertexWeakEquivalence
-import category_theory.thomason.simplicial.SimplicialApproximation
-import category_theory.thomason.simplicial.SubdivisionWeakLifting
+import CategoryTheory.Thomason.Chains.NerveFaceChains
+import CategoryTheory.Thomason.Gray.SimplicialHomotopyWhiskering
+import CategoryTheory.Thomason.Gray.SubdivisionPrismNaturality
+import CategoryTheory.Thomason.Simplicial.BarycentricSupportInclusion
+import CategoryTheory.Thomason.Simplicial.CanonicalExtensionImageLattice
+import CategoryTheory.Thomason.Simplicial.InfiniteExtensionKan
+import CategoryTheory.Thomason.Simplicial.LastVertexWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.SimplicialApproximation
+import CategoryTheory.Thomason.Simplicial.SubdivisionWeakLifting
 
 namespace OAI
 

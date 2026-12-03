@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.StarEnergyBudget
+import Computability.VertexCover.Analysis.StarEnergyBudget
 
 namespace OAI
 

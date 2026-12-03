@@ -1,4 +1,4 @@
-import geometry.projection_body.FacetCover
+import Geometry.ProjectionBody.FacetCover
 import Mathlib.MeasureTheory.Measure.Basic
 
 namespace OAI

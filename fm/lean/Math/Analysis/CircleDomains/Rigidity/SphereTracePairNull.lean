@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.SpherePlaneContinuity
-import analysis.circle_domains.rigidity.LipschitzTracePairs
-import analysis.circle_domains.sobolev.ScalarFlatteningEnergy
+import Analysis.CircleDomains.Topology.SpherePlaneContinuity
+import Analysis.CircleDomains.Rigidity.LipschitzTracePairs
+import Analysis.CircleDomains.Sobolev.ScalarFlatteningEnergy
 
 namespace OAI
 

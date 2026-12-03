@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedResetReady
-import hierarchy.DescentScheduledEnteredProgram
-import hierarchy.DescentScheduledEndpointRoom
-import hierarchy.DescentPriorArchiveLimits
+import Hierarchy.DescentNamedResetReady
+import Hierarchy.DescentScheduledEnteredProgram
+import Hierarchy.DescentScheduledEndpointRoom
+import Hierarchy.DescentPriorArchiveLimits
 
 namespace OAI
 /-! Select the physical packed and scalar address bounds once for a scheduled reset. -/

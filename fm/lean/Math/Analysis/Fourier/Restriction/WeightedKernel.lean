@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.Pairing
-import analysis.fourier.restriction.FourierAmplitude
-import analysis.fourier.radial.sphere.Decay
+import Analysis.Fourier.Restriction.Pairing
+import Analysis.Fourier.Restriction.FourierAmplitude
+import Analysis.Fourier.Radial.Sphere.Decay
 
 open OAI.Analysis.Fourier.Wave
 

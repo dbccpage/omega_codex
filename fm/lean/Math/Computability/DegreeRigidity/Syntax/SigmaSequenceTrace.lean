@@ -1,6 +1,6 @@
-import computability.degree_rigidity.ordinal_codes.OmegaPowerDefinability
-import computability.degree_rigidity.syntax.SigmaParameterizedClosure
-import computability.degree_rigidity.set_models.SetModelIteration
+import Computability.DegreeRigidity.OrdinalCodes.OmegaPowerDefinability
+import Computability.DegreeRigidity.Syntax.SigmaParameterizedClosure
+import Computability.DegreeRigidity.SetModels.SetModelIteration
 
 namespace OAI
 

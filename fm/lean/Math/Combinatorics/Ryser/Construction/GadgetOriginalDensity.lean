@@ -1,8 +1,8 @@
-import combinatorics.ryser.construction.GadgetConcentration
-import combinatorics.ryser.construction.GadgetOriginalExpectation
-import combinatorics.ryser.construction.DeletionLines
-import combinatorics.ryser.line_cover.SurvivalNumerics
-import combinatorics.ryser.line_cover.TailNumerics
+import Combinatorics.Ryser.Construction.GadgetConcentration
+import Combinatorics.Ryser.Construction.GadgetOriginalExpectation
+import Combinatorics.Ryser.Construction.DeletionLines
+import Combinatorics.Ryser.LineCover.SurvivalNumerics
+import Combinatorics.Ryser.LineCover.TailNumerics
 import Mathlib.Order.Filter.AtTopBot.Archimedean
 import Lean.Elab.Tactic.Omega
 

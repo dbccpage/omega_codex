@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedOptimalSubplan
+import Geometry.RCD.Coordinates.NormalizedOptimalSubplan
 
 namespace OAI
 

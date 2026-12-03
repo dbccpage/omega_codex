@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.Weyl
-import representation_theory.weil.unitary_splitting.TestSpaceAnalysis
+import RepresentationTheory.Weil.UnitarySplitting.Weyl
+import RepresentationTheory.Weil.UnitarySplitting.TestSpaceAnalysis
 
 /-! # Weyl Matrix Coefficients -/
 

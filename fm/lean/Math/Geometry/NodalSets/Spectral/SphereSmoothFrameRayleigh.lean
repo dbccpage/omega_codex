@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.FiniteLinearConstraints
-import geometry.nodal_sets.spectral.SphereResolventFormBounds
+import Geometry.NodalSets.Elliptic.FiniteLinearConstraints
+import Geometry.NodalSets.Spectral.SphereResolventFormBounds
 
 namespace OAI
 

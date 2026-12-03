@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.DiagonalBinMassLe
+import MeasureTheory.FalconerCompletion.Graphs.DiagonalBinMassLe
 
 namespace OAI
 

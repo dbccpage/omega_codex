@@ -1,5 +1,5 @@
-import representation_theory.kazhdan_lusztig.Tits
-import representation_theory.kazhdan_lusztig.ModuleAlgebra
+import RepresentationTheory.KazhdanLusztig.Tits
+import RepresentationTheory.KazhdanLusztig.ModuleAlgebra
 
 namespace OAI
 

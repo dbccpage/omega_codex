@@ -1,4 +1,4 @@
-import measure_theory.self_similar.BallRatios
+import MeasureTheory.SelfSimilar.BallRatios
 
 namespace OAI
 

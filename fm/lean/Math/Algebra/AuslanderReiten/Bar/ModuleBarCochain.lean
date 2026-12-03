@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBar
-import algebra.auslander_reiten.bar.BarCochain
+import Algebra.AuslanderReiten.Bar.ModuleBar
+import Algebra.AuslanderReiten.Bar.BarCochain
 
 namespace OAI
 

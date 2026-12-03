@@ -1,7 +1,7 @@
-import analysis.pde.concentration.physical.Extension
-import analysis.pde.concentration.lattice.EnergySmooth
-import analysis.pde.concentration.packet.Cell
-import analysis.pde.dirichlet.ComparisonLocal
+import Analysis.PDE.Concentration.Physical.Extension
+import Analysis.PDE.Concentration.Lattice.EnergySmooth
+import Analysis.PDE.Concentration.Packet.Cell
+import Analysis.PDE.Dirichlet.ComparisonLocal
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

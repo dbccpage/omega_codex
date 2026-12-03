@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallablePrepareBase
+import Optimization.LinearProgramming.RAM.CallablePrepareBase
 
 /-! Counted address arithmetic for the persistent symbolic-workspace allocator. -/
 namespace OAI

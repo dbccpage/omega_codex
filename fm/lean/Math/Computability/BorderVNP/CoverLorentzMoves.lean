@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverLorentzProduct
-import computability.border_vnp.CoverSiteRounding
-import computability.border_vnp.CoverDeckProductRoute
+import Computability.BorderVNP.CoverLorentzProduct
+import Computability.BorderVNP.CoverSiteRounding
+import Computability.BorderVNP.CoverDeckProductRoute
 
 /-!
 # Allowed site moves in the actual product cover

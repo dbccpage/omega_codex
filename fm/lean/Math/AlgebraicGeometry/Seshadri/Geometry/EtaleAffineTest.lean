@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.interpolation.GermInterpolation
-import algebraic_geometry.seshadri.divisors.SectionGermSystem
-import algebraic_geometry.seshadri.jets.UniformAnalyticAlgebra
-import algebraic_geometry.seshadri.interpolation.EtaleQuadrilateral
+import AlgebraicGeometry.Seshadri.Interpolation.GermInterpolation
+import AlgebraicGeometry.Seshadri.Divisors.SectionGermSystem
+import AlgebraicGeometry.Seshadri.Jets.UniformAnalyticAlgebra
+import AlgebraicGeometry.Seshadri.Interpolation.EtaleQuadrilateral
 
 namespace OAI
 

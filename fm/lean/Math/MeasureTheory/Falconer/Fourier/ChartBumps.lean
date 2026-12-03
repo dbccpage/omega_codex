@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.BumpDerivatives
-import measure_theory.falconer.angular.CapNet
+import MeasureTheory.Falconer.Fourier.BumpDerivatives
+import MeasureTheory.Falconer.Angular.CapNet
 
 namespace OAI
 

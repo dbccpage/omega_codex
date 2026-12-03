@@ -1,10 +1,10 @@
-import hierarchy.DescentCutAcquiredNumerals
-import hierarchy.DescentAcquiredPriorRange
-import hierarchy.DescentAcquiredRolePage
-import hierarchy.DescentSelectedAcquiredRows
-import hierarchy.DescentReachedPaidFundedReturn
-import hierarchy.DescentSelectedBirthWords
-import hierarchy.DescentArchivedDeclaredRange
+import Hierarchy.DescentCutAcquiredNumerals
+import Hierarchy.DescentAcquiredPriorRange
+import Hierarchy.DescentAcquiredRolePage
+import Hierarchy.DescentSelectedAcquiredRows
+import Hierarchy.DescentReachedPaidFundedReturn
+import Hierarchy.DescentSelectedBirthWords
+import Hierarchy.DescentArchivedDeclaredRange
 
 namespace OAI
 /-! # Reading the earlier signed operands and primitive labels on the selected compact host -/

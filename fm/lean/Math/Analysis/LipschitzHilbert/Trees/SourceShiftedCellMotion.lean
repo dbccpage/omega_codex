@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceShiftedDrop
-import analysis.lipschitz_hilbert.trees.SourceCellMarking
-import analysis.lipschitz_hilbert.trees.SourceSnapshotWindow
+import Analysis.LipschitzHilbert.Trees.SourceShiftedDrop
+import Analysis.LipschitzHilbert.Trees.SourceCellMarking
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotWindow
 
 namespace OAI
 

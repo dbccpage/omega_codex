@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.SpatialFourierSeparation
+import MeasureTheory.Falconer.Fourier.SpatialFourierSeparation
 
 namespace OAI
 

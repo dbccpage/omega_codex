@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeConfiguredBatch
-import computability.near_square_root.InterchangeRepairSchedule
-import computability.near_square_root.InterchangePredictRun
+import Computability.NearSquareRoot.InterchangeConfiguredBatch
+import Computability.NearSquareRoot.InterchangeRepairSchedule
+import Computability.NearSquareRoot.InterchangePredictRun
 
 /-!
 # Ground-field rows in a configured repair group

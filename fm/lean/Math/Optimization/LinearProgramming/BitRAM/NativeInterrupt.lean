@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.NativePending
-import optimization.linear_programming.bit_ram.ReceiveReply
-import optimization.linear_programming.bit_ram.ServiceRaw
+import Optimization.LinearProgramming.BitRAM.NativePending
+import Optimization.LinearProgramming.BitRAM.ReceiveReply
+import Optimization.LinearProgramming.BitRAM.ServiceRaw
 
 /-! A restart or defeat returns the numerical service's actual terminal state to the
 outer LP epoch. A normal return decodes the full reply and resumes the pending bit machine. -/

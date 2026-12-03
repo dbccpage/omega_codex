@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ConstantGroupPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ConstantGroupPoints
 
 /-! # Constant Map Multiplication -/
 

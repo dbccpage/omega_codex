@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSBoundarySpace
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparsePriorityProgram
-import algorithms.subexponential_sat.sqrt_log_space.DisjointSparsifyProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseControllerProgram
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSBoundarySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparsePriorityProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointSparsifyProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseControllerProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 /-! Fixed finite control for the outer disjoint counting traversal.
 

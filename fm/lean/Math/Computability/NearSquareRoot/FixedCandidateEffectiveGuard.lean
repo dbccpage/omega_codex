@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.KernelEffectiveFamilyTally
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.KernelEffectiveFamilyTally
 
 /-! # Effective width tests and the common finite-input fallback -/
 

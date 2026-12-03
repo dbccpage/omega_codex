@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.OccupiedPrimeMass
-import number_theory.joint_dickman.amplification.OutsideCandidateMass
+import NumberTheory.JointDickman.Arithmetic.OccupiedPrimeMass
+import NumberTheory.JointDickman.Amplification.OutsideCandidateMass
 
 namespace OAI
 

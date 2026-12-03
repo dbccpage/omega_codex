@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.PairingSections
+import NumberTheory.PadicHodge.IntegralComparison.PairingSections
 
 /-! # Neighborhood Adjunction -/
 

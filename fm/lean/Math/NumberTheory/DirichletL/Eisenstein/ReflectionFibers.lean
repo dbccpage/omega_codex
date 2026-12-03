@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.FixedRayFibers
+import NumberTheory.DirichletL.GaussSum.FixedRayFibers
 
 namespace OAI
 

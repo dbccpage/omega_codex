@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PreimageLinearBound
-import number_theory.totient_asymptotic.PPTSquareWitness
+import NumberTheory.TotientAsymptotic.PreimageLinearBound
+import NumberTheory.TotientAsymptotic.PPTSquareWitness
 
 namespace OAI
 

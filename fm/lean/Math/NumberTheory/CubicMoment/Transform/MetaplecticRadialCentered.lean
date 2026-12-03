@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticRadialLattice
-import number_theory.cubic_moment.angular.AngularCoprimeLattice
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialLattice
+import NumberTheory.CubicMoment.Angular.AngularCoprimeLattice
 
 namespace OAI
 

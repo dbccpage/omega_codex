@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicSecondAction
+import RepresentationTheory.Theta.Kernel.IntrinsicSecondAction
 
 /-! # Intrinsic Second Descent -/
 

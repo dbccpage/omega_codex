@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealFinitePositiveBounds
-import geometry.nodal_sets.elliptic.RealWeakJetErrorBounds
-import geometry.nodal_sets.elliptic.RealWeakJetLeibniz
+import Geometry.NodalSets.Elliptic.RealFinitePositiveBounds
+import Geometry.NodalSets.Elliptic.RealWeakJetErrorBounds
+import Geometry.NodalSets.Elliptic.RealWeakJetLeibniz
 
 namespace OAI
 

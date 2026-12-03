@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.open.ManifoldAction
-import algebraic_geometry.divisor_class.chern.open.DolbeaultPrime
+import AlgebraicGeometry.DivisorClass.Chern.Open.ManifoldAction
+import AlgebraicGeometry.DivisorClass.Chern.Open.DolbeaultPrime
 
 /-! # Manifold Bidegree -/
 

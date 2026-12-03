@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.OrbitInvariance
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ChartAlgebraEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.OrbitInvariance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ChartAlgebraEvaluation
 
 /-! # Configuration Orbits -/
 

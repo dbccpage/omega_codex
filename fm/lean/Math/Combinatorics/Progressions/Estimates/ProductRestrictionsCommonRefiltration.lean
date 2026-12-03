@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProductRestrictionWeightedCommonFactors
-import combinatorics.progressions.linear.CommonProjectionFactorizationBudget
+import Combinatorics.Progressions.Estimates.ProductRestrictionWeightedCommonFactors
+import Combinatorics.Progressions.Linear.CommonProjectionFactorizationBudget
 
 namespace OAI
 

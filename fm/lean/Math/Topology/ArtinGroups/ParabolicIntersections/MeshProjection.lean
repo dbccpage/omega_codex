@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.MeshNaturality
-import topology.artin_groups.parabolic_intersections.MeshQuantum
-import topology.artin_groups.parabolic_intersections.MeshTrace
+import Topology.ArtinGroups.ParabolicIntersections.MeshNaturality
+import Topology.ArtinGroups.ParabolicIntersections.MeshQuantum
+import Topology.ArtinGroups.ParabolicIntersections.MeshTrace
 
 namespace OAI
 

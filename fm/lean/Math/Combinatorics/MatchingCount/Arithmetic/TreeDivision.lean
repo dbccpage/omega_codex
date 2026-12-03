@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.TreeMultiply
-import combinatorics.matching_count.arithmetic.TreeCompare
-import combinatorics.matching_count.arithmetic.TreeSubtract
-import combinatorics.matching_count.arithmetic.BinaryDivision
+import Combinatorics.MatchingCount.Arithmetic.TreeMultiply
+import Combinatorics.MatchingCount.Arithmetic.TreeCompare
+import Combinatorics.MatchingCount.Arithmetic.TreeSubtract
+import Combinatorics.MatchingCount.Arithmetic.BinaryDivision
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealThetaLattice
+import NumberTheory.CubicMoment.Estimates.IdealThetaLattice
 
 namespace OAI
 

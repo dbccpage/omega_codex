@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedBranchMachine
-import hierarchy.DescentRecordedResetElapsed
-import hierarchy.DescentNamedSourceSorted
-import hierarchy.DescentSnapshotCutGrain
+import Hierarchy.DescentNamedBranchMachine
+import Hierarchy.DescentRecordedResetElapsed
+import Hierarchy.DescentNamedSourceSorted
+import Hierarchy.DescentSnapshotCutGrain
 
 namespace OAI
 /-! # The recorded rotor, date, incoming grain and sorted cable order at each real reset -/

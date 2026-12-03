@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarFeedLayout
-import hierarchy.ProtocolRAMCalendarArchive
+import Hierarchy.ProtocolRAMCalendarFeedLayout
+import Hierarchy.ProtocolRAMCalendarArchive
 
 namespace OAI
 /-! # The original reserve source, from the native purchase commit -/

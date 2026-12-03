@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.Slice
-import algebraic_geometry.formal_geometry.completion.pro_etale.SingleCover
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.Slice
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.SingleCover
 
 /-! # Slice Equivalence -/
 

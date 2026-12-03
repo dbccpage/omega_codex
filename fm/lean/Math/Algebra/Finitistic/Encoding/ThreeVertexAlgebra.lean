@@ -1,4 +1,4 @@
-import algebra.finitistic.encoding.DirectedBound
+import Algebra.Finitistic.Encoding.DirectedBound
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Tactic.FinCases
 

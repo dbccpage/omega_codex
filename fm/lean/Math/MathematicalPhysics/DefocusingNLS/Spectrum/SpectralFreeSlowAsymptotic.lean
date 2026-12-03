@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSlowJet
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSlowPolynomial
-import mathematical_physics.defocusing_nls.profile.RadialFreeSlowAsymptotic
-import mathematical_physics.defocusing_nls.profile.RadialExteriorJetLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSlowJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSlowPolynomial
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSlowAsymptotic
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorJetLimit
 
 namespace OAI
 

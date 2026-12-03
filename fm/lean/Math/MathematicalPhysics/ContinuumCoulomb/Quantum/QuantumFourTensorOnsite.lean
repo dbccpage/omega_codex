@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorFamilyAccuracy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorFamilyAccuracy
 
 namespace OAI
 

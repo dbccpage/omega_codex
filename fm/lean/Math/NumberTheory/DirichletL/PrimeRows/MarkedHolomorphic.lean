@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.MarkedContinuation
-import number_theory.dirichlet_l.prime_rows.SelectedHolomorphic
+import NumberTheory.DirichletL.PrimeRows.MarkedContinuation
+import NumberTheory.DirichletL.PrimeRows.SelectedHolomorphic
 
 namespace OAI
 

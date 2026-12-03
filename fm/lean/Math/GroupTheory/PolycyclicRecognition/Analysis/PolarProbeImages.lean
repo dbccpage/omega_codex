@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarTiledChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarTiledChains
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Evaluation
-import algebraic_geometry.abelian_scheme.tate_comparison.PadicResidueTopology
+import AlgebraicGeometry.AbelianScheme.TateComparison.Evaluation
+import AlgebraicGeometry.AbelianScheme.TateComparison.PadicResidueTopology
 import Mathlib.RingTheory.Finiteness.Basic
 
 /-! # Finite Generation -/

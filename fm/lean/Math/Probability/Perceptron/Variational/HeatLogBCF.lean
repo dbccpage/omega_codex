@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.GaussianAverage
+import Probability.Perceptron.Variational.GaussianAverage
 
 namespace OAI
 

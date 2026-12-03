@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlAssemblyWire
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyWire
 
 /-! Charged table scans for the columns and chronological log of an assembled frame. -/
 namespace OAI

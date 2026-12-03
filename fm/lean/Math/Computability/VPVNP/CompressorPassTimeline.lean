@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorExecutionCalendar
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorExecutionCalendar
 
 /-! # Physical pass intervals in the repeated block calendar
 

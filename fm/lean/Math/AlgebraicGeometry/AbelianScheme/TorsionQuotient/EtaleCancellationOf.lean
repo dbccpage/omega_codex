@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.SmoothLocal
-import algebraic_geometry.quotients.finite_descent.SchemeFiniteness
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SmoothLocal
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeFiniteness
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.Etale

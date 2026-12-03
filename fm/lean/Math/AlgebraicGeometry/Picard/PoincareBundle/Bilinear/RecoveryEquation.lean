@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.Transport
-import algebraic_geometry.picard.poincare_bundle.bilinear.AlgebraTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Transport
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.AlgebraTransport
 
 /-! # Recovery Equation -/
 

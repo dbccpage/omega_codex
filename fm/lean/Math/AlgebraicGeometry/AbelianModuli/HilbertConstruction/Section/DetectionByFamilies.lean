@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TorsionSectionDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.SectionPullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsomorphismSectionVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TorsionSectionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.SectionPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsomorphismSectionVanishing
 
 /-! # Detection By Families -/
 

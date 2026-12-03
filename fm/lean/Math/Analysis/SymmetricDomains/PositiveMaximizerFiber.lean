@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.CriticalCountableCharts
-import analysis.symmetric_domains.SupportedPositiveFiberVarying
+import Analysis.SymmetricDomains.CriticalCountableCharts
+import Analysis.SymmetricDomains.SupportedPositiveFiberVarying
 
 namespace OAI
 

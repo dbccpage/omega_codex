@@ -1,9 +1,9 @@
 import Mathlib
-import number_theory.pi_exponent.approximation.WeightedSliceDegree
-import number_theory.pi_exponent.local_algebra.LocalLengthTransport
-import number_theory.pi_exponent.local_algebra.QuotientLengthEquivalence
-import number_theory.pi_exponent.local_algebra.SeparablePointLength
-import number_theory.pi_exponent.polynomials.PolynomialPrimeClosedPointEquiv
+import NumberTheory.PiExponent.Approximation.WeightedSliceDegree
+import NumberTheory.PiExponent.LocalAlgebra.LocalLengthTransport
+import NumberTheory.PiExponent.LocalAlgebra.QuotientLengthEquivalence
+import NumberTheory.PiExponent.LocalAlgebra.SeparablePointLength
+import NumberTheory.PiExponent.Polynomials.PolynomialPrimeClosedPointEquiv
 
 namespace OAI
 

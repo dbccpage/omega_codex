@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HistoryArchimedeanVariationData
+import NumberTheory.Ostmann.Characters.HistoryArchimedeanVariationData
 
 namespace OAI
 

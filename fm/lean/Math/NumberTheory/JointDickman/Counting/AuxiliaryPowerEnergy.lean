@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AuxiliaryRangeScales
-import number_theory.joint_dickman.arithmetic.PrimeBandExtractionCost
+import NumberTheory.JointDickman.Amplification.AuxiliaryRangeScales
+import NumberTheory.JointDickman.Arithmetic.PrimeBandExtractionCost
 
 namespace OAI
 

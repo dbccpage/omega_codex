@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.CyclicAverages
-import number_theory.duke_prime_degree.arithmetic.StarkOddDegree
+import NumberTheory.DukePrimeDegree.Arithmetic.CyclicAverages
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkOddDegree
 
 namespace OAI
 

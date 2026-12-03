@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.Isomorphisms
 
 /-! # Ample Affine Factor -/
 

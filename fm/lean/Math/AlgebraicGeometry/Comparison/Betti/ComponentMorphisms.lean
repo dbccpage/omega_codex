@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.smooth.Components
+import AlgebraicGeometry.Comparison.Betti.Smooth.Components
 
 /-! # Component Morphisms -/
 

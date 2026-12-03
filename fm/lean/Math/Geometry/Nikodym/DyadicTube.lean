@@ -1,4 +1,4 @@
-import geometry.nikodym.DyadicCoordinates
+import Geometry.Nikodym.DyadicCoordinates
 
 open OAI.Analysis.Fourier.Wave
 

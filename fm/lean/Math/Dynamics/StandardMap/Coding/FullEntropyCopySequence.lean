@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coding.PartitionLimit
-import dynamics.standard_map.coding.SanitizedTowerLaw
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coding.PartitionLimit
+import Dynamics.StandardMap.Coding.SanitizedTowerLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.SheafComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.SheafComparison
 
 /-! # Torsion Comparison -/
 

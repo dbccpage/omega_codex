@@ -1,5 +1,5 @@
-import probability.signed_sweeps.PairWordTypes
-import probability.signed_sweeps.PairTwirlLift
+import Probability.SignedSweeps.PairWordTypes
+import Probability.SignedSweeps.PairTwirlLift
 
 namespace OAI
 

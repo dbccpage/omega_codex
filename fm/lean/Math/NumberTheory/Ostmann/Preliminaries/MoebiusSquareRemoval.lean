@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.ArithmeticFunction.Moebius
-import number_theory.ostmann.construction.FiniteFrequencyExpansion
+import NumberTheory.Ostmann.Construction.FiniteFrequencyExpansion
 
 namespace OAI
 

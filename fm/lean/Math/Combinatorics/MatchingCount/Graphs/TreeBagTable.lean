@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeParentTable
+import Combinatorics.MatchingCount.Machines.TreeParentTable
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.perfect_completeness.foundations.PrefixTests
-import computability.perfect_completeness.reduction.PreliminaryLevelPair
-import computability.perfect_completeness.sampling.CutSamplerReplayTransportLemmas
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Foundations.PrefixTests
+import Computability.PerfectCompleteness.Reduction.PreliminaryLevelPair
+import Computability.PerfectCompleteness.Sampling.CutSamplerReplayTransportLemmas
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
 
 namespace OAI
 

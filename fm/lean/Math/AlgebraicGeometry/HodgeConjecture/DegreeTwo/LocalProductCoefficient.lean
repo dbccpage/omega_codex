@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.LocalProductCup
-import algebraic_geometry.cycle_class.geometric.ComplexLocalPurityNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalProductCup
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalPurityNaturality
 
 /-! # Local Product Coefficient -/
 

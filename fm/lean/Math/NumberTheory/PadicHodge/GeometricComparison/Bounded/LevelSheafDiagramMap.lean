@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.LevelSheafNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_level.FrameMap
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.LevelSheafNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FrameMap
 
 /-! # Level Sheaf Diagram Map -/
 

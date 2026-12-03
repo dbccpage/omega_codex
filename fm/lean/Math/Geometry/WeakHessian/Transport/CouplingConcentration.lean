@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.EntropySlope
+import Geometry.WeakHessian.Entropy.EntropySlope
 
 namespace OAI
 

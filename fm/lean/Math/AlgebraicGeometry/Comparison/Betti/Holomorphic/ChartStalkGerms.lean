@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.StandardFunctionSheaf
-import algebraic_geometry.comparison.betti.holomorphic.ChartMaps
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StandardFunctionSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartMaps
 
 /-! # Chart Stalk Germs -/
 

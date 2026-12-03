@@ -1,4 +1,4 @@
-import geometry.pinned_distances.NormalizedGraphs
+import Geometry.PinnedDistances.NormalizedGraphs
 
 namespace OAI
 

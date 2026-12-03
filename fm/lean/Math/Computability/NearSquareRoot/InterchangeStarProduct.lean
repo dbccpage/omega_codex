@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeStarFactors
+import Computability.NearSquareRoot.InterchangeStarFactors
 
 /-!
 # Reconstructing an address map from star elimination

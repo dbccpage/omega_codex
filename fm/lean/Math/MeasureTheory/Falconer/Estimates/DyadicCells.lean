@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DyadicAveraging
+import MeasureTheory.Falconer.Estimates.DyadicAveraging
 
 namespace OAI
 

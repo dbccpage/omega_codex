@@ -1,6 +1,6 @@
-import analysis.markov_type.FiniteBoundedEnergyScale
-import analysis.markov_type.FiniteTruncationTail
-import analysis.markov_type.DyadicWeakMaxDefinition
+import Analysis.MarkovType.FiniteBoundedEnergyScale
+import Analysis.MarkovType.FiniteTruncationTail
+import Analysis.MarkovType.DyadicWeakMaxDefinition
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

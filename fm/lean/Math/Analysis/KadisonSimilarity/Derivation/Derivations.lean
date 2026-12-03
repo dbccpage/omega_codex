@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.OperatorAlgebra
-import analysis.unitarizability.Triangular
+import Analysis.KadisonSimilarity.OperatorAlgebra
+import Analysis.Unitarizability.Triangular
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 namespace OAI

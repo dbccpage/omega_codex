@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.BucketUsefulCollision
-import computability.perfect_completeness.foundations.HierarchicalAgreementMean
-import computability.perfect_completeness.reduction.CompletionSoundness
+import Computability.PerfectCompleteness.Decoding.BucketUsefulCollision
+import Computability.PerfectCompleteness.Foundations.HierarchicalAgreementMean
+import Computability.PerfectCompleteness.Reduction.CompletionSoundness
 
 namespace OAI
 

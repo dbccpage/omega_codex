@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopNeighborhood
-import analysis.lipschitz_hilbert.estimates.MomentSuperlevel
+import Analysis.LipschitzHilbert.Estimates.TopNeighborhood
+import Analysis.LipschitzHilbert.Estimates.MomentSuperlevel
 
 namespace OAI
 

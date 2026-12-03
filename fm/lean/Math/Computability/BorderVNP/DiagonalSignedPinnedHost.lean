@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalReturnedHostTables
-import computability.border_vnp.DiagonalSignedPublishedIntervalRows
-import computability.border_vnp.DiagonalSignedPublishedOwner
-import computability.border_vnp.DiagonalSignedPublishedHostPointers
-import computability.border_vnp.RoutingISASignedPrepBroadcast
+import Computability.BorderVNP.DiagonalReturnedHostTables
+import Computability.BorderVNP.DiagonalSignedPublishedIntervalRows
+import Computability.BorderVNP.DiagonalSignedPublishedOwner
+import Computability.BorderVNP.DiagonalSignedPublishedHostPointers
+import Computability.BorderVNP.RoutingISASignedPrepBroadcast
 
 /-! # The host of an actual signed chooser prefix on its recovered assignment -/
 

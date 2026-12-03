@@ -1,7 +1,7 @@
-import analysis.ancient_flat.regularity.CoreSchauder
-import analysis.ancient_flat.geometry.Annular
-import analysis.ancient_flat.profile.AnnularProfile
-import analysis.ancient_flat.weighted.WeightedSourceHolder
+import Analysis.AncientFlat.Regularity.CoreSchauder
+import Analysis.AncientFlat.Geometry.Annular
+import Analysis.AncientFlat.Profile.AnnularProfile
+import Analysis.AncientFlat.Weighted.WeightedSourceHolder
 
 namespace OAI
 noncomputable section

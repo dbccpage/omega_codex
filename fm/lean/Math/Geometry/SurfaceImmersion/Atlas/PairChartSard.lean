@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SardDimensionStep
+import Geometry.SurfaceImmersion.Geometry.SardDimensionStep
 
 namespace OAI
 

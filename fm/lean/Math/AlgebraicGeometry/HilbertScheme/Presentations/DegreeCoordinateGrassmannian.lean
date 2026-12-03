@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.DegreeCoordinateRelations
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.LinearTransport
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.GrassmannianBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeCoordinateRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.LinearTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.GrassmannianBaseChange
 
 /-! # Degree Coordinate Grassmannian -/
 

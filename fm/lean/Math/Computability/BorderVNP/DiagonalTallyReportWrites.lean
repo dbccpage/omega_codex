@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportBatch
+import Computability.BorderVNP.DiagonalTallyReportBatch
 
 /-! # Persistent reads from the actual chronological report writes -/
 

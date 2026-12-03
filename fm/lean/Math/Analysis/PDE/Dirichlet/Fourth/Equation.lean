@@ -1,6 +1,6 @@
-import analysis.pde.nonlinear.Fourth
-import analysis.pde.nonlinear.HolderComponents
-import analysis.pde.dirichlet.InitialDensity
+import Analysis.PDE.Nonlinear.Fourth
+import Analysis.PDE.Nonlinear.HolderComponents
+import Analysis.PDE.Dirichlet.InitialDensity
 
 /-! Exact differentiated equations used in the fourth-order bootstrap. -/
 

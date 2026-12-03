@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.SectorNew
-import algebraic_geometry.comparison.betti.laurent.FiniteUniqueness
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectorNew
+import AlgebraicGeometry.Comparison.Betti.Laurent.FiniteUniqueness
 
 /-! # Homogeneous Laurent -/
 

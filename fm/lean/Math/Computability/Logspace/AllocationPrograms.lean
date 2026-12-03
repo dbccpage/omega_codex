@@ -1,4 +1,4 @@
-import computability.logspace.ContourTraversal
+import Computability.Logspace.ContourTraversal
 
 namespace OAI
 

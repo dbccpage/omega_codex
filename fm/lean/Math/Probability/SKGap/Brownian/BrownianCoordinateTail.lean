@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.brownian.IndependentPathTail
+import Probability.SKGap.Brownian.IndependentPathTail
 
 namespace OAI
 

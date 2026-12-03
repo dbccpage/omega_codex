@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.DegreeRelationExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.DegreeRelationExtension
 
 /-! # Degree Ideal Relations -/
 

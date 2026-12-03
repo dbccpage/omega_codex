@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.BooleanSort
+import LinearAlgebra.SpectralBooks.BooleanSort
 
 namespace OAI
 /-! # Simultaneous multiset equality for bounded words

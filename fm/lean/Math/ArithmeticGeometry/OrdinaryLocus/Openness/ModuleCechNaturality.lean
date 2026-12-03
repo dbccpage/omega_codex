@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenCechCocycles
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenCechCocycles
 
 /-! # Module Cech Naturality -/
 

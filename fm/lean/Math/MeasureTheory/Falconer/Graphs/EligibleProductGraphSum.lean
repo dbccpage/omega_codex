@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.ProductGraphEnergy
-import measure_theory.falconer.angular.AngularLabelEligibility
+import MeasureTheory.Falconer.Graphs.ProductGraphEnergy
+import MeasureTheory.Falconer.Angular.AngularLabelEligibility
 
 namespace OAI
 

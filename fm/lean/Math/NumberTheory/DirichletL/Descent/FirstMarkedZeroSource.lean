@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstZeroSource
-import number_theory.dirichlet_l.descent.CubeSupportNorm
+import NumberTheory.DirichletL.Descent.FirstZeroSource
+import NumberTheory.DirichletL.Descent.CubeSupportNorm
 
 namespace OAI
 

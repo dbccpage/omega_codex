@@ -1,6 +1,6 @@
-import representation_theory.weil.local.CharacterScaling
-import representation_theory.weil.local.QuadraticIntertwiner
-import representation_theory.weil.local.GaussianNonarchimedean
+import RepresentationTheory.Weil.Local.CharacterScaling
+import RepresentationTheory.Weil.Local.QuadraticIntertwiner
+import RepresentationTheory.Weil.Local.GaussianNonarchimedean
 
 /-! # Quarter Turn Structure -/
 

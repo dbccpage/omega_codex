@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalMetricMeasure
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalMetricMeasure
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-! # Metric Bochner Integration -/

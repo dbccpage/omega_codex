@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionSources
-import computability.border_vnp.PackedDirectoryWriter
+import Computability.BorderVNP.TransmissionSources
+import Computability.BorderVNP.PackedDirectoryWriter
 
 /-! # Lowering a packed literal or pin demand to a physical transmission record -/
 

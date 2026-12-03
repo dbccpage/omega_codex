@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.PlanarPathCenters
-import measure_theory.falconer.estimates.PlanarPrefixTruncation
-import measure_theory.falconer.estimates.DyadicAncestors
+import MeasureTheory.Falconer.Estimates.PlanarPathCenters
+import MeasureTheory.Falconer.Estimates.PlanarPrefixTruncation
+import MeasureTheory.Falconer.Estimates.DyadicAncestors
 
 namespace OAI
 

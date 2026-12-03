@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.FirstLayerHitRecordPrefix
-import probability.ballisticity.estimates.JointPastRestart
+import Probability.Ballisticity.Crossings.FirstLayerHitRecordPrefix
+import Probability.Ballisticity.Estimates.JointPastRestart
 
 namespace OAI
 

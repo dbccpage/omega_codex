@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import number_theory.catalan.estimates.RealEnergyTwoProduct
+import NumberTheory.Catalan.Estimates.RealEnergyTwoProduct
 
 namespace OAI
 

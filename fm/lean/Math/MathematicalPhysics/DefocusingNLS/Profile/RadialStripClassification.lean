@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSpectralStripBound
-import mathematical_physics.defocusing_nls.profile.RadialCompactSpectralClassification
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralStripBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCompactSpectralClassification
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.cube_shuffle.UniformDecay
+import Probability.CubeShuffle.UniformDecay
 
 namespace OAI
 

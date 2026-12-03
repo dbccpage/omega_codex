@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.BoundaryRadialCoefficient
-import number_theory.jacobsthal.estimates.CorrectionStateSections
-import number_theory.jacobsthal.estimates.CorrectionUniformTruncation
+import NumberTheory.Jacobsthal.Estimates.BoundaryRadialCoefficient
+import NumberTheory.Jacobsthal.Estimates.CorrectionStateSections
+import NumberTheory.Jacobsthal.Estimates.CorrectionUniformTruncation
 
 namespace OAI
 

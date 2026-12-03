@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMProcessorGraphStart
-import computability.vpvnp.RAMProcessorInitFields
-import computability.vpvnp.RAMProcessorGraphProbeEmit
+import Computability.VPVNP.RAMProcessorGraphStart
+import Computability.VPVNP.RAMProcessorInitFields
+import Computability.VPVNP.RAMProcessorGraphProbeEmit
 
 /-!
 # Initializing and entering the complete burst-site graph

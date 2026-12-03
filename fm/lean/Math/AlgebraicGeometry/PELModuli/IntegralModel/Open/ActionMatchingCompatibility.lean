@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.open.BaseActionGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseActionGluing
 import Mathlib.AlgebraicGeometry.Properties
 
 /-! # Action Matching Compatibility -/

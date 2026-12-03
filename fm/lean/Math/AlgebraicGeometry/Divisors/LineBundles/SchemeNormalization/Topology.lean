@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.AmbientMap
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
-import algebraic_geometry.cycle_class.thom.SmoothNormalizationDivisor
-import algebraic_geometry.cycle_class.thom.SeparatedSchemeTopology
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.AmbientMap
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
+import AlgebraicGeometry.CycleClass.Thom.SmoothNormalizationDivisor
+import AlgebraicGeometry.CycleClass.Thom.SeparatedSchemeTopology
 
 /-! # Topology -/
 

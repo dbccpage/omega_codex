@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.prime_rows.Valuation
-import number_theory.dirichlet_l.detector.FixedEuler
-import number_theory.dirichlet_l.hecke.RowClosure
-import number_theory.dirichlet_l.hecke.Conjugation
+import NumberTheory.DirichletL.PrimeRows.Valuation
+import NumberTheory.DirichletL.Detector.FixedEuler
+import NumberTheory.DirichletL.Hecke.RowClosure
+import NumberTheory.DirichletL.Hecke.Conjugation
 
 namespace OAI
 

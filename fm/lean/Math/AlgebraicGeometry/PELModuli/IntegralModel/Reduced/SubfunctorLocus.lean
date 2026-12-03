@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.GeometricLocus
-import algebraic_geometry.hilbert_scheme.presentations.SubfunctorRepresentations
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.GeometricLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.SubfunctorRepresentations
 
 /-! # Subfunctor Locus -/
 

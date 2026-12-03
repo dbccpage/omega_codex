@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicBlockSiegel
-import representation_theory.theta.kernel.IntrinsicSchwartz
-import representation_theory.theta.adelic.DataTheta
+import RepresentationTheory.Theta.Kernel.IntrinsicBlockSiegel
+import RepresentationTheory.Theta.Kernel.IntrinsicSchwartz
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # Intrinsic Block Completion -/
 

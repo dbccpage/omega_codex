@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.CoefficientTerminalBound
-import algebraic_geometry.resolution.blowups.coefficient.UnitCriterion
-import algebraic_geometry.resolution.blowups.relative.DifferentialEquiv
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoefficientTerminalBound
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.UnitCriterion
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialEquiv
 
 /-! # Bound -/
 

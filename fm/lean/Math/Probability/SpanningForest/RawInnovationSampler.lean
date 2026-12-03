@@ -1,5 +1,5 @@
-import probability.spanning_forest.ContinuousPathSampler
-import probability.spanning_forest.InnovationMartingale
+import Probability.SpanningForest.ContinuousPathSampler
+import Probability.SpanningForest.InnovationMartingale
 
 namespace OAI
 

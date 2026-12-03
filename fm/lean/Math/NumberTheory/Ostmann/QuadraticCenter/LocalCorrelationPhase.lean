@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.QuotientRing
-import number_theory.ostmann.supply.FiniteParseval
+import NumberTheory.Ostmann.Supply.FiniteParseval
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.character_criterion.InfiniteTensor
+import Analysis.CharacterCriterion.InfiniteTensor
 
 namespace OAI
 

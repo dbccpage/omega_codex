@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.RawConeLink
+import Geometry.Perimeter.Regularity.RawConeLink
 
 namespace OAI
 

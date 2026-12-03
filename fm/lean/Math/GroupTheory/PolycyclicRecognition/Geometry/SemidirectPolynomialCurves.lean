@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SemidirectCoordinateOrbit
-import group_theory.polycyclic_recognition.algebra.PolynomialCurveOperations
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectCoordinateOrbit
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCurveOperations
 
 namespace OAI
 

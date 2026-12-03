@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicSmoothChartEmbedding
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicProjectiveIrreducibility
-import geometry.complex_torus.riemann_projectivity.ClosureChartIff
-import geometry.complex_torus.riemann_projectivity.ClosureChartF
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicProjectiveTorusModel
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicSmoothChartEmbedding
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicProjectiveIrreducibility
+import Geometry.ComplexTorus.RiemannProjectivity.ClosureChartIff
+import Geometry.ComplexTorus.RiemannProjectivity.ClosureChartF
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicProjectiveTorusModel
 
 /-! # Smooth Model -/
 

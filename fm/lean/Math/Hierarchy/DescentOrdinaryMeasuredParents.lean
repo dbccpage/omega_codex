@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryParentAddress
-import hierarchy.DescentOrdinaryPeerBand
-import hierarchy.DescentParentFilterRoster
+import Hierarchy.DescentOrdinaryParentAddress
+import Hierarchy.DescentOrdinaryPeerBand
+import Hierarchy.DescentParentFilterRoster
 
 namespace OAI
 /-! # The measured finite parent roster for an ordinary successor -/

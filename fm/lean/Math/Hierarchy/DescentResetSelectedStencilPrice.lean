@@ -1,4 +1,4 @@
-import hierarchy.DescentResetSelectedStencilClock
+import Hierarchy.DescentResetSelectedStencilClock
 
 namespace OAI
 /-! Cofinal tariff for the actual public receiver width on a reset date. -/

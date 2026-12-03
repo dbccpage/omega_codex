@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.ControlledFrequencyExternalTransfer
+import Combinatorics.Progressions.Fourier.ControlledFrequencyExternalTransfer
 
 namespace OAI
 

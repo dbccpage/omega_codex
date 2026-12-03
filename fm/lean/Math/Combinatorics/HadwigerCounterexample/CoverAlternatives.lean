@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.PhaseClassCompatibility
-import combinatorics.hadwiger_counterexample.LowRankKernelAlternative
+import Combinatorics.HadwigerCounterexample.PhaseClassCompatibility
+import Combinatorics.HadwigerCounterexample.LowRankKernelAlternative
 
 namespace OAI
 

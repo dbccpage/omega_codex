@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementBounds
 
 namespace OAI
 

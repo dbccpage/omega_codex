@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.ComplexAssemblyPresheaves
+import NumberTheory.PadicHodge.GeometricComparison.ComplexAssemblyPresheaves
 
 /-! # Complex Assembly Natural -/
 

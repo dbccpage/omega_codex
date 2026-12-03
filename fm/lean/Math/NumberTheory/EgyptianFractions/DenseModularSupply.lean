@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.DenseModularPair
-import number_theory.egyptian_fractions.RationalSupplyScaling
-import number_theory.egyptian_fractions.RationalDivisorSupplyBridge
+import NumberTheory.EgyptianFractions.DenseModularPair
+import NumberTheory.EgyptianFractions.RationalSupplyScaling
+import NumberTheory.EgyptianFractions.RationalDivisorSupplyBridge
 
 namespace OAI
 noncomputable section

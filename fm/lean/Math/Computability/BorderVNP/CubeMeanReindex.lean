@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeMeanExact
+import Computability.BorderVNP.CubeMeanExact
 
 /-! # Reindexing live traffic into sparse public row slots
 

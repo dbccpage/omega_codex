@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationErrorMoments
-import analysis.lipschitz_hilbert.estimates.GlobalNeighborhood
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationErrorMoments
+import Analysis.LipschitzHilbert.Estimates.GlobalNeighborhood
 
 namespace OAI
 

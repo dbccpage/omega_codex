@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.FiniteVertexSet
-import geometry.cannon.energy.PuncturedBallConnected
+import Geometry.Cannon.PlaneTopology.FiniteVertexSet
+import Geometry.Cannon.Energy.PuncturedBallConnected
 
 namespace OAI
 

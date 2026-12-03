@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.UniformJumpSimulation
+import Computability.DegreeRigidity.Effective.UniformJumpSimulation
 
 namespace OAI
 

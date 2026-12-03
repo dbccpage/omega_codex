@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatCompactWeightedBochner
+import Geometry.RCD.Heat.HeatCompactWeightedBochner
 
 namespace OAI
 

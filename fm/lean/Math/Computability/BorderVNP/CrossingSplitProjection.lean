@@ -1,7 +1,7 @@
-import computability.border_vnp.CrossingSplit
-import computability.border_vnp.CrossingSplitRate
-import computability.border_vnp.CrossingSplitSpecialization
-import computability.border_vnp.ModelSpecialization
+import Computability.BorderVNP.CrossingSplit
+import Computability.BorderVNP.CrossingSplitRate
+import Computability.BorderVNP.CrossingSplitSpecialization
+import Computability.BorderVNP.ModelSpecialization
 
 /-!
 # Equation (4.3) for the signed source polynomial

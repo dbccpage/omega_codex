@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.EqualReductionOpenSquares
-import algebraic_geometry.abelian_moduli.reference_family.SquareLineDifferenceFrames
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.PullbackDifference
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassFromOpenFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EqualReductionOpenSquares
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SquareLineDifferenceFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.PullbackDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassFromOpenFrames
 
 /-! # Difference Open Frames -/
 

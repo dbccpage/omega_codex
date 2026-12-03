@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.ProfileCorrection
-import computability.min_uncut.games.TotalVariation
+import Computability.MinUncut.PCP.ProfileCorrection
+import Computability.MinUncut.Games.TotalVariation
 
 namespace OAI
 

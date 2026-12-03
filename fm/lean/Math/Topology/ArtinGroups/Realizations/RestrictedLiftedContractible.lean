@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.harmonic.TypedRightCoset
-import topology.artin_groups.harmonic.PositiveUpperBoundaryRank
-import topology.artin_groups.realizations.DirectedCoverSequence
-import topology.artin_groups.harmonic.PositiveRegionDeckIso
+import Topology.ArtinGroups.Harmonic.TypedRightCoset
+import Topology.ArtinGroups.Harmonic.PositiveUpperBoundaryRank
+import Topology.ArtinGroups.Realizations.DirectedCoverSequence
+import Topology.ArtinGroups.Harmonic.PositiveRegionDeckIso
 
 namespace OAI
 

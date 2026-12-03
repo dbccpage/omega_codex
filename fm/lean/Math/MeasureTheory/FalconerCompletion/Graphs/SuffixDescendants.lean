@@ -1,14 +1,14 @@
 import Mathlib
-import measure_theory.falconer.geometry.BinBands
-import measure_theory.falconer.geometry.BinOffsets
-import measure_theory.falconer.geometry.Bins
-import measure_theory.falconer.geometry.FiniteBinComparison
-import measure_theory.falconer.measures.FiniteMeasureProducts
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.InteriorPolicy
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer_completion.fourier.MinimalMask
-import measure_theory.falconer_completion.sphere.SphereAmbient2
+import MeasureTheory.Falconer.Geometry.BinBands
+import MeasureTheory.Falconer.Geometry.BinOffsets
+import MeasureTheory.Falconer.Geometry.Bins
+import MeasureTheory.Falconer.Geometry.FiniteBinComparison
+import MeasureTheory.Falconer.Measures.FiniteMeasureProducts
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.InteriorPolicy
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.FalconerCompletion.Fourier.MinimalMask
+import MeasureTheory.FalconerCompletion.Sphere.SphereAmbient2
 
 namespace OAI
 

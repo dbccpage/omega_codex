@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPostEarlyPreflight
-import hierarchy.DescentOriginalPreflightPrice
+import Hierarchy.DescentNamedPostEarlyPreflight
+import Hierarchy.DescentOriginalPreflightPrice
 
 namespace OAI
 /-! # Charging the terminal portion of the authentic calendar once in the emitted host -/

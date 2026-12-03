@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentEnergyRate
-import number_theory.ostmann.construction.CellRoleBudget
+import NumberTheory.Ostmann.Construction.ConstituentEnergyRate
+import NumberTheory.Ostmann.Construction.CellRoleBudget
 
 namespace OAI
 

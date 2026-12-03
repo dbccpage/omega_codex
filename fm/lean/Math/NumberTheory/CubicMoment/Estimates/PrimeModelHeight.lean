@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeModelEnergy
-import number_theory.cubic_moment.estimates.PolynomialMeanValue
-import number_theory.cubic_moment.estimates.HeightSquareRoot
+import NumberTheory.CubicMoment.Estimates.PrimeModelEnergy
+import NumberTheory.CubicMoment.Estimates.PolynomialMeanValue
+import NumberTheory.CubicMoment.Estimates.HeightSquareRoot
 
 namespace OAI
 

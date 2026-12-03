@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.CircleDigitDensity
-import analysis.irrational_rotation.sampling.CircleDigitDisintegration
+import Analysis.IrrationalRotation.Sampling.CircleDigitDensity
+import Analysis.IrrationalRotation.Sampling.CircleDigitDisintegration
 
 namespace OAI
 

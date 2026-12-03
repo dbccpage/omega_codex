@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.InterchangeNeutralFrames
-import algebraic_geometry.picard.poincare_bundle.kernel.FramesTransverseTransport
+import AlgebraicGeometry.Picard.PoincareBundle.InterchangeNeutralFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.FramesTransverseTransport
 
 /-! # Transverse Frame Units -/
 

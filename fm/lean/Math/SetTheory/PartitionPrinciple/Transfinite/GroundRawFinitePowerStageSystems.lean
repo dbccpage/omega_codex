@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundRawRefinementStageWitnesses
-import set_theory.partition_principle.geometry.GroundRefinementFinitePowerSystems
+import SetTheory.PartitionPrinciple.Forcing.GroundRawRefinementStageWitnesses
+import SetTheory.PartitionPrinciple.Geometry.GroundRefinementFinitePowerSystems
 
 namespace OAI
 

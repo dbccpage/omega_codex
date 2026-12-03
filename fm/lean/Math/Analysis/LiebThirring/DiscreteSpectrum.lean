@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.NegativeResolvent
+import Analysis.LiebThirring.NegativeResolvent
 
 namespace OAI
 

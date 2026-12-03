@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.ModuleValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapFactorTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.ModuleValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapFactorTransport
 
 /-! # Refinement -/
 

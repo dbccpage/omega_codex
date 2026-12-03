@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RootIntervalSampling
+import GroupTheory.PolycyclicRecognition.Geometry.RootIntervalSampling
 
 namespace OAI
 

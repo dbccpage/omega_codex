@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMTableMask
-import computability.near_square_root.ScheduleRegisterLoomROM
+import Computability.NearSquareRoot.InterchangeROMTableMask
+import Computability.NearSquareRoot.ScheduleRegisterLoomROM
 
 /-! # Assembling the persistent mask row from individual direction rows
 

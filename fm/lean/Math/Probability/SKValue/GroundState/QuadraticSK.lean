@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.ground_state.AdaptiveColumns
-import probability.sk_value.ground_state.GramSchmidtLimit
-import probability.sk_value.ground_state.EmpiricalVectors
+import Probability.SKValue.GroundState.AdaptiveColumns
+import Probability.SKValue.GroundState.GramSchmidtLimit
+import Probability.SKValue.GroundState.EmpiricalVectors
 
 namespace OAI
 

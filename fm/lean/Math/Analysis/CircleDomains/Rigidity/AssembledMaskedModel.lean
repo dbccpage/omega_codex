@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.rigidity.PreparedMaskAtlasGeometry
-import analysis.circle_domains.rigidity.RealCapMaskNeighborhoods
-import analysis.circle_domains.rigidity.MaskedModelData
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Rigidity.PreparedMaskAtlasGeometry
+import Analysis.CircleDomains.Rigidity.RealCapMaskNeighborhoods
+import Analysis.CircleDomains.Rigidity.MaskedModelData
 
 namespace OAI
 

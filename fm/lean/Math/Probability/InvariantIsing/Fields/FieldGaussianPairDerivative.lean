@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldTiltedPairDerivative
-import probability.invariant_ising.fields.FieldGaussianQuadraticEnvelope
+import Probability.InvariantIsing.Fields.FieldTiltedPairDerivative
+import Probability.InvariantIsing.Fields.FieldGaussianQuadraticEnvelope
 
 namespace OAI
 

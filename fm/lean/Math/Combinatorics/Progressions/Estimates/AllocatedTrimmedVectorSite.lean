@@ -1,6 +1,6 @@
-import combinatorics.progressions.probability.AllocatedAnisotropicSpatialLaw
-import combinatorics.progressions.probability.AnisotropicCanonicalDensity
-import combinatorics.progressions.probability.CenteredPhysicalProductLaw
+import Combinatorics.Progressions.Probability.AllocatedAnisotropicSpatialLaw
+import Combinatorics.Progressions.Probability.AnisotropicCanonicalDensity
+import Combinatorics.Progressions.Probability.CenteredPhysicalProductLaw
 
 namespace OAI
 

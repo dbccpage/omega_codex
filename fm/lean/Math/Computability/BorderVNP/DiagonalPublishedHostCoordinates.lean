@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPublishedSlottedReadback
+import Computability.BorderVNP.DiagonalPublishedSlottedReadback
 
 /-! # Identifying the registered pin state across equal native layouts -/
 

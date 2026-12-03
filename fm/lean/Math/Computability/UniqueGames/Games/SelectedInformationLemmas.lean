@@ -1,5 +1,5 @@
-import computability.unique_games.foundations.PinskerLemmas
-import computability.unique_games.games.FactorizationLemmas
+import Computability.UniqueGames.Foundations.PinskerLemmas
+import Computability.UniqueGames.Games.FactorizationLemmas
 
 namespace OAI
 

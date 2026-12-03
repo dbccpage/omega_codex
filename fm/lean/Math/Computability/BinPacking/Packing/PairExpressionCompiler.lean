@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Basic
-import computability.bin_packing.arithmetic.NatExpressionBounds
+import Computability.BinPacking.Arithmetic.NatExpressionBounds
 
 namespace OAI
 

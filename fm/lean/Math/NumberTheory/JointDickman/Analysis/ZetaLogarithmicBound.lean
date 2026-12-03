@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.CharacterMiddleSum
-import number_theory.joint_dickman.analysis.ZetaCutoff
-import number_theory.joint_dickman.analysis.CharacterFrequencyScales
+import NumberTheory.JointDickman.Analysis.CharacterMiddleSum
+import NumberTheory.JointDickman.Analysis.ZetaCutoff
+import NumberTheory.JointDickman.Analysis.CharacterFrequencyScales
 
 namespace OAI
 

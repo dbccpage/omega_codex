@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.GlobalFlatAreaLIntegral
-import analysis.affine_bernstein.FlatProductCoordinates
+import Analysis.AffineBernstein.GlobalFlatAreaLIntegral
+import Analysis.AffineBernstein.FlatProductCoordinates
 
 namespace OAI
 

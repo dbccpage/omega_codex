@@ -1,9 +1,9 @@
-import hierarchy.DescentResetNativeLocalBefore
-import hierarchy.DescentResetWindowEmittedSources
-import hierarchy.DescentResetWindowTicket
-import hierarchy.DescentResetSourceSlotCode
-import hierarchy.DescentClosedRosterCoverage
-import hierarchy.DescentResetSourceClassRAM
+import Hierarchy.DescentResetNativeLocalBefore
+import Hierarchy.DescentResetWindowEmittedSources
+import Hierarchy.DescentResetWindowTicket
+import Hierarchy.DescentResetSourceSlotCode
+import Hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentResetSourceClassRAM
 
 namespace OAI
 /-! # The physical source roster address of every live reset parent -/

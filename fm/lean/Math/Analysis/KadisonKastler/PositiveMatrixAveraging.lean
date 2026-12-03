@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PositiveConeQuadraticSupport
-import analysis.kadison_kastler.PositiveConeFaithfulApproximation
-import analysis.kadison_kastler.MatrixCentralCone
+import Analysis.KadisonKastler.PositiveConeQuadraticSupport
+import Analysis.KadisonKastler.PositiveConeFaithfulApproximation
+import Analysis.KadisonKastler.MatrixCentralCone
 
 namespace OAI
 

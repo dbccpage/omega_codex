@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.control.FiniteValue
+import Probability.SphericalField.Control.FiniteValue
 
 namespace OAI
 

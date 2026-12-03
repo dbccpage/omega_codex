@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspMassIntegral
-import number_theory.cubic_moment.theta.CubicThetaCuspSectionHardy
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspMassIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspSectionHardy
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

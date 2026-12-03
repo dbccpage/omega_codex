@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramStorage
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.SubexpSetupBoundSpec
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramStorage
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.SubexpSetupBoundSpec
 
 namespace OAI.Algorithms
 

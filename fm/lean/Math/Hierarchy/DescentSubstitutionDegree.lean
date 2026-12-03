@@ -1,4 +1,4 @@
-import hierarchy.DescentNetworkSubstitution
+import Hierarchy.DescentNetworkSubstitution
 
 namespace OAI
 /-! # Exact degree at every site after substituting open networks -/

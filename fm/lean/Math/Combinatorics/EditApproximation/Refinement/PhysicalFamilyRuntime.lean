@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilyAccuracy
-import combinatorics.edit_approximation.refinement.PhysicalFamilySampling
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyAccuracy
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilySampling
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

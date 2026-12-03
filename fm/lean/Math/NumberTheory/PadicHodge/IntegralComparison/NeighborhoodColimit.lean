@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.incoming.Neighborhoods
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.Neighborhoods
 
 /-! # Neighborhood Colimit -/
 

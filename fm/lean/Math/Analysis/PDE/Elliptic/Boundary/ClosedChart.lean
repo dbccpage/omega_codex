@@ -1,7 +1,7 @@
-import analysis.pde.elliptic.boundary.FullApproach
-import analysis.pde.elliptic.boundary.chart.PhysicalInterior
-import analysis.pde.elliptic.boundary.LocalHolder
-import analysis.pde.elliptic.boundary.FlatGluing
+import Analysis.PDE.Elliptic.Boundary.FullApproach
+import Analysis.PDE.Elliptic.Boundary.Chart.PhysicalInterior
+import Analysis.PDE.Elliptic.Boundary.LocalHolder
+import Analysis.PDE.Elliptic.Boundary.FlatGluing
 
 /-! The actual nonlinear equation yields full Hessian Hölder control on a
 closed boundary chart, including arbitrary interior and boundary pairs. -/

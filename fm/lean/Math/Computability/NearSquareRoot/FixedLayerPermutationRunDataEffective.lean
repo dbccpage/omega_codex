@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedLayerPermutationRunData
-import computability.near_square_root.SynchronizedPermutationSweepEffectivePlaced
-import computability.near_square_root.SynchronizedPermutationSweepFootprint
-import computability.near_square_root.SynchronizedPermutationPointFinite
+import Computability.NearSquareRoot.FixedLayerPermutationRunData
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectivePlaced
+import Computability.NearSquareRoot.SynchronizedPermutationSweepFootprint
+import Computability.NearSquareRoot.SynchronizedPermutationPointFinite
 
 /-! # Effective raw Fourier batches with measured time and workspace -/
 

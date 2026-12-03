@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.C2HolderPeriodicSmooth
+import Analysis.PDE.Dirichlet.C2HolderPeriodicSmooth
 
 open Set Module Filter
 open scoped ContDiff Topology

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.machines.RawCSP
-import combinatorics.k_median.machines.RotationBounds
+import Combinatorics.KMedian.Machines.RawCSP
+import Combinatorics.KMedian.Machines.RotationBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.HyperplaneSlice
-import measure_theory.falconer.geometry.ChartCoordinates
-import measure_theory.falconer.geometry.EuclideanTrace
+import MeasureTheory.Falconer.Slicing.HyperplaneSlice
+import MeasureTheory.Falconer.Geometry.ChartCoordinates
+import MeasureTheory.Falconer.Geometry.EuclideanTrace
 
 namespace OAI
 

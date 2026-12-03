@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorContactMinimum
-import probability.invariant_ising.fields.PriorPerturbationCost
-import probability.invariant_ising.fields.PriorMinimumCoordinates
+import Probability.InvariantIsing.Fields.SpinPriorContactMinimum
+import Probability.InvariantIsing.Fields.PriorPerturbationCost
+import Probability.InvariantIsing.Fields.PriorMinimumCoordinates
 
 namespace OAI
 

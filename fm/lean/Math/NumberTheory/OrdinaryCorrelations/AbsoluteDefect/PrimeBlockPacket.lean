@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.RoughSupportGlobal
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.RoughSupportGlobal
 
 namespace OAI
 

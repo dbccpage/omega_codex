@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialFunctionSpace
-import group_theory.polycyclic_recognition.algebra.PolynomialModelRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialFunctionSpace
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelRepresentation
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 namespace OAI

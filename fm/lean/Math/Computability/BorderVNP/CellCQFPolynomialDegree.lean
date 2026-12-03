@@ -1,4 +1,4 @@
-import computability.border_vnp.CellCQFCost
+import Computability.BorderVNP.CellCQFCost
 import Mathlib.Algebra.Polynomial.Eval.Degree
 import Mathlib.Algebra.Polynomial.Degree.Lemmas
 import Lean.Meta.Tactic.Apply

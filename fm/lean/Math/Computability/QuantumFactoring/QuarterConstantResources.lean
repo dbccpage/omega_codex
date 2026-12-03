@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.QuarterPreparation
-import computability.quantum_factoring.RationalHeightResources
+import Computability.QuantumFactoring.QuarterPreparation
+import Computability.QuantumFactoring.RationalHeightResources
 
 namespace OAI
 

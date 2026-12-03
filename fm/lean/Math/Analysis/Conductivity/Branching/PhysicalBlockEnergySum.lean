@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalBlockEnergy
+import Analysis.Conductivity.Branching.PhysicalBlockEnergy
 
 namespace OAI
 

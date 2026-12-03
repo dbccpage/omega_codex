@@ -1,7 +1,7 @@
-import hierarchy.DescentLiteralTable
-import hierarchy.DescentTerminalProfileCodes
-import hierarchy.ProtocolRAMSumScoresCheap
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentLiteralTable
+import Hierarchy.DescentTerminalProfileCodes
+import Hierarchy.ProtocolRAMSumScoresCheap
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Native validation of every used and unused selector row and the cumulative rejection bit -/

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.slices.Carriers
-import geometry.cat0_fillings.slices.FullSlices
+import Geometry.CAT0Fillings.Slices.Carriers
+import Geometry.CAT0Fillings.Slices.FullSlices
 
 namespace OAI
 

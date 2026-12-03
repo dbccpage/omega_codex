@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousInverseWeight
-import mathematical_physics.defocusing_nls.linear.HomogeneousYNorm
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousInverseWeight
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousYNorm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.ZeroGrowth
-import number_theory.dirichlet_l.energy.ZeroGrowthReserve
-import number_theory.dirichlet_l.energy.ZeroGrowthOriginal
+import NumberTheory.DirichletL.Energy.ZeroGrowth
+import NumberTheory.DirichletL.Energy.ZeroGrowthReserve
+import NumberTheory.DirichletL.Energy.ZeroGrowthOriginal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.PairedLabels
-import combinatorics.contingency_tables.machines.InitialLocalChoices
+import Combinatorics.ContingencyTables.Transport.PairedLabels
+import Combinatorics.ContingencyTables.Machines.InitialLocalChoices
 
 namespace OAI
 

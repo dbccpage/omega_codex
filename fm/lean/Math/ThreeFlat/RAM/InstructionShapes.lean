@@ -1,4 +1,4 @@
-import three_flat.ram.ProgramEncoding
+import ThreeFlat.RAM.ProgramEncoding
 import Mathlib.Data.Fintype.Prod
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.pde.green.NormalPairing
-import analysis.pde.green.CellQuaternion
+import Analysis.PDE.Green.NormalPairing
+import Analysis.PDE.Green.CellQuaternion
 
 /-! The current Green estimate with the actual quaternionic lateral flux. -/
 

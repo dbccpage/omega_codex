@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.HomogeneousSubspaceCorrections
-import combinatorics.progressions.polynomial.FormalPolynomialCorrectionStep
+import Combinatorics.Progressions.Estimates.HomogeneousSubspaceCorrections
+import Combinatorics.Progressions.Polynomial.FormalPolynomialCorrectionStep
 
 namespace OAI
 

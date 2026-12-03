@@ -1,10 +1,10 @@
-import three_flat.ram.HistoryTerminalTape
-import three_flat.ram.HistoryNodeValue
-import three_flat.ram.HistoryReadyTape
-import three_flat.ram.HeaderScanProcedure
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.CountedProcedureCost
-import three_flat.ram.TickTerminalPrimitive
+import ThreeFlat.RAM.HistoryTerminalTape
+import ThreeFlat.RAM.HistoryNodeValue
+import ThreeFlat.RAM.HistoryReadyTape
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.CountedProcedureCost
+import ThreeFlat.RAM.TickTerminalPrimitive
 
 namespace OAI
 /-! # Concatenating actual selected roots into the padded interpreter's metadata bank -/

@@ -1,4 +1,4 @@
-import hierarchy.DescentHostDirectory
+import Hierarchy.DescentHostDirectory
 
 namespace OAI
 /-! # Projecting independently grouped old blocks to one shared next host -/

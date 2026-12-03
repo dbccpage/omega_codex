@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalDemandFreeOwner
-import computability.border_vnp.DiagonalExternalFragmentHostWords
-import computability.border_vnp.CubeScatterOwnedHostColumns
+import Computability.BorderVNP.DiagonalDemandFreeOwner
+import Computability.BorderVNP.DiagonalExternalFragmentHostWords
+import Computability.BorderVNP.CubeScatterOwnedHostColumns
 
 /-! # The descriptor writer and the later owned interpreter read the same host cell word -/
 

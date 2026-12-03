@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszCountException
-import number_theory.two_point.short_intervals.MRTTypicalWindow
+import NumberTheory.TwoPoint.Halasz.HalaszCountException
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalWindow
 
 namespace OAI
 

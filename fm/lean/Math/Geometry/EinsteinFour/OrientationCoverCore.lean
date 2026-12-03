@@ -1,4 +1,4 @@
-import geometry.einstein_four.FrameBundle
+import Geometry.EinsteinFour.FrameBundle
 import Mathlib.Topology.Covering.Basic
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

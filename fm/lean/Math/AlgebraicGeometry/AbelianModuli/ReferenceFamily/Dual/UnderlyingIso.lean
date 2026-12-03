@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.FamilyTransport
-import algebraic_geometry.picard.homomorphisms.GroupRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.FamilyTransport
+import AlgebraicGeometry.Picard.Homomorphisms.GroupRigidity
 
 /-! # Underlying Iso -/
 

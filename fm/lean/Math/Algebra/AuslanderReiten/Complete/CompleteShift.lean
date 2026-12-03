@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.hom_complex.FullHomComparison
-import algebra.auslander_reiten.algebras.FrobeniusTrace
-import algebra.auslander_reiten.complete.SelfInjectiveComplex
+import Algebra.AuslanderReiten.HomComplex.FullHomComparison
+import Algebra.AuslanderReiten.Algebras.FrobeniusTrace
+import Algebra.AuslanderReiten.Complete.SelfInjectiveComplex
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat

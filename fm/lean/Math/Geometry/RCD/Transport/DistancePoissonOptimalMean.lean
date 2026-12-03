@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.DistancePoissonMeanEstimate
-import geometry.rcd.heat.CompactHeatActualPlanLimit
-import geometry.rcd.transport.CompressedFiniteUnique
+import Geometry.RCD.Sobolev.DistancePoissonMeanEstimate
+import Geometry.RCD.Heat.CompactHeatActualPlanLimit
+import Geometry.RCD.Transport.CompressedFiniteUnique
 
 namespace OAI
 

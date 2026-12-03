@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeNode
+import Computability.NearSquareRoot.InterchangeNode
 
 /-! # Clearing the endpoint workspace before the first descent -/
 

@@ -1,4 +1,4 @@
-import analysis.plane_spectrum.Multipliers
+import Analysis.PlaneSpectrum.Multipliers
 
 namespace OAI
 

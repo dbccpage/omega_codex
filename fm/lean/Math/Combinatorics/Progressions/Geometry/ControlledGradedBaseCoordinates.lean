@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.WeightedTranslationBaseGrading
+import Combinatorics.Progressions.Estimates.WeightedTranslationBaseGrading
 
 namespace OAI
 

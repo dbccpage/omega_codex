@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.deletion.UniformDeletionTolerance
-import combinatorics.balanced_ryser.probability.RobustMultiplicity
-import combinatorics.balanced_ryser.selection.OccupancyFailureClass
-import combinatorics.balanced_ryser.selection.OccupancyWitness
+import Combinatorics.BalancedRyser.Deletion.UniformDeletionTolerance
+import Combinatorics.BalancedRyser.Probability.RobustMultiplicity
+import Combinatorics.BalancedRyser.Selection.OccupancyFailureClass
+import Combinatorics.BalancedRyser.Selection.OccupancyWitness
 
 namespace OAI
 

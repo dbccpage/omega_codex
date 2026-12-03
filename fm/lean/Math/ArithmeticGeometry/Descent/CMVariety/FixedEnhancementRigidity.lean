@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.AlgebraicEnhancement
-import arithmetic_geometry.descent.cm_variety.EquivariantRigidity
-import arithmetic_geometry.descent.cm_variety.Canonical
+import ArithmeticGeometry.Descent.CMVariety.AlgebraicEnhancement
+import ArithmeticGeometry.Descent.CMVariety.EquivariantRigidity
+import ArithmeticGeometry.Descent.CMVariety.Canonical
 
 /-! # Fixed Enhancement Rigidity -/
 

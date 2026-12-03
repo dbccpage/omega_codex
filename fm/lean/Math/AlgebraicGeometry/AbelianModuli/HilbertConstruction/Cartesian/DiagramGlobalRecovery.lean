@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.DiagramGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.PullbackFromCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.DiagramGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.PullbackFromCharts
 
 /-! # Diagram Global Recovery -/
 

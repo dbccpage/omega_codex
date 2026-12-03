@@ -1,8 +1,8 @@
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.computation.MachineLazyRows
-import computability.bin_packing.computation.MachinePaddedExpanderFamily
-import computability.bin_packing.computation.MachineRegularInternalRow
-import computability.bin_packing.pcp.PreprocessingRegularBounds
+import Computability.BinPacking.Computation.MachineLazyRows
+import Computability.BinPacking.Computation.MachinePaddedExpanderFamily
+import Computability.BinPacking.Computation.MachineRegularInternalRow
+import Computability.BinPacking.PCP.PreprocessingRegularBounds
 
 namespace OAI
 

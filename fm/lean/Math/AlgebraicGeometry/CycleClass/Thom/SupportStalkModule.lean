@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
-import algebraic_geometry.cycle_class.thom.tor_algebra.LocalSupportSpectrum
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.LocalSupportSpectrum
 
 /-! # Support Stalk Module -/
 

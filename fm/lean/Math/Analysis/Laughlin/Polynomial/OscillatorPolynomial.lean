@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.Coeff
-import analysis.laughlin.spin.OscillatorHighest
+import Analysis.Laughlin.Spin.OscillatorHighest
 
 namespace OAI
 

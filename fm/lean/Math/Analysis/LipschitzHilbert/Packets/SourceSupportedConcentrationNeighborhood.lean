@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedSynthesisNeighborhood
-import analysis.lipschitz_hilbert.packets.TopRawPacketData
-import analysis.lipschitz_hilbert.estimates.SlopeTopNeighborhood
+import Analysis.LipschitzHilbert.Packets.SourceSupportedSynthesisNeighborhood
+import Analysis.LipschitzHilbert.Packets.TopRawPacketData
+import Analysis.LipschitzHilbert.Estimates.SlopeTopNeighborhood
 
 namespace OAI
 

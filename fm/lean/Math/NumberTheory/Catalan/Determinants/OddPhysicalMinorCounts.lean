@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Finset.Card
-import number_theory.catalan.determinants.RealColumnDeterminant
+import NumberTheory.Catalan.Determinants.RealColumnDeterminant
 
 namespace OAI
 

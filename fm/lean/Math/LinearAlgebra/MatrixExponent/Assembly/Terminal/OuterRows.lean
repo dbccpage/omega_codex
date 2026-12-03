@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.assembly.SpanTiles
-import linear_algebra.matrix_exponent.assembly.terminal.ContractRates
-import linear_algebra.matrix_exponent.assembly.terminal.DictionaryHeaders
+import LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.DictionaryHeaders
 
 /-! # Emitting a script whose contacts are part of the input -/
 

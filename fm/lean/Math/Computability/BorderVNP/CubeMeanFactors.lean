@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeMeanChoice
+import Computability.BorderVNP.CubeMeanChoice
 
 /-! # Integer numerators for conditioned cable and delivery records -/
 

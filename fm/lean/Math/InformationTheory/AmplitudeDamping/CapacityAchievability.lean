@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.CodingAsymptotics
+import InformationTheory.AmplitudeDamping.CodingAsymptotics
 
 namespace OAI
 

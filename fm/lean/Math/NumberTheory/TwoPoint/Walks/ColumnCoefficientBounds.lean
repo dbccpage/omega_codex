@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ColumnRankRelations
+import NumberTheory.TwoPoint.Walks.ColumnRankRelations
 
 namespace OAI
 

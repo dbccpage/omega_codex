@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalSubround
-import hierarchy.DescentFixedGadget
+import Hierarchy.DescentPhysicalSubround
+import Hierarchy.DescentFixedGadget
 
 namespace OAI
 /-! # Literal selected branch with a deterministic layout and reusable scalar addresses -/

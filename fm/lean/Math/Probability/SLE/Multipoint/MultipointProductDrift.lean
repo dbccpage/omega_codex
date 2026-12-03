@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointFieldBounds
-import probability.sle.multipoint.MultipointAbsorption
+import Probability.SLE.Multipoint.MultipointFieldBounds
+import Probability.SLE.Multipoint.MultipointAbsorption
 
 namespace OAI
 

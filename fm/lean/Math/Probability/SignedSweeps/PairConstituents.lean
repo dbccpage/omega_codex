@@ -1,5 +1,5 @@
-import probability.signed_sweeps.AllocationSigns
-import probability.signed_sweeps.TensorMultiplicity
+import Probability.SignedSweeps.AllocationSigns
+import Probability.SignedSweeps.TensorMultiplicity
 
 namespace OAI
 

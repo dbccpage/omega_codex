@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AnalyticPullback
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverFactor
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Matching
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AnalyticPullback
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverFactor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Matching
 
 /-! # Reference Theta -/
 

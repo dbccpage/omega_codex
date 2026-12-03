@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarPlacedOriginal
-import computability.border_vnp.DiagonalLocatedSignedSourceBounds
-import computability.border_vnp.PackedFrozenSignedOperandBounds
-import computability.border_vnp.DiagonalEnrichedSewnTagModels
+import Computability.BorderVNP.DiagonalCalendarPlacedOriginal
+import Computability.BorderVNP.DiagonalLocatedSignedSourceBounds
+import Computability.BorderVNP.PackedFrozenSignedOperandBounds
+import Computability.BorderVNP.DiagonalEnrichedSewnTagModels
 
 /-! # The actual private programs and address width of the selected calendar history -/
 

@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.EdgeHomology
-import number_theory.padic_hodge.integral_comparison.ordered.EdgeNaturality
-import number_theory.padic_hodge.integral_comparison.single.HomologyCoefficient
-import number_theory.padic_hodge.integral_comparison.single.HomologyComposition
-import number_theory.padic_hodge.integral_comparison.single.SheafGlobalCohomology
-import number_theory.padic_hodge.integral_comparison.principal.RelativeSupportedClass
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.EdgeHomology
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.EdgeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Single.HomologyCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.Single.HomologyComposition
+import NumberTheory.PadicHodge.IntegralComparison.Single.SheafGlobalCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Principal.RelativeSupportedClass
 
 /-! # Survivor Cech Edge -/
 

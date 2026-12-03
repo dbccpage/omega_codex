@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteImageProducts
-import combinatorics.progressions.geometry.CommonSupportRadius
+import Combinatorics.Progressions.Estimates.FiniteImageProducts
+import Combinatorics.Progressions.Geometry.CommonSupportRadius
 
 namespace OAI
 

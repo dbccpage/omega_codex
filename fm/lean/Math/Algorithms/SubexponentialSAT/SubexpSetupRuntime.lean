@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpSetupParameterBound
-import algorithms.subexponential_sat.SubexpSetupArithmeticBounds
-import algorithms.subexponential_sat.SubexpSetupBlockBounds
-import algorithms.subexponential_sat.SubexpSetupControlBounds
-import algorithms.subexponential_sat.SubexpSetupPhaseTableCost
-import algorithms.subexponential_sat.SubexpSetupExecution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpSetupParameterBound
+import Algorithms.SubexponentialSAT.SubexpSetupArithmeticBounds
+import Algorithms.SubexponentialSAT.SubexpSetupBlockBounds
+import Algorithms.SubexponentialSAT.SubexpSetupControlBounds
+import Algorithms.SubexponentialSAT.SubexpSetupPhaseTableCost
+import Algorithms.SubexponentialSAT.SubexpSetupExecution
 
 namespace OAI.Algorithms
 

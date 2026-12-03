@@ -1,7 +1,7 @@
-import hierarchy.DescentPrimitivePaletteLabels
-import hierarchy.DescentPrimitivePalettePrintedBits
-import hierarchy.DescentEpochTagKeys
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentPrimitivePaletteLabels
+import Hierarchy.DescentPrimitivePalettePrintedBits
+import Hierarchy.DescentEpochTagKeys
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # The original palette encoding used by every physical coefficient lookup -/

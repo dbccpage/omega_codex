@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.FiniteStage
+import Probability.Ballisticity.Estimates.FiniteStage
 
 namespace OAI
 

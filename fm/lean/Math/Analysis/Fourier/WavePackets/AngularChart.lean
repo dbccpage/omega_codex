@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.AngularRescaling
+import Analysis.Fourier.WavePackets.AngularRescaling
 
 open OAI.Analysis.Fourier.Wave
 

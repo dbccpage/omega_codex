@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ConnectionChartDerivative
-import analysis.hodge_theory.decomposition.LocalAdjointForm
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionChartDerivative
+import Analysis.HodgeTheory.Decomposition.LocalAdjointForm
 
 /-! # Restricted Chart Reconstruction -/
 

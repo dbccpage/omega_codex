@@ -1,11 +1,11 @@
-import three_flat.ram.TickTerminalRootGeometry
-import three_flat.ram.TickTerminalForest
-import three_flat.ram.TickTerminalRoot
-import three_flat.ram.TickTerminalRecords
-import three_flat.ram.TracePrototypeBoot
-import three_flat.ram.TickRootScanInit
-import three_flat.ram.HistoryStageBody
-import three_flat.ram.HistoryStageResources
+import ThreeFlat.RAM.TickTerminalRootGeometry
+import ThreeFlat.RAM.TickTerminalForest
+import ThreeFlat.RAM.TickTerminalRoot
+import ThreeFlat.RAM.TickTerminalRecords
+import ThreeFlat.RAM.TracePrototypeBoot
+import ThreeFlat.RAM.TickRootScanInit
+import ThreeFlat.RAM.HistoryStageBody
+import ThreeFlat.RAM.HistoryStageResources
 
 namespace OAI
 /-! # The selected-history preparation procedure in the real tick operand banks -/

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.Intercept
+import Analysis.LienardCycles.Intercept
 
 namespace OAI
 

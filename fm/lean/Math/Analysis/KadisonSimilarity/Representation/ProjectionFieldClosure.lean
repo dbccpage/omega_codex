@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.IsometricFieldClosure
-import analysis.kadison_similarity.representation.ConullFieldExtension
-import analysis.kadison_similarity.representation.UnitizationFiberClosure
+import Analysis.KadisonSimilarity.Representation.IsometricFieldClosure
+import Analysis.KadisonSimilarity.Representation.ConullFieldExtension
+import Analysis.KadisonSimilarity.Representation.UnitizationFiberClosure
 
 namespace OAI
 

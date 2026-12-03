@@ -1,10 +1,10 @@
-import computability.unique_games.pcp.SourceContextClear
-import computability.unique_games.pcp.SourceDescriptorEmissionLemmas
-import computability.unique_games.pcp.SourceHeaderAccumulate
-import computability.unique_games.pcp.SourceHeaderCounts
-import computability.unique_games.pcp.SourceLoopInitLemmas
-import computability.unique_games.pcp.SourceQueryLoopLemmas
-import computability.unique_games.pcp.SourceSignaturePrepareLemmas
+import Computability.UniqueGames.PCP.SourceContextClear
+import Computability.UniqueGames.PCP.SourceDescriptorEmissionLemmas
+import Computability.UniqueGames.PCP.SourceHeaderAccumulate
+import Computability.UniqueGames.PCP.SourceHeaderCounts
+import Computability.UniqueGames.PCP.SourceLoopInitLemmas
+import Computability.UniqueGames.PCP.SourceQueryLoopLemmas
+import Computability.UniqueGames.PCP.SourceSignaturePrepareLemmas
 
 namespace OAI
 

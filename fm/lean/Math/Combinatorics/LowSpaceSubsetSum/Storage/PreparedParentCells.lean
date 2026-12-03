@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationJoinCells
-import combinatorics.low_space_subset_sum.search.BudgetedPreparedParent
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationJoinCells
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedPreparedParent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOriginalMeasuredShelf
-import hierarchy.DescentOrdinarySignedEmission
+import Hierarchy.DescentDatedOriginalMeasuredShelf
+import Hierarchy.DescentOrdinarySignedEmission
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.OrdinaryLink

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.TensorModulePullback
+import RepresentationTheory.Theta.Geometric.TensorModulePullback
 
 /-! # Poincare Formula Pullback -/
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPruneAlgebra
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneAlgebra
 
 /-! # Trivalent pruning of ordered patch tensor trees
 

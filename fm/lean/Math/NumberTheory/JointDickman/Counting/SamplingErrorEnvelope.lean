@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.KernelDifferenceMoments
-import number_theory.joint_dickman.counting.LagEnvelopeMoments
+import NumberTheory.JointDickman.Probability.KernelDifferenceMoments
+import NumberTheory.JointDickman.Counting.LagEnvelopeMoments
 
 namespace OAI
 

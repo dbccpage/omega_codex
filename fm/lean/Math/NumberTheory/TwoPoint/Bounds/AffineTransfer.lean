@@ -1,4 +1,4 @@
-import number_theory.two_point.Basic
+import NumberTheory.TwoPoint.Basic
 import Mathlib.Data.Nat.ModEq
 import Mathlib.Data.Nat.Dist
 import Mathlib.Analysis.SpecificLimits.Basic

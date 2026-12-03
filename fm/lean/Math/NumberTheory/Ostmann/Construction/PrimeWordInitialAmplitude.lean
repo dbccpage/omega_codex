@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeWordInitialStatistic
-import number_theory.ostmann.construction.WordGraphAmplitude
+import NumberTheory.Ostmann.Construction.PrimeWordInitialStatistic
+import NumberTheory.Ostmann.Construction.WordGraphAmplitude
 
 namespace OAI
 

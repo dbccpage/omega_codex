@@ -1,6 +1,6 @@
-import information_theory.entanglement.HilbertLawRecovery
-import information_theory.entanglement.HilbertLawFinite
-import information_theory.entanglement.FactorizedLawGap
+import InformationTheory.Entanglement.HilbertLawRecovery
+import InformationTheory.Entanglement.HilbertLawFinite
+import InformationTheory.Entanglement.FactorizedLawGap
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.CuntzCopies
-import analysis.weak_infiniteness.MatrixCutToolkit
-import analysis.weak_infiniteness.RectangularComparison
+import Analysis.WeakInfiniteness.CuntzCopies
+import Analysis.WeakInfiniteness.MatrixCutToolkit
+import Analysis.WeakInfiniteness.RectangularComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.CyclicBounds
-import combinatorics.polynomial_vacuum.algebra.CyclicCups
+import Combinatorics.PolynomialVacuum.Algebra.CyclicBounds
+import Combinatorics.PolynomialVacuum.Algebra.CyclicCups
 
 namespace OAI
 

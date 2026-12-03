@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.LocalizedFamily
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import ArithmeticGeometry.Descent.CMVariety.LocalizedFamily
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Fiber Group Laws -/
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBucketImage
-import three_flat.diagonal.TraceBucketDigits
-import three_flat.ram.TraceBucketComparisonArgs
+import ThreeFlat.Diagonal.TraceBucketImage
+import ThreeFlat.Diagonal.TraceBucketDigits
+import ThreeFlat.RAM.TraceBucketComparisonArgs
 
 namespace OAI
 /-! # The numeric reverse candidate in the actual paired-bit trace array -/

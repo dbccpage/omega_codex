@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarSparseStages
-import mathematical_physics.navier_stokes.forced_computation.flow.SuspensionConcatenation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarSparseStages
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SuspensionConcatenation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.JointCoefficientRetainedTest
+import Combinatorics.Progressions.Estimates.JointCoefficientRetainedTest
 
 namespace OAI
 

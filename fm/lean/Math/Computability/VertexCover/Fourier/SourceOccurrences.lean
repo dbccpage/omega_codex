@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.fourier.SourceContexts
-import computability.vertex_cover.fourier.SourceTape
-import computability.vertex_cover.fourier.EmptyContext
-import computability.vertex_cover.reduction.SourceEncoding
+import Computability.VertexCover.Fourier.SourceContexts
+import Computability.VertexCover.Fourier.SourceTape
+import Computability.VertexCover.Fourier.EmptyContext
+import Computability.VertexCover.Reduction.SourceEncoding
 
 namespace OAI
 

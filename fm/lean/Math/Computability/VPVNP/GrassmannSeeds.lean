@@ -1,4 +1,4 @@
-import computability.vpvnp.GrassmannTypes
+import Computability.VPVNP.GrassmannTypes
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.Data.Finset.SymmDiff
 import Mathlib.Logic.Equiv.Fin.Basic

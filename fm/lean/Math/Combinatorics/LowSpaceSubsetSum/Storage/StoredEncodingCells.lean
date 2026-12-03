@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationKeyCells
-import combinatorics.low_space_subset_sum.storage.TrieDictionaryCells
-import combinatorics.low_space_subset_sum.storage.StoredEntry
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationKeyCells
+import Combinatorics.LowSpaceSubsetSum.Storage.TrieDictionaryCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredEntry
 
 namespace OAI
 

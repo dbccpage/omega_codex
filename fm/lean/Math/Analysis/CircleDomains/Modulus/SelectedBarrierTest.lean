@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.RealTestLevelData
-import analysis.circle_domains.selection.GradedRealSelection
-import analysis.circle_domains.modulus.BarrierRebase
+import Analysis.CircleDomains.Selection.RealTestLevelData
+import Analysis.CircleDomains.Selection.GradedRealSelection
+import Analysis.CircleDomains.Modulus.BarrierRebase
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedFirstBlockFamily
-import algebra.finitistic.bar.IntegerStalk
+import Algebra.Finitistic.Selected.SelectedFirstBlockFamily
+import Algebra.Finitistic.Bar.IntegerStalk
 
 namespace OAI
 noncomputable section

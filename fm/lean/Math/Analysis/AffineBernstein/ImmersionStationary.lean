@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.LocalAreaStationarity
-import analysis.affine_bernstein.SmoothGraphChart
+import Analysis.AffineBernstein.LocalAreaStationarity
+import Analysis.AffineBernstein.SmoothGraphChart
 
 namespace OAI
 

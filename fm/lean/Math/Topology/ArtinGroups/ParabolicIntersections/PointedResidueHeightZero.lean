@@ -1,14 +1,14 @@
-import topology.artin_groups.parabolic_intersections.PointedCosetGeometry
-import topology.artin_groups.parabolic_intersections.PointedResidueAllowed
-import topology.artin_groups.parabolic_intersections.PointedCosetExteriorCap
-import topology.artin_groups.parabolic_intersections.PointedNullPatch
-import topology.artin_groups.parabolic_intersections.PointedProfile
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedCap
-import topology.artin_groups.harmonic.ResidueHeightZeroVector
+import Topology.ArtinGroups.ParabolicIntersections.PointedCosetGeometry
+import Topology.ArtinGroups.ParabolicIntersections.PointedResidueAllowed
+import Topology.ArtinGroups.ParabolicIntersections.PointedCosetExteriorCap
+import Topology.ArtinGroups.ParabolicIntersections.PointedNullPatch
+import Topology.ArtinGroups.ParabolicIntersections.PointedProfile
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedCap
+import Topology.ArtinGroups.Harmonic.ResidueHeightZeroVector
 import Mathlib
-import topology.artin_groups.harmonic.CosetVectorNullPatch
-import topology.artin_groups.harmonic.CosetExteriorCap
+import Topology.ArtinGroups.Harmonic.CosetVectorNullPatch
+import Topology.ArtinGroups.Harmonic.CosetExteriorCap
 
 namespace OAI
 

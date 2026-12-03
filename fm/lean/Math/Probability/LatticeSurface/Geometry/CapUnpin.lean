@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.convexity.BoundedBase
-import probability.lattice_surface.geometry.CapReflection
+import Probability.LatticeSurface.Convexity.BoundedBase
+import Probability.LatticeSurface.Geometry.CapReflection
 
 namespace OAI
 

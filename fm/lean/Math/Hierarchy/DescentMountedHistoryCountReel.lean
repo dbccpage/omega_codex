@@ -1,6 +1,6 @@
-import hierarchy.DescentMountedCountWords
-import hierarchy.DescentMountedExteriorInputs
-import hierarchy.DescentNamedCountedReel
+import Hierarchy.DescentMountedCountWords
+import Hierarchy.DescentMountedExteriorInputs
+import Hierarchy.DescentNamedCountedReel
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed

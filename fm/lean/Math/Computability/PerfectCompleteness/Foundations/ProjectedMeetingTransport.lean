@@ -1,5 +1,5 @@
-import computability.perfect_completeness.reduction.FixedRows
-import computability.perfect_completeness.repetition.CleanPhysicalProjectedMeeting
+import Computability.PerfectCompleteness.Reduction.FixedRows
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalProjectedMeeting
 
 namespace OAI
 

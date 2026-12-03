@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPitchModes
-import hierarchy.DescentSelectedSeedPitchRoom
-import hierarchy.DescentRegisteredVenueDegree
+import Hierarchy.DescentNamedPitchModes
+import Hierarchy.DescentSelectedSeedPitchRoom
+import Hierarchy.DescentRegisteredVenueDegree
 
 namespace OAI
 /-! # A single funded pair of live source pitches on every prefix, including the first invalid branch -/

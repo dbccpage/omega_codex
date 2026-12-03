@@ -1,4 +1,4 @@
-import geometry.singular_homology.SingularSubdivision
+import Geometry.SingularHomology.SingularSubdivision
 
 namespace OAI
 

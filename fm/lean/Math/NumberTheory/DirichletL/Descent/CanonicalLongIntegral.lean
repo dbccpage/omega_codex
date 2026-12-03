@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CanonicalLongFull
+import NumberTheory.DirichletL.Descent.CanonicalLongFull
 
 namespace OAI
 

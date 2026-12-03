@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNPolynomial
-import combinatorics.chromatic.walls.HNMatrixTriangular
+import Combinatorics.Chromatic.Shuffle.HNPolynomial
+import Combinatorics.Chromatic.Walls.HNMatrixTriangular
 
 namespace OAI
 

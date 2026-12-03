@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceFixedEnergy
-import number_theory.dirichlet_l.moments.FirstAllocationGaussEnergy
-import number_theory.dirichlet_l.moments.FirstMaskedInput
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceFixedEnergy
+import NumberTheory.DirichletL.Moments.FirstAllocationGaussEnergy
+import NumberTheory.DirichletL.Moments.FirstMaskedInput
 
 namespace OAI
 

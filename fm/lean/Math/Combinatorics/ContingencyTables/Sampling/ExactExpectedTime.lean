@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ExactGatePublic
-import combinatorics.contingency_tables.sampling.ExactPublicLaw
-import combinatorics.contingency_tables.machines.QuadraticPrefixRuntime
+import Combinatorics.ContingencyTables.Sampling.ExactGatePublic
+import Combinatorics.ContingencyTables.Sampling.ExactPublicLaw
+import Combinatorics.ContingencyTables.Machines.QuadraticPrefixRuntime
 
 namespace OAI
 

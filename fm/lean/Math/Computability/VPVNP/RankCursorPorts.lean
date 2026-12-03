@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCursorRegisters
-import computability.vpvnp.RankQueryStackEngineSpec
+import Computability.VPVNP.RankCursorRegisters
+import Computability.VPVNP.RankQueryStackEngineSpec
 
 /-! # Stack layout of a complete rank scan
 

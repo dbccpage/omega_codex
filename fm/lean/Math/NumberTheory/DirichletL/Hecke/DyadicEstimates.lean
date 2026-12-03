@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DyadicContour
+import NumberTheory.DirichletL.Hecke.DyadicContour
 
 namespace OAI
 

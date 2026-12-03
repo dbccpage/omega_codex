@@ -1,4 +1,4 @@
-import topology.coarse_assembly.IsometryDilation
+import Topology.CoarseAssembly.IsometryDilation
 
 namespace OAI
 

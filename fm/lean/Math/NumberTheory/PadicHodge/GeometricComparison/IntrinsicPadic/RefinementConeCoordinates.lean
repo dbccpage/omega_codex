@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GlobalConeCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CommonGlobal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GlobalRefinementMaps
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeRefinementComponents
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeComponentCongr
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GlobalConeCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CommonGlobal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GlobalRefinementMaps
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeRefinementComponents
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeComponentCongr
 
 /-! # Refinement Cone Coordinates -/
 

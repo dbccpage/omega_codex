@@ -1,5 +1,5 @@
-import geometry.ruled_covering.Singular
-import geometry.ruled_covering.ConvexBases
+import Geometry.RuledCovering.Singular
+import Geometry.RuledCovering.ConvexBases
 
 namespace OAI
 

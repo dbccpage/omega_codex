@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkRankSpace
-import computability.vpvnp.CompressorSlicePreparation
+import Computability.VPVNP.CompressorRecordsShrinkRankSpace
+import Computability.VPVNP.CompressorSlicePreparation
 
 /-!
 # Running the packed rank and list arena from arbitrary memory

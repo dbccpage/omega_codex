@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PartitionWeakGradient
-import analysis.circle_domains.sobolev.CutoffEnergyAlgebra
+import Analysis.CircleDomains.Sobolev.PartitionWeakGradient
+import Analysis.CircleDomains.Sobolev.CutoffEnergyAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.cubical.Sections
-import representation_theory.theta.geometric.CommonCubicalEmbedding
+import RepresentationTheory.Theta.Geometric.Cubical.Sections
+import RepresentationTheory.Theta.Geometric.CommonCubicalEmbedding
 
 /-! # Arguments -/
 

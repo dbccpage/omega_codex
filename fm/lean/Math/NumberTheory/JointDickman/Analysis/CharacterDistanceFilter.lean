@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeDistanceComparison
+import NumberTheory.JointDickman.Arithmetic.PrimeDistanceComparison
 
 namespace OAI
 

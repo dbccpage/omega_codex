@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.RegularPairingChoiceBound
-import geometry.rcd.sobolev.HessianLocality
-import geometry.rcd.coordinates.LocalPoissonRegularExtension
-import geometry.rcd.coordinates.LocalConstantRepresentative
-import geometry.rcd.metric.LocalDensitySource
+import Geometry.RCD.Coordinates.RegularPairingChoiceBound
+import Geometry.RCD.Sobolev.HessianLocality
+import Geometry.RCD.Coordinates.LocalPoissonRegularExtension
+import Geometry.RCD.Coordinates.LocalConstantRepresentative
+import Geometry.RCD.Metric.LocalDensitySource
 
 namespace OAI
 

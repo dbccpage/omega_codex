@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.material.Curls
+import MathematicalPhysics.NavierStokes.Material.Curls
 
 namespace OAI
 

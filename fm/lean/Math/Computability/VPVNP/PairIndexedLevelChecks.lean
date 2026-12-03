@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSelectedLevelChecks
-import computability.vpvnp.PairTraversalRoles
+import Computability.VPVNP.PairSelectedLevelChecks
+import Computability.VPVNP.PairTraversalRoles
 
 /-!
 # Numerical layer bases in the selected worker contracts

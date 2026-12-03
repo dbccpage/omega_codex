@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedFrozenPrefixStageData
-import combinatorics.progressions.geometry.CertifiedFullChartForwardEarlyTree
-import combinatorics.progressions.polynomial.PreparedFiniteForwardPolynomialCap
+import Combinatorics.Progressions.Estimates.AllocatedFrozenPrefixStageData
+import Combinatorics.Progressions.Geometry.CertifiedFullChartForwardEarlyTree
+import Combinatorics.Progressions.Polynomial.PreparedFiniteForwardPolynomialCap
 
 namespace OAI
 

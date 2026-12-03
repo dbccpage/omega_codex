@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FiniteVerticalBins
+import Analysis.LipschitzHilbert.Fourier.FiniteVerticalBins
 
 namespace OAI
 

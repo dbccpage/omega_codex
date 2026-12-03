@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.Stretch
+import Analysis.DiamondDistortion.Stretch
 
 namespace OAI
 

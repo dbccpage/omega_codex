@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.MatrixApproximation
-import number_theory.quaternion.arithmetic.ExceptionalApproximation
-import number_theory.quaternion.arithmetic.AdelicPolynomialCurves
-import number_theory.quaternion.arithmetic.GeometricStructure
+import NumberTheory.Quaternion.Arithmetic.MatrixApproximation
+import NumberTheory.Quaternion.Arithmetic.ExceptionalApproximation
+import NumberTheory.Quaternion.Arithmetic.AdelicPolynomialCurves
+import NumberTheory.Quaternion.Arithmetic.GeometricStructure
 
 /-! # Strong Approximation Reduction -/
 

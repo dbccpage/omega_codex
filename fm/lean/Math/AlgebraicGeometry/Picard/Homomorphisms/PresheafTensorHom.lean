@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.PresheafHomSheaf
-import algebraic_geometry.picard.homomorphisms.TensorFunctors
+import AlgebraicGeometry.Picard.Homomorphisms.PresheafHomSheaf
+import AlgebraicGeometry.Picard.Homomorphisms.TensorFunctors
 
 /-! # Presheaf Tensor Hom -/
 

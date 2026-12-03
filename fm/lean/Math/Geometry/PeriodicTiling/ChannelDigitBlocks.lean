@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.LabeledDigitBlocks
-import geometry.periodic_tiling.CyclicCRT
+import Geometry.PeriodicTiling.LabeledDigitBlocks
+import Geometry.PeriodicTiling.CyclicCRT
 
 namespace OAI
 

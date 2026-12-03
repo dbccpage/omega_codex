@@ -1,7 +1,7 @@
-import computability.border_vnp.CoverDeckDigitFrames
-import computability.border_vnp.PackedDeckCandidateCost
-import computability.border_vnp.PackedDeckWeightedChoice
-import computability.rational_hitting.Feasibility
+import Computability.BorderVNP.CoverDeckDigitFrames
+import Computability.BorderVNP.PackedDeckCandidateCost
+import Computability.BorderVNP.PackedDeckWeightedChoice
+import Computability.RationalHitting.Feasibility
 
 /-!
 # Linear-volume cost of the finite pack choice

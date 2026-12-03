@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ActualDistanceEstimate
+import MeasureTheory.Falconer.Estimates.ActualDistanceEstimate
 
 namespace OAI
 

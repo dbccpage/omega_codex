@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarSymmetryAllTests
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.SymmetryAxis
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.UnitFrameTargets
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarFrameTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarSymmetryAllTests
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.SymmetryAxis
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.UnitFrameTargets
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarFrameTarget
 
 /-! # Diagonal Torsion Frame -/
 

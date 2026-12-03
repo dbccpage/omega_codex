@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshVertexPrefix
-import computability.vpvnp.PairRefreshTraversalMapBody
+import Computability.VPVNP.PairRefreshVertexPrefix
+import Computability.VPVNP.PairRefreshTraversalMapBody
 
 /-!
 # Executing a complete refresh role from the popped DFS node

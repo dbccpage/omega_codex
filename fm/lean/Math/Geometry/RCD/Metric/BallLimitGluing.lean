@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LipschitzCompactSubsequence
+import Geometry.RCD.Sobolev.LipschitzCompactSubsequence
 
 namespace OAI
 

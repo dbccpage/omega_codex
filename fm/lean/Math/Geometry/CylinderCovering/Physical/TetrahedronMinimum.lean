@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.physical.Minimum
+import Geometry.CylinderCovering.Physical.Minimum
 
 namespace OAI
 

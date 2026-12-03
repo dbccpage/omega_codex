@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SingularExcision
+import GroupTheory.FiniteType.SingularExcision
 
 namespace OAI
 

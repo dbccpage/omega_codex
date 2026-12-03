@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.BaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseChange
 import Mathlib.CategoryTheory.Conj
 
 /-! # Open Base Change -/

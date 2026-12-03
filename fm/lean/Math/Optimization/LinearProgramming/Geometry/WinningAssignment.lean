@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.RegisteredCircuits
-import optimization.linear_programming.geometry.RationalSubspace
+import Optimization.LinearProgramming.Geometry.RegisteredCircuits
+import Optimization.LinearProgramming.Geometry.RationalSubspace
 
 /-! The hidden sign is fixed by the rational row spaces even when the admissible
 minor assignment changes after a restart. -/

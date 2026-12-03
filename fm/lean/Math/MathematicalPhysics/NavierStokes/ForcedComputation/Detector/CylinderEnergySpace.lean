@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderSolution
-import mathematical_physics.navier_stokes.shear_flows.EnergyCalculus
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderSolution
+import MathematicalPhysics.NavierStokes.ShearFlows.EnergyCalculus
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

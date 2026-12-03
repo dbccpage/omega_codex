@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineExpanderTableRows
+import Computability.UniqueGames.Machines.MachineExpanderTableRows
 
 namespace OAI
 

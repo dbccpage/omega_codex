@@ -1,7 +1,7 @@
-import optimization.linear_programming.oracle_spec.CampaignPlay
-import optimization.linear_programming.oracle_spec.PriceUniform
-import optimization.linear_programming.price_game.ControlSign
-import optimization.linear_programming.price_game.ControlCampaignWirePolynomial
+import Optimization.LinearProgramming.OracleSpec.CampaignPlay
+import Optimization.LinearProgramming.OracleSpec.PriceUniform
+import Optimization.LinearProgramming.PriceGame.ControlSign
+import Optimization.LinearProgramming.PriceGame.ControlCampaignWirePolynomial
 
 /-! Specialize the independent oracle-machine theorem to the paper's single fixed public
 campaign, including its concrete program, terminal sign, saved bit tape and full clock. -/

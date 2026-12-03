@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedGlobalSource
-import hierarchy.ProbeAccountQuotes
+import Hierarchy.ProbeFixedGlobalSource
+import Hierarchy.ProbeAccountQuotes
 
 namespace OAI
 /-! # Payload and cooling votes obtained from the native, dated scalar scans -/

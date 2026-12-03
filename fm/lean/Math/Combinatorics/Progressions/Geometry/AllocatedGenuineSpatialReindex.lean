@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PhysicalCubeWindowReindex
-import combinatorics.progressions.geometry.AllocatedAmbientBoxTests
+import Combinatorics.Progressions.Estimates.PhysicalCubeWindowReindex
+import Combinatorics.Progressions.Geometry.AllocatedAmbientBoxTests
 
 namespace OAI
 

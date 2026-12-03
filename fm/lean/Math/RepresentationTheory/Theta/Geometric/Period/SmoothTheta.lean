@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.period.ThetaAt
-import representation_theory.theta.geometric.period.CoverLocalSections
-import representation_theory.theta.geometric.complex.CovectorForms
-import representation_theory.theta.geometric.complex.CovectorPurity
-import algebraic_geometry.complex_points.analytic.IntrinsicDerivativeScalars
+import RepresentationTheory.Theta.Geometric.Period.ThetaAt
+import RepresentationTheory.Theta.Geometric.Period.CoverLocalSections
+import RepresentationTheory.Theta.Geometric.Complex.CovectorForms
+import RepresentationTheory.Theta.Geometric.Complex.CovectorPurity
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicDerivativeScalars
 
 /-! # Smooth Theta -/
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.DriverBudget
+import Geometry.Hirsch.DriverBudget
 
 noncomputable section
 

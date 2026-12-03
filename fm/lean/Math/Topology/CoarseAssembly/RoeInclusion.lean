@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.InclusionModule
-import topology.coarse_assembly.RoeTransfer
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.InclusionModule
+import Topology.CoarseAssembly.RoeTransfer
 
 namespace OAI
 

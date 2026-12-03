@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.VectorBesselTransfer
+import Analysis.RieszRectifiability.Packing.VectorBesselTransfer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverSeedBudget
-import hierarchy.GridSelfHeader
-import three_flat.diagonal.HistorySelectedChronology
+import Hierarchy.TraceReceiverSeedBudget
+import Hierarchy.GridSelfHeader
+import ThreeFlat.Diagonal.HistorySelectedChronology
 
 namespace OAI
 /-! # Exact S43 pair widths for the original physical receiver input -/

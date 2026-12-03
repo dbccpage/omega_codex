@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.FinitelySupportedUnitRows
-import combinatorics.chromatic.walls.StringReorderingEnergy
+import Combinatorics.Chromatic.GradedAlgebra.FinitelySupportedUnitRows
+import Combinatorics.Chromatic.Walls.StringReorderingEnergy
 
 namespace OAI
 

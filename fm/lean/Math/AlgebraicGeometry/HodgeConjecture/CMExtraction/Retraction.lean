@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckePushforward
-import algebraic_geometry.hodge_conjecture.cm_extraction.CosetsKernel
-import representation_theory.theta.geometric.active.Basis
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckePushforward
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CosetsKernel
+import RepresentationTheory.Theta.Geometric.Active.Basis
 
 /-! # Retraction -/
 

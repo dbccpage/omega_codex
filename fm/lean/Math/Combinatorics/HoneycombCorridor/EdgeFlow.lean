@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.Basic
-import combinatorics.honeycomb_corridor.IntegerPotential
+import Combinatorics.HoneycombCorridor.Basic
+import Combinatorics.HoneycombCorridor.IntegerPotential
 
 namespace OAI
 

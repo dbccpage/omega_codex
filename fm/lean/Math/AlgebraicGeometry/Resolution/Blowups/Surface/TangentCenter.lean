@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.TangentCenterChoice
-import algebraic_geometry.resolution.blowups.component.Choice
+import AlgebraicGeometry.Resolution.Blowups.Surface.TangentCenterChoice
+import AlgebraicGeometry.Resolution.Blowups.Component.Choice
 
 /-! # Tangent Center -/
 

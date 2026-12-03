@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.RayUnramified
+import NumberTheory.PrimePackets.RayUnramified
 
 namespace OAI
 

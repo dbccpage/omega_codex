@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeBeadBreeze
-import computability.near_square_root.InterchangeBeadThreshold
-import computability.near_square_root.InterchangeRadix
-import computability.near_square_root.InterchangeBinaryBridge
+import Computability.NearSquareRoot.InterchangeBeadBreeze
+import Computability.NearSquareRoot.InterchangeBeadThreshold
+import Computability.NearSquareRoot.InterchangeRadix
+import Computability.NearSquareRoot.InterchangeBinaryBridge
 
 /-!
 # Uniform prime-radix interchange on ordinary P192 bead records

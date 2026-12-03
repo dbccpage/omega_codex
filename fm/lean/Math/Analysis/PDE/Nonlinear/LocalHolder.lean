@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.CutoffHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.CutoffHolder
 
 /-! Extension by zero of a Hölder field whose support is strictly inside a ball. -/
 

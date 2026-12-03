@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.ExactTargetOdometer
-import computability.perfect_completeness.machines.SourceClauseCountMachine
-import computability.perfect_completeness.machines.TupleInitializationMachine
+import Computability.PerfectCompleteness.Machines.ExactTargetOdometer
+import Computability.PerfectCompleteness.Machines.SourceClauseCountMachine
+import Computability.PerfectCompleteness.Machines.TupleInitializationMachine
 
 namespace OAI
 

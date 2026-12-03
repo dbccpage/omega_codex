@@ -1,4 +1,4 @@
-import computability.border_vnp.Model
+import Computability.BorderVNP.Model
 
 namespace OAI
 /-! # Degree-component border approximation for a bounded computation model

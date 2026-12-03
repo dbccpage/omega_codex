@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.LocalIsomorphismsIs
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationReduction
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LocalIsomorphismsIs
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationReduction
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 

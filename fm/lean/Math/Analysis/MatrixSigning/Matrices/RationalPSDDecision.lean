@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.EliminationCompleteness
+import Analysis.MatrixSigning.Matrices.EliminationCompleteness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealifiedTripleLayers
-import combinatorics.progressions.geometry.CoordinateSubstitutionAlgebra
+import Combinatorics.Progressions.Estimates.RealifiedTripleLayers
+import Combinatorics.Progressions.Geometry.CoordinateSubstitutionAlgebra
 
 namespace OAI
 

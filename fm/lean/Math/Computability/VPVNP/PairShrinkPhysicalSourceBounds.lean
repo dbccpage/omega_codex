@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkSlotPhysicalSpace
-import computability.vpvnp.CompressorShrinkTablesPhysical
-import computability.vpvnp.PairShrinkOldTableTransfer
+import Computability.VPVNP.CompressorShrinkSlotPhysicalSpace
+import Computability.VPVNP.CompressorShrinkTablesPhysical
+import Computability.VPVNP.PairShrinkOldTableTransfer
 
 /-!
 # Physical extents of a shrinking level's resident sources

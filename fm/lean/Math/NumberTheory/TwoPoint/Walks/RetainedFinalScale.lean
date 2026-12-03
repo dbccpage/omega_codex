@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.WeightedRetainedBins
-import number_theory.two_point.bounds.PaddingBinCount
-import number_theory.two_point.bounds.FinalErrorScale
+import NumberTheory.TwoPoint.Bounds.WeightedRetainedBins
+import NumberTheory.TwoPoint.Bounds.PaddingBinCount
+import NumberTheory.TwoPoint.Bounds.FinalErrorScale
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.RouteExpanders
+import ThreeFlat.RouteExpanders
 
 namespace OAI
 /-! # Regular graphs at the two concentrator scales

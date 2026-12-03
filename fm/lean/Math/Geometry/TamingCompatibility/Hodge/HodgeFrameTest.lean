@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.RawNormal
-import geometry.taming_compatibility.hodge.HodgeLocalCodifferential
+import Geometry.TamingCompatibility.Functional.RawNormal
+import Geometry.TamingCompatibility.Hodge.HodgeLocalCodifferential
 
 namespace OAI
 

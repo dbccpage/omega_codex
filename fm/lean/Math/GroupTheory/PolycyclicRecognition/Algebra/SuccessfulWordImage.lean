@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.EventualPolynomialImage
-import group_theory.polycyclic_recognition.algebra.DifferenceWordImage
-import group_theory.polycyclic_recognition.analysis.SampledSuccessfulVolume
+import GroupTheory.PolycyclicRecognition.Analysis.EventualPolynomialImage
+import GroupTheory.PolycyclicRecognition.Algebra.DifferenceWordImage
+import GroupTheory.PolycyclicRecognition.Analysis.SampledSuccessfulVolume
 
 namespace OAI
 

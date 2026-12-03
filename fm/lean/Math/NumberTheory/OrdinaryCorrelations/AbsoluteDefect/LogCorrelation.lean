@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.SumIntegralError
-import number_theory.ordinary_correlations.absolute_defect.EnergyLeGram
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SumIntegralError
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.EnergyLeGram
 
 namespace OAI
 

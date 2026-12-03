@@ -1,6 +1,6 @@
-import geometry.rcd.transport.FiniteContinuousChord
-import geometry.rcd.transport.ReducedDyadicChord
-import geometry.rcd.transport.RenyiChord
+import Geometry.RCD.Transport.FiniteContinuousChord
+import Geometry.RCD.Transport.ReducedDyadicChord
+import Geometry.RCD.Transport.RenyiChord
 
 namespace OAI
 

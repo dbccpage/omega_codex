@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateCancellation
-import number_theory.ostmann.characters.HigherBiasHarmonicAssembly
-import number_theory.ostmann.characters.TemplateOneSidedCancellationTerminalActual
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCancellation
+import NumberTheory.Ostmann.Characters.HigherBiasHarmonicAssembly
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationTerminalActual
 
 namespace OAI
 

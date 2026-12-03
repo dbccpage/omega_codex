@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.stability.StableRootInverse
-import probability.sk_gap.entropy.WeightedMean
-import probability.sk_gap.localization.PhiHessianBridge
-import probability.sk_gap.stability.LiteralStableControl
+import Probability.SKGap.Stability.StableRootInverse
+import Probability.SKGap.Entropy.WeightedMean
+import Probability.SKGap.Localization.PhiHessianBridge
+import Probability.SKGap.Stability.LiteralStableControl
 
 namespace OAI
 

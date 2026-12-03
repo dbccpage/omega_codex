@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.chinese_remainder.AdditiveCharacters
-import number_theory.dirichlet_l.gauss_sum.FiniteFourier
-import number_theory.dirichlet_l.gauss_sum.ChineseRemainder
+import NumberTheory.DirichletL.ChineseRemainder.AdditiveCharacters
+import NumberTheory.DirichletL.GaussSum.FiniteFourier
+import NumberTheory.DirichletL.GaussSum.ChineseRemainder
 
 namespace OAI
 

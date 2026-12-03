@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedCorrectionSamples
-import combinatorics.contingency_tables.rooted.RootedRatioSamples
-import combinatorics.contingency_tables.counting.CompanionOracleSchedule
+import Combinatorics.ContingencyTables.Rooted.RootedCorrectionSamples
+import Combinatorics.ContingencyTables.Rooted.RootedRatioSamples
+import Combinatorics.ContingencyTables.Counting.CompanionOracleSchedule
 
 namespace OAI
 

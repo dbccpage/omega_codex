@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomReportBundle
-import computability.border_vnp.PackedBottomNamedReads
-import computability.border_vnp.PackedGridSidecar
+import Computability.BorderVNP.PackedBottomReportBundle
+import Computability.BorderVNP.PackedBottomNamedReads
+import Computability.BorderVNP.PackedGridSidecar
 
 /-! # Resolving bottom source names against the actual ordered use stream
 

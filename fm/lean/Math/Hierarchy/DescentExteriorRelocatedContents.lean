@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorContent
+import Hierarchy.DescentExteriorContent
 
 namespace OAI
 /-! # Transporting the contents of all seventeen banks through the native copy -/

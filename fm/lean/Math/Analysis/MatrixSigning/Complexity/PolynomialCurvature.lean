@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialScalar
-import analysis.matrix_signing.complexity.PolynomialLists
-import analysis.matrix_signing.complexity.PolynomialRoots
-import analysis.matrix_signing.complexity.PolynomialStored
-import analysis.matrix_signing.realization.CurvatureRealization
-import analysis.matrix_signing.realization.EndpointRealization
+import Analysis.MatrixSigning.Complexity.PolynomialScalar
+import Analysis.MatrixSigning.Complexity.PolynomialLists
+import Analysis.MatrixSigning.Complexity.PolynomialRoots
+import Analysis.MatrixSigning.Complexity.PolynomialStored
+import Analysis.MatrixSigning.Realization.CurvatureRealization
+import Analysis.MatrixSigning.Realization.EndpointRealization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveSurfaceInitialCharts
-import analysis.riesz_rectifiability.restart.ActiveSurfaceChartInductionStep
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceInitialCharts
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceChartInductionStep
 
 namespace OAI
 

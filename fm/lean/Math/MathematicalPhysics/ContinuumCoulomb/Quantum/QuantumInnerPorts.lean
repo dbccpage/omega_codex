@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridPorts
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridPorts
 
 namespace OAI
 

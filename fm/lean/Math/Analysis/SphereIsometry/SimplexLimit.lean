@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.ProbabilitySimplex
+import Analysis.SphereIsometry.ProbabilitySimplex
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 import Mathlib.Topology.Sequences

@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.ResidueKernelNormBounds
-import number_theory.ostmann.characters.SparseKernelScalar
+import NumberTheory.Ostmann.Supply.ResidueKernelNormBounds
+import NumberTheory.Ostmann.Characters.SparseKernelScalar
 
 namespace OAI
 

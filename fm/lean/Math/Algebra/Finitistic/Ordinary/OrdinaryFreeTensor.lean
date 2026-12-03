@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryTensorExactness
+import Algebra.Finitistic.Ordinary.OrdinaryTensorExactness
 import Mathlib.LinearAlgebra.Finsupp.LSum
 import Mathlib.Algebra.Algebra.Opposite
 

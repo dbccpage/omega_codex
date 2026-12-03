@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordRefreshDeterminism
+import Computability.VPVNP.CompressorRecordRefreshDeterminism
 
 /-!
 # Intermediate source records of a native degree refresh

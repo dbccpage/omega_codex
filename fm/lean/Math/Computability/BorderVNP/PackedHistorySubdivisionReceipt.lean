@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistorySubdivisionBatch
-import computability.border_vnp.ShortenEnrichedSiteExecution
-import computability.border_vnp.PackedHistoryNamedState
+import Computability.BorderVNP.PackedHistorySubdivisionBatch
+import Computability.BorderVNP.ShortenEnrichedSiteExecution
+import Computability.BorderVNP.PackedHistoryNamedState
 
 /-! # Installing the computed initial rows in the enriched physical history -/
 

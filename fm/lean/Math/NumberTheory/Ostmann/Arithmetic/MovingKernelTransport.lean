@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GiantDiscreteTransport
+import NumberTheory.Ostmann.Construction.GiantDiscreteTransport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.AlignedFreeCoordinates
-import combinatorics.balanced_ryser.local.AlignmentNoBias
-import combinatorics.balanced_ryser.probability.FiniteConditionalRatios
+import Combinatorics.BalancedRyser.Local.AlignedFreeCoordinates
+import Combinatorics.BalancedRyser.Local.AlignmentNoBias
+import Combinatorics.BalancedRyser.Probability.FiniteConditionalRatios
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SetupGuard
-import algorithms.subexponential_sat.CeilingDivisionPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SetupGuard
+import Algorithms.SubexponentialSAT.CeilingDivisionPrograms
 
 namespace OAI.Algorithms
 

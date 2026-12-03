@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PaddingDeletionComparison
-import number_theory.two_point.walks.TupleDeletionNormalizer
+import NumberTheory.TwoPoint.Bounds.PaddingDeletionComparison
+import NumberTheory.TwoPoint.Walks.TupleDeletionNormalizer
 
 namespace OAI
 

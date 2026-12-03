@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.smooth.RegularSequence
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RegularSequence
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Concatenated Regularity -/

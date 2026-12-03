@@ -1,5 +1,5 @@
-import probability.switch_chain.DisjointEncoding
-import probability.switch_chain.OrthogonalPairResampling
+import Probability.SwitchChain.DisjointEncoding
+import Probability.SwitchChain.OrthogonalPairResampling
 
 namespace OAI
 

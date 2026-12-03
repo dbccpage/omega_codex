@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RelativeMatrixPreparation
-import analysis.kadison_kastler.RelativeBicentralizerGap
+import Analysis.KadisonKastler.RelativeMatrixPreparation
+import Analysis.KadisonKastler.RelativeBicentralizerGap
 
 namespace OAI
 

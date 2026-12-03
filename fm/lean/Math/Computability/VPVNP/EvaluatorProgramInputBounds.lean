@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorProgramRawSafety
-import computability.vpvnp.EvaluatorScheduleBudget
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.EvaluatorProgramRawSafety
+import Computability.VPVNP.EvaluatorScheduleBudget
+import Computability.VPVNP.PolynomialBounds
 
 /-!
 # Advice and clock bounds for the evaluator with its input parser

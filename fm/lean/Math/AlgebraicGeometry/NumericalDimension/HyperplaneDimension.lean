@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.ExceptionalFibers
-import algebraic_geometry.numerical_dimension.KltMembers
+import AlgebraicGeometry.NumericalDimension.ExceptionalFibers
+import AlgebraicGeometry.NumericalDimension.KltMembers
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.FiberPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.FiberPolynomial
 
 /-! # Specialization -/
 

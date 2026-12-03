@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.TierLifetimes
-import combinatorics.uniform_k_server.TierKeys
+import Combinatorics.UniformKServer.TierLifetimes
+import Combinatorics.UniformKServer.TierKeys
 
 namespace OAI
 

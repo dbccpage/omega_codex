@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PolynomialGrowthDegree
+import ArithmeticGeometry.OrdinaryLocus.Openness.PolynomialGrowthDegree
 
 /-! # Polynomial Rank Sandwich -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleStagingMarks
-import computability.near_square_root.ScheduleStagingSerializeTape
-import computability.near_square_root.ScheduleInterpreterSpace
+import Computability.NearSquareRoot.ScheduleStagingMarks
+import Computability.NearSquareRoot.ScheduleStagingSerializeTape
+import Computability.NearSquareRoot.ScheduleInterpreterSpace
 
 /-! # Generating the fixed fence width from literal input
 

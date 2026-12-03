@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.repetition.Completion
-import computability.vertex_cover.repetition.SelectedCommon
-import computability.vertex_cover.repetition.SelectedLikelihood
-import computability.vertex_cover.repetition.RevealFactorization
+import Computability.VertexCover.Repetition.Completion
+import Computability.VertexCover.Repetition.SelectedCommon
+import Computability.VertexCover.Repetition.SelectedLikelihood
+import Computability.VertexCover.Repetition.RevealFactorization
 
 namespace OAI
 

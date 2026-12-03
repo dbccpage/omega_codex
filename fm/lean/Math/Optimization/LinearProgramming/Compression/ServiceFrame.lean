@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ServiceState
+import Optimization.LinearProgramming.Compression.ServiceState
 
 /-! Exact live bounds for the original matrices and the currently stored sorted rows.
 Scratch scalars above the last live row have no prescribed value. -/

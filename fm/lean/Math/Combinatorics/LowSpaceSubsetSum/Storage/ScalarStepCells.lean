@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.ScalarGroupCells
-import combinatorics.low_space_subset_sum.search.BudgetedStreamStep
+import Combinatorics.LowSpaceSubsetSum.Storage.ScalarGroupCells
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedStreamStep
 
 namespace OAI
 

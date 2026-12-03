@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.MixedPureConcentrationCoordinates
-import number_theory.padic_hodge.integral_comparison.projective_point.SupportedClass
-import number_theory.padic_hodge.integral_comparison.projective_refinement.AffineTerms
+import NumberTheory.PadicHodge.IntegralComparison.MixedPureConcentrationCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.SupportedClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.AffineTerms
 
 /-! # Concentration Coordinates -/
 

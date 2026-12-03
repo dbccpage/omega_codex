@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.DivisorDescent
-import algebraic_geometry.cycle_class.thom.normalization.PrincipalZero
+import AlgebraicGeometry.CycleClass.Thom.DivisorDescent
+import AlgebraicGeometry.CycleClass.Thom.Normalization.PrincipalZero
 
 /-! # Principal Descent -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.AverageOverlap
-import probability.sk_barriers.hierarchy.BlockAdaptiveOverlap
-import probability.sk_barriers.interpolation.AdaptivePositivePath
+import Probability.SKBarriers.Hierarchy.AverageOverlap
+import Probability.SKBarriers.Hierarchy.BlockAdaptiveOverlap
+import Probability.SKBarriers.Interpolation.AdaptivePositivePath
 
 namespace OAI
 

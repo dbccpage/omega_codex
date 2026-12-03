@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeGram
-import computability.near_square_root.InterchangeLabelRectangles
-import computability.near_square_root.InterchangeRank
-import computability.near_square_root.InterchangeStageCost
+import Computability.NearSquareRoot.InterchangeGram
+import Computability.NearSquareRoot.InterchangeLabelRectangles
+import Computability.NearSquareRoot.InterchangeRank
+import Computability.NearSquareRoot.InterchangeStageCost
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 /-!

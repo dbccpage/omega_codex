@@ -1,5 +1,5 @@
-import analysis.o_infinity.ClockFragmentation
-import analysis.o_infinity.ConnectedCocycleGluing
+import Analysis.OInfinity.ClockFragmentation
+import Analysis.OInfinity.ConnectedCocycleGluing
 
 namespace OAI
 

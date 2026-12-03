@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.OrdinaryDivision
-import algebraic_geometry.abelian_scheme.frobenius_kernel.TorsionTower
+import AlgebraicGeometry.Picard.Homomorphisms.OrdinaryDivision
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.TorsionTower
 import Mathlib.GroupTheory.Index
 
 /-! # Torsion Counts -/

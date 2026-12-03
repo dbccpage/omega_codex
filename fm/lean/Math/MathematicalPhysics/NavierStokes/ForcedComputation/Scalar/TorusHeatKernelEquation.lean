@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatPositiveSmooth
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatPositiveSmooth
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.BitNetwork
+import ThreeFlat.BitNetwork
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 namespace OAI

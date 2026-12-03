@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicFixedFactorization
-import representation_theory.theta.kernel.IntrinsicSplitDescent
+import RepresentationTheory.Theta.Kernel.IntrinsicFixedFactorization
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitDescent
 
 /-! # Intrinsic Determinant Factorization -/
 

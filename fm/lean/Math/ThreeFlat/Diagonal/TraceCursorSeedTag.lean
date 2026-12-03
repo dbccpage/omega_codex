@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceCursorSlotControl
-import three_flat.ram.HistoryStageBody
+import ThreeFlat.Diagonal.TraceCursorSlotControl
+import ThreeFlat.RAM.HistoryStageBody
 
 namespace OAI
 /-! # The selected seed kind at the post-increment address -/

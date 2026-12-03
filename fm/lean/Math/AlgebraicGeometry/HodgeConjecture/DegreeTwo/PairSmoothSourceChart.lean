@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairProductSupport
-import algebraic_geometry.hodge_conjecture.degree_two.ImmersionSmoothPullback
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothOpenChartTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairProductSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ImmersionSmoothPullback
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothOpenChartTrace
 
 /-! # Pair Smooth Source Chart -/
 

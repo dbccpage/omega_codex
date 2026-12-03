@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.SelbergWeightBound
-import number_theory.egyptian_fractions.SelbergErrorBound
-import number_theory.egyptian_fractions.DivisorTupleBounds
+import NumberTheory.EgyptianFractions.SelbergWeightBound
+import NumberTheory.EgyptianFractions.SelbergErrorBound
+import NumberTheory.EgyptianFractions.DivisorTupleBounds
 
 namespace OAI
 noncomputable section

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetWindowResidentSources
-import hierarchy.DescentPeerRankFits
-import hierarchy.DescentRecipeClosedReset
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentResetWindowResidentSources
+import Hierarchy.DescentPeerRankFits
+import Hierarchy.DescentRecipeClosedReset
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Four shared native comparisons for the source class of a reset cable -/

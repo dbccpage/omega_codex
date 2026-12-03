@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.CochainFlasque
-import algebraic_topology.cohomology.singular.OpenSheafComparison
-import algebraic_topology.cohomology.singular.SheafResolution
-import algebraic_topology.cohomology.singular.OpenParacompact
+import AlgebraicTopology.Cohomology.Singular.CochainFlasque
+import AlgebraicTopology.Cohomology.Singular.OpenSheafComparison
+import AlgebraicTopology.Cohomology.Singular.SheafResolution
+import AlgebraicTopology.Cohomology.Singular.OpenParacompact
 
 /-! # Sheaf Flasque -/
 

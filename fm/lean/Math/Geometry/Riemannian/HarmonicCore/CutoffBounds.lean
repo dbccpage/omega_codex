@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.InteriorDerivative
+import Geometry.Riemannian.HarmonicCore.InteriorDerivative
 
 namespace OAI
 

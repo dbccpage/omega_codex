@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.storage.SubsetCells
-import combinatorics.low_space_subset_sum.streams.MeasuredMixerCount
-import combinatorics.low_space_subset_sum.storage.MeasuredSortCells
-import combinatorics.low_space_subset_sum.representation.RepresentationKeyCells
+import Combinatorics.LowSpaceSubsetSum.Storage.SubsetCells
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredMixerCount
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredSortCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationKeyCells
 
 namespace OAI
 

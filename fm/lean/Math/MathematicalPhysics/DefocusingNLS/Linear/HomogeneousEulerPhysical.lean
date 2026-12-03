@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousEulerRecurrence
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEulerRecurrence
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.EuclideanRadialKernel
+import Geometry.RCD.Heat.EuclideanRadialKernel
 
 namespace OAI
 

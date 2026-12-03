@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.DivisorIntersection
-import algebraic_geometry.intersection_theory.projection_formula.RightZero
-import algebraic_geometry.intersection_theory.projection_formula.ChowSymmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.DivisorIntersection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.RightZero
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowSymmetry
 
 /-! # Divisor -/
 

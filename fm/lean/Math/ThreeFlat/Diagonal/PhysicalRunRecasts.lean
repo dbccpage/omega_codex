@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalStage
+import ThreeFlat.Diagonal.PhysicalStage
 
 namespace OAI
 /-! # Transport of physical runs and moves across equal dimensions -/

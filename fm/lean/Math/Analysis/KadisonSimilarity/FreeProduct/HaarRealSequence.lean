@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialMatrixTower
-import analysis.kadison_similarity.free_product.TracialCompression
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixTower
+import Analysis.KadisonSimilarity.FreeProduct.TracialCompression
 
 namespace OAI
 

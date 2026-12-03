@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.StalkPrimeQuotient
-import algebraic_geometry.cycle_class.thom.intersection.Supports
+import AlgebraicGeometry.CycleClass.Thom.StalkPrimeQuotient
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Supports
 
 /-! # Equal Codimension Stalk Primes -/
 

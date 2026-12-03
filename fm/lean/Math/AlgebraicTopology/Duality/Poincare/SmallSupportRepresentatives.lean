@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.SmallSupportCover
-import algebraic_topology.duality.poincare.RelativeControlledSmallification
-import algebraic_geometry.cycle_class.geometric.LocalHomologyPresheaf
+import AlgebraicTopology.Duality.Poincare.SmallSupportCover
+import AlgebraicTopology.Duality.Poincare.RelativeControlledSmallification
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomologyPresheaf
 
 /-! # Small Support Representatives -/
 

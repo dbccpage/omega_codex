@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RegularClasses
-import measure_theory.falconer.geometry.DyadicBallCount
+import MeasureTheory.Falconer.Estimates.RegularClasses
+import MeasureTheory.Falconer.Geometry.DyadicBallCount
 
 namespace OAI
 

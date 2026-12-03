@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryBellmanKernel
-import combinatorics.edit_approximation.geometry.RepresentativeBands
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryBellmanKernel
+import Combinatorics.EditApproximation.Geometry.RepresentativeBands
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

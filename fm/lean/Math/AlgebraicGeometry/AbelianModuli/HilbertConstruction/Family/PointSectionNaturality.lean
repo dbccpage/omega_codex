@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.PointSectionEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.PointSectionEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismBaseChange
 
 /-! # Point Section Naturality -/
 

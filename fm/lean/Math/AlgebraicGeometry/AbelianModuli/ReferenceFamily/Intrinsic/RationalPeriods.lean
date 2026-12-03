@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Torsion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Torsion
 import Mathlib.LinearAlgebra.Basis.Submodule
 
 /-! # Rational Periods -/

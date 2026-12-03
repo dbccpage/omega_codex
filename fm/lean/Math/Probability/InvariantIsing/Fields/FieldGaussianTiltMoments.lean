@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldGaussianIntegrability
-import probability.invariant_ising.fields.FieldParameterGrowth
+import Probability.InvariantIsing.Fields.FieldGaussianIntegrability
+import Probability.InvariantIsing.Fields.FieldParameterGrowth
 
 namespace OAI
 

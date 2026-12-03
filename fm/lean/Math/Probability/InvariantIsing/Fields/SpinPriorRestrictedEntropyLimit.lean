@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorContactNoSequence
-import probability.invariant_ising.fields.SpinPriorRestrictedCap
+import Probability.InvariantIsing.Fields.SpinPriorContactNoSequence
+import Probability.InvariantIsing.Fields.SpinPriorRestrictedCap
 
 namespace OAI
 

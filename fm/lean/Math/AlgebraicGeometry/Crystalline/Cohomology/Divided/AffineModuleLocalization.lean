@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.divided.AffineLocalization
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AffineLocalization
 import Mathlib.Algebra.Module.LocalizedModule.IsLocalization
 
 /-! # Affine Module Localization -/

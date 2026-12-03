@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.GeneralSplitAction
-import representation_theory.theta.adelic.GeneralSplitFrame
-import representation_theory.weil.local.Generators
+import RepresentationTheory.Theta.Adelic.GeneralSplitAction
+import RepresentationTheory.Theta.Adelic.GeneralSplitFrame
+import RepresentationTheory.Weil.Local.Generators
 
 /-! # General Split Tensor Action -/
 

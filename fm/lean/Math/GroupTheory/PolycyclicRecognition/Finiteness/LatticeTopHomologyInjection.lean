@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CyclicTopHomologyInjection
-import group_theory.polycyclic_recognition.finiteness.LatticeExtensionHomologyBound
+import GroupTheory.PolycyclicRecognition.Finiteness.CyclicTopHomologyInjection
+import GroupTheory.PolycyclicRecognition.Finiteness.LatticeExtensionHomologyBound
 
 namespace OAI
 

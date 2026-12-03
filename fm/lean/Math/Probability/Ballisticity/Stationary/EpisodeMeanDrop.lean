@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.LocalEpisodeLog
-import probability.ballisticity.stationary.EpisodeDropLedger
+import Probability.Ballisticity.Stationary.LocalEpisodeLog
+import Probability.Ballisticity.Stationary.EpisodeDropLedger
 
 namespace OAI
 

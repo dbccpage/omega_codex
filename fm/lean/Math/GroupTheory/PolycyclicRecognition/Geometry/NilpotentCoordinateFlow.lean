@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentConjugationDecay
-import group_theory.polycyclic_recognition.algebra.RescaledBasisChange
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentConjugationDecay
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledBasisChange
 
 namespace OAI
 

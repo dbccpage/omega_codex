@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.TransverseCutoffFlux
-import geometry.rcd.sobolev.TransverseTestError
+import Geometry.RCD.Sobolev.TransverseCutoffFlux
+import Geometry.RCD.Sobolev.TransverseTestError
 
 namespace OAI
 

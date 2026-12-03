@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMFrame
-import computability.near_square_root.InterchangeExpose
-import computability.near_square_root.CRTControlledFlatSwaps
+import Computability.NearSquareRoot.InterchangeROMFrame
+import Computability.NearSquareRoot.InterchangeExpose
+import Computability.NearSquareRoot.CRTControlledFlatSwaps
 
 /-! # Leading and trailing endpoint requests for the parameter-uniform frame prelude -/
 

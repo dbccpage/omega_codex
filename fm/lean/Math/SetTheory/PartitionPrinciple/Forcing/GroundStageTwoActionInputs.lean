@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundStageTwoConditionTop
-import set_theory.partition_principle.transfinite.GroundStageThreeAssignmentFamilies
+import SetTheory.PartitionPrinciple.Forcing.GroundStageTwoConditionTop
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageThreeAssignmentFamilies
 
 namespace OAI
 

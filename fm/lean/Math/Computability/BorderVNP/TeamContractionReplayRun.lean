@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamPrivateFragment
+import Computability.BorderVNP.TeamPrivateFragment
 
 /-! # Exact terminal witnesses for a deterministic replay table -/
 

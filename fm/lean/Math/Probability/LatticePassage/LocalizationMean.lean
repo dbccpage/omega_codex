@@ -1,4 +1,4 @@
-import probability.lattice_passage.LocalPassage
+import Probability.LatticePassage.LocalPassage
 
 namespace OAI
 

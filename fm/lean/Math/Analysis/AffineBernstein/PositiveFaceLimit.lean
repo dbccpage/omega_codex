@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.NoOrthant
-import analysis.affine_bernstein.PositiveFaceMass
+import Analysis.AffineBernstein.NoOrthant
+import Analysis.AffineBernstein.PositiveFaceMass
 
 namespace OAI
 

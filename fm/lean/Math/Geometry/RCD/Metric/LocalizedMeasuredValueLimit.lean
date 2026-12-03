@@ -1,5 +1,5 @@
-import geometry.rcd.metric.LocalizedPointedConvergence
-import geometry.rcd.sobolev.InteriorLipschitzTestProduct
+import Geometry.RCD.Metric.LocalizedPointedConvergence
+import Geometry.RCD.Sobolev.InteriorLipschitzTestProduct
 
 namespace OAI
 

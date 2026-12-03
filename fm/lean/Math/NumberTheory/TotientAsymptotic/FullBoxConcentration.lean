@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PhaseBandTransfer
-import number_theory.totient_asymptotic.FullPrimeGrid
-import number_theory.totient_asymptotic.ConcentrationTail
+import NumberTheory.TotientAsymptotic.PhaseBandTransfer
+import NumberTheory.TotientAsymptotic.FullPrimeGrid
+import NumberTheory.TotientAsymptotic.ConcentrationTail
 
 namespace OAI
 

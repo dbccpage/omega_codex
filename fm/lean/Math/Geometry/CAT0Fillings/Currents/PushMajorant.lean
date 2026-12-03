@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.DensityPush
-import geometry.cat0_fillings.currents.Pushforward
-import geometry.cat0_fillings.charts.Extensions
-import geometry.cat0_fillings.fillings.ConeBound
+import Geometry.CAT0Fillings.Charts.DensityPush
+import Geometry.CAT0Fillings.Currents.Pushforward
+import Geometry.CAT0Fillings.Charts.Extensions
+import Geometry.CAT0Fillings.Fillings.ConeBound
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairNativeFrameGeometry
-import computability.vpvnp.PairShrinkCallHeader
-import computability.vpvnp.PairShrinkCallWorkspace
-import computability.vpvnp.ShrinkFieldBounds
+import Computability.VPVNP.PairNativeFrameGeometry
+import Computability.VPVNP.PairShrinkCallHeader
+import Computability.VPVNP.PairShrinkCallWorkspace
+import Computability.VPVNP.ShrinkFieldBounds
 
 /-!
 # Private capacity of all selected shrinking map calls

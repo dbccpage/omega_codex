@@ -1,4 +1,4 @@
-import probability.cube_shuffle.SchattenBounds
+import Probability.CubeShuffle.SchattenBounds
 
 namespace OAI
 

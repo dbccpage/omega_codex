@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.RestrictedGradeScalarCoordinates
-import combinatorics.progressions.polynomial.MajorPhaseDetectedDecomposition
+import Combinatorics.Progressions.Geometry.RestrictedGradeScalarCoordinates
+import Combinatorics.Progressions.Polynomial.MajorPhaseDetectedDecomposition
 
 namespace OAI
 

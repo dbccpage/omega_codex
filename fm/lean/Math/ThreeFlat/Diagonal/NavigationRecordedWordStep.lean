@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkChildAssemblyOrder
-import three_flat.diagonal.NavigationNodeArchive
+import ThreeFlat.Diagonal.ShrinkChildAssemblyOrder
+import ThreeFlat.Diagonal.NavigationNodeArchive
 
 namespace OAI
 /-! # The width-generic physical shrink and refresh word-visit cases -/

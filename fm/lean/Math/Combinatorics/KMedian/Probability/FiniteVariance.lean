@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.probability.SumLaws
+import Combinatorics.KMedian.Probability.SumLaws
 
 namespace OAI
 

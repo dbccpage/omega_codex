@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.CanonicalSingularComparison
-import algebraic_geometry.complex_multiplication.SingularScalars
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSingularComparison
+import AlgebraicGeometry.ComplexMultiplication.SingularScalars
+import Algebra.Homology.Notation
 
 /-! # Canonical Singular Naturality -/
 

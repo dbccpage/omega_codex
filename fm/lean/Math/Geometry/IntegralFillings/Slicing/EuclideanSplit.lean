@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.Model
+import Geometry.IntegralFillings.Model
 
 namespace OAI
 

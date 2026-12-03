@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.TildeExact
+import AlgebraicGeometry.Picard.PoincareBundle.TildeExact
 
 /-! # QC Presentation -/
 

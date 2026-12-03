@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.TupleMasks
+import NumberTheory.DirichletL.Reflection.TupleMasks
 
 namespace OAI
 

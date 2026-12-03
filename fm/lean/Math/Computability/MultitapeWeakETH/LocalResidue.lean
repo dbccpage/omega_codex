@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ResidueMonomial
-import computability.multitape_weak_eth.PaddedSearch
-import computability.multitape_weak_eth.IntegralStream
+import Computability.MultitapeWeakETH.ResidueMonomial
+import Computability.MultitapeWeakETH.PaddedSearch
+import Computability.MultitapeWeakETH.IntegralStream
 
 /-! # The complete polynomial-time summation of the private index on a supplied pool -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointIsogeny
-import algebraic_geometry.isogenies.neighbor_counting.IdentityModeledQuotient
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointIsogeny
+import AlgebraicGeometry.Isogenies.NeighborCounting.IdentityModeledQuotient
 
 /-! # Identity Quotient Special Kernel -/
 

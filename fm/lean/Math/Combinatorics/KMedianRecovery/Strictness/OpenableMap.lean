@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Entry
-import combinatorics.k_median_recovery.recovery.Mono
-import combinatorics.k_median_recovery.strictness.OpenPaymentZero
-import combinatorics.k_median_recovery.geometry.NearestImages
+import Combinatorics.KMedianRecovery.Recovery.Entry
+import Combinatorics.KMedianRecovery.Recovery.Mono
+import Combinatorics.KMedianRecovery.Strictness.OpenPaymentZero
+import Combinatorics.KMedianRecovery.Geometry.NearestImages
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PeriodicMatrixUnits
-import analysis.kadison_kastler.PublishedIncreasingMatrixInjectivity
+import Analysis.KadisonKastler.PeriodicMatrixUnits
+import Analysis.KadisonKastler.PublishedIncreasingMatrixInjectivity
 import Mathlib.Data.Nat.Factorial.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.crossing.PolynomialKernel
+import Combinatorics.Crossing.PolynomialKernel
 import Mathlib.LinearAlgebra.Lagrange
 import Mathlib.LinearAlgebra.Dimension.Constructions
 

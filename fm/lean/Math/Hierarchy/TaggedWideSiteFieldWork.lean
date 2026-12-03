@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSiteReplay
-import hierarchy.ProtocolRAMRowChoiceWork
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.TaggedWideSiteReplay
+import Hierarchy.ProtocolRAMRowChoiceWork
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Fixed costs for physical participant selection and its dated scatter address -/

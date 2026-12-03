@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingStartupRoute
+import Computability.NearSquareRoot.ScheduleStagingStartupRoute
 
 /-! # From a literal pair to the call-ready physical workspace
 

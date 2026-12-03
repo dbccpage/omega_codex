@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.PointFamily
-import algebraic_topology.cohomology.singular.Homotopy
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.PointFamily
+import AlgebraicTopology.Cohomology.Singular.Homotopy
 
 /-! # Point Homotopy -/
 

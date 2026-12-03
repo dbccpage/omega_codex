@@ -1,5 +1,5 @@
-import analysis.triangular.energy.Density
-import analysis.triangular.Basic
+import Analysis.Triangular.Energy.Density
+import Analysis.Triangular.Basic
 
 namespace OAI
 

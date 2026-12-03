@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.RecordPrefixControl
-import probability.ballisticity.estimates.RawConditionedWeight
+import Probability.Ballisticity.Estimates.RecordPrefixControl
+import Probability.Ballisticity.Estimates.RawConditionedWeight
 
 namespace OAI
 

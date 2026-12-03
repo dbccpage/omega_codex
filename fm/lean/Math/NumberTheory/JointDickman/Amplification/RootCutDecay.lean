@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.IndependentRootCutNorm
+import NumberTheory.JointDickman.Probability.IndependentRootCutNorm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.AddressArithmetic
-import computability.min_uncut.machines.MachineRegisterEmit
+import Computability.MinUncut.PCP.AddressArithmetic
+import Computability.MinUncut.Machines.MachineRegisterEmit
 
 namespace OAI
 

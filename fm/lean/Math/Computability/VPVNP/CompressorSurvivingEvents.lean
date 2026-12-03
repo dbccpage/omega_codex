@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSurvivingNative
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.CompressorSurvivingNative
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # External footprint of one surviving subdivision call

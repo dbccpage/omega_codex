@@ -1,4 +1,4 @@
-import computability.wl_identification.SeedBits
+import Computability.WLIdentification.SeedBits
 
 namespace OAI
 

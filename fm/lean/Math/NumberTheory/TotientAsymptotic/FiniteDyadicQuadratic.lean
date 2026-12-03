@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FiniteDyadicCubic
+import NumberTheory.TotientAsymptotic.FiniteDyadicCubic
 
 namespace OAI
 

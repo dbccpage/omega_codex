@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SpectralExtension
-import linear_algebra.spectral_books.ContractionPrice
+import LinearAlgebra.SpectralBooks.SpectralExtension
+import LinearAlgebra.SpectralBooks.ContractionPrice
 
 /-!
 # Price interpolation with two wires to a new site

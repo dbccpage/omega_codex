@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryArrays
-import computability.border_vnp.CellPacketGeometrySiteTail
+import Computability.BorderVNP.CellPacketGeometryArrays
+import Computability.BorderVNP.CellPacketGeometrySiteTail
 
 /-! # Global descriptor ordinals of the sparse cell packet
 

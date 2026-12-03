@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.DiscreteMax
+import Analysis.TriangularHilbert.DiscreteMax
 
 namespace OAI
 

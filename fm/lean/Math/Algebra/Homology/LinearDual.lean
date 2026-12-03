@@ -16,8 +16,8 @@ This file has been modified.
 -/
 import Mathlib.Algebra.Homology.Homotopy
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import linear_algebra.foundations.QuotientBasic
-import linear_algebra.foundations.DualDefs
+import LinearAlgebra.Foundations.QuotientBasic
+import LinearAlgebra.Foundations.DualDefs
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Linear Dual -/

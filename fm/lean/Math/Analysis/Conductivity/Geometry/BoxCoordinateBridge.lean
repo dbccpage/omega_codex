@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.SynchronizedChartWaves
-import analysis.conductivity.geometry.BoxIteration
+import Analysis.Conductivity.Variational.SynchronizedChartWaves
+import Analysis.Conductivity.Geometry.BoxIteration
 
 namespace OAI
 

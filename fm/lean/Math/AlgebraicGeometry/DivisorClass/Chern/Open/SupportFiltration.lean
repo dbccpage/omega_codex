@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ClosedSupportFiltration
-import algebraic_topology.cohomology.singular.RelativeOpenSupport
+import AlgebraicGeometry.CycleClass.Geometric.ClosedSupportFiltration
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenSupport
 
 /-! # Support Filtration -/
 

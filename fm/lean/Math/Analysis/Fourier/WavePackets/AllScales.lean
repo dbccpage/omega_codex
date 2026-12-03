@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.NormalizedCritical
-import analysis.fourier.wave_packets.Homogeneity
-import analysis.fourier.wave_packets.Logarithmic
+import Analysis.Fourier.WavePackets.NormalizedCritical
+import Analysis.Fourier.WavePackets.Homogeneity
+import Analysis.Fourier.WavePackets.Logarithmic
 
 open OAI.Analysis.Fourier.Wave
 

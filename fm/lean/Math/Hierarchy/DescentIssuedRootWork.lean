@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedRootWidths
-import hierarchy.DescentFallbackPeriodTariff
-import hierarchy.DescentPackedMatchedAll
+import Hierarchy.DescentIssuedRootWidths
+import Hierarchy.DescentFallbackPeriodTariff
+import Hierarchy.DescentPackedMatchedAll
 
 namespace OAI
 /-! # Instruction counts of the actual reset root operands -/

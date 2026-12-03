@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.DifferenceForcing
-import analysis.pde.schauder.calculus.schauder.UniformEstimate
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceForcing
+import Analysis.PDE.Schauder.Calculus.Schauder.UniformEstimate
 
 /-! Uniform C²,α control of genuine difference quotients of a classical solution. -/
 

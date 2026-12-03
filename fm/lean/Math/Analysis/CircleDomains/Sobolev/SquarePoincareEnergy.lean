@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.SquareAverageLimit
-import analysis.circle_domains.sobolev.AverageSquareBound
+import Analysis.CircleDomains.Uniformization.SquareAverageLimit
+import Analysis.CircleDomains.Sobolev.AverageSquareBound
 
 namespace OAI
 

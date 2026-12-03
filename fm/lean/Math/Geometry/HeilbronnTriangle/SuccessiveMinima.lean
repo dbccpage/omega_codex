@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.SuccessiveVectors
-import geometry.heilbronn_triangle.SuccessiveTransport
+import Geometry.HeilbronnTriangle.SuccessiveVectors
+import Geometry.HeilbronnTriangle.SuccessiveTransport
 
 namespace OAI
 

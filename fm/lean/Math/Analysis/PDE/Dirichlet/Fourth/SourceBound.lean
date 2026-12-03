@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.fourth.SourceExpression
+import Analysis.PDE.Dirichlet.Fourth.SourceExpression
 
 /-! Uniform bounds for the twice-tangential source from bounded lower jets. -/
 noncomputable section

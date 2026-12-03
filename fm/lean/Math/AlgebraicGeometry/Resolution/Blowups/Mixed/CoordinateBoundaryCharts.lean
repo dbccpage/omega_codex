@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.mixed.CoordinateBoundaryModel
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CoordinateBoundaryModel
 
 /-! # Coordinate Boundary Charts -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualAddition
-import algebraic_geometry.abelian_moduli.reference_family.abelian.IntrinsicAdapter
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.IntrinsicAdapter
 
 /-! # Lie -/
 

@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalChargeFactor
-import three_flat.diagonal.PhysicalIncidentWidth
-import three_flat.diagonal.ShrinkActiveCopyBudget
-import three_flat.diagonal.PhysicalStageBinary
+import ThreeFlat.Diagonal.PhysicalChargeFactor
+import ThreeFlat.Diagonal.PhysicalIncidentWidth
+import ThreeFlat.Diagonal.ShrinkActiveCopyBudget
+import ThreeFlat.Diagonal.PhysicalStageBinary
 
 namespace OAI
 /-! # Native active records charged at the actual successor of the selected shrink -/

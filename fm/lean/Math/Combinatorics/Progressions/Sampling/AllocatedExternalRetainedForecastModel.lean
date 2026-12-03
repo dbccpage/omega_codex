@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedZeroLayerFixedCenterExcess
+import Combinatorics.Progressions.Estimates.AllocatedZeroLayerFixedCenterExcess
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ProjectionSampleBudget
+import MeasureTheory.Falconer.Geometry.ProjectionSampleBudget
 
 namespace OAI
 

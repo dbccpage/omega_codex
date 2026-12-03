@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.derived.SingleSquare
+import AlgebraicGeometry.Comparison.Betti.Derived.SingleSquare
 
 /-! # Composite Map -/
 

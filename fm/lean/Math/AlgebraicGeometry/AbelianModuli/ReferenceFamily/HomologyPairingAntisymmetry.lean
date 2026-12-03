@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CupHomologyPairing
-import algebraic_geometry.abelian_moduli.reference_family.CupSpanning
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CupHomologyPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CupSpanning
 
 /-! # Homology Pairing Antisymmetry -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.ChildNoise
+import Probability.LogConcave.Numerics.ChildNoise
 
 namespace OAI
 

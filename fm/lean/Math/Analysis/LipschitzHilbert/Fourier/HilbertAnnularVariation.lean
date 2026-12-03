@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.GlobalAnnularVariation
-import analysis.lipschitz_hilbert.estimates.ComplexVariationCoordinates
+import Analysis.LipschitzHilbert.Fourier.GlobalAnnularVariation
+import Analysis.LipschitzHilbert.Estimates.ComplexVariationCoordinates
 
 namespace OAI
 

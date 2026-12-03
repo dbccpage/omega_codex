@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.MixedMaximum
+import NumberTheory.Ostmann.Characters.MixedMaximum
 
 namespace OAI
 

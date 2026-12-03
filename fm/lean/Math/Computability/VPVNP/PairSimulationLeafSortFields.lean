@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafIncidentLoad
-import computability.vpvnp.PrimedInputRAMPortCode
+import Computability.VPVNP.PairSimulationLeafIncidentLoad
+import Computability.VPVNP.PrimedInputRAMPortCode
 
 /-!
 # Native triangular scan of the sorting fields at cursor zero

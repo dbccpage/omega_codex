@@ -1,4 +1,4 @@
-import probability.localization.EntropyBudget
+import Probability.Localization.EntropyBudget
 
 namespace OAI
 

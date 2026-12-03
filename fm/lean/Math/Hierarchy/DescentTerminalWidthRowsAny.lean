@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalWidthRowsHardware
-import hierarchy.DescentTerminalHeaderAny
+import Hierarchy.DescentTerminalWidthRowsHardware
+import Hierarchy.DescentTerminalHeaderAny
 
 namespace OAI
 /-! # Deterministic execution and retained memory for arbitrary terminal width counts -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReconstructedProjectiveFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReconstructedProjectiveFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.Families
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Reconstructed Closed Families -/

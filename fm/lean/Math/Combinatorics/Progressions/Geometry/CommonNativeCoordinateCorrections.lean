@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CommonUniformCoefficientCorrections
-import combinatorics.progressions.linear.RankHorizontalRepresentatives
-import combinatorics.progressions.linear.RankNativeCoordinates
+import Combinatorics.Progressions.Estimates.CommonUniformCoefficientCorrections
+import Combinatorics.Progressions.Linear.RankHorizontalRepresentatives
+import Combinatorics.Progressions.Linear.RankNativeCoordinates
 
 namespace OAI
 

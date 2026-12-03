@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.PoweringGlobalEnumeration
-import computability.max_cut.machines.PoweringMachineVertex
+import Computability.MaxCut.Games.PoweringGlobalEnumeration
+import Computability.MaxCut.Machines.PoweringMachineVertex
 
 namespace OAI
 

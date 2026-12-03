@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalAugmentationNaturality
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalSourceNaturality
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransport
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalAugmentationNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalSourceNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransport
 
 /-! # Total Transport Augmentation -/
 

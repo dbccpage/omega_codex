@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittFrameCover
-import number_theory.padic_hodge.integral_comparison.bounded.PostcomposeTopology
-import number_theory.padic_hodge.integral_comparison.crystalline.LocalizationLift
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittFrameCover
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PostcomposeTopology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.LocalizationLift
 
 /-! # Witt Geometric Refinement -/
 

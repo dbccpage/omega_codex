@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalFrozenSize
-import hierarchy.DescentTerminalFrozenCountBank
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentTerminalFrozenSize
+import Hierarchy.DescentTerminalFrozenCountBank
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Fixed numeric shelves for building the authentic frozen cohort list -/

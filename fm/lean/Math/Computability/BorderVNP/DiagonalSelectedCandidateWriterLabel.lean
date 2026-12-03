@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedCandidateWriterTerm
+import Computability.BorderVNP.DiagonalSelectedCandidateWriterTerm
 
 /-! # The label entering a selected physical writer's declared team weights -/
 

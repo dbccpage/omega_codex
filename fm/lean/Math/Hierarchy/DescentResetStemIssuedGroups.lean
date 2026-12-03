@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemRead
-import hierarchy.DescentResetSharedGroupPacking
+import Hierarchy.DescentResetStemRead
+import Hierarchy.DescentResetSharedGroupPacking
 
 namespace OAI
 /-! # Physical source-group and source-block words of each retained reset stem -/

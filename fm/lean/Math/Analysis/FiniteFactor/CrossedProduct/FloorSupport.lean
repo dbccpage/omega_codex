@@ -1,4 +1,4 @@
-import analysis.finite_factor.coupling.Mixture
+import Analysis.FiniteFactor.Coupling.Mixture
 import Mathlib.Probability.ProductMeasure
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli

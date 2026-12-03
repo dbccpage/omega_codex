@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.lie.OrderBases
-import number_theory.arithmetic_groups.lattices.AdjointMahlerRepresentatives
+import NumberTheory.ArithmeticGroups.Lattices.Lie.OrderBases
+import NumberTheory.ArithmeticGroups.Lattices.AdjointMahlerRepresentatives
 
 /-! # Order Frame -/
 

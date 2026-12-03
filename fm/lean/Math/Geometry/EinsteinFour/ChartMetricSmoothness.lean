@@ -1,4 +1,4 @@
-import geometry.einstein_four.CoordinateMetricCompatibility
+import Geometry.EinsteinFour.CoordinateMetricCompatibility
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 

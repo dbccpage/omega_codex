@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripMenu
-import hierarchy.ProtocolRAMVectorROMTable
+import Hierarchy.ProbeStripMenu
+import Hierarchy.ProtocolRAMVectorROMTable
 
 namespace OAI
 /-! # The physical lookup table for a fixed packet menu's selector encoding -/

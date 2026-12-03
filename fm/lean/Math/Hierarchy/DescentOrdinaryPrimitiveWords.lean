@@ -1,6 +1,6 @@
-import hierarchy.DescentPrimitiveAtNode
-import hierarchy.DescentNormalizedPalette
-import hierarchy.DescentLocalNodeOwners
+import Hierarchy.DescentPrimitiveAtNode
+import Hierarchy.DescentNormalizedPalette
+import Hierarchy.DescentLocalNodeOwners
 
 namespace OAI
 /-! # The retained coefficient word and true profile/role word at a paid ordinary node -/

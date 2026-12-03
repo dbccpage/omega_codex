@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.RadialAxis
-import analysis.coulomb_ionization.thomas_fermi.PatchCoulombControl
-import analysis.coulomb_ionization.thomas_fermi.RadialShellPotential
+import Analysis.CoulombIonization.RadialBounds.RadialAxis
+import Analysis.CoulombIonization.ThomasFermi.PatchCoulombControl
+import Analysis.CoulombIonization.ThomasFermi.RadialShellPotential
 
 namespace OAI
 

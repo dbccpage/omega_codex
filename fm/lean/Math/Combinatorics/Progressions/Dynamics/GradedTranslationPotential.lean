@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.PolynomialPotentialBCHHom
+import Combinatorics.Progressions.Nilpotent.PolynomialPotentialBCHHom
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.IngressIndex
+import Optimization.LinearProgramming.Compression.IngressIndex
 
 /-! Make the four low address registers available as scratch by first moving their live
 request words into a region above the entire incoming word string. -/

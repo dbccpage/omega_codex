@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.TriangularAdjointEmbedding
-import group_theory.polycyclic_recognition.geometry.TriangulableLieModel
-import group_theory.polycyclic_recognition.geometry.FaithfulDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularAdjointEmbedding
+import GroupTheory.PolycyclicRecognition.Geometry.TriangulableLieModel
+import GroupTheory.PolycyclicRecognition.Geometry.FaithfulDifferential
 import Mathlib.Geometry.Manifold.GroupLieAlgebra
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions

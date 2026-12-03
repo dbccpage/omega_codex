@@ -1,4 +1,4 @@
-import probability.sle.gauge.PrescribedRadiusLevels
+import Probability.SLE.Gauge.PrescribedRadiusLevels
 
 namespace OAI
 

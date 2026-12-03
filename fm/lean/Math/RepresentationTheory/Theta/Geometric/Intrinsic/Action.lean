@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.Geometry
+import RepresentationTheory.Theta.Geometric.Geometry
 
 /-! # Action -/
 

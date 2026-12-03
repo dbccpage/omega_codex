@@ -1,5 +1,5 @@
-import hierarchy.DescentDatePortArchiveRead
-import hierarchy.DescentOrdinaryHostPad
+import Hierarchy.DescentDatePortArchiveRead
+import Hierarchy.DescentOrdinaryHostPad
 
 namespace OAI
 /-! The role input of an ordinary step has the original node order after changing

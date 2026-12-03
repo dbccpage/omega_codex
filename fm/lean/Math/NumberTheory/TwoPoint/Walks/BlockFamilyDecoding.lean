@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.IndexedBlockFamily
-import number_theory.two_point.walks.ColumnNameTransport
+import NumberTheory.TwoPoint.Walks.IndexedBlockFamily
+import NumberTheory.TwoPoint.Walks.ColumnNameTransport
 
 namespace OAI
 

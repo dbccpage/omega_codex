@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.MatrixEntryCLM
-import probability.sk_gap.gaussian.GaussianProductIntegral
-import probability.sk_gap.localization.IntegralProductDeviation
+import Probability.SKGap.Matrix.MatrixEntryCLM
+import Probability.SKGap.Gaussian.GaussianProductIntegral
+import Probability.SKGap.Localization.IntegralProductDeviation
 
 namespace OAI
 

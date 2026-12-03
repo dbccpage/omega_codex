@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded.AffineProjectiveFlatness
-import algebraic_geometry.hilbert_scheme.presentations.relative.PolynomialFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Bounded.AffineProjectiveFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.PolynomialFamily
 
 /-! # Relative Projective Flatness -/
 

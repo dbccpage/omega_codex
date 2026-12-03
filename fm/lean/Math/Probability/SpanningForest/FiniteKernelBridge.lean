@@ -1,5 +1,5 @@
-import probability.spanning_forest.ReducedCycleKernel
-import probability.spanning_forest.FiniteKernelEmbedding
+import Probability.SpanningForest.ReducedCycleKernel
+import Probability.SpanningForest.FiniteKernelEmbedding
 
 namespace OAI
 

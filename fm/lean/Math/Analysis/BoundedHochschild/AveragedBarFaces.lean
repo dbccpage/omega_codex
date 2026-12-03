@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.BarInsertionFaces
-import analysis.bounded_hochschild.FiniteGroupPrefixAverages
+import Analysis.BoundedHochschild.BarInsertionFaces
+import Analysis.BoundedHochschild.FiniteGroupPrefixAverages
 
 namespace OAI
 

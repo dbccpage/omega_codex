@@ -1,5 +1,5 @@
-import geometry.nikodym.Majorant
-import geometry.nikodym.PieceLp
+import Geometry.Nikodym.Majorant
+import Geometry.Nikodym.PieceLp
 
 open OAI.Analysis.Fourier.Wave
 

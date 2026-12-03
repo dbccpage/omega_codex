@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.NavigationDirectory
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.NavigationDirectory
 
 namespace OAI
 /-! # The dense selector rows retained after a native stage -/

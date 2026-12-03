@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledResetRankOperand
-import hierarchy.DescentMatchedPublicOrigins
-import hierarchy.DescentScheduledPanelTransport
-import hierarchy.DescentRegisterEmittedRoleRows
-import hierarchy.DescentRegisterResetRolePitch
+import Hierarchy.DescentProfiledResetRankOperand
+import Hierarchy.DescentMatchedPublicOrigins
+import Hierarchy.DescentScheduledPanelTransport
+import Hierarchy.DescentRegisterEmittedRoleRows
+import Hierarchy.DescentRegisterResetRolePitch
 
 namespace OAI
 open private controlsOnProfiledTrace from OAI.Hierarchy.DescentProfiledResetRankOperand

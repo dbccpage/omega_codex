@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.BochnerCutoffIdentity
-import geometry.rcd.sobolev.PoissonBochnerMass
-import geometry.rcd.sobolev.ShiftedBochnerMeasure
+import Geometry.RCD.Sobolev.BochnerCutoffIdentity
+import Geometry.RCD.Sobolev.PoissonBochnerMass
+import Geometry.RCD.Sobolev.ShiftedBochnerMeasure
 
 namespace OAI
 

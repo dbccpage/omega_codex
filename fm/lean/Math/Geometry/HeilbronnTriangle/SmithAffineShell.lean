@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.PrimePowerData
-import geometry.heilbronn_triangle.MatrixAffineShell
-import geometry.heilbronn_triangle.OrbitRowLattice
+import Geometry.HeilbronnTriangle.PrimePowerData
+import Geometry.HeilbronnTriangle.MatrixAffineShell
+import Geometry.HeilbronnTriangle.OrbitRowLattice
 
 namespace OAI
 

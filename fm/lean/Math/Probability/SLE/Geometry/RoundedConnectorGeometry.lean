@@ -1,5 +1,5 @@
-import probability.sle.geometry.RoundedConnectorCurve
-import probability.sle.gauge.NormalRibbonInjectivity
+import Probability.SLE.Geometry.RoundedConnectorCurve
+import Probability.SLE.Gauge.NormalRibbonInjectivity
 
 namespace OAI
 

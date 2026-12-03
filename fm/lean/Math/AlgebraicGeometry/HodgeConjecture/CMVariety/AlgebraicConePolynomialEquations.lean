@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicConeDensePreimage
-import geometry.complex_torus.riemann_projectivity.ParameterEquationsOn
-import geometry.complex_torus.riemann_projectivity.LocalFiber
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicConeDensePreimage
+import Geometry.ComplexTorus.RiemannProjectivity.ParameterEquationsOn
+import Geometry.ComplexTorus.RiemannProjectivity.LocalFiber
 
 /-! # Algebraic Cone Polynomial Equations -/
 

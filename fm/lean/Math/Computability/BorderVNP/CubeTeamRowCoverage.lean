@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamRowFold
-import computability.border_vnp.CubePhysicalDeclarationWords
+import Computability.BorderVNP.CubeTeamRowFold
+import Computability.BorderVNP.CubePhysicalDeclarationWords
 
 /-! # Coverage of the actual endpoint roles by the distributed row traversal -/
 

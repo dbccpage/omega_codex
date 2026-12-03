@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ConeIdealInnerAutomorphism
-import group_theory.polycyclic_recognition.algebra.GeneratorConjugation
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarAutomorphisms
+import GroupTheory.PolycyclicRecognition.Algebra.ConeIdealInnerAutomorphism
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorConjugation
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarAutomorphisms
 
 namespace OAI
 

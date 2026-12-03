@@ -1,4 +1,4 @@
-import analysis.integral_means.TransferOperator
+import Analysis.IntegralMeans.TransferOperator
 
 namespace OAI
 

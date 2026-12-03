@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.path_bounds.ConfigurationTailLp
-import analysis.hard_sphere.geometry.TorusLiftBox
-import analysis.hard_sphere.cutoffs.ThreeTorus
-import analysis.hard_sphere.cutoffs.Failure
+import Analysis.HardSphere.PathBounds.ConfigurationTailLp
+import Analysis.HardSphere.Geometry.TorusLiftBox
+import Analysis.HardSphere.Cutoffs.ThreeTorus
+import Analysis.HardSphere.Cutoffs.Failure
 
 namespace OAI
 

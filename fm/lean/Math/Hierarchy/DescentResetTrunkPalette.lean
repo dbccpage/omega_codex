@@ -1,5 +1,5 @@
-import hierarchy.DescentDenseHostOrder
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentDenseHostOrder
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Raw trunk endpoints in the rectangular installed host directory -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamOwnedReplaySetup
-import computability.border_vnp.CubeScatterChoiceTape
+import Computability.BorderVNP.CubeTeamOwnedReplaySetup
+import Computability.BorderVNP.CubeScatterChoiceTape
 
 /-! # Recovering one routed assignment from all actual team returns
 

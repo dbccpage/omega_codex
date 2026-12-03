@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.BicomplexLow
+import NumberTheory.PadicHodge.GeometricComparison.BicomplexLow
 
 /-! # Bicomplex One -/
 

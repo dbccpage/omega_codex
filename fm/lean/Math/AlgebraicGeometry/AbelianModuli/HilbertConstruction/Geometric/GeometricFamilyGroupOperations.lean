@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.OperationsIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.BaseChangeEquations
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.PointSectionNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.ProductComparisonNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.OperationsIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.BaseChangeEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.PointSectionNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.ProductComparisonNaturality
 
 /-! # Geometric Family Group Operations -/
 

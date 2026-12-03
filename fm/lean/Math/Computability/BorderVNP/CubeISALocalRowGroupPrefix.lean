@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowGroupCheckedFrame
-import computability.border_vnp.CubeTeamOwnedPublicPrefix
+import Computability.BorderVNP.CubeISALocalRowGroupCheckedFrame
+import Computability.BorderVNP.CubeTeamOwnedPublicPrefix
 
 /-! # Checked execution of the first seven public scheduling stages in the fixed arena -/
 

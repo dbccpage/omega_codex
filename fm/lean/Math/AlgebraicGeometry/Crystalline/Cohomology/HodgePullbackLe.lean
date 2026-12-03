@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamPullbackTo
-import algebraic_geometry.crystalline.cohomology.HodgeTruncationTerm
-import algebraic_geometry.crystalline.cohomology.ShiftedPullback
-import algebraic_geometry.crystalline.cohomology.NaturalPullback
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamPullbackTo
+import AlgebraicGeometry.Crystalline.Cohomology.HodgeTruncationTerm
+import AlgebraicGeometry.Crystalline.Cohomology.ShiftedPullback
+import AlgebraicGeometry.Crystalline.Cohomology.NaturalPullback
 
 /-! # Hodge Pullback Le -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalDataLog
-import computability.quantum_factoring.RetrospectiveStatistics
-import computability.quantum_factoring.RetainedListRate
-import computability.quantum_factoring.RetainedFavorableCount
+import Computability.QuantumFactoring.PhysicalDataLog
+import Computability.QuantumFactoring.RetrospectiveStatistics
+import Computability.QuantumFactoring.RetainedListRate
+import Computability.QuantumFactoring.RetainedFavorableCount
 
 namespace OAI
 

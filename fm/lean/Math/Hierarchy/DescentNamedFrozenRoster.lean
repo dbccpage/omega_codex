@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedCohortMemory
-import hierarchy.DescentNamedTerminalPointerPins
-import hierarchy.DescentNamedNativeCaps
-import hierarchy.DescentTerminalCohortRun
+import Hierarchy.DescentNamedCohortMemory
+import Hierarchy.DescentNamedTerminalPointerPins
+import Hierarchy.DescentNamedNativeCaps
+import Hierarchy.DescentTerminalCohortRun
 
 namespace OAI
 /-! # The reached named pin spine produces its physically ranked frozen roster -/

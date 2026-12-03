@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramFootprintStorage
-import algorithms.subexponential_sat.sqrt_log.LeafProgramOuterCarried
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramFootprintStorage
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramOuterCarried
 
 namespace OAI.Algorithms
 

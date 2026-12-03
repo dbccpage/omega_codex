@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.local_pde.EquationsBefore
+import Analysis.VlasovMaxwell.LocalPDE.EquationsBefore
 
 namespace OAI
 

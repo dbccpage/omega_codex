@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorPhysical
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorPhysical
 
 namespace OAI
 

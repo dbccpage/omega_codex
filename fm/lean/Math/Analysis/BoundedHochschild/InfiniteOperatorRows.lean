@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.SubnormalizedOperatorRows
+import Analysis.BoundedHochschild.SubnormalizedOperatorRows
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 import Mathlib.Analysis.Normed.Operator.Completeness
 

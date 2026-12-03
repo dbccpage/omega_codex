@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorOutgoing
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorOutgoing
 import Mathlib.Analysis.ODE.PicardLindelof
 
 namespace OAI

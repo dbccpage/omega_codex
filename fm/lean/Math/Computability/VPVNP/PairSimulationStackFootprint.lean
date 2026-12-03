@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationStackNativeCalls
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.PairSimulationStackNativeCalls
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Exact private writes of a stack nomination

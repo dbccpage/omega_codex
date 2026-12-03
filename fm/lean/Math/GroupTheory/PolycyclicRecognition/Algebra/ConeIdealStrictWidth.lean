@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ConeIdealInsideAdjoint
-import group_theory.polycyclic_recognition.geometry.NilpotentCoordinateFlow
+import GroupTheory.PolycyclicRecognition.Geometry.ConeIdealInsideAdjoint
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentCoordinateFlow
 
 namespace OAI
 

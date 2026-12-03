@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainTransitionLaws
+import SetTheory.PartitionPrinciple.Geometry.GroundMainTransitionLaws
 
 namespace OAI
 

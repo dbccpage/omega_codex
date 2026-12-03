@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.weight.ConjugationContraction
-import number_theory.arithmetic_groups.lattices.positive.DerivationNilpotence
-import number_theory.arithmetic_groups.lattices.bilinear.DerivationExponential
+import NumberTheory.ArithmeticGroups.Lattices.Weight.ConjugationContraction
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivationNilpotence
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.DerivationExponential
 
 /-! # Conjugation Bracket Operators -/
 

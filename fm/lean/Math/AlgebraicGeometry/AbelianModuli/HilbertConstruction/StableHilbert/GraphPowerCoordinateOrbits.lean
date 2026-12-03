@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerMarkedPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroGraphPowerSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.MarkedOrbits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerMarkedPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroGraphPowerSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.MarkedOrbits
 
 /-! # Graph Power Coordinate Orbits -/
 

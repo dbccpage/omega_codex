@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.LayerDiscrepancy
+import Analysis.FiniteFactor.Sampling.LayerDiscrepancy
 
 namespace OAI
 

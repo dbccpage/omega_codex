@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
-import algebraic_geometry.abelian_scheme.frobenius_kernel.TestBaseChangePoints
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.TestBaseChangePoints
 
 /-! # Block Base Change Points -/
 

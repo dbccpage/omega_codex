@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelSumModel
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComparisonRationalTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelSumModel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComparisonRationalTensor
 
 /-! # Intrinsic Kernel Sum Trace -/
 

@@ -1,9 +1,9 @@
-import geometry.rcd.sobolev.PoissonCompactExtension
-import geometry.rcd.sobolev.ConstantLaplacianBochnerTest
-import geometry.rcd.sobolev.PoissonLocality
-import geometry.rcd.sobolev.PositiveSourceTruncation
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
-import geometry.rcd.sobolev.SupportedEnergyLocality
+import Geometry.RCD.Sobolev.PoissonCompactExtension
+import Geometry.RCD.Sobolev.ConstantLaplacianBochnerTest
+import Geometry.RCD.Sobolev.PoissonLocality
+import Geometry.RCD.Sobolev.PositiveSourceTruncation
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Sobolev.SupportedEnergyLocality
 
 namespace OAI
 

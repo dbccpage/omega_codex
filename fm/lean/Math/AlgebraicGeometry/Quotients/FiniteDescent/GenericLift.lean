@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ProperBirational
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperBirational
 import Mathlib.AlgebraicGeometry.FunctionField
 
 /-! # Generic Lift -/

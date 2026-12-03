@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Normed.Group.Constructions
 import Mathlib.LinearAlgebra.Basis.Defs
-import combinatorics.progressions.linear.FiniteSpanRounding
-import combinatorics.progressions.sampling.RealGridSeparation
+import Combinatorics.Progressions.Linear.FiniteSpanRounding
+import Combinatorics.Progressions.Sampling.RealGridSeparation
 
 namespace OAI
 

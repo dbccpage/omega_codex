@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorReferenceRawBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorReferenceRawBasic
 
 namespace OAI
 

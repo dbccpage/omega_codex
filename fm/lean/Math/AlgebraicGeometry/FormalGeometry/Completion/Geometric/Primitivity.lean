@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ProductAxes
-import algebraic_geometry.formal_geometry.completion.geometric.ProductAxes
+import AlgebraicGeometry.FormalGeometry.Completion.ProductAxes
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.ProductAxes
 
 /-! # Primitivity -/
 

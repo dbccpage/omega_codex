@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.radius.ContinuityCore
-import analysis.fourier.square_function.radius.Integrable
+import Analysis.Fourier.SquareFunction.Radius.ContinuityCore
+import Analysis.Fourier.SquareFunction.Radius.Integrable
 
 open OAI.Analysis.Fourier.Wave
 

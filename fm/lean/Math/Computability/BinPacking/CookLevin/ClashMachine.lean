@@ -1,6 +1,6 @@
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.List.OfFn
-import computability.bin_packing.cook_levin.VerifierCircuit
+import Computability.BinPacking.CookLevin.VerifierCircuit
 
 namespace OAI
 

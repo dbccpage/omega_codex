@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.ParameterProducts
-import algebraic_geometry.picard.poincare_bundle.vertical.DescentTranslation
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ParameterProducts
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.DescentTranslation
 
 /-! # Parameter Translations -/
 

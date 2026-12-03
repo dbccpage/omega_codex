@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.DegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.DegreeZero
 
 /-! # Top Degree Zero -/
 

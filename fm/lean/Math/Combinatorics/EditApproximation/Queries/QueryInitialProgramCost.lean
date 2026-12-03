@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryInitialConeProgram
-import combinatorics.edit_approximation.queries.QueryInitialCenterCost
+import Combinatorics.EditApproximation.Queries.QueryInitialConeProgram
+import Combinatorics.EditApproximation.Queries.QueryInitialCenterCost
 
 namespace OAI
 

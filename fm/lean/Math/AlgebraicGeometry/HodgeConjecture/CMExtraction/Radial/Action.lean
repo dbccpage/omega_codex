@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Compact
-import representation_theory.hecke.radial_dilation.FiniteTestEmbedding
-import representation_theory.weil.local.LinearSubstitution
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Compact
+import RepresentationTheory.Hecke.RadialDilation.FiniteTestEmbedding
+import RepresentationTheory.Weil.Local.LinearSubstitution
 
 /-! # Action -/
 

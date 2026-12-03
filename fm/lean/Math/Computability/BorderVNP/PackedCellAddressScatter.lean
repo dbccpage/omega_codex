@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCellAddressOutputs
+import Computability.BorderVNP.PackedCellAddressOutputs
 
 /-! # Supplied input buffer addresses of crossing and argument bits
 

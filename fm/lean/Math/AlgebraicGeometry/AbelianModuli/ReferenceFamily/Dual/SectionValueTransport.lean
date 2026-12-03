@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.dual.SectionEvaluation
+import RepresentationTheory.Theta.Geometric.Dual.SectionEvaluation
 
 /-! # Section Value Transport -/
 

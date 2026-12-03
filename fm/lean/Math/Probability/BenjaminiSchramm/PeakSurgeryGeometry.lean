@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.LayerFrontierGeometry
-import probability.benjamini_schramm.SlabFirstVisit
-import probability.benjamini_schramm.HeightOrbitConnection
+import Probability.BenjaminiSchramm.LayerFrontierGeometry
+import Probability.BenjaminiSchramm.SlabFirstVisit
+import Probability.BenjaminiSchramm.HeightOrbitConnection
 
 namespace OAI
 

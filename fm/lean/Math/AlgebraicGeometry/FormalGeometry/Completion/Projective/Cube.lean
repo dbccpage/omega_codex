@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.ProjectiveCube
-import algebraic_geometry.quotients.finite_descent.GeometricChowModification
-import algebraic_geometry.formal_geometry.completion.RationalPointLift
-import algebraic_geometry.formal_geometry.completion.geometric.IntegralConnected
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCube
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricChowModification
+import AlgebraicGeometry.FormalGeometry.Completion.RationalPointLift
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.IntegralConnected
 
 /-! # Cube -/
 

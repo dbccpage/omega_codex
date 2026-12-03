@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.TotalFunctorial
-import algebra.finitistic.rectification.ExactProducts
+import Algebra.Finitistic.Rectification.TotalFunctorial
+import Algebra.Finitistic.Rectification.ExactProducts
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 namespace OAI

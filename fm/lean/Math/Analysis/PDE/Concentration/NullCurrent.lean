@@ -1,5 +1,5 @@
-import analysis.pde.concentration.NullCoordinates
-import analysis.pde.concentration.CurrentTransform
+import Analysis.PDE.Concentration.NullCoordinates
+import Analysis.PDE.Concentration.CurrentTransform
 
 noncomputable section
 open scoped ContDiff

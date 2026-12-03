@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ExponentialTiltVariation
+import Geometry.RCD.Transport.ExponentialTiltVariation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.TranslationGauges
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicPicardHomomorphism
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationGauges
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicPicardHomomorphism
 
 /-! # Translation Theta -/
 

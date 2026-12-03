@@ -1,8 +1,8 @@
-import computability.border_vnp.TransmissionJointHeader
-import computability.border_vnp.TransmissionPinsLoop
-import computability.border_vnp.TransmissionSenderStable
-import computability.border_vnp.RoutingISATableAddressImage
-import computability.border_vnp.RoutingISATypedBatchMemory
+import Computability.BorderVNP.TransmissionJointHeader
+import Computability.BorderVNP.TransmissionPinsLoop
+import Computability.BorderVNP.TransmissionSenderStable
+import Computability.BorderVNP.RoutingISATableAddressImage
+import Computability.BorderVNP.RoutingISATypedBatchMemory
 
 /-! # Preserving the copied common header through the native evaluation stages -/
 

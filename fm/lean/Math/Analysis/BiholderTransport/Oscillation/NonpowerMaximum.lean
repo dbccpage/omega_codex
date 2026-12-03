@@ -1,14 +1,14 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.UniformFixedCrossing
-import analysis.biholder_transport.regularity.MaximumFamily
-import analysis.biholder_transport.regularity.OuterTemplatePrimitive
-import analysis.biholder_transport.calculus.UniformCostTaylor
-import analysis.biholder_transport.calculus.ScalarFamilyBounds
-import analysis.biholder_transport.regularity.ActualSmallPlateau
-import analysis.biholder_transport.oscillation.SwitchToExcess
-import analysis.biholder_transport.oscillation.SwitchNumerics
-import analysis.biholder_transport.regularity.FamilyGlobal
-import analysis.biholder_transport.regularity.SmallEpsilon
+import Analysis.BiholderTransport.Geodesics.UniformFixedCrossing
+import Analysis.BiholderTransport.Regularity.MaximumFamily
+import Analysis.BiholderTransport.Regularity.OuterTemplatePrimitive
+import Analysis.BiholderTransport.Calculus.UniformCostTaylor
+import Analysis.BiholderTransport.Calculus.ScalarFamilyBounds
+import Analysis.BiholderTransport.Regularity.ActualSmallPlateau
+import Analysis.BiholderTransport.Oscillation.SwitchToExcess
+import Analysis.BiholderTransport.Oscillation.SwitchNumerics
+import Analysis.BiholderTransport.Regularity.FamilyGlobal
+import Analysis.BiholderTransport.Regularity.SmallEpsilon
 
 namespace OAI
 

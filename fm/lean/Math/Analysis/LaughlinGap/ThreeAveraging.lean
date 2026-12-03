@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.FourAveraging
-import analysis.laughlin_gap.ThreeBounds
+import Analysis.LaughlinGap.FourAveraging
+import Analysis.LaughlinGap.ThreeBounds
 
 namespace OAI
 

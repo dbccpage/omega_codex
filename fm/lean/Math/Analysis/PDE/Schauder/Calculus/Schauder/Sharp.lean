@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Decomposition
-import analysis.pde.schauder.calculus.schauder.FarLipschitz
+import Analysis.PDE.Schauder.Calculus.Schauder.Decomposition
+import Analysis.PDE.Schauder.Calculus.Schauder.FarLipschitz
 
 /-! The exponent-preserving Newtonian Schauder estimate for compact C² data.
 The estimate is on the actual second Fréchet derivative, not a formal singular integral. -/

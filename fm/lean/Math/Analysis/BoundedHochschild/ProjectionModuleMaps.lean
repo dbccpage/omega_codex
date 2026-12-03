@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.SpectralProjections
+import Analysis.BoundedHochschild.SpectralProjections
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.scheme.ClosedSupportPurity
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedSupportPurity
 
 /-! # Open Support Removal -/
 

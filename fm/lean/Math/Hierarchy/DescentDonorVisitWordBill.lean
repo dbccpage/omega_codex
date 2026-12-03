@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateDonorActual
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentPrivateDonorActual
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # The true private donor and its closing meter at one attained regular date -/

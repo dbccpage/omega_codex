@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeAutomorphicL2
-import number_theory.cubic_moment.theta.CubicThetaPrimeRestrictionL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeAutomorphicL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRestrictionL2
 
 namespace OAI
 

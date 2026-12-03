@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.DoubleModes
+import Geometry.Immersion.ClosedSurface.DoubleModes
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.ReesCoordinate
-import ring_theory.multiplicity.ReesRegular
-import ring_theory.multiplicity.ReesRootCech
+import RingTheory.Multiplicity.ReesCoordinate
+import RingTheory.Multiplicity.ReesRegular
+import RingTheory.Multiplicity.ReesRootCech
 
 namespace OAI
 

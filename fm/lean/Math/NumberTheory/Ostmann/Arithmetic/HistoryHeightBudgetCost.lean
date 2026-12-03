@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCoefficientBounds
-import number_theory.ostmann.arithmetic.HistoryHeightBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryCoefficientBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryHeightBudget
 
 namespace OAI
 

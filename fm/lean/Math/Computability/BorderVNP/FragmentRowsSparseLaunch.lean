@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentRowsSparseReadback
+import Computability.BorderVNP.FragmentRowsSparseReadback
 
 /-! # Launching the physical sparse encoder from the actual report memory
 

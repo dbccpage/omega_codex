@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.QueryIncidence
-import combinatorics.independent_sets.pcp.AlphabetReduction
+import Combinatorics.IndependentSets.PCP.QueryIncidence
+import Combinatorics.IndependentSets.PCP.AlphabetReduction
 
 namespace OAI
 

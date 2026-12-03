@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiTreeCompactness
+import Geometry.RCD.Transport.RenyiTreeCompactness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.mean_payoff.Volume
+import Computability.MeanPayoff.Volume
 
 namespace OAI
 

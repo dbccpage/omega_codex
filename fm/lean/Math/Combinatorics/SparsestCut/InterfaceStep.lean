@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.ContractionBounds
+import Combinatorics.SparsestCut.ContractionBounds
 
 namespace OAI
 

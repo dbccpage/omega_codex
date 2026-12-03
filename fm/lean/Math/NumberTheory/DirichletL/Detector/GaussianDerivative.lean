@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GaussianLow
+import NumberTheory.DirichletL.Detector.GaussianLow
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic

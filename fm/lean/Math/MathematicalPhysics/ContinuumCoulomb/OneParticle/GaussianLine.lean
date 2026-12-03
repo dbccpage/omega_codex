@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.GaussianPoincare
-import mathematical_physics.continuum_coulomb.one_particle.VerticalMode
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.GaussianPoincare
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.VerticalMode
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.CapacityDriverContinuity
-import probability.sle.loewner.CapacityPointwiseLoewner
+import Probability.SLE.Loewner.CapacityDriverContinuity
+import Probability.SLE.Loewner.CapacityPointwiseLoewner
 
 namespace OAI
 

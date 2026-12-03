@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.CookAmplify
-import combinatorics.k_median.cook_levin.SeedInput
-import combinatorics.k_median.cook_levin.SemanticProjection
-import combinatorics.k_median.hardness.ProjectionReduction
+import Combinatorics.KMedian.CookLevin.CookAmplify
+import Combinatorics.KMedian.CookLevin.SeedInput
+import Combinatorics.KMedian.CookLevin.SemanticProjection
+import Combinatorics.KMedian.Hardness.ProjectionReduction
 
 namespace OAI
 

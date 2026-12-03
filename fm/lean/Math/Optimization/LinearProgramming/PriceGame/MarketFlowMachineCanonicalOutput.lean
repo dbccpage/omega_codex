@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.MarketFlowMachineOutputSpec
-import optimization.linear_programming.price_game.MarketFlowMachineOutputProgram
-import optimization.linear_programming.price_game.MarketBitStackCanonical
-import optimization.linear_programming.price_game.MarketInputSize
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineOutputSpec
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineOutputProgram
+import Optimization.LinearProgramming.PriceGame.MarketBitStackCanonical
+import Optimization.LinearProgramming.PriceGame.MarketInputSize
 
 /-! A single fixed finite bit program writes the final output of the balanced market
 solver, including the fresh canonical potential and all zero-quantity choices. -/

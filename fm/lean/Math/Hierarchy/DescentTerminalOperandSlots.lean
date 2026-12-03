@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBirthOrdinal
-import hierarchy.DescentLocalPrivateNames
+import Hierarchy.DescentTerminalBirthOrdinal
+import Hierarchy.DescentLocalPrivateNames
 
 namespace OAI
 /-! # Rectangular addresses of occupied operands in the terminal RAM -/

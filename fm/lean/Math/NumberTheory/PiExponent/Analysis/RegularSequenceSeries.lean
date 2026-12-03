@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Ring.GeomSum
-import number_theory.pi_exponent.local_algebra.RegularPrefixes
-import number_theory.pi_exponent.polynomials.HilbertPolynomialBase
+import NumberTheory.PiExponent.LocalAlgebra.RegularPrefixes
+import NumberTheory.PiExponent.Polynomials.HilbertPolynomialBase
 
 namespace OAI
 

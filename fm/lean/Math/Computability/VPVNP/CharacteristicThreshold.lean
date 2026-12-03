@@ -1,5 +1,5 @@
-import computability.vpvnp.HamiltonianHardness
-import computability.vpvnp.PermanentHardness
+import Computability.VPVNP.HamiltonianHardness
+import Computability.VPVNP.PermanentHardness
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.Algebraic.Cardinality
 

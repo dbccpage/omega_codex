@@ -1,9 +1,9 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.RAMTapeInputParametersLog
-import computability.vpvnp.RAMTapeInputParametersPower
-import computability.vpvnp.RAMTapeInputParametersBucket
-import computability.vpvnp.RAMTapeUnaryWord
-import computability.vpvnp.RAMParameters
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeInputParametersLog
+import Computability.VPVNP.RAMTapeInputParametersPower
+import Computability.VPVNP.RAMTapeInputParametersBucket
+import Computability.VPVNP.RAMTapeUnaryWord
+import Computability.VPVNP.RAMParameters
 
 /-!
 # Computing the live bucket from the unary input length

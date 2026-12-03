@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.PathComponents
+import Combinatorics.HoneycombChords.PathComponents
 import Mathlib
 
 namespace OAI

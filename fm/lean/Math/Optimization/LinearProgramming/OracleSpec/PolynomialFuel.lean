@@ -1,7 +1,7 @@
-import computability.quantum_factoring.BitStackGCD
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackListLength
-import computability.quantum_factoring.BitStackTabulate
+import Computability.QuantumFactoring.BitStackGCD
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackListLength
+import Computability.QuantumFactoring.BitStackTabulate
 
 /-! Count the bits of the real input, construct a fixed polynomial budget in unary, and
 iterate a charged state transformer without asking for a clock as input or advice. -/

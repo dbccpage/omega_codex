@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySymbolicCost
-import number_theory.ostmann.arithmetic.HistorySymbolicLinearity
-import number_theory.ostmann.arithmetic.HistorySymbolicNumerator
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicCost
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicLinearity
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicNumerator
 
 namespace OAI
 

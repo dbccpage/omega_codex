@@ -1,14 +1,14 @@
-import algorithms.subexponential_sat.sqrt_log_space.TruncatedRingProgram
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleInit
-import algorithms.subexponential_sat.sqrt_log_space.QueryExecution
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorSpec
-import algorithms.subexponential_sat.sqrt_log.RingNodeProgramModel
-import algorithms.subexponential_sat.sqrt_log.LeafNodeCacheProgram
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramScalarFromCountsDefinitions
-import algorithms.subexponential_sat.sqrt_log.InterpolationCacheProgramModel
-import algorithms.subexponential_sat.subexp.SelectorProgram
-import algorithms.subexponential_sat.subexp.PackingMetadata
-import algorithms.subexponential_sat.subexp.CollisionProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRingProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleInit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryExecution
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorSpec
+import Algorithms.SubexponentialSAT.SqrtLog.RingNodeProgramModel
+import Algorithms.SubexponentialSAT.SqrtLog.LeafNodeCacheProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScalarFromCountsDefinitions
+import Algorithms.SubexponentialSAT.SqrtLog.InterpolationCacheProgramModel
+import Algorithms.SubexponentialSAT.Subexp.SelectorProgram
+import Algorithms.SubexponentialSAT.Subexp.PackingMetadata
+import Algorithms.SubexponentialSAT.Subexp.CollisionProgram
 
 /-! The attained-tuple traversal retains the actual query inputs and the
 meaning of its current pair accumulator. These predicates contain word

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.EndTransfer
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.EndTransfer
 
 /-! # End Transfer Ring -/
 

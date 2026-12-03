@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralSheafChernClass
-import algebraic_geometry.abelian_moduli.reference_family.integral.SheafSingularImage
-import algebraic_geometry.abelian_moduli.reference_family.RationalIntegerBettiComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralSheafChernClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.SheafSingularImage
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RationalIntegerBettiComparison
 
 /-! # Integral Singular Chern Class -/
 

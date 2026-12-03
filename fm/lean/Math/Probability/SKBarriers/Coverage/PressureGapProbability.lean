@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.coverage.EnergyTail
-import probability.sk_barriers.interpolation.RestrictedConcentration
+import Probability.SKBarriers.Coverage.EnergyTail
+import Probability.SKBarriers.Interpolation.RestrictedConcentration
 
 namespace OAI
 

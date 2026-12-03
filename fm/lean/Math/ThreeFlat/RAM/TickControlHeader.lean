@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import three_flat.ram.DeterministicBlock
-import three_flat.diagonal.TickAuxiliary
+import ThreeFlat.RAM.DeterministicBlock
+import ThreeFlat.Diagonal.TickAuxiliary
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

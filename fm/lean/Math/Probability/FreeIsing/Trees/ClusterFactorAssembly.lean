@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.FiniteBondMask
-import probability.free_ising.factors.Transfer
-import probability.free_ising.Model
-import probability.free_ising.trees.FiniteClusterLaw
+import Probability.FreeIsing.Estimates.FiniteBondMask
+import Probability.FreeIsing.Factors.Transfer
+import Probability.FreeIsing.Model
+import Probability.FreeIsing.Trees.FiniteClusterLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.Schedule
+import Computability.NearSquareRoot.Schedule
 
 /-!
 # Geometric schedule charges including unary slot indices

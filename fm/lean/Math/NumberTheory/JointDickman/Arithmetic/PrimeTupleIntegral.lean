@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AtomicProductMeasure
-import number_theory.joint_dickman.arithmetic.PrimeBoxBoundary
+import NumberTheory.JointDickman.Amplification.AtomicProductMeasure
+import NumberTheory.JointDickman.Arithmetic.PrimeBoxBoundary
 
 namespace OAI
 

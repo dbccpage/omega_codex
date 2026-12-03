@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.ParameterSampling
-import geometry.heilbronn_triangle.IntegerSampling
-import geometry.heilbronn_triangle.FiniteMixtures
+import Geometry.HeilbronnTriangle.ParameterSampling
+import Geometry.HeilbronnTriangle.IntegerSampling
+import Geometry.HeilbronnTriangle.FiniteMixtures
 
 namespace OAI
 

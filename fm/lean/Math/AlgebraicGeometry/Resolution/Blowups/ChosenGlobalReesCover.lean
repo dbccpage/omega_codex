@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_blowup.MapGluing
-import algebraic_geometry.resolution.blowups.global_controlled.Chart
-import algebraic_geometry.resolution.blowups.GeneratedBlowupCover
-import algebraic_geometry.resolution.blowups.ideal_sheaf.EqualityGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.MapGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Chart
+import AlgebraicGeometry.Resolution.Blowups.GeneratedBlowupCover
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.EqualityGluing
 
 /-! # Chosen Global Rees Cover -/
 

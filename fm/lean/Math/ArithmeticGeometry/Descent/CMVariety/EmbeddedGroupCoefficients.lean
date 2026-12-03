@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.EmbeddedGroupParameters
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
+import AlgebraicGeometry.PELModuli.IntegralModel.EmbeddedGroupParameters
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
 
 /-! # Embedded Group Coefficients -/
 

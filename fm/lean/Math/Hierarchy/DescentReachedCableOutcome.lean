@@ -1,9 +1,9 @@
-import hierarchy.DescentReachedPointerCases
-import hierarchy.DescentDatedPublicGrain
-import hierarchy.DescentOrdinarySignedMeta
-import hierarchy.DescentOrdinaryResidentMark
-import hierarchy.DescentIssuedChartAgreement
-import hierarchy.DescentIssuedDonors
+import Hierarchy.DescentReachedPointerCases
+import Hierarchy.DescentDatedPublicGrain
+import Hierarchy.DescentOrdinarySignedMeta
+import Hierarchy.DescentOrdinaryResidentMark
+import Hierarchy.DescentIssuedChartAgreement
+import Hierarchy.DescentIssuedDonors
 
 namespace OAI
 /-! The native cable ticket on an incident positive grain, through both quotients. -/

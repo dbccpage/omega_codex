@@ -1,4 +1,4 @@
-import analysis.pde.concentration.LocalLaplacian
+import Analysis.PDE.Concentration.LocalLaplacian
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 namespace OAI.Analysis.PDE.Concentration

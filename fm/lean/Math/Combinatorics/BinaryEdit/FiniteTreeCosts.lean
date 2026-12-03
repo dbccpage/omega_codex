@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.FiniteTreeWords
-import combinatorics.binary_edit.CheapTranslations
+import Combinatorics.BinaryEdit.FiniteTreeWords
+import Combinatorics.BinaryEdit.CheapTranslations
 
 namespace OAI
 

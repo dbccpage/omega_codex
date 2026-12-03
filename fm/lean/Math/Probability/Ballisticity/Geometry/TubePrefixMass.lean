@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.TubePrefix
-import probability.ballisticity.estimates.IndependentRandomTestBound
+import Probability.Ballisticity.Geometry.TubePrefix
+import Probability.Ballisticity.Estimates.IndependentRandomTestBound
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import arithmetic_geometry.descent.cm_variety.EnhancedParameterRigidity
-import arithmetic_geometry.descent.cm_variety.EnhancedParameter
-import arithmetic_geometry.descent.cm_variety.GroupLevelComparisons
-import arithmetic_geometry.descent.cm_variety.CountableModuliImages
-import arithmetic_geometry.descent.cm_variety.NumberFieldBaseContinuity
+import ArithmeticGeometry.Descent.CMVariety.EnhancedParameterRigidity
+import ArithmeticGeometry.Descent.CMVariety.EnhancedParameter
+import ArithmeticGeometry.Descent.CMVariety.GroupLevelComparisons
+import ArithmeticGeometry.Descent.CMVariety.CountableModuliImages
+import ArithmeticGeometry.Descent.CMVariety.NumberFieldBaseContinuity
 
 /-! # Moduli -/
 

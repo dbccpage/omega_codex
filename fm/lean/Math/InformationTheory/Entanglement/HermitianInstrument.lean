@@ -1,5 +1,5 @@
-import information_theory.entanglement.HermitianBanach
-import information_theory.entanglement.InstrumentContraction
+import InformationTheory.Entanglement.HermitianBanach
+import InformationTheory.Entanglement.InstrumentContraction
 
 namespace OAI
 

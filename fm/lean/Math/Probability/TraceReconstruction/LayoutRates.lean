@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.InitialRates
+import Probability.TraceReconstruction.InitialRates
 
 namespace OAI
 

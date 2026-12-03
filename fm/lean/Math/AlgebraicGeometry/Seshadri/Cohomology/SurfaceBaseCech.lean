@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.BaseSections
-import algebraic_geometry.seshadri.cohomology.SurfaceCech
+import AlgebraicGeometry.Seshadri.Divisors.BaseSections
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceCech
 
 namespace OAI
 

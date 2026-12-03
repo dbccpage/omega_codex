@@ -1,5 +1,5 @@
-import group_theory.boone_higman.BinaryCategory
-import group_theory.boone_higman.DecoratedPresentation
+import GroupTheory.BooneHigman.BinaryCategory
+import GroupTheory.BooneHigman.DecoratedPresentation
 
 namespace OAI
 

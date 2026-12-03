@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.GeneratorDeterminantDerivZero
+import Analysis.SymmetricDomains.GeneratorDeterminantDerivZero
 
 namespace OAI
 

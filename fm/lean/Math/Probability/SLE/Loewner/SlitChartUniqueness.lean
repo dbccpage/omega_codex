@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitChartDisplacement
+import Probability.SLE.Loewner.SlitChartDisplacement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedProfileErrorMajorant
-import combinatorics.progressions.fourier.AllocatedProfileErrorStandardFourier
+import Combinatorics.Progressions.Estimates.AllocatedProfileErrorMajorant
+import Combinatorics.Progressions.Fourier.AllocatedProfileErrorStandardFourier
 
 namespace OAI
 

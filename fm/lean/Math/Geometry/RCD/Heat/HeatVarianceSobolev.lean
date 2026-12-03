@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatVarianceForms
-import geometry.rcd.metric.BoundedCompactApproximation
+import Geometry.RCD.Heat.HeatVarianceForms
+import Geometry.RCD.Metric.BoundedCompactApproximation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.SphericalLift
-import geometry.surface_immersion.geometry.SphericalJets
-import geometry.surface_immersion.atlas.MetricGoodPhaseData
+import Geometry.SurfaceImmersion.Geometry.SphericalLift
+import Geometry.SurfaceImmersion.Geometry.SphericalJets
+import Geometry.SurfaceImmersion.Atlas.MetricGoodPhaseData
 
 namespace OAI
 

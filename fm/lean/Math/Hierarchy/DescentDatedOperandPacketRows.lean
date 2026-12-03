@@ -1,11 +1,11 @@
-import hierarchy.DescentDatedPacketSnapshot
-import hierarchy.DescentDatedPacketParent
-import hierarchy.DescentIssuedOperandPair
-import hierarchy.DescentPhysicalPublicOperandInputs
-import hierarchy.DescentOperandInputsBeforePair
-import hierarchy.DescentTerminalExecUnique
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentPhysicalResetBooks
+import Hierarchy.DescentDatedPacketSnapshot
+import Hierarchy.DescentDatedPacketParent
+import Hierarchy.DescentIssuedOperandPair
+import Hierarchy.DescentPhysicalPublicOperandInputs
+import Hierarchy.DescentOperandInputsBeforePair
+import Hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentPhysicalResetBooks
 
 namespace OAI
 /-! # The two root packets installed in the dated public operand menu -/

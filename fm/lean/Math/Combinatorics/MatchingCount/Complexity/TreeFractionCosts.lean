@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeCategorical
-import combinatorics.matching_count.complexity.TreePolynomialGrid
+import Combinatorics.MatchingCount.Sampling.TreeCategorical
+import Combinatorics.MatchingCount.Complexity.TreePolynomialGrid
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairNativeOperandBase
+import Computability.VPVNP.PairNativeOperandBase
 
 /-! # Native word arithmetic for the pair's private operand bank -/
 

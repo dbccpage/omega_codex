@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Presheaf
-import number_theory.padic_hodge.integral_comparison.bounded_level.FrameHomology
-import number_theory.padic_hodge.integral_comparison.constant_section.RestrictionComposition
-import number_theory.padic_hodge.integral_comparison.HomologyMapPostcomposition
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Presheaf
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FrameHomology
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.RestrictionComposition
+import NumberTheory.PadicHodge.IntegralComparison.HomologyMapPostcomposition
 
 /-! # Frame Presheaf Restriction -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SingularDualMap
-import algebraic_geometry.complex_multiplication.CanonicalSingularNaturality
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.SingularDualMap
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSingularNaturality
+import Algebra.Homology.Notation
 
 /-! # Canonical Sheaf Comparison -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.product_measure.ExpectClosedFlip
-import probability.critical_percolation.entropy.BinaryLaw
-import probability.critical_percolation.modular.ClusterDiscrepancy
+import Probability.CriticalPercolation.ProductMeasure.ExpectClosedFlip
+import Probability.CriticalPercolation.Entropy.BinaryLaw
+import Probability.CriticalPercolation.Modular.ClusterDiscrepancy
 
 namespace OAI
 

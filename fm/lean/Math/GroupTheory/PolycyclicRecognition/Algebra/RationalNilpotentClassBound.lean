@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentFiniteTailBound
-import group_theory.polycyclic_recognition.algebra.LocallyNilpotentRationalEndgame
-import group_theory.polycyclic_recognition.algebra.DirectedLowerCentral
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentFiniteTailBound
+import GroupTheory.PolycyclicRecognition.Algebra.LocallyNilpotentRationalEndgame
+import GroupTheory.PolycyclicRecognition.Algebra.DirectedLowerCentral
 
 namespace OAI
 

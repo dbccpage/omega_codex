@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.holonomy.DerivativeQuantitative
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Holonomy.DerivativeQuantitative
 
 namespace OAI
 

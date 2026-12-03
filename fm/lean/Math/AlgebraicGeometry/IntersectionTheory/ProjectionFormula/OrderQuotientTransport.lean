@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Divisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Divisor
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Order Quotient Transport -/

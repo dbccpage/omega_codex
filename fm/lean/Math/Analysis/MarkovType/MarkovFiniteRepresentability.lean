@@ -1,5 +1,5 @@
-import analysis.markov_type.MarkovTransport
-import analysis.markov_type.FinitelyRepresentable
+import Analysis.MarkovType.MarkovTransport
+import Analysis.MarkovType.FinitelyRepresentable
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 import Mathlib.Analysis.SpecificLimits.Basic
 

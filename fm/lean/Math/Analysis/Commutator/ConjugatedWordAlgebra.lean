@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.PartialUnitaryHom
-import analysis.commutator.PartialWordReindex
+import Analysis.Commutator.PartialUnitaryHom
+import Analysis.Commutator.PartialWordReindex
 
 namespace OAI
 

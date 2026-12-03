@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SiteFlattening
-import linear_algebra.spectral_books.KroneckerRank
+import LinearAlgebra.SpectralBooks.SiteFlattening
+import LinearAlgebra.SpectralBooks.KroneckerRank
 
 /-! # Multiplicativity of matrix rank across a cut of tensor sites -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.ProfileDeterminantBound
-import mathematical_physics.defocusing_nls.profile.ProfileJetError
-import mathematical_physics.defocusing_nls.profile.ProfileMatchingQuotient
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileDeterminantBound
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileJetError
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileMatchingQuotient
 
 namespace OAI
 

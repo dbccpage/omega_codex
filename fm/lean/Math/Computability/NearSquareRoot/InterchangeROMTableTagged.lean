@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMTableCommand
+import Computability.NearSquareRoot.InterchangeROMTableCommand
 
 /-! # A sign-indexed matrix lookup in one effective two-register command
 

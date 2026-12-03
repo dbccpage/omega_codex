@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSupportedWeight
-import number_theory.ostmann.arithmetic.MovingPrimeFrequencyAverage
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedWeight
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeFrequencyAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.Reflect
+import Topology.ArtinGroups.Geometry.Reflect
 
 namespace OAI
 

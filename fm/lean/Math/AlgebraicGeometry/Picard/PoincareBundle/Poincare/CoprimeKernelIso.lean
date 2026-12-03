@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.CoprimeDescendedKernelIso
-import algebraic_geometry.picard.poincare_bundle.poincare.KernelOrthogonal
-import algebraic_geometry.picard.poincare_bundle.OrthogonalKernelImageChange
+import AlgebraicGeometry.Picard.PoincareBundle.CoprimeDescendedKernelIso
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.KernelOrthogonal
+import AlgebraicGeometry.Picard.PoincareBundle.OrthogonalKernelImageChange
 
 /-! # Coprime Kernel Iso -/
 

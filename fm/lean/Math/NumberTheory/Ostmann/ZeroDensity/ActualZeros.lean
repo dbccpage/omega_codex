@@ -1,6 +1,6 @@
-import number_theory.ostmann.dirichlet.Zeros
-import number_theory.ostmann.zero_density.FiniteDecay
-import number_theory.ostmann.zero_density.Target
+import NumberTheory.Ostmann.Dirichlet.Zeros
+import NumberTheory.Ostmann.ZeroDensity.FiniteDecay
+import NumberTheory.Ostmann.ZeroDensity.Target
 
 namespace OAI
 

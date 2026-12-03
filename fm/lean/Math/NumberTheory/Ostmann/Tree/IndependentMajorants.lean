@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.ConstrainedCharacterSum
-import number_theory.ostmann.tree.QuartetFiberIndependence
+import NumberTheory.Ostmann.Tree.ConstrainedCharacterSum
+import NumberTheory.Ostmann.Tree.QuartetFiberIndependence
 
 namespace OAI
 

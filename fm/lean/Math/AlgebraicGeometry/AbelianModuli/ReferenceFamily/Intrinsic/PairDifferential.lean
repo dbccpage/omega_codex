@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicProductMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicProductMaps
 
 /-! # Pair Differential -/
 

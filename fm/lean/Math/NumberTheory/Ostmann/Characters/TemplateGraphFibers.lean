@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AnchorInteraction
-import number_theory.ostmann.characters.TemplateGraphCodes
+import NumberTheory.Ostmann.Characters.AnchorInteraction
+import NumberTheory.Ostmann.Characters.TemplateGraphCodes
 
 namespace OAI
 

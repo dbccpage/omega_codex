@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySelectedUniversalMainBudgetBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedUniversalMainBudgetBasic
 
 namespace OAI
 

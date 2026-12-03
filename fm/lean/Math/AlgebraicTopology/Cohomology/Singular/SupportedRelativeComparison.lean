@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.SupportedRelativeMap
-import algebraic_topology.cohomology.singular.RelativeOpenKernel
-import algebraic_topology.cohomology.singular.SheafFlasque
-import algebraic_topology.cohomology.singular.ShortExactQuasiIso
+import AlgebraicTopology.Cohomology.Singular.SupportedRelativeMap
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenKernel
+import AlgebraicTopology.Cohomology.Singular.SheafFlasque
+import AlgebraicTopology.Cohomology.Singular.ShortExactQuasiIso
 
 /-! # Supported Relative Comparison -/
 

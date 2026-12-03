@@ -1,8 +1,8 @@
-import hierarchy.DescentOperandReindex
-import hierarchy.DescentRetainedSevenRead
-import hierarchy.DescentResetOperandSetup
-import hierarchy.DescentResetRetainedPlacementRead
-import hierarchy.DescentResetRetainedIssue
+import Hierarchy.DescentOperandReindex
+import Hierarchy.DescentRetainedSevenRead
+import Hierarchy.DescentResetOperandSetup
+import Hierarchy.DescentResetRetainedPlacementRead
+import Hierarchy.DescentResetRetainedIssue
 
 namespace OAI
 /-! # The actual remixed node fields and earlier signed panel in one successor memory -/

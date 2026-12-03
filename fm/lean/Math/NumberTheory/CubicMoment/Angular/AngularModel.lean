@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FixedAngularHecke
+import NumberTheory.CubicMoment.Estimates.FixedAngularHecke
 
 namespace OAI
 

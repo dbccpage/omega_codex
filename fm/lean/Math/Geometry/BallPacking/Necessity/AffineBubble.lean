@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.GlobalArea
+import Geometry.BallPacking.Necessity.GlobalArea
 
 namespace OAI
 

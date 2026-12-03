@@ -1,4 +1,4 @@
-import analysis.strict_means.DiskAutomorphisms
+import Analysis.StrictMeans.DiskAutomorphisms
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.heat.FirstOrderHeatMass
-import geometry.rcd.heat.ScaledHeatAffinePlan
-import geometry.rcd.transport.LocalLipschitzPlanMean
-import geometry.rcd.sobolev.ContinuousLocalGradientBound
+import Geometry.RCD.Heat.FirstOrderHeatMass
+import Geometry.RCD.Heat.ScaledHeatAffinePlan
+import Geometry.RCD.Transport.LocalLipschitzPlanMean
+import Geometry.RCD.Sobolev.ContinuousLocalGradientBound
 
 namespace OAI
 

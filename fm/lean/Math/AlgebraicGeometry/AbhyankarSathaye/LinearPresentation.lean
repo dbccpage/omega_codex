@@ -1,5 +1,5 @@
-import algebraic_geometry.abhyankar_sathaye.Lifting
-import algebraic_geometry.abhyankar_sathaye.LinearElimination
+import AlgebraicGeometry.AbhyankarSathaye.Lifting
+import AlgebraicGeometry.AbhyankarSathaye.LinearElimination
 
 namespace OAI
 

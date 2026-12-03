@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.Presentation
+import Geometry.HyperbolicGroups.Presentation
 
 namespace OAI
 

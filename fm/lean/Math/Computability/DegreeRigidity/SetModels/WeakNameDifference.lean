@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.NameDifferenceDense
-import computability.degree_rigidity.syntax.WeakCheckedMembership
+import Computability.DegreeRigidity.SetModels.NameDifferenceDense
+import Computability.DegreeRigidity.Syntax.WeakCheckedMembership
 
 namespace OAI
 

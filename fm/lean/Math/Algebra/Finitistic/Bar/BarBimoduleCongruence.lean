@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.TotalBarDerived
+import Algebra.Finitistic.Bar.TotalBarDerived
 
 namespace OAI
 noncomputable section

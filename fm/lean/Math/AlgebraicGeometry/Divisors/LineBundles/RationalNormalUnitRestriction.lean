@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.DVRNeighborhood
-import algebraic_geometry.divisors.line_bundles.normal.PointResidue
-import algebraic_geometry.divisors.line_bundles.FunctionFieldUnitGerm
-import algebraic_geometry.divisors.line_bundles.point.SupportResidueEvaluation
+import AlgebraicGeometry.Divisors.LineBundles.DVRNeighborhood
+import AlgebraicGeometry.Divisors.LineBundles.Normal.PointResidue
+import AlgebraicGeometry.Divisors.LineBundles.FunctionFieldUnitGerm
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportResidueEvaluation
 
 /-! # Rational Normal Unit Restriction -/
 

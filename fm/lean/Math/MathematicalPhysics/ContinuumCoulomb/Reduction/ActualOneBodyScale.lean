@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedMatrixDecayBound
-import mathematical_physics.continuum_coulomb.many_body.FiniteOneBodyCorrection
-import mathematical_physics.continuum_coulomb.one_particle.OneBodyScaleBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedMatrixDecayBound
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteOneBodyCorrection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OneBodyScaleBudget
 
 namespace OAI
 

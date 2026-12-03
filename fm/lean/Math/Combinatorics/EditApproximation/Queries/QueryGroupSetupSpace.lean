@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.queries.QuerySharedGeometrySpace
-import combinatorics.edit_approximation.queries.QueryInputSpace
-import combinatorics.edit_approximation.queries.QueryGroupInputs
-import combinatorics.edit_approximation.binary.BinaryGroupSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QuerySharedGeometrySpace
+import Combinatorics.EditApproximation.Queries.QueryInputSpace
+import Combinatorics.EditApproximation.Queries.QueryGroupInputs
+import Combinatorics.EditApproximation.Binary.BinaryGroupSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

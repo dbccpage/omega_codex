@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISASignedPhysicalRoomParameters
-import computability.border_vnp.CellPacketGeometryExecute
-import computability.border_vnp.CellPacketGeometrySchema
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomParameters
+import Computability.BorderVNP.CellPacketGeometryExecute
+import Computability.BorderVNP.CellPacketGeometrySchema
 
 /-! # The five selected geometry addresses as actual output columns -/
 

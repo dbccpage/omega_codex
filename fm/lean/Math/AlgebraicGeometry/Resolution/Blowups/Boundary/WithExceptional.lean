@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary.FamilyTransform
-import algebraic_geometry.resolution.blowups.etale.BlowupChart
+import AlgebraicGeometry.Resolution.Blowups.Boundary.FamilyTransform
+import AlgebraicGeometry.Resolution.Blowups.Etale.BlowupChart
 
 /-! # With Exceptional -/
 

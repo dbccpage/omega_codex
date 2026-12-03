@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticDiagonalL1Consistency
-import probability.invariant_ising.arrays.OverlapTestDiagonal
+import Probability.InvariantIsing.Magnetic.MagneticDiagonalL1Consistency
+import Probability.InvariantIsing.Arrays.OverlapTestDiagonal
 
 namespace OAI
 

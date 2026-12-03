@@ -1,6 +1,6 @@
-import analysis.brenier.AffineCertificate
-import analysis.brenier.Argmax
-import analysis.brenier.PotentialTime
+import Analysis.Brenier.AffineCertificate
+import Analysis.Brenier.Argmax
+import Analysis.Brenier.PotentialTime
 
 namespace OAI
 

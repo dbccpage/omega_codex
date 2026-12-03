@@ -7,7 +7,7 @@ import Mathlib.RingTheory.Localization.AtPrime.Basic
 import Mathlib.RingTheory.Polynomial.Basic
 import Mathlib.RingTheory.PrincipalIdealDomain
 import Mathlib.RingTheory.Regular.RegularSequence
-import number_theory.pi_exponent.polynomials.PolynomialCoordinateMinpolyQuotient
+import NumberTheory.PiExponent.Polynomials.PolynomialCoordinateMinpolyQuotient
 
 namespace OAI
 

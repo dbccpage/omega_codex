@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedOutputBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistorySpatial
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialInputBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedOutputBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistorySpatial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialInputBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmoothDoubleTransitions
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleTransitions
 
 namespace OAI
 

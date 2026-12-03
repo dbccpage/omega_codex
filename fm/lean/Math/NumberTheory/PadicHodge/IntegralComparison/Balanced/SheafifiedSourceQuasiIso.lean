@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.balanced.SheafifiedSourceCoordinates
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SheafifiedSourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexQuasiIso
 
 /-! # Sheafified Source Quasi Iso -/
 

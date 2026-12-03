@@ -1,4 +1,4 @@
-import analysis.cotype.PowerGapInverse
+import Analysis.Cotype.PowerGapInverse
 import Mathlib.Analysis.Normed.Algebra.Basic
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Tactic.FieldSimp

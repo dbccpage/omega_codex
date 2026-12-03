@@ -1,5 +1,5 @@
-import analysis.mahler.ActualFiniteStrips
-import analysis.mahler.PlanarRegularity
+import Analysis.Mahler.ActualFiniteStrips
+import Analysis.Mahler.PlanarRegularity
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 namespace OAI

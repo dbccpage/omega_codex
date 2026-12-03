@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.probability.FiniteKernelResolvent
-import number_theory.jacobsthal.renewal.KernelPotential
+import NumberTheory.Jacobsthal.Probability.FiniteKernelResolvent
+import NumberTheory.Jacobsthal.Renewal.KernelPotential
 
 namespace OAI
 

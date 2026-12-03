@@ -1,8 +1,8 @@
-import computability.near_square_root.ScheduleRegisterSelectEffective
-import computability.near_square_root.KernelEffectiveFamilyMapping
-import computability.near_square_root.KernelEffectiveMixScalar
-import computability.near_square_root.ScheduleRegisterSelectSpectator
-import computability.near_square_root.KernelScaleBank
+import Computability.NearSquareRoot.ScheduleRegisterSelectEffective
+import Computability.NearSquareRoot.KernelEffectiveFamilyMapping
+import Computability.NearSquareRoot.KernelEffectiveMixScalar
+import Computability.NearSquareRoot.ScheduleRegisterSelectSpectator
+import Computability.NearSquareRoot.KernelScaleBank
 
 /-! # Compiled scalar coefficient tables on address-tagged row banks -/
 

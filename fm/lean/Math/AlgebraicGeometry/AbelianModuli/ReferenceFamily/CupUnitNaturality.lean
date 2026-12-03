@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.CupDimensions
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicGeometry.AbelianVariety.CupDimensions
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 
 /-! # Cup Unit Naturality -/
 

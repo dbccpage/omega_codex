@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparseTensorModes
+import NumberTheory.Ostmann.Characters.SparseTensorModes
 
 namespace OAI
 

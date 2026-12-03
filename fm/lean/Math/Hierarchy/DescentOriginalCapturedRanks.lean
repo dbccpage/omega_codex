@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarRealStemAux
-import hierarchy.DescentCapturedActorEvent
-import hierarchy.DescentCalendarOriginalSheetRank
+import Hierarchy.DescentCalendarRealStemAux
+import Hierarchy.DescentCapturedActorEvent
+import Hierarchy.DescentCalendarOriginalSheetRank
 
 namespace OAI
 /-! # Actual numbered windows and the three raw neighbor entries from one reset receipt -/

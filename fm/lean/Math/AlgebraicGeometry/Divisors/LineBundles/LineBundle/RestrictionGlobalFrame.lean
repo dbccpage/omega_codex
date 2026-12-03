@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.CanonicalRationalRestriction
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericCoefficientGlobalFrame
-import algebraic_geometry.divisors.line_bundles.line_bundle.GlobalDivisor
-import algebraic_geometry.divisors.line_bundles.normal.RationalRestrictionOpenRegular
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.CanonicalRationalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericCoefficientGlobalFrame
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GlobalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Normal.RationalRestrictionOpenRegular
 
 /-! # Restriction Global Frame -/
 

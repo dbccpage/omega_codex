@@ -1,6 +1,6 @@
-import computability.border_vnp.ParseBooleanPhysical
-import computability.border_vnp.TransmissionInputParser
-import computability.border_vnp.TeamContractionWireScale
+import Computability.BorderVNP.ParseBooleanPhysical
+import Computability.BorderVNP.TransmissionInputParser
+import Computability.BorderVNP.TeamContractionWireScale
 
 /-! # Prewiring a team's query inputs before placing any of its vertices
 

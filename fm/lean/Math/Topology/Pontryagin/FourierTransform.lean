@@ -1,6 +1,6 @@
-import topology.pontryagin.Convolution
-import topology.pontryagin.Density
-import topology.pontryagin.DualPolars
+import Topology.Pontryagin.Convolution
+import Topology.Pontryagin.Density
+import Topology.Pontryagin.DualPolars
 
 /-! # Fourier Transform -/
 

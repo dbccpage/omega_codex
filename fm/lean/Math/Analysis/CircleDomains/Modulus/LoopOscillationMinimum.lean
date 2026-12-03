@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactLoopPathFamily
-import analysis.circle_domains.modulus.PathIntervalOscillation
+import Analysis.CircleDomains.Topology.CompactLoopPathFamily
+import Analysis.CircleDomains.Modulus.PathIntervalOscillation
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Order.Compact

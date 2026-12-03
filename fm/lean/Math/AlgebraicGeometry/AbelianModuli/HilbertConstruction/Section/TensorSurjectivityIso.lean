@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorSheafNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.ModuleTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorSheafNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.ModuleTensorComparison
 
 /-! # Tensor Surjectivity Iso -/
 

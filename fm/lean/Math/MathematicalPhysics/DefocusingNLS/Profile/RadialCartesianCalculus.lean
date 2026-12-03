@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCartesianSmooth
-import mathematical_physics.defocusing_nls.nonlinear.CutoffLaplacian
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianSmooth
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffLaplacian
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
-import algebraic_geometry.pel_moduli.cm_points.BaseCharacters
-import algebraic_geometry.cartier_duality.PolarizedTorsion
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
+import AlgebraicGeometry.PELModuli.CMPoints.BaseCharacters
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
 
 /-! # Cartier Duality Torsion Comparison -/
 

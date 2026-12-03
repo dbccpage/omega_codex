@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.ExteriorCollar
+import Analysis.DirectCrouzeix.ExteriorCollar
 
 namespace OAI
 

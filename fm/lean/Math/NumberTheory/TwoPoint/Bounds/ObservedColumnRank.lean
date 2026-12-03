@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CoordinateEmbedding
-import number_theory.two_point.walks.TupleColumnResampling
+import NumberTheory.TwoPoint.Bounds.CoordinateEmbedding
+import NumberTheory.TwoPoint.Walks.TupleColumnResampling
 
 namespace OAI
 

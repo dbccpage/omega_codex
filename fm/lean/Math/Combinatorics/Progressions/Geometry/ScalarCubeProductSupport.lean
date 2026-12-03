@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.CubeResidueSupport
-import combinatorics.progressions.probability.SlicedRemainderDensityFamily
+import Combinatorics.Progressions.Lattices.CubeResidueSupport
+import Combinatorics.Progressions.Probability.SlicedRemainderDensityFamily
 
 namespace OAI
 

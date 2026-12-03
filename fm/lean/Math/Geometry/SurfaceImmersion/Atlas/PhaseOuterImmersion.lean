@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.OuterPhaseConvexity
+import Geometry.SurfaceImmersion.Atlas.OuterPhaseConvexity
 
 namespace OAI
 

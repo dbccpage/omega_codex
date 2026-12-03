@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularPhysical
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularPhysical
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 
 namespace OAI

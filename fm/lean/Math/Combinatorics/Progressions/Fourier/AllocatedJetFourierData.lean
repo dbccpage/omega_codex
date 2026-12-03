@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedFixedPositiveDensity
-import combinatorics.progressions.probability.CommonSectionEuclideanDensity
+import Combinatorics.Progressions.Probability.AllocatedFixedPositiveDensity
+import Combinatorics.Progressions.Probability.CommonSectionEuclideanDensity
 
 namespace OAI
 

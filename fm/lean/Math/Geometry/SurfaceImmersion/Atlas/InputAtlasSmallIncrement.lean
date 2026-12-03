@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.InputAtlasFreeQuadraticCorrection
-import geometry.surface_immersion.correction.AtlasFreeResidual
-import geometry.surface_immersion.atlas.AtlasIncrementBound
-import geometry.surface_immersion.atlas.AtlasLinearMapBounds
+import Geometry.SurfaceImmersion.Correction.InputAtlasFreeQuadraticCorrection
+import Geometry.SurfaceImmersion.Correction.AtlasFreeResidual
+import Geometry.SurfaceImmersion.Atlas.AtlasIncrementBound
+import Geometry.SurfaceImmersion.Atlas.AtlasLinearMapBounds
 
 namespace OAI
 

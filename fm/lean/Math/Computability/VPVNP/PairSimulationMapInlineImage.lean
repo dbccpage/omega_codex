@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapInline
-import computability.vpvnp.PairSimulationInlineSegment
+import Computability.VPVNP.PairSimulationMapInline
+import Computability.VPVNP.PairSimulationInlineSegment
 
 /-!
 # The concrete grouped map call inside the native vertex image

@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.DyadicCutoff
-import analysis.fourier.bochner_riesz.Cutoff
+import Analysis.Fourier.LocalSmoothing.DyadicCutoff
+import Analysis.Fourier.BochnerRiesz.Cutoff
 
 open OAI.Analysis.Fourier.Wave
 

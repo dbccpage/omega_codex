@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.TestTransportEnergy
-import representation_theory.weil.local.FieldOscillator
-import representation_theory.weil.adelic_splitting.Oscillator
+import RepresentationTheory.Theta.Adelic.TestTransportEnergy
+import RepresentationTheory.Weil.Local.FieldOscillator
+import RepresentationTheory.Weil.AdelicSplitting.Oscillator
 
 /-! # Field Cover Topology -/
 

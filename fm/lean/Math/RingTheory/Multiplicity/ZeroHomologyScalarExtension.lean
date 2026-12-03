@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ScalarExtensionFiniteHomology
+import RingTheory.Multiplicity.ScalarExtensionFiniteHomology
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ResidualAugmentation
+import Combinatorics.ContingencyTables.Transport.ResidualAugmentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.base.ProperOrdinaryFormFiniteness
-import number_theory.padic_hodge.geometric_comparison.integral.FormsModules
+import AlgebraicGeometry.Crystalline.Cohomology.Base.ProperOrdinaryFormFiniteness
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FormsModules
 
 /-! # Form Coherence -/
 

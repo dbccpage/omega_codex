@@ -1,5 +1,5 @@
-import analysis.cotype.ComplexDualLift
-import analysis.cotype.ProjectionCoefficientDerivative
+import Analysis.Cotype.ComplexDualLift
+import Analysis.Cotype.ProjectionCoefficientDerivative
 import Mathlib.Analysis.Complex.Liouville
 import Mathlib.Analysis.Complex.RealDeriv
 

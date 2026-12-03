@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.Model
-import representation_theory.partial_permutation.SchurAverage
+import RepresentationTheory.PartialPermutation.Model
+import RepresentationTheory.PartialPermutation.SchurAverage
 
 namespace OAI
 

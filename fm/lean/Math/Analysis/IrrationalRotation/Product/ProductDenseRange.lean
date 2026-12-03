@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.operators.DenseOperatorRange
-import analysis.irrational_rotation.spectral.ProductWeightPolar
-import analysis.irrational_rotation.spectral.ProductPolarModulus
-import analysis.irrational_rotation.spectral.ProductQuasinilpotent
+import Analysis.IrrationalRotation.Operators.DenseOperatorRange
+import Analysis.IrrationalRotation.Spectral.ProductWeightPolar
+import Analysis.IrrationalRotation.Spectral.ProductPolarModulus
+import Analysis.IrrationalRotation.Spectral.ProductQuasinilpotent
 
 namespace OAI
 

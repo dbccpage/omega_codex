@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.AnalyticResolvent
-import combinatorics.polynomial_vacuum.algebra.EmptyNonzero
-import combinatorics.polynomial_vacuum.pairing.PairingTarget
+import Combinatorics.PolynomialVacuum.Algebra.AnalyticResolvent
+import Combinatorics.PolynomialVacuum.Algebra.EmptyNonzero
+import Combinatorics.PolynomialVacuum.Pairing.PairingTarget
 
 namespace OAI
 

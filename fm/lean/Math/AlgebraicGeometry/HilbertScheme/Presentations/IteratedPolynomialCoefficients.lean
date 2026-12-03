@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.WeightedRename
-import algebraic_geometry.hilbert_scheme.presentations.linear.PolynomialCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedRename
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.PolynomialCoefficients
 
 /-! # Iterated Polynomial Coefficients -/
 

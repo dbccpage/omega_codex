@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Dimension
-import algebraic_geometry.divisors.line_bundles.global.DeformationFiniteType
-import algebraic_geometry.divisors.line_bundles.point.SupportDimension
-import algebraic_geometry.divisors.line_bundles.global.CycleSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Dimension
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationFiniteType
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportDimension
+import AlgebraicGeometry.Divisors.LineBundles.Global.CycleSpecialization
 
 /-! # Global Specialization Grading -/
 

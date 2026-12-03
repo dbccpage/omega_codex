@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TomitaRootDomain
-import analysis.kadison_kastler.TomitaResolventDenseRange
-import analysis.kadison_kastler.ConjugationFunctionalCalculus
+import Analysis.KadisonKastler.TomitaRootDomain
+import Analysis.KadisonKastler.TomitaResolventDenseRange
+import Analysis.KadisonKastler.ConjugationFunctionalCalculus
 
 namespace OAI
 

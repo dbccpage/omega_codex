@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowLaguerreTail
-import mathematical_physics.defocusing_nls.certificates.PolynomialProjection
+import MathematicalPhysics.DefocusingNLS.Profile.SlowLaguerreTail
+import MathematicalPhysics.DefocusingNLS.Certificates.PolynomialProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.FormulaSwitchProgram
-import computability.multitape_weak_eth.RankProgram
+import Computability.MultitapeWeakETH.FormulaSwitchProgram
+import Computability.MultitapeWeakETH.RankProgram
 
 /-! # Explicit syntax-key lists for the trivalent site and wire tables -/
 

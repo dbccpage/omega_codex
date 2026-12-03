@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.analysis.ScalarMultiplier
-import analysis.irrational_rotation.operators.ColumnOperator
-import analysis.irrational_rotation.operators.LpOperatorExt
-import analysis.irrational_rotation.model.FieldOperator
-import analysis.irrational_rotation.operators.FieldProjections
+import Analysis.IrrationalRotation.Analysis.ScalarMultiplier
+import Analysis.IrrationalRotation.Operators.ColumnOperator
+import Analysis.IrrationalRotation.Operators.LpOperatorExt
+import Analysis.IrrationalRotation.Model.FieldOperator
+import Analysis.IrrationalRotation.Operators.FieldProjections
 
 namespace OAI
 

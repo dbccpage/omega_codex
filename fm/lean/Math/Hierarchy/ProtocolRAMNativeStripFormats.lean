@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripBuild
-import hierarchy.ProtocolRAMNativeLiveFormats
+import Hierarchy.ProtocolRAMCalendarStripBuild
+import Hierarchy.ProtocolRAMNativeLiveFormats
 
 namespace OAI
 /-! # The actual payload and purchased programs at the preceding stock address -/

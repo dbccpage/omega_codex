@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.GraphCoefficientReindex
+import NumberTheory.JointDickman.Counting.GraphCoefficientReindex
 
 namespace OAI
 

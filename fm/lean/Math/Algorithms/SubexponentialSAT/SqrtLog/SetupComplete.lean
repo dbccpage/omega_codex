@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SetupScheduleBounds
-import algorithms.subexponential_sat.sqrt_log.SetupBankBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SetupScheduleBounds
+import Algorithms.SubexponentialSAT.SqrtLog.SetupBankBounds
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import combinatorics.square_difference.TupleEnergy
+import Combinatorics.SquareDifference.TupleEnergy
 
 namespace OAI
 

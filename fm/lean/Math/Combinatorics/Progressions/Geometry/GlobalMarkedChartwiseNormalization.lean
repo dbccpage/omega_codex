@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.GlobalMarkedOuterNormalization
+import Combinatorics.Progressions.Estimates.GlobalMarkedOuterNormalization
 
 namespace OAI
 

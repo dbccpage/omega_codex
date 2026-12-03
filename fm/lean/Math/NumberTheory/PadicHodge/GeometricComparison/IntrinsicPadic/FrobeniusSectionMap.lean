@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrobeniusOpenMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusResolutionDiagram
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionBifunctor
-import number_theory.padic_hodge.geometric_comparison.section.ComplexBifunctorChange
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrobeniusOpenMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusResolutionDiagram
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionBifunctor
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexBifunctorChange
 
 /-! # Frobenius Section Map -/
 

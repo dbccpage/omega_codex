@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SquarefreeExponents
+import Combinatorics.Progressions.Estimates.SquarefreeExponents
 
 namespace OAI
 

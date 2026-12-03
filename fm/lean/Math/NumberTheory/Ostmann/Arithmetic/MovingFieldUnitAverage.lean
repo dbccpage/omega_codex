@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSeparatedAverages
-import number_theory.ostmann.characters.AffineAction
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedAverages
+import NumberTheory.Ostmann.Characters.AffineAction
 
 namespace OAI
 

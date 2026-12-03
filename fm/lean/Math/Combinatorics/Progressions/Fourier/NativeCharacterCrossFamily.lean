@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeResidualCrossInduction
+import Combinatorics.Progressions.Estimates.NativeResidualCrossInduction
 
 namespace OAI
 

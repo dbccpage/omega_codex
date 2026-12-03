@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileNear
+import MeasureTheory.Falconer.Recursion.ProfileNear
 
 namespace OAI
 

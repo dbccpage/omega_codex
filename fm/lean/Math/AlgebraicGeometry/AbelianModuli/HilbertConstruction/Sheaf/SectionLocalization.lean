@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.KernelSquare
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.SectionDifference
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.KernelSquare
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.SectionDifference
 import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
 
 /-! # Section Localization -/

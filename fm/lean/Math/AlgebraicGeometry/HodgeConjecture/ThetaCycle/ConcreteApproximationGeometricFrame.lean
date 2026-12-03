@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationComplexComponents
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoefficientSourceFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationComplexComponents
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoefficientSourceFrame
 
 /-! # Concrete Approximation Geometric Frame -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataTwoSidedSizeArea
-import analysis.lipschitz_hilbert.packets.PacketDataTwoSidedRemovedIntegral
+import Analysis.LipschitzHilbert.Packets.PacketDataTwoSidedSizeArea
+import Analysis.LipschitzHilbert.Packets.PacketDataTwoSidedRemovedIntegral
 
 namespace OAI
 

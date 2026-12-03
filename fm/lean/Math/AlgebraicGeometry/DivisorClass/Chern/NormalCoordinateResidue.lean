@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PlaneWindingComparison
-import algebraic_geometry.hodge_conjecture.degree_two.NormalMultiplicity
+import AlgebraicGeometry.DivisorClass.Chern.PlaneWindingComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalMultiplicity
 
 /-! # Normal Coordinate Residue -/
 

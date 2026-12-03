@@ -1,7 +1,7 @@
-import computability.perfect_completeness.decoding.RepresentativeBucketCollisionLemmas
-import computability.perfect_completeness.foundations.PartitionsLemmas
-import computability.perfect_completeness.sampling.FiniteListSampling
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.PerfectCompleteness.Decoding.RepresentativeBucketCollisionLemmas
+import Computability.PerfectCompleteness.Foundations.PartitionsLemmas
+import Computability.PerfectCompleteness.Sampling.FiniteListSampling
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

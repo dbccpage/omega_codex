@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.LocalSurjectivity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.LocalSurjectivity
 
 /-! # Section Hom Local Surjectivity -/
 

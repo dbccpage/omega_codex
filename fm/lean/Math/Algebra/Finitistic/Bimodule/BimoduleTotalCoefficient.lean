@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.FiniteSupportReindex
-import algebra.finitistic.bimodule.BimoduleLeftNaturality
+import Algebra.Finitistic.Localization.FiniteSupportReindex
+import Algebra.Finitistic.Bimodule.BimoduleLeftNaturality
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.functor.SingleCoefficientIso
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientTotal
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleCoefficientIso
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientTotal
 
 /-! # Single Coefficient Coordinates -/
 

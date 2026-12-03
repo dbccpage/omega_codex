@@ -1,4 +1,4 @@
-import analysis.o_infinity.FiniteRowDefect
+import Analysis.OInfinity.FiniteRowDefect
 
 namespace OAI
 

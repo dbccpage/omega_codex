@@ -1,5 +1,5 @@
-import probability.sle.loewner.LoewnerTipHullApproximation
-import probability.sle.loewner.LoewnerCompactDriverNeighborhood
+import Probability.SLE.Loewner.LoewnerTipHullApproximation
+import Probability.SLE.Loewner.LoewnerCompactDriverNeighborhood
 
 namespace OAI
 

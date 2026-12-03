@@ -1,6 +1,6 @@
-import geometry.rcd.heat.ScaledHeatIntervalEnergy
-import geometry.rcd.sobolev.CompactCoreEnergyExtension
-import geometry.rcd.sobolev.WeakLaplacianSupport
+import Geometry.RCD.Heat.ScaledHeatIntervalEnergy
+import Geometry.RCD.Sobolev.CompactCoreEnergyExtension
+import Geometry.RCD.Sobolev.WeakLaplacianSupport
 
 namespace OAI
 

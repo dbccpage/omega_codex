@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.RetainedSplitFilter
-import computability.quantum_factoring.PrimalityPolynomial
-import computability.quantum_factoring.RetainedFilterPolynomial
-import computability.quantum_factoring.ActualDivisorPolynomial
+import Computability.QuantumFactoring.RetainedSplitFilter
+import Computability.QuantumFactoring.PrimalityPolynomial
+import Computability.QuantumFactoring.RetainedFilterPolynomial
+import Computability.QuantumFactoring.ActualDivisorPolynomial
 
 namespace OAI
 

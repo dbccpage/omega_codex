@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.SectionChernComparison
-import algebraic_geometry.abelian_moduli.reference_family.ChernEmbeddingIndependence
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveCurvatureIntegration
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SectionChernComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ChernEmbeddingIndependence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveCurvatureIntegration
 
 /-! # Section Embedded Variety -/
 

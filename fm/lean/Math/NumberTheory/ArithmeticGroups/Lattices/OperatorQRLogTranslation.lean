@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.OperatorQRVal
-import number_theory.arithmetic_groups.lattices.OperatorQRDiagonalTranslation
-import number_theory.arithmetic_groups.lattices.OperatorQROrthogonalTranslation
-import number_theory.arithmetic_groups.lattices.OperatorQRUnipotentTranslation
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRVal
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRDiagonalTranslation
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQROrthogonalTranslation
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRUnipotentTranslation
 
 /-! # Operator QR Log Translation -/
 

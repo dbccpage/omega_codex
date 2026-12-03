@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveSymmetries
+import Analysis.LienardCycles.PositiveSymmetries
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.net.Contract
-import computability.integer_multiplication.port.Shot
+import Computability.IntegerMultiplication.Net.Contract
+import Computability.IntegerMultiplication.Port.Shot
 
 namespace OAI
 namespace Computability

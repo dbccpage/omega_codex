@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularPrimeFromPrimitive
-import number_theory.cubic_moment.estimates.PrimeChebyshevTrivial
+import NumberTheory.CubicMoment.Angular.AngularPrimeFromPrimitive
+import NumberTheory.CubicMoment.Estimates.PrimeChebyshevTrivial
 
 namespace OAI
 

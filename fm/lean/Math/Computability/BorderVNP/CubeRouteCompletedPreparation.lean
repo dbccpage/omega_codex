@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeRouteCompleteSchedule
+import Computability.BorderVNP.CubeRouteCompleteSchedule
 
 /-! # Joint route preparation from completed native schedules -/
 

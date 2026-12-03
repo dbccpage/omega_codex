@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HolomorphicSections
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerGluing
-import analysis.differential_forms.manifold.PurePullback
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HolomorphicSections
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerGluing
+import Analysis.DifferentialForms.Manifold.PurePullback
 
 /-! # Open Purity -/
 

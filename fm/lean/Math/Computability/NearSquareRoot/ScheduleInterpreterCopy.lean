@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterRestart
+import Computability.NearSquareRoot.ScheduleInterpreterRestart
 
 /-!
 # Copying the successful tentative product to the literal output tape

@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitComparison
-import number_theory.two_point.bounds.CRTComparison
+import NumberTheory.TwoPoint.Circuits.CircuitComparison
+import NumberTheory.TwoPoint.Bounds.CRTComparison
 import Mathlib.Data.Nat.Choose.Bounds
 
 namespace OAI

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundOrdinalImagePartitions
+import SetTheory.PartitionPrinciple.Transfinite.GroundOrdinalImagePartitions
 
 namespace OAI
 

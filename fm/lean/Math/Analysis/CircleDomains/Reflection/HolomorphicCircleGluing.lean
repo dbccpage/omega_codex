@@ -1,7 +1,7 @@
-import analysis.circle_domains.reflection.ConformalChartTransport
-import analysis.circle_domains.reflection.RoundExteriorBoundaryInjectivity
-import analysis.circle_domains.reflection.CayleySides
-import analysis.circle_domains.reflection.HolomorphicAcrossRealAxis
+import Analysis.CircleDomains.Reflection.ConformalChartTransport
+import Analysis.CircleDomains.Reflection.RoundExteriorBoundaryInjectivity
+import Analysis.CircleDomains.Reflection.CayleySides
+import Analysis.CircleDomains.Reflection.HolomorphicAcrossRealAxis
 
 namespace OAI
 

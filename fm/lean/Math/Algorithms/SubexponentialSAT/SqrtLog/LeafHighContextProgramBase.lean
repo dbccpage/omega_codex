@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramMask
-import algorithms.subexponential_sat.sqrt_log.HighIncidenceProgramShift
-import algorithms.subexponential_sat.subexp.AssignmentRecordViews
-import algorithms.subexponential_sat.subexp.BlockSearchPreparation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramMask
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidenceProgramShift
+import Algorithms.SubexponentialSAT.Subexp.AssignmentRecordViews
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPreparation
 
 namespace OAI.Algorithms
 

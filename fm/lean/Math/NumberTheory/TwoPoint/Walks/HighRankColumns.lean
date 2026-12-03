@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CoordinateSampling
-import number_theory.two_point.walks.ColumnRankRelations
+import NumberTheory.TwoPoint.Bounds.CoordinateSampling
+import NumberTheory.TwoPoint.Walks.ColumnRankRelations
 
 namespace OAI
 

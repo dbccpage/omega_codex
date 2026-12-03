@@ -1,9 +1,9 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.SupportBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportBaseChangeSquare
-import algebraic_geometry.divisors.line_bundles.smooth.IntegralAffineSourceCharts
-import algebraic_geometry.divisors.line_bundles.geometric.AffinePrimePoint
-import algebraic_geometry.divisors.line_bundles.integral.PulledSupport
-import algebraic_geometry.divisors.line_bundles.integral.FiberOpen
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.SupportBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportBaseChangeSquare
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.IntegralAffineSourceCharts
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.AffinePrimePoint
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PulledSupport
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberOpen
 
 /-! # Pullback Module -/
 

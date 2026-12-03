@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.AmplifiedAlgebra
-import analysis.factor_generation.MatrixUnits
+import Analysis.KadisonKastler.AmplifiedAlgebra
+import Analysis.FactorGeneration.MatrixUnits
 
 namespace OAI
 

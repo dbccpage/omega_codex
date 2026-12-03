@@ -1,5 +1,5 @@
-import probability.sle.geometry.ComplexJordanExtension
-import probability.sle.geometry.ArcBoundaryReplacement
+import Probability.SLE.Geometry.ComplexJordanExtension
+import Probability.SLE.Geometry.ArcBoundaryReplacement
 
 namespace OAI
 

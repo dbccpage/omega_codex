@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.AdjunctionExtNaturality
-import arithmetic_geometry.ordinary_locus.openness.PushforwardCohomology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdjunctionExtNaturality
+import ArithmeticGeometry.OrdinaryLocus.Openness.PushforwardCohomology
 
 /-! # Pushforward Cohomology Naturality -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneL2Derivative
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneL2Derivative
 
 namespace OAI
 

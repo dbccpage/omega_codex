@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.DistinguishedDoubleArity
-import number_theory.cubic_moment.estimates.RestrictedPrimeTuples
+import NumberTheory.CubicMoment.Decomposition.DistinguishedDoubleArity
+import NumberTheory.CubicMoment.Estimates.RestrictedPrimeTuples
 
 namespace OAI
 

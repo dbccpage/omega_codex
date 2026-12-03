@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.dual.BaseChangeReduction
-import representation_theory.theta.geometric.dual.OpenSectionValues
-import representation_theory.theta.geometric.dual.AffineBaseChangeChart
+import RepresentationTheory.Theta.Geometric.Dual.BaseChangeReduction
+import RepresentationTheory.Theta.Geometric.Dual.OpenSectionValues
+import RepresentationTheory.Theta.Geometric.Dual.AffineBaseChangeChart
 
 /-! # Open Regular Values -/
 

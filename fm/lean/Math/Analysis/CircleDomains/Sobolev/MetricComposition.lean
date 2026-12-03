@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.MetricConformality
+import Analysis.CircleDomains.Uniformization.MetricConformality
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.module.OpenPullbackSections
+import AlgebraicGeometry.Divisors.LineBundles.Module.OpenPullbackSections
 
 /-! # Section Pullback Composition -/
 

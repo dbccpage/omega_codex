@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.CyclicSubfields
-import number_theory.duke_prime_degree.arithmetic.PacketBridge
+import NumberTheory.DukePrimeDegree.Arithmetic.CyclicSubfields
+import NumberTheory.DukePrimeDegree.Arithmetic.PacketBridge
 
 namespace OAI
 

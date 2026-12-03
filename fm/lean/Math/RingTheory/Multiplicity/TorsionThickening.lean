@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.SignedCechBicRow
-import ring_theory.multiplicity.TorsionChartKernel
+import RingTheory.Multiplicity.SignedCechBicRow
+import RingTheory.Multiplicity.TorsionChartKernel
 
 namespace OAI
 

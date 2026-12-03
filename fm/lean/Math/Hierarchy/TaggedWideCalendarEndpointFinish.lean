@@ -1,10 +1,10 @@
-import hierarchy.TaggedWideCalendarEndpointFields
-import hierarchy.TaggedWideCalendarTerminalRoom
-import hierarchy.TaggedWideFundedSelectedShelf
-import hierarchy.TaggedWideSourceAlignmentUnique
-import hierarchy.TaggedWideCursorTerminalReport
-import hierarchy.TaggedWideCalendarShelfRows
-import hierarchy.TaggedWireActualRoutedSchedule
+import Hierarchy.TaggedWideCalendarEndpointFields
+import Hierarchy.TaggedWideCalendarTerminalRoom
+import Hierarchy.TaggedWideFundedSelectedShelf
+import Hierarchy.TaggedWideSourceAlignmentUnique
+import Hierarchy.TaggedWideCursorTerminalReport
+import Hierarchy.TaggedWideCalendarShelfRows
+import Hierarchy.TaggedWireActualRoutedSchedule
 
 namespace OAI
 /-! # The selected calendar's terminal shelf equation on its actual returned memory -/

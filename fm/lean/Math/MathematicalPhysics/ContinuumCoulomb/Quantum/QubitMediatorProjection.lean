@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRectangularOperator
-import mathematical_physics.continuum_coulomb.one_particle.DiagonalPenalty
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRectangularOperator
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.DiagonalPenalty
 
 namespace OAI
 

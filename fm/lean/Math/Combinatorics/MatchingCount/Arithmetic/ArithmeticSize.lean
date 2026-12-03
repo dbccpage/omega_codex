@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.probability.Variance
-import combinatorics.matching_count.arithmetic.PostAddition
-import combinatorics.matching_count.arithmetic.PostComparison
+import Combinatorics.MatchingCount.Probability.Variance
+import Combinatorics.MatchingCount.Arithmetic.PostAddition
+import Combinatorics.MatchingCount.Arithmetic.PostComparison
 
 namespace OAI
 

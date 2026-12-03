@@ -1,6 +1,6 @@
-import hierarchy.TaggedData
-import three_flat.routing.CompareWord
-import three_flat.routing.TypedWiring
+import Hierarchy.TaggedData
+import ThreeFlat.Routing.CompareWord
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # A zero-filled right barrel shift with exposed control bits

@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.AnalyticCone
-import geometry.complex_torus.riemann_projectivity.AnalyticIrreducibilityEq
-import geometry.complex_torus.riemann_projectivity.RegularConeOf
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticCone
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticIrreducibilityEq
+import Geometry.ComplexTorus.RiemannProjectivity.RegularConeOf
 import Mathlib.Analysis.Normed.Module.Connected
 
 /-! # Cone Surjectivity Eq -/

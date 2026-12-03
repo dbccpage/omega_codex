@@ -1,4 +1,4 @@
-import number_theory.catalan.energy.ZetaOffDiagonal
+import NumberTheory.Catalan.Energy.ZetaOffDiagonal
 
 namespace OAI
 

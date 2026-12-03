@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramSourceParameters
-import algorithms.subexponential_sat.sqrt_log.InterpolationCacheProgramTables
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramSourceParameters
+import Algorithms.SubexponentialSAT.SqrtLog.InterpolationCacheProgramTables
 
 namespace OAI.Algorithms
 

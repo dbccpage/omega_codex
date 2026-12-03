@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CubicPairPartitionPrecision
-import combinatorics.progressions.geometry.QuarticPairCoordinateTest
+import Combinatorics.Progressions.Estimates.CubicPairPartitionPrecision
+import Combinatorics.Progressions.Geometry.QuarticPairCoordinateTest
 
 namespace OAI
 

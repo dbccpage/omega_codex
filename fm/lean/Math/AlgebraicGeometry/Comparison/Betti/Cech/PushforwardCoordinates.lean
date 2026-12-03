@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.module.CechFunctor
+import AlgebraicGeometry.Comparison.Betti.Module.CechFunctor
 import Mathlib.Topology.Sheaves.Functors
 
 /-! # Pushforward Coordinates -/

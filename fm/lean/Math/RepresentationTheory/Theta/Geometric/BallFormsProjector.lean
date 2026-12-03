@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ComponentProjectorMaps
-import representation_theory.theta.geometric.rational.FormsPullback
-import algebraic_geometry.abelian_scheme.tate_comparison.FormConstants
+import RepresentationTheory.Theta.Geometric.ComponentProjectorMaps
+import RepresentationTheory.Theta.Geometric.Rational.FormsPullback
+import AlgebraicGeometry.AbelianScheme.TateComparison.FormConstants
 
 /-! # Ball Forms Projector -/
 

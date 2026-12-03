@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.ChowRestriction
-import algebraic_geometry.divisors.line_bundles.finite.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPointClass
 
 /-! # Chow Point Class -/
 

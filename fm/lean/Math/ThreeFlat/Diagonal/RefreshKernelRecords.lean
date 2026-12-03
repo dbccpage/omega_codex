@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshStageRuns
-import three_flat.diagonal.CompressorNodeHalves
-import three_flat.diagonal.RefreshStageLayout
+import ThreeFlat.Diagonal.RefreshStageRuns
+import ThreeFlat.Diagonal.CompressorNodeHalves
+import ThreeFlat.Diagonal.RefreshStageLayout
 
 namespace OAI
 /-! # Native local kernel and half-wire records at every refreshed site -/

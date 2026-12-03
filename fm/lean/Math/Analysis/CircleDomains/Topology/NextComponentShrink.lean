@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ControlledComponentShrink
-import analysis.circle_domains.topology.HomeomorphComponentTransport
+import Analysis.CircleDomains.Topology.ControlledComponentShrink
+import Analysis.CircleDomains.Topology.HomeomorphComponentTransport
 
 namespace OAI
 

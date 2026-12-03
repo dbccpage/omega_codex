@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.WitnessWalkExact
-import computability.integer_multiplication.code.Padding
+import Computability.MultitapeWeakETH.WitnessWalkExact
+import Computability.IntegerMultiplication.Code.Padding
 
 /-! # Uniform space and fuel cutoffs for the private witness traversal -/
 

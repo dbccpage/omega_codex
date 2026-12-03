@@ -1,8 +1,8 @@
 import Lean.LibrarySuggestions.Basic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ProjectorParameters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Auxiliary
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaRadialCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaReferenceCoverMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ProjectorParameters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Auxiliary
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaRadialCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaReferenceCoverMap
 
 /-! # Theta Parameters -/
 

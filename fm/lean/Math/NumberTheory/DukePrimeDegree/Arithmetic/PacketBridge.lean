@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.arithmetic.LatticeBasis
-import number_theory.duke_prime_degree.geometry.EmbeddingMatrix
-import number_theory.prime_packets.PacketAlgebra
+import NumberTheory.DukePrimeDegree.Arithmetic.LatticeBasis
+import NumberTheory.DukePrimeDegree.Geometry.EmbeddingMatrix
+import NumberTheory.PrimePackets.PacketAlgebra
 
 namespace OAI
 

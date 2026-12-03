@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.PublishedInputs
+import NumberTheory.JointDickman.Amplification.PublishedInputs
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
 
 namespace OAI

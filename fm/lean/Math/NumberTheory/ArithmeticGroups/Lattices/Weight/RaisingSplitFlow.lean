@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.InvariantSubmoduleEquivalence
-import number_theory.arithmetic_groups.lattices.weight.ConjugationContraction
+import NumberTheory.ArithmeticGroups.Lattices.InvariantSubmoduleEquivalence
+import NumberTheory.ArithmeticGroups.Lattices.Weight.ConjugationContraction
 
 /-! # Raising Split Flow -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorFreeUniqueness
-import mathematical_physics.defocusing_nls.profile.RadialExteriorUnweight
-import mathematical_physics.defocusing_nls.profile.RadialOddPowerBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorFreeUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorUnweight
+import MathematicalPhysics.DefocusingNLS.Profile.RadialOddPowerBound
 
 namespace OAI
 

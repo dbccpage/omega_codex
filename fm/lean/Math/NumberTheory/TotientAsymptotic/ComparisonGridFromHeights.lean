@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ActualSurvivingGeometry
+import NumberTheory.TotientAsymptotic.ActualSurvivingGeometry
 
 namespace OAI
 

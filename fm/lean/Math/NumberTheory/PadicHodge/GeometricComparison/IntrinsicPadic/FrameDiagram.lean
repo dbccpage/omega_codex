@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameNaturality
-import number_theory.padic_hodge.geometric_comparison.affine.MapPairs
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Affine.MapPairs
 
 /-! # Frame Diagram -/
 

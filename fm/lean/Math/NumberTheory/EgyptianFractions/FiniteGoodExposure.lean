@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.ConcreteGoodExposure
+import NumberTheory.EgyptianFractions.ConcreteGoodExposure
 
 namespace OAI
 noncomputable section

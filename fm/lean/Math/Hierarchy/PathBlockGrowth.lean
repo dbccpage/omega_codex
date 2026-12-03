@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Data.Nat.Log
 import Mathlib.Tactic.Linarith
-import hierarchy.FixedWidthGrowth
+import Hierarchy.FixedWidthGrowth
 
 namespace OAI
 /-! # Choosing the degree in the path estimate with orthogonal edge forces -/

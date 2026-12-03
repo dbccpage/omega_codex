@@ -1,6 +1,6 @@
-import optimization.linear_programming.bit_ram.Ops
-import optimization.linear_programming.bit_ram.Boot
-import optimization.linear_programming.bit_ram.ReceiveInput
+import Optimization.LinearProgramming.BitRAM.Ops
+import Optimization.LinearProgramming.BitRAM.Boot
+import Optimization.LinearProgramming.BitRAM.ReceiveInput
 
 /-! Call a finite compiled bit program in the middle of a numerical RAM computation.
 The request, receive, and input windows are supplied in physical address registers. -/

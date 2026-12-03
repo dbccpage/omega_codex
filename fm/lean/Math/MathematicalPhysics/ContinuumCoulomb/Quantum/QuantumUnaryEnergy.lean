@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumUnaryForm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumUnaryForm
 
 namespace OAI
 

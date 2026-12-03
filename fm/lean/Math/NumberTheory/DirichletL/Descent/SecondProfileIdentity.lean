@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FullProfile
-import number_theory.dirichlet_l.descent.Canonical
+import NumberTheory.DirichletL.Descent.FullProfile
+import NumberTheory.DirichletL.Descent.Canonical
 
 namespace OAI
 

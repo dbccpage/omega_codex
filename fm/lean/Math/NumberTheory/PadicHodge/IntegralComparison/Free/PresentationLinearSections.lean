@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.free.PresentationSheafSections
+import NumberTheory.PadicHodge.IntegralComparison.Free.PresentationSheafSections
 
 /-! # Presentation Linear Sections -/
 

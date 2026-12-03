@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakParameterLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeakJointLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakParameterLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeakJointLimit
 
 namespace OAI
 

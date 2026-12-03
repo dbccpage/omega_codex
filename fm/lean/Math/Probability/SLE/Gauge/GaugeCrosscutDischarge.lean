@@ -1,5 +1,5 @@
-import probability.sle.gauge.GaugeExitDischarge
-import probability.sle.geometry.ActualCrosscutStraightening
+import Probability.SLE.Gauge.GaugeExitDischarge
+import Probability.SLE.Geometry.ActualCrosscutStraightening
 
 namespace OAI
 

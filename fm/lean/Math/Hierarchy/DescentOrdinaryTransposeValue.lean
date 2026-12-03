@@ -1,4 +1,4 @@
-import hierarchy.DescentScalarBookReshape
+import Hierarchy.DescentScalarBookReshape
 
 namespace OAI
 /-! The public RAM register transposition preserves the selected integer. -/

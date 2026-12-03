@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSmallGcdError
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallGcdError
 
 namespace OAI
 

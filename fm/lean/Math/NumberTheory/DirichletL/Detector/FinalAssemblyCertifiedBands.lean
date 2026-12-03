@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.detector.FinalAssemblyChosenData
-import number_theory.dirichlet_l.detector.DetectorInverseFields
-import number_theory.dirichlet_l.detector.DetectorPlainMarkedFineField
-import number_theory.dirichlet_l.detector.DetectorPlainUnmarkedRestrictedField
-import number_theory.dirichlet_l.energy.CappedWidthInduction
+import NumberTheory.DirichletL.Detector.FinalAssemblyChosenData
+import NumberTheory.DirichletL.Detector.DetectorInverseFields
+import NumberTheory.DirichletL.Detector.DetectorPlainMarkedFineField
+import NumberTheory.DirichletL.Detector.DetectorPlainUnmarkedRestrictedField
+import NumberTheory.DirichletL.Energy.CappedWidthInduction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.free_group_factor.TraceCocycle
+import Analysis.FreeGroupFactor.TraceCocycle
 
 namespace OAI
 

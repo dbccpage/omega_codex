@@ -1,7 +1,7 @@
-import combinatorics.discrete_convexity.Basic
-import combinatorics.discrete_convexity.DyadicBins
-import combinatorics.discrete_convexity.FiniteFibers
-import combinatorics.discrete_convexity.BinNumerics
+import Combinatorics.DiscreteConvexity.Basic
+import Combinatorics.DiscreteConvexity.DyadicBins
+import Combinatorics.DiscreteConvexity.FiniteFibers
+import Combinatorics.DiscreteConvexity.BinNumerics
 
 namespace OAI
 

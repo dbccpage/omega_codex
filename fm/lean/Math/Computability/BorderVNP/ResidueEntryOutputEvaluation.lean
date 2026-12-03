@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueEntryOutput
-import computability.border_vnp.ResidueEntryVerifierCore
+import Computability.BorderVNP.ResidueEntryOutput
+import Computability.BorderVNP.ResidueEntryVerifierCore
 
 /-! # Acceptance of the binary residue-entry verifier on every raw guess -/
 

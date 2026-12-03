@@ -1,4 +1,4 @@
-import computability.rational_hitting.Rectangular
+import Computability.RationalHitting.Rectangular
 
 namespace OAI
 

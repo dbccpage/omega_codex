@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Intersections
+import Combinatorics.HalvingLines.Intersections
 
 namespace OAI
 

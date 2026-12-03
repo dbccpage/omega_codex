@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.ProfileTransitionCount
+import Combinatorics.ContingencyTables.Sampling.ProfileTransitionCount
 
 namespace OAI
 

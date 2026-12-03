@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.Derivative
+import Analysis.PDE.Dirichlet.Derivative
 import Mathlib.Analysis.Matrix.PosDef
 
 open scoped ComplexOrder

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.DistinctPrimeRemoval
-import number_theory.totient_asymptotic.DistinctPrimeMass
+import NumberTheory.TotientAsymptotic.DistinctPrimeRemoval
+import NumberTheory.TotientAsymptotic.DistinctPrimeMass
 
 namespace OAI
 

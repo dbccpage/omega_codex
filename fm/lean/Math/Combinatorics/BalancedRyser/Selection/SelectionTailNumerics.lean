@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.TailPrescriptions2
-import combinatorics.balanced_ryser.selection.SelectionFinalLaw
+import Combinatorics.BalancedRyser.Probability.TailPrescriptions2
+import Combinatorics.BalancedRyser.Selection.SelectionFinalLaw
 
 namespace OAI
 

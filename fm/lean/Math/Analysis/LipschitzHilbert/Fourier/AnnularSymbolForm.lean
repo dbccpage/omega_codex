@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.NormalizedSymbolForm
-import analysis.lipschitz_hilbert.fourier.RescaledAnnularSymbol
-import analysis.lipschitz_hilbert.estimates.ScaledWindowSpectrum
+import Analysis.LipschitzHilbert.Fourier.NormalizedSymbolForm
+import Analysis.LipschitzHilbert.Fourier.RescaledAnnularSymbol
+import Analysis.LipschitzHilbert.Estimates.ScaledWindowSpectrum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.ProbabilityInitialRms
+import Probability.LogConcave.Sampling.ProbabilityInitialRms
 
 namespace OAI
 

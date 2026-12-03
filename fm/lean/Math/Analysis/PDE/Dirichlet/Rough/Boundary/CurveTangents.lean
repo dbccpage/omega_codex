@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.LocalTangents
+import Analysis.PDE.Dirichlet.Rough.Boundary.LocalTangents
 
 noncomputable section
 open Set Filter

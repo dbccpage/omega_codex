@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.EntireGlobalDet
-import analysis.affine_bernstein.LinearizedNormalization
-import analysis.affine_bernstein.SupersolutionHighSet
+import Analysis.AffineBernstein.EntireGlobalDet
+import Analysis.AffineBernstein.LinearizedNormalization
+import Analysis.AffineBernstein.SupersolutionHighSet
 
 namespace OAI
 

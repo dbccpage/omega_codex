@@ -1,4 +1,4 @@
-import geometry.unit_distances.Sweep
+import Geometry.UnitDistances.Sweep
 
 namespace OAI
 

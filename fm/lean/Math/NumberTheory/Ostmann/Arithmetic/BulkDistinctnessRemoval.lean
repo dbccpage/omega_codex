@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Complex.Basic
-import number_theory.ostmann.tree.IndependentCoordinate
-import number_theory.ostmann.construction.PrimePriorDecay
-import number_theory.ostmann.construction.FiniteEnumeration
+import NumberTheory.Ostmann.Tree.IndependentCoordinate
+import NumberTheory.Ostmann.Construction.PrimePriorDecay
+import NumberTheory.Ostmann.Construction.FiniteEnumeration
 
 namespace OAI
 

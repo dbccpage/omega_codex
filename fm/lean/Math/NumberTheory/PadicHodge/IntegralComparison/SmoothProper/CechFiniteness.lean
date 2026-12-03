@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CechScalarSystem
-import number_theory.padic_hodge.integral_comparison.ScalarInverseResidue
-import number_theory.padic_hodge.integral_comparison.principal.AdicFiniteness
-import number_theory.padic_hodge.integral_comparison.witt.Coefficient
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CechScalarSystem
+import NumberTheory.PadicHodge.IntegralComparison.ScalarInverseResidue
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdicFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Coefficient
 
 /-! # Cech Finiteness -/
 

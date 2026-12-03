@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.ProductFrames
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeLineData
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.ProductFrames
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeLineData
 
 /-! # Multiplicative Frame Coefficients -/
 

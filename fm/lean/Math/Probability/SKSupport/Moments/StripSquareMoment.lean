@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.foundations.RightGenerator
-import probability.sk_support.moments.SquareEquation
+import Probability.SKSupport.Foundations.RightGenerator
+import Probability.SKSupport.Moments.SquareEquation
 
 namespace OAI
 

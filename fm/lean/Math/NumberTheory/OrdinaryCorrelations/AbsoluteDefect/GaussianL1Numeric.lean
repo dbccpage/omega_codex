@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicLogWindowSmall
-import number_theory.ordinary_correlations.absolute_defect.BumpMass
-import number_theory.ordinary_correlations.absolute_defect.DyadicCoefficientSum
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicLogWindowSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BumpMass
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicCoefficientSum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientDetection
-import number_theory.padic_hodge.integral_comparison.principal.AdicFiniteness
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientDetection
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdicFiniteness
 import Mathlib.GroupTheory.QuotientGroup.Basic
 import Mathlib.NumberTheory.Padics.PadicIntegers
 

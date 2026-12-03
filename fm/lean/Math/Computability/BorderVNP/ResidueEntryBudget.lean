@@ -1,6 +1,6 @@
-import computability.border_vnp.ResidueEntryInputWidths
-import computability.border_vnp.ResidueEntryFieldBudget
-import computability.border_vnp.DiagonalResidueRAMLoad
+import Computability.BorderVNP.ResidueEntryInputWidths
+import Computability.BorderVNP.ResidueEntryFieldBudget
+import Computability.BorderVNP.DiagonalResidueRAMLoad
 
 /-! # Polynomial resource bounds for the shared §10.2 matrix-entry checker
 

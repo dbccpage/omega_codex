@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.module.AnalytificationAdditiveUnit
-import algebraic_geometry.comparison.betti.projective.AnalyticConeCoordinates
+import AlgebraicGeometry.Comparison.Betti.Module.AnalytificationAdditiveUnit
+import AlgebraicGeometry.Comparison.Betti.Projective.AnalyticConeCoordinates
 
 /-! # Cone Unit -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallForms
-import analysis.differential_forms.manifold.DolbeaultCoefficientType
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallForms
+import Analysis.DifferentialForms.Manifold.DolbeaultCoefficientType
 
 /-! # Holomorphic One Derivative -/
 

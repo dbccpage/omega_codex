@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.VolumeExponents
-import group_theory.polycyclic_recognition.analysis.PolynomialPackingAlgebra
+import GroupTheory.PolycyclicRecognition.Analysis.VolumeExponents
+import GroupTheory.PolycyclicRecognition.Analysis.PolynomialPackingAlgebra
 import Mathlib.Tactic
 
 namespace OAI

@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.Sum
-import computability.perfect_completeness.construction.DescendantSpacesLemmas
-import computability.perfect_completeness.construction.TreeCanonical
-import computability.perfect_completeness.foundations.LinearEvaluationLemmas
-import computability.perfect_completeness.reduction.SourceCompleteness
+import Computability.PerfectCompleteness.Construction.DescendantSpacesLemmas
+import Computability.PerfectCompleteness.Construction.TreeCanonical
+import Computability.PerfectCompleteness.Foundations.LinearEvaluationLemmas
+import Computability.PerfectCompleteness.Reduction.SourceCompleteness
 
 namespace OAI
 

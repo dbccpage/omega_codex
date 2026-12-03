@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.CoefficientPointFraction
-import number_theory.padic_hodge.integral_comparison.koszul.SectionCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoefficientPointFraction
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.SectionCoefficient
 
 /-! # Coefficient Section Evaluation -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.CoerciveData
+import Analysis.PDE.Dirichlet.CoerciveData
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 open Filter Set

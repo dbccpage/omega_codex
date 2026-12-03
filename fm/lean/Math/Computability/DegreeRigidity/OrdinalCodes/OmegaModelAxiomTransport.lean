@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.OmegaModelSyntax
-import computability.degree_rigidity.set_models.SetModelFunctionGraphs
+import Computability.DegreeRigidity.OrdinalCodes.OmegaModelSyntax
+import Computability.DegreeRigidity.SetModels.SetModelFunctionGraphs
 
 namespace OAI
 

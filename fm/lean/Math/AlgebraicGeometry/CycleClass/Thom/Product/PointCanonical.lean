@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.PointProductNormal
-import algebraic_geometry.cycle_class.thom.SingleChartPoint
+import AlgebraicGeometry.CycleClass.Thom.PointProductNormal
+import AlgebraicGeometry.CycleClass.Thom.SingleChartPoint
 
 /-! # Point Canonical -/
 

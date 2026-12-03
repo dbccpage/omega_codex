@@ -1,7 +1,7 @@
-import hierarchy.DescentDensePhysicalOrder
-import hierarchy.DescentScannedGeometry
-import hierarchy.DescentSourceSorted
-import hierarchy.DescentGroupStageNames
+import Hierarchy.DescentDensePhysicalOrder
+import Hierarchy.DescentScannedGeometry
+import Hierarchy.DescentSourceSorted
+import Hierarchy.DescentGroupStageNames
 
 namespace OAI
 /-! # Bind the next actual graph to its physical site and cable rows -/

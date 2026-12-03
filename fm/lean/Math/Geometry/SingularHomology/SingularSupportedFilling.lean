@@ -1,5 +1,5 @@
-import geometry.singular_homology.SingularChainInclusion
-import geometry.singular_homology.SingularCycleFilling
+import Geometry.SingularHomology.SingularChainInclusion
+import Geometry.SingularHomology.SingularCycleFilling
 
 namespace OAI
 

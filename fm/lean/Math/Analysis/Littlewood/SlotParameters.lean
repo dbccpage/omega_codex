@@ -1,4 +1,4 @@
-import analysis.littlewood.SlotGraph
+import Analysis.Littlewood.SlotGraph
 
 namespace OAI
 

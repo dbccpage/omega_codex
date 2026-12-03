@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ClosedReductionLayer
-import algebraic_geometry.sheaf_cohomology.projective.ModuleRestrictLimits
+import AlgebraicGeometry.PELModuli.IntegralModel.ClosedReductionLayer
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleRestrictLimits
 
 /-! # Reduction Kernel Restriction -/
 

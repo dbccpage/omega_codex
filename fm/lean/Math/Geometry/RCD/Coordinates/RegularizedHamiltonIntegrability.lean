@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ShiftedEntropyBounds
-import geometry.rcd.heat.LocalLogarithmicGradient
+import Geometry.RCD.Transport.ShiftedEntropyBounds
+import Geometry.RCD.Heat.LocalLogarithmicGradient
 
 namespace OAI
 

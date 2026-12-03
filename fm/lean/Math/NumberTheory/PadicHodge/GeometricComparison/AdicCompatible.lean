@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.AdicCohomology
-import number_theory.padic_hodge.integral_comparison.SequentialModuleDifference
+import NumberTheory.PadicHodge.GeometricComparison.AdicCohomology
+import NumberTheory.PadicHodge.IntegralComparison.SequentialModuleDifference
 
 /-! # Adic Compatible -/
 

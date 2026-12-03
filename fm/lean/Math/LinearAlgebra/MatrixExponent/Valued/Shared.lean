@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.valued.Uniform
-import linear_algebra.matrix_exponent.prices.motion.TreePrice
+import LinearAlgebra.MatrixExponent.Valued.Uniform
+import LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
 import Mathlib.Analysis.Real.Cardinality
 import Mathlib.RingTheory.Localization.FractionRing
 import Mathlib.Algebra.MvPolynomial.Basic
-import linear_algebra.matrix_exponent.valued.Continuity
-import linear_algebra.matrix_exponent.prices.Chord
-import linear_algebra.matrix_exponent.prices.motion.Rigidity
-import linear_algebra.matrix_exponent.prices.motion.Tripod
-import linear_algebra.matrix_exponent.rectangle.Dual
+import LinearAlgebra.MatrixExponent.Valued.Continuity
+import LinearAlgebra.MatrixExponent.Prices.Chord
+import LinearAlgebra.MatrixExponent.Prices.Motion.Rigidity
+import LinearAlgebra.MatrixExponent.Prices.Motion.Tripod
+import LinearAlgebra.MatrixExponent.Rectangle.Dual
 import Mathlib.RingTheory.Algebraic.Cardinality
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 

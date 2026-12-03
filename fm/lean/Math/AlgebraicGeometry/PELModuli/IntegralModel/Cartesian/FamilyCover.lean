@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.CommutativeFamilyCover
-import algebraic_geometry.pel_moduli.integral_model.relative.GenericCartesianComparison
-import algebraic_geometry.pel_moduli.integral_model.coefficient.GenericCartesian
-import algebraic_geometry.pel_moduli.integral_model.OverPullbackFinitePresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.CommutativeFamilyCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.GenericCartesianComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.GenericCartesian
+import AlgebraicGeometry.PELModuli.IntegralModel.OverPullbackFinitePresentation
 
 /-! # Family Cover -/
 

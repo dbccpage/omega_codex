@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.GoeInverseLoopCentered
-import probability.sk_ratio.matrices.RealPartCLM
+import Probability.SKRatio.Matrices.GoeInverseLoopCentered
+import Probability.SKRatio.Matrices.RealPartCLM
 
 namespace OAI
 

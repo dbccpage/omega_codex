@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyDensity
-import probability.sk_barriers.scalar.GrowthOperations
+import Probability.SKBarriers.Hierarchy.HierarchyDensity
+import Probability.SKBarriers.Scalar.GrowthOperations
 
 namespace OAI
 

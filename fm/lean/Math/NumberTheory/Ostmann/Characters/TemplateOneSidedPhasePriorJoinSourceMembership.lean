@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinActual
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinMembership
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinActual
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinMembership
 
 namespace OAI
 

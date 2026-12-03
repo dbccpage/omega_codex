@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshPieceBudget
+import Computability.NearSquareRoot.PhysicalWalshPieceBudget
 
 /-! # Sparse-width bounds for the physical even-piece sweep
 

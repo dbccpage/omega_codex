@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshPartyMeaning
+import ThreeFlat.Diagonal.RefreshPartyMeaning
 
 namespace OAI
 /-! # Native source scopes for the selected refresh party -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportSheaf
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportIs
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportSheaf
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportIs
 
 /-! # Intersect Support Complex -/
 

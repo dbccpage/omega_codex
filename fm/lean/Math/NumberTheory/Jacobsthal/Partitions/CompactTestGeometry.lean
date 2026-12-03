@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SuccessfulRewardComparison
+import NumberTheory.Jacobsthal.Estimates.SuccessfulRewardComparison
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetBlockFields
-import hierarchy.DescentBundleLanes
-import hierarchy.DescentLaneGates
-import hierarchy.DescentBundleWireArguments
+import Hierarchy.DescentResetBlockFields
+import Hierarchy.DescentBundleLanes
+import Hierarchy.DescentLaneGates
+import Hierarchy.DescentBundleWireArguments
 
 namespace OAI
 /-! # Every newly installed bank or relay argument reads an incident cable -/

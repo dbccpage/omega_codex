@@ -1,10 +1,10 @@
-import hierarchy.DescentIssuedSeedTaggedStart
-import hierarchy.DescentNamedSeedPosition
-import hierarchy.DescentNamedPrivateArchive
-import hierarchy.DescentNamedSeedLocalNodes
-import hierarchy.DescentDatedSeedOriginalCoordinates
-import hierarchy.DescentSeedPointerWidths
-import hierarchy.DescentDatedSeedAppendedProfile
+import Hierarchy.DescentIssuedSeedTaggedStart
+import Hierarchy.DescentNamedSeedPosition
+import Hierarchy.DescentNamedPrivateArchive
+import Hierarchy.DescentNamedSeedLocalNodes
+import Hierarchy.DescentDatedSeedOriginalCoordinates
+import Hierarchy.DescentSeedPointerWidths
+import Hierarchy.DescentDatedSeedAppendedProfile
 
 namespace OAI
 /-! The three original seed register receipts on the ballot which reaches the selected branch. -/

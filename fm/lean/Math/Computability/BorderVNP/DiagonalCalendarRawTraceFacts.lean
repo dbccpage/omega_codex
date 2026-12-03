@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarRawWriterMetadata
+import Computability.BorderVNP.DiagonalCalendarRawWriterMetadata
 
 /-! # Trace data of the actual issued pin on the native report writer -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.Correspondence
-import algebraic_geometry.hodge_conjecture.cm_extraction.ReducedFiberProjections
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.RestrictionChosenKernels
-import algebraic_geometry.hodge_conjecture.hecke_cycles.KernelChoiceTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.Correspondence
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ReducedFiberProjections
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.RestrictionChosenKernels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.KernelChoiceTransport
 
 /-! # Chosen Kernels -/
 

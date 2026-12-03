@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.PlaneInterval
+import Analysis.TriangularHilbert.PlaneInterval
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.FunctionsLocalRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.FunctionsLocalRigidity
 
 /-! # Pointwise Fiber Rigidity -/
 

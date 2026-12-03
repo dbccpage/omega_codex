@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FreeAbelianLogarithm
-import group_theory.polycyclic_recognition.algebra.PolycyclicTorsionFree
+import GroupTheory.PolycyclicRecognition.Algebra.FreeAbelianLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicTorsionFree
 
 namespace OAI
 

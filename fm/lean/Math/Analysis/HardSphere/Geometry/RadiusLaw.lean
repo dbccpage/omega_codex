@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.EuclideanTorus
+import Analysis.HardSphere.Geometry.EuclideanTorus
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.TripleChainQuotient
-import algebraic_geometry.hodge_conjecture.degree_two.QuotientHomotopy
+import AlgebraicGeometry.CycleClass.Thom.TripleChainQuotient
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.QuotientHomotopy
 
 /-! # Triple Quotient Homotopy -/
 

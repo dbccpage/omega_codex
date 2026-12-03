@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Persistence
+import Combinatorics.PlanarL1.Persistence
 
 namespace OAI
 

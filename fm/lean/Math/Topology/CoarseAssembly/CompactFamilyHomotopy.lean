@@ -1,6 +1,6 @@
-import topology.coarse_assembly.CompactFamilyMap
-import topology.coarse_assembly.SigmaFunctionNorms
-import topology.coarse_assembly.CompactHomotopy
+import Topology.CoarseAssembly.CompactFamilyMap
+import Topology.CoarseAssembly.SigmaFunctionNorms
+import Topology.CoarseAssembly.CompactHomotopy
 
 namespace OAI
 

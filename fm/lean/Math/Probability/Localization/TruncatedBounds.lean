@@ -1,4 +1,4 @@
-import probability.localization.RewardBounds
+import Probability.Localization.RewardBounds
 
 namespace OAI
 

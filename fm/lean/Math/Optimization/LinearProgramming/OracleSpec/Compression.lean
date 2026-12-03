@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.RAM.Basic
 
 /-! Independent statement for Theorem 1.4, online compression of minor logarithms. -/
 

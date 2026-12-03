@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.ProbabilityProduct
+import Combinatorics.ExpectationThreshold.ProbabilityProduct
 
 namespace OAI
 

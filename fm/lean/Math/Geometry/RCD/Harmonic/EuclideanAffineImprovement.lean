@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.EuclideanHarmonicModel
-import geometry.rcd.harmonic.AffineScaleChoice
+import Geometry.RCD.Harmonic.EuclideanHarmonicModel
+import Geometry.RCD.Harmonic.AffineScaleChoice
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyReplicaBound
-import probability.sk_barriers.hierarchy.AverageTrace
+import Probability.SKBarriers.Hierarchy.HierarchyReplicaBound
+import Probability.SKBarriers.Hierarchy.AverageTrace
 
 namespace OAI
 

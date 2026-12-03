@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConvexSeparation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConvexSeparation
 
 /-! # Convex Positive Functional Interior -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralComparison
-import algebraic_geometry.isogenies.neighbor_counting.QuotientComparison
-import algebraic_geometry.isogenies.neighbor_counting.QuotientGraphs
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescribed
-import algebraic_geometry.abelian_scheme.frobenius_kernel.TorsionTower
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientGraphs
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescribed
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.TorsionTower
 
 /-! # Target Reduction -/
 

@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.CEConnectivity
-import combinatorics.ramsey.cycle_clique.construction.CECycleExtension
-import combinatorics.ramsey.cycle_clique.construction.PublishedInputs
+import Combinatorics.Ramsey.CycleClique.Construction.CEConnectivity
+import Combinatorics.Ramsey.CycleClique.Construction.CECycleExtension
+import Combinatorics.Ramsey.CycleClique.Construction.PublishedInputs
 
 namespace OAI
 

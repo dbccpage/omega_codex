@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.FrameTensorPowers
-import number_theory.pi_exponent.approximation.SectionOpens
-import number_theory.pi_exponent.cohomology.FiniteLineEuler
+import NumberTheory.PiExponent.Approximation.FrameTensorPowers
+import NumberTheory.PiExponent.Approximation.SectionOpens
+import NumberTheory.PiExponent.Cohomology.FiniteLineEuler
 
 namespace OAI
 

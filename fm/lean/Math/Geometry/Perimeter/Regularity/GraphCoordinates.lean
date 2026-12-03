@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.EllipticLocality
+import Geometry.Perimeter.Regularity.EllipticLocality
 
 namespace OAI
 

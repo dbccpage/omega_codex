@@ -1,4 +1,4 @@
-import probability.free_ising.critical.Comparison
+import Probability.FreeIsing.Critical.Comparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tensor.InvariantCoefficients
+import Analysis.KadisonSimilarity.Tensor.InvariantCoefficients
 import Mathlib.GroupTheory.Perm.Cycle.Basic
 import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.LinearAlgebra.Multilinear.Basic

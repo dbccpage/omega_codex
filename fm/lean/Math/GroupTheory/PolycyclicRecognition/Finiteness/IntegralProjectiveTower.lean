@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ProjectiveKernelStableMap
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectiveKernelStableMap
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.pde.schauder.boundary.jet.LiftRaw
-import analysis.pde.nonlinear.CutoffJet
-import analysis.pde.schauder.calculus.schauder.BanachData
-import analysis.normed.function.holder.C2HolderConstruct
+import Analysis.PDE.Schauder.Boundary.Jet.LiftRaw
+import Analysis.PDE.Nonlinear.CutoffJet
+import Analysis.PDE.Schauder.Calculus.Schauder.BanachData
+import Analysis.Normed.Function.Holder.C2HolderConstruct
 
 noncomputable section
 open Set Metric

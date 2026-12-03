@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideStockRun
-import hierarchy.ProbeFixedWidePrivateHeader
-import hierarchy.TaggedWireFixedAdmission
+import Hierarchy.ProbeFixedWideStockRun
+import Hierarchy.ProbeFixedWidePrivateHeader
+import Hierarchy.TaggedWireFixedAdmission
 
 namespace OAI
 /-! # The authentic signed calendar and its original private selector language -/

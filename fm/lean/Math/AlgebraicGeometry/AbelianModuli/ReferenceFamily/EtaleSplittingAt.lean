@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
 import Mathlib.RingTheory.TotallySplit
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.AlgebraicGeometry.Morphisms.Flat

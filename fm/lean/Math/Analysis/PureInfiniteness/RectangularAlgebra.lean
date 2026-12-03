@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.RectangularCStar
-import analysis.weak_infiniteness.MatrixCutToolkit
+import Analysis.WeakInfiniteness.RectangularCStar
+import Analysis.WeakInfiniteness.MatrixCutToolkit
 
 namespace OAI
 

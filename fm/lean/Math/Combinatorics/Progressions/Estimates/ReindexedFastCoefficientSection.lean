@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.FastCoefficientDerivativeCoordinates
-import combinatorics.progressions.linear.RationalSpanDerivativeSystem
+import Combinatorics.Progressions.Geometry.FastCoefficientDerivativeCoordinates
+import Combinatorics.Progressions.Linear.RationalSpanDerivativeSystem
 
 namespace OAI
 

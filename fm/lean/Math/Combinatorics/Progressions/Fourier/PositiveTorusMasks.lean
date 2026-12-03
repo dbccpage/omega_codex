@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.BohrNiltestBudget
-import combinatorics.progressions.nilpotent.NiltestComplement
+import Combinatorics.Progressions.Fourier.BohrNiltestBudget
+import Combinatorics.Progressions.Nilpotent.NiltestComplement
 
 namespace OAI
 

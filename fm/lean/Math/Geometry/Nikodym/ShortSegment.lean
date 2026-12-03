@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Geometry
+import MeasureTheory.Kakeya.Geometry
 
 open OAI.Analysis.Fourier.Wave
 

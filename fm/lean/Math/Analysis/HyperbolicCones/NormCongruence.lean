@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.NormThreshold
+import Analysis.HyperbolicCones.NormThreshold
 
 namespace OAI
 

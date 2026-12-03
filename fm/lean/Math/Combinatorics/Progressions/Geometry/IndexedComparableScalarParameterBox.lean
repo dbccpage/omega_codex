@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.CanonicalJointFrameGeometry
+import Combinatorics.Progressions.Linear.CanonicalJointFrameGeometry
 
 namespace OAI
 

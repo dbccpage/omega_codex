@@ -1,5 +1,5 @@
-import geometry.einstein_four.ChartMetricSmoothness
-import geometry.einstein_four.WeylDerivative
+import Geometry.EinsteinFour.ChartMetricSmoothness
+import Geometry.EinsteinFour.WeylDerivative
 
 namespace OAI
 

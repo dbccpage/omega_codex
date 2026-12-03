@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanScalarLaplacian
+import Geometry.RCD.Sobolev.EuclideanScalarLaplacian
 import Mathlib.Analysis.InnerProductSpace.Calculus
 
 namespace OAI

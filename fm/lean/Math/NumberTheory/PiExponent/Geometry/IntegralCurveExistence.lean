@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.pi_exponent.ampleness.NumericalAmpleness
+import NumberTheory.PiExponent.Ampleness.NumericalAmpleness
 
 namespace OAI
 

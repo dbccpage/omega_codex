@@ -1,5 +1,5 @@
-import group_theory.thompson.StandardPL
-import group_theory.thompson.UniformPartition
+import GroupTheory.Thompson.StandardPL
+import GroupTheory.Thompson.UniformPartition
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

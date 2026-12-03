@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeToThreeIdeals
+import NumberTheory.CubicMoment.Estimates.PrimeToThreeIdeals
 
 namespace OAI
 

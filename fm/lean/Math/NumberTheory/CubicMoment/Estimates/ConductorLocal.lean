@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimaryCharacterNonprincipal
-import number_theory.cubic_moment.estimates.PrimaryIdealMoments
-import number_theory.cubic_moment.estimates.ResidueIdealCharacters
+import NumberTheory.CubicMoment.Estimates.PrimaryCharacterNonprincipal
+import NumberTheory.CubicMoment.Estimates.PrimaryIdealMoments
+import NumberTheory.CubicMoment.Estimates.ResidueIdealCharacters
 
 namespace OAI
 

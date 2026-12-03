@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.TwistedBrinRangeChartRestricts
+import GroupTheory.FiniteType.TwistedBrinRangeChartRestricts
 
 namespace OAI
 

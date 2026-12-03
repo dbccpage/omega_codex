@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Noncollapse
+import Geometry.QuadricBundles.Noncollapse
 
 namespace OAI
 

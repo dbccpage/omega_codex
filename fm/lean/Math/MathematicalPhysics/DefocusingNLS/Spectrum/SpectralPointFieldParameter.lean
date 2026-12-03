@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCorrectionParameter
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCorrectionParameter
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

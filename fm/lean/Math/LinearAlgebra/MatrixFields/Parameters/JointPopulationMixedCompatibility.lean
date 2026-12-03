@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.JointCanonicalMixed
-import linear_algebra.matrix_fields.construction.JointCompatibilityIncidence
-import linear_algebra.matrix_fields.tensors.CWStrandCompatibility
+import LinearAlgebra.MatrixFields.Construction.JointCanonicalMixed
+import LinearAlgebra.MatrixFields.Construction.JointCompatibilityIncidence
+import LinearAlgebra.MatrixFields.Tensors.CWStrandCompatibility
 
 namespace OAI
 

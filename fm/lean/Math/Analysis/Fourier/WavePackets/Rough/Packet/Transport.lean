@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.rough.packet.Family
+import Analysis.Fourier.WavePackets.Rough.Packet.Family
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

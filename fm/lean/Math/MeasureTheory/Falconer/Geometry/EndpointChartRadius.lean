@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.SmallGaussianChart
+import MeasureTheory.Falconer.Slicing.SmallGaussianChart
 
 namespace OAI
 

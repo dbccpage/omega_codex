@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.ContractedHomogeneousQuotient
-import algebraic_geometry.hilbert_scheme.presentations.projective.Flatness
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientRetraction
+import AlgebraicGeometry.HilbertScheme.Presentations.ContractedHomogeneousQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Flatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientRetraction
 import Mathlib.RingTheory.LocalRing.Module
 
 /-! # Valuation Closure Flatness -/

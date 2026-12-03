@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.AnnularCutoffConstruction
-import analysis.lipschitz_hilbert.fourier.VerticalProjectionAlgebra
+import Analysis.LipschitzHilbert.Fourier.AnnularCutoffConstruction
+import Analysis.LipschitzHilbert.Fourier.VerticalProjectionAlgebra
 
 namespace OAI
 

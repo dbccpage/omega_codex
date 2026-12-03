@@ -1,8 +1,8 @@
-import geometry.surface_immersion.atlas.LinearMetricChartReconstruction
-import geometry.immersion.closed_surface.TensorBounds
-import geometry.surface_immersion.geometry.VectorReadBounds
-import geometry.surface_immersion.correction.WeightedPolynomialBounds
-import geometry.surface_immersion.atlas.SupportedWeightedSeminorm
+import Geometry.SurfaceImmersion.Atlas.LinearMetricChartReconstruction
+import Geometry.Immersion.ClosedSurface.TensorBounds
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Correction.WeightedPolynomialBounds
+import Geometry.SurfaceImmersion.Atlas.SupportedWeightedSeminorm
 
 namespace OAI
 

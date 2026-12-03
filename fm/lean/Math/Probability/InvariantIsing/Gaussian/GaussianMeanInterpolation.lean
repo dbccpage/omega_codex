@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.BaseGaussianVariance
+import Probability.InvariantIsing.Gaussian.BaseGaussianVariance
 
 namespace OAI
 

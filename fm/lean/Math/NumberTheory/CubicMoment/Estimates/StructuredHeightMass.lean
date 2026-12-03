@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LogarithmicStructuredMeanValue
-import number_theory.cubic_moment.estimates.NoncubeOrdinaryBounds
+import NumberTheory.CubicMoment.Estimates.LogarithmicStructuredMeanValue
+import NumberTheory.CubicMoment.Estimates.NoncubeOrdinaryBounds
 
 namespace OAI
 

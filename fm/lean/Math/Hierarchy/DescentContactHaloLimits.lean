@@ -1,5 +1,5 @@
-import hierarchy.DescentContactSparseSensors
-import hierarchy.DescentResetSignedHaloPacked
+import Hierarchy.DescentContactSparseSensors
+import Hierarchy.DescentResetSignedHaloPacked
 
 namespace OAI
 /-! # All packed raw contact coordinates fit, including empty signed and padded rows -/

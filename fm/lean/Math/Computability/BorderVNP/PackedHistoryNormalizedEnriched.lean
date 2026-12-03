@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNormalizedEpoch
-import computability.border_vnp.ShortenEnrichedSiteExecution
+import Computability.BorderVNP.PackedHistoryNormalizedEpoch
+import Computability.BorderVNP.ShortenEnrichedSiteExecution
 
 /-! # The physical site epoch on the complete assigned state
 

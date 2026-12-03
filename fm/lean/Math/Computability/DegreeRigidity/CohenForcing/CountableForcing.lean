@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.Degrees
+import Computability.DegreeRigidity.SetModels.Degrees
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

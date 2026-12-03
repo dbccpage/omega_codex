@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.product.Axes
-import algebraic_geometry.formal_geometry.completion.proper.ProductAxis
+import AlgebraicGeometry.FormalGeometry.Completion.Product.Axes
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ProductAxis
 
 /-! # Product Axes -/
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedOrdinaryDimensions
-import hierarchy.DescentPackedCensusReady
-import hierarchy.DescentPackedPhaseFootprint
-import hierarchy.DescentPackedMatchPrepareArrangement
-import hierarchy.DescentPackedMatchROMGeometry
+import Hierarchy.DescentDatedOrdinaryDimensions
+import Hierarchy.DescentPackedCensusReady
+import Hierarchy.DescentPackedPhaseFootprint
+import Hierarchy.DescentPackedMatchPrepareArrangement
+import Hierarchy.DescentPackedMatchROMGeometry
 
 namespace OAI
 /-! # Consecutive addresses of the actual ordinary chooser, preparation, and matcher -/

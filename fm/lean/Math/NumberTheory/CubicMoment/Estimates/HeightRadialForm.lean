@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightCoprimeIntegral
-import number_theory.cubic_moment.estimates.FullPrimeMellin
+import NumberTheory.CubicMoment.Estimates.HeightCoprimeIntegral
+import NumberTheory.CubicMoment.Estimates.FullPrimeMellin
 
 namespace OAI
 

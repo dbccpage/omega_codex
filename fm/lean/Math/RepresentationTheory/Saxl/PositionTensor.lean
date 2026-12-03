@@ -1,4 +1,4 @@
-import representation_theory.saxl.SupportSeparation
+import RepresentationTheory.Saxl.SupportSeparation
 
 namespace OAI
 

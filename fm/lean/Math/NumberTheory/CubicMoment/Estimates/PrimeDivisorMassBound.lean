@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeCoprimeMass
-import number_theory.cubic_moment.estimates.GramSliceRows
-import number_theory.cubic_moment.estimates.FullPrimeSliceSieve
+import NumberTheory.CubicMoment.Estimates.PrimeCoprimeMass
+import NumberTheory.CubicMoment.Estimates.GramSliceRows
+import NumberTheory.CubicMoment.Estimates.FullPrimeSliceSieve
 
 namespace OAI
 

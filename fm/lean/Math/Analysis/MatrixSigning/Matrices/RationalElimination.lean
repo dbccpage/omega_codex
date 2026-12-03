@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.optimization.NegativeWitness
+import Analysis.MatrixSigning.Optimization.NegativeWitness
 
 namespace OAI
 

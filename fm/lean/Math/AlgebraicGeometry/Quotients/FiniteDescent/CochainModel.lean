@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CochainCompletion
-import algebraic_geometry.quotients.finite_descent.CohomologyCokernel
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainCompletion
+import AlgebraicGeometry.Quotients.FiniteDescent.CohomologyCokernel
 
 /-! # Cochain Model -/
 

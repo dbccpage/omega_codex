@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.CompactSupport
-import representation_theory.theta.adelic.DataTheta
-import representation_theory.weil.adelic_splitting.ThetaTest
-import representation_theory.weil.adelic_splitting.IntegralAdeles
+import RepresentationTheory.Theta.Adelic.CompactSupport
+import RepresentationTheory.Theta.Adelic.DataTheta
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
+import RepresentationTheory.Weil.AdelicSplitting.IntegralAdeles
 
 /-! # Finite Schwartz Bounds -/
 

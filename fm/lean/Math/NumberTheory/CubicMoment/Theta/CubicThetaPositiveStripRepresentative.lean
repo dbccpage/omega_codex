@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveModelL2
-import number_theory.cubic_moment.theta.CubicThetaPositiveStripFubini
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveModelL2
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveStripFubini
 
 namespace OAI
 

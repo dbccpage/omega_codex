@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.AllSmallFibres
-import combinatorics.contingency_tables.sampling.UnitGraphEnergy
+import Combinatorics.ContingencyTables.Sampling.AllSmallFibres
+import Combinatorics.ContingencyTables.Sampling.UnitGraphEnergy
 
 namespace OAI
 

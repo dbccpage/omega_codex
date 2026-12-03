@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLongCellMask
+import Analysis.LipschitzHilbert.Trees.SourceLongCellMask
 
 namespace OAI
 

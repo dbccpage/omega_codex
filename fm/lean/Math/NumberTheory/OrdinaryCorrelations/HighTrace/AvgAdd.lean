@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.Avg
-import number_theory.ordinary_correlations.high_trace.RankBot
-import number_theory.ordinary_correlations.high_trace.BoundedLists
+import NumberTheory.OrdinaryCorrelations.HighTrace.Avg
+import NumberTheory.OrdinaryCorrelations.HighTrace.RankBot
+import NumberTheory.OrdinaryCorrelations.HighTrace.BoundedLists
 
 namespace OAI
 

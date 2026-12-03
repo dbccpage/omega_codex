@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.interpolation.ReplicaMeanConst
-import probability.perceptron.cascade.ReweightedMomentComparison
-import probability.perceptron.cavity.CavityBoundedContinuous
+import Probability.Perceptron.Interpolation.ReplicaMeanConst
+import Probability.Perceptron.Cascade.ReweightedMomentComparison
+import Probability.Perceptron.Cavity.CavityBoundedContinuous
 
 namespace OAI
 

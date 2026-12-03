@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.representation.AmplifiedNormalRange
-import analysis.kadison_similarity.representation.UnitaryNormalRange
-import analysis.kadison_similarity.tracial.MatrixTracialGNS
-import analysis.kadison_similarity.tracial.TracialBoundedBalls
+import Analysis.KadisonSimilarity.Representation.AmplifiedNormalRange
+import Analysis.KadisonSimilarity.Representation.UnitaryNormalRange
+import Analysis.KadisonSimilarity.Tracial.MatrixTracialGNS
+import Analysis.KadisonSimilarity.Tracial.TracialBoundedBalls
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.product.RecoveryCompatibility
-import algebraic_geometry.picard.poincare_bundle.SquareRecoveryFormula
+import AlgebraicGeometry.Picard.PoincareBundle.Product.RecoveryCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.SquareRecoveryFormula
 
 /-! # Square Recovery Formula -/
 

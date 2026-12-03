@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.RoundGap
-import computability.max_cut.games.FinalCNFStream
+import Computability.MaxCut.PCP.RoundGap
+import Computability.MaxCut.Games.FinalCNFStream
 
 namespace OAI
 

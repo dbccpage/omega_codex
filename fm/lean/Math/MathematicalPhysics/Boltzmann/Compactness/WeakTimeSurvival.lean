@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.TruncatedExponential
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Branching.TruncatedExponential
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 
 namespace OAI
 

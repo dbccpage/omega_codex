@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.StressEvolution
+import RepresentationTheory.VertexAlgebra.StressEvolution
 
 namespace OAI
 

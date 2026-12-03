@@ -1,6 +1,6 @@
-import computability.border_vnp.ParseBatchRecordBits
-import computability.border_vnp.ParseBatchWordArithmetic
-import computability.vpvnp.LiveHeaderBits
+import Computability.BorderVNP.ParseBatchRecordBits
+import Computability.BorderVNP.ParseBatchWordArithmetic
+import Computability.VPVNP.LiveHeaderBits
 
 /-! # Converting raw parse-record fields to arithmetic words
 

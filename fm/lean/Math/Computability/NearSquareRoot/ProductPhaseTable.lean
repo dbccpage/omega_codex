@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGridQuantization
-import computability.near_square_root.PrecisionGrid
+import Computability.NearSquareRoot.PrecisionGridQuantization
+import Computability.NearSquareRoot.PrecisionGrid
 
 /-! # Finite table entries for the phase-slot accuracy requirement -/
 

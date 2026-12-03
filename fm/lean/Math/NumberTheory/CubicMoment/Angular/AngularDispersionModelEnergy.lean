@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.estimates.DispersionModelEnergy
-import number_theory.cubic_moment.angular.AngularHeightCoefficient
-import number_theory.cubic_moment.estimates.LogCoefficientEnergy
-import number_theory.cubic_moment.estimates.SievedDispersion
-import number_theory.cubic_moment.estimates.FullPrimeOverlapEnergy
+import NumberTheory.CubicMoment.Estimates.DispersionModelEnergy
+import NumberTheory.CubicMoment.Angular.AngularHeightCoefficient
+import NumberTheory.CubicMoment.Estimates.LogCoefficientEnergy
+import NumberTheory.CubicMoment.Estimates.SievedDispersion
+import NumberTheory.CubicMoment.Estimates.FullPrimeOverlapEnergy
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
-import number_theory.catalan.analysis.MixedSeries
-import number_theory.catalan.analysis.ZetaIntegral
+import NumberTheory.Catalan.Analysis.MixedSeries
+import NumberTheory.Catalan.Analysis.ZetaIntegral
 
 namespace OAI
 

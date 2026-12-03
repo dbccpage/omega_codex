@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkABFrameAddress
-import computability.vpvnp.CompressorShrinkBundlePlan
+import Computability.VPVNP.PairShrinkABFrameAddress
+import Computability.VPVNP.CompressorShrinkBundlePlan
 
 /-!
 # Direct pointers to the two unsplit CD operands

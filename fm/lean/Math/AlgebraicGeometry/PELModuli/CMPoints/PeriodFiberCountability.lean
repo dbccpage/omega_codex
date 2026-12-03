@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.CountableGroupFibers
-import algebraic_geometry.pel_moduli.cm_points.PolarizedIntrinsicPresentation
-import algebraic_geometry.pel_moduli.cm_points.ClosedCoefficientPeriods
-import arithmetic_geometry.descent.cm_variety.PresentedLevel
+import AlgebraicGeometry.PELModuli.CMPoints.CountableGroupFibers
+import AlgebraicGeometry.PELModuli.CMPoints.PolarizedIntrinsicPresentation
+import AlgebraicGeometry.PELModuli.CMPoints.ClosedCoefficientPeriods
+import ArithmeticGeometry.Descent.CMVariety.PresentedLevel
 
 /-! # Period Fiber Countability -/
 

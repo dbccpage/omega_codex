@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state.PoissonCritical
+import Probability.ThreeState.PoissonCritical
 
 namespace OAI
 

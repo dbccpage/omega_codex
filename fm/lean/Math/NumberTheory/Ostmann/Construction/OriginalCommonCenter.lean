@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.CommonCenterCutoffs
+import NumberTheory.Ostmann.Quadratic.CommonCenterCutoffs
 
 namespace OAI
 

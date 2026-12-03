@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.BooleanProjection
+import Computability.DegreeRigidity.Syntax.BooleanProjection
 
 namespace OAI
 

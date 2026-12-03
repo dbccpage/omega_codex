@@ -1,4 +1,4 @@
-import analysis.strict_means.Spectrum
+import Analysis.StrictMeans.Spectrum
 
 namespace OAI
 

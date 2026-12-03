@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BlockProducts
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BlockProducts
 
 /-! # Product Points -/
 

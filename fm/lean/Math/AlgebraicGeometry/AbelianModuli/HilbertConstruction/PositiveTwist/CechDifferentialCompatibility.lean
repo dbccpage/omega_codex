@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive_twist.CechDifferentialValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.GradedCechDifferential
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ModuleCechTermExt
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PositiveTwist.CechDifferentialValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.GradedCechDifferential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ModuleCechTermExt
 
 /-! # Cech Differential Compatibility -/
 

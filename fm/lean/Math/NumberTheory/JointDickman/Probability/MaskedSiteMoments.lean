@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.FrozenSiteLaw
+import NumberTheory.JointDickman.Probability.FrozenSiteLaw
 
 namespace OAI
 

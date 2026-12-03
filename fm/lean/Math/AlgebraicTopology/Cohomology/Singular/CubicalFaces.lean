@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.CubicalTriangulation
+import AlgebraicTopology.Cohomology.Singular.CubicalTriangulation
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-! # Cubical Faces -/

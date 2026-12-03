@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorForms
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorSeriesError
-import mathematical_physics.continuum_coulomb.quantum.QuantumOperatorQuadratic
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorForms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorSeriesError
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOperatorQuadratic
 
 namespace OAI
 

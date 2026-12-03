@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HilbertMatrix
-import analysis.factor_generation.OperatorLimits
+import Analysis.KadisonKastler.HilbertMatrix
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

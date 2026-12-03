@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedMergedPacket
-import computability.border_vnp.CubePhysicalHost
-import computability.border_vnp.CubePhysicalNativeAssignments
+import Computability.BorderVNP.PackedInheritedMergedPacket
+import Computability.BorderVNP.CubePhysicalHost
+import Computability.BorderVNP.CubePhysicalNativeAssignments
 
 /-! # Merged cell readback on the independently opened cube endpoints
 

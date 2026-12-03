@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSpillPooledChart
-import hierarchy.TaggedWideSpillPooledSnapshot
+import Hierarchy.TaggedWideSpillPooledChart
+import Hierarchy.TaggedWideSpillPooledSnapshot
 
 namespace OAI
 /-! # Canonical sparse boundary registers for the active dated commodity rows -/

@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.EndpointTail
+import Combinatorics.Ramsey.CycleClique.Construction.EndpointTail
 
 namespace OAI
 

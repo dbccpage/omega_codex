@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarProtectedLead
-import computability.border_vnp.DiagonalDecodedGuardedPackets
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalDeployedFeasiblePost
+import Computability.BorderVNP.DiagonalCalendarProtectedLead
+import Computability.BorderVNP.DiagonalDecodedGuardedPackets
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalDeployedFeasiblePost
 
 /-! # Completed packets on the calendar’s actual supported prefix -/
 

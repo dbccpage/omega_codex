@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.LevelParkCapacity
-import combinatorics.uniform_k_server.ParkPointwise
-import combinatorics.uniform_k_server.HeavyLabelParks
+import Combinatorics.UniformKServer.LevelParkCapacity
+import Combinatorics.UniformKServer.ParkPointwise
+import Combinatorics.UniformKServer.HeavyLabelParks
 
 namespace OAI
 

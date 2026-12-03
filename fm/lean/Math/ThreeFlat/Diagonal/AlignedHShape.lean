@@ -1,7 +1,7 @@
-import three_flat.ram.PhysicalPinsNumeric
-import three_flat.diagonal.DefectBudget
-import three_flat.diagonal.AlignedChunkVisit
-import three_flat.diagonal.TickClockAllocation
+import ThreeFlat.RAM.PhysicalPinsNumeric
+import ThreeFlat.Diagonal.DefectBudget
+import ThreeFlat.Diagonal.AlignedChunkVisit
+import ThreeFlat.Diagonal.TickClockAllocation
 
 namespace OAI
 /-! # The native two-half matrix and its block clock at the chosen dyadic age -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientPointDerivations
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftConormal
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualOpen
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientPointDerivations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualOpen
 
 /-! # Coefficient Affine Lift -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Field
-import computability.perfect_completeness.foundations.OccurrenceStochasticLemmas
+import Computability.PerfectCompleteness.Foundations.OccurrenceStochasticLemmas
 
 namespace OAI
 

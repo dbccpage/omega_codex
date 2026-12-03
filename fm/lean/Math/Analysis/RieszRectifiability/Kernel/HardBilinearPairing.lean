@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.FiniteRieszPairing
-import analysis.riesz_rectifiability.kernel.VectorL2PairingBounds
+import Analysis.RieszRectifiability.Kernel.FiniteRieszPairing
+import Analysis.RieszRectifiability.Kernel.VectorL2PairingBounds
 
 namespace OAI
 

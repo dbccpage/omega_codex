@@ -1,5 +1,5 @@
-import probability.diluted_spin.FullCubeConditionalContinuity
-import probability.diluted_spin.PhysicalTreeMatrix
+import Probability.DilutedSpin.FullCubeConditionalContinuity
+import Probability.DilutedSpin.PhysicalTreeMatrix
 
 namespace OAI
 

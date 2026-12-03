@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.IntegralCompact
-import number_theory.quaternion.arithmetic.PrimeBlockDecomposition
+import NumberTheory.Quaternion.Arithmetic.IntegralCompact
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockDecomposition
 import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
 
 /-! # Integral Block Complement -/

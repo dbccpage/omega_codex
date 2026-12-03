@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryControlledDiskCover
-import geometry.cannon.plane_topology.IncidentEdges
+import Geometry.Cannon.Boundary.BoundaryControlledDiskCover
+import Geometry.Cannon.PlaneTopology.IncidentEdges
 
 namespace OAI
 

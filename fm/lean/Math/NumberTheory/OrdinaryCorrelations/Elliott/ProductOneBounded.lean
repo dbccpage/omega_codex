@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.ShiftedMultiplesCard
-import number_theory.ordinary_correlations.absolute_defect.ReciprocalRangeMass
-import number_theory.ordinary_correlations.absolute_defect.SumDvdDilateComplex
-import number_theory.ordinary_correlations.elliott.SmoothCutoffExists
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ShiftedMultiplesCard
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ReciprocalRangeMass
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SumDvdDilateComplex
+import NumberTheory.OrdinaryCorrelations.Elliott.SmoothCutoffExists
 
 namespace OAI
 

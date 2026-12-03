@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceUniversality
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ConditionIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceUniversality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ConditionIntersections
 
 /-! # Incidence Families -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CorrelationDerivative
-import combinatorics.progressions.linear.BalancedDualBounds
+import Combinatorics.Progressions.Estimates.CorrelationDerivative
+import Combinatorics.Progressions.Linear.BalancedDualBounds
 
 namespace OAI
 

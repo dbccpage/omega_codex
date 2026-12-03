@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecificLimits.Basic
-import combinatorics.balanced_ryser.probability.ExposureSchedule
+import Combinatorics.BalancedRyser.Probability.ExposureSchedule
 
 namespace OAI
 

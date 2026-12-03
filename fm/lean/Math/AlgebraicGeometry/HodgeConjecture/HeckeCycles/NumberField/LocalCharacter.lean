@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.AdelicCharacter
-import representation_theory.weil.adelic_splitting.FiniteCharacterProduct
-import representation_theory.weil.adelic_splitting.UnramifiedCharacter
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.AdelicCharacter
+import RepresentationTheory.Weil.AdelicSplitting.FiniteCharacterProduct
+import RepresentationTheory.Weil.AdelicSplitting.UnramifiedCharacter
 
 /-! # Local Character -/
 

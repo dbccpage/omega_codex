@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.walk.Rows
-import probability.ballisticity.entropy.EntropyPlus
+import Probability.Ballisticity.Walk.Rows
+import Probability.Ballisticity.Entropy.EntropyPlus
 
 namespace OAI
 

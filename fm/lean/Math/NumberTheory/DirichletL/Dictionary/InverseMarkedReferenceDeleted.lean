@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceFiber
-import number_theory.dirichlet_l.dictionary.InverseRawConjugateGates
-import number_theory.dirichlet_l.inversion.InitialExcludedEnergy
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceFiber
+import NumberTheory.DirichletL.Dictionary.InverseRawConjugateGates
+import NumberTheory.DirichletL.Inversion.InitialExcludedEnergy
 
 namespace OAI
 

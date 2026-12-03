@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.edges.Intervals
+import Analysis.FourierLLogL.Edges.Intervals
 
 /-! # The unlabelled entropy charge inequality -/
 open Function Set Filter

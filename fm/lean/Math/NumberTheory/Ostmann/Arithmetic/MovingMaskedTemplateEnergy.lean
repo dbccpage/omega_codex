@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRestoredEnergy
-import number_theory.ostmann.arithmetic.MovingAmplitudeHarmonicCost
+import NumberTheory.Ostmann.Arithmetic.MovingRestoredEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeHarmonicCost
 
 namespace OAI
 

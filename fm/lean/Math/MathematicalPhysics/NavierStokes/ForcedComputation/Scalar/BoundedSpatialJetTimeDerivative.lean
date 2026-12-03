@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetIntegral
-import mathematical_physics.navier_stokes.shear_flows.Model
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetIntegral
+import MathematicalPhysics.NavierStokes.ShearFlows.Model
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

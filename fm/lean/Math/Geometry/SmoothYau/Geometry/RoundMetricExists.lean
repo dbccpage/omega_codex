@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.limits.RealMatrixCauchy
-import geometry.smooth_yau.spectrum.JointLocalLaplacian
+import Geometry.SmoothYau.Limits.RealMatrixCauchy
+import Geometry.SmoothYau.Spectrum.JointLocalLaplacian
 
 namespace OAI
 

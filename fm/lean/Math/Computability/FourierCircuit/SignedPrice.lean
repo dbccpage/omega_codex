@@ -1,4 +1,4 @@
-import computability.fourier_circuit.RawPositive
+import Computability.FourierCircuit.RawPositive
 
 namespace OAI
 

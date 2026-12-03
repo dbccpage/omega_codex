@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.RescaledFiberFrameNaturality
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeLineCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.RescaledFiberFrameNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeLineCocycle
 
 /-! # Multiplicative Frame Correction -/
 

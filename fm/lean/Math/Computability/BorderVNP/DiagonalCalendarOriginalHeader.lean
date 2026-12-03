@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalSelectedIssuedExecution
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalFrozenSourceParameters
-import computability.border_vnp.DiagonalCalendarCommonFrame
+import Computability.BorderVNP.DiagonalSelectedIssuedExecution
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalFrozenSourceParameters
+import Computability.BorderVNP.DiagonalCalendarCommonFrame
 
 /-! # The original profile and broadcast in the issued calendar header -/
 

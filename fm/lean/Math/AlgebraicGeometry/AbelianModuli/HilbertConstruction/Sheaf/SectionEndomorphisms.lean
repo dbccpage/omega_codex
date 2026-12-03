@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdempotentSheafSectionRanges
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdempotentSheafSectionRanges
 
 /-! # Section Endomorphisms -/
 

@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointLogFactor
-import probability.sle.multipoint.MultipointAngular
+import Probability.SLE.Multipoint.MultipointLogFactor
+import Probability.SLE.Multipoint.MultipointAngular
 
 namespace OAI
 

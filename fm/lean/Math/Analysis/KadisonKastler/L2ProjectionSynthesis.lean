@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.L2LinearFields
-import analysis.kadison_kastler.ProjectionDimensionStrata
+import Analysis.KadisonKastler.L2LinearFields
+import Analysis.KadisonKastler.ProjectionDimensionStrata
 
 namespace OAI
 

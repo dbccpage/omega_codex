@@ -1,4 +1,4 @@
-import geometry.relativity.cks.AngularSlice
+import Geometry.Relativity.CKS.AngularSlice
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.BooleanEvaluationWitness
-import computability.degree_rigidity.representation.SameRealBooleanFilter
+import Computability.DegreeRigidity.Syntax.BooleanEvaluationWitness
+import Computability.DegreeRigidity.Representation.SameRealBooleanFilter
 
 namespace OAI
 

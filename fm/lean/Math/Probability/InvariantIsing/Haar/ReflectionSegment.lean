@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.RotationMatrix
-import probability.invariant_ising.haar.HaarCurveBound
+import Probability.InvariantIsing.Haar.RotationMatrix
+import Probability.InvariantIsing.Haar.HaarCurveBound
 
 namespace OAI
 

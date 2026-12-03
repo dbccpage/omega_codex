@@ -1,7 +1,7 @@
-import three_flat.ram.TraceSuffixFixedFit
-import three_flat.ram.TraceSuffixDescription
-import three_flat.ram.TraceSuffixParameterMount
-import three_flat.diagonal.TracePreparedSuffix
+import ThreeFlat.RAM.TraceSuffixFixedFit
+import ThreeFlat.RAM.TraceSuffixDescription
+import ThreeFlat.RAM.TraceSuffixParameterMount
+import ThreeFlat.Diagonal.TracePreparedSuffix
 
 namespace OAI
 /-! # Public-at-index API for native scalar source substitution -/

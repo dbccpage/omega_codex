@@ -1,5 +1,5 @@
-import probability.trace_reconstruction.Amplification
-import probability.trace_reconstruction.Propagation
+import Probability.TraceReconstruction.Amplification
+import Probability.TraceReconstruction.Propagation
 
 namespace OAI
 

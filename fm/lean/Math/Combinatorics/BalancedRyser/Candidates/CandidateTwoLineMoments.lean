@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceModel
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceRootSums
-import combinatorics.balanced_ryser.probability.PatternAllowedGate
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceModel
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceRootSums
+import Combinatorics.BalancedRyser.Probability.PatternAllowedGate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepListProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepListProgram
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureDual
-import geometry.hyperbolic_groups.PictureUnderlyingGraph
-import geometry.hyperbolic_groups.PictureFullSeparator
+import Geometry.HyperbolicGroups.PictureDual
+import Geometry.HyperbolicGroups.PictureUnderlyingGraph
+import Geometry.HyperbolicGroups.PictureFullSeparator
 
 namespace OAI
 

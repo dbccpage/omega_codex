@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.WeightedOrbitInvariance
+import Analysis.IrrationalRotation.Rotation.WeightedOrbitInvariance
 
 namespace OAI
 

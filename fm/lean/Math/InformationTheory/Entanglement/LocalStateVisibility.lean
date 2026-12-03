@@ -1,5 +1,5 @@
-import information_theory.entanglement.CausalRealization
-import information_theory.entanglement.TraceInstrument
+import InformationTheory.Entanglement.CausalRealization
+import InformationTheory.Entanglement.TraceInstrument
 
 namespace OAI
 

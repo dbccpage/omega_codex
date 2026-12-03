@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialExpansion
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialExpansion
 import Mathlib.Analysis.Analytic.Constructions
 
 namespace OAI

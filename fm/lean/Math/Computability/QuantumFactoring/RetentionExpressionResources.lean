@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RetentionCircuit
-import computability.quantum_factoring.StaticMajorantResources
+import Computability.QuantumFactoring.RetentionCircuit
+import Computability.QuantumFactoring.StaticMajorantResources
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.SurjectivityBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.local.FixedRankCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.SurjectivityBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.FixedRankCokernel
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Localization.BaseChange
 

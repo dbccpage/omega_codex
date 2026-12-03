@@ -1,4 +1,4 @@
-import analysis.product_spaces.ScalarBounds
+import Analysis.ProductSpaces.ScalarBounds
 
 namespace OAI
 

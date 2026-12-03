@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricPolynomial
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.ClosedImmersion
-import algebraic_geometry.divisors.line_bundles.symmetric.ScalarMap
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricPolynomial
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.ClosedImmersion
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.ScalarMap
 import Mathlib.Algebra.Polynomial.Div
 
 /-! # Kernel -/

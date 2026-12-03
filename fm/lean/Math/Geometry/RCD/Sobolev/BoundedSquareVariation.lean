@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedLpSquare
-import geometry.rcd.sobolev.InnerProductVariation
+import Geometry.RCD.Sobolev.BoundedLpSquare
+import Geometry.RCD.Sobolev.InnerProductVariation
 
 namespace OAI
 

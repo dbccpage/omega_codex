@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.SemialgebraicPolynomialNonzero
+import Analysis.SymmetricDomains.SemialgebraicPolynomialNonzero
 
 namespace OAI
 

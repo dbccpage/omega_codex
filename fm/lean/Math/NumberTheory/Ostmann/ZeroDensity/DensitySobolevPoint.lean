@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.DistLEIntegral
 import Mathlib.Analysis.InnerProductSpace.Calculus
-import number_theory.ostmann.zero_density.DensityHybridSieve
+import NumberTheory.Ostmann.ZeroDensity.DensityHybridSieve
 
 namespace OAI
 

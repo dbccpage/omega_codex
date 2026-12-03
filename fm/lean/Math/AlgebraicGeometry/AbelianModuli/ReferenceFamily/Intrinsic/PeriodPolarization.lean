@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.complex.PeriodRiemannPairing
-import algebraic_geometry.complex_multiplication.hodge_comparison.PolarizationFromPositiveForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.PeriodRiemannPairing
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.PolarizationFromPositiveForm
 
 /-! # Period Polarization -/
 

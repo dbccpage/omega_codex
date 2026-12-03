@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedOneElectronProjection
-import mathematical_physics.continuum_coulomb.one_particle.CorrectedResidualPairing
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedOneElectronProjection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CorrectedResidualPairing
 
 namespace OAI
 

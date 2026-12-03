@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.GaussianBadCutoff
-import probability.ballisticity.estimates.CommonBoundaryRestart
+import Probability.Ballisticity.Crossings.GaussianBadCutoff
+import Probability.Ballisticity.Estimates.CommonBoundaryRestart
 
 namespace OAI
 

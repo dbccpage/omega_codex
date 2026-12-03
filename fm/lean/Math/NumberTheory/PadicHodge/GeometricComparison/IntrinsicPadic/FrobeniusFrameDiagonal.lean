@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusFrameOpen
-import number_theory.padic_hodge.geometric_comparison.ConstantComplexDiagonal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusDiagonalCech
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusFrameOpen
+import NumberTheory.PadicHodge.GeometricComparison.ConstantComplexDiagonal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusDiagonalCech
 
 /-! # Frobenius Frame Diagonal -/
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseNative
+import Hierarchy.ProtocolRAMPurchaseNative
 
 namespace OAI
 /-! # Linear charged time for one complete subdivision and sampler purchase -/

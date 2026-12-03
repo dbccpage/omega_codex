@@ -1,6 +1,6 @@
-import hierarchy.DescentContactPreROMCatalog
-import hierarchy.DescentContactPreROMViews
-import hierarchy.DescentContactPreROMValues
+import Hierarchy.DescentContactPreROMCatalog
+import Hierarchy.DescentContactPreROMViews
+import Hierarchy.DescentContactPreROMValues
 
 namespace OAI
 /-! # From the authentic old rotor window and endpoint words to all final short contact markers -/

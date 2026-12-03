@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.TangentialGradientComp
+import Geometry.Perimeter.Regularity.TangentialGradientComp
 
 namespace OAI
 

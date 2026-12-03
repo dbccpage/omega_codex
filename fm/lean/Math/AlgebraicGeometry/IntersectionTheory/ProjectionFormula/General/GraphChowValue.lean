@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.GraphPullbackReconstruction
-import algebraic_geometry.intersection_theory.projection_formula.ChowPushforwardCast
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GraphPullbackReconstruction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowPushforwardCast
 
 /-! # Graph Chow Value -/
 

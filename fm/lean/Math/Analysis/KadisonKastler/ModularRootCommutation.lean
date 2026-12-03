@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularPolarSymmetry
+import Analysis.KadisonKastler.ModularPolarSymmetry
 
 namespace OAI
 

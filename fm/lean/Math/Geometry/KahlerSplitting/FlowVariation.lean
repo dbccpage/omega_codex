@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.Picard
+import Geometry.KahlerSplitting.Picard
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkLogWeightedIntegrand
+import NumberTheory.Ostmann.Arithmetic.BulkLogWeightedIntegrand
 
 namespace OAI
 

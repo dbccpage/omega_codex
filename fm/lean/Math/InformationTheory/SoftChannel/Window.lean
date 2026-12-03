@@ -1,4 +1,4 @@
-import information_theory.soft_channel.PairEntropy
+import InformationTheory.SoftChannel.PairEntropy
 
 namespace OAI
 

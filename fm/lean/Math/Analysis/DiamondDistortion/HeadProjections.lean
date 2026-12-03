@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.DirectEnergy
+import Analysis.DiamondDistortion.DirectEnergy
 
 namespace OAI
 

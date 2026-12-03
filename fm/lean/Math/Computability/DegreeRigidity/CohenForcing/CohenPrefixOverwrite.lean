@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenFiniteFlip
-import computability.degree_rigidity.effective.FiniteOverwrite
+import Computability.DegreeRigidity.CohenForcing.CohenFiniteFlip
+import Computability.DegreeRigidity.Effective.FiniteOverwrite
 
 namespace OAI
 

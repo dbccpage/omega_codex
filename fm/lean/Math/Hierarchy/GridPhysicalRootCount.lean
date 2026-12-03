@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceNodeBankScale
-import three_flat.diagonal.TraceArchiveSource
-import hierarchy.TraceSeedDirectories
-import three_flat.diagonal.PhysicalSeedLayer
+import ThreeFlat.Diagonal.TraceNodeBankScale
+import ThreeFlat.Diagonal.TraceArchiveSource
+import Hierarchy.TraceSeedDirectories
+import ThreeFlat.Diagonal.PhysicalSeedLayer
 
 namespace OAI
 /-! # Bounding the number of terminal rows in the physical archive -/

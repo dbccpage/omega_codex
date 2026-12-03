@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedRolePrinted
-import hierarchy.DescentTerminalSliceSource
-import hierarchy.DescentRetainedRangeDigits
-import hierarchy.DescentReachedNodeCells
+import Hierarchy.DescentNamedRolePrinted
+import Hierarchy.DescentTerminalSliceSource
+import Hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentReachedNodeCells
 import Mathlib.Order.Interval.Finset.Fin
 
 namespace OAI

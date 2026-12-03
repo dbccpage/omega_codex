@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.OrderedHost
-import combinatorics.matrix_removal.HostAnchorGroups
+import Combinatorics.MatrixRemoval.OrderedHost
+import Combinatorics.MatrixRemoval.HostAnchorGroups
 
 namespace OAI
 

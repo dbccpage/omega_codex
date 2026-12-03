@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.FormsEquivalenceD
-import algebraic_geometry.crystalline.cohomology.pd.DeRham
+import AlgebraicGeometry.Crystalline.Cohomology.FormsEquivalenceD
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRham
 import Mathlib.LinearAlgebra.PiTensorProduct.Finite
 
 /-! # Differential Form Finiteness -/

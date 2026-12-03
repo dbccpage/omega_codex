@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousAnnulusBounds
-import mathematical_physics.defocusing_nls.nonlinear.OddPowerNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousAnnulusBounds
+import MathematicalPhysics.DefocusingNLS.Nonlinear.OddPowerNonlinearity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryAtomVenueRead
-import hierarchy.DescentLocalArchiveOrder
+import Hierarchy.DescentOrdinaryAtomVenueRead
+import Hierarchy.DescentLocalArchiveOrder
 
 namespace OAI
 /-! # The compact donor book has the canonical local comparison -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.GeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorSchemes
 import Mathlib.Algebra.Order.BigOperators.Group.List
 
 namespace OAI

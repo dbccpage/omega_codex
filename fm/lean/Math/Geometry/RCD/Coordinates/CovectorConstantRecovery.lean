@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.CovectorCommutator
+import Geometry.RCD.Coordinates.CovectorCommutator
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

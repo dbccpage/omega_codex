@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.AffinePairAlgebra
-import number_theory.ostmann.tree.PairMellin
-import number_theory.ostmann.tree.ReciprocalTwist
+import NumberTheory.Ostmann.Tree.AffinePairAlgebra
+import NumberTheory.Ostmann.Tree.PairMellin
+import NumberTheory.Ostmann.Tree.ReciprocalTwist
 
 namespace OAI
 

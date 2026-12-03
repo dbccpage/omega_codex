@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.schauder.HolderBound
-import analysis.normed.function.holder.C2HolderNorm
-import analysis.normed.function.holder.C2HolderExt
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderBound
+import Analysis.Normed.Function.Holder.C2HolderNorm
+import Analysis.Normed.Function.Holder.C2HolderExt
 
 /-! The closed Banach space of Hölder data supported in a fixed ball. -/
 

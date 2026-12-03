@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.LogNormDerivative
-import number_theory.ostmann.zero_density.SharpDigammaStrip
+import NumberTheory.Ostmann.ZeroDensity.LogNormDerivative
+import NumberTheory.Ostmann.ZeroDensity.SharpDigammaStrip
 
 namespace OAI
 

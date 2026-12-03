@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.PrincipalBoundary
-import algebraic_geometry.cycle_class.thom.scheme.OpenSupportClosure
-import algebraic_geometry.cycle_class.thom.integral.MapDimension
+import AlgebraicGeometry.CycleClass.Thom.Normalization.PrincipalBoundary
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenSupportClosure
+import AlgebraicGeometry.CycleClass.Thom.Integral.MapDimension
 
 /-! # Image -/
 

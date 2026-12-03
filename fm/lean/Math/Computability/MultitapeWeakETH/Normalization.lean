@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Concentration
+import Computability.MultitapeWeakETH.Concentration
 
 /-! # Normalizing the placement and its terminal and advice costs -/
 

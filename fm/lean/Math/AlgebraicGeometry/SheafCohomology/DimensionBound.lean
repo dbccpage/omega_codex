@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 import Mathlib.Topology.KrullDimension
 
 /-! # Dimension Bound -/

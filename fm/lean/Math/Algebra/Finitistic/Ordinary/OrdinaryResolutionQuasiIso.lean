@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryResolutionExact
+import Algebra.Finitistic.Ordinary.OrdinaryResolutionExact
 import Mathlib.Algebra.Homology.QuasiIso
 
 namespace OAI

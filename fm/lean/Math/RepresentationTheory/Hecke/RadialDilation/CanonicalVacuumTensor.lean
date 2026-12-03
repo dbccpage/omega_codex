@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.Canonical
-import representation_theory.hecke.radial_dilation.LocalCharacterConductor
-import representation_theory.hecke.radial_dilation.LinearCoordinateProjection
+import RepresentationTheory.Hecke.RadialDilation.Canonical
+import RepresentationTheory.Hecke.RadialDilation.LocalCharacterConductor
+import RepresentationTheory.Hecke.RadialDilation.LinearCoordinateProjection
 
 /-! # Canonical Vacuum Tensor -/
 

@@ -1,4 +1,4 @@
-import analysis.coulomb_radii.field_analysis.FermionicCoefficients
+import Analysis.CoulombRadii.FieldAnalysis.FermionicCoefficients
 
 namespace OAI
 

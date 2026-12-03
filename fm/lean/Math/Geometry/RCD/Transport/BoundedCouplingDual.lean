@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedLocalRepresentative
-import geometry.rcd.metric.EuclideanPairCost
+import Geometry.RCD.Sobolev.BoundedLocalRepresentative
+import Geometry.RCD.Metric.EuclideanPairCost
 
 namespace OAI
 

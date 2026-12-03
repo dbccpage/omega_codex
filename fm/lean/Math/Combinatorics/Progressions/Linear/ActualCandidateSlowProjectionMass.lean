@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateTaggedPairFamily
-import combinatorics.progressions.geometry.ActualCandidateSpatialCenter
-import combinatorics.progressions.lattices.CertifiedAffineCutoffCost
-import combinatorics.progressions.polynomial.FullTaggedProjectionPolynomial
-import combinatorics.progressions.probability.FullFrozenChartMass
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateTaggedPairFamily
+import Combinatorics.Progressions.Geometry.ActualCandidateSpatialCenter
+import Combinatorics.Progressions.Lattices.CertifiedAffineCutoffCost
+import Combinatorics.Progressions.Polynomial.FullTaggedProjectionPolynomial
+import Combinatorics.Progressions.Probability.FullFrozenChartMass
 
 namespace OAI
 

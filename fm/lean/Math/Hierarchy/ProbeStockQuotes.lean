@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseInventory
-import hierarchy.ProbeStagePublicGroups
+import Hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProbeStagePublicGroups
 
 namespace OAI
 /-! # The price instruction on the typed physical stock bank -/

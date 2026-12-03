@@ -1,4 +1,4 @@
-import computability.rational_hitting.EncodingBounds
+import Computability.RationalHitting.EncodingBounds
 
 namespace OAI
 

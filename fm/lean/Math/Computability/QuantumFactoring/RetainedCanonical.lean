@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.TableOrderCircuit
-import computability.quantum_factoring.VerifiedTreeBounds
-import computability.quantum_factoring.CanonicalResidueCircuit
-import computability.quantum_factoring.RetrospectiveLists
-import computability.quantum_factoring.RetainedTable
+import Computability.QuantumFactoring.TableOrderCircuit
+import Computability.QuantumFactoring.VerifiedTreeBounds
+import Computability.QuantumFactoring.CanonicalResidueCircuit
+import Computability.QuantumFactoring.RetrospectiveLists
+import Computability.QuantumFactoring.RetainedTable
 
 namespace OAI
 

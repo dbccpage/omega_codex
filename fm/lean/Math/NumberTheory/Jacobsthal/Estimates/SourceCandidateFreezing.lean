@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ActualTagFreezing
+import NumberTheory.Jacobsthal.Paths.ActualTagFreezing
 
 namespace OAI
 

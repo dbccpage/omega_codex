@@ -1,7 +1,7 @@
 import Mathlib
-import probability.thorp_compatibility.ClumpParameters
-import probability.thorp_compatibility.Normalization
-import probability.thorp_compatibility.VariationalBound
+import Probability.ThorpCompatibility.ClumpParameters
+import Probability.ThorpCompatibility.Normalization
+import Probability.ThorpCompatibility.VariationalBound
 
 namespace OAI
 

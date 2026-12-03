@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.Model
+import Combinatorics.SecondNeighborhood.Model
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.CovectorComplexProjection
+import AlgebraicGeometry.Comparison.Betti.CovectorComplexProjection
 import Mathlib.Analysis.Normed.Module.Alternating.Curry
 
 /-! # Covector Complex Equiv -/

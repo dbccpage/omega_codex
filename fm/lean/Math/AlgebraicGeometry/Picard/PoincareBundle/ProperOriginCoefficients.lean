@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.line.IsoRatios
-import algebraic_geometry.picard.homomorphisms.ProperGroupFunctions
+import AlgebraicGeometry.Picard.PoincareBundle.Line.IsoRatios
+import AlgebraicGeometry.Picard.Homomorphisms.ProperGroupFunctions
 
 /-! # Proper Origin Coefficients -/
 

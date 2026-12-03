@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.SectionProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.SectionProjections
 
 /-! # Pair Section Frames -/
 

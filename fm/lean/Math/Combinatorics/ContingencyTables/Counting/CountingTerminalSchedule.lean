@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedCountingSchedule
+import Combinatorics.ContingencyTables.Rooted.RootedCountingSchedule
 import Mathlib.Data.Rat.Floor
 
 namespace OAI

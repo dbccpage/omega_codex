@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.ScalarChartReconstruction
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.TestScalar
-import algebraic_geometry.divisor_class.chern.holomorphic.SchwartzTestCutoff
-import algebraic_geometry.divisor_class.chern.holomorphic.ChartScalarSupport
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Schwartz
+import AlgebraicGeometry.DivisorClass.Chern.ScalarChartReconstruction
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.TestScalar
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SchwartzTestCutoff
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChartScalarSupport
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Schwartz
 
 /-! # Schwartz Reconstruction -/
 

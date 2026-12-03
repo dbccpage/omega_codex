@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.affine.ComparisonCongr
-import algebraic_geometry.picard.poincare_bundle.affine.ComparisonIsos
-import algebraic_geometry.picard.poincare_bundle.TransitionSquares
-import algebraic_geometry.picard.poincare_bundle.scalar.ExtensionUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.ComparisonCongr
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.ComparisonIsos
+import AlgebraicGeometry.Picard.PoincareBundle.TransitionSquares
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.ExtensionUnits
 
 /-! # Canonical Gluing -/
 

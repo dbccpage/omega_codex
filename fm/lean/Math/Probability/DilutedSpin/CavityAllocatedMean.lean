@@ -1,7 +1,7 @@
-import probability.diluted_spin.CavityDatumProjection
-import probability.diluted_spin.CompoundSample
-import probability.diluted_spin.ReservoirInsertionOnEnergy
-import probability.diluted_spin.RootSplit
+import Probability.DilutedSpin.CavityDatumProjection
+import Probability.DilutedSpin.CompoundSample
+import Probability.DilutedSpin.ReservoirInsertionOnEnergy
+import Probability.DilutedSpin.RootSplit
 
 namespace OAI
 

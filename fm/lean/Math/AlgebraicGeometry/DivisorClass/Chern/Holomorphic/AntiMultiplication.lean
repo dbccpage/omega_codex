@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.Dolbeault
-import algebraic_geometry.divisor_class.chern.holomorphic.SupportedForms
-import algebraic_geometry.divisor_class.chern.CovariantDolbeaultCompatibility
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.Dolbeault
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SupportedForms
+import AlgebraicGeometry.DivisorClass.Chern.CovariantDolbeaultCompatibility
 
 /-! # Anti Multiplication -/
 

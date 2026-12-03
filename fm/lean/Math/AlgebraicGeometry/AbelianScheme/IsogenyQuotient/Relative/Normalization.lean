@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Line
-import algebraic_geometry.formal_geometry.completion.product.LineNormalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Line
+import AlgebraicGeometry.FormalGeometry.Completion.Product.LineNormalization
 
 /-! # Normalization -/
 

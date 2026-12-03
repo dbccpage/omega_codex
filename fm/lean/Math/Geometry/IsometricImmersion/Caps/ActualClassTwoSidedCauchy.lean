@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.ActualUpperOffPulseCauchy
-import geometry.isometric_immersion.metrics.ActualLowMetricFloor
-import geometry.isometric_immersion.caps.BoundedClassCapData
+import Geometry.IsometricImmersion.Caps.ActualUpperOffPulseCauchy
+import Geometry.IsometricImmersion.Metrics.ActualLowMetricFloor
+import Geometry.IsometricImmersion.Caps.BoundedClassCapData
 
 namespace OAI
 

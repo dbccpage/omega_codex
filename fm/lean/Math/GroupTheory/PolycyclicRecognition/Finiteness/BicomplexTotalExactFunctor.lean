@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexDiagonalNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexDiagonalNaturality
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 namespace OAI

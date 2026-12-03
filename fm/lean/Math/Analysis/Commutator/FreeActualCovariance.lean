@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.FreeActionBlock
-import analysis.commutator.FreeActionUnitary
-import analysis.commutator.FreeCovariance
-import analysis.commutator.FreeLetterIntertwine
-import analysis.commutator.FreeSymmetry16
+import Analysis.Commutator.FreeActionBlock
+import Analysis.Commutator.FreeActionUnitary
+import Analysis.Commutator.FreeCovariance
+import Analysis.Commutator.FreeLetterIntertwine
+import Analysis.Commutator.FreeSymmetry16
 
 namespace OAI
 

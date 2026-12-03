@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPublicOperandBook
+import Hierarchy.DescentResetPublicOperandBook
 
 namespace OAI
 /-! # The actual old carrier of each public argument of a rotor tap -/

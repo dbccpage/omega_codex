@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.FieldCW
-import linear_algebra.matrix_multiplication.tensor.LeafVolumes
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.FieldCW
+import LinearAlgebra.MatrixMultiplication.Tensor.LeafVolumes
 
 namespace OAI
 

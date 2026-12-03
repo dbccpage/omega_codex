@@ -4,8 +4,8 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.OpenPullbackFrame
-import algebraic_geometry.sheaf_cohomology.projective.PullbackFrameComposition
+import AlgebraicGeometry.SheafCohomology.Projective.OpenPullbackFrame
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackFrameComposition
 
 /-! # Tensor Frame Restriction -/
 

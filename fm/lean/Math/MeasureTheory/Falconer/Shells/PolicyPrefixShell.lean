@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PolicyScalarConversion
-import measure_theory.falconer.graphs.PolicyGraphAtRecurrence
+import MeasureTheory.Falconer.Estimates.PolicyScalarConversion
+import MeasureTheory.Falconer.Graphs.PolicyGraphAtRecurrence
 
 namespace OAI
 

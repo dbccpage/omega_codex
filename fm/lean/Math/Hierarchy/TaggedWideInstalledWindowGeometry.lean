@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideWindowProgramLayout
-import hierarchy.TaggedWideReplaySpace
-import hierarchy.ProbeFixedBroadcastCap
+import Hierarchy.TaggedWideWindowProgramLayout
+import Hierarchy.TaggedWideReplaySpace
+import Hierarchy.ProbeFixedBroadcastCap
 
 namespace OAI
 /-! # Physical addresses and extent of the installed calendar windows -/

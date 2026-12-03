@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalArchiveRows
+import ThreeFlat.Diagonal.PhysicalArchiveRows
 
 namespace OAI
 /-! # Both integer charge columns fit before every physical node publication -/

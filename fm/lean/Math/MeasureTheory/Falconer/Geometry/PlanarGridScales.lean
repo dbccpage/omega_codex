@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.RoundedProjectionCoordinates
+import MeasureTheory.Falconer.Geometry.RoundedProjectionCoordinates
 
 namespace OAI
 

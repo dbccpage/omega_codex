@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.VerticalProducts
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BilinearProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.VerticalProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BilinearProducts
 
 /-! # Vertical Product -/
 

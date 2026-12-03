@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.FiniteSignedEnergy
-import analysis.lipschitz_hilbert.trees.SourceL2Gram
+import Analysis.LipschitzHilbert.Estimates.FiniteSignedEnergy
+import Analysis.LipschitzHilbert.Trees.SourceL2Gram
 
 namespace OAI
 

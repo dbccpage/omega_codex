@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticBilinearTwist
-import number_theory.ostmann.quadratic.QuadraticGcdCorrectionReindex
-import number_theory.ostmann.quadratic.QuadraticGcdMiddleCorrection
+import NumberTheory.Ostmann.Quadratic.QuadraticBilinearTwist
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdCorrectionReindex
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdMiddleCorrection
 
 namespace OAI
 

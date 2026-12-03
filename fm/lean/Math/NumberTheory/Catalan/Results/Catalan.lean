@@ -1,4 +1,4 @@
-import number_theory.catalan.results.Conclusions
+import NumberTheory.Catalan.Results.Conclusions
 
 namespace OAI
 

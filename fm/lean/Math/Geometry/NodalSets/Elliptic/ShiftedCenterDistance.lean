@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RescaledCoordinates
-import geometry.nodal_sets.waves.GaussianTailBound
+import Geometry.NodalSets.Elliptic.RescaledCoordinates
+import Geometry.NodalSets.Waves.GaussianTailBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableBounds
+import Computability.BorderVNP.RoutingISATableBounds
 
 /-! # The scheduler's word image gives the abstract routing address tables -/
 

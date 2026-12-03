@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.SeparatedAffineIntersection
-import number_theory.padic_hodge.integral_comparison.divided_power.PrescribedLift
-import number_theory.padic_hodge.integral_comparison.divided_power.PushoutExt
-import number_theory.padic_hodge.integral_comparison.BigCrystallineSite
+import NumberTheory.PadicHodge.IntegralComparison.SeparatedAffineIntersection
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.PrescribedLift
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.PushoutExt
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineSite
 
 /-! # Separated Product Data -/
 

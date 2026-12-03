@@ -1,5 +1,5 @@
-import geometry.einstein_four.ChartMetricTransition
-import geometry.einstein_four.CurvatureMetricSkew
+import Geometry.EinsteinFour.ChartMetricTransition
+import Geometry.EinsteinFour.CurvatureMetricSkew
 
 namespace OAI
 

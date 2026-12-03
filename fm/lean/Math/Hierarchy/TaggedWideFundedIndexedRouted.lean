@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFundedIndexedOperators
-import hierarchy.TaggedWireActualRoutedSchedule
+import Hierarchy.TaggedWideFundedIndexedOperators
+import Hierarchy.TaggedWireActualRoutedSchedule
 
 namespace OAI
 /-! # The two stage factorizations for the installed, funded routed schedule -/

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RoughShiftBoundary
+import NumberTheory.TwoPoint.Bounds.RoughShiftBoundary
 import Mathlib.Analysis.SpecialFunctions.Exp
 
 namespace OAI

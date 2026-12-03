@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.PublishedBoundary
-import analysis.kadison_kastler.RootBoundaryMeanConstruction
-import analysis.kadison_kastler.ProductBoundaryMeanConstruction
-import analysis.kadison_kastler.RandomWalkDoubleErgodicity
+import Analysis.KadisonKastler.PublishedBoundary
+import Analysis.KadisonKastler.RootBoundaryMeanConstruction
+import Analysis.KadisonKastler.ProductBoundaryMeanConstruction
+import Analysis.KadisonKastler.RandomWalkDoubleErgodicity
 
 namespace OAI
 

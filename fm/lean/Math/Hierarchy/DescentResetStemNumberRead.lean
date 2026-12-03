@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemSignedInput
-import hierarchy.DescentResetStemFlagInputs
+import Hierarchy.DescentResetStemSignedInput
+import Hierarchy.DescentResetStemFlagInputs
 
 namespace OAI
 /-! # Publishing all stem numbers from original signed and reset metadata words -/

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceMass
-import hierarchy.TaggedShorterControlHistory
-import hierarchy.TaggedShorterHistoryNative
+import ThreeFlat.Diagonal.TraceMass
+import Hierarchy.TaggedShorterControlHistory
+import Hierarchy.TaggedShorterHistoryNative
 
 namespace OAI
 /-! # Unique binary history of an installed descriptor controller -/

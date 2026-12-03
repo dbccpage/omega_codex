@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

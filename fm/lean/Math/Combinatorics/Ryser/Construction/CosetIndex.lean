@@ -1,4 +1,4 @@
-import combinatorics.ryser.construction.LinearPlacement
+import Combinatorics.Ryser.Construction.LinearPlacement
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import Mathlib.GroupTheory.QuotientGroup.Basic
 import Mathlib.GroupTheory.Coset.Card

@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.ScalarKernelGeometry
-import measure_theory.falconer.recursion.ScalarProductPotential
-import measure_theory.falconer.geometry.ScalarProjectionComparison
+import MeasureTheory.Falconer.Geometry.ScalarKernelGeometry
+import MeasureTheory.Falconer.Recursion.ScalarProductPotential
+import MeasureTheory.Falconer.Geometry.ScalarProjectionComparison
 
 namespace OAI
 

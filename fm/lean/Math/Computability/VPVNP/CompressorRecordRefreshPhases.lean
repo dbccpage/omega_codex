@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordRefreshDirectory
-import computability.vpvnp.CompressorRecordRefreshNewSlots
+import Computability.VPVNP.CompressorRecordRefreshDirectory
+import Computability.VPVNP.CompressorRecordRefreshNewSlots
 
 /-!
 # Native external descriptor construction from an old compressor state

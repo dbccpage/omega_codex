@@ -1,6 +1,6 @@
-import three_flat.routing.StableCompactPredicates
-import three_flat.routing.StableCompactStages
-import three_flat.routing.StableCompactRows
+import ThreeFlat.Routing.StableCompactPredicates
+import ThreeFlat.Routing.StableCompactStages
+import ThreeFlat.Routing.StableCompactRows
 import Mathlib.Data.Fin.Init
 
 namespace OAI

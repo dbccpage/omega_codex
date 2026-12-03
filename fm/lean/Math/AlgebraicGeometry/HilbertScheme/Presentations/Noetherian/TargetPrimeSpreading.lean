@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.PresentationPrimeLift
-import algebraic_geometry.hilbert_scheme.presentations.local.RingPointOpenLift
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.PresentationPrimeLift
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.RingPointOpenLift
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Target Prime Spreading -/

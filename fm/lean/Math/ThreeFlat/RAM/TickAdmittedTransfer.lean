@@ -1,4 +1,4 @@
-import three_flat.ram.TickExecutionInputs
+import ThreeFlat.RAM.TickExecutionInputs
 
 namespace OAI
 /-! # Running the physical active transfer on the actual admitted scratch arrays -/

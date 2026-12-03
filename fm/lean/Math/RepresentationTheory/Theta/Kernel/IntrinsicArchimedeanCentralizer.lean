@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicUniqueLiftCentralizer
-import representation_theory.theta.kernel.IntrinsicArchimedeanIndependence
-import representation_theory.theta.adelic.IntrinsicCoverTopology
+import RepresentationTheory.Theta.Kernel.IntrinsicUniqueLiftCentralizer
+import RepresentationTheory.Theta.Kernel.IntrinsicArchimedeanIndependence
+import RepresentationTheory.Theta.Adelic.IntrinsicCoverTopology
 
 /-! # Intrinsic Archimedean Centralizer -/
 

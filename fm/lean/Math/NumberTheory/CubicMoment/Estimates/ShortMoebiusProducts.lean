@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ShortMoebiusPolynomials
+import NumberTheory.CubicMoment.Estimates.ShortMoebiusPolynomials
 
 namespace OAI
 

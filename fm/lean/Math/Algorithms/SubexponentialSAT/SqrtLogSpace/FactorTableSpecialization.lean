@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorTableProgram
-import algorithms.subexponential_sat.sqrt_log_space.QueryIncidenceSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorTableProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryIncidenceSpace
 
 /-! Proof-side correctness of the unchanged immediately specialized incidence
 call. Operational command definitions remain in FactorTableProgram. -/

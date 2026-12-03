@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.encoding.Binary
-import computability.min_uncut.graphs.DemandOrder
+import Computability.MinUncut.Encoding.Binary
+import Computability.MinUncut.Graphs.DemandOrder
 
 namespace OAI
 

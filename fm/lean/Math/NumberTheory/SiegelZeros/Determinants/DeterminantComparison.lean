@@ -2,10 +2,10 @@ import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.NumberTheory.NumberField.InfinitePlace.Basic
 import Mathlib.Tactic.Linarith
-import number_theory.siegel_zeros.differentials.DerivativeBound
-import number_theory.siegel_zeros.selection.EventuallyPivots
-import number_theory.siegel_zeros.selection.PivotReindexing
-import number_theory.siegel_zeros.structure.FiniteLower
+import NumberTheory.SiegelZeros.Differentials.DerivativeBound
+import NumberTheory.SiegelZeros.Selection.EventuallyPivots
+import NumberTheory.SiegelZeros.Selection.PivotReindexing
+import NumberTheory.SiegelZeros.Structure.FiniteLower
 
 namespace OAI
 

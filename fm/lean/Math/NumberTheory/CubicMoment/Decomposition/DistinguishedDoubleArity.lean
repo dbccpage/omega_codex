@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.DistinguishedArityRows
-import number_theory.cubic_moment.estimates.RoughRemainderArity
+import NumberTheory.CubicMoment.Decomposition.DistinguishedArityRows
+import NumberTheory.CubicMoment.Estimates.RoughRemainderArity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.NormalUniqueness
-import representation_theory.vertex_algebra.SelfAdjointHomExt
+import RepresentationTheory.VertexAlgebra.NormalUniqueness
+import RepresentationTheory.VertexAlgebra.SelfAdjointHomExt
 
 namespace OAI
 

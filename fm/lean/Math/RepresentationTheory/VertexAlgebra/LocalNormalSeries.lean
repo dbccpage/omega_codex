@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.SmoothSmearShift
+import RepresentationTheory.VertexAlgebra.SmoothSmearShift
 
 namespace OAI
 

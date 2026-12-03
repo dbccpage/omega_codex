@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.InvariantFactorObservables
-import group_theory.polycyclic_recognition.algebra.PointwiseOrbitAverages
-import group_theory.polycyclic_recognition.analysis.OrbitAverageErgodicity
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantFactorObservables
+import GroupTheory.PolycyclicRecognition.Algebra.PointwiseOrbitAverages
+import GroupTheory.PolycyclicRecognition.Analysis.OrbitAverageErgodicity
 
 namespace OAI
 

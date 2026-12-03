@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.local_flow.CotangentFlow
-import analysis.biholder_transport.convexity.ProximalProducer
+import Analysis.BiholderTransport.LocalFlow.CotangentFlow
+import Analysis.BiholderTransport.Convexity.ProximalProducer
 
 namespace OAI
 

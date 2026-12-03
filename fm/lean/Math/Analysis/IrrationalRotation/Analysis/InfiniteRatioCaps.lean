@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.CircleCocycle
+import Analysis.IrrationalRotation.Rotation.CircleCocycle
 
 namespace OAI
 

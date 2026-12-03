@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.IntegerFivePaths
+import MeasureTheory.Falconer.Geometry.IntegerFivePaths
 
 namespace OAI
 

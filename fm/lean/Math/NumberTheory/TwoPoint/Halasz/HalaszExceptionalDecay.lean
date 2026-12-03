@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszBandPowerCost
+import NumberTheory.TwoPoint.Halasz.HalaszBandPowerCost
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.DriftMoments
-import probability.free_ising.posterior.InfinitePosteriorField
+import Probability.FreeIsing.Brownian.DriftMoments
+import Probability.FreeIsing.Posterior.InfinitePosteriorField
 
 namespace OAI
 

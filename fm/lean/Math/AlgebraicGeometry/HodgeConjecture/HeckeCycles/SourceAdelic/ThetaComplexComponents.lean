@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.BallArithmetic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TensorAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComplexAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.BallArithmetic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TensorAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComplexAction
 
 /-! # Theta Complex Components -/
 

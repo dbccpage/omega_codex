@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.GraphRegularProjection
-import algebraic_geometry.cycle_class.thom.projection.TargetSupport
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GraphRegularProjection
+import AlgebraicGeometry.CycleClass.Thom.Projection.TargetSupport
 
 /-! # Graph Open Projection -/
 

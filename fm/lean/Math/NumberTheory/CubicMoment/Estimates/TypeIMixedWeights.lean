@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ShortConvolutionTypeI
+import NumberTheory.CubicMoment.Estimates.ShortConvolutionTypeI
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterCompletedFiniteBound
-import number_theory.ostmann.characters.CharacterCompletedDivergence
+import NumberTheory.Ostmann.Characters.CharacterCompletedFiniteBound
+import NumberTheory.Ostmann.Characters.CharacterCompletedDivergence
 
 namespace OAI
 

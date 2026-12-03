@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.Basic
-import combinatorics.ramsey.cycle_clique.CycleShortening
-import combinatorics.ramsey.cycle_clique.ExteriorPaths
-import combinatorics.ramsey.cycle_clique.Independence
-import combinatorics.ramsey.cycle_clique.IndependenceTwo
-import combinatorics.ramsey.cycle_clique.InducedGraphs
+import Combinatorics.Ramsey.CycleClique.Basic
+import Combinatorics.Ramsey.CycleClique.CycleShortening
+import Combinatorics.Ramsey.CycleClique.ExteriorPaths
+import Combinatorics.Ramsey.CycleClique.Independence
+import Combinatorics.Ramsey.CycleClique.IndependenceTwo
+import Combinatorics.Ramsey.CycleClique.InducedGraphs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ContainmentParameterFunctor
-import algebraic_geometry.hilbert_scheme.presentations.SpectrumTestFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ContainmentParameterFunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.SpectrumTestFactorization
 
 /-! # Containment Parameter Representation -/
 

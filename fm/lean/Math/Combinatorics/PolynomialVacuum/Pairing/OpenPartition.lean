@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.pairing.StackReindex
-import combinatorics.polynomial_vacuum.cylinder.OpenEquiv
+import Combinatorics.PolynomialVacuum.Pairing.StackReindex
+import Combinatorics.PolynomialVacuum.Cylinder.OpenEquiv
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.PublishedInputs
+import Probability.SLE.Geometry.PublishedInputs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.SourceStokesBudgetEstimate
+import Analysis.CircleDomains.Modulus.SourceStokesBudgetEstimate
 
 namespace OAI
 

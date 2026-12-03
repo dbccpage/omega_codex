@@ -1,5 +1,5 @@
-import analysis.mahler.MatrixExteriorPower
-import analysis.mahler.LevelForms
+import Analysis.Mahler.MatrixExteriorPower
+import Analysis.Mahler.LevelForms
 
 namespace OAI
 

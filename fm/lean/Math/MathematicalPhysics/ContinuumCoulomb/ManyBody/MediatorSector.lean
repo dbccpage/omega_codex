@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.MediatorBlocks
-import mathematical_physics.continuum_coulomb.many_body.HubbardFermionSpectrum
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorBlocks
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardFermionSpectrum
 
 namespace OAI
 

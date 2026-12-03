@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.ScalarCubePrimitiveBudget
-import combinatorics.progressions.estimates.CoarseLocalizationError
+import Combinatorics.Progressions.Dynamics.ScalarCubePrimitiveBudget
+import Combinatorics.Progressions.Estimates.CoarseLocalizationError
 
 namespace OAI
 

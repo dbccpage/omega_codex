@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralLocalizationGauge
-import mathematical_physics.defocusing_nls.spectrum.SpectralSubunitCoefficients
-import mathematical_physics.defocusing_nls.profile.RadialUniformExteriorPressure
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralLocalizationGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSubunitCoefficients
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformExteriorPressure
 
 namespace OAI
 

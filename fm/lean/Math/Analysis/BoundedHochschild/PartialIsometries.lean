@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.DiffuseProjections
-import analysis.bounded_hochschild.OperatorPrimitives
+import Analysis.BoundedHochschild.DiffuseProjections
+import Analysis.BoundedHochschild.OperatorPrimitives
 
 namespace OAI
 

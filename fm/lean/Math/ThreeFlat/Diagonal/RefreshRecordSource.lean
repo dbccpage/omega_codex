@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshRecordRows
-import three_flat.diagonal.RefreshSparseImage
+import ThreeFlat.Diagonal.RefreshRecordRows
+import ThreeFlat.Diagonal.RefreshSparseImage
 
 namespace OAI
 /-! # Native four-table recorder from a retained successor image and choice words -/

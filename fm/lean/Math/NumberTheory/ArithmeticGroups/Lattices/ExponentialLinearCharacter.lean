@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import Mathlib.Analysis.SpecialFunctions.Exponential
-import number_theory.arithmetic_groups.lattices.MultiplicativeMeasurableSpace
+import NumberTheory.ArithmeticGroups.Lattices.MultiplicativeMeasurableSpace
 
 /-! # Exponential Linear Character -/
 

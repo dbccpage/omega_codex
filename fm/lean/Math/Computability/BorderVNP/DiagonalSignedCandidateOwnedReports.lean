@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedCandidateCubeWords
-import computability.border_vnp.DiagonalFrozenOwnedReportData
+import Computability.BorderVNP.DiagonalSignedCandidateCubeWords
+import Computability.BorderVNP.DiagonalFrozenOwnedReportData
 
 /-! # Physical report ownership on the candidate's actual publication -/
 

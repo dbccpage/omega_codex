@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.SmallProfileCode
-import combinatorics.contingency_tables.machines.ListWordProgram
-import combinatorics.contingency_tables.sampling.ProfileExchangeCandidates
+import Combinatorics.ContingencyTables.Sampling.SmallProfileCode
+import Combinatorics.ContingencyTables.Machines.ListWordProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileExchangeCandidates
 
 namespace OAI
 

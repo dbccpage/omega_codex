@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.SymplecticRestriction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.FieldAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.OrientedFiniteCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.MatrixRationalDetermination
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.SymplecticRestriction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.FieldAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.OrientedFiniteCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.MatrixRationalDetermination
 
 /-! # Projection -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicationFixedMap
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationFixedMap
 
 /-! # Fixed Map -/
 

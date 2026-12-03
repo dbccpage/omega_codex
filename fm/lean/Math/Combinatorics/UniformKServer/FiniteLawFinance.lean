@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualPublicFlow
-import combinatorics.uniform_k_server.UniformParameters
+import Combinatorics.UniformKServer.ActualPublicFlow
+import Combinatorics.UniformKServer.UniformParameters
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.UpNatLowDegrees
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatLowDegrees
 import Mathlib.Algebra.Homology.Additive
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 import Mathlib.CategoryTheory.Linear.LinearFunctor

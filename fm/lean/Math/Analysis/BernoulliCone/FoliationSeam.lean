@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.UpperCalibration
+import Analysis.BernoulliCone.UpperCalibration
 
 namespace OAI
 

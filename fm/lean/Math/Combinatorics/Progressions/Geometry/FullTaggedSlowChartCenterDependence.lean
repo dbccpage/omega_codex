@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ActualCandidateSlowProjectionMass
+import Combinatorics.Progressions.Linear.ActualCandidateSlowProjectionMass
 
 namespace OAI
 

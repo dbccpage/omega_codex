@@ -1,5 +1,5 @@
-import hierarchy.DescentGLTransitive
-import hierarchy.DescentGLPrefix
+import Hierarchy.DescentGLTransitive
+import Hierarchy.DescentGLPrefix
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

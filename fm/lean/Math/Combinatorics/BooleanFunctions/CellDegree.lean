@@ -1,6 +1,6 @@
-import combinatorics.boolean_functions.Observations
-import combinatorics.boolean_functions.Switching
-import combinatorics.boolean_functions.Rounding
+import Combinatorics.BooleanFunctions.Observations
+import Combinatorics.BooleanFunctions.Switching
+import Combinatorics.BooleanFunctions.Rounding
 
 namespace OAI
 

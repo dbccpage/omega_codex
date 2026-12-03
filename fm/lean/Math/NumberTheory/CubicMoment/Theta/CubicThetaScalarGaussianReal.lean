@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaScalarGaussianError
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarGaussianError
 
 namespace OAI
 

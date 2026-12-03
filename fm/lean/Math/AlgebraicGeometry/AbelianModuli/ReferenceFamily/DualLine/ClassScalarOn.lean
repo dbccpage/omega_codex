@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ScalarCechCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.dual.ScalarFramePullback
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.FrameIndependence
-import algebraic_geometry.abelian_moduli.reference_family.regular.DualClassScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ScalarCechCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ScalarFramePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.FrameIndependence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.DualClassScalars
 
 /-! # Class Scalar On -/
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperSmallMixing
-import combinatorics.contingency_tables.sampling.SmallProfileEncoding
+import Combinatorics.ContingencyTables.Sampling.FirstPaperSmallMixing
+import Combinatorics.ContingencyTables.Sampling.SmallProfileEncoding
 
 namespace OAI
 

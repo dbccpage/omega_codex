@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalReachedArity
+import Hierarchy.DescentTerminalReachedArity
 
-import hierarchy.DescentTerminalRolePairProgram
+import Hierarchy.DescentTerminalRolePairProgram
 
 namespace OAI
 

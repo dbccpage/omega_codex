@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalOneReportSourceWords
-import computability.border_vnp.DiagonalPinnedPlacementKeys
-import computability.border_vnp.FiniteEvaluatorFragmentReportWords
-import computability.border_vnp.PackedRoutingTeamAgreement
+import Computability.BorderVNP.DiagonalOneReportSourceWords
+import Computability.BorderVNP.DiagonalPinnedPlacementKeys
+import Computability.BorderVNP.FiniteEvaluatorFragmentReportWords
+import Computability.BorderVNP.PackedRoutingTeamAgreement
 
 /-! # Reading the same source and report from equal occupied placement rows -/
 

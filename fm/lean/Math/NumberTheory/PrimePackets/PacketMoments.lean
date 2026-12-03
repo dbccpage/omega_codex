@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.ZetaResidues
+import NumberTheory.PrimePackets.ZetaResidues
 
 namespace OAI
 

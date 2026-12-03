@@ -1,6 +1,6 @@
-import probability.matroid_prophet.algorithm.Worst
-import probability.matroid_prophet.GroupPayoff
-import probability.matroid_prophet.AnalyzedMass
+import Probability.MatroidProphet.Algorithm.Worst
+import Probability.MatroidProphet.GroupPayoff
+import Probability.MatroidProphet.AnalyzedMass
 
 namespace OAI
 

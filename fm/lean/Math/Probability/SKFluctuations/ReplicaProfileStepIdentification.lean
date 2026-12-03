@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ReplicaProfilePairRecursion
+import Probability.SKFluctuations.ReplicaProfilePairRecursion
 
 namespace OAI
 

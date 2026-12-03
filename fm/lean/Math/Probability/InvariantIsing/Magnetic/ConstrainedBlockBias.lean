@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedFieldRootLoss
-import probability.invariant_ising.magnetic.MagneticBlockTerminalLoss
+import Probability.InvariantIsing.Magnetic.RestrictedFieldRootLoss
+import Probability.InvariantIsing.Magnetic.MagneticBlockTerminalLoss
 
 namespace OAI
 

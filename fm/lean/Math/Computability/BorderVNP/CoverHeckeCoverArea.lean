@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverHeckeCoverDegree
-import computability.border_vnp.CoverLorentzPlane
-import computability.border_vnp.CoverFrameNormalizedHaar
+import Computability.BorderVNP.CoverHeckeCoverDegree
+import Computability.BorderVNP.CoverLorentzPlane
+import Computability.BorderVNP.CoverFrameNormalizedHaar
 
 /-!
 # Exact covering degree by normalized Haar area

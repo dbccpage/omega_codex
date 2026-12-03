@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.DihedralPolynomialMoments
+import Analysis.KadisonSimilarity.FreeProduct.DihedralPolynomialMoments
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic
 import Mathlib.Topology.ContinuousMap.Weierstrass
 

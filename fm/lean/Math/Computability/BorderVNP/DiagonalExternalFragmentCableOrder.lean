@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSuppliedOffsetPhysical
-import computability.border_vnp.DiagonalExternalFragmentStream
+import Computability.BorderVNP.PackedSuppliedOffsetPhysical
+import Computability.BorderVNP.DiagonalExternalFragmentStream
 
 /-! # Physical ordering of the two crossing-end passes inside each supplied bank -/
 

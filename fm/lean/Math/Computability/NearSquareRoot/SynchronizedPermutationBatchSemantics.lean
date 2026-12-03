@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledBenesParallel
+import Computability.NearSquareRoot.CRTControlledBenesParallel
 
 /-! # Batching the physical switches in a packed Beneš stage -/
 

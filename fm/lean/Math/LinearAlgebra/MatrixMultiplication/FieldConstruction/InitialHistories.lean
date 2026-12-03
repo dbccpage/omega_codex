@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_history.Counts
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Counts
 
 namespace OAI
 

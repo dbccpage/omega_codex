@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Factorial.Basic
-import analysis.laughlin.spin.HighestSpace
+import Analysis.Laughlin.Spin.HighestSpace
 
 namespace OAI
 

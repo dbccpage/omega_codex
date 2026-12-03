@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularProjectionConfiguration
-import geometry.rcd.harmonic.ActualProjectionThreshold
+import Geometry.RCD.Coordinates.RegularProjectionConfiguration
+import Geometry.RCD.Harmonic.ActualProjectionThreshold
 
 namespace OAI
 

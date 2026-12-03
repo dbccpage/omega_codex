@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.DeterminantBasisNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.DeterminantBasisNeighborhood
 import Mathlib.RingTheory.Etale.Kaehler
 
 /-! # Differential Basis Neighborhood -/

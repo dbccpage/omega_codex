@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.CenterPointedFrame
-import algebraic_geometry.resolution.blowups.boundary.CenterReplacementFrame
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterPointedFrame
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CenterReplacementFrame
 
 /-! # Center Normal Frame -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPerturbations
-import mathematical_physics.navier_stokes.forced_computation.flow.SecondDerivativeBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPerturbations
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SecondDerivativeBounds
 
 namespace OAI
 

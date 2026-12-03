@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.currents.BorelAction
-import geometry.cat0_fillings.calculus.LipschitzFTC
-import geometry.cat0_fillings.charts.MultiplicityRestriction
-import geometry.cat0_fillings.prism.Action
+import Geometry.CAT0Fillings.Currents.BorelAction
+import Geometry.CAT0Fillings.Calculus.LipschitzFTC
+import Geometry.CAT0Fillings.Charts.MultiplicityRestriction
+import Geometry.CAT0Fillings.Prism.Action
 
 namespace OAI
 

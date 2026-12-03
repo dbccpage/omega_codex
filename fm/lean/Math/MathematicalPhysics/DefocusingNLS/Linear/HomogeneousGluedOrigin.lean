@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousGluedAverage
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularPrimitive
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGluedAverage
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularPrimitive
 import Mathlib.Analysis.Calculus.Deriv.Prod
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalLastProgram
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentTerminalLastProgram
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Space and running time of the final cutoff, histogram and failure scan -/

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.CommonPartitions
+import Combinatorics.HadwigerCounterexample.CommonPartitions
 
 namespace OAI
 

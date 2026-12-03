@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.SmallReturnEntropy
-import number_theory.duke_prime_degree.entropy.FirstReturnPartition
+import NumberTheory.DukePrimeDegree.Entropy.SmallReturnEntropy
+import NumberTheory.DukePrimeDegree.Entropy.FirstReturnPartition
 
 namespace OAI
 

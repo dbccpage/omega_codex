@@ -1,5 +1,5 @@
-import algebraic_geometry.cartier_sections.ChartRetraction
-import algebraic_geometry.cartier_sections.FractionValuation
+import AlgebraicGeometry.CartierSections.ChartRetraction
+import AlgebraicGeometry.CartierSections.FractionValuation
 
 namespace OAI
 

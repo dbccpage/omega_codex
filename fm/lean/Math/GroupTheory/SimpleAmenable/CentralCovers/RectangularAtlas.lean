@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.LocalChartDecisions
-import group_theory.simple_amenable.central_covers.ClippedLineSlideAction
+import GroupTheory.SimpleAmenable.PolygonGeometry.LocalChartDecisions
+import GroupTheory.SimpleAmenable.CentralCovers.ClippedLineSlideAction
 
 namespace OAI
 

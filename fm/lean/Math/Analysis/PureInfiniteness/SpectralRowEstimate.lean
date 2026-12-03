@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.JointSpectralQuadratic
-import analysis.pure_infiniteness.RectangularAlgebra
-import analysis.jiang_su.nonunital.MatrixDiagonal
+import Analysis.PureInfiniteness.JointSpectralQuadratic
+import Analysis.PureInfiniteness.RectangularAlgebra
+import Analysis.JiangSu.Nonunital.MatrixDiagonal
 
 namespace OAI
 

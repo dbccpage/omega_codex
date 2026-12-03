@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.Oracle
-import optimization.linear_programming.lattice.ProjectionGram
-import optimization.linear_programming.lattice.QuerySize
+import Optimization.LinearProgramming.Lattice.Oracle
+import Optimization.LinearProgramming.Lattice.ProjectionGram
+import Optimization.LinearProgramming.Lattice.QuerySize
 
 /-! Size of every integer form queried in the adaptive sign-preserving algorithm. -/
 

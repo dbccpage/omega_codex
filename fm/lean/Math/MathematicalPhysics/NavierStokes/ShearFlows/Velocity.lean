@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.shear_flows.Masks
-import mathematical_physics.navier_stokes.shear_flows.Pulses
+import MathematicalPhysics.NavierStokes.ShearFlows.Masks
+import MathematicalPhysics.NavierStokes.ShearFlows.Pulses
 
 namespace OAI
 

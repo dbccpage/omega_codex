@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.CircleInterpolation
+import Combinatorics.EuclideanRamsey.CircleInterpolation
 import Mathlib.LinearAlgebra.LinearIndependent.Defs
 
 namespace OAI

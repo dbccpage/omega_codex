@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.TwoSiteSplitModel
-import number_theory.joint_dickman.amplification.DyadicChangeScales
+import NumberTheory.JointDickman.Probability.TwoSiteSplitModel
+import NumberTheory.JointDickman.Amplification.DyadicChangeScales
 
 namespace OAI
 

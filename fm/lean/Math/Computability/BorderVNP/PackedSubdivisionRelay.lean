@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryPrivateSites
-import computability.border_vnp.PackedInheritedProfileLocal
-import computability.border_vnp.PackedBankInheritedValue
-import computability.border_vnp.PackedSubdivision
+import Computability.BorderVNP.PackedHistoryPrivateSites
+import Computability.BorderVNP.PackedInheritedProfileLocal
+import Computability.BorderVNP.PackedBankInheritedValue
+import Computability.BorderVNP.PackedSubdivision
 
 /-! # Intrinsic private program of an inserted subdivision relay
 

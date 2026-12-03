@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.StageCoordinateMaps
-import group_theory.simple_amenable.homology.ReducedTensorFinite
+import GroupTheory.SimpleAmenable.Simplicial.StageCoordinateMaps
+import GroupTheory.SimpleAmenable.Homology.ReducedTensorFinite
 
 namespace OAI
 

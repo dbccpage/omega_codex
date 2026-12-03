@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.LineBundleEulerPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.TwistEulerZero
-import algebraic_geometry.formal_geometry.completion.GeneratedLineBundleFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundleEulerPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.TwistEulerZero
+import AlgebraicGeometry.FormalGeometry.Completion.GeneratedLineBundleFrames
 
 /-! # Opposite Ample Euler -/
 

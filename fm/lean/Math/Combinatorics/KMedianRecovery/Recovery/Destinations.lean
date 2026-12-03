@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.ClientCharge
-import combinatorics.k_median_recovery.recovery.CoveredCenter
-import combinatorics.k_median_recovery.branching.SuccessfulCompletionCharge
+import Combinatorics.KMedianRecovery.Strictness.ClientCharge
+import Combinatorics.KMedianRecovery.Recovery.CoveredCenter
+import Combinatorics.KMedianRecovery.Branching.SuccessfulCompletionCharge
 
 namespace OAI
 

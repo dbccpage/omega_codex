@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.FinImages
-import combinatorics.k_median_recovery.recovery.PartitionPullback
+import Combinatorics.KMedianRecovery.Recovery.FinImages
+import Combinatorics.KMedianRecovery.Recovery.PartitionPullback
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.NearPinDeletion
-import measure_theory.falconer.estimates.RetainedTubeTest
+import MeasureTheory.Falconer.Estimates.NearPinDeletion
+import MeasureTheory.Falconer.Estimates.RetainedTubeTest
 
 namespace OAI
 

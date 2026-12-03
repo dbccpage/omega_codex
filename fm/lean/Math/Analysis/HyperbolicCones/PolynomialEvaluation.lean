@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.Coordinates
+import Analysis.HyperbolicCones.Coordinates
 
 namespace OAI
 

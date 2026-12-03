@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.BatchedTheorem
-import linear_algebra.finite_fourier.CompanionUpper
-import linear_algebra.finite_fourier.FourierTheorem
-import linear_algebra.finite_fourier.CompanionStretch
-import computability.fourier_circuit.Main
+import LinearAlgebra.FiniteFourier.BatchedTheorem
+import LinearAlgebra.FiniteFourier.CompanionUpper
+import LinearAlgebra.FiniteFourier.FourierTheorem
+import LinearAlgebra.FiniteFourier.CompanionStretch
+import Computability.FourierCircuit.Main
 
 /-! # Circuit complexity of finite abelian Fourier transforms -/
 

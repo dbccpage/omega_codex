@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.CoordinateTransverseDerivative
+import Geometry.SurfaceImmersion.Atlas.CoordinateTransverseDerivative
 
 namespace OAI
 

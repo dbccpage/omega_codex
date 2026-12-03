@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.ContractionCore
+import Combinatorics.SparsestCut.ContractionCore
 
 namespace OAI
 

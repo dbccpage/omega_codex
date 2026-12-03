@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryParentBlocks
-import hierarchy.DescentNextSignedWindow
+import Hierarchy.DescentOrdinaryParentBlocks
+import Hierarchy.DescentNextSignedWindow
 
 namespace OAI
 /-! # All six actual signed fields of a normalized ordinary parent’s child window -/

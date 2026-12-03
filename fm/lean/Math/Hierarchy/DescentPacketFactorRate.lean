@@ -1,7 +1,7 @@
-import hierarchy.DescentPacketFactorShape
-import hierarchy.DescentFallbackPacket
-import hierarchy.DescentRotorWindowSize
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentPacketFactorShape
+import Hierarchy.DescentFallbackPacket
+import Hierarchy.DescentRotorWindowSize
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Scale of the fallback and matrix packet field counts -/

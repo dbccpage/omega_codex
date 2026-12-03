@@ -1,8 +1,8 @@
-import hierarchy.DescentResetCoarseGroups
-import hierarchy.DescentCanonicalFallback
-import hierarchy.DescentGoodPortCoherence
-import hierarchy.DescentOldTerminalFan
-import hierarchy.DescentInstalledEpoch
+import Hierarchy.DescentResetCoarseGroups
+import Hierarchy.DescentCanonicalFallback
+import Hierarchy.DescentGoodPortCoherence
+import Hierarchy.DescentOldTerminalFan
+import Hierarchy.DescentInstalledEpoch
 
 namespace OAI
 /-! # Re-enter the reset through its actual grouped old terminal tables -/

@@ -1,4 +1,4 @@
-import measure_theory.self_similar.FiniteDistribution
+import MeasureTheory.SelfSimilar.FiniteDistribution
 
 namespace OAI
 

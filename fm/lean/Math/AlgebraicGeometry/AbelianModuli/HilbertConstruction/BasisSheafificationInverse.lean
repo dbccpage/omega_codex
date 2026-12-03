@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisSheafificationMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisSheafificationMaps
 
 /-! # Basis Sheafification Inverse -/
 

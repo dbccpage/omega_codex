@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.EvalRealCoe
-import geometry.weak_hessian.transport.AeProdMetricSpeed
+import Geometry.WeakHessian.LocalBounds.EvalRealCoe
+import Geometry.WeakHessian.Transport.AeProdMetricSpeed
 
 namespace OAI
 

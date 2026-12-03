@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.GadgetOriginalCounts
-import combinatorics.ryser.geometry.Cardinality
-import combinatorics.ryser.probability.Product
+import Combinatorics.Ryser.Construction.GadgetOriginalCounts
+import Combinatorics.Ryser.Geometry.Cardinality
+import Combinatorics.Ryser.Probability.Product
 
 namespace OAI
 

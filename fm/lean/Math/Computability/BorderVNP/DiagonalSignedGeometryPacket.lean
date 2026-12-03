@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteJointPacket
-import computability.border_vnp.RoutingISASignedStartupExtension
+import Computability.BorderVNP.CubeRouteJointPacket
+import Computability.BorderVNP.RoutingISASignedStartupExtension
 
 /-! # One extension for the signed geometry, routing directory and cube cells -/
 

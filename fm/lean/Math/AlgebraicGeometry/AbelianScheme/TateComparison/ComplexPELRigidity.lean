@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntrinsicLevelRigidity
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizationPeriodSimilitude
-import algebraic_geometry.abelian_scheme.tate_comparison.PELTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntrinsicLevelRigidity
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizationPeriodSimilitude
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELTransport
 
 /-! # Complex PEL Rigidity -/
 

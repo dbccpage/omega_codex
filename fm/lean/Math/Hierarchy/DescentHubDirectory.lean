@@ -1,4 +1,4 @@
-import hierarchy.DescentMergedHub
+import Hierarchy.DescentMergedHub
 
 namespace OAI
 /-! # Coarsening the evenly saturated external hubs in the actual common directory -/

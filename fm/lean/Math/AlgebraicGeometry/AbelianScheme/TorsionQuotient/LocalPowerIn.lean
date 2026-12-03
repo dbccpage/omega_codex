@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.GroupTangentsEq
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.GroupTangentsEq
 
 /-! # Local Power In -/
 

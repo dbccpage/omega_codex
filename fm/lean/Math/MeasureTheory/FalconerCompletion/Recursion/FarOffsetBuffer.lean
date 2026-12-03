@@ -1,14 +1,14 @@
 import Mathlib
-import measure_theory.falconer.angular.AngularNearProgress
-import measure_theory.falconer.estimates.ActualFarBuffer
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.BranchCounts
-import measure_theory.falconer.recursion.BranchTransitions
-import measure_theory.falconer.recursion.DirectPolicyWitness
-import measure_theory.falconer.recursion.InteriorPolicy
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer.recursion.PolicyInteriorInterval
-import measure_theory.falconer_completion.graphs.GraphJetMul
+import MeasureTheory.Falconer.Angular.AngularNearProgress
+import MeasureTheory.Falconer.Estimates.ActualFarBuffer
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.BranchCounts
+import MeasureTheory.Falconer.Recursion.BranchTransitions
+import MeasureTheory.Falconer.Recursion.DirectPolicyWitness
+import MeasureTheory.Falconer.Recursion.InteriorPolicy
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.Falconer.Recursion.PolicyInteriorInterval
+import MeasureTheory.FalconerCompletion.Graphs.GraphJetMul
 
 namespace OAI
 

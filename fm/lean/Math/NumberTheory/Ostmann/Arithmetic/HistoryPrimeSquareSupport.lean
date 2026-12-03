@@ -1,7 +1,7 @@
 import Mathlib.Data.ZMod.Units
-import number_theory.ostmann.arithmetic.HistoryActualNumerators
-import number_theory.ostmann.arithmetic.HistoryPrimeRows
-import number_theory.ostmann.arithmetic.PrimeSquareLifts
+import NumberTheory.Ostmann.Arithmetic.HistoryActualNumerators
+import NumberTheory.Ostmann.Arithmetic.HistoryPrimeRows
+import NumberTheory.Ostmann.Arithmetic.PrimeSquareLifts
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
-import algebraic_geometry.plane_curves.ConstantSections
-import algebraic_geometry.plane_curves.Fourier
-import algebraic_geometry.plane_curves.ThetaPolynomialBases
+import AlgebraicGeometry.PlaneCurves.ConstantSections
+import AlgebraicGeometry.PlaneCurves.Fourier
+import AlgebraicGeometry.PlaneCurves.ThetaPolynomialBases
 
 namespace OAI
 

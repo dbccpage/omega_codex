@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineDpow
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameComplexFunctor
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamAlgebraCoordinates
-import algebraic_geometry.crystalline.cohomology.ComplexAssemblyQuasi
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineDpow
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameComplexFunctor
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamAlgebraCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.ComplexAssemblyQuasi
 
 /-! # PD Complex Coordinates -/
 

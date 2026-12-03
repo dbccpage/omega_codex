@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.FiberRankOpen
-import algebraic_geometry.divisors.line_bundles.finite.ClopenChowDecomposition
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.FiberRankOpen
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ClopenChowDecomposition
 
 /-! # Rank Chow Detection -/
 

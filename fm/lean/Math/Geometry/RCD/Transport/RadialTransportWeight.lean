@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RadialTransportCutoffBounds
+import Geometry.RCD.Transport.RadialTransportCutoffBounds
 
 namespace OAI
 

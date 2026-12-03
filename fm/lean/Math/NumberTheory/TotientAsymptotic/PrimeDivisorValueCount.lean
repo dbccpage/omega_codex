@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrimeExtensionCoverage
-import number_theory.totient_asymptotic.TupleTotients
+import NumberTheory.TotientAsymptotic.PrimeExtensionCoverage
+import NumberTheory.TotientAsymptotic.TupleTotients
 
 namespace OAI
 

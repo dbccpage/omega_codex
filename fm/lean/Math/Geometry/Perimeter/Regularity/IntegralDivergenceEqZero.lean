@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.PairedCutTest
+import Geometry.Perimeter.Regularity.PairedCutTest
 
 namespace OAI
 

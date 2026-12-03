@@ -1,4 +1,4 @@
-import hierarchy.ProbePayloadFabric
+import Hierarchy.ProbePayloadFabric
 
 namespace OAI
 /-! # Stage and port coordinates for the columns of a recursively joined permutation fabric -/

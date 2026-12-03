@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.CoordinateWard
+import Probability.InvariantIsing.Arrays.CoordinateWard
 
 namespace OAI
 

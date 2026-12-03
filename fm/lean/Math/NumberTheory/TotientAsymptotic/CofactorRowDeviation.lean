@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordCofactorCoordinates
-import number_theory.totient_asymptotic.CoordinateThreshold
+import NumberTheory.TotientAsymptotic.FordCofactorCoordinates
+import NumberTheory.TotientAsymptotic.CoordinateThreshold
 
 namespace OAI
 

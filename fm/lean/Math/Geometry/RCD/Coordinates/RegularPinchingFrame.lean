@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPairCoordinates
-import geometry.rcd.sobolev.FiniteColumnEnergy
+import Geometry.RCD.Coordinates.RegularPairCoordinates
+import Geometry.RCD.Sobolev.FiniteColumnEnergy
 
 namespace OAI
 

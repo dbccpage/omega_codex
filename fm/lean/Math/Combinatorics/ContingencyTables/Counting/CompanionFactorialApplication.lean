@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.rooted.ForestCountIdentification
-import combinatorics.contingency_tables.transport.SliceFactorial
-import combinatorics.contingency_tables.transport.TwoLiftStates
-import combinatorics.contingency_tables.transport.NestedReindex
+import Combinatorics.ContingencyTables.Rooted.ForestCountIdentification
+import Combinatorics.ContingencyTables.Transport.SliceFactorial
+import Combinatorics.ContingencyTables.Transport.TwoLiftStates
+import Combinatorics.ContingencyTables.Transport.NestedReindex
 
 namespace OAI
 

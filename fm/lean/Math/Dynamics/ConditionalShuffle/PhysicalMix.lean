@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.InstrumentChunks
+import Dynamics.ConditionalShuffle.InstrumentChunks
 
 namespace OAI
 

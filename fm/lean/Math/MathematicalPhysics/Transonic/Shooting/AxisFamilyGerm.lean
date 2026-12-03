@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.shooting.AxisFamilyDisk
+import MathematicalPhysics.Transonic.Shooting.AxisFamilyDisk
 
 namespace OAI
 

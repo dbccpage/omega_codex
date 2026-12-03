@@ -1,4 +1,4 @@
-import hierarchy.DescentBadVolume
+import Hierarchy.DescentBadVolume
 
 namespace OAI
 /-! # Charging every exceptional core bundle to an actual bad base endpoint -/

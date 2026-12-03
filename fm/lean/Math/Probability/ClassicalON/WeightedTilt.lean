@@ -1,4 +1,4 @@
-import probability.classical_on.FerromagneticMean
+import Probability.ClassicalON.FerromagneticMean
 
 namespace OAI
 

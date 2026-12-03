@@ -3,9 +3,9 @@ Copyright (c) 2026 OpenAI. All rights reserved.
 Released under Apache 2.0 license.
 Authors: OpenAI
 -/
-import algebraic_geometry.cartier_sections.ChartCompactness
-import algebraic_geometry.cartier_sections.RetractionBounds
-import algebraic_geometry.cartier_sections.LocalMultiplier
+import AlgebraicGeometry.CartierSections.ChartCompactness
+import AlgebraicGeometry.CartierSections.RetractionBounds
+import AlgebraicGeometry.CartierSections.LocalMultiplier
 
 /-!
 # Local algebra of monomial retractions

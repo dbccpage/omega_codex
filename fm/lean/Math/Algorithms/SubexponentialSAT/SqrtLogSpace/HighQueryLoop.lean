@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryDecode
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryProgram
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryStart
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedBranchCount
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryDecode
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryStart
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedBranchCount
 import Mathlib.Algebra.Order.BigOperators.Group.List
 
 /-! Concrete high-loop interfaces: the original ternary source count, exact

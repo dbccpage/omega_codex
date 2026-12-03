@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.QueryIncidence
-import computability.vertex_cover.pcp.InitialGraph
+import Computability.VertexCover.PCP.QueryIncidence
+import Computability.VertexCover.PCP.InitialGraph
 
 namespace OAI
 

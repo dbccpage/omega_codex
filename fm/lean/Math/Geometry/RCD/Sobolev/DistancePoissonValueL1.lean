@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DistancePoissonFamily
-import geometry.rcd.coordinates.NormalizedL1FromL2
+import Geometry.RCD.Sobolev.DistancePoissonFamily
+import Geometry.RCD.Coordinates.NormalizedL1FromL2
 
 namespace OAI
 

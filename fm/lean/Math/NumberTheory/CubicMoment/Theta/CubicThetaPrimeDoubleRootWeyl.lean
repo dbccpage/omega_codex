@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeDoubleRootConjugation
-import number_theory.cubic_moment.theta.CubicThetaPrimeDoubleAtkin
-import number_theory.cubic_moment.theta.CubicThetaInversionInvolutive
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDoubleRootConjugation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDoubleAtkin
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionInvolutive
 
 namespace OAI
 

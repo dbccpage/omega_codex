@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.BufferedFlip
+import Probability.SKGap.Localization.BufferedFlip
 
 namespace OAI
 

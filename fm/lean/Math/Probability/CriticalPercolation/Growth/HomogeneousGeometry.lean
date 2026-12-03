@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.GraphApproximateNeighborhoods
+import Probability.CriticalPercolation.GraphGeometry.GraphApproximateNeighborhoods
 
 namespace OAI
 

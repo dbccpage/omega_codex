@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightCounts
-import number_theory.ostmann.conclusion.LowLevelBadPairs
-import number_theory.ostmann.construction.DiagonalPermutationCount
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightCounts
+import NumberTheory.Ostmann.Conclusion.LowLevelBadPairs
+import NumberTheory.Ostmann.Construction.DiagonalPermutationCount
 
 namespace OAI
 

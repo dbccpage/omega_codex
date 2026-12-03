@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabKernelEstimates
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabKernelEstimates
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Integral.Prod
 

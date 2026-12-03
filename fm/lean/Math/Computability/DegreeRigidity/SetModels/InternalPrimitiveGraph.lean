@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.NaturalPrimitiveRecursion
+import Computability.DegreeRigidity.OrdinalCodes.NaturalPrimitiveRecursion
 
 namespace OAI
 

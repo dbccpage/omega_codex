@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochTerminalLoads
+import Computability.BorderVNP.ShortenEpochTerminalLoads
 
 /-!
 # Integer width minimization for the terminal motion

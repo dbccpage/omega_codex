@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.diagonal.LocalIsolation
-import algebraic_geometry.cycle_class.thom.integral.SupportedProduct
-import algebraic_geometry.cycle_class.thom.supported.Intersection
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.LocalIsolation
+import AlgebraicGeometry.CycleClass.Thom.Integral.SupportedProduct
+import AlgebraicGeometry.CycleClass.Thom.Supported.Intersection
 
 /-! # Supported Product -/
 

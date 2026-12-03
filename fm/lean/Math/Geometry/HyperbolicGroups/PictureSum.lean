@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureEuler
-import geometry.hyperbolic_groups.PictureMapFurther
-import geometry.hyperbolic_groups.IndexedFace
-import geometry.hyperbolic_groups.PolygonSphere
+import Geometry.HyperbolicGroups.PictureEuler
+import Geometry.HyperbolicGroups.PictureMapFurther
+import Geometry.HyperbolicGroups.IndexedFace
+import Geometry.HyperbolicGroups.PolygonSphere
 
 namespace OAI
 

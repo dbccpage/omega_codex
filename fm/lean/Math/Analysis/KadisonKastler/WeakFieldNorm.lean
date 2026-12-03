@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeakOperatorFields
+import Analysis.KadisonKastler.WeakOperatorFields
 import Mathlib.Algebra.Order.Archimedean.Basic
 
 namespace OAI

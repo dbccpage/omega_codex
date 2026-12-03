@@ -1,7 +1,7 @@
-import analysis.pde.variational.ValueCutoff
-import analysis.pde.variational.LevelDerivative
-import analysis.pde.variational.L2Dominated
-import analysis.pde.weak.elliptic.H1
+import Analysis.PDE.Variational.ValueCutoff
+import Analysis.PDE.Variational.LevelDerivative
+import Analysis.PDE.Variational.L2Dominated
+import Analysis.PDE.Weak.Elliptic.H1
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

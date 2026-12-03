@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.RangedPairNumericBudget
+import NumberTheory.Ostmann.Arithmetic.RangedPairNumericBudget
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.machines.MachineRegularMetadata
-import computability.min_uncut.machines.MachineRegularVertexBlock
-import computability.min_uncut.pcp.PreprocessingFamilyBridge
+import Computability.MinUncut.Machines.MachineRegularMetadata
+import Computability.MinUncut.Machines.MachineRegularVertexBlock
+import Computability.MinUncut.PCP.PreprocessingFamilyBridge
 
 namespace OAI
 

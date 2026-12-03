@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.LinePullback
-import algebraic_geometry.picard.poincare_bundle.tensor.UnitPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LinePullback
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.UnitPullback
 
 /-! # Comparison Paths -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.CoarseOrderedRemoval
+import Combinatorics.Progressions.FixedDensity.CoarseOrderedRemoval
 
 namespace OAI
 

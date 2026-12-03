@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.geometry.BinBands
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.estimates.ProjectionShiftedBandBound
-import measure_theory.falconer_completion.graphs.FourPairLintegralRegroup
+import MeasureTheory.Falconer.Geometry.BinBands
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Estimates.ProjectionShiftedBandBound
+import MeasureTheory.FalconerCompletion.Graphs.FourPairLintegralRegroup
 
 namespace OAI
 

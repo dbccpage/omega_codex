@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseRootBounds
-import combinatorics.edit_approximation.coarse.CoarseIndexedInitial
+import Combinatorics.EditApproximation.Coarse.CoarseRootBounds
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedInitial
 
 namespace OAI
 

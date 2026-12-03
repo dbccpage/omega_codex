@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.gram_functions.Basic
+import Analysis.MutuallyUnbiased.GramFunctions.Basic
 
 namespace OAI
 

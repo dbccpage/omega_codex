@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshSwapCodec
-import computability.near_square_root.PhysicalWalshOpen
+import Computability.NearSquareRoot.PhysicalWalshSwapCodec
+import Computability.NearSquareRoot.PhysicalWalshOpen
 
 /-! # Two fixed programs for packing and unpacking arbitrary suffix widths -/
 

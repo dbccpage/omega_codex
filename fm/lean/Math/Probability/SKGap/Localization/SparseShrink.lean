@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.DiagonalHessianJoined
-import probability.sk_gap.localization.SparseCubeNet
+import Probability.SKGap.Localization.DiagonalHessianJoined
+import Probability.SKGap.Localization.SparseCubeNet
 
 namespace OAI
 

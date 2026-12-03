@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.ConductivityContraction
+import Analysis.CircleDomains.Rigidity.ConductivityContraction
 
 namespace OAI
 

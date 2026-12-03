@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.ReferenceLineTranslation
-import algebraic_geometry.picard.theta_construction.RelativeTriviality
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneousLinePowers
+import AlgebraicGeometry.Picard.ThetaConstruction.ReferenceLineTranslation
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeTriviality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneousLinePowers
 
 /-! # Difference Triviality Homogeneity -/
 

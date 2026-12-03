@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterProgram
-import computability.vpvnp.PrimedCounterAdminInitial
-import computability.vpvnp.PrimedInputRAMOpcodeExecutionLayout
+import Computability.VPVNP.PrimedCounterProgram
+import Computability.VPVNP.PrimedCounterAdminInitial
+import Computability.VPVNP.PrimedInputRAMOpcodeExecutionLayout
 
 /-!
 # Parameters and initial memory for the uniform coefficient counter

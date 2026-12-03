@@ -1,6 +1,6 @@
-import hierarchy.DescentColonyRetainedBanks
-import hierarchy.DescentColonySelectionRAM
-import hierarchy.DescentGLPermutationRAM
+import Hierarchy.DescentColonyRetainedBanks
+import Hierarchy.DescentColonySelectionRAM
+import Hierarchy.DescentGLPermutationRAM
 
 namespace OAI
 /-! # Selecting the winning split rows and pulling genuine outgoing amounts -/

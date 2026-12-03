@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.NormalFormDirectionRegularity
-import geometry.surface_immersion.whitney.CrosscapCoordinateStrip
+import Geometry.SurfaceImmersion.Geometry.NormalFormDirectionRegularity
+import Geometry.SurfaceImmersion.Whitney.CrosscapCoordinateStrip
 
 namespace OAI
 

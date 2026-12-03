@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.Differential
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.SheafSectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.Differential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.SheafSectionCoordinates
 
 /-! # Sheaf Factor Restriction -/
 

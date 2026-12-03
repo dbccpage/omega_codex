@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.AmbientTotal
-import number_theory.padic_hodge.integral_comparison.relative.PresheafCommonRefinement
-import number_theory.padic_hodge.integral_comparison.presheaf.OrderedCover
-import number_theory.padic_hodge.integral_comparison.DualComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.AmbientTotal
+import NumberTheory.PadicHodge.IntegralComparison.Relative.PresheafCommonRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrderedCover
+import NumberTheory.PadicHodge.IntegralComparison.DualComplexHomology
 
 /-! # Presheaf Cover -/
 

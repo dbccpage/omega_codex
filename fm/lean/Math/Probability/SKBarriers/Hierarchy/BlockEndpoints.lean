@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.interpolation.ZeroFieldEndpoint
-import probability.sk_barriers.hierarchy.WeightedBlockMass
-import probability.sk_barriers.hierarchy.BlockObservable
+import Probability.SKBarriers.Interpolation.ZeroFieldEndpoint
+import Probability.SKBarriers.Hierarchy.WeightedBlockMass
+import Probability.SKBarriers.Hierarchy.BlockObservable
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.dynamics.ClockTail
-import probability.sk_barriers.dynamics.BarrierCrossing
+import Probability.SKBarriers.Dynamics.ClockTail
+import Probability.SKBarriers.Dynamics.BarrierCrossing
 
 namespace OAI
 

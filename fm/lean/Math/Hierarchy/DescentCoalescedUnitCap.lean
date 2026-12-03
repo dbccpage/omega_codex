@@ -1,5 +1,5 @@
-import hierarchy.DescentCoalescedRecords
-import hierarchy.DescentPiecesSiteUnits
+import Hierarchy.DescentCoalescedRecords
+import Hierarchy.DescentPiecesSiteUnits
 
 namespace OAI
 /-! # The retained coefficient of each ordinary address after hub coalescence and unbundling -/

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.FinitenessFromControlledFillings
-import group_theory.polycyclic_recognition.finiteness.DualityEndgame
-import group_theory.polycyclic_recognition.finiteness.LiDualityFromFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.FinitenessFromControlledFillings
+import GroupTheory.PolycyclicRecognition.Finiteness.DualityEndgame
+import GroupTheory.PolycyclicRecognition.Finiteness.LiDualityFromFiniteness
 
 namespace OAI
 

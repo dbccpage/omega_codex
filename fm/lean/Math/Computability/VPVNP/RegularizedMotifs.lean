@@ -1,8 +1,8 @@
-import computability.vpvnp.SlotOtherEnd
-import computability.vpvnp.SlotRegularization
-import computability.vpvnp.SlotSeparation
-import computability.vpvnp.SlotTranslation
-import computability.vpvnp.SurvivingSlots
+import Computability.VPVNP.SlotOtherEnd
+import Computability.VPVNP.SlotRegularization
+import Computability.VPVNP.SlotSeparation
+import Computability.VPVNP.SlotTranslation
+import Computability.VPVNP.SurvivingSlots
 
 /-!
 # The regularized graph of a shrinking step

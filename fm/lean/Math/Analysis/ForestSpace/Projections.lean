@@ -1,4 +1,4 @@
-import analysis.forest_space.Polar
+import Analysis.ForestSpace.Polar
 
 namespace OAI
 

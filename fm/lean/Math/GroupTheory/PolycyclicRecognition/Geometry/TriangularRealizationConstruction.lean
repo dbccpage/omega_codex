@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.TriangularGroupIntegration
-import group_theory.polycyclic_recognition.geometry.TriangularLocalLogarithm
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationTopology
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularGroupIntegration
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularLocalLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationTopology
 
 namespace OAI
 

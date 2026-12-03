@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.DiskFactorizationOn
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.DiskFactorizationOn
 import Mathlib.Analysis.Analytic.Polynomial
 
 /-! # Closed Disk Factorization -/

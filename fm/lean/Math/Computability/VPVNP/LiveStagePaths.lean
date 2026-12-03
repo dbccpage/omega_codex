@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveStageSegments
+import Computability.VPVNP.LiveStageSegments
 import Mathlib.SetTheory.Cardinal.Finite
 
 /-!

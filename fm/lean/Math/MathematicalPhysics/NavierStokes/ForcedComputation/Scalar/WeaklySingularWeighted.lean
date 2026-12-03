@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.WeaklySingularOperator
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.WeaklySingularOperator
 import Mathlib.Analysis.SpecialFunctions.Exp
 
 namespace OAI

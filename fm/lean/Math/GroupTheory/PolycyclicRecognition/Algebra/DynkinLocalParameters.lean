@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CollinearDynkin
-import group_theory.polycyclic_recognition.algebra.PolynomialGroupLaws
+import GroupTheory.PolycyclicRecognition.Algebra.CollinearDynkin
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGroupLaws
 import Mathlib.Analysis.Calculus.Deriv.Pi
 
 namespace OAI

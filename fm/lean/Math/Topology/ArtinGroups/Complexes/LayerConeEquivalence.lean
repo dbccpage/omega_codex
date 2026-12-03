@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.InverseMatrix
-import topology.artin_groups.complexes.Cone
+import Topology.ArtinGroups.Complexes.InverseMatrix
+import Topology.ArtinGroups.Complexes.Cone
 
 namespace OAI
 

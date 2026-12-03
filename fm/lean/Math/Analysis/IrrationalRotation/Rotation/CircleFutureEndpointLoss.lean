@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.couplings.CircleCouplingLaw
-import analysis.irrational_rotation.sampling.CircleDigitEnergy
-import analysis.irrational_rotation.rotation.CircleParameterConsequences
-import analysis.irrational_rotation.analysis.EndpointIntervalBounds
+import Analysis.IrrationalRotation.Couplings.CircleCouplingLaw
+import Analysis.IrrationalRotation.Sampling.CircleDigitEnergy
+import Analysis.IrrationalRotation.Rotation.CircleParameterConsequences
+import Analysis.IrrationalRotation.Analysis.EndpointIntervalBounds
 
 namespace OAI
 

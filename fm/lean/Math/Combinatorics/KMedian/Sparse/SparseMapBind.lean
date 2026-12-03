@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseMap
-import combinatorics.k_median.sparse.SparseBind
+import Combinatorics.KMedian.Sparse.SparseMap
+import Combinatorics.KMedian.Sparse.SparseBind
 
 namespace OAI
 

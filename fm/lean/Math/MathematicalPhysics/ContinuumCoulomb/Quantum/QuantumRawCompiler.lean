@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawSchedule
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawFamilyCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawSchedule
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawFamilyCorrectness
 
 namespace OAI
 

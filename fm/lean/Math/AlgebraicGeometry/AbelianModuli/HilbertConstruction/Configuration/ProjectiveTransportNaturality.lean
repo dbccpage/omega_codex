@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointProjectiveCoefficientNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.ProjectiveTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointProjectiveCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.ProjectiveTransport
 
 /-! # Projective Transport Naturality -/
 

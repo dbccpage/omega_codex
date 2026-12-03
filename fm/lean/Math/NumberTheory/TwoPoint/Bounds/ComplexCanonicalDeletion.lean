@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ComplexBinSummation
-import number_theory.two_point.bounds.ComplexDeletionPrefix
-import number_theory.two_point.walks.CanonicalCorrelationDeletion
+import NumberTheory.TwoPoint.Bounds.ComplexBinSummation
+import NumberTheory.TwoPoint.Bounds.ComplexDeletionPrefix
+import NumberTheory.TwoPoint.Walks.CanonicalCorrelationDeletion
 
 namespace OAI
 

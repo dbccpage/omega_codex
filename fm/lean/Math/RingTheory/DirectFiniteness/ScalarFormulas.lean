@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.ScalarWitnesses
+import RingTheory.DirectFiniteness.ScalarWitnesses
 
 namespace OAI
 

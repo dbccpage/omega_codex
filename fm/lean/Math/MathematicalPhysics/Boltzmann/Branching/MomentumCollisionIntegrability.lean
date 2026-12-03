@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.collision.CollisionConservation
+import MathematicalPhysics.Boltzmann.Collision.CollisionConservation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.HyperbolicDistortion
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Transport.HyperbolicDistortion
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

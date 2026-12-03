@@ -1,5 +1,5 @@
-import combinatorics.crossing.TruncatedSignedIntersections
-import combinatorics.crossing.DetectorRank
+import Combinatorics.Crossing.TruncatedSignedIntersections
+import Combinatorics.Crossing.DetectorRank
 
 namespace OAI
 

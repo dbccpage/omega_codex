@@ -1,5 +1,5 @@
-import probability.sle.BrownianGenerators
-import probability.sle.geometry.PublishedWienerSupport
+import Probability.SLE.BrownianGenerators
+import Probability.SLE.Geometry.PublishedWienerSupport
 
 namespace OAI
 

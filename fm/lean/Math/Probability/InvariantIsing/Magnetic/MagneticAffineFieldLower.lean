@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticAffinePressureLower
-import probability.invariant_ising.cavity.OffsetFieldPressure
+import Probability.InvariantIsing.Magnetic.MagneticAffinePressureLower
+import Probability.InvariantIsing.Cavity.OffsetFieldPressure
 
 namespace OAI
 

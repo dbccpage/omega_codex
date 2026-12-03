@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.Raw
+import LinearAlgebra.SpectralBooks.SiteTensor.Raw
 
 /-! # Restriction and multiplication of common-label diagonals -/
 

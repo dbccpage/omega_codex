@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BitMemoSound
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitMemoSound
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

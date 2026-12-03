@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.interpolation.OverlapBlock
+import Probability.Perceptron.Interpolation.OverlapBlock
 
 namespace OAI
 

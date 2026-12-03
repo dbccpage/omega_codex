@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CechCoefficient
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CechCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
 
 /-! # Line Frame Dual Cech -/
 

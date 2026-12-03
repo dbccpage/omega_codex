@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.TrimmingWeakLimits
+import Analysis.IrrationalRotation.Analysis.TrimmingWeakLimits
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Topology.ContinuousMap.Bounded.Normed
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.LowTaggedGradedSpace
-import combinatorics.progressions.estimates.RestrictedSymbolAlgebraicMajorStep
-import combinatorics.progressions.estimates.TranslationMajorTwistedCorrelationStepDrop
+import Combinatorics.Progressions.Estimates.LowTaggedGradedSpace
+import Combinatorics.Progressions.Estimates.RestrictedSymbolAlgebraicMajorStep
+import Combinatorics.Progressions.Estimates.TranslationMajorTwistedCorrelationStepDrop
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.LocalVirtualSolvabilityBound
-import group_theory.polycyclic_recognition.algebra.FiniteSolvableDerivedBound
-import group_theory.polycyclic_recognition.algebra.BoundedSolvableRadical
+import GroupTheory.PolycyclicRecognition.Algebra.LocalVirtualSolvabilityBound
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteSolvableDerivedBound
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedSolvableRadical
 
 namespace OAI
 

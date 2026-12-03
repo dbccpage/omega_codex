@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.closed.SupportedImageCycle
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.IntersectionGysin
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportedImageCycle
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.IntersectionGysin
 
 /-! # Supported Image Generator -/
 

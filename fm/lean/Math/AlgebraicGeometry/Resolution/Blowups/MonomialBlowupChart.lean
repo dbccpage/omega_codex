@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.coordinate.CenterBlowup
-import algebraic_geometry.resolution.blowups.ControlledTransformMap
-import algebraic_geometry.resolution.blowups.MonomialTermination
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.CenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransformMap
+import AlgebraicGeometry.Resolution.Blowups.MonomialTermination
 
 /-! # Monomial Blowup Chart -/
 

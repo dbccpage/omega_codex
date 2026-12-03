@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteUniformInterpolation
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteSymbol
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteUniformInterpolation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteSymbol
 
 namespace OAI
 

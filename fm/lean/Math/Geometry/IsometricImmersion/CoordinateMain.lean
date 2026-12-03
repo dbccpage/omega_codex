@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.assembly.FinalMetric
+import Geometry.IsometricImmersion.Assembly.FinalMetric
 
 namespace OAI
 

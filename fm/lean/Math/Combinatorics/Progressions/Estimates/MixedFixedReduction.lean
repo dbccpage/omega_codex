@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeWeightPairRemoval
+import Combinatorics.Progressions.Estimates.NativeWeightPairRemoval
 
 namespace OAI
 

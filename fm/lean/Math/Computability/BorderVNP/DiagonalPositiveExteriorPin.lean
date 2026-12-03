@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPositiveExteriorPrepare
-import computability.border_vnp.DiagonalPositiveExteriorHeader
-import computability.border_vnp.DiagonalTeamPinChoices
+import Computability.BorderVNP.DiagonalPositiveExteriorPrepare
+import Computability.BorderVNP.DiagonalPositiveExteriorHeader
+import Computability.BorderVNP.DiagonalTeamPinChoices
 
 /-! # Moving the single native substituted-index guess outside the exterior route -/
 

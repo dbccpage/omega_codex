@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.Weights
+import Analysis.FiniteFactor.OrbitSampling.Weights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.immersions.HeightCoefficientRegularity
-import geometry.isometric_immersion.energy.DirectedCoercivity
+import Geometry.IsometricImmersion.Immersions.HeightCoefficientRegularity
+import Geometry.IsometricImmersion.Energy.DirectedCoercivity
 
 namespace OAI
 

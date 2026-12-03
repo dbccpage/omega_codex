@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.GaugeNormalization
-import representation_theory.theta.geometric.GaugeFirstJet
+import AlgebraicGeometry.Picard.ThetaConstruction.GaugeNormalization
+import RepresentationTheory.Theta.Geometric.GaugeFirstJet
 
 /-! # First Jet Gauge -/
 

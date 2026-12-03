@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamProcessorInstallation
+import Computability.BorderVNP.TeamProcessorInstallation
 
 /-!
 # One admissible exponent for every quantitative team-simulation condition

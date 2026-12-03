@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.GeneratedHull
+import Computability.DegreeRigidity.SetModels.GeneratedHull
 
 namespace OAI
 

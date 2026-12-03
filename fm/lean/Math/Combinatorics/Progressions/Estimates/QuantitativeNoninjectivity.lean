@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.SelectedCollisionBudget
-import combinatorics.progressions.lattices.ResidueLinearPointCap
-import combinatorics.progressions.probability.AnchoredMixtureBoxTail
+import Combinatorics.Progressions.Dynamics.SelectedCollisionBudget
+import Combinatorics.Progressions.Lattices.ResidueLinearPointCap
+import Combinatorics.Progressions.Probability.AnchoredMixtureBoxTail
 
 namespace OAI
 

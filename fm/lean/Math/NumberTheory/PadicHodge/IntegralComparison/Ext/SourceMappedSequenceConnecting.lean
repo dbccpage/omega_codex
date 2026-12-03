@@ -1,6 +1,6 @@
 import Mathlib.CategoryTheory.Limits.Preserves.Opposites
-import number_theory.padic_hodge.integral_comparison.ext.SourceExactFunctorConnecting
-import number_theory.padic_hodge.integral_comparison.ext.SourceConnectingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Ext.SourceExactFunctorConnecting
+import NumberTheory.PadicHodge.IntegralComparison.Ext.SourceConnectingNaturality
 
 /-! # Source Mapped Sequence Connecting -/
 

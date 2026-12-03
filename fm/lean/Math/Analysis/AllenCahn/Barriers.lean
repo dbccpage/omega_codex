@@ -1,4 +1,4 @@
-import analysis.allen_cahn.LogGradient
+import Analysis.AllenCahn.LogGradient
 
 namespace OAI
 

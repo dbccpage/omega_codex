@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphNormalization
+import MeasureTheory.Falconer.Graphs.GraphNormalization
 
 namespace OAI
 

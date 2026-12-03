@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityKeepers
-import analysis.lipschitz_hilbert.fourier.DyadicLineNesting
+import Analysis.LipschitzHilbert.Trees.SourceDensityKeepers
+import Analysis.LipschitzHilbert.Fourier.DyadicLineNesting
 
 namespace OAI
 

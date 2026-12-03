@@ -1,5 +1,5 @@
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.PairCechMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.PairCechMaps
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import Mathlib.CategoryTheory.Limits.Over

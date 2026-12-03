@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.decomposition.StoppedModelNorm
-import number_theory.cubic_moment.decomposition.StoppedCubeRoughness
-import number_theory.cubic_moment.estimates.MixedModelCoprime
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Decomposition.StoppedModelNorm
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeRoughness
+import NumberTheory.CubicMoment.Estimates.MixedModelCoprime
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

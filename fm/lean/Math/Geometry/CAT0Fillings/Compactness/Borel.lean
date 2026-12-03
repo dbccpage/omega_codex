@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.ClosedLinear
-import geometry.cat0_fillings.compactness.Ascoli
-import geometry.cat0_fillings.compactness.Coordinates
-import geometry.cat0_fillings.compactness.Projected
+import Geometry.CAT0Fillings.Gradient.ClosedLinear
+import Geometry.CAT0Fillings.Compactness.Ascoli
+import Geometry.CAT0Fillings.Compactness.Coordinates
+import Geometry.CAT0Fillings.Compactness.Projected
 
 namespace OAI
 

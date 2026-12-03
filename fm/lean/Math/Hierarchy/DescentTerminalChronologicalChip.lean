@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalChronologicalIssue
-import hierarchy.DescentTerminalRestrictedScalar
+import Hierarchy.DescentTerminalChronologicalIssue
+import Hierarchy.DescentTerminalRestrictedScalar
 
 namespace OAI
 /-! # Genuine surviving graph-row keys at the universal static chip address -/

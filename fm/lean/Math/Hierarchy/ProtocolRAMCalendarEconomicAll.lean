@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarEconomicTail
-import hierarchy.ProtocolRAMCalendarEconomicPrices
-import hierarchy.ProtocolRAMCalendarChargePages
+import Hierarchy.ProtocolRAMCalendarEconomicTail
+import Hierarchy.ProtocolRAMCalendarEconomicPrices
+import Hierarchy.ProtocolRAMCalendarChargePages
 
 namespace OAI
 /-! # Simultaneous readback of the subdivision, all price tables, both packet charges and the empty reserve -/

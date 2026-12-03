@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedZeroTreeArrayLaw
-import probability.invariant_ising.fields.PriorGGWardExistence
-import probability.invariant_ising.cavity.CavityHaarSides
+import Probability.InvariantIsing.Magnetic.RestrictedZeroTreeArrayLaw
+import Probability.InvariantIsing.Fields.PriorGGWardExistence
+import Probability.InvariantIsing.Cavity.CavityHaarSides
 
 namespace OAI
 

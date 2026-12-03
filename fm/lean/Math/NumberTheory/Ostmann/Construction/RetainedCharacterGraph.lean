@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TransferCompletePhase
-import number_theory.ostmann.construction.MatchedRetainedPhase
+import NumberTheory.Ostmann.Construction.TransferCompletePhase
+import NumberTheory.Ostmann.Construction.MatchedRetainedPhase
 
 namespace OAI
 

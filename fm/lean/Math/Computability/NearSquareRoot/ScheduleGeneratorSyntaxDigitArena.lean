@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxDigitArenaBody
-import computability.near_square_root.ScheduleGeneratorSyntaxDigitRun
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigitArenaBody
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigitRun
 
 /-! # Digit machine execution for a width-dependent stack-space bound -/
 

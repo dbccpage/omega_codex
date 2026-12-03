@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.field_quotient.DualLinearization
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HomogeneousClassDescent
-import algebraic_geometry.pel_moduli.integral_model.picard.Inv
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldQuotient.DualLinearization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HomogeneousClassDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.Inv
 
 /-! # Dual At -/
 

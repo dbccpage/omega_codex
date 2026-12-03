@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Function.UnifTight
-import mathematical_physics.boltzmann.jets.SpatialCutoffIntegrability
+import MathematicalPhysics.Boltzmann.Jets.SpatialCutoffIntegrability
 
 namespace OAI
 

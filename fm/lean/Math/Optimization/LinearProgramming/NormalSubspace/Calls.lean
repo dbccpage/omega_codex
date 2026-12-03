@@ -1,7 +1,7 @@
-import optimization.linear_programming.normal_subspace.InputBits
-import optimization.linear_programming.ram.CallableReentrant
-import optimization.linear_programming.ram.CallableResume
-import optimization.linear_programming.ram.CallableWindow
+import Optimization.LinearProgramming.NormalSubspace.InputBits
+import Optimization.LinearProgramming.RAM.CallableReentrant
+import Optimization.LinearProgramming.RAM.CallableResume
+import Optimization.LinearProgramming.RAM.CallableWindow
 
 /-! Call the ordinary marked-subspace program using the actual packed numerical
 row matrices, and retain the exact caller bank and a bound for clearing the callee. -/

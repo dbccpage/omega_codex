@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ModularCoefficientBadPrimeProduct
+import Combinatorics.Progressions.Lattices.ModularCoefficientBadPrimeProduct
 
 namespace OAI
 

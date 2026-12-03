@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Set
-import computability.perfect_completeness.construction.LocalCompletionFamily
+import Computability.PerfectCompleteness.Construction.LocalCompletionFamily
 
 namespace OAI
 

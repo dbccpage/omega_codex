@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.seams.CutWords
+import AlgebraicGeometry.CharacterVarieties.Seams.CutWords
 
 namespace OAI
 

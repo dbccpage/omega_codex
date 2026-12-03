@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.asymptotics.FreshLogExposeLabeled
-import combinatorics.triangle_removal.spectral.FreshLogCheckNone
-import combinatorics.triangle_removal.process.PathRequired
+import Combinatorics.TriangleRemoval.Asymptotics.FreshLogExposeLabeled
+import Combinatorics.TriangleRemoval.Spectral.FreshLogCheckNone
+import Combinatorics.TriangleRemoval.Process.PathRequired
 
 namespace OAI
 

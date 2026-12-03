@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.section.CupPrincipalGeneral
-import algebraic_geometry.cycle_class.thom.SupportSectionGerm
-import algebraic_geometry.cycle_class.thom.PrincipalIntersectionCoefficient
-import algebraic_geometry.cycle_class.thom.integral.ProductSupport
+import AlgebraicGeometry.CycleClass.Thom.Section.CupPrincipalGeneral
+import AlgebraicGeometry.CycleClass.Thom.SupportSectionGerm
+import AlgebraicGeometry.CycleClass.Thom.PrincipalIntersectionCoefficient
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductSupport
 
 /-! # Stalk Nonvanishing -/
 

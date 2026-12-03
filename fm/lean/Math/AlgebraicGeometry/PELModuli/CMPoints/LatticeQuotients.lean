@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.LatticeComparison
-import algebraic_geometry.pel_moduli.cm_points.ScalarCoordinates
+import AlgebraicGeometry.PELModuli.CMPoints.LatticeComparison
+import AlgebraicGeometry.PELModuli.CMPoints.ScalarCoordinates
 
 /-! # Lattice Quotients -/
 

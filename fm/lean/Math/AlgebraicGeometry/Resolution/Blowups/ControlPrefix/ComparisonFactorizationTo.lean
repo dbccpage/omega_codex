@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonCoherence
-import algebraic_geometry.resolution.blowups.ClosedCarrierCenters
-import algebraic_geometry.resolution.blowups.global_blowup.EtaleMap
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonCoherence
+import AlgebraicGeometry.Resolution.Blowups.ClosedCarrierCenters
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.EtaleMap
 
 /-! # Comparison Factorization To -/
 

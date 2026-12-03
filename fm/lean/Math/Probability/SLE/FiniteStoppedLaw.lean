@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.KernelExpectation
+import Probability.SLE.KernelExpectation
 
 namespace OAI
 

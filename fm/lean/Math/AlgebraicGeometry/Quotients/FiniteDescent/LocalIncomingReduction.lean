@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.LocalOutgoingReduction
-import algebraic_geometry.quotients.finite_descent.GaussianIncomingComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalOutgoingReduction
+import AlgebraicGeometry.Quotients.FiniteDescent.GaussianIncomingComplex
 
 /-! # Local Incoming Reduction -/
 

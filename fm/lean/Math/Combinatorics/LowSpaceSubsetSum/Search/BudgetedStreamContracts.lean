@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.search.BudgetedStreamAllowance
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedStreamAllowance
 
 namespace OAI
 

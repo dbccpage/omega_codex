@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.HeadLimitedFamily
-import number_theory.totient_asymptotic.GeometricPrimeRegion
+import NumberTheory.TotientAsymptotic.HeadLimitedFamily
+import NumberTheory.TotientAsymptotic.GeometricPrimeRegion
 
 namespace OAI
 

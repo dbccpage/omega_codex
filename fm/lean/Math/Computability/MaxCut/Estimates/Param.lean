@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.arithmetic.Prime
+import Computability.MaxCut.Arithmetic.Prime
 
 namespace OAI
 

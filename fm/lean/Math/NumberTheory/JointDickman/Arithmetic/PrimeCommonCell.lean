@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeCellBounds
-import number_theory.joint_dickman.amplification.HighExclusiveLocalLaw
+import NumberTheory.JointDickman.Arithmetic.PrimeCellBounds
+import NumberTheory.JointDickman.Amplification.HighExclusiveLocalLaw
 
 namespace OAI
 

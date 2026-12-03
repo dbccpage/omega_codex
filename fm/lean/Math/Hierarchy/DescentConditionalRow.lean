@@ -1,5 +1,5 @@
-import hierarchy.DescentGLConditionalMean
-import hierarchy.DescentGLNativeSelection
+import Hierarchy.DescentGLConditionalMean
+import Hierarchy.DescentGLNativeSelection
 
 namespace OAI
 /-! # A single Walsh table evaluates the future collision cost of every next row -/

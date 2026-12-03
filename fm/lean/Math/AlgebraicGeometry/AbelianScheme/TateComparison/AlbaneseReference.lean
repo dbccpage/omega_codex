@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
-import algebraic_geometry.abelian_scheme.tate_comparison.Albanese
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
-import arithmetic_geometry.models.spreading_out.SmoothGeometricIntegrality
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
+import AlgebraicGeometry.AbelianScheme.TateComparison.Albanese
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
+import ArithmeticGeometry.Models.SpreadingOut.SmoothGeometricIntegrality
 
 /-! # Albanese Reference -/
 

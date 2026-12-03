@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatTimePairing
-import geometry.rcd.metric.ScaledCompactHamiltonJacobi
+import Geometry.RCD.Heat.ScaledHeatTimePairing
+import Geometry.RCD.Metric.ScaledCompactHamiltonJacobi
 
 namespace OAI
 

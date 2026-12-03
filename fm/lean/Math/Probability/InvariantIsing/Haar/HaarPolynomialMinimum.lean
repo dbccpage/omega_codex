@@ -1,6 +1,6 @@
-import probability.invariant_ising.haar.HaarPolynomialValue
-import probability.invariant_ising.haar.HaarPolynomialLaplacian
-import probability.invariant_ising.haar.CompactParabolicMinimum
+import Probability.InvariantIsing.Haar.HaarPolynomialValue
+import Probability.InvariantIsing.Haar.HaarPolynomialLaplacian
+import Probability.InvariantIsing.Haar.CompactParabolicMinimum
 
 namespace OAI
 

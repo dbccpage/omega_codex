@@ -1,4 +1,4 @@
-import geometry.hirsch.Potential
+import Geometry.Hirsch.Potential
 import Mathlib.Combinatorics.SimpleGraph.Diam
 
 /-!

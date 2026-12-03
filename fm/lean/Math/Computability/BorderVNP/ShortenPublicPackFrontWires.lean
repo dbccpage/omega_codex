@@ -1,7 +1,7 @@
-import computability.border_vnp.ShortenPublicDirectoryStage
-import computability.border_vnp.ShortenPublicDirectoryOccupancyMerge
-import computability.border_vnp.ShortenPublicDenseSiteReads
-import computability.border_vnp.ShortenPublicTraceMotion
+import Computability.BorderVNP.ShortenPublicDirectoryStage
+import Computability.BorderVNP.ShortenPublicDirectoryOccupancyMerge
+import Computability.BorderVNP.ShortenPublicDenseSiteReads
+import Computability.BorderVNP.ShortenPublicTraceMotion
 
 /-!
 # Shared data wires for the physical pack selector

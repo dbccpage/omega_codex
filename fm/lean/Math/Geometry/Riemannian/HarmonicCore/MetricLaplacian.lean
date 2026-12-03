@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.DeterminantDerivative
-import geometry.riemannian.harmonic_core.Energy
+import Geometry.Riemannian.HarmonicCore.DeterminantDerivative
+import Geometry.Riemannian.HarmonicCore.Energy
 
 namespace OAI
 

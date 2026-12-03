@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshSelectedAt
-import computability.near_square_root.PhysicalWalshSelectedCommand
-import computability.near_square_root.PhysicalWalshGroupedCommand
-import computability.near_square_root.PhysicalWalshAgendaCommand
-import computability.near_square_root.PhysicalWalshSparseCommand
+import Computability.NearSquareRoot.PhysicalWalshSelectedAt
+import Computability.NearSquareRoot.PhysicalWalshSelectedCommand
+import Computability.NearSquareRoot.PhysicalWalshGroupedCommand
+import Computability.NearSquareRoot.PhysicalWalshAgendaCommand
+import Computability.NearSquareRoot.PhysicalWalshSparseCommand
 
 /-! # Emitted selected-Walsh program in original record order
 

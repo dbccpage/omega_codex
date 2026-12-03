@@ -1,4 +1,4 @@
-import dynamics.standard_map.ProductDistances
+import Dynamics.StandardMap.ProductDistances
 
 namespace OAI
 

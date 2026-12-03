@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.module.SheafStalkQuasiIso
-import number_theory.padic_hodge.geometric_comparison.TotalEdge
-import algebraic_geometry.comparison.betti.TotalComplexDegreeZero
+import NumberTheory.PadicHodge.GeometricComparison.Module.SheafStalkQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.TotalEdge
+import AlgebraicGeometry.Comparison.Betti.TotalComplexDegreeZero
 
 /-! # Sheaf Total Edge -/
 

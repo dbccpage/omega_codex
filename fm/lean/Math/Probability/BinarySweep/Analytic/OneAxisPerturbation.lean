@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.MomentBounds
-import probability.binary_sweep.analytic.OneAxis
+import Probability.BinarySweep.FiniteLaws.MomentBounds
+import Probability.BinarySweep.Analytic.OneAxis
 
 namespace OAI
 

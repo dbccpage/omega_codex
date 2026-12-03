@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.RelativeOpenSupport
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenSupport
 
 /-! # Relative Cochain Functoriality -/
 

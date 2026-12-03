@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAHeaderInstallModel
+import Computability.BorderVNP.CubeISAHeaderInstallModel
 
 /-! # Loading frame scalars and calculating the dense cube bank addresses -/
 

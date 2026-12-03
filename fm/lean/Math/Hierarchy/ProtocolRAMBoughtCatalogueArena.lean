@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBoughtCatalogueFits
-import hierarchy.ProtocolRAMCoreCatalogueBudget
+import Hierarchy.ProtocolRAMBoughtCatalogueFits
+import Hierarchy.ProtocolRAMCoreCatalogueBudget
 
 namespace OAI
 /-! # One high-water address for the real core and bought catalogue readers -/

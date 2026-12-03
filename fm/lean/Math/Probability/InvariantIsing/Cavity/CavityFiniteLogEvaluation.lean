@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityFiniteCovariancePath
-import probability.invariant_ising.cavity.CavityFullLogEvaluation
-import probability.invariant_ising.cavity.CavityFiniteEvaluation
-import probability.invariant_ising.cavity.CavityFieldResidual
+import Probability.InvariantIsing.Cavity.CavityFiniteCovariancePath
+import Probability.InvariantIsing.Cavity.CavityFullLogEvaluation
+import Probability.InvariantIsing.Cavity.CavityFiniteEvaluation
+import Probability.InvariantIsing.Cavity.CavityFieldResidual
 
 namespace OAI
 

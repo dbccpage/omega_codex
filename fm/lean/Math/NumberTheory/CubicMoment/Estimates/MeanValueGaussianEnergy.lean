@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MeanValueGaussianRows
+import NumberTheory.CubicMoment.Estimates.MeanValueGaussianRows
 
 namespace OAI
 

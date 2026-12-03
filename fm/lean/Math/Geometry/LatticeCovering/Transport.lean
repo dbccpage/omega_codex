@@ -1,4 +1,4 @@
-import geometry.lattice_covering.GridCounts
+import Geometry.LatticeCovering.GridCounts
 
 namespace OAI
 

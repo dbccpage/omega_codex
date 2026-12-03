@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.ProfileTerminalSemantics
+import Combinatorics.ContingencyTables.Sampling.ProfileTerminalSemantics
 
 namespace OAI
 

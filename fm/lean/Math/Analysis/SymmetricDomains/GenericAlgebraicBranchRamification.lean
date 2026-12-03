@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.AlgebraicBranchRamification
-import analysis.symmetric_domains.GenericFinParameterPolynomial
+import Analysis.SymmetricDomains.AlgebraicBranchRamification
+import Analysis.SymmetricDomains.GenericFinParameterPolynomial
 
 namespace OAI
 

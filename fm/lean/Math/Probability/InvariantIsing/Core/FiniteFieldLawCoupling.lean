@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.FiniteFieldAtomMass
+import Probability.InvariantIsing.Core.FiniteFieldAtomMass
 
 namespace OAI
 

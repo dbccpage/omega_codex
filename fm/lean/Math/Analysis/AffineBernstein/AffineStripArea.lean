@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.AffineBoxArea
+import Analysis.AffineBernstein.AffineBoxArea
 
 namespace OAI
 

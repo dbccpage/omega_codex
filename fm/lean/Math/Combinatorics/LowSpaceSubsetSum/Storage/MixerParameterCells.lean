@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.MixerParameterExecution
+import Combinatorics.LowSpaceSubsetSum.Counting.MixerParameterExecution
 
 namespace OAI
 

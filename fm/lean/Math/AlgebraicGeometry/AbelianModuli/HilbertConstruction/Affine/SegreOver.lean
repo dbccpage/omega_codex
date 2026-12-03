@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProjectiveIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ProjectivePresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProjectiveIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
 
 /-! # Segre Over -/
 

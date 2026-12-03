@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.IntegerResidualCorrection
-import combinatorics.contingency_tables.machines.VectorRetryProgram
+import Combinatorics.ContingencyTables.Transport.IntegerResidualCorrection
+import Combinatorics.ContingencyTables.Machines.VectorRetryProgram
 
 namespace OAI
 

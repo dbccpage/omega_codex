@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.ContourPreparation
-import analysis.path_selection.ParameterIntegrals
+import Analysis.PathSelection.ContourPreparation
+import Analysis.PathSelection.ParameterIntegrals
 
 namespace OAI
 

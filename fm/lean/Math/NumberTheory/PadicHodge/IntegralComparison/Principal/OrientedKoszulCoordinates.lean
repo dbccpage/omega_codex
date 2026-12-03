@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.KoszulScalarCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Principal.KoszulScalarCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.Resolution
 
 /-! # Oriented Koszul Coordinates -/
 

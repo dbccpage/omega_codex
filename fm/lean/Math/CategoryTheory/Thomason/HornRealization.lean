@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.Globes
-import category_theory.thomason.SimplexRanks
+import CategoryTheory.Thomason.Globes
+import CategoryTheory.Thomason.SimplexRanks
 
 namespace OAI
 

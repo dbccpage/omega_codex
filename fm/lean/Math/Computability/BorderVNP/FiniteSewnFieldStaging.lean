@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteSewnFieldRuns
+import Computability.BorderVNP.FiniteSewnFieldRuns
 
 /-! # Staging a terminal program's original input across exterior sewing
 

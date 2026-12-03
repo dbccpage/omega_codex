@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarOriginalOwnership
-import computability.border_vnp.DiagonalReturnedSourceExterior
+import Computability.BorderVNP.DiagonalCalendarOriginalOwnership
+import Computability.BorderVNP.DiagonalReturnedSourceExterior
 
 /-! # The selected writer's original physical exterior -/
 

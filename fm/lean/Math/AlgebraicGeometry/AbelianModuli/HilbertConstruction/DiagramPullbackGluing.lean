@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DiagramPullbackProjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.DiagramGlobalRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.DiagramGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DiagramPullbackProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.DiagramGlobalRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.DiagramGluing
 
 /-! # Diagram Pullback Gluing -/
 

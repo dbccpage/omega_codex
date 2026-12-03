@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.GlobalCoreExtension
-import analysis.circle_domains.uniformization.ConformalFiniteEmbedding
-import analysis.circle_domains.topology.ConformalBoundaryApproach
+import Analysis.CircleDomains.Transfer.GlobalCoreExtension
+import Analysis.CircleDomains.Uniformization.ConformalFiniteEmbedding
+import Analysis.CircleDomains.Topology.ConformalBoundaryApproach
 
 namespace OAI
 

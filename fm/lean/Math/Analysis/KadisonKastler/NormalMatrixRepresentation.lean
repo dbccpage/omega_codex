@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.NormalPairAlgebra
-import analysis.kadison_kastler.MatrixVonNeumann
-import analysis.kadison_kastler.WeakCPLimits
+import Analysis.KadisonKastler.NormalPairAlgebra
+import Analysis.KadisonKastler.MatrixVonNeumann
+import Analysis.KadisonKastler.WeakCPLimits
 
 namespace OAI
 

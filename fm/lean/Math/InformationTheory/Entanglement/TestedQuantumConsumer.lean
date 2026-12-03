@@ -1,5 +1,5 @@
-import information_theory.entanglement.FullQuantumConsumer
-import information_theory.entanglement.ProbeFactorization
+import InformationTheory.Entanglement.FullQuantumConsumer
+import InformationTheory.Entanglement.ProbeFactorization
 
 namespace OAI
 

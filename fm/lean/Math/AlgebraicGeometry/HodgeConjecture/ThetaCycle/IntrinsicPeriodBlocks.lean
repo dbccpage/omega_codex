@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicPlaceMatrices
-import representation_theory.theta.adelic.PeriodCrossTerms
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicPlaceMatrices
+import RepresentationTheory.Theta.Adelic.PeriodCrossTerms
 
 /-! # Intrinsic Period Blocks -/
 

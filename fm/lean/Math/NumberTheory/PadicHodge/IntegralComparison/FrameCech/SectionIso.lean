@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.Differential
-import number_theory.padic_hodge.integral_comparison.presentation.ResolutionDifferential
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.Differential
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.ResolutionDifferential
 import Mathlib.CategoryTheory.Linear.Yoneda
 
 /-! # Section Iso -/

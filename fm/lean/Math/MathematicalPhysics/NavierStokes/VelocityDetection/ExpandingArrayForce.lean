@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.ArrayBounds
-import mathematical_physics.navier_stokes.velocity_detection.JointCalculusHorizontalLinear
+import MathematicalPhysics.NavierStokes.VelocityDetection.ArrayBounds
+import MathematicalPhysics.NavierStokes.VelocityDetection.JointCalculusHorizontalLinear
 
 namespace OAI
 

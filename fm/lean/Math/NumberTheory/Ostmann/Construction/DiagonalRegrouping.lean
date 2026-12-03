@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalRegroupingActualMatching
-import number_theory.ostmann.construction.RemainingDiagonal
+import NumberTheory.Ostmann.Construction.DiagonalRegroupingActualMatching
+import NumberTheory.Ostmann.Construction.RemainingDiagonal
 
 namespace OAI
 

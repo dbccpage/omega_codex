@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMOnce
-import computability.vpvnp.RAMSuccessor
+import Computability.VPVNP.PrimedInputRAMOnce
+import Computability.VPVNP.RAMSuccessor
 import Mathlib.Data.ZMod.Defs
 
 /-! # Reading the terminal vertex's six descriptor words

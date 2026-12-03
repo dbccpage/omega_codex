@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.cech.CoalgebraMorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.CoalgebraMorphisms
 
 /-! # Coalgebra Fullness -/
 

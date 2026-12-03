@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.HilbertTensors
+import Analysis.Commutator.HilbertTensors
 
 namespace OAI
 

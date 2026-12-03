@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.GroupLawCohomology
+import AlgebraicGeometry.FormalGeometry.Completion.GroupLawCohomology
 import Mathlib.Algebra.Algebra.Opposite
 
 /-! # Primitive Action -/

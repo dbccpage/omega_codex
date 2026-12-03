@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeat
-import geometry.weak_hessian.heat_flow.RealHeatRangeError
-import geometry.weak_hessian.sobolev.GlobalCheegerEnergyReal
-import geometry.weak_hessian.sobolev.CompContDiff2
-import geometry.weak_hessian.entropy.LocalGradientParallelogramCheeger
-import geometry.weak_hessian.entropy.TruncatedLog
+import Geometry.WeakHessian.HeatFlow.CheegerHeat
+import Geometry.WeakHessian.HeatFlow.RealHeatRangeError
+import Geometry.WeakHessian.Sobolev.GlobalCheegerEnergyReal
+import Geometry.WeakHessian.Sobolev.CompContDiff2
+import Geometry.WeakHessian.Entropy.LocalGradientParallelogramCheeger
+import Geometry.WeakHessian.Entropy.TruncatedLog
 
 namespace OAI
 

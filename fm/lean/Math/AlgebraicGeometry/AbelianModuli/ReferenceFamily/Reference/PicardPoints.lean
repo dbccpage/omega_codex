@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.DescendedHolomorphicUniversality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicFaithfulness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DescendedHolomorphicUniversality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicFaithfulness
 
 /-! # Picard Points -/
 

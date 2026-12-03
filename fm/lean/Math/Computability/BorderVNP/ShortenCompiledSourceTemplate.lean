@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenCompiledAt
-import computability.border_vnp.ShortenDenseTemplates
-import computability.border_vnp.ShortenDenseSourceReceipts
+import Computability.BorderVNP.ShortenCompiledAt
+import Computability.BorderVNP.ShortenDenseTemplates
+import Computability.BorderVNP.ShortenDenseSourceReceipts
 
 /-!
 # Source-visible stage templates for the native physical allocator

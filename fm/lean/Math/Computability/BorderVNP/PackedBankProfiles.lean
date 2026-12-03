@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedProfileCounts
-import computability.border_vnp.ShortenAddressReplacement
+import Computability.BorderVNP.PackedProfileCounts
+import Computability.BorderVNP.ShortenAddressReplacement
 
 /-! # Executing public profile choices at all seeds
 

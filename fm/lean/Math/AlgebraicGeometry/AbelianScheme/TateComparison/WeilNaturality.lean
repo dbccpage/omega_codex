@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PairingValue
+import AlgebraicGeometry.AbelianScheme.TateComparison.PairingValue
 
 /-! # Weil Naturality -/
 

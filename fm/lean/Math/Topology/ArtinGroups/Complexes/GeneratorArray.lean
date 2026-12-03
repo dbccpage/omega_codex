@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.Level
-import topology.artin_groups.quivers.Reduction
+import Topology.ArtinGroups.Harmonic.Level
+import Topology.ArtinGroups.Quivers.Reduction
 
 namespace OAI
 

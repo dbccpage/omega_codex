@@ -1,5 +1,5 @@
-import hierarchy.TaggedApproximation
-import hierarchy.TaggedWidthProfile
+import Hierarchy.TaggedApproximation
+import Hierarchy.TaggedWidthProfile
 
 namespace OAI
 /-! # Strong induction on the address length of physical tagged networks -/

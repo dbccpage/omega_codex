@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.CompatibilityBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PreservationProperties
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.CompatibilityBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PreservationProperties
 
 /-! # Pulled Back Isomorphism Constructor -/
 

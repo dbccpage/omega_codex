@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.godement.SupportedLiftControl
-import algebraic_geometry.comparison.betti.FamilyLocallyFiniteSum
-import algebraic_geometry.comparison.betti.godement.LocalSumIdentity
+import AlgebraicGeometry.Comparison.Betti.Godement.SupportedLiftControl
+import AlgebraicGeometry.Comparison.Betti.FamilyLocallyFiniteSum
+import AlgebraicGeometry.Comparison.Betti.Godement.LocalSumIdentity
 
 /-! # Locally Finite Patch -/
 

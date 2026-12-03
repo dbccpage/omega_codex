@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.FractionControlSpace
+import Combinatorics.EditApproximation.Binary.FractionControlSpace
 
 namespace OAI
 

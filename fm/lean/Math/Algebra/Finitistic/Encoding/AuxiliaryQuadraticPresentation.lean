@@ -1,5 +1,5 @@
-import algebra.finitistic.encoding.QuadraticPresentation
-import algebra.finitistic.selection.AuxiliaryGroupAlgebraPresentation
+import Algebra.Finitistic.Encoding.QuadraticPresentation
+import Algebra.Finitistic.Selection.AuxiliaryGroupAlgebraPresentation
 
 namespace OAI
 noncomputable section

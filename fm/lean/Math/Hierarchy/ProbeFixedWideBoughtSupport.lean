@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideReportedWidth
-import hierarchy.ProtocolRAMCataloguePaidSupport
+import Hierarchy.ProbeFixedWideReportedWidth
+import Hierarchy.ProtocolRAMCataloguePaidSupport
 
 namespace OAI
 /-! # Purchased support of the native terminal graph -/

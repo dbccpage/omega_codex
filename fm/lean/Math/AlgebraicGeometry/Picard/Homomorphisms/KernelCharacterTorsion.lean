@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.FiniteFrobeniusTorsion
-import algebraic_geometry.picard.homomorphisms.KernelGroup
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteFrobeniusTorsion
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGroup
 import Mathlib.RingTheory.HopfAlgebra.GroupLike
 
 /-! # Kernel Character Torsion -/

@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Tail
+import Combinatorics.Sidorenko.Tail
 
 namespace OAI
 

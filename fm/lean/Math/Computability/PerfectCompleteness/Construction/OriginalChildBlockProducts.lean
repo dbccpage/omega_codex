@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.QuarterBalanceLemmas
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Foundations.QuarterBalanceLemmas
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
 
 namespace OAI
 

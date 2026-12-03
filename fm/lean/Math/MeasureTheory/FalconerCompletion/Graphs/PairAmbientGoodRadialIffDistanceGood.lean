@@ -1,10 +1,10 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.estimates.EuclideanFarKernelRegionPartition
-import measure_theory.falconer_completion.graphs.AmbientDescendants
-import measure_theory.falconer_completion.graphs.NearGrid
-import measure_theory.falconer_completion.graphs.NormIteratedFDerivSmoothStar
-import measure_theory.falconer_completion.recursion.ExistsFarSeparationPower2
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Estimates.EuclideanFarKernelRegionPartition
+import MeasureTheory.FalconerCompletion.Graphs.AmbientDescendants
+import MeasureTheory.FalconerCompletion.Graphs.NearGrid
+import MeasureTheory.FalconerCompletion.Graphs.NormIteratedFDerivSmoothStar
+import MeasureTheory.FalconerCompletion.Recursion.ExistsFarSeparationPower2
 
 namespace OAI
 

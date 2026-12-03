@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianGramColumns
+import Probability.InvariantIsing.Gaussian.GaussianGramColumns
 import Mathlib.Probability.ProductMeasure
 
 namespace OAI

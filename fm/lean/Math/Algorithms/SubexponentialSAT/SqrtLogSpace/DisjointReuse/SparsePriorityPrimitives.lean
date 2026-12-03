@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.BinaryCompareProgram
-import algorithms.subexponential_sat.RecordPrograms
-import algorithms.subexponential_sat.StackRoutines
-import algorithms.subexponential_sat.FrontendProgram
-import algorithms.subexponential_sat.SubexpSunflowerProgram
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.BinaryCompareProgram
+import Algorithms.SubexponentialSAT.RecordPrograms
+import Algorithms.SubexponentialSAT.StackRoutines
+import Algorithms.SubexponentialSAT.FrontendProgram
+import Algorithms.SubexponentialSAT.SubexpSunflowerProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 import Mathlib.Tactic.Linarith
 
 /-! Concrete record-count and emission primitives extracted from supplied sources.

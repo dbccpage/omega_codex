@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.etale_line.CoefficientRefinement
-import algebraic_geometry.resolution.blowups.etale_line.DerivationNaturality
-import algebraic_geometry.resolution.blowups.retracted.CoefficientStep
-import algebraic_geometry.resolution.blowups.smooth.CoefficientNaturality
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.CoefficientRefinement
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.DerivationNaturality
+import AlgebraicGeometry.Resolution.Blowups.Retracted.CoefficientStep
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoefficientNaturality
 
 /-! # Coefficient Refinement Transport -/
 

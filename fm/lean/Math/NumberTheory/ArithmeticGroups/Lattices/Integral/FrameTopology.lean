@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.RealSpecialLinearCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.RealSpecialLinearCoordinates
 
 /-! # Frame Topology -/
 

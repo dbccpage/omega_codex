@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.SelectableMaskedCoordinate
-import analysis.circle_domains.selection.OrderedSelectionSlots
-import analysis.circle_domains.selection.ZeroRealCoordinate
+import Analysis.CircleDomains.Rigidity.SelectableMaskedCoordinate
+import Analysis.CircleDomains.Selection.OrderedSelectionSlots
+import Analysis.CircleDomains.Selection.ZeroRealCoordinate
 import Mathlib.Data.Sum.Order
 
 namespace OAI

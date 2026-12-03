@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryScheduleBudget
-import computability.border_vnp.PackedHistoryNormalizedMachine
+import Computability.BorderVNP.PackedHistoryScheduleBudget
+import Computability.BorderVNP.PackedHistoryNormalizedMachine
 
 /-! # Counting the gate lists and literal count pins of the enriched history machine -/
 

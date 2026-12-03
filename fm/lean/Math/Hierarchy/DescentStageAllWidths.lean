@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedInitialWidths
-import hierarchy.DescentReentryGroupStage
-import hierarchy.DescentGroupStage
+import Hierarchy.DescentSeedInitialWidths
+import Hierarchy.DescentReentryGroupStage
+import Hierarchy.DescentGroupStage
 
 namespace OAI
 /-! # Complete edge-grain receipts at initialization and after a physical reset -/

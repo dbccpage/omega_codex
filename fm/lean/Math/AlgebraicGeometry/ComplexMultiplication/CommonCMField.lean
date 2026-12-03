@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.Decomposition
+import AlgebraicGeometry.ComplexMultiplication.Decomposition
 import Mathlib.FieldTheory.Normal.Closure
 
 /-! # Common CM Field -/

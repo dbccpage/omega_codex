@@ -1,7 +1,7 @@
-import computability.vpvnp.GrammarAssignment
-import computability.vpvnp.GrammarSize
-import computability.vpvnp.PolynomialBounds
-import computability.vpvnp.MotifParameters
+import Computability.VPVNP.GrammarAssignment
+import Computability.VPVNP.GrammarSize
+import Computability.VPVNP.PolynomialBounds
+import Computability.VPVNP.MotifParameters
 
 /-!
 # The joint integer label equations of Section 8.1

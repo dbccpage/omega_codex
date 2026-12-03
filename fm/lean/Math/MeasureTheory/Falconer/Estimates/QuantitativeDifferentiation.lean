@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.LinearPieces
+import MeasureTheory.Falconer.Estimates.LinearPieces
 import Mathlib.Algebra.Order.Archimedean.Basic
 
 namespace OAI

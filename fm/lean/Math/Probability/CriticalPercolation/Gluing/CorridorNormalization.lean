@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.gluing.CorridorGraph
-import probability.critical_percolation.gluing.RelayMoves
+import Probability.CriticalPercolation.Gluing.CorridorGraph
+import Probability.CriticalPercolation.Gluing.RelayMoves
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ShortVerticalDifference
+import Analysis.LipschitzHilbert.Fourier.ShortVerticalDifference
 
 namespace OAI
 

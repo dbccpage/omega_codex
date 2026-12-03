@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPositionKeys
-import hierarchy.DescentTerminalActivePages
+import Hierarchy.DescentTerminalPositionKeys
+import Hierarchy.DescentTerminalActivePages
 
 namespace OAI
 /-! # Scalar keys obtained from the actual occupied earlier group/block fields and fixed native output -/

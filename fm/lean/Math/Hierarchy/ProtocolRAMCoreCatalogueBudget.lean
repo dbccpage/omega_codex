@@ -1,6 +1,6 @@
-import hierarchy.ProbeAdvisedCost
-import hierarchy.ProtocolRAMCoreCatalogueRowBudget
-import hierarchy.ProtocolRAMCoreCatalogueSpace
+import Hierarchy.ProbeAdvisedCost
+import Hierarchy.ProtocolRAMCoreCatalogueRowBudget
+import Hierarchy.ProtocolRAMCoreCatalogueSpace
 
 namespace OAI
 /-! # A fixed linear budget for all public core-decoder cells -/

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianMomentIntegrable
-import geometry.rcd.harmonic.ContinuousRadialMoment
+import Geometry.RCD.Heat.GaussianMomentIntegrable
+import Geometry.RCD.Harmonic.ContinuousRadialMoment
 
 namespace OAI
 

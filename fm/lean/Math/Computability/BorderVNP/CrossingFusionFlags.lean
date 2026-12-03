@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingFusionModeFlags
-import computability.border_vnp.CrossingFusionWitnesses
-import computability.vpvnp.VerifierMachineSplice
+import Computability.BorderVNP.CrossingFusionModeFlags
+import Computability.BorderVNP.CrossingFusionWitnesses
+import Computability.VPVNP.VerifierMachineSplice
 
 /-!
 # Physical output flags for a fused crossing side

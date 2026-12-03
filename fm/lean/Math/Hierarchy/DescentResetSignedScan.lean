@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentPackedSumWords
-import hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPackedSumWords
+import Hierarchy.DescentPackedFieldGather
 
 namespace OAI
 /-! # Streaming the true reset parent counts through two mounted short comparison pages -/

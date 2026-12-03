@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.DiagonalCube
-import analysis.laughlin.pair.MomentKernel
+import Analysis.Laughlin.Pair.DiagonalCube
+import Analysis.Laughlin.Pair.MomentKernel
 
 namespace OAI
 

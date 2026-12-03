@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicBlock
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicPeriodBlocks
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicBlock
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicPeriodBlocks
 
 /-! # Intrinsic Complex Blocks -/
 

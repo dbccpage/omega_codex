@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleRegisterAlignEffectiveMap
-import computability.near_square_root.ScheduleRegisterAlignEffective
-import computability.near_square_root.ScheduleRegisterSelect
-import computability.near_square_root.KernelSelectorStream
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveMap
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffective
+import Computability.NearSquareRoot.ScheduleRegisterSelect
+import Computability.NearSquareRoot.KernelSelectorStream
 
 /-! # Effective generation of binary column tables
 

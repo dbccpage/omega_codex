@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMeasuredPositions
-import hierarchy.DescentResetWalshCutoff
+import Hierarchy.DescentResetMeasuredPositions
+import Hierarchy.DescentResetWalshCutoff
 
 namespace OAI
 /-! # The low digit at an actual issued port has the full prior paid traffic -/

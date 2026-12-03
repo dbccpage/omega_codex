@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalBootChargeDomains
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalBootChargeDomains
 
 /-! # The measured original and issued prefixes of the selected calendar -/
 

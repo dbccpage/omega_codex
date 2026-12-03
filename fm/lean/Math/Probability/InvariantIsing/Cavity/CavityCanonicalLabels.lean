@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralOverlapPaths
+import Probability.InvariantIsing.Spectral.SpectralOverlapPaths
 import Mathlib.Topology.Order.ProjIcc
 
 namespace OAI

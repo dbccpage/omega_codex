@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshNodeSpec
-import computability.near_square_root.PhysicalWalshBaseField
-import computability.near_square_root.PhysicalWalshPadding
+import Computability.NearSquareRoot.PhysicalWalshNodeSpec
+import Computability.NearSquareRoot.PhysicalWalshBaseField
+import Computability.NearSquareRoot.PhysicalWalshPadding
 
 /-! # Terminal command of the selected-bit Walsh interpreter
 

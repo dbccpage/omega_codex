@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereWeightedNormalization
-import geometry.nodal_sets.spectral.IntrinsicEigenfunctionLinearity
+import Geometry.NodalSets.Charts.SphereWeightedNormalization
+import Geometry.NodalSets.Spectral.IntrinsicEigenfunctionLinearity
 
 namespace OAI
 

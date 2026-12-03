@@ -1,5 +1,5 @@
-import probability.switch_chain.PairSquaredEnergy
-import probability.switch_chain.SwitchInFiber
+import Probability.SwitchChain.PairSquaredEnergy
+import Probability.SwitchChain.SwitchInFiber
 
 namespace OAI
 

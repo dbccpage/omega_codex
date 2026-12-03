@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshNodeSpec
-import computability.near_square_root.PhysicalWalshChildAdapter
-import computability.near_square_root.PhysicalWalshContext
+import Computability.NearSquareRoot.PhysicalWalshNodeSpec
+import Computability.NearSquareRoot.PhysicalWalshChildAdapter
+import Computability.NearSquareRoot.PhysicalWalshContext
 
 /-! # Calling the normalized recursive command on a physical work lane
 

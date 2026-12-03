@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELCoherence
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SquareProjection
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELCoherence
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SquareProjection
 
 /-! # Factor Projections -/
 

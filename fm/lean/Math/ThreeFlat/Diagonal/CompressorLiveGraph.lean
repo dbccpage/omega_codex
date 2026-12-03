@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorTemplateValue
-import three_flat.diagonal.CompressorPaddingWord
+import ThreeFlat.Diagonal.CompressorTemplateValue
+import ThreeFlat.Diagonal.CompressorPaddingWord
 
 namespace OAI
 /-! # Agreement of the bounded live-row query with the numbered shrinking graph -/

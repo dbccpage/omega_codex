@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # The one terminal lookup-table installation before exterior replay -/

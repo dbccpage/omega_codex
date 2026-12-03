@@ -1,4 +1,4 @@
-import geometry.projection_body.SimplexFacets
+import Geometry.ProjectionBody.SimplexFacets
 import Mathlib.Tactic.Tauto
 
 namespace OAI

@@ -1,7 +1,7 @@
-import algebra.depth_five.BlockCircuit
-import algebra.depth_five.IndexedCircuitValue
-import algebra.depth_five.BlockMiddleSemantics
-import algebra.depth_five.ImmBlocks
+import Algebra.DepthFive.BlockCircuit
+import Algebra.DepthFive.IndexedCircuitValue
+import Algebra.DepthFive.BlockMiddleSemantics
+import Algebra.DepthFive.ImmBlocks
 
 namespace OAI
 

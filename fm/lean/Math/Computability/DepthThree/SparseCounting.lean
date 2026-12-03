@@ -1,4 +1,4 @@
-import computability.depth_three.Core
+import Computability.DepthThree.Core
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Fintype.Prod
 

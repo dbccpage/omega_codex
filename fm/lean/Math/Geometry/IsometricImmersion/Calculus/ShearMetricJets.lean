@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.ShearHeightJets
-import geometry.isometric_immersion.coordinates.ActualShearHyperbolicity
+import Geometry.IsometricImmersion.Calculus.ShearHeightJets
+import Geometry.IsometricImmersion.Coordinates.ActualShearHyperbolicity
 
 namespace OAI
 

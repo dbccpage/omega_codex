@@ -1,6 +1,6 @@
-import number_theory.ostmann.dirichlet.PrimeSeriesTailBound
-import number_theory.ostmann.dirichlet.PrimeSeriesTailRemoved
-import number_theory.ostmann.dirichlet.SplitPrimeMassBound
+import NumberTheory.Ostmann.Dirichlet.PrimeSeriesTailBound
+import NumberTheory.Ostmann.Dirichlet.PrimeSeriesTailRemoved
+import NumberTheory.Ostmann.Dirichlet.SplitPrimeMassBound
 
 namespace OAI
 

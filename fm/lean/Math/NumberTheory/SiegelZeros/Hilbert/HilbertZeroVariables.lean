@@ -9,7 +9,7 @@ import Mathlib.RingTheory.Ideal.Span
 import Mathlib.RingTheory.PowerSeries.Basic
 import Mathlib.RingTheory.PowerSeries.WellKnown
 import Mathlib.Tactic.NormNum
-import number_theory.siegel_zeros.local_algebra.CoordinateQuotientGrading
+import NumberTheory.SiegelZeros.LocalAlgebra.CoordinateQuotientGrading
 
 namespace OAI
 

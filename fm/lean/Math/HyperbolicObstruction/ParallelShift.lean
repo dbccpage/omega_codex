@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.GeometricAction
+import Geometry.HyperbolicGroups.GeometricAction
 
 namespace OAI
 /-! # Simultaneous translation of parallel geodesic lines

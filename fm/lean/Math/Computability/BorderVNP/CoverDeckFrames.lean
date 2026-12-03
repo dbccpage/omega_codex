@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckTower
-import computability.border_vnp.CoverMotionAddress
+import Computability.BorderVNP.CoverDeckTower
+import Computability.BorderVNP.CoverMotionAddress
 
 /-!
 # Modular labels for geometric tiles and finite motion tables

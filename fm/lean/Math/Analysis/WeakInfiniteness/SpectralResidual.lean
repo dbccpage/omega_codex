@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.SeparatedSpectralWindows
+import Analysis.WeakInfiniteness.SeparatedSpectralWindows
 
 namespace OAI
 

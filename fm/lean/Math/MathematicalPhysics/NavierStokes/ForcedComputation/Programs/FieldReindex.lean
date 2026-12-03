@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.FieldExpressions
+import MathematicalPhysics.NavierStokes.ShearFlows.FieldExpressions
 
 namespace OAI
 

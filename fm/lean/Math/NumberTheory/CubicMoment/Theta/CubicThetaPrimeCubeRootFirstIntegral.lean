@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteCoverIntegral
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootTranslationIntegral
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootPowerOrthogonal
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootTranslation
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteCoverIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootTranslationIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootPowerOrthogonal
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootTranslation
 
 namespace OAI
 

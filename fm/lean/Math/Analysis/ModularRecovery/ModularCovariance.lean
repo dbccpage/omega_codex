@@ -1,4 +1,4 @@
-import analysis.modular_recovery.FourierOperators
+import Analysis.ModularRecovery.FourierOperators
 
 namespace OAI
 

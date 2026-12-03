@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.CayleyPaths
+import GroupTheory.Hyperbolic.CayleyPaths
 
 namespace OAI
 

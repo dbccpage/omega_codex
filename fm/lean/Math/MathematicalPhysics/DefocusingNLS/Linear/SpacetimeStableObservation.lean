@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.SpacetimeBallObservation
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalMap
-import mathematical_physics.defocusing_nls.linear.ObservationDecay
+import MathematicalPhysics.DefocusingNLS.Linear.SpacetimeBallObservation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalMap
+import MathematicalPhysics.DefocusingNLS.Linear.ObservationDecay
 
 namespace OAI
 

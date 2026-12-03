@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.SingleChartComplexManifold
+import AlgebraicGeometry.CycleClass.Thom.SingleChartComplexManifold
 
 /-! # Embedding Complex Chart -/
 

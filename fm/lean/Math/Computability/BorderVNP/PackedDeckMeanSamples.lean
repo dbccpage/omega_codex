@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDeckMeanMath
-import computability.border_vnp.CoverPackBins
+import Computability.BorderVNP.PackedDeckMeanMath
+import Computability.BorderVNP.CoverPackBins
 
 /-! # Clearing the actual finite Hecke candidate law
 

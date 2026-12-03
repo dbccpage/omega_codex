@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPhysicalBlock
-import number_theory.dirichlet_l.moments.SecondPhysicalLedger
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPhysicalBlock
+import NumberTheory.DirichletL.Moments.SecondPhysicalLedger
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tree_potential.EndpointTransfer
+import Analysis.TreePotential.EndpointTransfer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.GroupTheory.GroupAction.Quotient
 import Mathlib.Tactic
-import combinatorics.progressions.geometry.RightCosetMetricMap
+import Combinatorics.Progressions.Geometry.RightCosetMetricMap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedRootRows
-import hierarchy.DescentObservedTreeRange
+import Hierarchy.DescentReachedRootRows
+import Hierarchy.DescentObservedTreeRange
 
 namespace OAI
 /-! The observed fallback tuple with the reached old grain count and actual signed input width. -/

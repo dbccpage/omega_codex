@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.AtlasPeriodicAnsatz
-import geometry.surface_immersion.correction.RestoredLinearizedMetric
-import geometry.surface_immersion.correction.BundleSmoothingLinearity
+import Geometry.SurfaceImmersion.Primitive.AtlasPeriodicAnsatz
+import Geometry.SurfaceImmersion.Correction.RestoredLinearizedMetric
+import Geometry.SurfaceImmersion.Correction.BundleSmoothingLinearity
 
 namespace OAI
 

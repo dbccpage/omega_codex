@@ -1,5 +1,5 @@
-import probability.switch_chain.PairEqualitySlice
-import probability.switch_chain.PairEqualityLocalization
+import Probability.SwitchChain.PairEqualitySlice
+import Probability.SwitchChain.PairEqualityLocalization
 
 namespace OAI
 

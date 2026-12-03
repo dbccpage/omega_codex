@@ -1,5 +1,5 @@
-import probability.sle.geometry.MarkedCornerBounds
-import probability.sle.gauge.RibbonSurvival
+import Probability.SLE.Geometry.MarkedCornerBounds
+import Probability.SLE.Gauge.RibbonSurvival
 
 namespace OAI
 

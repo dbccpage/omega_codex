@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.Data
+import Geometry.Convex.GeneralMahler.Scalar.Data
 
 namespace OAI
 namespace GeneralMahler.SCal.Grid.Nodes

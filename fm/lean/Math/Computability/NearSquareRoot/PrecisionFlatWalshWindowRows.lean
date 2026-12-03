@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionFlatWalshNodeIdeal
+import Computability.NearSquareRoot.PrecisionFlatWalshNodeIdeal
 
 /-! # The ordinal rows of an embedded binary Walsh window -/
 

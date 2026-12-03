@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.PrefixSelection
+import Combinatorics.CycleDecomposition.PrefixSelection
 
 namespace OAI
 

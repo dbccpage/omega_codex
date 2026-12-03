@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveProjectionReplacementChart
-import analysis.riesz_rectifiability.restart.ActiveProjectionSurfaceBounds
-import analysis.riesz_rectifiability.surfaces.RecenteredDiskCharts
-import analysis.riesz_rectifiability.foundations.LocalImageCapture
-import analysis.riesz_rectifiability.projections.ProjectionTubeLocation
+import Analysis.RieszRectifiability.Restart.ActiveProjectionReplacementChart
+import Analysis.RieszRectifiability.Restart.ActiveProjectionSurfaceBounds
+import Analysis.RieszRectifiability.Surfaces.RecenteredDiskCharts
+import Analysis.RieszRectifiability.Foundations.LocalImageCapture
+import Analysis.RieszRectifiability.Projections.ProjectionTubeLocation
 
 namespace OAI
 

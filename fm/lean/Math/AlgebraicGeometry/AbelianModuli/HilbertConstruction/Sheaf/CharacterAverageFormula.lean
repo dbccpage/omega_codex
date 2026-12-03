@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CharacterAverages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CharacterAverages
 
 /-! # Character Average Formula -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.proper.FlatGenerationNeighborhood
-import algebraic_geometry.pel_moduli.integral_model.AmpleAllVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.FlatGenerationNeighborhood
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleAllVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 
 /-! # Ample Fiber Power Generation -/
 

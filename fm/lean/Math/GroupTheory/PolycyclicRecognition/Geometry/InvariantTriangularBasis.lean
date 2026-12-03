@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.BasisQuotientLifts
+import GroupTheory.PolycyclicRecognition.Algebra.BasisQuotientLifts
 import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic

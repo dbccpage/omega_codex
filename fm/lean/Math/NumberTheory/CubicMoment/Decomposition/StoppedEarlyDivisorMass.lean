@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedRoughDivisorLog
-import number_theory.cubic_moment.decomposition.StoppedNoncubeMass
+import NumberTheory.CubicMoment.Decomposition.StoppedRoughDivisorLog
+import NumberTheory.CubicMoment.Decomposition.StoppedNoncubeMass
 
 namespace OAI
 

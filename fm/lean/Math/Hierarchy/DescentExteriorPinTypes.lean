@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorProposals
-import hierarchy.DescentGLPrefix
+import Hierarchy.DescentExteriorProposals
+import Hierarchy.DescentGLPrefix
 
 namespace OAI
 /-! # The exterior witnesses in both physical chunk orders -/

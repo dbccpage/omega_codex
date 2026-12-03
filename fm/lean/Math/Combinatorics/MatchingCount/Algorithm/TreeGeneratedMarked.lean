@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.TreeGeneratedTop
-import combinatorics.matching_count.machines.TreeMarkTable
-import combinatorics.matching_count.sampling.TreePreparedMarked
+import Combinatorics.MatchingCount.Algorithm.TreeGeneratedTop
+import Combinatorics.MatchingCount.Machines.TreeMarkTable
+import Combinatorics.MatchingCount.Sampling.TreePreparedMarked
 
 namespace OAI
 

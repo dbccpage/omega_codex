@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.FrameFirstBounds
-import optimization.linear_programming.primal_dual.FrameOptimizationBits
-import optimization.linear_programming.primal_dual.EndingCost
-import optimization.linear_programming.ram.EvalWeaken
+import Optimization.LinearProgramming.RAM.FrameFirstBounds
+import Optimization.LinearProgramming.PrimalDual.FrameOptimizationBits
+import Optimization.LinearProgramming.PrimalDual.EndingCost
+import Optimization.LinearProgramming.RAM.EvalWeaken
 
 /-! Corollary 1.2: a fixed strongly polynomial certificate-producing LP optimizer obtained
 from any ordinary certificate-producing strongly polynomial feasibility program. -/

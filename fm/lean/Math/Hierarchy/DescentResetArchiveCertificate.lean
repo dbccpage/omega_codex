@@ -1,5 +1,5 @@
-import hierarchy.DescentPostedResetSevenArchive
-import hierarchy.DescentResetReachedNodeMetadata
+import Hierarchy.DescentPostedResetSevenArchive
+import Hierarchy.DescentResetReachedNodeMetadata
 
 namespace OAI
 /-! # Operand headers, spans, census and primitive roles on one reached reset -/

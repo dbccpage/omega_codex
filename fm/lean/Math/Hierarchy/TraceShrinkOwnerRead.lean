@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalShrinkOutputData
-import three_flat.diagonal.ShrinkPublishedChildren
+import ThreeFlat.Diagonal.PhysicalShrinkOutputData
+import ThreeFlat.Diagonal.ShrinkPublishedChildren
 
 namespace OAI
 /-! # Owner pointers in the output of the native shrink writer -/

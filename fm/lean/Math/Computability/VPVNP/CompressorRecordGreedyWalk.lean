@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordGreedySlots
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMBuckets
+import Computability.VPVNP.CompressorRecordGreedySlots
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMBuckets
 
 /-!
 # Indexed memory and complete greedy scans

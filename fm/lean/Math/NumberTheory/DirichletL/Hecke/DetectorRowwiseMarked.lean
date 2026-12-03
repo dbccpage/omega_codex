@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorRowwisePolynomial
-import number_theory.dirichlet_l.hecke.DetectorRowwiseChain
+import NumberTheory.DirichletL.Hecke.DetectorRowwisePolynomial
+import NumberTheory.DirichletL.Hecke.DetectorRowwiseChain
 
 namespace OAI
 

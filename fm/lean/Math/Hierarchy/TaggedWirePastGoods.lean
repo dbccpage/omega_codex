@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireDatedLedger
-import hierarchy.ProbeFixedNativeStockRun
-import hierarchy.ProbeFixedPastWireLedger
+import Hierarchy.TaggedWireDatedLedger
+import Hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProbeFixedPastWireLedger
 
 namespace OAI
 /-! # Every live goods word is in the elapsed part of the calendar -/

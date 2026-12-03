@@ -1,5 +1,5 @@
-import computability.vpvnp.ShiftedModeIdentity
-import computability.vpvnp.ShiftedFactorization
+import Computability.VPVNP.ShiftedModeIdentity
+import Computability.VPVNP.ShiftedFactorization
 
 /-!
 # From shifted Fock modes to the two crossing factorizations

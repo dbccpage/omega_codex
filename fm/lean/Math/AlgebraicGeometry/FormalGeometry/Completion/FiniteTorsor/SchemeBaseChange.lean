@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.InverseImage
-import algebraic_geometry.formal_geometry.completion.pro_etale.PullbackRepresentable
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.InverseImage
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.PullbackRepresentable
 
 /-! # Scheme Base Change -/
 

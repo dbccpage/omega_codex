@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.QuotientActions
+import SetTheory.PartitionConsistency.Models.QuotientActions
 
 namespace OAI
 

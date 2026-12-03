@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTNoSmallFull
-import number_theory.two_point.halasz.HalaszLargeMinimum
-import number_theory.two_point.halasz.HalaszOriginalNearRestriction
+import NumberTheory.TwoPoint.ShortIntervals.MRTNoSmallFull
+import NumberTheory.TwoPoint.Halasz.HalaszLargeMinimum
+import NumberTheory.TwoPoint.Halasz.HalaszOriginalNearRestriction
 
 namespace OAI
 

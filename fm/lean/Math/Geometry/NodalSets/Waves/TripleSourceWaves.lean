@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.TripleWaveParameters
-import geometry.nodal_sets.waves.WitnessedEuclideanWaves
+import Geometry.NodalSets.Waves.TripleWaveParameters
+import Geometry.NodalSets.Waves.WitnessedEuclideanWaves
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszCauchyMeanSquare
+import NumberTheory.TwoPointCorrelations.HalaszCauchyMeanSquare
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

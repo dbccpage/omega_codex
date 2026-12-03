@@ -1,8 +1,8 @@
 import Mathlib.Algebra.MvPolynomial.PDeriv
-import combinatorics.progressions.estimates.IndependentProductMeans
-import combinatorics.progressions.estimates.ProductMeanPullback
-import combinatorics.progressions.polynomial.CRTPolynomialChargeBound
-import combinatorics.progressions.polynomial.PolynomialDifferencePermanentCombinatorics
+import Combinatorics.Progressions.Estimates.IndependentProductMeans
+import Combinatorics.Progressions.Estimates.ProductMeanPullback
+import Combinatorics.Progressions.Polynomial.CRTPolynomialChargeBound
+import Combinatorics.Progressions.Polynomial.PolynomialDifferencePermanentCombinatorics
 
 namespace OAI
 

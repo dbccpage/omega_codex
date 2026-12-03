@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryStackNativeFrames
-import computability.vpvnp.SliceArithmeticMultiplyAccumulate
-import computability.vpvnp.StructuredStackCount
+import Computability.VPVNP.RankQueryStackNativeFrames
+import Computability.VPVNP.SliceArithmeticMultiplyAccumulate
+import Computability.VPVNP.StructuredStackCount
 
 /-! # Extension-field multiply-and-add on native Schur scalars -/
 

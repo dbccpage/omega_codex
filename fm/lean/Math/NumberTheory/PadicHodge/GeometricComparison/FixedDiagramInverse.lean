@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.FixedDiagramTransformation
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.GeometricComparison.FixedDiagramTransformation
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Fixed Diagram Inverse -/
 

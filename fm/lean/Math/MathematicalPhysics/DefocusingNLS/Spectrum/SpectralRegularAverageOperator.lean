@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularOperator
 
 namespace OAI
 

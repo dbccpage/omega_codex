@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.koszul_point.ScalarCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul_point.BasisCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul.SupportedCoefficientEvaluation
-import number_theory.padic_hodge.integral_comparison.supported.CechHomotopyEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.ScalarCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.BasisCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.SupportedCoefficientEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Supported.CechHomotopyEquivalence
 
 /-! # Refined Coefficient Fraction -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.InnerBallCutoffSequence
+import Geometry.RCD.Sobolev.InnerBallCutoffSequence
 
 namespace OAI
 

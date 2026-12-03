@@ -1,7 +1,7 @@
-import geometry.surface_immersion.whitney.ActualSurfaceCollarProfiles
-import geometry.surface_immersion.geometry.SurfaceFrozenCoefficients
-import geometry.surface_immersion.geometry.FiniteScalarBounds
-import geometry.surface_immersion.primitive.ActualProfileCurveCover
+import Geometry.SurfaceImmersion.Whitney.ActualSurfaceCollarProfiles
+import Geometry.SurfaceImmersion.Geometry.SurfaceFrozenCoefficients
+import Geometry.SurfaceImmersion.Geometry.FiniteScalarBounds
+import Geometry.SurfaceImmersion.Primitive.ActualProfileCurveCover
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.PolygonStringSimplicial
-import group_theory.simple_amenable.simplicial.RestrictedNerve
+import GroupTheory.SimpleAmenable.Simplicial.PolygonStringSimplicial
+import GroupTheory.SimpleAmenable.Simplicial.RestrictedNerve
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedStableOffsets
+import Computability.BorderVNP.PackedStableOffsets
 
 /-! # Sorting geometry word rows by current cell and stable word ordinal
 

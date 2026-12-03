@@ -1,5 +1,5 @@
-import hierarchy.TaggedPruneOpen
-import linear_algebra.spectral_books.port_graph.PortChordWidths
+import Hierarchy.TaggedPruneOpen
+import LinearAlgebra.SpectralBooks.PortGraph.PortChordWidths
 
 namespace OAI
 /-! # Initial signed-routing state from the literal exposed matching -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTaggedHistoryStorage
-import computability.border_vnp.PackedOldDirectory
+import Computability.BorderVNP.DiagonalTaggedHistoryStorage
+import Computability.BorderVNP.PackedOldDirectory
 
 /-! # Saving an adaptive physical step in stable public row order
 

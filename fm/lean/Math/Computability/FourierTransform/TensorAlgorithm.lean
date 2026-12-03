@@ -1,4 +1,4 @@
-import computability.fourier_transform.TensorRecursion
+import Computability.FourierTransform.TensorRecursion
 
 namespace OAI
 namespace PowerSaving.RAM

@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.IndexedPrimeChart
-import representation_theory.weil.unitary_splitting.UltraMultiplier
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeChart
+import RepresentationTheory.Weil.UnitarySplitting.UltraMultiplier
 
 /-! # Indexed Prime Heisenberg -/
 

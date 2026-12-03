@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.PoincareClass
-import algebraic_geometry.pel_moduli.integral_model.AmpleTensor
+import AlgebraicGeometry.PELModuli.IntegralModel.PoincareClass
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleTensor
 
 /-! # Polarization Line Ampleness -/
 

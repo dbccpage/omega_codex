@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelBootstrap
+import Geometry.EinsteinFour.ScalarPoissonKernelBootstrap
 
 namespace OAI
 

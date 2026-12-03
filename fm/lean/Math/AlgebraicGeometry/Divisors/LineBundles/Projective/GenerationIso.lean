@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.projective_chow.GeneratorsClosed
-import algebraic_geometry.divisors.line_bundles.projective_chow.GeneratorsIso
-import algebraic_geometry.divisors.line_bundles.affine_source.DegreeIsoBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.GeneratorsClosed
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.GeneratorsIso
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.DegreeIsoBaseChange
 
 /-! # Generation Iso -/
 

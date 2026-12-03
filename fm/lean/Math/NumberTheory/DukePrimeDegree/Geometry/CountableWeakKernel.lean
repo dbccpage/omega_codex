@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.CountableWeakTests
+import NumberTheory.DukePrimeDegree.Geometry.CountableWeakTests
 import Mathlib.Topology.Sequences
 
 namespace OAI

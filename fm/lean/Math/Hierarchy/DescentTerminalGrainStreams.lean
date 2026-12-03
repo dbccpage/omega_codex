@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalGrainProfiles
-import hierarchy.DescentTerminalExteriorHeaders
-import hierarchy.DescentTerminalSparseHeader
+import Hierarchy.DescentTerminalGrainProfiles
+import Hierarchy.DescentTerminalExteriorHeaders
+import Hierarchy.DescentTerminalSparseHeader
 
 namespace OAI
 /-! # Cable and public width tapes from counts of the actual terminal grains -/

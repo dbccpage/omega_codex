@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalImageData
+import ThreeFlat.RAM.PhysicalImageData
 
 namespace OAI
 /-! # Address bounds for each stage of the H preprocessor -/

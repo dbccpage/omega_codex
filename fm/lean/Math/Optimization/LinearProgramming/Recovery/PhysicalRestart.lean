@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.PhysicalEpoch
-import optimization.linear_programming.geometry.SealedSignRecovery
+import Optimization.LinearProgramming.Recovery.PhysicalEpoch
+import Optimization.LinearProgramming.Geometry.SealedSignRecovery
 
 /-! A single finite physical loop across all genuine minor-service restarts. The
 learner is reset after each interruption, while the whole numerical bank survives. -/

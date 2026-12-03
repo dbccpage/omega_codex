@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberKernelExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberKernelTensorInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberKernelExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberKernelTensorInjection
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.ResidueField
 

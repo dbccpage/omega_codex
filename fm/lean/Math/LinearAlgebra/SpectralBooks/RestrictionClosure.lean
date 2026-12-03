@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_tensor.Restriction
-import linear_algebra.spectral_books.ZariskiCurve
+import LinearAlgebra.SpectralBooks.SiteTensor.Restriction
+import LinearAlgebra.SpectralBooks.ZariskiCurve
 
 /-! # Zariski closure under local linear maps -/
 

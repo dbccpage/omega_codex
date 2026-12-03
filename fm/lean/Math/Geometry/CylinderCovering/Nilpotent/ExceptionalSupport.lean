@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.ruled.NullDomain
-import geometry.cylinder_covering.convexity.SlidingRowCertificates
-import geometry.cylinder_covering.nilpotent.ShearC1
-import geometry.cylinder_covering.nilpotent.DomainExample
+import Geometry.CylinderCovering.Ruled.NullDomain
+import Geometry.CylinderCovering.Convexity.SlidingRowCertificates
+import Geometry.CylinderCovering.Nilpotent.ShearC1
+import Geometry.CylinderCovering.Nilpotent.DomainExample
 
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.RelativeLevySchemas
+import Computability.DegreeRigidity.Constructibility.RelativeLevySchemas
 
 namespace OAI
 

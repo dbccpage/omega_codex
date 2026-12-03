@@ -1,7 +1,7 @@
-import analysis.factor_generation.CornerIndependence
-import analysis.factor_generation.QuotientCorners
-import analysis.factor_generation.QuotientRepresentation
-import analysis.factor_generation.ResidualMoments
+import Analysis.FactorGeneration.CornerIndependence
+import Analysis.FactorGeneration.QuotientCorners
+import Analysis.FactorGeneration.QuotientRepresentation
+import Analysis.FactorGeneration.ResidualMoments
 
 namespace OAI
 

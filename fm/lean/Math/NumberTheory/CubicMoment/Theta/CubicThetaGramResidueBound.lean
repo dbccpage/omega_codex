@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGramKloosterman
-import number_theory.cubic_moment.theta.CubicThetaPositiveNormalizedResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaGramKloosterman
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveNormalizedResidue
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.IntegralCompensator
+import Probability.FreeIsing.Brownian.IntegralCompensator
 
 namespace OAI
 

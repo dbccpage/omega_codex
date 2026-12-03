@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafInput
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyCode
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyRun
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafInput
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyCode
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyRun
 
 /-! The leaf's serialized raw clauses and the selector's indexed clauses
 have exactly the same ambient models. Repeated clauses or literals are not

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.SchemePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PicardSheaf
+import AlgebraicGeometry.Picard.Homomorphisms.SchemePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PicardSheaf
 import Mathlib.Algebra.Category.Grp.FilteredColimits
 import Mathlib.Algebra.Category.Grp.Colimits
 import Mathlib.Algebra.Category.Grp.EquivalenceGroupAddGroup

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.CoreDimensions
+import Combinatorics.SharpRamsey.Reciprocal.CoreDimensions
 
 namespace OAI
 

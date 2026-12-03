@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ClippedLineSlide
+import GroupTheory.SimpleAmenable.Homology.ClippedLineSlide
 
 namespace OAI
 

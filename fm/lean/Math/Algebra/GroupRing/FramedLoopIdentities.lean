@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.group_ring.FramedConjugators
-import algebra.group_ring.FramedSpherical
-import algebra.group_ring.PathCharges
+import Algebra.GroupRing.FramedConjugators
+import Algebra.GroupRing.FramedSpherical
+import Algebra.GroupRing.PathCharges
 
 namespace OAI
 

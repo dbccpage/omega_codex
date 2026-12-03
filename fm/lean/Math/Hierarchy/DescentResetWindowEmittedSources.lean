@@ -1,5 +1,5 @@
-import hierarchy.DescentResetWindowResidentSources
-import hierarchy.DescentRecipeClosedReset
+import Hierarchy.DescentResetWindowResidentSources
+import Hierarchy.DescentRecipeClosedReset
 
 namespace OAI
 /-! # Reading the receiver source class from the emitted host directory -/

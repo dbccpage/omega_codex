@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ModuleBarHomTwist
-import algebra.auslander_reiten.bar.ModuleBarSuffix
+import Algebra.AuslanderReiten.Bar.ModuleBarHomTwist
+import Algebra.AuslanderReiten.Bar.ModuleBarSuffix
 
 namespace OAI
 

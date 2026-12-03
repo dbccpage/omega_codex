@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologyExcision
-import algebraic_geometry.cycle_class.geometric.RelativeCochainFunctoriality
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologyExcision
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainFunctoriality
 import Mathlib.Analysis.Normed.Group.Basic
 
 /-! # Normal Ball Restriction -/

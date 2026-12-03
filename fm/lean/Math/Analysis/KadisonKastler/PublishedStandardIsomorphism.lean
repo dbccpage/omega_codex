@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedBoundary
-import analysis.kadison_kastler.StandardFiniteIsomorphism
-import analysis.kadison_kastler.CountableTraceGroup
+import Analysis.KadisonKastler.PublishedBoundary
+import Analysis.KadisonKastler.StandardFiniteIsomorphism
+import Analysis.KadisonKastler.CountableTraceGroup
 
 namespace OAI
 

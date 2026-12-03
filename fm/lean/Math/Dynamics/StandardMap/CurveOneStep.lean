@@ -1,4 +1,4 @@
-import dynamics.standard_map.CurveLift
+import Dynamics.StandardMap.CurveLift
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredReelAddresses
-import hierarchy.DescentOrdinaryCalendarObservations
-import hierarchy.DescentRegisteredOrdinaryMeterRoom
-import hierarchy.DescentRegisteredOrdinaryProtection
-import hierarchy.DescentNamedSignedDate
+import Hierarchy.DescentRegisteredReelAddresses
+import Hierarchy.DescentOrdinaryCalendarObservations
+import Hierarchy.DescentRegisteredOrdinaryMeterRoom
+import Hierarchy.DescentRegisteredOrdinaryProtection
+import Hierarchy.DescentNamedSignedDate
 
 namespace OAI
 /-! # Registered count and matrix observations from the selected original matcher report -/

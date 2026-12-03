@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.TargetEmbedding
+import Geometry.NodalSets.Elliptic.TargetEmbedding
 
 namespace OAI
 

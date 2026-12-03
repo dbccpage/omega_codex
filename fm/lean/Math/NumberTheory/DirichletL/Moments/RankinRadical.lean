@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RankinCount
-import number_theory.dirichlet_l.moments.SecondDiagonal
+import NumberTheory.DirichletL.Moments.RankinCount
+import NumberTheory.DirichletL.Moments.SecondDiagonal
 
 namespace OAI
 

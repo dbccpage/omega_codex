@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.compression.AffineKernel
+import Combinatorics.KMedian.Compression.AffineKernel
 
 namespace OAI
 

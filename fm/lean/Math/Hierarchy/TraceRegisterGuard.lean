@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistogramAdmission
+import ThreeFlat.Diagonal.HistogramAdmission
 import Mathlib.Data.List.OfFn
 
 namespace OAI

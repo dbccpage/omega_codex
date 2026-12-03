@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Functor
-import algebraic_geometry.crystalline.cohomology.free_divided.Constants
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Constants
 
 /-! # Operators -/
 

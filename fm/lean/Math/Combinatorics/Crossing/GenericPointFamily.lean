@@ -1,5 +1,5 @@
-import combinatorics.crossing.GenericPointExtension
-import combinatorics.crossing.TriangleOrientations
+import Combinatorics.Crossing.GenericPointExtension
+import Combinatorics.Crossing.TriangleOrientations
 
 namespace OAI
 

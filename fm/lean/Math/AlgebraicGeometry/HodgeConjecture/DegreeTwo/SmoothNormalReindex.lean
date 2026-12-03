@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairReindex
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairReindex
 import Mathlib.Geometry.Manifold.ContMDiff.Basic
 
 /-! # Smooth Normal Reindex -/

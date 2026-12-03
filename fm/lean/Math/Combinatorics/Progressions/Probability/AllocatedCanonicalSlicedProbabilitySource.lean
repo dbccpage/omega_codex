@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedSlicedSpatialToCoarse
-import combinatorics.progressions.sampling.PhysicalRowsProbabilityMassSampling
+import Combinatorics.Progressions.Geometry.AllocatedSlicedSpatialToCoarse
+import Combinatorics.Progressions.Sampling.PhysicalRowsProbabilityMassSampling
 
 namespace OAI
 

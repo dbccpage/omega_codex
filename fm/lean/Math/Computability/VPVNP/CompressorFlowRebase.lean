@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterRenameRun
+import Computability.VPVNP.PrimedCounterRenameRun
 
 /-!
 # Calling a native flow with a register as its persistent argument

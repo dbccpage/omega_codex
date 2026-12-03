@@ -1,5 +1,5 @@
-import analysis.hot_spots.DouglasEnergy
-import analysis.hot_spots.KernelLimit
+import Analysis.HotSpots.DouglasEnergy
+import Analysis.HotSpots.KernelLimit
 
 namespace OAI
 

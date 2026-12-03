@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.RootInformationIntegral
+import NumberTheory.DukePrimeDegree.Entropy.RootInformationIntegral
 
 namespace OAI
 

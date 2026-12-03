@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.weak_mtw.support.CollisionBranches
-import geometry.weak_mtw.support.CollisionGradient
-import geometry.weak_mtw.support.CollisionGeometry
-import geometry.weak_mtw.support.ActiveRepresentation
-import geometry.weak_mtw.support.CollisionCalculus
-import geometry.weak_mtw.support.NormalizedSeparation
+import Geometry.WeakMTW.Support.CollisionBranches
+import Geometry.WeakMTW.Support.CollisionGradient
+import Geometry.WeakMTW.Support.CollisionGeometry
+import Geometry.WeakMTW.Support.ActiveRepresentation
+import Geometry.WeakMTW.Support.CollisionCalculus
+import Geometry.WeakMTW.Support.NormalizedSeparation
 
 namespace OAI
 

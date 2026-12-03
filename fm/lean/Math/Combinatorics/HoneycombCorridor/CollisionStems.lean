@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.ReturnCycles
-import combinatorics.honeycomb_corridor.PolygonNesting
+import Combinatorics.HoneycombCorridor.ReturnCycles
+import Combinatorics.HoneycombCorridor.PolygonNesting
 
 namespace OAI
 

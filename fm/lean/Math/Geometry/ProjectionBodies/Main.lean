@@ -1,4 +1,4 @@
-import geometry.projection_bodies.AffineCovariance
+import Geometry.ProjectionBodies.AffineCovariance
 
 namespace OAI
 

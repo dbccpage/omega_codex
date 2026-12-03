@@ -1,13 +1,13 @@
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Tactic.DeriveFintype
-import computability.unique_games.games.SubdivisionEncoding
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.machines.MachineSubdivisionBody
-import computability.unique_games.machines.MachineSubdivisionDynamicRowsLemmas
-import computability.unique_games.machines.MachineUnaryAffineAt
-import computability.unique_games.pcp.SourceLoopInitLemmas
-import computability.unique_games.pcp.SourceMachine
-import computability.unique_games.reduction.MachineFieldTemplate
+import Computability.UniqueGames.Games.SubdivisionEncoding
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.Machines.MachineSubdivisionBody
+import Computability.UniqueGames.Machines.MachineSubdivisionDynamicRowsLemmas
+import Computability.UniqueGames.Machines.MachineUnaryAffineAt
+import Computability.UniqueGames.PCP.SourceLoopInitLemmas
+import Computability.UniqueGames.PCP.SourceMachine
+import Computability.UniqueGames.Reduction.MachineFieldTemplate
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.cube_shuffle.ModifiedKernel
-import probability.cube_shuffle.Generation
-import representation_theory.finite_unitary.CommutingBlocks
-import representation_theory.finite_unitary.Fourier
+import Probability.CubeShuffle.ModifiedKernel
+import Probability.CubeShuffle.Generation
+import RepresentationTheory.FiniteUnitary.CommutingBlocks
+import RepresentationTheory.FiniteUnitary.Fourier
 
 namespace OAI
 

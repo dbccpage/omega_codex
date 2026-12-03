@@ -1,4 +1,4 @@
-import tensor.TensorCountermodelCones
+import Tensor.TensorCountermodelCones
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.NormNum
 

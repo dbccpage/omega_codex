@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRoundSource
-import computability.border_vnp.ShortenPublicRelativeCharged
+import Computability.BorderVNP.PackedRoundSource
+import Computability.BorderVNP.ShortenPublicRelativeCharged
 
 /-! # One public profile round, through the physically sewn successor
 

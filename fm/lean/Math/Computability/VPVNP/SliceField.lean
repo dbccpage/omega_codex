@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSerialization
+import Computability.VPVNP.RAMSerialization
 import Mathlib.FieldTheory.Finite.GaloisField
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.FieldTheory.PrimitiveElement

@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOperandPages
+import Hierarchy.DescentDatedOperandPages
 
 namespace OAI
 /-! The matcher page is indexed by path, block, old outgoing ordinal, and a three-way mode. -/

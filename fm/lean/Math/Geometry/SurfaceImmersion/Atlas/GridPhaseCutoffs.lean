@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.GridSupportedCutoffs
-import geometry.surface_immersion.atlas.LinearPhaseCutoffBounds
+import Geometry.SurfaceImmersion.Atlas.GridSupportedCutoffs
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseCutoffBounds
 
 namespace OAI
 

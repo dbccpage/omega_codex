@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.assembly.SupportedNeighborhoods
-import geometry.isometric_immersion.assembly.SupportedMetricJets
+import Geometry.IsometricImmersion.Assembly.SupportedNeighborhoods
+import Geometry.IsometricImmersion.Assembly.SupportedMetricJets
 import Mathlib.Topology.Closure
 
 namespace OAI

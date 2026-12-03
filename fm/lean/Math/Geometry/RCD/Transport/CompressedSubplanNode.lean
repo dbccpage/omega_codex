@@ -1,5 +1,5 @@
-import geometry.rcd.transport.OptimalInitialSubmeasure
-import geometry.rcd.coordinates.NormalizedOptimalSubplan
+import Geometry.RCD.Transport.OptimalInitialSubmeasure
+import Geometry.RCD.Coordinates.NormalizedOptimalSubplan
 
 namespace OAI
 

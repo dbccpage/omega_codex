@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.NatDiv
-import computability.vertex_cover.machines.TableBase
+import Computability.VertexCover.Machines.NatDiv
+import Computability.VertexCover.Machines.TableBase
 
 namespace OAI
 

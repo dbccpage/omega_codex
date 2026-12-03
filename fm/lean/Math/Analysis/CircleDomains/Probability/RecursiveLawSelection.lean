@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.RecursiveLawConstruction
-import analysis.circle_domains.selection.FirstUncountableRecursion
+import Analysis.CircleDomains.Probability.RecursiveLawConstruction
+import Analysis.CircleDomains.Selection.FirstUncountableRecursion
 
 namespace OAI
 

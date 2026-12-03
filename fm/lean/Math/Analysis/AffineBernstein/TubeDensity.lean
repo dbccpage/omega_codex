@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.TubeFrame
+import Analysis.AffineBernstein.TubeFrame
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalSchwartzKernel
-import analysis.riesz_rectifiability.rigidity.FourierMeanZeroTests
+import Analysis.RieszRectifiability.Rigidity.FractionalSchwartzKernel
+import Analysis.RieszRectifiability.Rigidity.FourierMeanZeroTests
 
 namespace OAI
 

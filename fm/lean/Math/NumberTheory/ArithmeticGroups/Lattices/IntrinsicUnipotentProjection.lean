@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ambient.UnipotentProductData
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.UnipotentProductData
 
 /-! # Intrinsic Unipotent Projection -/
 

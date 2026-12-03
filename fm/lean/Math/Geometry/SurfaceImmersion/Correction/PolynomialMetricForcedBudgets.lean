@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialSupportedModeBudgets
-import geometry.surface_immersion.correction.UniformLinearChartedMeanData
+import Geometry.SurfaceImmersion.Correction.PolynomialSupportedModeBudgets
+import Geometry.SurfaceImmersion.Correction.UniformLinearChartedMeanData
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafOuterNativeReferences
-import algorithms.subexponential_sat.sqrt_log.LeafOuterNativePrecision
-import algorithms.subexponential_sat.sqrt_log.LeafOuterNativeExport
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterNativeReferences
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterNativePrecision
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterNativeExport
 
 namespace OAI.Algorithms
 

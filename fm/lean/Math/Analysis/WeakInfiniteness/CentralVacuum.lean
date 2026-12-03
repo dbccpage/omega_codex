@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.CentralState
+import Analysis.WeakInfiniteness.CentralState
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UniformPhysicalVisitBounds
+import Combinatorics.Progressions.Estimates.UniformPhysicalVisitBounds
 
 namespace OAI
 

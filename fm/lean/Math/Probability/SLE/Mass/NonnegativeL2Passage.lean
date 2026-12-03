@@ -1,4 +1,4 @@
-import probability.sle.ExponentialMartingales
+import Probability.SLE.ExponentialMartingales
 
 namespace OAI
 

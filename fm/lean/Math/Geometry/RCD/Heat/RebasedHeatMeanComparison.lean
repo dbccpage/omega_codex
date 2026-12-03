@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.UniformHeatMeanComparison
-import geometry.rcd.heat.HeatGramRebase
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.UniformHeatMeanComparison
+import Geometry.RCD.Heat.HeatGramRebase
 
 namespace OAI
 

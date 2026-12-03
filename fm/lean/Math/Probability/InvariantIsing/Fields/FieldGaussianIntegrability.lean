@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldGaussianTransformLaw
-import probability.ising_perceptron.GaussianIntegration
+import Probability.InvariantIsing.Fields.FieldGaussianTransformLaw
+import Probability.IsingPerceptron.GaussianIntegration
 
 namespace OAI
 

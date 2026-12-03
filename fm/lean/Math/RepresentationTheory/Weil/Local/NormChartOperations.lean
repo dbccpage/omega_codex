@@ -1,5 +1,5 @@
-import representation_theory.weil.local.QuadraticNormAt
-import representation_theory.weil.local.SquareBall
+import RepresentationTheory.Weil.Local.QuadraticNormAt
+import RepresentationTheory.Weil.Local.SquareBall
 
 /-! # Norm Chart Operations -/
 

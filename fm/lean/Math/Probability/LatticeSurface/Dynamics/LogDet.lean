@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.dynamics.JacobianIdentity
-import probability.lattice_surface.dynamics.MatrixJacobi
+import Probability.LatticeSurface.Dynamics.JacobianIdentity
+import Probability.LatticeSurface.Dynamics.MatrixJacobi
 
 namespace OAI
 

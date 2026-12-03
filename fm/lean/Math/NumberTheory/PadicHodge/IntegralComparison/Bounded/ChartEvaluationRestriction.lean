@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.ChartEvaluationCoordinates
-import number_theory.padic_hodge.integral_comparison.bounded.IncomingChartRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ChartEvaluationCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.IncomingChartRestriction
 
 /-! # Chart Evaluation Restriction -/
 

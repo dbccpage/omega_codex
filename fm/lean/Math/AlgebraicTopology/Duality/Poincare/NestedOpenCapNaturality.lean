@@ -1,7 +1,7 @@
-import algebraic_topology.duality.poincare.CanonicalCapNaturality
-import algebraic_topology.duality.poincare.CompactSupportOpen
-import algebraic_topology.duality.poincare.CompactSupportOpenUnion
-import algebraic_topology.duality.poincare.RationalSingularOpenUnion
+import AlgebraicTopology.Duality.Poincare.CanonicalCapNaturality
+import AlgebraicTopology.Duality.Poincare.CompactSupportOpen
+import AlgebraicTopology.Duality.Poincare.CompactSupportOpenUnion
+import AlgebraicTopology.Duality.Poincare.RationalSingularOpenUnion
 
 /-! # Nested Open Cap Naturality -/
 

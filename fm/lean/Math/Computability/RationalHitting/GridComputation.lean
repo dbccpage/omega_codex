@@ -1,4 +1,4 @@
-import computability.rational_hitting.MatrixComputation
+import Computability.RationalHitting.MatrixComputation
 
 namespace OAI
 

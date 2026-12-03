@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.Incidence
-import algebraic_geometry.hilbert_scheme.presentations.normalized.KernelBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.Incidence
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.KernelBaseChange
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 
 /-! # Generated Images -/

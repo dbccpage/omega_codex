@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.SchemeHolomorphicLocalBases
-import algebraic_geometry.comparison.betti.affine.RegularChartRestriction
+import AlgebraicGeometry.Comparison.Betti.SchemeHolomorphicLocalBases
+import AlgebraicGeometry.Comparison.Betti.Affine.RegularChartRestriction
 
 /-! # Scheme Holomorphic Basis Neighborhoods -/
 

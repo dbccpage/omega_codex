@@ -1,9 +1,9 @@
-import computability.vpvnp.PairSimulationShrinkMapRowRetention
-import computability.vpvnp.PairSimulationShrinkMapTermReadback
-import computability.vpvnp.PairSimulationShrinkMapVertexMemory
-import computability.vpvnp.CompressorCompiledResident
-import computability.vpvnp.CompressorShrinkHistoryDirectory
-import computability.vpvnp.CompressorShrinkScoreOperands
+import Computability.VPVNP.PairSimulationShrinkMapRowRetention
+import Computability.VPVNP.PairSimulationShrinkMapTermReadback
+import Computability.VPVNP.PairSimulationShrinkMapVertexMemory
+import Computability.VPVNP.CompressorCompiledResident
+import Computability.VPVNP.CompressorShrinkHistoryDirectory
+import Computability.VPVNP.CompressorShrinkScoreOperands
 
 /-!
 # The actual compiled shrinking map source at a selected vertex

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveLinkedEvaluatorCount
+import Computability.VPVNP.LiveLinkedEvaluatorCount
 
 /-!
 # Physical allocation for the linked evaluator routes

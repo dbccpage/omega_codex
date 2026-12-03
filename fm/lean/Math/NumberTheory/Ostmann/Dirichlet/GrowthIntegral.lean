@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.GrowthBase
+import NumberTheory.Ostmann.Dirichlet.GrowthBase
 
 namespace OAI
 

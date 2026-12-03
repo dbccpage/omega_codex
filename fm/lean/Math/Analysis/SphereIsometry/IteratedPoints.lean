@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.SubdivisionData
-import analysis.sphere_isometry.BarycentricPoints
+import Analysis.SphereIsometry.SubdivisionData
+import Analysis.SphereIsometry.BarycentricPoints
 
 namespace OAI
 

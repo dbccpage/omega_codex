@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.RawStableHistory
-import number_theory.jacobsthal.probability.ArrivalKernelGeometry
+import NumberTheory.Jacobsthal.Paths.RawStableHistory
+import NumberTheory.Jacobsthal.Probability.ArrivalKernelGeometry
 
 namespace OAI
 

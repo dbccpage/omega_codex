@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.FormRestriction
-import algebraic_geometry.comparison.betti.DisjointDerivedHom
+import AlgebraicGeometry.Comparison.Betti.Algebraic.FormRestriction
+import AlgebraicGeometry.Comparison.Betti.DisjointDerivedHom
 
 /-! # Open Cohomology -/
 

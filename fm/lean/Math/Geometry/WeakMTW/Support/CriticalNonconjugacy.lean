@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.support.FiniteActiveGraph
-import geometry.weak_mtw.variations.HullNonconjugacy
+import Geometry.WeakMTW.Support.FiniteActiveGraph
+import Geometry.WeakMTW.Variations.HullNonconjugacy
 
 namespace OAI
 

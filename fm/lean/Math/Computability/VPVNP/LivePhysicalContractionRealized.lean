@@ -1,5 +1,5 @@
-import computability.vpvnp.LivePhysicalContraction
-import computability.vpvnp.GroupIncidentContraction
+import Computability.VPVNP.LivePhysicalContraction
+import Computability.VPVNP.GroupIncidentContraction
 
 /-!
 # Two live modes on actual RAM link assignments

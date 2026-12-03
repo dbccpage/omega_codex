@@ -1,4 +1,4 @@
-import algebra.determinantal.RankTransfer
+import Algebra.Determinantal.RankTransfer
 
 namespace OAI
 

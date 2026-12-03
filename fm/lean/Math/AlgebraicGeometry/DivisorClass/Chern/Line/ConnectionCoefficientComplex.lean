@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.TensorGradientCoordinates
-import algebraic_geometry.divisor_class.chern.line.EnergyExpansion
+import AlgebraicGeometry.DivisorClass.Chern.TensorGradientCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Line.EnergyExpansion
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
-import algebraic_geometry.divisor_class.chern.OneCovectorCurvature
+import AlgebraicGeometry.DivisorClass.Chern.OneCovectorCurvature
 
 /-! # Connection Coefficient Complex -/
 

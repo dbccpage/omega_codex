@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.ExtendedCombinedMean
-import geometry.surface_immersion.correction.FixedMeanSubstitution
+import Geometry.SurfaceImmersion.Correction.ExtendedCombinedMean
+import Geometry.SurfaceImmersion.Correction.FixedMeanSubstitution
 
 namespace OAI
 

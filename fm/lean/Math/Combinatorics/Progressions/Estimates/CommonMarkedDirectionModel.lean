@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CommonMarkedDirectionCoordinates
-import combinatorics.progressions.lattices.MarkedDirectionLatticeScale
+import Combinatorics.Progressions.Geometry.CommonMarkedDirectionCoordinates
+import Combinatorics.Progressions.Lattices.MarkedDirectionLatticeScale
 
 namespace OAI
 

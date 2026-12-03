@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global.Deformation
-import algebraic_geometry.divisors.line_bundles.SpecialFiberLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Global.Deformation
+import AlgebraicGeometry.Divisors.LineBundles.SpecialFiberLocalization
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Special Fiber -/

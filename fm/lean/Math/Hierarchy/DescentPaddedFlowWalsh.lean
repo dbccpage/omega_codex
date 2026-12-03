@@ -1,5 +1,5 @@
-import hierarchy.DescentPaddedFlowChips
-import hierarchy.DescentPackedFlowWalsh
+import Hierarchy.DescentPaddedFlowChips
+import Hierarchy.DescentPackedFlowWalsh
 
 namespace OAI
 /-! # Authentic old signed arrays on one public host and port rectangle -/

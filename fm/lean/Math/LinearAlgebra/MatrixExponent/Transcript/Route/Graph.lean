@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.tagged.SortBack
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.install.Weight
-import linear_algebra.matrix_exponent.transcript.route.Restore
-import linear_algebra.matrix_exponent.transcript.route.Choices
-import linear_algebra.matrix_exponent.transcript.ram.Calls
-import linear_algebra.matrix_exponent.transcript.Cost
-import linear_algebra.matrix_exponent.shaving.Defs
+import LinearAlgebra.MatrixExponent.Tagged.SortBack
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Install.Weight
+import LinearAlgebra.MatrixExponent.Transcript.Route.Restore
+import LinearAlgebra.MatrixExponent.Transcript.Route.Choices
+import LinearAlgebra.MatrixExponent.Transcript.RAM.Calls
+import LinearAlgebra.MatrixExponent.Transcript.Cost
+import LinearAlgebra.MatrixExponent.Shaving.Defs
 
 /-! # Verifying a deterministic controller on two named tapes -/
 

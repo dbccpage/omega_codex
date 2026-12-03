@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.sphere.print.Pins
-import linear_algebra.matrix_exponent.sphere.order.History
-import linear_algebra.matrix_exponent.sphere.layout.Host
-import linear_algebra.matrix_exponent.sphere.panel.Wave
+import LinearAlgebra.MatrixExponent.Sphere.Print.Pins
+import LinearAlgebra.MatrixExponent.Sphere.Order.History
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Host
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
 
 /-! Recover adjacency from the two node addresses and data local to their roots. -/
 

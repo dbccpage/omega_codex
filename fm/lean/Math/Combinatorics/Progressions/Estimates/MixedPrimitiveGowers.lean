@@ -1,10 +1,10 @@
-import combinatorics.progressions.dynamics.MixedCyclicErrorBudget
-import combinatorics.progressions.estimates.MixedFrozenMiddleRows
-import combinatorics.progressions.estimates.MixedPreciseSampledExchange
-import combinatorics.progressions.estimates.MixedRootCyclicComparison
-import combinatorics.progressions.estimates.NativeResidualCrossInduction
-import combinatorics.progressions.estimates.NativeSeparatedSumIntervals
-import combinatorics.progressions.geometry.MixedProfileCoordinates
+import Combinatorics.Progressions.Dynamics.MixedCyclicErrorBudget
+import Combinatorics.Progressions.Estimates.MixedFrozenMiddleRows
+import Combinatorics.Progressions.Estimates.MixedPreciseSampledExchange
+import Combinatorics.Progressions.Estimates.MixedRootCyclicComparison
+import Combinatorics.Progressions.Estimates.NativeResidualCrossInduction
+import Combinatorics.Progressions.Estimates.NativeSeparatedSumIntervals
+import Combinatorics.Progressions.Geometry.MixedProfileCoordinates
 
 namespace OAI
 

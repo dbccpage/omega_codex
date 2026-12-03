@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousAngularDimension
-import mathematical_physics.defocusing_nls.profile.RadialUniformModeLine
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousAngularDimension
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformModeLine
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinarySourceSelectorBounds
-import combinatorics.edit_approximation.queries.QueryReadBoundIrrelevance
+import Combinatorics.EditApproximation.Binary.BinarySourceSelectorBounds
+import Combinatorics.EditApproximation.Queries.QueryReadBoundIrrelevance
 
 namespace OAI
 

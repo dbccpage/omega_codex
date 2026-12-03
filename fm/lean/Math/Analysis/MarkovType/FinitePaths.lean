@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteChains
+import Analysis.MarkovType.FiniteChains
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Fin.Rev

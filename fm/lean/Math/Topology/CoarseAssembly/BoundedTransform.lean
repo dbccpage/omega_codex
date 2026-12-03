@@ -1,7 +1,7 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.CayleyContinuity
-import topology.coarse_assembly.CayleyNormControl
-import topology.coarse_assembly.CycleCompactPerturbation
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.CayleyContinuity
+import Topology.CoarseAssembly.CayleyNormControl
+import Topology.CoarseAssembly.CycleCompactPerturbation
 import Mathlib.Tactic.Module
 
 namespace OAI

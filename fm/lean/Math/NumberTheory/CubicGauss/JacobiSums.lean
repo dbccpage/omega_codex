@@ -1,7 +1,7 @@
 import Mathlib
-import number_theory.cubic_gauss.Conjugation
-import number_theory.cubic_gauss.PrimaryFactors
-import number_theory.cubic_gram.Jacobi
+import NumberTheory.CubicGauss.Conjugation
+import NumberTheory.CubicGauss.PrimaryFactors
+import NumberTheory.CubicGram.Jacobi
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import information_theory.entanglement.CombinatorialOrder
-import information_theory.entanglement.ParityObstruction
+import InformationTheory.Entanglement.CombinatorialOrder
+import InformationTheory.Entanglement.ParityObstruction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.AlgebraicPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeCoherence
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
+import ArithmeticGeometry.Descent.CMVariety.AlgebraicPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeCoherence
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
 
 /-! # Abelian Fiber -/
 

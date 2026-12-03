@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.TensorCalculus
-import analysis.free_words.TensorLieSpan
+import Analysis.FreeWords.TensorCalculus
+import Analysis.FreeWords.TensorLieSpan
 
 namespace OAI
 

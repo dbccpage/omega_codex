@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenCatalogProgram
+import Computability.BorderVNP.ShortenCatalogProgram
 
 /-!
 # One physical shortening epoch over a finite path of prepared catalogs

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.RepairResiduals
+import Combinatorics.ContingencyTables.Sampling.RepairResiduals
 
 namespace OAI
 

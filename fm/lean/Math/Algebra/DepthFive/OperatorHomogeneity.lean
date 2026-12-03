@@ -1,4 +1,4 @@
-import algebra.depth_five.MixedOperator
+import Algebra.DepthFive.MixedOperator
 
 namespace OAI
 

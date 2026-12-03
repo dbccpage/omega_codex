@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeOppositeConjugation
-import number_theory.cubic_moment.theta.CubicThetaPrimeDilationCoordinates
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeOppositeConjugation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDilationCoordinates
 
 namespace OAI
 

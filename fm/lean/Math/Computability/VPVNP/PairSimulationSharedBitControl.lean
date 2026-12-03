@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationFinalBitScan
-import computability.vpvnp.PairSimulationWorkerControl
+import Computability.VPVNP.PairSimulationFinalBitScan
+import Computability.VPVNP.PairSimulationWorkerControl
 
 /-!
 # Shared-bit frames along partial native runs

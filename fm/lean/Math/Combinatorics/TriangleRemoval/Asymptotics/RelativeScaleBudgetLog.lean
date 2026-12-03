@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.RelativeScaleBudget
+import Combinatorics.TriangleRemoval.Process.RelativeScaleBudget
 
 namespace OAI
 

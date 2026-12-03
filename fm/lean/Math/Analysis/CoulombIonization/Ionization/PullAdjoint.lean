@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Pull
+import Analysis.CoulombIonization.Fermionic.Pull
 
 namespace OAI
 

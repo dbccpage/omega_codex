@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 import Mathlib.Probability.ProbabilityMassFunction.Integrals
-import combinatorics.progressions.estimates.FiniteDependentPMFBind
+import Combinatorics.Progressions.Estimates.FiniteDependentPMFBind
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.MarkedProduct
-import number_theory.dirichlet_l.detector.MarkedRational
+import NumberTheory.DirichletL.Detector.MarkedProduct
+import NumberTheory.DirichletL.Detector.MarkedRational
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

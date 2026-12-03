@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRoundSource
-import computability.border_vnp.ShortenPublicSegmentStage
+import Computability.BorderVNP.PackedRoundSource
+import Computability.BorderVNP.ShortenPublicSegmentStage
 
 /-! # Concrete virtual sites for the old-band serializer
 

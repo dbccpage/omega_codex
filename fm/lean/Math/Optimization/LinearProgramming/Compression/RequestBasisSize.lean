@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.RequestNative
-import optimization.linear_programming.compression.AffineRows
-import optimization.linear_programming.lattice.ShortSelectorSize
+import Optimization.LinearProgramming.Compression.RequestNative
+import Optimization.LinearProgramming.Compression.AffineRows
+import Optimization.LinearProgramming.Lattice.ShortSelectorSize
 
 /-! Global encoded size of the reduced graph basis. This bound covers the rows the
 request scan rejects, in addition to the small row it may return. -/

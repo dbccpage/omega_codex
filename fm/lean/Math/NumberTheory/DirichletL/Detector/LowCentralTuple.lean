@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowPhysicalInverseBound
-import number_theory.dirichlet_l.detector.LowUnselectedMass
+import NumberTheory.DirichletL.Detector.LowPhysicalInverseBound
+import NumberTheory.DirichletL.Detector.LowUnselectedMass
 
 namespace OAI
 

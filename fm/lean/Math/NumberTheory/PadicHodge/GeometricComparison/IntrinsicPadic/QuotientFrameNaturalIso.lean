@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.QuotientFrameNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PrincipalComplex
-import number_theory.padic_hodge.geometric_comparison.IsoConjugation
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.QuotientFrameNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PrincipalComplex
+import NumberTheory.PadicHodge.GeometricComparison.IsoConjugation
 
 /-! # Quotient Frame Natural Iso -/
 

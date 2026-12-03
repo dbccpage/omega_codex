@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HistoryPolynomialSpecialization
-import number_theory.ostmann.characters.NormalizedFourierProfile
+import NumberTheory.Ostmann.Construction.HistoryPolynomialSpecialization
+import NumberTheory.Ostmann.Characters.NormalizedFourierProfile
 
 namespace OAI
 

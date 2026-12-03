@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionLocalTables
-import computability.near_square_root.SynchronizedSlotTable
+import Computability.NearSquareRoot.PrecisionLocalTables
+import Computability.NearSquareRoot.SynchronizedSlotTable
 
 /-! # Physical coefficient selection for the compiled local Fourier word -/
 

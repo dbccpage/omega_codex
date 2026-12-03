@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorPassIntervalData
-import computability.vpvnp.PairSimulationWorkspacePrefix
+import Computability.VPVNP.CompressorPassIntervalData
+import Computability.VPVNP.PairSimulationWorkspacePrefix
 
 /-! # The physical selector interval and its row-specific source clock -/
 

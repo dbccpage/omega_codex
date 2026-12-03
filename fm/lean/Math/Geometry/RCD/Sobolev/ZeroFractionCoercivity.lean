@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LocalZeroSetCoercivity
+import Geometry.RCD.Sobolev.LocalZeroSetCoercivity
 
 namespace OAI
 

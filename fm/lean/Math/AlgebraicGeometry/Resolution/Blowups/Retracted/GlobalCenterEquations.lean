@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.Chart
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.Chart
 
 /-! # Global Center Equations -/
 

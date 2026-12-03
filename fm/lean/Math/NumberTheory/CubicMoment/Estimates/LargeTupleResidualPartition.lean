@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargeTupleOrdinarySum
+import NumberTheory.CubicMoment.Estimates.LargeTupleOrdinarySum
 
 namespace OAI
 

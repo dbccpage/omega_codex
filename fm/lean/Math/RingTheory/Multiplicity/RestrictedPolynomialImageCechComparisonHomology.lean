@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.GradedChartCochains
+import RingTheory.Multiplicity.GradedChartCochains
 
 namespace OAI
 

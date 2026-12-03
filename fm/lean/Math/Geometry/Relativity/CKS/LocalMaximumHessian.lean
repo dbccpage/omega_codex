@@ -1,4 +1,4 @@
-import geometry.relativity.cks.InducedMetric
+import Geometry.Relativity.CKS.InducedMetric
 
 namespace OAI
 

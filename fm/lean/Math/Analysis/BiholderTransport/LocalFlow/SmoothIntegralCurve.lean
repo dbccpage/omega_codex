@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.local_flow.MIntegralCurveUniformInvariant
+import Analysis.BiholderTransport.LocalFlow.MIntegralCurveUniformInvariant
 
 namespace OAI
 

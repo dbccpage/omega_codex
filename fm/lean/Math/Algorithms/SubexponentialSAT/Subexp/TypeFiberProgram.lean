@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.TypeBitFilter
-import algorithms.subexponential_sat.subexp.TypeIndexProgram
-import algorithms.subexponential_sat.subexp.TypeEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.TypeBitFilter
+import Algorithms.SubexponentialSAT.Subexp.TypeIndexProgram
+import Algorithms.SubexponentialSAT.Subexp.TypeEnumeration
 
 namespace OAI.Algorithms
 

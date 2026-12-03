@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularBalancedFullSmoothFactor
-import number_theory.cubic_moment.estimates.SmoothShortFamily
-import number_theory.cubic_moment.estimates.AllShortMoments
+import NumberTheory.CubicMoment.Angular.AngularBalancedFullSmoothFactor
+import NumberTheory.CubicMoment.Estimates.SmoothShortFamily
+import NumberTheory.CubicMoment.Estimates.AllShortMoments
 
 namespace OAI
 

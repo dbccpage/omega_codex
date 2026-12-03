@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.FrequencyExposureLeaves
-import number_theory.ostmann.characters.TemplateFrequencyConstraint
+import NumberTheory.Ostmann.Characters.FrequencyExposureLeaves
+import NumberTheory.Ostmann.Characters.TemplateFrequencyConstraint
 
 namespace OAI
 

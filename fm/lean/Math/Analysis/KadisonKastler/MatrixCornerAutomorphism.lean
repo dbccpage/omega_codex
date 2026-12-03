@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixFixedCorners
+import Analysis.KadisonKastler.MatrixFixedCorners
 
 namespace OAI
 

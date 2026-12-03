@@ -1,4 +1,4 @@
-import combinatorics.square_difference.SmallRoots
+import Combinatorics.SquareDifference.SmallRoots
 
 namespace OAI
 

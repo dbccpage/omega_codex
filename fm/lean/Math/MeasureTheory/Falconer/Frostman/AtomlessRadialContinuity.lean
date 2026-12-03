@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.FiniteRadialContinuity
+import MeasureTheory.Falconer.Radial.FiniteRadialContinuity
 
 namespace OAI
 

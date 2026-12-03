@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.InactiveAxisScale
-import combinatorics.progressions.polynomial.PrincipalMonomialScale
+import Combinatorics.Progressions.Estimates.InactiveAxisScale
+import Combinatorics.Progressions.Polynomial.PrincipalMonomialScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.Model
-import representation_theory.foulkes_howe.AlgebraEvaluation
+import RepresentationTheory.FoulkesHowe.Model
+import RepresentationTheory.FoulkesHowe.AlgebraEvaluation
 
 namespace OAI
 

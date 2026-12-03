@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.CurvePhaseCriticalValues
+import Geometry.SurfaceImmersion.Atlas.CurvePhaseCriticalValues
 
 namespace OAI
 

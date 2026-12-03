@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.PositiveSingular
-import analysis.biholder_transport.linear_algebra.JoinOperator
-import analysis.biholder_transport.duality.DualFactor
+import Analysis.BiholderTransport.LinearAlgebra.PositiveSingular
+import Analysis.BiholderTransport.LinearAlgebra.JoinOperator
+import Analysis.BiholderTransport.Duality.DualFactor
 
 namespace OAI
 

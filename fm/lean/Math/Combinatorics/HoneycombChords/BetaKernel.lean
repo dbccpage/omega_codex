@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.PositiveJets
-import combinatorics.honeycomb_chords.HyperbolicTransform
+import Combinatorics.HoneycombChords.PositiveJets
+import Combinatorics.HoneycombChords.HyperbolicTransform
 
 namespace OAI
 

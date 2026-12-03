@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ThetaBall
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.BallCharacter
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.GlobalFrames
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ThetaBall
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.BallCharacter
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.GlobalFrames
 
 /-! # Theta Ball -/
 

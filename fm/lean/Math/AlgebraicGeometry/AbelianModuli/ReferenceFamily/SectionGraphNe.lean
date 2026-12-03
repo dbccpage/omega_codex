@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ProjectiveLocalVectors
-import algebraic_geometry.abelian_moduli.reference_family.SectionComparisonGauges
-import algebraic_geometry.divisor_class.chern.holomorphic.OpenExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProjectiveLocalVectors
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SectionComparisonGauges
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OpenExtension
 
 /-! # Section Graph Ne -/
 

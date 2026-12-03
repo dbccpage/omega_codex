@@ -1,5 +1,5 @@
-import computability.vpvnp.PermanentEquality
-import computability.vpvnp.PermanentFactors
+import Computability.VPVNP.PermanentEquality
+import Computability.VPVNP.PermanentFactors
 
 /-!
 # Coefficient of a product of equality gadgets

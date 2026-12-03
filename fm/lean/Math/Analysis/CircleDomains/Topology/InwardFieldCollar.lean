@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RegularJordanCollar
-import analysis.circle_domains.topology.PerturbedCurveTangent
+import Analysis.CircleDomains.Topology.RegularJordanCollar
+import Analysis.CircleDomains.Topology.PerturbedCurveTangent
 
 namespace OAI
 

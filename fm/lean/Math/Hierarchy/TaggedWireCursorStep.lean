@@ -1,4 +1,4 @@
-import hierarchy.TaggedWirePrefixCursor
+import Hierarchy.TaggedWirePrefixCursor
 import Batteries.Tactic.OpenPrivate
 
 namespace OAI

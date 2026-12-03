@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.jets.TorusAnnularIntegrability
+import MathematicalPhysics.Boltzmann.Jets.TorusAnnularIntegrability
 
 namespace OAI
 

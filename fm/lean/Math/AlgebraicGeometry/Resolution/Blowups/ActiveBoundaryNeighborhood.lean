@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.LogarithmicEtaleMap
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicEtaleMap
 
 /-! # Active Boundary Neighborhood -/
 

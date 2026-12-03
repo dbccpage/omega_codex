@@ -1,11 +1,11 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPhysicalSaved
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPhysicalBudget
-import number_theory.dirichlet_l.moments.SecondExceptionalCommonSaving
-import number_theory.dirichlet_l.moments.SecondExceptionalPhysicalSaving
-import number_theory.dirichlet_l.moments.SecondDyadicRowSupport
-import number_theory.dirichlet_l.moments.SecondPhysicalBlock
-import number_theory.dirichlet_l.moments.SecondExceptionalKernel
-import number_theory.dirichlet_l.moments.SecondDivisorSupport
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPhysicalSaved
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPhysicalBudget
+import NumberTheory.DirichletL.Moments.SecondExceptionalCommonSaving
+import NumberTheory.DirichletL.Moments.SecondExceptionalPhysicalSaving
+import NumberTheory.DirichletL.Moments.SecondDyadicRowSupport
+import NumberTheory.DirichletL.Moments.SecondPhysicalBlock
+import NumberTheory.DirichletL.Moments.SecondExceptionalKernel
+import NumberTheory.DirichletL.Moments.SecondDivisorSupport
 
 namespace OAI
 

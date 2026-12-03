@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.FunctionMultiplication
+import Analysis.DifferentialForms.Manifold.FunctionMultiplication
 import Mathlib.Topology.Algebra.Support
 
 /-! # Supported Extension -/

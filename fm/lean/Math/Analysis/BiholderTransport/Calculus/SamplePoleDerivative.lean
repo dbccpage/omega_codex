@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.FiberLog
-import analysis.biholder_transport.regularity.GraphInverse
+import Analysis.BiholderTransport.Coordinates.FiberLog
+import Analysis.BiholderTransport.Regularity.GraphInverse
 
 namespace OAI
 

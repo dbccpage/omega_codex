@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SupportedInjectiveGlobalDerived
-import algebraic_geometry.complex_multiplication.GlobalNaturality
-import algebraic_geometry.cohomology.WithSupport
+import AlgebraicGeometry.ComplexMultiplication.SupportedInjectiveGlobalDerived
+import AlgebraicGeometry.ComplexMultiplication.GlobalNaturality
+import AlgebraicGeometry.Cohomology.WithSupport
 
 /-! # Supported Global Hyper Normalization -/
 

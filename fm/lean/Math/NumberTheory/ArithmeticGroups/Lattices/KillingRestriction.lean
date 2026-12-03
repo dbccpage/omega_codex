@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.TraceRestriction
-import number_theory.arithmetic_groups.lattices.KillingScalarDescent
+import NumberTheory.ArithmeticGroups.Lattices.TraceRestriction
+import NumberTheory.ArithmeticGroups.Lattices.KillingScalarDescent
 
 /-! # Killing Restriction -/
 

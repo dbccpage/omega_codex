@@ -1,7 +1,7 @@
-import computability.integer_multiplication.code.Iter
-import computability.near_square_root.BoundedProduct
-import computability.near_square_root.PhysicalWalshAgendaOps
-import computability.integer_multiplication.code.Fold
+import Computability.IntegerMultiplication.Code.Iter
+import Computability.NearSquareRoot.BoundedProduct
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
+import Computability.IntegerMultiplication.Code.Fold
 import Mathlib.Algebra.BigOperators.Intervals
 
 /-! # Running consecutive variable-cost pieces on one ordered stream

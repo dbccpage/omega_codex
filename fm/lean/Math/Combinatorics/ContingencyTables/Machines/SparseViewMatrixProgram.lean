@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.SmallViewLookupProgram
-import combinatorics.contingency_tables.dense.DenseIntegerProgram
-import combinatorics.contingency_tables.transport.DirectedBFSCode
-import combinatorics.matching_count.complexity.TreePolynomialGrid
+import Combinatorics.ContingencyTables.Sampling.SmallViewLookupProgram
+import Combinatorics.ContingencyTables.Dense.DenseIntegerProgram
+import Combinatorics.ContingencyTables.Transport.DirectedBFSCode
+import Combinatorics.MatchingCount.Complexity.TreePolynomialGrid
 
 namespace OAI
 

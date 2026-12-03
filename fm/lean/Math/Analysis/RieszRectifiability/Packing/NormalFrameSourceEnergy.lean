@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.NormalCoordinateTests
-import analysis.riesz_rectifiability.foundations.SourceNormalizedRegionData
+import Analysis.RieszRectifiability.Kernel.NormalCoordinateTests
+import Analysis.RieszRectifiability.Foundations.SourceNormalizedRegionData
 
 namespace OAI
 

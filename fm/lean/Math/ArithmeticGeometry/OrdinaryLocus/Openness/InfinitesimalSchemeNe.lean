@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SquareZero
+import ArithmeticGeometry.OrdinaryLocus.Openness.SquareZero
 import Mathlib.AlgebraicGeometry.Stalk
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 

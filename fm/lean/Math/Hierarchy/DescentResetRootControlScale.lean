@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedFundedScale
-import hierarchy.DescentResetStencilCalendar
-import hierarchy.DescentIssuedRootWidths
+import Hierarchy.DescentNamedFundedScale
+import Hierarchy.DescentResetStencilCalendar
+import Hierarchy.DescentIssuedRootWidths
 
 namespace OAI
 /-! # Common per-group input and projection width of every calendar reset -/

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalLocalLift
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalLocalLift
 
 /-! # Ordinary bank semantics for the local commands
 

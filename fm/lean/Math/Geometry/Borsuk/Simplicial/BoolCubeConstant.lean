@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.simplicial.CharacteristicDegree
-import geometry.borsuk.simplicial.Flip
+import Geometry.Borsuk.Simplicial.CharacteristicDegree
+import Geometry.Borsuk.Simplicial.Flip
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.crossing.TruncatedRadialDots
+import Combinatorics.Crossing.TruncatedRadialDots
 
 namespace OAI
 

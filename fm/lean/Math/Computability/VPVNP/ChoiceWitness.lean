@@ -1,4 +1,4 @@
-import computability.vpvnp.UniversalMachine
+import Computability.VPVNP.UniversalMachine
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fin.Tuple.Basic

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.AnnularCellGap
+import Analysis.RieszRectifiability.Nets.AnnularCellGap
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.FinalAssembly
-import analysis.weak_infiniteness.SeparationCoreSelection
-import analysis.weak_infiniteness.SeparationCoverage
+import Analysis.WeakInfiniteness.FinalAssembly
+import Analysis.WeakInfiniteness.SeparationCoreSelection
+import Analysis.WeakInfiniteness.SeparationCoverage
 
 namespace OAI
 

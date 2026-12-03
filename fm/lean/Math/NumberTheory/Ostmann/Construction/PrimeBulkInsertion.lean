@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternBulkIdentity
-import number_theory.ostmann.construction.UnitPrimeCellSupport
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkIdentity
+import NumberTheory.Ostmann.Construction.UnitPrimeCellSupport
 
 namespace OAI
 

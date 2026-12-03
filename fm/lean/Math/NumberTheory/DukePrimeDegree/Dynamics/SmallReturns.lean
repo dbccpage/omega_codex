@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.SmallCentralizer
+import NumberTheory.DukePrimeDegree.Dynamics.SmallCentralizer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionFractionSize
+import Combinatorics.ContingencyTables.Counting.CompanionFractionSize
 
 namespace OAI
 

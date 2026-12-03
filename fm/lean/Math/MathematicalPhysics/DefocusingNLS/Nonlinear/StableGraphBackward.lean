@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphSequence
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphSequence
 import Mathlib.Topology.Algebra.InfiniteSum.Module
 
 namespace OAI

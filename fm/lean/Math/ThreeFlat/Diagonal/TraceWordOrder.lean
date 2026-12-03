@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceWordTests
+import ThreeFlat.Diagonal.TraceWordTests
 
 namespace OAI
 /-! # An unsigned comparator built from Boolean expressions -/

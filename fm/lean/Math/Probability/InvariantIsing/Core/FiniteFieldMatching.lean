@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinGroupSlice
+import Probability.InvariantIsing.Fields.SpinGroupSlice
 import Mathlib.Logic.Equiv.Fintype
 
 namespace OAI

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GrowthLayerWitnessRestrictions
+import SetTheory.PartitionPrinciple.Forcing.GrowthLayerWitnessRestrictions
 
 namespace OAI
 

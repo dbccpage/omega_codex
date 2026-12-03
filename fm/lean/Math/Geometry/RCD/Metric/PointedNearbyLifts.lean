@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PointedLiftDistances
+import Geometry.RCD.Metric.PointedLiftDistances
 
 namespace OAI
 

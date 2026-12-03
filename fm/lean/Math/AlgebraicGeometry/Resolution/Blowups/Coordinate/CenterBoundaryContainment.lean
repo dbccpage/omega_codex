@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.AuxiliaryCoefficientReduction
+import AlgebraicGeometry.Resolution.Blowups.Boundary.AuxiliaryCoefficientReduction
 
 /-! # Center Boundary Containment -/
 

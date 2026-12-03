@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.PoincareDetection
+import AlgebraicGeometry.Picard.Homomorphisms.PoincareDetection
 
 /-! # Dual Picard -/
 

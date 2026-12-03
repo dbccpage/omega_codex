@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.SmoothLocus
-import algebraic_geometry.cycle_class.thom.normalization_divisor.Pushforward
-import algebraic_geometry.cycle_class.thom.open.Principal
+import AlgebraicGeometry.CycleClass.Thom.Normalization.SmoothLocus
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.Pushforward
+import AlgebraicGeometry.CycleClass.Thom.Open.Principal
 
 /-! # Smooth Normalization Divisor -/
 

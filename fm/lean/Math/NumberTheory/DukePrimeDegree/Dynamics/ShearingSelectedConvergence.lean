@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingWindowControl
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingWindowControl
 
 namespace OAI
 

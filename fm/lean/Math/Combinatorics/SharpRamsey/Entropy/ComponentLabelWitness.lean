@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.ExternalMass
+import Combinatorics.SharpRamsey.Entropy.ExternalMass
 
 namespace OAI
 

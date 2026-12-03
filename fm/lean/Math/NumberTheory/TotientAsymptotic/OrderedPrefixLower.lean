@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.OrderedTranslateVolume
-import number_theory.totient_asymptotic.OrderedShiftBudget
+import NumberTheory.TotientAsymptotic.OrderedTranslateVolume
+import NumberTheory.TotientAsymptotic.OrderedShiftBudget
 
 namespace OAI
 

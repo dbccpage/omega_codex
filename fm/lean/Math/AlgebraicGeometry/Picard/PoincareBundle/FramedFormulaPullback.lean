@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.BilinearPullback
-import algebraic_geometry.picard.poincare_bundle.tensor.LinePullback
-import algebraic_geometry.picard.poincare_bundle.tensor.LineBundles
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.BilinearPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LinePullback
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineBundles
 
 /-! # Framed Formula Pullback -/
 

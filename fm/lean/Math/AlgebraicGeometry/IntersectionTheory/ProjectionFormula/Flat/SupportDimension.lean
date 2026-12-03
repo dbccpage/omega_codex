@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.NestedSupportCoheight
-import algebraic_geometry.intersection_theory.projection_formula.generic.SmoothMorphism
-import algebraic_geometry.intersection_theory.projection_formula.flat.ImageCodimension
-import algebraic_geometry.intersection_theory.projection_formula.support.Map
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedSupportCoheight
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.SmoothMorphism
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Flat.ImageCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Map
 
 /-! # Support Dimension -/
 

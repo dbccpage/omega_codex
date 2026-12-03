@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.RegularTreeExtension
-import computability.degree_rigidity.cohen_forcing.CohenAbsorptionTree
+import Computability.DegreeRigidity.SetModels.RegularTreeExtension
+import Computability.DegreeRigidity.CohenForcing.CohenAbsorptionTree
 
 namespace OAI
 

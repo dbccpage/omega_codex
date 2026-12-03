@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideControlProgram
+import Hierarchy.TaggedWideControlProgram
 
 namespace OAI
 /-! # Fixed address and bit projections from the paid controller's dense readout -/

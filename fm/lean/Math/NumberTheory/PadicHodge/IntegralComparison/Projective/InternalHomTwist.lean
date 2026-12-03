@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.LineInternalHomTensor
-import algebraic_geometry.sheaf_cohomology.projective.PairedTwistEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.LineInternalHomTensor
+import AlgebraicGeometry.SheafCohomology.Projective.PairedTwistEquivalence
 
 /-! # Internal Hom Twist -/
 

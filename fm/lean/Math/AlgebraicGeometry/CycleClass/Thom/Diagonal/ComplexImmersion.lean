@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.diagonal.Ambient
-import algebraic_geometry.cycle_class.thom.scheme.ClosedImmersion
-import algebraic_geometry.cycle_class.thom.closed.ImmersionOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.Ambient
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedImmersion
+import AlgebraicGeometry.CycleClass.Thom.Closed.ImmersionOpenRestriction
 
 /-! # Complex Immersion -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.PairOrbit
-import analysis.laughlin_fock.RelativeTransfer
+import Analysis.LaughlinFock.PairOrbit
+import Analysis.LaughlinFock.RelativeTransfer
 
 namespace OAI
 

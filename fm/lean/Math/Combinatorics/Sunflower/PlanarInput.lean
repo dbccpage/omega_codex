@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.EveryField
-import linear_algebra.spectral_books.BinaryJointConvexity
-import linear_algebra.spectral_books.GridCubeExtension
+import LinearAlgebra.SpectralBooks.EveryField
+import LinearAlgebra.SpectralBooks.BinaryJointConvexity
+import LinearAlgebra.SpectralBooks.GridCubeExtension
 
 /-! # A single complex spectral point for a finite planar placement -/
 

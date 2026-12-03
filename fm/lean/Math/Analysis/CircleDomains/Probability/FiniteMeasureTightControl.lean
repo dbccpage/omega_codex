@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.MeasureQuadraticSum
+import Analysis.CircleDomains.Probability.MeasureQuadraticSum
 import Mathlib.MeasureTheory.Measure.Prokhorov
 
 namespace OAI

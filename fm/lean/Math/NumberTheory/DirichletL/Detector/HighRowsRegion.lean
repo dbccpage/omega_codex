@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighRowsUnramified
-import number_theory.dirichlet_l.detector.HighEulerRational
+import NumberTheory.DirichletL.Detector.HighRowsUnramified
+import NumberTheory.DirichletL.Detector.HighEulerRational
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.CanonicalColumnNames
+import NumberTheory.TwoPoint.Walks.CanonicalColumnNames
 
 namespace OAI
 

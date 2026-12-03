@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.JacobianDerivationFrame
-import algebraic_geometry.resolution.blowups.etale.Derivation
+import AlgebraicGeometry.Resolution.Blowups.JacobianDerivationFrame
+import AlgebraicGeometry.Resolution.Blowups.Etale.Derivation
 
 /-! # Jacobian Neighborhood -/
 

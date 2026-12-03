@@ -1,4 +1,4 @@
-import geometry.nodal_sets.spectral.SphereSmoothFrameRayleigh
+import Geometry.NodalSets.Spectral.SphereSmoothFrameRayleigh
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.moore.Outer
+import LinearAlgebra.Moore.Outer
 
 /-! The arbitrary-rank-one determinant segment and its exact energy integral. -/
 

@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryStageNumericTape
-import three_flat.ram.HistoryStageSource
-import three_flat.ram.HistoryStagePhysicalBanks
+import ThreeFlat.RAM.HistoryStageNumericTape
+import ThreeFlat.RAM.HistoryStageSource
+import ThreeFlat.RAM.HistoryStagePhysicalBanks
 
 namespace OAI
 /-! # Native selected-stage evaluator for split-affine chart operands -/

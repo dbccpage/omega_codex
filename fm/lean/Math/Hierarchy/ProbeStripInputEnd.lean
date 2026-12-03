@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripFormat
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProbeStripFormat
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Prefix endpoints of the actual purchased and payload strip failure readers -/

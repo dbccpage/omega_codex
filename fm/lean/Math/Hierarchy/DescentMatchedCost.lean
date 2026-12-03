@@ -1,5 +1,5 @@
-import hierarchy.DescentPackingColors
-import hierarchy.DescentWholeItems
+import Hierarchy.DescentPackingColors
+import Hierarchy.DescentWholeItems
 
 namespace OAI
 /-! # Matched bundle mass for a common affine colony coloring -/

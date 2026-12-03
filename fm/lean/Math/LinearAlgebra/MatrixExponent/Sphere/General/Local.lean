@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.sphere.general.Law
-import linear_algebra.matrix_exponent.sphere.general.RawFamily
-import linear_algebra.matrix_exponent.shaving.FieldStage
-import linear_algebra.matrix_exponent.valued.Shared
+import LinearAlgebra.MatrixExponent.Sphere.General.Law
+import LinearAlgebra.MatrixExponent.Sphere.General.RawFamily
+import LinearAlgebra.MatrixExponent.Shaving.FieldStage
+import LinearAlgebra.MatrixExponent.Valued.Shared
 
 /-! # Local concentration over a polynomial-size working field -/
 

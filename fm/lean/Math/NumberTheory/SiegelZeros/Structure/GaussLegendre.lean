@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.GaussSum
-import number_theory.siegel_zeros.determinants.ThetaDivisibility
+import NumberTheory.SiegelZeros.Determinants.ThetaDivisibility
 
 namespace OAI
 

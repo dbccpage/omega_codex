@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.decomposition.StoppedEarlyDivisorMass
-import number_theory.cubic_moment.decomposition.StoppedDivisorMellinTail
-import number_theory.cubic_moment.decomposition.StoppedMellinScale
-import number_theory.cubic_moment.estimates.LowCoreMellinIntegral
+import NumberTheory.CubicMoment.Decomposition.StoppedEarlyDivisorMass
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorMellinTail
+import NumberTheory.CubicMoment.Decomposition.StoppedMellinScale
+import NumberTheory.CubicMoment.Estimates.LowCoreMellinIntegral
 
 namespace OAI
 

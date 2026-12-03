@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledBudget
+import Computability.NearSquareRoot.CRTControlledBudget
 
 /-! # Lifting a packed pass across untouched high fields -/
 

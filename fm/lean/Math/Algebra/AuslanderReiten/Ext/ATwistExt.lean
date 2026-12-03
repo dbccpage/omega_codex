@@ -1,12 +1,12 @@
-import algebra.auslander_reiten.ext.ExtKunnethMap
-import algebra.auslander_reiten.ext.TTensorTwist
-import algebra.auslander_reiten.ext.AExtPolynomial
-import algebra.auslander_reiten.bar.ModuleBarNativeTwist
-import algebra.auslander_reiten.bar.ModuleBarTensorTwist
-import algebra.auslander_reiten.bar.ModuleBarTensorAction
+import Algebra.AuslanderReiten.Ext.ExtKunnethMap
+import Algebra.AuslanderReiten.Ext.TTensorTwist
+import Algebra.AuslanderReiten.Ext.AExtPolynomial
+import Algebra.AuslanderReiten.Bar.ModuleBarNativeTwist
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorTwist
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorAction
 
-import algebra.auslander_reiten.homology.TTwistFactor
-import algebra.auslander_reiten.homology.LinearEquivActionTransfer
+import Algebra.AuslanderReiten.Homology.TTwistFactor
+import Algebra.AuslanderReiten.Homology.LinearEquivActionTransfer
 
 namespace OAI
 

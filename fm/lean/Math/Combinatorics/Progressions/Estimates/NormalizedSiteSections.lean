@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.FiniteMarginalLowDegree
+import Combinatorics.Progressions.Polynomial.FiniteMarginalLowDegree
 
 namespace OAI
 

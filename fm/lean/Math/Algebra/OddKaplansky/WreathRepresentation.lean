@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.WreathFourier
+import Algebra.OddKaplansky.WreathFourier
 
 namespace OAI
 

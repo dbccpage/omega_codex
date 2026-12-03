@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidatePublishedOwners
-import computability.border_vnp.DiagonalReturnedCandidateStages
+import Computability.BorderVNP.DiagonalCandidatePublishedOwners
+import Computability.BorderVNP.DiagonalReturnedCandidateStages
 
 /-! The cells of the original returned candidate read their registered owners after sparse emission. -/
 

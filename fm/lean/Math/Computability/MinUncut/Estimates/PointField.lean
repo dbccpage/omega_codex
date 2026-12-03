@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.CollisionIndicator
-import computability.min_uncut.graphs.VertexInjective
+import Computability.MinUncut.Estimates.CollisionIndicator
+import Computability.MinUncut.Graphs.VertexInjective
 
 namespace OAI
 

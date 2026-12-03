@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.picard.StalkFlatness
-import representation_theory.theta.geometric.AbelianFiberDimension
+import RepresentationTheory.Theta.Geometric.Picard.StalkFlatness
+import RepresentationTheory.Theta.Geometric.AbelianFiberDimension
 
 /-! # Abelian Picard Projection Flatness -/
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.CoareaInput
-import analysis.circle_domains.topology.LevelQuotient
-import analysis.circle_domains.modulus.BandIncidence
+import Analysis.CircleDomains.Sobolev.CoareaInput
+import Analysis.CircleDomains.Topology.LevelQuotient
+import Analysis.CircleDomains.Modulus.BandIncidence
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

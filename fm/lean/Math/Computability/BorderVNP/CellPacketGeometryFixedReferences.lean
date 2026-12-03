@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryLiveOwners
-import computability.border_vnp.CellPacketGeometrySpanShape
+import Computability.BorderVNP.CellPacketGeometryLiveOwners
+import Computability.BorderVNP.CellPacketGeometrySpanShape
 
 /-! # Branch-independent descriptor operands of the live geometry frame
 

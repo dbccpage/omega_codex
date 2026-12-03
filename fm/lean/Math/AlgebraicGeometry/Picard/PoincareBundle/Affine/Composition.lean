@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.TildeComposition
-import algebraic_geometry.picard.poincare_bundle.AdjointComposition
+import AlgebraicGeometry.Picard.PoincareBundle.TildeComposition
+import AlgebraicGeometry.Picard.PoincareBundle.AdjointComposition
 
 /-! # Composition -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalSewEnrichedOuter
-import computability.border_vnp.DiagonalExternalSewGroupedBudget
-import computability.border_vnp.PackedEnrichedHistoryRecords
+import Computability.BorderVNP.DiagonalExternalSewEnrichedOuter
+import Computability.BorderVNP.DiagonalExternalSewGroupedBudget
+import Computability.BorderVNP.PackedEnrichedHistoryRecords
 
 /-! # Exterior cable layout on the histories returned by the enriched site machine -/
 

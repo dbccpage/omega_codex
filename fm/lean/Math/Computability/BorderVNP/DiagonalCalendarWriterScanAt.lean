@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarPinnedWriterInputs
-import computability.border_vnp.DiagonalCalendarPublishedPin
-import computability.border_vnp.DiagonalFrozenHeaderTransport
-import computability.border_vnp.DiagonalCalendarWriterTopology
-import computability.border_vnp.DiagonalCalendarWriterDestinations
-import computability.border_vnp.DiagonalCalendarWriterEntry
-import computability.border_vnp.DiagonalCalendarHistoryWidth
+import Computability.BorderVNP.DiagonalCalendarPinnedWriterInputs
+import Computability.BorderVNP.DiagonalCalendarPublishedPin
+import Computability.BorderVNP.DiagonalFrozenHeaderTransport
+import Computability.BorderVNP.DiagonalCalendarWriterTopology
+import Computability.BorderVNP.DiagonalCalendarWriterDestinations
+import Computability.BorderVNP.DiagonalCalendarWriterEntry
+import Computability.BorderVNP.DiagonalCalendarHistoryWidth
 
 /-! # The signed directory scan on an actual issued pin -/
 

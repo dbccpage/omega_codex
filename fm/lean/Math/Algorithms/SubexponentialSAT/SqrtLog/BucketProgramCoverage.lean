@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketProgramLabelLoop
-import algorithms.subexponential_sat.sqrt_log.BucketProgramEnumeration
-import algorithms.subexponential_sat.sqrt_log.BucketProgramPartition
-import algorithms.subexponential_sat.sqrt_log.BucketProgramSignatureSemantics
-import algorithms.subexponential_sat.sqrt_log.HeadScatterProgramTyped
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramLabelLoop
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramEnumeration
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramPartition
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramSignatureSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.HeadScatterProgramTyped
 
 namespace OAI.Algorithms
 

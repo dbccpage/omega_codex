@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiSymmetricKernel
+import Geometry.EinsteinFour.JacobiSymmetricKernel
 
 namespace OAI
 

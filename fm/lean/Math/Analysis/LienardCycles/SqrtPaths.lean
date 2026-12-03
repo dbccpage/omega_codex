@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.QuadraticFit
+import Analysis.LienardCycles.QuadraticFit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.SeedCoordPatchTopology
-import geometry.nodal_sets.elliptic.SeedCoordinateField
-import geometry.nodal_sets.elliptic.SeedPatchTopology
+import Geometry.NodalSets.Elliptic.SeedCoordPatchTopology
+import Geometry.NodalSets.Elliptic.SeedCoordinateField
+import Geometry.NodalSets.Elliptic.SeedPatchTopology
 
 namespace OAI
 

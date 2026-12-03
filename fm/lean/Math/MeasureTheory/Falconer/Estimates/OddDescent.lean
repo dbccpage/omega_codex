@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DimensionDescent
-import measure_theory.falconer.estimates.OddPreparedPair
+import MeasureTheory.Falconer.Estimates.DimensionDescent
+import MeasureTheory.Falconer.Estimates.OddPreparedPair
 
 namespace OAI
 

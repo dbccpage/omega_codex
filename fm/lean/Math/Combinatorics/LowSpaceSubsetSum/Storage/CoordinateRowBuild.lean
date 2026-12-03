@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.MeasuredSort
-import combinatorics.low_space_subset_sum.counting.TopCoordinatesBlocks
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredSort
+import Combinatorics.LowSpaceSubsetSum.Counting.TopCoordinatesBlocks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.FrameMapFamily
-import geometry.nodal_sets.elliptic.SpatialJetFamily
+import Geometry.NodalSets.Charts.FrameMapFamily
+import Geometry.NodalSets.Elliptic.SpatialJetFamily
 
 namespace OAI
 

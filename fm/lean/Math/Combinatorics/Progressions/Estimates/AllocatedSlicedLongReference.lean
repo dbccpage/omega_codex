@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedActualHaarComparison
+import Combinatorics.Progressions.Estimates.AllocatedActualHaarComparison
 
 namespace OAI
 

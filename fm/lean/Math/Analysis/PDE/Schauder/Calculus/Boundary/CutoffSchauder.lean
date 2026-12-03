@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.Poisson
-import analysis.pde.schauder.calculus.boundary.CutoffEstimate
+import Analysis.PDE.Schauder.Calculus.Boundary.Poisson
+import Analysis.PDE.Schauder.Calculus.Boundary.CutoffEstimate
 
 /-! Unconditional localized flat-boundary Schauder estimates for small
 Hölder perturbations of the Laplacian. -/

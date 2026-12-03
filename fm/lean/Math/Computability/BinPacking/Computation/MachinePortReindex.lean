@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.MachineUnaryLessAt
+import Computability.BinPacking.Computation.MachineUnaryLessAt
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.EisensteinTheta
+import NumberTheory.DirichletL.EisensteinTheta
 import Mathlib.NumberTheory.ModularForms.EisensteinSeries.Summable
 
 namespace OAI

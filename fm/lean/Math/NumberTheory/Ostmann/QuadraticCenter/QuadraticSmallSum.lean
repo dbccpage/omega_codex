@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.CenteredQuadraticSum
-import number_theory.ostmann.quadratic_center.QuadraticSmallSumInterval
+import NumberTheory.Ostmann.QuadraticCenter.CenteredQuadraticSum
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticSmallSumInterval
 
 namespace OAI
 

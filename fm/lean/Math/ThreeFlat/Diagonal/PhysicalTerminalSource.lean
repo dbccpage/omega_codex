@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.HistoryAssembly
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.HistoryAssembly
 
 namespace OAI
 /-! # Native terminal wire-bit order and port transfer between equal forms -/

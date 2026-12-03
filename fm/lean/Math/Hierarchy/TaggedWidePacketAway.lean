@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePacketOffsite
-import hierarchy.ProbeAwayPartyBits
-import hierarchy.TaggedWidePassSites
+import Hierarchy.TaggedWirePacketOffsite
+import Hierarchy.ProbeAwayPartyBits
+import Hierarchy.TaggedWidePassSites
 
 namespace OAI
 /-! # All unplaced repair rows contribute one to the physical simultaneous pass -/

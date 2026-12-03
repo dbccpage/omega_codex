@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredPrefixNodes
-import hierarchy.DescentRegisteredOrdinaryHosts
-import hierarchy.DescentDatePopulation
-import hierarchy.DescentDatePortArchivePitchRoom
+import Hierarchy.DescentRegisteredPrefixNodes
+import Hierarchy.DescentRegisteredOrdinaryHosts
+import Hierarchy.DescentDatePopulation
+import Hierarchy.DescentDatePortArchivePitchRoom
 
 namespace OAI
 /-! # Dated range-room receipts for the actual archived prefix registers -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.Euler
-import algebraic_geometry.intersection_theory.projection_formula.tor.Symmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Euler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Symmetry
 
 /-! # Euler Transport -/
 

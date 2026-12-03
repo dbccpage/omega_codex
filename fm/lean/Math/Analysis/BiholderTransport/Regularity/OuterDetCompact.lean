@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.BilinearMatrix
-import analysis.biholder_transport.linear_algebra.PositiveDetCompact
+import Analysis.BiholderTransport.LinearAlgebra.BilinearMatrix
+import Analysis.BiholderTransport.LinearAlgebra.PositiveDetCompact
 
 namespace OAI
 

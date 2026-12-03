@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.ProbabilityTree
+import Combinatorics.GraphThreshold.ProbabilityTree
 import Mathlib.Tactic
 
 namespace OAI

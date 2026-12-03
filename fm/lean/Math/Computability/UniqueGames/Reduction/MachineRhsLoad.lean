@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszMomentSampling
-import number_theory.two_point.halasz.HalaszDoubleHolder
+import NumberTheory.TwoPoint.Halasz.HalaszMomentSampling
+import NumberTheory.TwoPoint.Halasz.HalaszDoubleHolder
 
 namespace OAI
 

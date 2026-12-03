@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.ComputedParameterRegisters
-import combinatorics.edit_approximation.refinement.PhysicalCoarsePreparation
-import combinatorics.edit_approximation.refinement.ComputedCoarseInputWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedParameterRegisters
+import Combinatorics.EditApproximation.Refinement.PhysicalCoarsePreparation
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseInputWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

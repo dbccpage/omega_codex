@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixGNSCornerBound
+import Analysis.Commutator.MatrixGNSCornerBound
 
 namespace OAI
 

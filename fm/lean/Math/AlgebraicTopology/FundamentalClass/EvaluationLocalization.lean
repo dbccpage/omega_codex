@@ -1,4 +1,4 @@
-import algebraic_topology.fundamental_class.SupportedEvaluation
+import AlgebraicTopology.FundamentalClass.SupportedEvaluation
 
 /-! # Evaluation Localization -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.AffineParametricStationarity
-import analysis.affine_bernstein.ParametricDensityCoordinates
-import analysis.affine_bernstein.ParametricSmoothness
+import Analysis.AffineBernstein.AffineParametricStationarity
+import Analysis.AffineBernstein.ParametricDensityCoordinates
+import Analysis.AffineBernstein.ParametricSmoothness
 
 namespace OAI
 

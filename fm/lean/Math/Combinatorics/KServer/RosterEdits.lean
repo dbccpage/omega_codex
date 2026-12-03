@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_server.Tiers
+import Combinatorics.KServer.Tiers
 
 namespace OAI
 

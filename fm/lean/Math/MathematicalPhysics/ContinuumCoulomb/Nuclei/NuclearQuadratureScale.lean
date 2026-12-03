@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.NuclearMeshBalance
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearMeshBalance
 
 namespace OAI
 

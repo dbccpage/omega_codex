@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatSmoothingScale
-import geometry.rcd.sobolev.SqrtDerivativeBound
+import Geometry.RCD.Heat.HeatSmoothingScale
+import Geometry.RCD.Sobolev.SqrtDerivativeBound
 
 namespace OAI
 

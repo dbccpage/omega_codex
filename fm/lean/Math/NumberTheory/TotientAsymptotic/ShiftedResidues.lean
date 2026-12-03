@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ShiftedSieveCRT
-import number_theory.totient_asymptotic.ShiftedSieveModel
+import NumberTheory.TotientAsymptotic.ShiftedSieveCRT
+import NumberTheory.TotientAsymptotic.ShiftedSieveModel
 
 namespace OAI
 

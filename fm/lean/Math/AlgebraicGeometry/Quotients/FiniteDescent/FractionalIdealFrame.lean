@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.FractionalIdealIs
-import algebraic_geometry.quotients.finite_descent.RationalRegularityLocal
+import AlgebraicGeometry.Quotients.FiniteDescent.FractionalIdealIs
+import AlgebraicGeometry.Quotients.FiniteDescent.RationalRegularityLocal
 
 /-! # Fractional Ideal Frame -/
 

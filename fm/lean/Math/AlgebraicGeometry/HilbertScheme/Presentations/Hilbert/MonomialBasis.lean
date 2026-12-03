@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.InitialIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.InitialIdeal
 
 /-! # Monomial Basis -/
 

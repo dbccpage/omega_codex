@@ -1,4 +1,4 @@
-import geometry.kakeya.quadratic.Compression
+import Geometry.Kakeya.Quadratic.Compression
 import Mathlib.Topology.MetricSpace.HausdorffDimension
 
 open Set Module

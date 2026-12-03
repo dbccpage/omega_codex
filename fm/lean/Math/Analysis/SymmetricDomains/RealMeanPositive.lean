@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.CosineBumpWeightedSummable
+import Analysis.SymmetricDomains.CosineBumpWeightedSummable
 
 namespace OAI
 

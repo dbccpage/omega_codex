@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.PinchingTail
+import Geometry.RCD.Harmonic.PinchingTail
 
 namespace OAI
 

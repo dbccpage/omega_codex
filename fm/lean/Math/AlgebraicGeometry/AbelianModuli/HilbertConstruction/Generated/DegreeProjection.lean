@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.DegreeDetermination
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GeneratedParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.DegreeDetermination
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GeneratedParameters
 
 /-! # Degree Projection -/
 

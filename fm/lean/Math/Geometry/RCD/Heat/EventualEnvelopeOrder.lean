@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatControls
-import geometry.rcd.coordinates.BilinearHeatEnvelope
+import Geometry.RCD.Heat.HeatControls
+import Geometry.RCD.Coordinates.BilinearHeatEnvelope
 
 namespace OAI
 

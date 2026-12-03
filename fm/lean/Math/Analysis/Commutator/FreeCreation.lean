@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.BicommutantOrbit
-import analysis.commutator.FreeMoments
-import analysis.commutator.FreeWordDecomposition
+import Analysis.Commutator.BicommutantOrbit
+import Analysis.Commutator.FreeMoments
+import Analysis.Commutator.FreeWordDecomposition
 
 namespace OAI
 

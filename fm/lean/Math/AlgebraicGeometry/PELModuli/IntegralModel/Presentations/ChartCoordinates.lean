@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.IntrinsicCoordinateIdeal
-import algebraic_geometry.hilbert_scheme.presentations.ChartHomogeneousIdeal
+import AlgebraicGeometry.PELModuli.IntegralModel.IntrinsicCoordinateIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.ChartHomogeneousIdeal
 
 /-! # Chart Coordinates -/
 

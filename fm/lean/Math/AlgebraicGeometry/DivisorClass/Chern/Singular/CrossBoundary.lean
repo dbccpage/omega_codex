@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.TensorPoint
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossSupport
+import AlgebraicGeometry.DivisorClass.Chern.TensorPoint
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossSupport
 
 /-! # Cross Boundary -/
 

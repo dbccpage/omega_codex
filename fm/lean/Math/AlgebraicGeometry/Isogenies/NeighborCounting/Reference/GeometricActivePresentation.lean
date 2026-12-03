@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.LiteralCoordinatePointPresentation
-import algebraic_geometry.isogenies.neighbor_counting.reference.ActivePointCarrier
-import algebraic_geometry.isogenies.neighbor_counting.lifted.ActivePointPresentation
-import algebraic_geometry.isogenies.neighbor_counting.reference.ActiveSpecialKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.LiteralCoordinatePointPresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ActivePointCarrier
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.ActivePointPresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ActiveSpecialKernels
 
 /-! # Geometric Active Presentation -/
 

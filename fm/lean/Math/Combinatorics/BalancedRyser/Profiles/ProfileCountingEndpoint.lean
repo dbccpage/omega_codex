@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.probability.ScheduledCountingLaw
-import combinatorics.balanced_ryser.probability.ScheduledMarksBridge
-import combinatorics.balanced_ryser.profiles.ProfileCountingAssembly
+import Combinatorics.BalancedRyser.Probability.ScheduledCountingLaw
+import Combinatorics.BalancedRyser.Probability.ScheduledMarksBridge
+import Combinatorics.BalancedRyser.Profiles.ProfileCountingAssembly
 
 namespace OAI
 

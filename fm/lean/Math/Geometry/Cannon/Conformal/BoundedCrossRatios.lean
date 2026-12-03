@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.conformal.WeakQSPartialsLocally
-import geometry.cannon.beltrami.Increment
+import Geometry.Cannon.Conformal.WeakQSPartialsLocally
+import Geometry.Cannon.Beltrami.Increment
 
 namespace OAI
 

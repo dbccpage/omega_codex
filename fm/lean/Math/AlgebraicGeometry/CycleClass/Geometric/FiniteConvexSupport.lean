@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ConvexSupportHomology
-import algebraic_geometry.cycle_class.geometric.CompactSupportAssembly
+import AlgebraicGeometry.CycleClass.Geometric.ConvexSupportHomology
+import AlgebraicGeometry.CycleClass.Geometric.CompactSupportAssembly
 import Mathlib.Analysis.Convex.Basic
 
 /-! # Finite Convex Support -/

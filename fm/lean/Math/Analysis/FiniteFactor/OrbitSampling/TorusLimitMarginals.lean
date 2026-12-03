@@ -1,6 +1,6 @@
-import analysis.finite_factor.orbit_sampling.TorusMarginals
-import analysis.finite_factor.orbit_sampling.LambdaMarginals
-import analysis.finite_factor.orbit_sampling.TorusSupport
+import Analysis.FiniteFactor.OrbitSampling.TorusMarginals
+import Analysis.FiniteFactor.OrbitSampling.LambdaMarginals
+import Analysis.FiniteFactor.OrbitSampling.TorusSupport
 
 namespace OAI
 

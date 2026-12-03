@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseOuterLaw
-import combinatorics.k_median.rounding.SignedPreparationProgram
-import combinatorics.k_median.rounding.GridRoundingProgram
+import Combinatorics.KMedian.Sparse.SparseOuterLaw
+import Combinatorics.KMedian.Rounding.SignedPreparationProgram
+import Combinatorics.KMedian.Rounding.GridRoundingProgram
 
 namespace OAI
 

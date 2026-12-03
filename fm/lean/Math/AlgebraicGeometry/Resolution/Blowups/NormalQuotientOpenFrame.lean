@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.NormalQuotientFrameBlowup
-import algebraic_geometry.resolution.blowups.AdaptedEtaleFrame
+import AlgebraicGeometry.Resolution.Blowups.NormalQuotientFrameBlowup
+import AlgebraicGeometry.Resolution.Blowups.AdaptedEtaleFrame
 
 /-! # Normal Quotient Open Frame -/
 

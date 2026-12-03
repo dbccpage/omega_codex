@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.OrderedHoleIntegration
-import analysis.circle_domains.modulus.DiskLinePayment
+import Analysis.CircleDomains.Selection.OrderedHoleIntegration
+import Analysis.CircleDomains.Modulus.DiskLinePayment
 
 namespace OAI
 

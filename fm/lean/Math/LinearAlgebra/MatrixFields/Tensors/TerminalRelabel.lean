@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.arithmetic.ComplexArithmeticLowerBound
+import LinearAlgebra.MatrixFields.Arithmetic.ComplexArithmeticLowerBound
 
 namespace OAI
 

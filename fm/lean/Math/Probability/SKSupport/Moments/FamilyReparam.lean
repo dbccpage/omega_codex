@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.regularity.BoundedSmoothFamily
+import Probability.SKSupport.Regularity.BoundedSmoothFamily
 
 namespace OAI
 

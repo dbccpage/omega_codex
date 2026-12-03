@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketDelivered
+import Computability.BorderVNP.CellPacketDelivered
 
 /-! # Disjoint one-copy box and tally regions of the original private string
 

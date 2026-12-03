@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceSmallMultiplierActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceSmallMultiplierActual
 
 namespace OAI
 

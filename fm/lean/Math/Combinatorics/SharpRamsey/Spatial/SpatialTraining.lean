@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialGeometry
-import combinatorics.sharp_ramsey.learning.PreparationInvariance
+import Combinatorics.SharpRamsey.Spatial.SpatialGeometry
+import Combinatorics.SharpRamsey.Learning.PreparationInvariance
 
 namespace OAI
 

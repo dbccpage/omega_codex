@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageTable
-import computability.near_square_root.InterchangeROMStageRoles
+import Computability.NearSquareRoot.InterchangeROMStageTable
+import Computability.NearSquareRoot.InterchangeROMStageRoles
 import Mathlib.Computability.Primrec.List
 
 /-! # Physical rectangle matrices in the numbered stage banks -/

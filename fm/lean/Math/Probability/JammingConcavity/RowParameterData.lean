@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowIntegralJets
+import Probability.JammingConcavity.RowIntegralJets
 
 namespace OAI
 

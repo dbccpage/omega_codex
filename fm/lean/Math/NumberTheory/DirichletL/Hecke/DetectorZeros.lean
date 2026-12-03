@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.BoundaryIntegration
-import number_theory.dirichlet_l.Detector
+import NumberTheory.DirichletL.Hecke.BoundaryIntegration
+import NumberTheory.DirichletL.Detector
 import Mathlib.Analysis.Analytic.Order
 
 namespace OAI

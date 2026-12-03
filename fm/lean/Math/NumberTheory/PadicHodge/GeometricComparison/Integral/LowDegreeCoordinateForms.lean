@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.LowDegreeLocalization
-import number_theory.padic_hodge.geometric_comparison.affine.FormsCech
+import NumberTheory.PadicHodge.GeometricComparison.Integral.LowDegreeLocalization
+import NumberTheory.PadicHodge.GeometricComparison.Affine.FormsCech
 
 /-! # Low Degree Coordinate Forms -/
 

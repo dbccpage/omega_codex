@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.sampling.ProductSourceSamplingEnergy
-import analysis.irrational_rotation.sampling.ProductSourceSamplingAssembly
-import analysis.irrational_rotation.sampling.ProductSourceSamplingL2
-import analysis.irrational_rotation.sampling.ProductSamplingSourceWeak
-import analysis.irrational_rotation.product.ProductSourceAngleLaw
-import analysis.irrational_rotation.sampling.ProductScaleSampling
+import Analysis.IrrationalRotation.Sampling.ProductSourceSamplingEnergy
+import Analysis.IrrationalRotation.Sampling.ProductSourceSamplingAssembly
+import Analysis.IrrationalRotation.Sampling.ProductSourceSamplingL2
+import Analysis.IrrationalRotation.Sampling.ProductSamplingSourceWeak
+import Analysis.IrrationalRotation.Product.ProductSourceAngleLaw
+import Analysis.IrrationalRotation.Sampling.ProductScaleSampling
 
 namespace OAI
 

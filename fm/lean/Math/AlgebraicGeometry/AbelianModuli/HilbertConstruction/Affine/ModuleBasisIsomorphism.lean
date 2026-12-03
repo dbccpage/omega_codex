@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SectionCounit
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoproductSectionIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Coproducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.Quasicoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SectionCounit
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoproductSectionIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Coproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.Quasicoherence
 
 /-! # Module Basis Isomorphism -/
 

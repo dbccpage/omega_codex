@@ -1,4 +1,4 @@
-import measure_theory.kakeya.MaximalDiscrete
+import MeasureTheory.Kakeya.MaximalDiscrete
 
 open OAI.Analysis.Fourier.Wave
 

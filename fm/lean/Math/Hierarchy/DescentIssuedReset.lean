@@ -1,8 +1,8 @@
-import hierarchy.DescentGrainSizes
-import hierarchy.DescentCollectedPhase
-import hierarchy.DescentFixedMenu
-import hierarchy.DescentFlattenGroups
-import hierarchy.DescentPhysicalGrainInput
+import Hierarchy.DescentGrainSizes
+import Hierarchy.DescentCollectedPhase
+import Hierarchy.DescentFixedMenu
+import Hierarchy.DescentFlattenGroups
+import Hierarchy.DescentPhysicalGrainInput
 
 namespace OAI
 /-! # Building the configured reset on a genuine final ordinary graph -/

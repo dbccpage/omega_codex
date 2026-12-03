@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticCompletion
-import number_theory.cubic_moment.estimates.PrimaryProductCoefficients
+import NumberTheory.CubicMoment.Transform.MetaplecticCompletion
+import NumberTheory.CubicMoment.Estimates.PrimaryProductCoefficients
 
 namespace OAI
 

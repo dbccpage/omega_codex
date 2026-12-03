@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.FiberComposition
-import algebraic_geometry.picard.poincare_bundle.tensor.PullbackSwap
-import algebraic_geometry.picard.poincare_bundle.tensor.SwapNaturality
-import algebraic_geometry.picard.poincare_bundle.InducingFormulaSymmetry
-import algebraic_geometry.picard.poincare_bundle.line.SymmetryFibers
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.FiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.PullbackSwap
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.SwapNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.InducingFormulaSymmetry
+import AlgebraicGeometry.Picard.PoincareBundle.Line.SymmetryFibers
 
 /-! # External Tensor Point Symmetry -/
 

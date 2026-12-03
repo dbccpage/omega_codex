@@ -1,4 +1,4 @@
-import representation_theory.weil.local.NonarchimedeanHaar
+import RepresentationTheory.Weil.Local.NonarchimedeanHaar
 import Mathlib.MeasureTheory.Integral.Pi
 
 /-! # Fourier Tensor -/

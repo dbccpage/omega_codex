@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.StableSourceVariance
+import NumberTheory.Jacobsthal.Probability.StableSourceVariance
 
 namespace OAI
 

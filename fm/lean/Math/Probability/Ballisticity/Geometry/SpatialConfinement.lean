@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ConfinementTemplates
+import Probability.Ballisticity.Estimates.ConfinementTemplates
 
 namespace OAI
 

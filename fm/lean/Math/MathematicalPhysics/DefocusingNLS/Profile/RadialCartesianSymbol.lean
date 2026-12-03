@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialLogNormDerivatives
-import mathematical_physics.defocusing_nls.profile.RadialLogarithmicSymbol
-import mathematical_physics.defocusing_nls.profile.RadialCartesianEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialLogNormDerivatives
+import MathematicalPhysics.DefocusingNLS.Profile.RadialLogarithmicSymbol
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianEquation
 
 namespace OAI
 

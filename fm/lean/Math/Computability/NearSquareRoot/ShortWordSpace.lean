@@ -1,5 +1,5 @@
-import computability.near_square_root.ShortWordStack
-import computability.near_square_root.VisitedCells
+import Computability.NearSquareRoot.ShortWordStack
+import Computability.NearSquareRoot.VisitedCells
 
 /-!
 # Prefix bounds for stack compilation

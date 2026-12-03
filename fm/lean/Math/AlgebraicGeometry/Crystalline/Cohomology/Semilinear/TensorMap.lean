@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.SemilinearBaseChange
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearBaseChange
 
 /-! # Tensor Map -/
 

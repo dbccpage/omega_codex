@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.ProbeGates
+import SetTheory.PartitionConsistency.Algebra.ProbeGates
 
 namespace OAI
 

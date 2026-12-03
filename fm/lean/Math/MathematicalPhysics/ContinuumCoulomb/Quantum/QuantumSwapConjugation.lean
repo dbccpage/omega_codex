@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridAcceptance
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridAcceptance
 
 namespace OAI
 

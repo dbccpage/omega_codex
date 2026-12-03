@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.physical.LocalDictionary
-import geometry.cylinder_covering.physical.FiniteLimits
-import geometry.cylinder_covering.physical.TetrahedronMinimum
-import geometry.cylinder_covering.physical.SweepTransport
+import Geometry.CylinderCovering.Physical.LocalDictionary
+import Geometry.CylinderCovering.Physical.FiniteLimits
+import Geometry.CylinderCovering.Physical.TetrahedronMinimum
+import Geometry.CylinderCovering.Physical.SweepTransport
 
 

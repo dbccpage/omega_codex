@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledSynthesisEnvelope
-import analysis.lipschitz_hilbert.trees.SourceLabeledCoefficientSplit
+import Analysis.LipschitzHilbert.Trees.SourceLabeledSynthesisEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCoefficientSplit
 
 namespace OAI
 

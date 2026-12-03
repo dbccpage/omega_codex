@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.SamplingTestLimit
-import analysis.irrational_rotation.sampling.TrialSamplingSelection
+import Analysis.IrrationalRotation.Sampling.SamplingTestLimit
+import Analysis.IrrationalRotation.Sampling.TrialSamplingSelection
 
 namespace OAI
 

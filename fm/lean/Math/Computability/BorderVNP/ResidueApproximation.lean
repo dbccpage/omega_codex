@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueLaurent
+import Computability.BorderVNP.ResidueLaurent
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
 import Mathlib.Algebra.Ring.GeomSum
 import Mathlib.Algebra.MvPolynomial.Eval

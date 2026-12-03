@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SparseFirst
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ThetaSpanning
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SparseFirst
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ThetaSpanning
 
 /-! # Nonzero Test -/
 

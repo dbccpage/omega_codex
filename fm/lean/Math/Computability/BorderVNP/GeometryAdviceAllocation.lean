@@ -1,5 +1,5 @@
-import computability.border_vnp.GeometryAdviceFrame
-import computability.border_vnp.RoutingISAExtendedFrame
+import Computability.BorderVNP.GeometryAdviceFrame
+import Computability.BorderVNP.RoutingISAExtendedFrame
 
 /-! # Concrete allocation of public geometry scratch and its extended frame words
 

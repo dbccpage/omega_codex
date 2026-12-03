@@ -1,9 +1,9 @@
-import geometry.rcd.heat.KernelGradientFromReverse
-import geometry.rcd.heat.KernelHalfBound
-import geometry.rcd.heat.GaussianGradientAlgebra
-import geometry.rcd.heat.HeatHalfVolume
-import geometry.rcd.sobolev.LocalGradientLipschitz
-import geometry.rcd.heat.HeatKernelDifferenceInput
+import Geometry.RCD.Heat.KernelGradientFromReverse
+import Geometry.RCD.Heat.KernelHalfBound
+import Geometry.RCD.Heat.GaussianGradientAlgebra
+import Geometry.RCD.Heat.HeatHalfVolume
+import Geometry.RCD.Sobolev.LocalGradientLipschitz
+import Geometry.RCD.Heat.HeatKernelDifferenceInput
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.FixedCutoffBessel
-import analysis.riesz_rectifiability.kernel.OriginalTestCutoffError
+import Analysis.RieszRectifiability.Packing.FixedCutoffBessel
+import Analysis.RieszRectifiability.Kernel.OriginalTestCutoffError
 
 namespace OAI
 

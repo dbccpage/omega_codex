@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RegularAssignedStokes
-import analysis.circle_domains.rigidity.MaskedStokesApplication
+import Analysis.CircleDomains.Selection.RegularAssignedStokes
+import Analysis.CircleDomains.Rigidity.MaskedStokesApplication
 
 namespace OAI
 

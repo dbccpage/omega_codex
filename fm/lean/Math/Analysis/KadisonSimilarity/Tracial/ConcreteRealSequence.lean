@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.ConcreteHalfProjection
-import analysis.kadison_similarity.tracial.TracialMatrixTower
-import analysis.factor_generation.PartialUnitaries
+import Analysis.KadisonSimilarity.Tracial.ConcreteHalfProjection
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixTower
+import Analysis.FactorGeneration.PartialUnitaries
 
 namespace OAI
 

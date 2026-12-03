@@ -1,4 +1,4 @@
-import dynamics.standard_map.CancellationTheorem
+import Dynamics.StandardMap.CancellationTheorem
 
 namespace OAI
 

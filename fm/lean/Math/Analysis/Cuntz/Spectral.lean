@@ -1,5 +1,5 @@
-import analysis.cuntz.SquareCutoff
-import analysis.cuntz.Translation
+import Analysis.Cuntz.SquareCutoff
+import Analysis.Cuntz.Translation
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.PosPart.Isometric
 

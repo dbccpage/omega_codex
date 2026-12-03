@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeInputRoute
-import computability.vpvnp.RAMSharedFields
+import Computability.BorderVNP.TeamTapeInputRoute
+import Computability.VPVNP.RAMSharedFields
 
 /-! # Exact wire positions of the virtual sorting exchanges
 

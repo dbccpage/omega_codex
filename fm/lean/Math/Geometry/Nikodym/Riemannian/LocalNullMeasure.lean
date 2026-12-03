@@ -1,5 +1,5 @@
-import geometry.riemannian.LocalNull
-import geometry.nikodym.abstract.Volume
+import Geometry.Riemannian.LocalNull
+import Geometry.Nikodym.Abstract.Volume
 
 noncomputable section
 open Set _root_.MeasureTheory Manifold Bundle

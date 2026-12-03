@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialPrimitiveEvaluation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialPrimitiveEvaluation
 
 namespace OAI
 

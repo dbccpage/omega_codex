@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISARowAccumPhysical
-import computability.border_vnp.CubeISAOwnedPackets
-import computability.border_vnp.CubeISAOwnedSingletons
+import Computability.BorderVNP.CubeISARowAccumPhysical
+import Computability.BorderVNP.CubeISAOwnedPackets
+import Computability.BorderVNP.CubeISAOwnedSingletons
 
 /-! # The local mixed-radix tallies equal the physical declaration row
 

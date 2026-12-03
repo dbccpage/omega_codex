@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticRoughDyadic
+import NumberTheory.Ostmann.Quadratic.QuadraticRoughDyadic
 
 namespace OAI
 

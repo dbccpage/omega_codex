@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.SurjectiveScalarComplexSequence
+import NumberTheory.PadicHodge.IntegralComparison.SurjectiveScalarComplexSequence
 import Mathlib.Algebra.Homology.Linear
 import Mathlib.Algebra.Homology.ShortComplex.Linear
 import Mathlib.Algebra.Homology.HomologySequence

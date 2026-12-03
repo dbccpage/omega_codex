@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.QuantitativeLocalTwoFieldSplit
-import analysis.conductivity.variational.SmoothCompactExtension
+import Analysis.Conductivity.Variational.QuantitativeLocalTwoFieldSplit
+import Analysis.Conductivity.Variational.SmoothCompactExtension
 
 namespace OAI
 

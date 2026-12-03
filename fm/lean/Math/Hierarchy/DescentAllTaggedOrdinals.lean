@@ -1,5 +1,5 @@
-import hierarchy.DescentDateTaggedOrdinals
-import hierarchy.DescentResetArchiveValues
+import Hierarchy.DescentDateTaggedOrdinals
+import Hierarchy.DescentResetArchiveValues
 
 namespace OAI
 /-! One family of native reads covers every allocated reset operand ordinal. -/

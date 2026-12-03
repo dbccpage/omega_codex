@@ -1,4 +1,4 @@
-import three_flat.diagonal.BucketIntervalCodes
+import ThreeFlat.Diagonal.BucketIntervalCodes
 
 namespace OAI
 /-! # Natural-address decoding of a finite group-counter table -/

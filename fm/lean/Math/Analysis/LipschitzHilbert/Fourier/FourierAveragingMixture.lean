@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.FourierAveragingConvolution
-import analysis.lipschitz_hilbert.fourier.FourierAveragingTail
+import Analysis.LipschitzHilbert.Fourier.FourierAveragingConvolution
+import Analysis.LipschitzHilbert.Fourier.FourierAveragingTail
 
 namespace OAI
 

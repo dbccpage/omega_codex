@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.nuclei.TransportedGrid
-import mathematical_physics.continuum_coulomb.nuclei.TransportedHybrid
-import mathematical_physics.continuum_coulomb.nuclei.GaussGrid
-import mathematical_physics.continuum_coulomb.one_particle.ExceptionalCellVolume
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedGrid
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedHybrid
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.GaussGrid
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ExceptionalCellVolume
 
 namespace OAI
 

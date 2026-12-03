@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.GhostMomentDischarge
-import probability.benjamini_schramm.RadiusInputReduction
+import Probability.BenjaminiSchramm.GhostMomentDischarge
+import Probability.BenjaminiSchramm.RadiusInputReduction
 
 namespace OAI
 

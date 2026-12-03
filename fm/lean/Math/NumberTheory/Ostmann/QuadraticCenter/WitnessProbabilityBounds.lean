@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import number_theory.ostmann.quadratic_center.WitnessEvent
-import number_theory.ostmann.quadratic_center.WitnessProbability
+import NumberTheory.Ostmann.QuadraticCenter.WitnessEvent
+import NumberTheory.Ostmann.QuadraticCenter.WitnessProbability
 
 namespace OAI
 

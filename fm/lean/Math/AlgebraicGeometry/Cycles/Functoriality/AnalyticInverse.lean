@@ -1,4 +1,4 @@
-import algebraic_geometry.cycles.functoriality.EtaleDifferential
+import AlgebraicGeometry.Cycles.Functoriality.EtaleDifferential
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas

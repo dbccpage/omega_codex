@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.DoubleMountain
-import analysis.biholder_transport.volume.SpectralDeterminants
-import analysis.biholder_transport.convexity.ConvexBarycentricSegment
-import analysis.biholder_transport.coordinates.FiberNormal
+import Analysis.BiholderTransport.Geodesics.DoubleMountain
+import Analysis.BiholderTransport.Volume.SpectralDeterminants
+import Analysis.BiholderTransport.Convexity.ConvexBarycentricSegment
+import Analysis.BiholderTransport.Coordinates.FiberNormal
 
 namespace OAI
 

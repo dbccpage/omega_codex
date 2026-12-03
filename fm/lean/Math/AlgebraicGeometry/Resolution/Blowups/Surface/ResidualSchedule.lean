@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.PositiveSurface
-import algebraic_geometry.resolution.blowups.IncidenceTraceExponents
-import algebraic_geometry.resolution.blowups.boundary.MonomialProgramNaturality
-import algebraic_geometry.resolution.blowups.boundary.MonomialProgram
+import AlgebraicGeometry.Resolution.Blowups.PositiveSurface
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceExponents
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialProgramNaturality
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialProgram
 
 /-! # Residual Schedule -/
 

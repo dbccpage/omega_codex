@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.bridge.BridgeTail
-import combinatorics.polynomial_vacuum.bridge.LogCorridorDecay
-import combinatorics.polynomial_vacuum.bridge.CorridorLossTarget
+import Combinatorics.PolynomialVacuum.Bridge.BridgeTail
+import Combinatorics.PolynomialVacuum.Bridge.LogCorridorDecay
+import Combinatorics.PolynomialVacuum.Bridge.CorridorLossTarget
 
 namespace OAI
 

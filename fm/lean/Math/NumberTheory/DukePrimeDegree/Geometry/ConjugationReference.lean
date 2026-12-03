@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.ConjugationTransport
+import NumberTheory.DukePrimeDegree.Geometry.ConjugationTransport
 
 namespace OAI
 

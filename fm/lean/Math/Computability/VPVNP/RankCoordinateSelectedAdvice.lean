@@ -1,6 +1,6 @@
-import computability.vpvnp.RankCoordinateAdvice
-import computability.vpvnp.RankCoordinateArgumentSelected
-import computability.vpvnp.RankCoordinateSliceTargets
+import Computability.VPVNP.RankCoordinateAdvice
+import Computability.VPVNP.RankCoordinateArgumentSelected
+import Computability.VPVNP.RankCoordinateSliceTargets
 
 /-! # Static advice of the two selected slice determinants
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentGatheredLookupWords
-import hierarchy.DescentRotorRootPresence
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentPackedLocalLookup
-import hierarchy.DescentPackedMaskedData
-import hierarchy.DescentRecordedRotorLayers
+import Hierarchy.DescentGatheredLookupWords
+import Hierarchy.DescentRotorRootPresence
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentPackedLocalLookup
+import Hierarchy.DescentPackedMaskedData
+import Hierarchy.DescentRecordedRotorLayers
 
 namespace OAI
 /-! # Native private rotor edge headers from the old capacity, depth and physical stencil -/

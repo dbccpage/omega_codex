@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.rational.SectionWinding
-import algebraic_geometry.divisor_class.chern.Cocycle
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SectionWinding
+import AlgebraicGeometry.DivisorClass.Chern.Cocycle
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
 
 /-! # Section Gluing -/
 

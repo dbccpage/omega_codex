@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.PhaseAdd
-import number_theory.ordinary_correlations.absolute_defect.SumRangeCut
-import number_theory.ordinary_correlations.absolute_defect.PhaseEqOneIffInteger
-import number_theory.ordinary_correlations.absolute_defect.ResidueFiberCard
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PhaseAdd
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SumRangeCut
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PhaseEqOneIffInteger
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ResidueFiberCard
 
 namespace OAI
 

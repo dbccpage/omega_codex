@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.PartialTableInverse
+import Computability.PerfectCompleteness.Foundations.PartialTableInverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualRetainedBin
-import number_theory.two_point.bounds.PaddingBinMassTotal
+import NumberTheory.TwoPoint.Bounds.ActualRetainedBin
+import NumberTheory.TwoPoint.Bounds.PaddingBinMassTotal
 
 namespace OAI
 

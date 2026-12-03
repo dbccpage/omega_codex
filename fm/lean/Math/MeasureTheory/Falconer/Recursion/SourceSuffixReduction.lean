@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.SuffixPowerLoss
-import measure_theory.falconer.estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Recursion.SuffixPowerLoss
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
 
 namespace OAI
 

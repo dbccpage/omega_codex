@@ -1,4 +1,4 @@
-import probability.continuum_transition.Persistence
+import Probability.ContinuumTransition.Persistence
 
 namespace OAI
 

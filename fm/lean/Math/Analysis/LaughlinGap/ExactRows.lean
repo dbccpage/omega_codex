@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.GlobalBoundCore
-import analysis.laughlin_gap.RationalRowComputable
+import Analysis.LaughlinGap.GlobalBoundCore
+import Analysis.LaughlinGap.RationalRowComputable
 
 namespace OAI
 

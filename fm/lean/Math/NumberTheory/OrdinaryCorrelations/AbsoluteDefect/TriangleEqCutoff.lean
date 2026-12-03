@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.CutoffSmall
-import number_theory.ordinary_correlations.absolute_defect.PartialSmallOfTriangleSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CutoffSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PartialSmallOfTriangleSmall
 
 namespace OAI
 

@@ -14,11 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.over.Basic
-import algebraic_geometry.complex_point.Etale
-import algebraic_geometry.complex_point.Open
+import AlgebraicGeometry.Over.Basic
+import AlgebraicGeometry.ComplexPoint.Etale
+import AlgebraicGeometry.ComplexPoint.Open
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
-import category_theory.concrete_category.Notation
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Smooth Coordinates -/
 

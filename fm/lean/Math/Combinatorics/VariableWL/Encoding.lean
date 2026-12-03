@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.MachineReduction
+import Combinatorics.VariableWL.MachineReduction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.charts.HermitianCutoffProfiles
-import geometry.taming_compatibility.differential_forms.HermitianTraceTranslation
-import geometry.taming_compatibility.differential_forms.HermitianSupportedSources
+import Geometry.TamingCompatibility.Charts.HermitianCutoffProfiles
+import Geometry.TamingCompatibility.DifferentialForms.HermitianTraceTranslation
+import Geometry.TamingCompatibility.DifferentialForms.HermitianSupportedSources
 
 namespace OAI
 

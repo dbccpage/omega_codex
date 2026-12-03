@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RieszDirichletIntegral
-import number_theory.ostmann.zero_density.RieszUnsmoothing
+import NumberTheory.Ostmann.ZeroDensity.RieszDirichletIntegral
+import NumberTheory.Ostmann.ZeroDensity.RieszUnsmoothing
 
 namespace OAI
 

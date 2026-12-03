@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_overgroups.EnlargementEffective
-import group_theory.simple_overgroups.MatrixEffective
-import group_theory.simple_overgroups.EffectiveActions
+import GroupTheory.SimpleOvergroups.EnlargementEffective
+import GroupTheory.SimpleOvergroups.MatrixEffective
+import GroupTheory.SimpleOvergroups.EffectiveActions
 
 namespace OAI
 

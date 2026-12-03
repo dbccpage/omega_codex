@@ -1,9 +1,9 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrobeniusSectionHom
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistGeneratorCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicGeneratorSections
-import algebraic_geometry.crystalline.cohomology.big_polynomial.FrobeniusMorphism
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrobeniusTransport
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrobeniusSectionGenerators
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrobeniusSectionHom
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistGeneratorCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicGeneratorSections
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.FrobeniusMorphism
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrobeniusTransport
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrobeniusSectionGenerators
 
 /-! # Frobenius Section Generators -/
 

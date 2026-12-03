@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVertexRatedRow
-import computability.vpvnp.LiveVirtualPairCanonicalScan
-import computability.vpvnp.LiveCompressedPairVertexAssembly
-import computability.vpvnp.LiveCompressedPairBranchCharge
-import computability.vpvnp.PairTerminalNativeTable
+import Computability.VPVNP.PairVertexRatedRow
+import Computability.VPVNP.LiveVirtualPairCanonicalScan
+import Computability.VPVNP.LiveCompressedPairVertexAssembly
+import Computability.VPVNP.LiveCompressedPairBranchCharge
+import Computability.VPVNP.PairTerminalNativeTable
 
 /-! # The physical vertex phase and its site charges on a canonical virtual pair -/
 

@@ -1,4 +1,4 @@
-import analysis.tree_potential.SegmentMixtures
+import Analysis.TreePotential.SegmentMixtures
 
 namespace OAI
 

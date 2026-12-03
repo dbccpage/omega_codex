@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ReciprocalTail
+import NumberTheory.JointDickman.Amplification.ReciprocalTail
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 
 namespace OAI

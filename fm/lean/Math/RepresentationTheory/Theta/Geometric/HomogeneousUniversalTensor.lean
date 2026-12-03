@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.MultiplicativeFamilyCriterion
-import representation_theory.theta.geometric.HomogeneousFamilyPowers
+import RepresentationTheory.Theta.Geometric.MultiplicativeFamilyCriterion
+import RepresentationTheory.Theta.Geometric.HomogeneousFamilyPowers
 
 /-! # Homogeneous Universal Tensor -/
 

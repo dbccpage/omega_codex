@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ChartDensity
-import arithmetic_geometry.descent.cm_variety.RationalEtaleCharts
+import ArithmeticGeometry.Descent.CMVariety.ChartDensity
+import ArithmeticGeometry.Descent.CMVariety.RationalEtaleCharts
 
 /-! # Smooth Density -/
 

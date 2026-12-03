@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.OrientationHomologyAction
-import group_theory.polycyclic_recognition.finiteness.InnerHomologyAction
-import group_theory.polycyclic_recognition.finiteness.HomologyCoefficientLinearity
+import GroupTheory.PolycyclicRecognition.Finiteness.OrientationHomologyAction
+import GroupTheory.PolycyclicRecognition.Finiteness.InnerHomologyAction
+import GroupTheory.PolycyclicRecognition.Finiteness.HomologyCoefficientLinearity
 
 namespace OAI
 

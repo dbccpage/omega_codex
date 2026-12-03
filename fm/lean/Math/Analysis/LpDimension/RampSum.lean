@@ -1,4 +1,4 @@
-import analysis.lp_dimension.GradientLaws
+import Analysis.LpDimension.GradientLaws
 
 namespace OAI
 

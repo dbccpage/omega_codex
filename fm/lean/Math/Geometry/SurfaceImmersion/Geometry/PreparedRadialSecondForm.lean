@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.SphericalCoordinateSecondForm
-import geometry.surface_immersion.primitive.PureRadialCrossing
-import geometry.immersion.closed_surface.ImmersionJets
+import Geometry.SurfaceImmersion.Atlas.SphericalCoordinateSecondForm
+import Geometry.SurfaceImmersion.Primitive.PureRadialCrossing
+import Geometry.Immersion.ClosedSurface.ImmersionJets
 
 namespace OAI
 

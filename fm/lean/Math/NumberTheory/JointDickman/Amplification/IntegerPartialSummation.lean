@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.MonotonePartialSummation
+import NumberTheory.JointDickman.Amplification.MonotonePartialSummation
 
 namespace OAI
 

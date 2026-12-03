@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.ProductGroupIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.FamilyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.RepresentingIsoPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.ProductGroupIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.FamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.RepresentingIsoPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.BaseChange
 
 /-! # Dual Product Comparison -/
 

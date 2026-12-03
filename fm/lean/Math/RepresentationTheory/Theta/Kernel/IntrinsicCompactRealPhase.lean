@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicCompactPositionMatrices
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactPositionMatrices
 
 /-! # Intrinsic Compact Real Phase -/
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.RadialCollisionMass
-import measure_theory.falconer.radial.ReverseRadialTruncation
-import measure_theory.falconer.recursion.CriticalTruncatedPotential
+import MeasureTheory.Falconer.Radial.RadialCollisionMass
+import MeasureTheory.Falconer.Radial.ReverseRadialTruncation
+import MeasureTheory.Falconer.Recursion.CriticalTruncatedPotential
 
 namespace OAI
 

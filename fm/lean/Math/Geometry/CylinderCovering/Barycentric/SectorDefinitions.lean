@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.radial.CoordinatesDefinitions
+import Geometry.CylinderCovering.Radial.CoordinatesDefinitions
 
 namespace OAI
 

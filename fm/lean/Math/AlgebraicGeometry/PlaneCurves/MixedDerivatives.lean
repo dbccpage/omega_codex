@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Analysis.Complex.Basic
-import algebraic_geometry.plane_curves.TaylorMultiplicity
+import AlgebraicGeometry.PlaneCurves.TaylorMultiplicity
 
 namespace OAI
 

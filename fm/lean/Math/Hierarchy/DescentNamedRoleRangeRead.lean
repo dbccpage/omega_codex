@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedRangeHistory
-import hierarchy.DescentNamedRoleDecoded
-import hierarchy.DescentNamedIssuedTerminalDigits
+import Hierarchy.DescentIssuedRangeHistory
+import Hierarchy.DescentNamedRoleDecoded
+import Hierarchy.DescentNamedIssuedTerminalDigits
 
 namespace OAI
 /-! # Last-reset range reads at the gate selected by the terminal shelf -/

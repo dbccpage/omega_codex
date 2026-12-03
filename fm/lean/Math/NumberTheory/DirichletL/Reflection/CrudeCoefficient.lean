@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.KernelBaseline
-import number_theory.dirichlet_l.descent.MarkedPhase
+import NumberTheory.DirichletL.Reflection.KernelBaseline
+import NumberTheory.DirichletL.Descent.MarkedPhase
 
 namespace OAI
 

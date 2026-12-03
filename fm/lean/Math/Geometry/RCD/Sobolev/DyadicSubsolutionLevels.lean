@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedLevelAlgebra
+import Geometry.RCD.Coordinates.NormalizedLevelAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationPrimePreparation
-import combinatorics.low_space_subset_sum.representation.RepresentationResidueDraws
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPrimePreparation
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationResidueDraws
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleCanonicalReader
-import computability.vpvnp.PairShrinkLiveOperands
-import computability.vpvnp.PairShrinkGatherQuiet
+import Computability.VPVNP.PairShrinkRoleCanonicalReader
+import Computability.VPVNP.PairShrinkLiveOperands
+import Computability.VPVNP.PairShrinkGatherQuiet
 
 /-!
 # Determinism and live operands of a scheduled shrinking site

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.ConvolutionBezout
-import linear_algebra.finite_fourier.OpenConvolutionClear
-import linear_algebra.finite_fourier.DenominatorPrimes
+import LinearAlgebra.FiniteFourier.ConvolutionBezout
+import LinearAlgebra.FiniteFourier.OpenConvolutionClear
+import LinearAlgebra.FiniteFourier.DenominatorPrimes
 
 /-! # Combining the three localized convolution lists
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.polynomial.BracketIrreducible
+import Analysis.Laughlin.Polynomial.BracketIrreducible
 
 namespace OAI
 

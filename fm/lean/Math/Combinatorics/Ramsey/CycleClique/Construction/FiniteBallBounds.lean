@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.BallRecurrence
-import combinatorics.ramsey.cycle_clique.construction.OutsidePathRules
+import Combinatorics.Ramsey.CycleClique.Construction.BallRecurrence
+import Combinatorics.Ramsey.CycleClique.Construction.OutsidePathRules
 
 namespace OAI
 

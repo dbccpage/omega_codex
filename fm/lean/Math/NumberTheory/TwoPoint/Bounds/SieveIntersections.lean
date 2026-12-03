@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ResidueSampling
+import NumberTheory.TwoPoint.Bounds.ResidueSampling
 
 namespace OAI
 

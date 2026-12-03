@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedSlicedCoveredComparison
-import combinatorics.progressions.linear.AllocatedKernelReplacementWithCutoff
+import Combinatorics.Progressions.Estimates.AllocatedSlicedCoveredComparison
+import Combinatorics.Progressions.Linear.AllocatedKernelReplacementWithCutoff
 
 namespace OAI
 

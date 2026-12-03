@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ThreePrimeFourier
-import number_theory.egyptian_fractions.ThreePrimeWeighted
+import NumberTheory.EgyptianFractions.ThreePrimeFourier
+import NumberTheory.EgyptianFractions.ThreePrimeWeighted
 
 namespace OAI
 noncomputable section

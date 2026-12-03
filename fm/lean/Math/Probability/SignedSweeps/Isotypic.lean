@@ -1,4 +1,4 @@
-import probability.signed_sweeps.TensorCommutant
+import Probability.SignedSweeps.TensorCommutant
 
 namespace OAI
 

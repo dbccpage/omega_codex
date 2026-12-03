@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.ParameterTupleBounds
-import number_theory.ostmann.quadratic_center.PrimeProductMomentScalesGrowth
-import number_theory.ostmann.quadratic_center.PrimeProductSampling
+import NumberTheory.Ostmann.QuadraticCenter.ParameterTupleBounds
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductMomentScalesGrowth
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductSampling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal_pair.SourceTransport
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.SourceTransport
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
 
 /-! # Source Normal Restriction -/
 

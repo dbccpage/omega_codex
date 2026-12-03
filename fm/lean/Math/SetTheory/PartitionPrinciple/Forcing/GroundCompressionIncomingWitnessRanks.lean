@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundConstantBatchLayers
-import set_theory.partition_principle.transfinite.CompressionPrefixCoinitiality
+import SetTheory.PartitionPrinciple.Geometry.GroundConstantBatchLayers
+import SetTheory.PartitionPrinciple.Transfinite.CompressionPrefixCoinitiality
 
 namespace OAI
 

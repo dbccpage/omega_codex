@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionAuxiliaryDrift
-import combinatorics.balanced_ryser.selection.SelectionCensoredJumps
+import Combinatorics.BalancedRyser.Selection.SelectionAuxiliaryDrift
+import Combinatorics.BalancedRyser.Selection.SelectionCensoredJumps
 
 namespace OAI
 

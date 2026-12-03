@@ -1,7 +1,7 @@
-import computability.border_vnp.CellProfileTermEmit
-import computability.border_vnp.CellEmitBoolean
-import computability.quantum_factoring.BitStackBoundedUnary
-import computability.quantum_factoring.BitStackTestBit
+import Computability.BorderVNP.CellProfileTermEmit
+import Computability.BorderVNP.CellEmitBoolean
+import Computability.QuantumFactoring.BitStackBoundedUnary
+import Computability.QuantumFactoring.BitStackTestBit
 
 /-! # Uniform serialization of a little-endian selector equality
 

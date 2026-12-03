@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Moduli
-import algebraic_geometry.pel_moduli.cm_points.Models
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Moduli
+import AlgebraicGeometry.PELModuli.CMPoints.Models
 
 /-! # Ordinary Model -/
 

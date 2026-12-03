@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SelectedCoefficientDerivative
+import Analysis.LipschitzHilbert.Estimates.SelectedCoefficientDerivative
 
 namespace OAI
 

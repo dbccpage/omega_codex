@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicCechScalarBicomplex
-import algebraic_geometry.crystalline.cohomology.base_affine.ChangeFormUnit
-import algebraic_geometry.crystalline.cohomology.cech.SectionTotal
-import number_theory.padic_hodge.geometric_comparison.SheafificationComplex
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicCechScalarBicomplex
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.ChangeFormUnit
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.SectionTotal
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationComplex
 
 /-! # Coordinate Cech Unit -/
 

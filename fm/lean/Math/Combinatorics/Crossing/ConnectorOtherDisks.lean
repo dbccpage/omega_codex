@@ -1,5 +1,5 @@
-import combinatorics.crossing.ConnectorSupportingLines
-import combinatorics.crossing.MovingDiskClearance
+import Combinatorics.Crossing.ConnectorSupportingLines
+import Combinatorics.Crossing.MovingDiskClearance
 
 namespace OAI
 

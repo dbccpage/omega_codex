@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondLedger
-import number_theory.dirichlet_l.moments.FirstCanonicalFamily
-import number_theory.dirichlet_l.moments.SecondSectorColumns
+import NumberTheory.DirichletL.Moments.SecondLedger
+import NumberTheory.DirichletL.Moments.FirstCanonicalFamily
+import NumberTheory.DirichletL.Moments.SecondSectorColumns
 
 namespace OAI
 

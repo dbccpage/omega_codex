@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalLongCosts
-import number_theory.dirichlet_l.descent.RecursionParameters
+import NumberTheory.DirichletL.Descent.CanonicalLongCosts
+import NumberTheory.DirichletL.Descent.RecursionParameters
 
 namespace OAI
 

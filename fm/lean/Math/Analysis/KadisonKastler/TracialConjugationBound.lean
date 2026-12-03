@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteBimodularBound
+import Analysis.KadisonKastler.FiniteBimodularBound
 
 namespace OAI
 

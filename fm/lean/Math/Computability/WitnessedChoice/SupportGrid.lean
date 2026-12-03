@@ -1,4 +1,4 @@
-import computability.witnessed_choice.Hereditary
+import Computability.WitnessedChoice.Hereditary
 
 namespace OAI
 

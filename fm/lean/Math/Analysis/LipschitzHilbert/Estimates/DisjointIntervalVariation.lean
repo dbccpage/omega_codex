@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.IntervalOscillation
+import Analysis.LipschitzHilbert.Estimates.IntervalOscillation
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

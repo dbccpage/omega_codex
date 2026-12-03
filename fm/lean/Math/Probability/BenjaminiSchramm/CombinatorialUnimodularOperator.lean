@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.GeneralCriticalFiniteness
-import probability.unimodular_percolation.criticality.Operator
-import probability.critical_percolation.modular.UnimodularGeometric
+import Probability.BenjaminiSchramm.GeneralCriticalFiniteness
+import Probability.UnimodularPercolation.Criticality.Operator
+import Probability.CriticalPercolation.Modular.UnimodularGeometric
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageTableGenerate
-import computability.near_square_root.InterchangeROMStageTablePhysical
+import Computability.NearSquareRoot.InterchangeROMStageTableGenerate
+import Computability.NearSquareRoot.InterchangeROMStageTablePhysical
 
 /-! # Computable command quotation for the five numbered rectangle tables -/
 

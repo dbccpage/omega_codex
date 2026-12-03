@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffTranslationTaylor
-import mathematical_physics.defocusing_nls.nonlinear.CutoffDirectionalError
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffTranslationTaylor
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffDirectionalError
 
 namespace OAI
 

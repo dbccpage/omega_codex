@@ -1,5 +1,5 @@
-import hierarchy.DescentGroupStageData
-import hierarchy.DescentChosenOccupied
+import Hierarchy.DescentGroupStageData
+import Hierarchy.DescentChosenOccupied
 
 namespace OAI
 /-! # The actual incoming live pairs fit the stage's block directory -/

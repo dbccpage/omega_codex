@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.FixedSpatialEmptyCoordinates
-import combinatorics.progressions.linear.FixedSpatialKernelSliceDensity
-import combinatorics.progressions.sampling.ForecastOriginalSampleUniformBudget
+import Combinatorics.Progressions.Geometry.FixedSpatialEmptyCoordinates
+import Combinatorics.Progressions.Linear.FixedSpatialKernelSliceDensity
+import Combinatorics.Progressions.Sampling.ForecastOriginalSampleUniformBudget
 
 namespace OAI
 

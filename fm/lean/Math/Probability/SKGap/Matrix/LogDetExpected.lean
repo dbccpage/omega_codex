@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.LogDetIntegral
-import probability.sk_gap.stability.LogDetMean
-import probability.sk_gap.localization.BoundedIntervalFubini
+import Probability.SKGap.Matrix.LogDetIntegral
+import Probability.SKGap.Stability.LogDetMean
+import Probability.SKGap.Localization.BoundedIntervalFubini
 
 namespace OAI
 

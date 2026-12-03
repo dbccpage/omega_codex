@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.ExteriorClosureProfiles
-import geometry.surface_immersion.atlas.AtlasProjectionStability
-import geometry.surface_immersion.geometry.ExteriorApproximation
+import Geometry.SurfaceImmersion.Primitive.ExteriorClosureProfiles
+import Geometry.SurfaceImmersion.Atlas.AtlasProjectionStability
+import Geometry.SurfaceImmersion.Geometry.ExteriorApproximation
 
 namespace OAI
 

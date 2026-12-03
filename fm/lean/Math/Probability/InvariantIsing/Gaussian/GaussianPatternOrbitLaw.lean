@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianPatternOrbit
-import probability.invariant_ising.pressure.PhysicalOrbitKernel
+import Probability.InvariantIsing.Gaussian.GaussianPatternOrbit
+import Probability.InvariantIsing.Pressure.PhysicalOrbitKernel
 
 namespace OAI
 

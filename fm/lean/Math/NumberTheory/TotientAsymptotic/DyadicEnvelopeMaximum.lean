@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TotientCountingEnvelope
+import NumberTheory.TotientAsymptotic.TotientCountingEnvelope
 
 namespace OAI
 

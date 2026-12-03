@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedVenueSources
-import hierarchy.DescentSharedCableCensus
-import hierarchy.DescentPackedMatchPrepareIssued
-import hierarchy.DescentPackedStageCensus
+import Hierarchy.DescentDatedVenueSources
+import Hierarchy.DescentSharedCableCensus
+import Hierarchy.DescentPackedMatchPrepareIssued
+import Hierarchy.DescentPackedStageCensus
 
 namespace OAI
 /-! # The chooser census assembled from the actual previous signed records -/

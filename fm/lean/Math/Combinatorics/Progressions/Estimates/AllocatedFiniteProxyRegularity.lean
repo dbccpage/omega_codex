@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedProxyOutputSupport
+import Combinatorics.Progressions.Geometry.AllocatedProxyOutputSupport
 
 namespace OAI
 

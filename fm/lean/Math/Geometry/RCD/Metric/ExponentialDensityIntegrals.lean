@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ExponentialSobolev
+import Geometry.RCD.Sobolev.ExponentialSobolev
 
 namespace OAI
 

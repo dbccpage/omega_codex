@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.finite.DimensionControlProgramSystems
-import algebraic_geometry.resolution.blowups.global.FiniteDimension
+import AlgebraicGeometry.Resolution.Blowups.Finite.DimensionControlProgramSystems
+import AlgebraicGeometry.Resolution.Blowups.Global.FiniteDimension
 
 /-! # Uniform Control Programs -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnSettlementBanks
-import hierarchy.TaggedWireNativeOrder
+import Hierarchy.ProtocolRAMTurnSettlementBanks
+import Hierarchy.TaggedWireNativeOrder
 
 namespace OAI
 /-! # The physical rank labels are the loads of the committed matrix report -/

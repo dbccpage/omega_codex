@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.EndpointRowBudget
-import measure_theory.falconer.geometry.ActiveCoverScale
+import MeasureTheory.Falconer.Estimates.EndpointRowBudget
+import MeasureTheory.Falconer.Geometry.ActiveCoverScale
 
 namespace OAI
 

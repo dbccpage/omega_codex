@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ParametricChartStationarity
+import Analysis.AffineBernstein.ParametricChartStationarity
 
 namespace OAI
 

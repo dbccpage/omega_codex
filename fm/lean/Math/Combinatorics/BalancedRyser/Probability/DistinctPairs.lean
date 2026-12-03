@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 import Mathlib.Data.Fintype.CardEmbedding
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.candidates.ConstituentOffsets
+import Combinatorics.BalancedRyser.Candidates.ConstituentOffsets
 
 namespace OAI
 

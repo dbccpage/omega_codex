@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootUlrichSpan
+import RingTheory.Multiplicity.RootUlrichSpan
 
 namespace OAI
 

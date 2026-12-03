@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SmallComponent
-import analysis.hard_sphere.geometry.GridCorner
-import analysis.hard_sphere.thermodynamics.FiniteScaledBox
+import Analysis.HardSphere.Geometry.SmallComponent
+import Analysis.HardSphere.Geometry.GridCorner
+import Analysis.HardSphere.Thermodynamics.FiniteScaledBox
 
 namespace OAI
 

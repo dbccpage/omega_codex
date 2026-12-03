@@ -1,6 +1,6 @@
-import probability.sle.loewner.TargetDriverContinuation
-import probability.sle.mass.CanonicalMassCompensator
-import probability.sle.mass.MassPotentialCompensator
+import Probability.SLE.Loewner.TargetDriverContinuation
+import Probability.SLE.Mass.CanonicalMassCompensator
+import Probability.SLE.Mass.MassPotentialCompensator
 
 namespace OAI
 

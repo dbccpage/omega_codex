@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWidePrefixProgram
-import hierarchy.TaggedWideTerminalTariff
+import Hierarchy.ProbeFixedWidePrefixProgram
+import Hierarchy.TaggedWideTerminalTariff
 
 namespace OAI
 /-! # Address space of the two permanent prefix tables and their replay scan -/

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.BallSmoothness
-import algebraic_geometry.abelian_moduli.reference_family.real.BallPELOrbits
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.BallQuotient
-import algebraic_geometry.abelian_moduli.reference_family.principal.ProjectiveComponent
-import algebraic_geometry.abelian_moduli.reference_family.reference.HermitianArithmetic
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallSmoothness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallPELOrbits
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.BallQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.ProjectiveComponent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.HermitianArithmetic
 
 /-! # Ball Projective Components -/
 

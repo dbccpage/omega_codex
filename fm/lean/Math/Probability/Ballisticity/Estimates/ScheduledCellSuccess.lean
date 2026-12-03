@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.WordPrefixes
-import probability.ballisticity.estimates.CellExhaustion
+import Probability.Ballisticity.Estimates.WordPrefixes
+import Probability.Ballisticity.Estimates.CellExhaustion
 
 namespace OAI
 

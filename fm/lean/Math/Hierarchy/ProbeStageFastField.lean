@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageWordStore
-import hierarchy.ProbeStagePackedMasks
+import Hierarchy.ProbeStageWordStore
+import Hierarchy.ProbeStagePackedMasks
 
 namespace OAI
 /-! # Direct native lookup of a record's first jointly free candidate -/

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.Raw
+import LinearAlgebra.SpectralBooks.SiteTensor.Raw
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-! # A two-site matrix tensor is equivalent to the wire of its rank -/

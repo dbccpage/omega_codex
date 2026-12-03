@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedPhysicalPinJob
-import hierarchy.DescentReachedSignedPublicPointer
+import Hierarchy.DescentReachedPhysicalPinJob
+import Hierarchy.DescentReachedSignedPublicPointer
 
 namespace OAI
 /-! The four saved header digits of an old, possibly redirected, cable on a registered physical job. -/

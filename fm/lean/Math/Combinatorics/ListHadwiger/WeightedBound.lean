@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.EggCover
+import Combinatorics.ListHadwiger.EggCover
 
 namespace OAI
 

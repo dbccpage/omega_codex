@@ -1,9 +1,9 @@
-import hierarchy.DescentCapCalendarPositive
-import hierarchy.DescentMatcherLaneWidths
-import hierarchy.DescentDatedDonorOutputs
-import hierarchy.DescentNamedDonorCode
-import hierarchy.DescentDatedOrdinaryAny
-import hierarchy.DescentCensusPrecision
+import Hierarchy.DescentCapCalendarPositive
+import Hierarchy.DescentMatcherLaneWidths
+import Hierarchy.DescentDatedDonorOutputs
+import Hierarchy.DescentNamedDonorCode
+import Hierarchy.DescentDatedOrdinaryAny
+import Hierarchy.DescentCensusPrecision
 
 namespace OAI
 /-! # The original private and matching programs share one genuine packed lane width -/

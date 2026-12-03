@@ -1,4 +1,4 @@
-import analysis.strict_means.QuadraticIndex
+import Analysis.StrictMeans.QuadraticIndex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialDegenerationComposition
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialDegenerationComposition
 
 namespace OAI
 

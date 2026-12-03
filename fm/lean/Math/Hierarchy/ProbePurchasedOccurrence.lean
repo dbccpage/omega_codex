@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMPurchaseShelfRecords
-import hierarchy.ProbeRetainedOrdinals
-import hierarchy.ProbeStripDirectory
-import hierarchy.ProtocolRAMPurchaseRows
+import Hierarchy.ProtocolRAMPurchaseShelfRecords
+import Hierarchy.ProbeRetainedOrdinals
+import Hierarchy.ProbeStripDirectory
+import Hierarchy.ProtocolRAMPurchaseRows
 
 namespace OAI
 /-! # The native purchased candidate carrying a retained typed strip -/

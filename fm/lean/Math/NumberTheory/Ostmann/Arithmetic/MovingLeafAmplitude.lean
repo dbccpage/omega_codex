@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingScalarWindows
-import number_theory.ostmann.tree.PairedFrequencyProjection
-import number_theory.ostmann.arithmetic.ArithmeticFrequencyTree
+import NumberTheory.Ostmann.Arithmetic.MovingScalarWindows
+import NumberTheory.Ostmann.Tree.PairedFrequencyProjection
+import NumberTheory.Ostmann.Arithmetic.ArithmeticFrequencyTree
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionRationalUpdates
+import Combinatorics.ContingencyTables.Counting.CompanionRationalUpdates
 
 namespace OAI
 

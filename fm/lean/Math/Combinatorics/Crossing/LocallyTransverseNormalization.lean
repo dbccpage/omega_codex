@@ -1,4 +1,4 @@
-import combinatorics.crossing.NoAdjacentLocalNormalization
+import Combinatorics.Crossing.NoAdjacentLocalNormalization
 
 namespace OAI
 

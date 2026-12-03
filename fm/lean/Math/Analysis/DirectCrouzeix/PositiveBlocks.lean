@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.NumericalRange
+import Analysis.DirectCrouzeix.NumericalRange
 
 namespace OAI
 

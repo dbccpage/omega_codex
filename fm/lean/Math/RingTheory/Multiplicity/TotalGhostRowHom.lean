@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.FilteredCechAugmented
-import ring_theory.multiplicity.HomogeneousRegradeIdentity
+import RingTheory.Multiplicity.FilteredCechAugmented
+import RingTheory.Multiplicity.HomogeneousRegradeIdentity
 
 namespace OAI
 

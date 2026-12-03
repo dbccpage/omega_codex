@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceMaskedPhysicalMoments
-import analysis.lipschitz_hilbert.trees.SourceReferenceThreshold
+import Analysis.LipschitzHilbert.Trees.SourceMaskedPhysicalMoments
+import Analysis.LipschitzHilbert.Trees.SourceReferenceThreshold
 
 namespace OAI
 

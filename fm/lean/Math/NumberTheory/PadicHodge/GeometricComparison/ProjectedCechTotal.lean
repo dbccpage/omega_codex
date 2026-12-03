@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.ProjectedCechLE
-import number_theory.padic_hodge.geometric_comparison.cech.ComplexPullback
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.RefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.ProjectedCechLE
+import NumberTheory.PadicHodge.GeometricComparison.Cech.ComplexPullback
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.RefinedReindex
 
 /-! # Projected Cech Total -/
 

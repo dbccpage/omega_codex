@@ -1,6 +1,6 @@
-import analysis.pde.weak.boundary.TangentialLocalEnergy
-import analysis.pde.weak.elliptic.InteriorGeometry
-import analysis.pde.weak.elliptic.Localization
+import Analysis.PDE.Weak.Boundary.TangentialLocalEnergy
+import Analysis.PDE.Weak.Elliptic.InteriorGeometry
+import Analysis.PDE.Weak.Elliptic.Localization
 import Mathlib.Analysis.Normed.Operator.CompleteCodomain
 
 noncomputable section

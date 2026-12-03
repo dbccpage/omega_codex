@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.RefinementBandSupport
+import Combinatorics.EditApproximation.Geometry.RefinementBandSupport
 
 namespace OAI
 

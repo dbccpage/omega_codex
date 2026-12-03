@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.CyclicStandardEmbedding
+import Analysis.KadisonSimilarity.Derivation.CyclicStandardEmbedding
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 

@@ -1,12 +1,12 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELTangentDimension
-import algebraic_geometry.abelian_moduli.reference_family.FinePELSurfaceStratum
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.Chart
-import algebraic_geometry.abelian_moduli.reference_family.smooth.QuotientCriterion
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkDifferentials
-import algebraic_geometry.intersection_theory.projection_formula.stalk.OverScalars
-import algebraic_geometry.cycle_class.thom.scheme.SmoothRetract
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELTangentDimension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FinePELSurfaceStratum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.Chart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.QuotientCriterion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkDifferentials
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.OverScalars
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SmoothRetract
 import Mathlib.AlgebraicGeometry.SpreadingOut
-import algebraic_geometry.complex_points.analytic.OpenImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
 
 /-! # PEL Stratum Local Regularity -/
 

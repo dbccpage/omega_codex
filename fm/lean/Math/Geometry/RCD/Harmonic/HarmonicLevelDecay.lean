@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.HarmonicLevelStep
-import geometry.rcd.coordinates.NormalizedLevelAlgebra
+import Geometry.RCD.Harmonic.HarmonicLevelStep
+import Geometry.RCD.Coordinates.NormalizedLevelAlgebra
 
 namespace OAI
 

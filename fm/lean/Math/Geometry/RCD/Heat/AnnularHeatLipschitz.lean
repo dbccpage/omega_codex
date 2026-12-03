@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.AnnularKernelDifference
-import geometry.rcd.transport.GeodesicShortSteps
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.AnnularKernelDifference
+import Geometry.RCD.Transport.GeodesicShortSteps
 
 namespace OAI
 

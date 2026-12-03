@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.GenericGraphTables
-import computability.vertex_cover.pcp.AlphabetTableEnumeration
-import computability.vertex_cover.pcp.AlphabetTableRelations
+import Computability.VertexCover.PCP.GenericGraphTables
+import Computability.VertexCover.PCP.AlphabetTableEnumeration
+import Computability.VertexCover.PCP.AlphabetTableRelations
 
 namespace OAI
 

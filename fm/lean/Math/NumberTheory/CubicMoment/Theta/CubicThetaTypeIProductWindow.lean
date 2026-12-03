@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaAngularOuter
-import number_theory.cubic_moment.angular.AngularTypeIProductWindow
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularOuter
+import NumberTheory.CubicMoment.Angular.AngularTypeIProductWindow
 
 namespace OAI
 

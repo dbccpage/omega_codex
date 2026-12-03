@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.ProfileNormalizedBounds
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileNormalizedBounds
 
 namespace OAI
 

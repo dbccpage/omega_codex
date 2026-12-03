@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.convexity.ActualCenterSemibound
+import Analysis.BiholderTransport.Convexity.ActualCenterSemibound
 
 namespace OAI
 

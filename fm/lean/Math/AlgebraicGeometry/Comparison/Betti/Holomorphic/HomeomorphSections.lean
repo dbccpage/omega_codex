@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.ScalarSheaf
-import number_theory.padic_hodge.integral_comparison.ZariskiHomeomorphism
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ScalarSheaf
+import NumberTheory.PadicHodge.IntegralComparison.ZariskiHomeomorphism
 
 /-! # Homeomorph Sections -/
 

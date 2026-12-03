@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.ArithmeticExtensions
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Specialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ArithmeticExtensions
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Specialization
 
 /-! # Arithmetic Points -/
 

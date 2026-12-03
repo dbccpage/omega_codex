@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPhysicalTree
+import Computability.BorderVNP.ShortenPhysicalTree
 
 /-!
 # Quantitative contraction on the actual physical histories of one epoch

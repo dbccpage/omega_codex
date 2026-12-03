@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.IntegralHermitianCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.ClearedReflectionPolynomials
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntegralHermitianCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ClearedReflectionPolynomials
 
 /-! # Reflection Fractions -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousEnergyGenerator
-import mathematical_physics.defocusing_nls.linear.HomogeneousSymmetryGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEnergyGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSymmetryGenerator
 
 namespace OAI
 

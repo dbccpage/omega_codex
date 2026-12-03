@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalSplitDecoderEmission
-import computability.quantum_factoring.NodeStateEmission
-import computability.quantum_factoring.SortingEmission
-import computability.quantum_factoring.SplitMachineEmission
+import Computability.QuantumFactoring.PhysicalSplitDecoderEmission
+import Computability.QuantumFactoring.NodeStateEmission
+import Computability.QuantumFactoring.SortingEmission
+import Computability.QuantumFactoring.SplitMachineEmission
 
 namespace OAI
 

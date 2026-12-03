@@ -1,4 +1,4 @@
-import information_theory.entanglement.HilbertLawAlgebra
+import InformationTheory.Entanglement.HilbertLawAlgebra
 
 namespace OAI
 

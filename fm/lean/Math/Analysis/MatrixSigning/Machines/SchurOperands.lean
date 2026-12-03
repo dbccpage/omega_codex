@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.RationalElimination
-import analysis.matrix_signing.machines.SchurReadStage
-import analysis.matrix_signing.machines.SchurCellMachine
+import Analysis.MatrixSigning.Matrices.RationalElimination
+import Analysis.MatrixSigning.Machines.SchurReadStage
+import Analysis.MatrixSigning.Machines.SchurCellMachine
 
 namespace OAI
 

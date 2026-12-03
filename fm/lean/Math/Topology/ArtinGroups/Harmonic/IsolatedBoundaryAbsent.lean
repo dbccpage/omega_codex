@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.harmonic.DimensionPosMultiplicityPos
-import topology.artin_groups.geometry.ConvexInclusion
-import topology.artin_groups.geometry.InteriorConvexHullReindex
-import topology.artin_groups.harmonic.NullPatch
-import topology.artin_groups.harmonic.FusionOrbitColorSubobject
+import Topology.ArtinGroups.Harmonic.DimensionPosMultiplicityPos
+import Topology.ArtinGroups.Geometry.ConvexInclusion
+import Topology.ArtinGroups.Geometry.InteriorConvexHullReindex
+import Topology.ArtinGroups.Harmonic.NullPatch
+import Topology.ArtinGroups.Harmonic.FusionOrbitColorSubobject
 
 namespace OAI
 

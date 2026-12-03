@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.ExternalColumnCodes
-import set_theory.partition_principle.geometry.GroundExternalLocalHeightSelection
+import SetTheory.PartitionPrinciple.Definability.ExternalColumnCodes
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalLocalHeightSelection
 
 namespace OAI
 

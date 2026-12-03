@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundBinaryRows
+import SetTheory.PartitionPrinciple.Geometry.GroundBinaryRows
 
 namespace OAI
 

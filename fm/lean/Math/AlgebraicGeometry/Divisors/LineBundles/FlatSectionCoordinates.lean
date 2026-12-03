@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.smooth.SectionCoordinates
-import algebraic_geometry.divisors.line_bundles.EssentialSmoothFlat
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.SectionCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.EssentialSmoothFlat
 
 /-! # Flat Section Coordinates -/
 

@@ -1,6 +1,6 @@
-import computability.depth_three.AlgebraLanguage
-import computability.depth_three.Circuit
-import computability.depth_three.InterpolationQuotient
+import Computability.DepthThree.AlgebraLanguage
+import Computability.DepthThree.Circuit
+import Computability.DepthThree.InterpolationQuotient
 import Mathlib.Data.List.OfFn
 import Lean.Elab.Tactic.Omega
 

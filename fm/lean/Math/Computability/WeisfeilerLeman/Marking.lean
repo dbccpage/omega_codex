@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Gadgets
+import Computability.WeisfeilerLeman.Gadgets
 
 namespace OAI
 

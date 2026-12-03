@@ -1,7 +1,7 @@
-import computability.vpvnp.MacaulayReaderScans
-import computability.vpvnp.AffinePinResources
-import computability.vpvnp.MacaulayEntryPhase
-import computability.vpvnp.MacaulayPinArm
+import Computability.VPVNP.MacaulayReaderScans
+import Computability.VPVNP.AffinePinResources
+import Computability.VPVNP.MacaulayEntryPhase
+import Computability.VPVNP.MacaulayPinArm
 
 /-! # Shared time and space budgets for the three Macaulay entry arms
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.UnitCircleReflection
+import Analysis.CircleDomains.Reflection.UnitCircleReflection
 import Mathlib.Analysis.Normed.Module.Normalize
 import Mathlib.Topology.MetricSpace.Thickening
 

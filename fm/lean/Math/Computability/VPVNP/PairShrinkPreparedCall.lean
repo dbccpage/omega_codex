@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkCallWorkspace
-import computability.vpvnp.PairShrinkCallDemandCells
-import computability.vpvnp.PairShrinkCallSupplyCells
-import computability.vpvnp.PairSimulationRecordedMapCalls
+import Computability.VPVNP.PairShrinkCallWorkspace
+import Computability.VPVNP.PairShrinkCallDemandCells
+import Computability.VPVNP.PairShrinkCallSupplyCells
+import Computability.VPVNP.PairSimulationRecordedMapCalls
 
 /-!
 # A native map-call descriptor from a selected shrinking term

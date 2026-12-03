@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideTerminalParallelOrder
-import hierarchy.TaggedWideNumberedBranchRoles
+import Hierarchy.TaggedWideTerminalParallelOrder
+import Hierarchy.TaggedWideNumberedBranchRoles
 
 namespace OAI
 /-! # Chronological order on chords of the funded numbered roles -/

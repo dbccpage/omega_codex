@@ -1,6 +1,6 @@
-import geometry.einstein_four.RealVectorProjection
-import geometry.einstein_four.GradientCoordinates
-import geometry.einstein_four.CoupledOperator
+import Geometry.EinsteinFour.RealVectorProjection
+import Geometry.EinsteinFour.GradientCoordinates
+import Geometry.EinsteinFour.CoupledOperator
 
 namespace OAI
 

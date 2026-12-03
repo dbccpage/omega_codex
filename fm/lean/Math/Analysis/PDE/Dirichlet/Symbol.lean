@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.Linearized
+import Analysis.PDE.Dirichlet.Linearized
 
 /-! Strict positivity of the real rank-one symbol of the quaternionic linearization. -/
 

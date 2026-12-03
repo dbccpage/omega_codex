@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupKernelPowerDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupKernelPowerDescent
 
 /-! # Fppf Power Complement -/
 

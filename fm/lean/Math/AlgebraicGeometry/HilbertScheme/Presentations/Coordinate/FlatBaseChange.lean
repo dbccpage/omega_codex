@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
-import algebraic_geometry.hilbert_scheme.presentations.relative.Coordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.Coordinates
 
 /-! # Flat Base Change -/
 

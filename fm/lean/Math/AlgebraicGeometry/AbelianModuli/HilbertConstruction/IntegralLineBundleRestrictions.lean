@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.FrameEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.FrameEquivalence
 import Mathlib.AlgebraicGeometry.FunctionField
 
 /-! # Integral Line Bundle Restrictions -/

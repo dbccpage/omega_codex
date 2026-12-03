@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.Asymptotics
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseBudget
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseCountProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSBoundarySpace
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyTrialGuards
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Asymptotics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseBudget
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseCountProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSBoundarySpace
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyTrialGuards
 
 /-! Fixed-degree numerical closure for measured streaming costs. -/
 

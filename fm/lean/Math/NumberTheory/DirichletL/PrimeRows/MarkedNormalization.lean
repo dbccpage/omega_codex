@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.MarkedProduct
+import NumberTheory.DirichletL.PrimeRows.MarkedProduct
 
 namespace OAI
 

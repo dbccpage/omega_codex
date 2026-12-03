@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionScheme
-import algebraic_geometry.pel_moduli.integral_model.presentations.Generator
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Generator
 
 /-! # Action Functor -/
 

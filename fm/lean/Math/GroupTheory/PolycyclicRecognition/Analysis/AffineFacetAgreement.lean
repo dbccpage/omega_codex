@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteLabelReflection
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteLabelReflection
 import Mathlib.Analysis.Normed.Module.Basic
 
 namespace OAI

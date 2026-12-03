@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedCurrent
-import hierarchy.DescentTerminalTrailingCensus
+import Hierarchy.DescentTerminalPlacedCurrent
+import Hierarchy.DescentTerminalTrailingCensus
 
 namespace OAI
 /-! # Physical observation addresses at the end of the terminal program -/

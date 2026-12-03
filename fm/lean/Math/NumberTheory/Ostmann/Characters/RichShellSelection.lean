@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.RichShellSelectionDensity
-import number_theory.ostmann.characters.RichShellSelectionStarting
-import number_theory.ostmann.characters.RichShellSelectionThree
+import NumberTheory.Ostmann.Characters.RichShellSelectionDensity
+import NumberTheory.Ostmann.Characters.RichShellSelectionStarting
+import NumberTheory.Ostmann.Characters.RichShellSelectionThree
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingRobin
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingRobin
 
 namespace OAI
 

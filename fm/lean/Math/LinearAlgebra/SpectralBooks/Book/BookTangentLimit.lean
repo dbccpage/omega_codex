@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.book.BookBlowup
-import linear_algebra.spectral_books.BookComparison
-import linear_algebra.spectral_books.BookFlatHull
-import linear_algebra.spectral_books.book.BookTangent
+import LinearAlgebra.SpectralBooks.Book.BookBlowup
+import LinearAlgebra.SpectralBooks.BookComparison
+import LinearAlgebra.SpectralBooks.BookFlatHull
+import LinearAlgebra.SpectralBooks.Book.BookTangent
 
 /-!
 # The tangent flat and the point on the other page in the metric ultralimit

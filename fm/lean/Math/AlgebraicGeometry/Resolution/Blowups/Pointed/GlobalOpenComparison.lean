@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.pointed.EtaleAffineFactorization
+import AlgebraicGeometry.Resolution.Blowups.Pointed.EtaleAffineFactorization
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Global Open Comparison -/

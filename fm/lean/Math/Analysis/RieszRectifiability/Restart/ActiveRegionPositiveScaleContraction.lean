@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveScaleBallSelection
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveScaleBiCharts
-import analysis.riesz_rectifiability.surfaces.QuantitativeConvexChartContraction
+import Analysis.RieszRectifiability.Restart.ActiveScaleBallSelection
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveScaleBiCharts
+import Analysis.RieszRectifiability.Surfaces.QuantitativeConvexChartContraction
 
 namespace OAI
 

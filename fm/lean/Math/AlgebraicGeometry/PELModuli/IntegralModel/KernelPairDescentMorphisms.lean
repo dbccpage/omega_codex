@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.PairDetectsMorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.PairDetectsMorphisms
 
 /-! # Kernel Pair Descent Morphisms -/
 

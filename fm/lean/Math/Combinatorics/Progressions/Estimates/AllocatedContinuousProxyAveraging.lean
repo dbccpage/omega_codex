@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedTailProfileIdentity
+import Combinatorics.Progressions.Estimates.AllocatedTailProfileIdentity
 
 namespace OAI
 

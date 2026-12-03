@@ -1,7 +1,7 @@
-import computability.near_square_root.BoxFin
-import computability.near_square_root.BoxScale
-import computability.near_square_root.SynchronizedBlocks
-import computability.near_square_root.SynchronizedAssembly
+import Computability.NearSquareRoot.BoxFin
+import Computability.NearSquareRoot.BoxScale
+import Computability.NearSquareRoot.SynchronizedBlocks
+import Computability.NearSquareRoot.SynchronizedAssembly
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Logic.Equiv.Fin.Basic
 

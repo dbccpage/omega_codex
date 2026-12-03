@@ -1,9 +1,9 @@
-import analysis.kadison_kastler.CoreHalfFrequencyWindow
-import analysis.kadison_kastler.CoreTraceDualScaling
-import analysis.kadison_kastler.CoreDualAction
-import analysis.kadison_kastler.ConstructedCoreFiniteWindow
-import analysis.kadison_kastler.CornerProjectionVectorNorm
-import analysis.kadison_kastler.SemifiniteIsomorphism
+import Analysis.KadisonKastler.CoreHalfFrequencyWindow
+import Analysis.KadisonKastler.CoreTraceDualScaling
+import Analysis.KadisonKastler.CoreDualAction
+import Analysis.KadisonKastler.ConstructedCoreFiniteWindow
+import Analysis.KadisonKastler.CornerProjectionVectorNorm
+import Analysis.KadisonKastler.SemifiniteIsomorphism
 
 namespace OAI
 

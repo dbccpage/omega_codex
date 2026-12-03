@@ -1,5 +1,5 @@
-import three_flat.ram.PhysicalImageData
-import three_flat.ram.PhysicalInputCopy
+import ThreeFlat.RAM.PhysicalImageData
+import ThreeFlat.RAM.PhysicalInputCopy
 
 namespace OAI
 /-! # Memory contents between the six phases of the physical H initializer -/

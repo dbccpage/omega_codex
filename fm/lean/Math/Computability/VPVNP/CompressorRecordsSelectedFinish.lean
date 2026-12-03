@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsSelectedStage
-import computability.vpvnp.CompressorRecordsSelectedPreimages
+import Computability.VPVNP.CompressorRecordsSelectedStage
+import Computability.VPVNP.CompressorRecordsSelectedPreimages
 
 /-! # Retaining the selected term and its complete preimage directory
 

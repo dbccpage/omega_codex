@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshOwnerImage
+import ThreeFlat.Diagonal.RefreshOwnerImage
 
 namespace OAI
 /-! # Physical node arrays and wires precede the persistent child and owner streams -/

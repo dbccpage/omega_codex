@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskBank
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskNative
-import computability.near_square_root.InterchangeROMTableMaskRows
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskBank
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskNative
+import Computability.NearSquareRoot.InterchangeROMTableMaskRows
 
 /-! # Compiling the persistent repair mask directly from the parent header
 

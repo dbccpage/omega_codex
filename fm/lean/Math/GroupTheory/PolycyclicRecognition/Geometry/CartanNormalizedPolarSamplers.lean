@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarTiledSamplers
-import group_theory.polycyclic_recognition.geometry.CartanNormalizedNeighborStep
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationInput
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarTiledSamplers
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNormalizedNeighborStep
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationInput
 
 namespace OAI
 

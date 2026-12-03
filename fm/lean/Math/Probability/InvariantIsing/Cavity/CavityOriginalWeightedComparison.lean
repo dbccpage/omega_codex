@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityOriginalComparison
-import probability.invariant_ising.cavity.CavityBaseCutoffProduct
+import Probability.InvariantIsing.Cavity.CavityOriginalComparison
+import Probability.InvariantIsing.Cavity.CavityBaseCutoffProduct
 
 namespace OAI
 

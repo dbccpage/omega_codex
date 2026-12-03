@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.FragmentControl
-import optimization.linear_programming.bit_ram.DispatchFrame
+import Optimization.LinearProgramming.BitRAM.FragmentControl
+import Optimization.LinearProgramming.BitRAM.DispatchFrame
 
 /-! Reentrant bit control with the numerical callback cache in the high even address bank. -/
 namespace OAI

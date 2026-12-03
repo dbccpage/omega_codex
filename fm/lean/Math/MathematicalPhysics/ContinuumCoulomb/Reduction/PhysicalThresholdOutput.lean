@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.PhysicalThresholdProgram
-import mathematical_physics.continuum_coulomb.programs.UnitCoulombProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.PhysicalThresholdProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.UnitCoulombProgram
 
 namespace OAI
 

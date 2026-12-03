@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.BlowupComplement
-import number_theory.pi_exponent.ampleness.GlobalBlowupGluing
-import number_theory.pi_exponent.ampleness.GlobalBlowupRestriction
+import NumberTheory.PiExponent.Ampleness.BlowupComplement
+import NumberTheory.PiExponent.Ampleness.GlobalBlowupGluing
+import NumberTheory.PiExponent.Ampleness.GlobalBlowupRestriction
 
 namespace OAI
 

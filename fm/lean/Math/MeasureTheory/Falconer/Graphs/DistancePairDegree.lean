@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphFiberPacking
+import MeasureTheory.Falconer.Graphs.GraphFiberPacking
 
 namespace OAI
 

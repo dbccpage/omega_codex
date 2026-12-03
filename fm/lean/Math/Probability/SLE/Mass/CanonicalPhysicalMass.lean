@@ -1,4 +1,4 @@
-import probability.sle.geometry.BoundedTerminalMean
+import Probability.SLE.Geometry.BoundedTerminalMean
 
 namespace OAI
 

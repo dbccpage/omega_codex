@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.Invert
-import probability.sk_gap.localization.JumpWeight
+import Probability.SKGap.Localization.Invert
+import Probability.SKGap.Localization.JumpWeight
 
 namespace OAI
 

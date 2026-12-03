@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationScheduleLedger
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationScheduleLedger
 
 namespace OAI
 

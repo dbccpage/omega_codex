@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ChargingSamplingBand
-import optimization.linear_programming.price_game.ChargingTrial
+import Optimization.LinearProgramming.PriceGame.ChargingSamplingBand
+import Optimization.LinearProgramming.PriceGame.ChargingTrial
 
 /-! # The two probe tests in Section 6 -/
 namespace OAI

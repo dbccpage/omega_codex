@@ -1,4 +1,4 @@
-import analysis.pde.schauder.boundary.jet.LiftNorms
+import Analysis.PDE.Schauder.Boundary.Jet.LiftNorms
 
 noncomputable section
 namespace OAI.Analysis.PDE.Schauder

@@ -1,6 +1,6 @@
-import analysis.pde.weak.elliptic.BoundaryTrace
-import analysis.pde.weak.elliptic.classical.Equation
-import analysis.normed.function.sobolev.HalfspaceRegularity
+import Analysis.PDE.Weak.Elliptic.BoundaryTrace
+import Analysis.PDE.Weak.Elliptic.Classical.Equation
+import Analysis.Normed.Function.Sobolev.HalfspaceRegularity
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

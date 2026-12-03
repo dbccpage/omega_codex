@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectorJointHaar
-import probability.invariant_ising.cavity.CavityProjectorHaarMean
+import Probability.InvariantIsing.Cavity.CavityProjectorJointHaar
+import Probability.InvariantIsing.Cavity.CavityProjectorHaarMean
 
 namespace OAI
 

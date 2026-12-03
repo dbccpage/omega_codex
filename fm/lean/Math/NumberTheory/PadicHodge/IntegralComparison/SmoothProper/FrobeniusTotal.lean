@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.FrobeniusCoherence
-import number_theory.padic_hodge.integral_comparison.projective.CechFiniteness
-import number_theory.padic_hodge.integral_comparison.module.TotalFiniteness
-import number_theory.padic_hodge.integral_comparison.finite.ScalarRestriction
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.FrobeniusCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Projective.CechFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Finite.ScalarRestriction
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-! # Frobenius Total -/

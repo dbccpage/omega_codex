@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.ConvolutionJetPackingCircuit
-import linear_algebra.finite_fourier.ConvolutionJetParallel
-import linear_algebra.finite_fourier.ConvolutionJetReadout
+import LinearAlgebra.FiniteFourier.ConvolutionJetPackingCircuit
+import LinearAlgebra.FiniteFourier.ConvolutionJetParallel
+import LinearAlgebra.FiniteFourier.ConvolutionJetReadout
 
 /-! # Three open convolutions for multiplication in a cyclotomic jet ring
 

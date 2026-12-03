@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedNativeDemandPlacement
-import computability.border_vnp.DiagonalCanonicalReportDirectory
-import computability.border_vnp.DiagonalTallyAllocatedInputsPlacement
-import computability.border_vnp.PackedRoutingPrefix
-import computability.border_vnp.FiniteEvaluatorCellKey
+import Computability.BorderVNP.PackedNativeDemandPlacement
+import Computability.BorderVNP.DiagonalCanonicalReportDirectory
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsPlacement
+import Computability.BorderVNP.PackedRoutingPrefix
+import Computability.BorderVNP.FiniteEvaluatorCellKey
 
 /-! # The actual allocated interval of every original signed report descriptor -/
 

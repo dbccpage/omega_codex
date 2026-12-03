@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.RealTrace
+import Analysis.MatrixSigning.Matrices.RealTrace
 
 namespace OAI
 

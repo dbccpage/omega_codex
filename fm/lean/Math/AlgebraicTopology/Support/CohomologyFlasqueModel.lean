@@ -14,14 +14,14 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.support.CohomologyInjectiveModel
-import algebraic_topology.support.FlasqueComparison
-import algebraic_topology.sheaf.InjectiveFlasque
-import algebra.homology.LiftToInjective
+import AlgebraicTopology.Support.CohomologyInjectiveModel
+import AlgebraicTopology.Support.FlasqueComparison
+import AlgebraicTopology.Sheaf.InjectiveFlasque
+import Algebra.Homology.LiftToInjective
 import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective
-import algebra.homology.Notation
+import Algebra.Homology.Notation
 
 /-! # Cohomology Flasque Model -/
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BitQueryNormalize
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitQueryNormalize
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

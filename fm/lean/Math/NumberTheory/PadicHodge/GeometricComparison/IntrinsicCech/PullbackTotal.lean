@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.CechPullback
-import number_theory.padic_hodge.geometric_comparison.functor.ResolutionPullbackInteger
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Terms
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.CechPullback
+import NumberTheory.PadicHodge.GeometricComparison.Functor.ResolutionPullbackInteger
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Terms
 
 /-! # Pullback Total -/
 

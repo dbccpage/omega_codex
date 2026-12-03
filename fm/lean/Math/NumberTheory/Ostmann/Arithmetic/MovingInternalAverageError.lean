@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingInternalFiber
-import number_theory.ostmann.construction.ExternalSquareCoordinates
+import NumberTheory.Ostmann.Arithmetic.MovingInternalFiber
+import NumberTheory.Ostmann.Construction.ExternalSquareCoordinates
 
 namespace OAI
 

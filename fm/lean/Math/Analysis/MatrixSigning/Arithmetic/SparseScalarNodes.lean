@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalDivisionMachine
-import analysis.matrix_signing.complexity.ComplexScalarCosts
+import Analysis.MatrixSigning.Arithmetic.RationalDivisionMachine
+import Analysis.MatrixSigning.Complexity.ComplexScalarCosts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.sampling.SamplerUpdateParts
-import combinatorics.k_median_recovery.branching.CopyGround
+import Combinatorics.KMedianRecovery.Sampling.SamplerUpdateParts
+import Combinatorics.KMedianRecovery.Branching.CopyGround
 
 namespace OAI
 

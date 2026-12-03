@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.Target
-import analysis.hodge_theory.decomposition.Core
+import AlgebraicGeometry.Comparison.Betti.Target
+import Analysis.HodgeTheory.Decomposition.Core
 
 /-! # Hodge Bidegree Index -/
 

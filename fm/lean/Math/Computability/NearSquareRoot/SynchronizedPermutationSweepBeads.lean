@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedPermutationSweepKernel
-import computability.near_square_root.FixedCandidateCRTCloth
-import computability.near_square_root.FixedCandidateCRTEffectiveSweep
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveRetain
+import Computability.NearSquareRoot.SynchronizedPermutationSweepKernel
+import Computability.NearSquareRoot.FixedCandidateCRTCloth
+import Computability.NearSquareRoot.FixedCandidateCRTEffectiveSweep
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveRetain
 
 /-! # Unframed Fourier record arrays and the native binary-address cloth -/
 

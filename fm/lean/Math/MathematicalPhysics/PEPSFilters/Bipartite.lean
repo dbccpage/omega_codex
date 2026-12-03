@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_filters.Phases
+import MathematicalPhysics.PEPSFilters.Phases
 
 namespace OAI
 

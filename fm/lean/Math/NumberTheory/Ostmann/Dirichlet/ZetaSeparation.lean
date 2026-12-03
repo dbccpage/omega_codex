@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.ZetaLargeHeight
+import NumberTheory.Ostmann.Dirichlet.ZetaLargeHeight
 
 namespace OAI
 

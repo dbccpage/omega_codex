@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteOrbitContractor
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteOrbitContractor
 import Mathlib.GroupTheory.Index
 
 namespace OAI

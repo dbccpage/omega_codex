@@ -1,5 +1,5 @@
-import mathematical_physics.elasticity.Restriction
-import mathematical_physics.elasticity.BoundaryPackets
+import MathematicalPhysics.Elasticity.Restriction
+import MathematicalPhysics.Elasticity.BoundaryPackets
 
 namespace OAI
 

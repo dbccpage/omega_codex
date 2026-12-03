@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ManifoldDeRham
-import analysis.differential_forms.manifold.BidegreeInvariant
+import Analysis.DifferentialForms.Manifold.ManifoldDeRham
+import Analysis.DifferentialForms.Manifold.BidegreeInvariant
 import Mathlib.LinearAlgebra.Quotient.Basic
 
 /-! # Manifold Pure Classes -/

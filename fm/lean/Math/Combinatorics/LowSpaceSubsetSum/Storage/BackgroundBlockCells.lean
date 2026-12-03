@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.StoredBackgroundBlocks
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredBackgroundBlocks
 
 namespace OAI
 

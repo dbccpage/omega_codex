@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.PointedTangentAt
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.PointedTangentAt
 
 /-! # Tangent Base Change -/
 

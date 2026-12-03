@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.ObservationConditioning
+import Analysis.IrrationalRotation.Analysis.ObservationConditioning
 
 namespace OAI
 

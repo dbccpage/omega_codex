@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainFluxSystem
-import mathematical_physics.defocusing_nls.spectrum.SpectralFluxLocalSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainFluxSystem
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFluxLocalSmoothness
 
 namespace OAI
 

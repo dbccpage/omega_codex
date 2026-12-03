@@ -1,5 +1,5 @@
-import hierarchy.TraceFactorWork
-import hierarchy.GridChosenReceiverTariff
+import Hierarchy.TraceFactorWork
+import Hierarchy.GridChosenReceiverTariff
 
 namespace OAI
 /-! # Actual registered work gives the terminal forest's padding and native clock -/

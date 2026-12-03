@@ -1,5 +1,5 @@
-import computability.integer_multiplication.sm.Output
-import computability.near_square_root.ShortWordSpace
+import Computability.IntegerMultiplication.SM.Output
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-!
 # Physical space of the released stack machine

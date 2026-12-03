@@ -1,5 +1,5 @@
-import computability.bin_packing.packing.PackingScalar
-import computability.bin_packing.trees.CompletionGeometry
+import Computability.BinPacking.Packing.PackingScalar
+import Computability.BinPacking.Trees.CompletionGeometry
 
 namespace OAI
 

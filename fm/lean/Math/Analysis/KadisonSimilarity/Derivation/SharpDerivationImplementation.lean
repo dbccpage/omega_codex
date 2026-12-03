@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.DerivationDefectSpace
-import analysis.kadison_similarity.representation.CenteredProjectionNorm
+import Analysis.KadisonSimilarity.Derivation.DerivationDefectSpace
+import Analysis.KadisonSimilarity.Representation.CenteredProjectionNorm
 
 namespace OAI
 

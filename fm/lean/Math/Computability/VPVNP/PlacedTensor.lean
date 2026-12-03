@@ -1,5 +1,5 @@
-import computability.vpvnp.WireSpectrum
-import computability.vpvnp.StarTensor
+import Computability.VPVNP.WireSpectrum
+import Computability.VPVNP.StarTensor
 
 /-!
 # Moving local tensor factors to a common party set

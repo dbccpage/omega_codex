@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualInvariantTube
-import analysis.affine_bernstein.ProjectiveDensity
+import Analysis.AffineBernstein.ActualInvariantTube
+import Analysis.AffineBernstein.ProjectiveDensity
 
 namespace OAI
 

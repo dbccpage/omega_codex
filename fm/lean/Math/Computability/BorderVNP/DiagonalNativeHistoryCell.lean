@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeOwnedCellInputs
-import computability.border_vnp.CellPacketGeometryHistoryFinal
-import computability.border_vnp.CellTeamReportCharge
+import Computability.BorderVNP.DiagonalNativeOwnedCellInputs
+import Computability.BorderVNP.CellPacketGeometryHistoryFinal
+import Computability.BorderVNP.CellTeamReportCharge
 
 /-! # The complete restored private cell on the physical history and incidence tapes -/
 

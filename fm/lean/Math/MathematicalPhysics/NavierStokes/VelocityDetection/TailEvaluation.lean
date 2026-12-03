@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.MildScalarGlobalJetsClamp
+import MathematicalPhysics.NavierStokes.VelocityDetection.MildScalarGlobalJetsClamp
 
 namespace OAI
 

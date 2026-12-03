@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.LaurentHomogenize
-import combinatorics.chromatic.graded_algebra.NonpRegrade
+import Combinatorics.Chromatic.GradedAlgebra.LaurentHomogenize
+import Combinatorics.Chromatic.GradedAlgebra.NonpRegrade
 
 namespace OAI
 

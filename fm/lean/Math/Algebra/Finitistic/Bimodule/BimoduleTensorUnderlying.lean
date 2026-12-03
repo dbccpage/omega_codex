@@ -1,4 +1,4 @@
-import algebra.finitistic.bimodule.BimoduleTensorFunctor
+import Algebra.Finitistic.Bimodule.BimoduleTensorFunctor
 
 namespace OAI
 noncomputable section

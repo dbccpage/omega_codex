@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeDigits
-import linear_algebra.finite_fourier.Upper
+import LinearAlgebra.FiniteFourier.PrimeDigits
+import LinearAlgebra.FiniteFourier.Upper
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 
 /-! # Batching active and inactive digits in a tensor-power Fourier transform -/

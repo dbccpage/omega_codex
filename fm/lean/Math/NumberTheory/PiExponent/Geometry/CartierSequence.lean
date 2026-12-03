@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.LineClosedUnit
-import number_theory.pi_exponent.geometry.PrincipalCartierSequence
+import NumberTheory.PiExponent.Approximation.LineClosedUnit
+import NumberTheory.PiExponent.Geometry.PrincipalCartierSequence
 
 namespace OAI
 

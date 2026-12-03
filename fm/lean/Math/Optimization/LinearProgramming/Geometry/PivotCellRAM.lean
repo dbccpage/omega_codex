@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.PowerOracle
+import Optimization.LinearProgramming.Geometry.PowerOracle
 
 /-! Signed rounding of one entry of the triangular pivot basis on the scalar RAM. -/
 namespace OAI

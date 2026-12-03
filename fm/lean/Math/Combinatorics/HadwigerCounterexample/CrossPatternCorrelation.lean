@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BoundedQueryTemplates
+import Combinatorics.HadwigerCounterexample.BoundedQueryTemplates
 
 namespace OAI
 

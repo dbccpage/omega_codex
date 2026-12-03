@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CornerPullbackVectors
+import Analysis.KadisonKastler.CornerPullbackVectors
 
 namespace OAI
 

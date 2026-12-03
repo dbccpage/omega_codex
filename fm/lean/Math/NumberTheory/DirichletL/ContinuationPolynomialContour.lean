@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.ContinuationContour
+import NumberTheory.DirichletL.ContinuationContour
 import Mathlib.Analysis.SpecialFunctions.Gaussian.PoissonSummation
 
 namespace OAI

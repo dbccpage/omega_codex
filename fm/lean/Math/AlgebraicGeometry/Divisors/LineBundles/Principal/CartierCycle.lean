@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.DimensionChow
-import algebraic_geometry.divisors.line_bundles.RegularDivisor
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.RegularDivisor
 
 /-! # Cartier Cycle -/
 

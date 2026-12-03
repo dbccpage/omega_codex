@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.ProjectiveResolutionTerms
-import number_theory.padic_hodge.integral_comparison.affine.ChartSections
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ProjectiveResolutionTerms
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ChartSections
 import Mathlib.Algebra.Category.ModuleCat.Products
 import Mathlib.LinearAlgebra.DirectSum.Basis
 import Mathlib.LinearAlgebra.DirectSum.Finite

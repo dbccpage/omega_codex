@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_overgroups.ArrayOperations
-import group_theory.simple_overgroups.NamedActions
-import group_theory.simple_overgroups.PrefixNames
-import group_theory.simple_overgroups.TruncatedArrays
+import GroupTheory.SimpleOvergroups.ArrayOperations
+import GroupTheory.SimpleOvergroups.NamedActions
+import GroupTheory.SimpleOvergroups.PrefixNames
+import GroupTheory.SimpleOvergroups.TruncatedArrays
 
 namespace OAI
 

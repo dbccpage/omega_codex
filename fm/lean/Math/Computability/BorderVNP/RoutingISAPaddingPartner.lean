@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAPaddingCommon
-import computability.border_vnp.RoutingISAPaddingOffsets
-import computability.border_vnp.RoutingISABlockAppend
+import Computability.BorderVNP.RoutingISAPaddingCommon
+import Computability.BorderVNP.RoutingISAPaddingOffsets
+import Computability.BorderVNP.RoutingISABlockAppend
 
 /-! # Checking the padding on one physical incident block
 

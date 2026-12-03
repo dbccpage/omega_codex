@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenSignedDeployment
-import computability.border_vnp.CubeRoutePinnedFrame
+import Computability.BorderVNP.DiagonalFrozenSignedDeployment
+import Computability.BorderVNP.CubeRoutePinnedFrame
 
 /-! # The actual ordinary, extended and budget fields at a deployed signed profile -/
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.IntegerQuotientCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.IntegerQuotientCoordinates
 import Mathlib.GroupTheory.Nilpotent
 
 namespace OAI

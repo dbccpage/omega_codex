@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ProfileVarianceRemainder
-import number_theory.cubic_moment.estimates.ThinZeroMode
+import NumberTheory.CubicMoment.Estimates.ProfileVarianceRemainder
+import NumberTheory.CubicMoment.Estimates.ThinZeroMode
 
 namespace OAI
 

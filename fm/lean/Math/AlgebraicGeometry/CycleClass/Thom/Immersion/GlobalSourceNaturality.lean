@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.SupportedSourceNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeTopSupportNaturality
-import algebraic_geometry.cycle_class.thom.immersion.SupportedThomSource
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SupportedSourceNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeTopSupportNaturality
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SupportedThomSource
 
 /-! # Global Source Naturality -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.SphericalMeanFieldBarrier
-import analysis.coulomb_ionization.radial_bounds.ExpectedRadialCapBarrier
+import Analysis.CoulombIonization.FieldAnalysis.SphericalMeanFieldBarrier
+import Analysis.CoulombIonization.RadialBounds.ExpectedRadialCapBarrier
 
 namespace OAI
 

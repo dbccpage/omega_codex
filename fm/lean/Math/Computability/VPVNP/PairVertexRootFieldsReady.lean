@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexRootFields
-import computability.vpvnp.PairVertexRootPacket
-import computability.vpvnp.PairVertexRootGatherResident
+import Computability.VPVNP.PairVertexRootFields
+import Computability.VPVNP.PairVertexRootPacket
+import Computability.VPVNP.PairVertexRootGatherResident
 
 /-!
 # Root packet and DFS state at the end of the terminal gather

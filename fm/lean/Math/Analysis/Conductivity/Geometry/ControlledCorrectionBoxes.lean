@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.LocalPhysicalCorrectionBound
+import Analysis.Conductivity.Sobolev.LocalPhysicalCorrectionBound
 
 namespace OAI
 

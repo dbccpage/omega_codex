@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolycyclicPolynomialNilpotence
-import group_theory.polycyclic_recognition.algebra.PolynomialGrowthImages
-import group_theory.polycyclic_recognition.algebra.CyclicKernelPolynomialGrowth
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicPolynomialNilpotence
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGrowthImages
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicKernelPolynomialGrowth
 
 namespace OAI
 

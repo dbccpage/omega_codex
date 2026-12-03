@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.SignedProductGcd
-import number_theory.joint_dickman.counting.CountingCandidateComparison
-import number_theory.joint_dickman.amplification.AmplificationPositiveMass
+import NumberTheory.JointDickman.Amplification.SignedProductGcd
+import NumberTheory.JointDickman.Counting.CountingCandidateComparison
+import NumberTheory.JointDickman.Amplification.AmplificationPositiveMass
 
 namespace OAI
 

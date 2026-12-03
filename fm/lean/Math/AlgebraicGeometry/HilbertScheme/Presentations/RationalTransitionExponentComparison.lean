@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.RationalCoordinateDegrees
+import AlgebraicGeometry.HilbertScheme.Presentations.RationalCoordinateDegrees
 
 /-! # Rational Transition Exponent Comparison -/
 

@@ -1,5 +1,5 @@
-import hierarchy.FormulaPartitions
-import hierarchy.FormulaBlockRegroup
+import Hierarchy.FormulaPartitions
+import Hierarchy.FormulaBlockRegroup
 
 namespace OAI
 /-! # Formula partition rank of the physical wire tensor -/

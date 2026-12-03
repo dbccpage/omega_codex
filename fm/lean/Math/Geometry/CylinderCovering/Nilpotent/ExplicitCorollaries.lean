@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.nilpotent.Corollaries
+import Geometry.CylinderCovering.Nilpotent.Corollaries
 
 namespace OAI
 

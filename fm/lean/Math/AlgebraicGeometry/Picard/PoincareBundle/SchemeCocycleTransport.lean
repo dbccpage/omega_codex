@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.NaturalSchemeCocycle
+import AlgebraicGeometry.Picard.PoincareBundle.NaturalSchemeCocycle
 
 /-! # Scheme Cocycle Transport -/
 

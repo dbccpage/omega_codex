@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairFlags
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeCounts
-import number_theory.ostmann.arithmetic.HistorySmoothWeightScaleNumerics
+import NumberTheory.Ostmann.Arithmetic.HistoryPairFlags
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeCounts
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightScaleNumerics
 
 namespace OAI
 

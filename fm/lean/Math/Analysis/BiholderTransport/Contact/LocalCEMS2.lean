@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.biholder_transport.contact.ContactPSD
-import analysis.biholder_transport.coordinates.AePullbackLipschitzChart
-import analysis.biholder_transport.regularity.PosSemidefApplyInner
-import analysis.biholder_transport.contact.LocalCEMS
-import analysis.biholder_transport.contact.ContactCharts2
-import analysis.biholder_transport.volume.IntrinsicJacobian
+import Analysis.BiholderTransport.Contact.ContactPSD
+import Analysis.BiholderTransport.Coordinates.AePullbackLipschitzChart
+import Analysis.BiholderTransport.Regularity.PosSemidefApplyInner
+import Analysis.BiholderTransport.Contact.LocalCEMS
+import Analysis.BiholderTransport.Contact.ContactCharts2
+import Analysis.BiholderTransport.Volume.IntrinsicJacobian
 
 namespace OAI
 

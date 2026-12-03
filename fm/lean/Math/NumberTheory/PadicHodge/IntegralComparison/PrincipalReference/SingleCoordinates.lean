@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.SinglePresheafCoordinates
-import number_theory.padic_hodge.integral_comparison.reference.SingleGlobalCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_reference.Presheaf
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SinglePresheafCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Reference.SingleGlobalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Presheaf
 
 /-! # Single Coordinates -/
 

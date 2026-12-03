@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.StripeCells
-import mathematical_physics.boltzmann.compactness.PeriodicMildApproximation
+import MathematicalPhysics.Boltzmann.Branching.StripeCells
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicMildApproximation
 
 namespace OAI
 

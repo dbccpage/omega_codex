@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.LineBundleImage
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.GenericLine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.LineBundleImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.GenericLine
 
 /-! # Line Quasicoherence -/
 

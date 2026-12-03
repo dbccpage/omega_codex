@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePacketFields
-import hierarchy.TaggedWireStripPacketBanks
-import hierarchy.TaggedWidePacketWantedCost
+import Hierarchy.ProbeFixedWidePacketFields
+import Hierarchy.TaggedWireStripPacketBanks
+import Hierarchy.TaggedWidePacketWantedCost
 
 namespace OAI
 /-! # Bank residency of every actual gathered field on both packet templates -/

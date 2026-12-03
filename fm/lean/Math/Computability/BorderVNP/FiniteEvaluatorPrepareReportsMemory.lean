@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorPrepareReportsBatch
-import computability.border_vnp.RoutingISACellControlMemory
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsBatch
+import Computability.BorderVNP.RoutingISACellControlMemory
 
 /-! # Readback of real owned-cell scalar tails and zero supplement counters
 

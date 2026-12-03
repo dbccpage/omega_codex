@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.DivisionLoopModel
+import Analysis.MatrixSigning.Arithmetic.DivisionLoopModel
 
 namespace OAI
 

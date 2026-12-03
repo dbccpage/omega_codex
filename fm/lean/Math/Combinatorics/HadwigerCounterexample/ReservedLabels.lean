@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FreshGeneratorCorrection
+import Combinatorics.HadwigerCounterexample.FreshGeneratorCorrection
 
 namespace OAI
 

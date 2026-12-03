@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.CapDilationCompactness
-import mathematical_physics.boltzmann.approximation.DormantBoxLimit
+import MathematicalPhysics.Boltzmann.Approximation.CapDilationCompactness
+import MathematicalPhysics.Boltzmann.Approximation.DormantBoxLimit
 
 namespace OAI
 

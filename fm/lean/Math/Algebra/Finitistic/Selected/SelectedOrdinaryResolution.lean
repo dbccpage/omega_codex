@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedOrdinaryAlgebra
-import algebra.finitistic.ordinary.OrdinaryXDerivedTensor
+import Algebra.Finitistic.Selected.SelectedOrdinaryAlgebra
+import Algebra.Finitistic.Ordinary.OrdinaryXDerivedTensor
 
 namespace OAI
 noncomputable section

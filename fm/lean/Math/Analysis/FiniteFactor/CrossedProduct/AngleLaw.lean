@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.StageOperator
+import Analysis.FiniteFactor.CrossedProduct.StageOperator
 import Mathlib.Probability.ConditionalProbability
 import Mathlib.Probability.Independence.InfinitePi
 

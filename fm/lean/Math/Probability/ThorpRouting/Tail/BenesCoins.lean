@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.tail.AlternatingPerm
+import Probability.ThorpRouting.Tail.AlternatingPerm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.WordBiasInduction
-import probability.sk_gap.stability.WordMeanSeminorm
-import probability.sk_gap.brownian.PathBiasCutoff
+import Probability.SKGap.Matrix.WordBiasInduction
+import Probability.SKGap.Stability.WordMeanSeminorm
+import Probability.SKGap.Brownian.PathBiasCutoff
 
 namespace OAI
 

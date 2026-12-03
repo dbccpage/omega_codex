@@ -1,5 +1,5 @@
-import hierarchy.ProbeBatchReplacement
-import hierarchy.ProbeDiscrepancy
+import Hierarchy.ProbeBatchReplacement
+import Hierarchy.ProbeDiscrepancy
 
 namespace OAI
 /-! # A uniformly saving finite catalogue at a fixed discrepancy threshold -/

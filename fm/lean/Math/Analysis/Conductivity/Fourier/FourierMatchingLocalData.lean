@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.TorusLocalizedMoments
-import analysis.conductivity.fourier.FourierMatchingInterpolation
+import Analysis.Conductivity.Geometry.TorusLocalizedMoments
+import Analysis.Conductivity.Fourier.FourierMatchingInterpolation
 
 namespace OAI
 

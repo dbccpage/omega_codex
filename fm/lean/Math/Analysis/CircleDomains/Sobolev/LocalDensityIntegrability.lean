@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SphericalAreaLocalization
+import Analysis.CircleDomains.Sobolev.SphericalAreaLocalization
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 

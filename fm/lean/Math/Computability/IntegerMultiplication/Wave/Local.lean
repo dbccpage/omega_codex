@@ -1,4 +1,4 @@
-import computability.integer_multiplication.wave.Numbers
+import Computability.IntegerMultiplication.Wave.Numbers
 
 namespace OAI
 namespace Computability

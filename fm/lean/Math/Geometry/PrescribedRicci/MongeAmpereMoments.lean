@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.MongeAmperePowerEnergy
-import geometry.prescribed_ricci.MoserIteration
-import geometry.prescribed_ricci.KahlerSobolev
-import geometry.prescribed_ricci.KahlerVolumeMeasure
+import Geometry.PrescribedRicci.MongeAmperePowerEnergy
+import Geometry.PrescribedRicci.MoserIteration
+import Geometry.PrescribedRicci.KahlerSobolev
+import Geometry.PrescribedRicci.KahlerVolumeMeasure
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.geometry.ListSigma
-import combinatorics.k_median.programs.MaximumProgram
-import combinatorics.k_median.programs.RationalSortProgram
-import combinatorics.k_median.geometry.RationalSplitEnumeration
+import Combinatorics.KMedian.Geometry.ListSigma
+import Combinatorics.KMedian.Programs.MaximumProgram
+import Combinatorics.KMedian.Programs.RationalSortProgram
+import Combinatorics.KMedian.Geometry.RationalSplitEnumeration
 
 namespace OAI
 

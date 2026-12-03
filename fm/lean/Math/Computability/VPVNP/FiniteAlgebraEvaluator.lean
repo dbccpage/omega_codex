@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorReaderEnvelope
+import Computability.VPVNP.CompressorReaderEnvelope
 
 /-!
 # Theorem 8.1 of “VP and VNP differ over every field”

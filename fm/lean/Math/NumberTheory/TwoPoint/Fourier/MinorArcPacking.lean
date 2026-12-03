@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcRationalSpacing
+import NumberTheory.TwoPoint.Fourier.MinorArcRationalSpacing
 
 namespace OAI
 

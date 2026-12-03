@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FullSpatialComparison
-import number_theory.joint_dickman.amplification.BoundedBoxFullModel
+import NumberTheory.JointDickman.Amplification.FullSpatialComparison
+import NumberTheory.JointDickman.Amplification.BoundedBoxFullModel
 
 namespace OAI
 

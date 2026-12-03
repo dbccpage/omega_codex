@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshOriginLevelEffect
-import computability.vpvnp.PairRefreshOriginLevelDispatch
-import computability.vpvnp.PairRefreshOriginLevelMemory
+import Computability.VPVNP.PairRefreshOriginLevelEffect
+import Computability.VPVNP.PairRefreshOriginLevelDispatch
+import Computability.VPVNP.PairRefreshOriginLevelMemory
 
 /-! # Level checks for the installed refresh worker
 

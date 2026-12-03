@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.IsolatedParameterDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IsolatedParameterDimension
 import Mathlib.RingTheory.KrullDimension.Zero
 
 /-! # Order Dimension -/

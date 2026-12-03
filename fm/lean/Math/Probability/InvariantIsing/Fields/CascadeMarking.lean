@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldBounds
-import probability.ising_perceptron.CascadePair
+import Probability.InvariantIsing.Fields.FieldBounds
+import Probability.IsingPerceptron.CascadePair
 
 namespace OAI
 

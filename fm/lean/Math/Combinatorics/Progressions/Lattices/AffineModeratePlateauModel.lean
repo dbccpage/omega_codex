@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.FixedPrincipalCoefficientSpectrum
-import combinatorics.progressions.probability.AllocatedActiveAxisSourceLaw
+import Combinatorics.Progressions.Fourier.FixedPrincipalCoefficientSpectrum
+import Combinatorics.Progressions.Probability.AllocatedActiveAxisSourceLaw
 
 namespace OAI
 

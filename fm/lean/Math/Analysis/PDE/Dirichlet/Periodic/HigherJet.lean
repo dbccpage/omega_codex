@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.periodic.SmoothJetBounds
-import analysis.normed.function.holder.banach.Construct
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.PDE.Dirichlet.Periodic.SmoothJetBounds
+import Analysis.Normed.Function.Holder.Banach.Construct
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 
 open Set Module
 open scoped Topology BoundedContinuousFunction

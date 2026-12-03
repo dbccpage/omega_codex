@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairActionMap
-import algebraic_geometry.pel_moduli.integral_model.cartesian.FamilyMorphismComparison
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairIntrinsicComparison
-import algebraic_geometry.pel_moduli.integral_model.ComparedFamilyMorphism
-import algebraic_geometry.pel_moduli.integral_model.ActionBaseChangeComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairActionMap
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.FamilyMorphismComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.ComparedFamilyMorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.ActionBaseChangeComparison
 
 /-! # Pair Action Comparison -/
 

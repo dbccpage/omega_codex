@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ScheduledCost
+import Dynamics.ConditionalShuffle.ScheduledCost
 
 namespace OAI
 

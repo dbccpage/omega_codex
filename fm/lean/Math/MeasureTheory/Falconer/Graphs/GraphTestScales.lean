@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.DescriptorGraph
+import MeasureTheory.Falconer.Graphs.DescriptorGraph
 
 namespace OAI
 

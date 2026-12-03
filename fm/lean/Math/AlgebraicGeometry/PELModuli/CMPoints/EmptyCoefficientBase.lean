@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.ArithmeticCoefficientEnlargement
+import AlgebraicGeometry.PELModuli.CMPoints.ArithmeticCoefficientEnlargement
 
 /-! # Empty Coefficient Base -/
 

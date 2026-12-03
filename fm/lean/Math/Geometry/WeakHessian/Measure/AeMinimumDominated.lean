@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.RunningMin
+import Geometry.WeakHessian.LocalBounds.RunningMin
 
 namespace OAI
 

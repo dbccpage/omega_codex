@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickReversal
+import LinearAlgebra.SpectralBooks.Fermion.WickReversal
 
 /-! # Ordered unmatched fields under exchange of the two Wick blocks -/
 

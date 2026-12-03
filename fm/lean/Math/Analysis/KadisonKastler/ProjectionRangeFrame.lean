@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MeasurableProjectionFrame
-import analysis.kadison_kastler.MeasurableNatEnumeration
+import Analysis.KadisonKastler.MeasurableProjectionFrame
+import Analysis.KadisonKastler.MeasurableNatEnumeration
 
 namespace OAI
 

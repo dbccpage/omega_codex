@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Category.ModuleCat.Projective
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FreeCochainTruncation
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.ProjectiveQuasiIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FreeCochainTruncation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.ProjectiveQuasiIso
 
 /-! # Cochain Truncation -/
 

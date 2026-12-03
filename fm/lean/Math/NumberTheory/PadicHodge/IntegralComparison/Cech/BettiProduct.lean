@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.GlobalCechProduct
-import number_theory.padic_hodge.integral_comparison.global.SmoothBettiProduct
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.GlobalCechProduct
+import NumberTheory.PadicHodge.IntegralComparison.Global.SmoothBettiProduct
 
 /-! # Betti Product -/
 

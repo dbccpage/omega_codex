@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ConstantJetPostprocessing
+import Combinatorics.Progressions.Estimates.ConstantJetPostprocessing
 
 namespace OAI
 

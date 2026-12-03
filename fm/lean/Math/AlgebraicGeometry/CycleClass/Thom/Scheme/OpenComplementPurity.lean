@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.CodimensionTwoPurity
-import algebraic_geometry.divisor_class.chern.open.FlasqueComparison
+import AlgebraicGeometry.CycleClass.Thom.Scheme.CodimensionTwoPurity
+import AlgebraicGeometry.DivisorClass.Chern.Open.FlasqueComparison
 
 /-! # Open Complement Purity -/
 

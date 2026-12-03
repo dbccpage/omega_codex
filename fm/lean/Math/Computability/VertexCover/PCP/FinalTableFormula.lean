@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.encoding.FinalCNFPattern
-import computability.vertex_cover.pcp.GraphTableComplexity
-import computability.vertex_cover.pcp.PCPIteration
+import Computability.VertexCover.Encoding.FinalCNFPattern
+import Computability.VertexCover.PCP.GraphTableComplexity
+import Computability.VertexCover.PCP.PCPIteration
 
 namespace OAI
 

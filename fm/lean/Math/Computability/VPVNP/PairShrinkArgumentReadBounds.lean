@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkSurvivingAddress
-import computability.vpvnp.CompressorFormulaFootprint
+import Computability.VPVNP.PairShrinkSurvivingAddress
+import Computability.VPVNP.CompressorFormulaFootprint
 
 /-!
 # Read bounds for the private argument address calculation

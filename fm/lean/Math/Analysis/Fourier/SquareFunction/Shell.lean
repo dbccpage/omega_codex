@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.radius.Fourier
-import analysis.fourier.square_function.FourierL2
+import Analysis.Fourier.SquareFunction.Radius.Fourier
+import Analysis.Fourier.SquareFunction.FourierL2
 
 open OAI.Analysis.Fourier.Wave
 

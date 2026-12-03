@@ -1,4 +1,4 @@
-import computability.type_system.Specialization
+import Computability.TypeSystem.Specialization
 
 namespace OAI
 

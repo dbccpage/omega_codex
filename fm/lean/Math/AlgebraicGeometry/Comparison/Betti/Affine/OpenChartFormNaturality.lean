@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.OpenSectionEvaluation
-import algebraic_geometry.comparison.betti.SchemeChartFormNaturality
+import AlgebraicGeometry.Comparison.Betti.Affine.OpenSectionEvaluation
+import AlgebraicGeometry.Comparison.Betti.SchemeChartFormNaturality
 
 /-! # Open Chart Form Naturality -/
 

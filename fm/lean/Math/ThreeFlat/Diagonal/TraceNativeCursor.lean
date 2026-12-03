@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceTrueCursor
-import three_flat.diagonal.TraceTrueEndpoint
-import three_flat.diagonal.NativeTrace
+import ThreeFlat.Diagonal.TraceTrueCursor
+import ThreeFlat.Diagonal.TraceTrueEndpoint
+import ThreeFlat.Diagonal.NativeTrace
 
 namespace OAI
 /-! # Contracting the actual prepared first/relay leaf networks recovers the native H trace -/

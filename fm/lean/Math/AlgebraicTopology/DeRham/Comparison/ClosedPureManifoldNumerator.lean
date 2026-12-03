@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.ManifoldPureClasses
-import analysis.differential_forms.manifold.CovectorAction
-import analysis.differential_forms.manifold.ExteriorCovectorEquivalence
+import AlgebraicTopology.DeRham.Comparison.ManifoldPureClasses
+import Analysis.DifferentialForms.Manifold.CovectorAction
+import Analysis.DifferentialForms.Manifold.ExteriorCovectorEquivalence
 
 /-! # Closed Pure Manifold Numerator -/
 

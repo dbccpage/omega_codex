@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TwoStateCornerSupports
+import Analysis.KadisonKastler.TwoStateCornerSupports
 
 namespace OAI
 

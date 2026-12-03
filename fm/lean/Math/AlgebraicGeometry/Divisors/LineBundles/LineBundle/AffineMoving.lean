@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.AffineOrderApproximation
-import algebraic_geometry.divisors.line_bundles.line_bundle.DivisorChow
+import AlgebraicGeometry.Divisors.LineBundles.Open.AffineOrderApproximation
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DivisorChow
 
 /-! # Affine Moving -/
 

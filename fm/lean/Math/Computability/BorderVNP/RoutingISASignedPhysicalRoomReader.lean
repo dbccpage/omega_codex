@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointReader
-import computability.border_vnp.DiagonalPowerWords
+import Computability.BorderVNP.DiagonalJointReader
+import Computability.BorderVNP.DiagonalPowerWords
 
 /-! # The final reader and the unary source roster on the selected schedule
 

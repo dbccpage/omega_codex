@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.CircuitMachineSafe
-import optimization.linear_programming.compression.CircuitLayers
+import Optimization.LinearProgramming.Compression.CircuitMachineSafe
+import Optimization.LinearProgramming.Compression.CircuitLayers
 
 /-! Intermediate-value invariants for repeated layers of the scalar machine. -/
 

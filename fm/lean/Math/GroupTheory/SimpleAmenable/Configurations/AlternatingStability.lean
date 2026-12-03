@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonAlternatingStabilization
-import group_theory.simple_amenable.configurations.PolygonAlternatingConfigurations
-import group_theory.simple_amenable.configurations.StabilizationComposition
-import group_theory.simple_amenable.homology.PermutationAugmentation
+import GroupTheory.SimpleAmenable.Configurations.PolygonAlternatingStabilization
+import GroupTheory.SimpleAmenable.Configurations.PolygonAlternatingConfigurations
+import GroupTheory.SimpleAmenable.Configurations.StabilizationComposition
+import GroupTheory.SimpleAmenable.Homology.PermutationAugmentation
 
 namespace OAI
 

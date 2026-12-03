@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryFinal
-import hierarchy.DescentPackedColumnHardware
-import hierarchy.DescentDateBillVolume
+import Hierarchy.DescentOrdinaryFinal
+import Hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentDateBillVolume
 
 namespace OAI
 /-! # Clock, controller and group-volume bounds for the final ordinary argument publication -/

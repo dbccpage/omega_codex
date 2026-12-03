@@ -1,4 +1,4 @@
-import model_theory.categoricity.Diagrams
+import ModelTheory.Categoricity.Diagrams
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import analysis.mutually_unbiased.mixed_targets.ReductionData29
-import analysis.mutually_unbiased.mixed_targets.ReductionData30
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeData14
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeData22
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeData26
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeData27
-import analysis.mutually_unbiased.mixed_targets.ReductionMergeData28
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionData29
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionData30
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeData14
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeData22
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeData26
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeData27
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionMergeData28
 
 namespace OAI
 

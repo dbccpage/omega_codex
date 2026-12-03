@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.GroupedGaussian
+import Analysis.TriangularHilbert.GroupedGaussian
 
 namespace OAI
 

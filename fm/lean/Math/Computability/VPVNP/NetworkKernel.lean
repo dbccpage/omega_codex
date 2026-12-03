@@ -1,4 +1,4 @@
-import computability.vpvnp.PlacedTensor
+import Computability.VPVNP.PlacedTensor
 
 /-!
 # Placed local kernels of a wire network

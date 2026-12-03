@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RawSourceIntegral
-import number_theory.dirichlet_l.detector.SixthSeries
+import NumberTheory.DirichletL.Detector.RawSourceIntegral
+import NumberTheory.DirichletL.Detector.SixthSeries
 
 namespace OAI
 

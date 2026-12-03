@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanSmallHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSmallHeight
 
 namespace OAI
 

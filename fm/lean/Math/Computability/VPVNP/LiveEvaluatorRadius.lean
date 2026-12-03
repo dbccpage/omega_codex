@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorTail
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.LiveEvaluatorTail
+import Computability.VPVNP.PolynomialBounds
 
 /-!
 # One length-dependent window for all middle-cut inputs

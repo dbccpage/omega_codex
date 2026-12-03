@@ -1,6 +1,6 @@
-import representation_theory.weil.local.Analytic
-import representation_theory.weil.local.RealReflectionLift
-import representation_theory.theta.adelic.NormalizedNormGaussian
+import RepresentationTheory.Weil.Local.Analytic
+import RepresentationTheory.Weil.Local.RealReflectionLift
+import RepresentationTheory.Theta.Adelic.NormalizedNormGaussian
 
 /-! # General Split Gaussian -/
 

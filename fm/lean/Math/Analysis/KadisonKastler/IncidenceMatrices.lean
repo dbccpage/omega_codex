@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RectangularOperator
+import Analysis.KadisonKastler.RectangularOperator
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Data.Fintype.Powerset
 

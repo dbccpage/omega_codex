@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPrimaryRange
-import hierarchy.DescentRecordedControlSources
-import hierarchy.DescentPublicOperandRows
-import hierarchy.DescentResetStemStoredChart
+import Hierarchy.DescentResetPrimaryRange
+import Hierarchy.DescentRecordedControlSources
+import Hierarchy.DescentPublicOperandRows
+import Hierarchy.DescentResetStemStoredChart
 
 namespace OAI
 /-! # Original private and public shape registers at an occupied retained receiver -/

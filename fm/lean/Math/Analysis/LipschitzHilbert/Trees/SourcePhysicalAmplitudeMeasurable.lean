@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceAmplitudeMeasurable
-import analysis.lipschitz_hilbert.trees.SourceSnapshotSize
-import analysis.lipschitz_hilbert.trees.SourceLabeledTopSum
+import Analysis.LipschitzHilbert.Trees.SourceAmplitudeMeasurable
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotSize
+import Analysis.LipschitzHilbert.Trees.SourceLabeledTopSum
 
 namespace OAI
 

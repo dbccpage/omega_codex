@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictionCohomologyZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictionCohomologyZero
 
 /-! # Additive Sheaf Restriction Limits -/
 

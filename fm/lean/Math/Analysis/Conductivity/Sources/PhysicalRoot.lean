@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevGaugeTransform
-import analysis.conductivity.walls.PhysicalTerminalCutoff
-import analysis.conductivity.sources.PhysicalPatching
-import analysis.conductivity.sources.PhysicalTrace
+import Analysis.Conductivity.Sobolev.SobolevGaugeTransform
+import Analysis.Conductivity.Walls.PhysicalTerminalCutoff
+import Analysis.Conductivity.Sources.PhysicalPatching
+import Analysis.Conductivity.Sources.PhysicalTrace
 
 namespace OAI
 

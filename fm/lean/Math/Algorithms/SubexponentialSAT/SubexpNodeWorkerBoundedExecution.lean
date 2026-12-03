@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeWorkerNumericalBound
-import algorithms.subexponential_sat.SubexpNodeWorkerEvidence
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeWorkerNumericalBound
+import Algorithms.SubexponentialSAT.SubexpNodeWorkerEvidence
 
 namespace OAI.Algorithms
 

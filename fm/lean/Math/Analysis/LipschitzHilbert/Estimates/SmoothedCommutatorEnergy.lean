@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SmoothedCommutatorDecomposition
+import Analysis.LipschitzHilbert.Estimates.SmoothedCommutatorDecomposition
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceInputEmit
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceProgramPairs
-import algorithms.subexponential_sat.RecordMappedPrograms
-import algorithms.subexponential_sat.SubexpIncidencePlanProgram
-import algorithms.subexponential_sat.UnaryForPrograms
-import algorithms.subexponential_sat.SubexpScopeCountSetup
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceInputEmit
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceProgramPairs
+import Algorithms.SubexponentialSAT.RecordMappedPrograms
+import Algorithms.SubexponentialSAT.SubexpIncidencePlanProgram
+import Algorithms.SubexponentialSAT.UnaryForPrograms
+import Algorithms.SubexponentialSAT.SubexpScopeCountSetup
 
 namespace OAI.Algorithms
 

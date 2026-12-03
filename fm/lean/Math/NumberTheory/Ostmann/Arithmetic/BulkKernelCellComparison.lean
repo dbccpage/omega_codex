@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.RealBulkKernelPair
-import number_theory.ostmann.arithmetic.BulkPrimeCellMass
+import NumberTheory.Ostmann.Arithmetic.RealBulkKernelPair
+import NumberTheory.Ostmann.Arithmetic.BulkPrimeCellMass
 
 namespace OAI
 

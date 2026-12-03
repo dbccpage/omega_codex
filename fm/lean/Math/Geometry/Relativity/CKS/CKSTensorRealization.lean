@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CKSCoefficientRealization
+import Geometry.Relativity.CKS.CKSCoefficientRealization
 
 namespace OAI
 

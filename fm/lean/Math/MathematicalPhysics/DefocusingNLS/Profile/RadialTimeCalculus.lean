@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialTranslationEigenpair
-import mathematical_physics.defocusing_nls.profile.RadialGaugeNonlinearity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTranslationEigenpair
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGaugeNonlinearity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarInput
-import mathematical_physics.navier_stokes.shear_flows.Profiles
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarInput
+import MathematicalPhysics.NavierStokes.ShearFlows.Profiles
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

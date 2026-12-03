@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.FreeGroupFiniteSeparation
+import Analysis.Pureness.GroupAlgebra.FreeGroupFiniteSeparation
 import Mathlib.Order.Filter.AtTopBot.Basic
 import Mathlib.Order.Filter.Finite
 import Mathlib.Basic.Countable.Basic

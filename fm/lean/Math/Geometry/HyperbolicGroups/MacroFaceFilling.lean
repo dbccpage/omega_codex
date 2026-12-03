@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.BoundaryList
-import geometry.hyperbolic_groups.BoundaryGraphWalk
-import geometry.hyperbolic_groups.ConeTopCollapse
+import Geometry.HyperbolicGroups.BoundaryList
+import Geometry.HyperbolicGroups.BoundaryGraphWalk
+import Geometry.HyperbolicGroups.ConeTopCollapse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDirectoryIncoming
-import computability.border_vnp.CubePhysicalPaddingPublic
+import Computability.BorderVNP.PackedDirectoryIncoming
+import Computability.BorderVNP.CubePhysicalPaddingPublic
 
 /-! # Incidence at the physical cells of the routed batch
 

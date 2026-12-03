@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.OrderedBodyLocalization
-import combinatorics.matrix_removal.PinnedHostCopy
+import Combinatorics.MatrixRemoval.OrderedBodyLocalization
+import Combinatorics.MatrixRemoval.PinnedHostCopy
 
 namespace OAI
 

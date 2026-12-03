@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.complexity.KernelActionRmsBudget
-import probability.log_concave.complexity.KernelAnalyticBudget
+import Probability.LogConcave.Complexity.KernelActionRmsBudget
+import Probability.LogConcave.Complexity.KernelAnalyticBudget
 
 namespace OAI
 

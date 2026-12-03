@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.BallAverage
+import Analysis.Fourier.Restriction.BallAverage
 
 open OAI.Analysis.Fourier.Wave
 

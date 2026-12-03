@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalOriginalExterior
-import hierarchy.DescentExteriorSpine
+import Hierarchy.DescentTerminalOriginalExterior
+import Hierarchy.DescentExteriorSpine
 
 namespace OAI
 /-! # A remixed terminal row has one actual graph position -/

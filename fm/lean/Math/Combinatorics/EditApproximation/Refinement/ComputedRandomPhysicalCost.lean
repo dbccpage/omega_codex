@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedRandomTableCost
-import combinatorics.edit_approximation.refinement.PhysicalRandomDataRequest
+import Combinatorics.EditApproximation.Refinement.ComputedRandomTableCost
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomDataRequest
 
 namespace OAI
 

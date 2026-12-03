@@ -1,6 +1,6 @@
-import geometry.nikodym.beltrami.SmoothMetric
-import geometry.nikodym.ConnectionUnique
-import geometry.nikodym.ParallelMetric
+import Geometry.Nikodym.Beltrami.SmoothMetric
+import Geometry.Nikodym.ConnectionUnique
+import Geometry.Nikodym.ParallelMetric
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

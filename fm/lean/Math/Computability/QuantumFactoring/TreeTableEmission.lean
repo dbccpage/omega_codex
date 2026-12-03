@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.FlatLookupCircuit
-import computability.quantum_factoring.TreeVerificationEmission
+import Computability.QuantumFactoring.FlatLookupCircuit
+import Computability.QuantumFactoring.TreeVerificationEmission
 
 namespace OAI
 

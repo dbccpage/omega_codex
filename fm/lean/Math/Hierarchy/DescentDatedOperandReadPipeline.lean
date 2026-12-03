@@ -1,7 +1,7 @@
-import hierarchy.DescentOperandReadShape
-import hierarchy.DescentDatedOperandCoordinateBooks
-import hierarchy.DescentDatedOperandSelectionRun
-import hierarchy.DescentDatedTicketOccurrence
+import Hierarchy.DescentOperandReadShape
+import Hierarchy.DescentDatedOperandCoordinateBooks
+import Hierarchy.DescentDatedOperandSelectionRun
+import Hierarchy.DescentDatedTicketOccurrence
 
 namespace OAI
 /-! # The causal sequence of reads before the eight ordinary ticket columns -/

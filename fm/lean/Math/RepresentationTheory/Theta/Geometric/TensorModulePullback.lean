@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.PullbackTensorObj
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSheaf
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackTensorObj
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSheaf
 
 /-! # Tensor Module Pullback -/
 

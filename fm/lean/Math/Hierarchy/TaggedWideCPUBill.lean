@@ -1,7 +1,7 @@
-import hierarchy.TaggedShorterControlCost
-import hierarchy.ProtocolRAMMachine
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.TaggedShorterControlCost
+import Hierarchy.ProtocolRAMMachine
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # Charging the physical calendar verifier by its native text and row extent -/

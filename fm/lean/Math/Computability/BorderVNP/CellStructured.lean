@@ -1,6 +1,6 @@
-import computability.border_vnp.CellStackTape
-import computability.rational_hitting.StackWords
-import computability.vpvnp.RAMTapeISAPorts
+import Computability.BorderVNP.CellStackTape
+import Computability.RationalHitting.StackWords
+import Computability.VPVNP.RAMTapeISAPorts
 
 /-! # Lowering binary stack procedures to the signed cell machine
 

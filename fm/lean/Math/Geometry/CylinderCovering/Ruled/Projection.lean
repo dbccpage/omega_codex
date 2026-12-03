@@ -1,5 +1,5 @@
-import geometry.ruled_covering.Main
-import geometry.cylinder_covering.ruled.ProjectionDefinitions
+import Geometry.RuledCovering.Main
+import Geometry.CylinderCovering.Ruled.ProjectionDefinitions
 
 namespace OAI
 

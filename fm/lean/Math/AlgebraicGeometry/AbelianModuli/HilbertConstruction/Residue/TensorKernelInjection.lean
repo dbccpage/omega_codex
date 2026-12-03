@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.LocalFirstCyclesSplitting
-import algebraic_geometry.abelian_moduli.hilbert_construction.SplitTensorInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.LocalFirstCyclesSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SplitTensorInjection
 
 /-! # Tensor Kernel Injection -/
 

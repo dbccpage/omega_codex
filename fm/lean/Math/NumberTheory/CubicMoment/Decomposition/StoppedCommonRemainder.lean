@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedCommonSquareDivisor
-import number_theory.cubic_moment.decomposition.StoppedCommonPowers
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonSquareDivisor
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonPowers
 
 namespace OAI
 

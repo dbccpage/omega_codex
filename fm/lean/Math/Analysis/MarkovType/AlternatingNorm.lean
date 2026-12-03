@@ -1,4 +1,4 @@
-import analysis.markov_type.OrderedNorm
+import Analysis.MarkovType.OrderedNorm
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.SplitIfs
 import Lean.Elab.Tactic.Omega

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.NormalizedTailDecay
+import Analysis.RieszRectifiability.Kernel.NormalizedTailDecay
 
 namespace OAI
 

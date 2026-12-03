@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.BonamiTensor
+import NumberTheory.Ostmann.Characters.BonamiTensor
 
 namespace OAI
 

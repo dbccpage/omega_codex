@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.FirstPhase
-import linear_algebra.finite_fourier.PhaseContraction
-import linear_algebra.finite_fourier.PhaseTriangleBounds
-import linear_algebra.finite_fourier.SwapReweight
+import LinearAlgebra.FiniteFourier.FirstPhase
+import LinearAlgebra.FiniteFourier.PhaseContraction
+import LinearAlgebra.FiniteFourier.PhaseTriangleBounds
+import LinearAlgebra.FiniteFourier.SwapReweight
 
 /-! # Rectangle saturation for the finite abelian character table
 

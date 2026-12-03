@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaProjectedUpperBound
-import number_theory.cubic_moment.estimates.GammaInverseGrowth
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedUpperBound
+import NumberTheory.CubicMoment.Estimates.GammaInverseGrowth
 
 namespace OAI
 

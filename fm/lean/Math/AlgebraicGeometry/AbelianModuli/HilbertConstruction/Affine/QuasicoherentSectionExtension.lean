@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentLocalization
 
 /-! # Quasicoherent Section Extension -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.seams.Handles
-import algebraic_geometry.character_varieties.foundation.DiskGauge
+import AlgebraicGeometry.CharacterVarieties.Seams.Handles
+import AlgebraicGeometry.CharacterVarieties.Foundation.DiskGauge
 
 namespace OAI
 

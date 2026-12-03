@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TomitaMiddleCore
-import analysis.kadison_kastler.ModularResolventRange
+import Analysis.KadisonKastler.TomitaMiddleCore
+import Analysis.KadisonKastler.ModularResolventRange
 
 namespace OAI
 

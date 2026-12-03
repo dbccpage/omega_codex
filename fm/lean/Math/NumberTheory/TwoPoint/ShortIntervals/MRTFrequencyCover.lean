@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTFrequencyPartition
+import NumberTheory.TwoPoint.ShortIntervals.MRTFrequencyPartition
 
 namespace OAI
 

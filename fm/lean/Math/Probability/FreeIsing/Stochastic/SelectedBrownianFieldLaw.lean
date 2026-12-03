@@ -1,5 +1,5 @@
-import probability.free_ising.energy.SelectedCriticalFieldMoments
-import probability.free_ising.stochastic.SelectedBrownianSufficiency
+import Probability.FreeIsing.Energy.SelectedCriticalFieldMoments
+import Probability.FreeIsing.Stochastic.SelectedBrownianSufficiency
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.encoding.ProductTarget
-import computability.directed_feedback.probability.Basic
+import Computability.DirectedFeedback.Encoding.ProductTarget
+import Computability.DirectedFeedback.Probability.Basic
 
 namespace OAI
 

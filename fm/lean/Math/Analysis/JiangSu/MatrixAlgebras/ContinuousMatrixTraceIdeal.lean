@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.trace_cone.Weights
-import analysis.jiang_su.c_star_algebras.ContinuousRadialFactor
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.TraceCone.Weights
+import Analysis.JiangSu.CStarAlgebras.ContinuousRadialFactor
 
 namespace OAI
 

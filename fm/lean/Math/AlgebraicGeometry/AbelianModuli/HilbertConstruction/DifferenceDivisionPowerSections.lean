@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EndomorphismScalarMorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmbeddingPowerMultiplication
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.LineBundleSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EndomorphismScalarMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmbeddingPowerMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.LineBundleSections
 
 /-! # Difference Division Power Sections -/
 

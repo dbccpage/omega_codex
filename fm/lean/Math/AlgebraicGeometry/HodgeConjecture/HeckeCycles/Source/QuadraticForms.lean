@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QuadraticTrace
-import representation_theory.weil.adelic_splitting.TensorSpace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QuadraticTrace
+import RepresentationTheory.Weil.AdelicSplitting.TensorSpace
 
 /-! # Quadratic Forms -/
 

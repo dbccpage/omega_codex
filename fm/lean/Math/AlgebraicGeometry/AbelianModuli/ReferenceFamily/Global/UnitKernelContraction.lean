@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ResidueSplitInjection
-import algebraic_geometry.abelian_moduli.reference_family.KernelDetectorTensor
-import algebraic_geometry.abelian_moduli.reference_family.DetectedKernelContraction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ResidueSplitInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.KernelDetectorTensor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DetectedKernelContraction
 
 /-! # Unit Kernel Contraction -/
 

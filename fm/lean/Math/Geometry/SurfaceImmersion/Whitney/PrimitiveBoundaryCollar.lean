@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.CompactPhaseDiskTopology
-import geometry.surface_immersion.geometry.ProjectedFrameConstruction
-import geometry.surface_immersion.geometry.BoundaryJetCurvature
-import geometry.surface_immersion.geometry.SecondFormNormalFields
+import Geometry.SurfaceImmersion.Atlas.CompactPhaseDiskTopology
+import Geometry.SurfaceImmersion.Geometry.ProjectedFrameConstruction
+import Geometry.SurfaceImmersion.Geometry.BoundaryJetCurvature
+import Geometry.SurfaceImmersion.Geometry.SecondFormNormalFields
 
 namespace OAI
 

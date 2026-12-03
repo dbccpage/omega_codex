@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.BlockSpans
-import analysis.bounded_hochschild.PowerRigidity
+import Analysis.BoundedHochschild.BlockSpans
+import Analysis.BoundedHochschild.PowerRigidity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.deformation.UnitParameter
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.UnitParameter
 
 /-! # Deformation One Section -/
 

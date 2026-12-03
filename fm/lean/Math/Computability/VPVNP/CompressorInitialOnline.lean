@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorInitialScriptPackets
-import computability.vpvnp.CompressorHeaderOperands
-import computability.vpvnp.CompressorWindowPrepared
-import computability.vpvnp.CompressorBlockStartupPrefix
+import Computability.VPVNP.CompressorInitialScriptPackets
+import Computability.VPVNP.CompressorHeaderOperands
+import Computability.VPVNP.CompressorWindowPrepared
+import Computability.VPVNP.CompressorBlockStartupPrefix
 
 /-!
 # Running the four initial visits inside the online scheduler

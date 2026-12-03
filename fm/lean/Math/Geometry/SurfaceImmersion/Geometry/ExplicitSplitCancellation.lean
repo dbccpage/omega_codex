@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FiniteSplitCancellation
-import geometry.surface_immersion.geometry.MetricForcedFactorBudgets
+import Geometry.SurfaceImmersion.Geometry.FiniteSplitCancellation
+import Geometry.SurfaceImmersion.Geometry.MetricForcedFactorBudgets
 
 namespace OAI
 

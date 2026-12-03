@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedTwoStage
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedYYReduction
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedThirdXZ
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedTwoStage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedYYReduction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedThirdXZ
 
 namespace OAI
 

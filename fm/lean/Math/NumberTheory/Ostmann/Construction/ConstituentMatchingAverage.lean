@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstituentMatchingEnergy
+import NumberTheory.Ostmann.Construction.ConstituentMatchingEnergy
 
 namespace OAI
 

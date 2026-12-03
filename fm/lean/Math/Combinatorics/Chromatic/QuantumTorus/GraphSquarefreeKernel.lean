@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.HomogeneousElementaryExpressions
-import combinatorics.chromatic.Model
-import combinatorics.chromatic.graded_algebra.SquarefreeCoefficient
-import combinatorics.chromatic.quantum_torus.OrdinaryElementaryExpressions
-import combinatorics.chromatic.walls.GraphBlockPairing
+import Combinatorics.Chromatic.GradedAlgebra.HomogeneousElementaryExpressions
+import Combinatorics.Chromatic.Model
+import Combinatorics.Chromatic.GradedAlgebra.SquarefreeCoefficient
+import Combinatorics.Chromatic.QuantumTorus.OrdinaryElementaryExpressions
+import Combinatorics.Chromatic.Walls.GraphBlockPairing
 
 namespace OAI
 

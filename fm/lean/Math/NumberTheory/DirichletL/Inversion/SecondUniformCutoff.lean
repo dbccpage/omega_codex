@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.descent.SecondCutoffScale
-import number_theory.dirichlet_l.descent.SecondCorrelatedCutoff
-import number_theory.dirichlet_l.descent.ActualChildStateRadius
-import number_theory.dirichlet_l.inversion.SecondSourceBlocks
+import NumberTheory.DirichletL.Descent.SecondCutoffScale
+import NumberTheory.DirichletL.Descent.SecondCorrelatedCutoff
+import NumberTheory.DirichletL.Descent.ActualChildStateRadius
+import NumberTheory.DirichletL.Inversion.SecondSourceBlocks
 
 namespace OAI
 

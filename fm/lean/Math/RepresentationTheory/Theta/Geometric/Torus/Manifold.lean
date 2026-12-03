@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.torus.Data
+import RepresentationTheory.Theta.Geometric.Torus.Data
 import Mathlib.Topology.Covering.Quotient
 import Mathlib.Geometry.Manifold.IsManifold.Basic
 import Mathlib.Geometry.Manifold.ContMDiff.Basic

@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.HostBodyModes
-import combinatorics.matrix_removal.HostTreeOrder
+import Combinatorics.MatrixRemoval.HostBodyModes
+import Combinatorics.MatrixRemoval.HostTreeOrder
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_filters.SpectralPowers
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSFilters.SpectralPowers
 
 namespace OAI
 

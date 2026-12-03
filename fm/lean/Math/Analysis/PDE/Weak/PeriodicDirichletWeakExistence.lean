@@ -1,6 +1,6 @@
-import analysis.pde.weak.elliptic.GlobalBoundaryCell
-import analysis.pde.variational.GlobalWeakSolution
-import analysis.pde.dirichlet.CoefficientExtension
+import Analysis.PDE.Weak.Elliptic.GlobalBoundaryCell
+import Analysis.PDE.Variational.GlobalWeakSolution
+import Analysis.PDE.Dirichlet.CoefficientExtension
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

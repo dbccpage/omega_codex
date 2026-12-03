@@ -1,5 +1,5 @@
-import information_theory.entanglement.ArbitraryPurificationConsumer
-import information_theory.entanglement.ProbeRescaling
+import InformationTheory.Entanglement.ArbitraryPurificationConsumer
+import InformationTheory.Entanglement.ProbeRescaling
 
 namespace OAI
 

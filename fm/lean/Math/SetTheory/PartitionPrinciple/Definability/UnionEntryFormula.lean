@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.NameOrbitBounds
+import SetTheory.PartitionPrinciple.Forcing.NameOrbitBounds
 
 namespace OAI
 

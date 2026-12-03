@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPhaseCells
+import NumberTheory.TwoPoint.Halasz.HalaszPhaseCells
 
 namespace OAI
 

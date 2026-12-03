@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalCoverMarking
-import combinatorics.balanced_ryser.probability.ForwardDependencyExtraction
+import Combinatorics.BalancedRyser.Local.LocalCoverMarking
+import Combinatorics.BalancedRyser.Probability.ForwardDependencyExtraction
 
 namespace OAI
 

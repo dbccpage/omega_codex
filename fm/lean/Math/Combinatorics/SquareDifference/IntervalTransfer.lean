@@ -1,4 +1,4 @@
-import combinatorics.square_difference.TransferRates
+import Combinatorics.SquareDifference.TransferRates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.Rank
-import geometry.borsuk.matrix_geometry.PositiveSlice
+import Geometry.Borsuk.MatrixGeometry.Rank
+import Geometry.Borsuk.MatrixGeometry.PositiveSlice
 
 namespace OAI
 

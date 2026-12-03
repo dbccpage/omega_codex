@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.NormingFDeriv
-import analysis.pde.schauder.calculus.HolderDerivative
+import Analysis.PDE.Schauder.Calculus.NormingFDeriv
+import Analysis.PDE.Schauder.Calculus.HolderDerivative
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction

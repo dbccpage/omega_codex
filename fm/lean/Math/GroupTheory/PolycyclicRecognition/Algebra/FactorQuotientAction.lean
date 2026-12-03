@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.QuotientGroupAction
+import GroupTheory.PolycyclicRecognition.Algebra.QuotientGroupAction
 import Mathlib.GroupTheory.SemidirectProduct
 
 namespace OAI

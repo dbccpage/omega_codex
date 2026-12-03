@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.FixedAffineResidueDescent
+import Combinatorics.Progressions.Lattices.FixedAffineResidueDescent
 
 namespace OAI
 

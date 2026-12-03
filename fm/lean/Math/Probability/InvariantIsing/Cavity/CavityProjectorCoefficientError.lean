@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityProjectorCutoffLaw
-import probability.invariant_ising.cavity.CavityCutoffEnergyComparison
-import probability.invariant_ising.cavity.CavityCoefficientProbability
-import probability.invariant_ising.cavity.CavityCoefficientError
+import Probability.InvariantIsing.Cavity.CavityProjectorCutoffLaw
+import Probability.InvariantIsing.Cavity.CavityCutoffEnergyComparison
+import Probability.InvariantIsing.Cavity.CavityCoefficientProbability
+import Probability.InvariantIsing.Cavity.CavityCoefficientError
 
 namespace OAI
 

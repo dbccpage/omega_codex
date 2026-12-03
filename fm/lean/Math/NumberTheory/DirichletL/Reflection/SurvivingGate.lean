@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.RetainedWidth
-import number_theory.dirichlet_l.reflection.ShellDomains
-import number_theory.dirichlet_l.reflection.Surviving
+import NumberTheory.DirichletL.Reflection.RetainedWidth
+import NumberTheory.DirichletL.Reflection.ShellDomains
+import NumberTheory.DirichletL.Reflection.Surviving
 
 namespace OAI
 

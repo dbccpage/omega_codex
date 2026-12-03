@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.RootMomentCauchyBarrier
+import Analysis.CoulombIonization.RadialBounds.RootMomentCauchyBarrier
 
 namespace OAI
 

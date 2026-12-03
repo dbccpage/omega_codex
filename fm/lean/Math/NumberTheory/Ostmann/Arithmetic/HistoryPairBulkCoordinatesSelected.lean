@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPriorGridBasic
-import number_theory.ostmann.arithmetic.HistoryGiantSourceBoundsSelected
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesPermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorGridBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantSourceBoundsSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesPermutation
 
 namespace OAI
 

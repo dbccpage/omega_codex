@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GeometricCone
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GeometricCone
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Refinement
 
 /-! # Homology Maps -/
 

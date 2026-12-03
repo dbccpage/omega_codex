@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.LongAverageGaussian
-import geometry.rcd.heat.AveragedKernelDifference
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.LongAverageGaussian
+import Geometry.RCD.Heat.AveragedKernelDifference
 
 namespace OAI
 

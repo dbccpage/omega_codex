@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTBinMomentSum
-import number_theory.two_point.short_intervals.MRTResolution
+import NumberTheory.TwoPoint.ShortIntervals.MRTBinMomentSum
+import NumberTheory.TwoPoint.ShortIntervals.MRTResolution
 
 namespace OAI
 

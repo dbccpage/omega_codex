@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.QuotientBounds
-import combinatorics.sharp_ramsey.geometry.EightIntersections
+import Combinatorics.SharpRamsey.Geometry.QuotientBounds
+import Combinatorics.SharpRamsey.Geometry.EightIntersections
 
 namespace OAI
 

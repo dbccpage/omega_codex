@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ScalarInitialThreshold
+import Combinatorics.Progressions.Estimates.ScalarInitialThreshold
 
 namespace OAI
 

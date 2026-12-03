@@ -5,9 +5,9 @@ import Mathlib.Probability.Kernel.Composition.MapComap
 import Mathlib.Probability.Kernel.Composition.Prod
 import Mathlib.Probability.Kernel.WithDensity
 import Mathlib.Tactic
-import number_theory.jacobsthal.partitions.CompletedParentInterval
-import number_theory.jacobsthal.partitions.CrossingBandGeometry
-import number_theory.jacobsthal.partitions.MeshBoundaryGeometry
+import NumberTheory.Jacobsthal.Partitions.CompletedParentInterval
+import NumberTheory.Jacobsthal.Partitions.CrossingBandGeometry
+import NumberTheory.Jacobsthal.Partitions.MeshBoundaryGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetAttachments
-import hierarchy.DescentNetworkWorld
-import hierarchy.DescentResetSplicePrice
+import Hierarchy.DescentResetAttachments
+import Hierarchy.DescentNetworkWorld
+import Hierarchy.DescentResetSplicePrice
 
 namespace OAI
 /-! # Coefficient preservation and the tether invoice of the configured reset -/

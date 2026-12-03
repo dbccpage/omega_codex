@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.spectral.Transport
-import linear_algebra.matrix_exponent.spectrum.Gadget
-import linear_algebra.matrix_exponent.spectral.Place
+import LinearAlgebra.MatrixExponent.Spectral.Transport
+import LinearAlgebra.MatrixExponent.Spectrum.Gadget
+import LinearAlgebra.MatrixExponent.Spectral.Place
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 section

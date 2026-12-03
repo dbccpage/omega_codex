@@ -1,5 +1,5 @@
-import algebra.depth_five.HighDegreeWeights
-import algebra.depth_five.CircuitProductBound
+import Algebra.DepthFive.HighDegreeWeights
+import Algebra.DepthFive.CircuitProductBound
 
 namespace OAI
 

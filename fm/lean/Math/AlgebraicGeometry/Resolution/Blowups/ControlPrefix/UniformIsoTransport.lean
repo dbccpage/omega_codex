@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.IncidenceTraceOpenDescent
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceOpenDescent
 
 /-! # Uniform Iso Transport -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RectangleAffine
-import mathematical_physics.navier_stokes.shear_flows.Geometry
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RectangleAffine
+import MathematicalPhysics.NavierStokes.ShearFlows.Geometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentExprScale
-import hierarchy.DescentPortFlow
-import hierarchy.DescentCensusRAM
+import Hierarchy.DescentExprScale
+import Hierarchy.DescentPortFlow
+import Hierarchy.DescentCensusRAM
 
 namespace OAI
 /-! # Publishing the two-sided old-core flow at every live neighbor slot -/

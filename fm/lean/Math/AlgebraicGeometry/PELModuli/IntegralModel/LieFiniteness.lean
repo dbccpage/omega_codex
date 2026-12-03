@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberCoefficients
-import algebraic_geometry.pel_moduli.integral_model.LiePoints
-import algebraic_geometry.pel_moduli.integral_model.StalkLiftFiniteness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.LiePoints
+import AlgebraicGeometry.PELModuli.IntegralModel.StalkLiftFiniteness
 import Mathlib.RingTheory.Finiteness.Prod
 
 /-! # Lie Finiteness -/

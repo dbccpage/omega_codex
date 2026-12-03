@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarVenueReceiver
-import hierarchy.DescentScalarActorPublisherROM
+import Hierarchy.DescentScalarVenueReceiver
+import Hierarchy.DescentScalarActorPublisherROM
 
 namespace OAI
 /-! # One output raster from the simultaneous route and owner-key banks -/

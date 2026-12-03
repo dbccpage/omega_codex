@@ -1,8 +1,8 @@
-import probability.diluted_spin.AveragedRootBounds
-import probability.diluted_spin.CavityAllocation
-import probability.diluted_spin.IntegralError
-import probability.diluted_spin.RootMapLaw
-import probability.diluted_spin.UpperInsertion
+import Probability.DilutedSpin.AveragedRootBounds
+import Probability.DilutedSpin.CavityAllocation
+import Probability.DilutedSpin.IntegralError
+import Probability.DilutedSpin.RootMapLaw
+import Probability.DilutedSpin.UpperInsertion
 
 namespace OAI
 

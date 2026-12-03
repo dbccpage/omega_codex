@@ -1,4 +1,4 @@
-import number_theory.power_free.NormBoxes
+import NumberTheory.PowerFree.NormBoxes
 
 namespace OAI
 

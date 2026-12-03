@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityPolynomialDerivative
+import NumberTheory.Ostmann.ZeroDensity.DensityPolynomialDerivative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSelectedPre
-import computability.border_vnp.PackedFrozenSelectedReturn
-import computability.border_vnp.PackedFrozenSeedInitial
+import Computability.BorderVNP.PackedFrozenSelectedPre
+import Computability.BorderVNP.PackedFrozenSelectedReturn
+import Computability.BorderVNP.PackedFrozenSeedInitial
 
 /-! # All-word geometry of the initial, prepared and returned frozen frames -/
 

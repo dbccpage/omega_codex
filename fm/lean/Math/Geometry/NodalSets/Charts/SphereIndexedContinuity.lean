@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.SphereIndexedCoefficientComparison
+import Geometry.NodalSets.Coefficients.SphereIndexedCoefficientComparison
 
 namespace OAI
 

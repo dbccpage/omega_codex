@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.FiniteEtaleWittModule
-import number_theory.padic_hodge.period_invariants.WittFiniteUnramified
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteEtaleWittModule
+import NumberTheory.PadicHodge.PeriodInvariants.WittFiniteUnramified
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation
 import Mathlib.RingTheory.Smooth.Fiber
 

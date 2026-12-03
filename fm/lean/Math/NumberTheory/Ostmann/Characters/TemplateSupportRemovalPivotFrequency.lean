@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateSupportRemovalHeightDenominator
-import number_theory.ostmann.characters.TemplateSupportRemovalPivot
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalHeightDenominator
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalPivot
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.AugmentedGraph
-import combinatorics.second_neighborhood.MatchingAugmented
+import Combinatorics.SecondNeighborhood.AugmentedGraph
+import Combinatorics.SecondNeighborhood.MatchingAugmented
 
 namespace OAI
 

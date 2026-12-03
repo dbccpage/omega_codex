@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.CycleProjection
-import algebraic_geometry.cycles.functoriality.FundamentalDegreeTransport
+import AlgebraicGeometry.Cycles.Functoriality.CycleProjection
+import AlgebraicGeometry.Cycles.Functoriality.FundamentalDegreeTransport
 
 /-! # Cycle Open Projection -/
 

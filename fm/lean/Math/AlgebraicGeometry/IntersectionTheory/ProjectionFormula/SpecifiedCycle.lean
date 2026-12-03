@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.FactorOrder
-import algebraic_geometry.intersection_theory.projection_formula.support.LocalFraction
-import algebraic_geometry.intersection_theory.projection_formula.UnitDivisorSupport
-import algebraic_geometry.intersection_theory.projection_formula.divisor.CycleMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FactorOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.LocalFraction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.UnitDivisorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.CycleMoving
 
 /-! # Specified Cycle -/
 

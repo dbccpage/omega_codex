@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.ZeroSum
-import number_theory.duke_prime_degree.arithmetic.ResidueComparison
+import NumberTheory.DukePrimeDegree.Arithmetic.ZeroSum
+import NumberTheory.DukePrimeDegree.Arithmetic.ResidueComparison
 
 namespace OAI
 

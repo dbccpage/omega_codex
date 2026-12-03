@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListDegree
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListDegree
 
 namespace OAI
 

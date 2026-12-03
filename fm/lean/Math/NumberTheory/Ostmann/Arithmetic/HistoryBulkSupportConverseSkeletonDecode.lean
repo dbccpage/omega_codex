@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSkeletonDecodeBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSkeletonDecodeBasic
 
 namespace OAI
 

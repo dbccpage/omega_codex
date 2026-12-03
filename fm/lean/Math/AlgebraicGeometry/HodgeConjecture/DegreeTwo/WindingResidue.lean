@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.WindingNormalization
-import algebraic_geometry.cycle_class.geometric.FiniteComplexLocalPurity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.WindingNormalization
+import AlgebraicGeometry.CycleClass.Geometric.FiniteComplexLocalPurity
 
 /-! # Winding Residue -/
 

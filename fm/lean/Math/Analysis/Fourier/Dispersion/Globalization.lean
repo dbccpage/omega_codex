@@ -1,5 +1,5 @@
-import analysis.fourier.dispersion.DyadicAssembly
-import analysis.fourier.dispersion.DyadicEstimates
+import Analysis.Fourier.Dispersion.DyadicAssembly
+import Analysis.Fourier.Dispersion.DyadicEstimates
 
 open OAI.Analysis.Fourier.Wave
 

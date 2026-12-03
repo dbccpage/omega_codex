@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelEffectiveMixBankPacket
-import computability.near_square_root.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.KernelEffectiveMixBankPacket
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
 
 /-! # Linking the fixed ruler prepass to the generated matrix commands -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.tensor_spectrum.additive.Finite
-import linear_algebra.tensor_spectrum.additive_cone.Stable
+import LinearAlgebra.TensorSpectrum.Additive.Finite
+import LinearAlgebra.TensorSpectrum.AdditiveCone.Stable
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.EquivFin
 

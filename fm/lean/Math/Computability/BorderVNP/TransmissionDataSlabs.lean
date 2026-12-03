@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCellSlabs
-import computability.border_vnp.PackedDirectory
+import Computability.BorderVNP.PackedCellSlabs
+import Computability.BorderVNP.PackedDirectory
 
 /-! # Distinct destination bits in the compacted data directory and the cell banks -/
 

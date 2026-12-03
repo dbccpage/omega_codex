@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NonperiodicRationalEvaluation
-import mathematical_physics.navier_stokes.forced_computation.programs.ClockedEvaluation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NonperiodicRationalEvaluation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ClockedEvaluation
 
 namespace OAI
 

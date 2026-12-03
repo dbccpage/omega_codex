@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingRankAdder
-import computability.border_vnp.CrossingStateIndex
+import Computability.BorderVNP.CrossingRankAdder
+import Computability.BorderVNP.CrossingStateIndex
 
 /-!
 # A polynomial-size Boolean verifier for the occupation-state code

@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.ProductImages
+import Combinatorics.VariableWL.ProductImages
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.RankQueryShapeResources
-import computability.vpvnp.RankQueryNestedResources
-import computability.vpvnp.MacaulayReaderWidth
+import Computability.VPVNP.RankQueryShapeResources
+import Computability.VPVNP.RankQueryNestedResources
+import Computability.VPVNP.MacaulayReaderWidth
 
 /-!
 # Uniform coordinate costs before the field and slice are chosen

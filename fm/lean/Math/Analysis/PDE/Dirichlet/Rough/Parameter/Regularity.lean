@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.parameter.JetExtraction
-import analysis.pde.dirichlet.rough.parameter.FamilyGerms
+import Analysis.PDE.Dirichlet.Rough.Parameter.JetExtraction
+import Analysis.PDE.Dirichlet.Rough.Parameter.FamilyGerms
 
 noncomputable section
 open Set Filter Metric Module

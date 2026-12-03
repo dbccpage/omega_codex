@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyPrepared
-import optimization.linear_programming.compression.ComputedProxyOperands
-import optimization.linear_programming.compression.ProxyRegisterBits
+import Optimization.LinearProgramming.Compression.ProxyPrepared
+import Optimization.LinearProgramming.Compression.ComputedProxyOperands
+import Optimization.LinearProgramming.Compression.ProxyRegisterBits
 
 /-! The source-order selected scalar operands agree with the canonical finite-index
 operand list. Every exponent is small enough for the counted signed-token writer. -/

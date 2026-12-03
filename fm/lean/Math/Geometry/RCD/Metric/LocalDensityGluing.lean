@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MetricLimitAbsoluteContinuity
+import Geometry.RCD.Metric.MetricLimitAbsoluteContinuity
 import Mathlib.Topology.LocallyConstant.Basic
 
 namespace OAI

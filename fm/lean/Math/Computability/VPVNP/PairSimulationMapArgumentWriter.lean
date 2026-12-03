@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorRecordPrivateDescriptor
-import computability.vpvnp.CompressorRegisterSetupTrace
-import computability.vpvnp.RAMProcessorReportPrefix
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.CompressorRecordPrivateDescriptor
+import Computability.VPVNP.CompressorRegisterSetupTrace
+import Computability.VPVNP.RAMProcessorReportPrefix
+import Computability.VPVNP.PrimedInputRAMFlowEval
 
 /-!
 # Publishing the live arguments of a motif call

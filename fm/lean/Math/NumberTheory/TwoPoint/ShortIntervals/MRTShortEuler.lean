@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTFactoredReciprocal
+import NumberTheory.TwoPoint.ShortIntervals.MRTFactoredReciprocal
 
 namespace OAI
 

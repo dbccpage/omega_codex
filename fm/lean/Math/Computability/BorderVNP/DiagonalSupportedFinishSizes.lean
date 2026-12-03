@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalPreparedFinish
-import computability.border_vnp.RoutingISAScheduleClockCube
+import Computability.BorderVNP.CubePhysicalPreparedFinish
+import Computability.BorderVNP.RoutingISAScheduleClockCube
 
 /-! # The actual owned cube vertices and original power slots charged after the private calls -/
 

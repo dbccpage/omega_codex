@@ -1,3 +1,3 @@
-import analysis.laughlin.fock.LaughlinGap
-import analysis.laughlin.planar.Forms
-import analysis.laughlin.charge.UniformGap
+import Analysis.Laughlin.Fock.LaughlinGap
+import Analysis.Laughlin.Planar.Forms
+import Analysis.Laughlin.Charge.UniformGap

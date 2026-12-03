@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedSlicedProductPrefactorCap
+import Combinatorics.Progressions.Estimates.AllocatedSlicedProductPrefactorCap
 
 namespace OAI
 

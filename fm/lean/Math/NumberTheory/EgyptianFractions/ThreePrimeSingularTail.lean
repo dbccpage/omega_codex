@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ThreePrimeEulerTail
-import number_theory.egyptian_fractions.ThreePrimeSingularSeries
+import NumberTheory.EgyptianFractions.ThreePrimeEulerTail
+import NumberTheory.EgyptianFractions.ThreePrimeSingularSeries
 
 namespace OAI
 noncomputable section

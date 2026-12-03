@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.SieveCertificate
+import NumberTheory.GaussianMoat.SieveCertificate
 
 namespace OAI
 

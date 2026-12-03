@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.growth.CosetPresentation
-import probability.critical_percolation.harmonic.WeakGromovHarmonic
-import probability.critical_percolation.growth.CosetImageGrowth
-import probability.critical_percolation.harmonic.GraphHarmonicLinear
+import Probability.CriticalPercolation.Growth.CosetPresentation
+import Probability.CriticalPercolation.Harmonic.WeakGromovHarmonic
+import Probability.CriticalPercolation.Growth.CosetImageGrowth
+import Probability.CriticalPercolation.Harmonic.GraphHarmonicLinear
 
 namespace OAI
 

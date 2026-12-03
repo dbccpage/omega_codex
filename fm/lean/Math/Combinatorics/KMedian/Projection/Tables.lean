@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.k_median.hardness.ProjectionEncoding
-import combinatorics.k_median.machines.FiniteCoordinates
-import combinatorics.k_median.machines.Hardcoded
-import combinatorics.k_median.machines.Ordered
-import combinatorics.k_median.projection.Input
-import combinatorics.k_median.projection.Reindex
+import Combinatorics.KMedian.Hardness.ProjectionEncoding
+import Combinatorics.KMedian.Machines.FiniteCoordinates
+import Combinatorics.KMedian.Machines.Hardcoded
+import Combinatorics.KMedian.Machines.Ordered
+import Combinatorics.KMedian.Projection.Input
+import Combinatorics.KMedian.Projection.Reindex
 
 namespace OAI
 

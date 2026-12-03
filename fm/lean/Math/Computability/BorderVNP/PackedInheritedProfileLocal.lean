@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedProfileRoom
+import Computability.BorderVNP.PackedInheritedProfileRoom
 
 /-! # Intrinsic locality of born origin and terminal sites
 

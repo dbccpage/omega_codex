@@ -1,5 +1,5 @@
-import analysis.allen_cahn.JetProducts
-import analysis.allen_cahn.Reach
+import Analysis.AllenCahn.JetProducts
+import Analysis.AllenCahn.Reach
 
 namespace OAI
 

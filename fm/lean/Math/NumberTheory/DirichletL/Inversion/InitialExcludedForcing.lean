@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialExcludedOverlap
+import NumberTheory.DirichletL.Inversion.InitialExcludedOverlap
 
 namespace OAI
 

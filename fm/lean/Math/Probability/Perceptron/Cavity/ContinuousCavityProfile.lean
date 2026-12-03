@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.BulkPairLaw
+import Probability.Perceptron.Cavity.BulkPairLaw
 
 namespace OAI
 

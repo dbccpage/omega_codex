@@ -1,4 +1,4 @@
-import probability.classical_on.SpinIsotropy
+import Probability.ClassicalON.SpinIsotropy
 
 namespace OAI
 

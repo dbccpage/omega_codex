@@ -1,8 +1,8 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.ProjectionSplitting
-import probability.binary_sweep.grid_bounds.GroupedLogBounds
-import probability.binary_sweep.grid_bounds.GridBoardAverage
-import probability.binary_sweep.finite_laws.SampleMoment
+import Probability.BinarySweep.GridBounds.ProjectionSplitting
+import Probability.BinarySweep.GridBounds.GroupedLogBounds
+import Probability.BinarySweep.GridBounds.GridBoardAverage
+import Probability.BinarySweep.FiniteLaws.SampleMoment
 
 namespace OAI
 

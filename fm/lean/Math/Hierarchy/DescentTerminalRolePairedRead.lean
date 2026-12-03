@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentTerminalCellFrames
-import hierarchy.DescentTerminalAritySector
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentTerminalCellFrames
+import Hierarchy.DescentTerminalAritySector
 
 namespace OAI
 /-! # Reached role and arity fields in the final memory of the paired six-column scan -/

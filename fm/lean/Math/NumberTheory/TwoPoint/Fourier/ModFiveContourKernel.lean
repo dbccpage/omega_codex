@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveLFunctions
+import NumberTheory.TwoPoint.Fourier.ModFiveLFunctions
 import Mathlib.Analysis.MellinInversion
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity

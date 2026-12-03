@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldFiniteNeighborhood
+import Probability.InvariantIsing.Fields.FieldFiniteNeighborhood
 
 namespace OAI
 

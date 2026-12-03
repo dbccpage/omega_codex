@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
-import number_theory.pi_exponent.local_algebra.LocalIntersectionLength
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionLength
 
 namespace OAI
 

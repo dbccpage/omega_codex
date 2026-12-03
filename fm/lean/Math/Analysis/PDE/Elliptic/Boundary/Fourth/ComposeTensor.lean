@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.fourth.CompositionHolder
-import analysis.pde.elliptic.boundary.fourth.Tensor
+import Analysis.PDE.Elliptic.Boundary.Fourth.CompositionHolder
+import Analysis.PDE.Elliptic.Boundary.Fourth.Tensor
 
 open Set
 open scoped BoundedContinuousFunction

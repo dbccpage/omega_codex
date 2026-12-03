@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialZeroModePhysical
+import NumberTheory.DirichletL.Inversion.InitialZeroModePhysical
 
 namespace OAI
 

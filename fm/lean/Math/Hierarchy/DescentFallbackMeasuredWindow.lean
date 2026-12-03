@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackWindowGeometry
-import hierarchy.DescentResetSignedStencilRun
+import Hierarchy.DescentFallbackWindowGeometry
+import Hierarchy.DescentResetSignedStencilRun
 
 namespace OAI
 /-! # The occupied mixed-device key from the selected GL and the shared measured chart -/

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkRoleStages
+import Computability.VPVNP.PairShrinkRoleStages
 
 /-! # Reassociating native parser stages and deterministic setup traces -/
 

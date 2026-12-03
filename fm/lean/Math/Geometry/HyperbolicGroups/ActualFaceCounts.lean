@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.ActualWeights
-import geometry.hyperbolic_groups.FragmentSlots
-import geometry.hyperbolic_groups.WalkTriangleTransport
+import Geometry.HyperbolicGroups.ActualWeights
+import Geometry.HyperbolicGroups.FragmentSlots
+import Geometry.HyperbolicGroups.WalkTriangleTransport
 
 namespace OAI
 

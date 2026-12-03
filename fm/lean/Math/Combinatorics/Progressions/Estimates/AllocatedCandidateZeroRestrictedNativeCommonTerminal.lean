@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedCandidateGeneratedFastTerminal
+import Combinatorics.Progressions.Estimates.AllocatedCandidateGeneratedFastTerminal
 
 namespace OAI
 

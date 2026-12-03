@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialNaturality
-import group_theory.polycyclic_recognition.geometry.LieIntegrationInput
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialNaturality
+import GroupTheory.PolycyclicRecognition.Geometry.LieIntegrationInput
 
 namespace OAI
 

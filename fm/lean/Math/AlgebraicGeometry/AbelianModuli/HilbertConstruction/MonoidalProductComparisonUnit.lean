@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappedMonoidHomEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappedMonoidHomEquations
 
 /-! # Monoidal Product Comparison Unit -/
 

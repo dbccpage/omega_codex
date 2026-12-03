@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PELAction
-import arithmetic_geometry.ordinary_locus.openness.FiberDimensionCharts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PELAction
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberDimensionCharts
 
 /-! # Dimension -/
 

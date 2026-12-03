@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionPieceLoss
+import Analysis.RieszRectifiability.Restart.ActiveRegionPieceLoss
 
 namespace OAI
 

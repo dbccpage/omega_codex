@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderExchange
-import optimization.linear_programming.geometry.MarkedCore
-import optimization.linear_programming.geometry.MinorSite
+import Optimization.LinearProgramming.Geometry.BorderExchange
+import Optimization.LinearProgramming.Geometry.MarkedCore
+import Optimization.LinearProgramming.Geometry.MinorSite
 
 /-! Physical preparation certificates carried by each real geometric query edge. -/
 namespace OAI

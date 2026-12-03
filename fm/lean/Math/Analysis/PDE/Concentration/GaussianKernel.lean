@@ -1,5 +1,5 @@
-import analysis.pde.concentration.SymbolNormalization
-import analysis.pde.concentration.Periodized
+import Analysis.PDE.Concentration.SymbolNormalization
+import Analysis.PDE.Concentration.Periodized
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

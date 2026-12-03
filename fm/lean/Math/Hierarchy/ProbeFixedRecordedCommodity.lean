@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSignedCore
-import hierarchy.ProtocolRAMStripParentFlag
+import Hierarchy.ProbeFixedWideSignedCore
+import Hierarchy.ProtocolRAMStripParentFlag
 
 namespace OAI
 /-! # Signed parent flags at the terminal read of each original commodity occurrence -/

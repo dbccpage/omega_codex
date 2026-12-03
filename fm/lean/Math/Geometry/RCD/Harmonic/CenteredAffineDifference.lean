@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CenteredAffineSobolev
-import geometry.rcd.sobolev.AffineCoefficientEnergy
+import Geometry.RCD.Sobolev.CenteredAffineSobolev
+import Geometry.RCD.Sobolev.AffineCoefficientEnergy
 
 namespace OAI
 

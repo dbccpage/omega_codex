@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalVertex
+import Analysis.HardSphere.Allocation.PhysicalVertex
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.ExactResolution
-import algebraic_geometry.crystalline.cohomology.ExactFunctor
-import algebraic_geometry.crystalline.cohomology.ExtExact
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionHomologyData
+import AlgebraicGeometry.Crystalline.Cohomology.ExactResolution
+import AlgebraicGeometry.Crystalline.Cohomology.ExactFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.ExtExact
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionHomologyData
 
 /-! # Homology Data Exact Functor -/
 

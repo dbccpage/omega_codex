@@ -1,4 +1,4 @@
-import number_theory.catalan.estimates.ExceptionalScalarBounds
+import NumberTheory.Catalan.Estimates.ExceptionalScalarBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselIntegral
+import NumberTheory.CubicMoment.Estimates.CubicBesselIntegral
 import Mathlib.MeasureTheory.Group.Prod
 
 namespace OAI

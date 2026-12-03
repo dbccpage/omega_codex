@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalBlockCharge
-import three_flat.diagonal.PhysicalTreeSize
+import ThreeFlat.Diagonal.PhysicalBlockCharge
+import ThreeFlat.Diagonal.PhysicalTreeSize
 
 namespace OAI
 /-! # Uniform ancestor counts for repetitions of a fixed physical block -/

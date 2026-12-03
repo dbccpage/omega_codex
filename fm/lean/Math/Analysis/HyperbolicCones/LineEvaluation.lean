@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.PolynomialEvaluation
+import Analysis.HyperbolicCones.PolynomialEvaluation
 
 namespace OAI
 

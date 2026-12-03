@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FrameProduct
-import algebraic_geometry.crystalline.cohomology.base.SmallEtaleCover
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameDiagonalCoordinates
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.OpenSectionsIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.SubchartResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FrameProduct
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmallEtaleCover
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameDiagonalCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.OpenSectionsIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SubchartResolution
 
 /-! # Frame Diagonal Iso -/
 

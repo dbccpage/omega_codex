@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.ObservationCovers
+import NumberTheory.PrimePackets.ObservationCovers
 
 namespace OAI
 

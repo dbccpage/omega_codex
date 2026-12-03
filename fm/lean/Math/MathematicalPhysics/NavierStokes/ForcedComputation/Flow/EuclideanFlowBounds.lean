@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.EuclideanConjugacy
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.EuclideanConjugacy
 
 namespace OAI
 

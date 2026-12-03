@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.SubexponentialCoverAlphabet
+import NumberTheory.DukePrimeDegree.Entropy.SubexponentialCoverAlphabet
 
 namespace OAI
 

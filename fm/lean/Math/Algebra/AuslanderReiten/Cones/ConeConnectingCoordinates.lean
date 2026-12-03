@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.MappingConeCokernel
-import algebra.auslander_reiten.stable.StableConnecting
+import Algebra.AuslanderReiten.Cones.MappingConeCokernel
+import Algebra.AuslanderReiten.Stable.StableConnecting
 
 namespace OAI
 

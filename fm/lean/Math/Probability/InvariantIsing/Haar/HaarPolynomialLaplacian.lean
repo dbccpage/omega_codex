@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarPolynomialDerivation
-import probability.invariant_ising.haar.HaarCasimirAlgebra
+import Probability.InvariantIsing.Haar.HaarPolynomialDerivation
+import Probability.InvariantIsing.Haar.HaarCasimirAlgebra
 
 namespace OAI
 

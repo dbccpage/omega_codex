@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPrimaryEmptyShape
-import hierarchy.DescentMeasuredBankBadge
+import Hierarchy.DescentNamedPrimaryEmptyShape
+import Hierarchy.DescentMeasuredBankBadge
 
 namespace OAI
 /-! # Exhaustive physical roles of an occupied successor site, including empty gate lists -/

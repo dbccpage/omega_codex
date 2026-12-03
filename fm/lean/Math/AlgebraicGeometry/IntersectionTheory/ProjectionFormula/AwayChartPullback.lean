@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.GermPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GermPullback
 
 /-! # Away Chart Pullback -/
 

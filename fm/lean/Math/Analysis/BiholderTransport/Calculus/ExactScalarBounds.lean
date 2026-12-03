@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.OuterVelocityFactorNonneg
-import analysis.biholder_transport.cost_geometry.ExactTemplateCurvature
-import analysis.biholder_transport.calculus.ModifiedScalarDerivatives
+import Analysis.BiholderTransport.Regularity.OuterVelocityFactorNonneg
+import Analysis.BiholderTransport.CostGeometry.ExactTemplateCurvature
+import Analysis.BiholderTransport.Calculus.ModifiedScalarDerivatives
 
 namespace OAI
 

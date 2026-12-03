@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactPrefixFeasibility
-import combinatorics.contingency_tables.sampling.GreedyPublicProgram
+import Combinatorics.ContingencyTables.Sampling.ExactPrefixFeasibility
+import Combinatorics.ContingencyTables.Sampling.GreedyPublicProgram
 
 namespace OAI
 

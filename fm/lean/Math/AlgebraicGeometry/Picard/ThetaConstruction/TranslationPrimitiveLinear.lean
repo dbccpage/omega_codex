@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.theta_construction.TranslationDolbeaultSub
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationDolbeaultSub
 
 /-! # Translation Primitive Linear -/
 

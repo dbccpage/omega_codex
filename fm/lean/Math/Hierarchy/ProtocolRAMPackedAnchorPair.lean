@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMSupergroupDirectory
+import Hierarchy.ProtocolRAMSupergroupDirectory
 
 namespace OAI
 /-! # Both translated endpoint banks for every candidate, including dormant rows -/

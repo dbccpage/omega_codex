@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidePadding
-import hierarchy.TaggedShorterSlotWidth
-import three_flat.diagonal.TraceBanks
+import Hierarchy.TaggedWidePadding
+import Hierarchy.TaggedShorterSlotWidth
+import ThreeFlat.Diagonal.TraceBanks
 
 namespace OAI
 /-! # Direct zero suffix tests from the native stored slot widths -/

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChartCoefficientDerivative
-import algebraic_geometry.abelian_moduli.reference_family.affine.IntrinsicCoefficientPoint
-import algebraic_geometry.abelian_moduli.reference_family.affine.PointChartCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.constructed.IdentityConormal
-import algebraic_geometry.abelian_moduli.reference_family.ConormalLiftInverseFormulas
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChartCoefficientDerivative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.IntrinsicCoefficientPoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PointChartCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.IdentityConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConormalLiftInverseFormulas
 
 /-! # Identity Conormal Linear -/
 

@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.EntropyEnergy
-import probability.free_ising.brownian.PosteriorField
-import probability.free_ising.gaussian.SiteInformation
-import probability.free_ising.stochastic.FiniteIsingBrownianPosterior
+import Probability.FreeIsing.Brownian.EntropyEnergy
+import Probability.FreeIsing.Brownian.PosteriorField
+import Probability.FreeIsing.Gaussian.SiteInformation
+import Probability.FreeIsing.Stochastic.FiniteIsingBrownianPosterior
 
 namespace OAI
 

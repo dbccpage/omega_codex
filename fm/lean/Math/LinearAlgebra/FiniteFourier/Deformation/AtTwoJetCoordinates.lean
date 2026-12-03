@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionCyclotomicNodes
-import linear_algebra.finite_fourier.JetOpenAssemblyCoordinates
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionCyclotomicNodes
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyCoordinates
 
 /-! # Two-coordinate encoding of the jets at two -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.contingency.DirectCases
-import probability.contingency.ParseNatRuns
+import Probability.Contingency.DirectCases
+import Probability.Contingency.ParseNatRuns
 
 namespace OAI
 

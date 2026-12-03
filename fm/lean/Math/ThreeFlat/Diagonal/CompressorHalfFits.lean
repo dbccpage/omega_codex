@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorHalfValues
-import three_flat.diagonal.SlotImage
+import ThreeFlat.Diagonal.CompressorHalfValues
+import ThreeFlat.Diagonal.SlotImage
 
 namespace OAI
 /-! # No-wrap conditions on all native half-record fields -/

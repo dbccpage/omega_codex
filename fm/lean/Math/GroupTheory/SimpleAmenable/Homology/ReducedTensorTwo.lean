@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.FreeChains
-import group_theory.simple_amenable.homology.ChainPositiveCokernel
+import GroupTheory.SimpleAmenable.Homology.FreeChains
+import GroupTheory.SimpleAmenable.Homology.ChainPositiveCokernel
 
 namespace OAI
 

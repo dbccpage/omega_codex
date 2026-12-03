@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarShiftJet
+import Geometry.Relativity.CKS.CollarShiftJet
 
 namespace OAI
 

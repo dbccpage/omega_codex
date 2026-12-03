@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SelectedJointWeightedReferenceComparison
-import combinatorics.progressions.lattices.SelectedResidueCutoffDomination
+import Combinatorics.Progressions.Estimates.SelectedJointWeightedReferenceComparison
+import Combinatorics.Progressions.Lattices.SelectedResidueCutoffDomination
 
 namespace OAI
 

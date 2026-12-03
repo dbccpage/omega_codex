@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.CurvatureBound
-import algebraic_geometry.divisor_class.chern.projective.DerivativeIntegralBound
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.CurvatureBound
+import AlgebraicGeometry.DivisorClass.Chern.Projective.DerivativeIntegralBound
 
 /-! # One Field Bound -/
 

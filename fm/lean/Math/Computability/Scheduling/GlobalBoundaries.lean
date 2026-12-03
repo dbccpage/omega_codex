@@ -1,4 +1,4 @@
-import computability.scheduling.SeparatorWalk
+import Computability.Scheduling.SeparatorWalk
 
 namespace OAI
 

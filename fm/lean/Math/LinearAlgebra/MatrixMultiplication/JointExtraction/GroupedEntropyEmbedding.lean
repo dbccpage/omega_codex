@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.GroupedEntropyPartition
+import LinearAlgebra.MatrixMultiplication.JointExtraction.GroupedEntropyPartition
 
 namespace OAI
 

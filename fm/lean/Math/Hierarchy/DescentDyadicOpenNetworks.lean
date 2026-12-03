@@ -1,5 +1,5 @@
-import hierarchy.CollapseOracle
-import hierarchy.DescentPrivateDonorBillNumbers
+import Hierarchy.CollapseOracle
+import Hierarchy.DescentPrivateDonorBillNumbers
 
 namespace OAI
 /-! # A dyadic internal host budget for the original open-network descent -/

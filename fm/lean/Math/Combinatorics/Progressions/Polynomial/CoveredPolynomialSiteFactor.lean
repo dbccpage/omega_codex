@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ParametricFullResidueCoveredExtension
+import Combinatorics.Progressions.Lattices.ParametricFullResidueCoveredExtension
 
 namespace OAI
 

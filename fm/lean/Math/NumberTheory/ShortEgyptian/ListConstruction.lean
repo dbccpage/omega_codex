@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.LevelSelection
+import NumberTheory.ShortEgyptian.LevelSelection
 
 namespace OAI
 

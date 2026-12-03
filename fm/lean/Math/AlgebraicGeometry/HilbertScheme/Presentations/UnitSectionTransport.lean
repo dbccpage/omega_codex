@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.FrameScalars
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.FrameScalars
 
 /-! # Unit Section Transport -/
 

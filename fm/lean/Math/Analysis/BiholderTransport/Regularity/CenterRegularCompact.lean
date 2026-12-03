@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.convexity.ActualCenterSemibound
-import analysis.biholder_transport.regularity.CenterSequenceCompact
-import analysis.biholder_transport.regularity.CenterSequenceRegular
+import Analysis.BiholderTransport.Convexity.ActualCenterSemibound
+import Analysis.BiholderTransport.Regularity.CenterSequenceCompact
+import Analysis.BiholderTransport.Regularity.CenterSequenceRegular
 
 namespace OAI
 

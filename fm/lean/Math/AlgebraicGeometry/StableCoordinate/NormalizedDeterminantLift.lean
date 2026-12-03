@@ -1,8 +1,8 @@
-import algebraic_geometry.stable_coordinate.DeterminantUFD
-import algebraic_geometry.stable_coordinate.QuadricFactorization
-import algebraic_geometry.stable_coordinate.FrameQuotientMap
-import algebraic_geometry.stable_coordinate.PolynomialFrameNormalization
-import algebraic_geometry.stable_coordinate.CoactionLND
+import AlgebraicGeometry.StableCoordinate.DeterminantUFD
+import AlgebraicGeometry.StableCoordinate.QuadricFactorization
+import AlgebraicGeometry.StableCoordinate.FrameQuotientMap
+import AlgebraicGeometry.StableCoordinate.PolynomialFrameNormalization
+import AlgebraicGeometry.StableCoordinate.CoactionLND
 
 namespace OAI
 

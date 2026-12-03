@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.WitnessProgramBody
-import optimization.linear_programming.recovery.WitnessProgramCode
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.Recovery.WitnessProgramBody
+import Optimization.LinearProgramming.Recovery.WitnessProgramCode
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 
 /-! A fixed finite RAM program for the anchored normalized LP witness. It takes
 only the two dimensions, the opposite equation matrix, and the chosen support. -/

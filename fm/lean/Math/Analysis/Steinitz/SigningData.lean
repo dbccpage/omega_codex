@@ -1,4 +1,4 @@
-import analysis.steinitz.FilteredBody
+import Analysis.Steinitz.FilteredBody
 
 namespace OAI
 

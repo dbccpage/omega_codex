@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RescaledPlaneBump
-import analysis.circle_domains.topology.SmallPerturbationHomeomorph
+import Analysis.CircleDomains.Topology.RescaledPlaneBump
+import Analysis.CircleDomains.Topology.SmallPerturbationHomeomorph
 
 namespace OAI
 

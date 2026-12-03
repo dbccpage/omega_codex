@@ -1,6 +1,6 @@
-import algebraic_topology.integral_homology.HyperplaneLocal
-import algebraic_topology.integral_homology.SmallExcision
-import algebraic_topology.integral_homology.Smallness
+import AlgebraicTopology.IntegralHomology.HyperplaneLocal
+import AlgebraicTopology.IntegralHomology.SmallExcision
+import AlgebraicTopology.IntegralHomology.Smallness
 import Mathlib.Topology.Algebra.Group.Basic
 
 namespace OAI

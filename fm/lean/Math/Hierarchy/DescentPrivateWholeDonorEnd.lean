@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateDonorAllocation
-import hierarchy.DescentResidentDonorPlacement
+import Hierarchy.DescentPrivateDonorAllocation
+import Hierarchy.DescentResidentDonorPlacement
 
 namespace OAI
 /-! # Original matching suffix through the last ordinary donor register -/

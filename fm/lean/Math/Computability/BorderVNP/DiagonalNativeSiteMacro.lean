@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACompactDirectory
-import computability.border_vnp.TeamSiteEvents
+import Computability.BorderVNP.RoutingISACompactDirectory
+import Computability.BorderVNP.TeamSiteEvents
 
 /-! # Installing the actual finite cell translator in the signed processor library
 

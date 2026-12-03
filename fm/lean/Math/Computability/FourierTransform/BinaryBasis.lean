@@ -1,4 +1,4 @@
-import computability.fourier_transform.ProductMatrix
+import Computability.FourierTransform.ProductMatrix
 
 namespace OAI
 

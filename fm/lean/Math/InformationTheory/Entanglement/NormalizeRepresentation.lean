@@ -1,5 +1,5 @@
-import information_theory.entanglement.TensorTools
-import information_theory.entanglement.EffectNormalization
+import InformationTheory.Entanglement.TensorTools
+import InformationTheory.Entanglement.EffectNormalization
 
 namespace OAI
 

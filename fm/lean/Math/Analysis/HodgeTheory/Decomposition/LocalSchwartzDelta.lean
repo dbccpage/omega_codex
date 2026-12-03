@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.SupportedOperator
-import analysis.hodge_theory.decomposition.FrozenFourier
+import Analysis.HodgeTheory.Decomposition.SupportedOperator
+import Analysis.HodgeTheory.Decomposition.FrozenFourier
 
 /-! # Local Schwartz Delta -/
 

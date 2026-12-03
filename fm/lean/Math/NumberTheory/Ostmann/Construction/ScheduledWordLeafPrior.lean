@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledWordLeafCoordinates
+import NumberTheory.Ostmann.Construction.ScheduledWordLeafCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.separable_quotients.BoundedCompleteness
+import Analysis.SeparableQuotients.BoundedCompleteness
 
 namespace OAI
 

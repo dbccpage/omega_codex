@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.IdealHeatMellin
-import number_theory.cubic_moment.estimates.ShiftedThetaCompletion
-import number_theory.cubic_moment.estimates.ThetaMellinGrowth
+import NumberTheory.CubicMoment.Estimates.IdealHeatMellin
+import NumberTheory.CubicMoment.Estimates.ShiftedThetaCompletion
+import NumberTheory.CubicMoment.Estimates.ThetaMellinGrowth
 
 namespace OAI
 

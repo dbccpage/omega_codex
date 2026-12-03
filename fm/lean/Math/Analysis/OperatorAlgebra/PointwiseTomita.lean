@@ -1,5 +1,5 @@
-import analysis.operator_algebra.PointwiseAntiunitary
-import analysis.modular_theory.CommutantExpectation
+import Analysis.OperatorAlgebra.PointwiseAntiunitary
+import Analysis.ModularTheory.CommutantExpectation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.projection_bodies.SupportMeasures
+import Geometry.ProjectionBodies.SupportMeasures
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.ChoiceWitness
+import Computability.VPVNP.ChoiceWitness
 
 /-!
 # Finite tape windows for the coefficient verifier

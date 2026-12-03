@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.RetentionCircuit
-import computability.quantum_factoring.CoveringPowerEmission
-import computability.quantum_factoring.MajorantTemplateEmission
+import Computability.QuantumFactoring.RetentionCircuit
+import Computability.QuantumFactoring.CoveringPowerEmission
+import Computability.QuantumFactoring.MajorantTemplateEmission
 
 namespace OAI
 

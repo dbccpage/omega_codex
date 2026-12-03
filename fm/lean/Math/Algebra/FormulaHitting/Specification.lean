@@ -1,8 +1,8 @@
 import Mathlib.Data.Matrix.Basic
 import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import algebra.formula_hitting.BitModel
-import algebra.formula_hitting.BitRefinement
+import Algebra.FormulaHitting.BitModel
+import Algebra.FormulaHitting.BitRefinement
 
 namespace OAI
 

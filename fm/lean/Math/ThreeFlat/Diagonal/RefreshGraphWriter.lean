@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshNeighborGraph
-import three_flat.diagonal.CompressorSixColumns
-import three_flat.diagonal.SlotImage
+import ThreeFlat.Diagonal.RefreshNeighborGraph
+import ThreeFlat.Diagonal.CompressorSixColumns
+import ThreeFlat.Diagonal.SlotImage
 
 namespace OAI
 /-! # All six native graph columns agree with the common numbered-slot image -/

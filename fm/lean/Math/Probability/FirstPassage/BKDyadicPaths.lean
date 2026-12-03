@@ -1,5 +1,5 @@
-import probability.first_passage.BKForcing
-import probability.first_passage.LocalizedEvents
+import Probability.FirstPassage.BKForcing
+import Probability.FirstPassage.LocalizedEvents
 import Mathlib.Analysis.SpecialFunctions.Log.Monotone
 import Mathlib.Tactic.Positivity
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentMixingIntegerWeights
-import hierarchy.DescentWeightColumnRAM
+import Hierarchy.DescentMixingIntegerWeights
+import Hierarchy.DescentWeightColumnRAM
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

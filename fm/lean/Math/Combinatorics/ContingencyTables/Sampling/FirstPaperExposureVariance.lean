@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ContextChildVariance
-import combinatorics.contingency_tables.transport.RowMajorEnumeration
+import Combinatorics.ContingencyTables.Transport.ContextChildVariance
+import Combinatorics.ContingencyTables.Transport.RowMajorEnumeration
 
 namespace OAI
 

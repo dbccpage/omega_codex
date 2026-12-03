@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.GroupCoordinateProjection
-import analysis.pureness.tensor.SpatialTensorNorm
+import Analysis.Pureness.GroupAlgebra.GroupCoordinateProjection
+import Analysis.Pureness.Tensor.SpatialTensorNorm
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

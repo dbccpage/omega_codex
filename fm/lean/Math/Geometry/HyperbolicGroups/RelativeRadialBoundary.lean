@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkRadialBoundary
-import geometry.hyperbolic_groups.RelativeApexProducer
+import Geometry.HyperbolicGroups.WalkRadialBoundary
+import Geometry.HyperbolicGroups.RelativeApexProducer
 
 namespace OAI
 

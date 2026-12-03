@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveFourierObservable
-import number_theory.cubic_moment.theta.CubicThetaArithmeticTorus
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveFourierObservable
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticTorus
 
 namespace OAI
 

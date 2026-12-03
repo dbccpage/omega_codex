@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterSlotInstallCells
+import Computability.NearSquareRoot.ScheduleInterpreterSlotInstallCells
 
 /-! # The intermediate fence measured on the index tape -/
 

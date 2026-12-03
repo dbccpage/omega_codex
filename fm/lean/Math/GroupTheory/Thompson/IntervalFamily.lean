@@ -1,4 +1,4 @@
-import group_theory.thompson.BasicInterval
+import GroupTheory.Thompson.BasicInterval
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Data.Fintype.Prod
 import Lean.Elab.Tactic.Omega

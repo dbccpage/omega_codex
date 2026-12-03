@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.LineBundleCoherent
-import algebraic_geometry.seshadri.cohomology.AffineVanishing
+import AlgebraicGeometry.Seshadri.Sheaves.LineBundleCoherent
+import AlgebraicGeometry.Seshadri.Cohomology.AffineVanishing
 
 namespace OAI
 

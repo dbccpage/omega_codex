@@ -1,5 +1,5 @@
-import analysis.quantum.ppt_square.EigenRows
-import analysis.quantum.ppt_square.MatrixSelection
+import Analysis.Quantum.PPTSquare.EigenRows
+import Analysis.Quantum.PPTSquare.MatrixSelection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicWhittakerMellin
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerMellin
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 
 namespace OAI

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # A single sign-table exponent for every payload below the instance size -/

@@ -1,13 +1,13 @@
-import hierarchy.DescentFinalPrintedArchiveAfterMount
-import hierarchy.DescentProfiledTaggedArchiveAcquire
-import hierarchy.DescentNamedFinalPointerArchive
-import hierarchy.DescentNamedSeedPositionTagged
-import hierarchy.DescentOriginalFundedStageHost
-import hierarchy.DescentOriginalFundedSeed
-import hierarchy.DescentOriginalFinalEventPlacement
-import hierarchy.DescentTerminalHostISARoom
-import hierarchy.DescentTerminalHostWords
-import hierarchy.DescentNamedSeedChronology
+import Hierarchy.DescentFinalPrintedArchiveAfterMount
+import Hierarchy.DescentProfiledTaggedArchiveAcquire
+import Hierarchy.DescentNamedFinalPointerArchive
+import Hierarchy.DescentNamedSeedPositionTagged
+import Hierarchy.DescentOriginalFundedStageHost
+import Hierarchy.DescentOriginalFundedSeed
+import Hierarchy.DescentOriginalFinalEventPlacement
+import Hierarchy.DescentTerminalHostISARoom
+import Hierarchy.DescentTerminalHostWords
+import Hierarchy.DescentNamedSeedChronology
 
 namespace OAI
 /-! # The final archived fields at the selected ballot on the purchased stage -/

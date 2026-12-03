@@ -1,11 +1,11 @@
 import Mathlib
-import number_theory.jacobsthal.estimates.SourceExtensionScale
-import number_theory.jacobsthal.partitions.EdgeBinBounds
-import number_theory.jacobsthal.partitions.SourceIntervalReplacement
-import number_theory.jacobsthal.primes.SourcePrimeSampleBound
-import number_theory.jacobsthal.sieve.CRTPrimeCost
-import number_theory.jacobsthal.sieve.FrozenSieveMean
-import number_theory.jacobsthal.sieve.OriginalCofactorPoints
+import NumberTheory.Jacobsthal.Estimates.SourceExtensionScale
+import NumberTheory.Jacobsthal.Partitions.EdgeBinBounds
+import NumberTheory.Jacobsthal.Partitions.SourceIntervalReplacement
+import NumberTheory.Jacobsthal.Primes.SourcePrimeSampleBound
+import NumberTheory.Jacobsthal.Sieve.CRTPrimeCost
+import NumberTheory.Jacobsthal.Sieve.FrozenSieveMean
+import NumberTheory.Jacobsthal.Sieve.OriginalCofactorPoints
 
 namespace OAI
 

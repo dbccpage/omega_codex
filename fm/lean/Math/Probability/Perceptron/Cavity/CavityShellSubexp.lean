@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityShellLimit
+import Probability.Perceptron.Cavity.CavityShellLimit
 
 namespace OAI
 

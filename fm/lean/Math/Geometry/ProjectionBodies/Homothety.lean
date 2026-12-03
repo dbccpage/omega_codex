@@ -1,4 +1,4 @@
-import geometry.projection_bodies.BrunnMinkowski
+import Geometry.ProjectionBodies.BrunnMinkowski
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CubeErrorSaving
-import number_theory.dirichlet_l.prime_rows.CentralFiniteError
+import NumberTheory.DirichletL.PrimeRows.CubeErrorSaving
+import NumberTheory.DirichletL.PrimeRows.CentralFiniteError
 
 namespace OAI
 noncomputable section

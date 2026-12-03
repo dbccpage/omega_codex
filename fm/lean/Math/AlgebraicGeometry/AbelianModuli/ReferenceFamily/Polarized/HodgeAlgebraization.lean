@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PoincarePeriodIso
-import algebraic_geometry.abelian_moduli.reference_family.reference.HodgeIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincarePeriodIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.HodgeIso
 
 /-! # Hodge Algebraization -/
 

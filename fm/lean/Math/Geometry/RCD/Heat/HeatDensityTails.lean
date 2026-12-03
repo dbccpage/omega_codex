@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatPointwiseDecay
-import geometry.rcd.heat.HeatDensityL2
+import Geometry.RCD.Heat.HeatPointwiseDecay
+import Geometry.RCD.Heat.HeatDensityL2
 
 namespace OAI
 

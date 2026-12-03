@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.ProductSymbols
+import Analysis.BackwardIntertwiners.ProductSymbols
 
 namespace OAI
 

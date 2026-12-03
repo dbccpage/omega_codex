@@ -1,7 +1,7 @@
-import hierarchy.DescentRootArena
-import hierarchy.DescentPackedLookupHeader
-import hierarchy.DescentZipBook
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentRootArena
+import Hierarchy.DescentPackedLookupHeader
+import Hierarchy.DescentZipBook
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # Measured literal books for an individual reset root's gather and lookup -/

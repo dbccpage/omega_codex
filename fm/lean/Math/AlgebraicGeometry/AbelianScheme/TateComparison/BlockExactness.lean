@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ProductActionDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.ProductActionDecomposition
 
 /-! # Block Exactness -/
 

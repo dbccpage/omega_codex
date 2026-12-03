@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PhysicalEventBounds
-import combinatorics.contingency_tables.AlgorithmStatements
+import Combinatorics.ContingencyTables.Sampling.PhysicalEventBounds
+import Combinatorics.ContingencyTables.AlgorithmStatements
 
 namespace OAI
 

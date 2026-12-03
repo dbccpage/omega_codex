@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.Polytope
+import Combinatorics.MatchingEntropy.Polytope
 
 namespace OAI
 

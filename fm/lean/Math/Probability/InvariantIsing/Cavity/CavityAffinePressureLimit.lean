@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityAffinePressureLower
-import probability.invariant_ising.core.FiniteSpectrumVariationalUpper
+import Probability.InvariantIsing.Cavity.CavityAffinePressureLower
+import Probability.InvariantIsing.Core.FiniteSpectrumVariationalUpper
 
 namespace OAI
 

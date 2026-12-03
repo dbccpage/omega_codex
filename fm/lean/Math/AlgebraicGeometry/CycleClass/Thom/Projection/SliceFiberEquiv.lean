@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal.SliceDifferential
-import algebraic_geometry.cycle_class.thom.supported.ProjectionDegreeNaturality
+import AlgebraicGeometry.CycleClass.Thom.Normal.SliceDifferential
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionDegreeNaturality
 
 /-! # Slice Fiber Equiv -/
 

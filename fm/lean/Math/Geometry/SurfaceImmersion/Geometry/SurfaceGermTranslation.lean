@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FiniteGermSeparator
+import Geometry.SurfaceImmersion.Geometry.FiniteGermSeparator
 
 namespace OAI
 

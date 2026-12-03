@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Order.BigOperators.Expect
-import computability.unique_games.inverse.EqualityFiber
-import computability.unique_games.inverse.FactorSampling
-import computability.unique_games.inverse.MatrixChartLemmas
-import computability.unique_games.inverse.ShortcodeInterfaceLemmas
+import Computability.UniqueGames.Inverse.EqualityFiber
+import Computability.UniqueGames.Inverse.FactorSampling
+import Computability.UniqueGames.Inverse.MatrixChartLemmas
+import Computability.UniqueGames.Inverse.ShortcodeInterfaceLemmas
 
 namespace OAI
 

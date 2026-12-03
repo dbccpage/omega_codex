@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.criticality.SubexponentialVolumes
-import probability.critical_percolation.graph_geometry.InfiniteAdjacent
-import probability.critical_percolation.graph_geometry.VertexBall
-import probability.critical_percolation.modular.ClusterDiscrepancy
-import probability.critical_percolation.product_measure.FiniteInterpolationMeasure
+import Probability.CriticalPercolation.Criticality.SubexponentialVolumes
+import Probability.CriticalPercolation.GraphGeometry.InfiniteAdjacent
+import Probability.CriticalPercolation.GraphGeometry.VertexBall
+import Probability.CriticalPercolation.Modular.ClusterDiscrepancy
+import Probability.CriticalPercolation.ProductMeasure.FiniteInterpolationMeasure
 
 namespace OAI
 

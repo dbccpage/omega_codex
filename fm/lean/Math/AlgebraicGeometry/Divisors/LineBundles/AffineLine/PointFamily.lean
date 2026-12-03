@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.ComplexAffinePoints
-import algebraic_geometry.cycle_class.thom.scheme.PointProduct
-import algebraic_geometry.divisors.line_bundles.scheme.PointPairContinuity
+import AlgebraicGeometry.Divisors.LineBundles.ComplexAffinePoints
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PointProduct
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.PointPairContinuity
 
 /-! # Point Family -/
 

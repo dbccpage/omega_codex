@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FavorableGiant
-import number_theory.ostmann.construction.SourcePriors
+import NumberTheory.Ostmann.Construction.FavorableGiant
+import NumberTheory.Ostmann.Construction.SourcePriors
 
 namespace OAI
 

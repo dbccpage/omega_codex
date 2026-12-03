@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticScalarInverse
-import probability.invariant_ising.fields.FieldGaussianContinuity
+import Probability.InvariantIsing.Magnetic.MagneticScalarInverse
+import Probability.InvariantIsing.Fields.FieldGaussianContinuity
 
 namespace OAI
 

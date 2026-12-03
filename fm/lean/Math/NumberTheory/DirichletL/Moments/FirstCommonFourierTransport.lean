@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstCommonTransport
+import NumberTheory.DirichletL.Moments.FirstCommonTransport
 
 namespace OAI
 

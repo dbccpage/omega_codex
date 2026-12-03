@@ -1,5 +1,5 @@
-import information_theory.quantum_circuit.ProductSpectralResolution
-import information_theory.quantum_circuit.Computational
+import InformationTheory.QuantumCircuit.ProductSpectralResolution
+import InformationTheory.QuantumCircuit.Computational
 
 namespace OAI
 

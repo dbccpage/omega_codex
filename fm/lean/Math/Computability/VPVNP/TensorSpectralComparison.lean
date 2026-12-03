@@ -1,7 +1,7 @@
-import computability.vpvnp.StarEmbedding
-import computability.vpvnp.TensorFlatteningPoint
-import computability.vpvnp.TensorRestrictionSpectrum
-import computability.vpvnp.SpectralStrictComparison
+import Computability.VPVNP.StarEmbedding
+import Computability.VPVNP.TensorFlatteningPoint
+import Computability.VPVNP.TensorRestrictionSpectrum
+import Computability.VPVNP.SpectralStrictComparison
 
 /-!
 # Strict spectral comparison for tensor restrictions

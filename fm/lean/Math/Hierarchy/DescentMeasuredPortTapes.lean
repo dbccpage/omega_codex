@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredNeighborRows
-import hierarchy.DescentPackedExchange
+import Hierarchy.DescentMeasuredNeighborRows
+import Hierarchy.DescentPackedExchange
 
 namespace OAI
 /-! # Concrete sparse row headers sharing the actual native adjacency tape -/

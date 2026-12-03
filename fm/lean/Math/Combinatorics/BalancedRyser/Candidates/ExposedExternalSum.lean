@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.ExposedExternalFresh
-import combinatorics.balanced_ryser.candidates.ExposedOppositeSum
+import Combinatorics.BalancedRyser.Candidates.ExposedExternalFresh
+import Combinatorics.BalancedRyser.Candidates.ExposedOppositeSum
 
 namespace OAI
 

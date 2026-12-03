@@ -1,4 +1,4 @@
-import probability.posterior_replicas.information.GenericInformationBound
+import Probability.PosteriorReplicas.Information.GenericInformationBound
 
 namespace OAI
 

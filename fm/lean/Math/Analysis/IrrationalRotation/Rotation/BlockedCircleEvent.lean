@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.BlockedPositiveEvent
+import Analysis.IrrationalRotation.Analysis.BlockedPositiveEvent
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 
 namespace OAI

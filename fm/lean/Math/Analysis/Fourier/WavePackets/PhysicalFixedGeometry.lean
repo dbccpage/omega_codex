@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.PeriodicDirichlet
-import analysis.pde.concentration.UniformBarrier
-import analysis.pde.concentration.BoundaryGeometry
+import Analysis.Fourier.WavePackets.PeriodicDirichlet
+import Analysis.PDE.Concentration.UniformBarrier
+import Analysis.PDE.Concentration.BoundaryGeometry
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

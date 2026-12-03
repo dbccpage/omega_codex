@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseReadAccess
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseReadAccess
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

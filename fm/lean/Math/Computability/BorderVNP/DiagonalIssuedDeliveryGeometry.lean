@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedRawDelivery
-import computability.border_vnp.DiagonalPublishedRowLocations
+import Computability.BorderVNP.DiagonalIssuedRawDelivery
+import Computability.BorderVNP.DiagonalPublishedRowLocations
 
 /-! # The four original reported delivery fields on arbitrarily submitted signed prefixes -/
 

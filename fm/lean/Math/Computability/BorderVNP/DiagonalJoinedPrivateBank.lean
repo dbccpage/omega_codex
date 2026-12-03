@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointAcceptedTerms
-import computability.border_vnp.CellGuardedObservations
+import Computability.BorderVNP.DiagonalJointAcceptedTerms
+import Computability.BorderVNP.CellGuardedObservations
 
 /-! # The private bits and checked observations of the physically owned cells -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderScalarStages
-import computability.vpvnp.LiveHeaderAllocatedRuns
-import computability.vpvnp.LiveHeaderResources
+import Computability.VPVNP.LiveHeaderScalarStages
+import Computability.VPVNP.LiveHeaderAllocatedRuns
+import Computability.VPVNP.LiveHeaderResources
 
 /-!
 # Scratch geometry of the linked live-header program

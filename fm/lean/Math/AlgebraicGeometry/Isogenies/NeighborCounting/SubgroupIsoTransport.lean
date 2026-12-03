@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.parameter.KernelProducts
-import algebraic_geometry.isogenies.neighbor_counting.GroupProductCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.KernelProducts
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupProductCoordinates
 
 /-! # Subgroup Iso Transport -/
 

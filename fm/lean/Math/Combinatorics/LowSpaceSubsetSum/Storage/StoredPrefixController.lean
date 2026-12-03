@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.StoredRestriction
-import combinatorics.low_space_subset_sum.storage.StoredPrefixExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredRestriction
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredPrefixExecution
 
 namespace OAI
 

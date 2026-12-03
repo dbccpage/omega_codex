@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.BlockGroupComparison
-import algebraic_geometry.isogenies.neighbor_counting.GroupPointBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.LiftBlockIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.BlockGroupComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupPointBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.LiftBlockIso
 
 /-! # Block Point Comparison -/
 

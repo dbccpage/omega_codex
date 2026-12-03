@@ -1,6 +1,6 @@
-import probability.sle.loewner.CanonicalTraceDischarge
-import probability.sle.gauge.PrescribedPublishedMain
-import probability.sle.geometry.ExplicitInputDischarge
+import Probability.SLE.Loewner.CanonicalTraceDischarge
+import Probability.SLE.Gauge.PrescribedPublishedMain
+import Probability.SLE.Geometry.ExplicitInputDischarge
 
 namespace OAI
 

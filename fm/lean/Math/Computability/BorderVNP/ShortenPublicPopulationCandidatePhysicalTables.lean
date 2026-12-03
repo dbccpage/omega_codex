@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicPopulationCandidatePhysical
-import computability.border_vnp.ShortenCompiledCandidateTables
+import Computability.BorderVNP.ShortenPublicPopulationCandidatePhysical
+import Computability.BorderVNP.ShortenCompiledCandidateTables
 
 /-! # The deck selector's candidate tables on actual joined cables
 

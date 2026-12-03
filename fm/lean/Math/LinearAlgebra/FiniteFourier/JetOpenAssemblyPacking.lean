@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionPacking
-import linear_algebra.finite_fourier.ConvolutionJetCircuitDescent
+import LinearAlgebra.FiniteFourier.ConvolutionPacking
+import LinearAlgebra.FiniteFourier.ConvolutionJetCircuitDescent
 
 /-! # Mixed-radix packing into quadratic coordinates -/
 

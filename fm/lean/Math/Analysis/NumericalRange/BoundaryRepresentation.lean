@@ -1,4 +1,4 @@
-import analysis.numerical_range.CauchyEvaluation
+import Analysis.NumericalRange.CauchyEvaluation
 
 namespace OAI
 

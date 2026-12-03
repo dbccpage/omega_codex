@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.CountedRepresentationEmit
-import combinatorics.low_space_subset_sum.storage.StoredDictionaryJoin
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedRepresentationEmit
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredDictionaryJoin
 
 namespace OAI
 

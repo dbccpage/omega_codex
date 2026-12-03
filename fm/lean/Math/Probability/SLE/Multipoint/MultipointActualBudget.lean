@@ -1,6 +1,6 @@
-import probability.sle.multipoint.MultipointActualExpectation
-import probability.sle.multipoint.MultipointCostAssembly
-import probability.sle.multipoint.MultipointInitialParameters
+import Probability.SLE.Multipoint.MultipointActualExpectation
+import Probability.SLE.Multipoint.MultipointCostAssembly
+import Probability.SLE.Multipoint.MultipointInitialParameters
 
 namespace OAI
 

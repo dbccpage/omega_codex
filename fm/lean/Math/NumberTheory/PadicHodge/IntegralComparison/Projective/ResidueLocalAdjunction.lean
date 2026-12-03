@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.ParameterGlobalSymbol
-import number_theory.padic_hodge.integral_comparison.projective.PrincipalResidueCoordinates
-import number_theory.padic_hodge.integral_comparison.closed.DifferentialSymbol
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ParameterGlobalSymbol
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PrincipalResidueCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Closed.DifferentialSymbol
 
 /-! # Residue Local Adjunction -/
 

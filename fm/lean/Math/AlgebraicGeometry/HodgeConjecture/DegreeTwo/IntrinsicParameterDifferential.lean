@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RegularChartTangent
-import algebraic_geometry.hodge_conjecture.degree_two.LocalPointNormalDerivation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularChartTangent
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalPointNormalDerivation
 
 /-! # Intrinsic Parameter Differential -/
 

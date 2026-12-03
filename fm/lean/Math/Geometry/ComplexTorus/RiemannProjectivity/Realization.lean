@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.IntrinsicComparison
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import Geometry.ComplexTorus.RiemannProjectivity.IntrinsicComparison
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Realization -/
 

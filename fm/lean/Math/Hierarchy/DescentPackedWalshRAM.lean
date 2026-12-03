@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshRow
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedWalshRow
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # One fixed word-RAM pass for a complete Walsh layer at every old host -/

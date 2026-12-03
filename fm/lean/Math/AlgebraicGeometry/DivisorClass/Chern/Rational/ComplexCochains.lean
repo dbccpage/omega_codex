@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.RationalComplex
+import AlgebraicTopology.Cohomology.Singular.RationalComplex
 
 /-! # Complex Cochains -/
 

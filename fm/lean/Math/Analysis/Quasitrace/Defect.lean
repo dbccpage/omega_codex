@@ -1,4 +1,4 @@
-import analysis.quasitrace.Extension
+import Analysis.Quasitrace.Extension
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Basic.Complex.Basic
 import Mathlib.Tactic.Abel

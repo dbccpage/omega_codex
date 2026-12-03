@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorUnitCoefficient
-import algebraic_geometry.sheaf_cohomology.projective.SheafificationTensorAssociator
-import algebraic_geometry.sheaf_cohomology.projective.PowerCancellationPairing
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorUnitCoefficient
+import AlgebraicGeometry.SheafCohomology.Projective.SheafificationTensorAssociator
+import AlgebraicGeometry.SheafCohomology.Projective.PowerCancellationPairing
 
 /-! # Local Tensor Unit -/
 

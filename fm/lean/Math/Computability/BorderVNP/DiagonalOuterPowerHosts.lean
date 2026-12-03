@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTrackedPowerHosts
+import Computability.BorderVNP.DiagonalTrackedPowerHosts
 
 /-! # Tracked unary owner addresses on the genuine enriched outer machine -/
 

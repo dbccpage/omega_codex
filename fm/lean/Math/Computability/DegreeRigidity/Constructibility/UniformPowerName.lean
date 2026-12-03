@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ExtensionPowerSet
-import computability.degree_rigidity.representation.SourceTheory
+import Computability.DegreeRigidity.SetModels.ExtensionPowerSet
+import Computability.DegreeRigidity.Representation.SourceTheory
 
 namespace OAI
 

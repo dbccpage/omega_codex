@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.ConnectionEnergyMatrix
-import algebraic_geometry.divisor_class.chern.complex.ScaledCoefficient
-import analysis.hodge_theory.decomposition.ComplexOperatorLift
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionEnergyMatrix
+import AlgebraicGeometry.DivisorClass.Chern.Complex.ScaledCoefficient
+import Analysis.HodgeTheory.Decomposition.ComplexOperatorLift
 
 /-! # Connection Matrix Complex -/
 

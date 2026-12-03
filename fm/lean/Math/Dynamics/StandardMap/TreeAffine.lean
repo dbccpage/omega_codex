@@ -1,4 +1,4 @@
-import dynamics.standard_map.TreeLine
+import Dynamics.StandardMap.TreeLine
 
 namespace OAI
 

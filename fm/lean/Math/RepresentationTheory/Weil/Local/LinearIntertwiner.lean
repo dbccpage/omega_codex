@@ -1,5 +1,5 @@
-import representation_theory.weil.local.DeterminantMeasure
-import representation_theory.weil.local.Generators
+import RepresentationTheory.Weil.Local.DeterminantMeasure
+import RepresentationTheory.Weil.Local.Generators
 
 /-! # Linear Intertwiner -/
 

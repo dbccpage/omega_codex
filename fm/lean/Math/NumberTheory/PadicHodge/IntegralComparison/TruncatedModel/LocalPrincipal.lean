@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.LocalReindex
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTransportedFamily
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalOpenFunctorEq
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalCoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.LocalReindex
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTransportedFamily
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalOpenFunctorEq
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalCoefficientNaturality
 
 /-! # Local Principal -/
 

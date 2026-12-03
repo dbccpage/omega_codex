@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FourierBigCell
+import RepresentationTheory.Weil.Local.FourierBigCell
 
 /-! # Fourier Normal Form -/
 

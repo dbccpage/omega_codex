@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleComparisonTensor
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComparisonReturnTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleComparisonTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComparisonReturnTensor
 
 /-! # Single Comparison Return -/
 

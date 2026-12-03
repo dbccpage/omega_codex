@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Module.TransferInstance
 import Mathlib.LinearAlgebra.Basis.Bilinear
 import Mathlib.LinearAlgebra.Finsupp.Defs
-import combinatorics.progressions.estimates.SquareGradedRelative
-import combinatorics.progressions.estimates.SymbolAbsorptionBounds
+import Combinatorics.Progressions.Estimates.SquareGradedRelative
+import Combinatorics.Progressions.Estimates.SymbolAbsorptionBounds
 
 namespace OAI
 

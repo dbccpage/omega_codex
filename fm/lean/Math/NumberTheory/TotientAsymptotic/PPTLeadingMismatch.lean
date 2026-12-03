@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTPreimageEquation
+import NumberTheory.TotientAsymptotic.PPTPreimageEquation
 
 namespace OAI
 

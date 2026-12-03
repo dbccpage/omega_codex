@@ -1,7 +1,7 @@
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Analysis.Complex.Basic
-import number_theory.ostmann.arithmetic.ArithmeticPrecision
-import number_theory.ostmann.construction.HistoryPolynomialSpecialization
+import NumberTheory.Ostmann.Arithmetic.ArithmeticPrecision
+import NumberTheory.Ostmann.Construction.HistoryPolynomialSpecialization
 
 namespace OAI
 

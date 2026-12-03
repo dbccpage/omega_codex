@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.PointedPowerProduct
-import analysis.kadison_kastler.PublishedTwoRatioProduct
-import analysis.kadison_kastler.TwoRatioStages
-import analysis.kadison_kastler.SpatialSeparability
+import Analysis.KadisonKastler.PointedPowerProduct
+import Analysis.KadisonKastler.PublishedTwoRatioProduct
+import Analysis.KadisonKastler.TwoRatioStages
+import Analysis.KadisonKastler.SpatialSeparability
 
 namespace OAI
 

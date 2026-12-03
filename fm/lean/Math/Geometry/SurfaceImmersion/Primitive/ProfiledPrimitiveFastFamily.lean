@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.UniformPrimitiveGeometricApproximation
-import geometry.surface_immersion.geometry.ExactFastFamily
+import Geometry.SurfaceImmersion.Primitive.UniformPrimitiveGeometricApproximation
+import Geometry.SurfaceImmersion.Geometry.ExactFastFamily
 
 namespace OAI
 

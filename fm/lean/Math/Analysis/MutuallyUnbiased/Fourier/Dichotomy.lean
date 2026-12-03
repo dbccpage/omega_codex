@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.pair_moments.PairPermutations
+import Analysis.MutuallyUnbiased.PairMoments.PairPermutations
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algebraic_geometry.sheaf_cohomology.ClosedImmersionCohomology
-import algebraic_geometry.sheaf_cohomology.ConstantFlasque
-import algebraic_geometry.sheaf_cohomology.FinitelyGeneratedVanishing
-import algebraic_geometry.sheaf_cohomology.FlasqueVanishing
-import algebraic_geometry.sheaf_cohomology.TopologicalKrullDim
-import algebraic_geometry.sheaf_cohomology.ZeroOutside
+import AlgebraicGeometry.SheafCohomology.ClosedImmersionCohomology
+import AlgebraicGeometry.SheafCohomology.ConstantFlasque
+import AlgebraicGeometry.SheafCohomology.FinitelyGeneratedVanishing
+import AlgebraicGeometry.SheafCohomology.FlasqueVanishing
+import AlgebraicGeometry.SheafCohomology.TopologicalKrullDim
+import AlgebraicGeometry.SheafCohomology.ZeroOutside
 
 /-! # Irreducible Step -/
 

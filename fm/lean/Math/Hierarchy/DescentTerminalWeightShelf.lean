@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBookWeights
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentTerminalBookWeights
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # The six original field-weight dictionaries of a printed terminal book -/

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.AbelianPicardProjectionFlatness
-import representation_theory.theta.geometric.picard.ComparisonUnramified
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import RepresentationTheory.Theta.Geometric.AbelianPicardProjectionFlatness
+import RepresentationTheory.Theta.Geometric.Picard.ComparisonUnramified
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Parameter Flatness -/
 

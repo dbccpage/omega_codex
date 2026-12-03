@@ -1,8 +1,8 @@
-import measure_theory.falconer.estimates.ActualDistanceTerminal
-import measure_theory.falconer.geometry.PositiveDistanceBins
-import measure_theory.falconer.angular.ActualAngularTerminal
-import measure_theory.falconer.angular.AngularStateData
-import measure_theory.falconer.angular.AngularUniformAbsorption
+import MeasureTheory.Falconer.Estimates.ActualDistanceTerminal
+import MeasureTheory.Falconer.Geometry.PositiveDistanceBins
+import MeasureTheory.Falconer.Angular.ActualAngularTerminal
+import MeasureTheory.Falconer.Angular.AngularStateData
+import MeasureTheory.Falconer.Angular.AngularUniformAbsorption
 
 namespace OAI
 

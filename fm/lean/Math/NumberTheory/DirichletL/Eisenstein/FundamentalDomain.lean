@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.GlobalBinLoss
+import NumberTheory.DirichletL.QuadraticSieve.GlobalBinLoss
 
 namespace OAI
 

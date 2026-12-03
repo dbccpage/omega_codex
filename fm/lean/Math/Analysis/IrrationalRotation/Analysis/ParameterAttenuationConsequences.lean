@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.CircleParameters
-import analysis.irrational_rotation.product.ProductScaleConsequences
-import analysis.irrational_rotation.analysis.ConvolutionContradiction
+import Analysis.IrrationalRotation.Model.CircleParameters
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Analysis.ConvolutionContradiction
 import Mathlib.Analysis.PSeries
 
 namespace OAI

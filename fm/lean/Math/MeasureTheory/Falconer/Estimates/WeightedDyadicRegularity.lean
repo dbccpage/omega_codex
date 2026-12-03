@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.TubeUniformization
+import MeasureTheory.Falconer.Estimates.TubeUniformization
 
 namespace OAI
 

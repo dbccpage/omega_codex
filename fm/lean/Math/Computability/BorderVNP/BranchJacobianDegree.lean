@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchJacobian
+import Computability.BorderVNP.BranchJacobian
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Data.Finsupp.Weight
 

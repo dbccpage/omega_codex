@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeChildLoop
-import computability.vpvnp.PairNodeChildPackets
-import computability.vpvnp.PairNodeChildAddress
+import Computability.VPVNP.PairNodeChildLoop
+import Computability.VPVNP.PairNodeChildPackets
+import Computability.VPVNP.PairNodeChildAddress
 
 /-!
 # Scanning a parent's actual descriptor children

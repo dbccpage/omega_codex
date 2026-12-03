@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalShrinkAssembly
-import three_flat.diagonal.PhysicalRefreshWords
-import three_flat.diagonal.PhysicalStageProgram
+import ThreeFlat.Diagonal.PhysicalShrinkAssembly
+import ThreeFlat.Diagonal.PhysicalRefreshWords
+import ThreeFlat.Diagonal.PhysicalStageProgram
 
 namespace OAI
 /-! # Concrete history forests along a sequence of physical binary passes -/

@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.SpectralEntropy
+import InformationTheory.AmplitudeDamping.SpectralEntropy
 
 namespace OAI
 

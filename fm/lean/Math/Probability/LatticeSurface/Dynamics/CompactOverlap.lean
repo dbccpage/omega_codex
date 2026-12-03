@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.convexity.USCProduct
+import Probability.LatticeSurface.Convexity.USCProduct
 
 namespace OAI
 

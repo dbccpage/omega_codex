@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpParameterProgram
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.sqrt_log.AsymptoticSchedule
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpParameterProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SqrtLog.AsymptoticSchedule
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorBudget
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorBoundsPolynomial
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorBudget
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorBoundsPolynomial
 
 namespace OAI.Algorithms
 

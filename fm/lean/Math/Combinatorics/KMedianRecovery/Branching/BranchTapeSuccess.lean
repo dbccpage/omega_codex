@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.LocalIndex
-import combinatorics.k_median_recovery.branching.FairZeroCompletion
+import Combinatorics.KMedianRecovery.Geometry.LocalIndex
+import Combinatorics.KMedianRecovery.Branching.FairZeroCompletion
 
 namespace OAI
 

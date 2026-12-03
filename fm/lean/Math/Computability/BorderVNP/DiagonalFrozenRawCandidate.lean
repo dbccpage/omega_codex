@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenRawWriter
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.DiagonalFrozenRawWriter
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
 
 /-! # Physically retained candidate data on an independently published frozen pin -/
 

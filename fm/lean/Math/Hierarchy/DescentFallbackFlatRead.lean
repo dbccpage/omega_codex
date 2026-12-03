@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackOperandBranch
-import hierarchy.DescentTreeLaneAddresses
+import Hierarchy.DescentFallbackOperandBranch
+import Hierarchy.DescentTreeLaneAddresses
 
 namespace OAI
 /-! # Flattened pointer words at the two arguments of an ordered fallback equality -/

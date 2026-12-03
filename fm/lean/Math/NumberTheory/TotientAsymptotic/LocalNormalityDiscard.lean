@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalNormalityLayer
-import number_theory.totient_asymptotic.NormalInternalDiscard
+import NumberTheory.TotientAsymptotic.LocalNormalityLayer
+import NumberTheory.TotientAsymptotic.NormalInternalDiscard
 
 namespace OAI
 

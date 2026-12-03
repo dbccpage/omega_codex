@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.RelativeOpenSupport
-import algebraic_topology.cohomology.singular.SurjectiveQuasiIso
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenSupport
+import AlgebraicTopology.Cohomology.Singular.SurjectiveQuasiIso
 
 /-! # Relative Open Kernel -/
 

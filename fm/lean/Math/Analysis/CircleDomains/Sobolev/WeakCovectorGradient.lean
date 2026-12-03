@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.WeakPairDifferential
+import Analysis.CircleDomains.Sobolev.WeakPairDifferential
 
 namespace OAI
 

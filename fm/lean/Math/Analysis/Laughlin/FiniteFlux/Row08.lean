@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.Integral
+import Analysis.Laughlin.FourBody.Integral
 
 namespace OAI
 

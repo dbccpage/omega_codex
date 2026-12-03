@@ -1,4 +1,4 @@
-import analysis.separable_quotients.TailBlocks
+import Analysis.SeparableQuotients.TailBlocks
 
 namespace OAI
 

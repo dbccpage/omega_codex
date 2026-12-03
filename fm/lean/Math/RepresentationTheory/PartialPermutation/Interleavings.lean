@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.StandardTableaux
+import RepresentationTheory.PartialPermutation.StandardTableaux
 
 namespace OAI
 

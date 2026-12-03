@@ -1,4 +1,4 @@
-import computability.star_height.Avoidance
+import Computability.StarHeight.Avoidance
 
 namespace OAI
 

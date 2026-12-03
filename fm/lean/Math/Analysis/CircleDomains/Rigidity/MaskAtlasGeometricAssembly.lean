@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskAtlasGeometricCompletion
-import analysis.circle_domains.transfer.RetainedTerminalGeometry
+import Analysis.CircleDomains.Rigidity.MaskAtlasGeometricCompletion
+import Analysis.CircleDomains.Transfer.RetainedTerminalGeometry
 
 namespace OAI
 

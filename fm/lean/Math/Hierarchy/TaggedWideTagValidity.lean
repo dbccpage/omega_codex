@@ -1,5 +1,5 @@
-import hierarchy.TaggedData
-import hierarchy.TaggedWideHost
+import Hierarchy.TaggedData
+import Hierarchy.TaggedWideHost
 
 namespace OAI
 /-! # One fixed width-one occurrence checks the parent tag word -/

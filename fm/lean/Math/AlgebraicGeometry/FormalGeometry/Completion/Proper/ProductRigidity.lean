@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.proper.ProductOpen
-import algebraic_geometry.formal_geometry.completion.proper.Tube
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ProductOpen
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.Tube
 
 /-! # Product Rigidity -/
 

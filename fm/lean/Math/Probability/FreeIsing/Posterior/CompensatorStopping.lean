@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.StoppingTimes
+import Probability.FreeIsing.Posterior.StoppingTimes
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.Basic
-import computability.quantum_factoring.BitNumbers
-import computability.quantum_factoring.ModularPower
-import computability.quantum_factoring.TriangularAlgebra
+import Computability.QuantumFactoring.Basic
+import Computability.QuantumFactoring.BitNumbers
+import Computability.QuantumFactoring.ModularPower
+import Computability.QuantumFactoring.TriangularAlgebra
 
 namespace OAI
 

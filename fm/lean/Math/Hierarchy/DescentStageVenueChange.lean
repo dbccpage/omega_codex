@@ -1,6 +1,6 @@
-import hierarchy.DescentStageVenueBookLayout
-import hierarchy.DescentStageVenueDate
-import hierarchy.DescentStageVenueTariff
+import Hierarchy.DescentStageVenueBookLayout
+import Hierarchy.DescentStageVenueDate
+import Hierarchy.DescentStageVenueTariff
 
 namespace OAI
 /-! # One public successor input program for arbitrary incoming packed widths -/

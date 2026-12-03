@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileMerging
-import measure_theory.falconer.estimates.QuantitativeDifferentiation
+import MeasureTheory.Falconer.Recursion.ProfileMerging
+import MeasureTheory.Falconer.Estimates.QuantitativeDifferentiation
 
 namespace OAI
 

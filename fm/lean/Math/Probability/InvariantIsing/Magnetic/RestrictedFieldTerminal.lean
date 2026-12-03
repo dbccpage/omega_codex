@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinGroupSlice
-import probability.invariant_ising.fields.SpinFactorization
-import probability.ising_perceptron.MonomialGgAtMinimum
+import Probability.InvariantIsing.Fields.SpinGroupSlice
+import Probability.InvariantIsing.Fields.SpinFactorization
+import Probability.IsingPerceptron.MonomialGgAtMinimum
 
 namespace OAI
 

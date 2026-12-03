@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RealVector
-import combinatorics.k_median_recovery.encoding.DivNatWords
-import combinatorics.k_median_recovery.encoding.Encode2
-import combinatorics.k_median_recovery.recovery.Next
+import Combinatorics.KMedianRecovery.Recovery.RealVector
+import Combinatorics.KMedianRecovery.Encoding.DivNatWords
+import Combinatorics.KMedianRecovery.Encoding.Encode2
+import Combinatorics.KMedianRecovery.Recovery.Next
 
 namespace OAI
 

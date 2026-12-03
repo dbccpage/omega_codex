@@ -1,5 +1,5 @@
-import probability.matroid_secretary.weights.DegenerateCases
-import probability.matroid_prophet.Main
+import Probability.MatroidSecretary.Weights.DegenerateCases
+import Probability.MatroidProphet.Main
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

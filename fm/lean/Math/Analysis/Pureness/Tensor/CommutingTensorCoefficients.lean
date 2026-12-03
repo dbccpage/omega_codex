@@ -1,4 +1,4 @@
-import analysis.pureness.operators.SimpleCStarAlgebraic
+import Analysis.Pureness.Operators.SimpleCStarAlgebraic
 import Mathlib.LinearAlgebra.LinearIndependent.Defs
 import Mathlib.Algebra.Algebra.Hom
 

@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Matrix.AbsoluteValue
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import combinatorics.progressions.estimates.RationalHeight
-import combinatorics.progressions.probability.LargeCokernelProbability
+import Combinatorics.Progressions.Estimates.RationalHeight
+import Combinatorics.Progressions.Probability.LargeCokernelProbability
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductCoefficient
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalProductReindex
-import number_theory.padic_hodge.geometric_comparison.cech_cone.CoefficientNaturality
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalProductReindex
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.CoefficientNaturality
 
 /-! # Total Product Reindex Coefficient -/
 

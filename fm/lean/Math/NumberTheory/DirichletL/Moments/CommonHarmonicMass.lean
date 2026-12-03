@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RankinLabels
-import number_theory.dirichlet_l.moments.WholeDivisorShell
+import NumberTheory.DirichletL.Moments.RankinLabels
+import NumberTheory.DirichletL.Moments.WholeDivisorShell
 
 namespace OAI
 

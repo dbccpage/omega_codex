@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.Gluing
+import AlgebraicGeometry.Seshadri.Blowup.Gluing
 
 namespace OAI
 

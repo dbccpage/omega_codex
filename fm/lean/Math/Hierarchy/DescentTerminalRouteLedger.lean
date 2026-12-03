@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRouteDimensions
-import hierarchy.DescentTerminalRouteWords
+import Hierarchy.DescentTerminalRouteDimensions
+import Hierarchy.DescentTerminalRouteWords
 
 namespace OAI
 /-! # The fixed short lookup that accumulates every row of a bin -/

@@ -1,7 +1,7 @@
-import analysis.mahler.ReferenceSphere
-import analysis.mahler.OpenExteriorNormalization
-import analysis.mahler.LevelFace
-import analysis.mahler.ComplexCoordinates
+import Analysis.Mahler.ReferenceSphere
+import Analysis.Mahler.OpenExteriorNormalization
+import Analysis.Mahler.LevelFace
+import Analysis.Mahler.ComplexCoordinates
 
 namespace OAI
 

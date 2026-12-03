@@ -1,6 +1,6 @@
-import algebraic_geometry.plane_curves.AnalyticJets
-import algebraic_geometry.plane_curves.FrechetMultiplicity
-import algebraic_geometry.plane_curves.NormalCharts
+import AlgebraicGeometry.PlaneCurves.AnalyticJets
+import AlgebraicGeometry.PlaneCurves.FrechetMultiplicity
+import AlgebraicGeometry.PlaneCurves.NormalCharts
 
 namespace OAI
 

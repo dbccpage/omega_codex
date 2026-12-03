@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePackedWindowReads
-import hierarchy.TaggedWideWindowLocal
+import Hierarchy.TaggedWidePackedWindowReads
+import Hierarchy.TaggedWideWindowLocal
 
 namespace OAI
 /-! # The funded native window anchor and its observed cut field -/

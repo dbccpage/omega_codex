@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CutoffBochnerConvergence
+import Geometry.RCD.Sobolev.CutoffBochnerConvergence
 
 namespace OAI
 

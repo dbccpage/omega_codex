@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.BasePolynomials
-import combinatorics.polynomial_vacuum.algebra.FullCyclicity
+import Combinatorics.PolynomialVacuum.Algebra.BasePolynomials
+import Combinatorics.PolynomialVacuum.Algebra.FullCyclicity
 
 namespace OAI
 

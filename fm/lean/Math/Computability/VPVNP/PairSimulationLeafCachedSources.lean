@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafSourcePrelude
-import computability.vpvnp.PairSimulationLeafCacheWrite
+import Computability.VPVNP.PairSimulationLeafSourcePrelude
+import Computability.VPVNP.PairSimulationLeafCacheWrite
 
 /-! # The complete scalar source bank for a virtual leaf of a pair call -/
 

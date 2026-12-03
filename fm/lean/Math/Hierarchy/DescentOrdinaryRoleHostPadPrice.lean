@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryRoleHostPad
-import hierarchy.DescentOrdinaryHostPadPrice
-import hierarchy.DescentOrdinaryArgumentRetilePrice
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentOrdinaryRoleHostPad
+import Hierarchy.DescentOrdinaryHostPadPrice
+import Hierarchy.DescentOrdinaryArgumentRetilePrice
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! The original role repitch is charged on the actual predecessor rectangle. The host extension is

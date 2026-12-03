@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.TriangularLift
-import mathematical_physics.navier_stokes.forced_computation.scalar.ScalarGlobalExistence
-import mathematical_physics.navier_stokes.forced_computation.programs.AutonomousStartup
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TriangularLift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.ScalarGlobalExistence
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.AutonomousStartup
 
 namespace OAI
 

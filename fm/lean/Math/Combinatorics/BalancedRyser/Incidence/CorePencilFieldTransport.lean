@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.deletion.DeletionFieldTransport
-import combinatorics.balanced_ryser.incidence.CorePencil
+import Combinatorics.BalancedRyser.Deletion.DeletionFieldTransport
+import Combinatorics.BalancedRyser.Incidence.CorePencil
 
 namespace OAI
 

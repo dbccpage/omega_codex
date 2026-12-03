@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistoryWordLayout
-import three_flat.diagonal.HistorySupplyPointers
-import three_flat.ram.HistoryScopeAddress
+import ThreeFlat.Diagonal.HistoryWordLayout
+import ThreeFlat.Diagonal.HistorySupplyPointers
+import ThreeFlat.RAM.HistoryScopeAddress
 
 namespace OAI
 /-! # Source-address suffixes in the physical half and private records -/

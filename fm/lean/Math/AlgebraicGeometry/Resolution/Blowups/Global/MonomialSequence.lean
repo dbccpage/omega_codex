@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_boundary.AtlasBlowup
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.AtlasBlowup
 
 /-! # Monomial Sequence -/
 

@@ -3,9 +3,9 @@ import Mathlib.Data.Matrix.Basic
 import Mathlib.Data.Nat.Choose.Basic
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Topology.Order
-import algebraic_geometry.plane_curves.BinaryForms
-import algebraic_geometry.plane_curves.MatrixLimits
-import algebraic_geometry.plane_curves.TaylorMultiplicity
+import AlgebraicGeometry.PlaneCurves.BinaryForms
+import AlgebraicGeometry.PlaneCurves.MatrixLimits
+import AlgebraicGeometry.PlaneCurves.TaylorMultiplicity
 
 namespace OAI
 

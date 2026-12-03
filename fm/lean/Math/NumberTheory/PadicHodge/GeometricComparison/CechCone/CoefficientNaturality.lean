@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalFunctor
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalCoefficient
-import number_theory.padic_hodge.geometric_comparison.TotalCoefficientComposition
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.TotalCoefficientComposition
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Coefficient Naturality -/
 

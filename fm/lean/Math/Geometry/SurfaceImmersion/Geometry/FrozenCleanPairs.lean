@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CleanSurfacePairs
+import Geometry.SurfaceImmersion.Whitney.CleanSurfacePairs
 
 namespace OAI
 

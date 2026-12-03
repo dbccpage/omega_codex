@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.IntegralDensityMeasureLp
+import Geometry.WeakHessian.Entropy.IntegralDensityMeasureLp
 
 namespace OAI
 

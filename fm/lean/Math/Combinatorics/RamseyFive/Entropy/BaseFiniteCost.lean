@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.BaseMessageCost
-import combinatorics.ramsey_five.geometry.TwoFinitePublic
+import Combinatorics.RamseyFive.Entropy.BaseMessageCost
+import Combinatorics.RamseyFive.Geometry.TwoFinitePublic
 
 namespace OAI
 

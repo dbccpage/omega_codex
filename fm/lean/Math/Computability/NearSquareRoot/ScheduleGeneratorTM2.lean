@@ -1,5 +1,5 @@
 import Mathlib.Computability.TuringMachine.StackTuringMachine
-import computability.integer_multiplication.sm.Output
+import Computability.IntegerMultiplication.SM.Output
 
 /-!
 # Compiling effectively generated candidates onto P192 tapes

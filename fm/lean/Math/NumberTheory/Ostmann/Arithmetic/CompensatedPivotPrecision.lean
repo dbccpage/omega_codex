@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.AncestorPivotPrecision
+import NumberTheory.Ostmann.Construction.AncestorPivotPrecision
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.rcd_heat.EntropyPlanExtension
-import analysis.rcd_heat.ForkPlans
+import Analysis.RCDHeat.EntropyPlanExtension
+import Analysis.RCDHeat.ForkPlans
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueData
-import number_theory.padic_hodge.integral_comparison.projective_point.ScalarCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.KoszulResolutionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ScalarCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.KoszulResolutionCoordinates
 
 /-! # Residue Class Data -/
 

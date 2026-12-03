@@ -1,7 +1,7 @@
-import hierarchy.ProbeStrictActivation
-import hierarchy.ProbeRetainedRows
-import hierarchy.ProbeStripThreshold
-import hierarchy.ProtocolRAMCalendarThreshold
+import Hierarchy.ProbeStrictActivation
+import Hierarchy.ProbeRetainedRows
+import Hierarchy.ProbeStripThreshold
+import Hierarchy.ProtocolRAMCalendarThreshold
 
 namespace OAI
 /-! # A genuine reserve advance supplies the post-purchase discrepancy payment -/

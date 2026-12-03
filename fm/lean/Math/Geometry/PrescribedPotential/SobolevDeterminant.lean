@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.CompletedProduct
-import geometry.prescribed_potential.GlobalOperator
-import geometry.prescribed_potential.PatchCutoffs
+import Geometry.PrescribedPotential.CompletedProduct
+import Geometry.PrescribedPotential.GlobalOperator
+import Geometry.PrescribedPotential.PatchCutoffs
 
 namespace OAI
 

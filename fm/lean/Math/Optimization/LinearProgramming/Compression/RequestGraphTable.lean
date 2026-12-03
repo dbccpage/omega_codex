@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.RequestBasis
-import optimization.linear_programming.lattice.BitSelectorConstants
-import optimization.linear_programming.lattice.BitTables
-import computability.quantum_factoring.BitStackRationalDivision
+import Optimization.LinearProgramming.Compression.RequestBasis
+import Optimization.LinearProgramming.Lattice.BitSelectorConstants
+import Optimization.LinearProgramming.Lattice.BitTables
+import Computability.QuantumFactoring.BitStackRationalDivision
 
 /-! Framed programs for the unit-coordinate graph matrix, its integer row
 coefficients, and the affine slopes obtained from a selected row. -/

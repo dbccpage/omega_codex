@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.AnnealingMultipliers
-import combinatorics.contingency_tables.counting.CompanionReferenceAccuracy
+import Combinatorics.ContingencyTables.Counting.AnnealingMultipliers
+import Combinatorics.ContingencyTables.Counting.CompanionReferenceAccuracy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.RootedSupportOwners
+import SetTheory.PartitionPrinciple.Forcing.RootedSupportOwners
 
 namespace OAI
 

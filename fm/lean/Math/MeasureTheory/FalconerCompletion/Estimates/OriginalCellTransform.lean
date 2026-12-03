@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.FarAngularEnergy
-import measure_theory.falconer_completion.graphs.SpherePlaneWaveSub2
+import MeasureTheory.FalconerCompletion.Angular.FarAngularEnergy
+import MeasureTheory.FalconerCompletion.Graphs.SpherePlaneWaveSub2
 
 namespace OAI
 

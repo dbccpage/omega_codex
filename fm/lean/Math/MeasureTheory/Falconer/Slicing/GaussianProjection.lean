@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianBand
-import measure_theory.falconer.slicing.SliceGeometry
+import MeasureTheory.Falconer.Slicing.GaussianBand
+import MeasureTheory.Falconer.Slicing.SliceGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.bin_packing.packing.CoordinateOrder
+import Computability.BinPacking.Packing.CoordinateOrder
 
 namespace OAI
 

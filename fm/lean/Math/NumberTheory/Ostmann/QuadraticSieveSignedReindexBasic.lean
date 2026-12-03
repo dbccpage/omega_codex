@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveSignedSupport
-import number_theory.ostmann.QuadraticSieveSquarefreeKernel
+import NumberTheory.Ostmann.QuadraticSieveSignedSupport
+import NumberTheory.Ostmann.QuadraticSieveSquarefreeKernel
 
 namespace OAI
 

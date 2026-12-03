@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMWordBits
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.RAMWordBits
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Binary paths of the private call interpreter

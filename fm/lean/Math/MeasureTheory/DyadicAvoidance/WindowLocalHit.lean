@@ -1,7 +1,7 @@
-import measure_theory.dyadic_avoidance.WindowData
-import measure_theory.dyadic_avoidance.StableRoutingBridge
-import measure_theory.dyadic_avoidance.GridSeparation
-import measure_theory.dyadic_avoidance.FiniteTableModel
+import MeasureTheory.DyadicAvoidance.WindowData
+import MeasureTheory.DyadicAvoidance.StableRoutingBridge
+import MeasureTheory.DyadicAvoidance.GridSeparation
+import MeasureTheory.DyadicAvoidance.FiniteTableModel
 
 namespace OAI
 

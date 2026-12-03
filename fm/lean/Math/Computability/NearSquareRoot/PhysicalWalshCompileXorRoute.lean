@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileXorPacket
-import computability.near_square_root.PhysicalWalshNodeConjugate
+import Computability.NearSquareRoot.PhysicalWalshCompileXorPacket
+import Computability.NearSquareRoot.PhysicalWalshNodeConjugate
 
 /-! # Named commands for composable flat Walsh routing passes -/
 

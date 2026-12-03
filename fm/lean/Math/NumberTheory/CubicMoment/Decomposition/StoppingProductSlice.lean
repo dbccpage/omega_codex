@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RoughProductPairs
-import number_theory.cubic_moment.decomposition.StoppingSupportCollection
+import NumberTheory.CubicMoment.Estimates.RoughProductPairs
+import NumberTheory.CubicMoment.Decomposition.StoppingSupportCollection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ValuativePoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ValuativePoints
 
 /-! # Specialized Point Formula -/
 

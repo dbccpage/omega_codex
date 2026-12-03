@@ -1,5 +1,5 @@
-import computability.integer_multiplication.port.Specialize
-import computability.integer_multiplication.net.First
+import Computability.IntegerMultiplication.Port.Specialize
+import Computability.IntegerMultiplication.Net.First
 
 namespace OAI
 namespace Computability

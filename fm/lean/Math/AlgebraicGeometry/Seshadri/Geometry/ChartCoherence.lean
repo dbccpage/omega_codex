@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.ChartModuleMap
+import AlgebraicGeometry.Seshadri.Sheaves.ChartModuleMap
 
 namespace OAI
 

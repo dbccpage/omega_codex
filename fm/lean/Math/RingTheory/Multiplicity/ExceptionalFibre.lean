@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.ExceptionalCoefficientSquare
-import ring_theory.multiplicity.FibreSquare
-import ring_theory.multiplicity.ReesRootLayers
+import RingTheory.Multiplicity.ExceptionalCoefficientSquare
+import RingTheory.Multiplicity.FibreSquare
+import RingTheory.Multiplicity.ReesRootLayers
 
 namespace OAI
 

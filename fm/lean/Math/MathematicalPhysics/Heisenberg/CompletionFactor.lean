@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.OnsiteSwaps
+import MathematicalPhysics.Heisenberg.OnsiteSwaps
 
 namespace OAI
 

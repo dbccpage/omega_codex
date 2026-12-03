@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.MellinTransform
-import number_theory.ostmann.tree.QuartetFamilyPullback
-import number_theory.ostmann.tree.QuartetProductFiber
+import NumberTheory.Ostmann.Tree.MellinTransform
+import NumberTheory.Ostmann.Tree.QuartetFamilyPullback
+import NumberTheory.Ostmann.Tree.QuartetProductFiber
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.GroupedPower
-import linear_algebra.spectral_books.PlacementPullback
-import linear_algebra.spectral_books.PriceOrdinary
-import linear_algebra.spectral_books.RawPriceTransport
+import LinearAlgebra.SpectralBooks.GroupedPower
+import LinearAlgebra.SpectralBooks.PlacementPullback
+import LinearAlgebra.SpectralBooks.PriceOrdinary
+import LinearAlgebra.SpectralBooks.RawPriceTransport
 
 /-! # Prices for the exterior-algebra relocation argument
 

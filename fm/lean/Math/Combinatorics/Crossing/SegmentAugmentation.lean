@@ -1,5 +1,5 @@
-import combinatorics.crossing.EmbeddedGraphPaths
-import combinatorics.crossing.DrawingSubdivisionGraph
+import Combinatorics.Crossing.EmbeddedGraphPaths
+import Combinatorics.Crossing.DrawingSubdivisionGraph
 
 namespace OAI
 

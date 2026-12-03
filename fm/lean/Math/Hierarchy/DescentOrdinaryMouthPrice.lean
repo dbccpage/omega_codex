@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOriginMouth
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentDatedOriginMouth
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! Full native time and instruction payment for the original chip, all three short fields,

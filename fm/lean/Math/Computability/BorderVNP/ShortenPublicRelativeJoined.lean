@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicRelativeSerializer
+import Computability.BorderVNP.ShortenPublicRelativeSerializer
 
 /-!
 # Physical meaning of the sparse endpoint join on the successor table

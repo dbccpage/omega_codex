@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.MaskDiagonalPrice
+import LinearAlgebra.SpectralBooks.MaskDiagonalPrice
 import Mathlib.Analysis.Complex.Basic
-import combinatorics.sunflower.Tensor
+import Combinatorics.Sunflower.Tensor
 
 /-! The single-target convex-hull copying construction. A shared binary string indexed
 by the alphabet supplies a sign at each possible label. Deleting the control position

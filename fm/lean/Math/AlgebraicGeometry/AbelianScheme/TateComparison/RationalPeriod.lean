@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntrinsicPeriod
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RationalPeriods
-import algebraic_geometry.abelian_scheme.tate_comparison.Rational
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntrinsicPeriod
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RationalPeriods
+import AlgebraicGeometry.AbelianScheme.TateComparison.Rational
 
 /-! # Rational Period -/
 

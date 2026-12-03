@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.ModuleCechTopRestriction
-import number_theory.padic_hodge.geometric_comparison.cech.TopRestrictionNaturality
-import number_theory.padic_hodge.geometric_comparison.module.TotalEdge
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
+import NumberTheory.PadicHodge.GeometricComparison.ModuleCechTopRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TopRestrictionNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Module.TotalEdge
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
 
 /-! # Flasque Cech Global -/
 

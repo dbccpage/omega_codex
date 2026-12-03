@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.WedgeFunctional
-import algebraic_topology.kunneth.SimplexCupIntegral
+import AlgebraicGeometry.AbelianVariety.WedgeFunctional
+import AlgebraicTopology.Kunneth.SimplexCupIntegral
 
 /-! # Cup Functional -/
 

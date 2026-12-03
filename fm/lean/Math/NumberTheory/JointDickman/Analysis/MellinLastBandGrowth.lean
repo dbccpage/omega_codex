@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinBandSelection
+import NumberTheory.JointDickman.Analysis.MellinBandSelection
 
 namespace OAI
 

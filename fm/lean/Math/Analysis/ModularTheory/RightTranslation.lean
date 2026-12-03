@@ -1,4 +1,4 @@
-import analysis.modular_theory.CoreDualAction
+import Analysis.ModularTheory.CoreDualAction
 
 namespace OAI
 

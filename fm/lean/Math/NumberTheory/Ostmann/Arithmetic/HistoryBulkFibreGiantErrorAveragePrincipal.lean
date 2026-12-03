@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageWitness
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageWitness
 
 namespace OAI
 

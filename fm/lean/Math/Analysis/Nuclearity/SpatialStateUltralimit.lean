@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.Model
+import Analysis.TracialSplitting.Model
 import Mathlib.Order.Filter.AtTopBot.Finset
 import Mathlib.Order.Filter.AtTopBot.Prod
 import Mathlib.Analysis.SpecificLimits.Basic

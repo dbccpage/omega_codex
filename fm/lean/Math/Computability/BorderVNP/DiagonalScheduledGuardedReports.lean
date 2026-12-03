@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReceivedReportExtent
-import computability.border_vnp.DiagonalSchedulePrivateBudget
+import Computability.BorderVNP.DiagonalReceivedReportExtent
+import Computability.BorderVNP.DiagonalSchedulePrivateBudget
 
 /-! # Original unsigned cell reports on the selected true native schedule -/
 

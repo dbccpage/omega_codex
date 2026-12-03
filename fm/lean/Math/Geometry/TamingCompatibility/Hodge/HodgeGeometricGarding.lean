@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ChartUnitaryData
-import geometry.taming_compatibility.hodge.HodgeGeometricCoefficients
+import Geometry.TamingCompatibility.Charts.ChartUnitaryData
+import Geometry.TamingCompatibility.Hodge.HodgeGeometricCoefficients
 
 namespace OAI
 

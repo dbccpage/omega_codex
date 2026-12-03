@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialEtaPeriod
-import number_theory.ostmann.construction.RepeatedPriorBoundsCenters
-import number_theory.ostmann.construction.SourceRangeSeparationPriors
+import NumberTheory.Ostmann.Construction.InitialEtaPeriod
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsCenters
+import NumberTheory.Ostmann.Construction.SourceRangeSeparationPriors
 
 namespace OAI
 

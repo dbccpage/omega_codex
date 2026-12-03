@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.FourierMomentGradient
-import analysis.coulomb_ionization.field_analysis.LocalFieldScalarBoundBarrier
+import Analysis.CoulombIonization.FormDomain.FourierMomentGradient
+import Analysis.CoulombIonization.FieldAnalysis.LocalFieldScalarBoundBarrier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanHoleBall
+import Geometry.RCD.Metric.EuclideanHoleBall
 import Mathlib.MeasureTheory.Covering.Vitali
 
 namespace OAI

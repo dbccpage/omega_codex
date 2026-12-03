@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.ExpanderFamily
-import computability.max_cut.pcp.Overlay
+import Computability.MaxCut.PCP.ExpanderFamily
+import Computability.MaxCut.PCP.Overlay
 
 namespace OAI
 

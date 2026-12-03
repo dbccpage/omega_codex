@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.AdicDense
-import ring_theory.multiplicity.AdicFlatCriterion
-import ring_theory.multiplicity.CompleteNoetherian
+import RingTheory.Multiplicity.AdicDense
+import RingTheory.Multiplicity.AdicFlatCriterion
+import RingTheory.Multiplicity.CompleteNoetherian
 
 namespace OAI
 

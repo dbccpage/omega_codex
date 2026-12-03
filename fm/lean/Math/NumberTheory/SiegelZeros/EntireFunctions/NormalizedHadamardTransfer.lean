@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.differentials.GammaFactorDerivative
-import number_theory.siegel_zeros.structure.CanonicalGoodMass
+import NumberTheory.SiegelZeros.Differentials.GammaFactorDerivative
+import NumberTheory.SiegelZeros.Structure.CanonicalGoodMass
 
 namespace OAI
 

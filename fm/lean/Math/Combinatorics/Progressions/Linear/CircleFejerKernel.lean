@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
 
 namespace OAI
 

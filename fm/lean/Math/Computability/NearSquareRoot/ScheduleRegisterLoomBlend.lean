@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterLoomTranspose
-import computability.near_square_root.ScheduleRegisterLoomZip
+import Computability.NearSquareRoot.ScheduleRegisterLoomTranspose
+import Computability.NearSquareRoot.ScheduleRegisterLoomZip
 
 /-!
 # Inverse narrow transpose with four P192 data registers

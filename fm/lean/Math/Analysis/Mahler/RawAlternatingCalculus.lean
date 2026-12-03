@@ -1,4 +1,4 @@
-import analysis.mahler.RawExteriorPower
+import Analysis.Mahler.RawExteriorPower
 
 namespace OAI
 

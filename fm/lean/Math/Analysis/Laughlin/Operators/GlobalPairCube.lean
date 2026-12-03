@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.AffineChart
-import analysis.laughlin.spin.PairDecomposition
+import Analysis.Laughlin.Pair.AffineChart
+import Analysis.Laughlin.Spin.PairDecomposition
 
 namespace OAI
 

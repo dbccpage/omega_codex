@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ShrinkSiteArguments
-import computability.multitape_weak_eth.HistoryCapacity
-import computability.multitape_weak_eth.ShrinkHiddenCapacity
+import Computability.MultitapeWeakETH.ShrinkSiteArguments
+import Computability.MultitapeWeakETH.HistoryCapacity
+import Computability.MultitapeWeakETH.ShrinkHiddenCapacity
 
 /-! # Uniform operand bounds for shrinking occurrences in the sparse history -/
 

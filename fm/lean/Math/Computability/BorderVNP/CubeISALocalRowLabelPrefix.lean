@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeDirectedIntervalNative
+import Computability.BorderVNP.CubeDirectedIntervalNative
 
 /-! # Memory below the public label and interval tables
 

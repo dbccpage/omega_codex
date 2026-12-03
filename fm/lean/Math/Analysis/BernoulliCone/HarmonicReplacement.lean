@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.UpperLipschitzComparison
+import Analysis.BernoulliCone.UpperLipschitzComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAPaddingPartner
-import computability.border_vnp.RoutingISAUnitPartner
-import computability.border_vnp.RoutingISAPaddingTicks
+import Computability.BorderVNP.RoutingISAPaddingPartner
+import Computability.BorderVNP.RoutingISAUnitPartner
+import Computability.BorderVNP.RoutingISAPaddingTicks
 
 /-! # Execution of the physical unit-link and padding checks
 

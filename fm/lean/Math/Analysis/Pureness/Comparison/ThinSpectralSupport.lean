@@ -1,6 +1,6 @@
-import analysis.pureness.comparison.HereditarySupportMass
-import analysis.pureness.comparison.OrthogonalSupportMass
-import analysis.pureness.comparison.SpectralTransport
+import Analysis.Pureness.Comparison.HereditarySupportMass
+import Analysis.Pureness.Comparison.OrthogonalSupportMass
+import Analysis.Pureness.Comparison.SpectralTransport
 
 namespace OAI
 open scoped BigOperators

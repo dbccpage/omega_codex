@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexSiteSegments
-import computability.vpvnp.PairSimulationHistoryBounds
-import computability.vpvnp.PairSimulationTerminalSplice
+import Computability.VPVNP.PairVertexSiteSegments
+import Computability.VPVNP.PairSimulationHistoryBounds
+import Computability.VPVNP.PairSimulationTerminalSplice
 
 /-!
 # Ascending calls of the final vertex worker

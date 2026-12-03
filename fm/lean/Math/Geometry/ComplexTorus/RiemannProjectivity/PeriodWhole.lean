@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.ConePolynomial
-import geometry.complex_torus.riemann_projectivity.AnalyticCone
-import geometry.complex_torus.riemann_projectivity.ConeSurjectivityEq
+import Geometry.ComplexTorus.RiemannProjectivity.ConePolynomial
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticCone
+import Geometry.ComplexTorus.RiemannProjectivity.ConeSurjectivityEq
 
 /-! # Period Whole -/
 

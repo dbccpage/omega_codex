@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ReesExceptionalSquare
-import ring_theory.multiplicity.TorsionChartKernel
+import RingTheory.Multiplicity.ReesExceptionalSquare
+import RingTheory.Multiplicity.TorsionChartKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.depth_three.TapeRouting
+import Computability.DepthThree.TapeRouting
 
 namespace OAI
 

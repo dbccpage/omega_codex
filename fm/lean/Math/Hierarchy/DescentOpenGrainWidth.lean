@@ -1,5 +1,5 @@
-import hierarchy.DescentGrainCalendar
-import hierarchy.DescentStackScale
+import Hierarchy.DescentGrainCalendar
+import Hierarchy.DescentStackScale
 
 namespace OAI
 /-! # Choosing the integral initial grain of the actual stage schedule -/

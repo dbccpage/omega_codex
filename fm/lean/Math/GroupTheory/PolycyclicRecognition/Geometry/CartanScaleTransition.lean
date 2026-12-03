@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.LinearProfilesOnBall
-import group_theory.polycyclic_recognition.analysis.WordChartScaleTransition
-import group_theory.polycyclic_recognition.geometry.CartanActualProbeProfiles
+import GroupTheory.PolycyclicRecognition.Analysis.LinearProfilesOnBall
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartScaleTransition
+import GroupTheory.PolycyclicRecognition.Geometry.CartanActualProbeProfiles
 
 namespace OAI
 

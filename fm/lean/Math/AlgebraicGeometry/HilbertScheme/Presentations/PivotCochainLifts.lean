@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.PivotChartTorsion
-import algebraic_geometry.hilbert_scheme.presentations.cech.PolynomialScalars
+import AlgebraicGeometry.HilbertScheme.Presentations.PivotChartTorsion
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.PolynomialScalars
 
 /-! # Pivot Cochain Lifts -/
 

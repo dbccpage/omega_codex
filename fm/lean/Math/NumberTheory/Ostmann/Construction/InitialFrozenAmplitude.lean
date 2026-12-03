@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialSpectatorWitness
-import number_theory.ostmann.construction.RegularInitialAmplitude
+import NumberTheory.Ostmann.Construction.InitialSpectatorWitness
+import NumberTheory.Ostmann.Construction.RegularInitialAmplitude
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.classical_on.GibbsDerivative
+import Probability.ClassicalON.GibbsDerivative
 
 namespace OAI
 

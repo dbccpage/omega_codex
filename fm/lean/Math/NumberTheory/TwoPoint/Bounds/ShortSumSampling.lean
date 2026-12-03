@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ProgressionFourier
+import NumberTheory.TwoPoint.Bounds.ProgressionFourier
 
 namespace OAI
 

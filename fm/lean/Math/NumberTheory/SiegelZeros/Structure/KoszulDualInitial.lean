@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.differentials.KoszulTopDifferential
-import number_theory.siegel_zeros.local_algebra.RegularSequenceAugmentation
+import NumberTheory.SiegelZeros.Differentials.KoszulTopDifferential
+import NumberTheory.SiegelZeros.LocalAlgebra.RegularSequenceAugmentation
 
 namespace OAI
 

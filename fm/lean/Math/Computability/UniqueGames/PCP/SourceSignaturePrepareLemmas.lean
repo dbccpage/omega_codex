@@ -1,8 +1,8 @@
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.HonestTestLemmas
-import computability.unique_games.pcp.SourceContextLoad
-import computability.unique_games.pcp.SourceDescriptorEmissionLemmas
-import computability.unique_games.pcp.SourceOccurrences
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.HonestTestLemmas
+import Computability.UniqueGames.PCP.SourceContextLoad
+import Computability.UniqueGames.PCP.SourceDescriptorEmissionLemmas
+import Computability.UniqueGames.PCP.SourceOccurrences
 
 namespace OAI
 

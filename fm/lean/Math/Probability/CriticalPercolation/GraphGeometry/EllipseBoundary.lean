@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.EuclideanEllipse
-import probability.critical_percolation.graph_geometry.EllipseExit
-import probability.critical_percolation.graph_geometry.MovingStrips
+import Probability.CriticalPercolation.GraphGeometry.EuclideanEllipse
+import Probability.CriticalPercolation.GraphGeometry.EllipseExit
+import Probability.CriticalPercolation.GraphGeometry.MovingStrips
 
 namespace OAI
 

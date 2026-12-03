@@ -1,4 +1,4 @@
-import analysis.planar_packing.Intervals
+import Analysis.PlanarPacking.Intervals
 import Mathlib.Data.Matrix.Mul
 
 namespace OAI

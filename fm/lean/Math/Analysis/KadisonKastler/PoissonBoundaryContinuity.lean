@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PoissonNormContinuity
-import analysis.kadison_kastler.PoissonBoundaryLimit
+import Analysis.KadisonKastler.PoissonNormContinuity
+import Analysis.KadisonKastler.PoissonBoundaryLimit
 
 namespace OAI
 

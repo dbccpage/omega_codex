@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.RefinedGeometric
-import algebraic_geometry.crystalline.cohomology.base.CoordinateCechUnit
-import algebraic_geometry.crystalline.cohomology.OpenSectionGeometricPullback
+import AlgebraicGeometry.Crystalline.Cohomology.RefinedGeometric
+import AlgebraicGeometry.Crystalline.Cohomology.Base.CoordinateCechUnit
+import AlgebraicGeometry.Crystalline.Cohomology.OpenSectionGeometricPullback
 
 /-! # Intrinsic Cech Coordinate Pullback -/
 

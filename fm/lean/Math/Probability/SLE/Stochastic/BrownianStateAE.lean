@@ -1,4 +1,4 @@
-import probability.sle.ClippedCoordinates
+import Probability.SLE.ClippedCoordinates
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 
 namespace OAI

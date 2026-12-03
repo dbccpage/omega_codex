@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLocalL2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLocalL2
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 
 namespace OAI

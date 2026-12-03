@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.AdaptedMapGeometryBudget
-import combinatorics.progressions.estimates.NativeOptionOriginalOrbit
-import combinatorics.progressions.estimates.RealifiedTopQuotient
-import combinatorics.progressions.nilpotent.NiltestVerticalBounds
+import Combinatorics.Progressions.Dynamics.AdaptedMapGeometryBudget
+import Combinatorics.Progressions.Estimates.NativeOptionOriginalOrbit
+import Combinatorics.Progressions.Estimates.RealifiedTopQuotient
+import Combinatorics.Progressions.Nilpotent.NiltestVerticalBounds
 
 namespace OAI
 

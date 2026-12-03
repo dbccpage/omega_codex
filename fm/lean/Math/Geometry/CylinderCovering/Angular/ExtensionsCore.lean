@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.angular.ExtensionsDefinitions
-import geometry.cylinder_covering.angular.GeneralTheorem
-import geometry.cylinder_covering.angular.OrdinaryCover
-import geometry.cylinder_covering.convexity.SquaredCapCover
-import geometry.cylinder_covering.cartesian.Cover
+import Geometry.CylinderCovering.Angular.ExtensionsDefinitions
+import Geometry.CylinderCovering.Angular.GeneralTheorem
+import Geometry.CylinderCovering.Angular.OrdinaryCover
+import Geometry.CylinderCovering.Convexity.SquaredCapCover
+import Geometry.CylinderCovering.Cartesian.Cover
 
 namespace OAI
 

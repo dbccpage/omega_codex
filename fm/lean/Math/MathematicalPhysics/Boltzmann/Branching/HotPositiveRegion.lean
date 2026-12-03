@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.CapDilationCompactness
-import mathematical_physics.boltzmann.branching.CharacteristicProductTest
-import mathematical_physics.boltzmann.branching.EuclideanBackwardMap
-import mathematical_physics.boltzmann.branching.SmoothTestFamily
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Approximation.CapDilationCompactness
+import MathematicalPhysics.Boltzmann.Branching.CharacteristicProductTest
+import MathematicalPhysics.Boltzmann.Branching.EuclideanBackwardMap
+import MathematicalPhysics.Boltzmann.Branching.SmoothTestFamily
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 
 namespace OAI
 

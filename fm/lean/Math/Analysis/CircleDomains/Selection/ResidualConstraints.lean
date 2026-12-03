@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ResidualImage
-import analysis.circle_domains.selection.ResidualVisits
+import Analysis.CircleDomains.Transfer.ResidualImage
+import Analysis.CircleDomains.Selection.ResidualVisits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.triangular.taylor.TaylorRows00
-import analysis.triangular.signs.Exceptional
+import Analysis.Triangular.Taylor.TaylorRows00
+import Analysis.Triangular.Signs.Exceptional
 
 namespace OAI
 

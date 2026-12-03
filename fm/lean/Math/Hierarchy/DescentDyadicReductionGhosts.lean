@@ -1,5 +1,5 @@
-import hierarchy.DescentDyadicReductionTotal
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentDyadicReductionTotal
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Zero-initialize the missing host rows before the complete binary reduction -/

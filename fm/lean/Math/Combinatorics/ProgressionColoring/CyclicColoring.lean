@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.Perturbation
-import combinatorics.progression_coloring.KeyMultiplicity
+import Combinatorics.ProgressionColoring.Perturbation
+import Combinatorics.ProgressionColoring.KeyMultiplicity
 import Mathlib.Data.Set.Finite.Range
 
 namespace OAI

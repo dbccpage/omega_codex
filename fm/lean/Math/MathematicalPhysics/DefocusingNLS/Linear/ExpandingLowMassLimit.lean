@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingLowInterpolation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLowInterpolation
 
 namespace OAI
 

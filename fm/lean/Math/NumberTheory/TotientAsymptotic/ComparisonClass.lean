@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ActualComparison
-import number_theory.totient_asymptotic.FordKernel
+import NumberTheory.TotientAsymptotic.ActualComparison
+import NumberTheory.TotientAsymptotic.FordKernel
 
 namespace OAI
 

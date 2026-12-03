@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireQuantityResources
-import hierarchy.ProbeFixedWideBallotRead
-import hierarchy.ProbeFixedUniformBatch
-import hierarchy.TaggedWireEarnedQuantityFields
+import Hierarchy.TaggedWireQuantityResources
+import Hierarchy.ProbeFixedWideBallotRead
+import Hierarchy.ProbeFixedUniformBatch
+import Hierarchy.TaggedWireEarnedQuantityFields
 
 namespace OAI
 /-! # Earned quantities for the authenticated ballot and its installed decoder -/

@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.BufferReplay
+import Combinatorics.LowSpaceSubsetSum.Streams.BufferReplay
 
 namespace OAI
 

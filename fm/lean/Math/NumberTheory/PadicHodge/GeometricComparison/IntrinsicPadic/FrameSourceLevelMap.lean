@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameLevelComplexMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralInjective
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SectionChange
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameLevelComplexMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralInjective
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SectionChange
 
 /-! # Frame Source Level Map -/
 

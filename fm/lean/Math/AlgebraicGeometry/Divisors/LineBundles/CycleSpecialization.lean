@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.Affine.Specialization
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Cycle Specialization -/

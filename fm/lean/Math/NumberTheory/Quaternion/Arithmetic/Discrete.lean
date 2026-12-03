@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.ArchimedeanProjection
-import number_theory.quaternion.arithmetic.OpenSubgroupDiscrete
+import NumberTheory.Quaternion.Arithmetic.ArchimedeanProjection
+import NumberTheory.Quaternion.Arithmetic.OpenSubgroupDiscrete
 
 /-! # Discrete -/
 

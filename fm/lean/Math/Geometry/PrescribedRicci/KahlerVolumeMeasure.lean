@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.AnalyticSupport
-import geometry.prescribed_ricci.MongeAmpereEnergy
+import Geometry.PrescribedPotential.AnalyticSupport
+import Geometry.PrescribedRicci.MongeAmpereEnergy
 
 namespace OAI
 

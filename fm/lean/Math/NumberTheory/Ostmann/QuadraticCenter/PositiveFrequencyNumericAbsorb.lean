@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.PositiveFrequencyMertens
-import number_theory.ostmann.quadratic_center.QuadraticEnergyNumericScales
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyMertens
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticEnergyNumericScales
 
 namespace OAI
 

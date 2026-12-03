@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SaturationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.QuotientRankDetection
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SaturationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.QuotientRankDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyCoordinates
 
 /-! # Saturated Relation Rank Criterion -/
 

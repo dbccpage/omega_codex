@@ -1,6 +1,6 @@
-import hierarchy.FactorDigitPass
-import hierarchy.FactorKeyFold
-import hierarchy.FactorAllocation
+import Hierarchy.FactorDigitPass
+import Hierarchy.FactorKeyFold
+import Hierarchy.FactorAllocation
 
 namespace OAI
 /-! # Correctness of the physical high-to-low key scan -/

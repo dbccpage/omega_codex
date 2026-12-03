@@ -1,6 +1,6 @@
-import geometry.ruled_covering.Main
-import geometry.cylinder_covering.singular.Cutoff
-import geometry.cylinder_covering.singular.BasicDefinitions
+import Geometry.RuledCovering.Main
+import Geometry.CylinderCovering.Singular.Cutoff
+import Geometry.CylinderCovering.Singular.BasicDefinitions
 
 namespace OAI
 

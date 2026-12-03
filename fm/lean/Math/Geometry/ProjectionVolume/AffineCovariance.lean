@@ -1,6 +1,6 @@
-import geometry.projection_volume.AffineBrightness
-import geometry.projection_volume.Translation
-import geometry.projection_volume.SimplexValue
+import Geometry.ProjectionVolume.AffineBrightness
+import Geometry.ProjectionVolume.Translation
+import Geometry.ProjectionVolume.SimplexValue
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import Mathlib.Tactic.FieldSimp

@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketContextMap
-import optimization.linear_programming.price_game.LearningGenerationCost
-import optimization.linear_programming.oracle_spec.BitStackDeployment
+import Optimization.LinearProgramming.PriceGame.MarketContextMap
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCost
+import Optimization.LinearProgramming.OracleSpec.BitStackDeployment
 
 /-! # Binary-stack materialization of the market flow table
 

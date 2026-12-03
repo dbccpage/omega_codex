@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.RankedTrees
+import Combinatorics.ParityLifts.RankedTrees
 
 namespace OAI
 

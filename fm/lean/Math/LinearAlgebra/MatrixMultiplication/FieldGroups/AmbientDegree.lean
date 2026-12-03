@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.field_construction.StageCGibbs
-import linear_algebra.matrix_multiplication.field_groups.TargetRate
-import linear_algebra.matrix_multiplication.field_construction.ActiveCapacity
-import linear_algebra.matrix_multiplication.joint_extraction.AmbientEntropy
-import linear_algebra.matrix_multiplication.joint_extraction.AmbientRateLimit
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.StageCGibbs
+import LinearAlgebra.MatrixMultiplication.FieldGroups.TargetRate
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ActiveCapacity
+import LinearAlgebra.MatrixMultiplication.JointExtraction.AmbientEntropy
+import LinearAlgebra.MatrixMultiplication.JointExtraction.AmbientRateLimit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideEventCode
-import hierarchy.ProbeFixedWidePrefixProgram
-import hierarchy.ProtocolRAMCatalystArchiveRun
-import hierarchy.ProbeStageCompactRun
+import Hierarchy.ProbeFixedWideEventCode
+import Hierarchy.ProbeFixedWidePrefixProgram
+import Hierarchy.ProtocolRAMCatalystArchiveRun
+import Hierarchy.ProbeStageCompactRun
 
 namespace OAI
 /-! # Native paid controller and clock after an arbitrary subdivision -/

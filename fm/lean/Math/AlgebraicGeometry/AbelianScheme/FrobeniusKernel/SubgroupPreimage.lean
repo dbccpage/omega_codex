@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.Quasi
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Quasi
 import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 

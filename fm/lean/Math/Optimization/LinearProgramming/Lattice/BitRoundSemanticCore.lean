@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitRoundSemanticDigit
-import optimization.linear_programming.lattice.BitRoundTrace
-import optimization.linear_programming.lattice.BitProbeCorrect
+import Optimization.LinearProgramming.Lattice.BitRoundSemanticDigit
+import Optimization.LinearProgramming.Lattice.BitRoundTrace
+import Optimization.LinearProgramming.Lattice.BitProbeCorrect
 
 /-! End-to-end semantics of the finite repeated-direction controller. Every pending request
 retains the bounded independent directions and an actual reachable probe continuation. -/

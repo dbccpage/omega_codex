@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixChartInverse
+import Analysis.FreeEntropy.MatrixChartInverse
 
 namespace OAI
 

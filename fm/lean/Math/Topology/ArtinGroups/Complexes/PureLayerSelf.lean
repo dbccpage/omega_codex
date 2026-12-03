@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.ColorBoundary
-import topology.artin_groups.complexes.ScalarKernel
-import topology.artin_groups.complexes.NegativeTwistModern
+import Topology.ArtinGroups.Complexes.ColorBoundary
+import Topology.ArtinGroups.Complexes.ScalarKernel
+import Topology.ArtinGroups.Complexes.NegativeTwistModern
 
 namespace OAI
 

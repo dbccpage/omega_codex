@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.CertificateMeasurable
+import Analysis.HardSphere.Allocation.CertificateMeasurable
 
 namespace OAI
 

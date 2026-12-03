@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.RationalRetraction
-import algebraic_topology.cohomology.singular.SplitInjection
+import AlgebraicTopology.Cohomology.Singular.RationalRetraction
+import AlgebraicTopology.Cohomology.Singular.SplitInjection
 
 /-! # Rational Injection -/
 

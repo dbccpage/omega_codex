@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.CharacterCutoffs
+import RepresentationTheory.Weil.UnitarySplitting.CharacterCutoffs
 
 /-! # Character Tail Cancellation -/
 

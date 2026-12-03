@@ -1,6 +1,6 @@
-import computability.vpvnp.IncidencePasses
-import computability.vpvnp.IncidenceRecords
-import computability.vpvnp.IncidenceReindex
+import Computability.VPVNP.IncidencePasses
+import Computability.VPVNP.IncidenceRecords
+import Computability.VPVNP.IncidenceReindex
 
 /-! # Exact-one weighted projections at prescribed lengths
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.RelationQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RelationQuotient
 
 /-! # Relation Lift -/
 

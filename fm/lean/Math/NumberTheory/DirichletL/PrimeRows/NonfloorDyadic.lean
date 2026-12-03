@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.NonfloorNormalized
-import number_theory.dirichlet_l.prime_rows.CubeFloorDyadic
-import number_theory.dirichlet_l.prime_rows.CubeBinPartition
+import NumberTheory.DirichletL.PrimeRows.NonfloorNormalized
+import NumberTheory.DirichletL.PrimeRows.CubeFloorDyadic
+import NumberTheory.DirichletL.PrimeRows.CubeBinPartition
 
 namespace OAI
 

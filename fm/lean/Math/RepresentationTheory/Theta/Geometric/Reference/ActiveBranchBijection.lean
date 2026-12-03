@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.GlobalRationalBranchOccurrence
-import representation_theory.theta.geometric.rational.CosetFaithfulness
-import representation_theory.theta.geometric.cleared.BranchDegree
+import RepresentationTheory.Theta.Geometric.GlobalRationalBranchOccurrence
+import RepresentationTheory.Theta.Geometric.Rational.CosetFaithfulness
+import RepresentationTheory.Theta.Geometric.Cleared.BranchDegree
 
 /-! # Active Branch Bijection -/
 

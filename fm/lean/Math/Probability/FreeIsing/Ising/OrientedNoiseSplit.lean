@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyResponseRowPaths
-import probability.free_ising.ising.OrientedPrefixWeights
+import Probability.FreeIsing.Ising.CopyResponseRowPaths
+import Probability.FreeIsing.Ising.OrientedPrefixWeights
 
 namespace OAI
 

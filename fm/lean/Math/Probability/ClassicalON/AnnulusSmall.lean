@@ -1,4 +1,4 @@
-import probability.classical_on.AnnulusResponse
+import Probability.ClassicalON.AnnulusResponse
 
 namespace OAI
 

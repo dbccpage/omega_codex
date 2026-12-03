@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.support.PuncturedGenericPoint
-import algebraic_geometry.divisors.line_bundles.punctured.DeformationFlat
-import algebraic_geometry.divisors.line_bundles.laurent.PrimeNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Support.PuncturedGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.DeformationFlat
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.PrimeNaturality
 
 /-! # Laurent Naturality -/
 

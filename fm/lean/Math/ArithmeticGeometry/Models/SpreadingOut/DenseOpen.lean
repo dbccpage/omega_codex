@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.SchemeFiberDensity
+import ArithmeticGeometry.Models.SpreadingOut.SchemeFiberDensity
 
 /-! # Dense Open -/
 

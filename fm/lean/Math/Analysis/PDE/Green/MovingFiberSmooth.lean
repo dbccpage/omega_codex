@@ -1,4 +1,4 @@
-import analysis.pde.green.JacobianSmooth
+import Analysis.PDE.Green.JacobianSmooth
 
 /-! Smooth dependence of actual moving-fiber integrals.  The fixed-domain
 formula is proved by the real Jacobian change of variables, not assumed. -/

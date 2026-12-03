@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.period.VarietyMarkedAbelianPeriods
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PeriodProjection
+import RepresentationTheory.Theta.Geometric.Period.VarietyMarkedAbelianPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodProjection
 
 /-! # Marking Complex Transport -/
 

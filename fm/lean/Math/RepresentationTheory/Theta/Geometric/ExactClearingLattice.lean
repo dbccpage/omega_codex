@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.cleared.LocalMatrices
-import representation_theory.theta.geometric.local.TraceB
-import representation_theory.theta.geometric.local.MatrixLattice
+import RepresentationTheory.Theta.Geometric.Cleared.LocalMatrices
+import RepresentationTheory.Theta.Geometric.Local.TraceB
+import RepresentationTheory.Theta.Geometric.Local.MatrixLattice
 
 /-! # Exact Clearing Lattice -/
 

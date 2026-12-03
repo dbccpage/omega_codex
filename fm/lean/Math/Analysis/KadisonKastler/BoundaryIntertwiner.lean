@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.BoundaryBoundedTransport
-import analysis.kadison_kastler.Intertwiner
-import analysis.kadison_kastler.SpectralClipping
+import Analysis.KadisonKastler.BoundaryBoundedTransport
+import Analysis.KadisonKastler.Intertwiner
+import Analysis.KadisonKastler.SpectralClipping
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

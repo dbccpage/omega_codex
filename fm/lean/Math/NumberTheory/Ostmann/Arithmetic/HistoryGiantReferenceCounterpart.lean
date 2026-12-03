@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceCounterpartOriginal
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceCounterpartOriginal
 
 namespace OAI
 

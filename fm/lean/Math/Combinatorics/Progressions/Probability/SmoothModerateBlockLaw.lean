@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FiniteCubeBlockBounds
-import combinatorics.progressions.fourier.AffineTorusGeometry
-import combinatorics.progressions.lattices.WeightedSliceIntegerImage
+import Combinatorics.Progressions.Estimates.FiniteCubeBlockBounds
+import Combinatorics.Progressions.Fourier.AffineTorusGeometry
+import Combinatorics.Progressions.Lattices.WeightedSliceIntegerImage
 
 namespace OAI
 

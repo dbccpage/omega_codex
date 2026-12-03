@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.AdelicData
-import algebraic_geometry.abelian_moduli.reference_family.LatticeDenominators
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdelicData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeDenominators
 
 /-! # Lattice -/
 

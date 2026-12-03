@@ -1,5 +1,5 @@
-import analysis.pde.green.physical.Change
-import analysis.calculus.current.physical.Volume
+import Analysis.PDE.Green.Physical.Change
+import Analysis.Calculus.Current.Physical.Volume
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import hierarchy.DescentSubwordReturn
-import hierarchy.DescentResetChannelPanels
+import Hierarchy.DescentSubwordReturn
+import Hierarchy.DescentResetChannelPanels
 
 namespace OAI
 /-! # Repack all selected GL channels into the smaller terminal stencil lanes in one scan -/

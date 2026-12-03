@@ -1,4 +1,4 @@
-import probability.cube_shuffle.ParallelLayers
+import Probability.CubeShuffle.ParallelLayers
 
 namespace OAI
 

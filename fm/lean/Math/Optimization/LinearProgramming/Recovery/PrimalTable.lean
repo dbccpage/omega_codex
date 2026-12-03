@@ -1,11 +1,11 @@
-import optimization.linear_programming.ram.CallableRawTapes
-import optimization.linear_programming.recovery.PrimalTableCode
-import optimization.linear_programming.recovery.PrimalHeader
-import optimization.linear_programming.recovery.InitialPairCopy
-import optimization.linear_programming.recovery.DenseEncoding
-import optimization.linear_programming.recovery.SlackRAM
-import optimization.linear_programming.primal_dual.PassesRAM
-import optimization.linear_programming.elimination.Augmented
+import Optimization.LinearProgramming.RAM.CallableRawTapes
+import Optimization.LinearProgramming.Recovery.PrimalTableCode
+import Optimization.LinearProgramming.Recovery.PrimalHeader
+import Optimization.LinearProgramming.Recovery.InitialPairCopy
+import Optimization.LinearProgramming.Recovery.DenseEncoding
+import Optimization.LinearProgramming.Recovery.SlackRAM
+import Optimization.LinearProgramming.PrimalDual.PassesRAM
+import Optimization.LinearProgramming.Elimination.Augmented
 
 /-! Assemble the numerical tape `[b−tail w; Aᵀ]` for the final primal solve. The
 subtraction uses the original right side, and the transposition takes its coefficients

@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.PointsFrobeniusMixedLine
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveChart
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.FrobeniusMixedKernel
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ChosenFamilyProperties
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointsFrobeniusMixedLine
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveChart
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.FrobeniusMixedKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ChosenFamilyProperties
 
 /-! # Exhaustive Frobenius Line -/
 

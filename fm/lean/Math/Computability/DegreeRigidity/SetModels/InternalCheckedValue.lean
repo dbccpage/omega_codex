@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ElementaryCheckedCode
-import computability.degree_rigidity.representation.GroundInclusion
+import Computability.DegreeRigidity.SetModels.ElementaryCheckedCode
+import Computability.DegreeRigidity.Representation.GroundInclusion
 
 namespace OAI
 

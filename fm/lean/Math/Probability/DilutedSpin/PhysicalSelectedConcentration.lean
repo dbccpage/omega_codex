@@ -1,5 +1,5 @@
-import probability.diluted_spin.GlobalSelectedConcentration
-import probability.diluted_spin.SpinRootData
+import Probability.DilutedSpin.GlobalSelectedConcentration
+import Probability.DilutedSpin.SpinRootData
 
 namespace OAI
 

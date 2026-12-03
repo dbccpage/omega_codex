@@ -1,5 +1,5 @@
-import geometry.rcd.transport.LocalizedPlanEnergy
-import analysis.rcd_heat.SobolevTestPlan
+import Geometry.RCD.Transport.LocalizedPlanEnergy
+import Analysis.RCDHeat.SobolevTestPlan
 
 namespace OAI
 

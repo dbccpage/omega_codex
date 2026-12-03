@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.AtomicDecomposition
-import analysis.commutator.AtomicShift
+import Analysis.Commutator.AtomicDecomposition
+import Analysis.Commutator.AtomicShift
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import combinatorics.sharp_threshold.FourierBasis
-import combinatorics.sharp_threshold.FourierOrthogonality
-import combinatorics.sharp_threshold.FourierOption
-import combinatorics.sharp_threshold.FourierRestriction
-import combinatorics.sharp_threshold.FourierNoise
-import combinatorics.sharp_threshold.TwoPoint
-import combinatorics.sharp_threshold.HypercontractiveTensor
+import Combinatorics.SharpThreshold.FourierBasis
+import Combinatorics.SharpThreshold.FourierOrthogonality
+import Combinatorics.SharpThreshold.FourierOption
+import Combinatorics.SharpThreshold.FourierRestriction
+import Combinatorics.SharpThreshold.FourierNoise
+import Combinatorics.SharpThreshold.TwoPoint
+import Combinatorics.SharpThreshold.HypercontractiveTensor
 
 /-!
 Finite biased Fourier analysis and scalar and tensor fourth-moment estimates.

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.uniform.IncidenceControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceControlPrefix
 
 /-! # Composition -/
 

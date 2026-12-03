@@ -1,4 +1,4 @@
-import representation_theory.weil.local.RealDiagonalGaussian
+import RepresentationTheory.Weil.Local.RealDiagonalGaussian
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 
 /-! # Oscillatory Tail Tools -/

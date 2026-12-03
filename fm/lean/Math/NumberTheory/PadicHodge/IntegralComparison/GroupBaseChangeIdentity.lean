@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GroupBaseChangePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GroupBaseChangePoints
 
 /-! # Group Base Change Identity -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ScalarFlattening
+import Analysis.CircleDomains.Sobolev.ScalarFlattening
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus

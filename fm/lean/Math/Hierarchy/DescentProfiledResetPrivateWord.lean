@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedProfiledNumbers
-import hierarchy.DescentNamedProfiledExecution
-import hierarchy.DescentRegisterOriginalCourse
+import Hierarchy.DescentNamedProfiledNumbers
+import Hierarchy.DescentNamedProfiledExecution
+import Hierarchy.DescentRegisterOriginalCourse
 
 namespace OAI
 /-! # Preservation of the private charge word at each registered reset -/

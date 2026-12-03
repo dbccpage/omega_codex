@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.FunctionFieldPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.FunctionFieldPoint
 
 /-! # Function Field Open Point -/
 

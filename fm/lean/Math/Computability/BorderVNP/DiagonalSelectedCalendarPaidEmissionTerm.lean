@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalCalendarMarkedReportEmission
-import computability.border_vnp.DiagonalSelectedCalendarObservation
-import computability.border_vnp.DiagonalReturnedEntryPlacement
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalCalendarMarkedReportEmission
+import Computability.BorderVNP.DiagonalSelectedCalendarObservation
+import Computability.BorderVNP.DiagonalReturnedEntryPlacement
 
 /-! # The paid argument emitter on the selected report opening -/
 

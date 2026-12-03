@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.IntegralProperties
-import probability.free_ising.energy.EnergyRiemannApproximation
+import Probability.FreeIsing.Brownian.IntegralProperties
+import Probability.FreeIsing.Energy.EnergyRiemannApproximation
 
 namespace OAI
 

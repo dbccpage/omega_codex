@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.ProjectivePrimePrincipal
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkDimension
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PrimeQuotient
-import algebraic_geometry.intersection_theory.projection_formula.divisor.Stalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ProjectivePrimePrincipal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PrimeQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.Stalk
 
 /-! # Local Equations -/
 

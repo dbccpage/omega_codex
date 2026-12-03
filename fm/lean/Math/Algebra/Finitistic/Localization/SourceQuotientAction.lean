@@ -1,8 +1,8 @@
-import algebra.finitistic.localization.SourceShiftLinear
-import algebra.finitistic.localization.ConcreteTensorEvaluation
-import algebra.finitistic.localization.QuotientRelations
-import algebra.finitistic.localization.QuotientAction
-import algebra.finitistic.selection.SelectionEncoding
+import Algebra.Finitistic.Localization.SourceShiftLinear
+import Algebra.Finitistic.Localization.ConcreteTensorEvaluation
+import Algebra.Finitistic.Localization.QuotientRelations
+import Algebra.Finitistic.Localization.QuotientAction
+import Algebra.Finitistic.Selection.SelectionEncoding
 
 namespace OAI
 noncomputable section

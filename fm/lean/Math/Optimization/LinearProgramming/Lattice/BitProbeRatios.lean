@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitProbeControl
-import computability.quantum_factoring.BitStackRationalDivision
+import Optimization.LinearProgramming.Lattice.BitProbeControl
+import Computability.QuantumFactoring.BitStackRationalDivision
 
 /-! The two binary-stack dispatch cases for nonzero residuals and returned ratio bits. -/
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.vpvnp.EvaluatorTail
+import Computability.VPVNP.EvaluatorTail
 
 /-!
 # Finite configurations on a live evaluator cut

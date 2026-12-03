@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.RoundCotangentSmooth
-import geometry.nodal_sets.charts.SphereLocalLimitGluing
-import geometry.nodal_sets.coefficients.CoefficientAmbientReconstruction
-import geometry.nodal_sets.smooth_limit.SphereSummableChartLimit
+import Geometry.NodalSets.Charts.RoundCotangentSmooth
+import Geometry.NodalSets.Charts.SphereLocalLimitGluing
+import Geometry.NodalSets.Coefficients.CoefficientAmbientReconstruction
+import Geometry.NodalSets.SmoothLimit.SphereSummableChartLimit
 
 namespace OAI
 

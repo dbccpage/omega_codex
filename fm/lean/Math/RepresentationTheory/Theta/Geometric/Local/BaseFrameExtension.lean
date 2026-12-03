@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.SectionTriviality
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionTriviality
 
 /-! # Base Frame Extension -/
 

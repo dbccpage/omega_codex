@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.CechRefinement
-import number_theory.padic_hodge.integral_comparison.bounded_frame.CechPresheafCohomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.CechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.CechPresheafCohomology
 
 /-! # Cech Presheaf Refinement -/
 

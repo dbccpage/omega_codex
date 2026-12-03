@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPacketOperands
-import computability.border_vnp.TransmissionSiteProcessor
+import Computability.BorderVNP.TransmissionPacketOperands
+import Computability.BorderVNP.TransmissionSiteProcessor
 
 /-! # The assembled signed site decodes its actual packet operand bank -/
 

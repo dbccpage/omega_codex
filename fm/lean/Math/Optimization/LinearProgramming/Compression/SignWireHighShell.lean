@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableOddBase
-import optimization.linear_programming.bit_ram.Ops
+import Optimization.LinearProgramming.RAM.CallableOddBase
+import Optimization.LinearProgramming.BitRAM.Ops
 
 /-! The shared physical register invariant for numeric service callbacks over
 arbitrary scalar types. Only the reserved high even cells carry persistent data. -/

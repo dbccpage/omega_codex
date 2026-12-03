@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.UniformExternalMarkedAffineSliceFreezingDictionary
+import Combinatorics.Progressions.Lattices.UniformExternalMarkedAffineSliceFreezingDictionary
 
 namespace OAI
 

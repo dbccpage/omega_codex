@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CKSCollarConcrete
-import geometry.relativity.cks.SourcePhysicalTensor
+import Geometry.Relativity.CKS.CKSCollarConcrete
+import Geometry.Relativity.CKS.SourcePhysicalTensor
 
 namespace OAI
 

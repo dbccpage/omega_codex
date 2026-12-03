@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PlanEndpointComparison
+import Geometry.RCD.Transport.PlanEndpointComparison
 
 namespace OAI
 

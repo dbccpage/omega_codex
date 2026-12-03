@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.ChernFrames
-import algebraic_geometry.abelian_moduli.reference_family.reference.LocalPeriodCharts
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.LocalLog
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveLogarithmicCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.ChernFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.LocalPeriodCharts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.LocalLog
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveLogarithmicCover
 
 /-! # Chern Smooth -/
 

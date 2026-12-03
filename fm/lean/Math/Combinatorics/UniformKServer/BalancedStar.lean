@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.BalancedRepair
+import Combinatorics.UniformKServer.BalancedRepair
 
 namespace OAI
 

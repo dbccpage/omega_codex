@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ShortComplexNatural
-import algebraic_geometry.quotients.finite_descent.TensorProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.ShortComplexNatural
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorProducts
 import Mathlib.CategoryTheory.Adjunction.Unique
 
 /-! # Ring Equiv -/

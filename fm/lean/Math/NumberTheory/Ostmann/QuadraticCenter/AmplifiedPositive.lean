@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.AmplifierFrequency
+import NumberTheory.Ostmann.QuadraticCenter.AmplifierFrequency
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.FrameCocycles
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.FromSectionValue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.FrameCocycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.FromSectionValue
 
 /-! # Component Ratios -/
 

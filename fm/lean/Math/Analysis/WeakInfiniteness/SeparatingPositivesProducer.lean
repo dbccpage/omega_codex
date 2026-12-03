@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.weak_infiniteness.CompatiblePerturbations
-import analysis.weak_infiniteness.QuantitativeAssembly
-import analysis.weak_infiniteness.SeparationColumnBounds
-import analysis.weak_infiniteness.SeparationPreassembly
-import analysis.weak_infiniteness.SeparationSupport
-import analysis.weak_infiniteness.SeparationTransferredCoverage
+import Analysis.WeakInfiniteness.CompatiblePerturbations
+import Analysis.WeakInfiniteness.QuantitativeAssembly
+import Analysis.WeakInfiniteness.SeparationColumnBounds
+import Analysis.WeakInfiniteness.SeparationPreassembly
+import Analysis.WeakInfiniteness.SeparationSupport
+import Analysis.WeakInfiniteness.SeparationTransferredCoverage
 
 namespace OAI
 

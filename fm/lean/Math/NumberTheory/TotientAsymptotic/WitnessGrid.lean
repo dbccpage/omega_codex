@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TailEncoding
-import number_theory.totient_asymptotic.BandPrimeError
+import NumberTheory.TotientAsymptotic.TailEncoding
+import NumberTheory.TotientAsymptotic.BandPrimeError
 
 namespace OAI
 

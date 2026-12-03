@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.closed.BanachCompactness
-import analysis.normed.function.holder.C2HolderStrongLimit
+import Analysis.PDE.Dirichlet.Closed.BanachCompactness
+import Analysis.Normed.Function.Holder.C2HolderStrongLimit
 
 open Set Module Filter
 open scoped Topology BoundedContinuousFunction

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPatternUniformBudget
+import NumberTheory.Ostmann.Arithmetic.MovingPatternUniformBudget
 
 namespace OAI
 

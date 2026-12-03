@@ -4,9 +4,9 @@ import Mathlib.Data.Fintype.Sum
 import Mathlib.Data.List.Basic
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.Linarith
-import computability.perfect_completeness.foundations.SourceClause
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.AlphabetTableBoundsLemmas
+import Computability.PerfectCompleteness.Foundations.SourceClause
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.AlphabetTableBoundsLemmas
 
 namespace OAI
 

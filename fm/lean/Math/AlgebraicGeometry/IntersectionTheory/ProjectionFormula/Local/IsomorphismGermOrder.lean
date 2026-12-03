@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.IsomorphismTor
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportGermOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.IsomorphismTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportGermOrder
 
 /-! # Isomorphism Germ Order -/
 

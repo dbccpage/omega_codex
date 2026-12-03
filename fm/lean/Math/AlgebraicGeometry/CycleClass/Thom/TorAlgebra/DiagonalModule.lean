@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExternalTensorResolution
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExternalTensorResolution
 
 /-! # Diagonal Module -/
 

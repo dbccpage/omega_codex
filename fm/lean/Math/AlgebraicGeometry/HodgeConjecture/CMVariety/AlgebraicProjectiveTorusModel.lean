@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.PeriodCone
-import geometry.complex_torus.riemann_projectivity.ExactProjective
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicProjectiveIrreducibility
+import AlgebraicGeometry.HodgeConjecture.CMVariety.PeriodCone
+import Geometry.ComplexTorus.RiemannProjectivity.ExactProjective
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicProjectiveIrreducibility
 
 /-! # Algebraic Projective Torus Model -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteInflation
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteInflation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexBoundaryFormula
-import mathematical_physics.defocusing_nls.spectrum.SpectralDilationBoundaryEstimate
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexBoundaryFormula
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralDilationBoundaryEstimate
 
 namespace OAI
 

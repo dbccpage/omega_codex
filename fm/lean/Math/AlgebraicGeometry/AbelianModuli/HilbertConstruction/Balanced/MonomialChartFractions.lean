@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.AmbientFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.AmbientFrame
 
 /-! # Monomial Chart Fractions -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.LongitudinalCapTerm
-import measure_theory.falconer.angular.CapAmplitudeDerivatives
+import MeasureTheory.Falconer.Angular.LongitudinalCapTerm
+import MeasureTheory.Falconer.Angular.CapAmplitudeDerivatives
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.FactorBucketProcedure
-import hierarchy.FactorKeyPass
-import hierarchy.FactorBankFrame
+import Hierarchy.FactorBucketProcedure
+import Hierarchy.FactorKeyPass
+import Hierarchy.FactorBankFrame
 
 namespace OAI
 /-! # Correctness of the native factor assignment from its original resource table -/

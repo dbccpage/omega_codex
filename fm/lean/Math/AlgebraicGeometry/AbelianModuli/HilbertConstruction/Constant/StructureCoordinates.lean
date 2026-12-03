@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.StructureRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.OpenFunctionTranslationValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.StructureRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.OpenFunctionTranslationValues
 
 /-! # Structure Coordinates -/
 

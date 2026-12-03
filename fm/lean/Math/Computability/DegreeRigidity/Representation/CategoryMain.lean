@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.Reduction
-import computability.degree_rigidity.representation.CategoryAvoidance
+import Computability.DegreeRigidity.Representation.Reduction
+import Computability.DegreeRigidity.Representation.CategoryAvoidance
 
 namespace OAI
 

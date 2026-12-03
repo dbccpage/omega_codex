@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.split_tangent.AmbientLeafSections
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.LeafGermIdentity
+import Geometry.SplitTangent.AmbientLeafSections
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.LeafGermIdentity
 
 namespace OAI
 

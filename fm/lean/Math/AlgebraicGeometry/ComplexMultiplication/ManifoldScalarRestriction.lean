@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.ComplexCharts
+import Analysis.DifferentialForms.Manifold.ComplexCharts
 
 /-! # Manifold Scalar Restriction -/
 

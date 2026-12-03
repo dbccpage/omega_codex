@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.endomorphism.FiniteSumPicard
-import number_theory.padic_hodge.integral_comparison.PicardTensorAction
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.FiniteSumPicard
+import NumberTheory.PadicHodge.IntegralComparison.PicardTensorAction
 
 /-! # Finite Sum Tensor -/
 

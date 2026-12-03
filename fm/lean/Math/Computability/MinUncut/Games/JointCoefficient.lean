@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.Parity
+import Computability.MinUncut.PCP.Parity
 
 namespace OAI
 

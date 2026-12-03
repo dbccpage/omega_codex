@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellPathProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellPathProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawProgram
 
 namespace OAI
 

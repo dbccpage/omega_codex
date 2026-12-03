@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.Entropy
-import number_theory.duke_prime_degree.entropy.MetricEntropy
-import number_theory.duke_prime_degree.geometry.Tubes
+import NumberTheory.DukePrimeDegree.Entropy.Entropy
+import NumberTheory.DukePrimeDegree.Entropy.MetricEntropy
+import NumberTheory.DukePrimeDegree.Geometry.Tubes
 import Mathlib.Dynamics.Ergodic.Action.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSecondMomentWeight
-import mathematical_physics.defocusing_nls.linear.HomogeneousFourierPairing
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSecondMomentWeight
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFourierPairing
 import Mathlib.Analysis.Fourier.FourierTransformDeriv
 
 namespace OAI

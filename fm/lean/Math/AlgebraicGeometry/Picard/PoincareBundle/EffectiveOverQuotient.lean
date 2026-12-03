@@ -1,5 +1,5 @@
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
-import algebraic_geometry.picard.poincare_bundle.product.Covers
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Covers
 
 /-! # Effective Over Quotient -/
 

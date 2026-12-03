@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.TriangularLocalParametersAssembly
+import NumberTheory.PiExponent.LocalAlgebra.TriangularLocalParametersAssembly
 
 namespace OAI
 

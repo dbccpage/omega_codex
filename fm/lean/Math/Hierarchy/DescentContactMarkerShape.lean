@@ -1,4 +1,4 @@
-import hierarchy.DescentStaticUnary
+import Hierarchy.DescentStaticUnary
 
 namespace OAI
 /-! # Extracting the remote shape from an issued sender marker -/

@@ -1,7 +1,7 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.Placements
-import set_theory.partition_consistency.forcing.CohenForcing
-import set_theory.partition_consistency.forcing.ForcingQuotient
+import SetTheory.PartitionConsistency.Algebra.Placements
+import SetTheory.PartitionConsistency.Forcing.CohenForcing
+import SetTheory.PartitionConsistency.Forcing.ForcingQuotient
 
 namespace OAI
 

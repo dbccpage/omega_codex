@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSegmentVisits
-import group_theory.polycyclic_recognition.algebra.ParametrizedGeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSegmentVisits
+import GroupTheory.PolycyclicRecognition.Algebra.ParametrizedGeneratorSchemes
 
 namespace OAI
 

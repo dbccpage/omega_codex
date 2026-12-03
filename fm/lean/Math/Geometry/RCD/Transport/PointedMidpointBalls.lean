@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PointedGeodesicWithin
+import Geometry.RCD.Transport.PointedGeodesicWithin
 
 namespace OAI
 

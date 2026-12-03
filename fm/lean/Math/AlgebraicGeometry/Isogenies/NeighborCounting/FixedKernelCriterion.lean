@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.SpecialKernelPresentations
+import AlgebraicGeometry.Isogenies.NeighborCounting.SpecialKernelPresentations
 
 /-! # Fixed Kernel Criterion -/
 

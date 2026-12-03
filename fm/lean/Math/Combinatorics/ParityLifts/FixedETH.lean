@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.FixedBridge
+import Combinatorics.ParityLifts.FixedBridge
 
 namespace OAI
 

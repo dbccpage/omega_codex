@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.local_pde.PicardCurvature
+import Analysis.VlasovMaxwell.LocalPDE.PicardCurvature
 
 namespace OAI
 

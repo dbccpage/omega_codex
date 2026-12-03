@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingSerializeRewind
+import Computability.NearSquareRoot.ScheduleStagingSerializeRewind
 
 /-! # Fixed-split eligibility and early rejection -/
 

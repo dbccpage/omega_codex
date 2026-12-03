@@ -1,4 +1,4 @@
-import analysis.pde.variational.Completion
+import Analysis.PDE.Variational.Completion
 
 noncomputable section
 namespace OAI.Analysis.PDE.Variational

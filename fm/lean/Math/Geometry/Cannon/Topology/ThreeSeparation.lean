@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.topology.ThreeMarksAvoidTwo
-import geometry.cannon.conformal.MarkedChart
+import Geometry.Cannon.Topology.ThreeMarksAvoidTwo
+import Geometry.Cannon.Conformal.MarkedChart
 
 namespace OAI
 

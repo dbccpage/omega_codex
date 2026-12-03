@@ -1,5 +1,5 @@
-import probability.sle.geometry.FiniteCellTailKernel
-import probability.sle.geometry.FinitePastEvents
+import Probability.SLE.Geometry.FiniteCellTailKernel
+import Probability.SLE.Geometry.FinitePastEvents
 
 namespace OAI
 

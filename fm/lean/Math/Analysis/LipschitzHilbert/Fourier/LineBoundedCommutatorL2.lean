@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineCommutatorLinearity
+import Analysis.LipschitzHilbert.Fourier.LineCommutatorLinearity
 
 namespace OAI
 

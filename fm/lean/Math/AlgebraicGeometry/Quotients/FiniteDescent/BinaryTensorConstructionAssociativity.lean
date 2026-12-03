@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.BinaryTensorId
-import algebraic_geometry.sheaf_cohomology.projective.PullbackTensorMonoidal
+import AlgebraicGeometry.Quotients.FiniteDescent.BinaryTensorId
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackTensorMonoidal
 
 /-! # Binary Tensor Construction Associativity -/
 

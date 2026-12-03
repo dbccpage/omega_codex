@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireNativeRoleSides
-import hierarchy.ProtocolRAMTurnAuthenticated
-import hierarchy.TaggedWireTerminalLive
+import Hierarchy.TaggedWireNativeRoleSides
+import Hierarchy.ProtocolRAMTurnAuthenticated
+import Hierarchy.TaggedWireTerminalLive
 
 namespace OAI
 /-! # Both signed role operands read from the actual committed memory on live turns -/

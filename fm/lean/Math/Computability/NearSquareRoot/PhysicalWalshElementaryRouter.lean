@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshElementaryPrefix
+import Computability.NearSquareRoot.PhysicalWalshElementaryPrefix
 
 /-! # Unconditional elementary routing of a Walsh column XOR
 

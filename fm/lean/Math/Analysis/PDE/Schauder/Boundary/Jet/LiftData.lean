@@ -1,7 +1,7 @@
-import analysis.pde.schauder.boundary.jet.LiftAssembly
-import analysis.pde.schauder.boundary.jet.LiftGeometry
-import analysis.pde.schauder.boundary.jet.LiftPullback
-import analysis.pde.schauder.calculus.boundary.MollifierThree
+import Analysis.PDE.Schauder.Boundary.Jet.LiftAssembly
+import Analysis.PDE.Schauder.Boundary.Jet.LiftGeometry
+import Analysis.PDE.Schauder.Boundary.Jet.LiftPullback
+import Analysis.PDE.Schauder.Calculus.Boundary.MollifierThree
 
 noncomputable section
 namespace OAI.Analysis.PDE.Schauder

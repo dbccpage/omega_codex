@@ -1,5 +1,5 @@
-import analysis.pureness.states.OriginalScalarNuclearTensor
-import analysis.pureness.quasitrace.ComplexQuasitracePullback
+import Analysis.Pureness.States.OriginalScalarNuclearTensor
+import Analysis.Pureness.Quasitrace.ComplexQuasitracePullback
 
 namespace OAI
 noncomputable section

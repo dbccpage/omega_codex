@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarMatrixOrigins
-import hierarchy.DescentResetOppositeRectangle
+import Hierarchy.DescentCalendarMatrixOrigins
+import Hierarchy.DescentResetOppositeRectangle
 
 namespace OAI
 /-! # The original sender and the old peer scans agree on every padded slot -/

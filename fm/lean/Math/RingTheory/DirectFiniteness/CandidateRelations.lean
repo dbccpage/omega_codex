@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.CyclicLabels
+import RingTheory.DirectFiniteness.CyclicLabels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.Subsite
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Subsite
 
 /-! # Restriction Congr -/
 

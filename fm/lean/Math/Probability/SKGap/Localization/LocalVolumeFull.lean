@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.LocalVolumeChange
+import Probability.SKGap.Localization.LocalVolumeChange
 
 namespace OAI
 

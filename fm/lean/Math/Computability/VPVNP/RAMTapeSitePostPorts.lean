@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSitePostRecords
-import computability.vpvnp.RAMTapeSiteProcessorPorts
+import Computability.VPVNP.RAMTapeSitePostRecords
+import Computability.VPVNP.RAMTapeSiteProcessorPorts
 
 /-!
 # Physical connection from the call loop to the local memory pass

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWirePacketGatheredOpcode
+import Hierarchy.TaggedWirePacketGatheredOpcode
 
 namespace OAI
 /-! # Every bank of the actual scoped packet header is resident below the sparse scatter -/

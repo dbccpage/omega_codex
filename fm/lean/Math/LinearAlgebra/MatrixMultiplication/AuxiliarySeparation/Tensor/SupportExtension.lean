@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.CharacterBounds
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.CharacterBounds
 
 namespace OAI
 

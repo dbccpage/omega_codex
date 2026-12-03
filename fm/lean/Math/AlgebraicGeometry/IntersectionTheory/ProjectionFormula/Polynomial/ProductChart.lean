@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.UnivariateScalarPullback
-import algebraic_geometry.intersection_theory.projection_formula.affine.ProductChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.UnivariateScalarPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ProductChart
 
 /-! # Product Chart -/
 

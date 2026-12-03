@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.TupleBody
-import computability.max_cut.games.Parameters
+import Computability.MaxCut.PCP.TupleBody
+import Computability.MaxCut.Games.Parameters
 
 namespace OAI
 

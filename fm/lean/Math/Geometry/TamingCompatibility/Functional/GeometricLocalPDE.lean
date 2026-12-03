@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.InteriorEstimateApply
-import geometry.taming_compatibility.charts.SquareCutoff
+import Geometry.TamingCompatibility.DifferentialForms.InteriorEstimateApply
+import Geometry.TamingCompatibility.Charts.SquareCutoff
 
 namespace OAI
 

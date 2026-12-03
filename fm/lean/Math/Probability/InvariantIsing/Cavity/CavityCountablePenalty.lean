@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCylinderPenalty
-import probability.invariant_ising.cavity.CavityBaseExhaustion
+import Probability.InvariantIsing.Cavity.CavityCylinderPenalty
+import Probability.InvariantIsing.Cavity.CavityBaseExhaustion
 
 namespace OAI
 

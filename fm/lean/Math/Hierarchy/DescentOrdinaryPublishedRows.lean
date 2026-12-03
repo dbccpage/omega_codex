@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryRegisteredRows
+import Hierarchy.DescentOrdinaryRegisteredRows
 
 namespace OAI
 /-! # Original signed, active, adjacency and role words supply each charged ordinary gather job -/

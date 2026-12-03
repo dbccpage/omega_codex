@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.OrderedBoundaryInvariant
+import Geometry.SurfaceImmersion.Geometry.OrderedBoundaryInvariant
 
 namespace OAI
 

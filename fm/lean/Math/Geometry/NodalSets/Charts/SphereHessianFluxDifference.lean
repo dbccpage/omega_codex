@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereWeakHessianSymmetry
-import geometry.nodal_sets.elliptic.RealBallCubeContainmentLemmas
+import Geometry.NodalSets.Charts.SphereWeakHessianSymmetry
+import Geometry.NodalSets.Elliptic.RealBallCubeContainmentLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.ParameterPositiveDiagonal
-import analysis.irrational_rotation.rotation.CircleTruncationMass
+import Analysis.IrrationalRotation.Rotation.ParameterPositiveDiagonal
+import Analysis.IrrationalRotation.Rotation.CircleTruncationMass
 
 namespace OAI
 

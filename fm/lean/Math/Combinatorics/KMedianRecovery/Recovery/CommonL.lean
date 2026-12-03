@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.LowCandidate
-import combinatorics.k_median_recovery.encoding.RationalSlack
+import Combinatorics.KMedianRecovery.Recovery.LowCandidate
+import Combinatorics.KMedianRecovery.Encoding.RationalSlack
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.HistoryRouting
-import mathematical_physics.navier_stokes.velocity_detection.SmoothExpressions
-import mathematical_physics.navier_stokes.velocity_detection.SmoothBump
+import MathematicalPhysics.NavierStokes.VelocityDetection.HistoryRouting
+import MathematicalPhysics.NavierStokes.VelocityDetection.SmoothExpressions
+import MathematicalPhysics.NavierStokes.VelocityDetection.SmoothBump
 
 namespace OAI
 

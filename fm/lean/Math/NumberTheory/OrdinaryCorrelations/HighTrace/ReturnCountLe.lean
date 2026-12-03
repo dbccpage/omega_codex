@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.GlobalRecord
+import NumberTheory.OrdinaryCorrelations.HighTrace.GlobalRecord
 
 namespace OAI
 

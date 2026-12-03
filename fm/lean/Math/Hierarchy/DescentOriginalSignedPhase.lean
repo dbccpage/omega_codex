@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedAfterMark
-import hierarchy.DescentIssuedSignedChart
+import Hierarchy.DescentDatedSignedAfterMark
+import Hierarchy.DescentIssuedSignedChart
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.PhysicalOrdinary

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.FrozenPhaseLemmas
-import geometry.nodal_sets.elliptic.RescaledCoordinates
+import Geometry.NodalSets.Elliptic.FrozenPhaseLemmas
+import Geometry.NodalSets.Elliptic.RescaledCoordinates
 
 namespace OAI
 

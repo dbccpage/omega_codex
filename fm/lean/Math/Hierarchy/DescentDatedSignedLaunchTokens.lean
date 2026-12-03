@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedOriginalLaunch
-import hierarchy.DescentOrdinaryMaterialParentRoom
+import Hierarchy.DescentDatedSignedOriginalLaunch
+import Hierarchy.DescentOrdinaryMaterialParentRoom
 
 namespace OAI
 /-! Every forward digit emitted by the ordinary donor is a decodable path or the empty token. -/

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.CountableLpSubsequence
-import analysis.kadison_similarity.derivation.DiagonalMatrixNorm
+import Analysis.KadisonSimilarity.Representation.CountableLpSubsequence
+import Analysis.KadisonSimilarity.Derivation.DiagonalMatrixNorm
 import Mathlib.Topology.MetricSpace.Equicontinuity
 
 namespace OAI

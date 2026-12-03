@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.RootPair
+import Topology.ArtinGroups.Geometry.RootPair
 
 namespace OAI
 

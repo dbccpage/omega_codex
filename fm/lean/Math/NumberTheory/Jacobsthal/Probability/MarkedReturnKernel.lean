@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.MarkedCycleWords
+import NumberTheory.Jacobsthal.Renewal.MarkedCycleWords
 
 namespace OAI
 

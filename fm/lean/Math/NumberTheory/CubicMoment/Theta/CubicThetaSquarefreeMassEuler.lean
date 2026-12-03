@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaSquareDecomposition
-import number_theory.cubic_moment.theta.CubicThetaPrimaryMassEuler
+import NumberTheory.CubicMoment.Theta.CubicThetaSquareDecomposition
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryMassEuler
 
 namespace OAI
 

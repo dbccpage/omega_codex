@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.Subdivision
+import Combinatorics.VariableWL.Subdivision
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedActivePlateauAverage
+import Combinatorics.Progressions.Estimates.AllocatedActivePlateauAverage
 
 namespace OAI
 

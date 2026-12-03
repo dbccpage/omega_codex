@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityResidueFamily
+import Probability.InvariantIsing.Cavity.CavityResidueFamily
 import Mathlib.Order.Filter.Finite
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.QuadraticSupport
+import Geometry.Immersion.ClosedSurface.QuadraticSupport
 
 namespace OAI
 

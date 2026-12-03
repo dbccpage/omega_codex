@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Ring
-import combinatorics.ryser.probability.Finite
+import Combinatorics.Ryser.Probability.Finite
 
 namespace OAI
 

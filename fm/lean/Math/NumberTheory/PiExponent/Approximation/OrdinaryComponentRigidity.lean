@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.GenericFibreRigidity
-import number_theory.pi_exponent.jets.OrdinaryDerivativeIdeals
-import number_theory.pi_exponent.jets.PrimeNormalCotangent
+import NumberTheory.PiExponent.Approximation.GenericFibreRigidity
+import NumberTheory.PiExponent.Jets.OrdinaryDerivativeIdeals
+import NumberTheory.PiExponent.Jets.PrimeNormalCotangent
 
 namespace OAI
 

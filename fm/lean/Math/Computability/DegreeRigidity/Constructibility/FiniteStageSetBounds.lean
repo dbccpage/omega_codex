@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.ConstructibleClosure
+import Computability.DegreeRigidity.Constructibility.ConstructibleClosure
 
 namespace OAI
 

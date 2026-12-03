@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.line.FrameUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Line.FrameUnits
 
 /-! # Frame Ratio Pullback -/
 

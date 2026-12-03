@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.GeometricRuntime
+import Combinatorics.ContingencyTables.Machines.GeometricRuntime
 import Mathlib.Analysis.PSeries
 import Mathlib.Analysis.SpecificLimits.Normed
 

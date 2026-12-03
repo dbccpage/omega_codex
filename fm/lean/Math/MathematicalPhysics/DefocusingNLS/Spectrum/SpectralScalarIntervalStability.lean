@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarCoefficientStability
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarCoefficientStability
 
 namespace OAI
 

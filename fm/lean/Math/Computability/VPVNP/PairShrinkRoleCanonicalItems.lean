@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleCanonicalInvariant
-import computability.vpvnp.PairShrinkLiveMapItems
-import computability.vpvnp.PairShrinkRoleOriginPackets
+import Computability.VPVNP.PairShrinkRoleCanonicalInvariant
+import Computability.VPVNP.PairShrinkLiveMapItems
+import Computability.VPVNP.PairShrinkRoleOriginPackets
 
 /-!
 # Exact map items for arbitrary parsed lists at a physical shrinking site

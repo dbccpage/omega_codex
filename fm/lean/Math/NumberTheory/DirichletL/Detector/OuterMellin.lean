@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.InitialScales
+import NumberTheory.DirichletL.Detector.InitialScales
 
 namespace OAI
 

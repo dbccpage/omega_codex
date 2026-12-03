@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.RankFunctorial
+import Analysis.Pureness.Stabilization.RankFunctorial
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ScalarExtendedRepresentationFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.ScalarExtendedRepresentationFiniteness
 
 namespace OAI
 

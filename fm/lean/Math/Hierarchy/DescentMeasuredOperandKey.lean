@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemHostRender
-import hierarchy.DescentFallbackItemSelect
-import hierarchy.DescentPhysicalRotorEntries
+import Hierarchy.DescentResetStemHostRender
+import Hierarchy.DescentFallbackItemSelect
+import Hierarchy.DescentPhysicalRotorEntries
 
 namespace OAI
 /-! # The chronological source coordinate in a public operand row -/

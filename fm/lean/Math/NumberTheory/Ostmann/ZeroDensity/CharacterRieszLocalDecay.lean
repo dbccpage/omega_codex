@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterRieszLocalBound
-import number_theory.ostmann.zero_density.RieszExponentialParameters
+import NumberTheory.Ostmann.ZeroDensity.CharacterRieszLocalBound
+import NumberTheory.Ostmann.ZeroDensity.RieszExponentialParameters
 
 namespace OAI
 

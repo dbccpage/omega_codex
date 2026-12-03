@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.UniformSupports
+import Combinatorics.SharpRamsey.Marking.UniformSupports
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.profile.ODEGlueInfinite
+import MathematicalPhysics.Transonic.Profile.ODEGlueInfinite
 
 namespace OAI
 

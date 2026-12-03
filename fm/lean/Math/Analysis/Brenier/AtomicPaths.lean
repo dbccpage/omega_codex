@@ -1,7 +1,7 @@
-import analysis.brenier.AffinePaths
-import analysis.brenier.Approximation
-import analysis.brenier.AtomicTransport
-import analysis.brenier.UniformInterpolation
+import Analysis.Brenier.AffinePaths
+import Analysis.Brenier.Approximation
+import Analysis.Brenier.AtomicTransport
+import Analysis.Brenier.UniformInterpolation
 
 namespace OAI
 

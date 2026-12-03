@@ -1,4 +1,4 @@
-import computability.depth_three.TapeRemainderOuter
+import Computability.DepthThree.TapeRemainderOuter
 
 namespace OAI
 

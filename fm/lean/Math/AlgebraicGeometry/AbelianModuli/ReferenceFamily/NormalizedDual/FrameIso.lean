@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ReducedFrame
-import algebraic_geometry.abelian_moduli.reference_family.dual.NormalizedFrameCover
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameIsoTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReducedFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NormalizedFrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameIsoTransport
 
 /-! # Frame Iso -/
 

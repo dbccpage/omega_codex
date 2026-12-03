@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Lattices
-import algebraic_geometry.abelian_scheme.tate_comparison.PELTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.Lattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELTransport
 
 /-! # Iso Preimages -/
 

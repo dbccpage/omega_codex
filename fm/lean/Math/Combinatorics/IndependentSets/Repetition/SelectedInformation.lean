@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Reveal
-import combinatorics.independent_sets.repetition.SideInformation
+import Combinatorics.IndependentSets.Repetition.Reveal
+import Combinatorics.IndependentSets.Repetition.SideInformation
 
 namespace OAI
 

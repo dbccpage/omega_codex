@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarBudget
-import combinatorics.uniform_k_server.StarEnergy
+import Combinatorics.UniformKServer.StarBudget
+import Combinatorics.UniformKServer.StarEnergy
 
 namespace OAI
 

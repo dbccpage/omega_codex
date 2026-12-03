@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.Logarithm
+import Geometry.NodalSets.Elliptic.Logarithm
 
 namespace OAI
 

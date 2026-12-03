@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ScalarNonporousTail
-import measure_theory.falconer.estimates.ScalarClusterPorousGain
-import measure_theory.falconer.recursion.ScalarTerminalFiberMass
+import MeasureTheory.Falconer.Estimates.ScalarNonporousTail
+import MeasureTheory.Falconer.Estimates.ScalarClusterPorousGain
+import MeasureTheory.Falconer.Recursion.ScalarTerminalFiberMass
 
 namespace OAI
 

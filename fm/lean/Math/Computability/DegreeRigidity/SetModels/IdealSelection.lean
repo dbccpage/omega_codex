@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.ProgramSelection
-import computability.degree_rigidity.representation.Assembly
+import Computability.DegreeRigidity.Effective.ProgramSelection
+import Computability.DegreeRigidity.Representation.Assembly
 
 namespace OAI
 

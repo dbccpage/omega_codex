@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedCorrectionSampleProgram
-import combinatorics.contingency_tables.rooted.RootedCorrectionSamples
+import Combinatorics.ContingencyTables.Rooted.RootedCorrectionSampleProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCorrectionSamples
 
 namespace OAI
 

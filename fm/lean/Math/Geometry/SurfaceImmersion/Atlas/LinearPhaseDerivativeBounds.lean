@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialPhaseFrame
+import Geometry.SurfaceImmersion.Correction.PolynomialPhaseFrame
 
 namespace OAI
 

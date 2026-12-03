@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.split.UnipotentProductCoordinates
-import number_theory.arithmetic_groups.lattices.CommutingExponentialHomeomorph
-import number_theory.arithmetic_groups.lattices.UnipotentExponentialHomeomorph
+import NumberTheory.ArithmeticGroups.Lattices.Split.UnipotentProductCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.CommutingExponentialHomeomorph
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentExponentialHomeomorph
 
 /-! # Filtered Exponential Coordinates -/
 

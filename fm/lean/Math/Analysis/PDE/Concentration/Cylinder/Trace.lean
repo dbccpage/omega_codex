@@ -1,6 +1,6 @@
-import analysis.pde.concentration.cylinder.Volume
-import analysis.pde.concentration.cylinder.Average
-import analysis.pde.concentration.RadialVolume
+import Analysis.PDE.Concentration.Cylinder.Volume
+import Analysis.PDE.Concentration.Cylinder.Average
+import Analysis.PDE.Concentration.RadialVolume
 
 namespace OAI.Analysis.PDE.Concentration
 

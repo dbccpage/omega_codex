@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ResidueIntervals
-import number_theory.ostmann.arithmetic.CRTLineAverage
+import NumberTheory.Ostmann.Arithmetic.ResidueIntervals
+import NumberTheory.Ostmann.Arithmetic.CRTLineAverage
 
 namespace OAI
 

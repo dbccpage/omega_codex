@@ -1,5 +1,5 @@
-import topology.coarse_assembly.RipsEmbeddingIndependence
-import topology.coarse_assembly.PartitionInclusion
+import Topology.CoarseAssembly.RipsEmbeddingIndependence
+import Topology.CoarseAssembly.PartitionInclusion
 
 namespace OAI
 

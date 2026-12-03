@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.GeometricTheta
-import representation_theory.theta.geometric.active.Cartan
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GeometricTheta
+import RepresentationTheory.Theta.Geometric.Active.Cartan
 
 /-! # Canonical Active Equiv -/
 

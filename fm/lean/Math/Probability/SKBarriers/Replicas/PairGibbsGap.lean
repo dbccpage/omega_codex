@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedMoments
-import probability.sk_barriers.gaussian.PolynomialGap
-import probability.sk_barriers.replicas.ReplicaCoordinates
-import probability.sk_barriers.replicas.PairContinuumPressure
+import Probability.SKBarriers.Hierarchy.WeightedMoments
+import Probability.SKBarriers.Gaussian.PolynomialGap
+import Probability.SKBarriers.Replicas.ReplicaCoordinates
+import Probability.SKBarriers.Replicas.PairContinuumPressure
 
 namespace OAI
 

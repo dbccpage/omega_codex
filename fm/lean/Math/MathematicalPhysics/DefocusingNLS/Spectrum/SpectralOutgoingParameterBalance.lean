@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPointFieldParameter
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialMixedDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPointFieldParameter
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialMixedDerivative
 
 namespace OAI
 

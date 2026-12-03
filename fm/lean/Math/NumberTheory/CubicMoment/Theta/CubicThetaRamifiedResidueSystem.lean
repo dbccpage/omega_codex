@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimaryUnitTwist
-import number_theory.cubic_moment.theta.CubicThetaRamifiedMissingResidue
-import number_theory.cubic_moment.theta.CubicThetaRamifiedThreeTwists
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryUnitTwist
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedMissingResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedThreeTwists
 
 namespace OAI
 

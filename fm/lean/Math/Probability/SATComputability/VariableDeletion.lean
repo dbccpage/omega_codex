@@ -1,4 +1,4 @@
-import probability.sat_computability.SATModel
+import Probability.SATComputability.SATModel
 
 namespace OAI
 

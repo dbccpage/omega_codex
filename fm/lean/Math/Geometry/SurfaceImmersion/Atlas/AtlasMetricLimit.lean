@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasCorrectionLimit
-import geometry.surface_immersion.geometry.GlobalMetricStep
-import geometry.surface_immersion.correction.TensorMeanCoordinates
+import Geometry.SurfaceImmersion.Correction.AtlasCorrectionLimit
+import Geometry.SurfaceImmersion.Geometry.GlobalMetricStep
+import Geometry.SurfaceImmersion.Correction.TensorMeanCoordinates
 
 namespace OAI
 

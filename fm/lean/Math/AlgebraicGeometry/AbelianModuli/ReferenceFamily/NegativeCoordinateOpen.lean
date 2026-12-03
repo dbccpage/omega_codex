@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.NegativeLine
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLinearGroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NegativeLine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLinearGroup
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 
 /-! # Negative Coordinate Open -/

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.LearningGenerationCostComplete
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCostComplete
 
 /-! # Passing an actual historical feature table to the compact learner
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseDispatch
-import hierarchy.ProtocolRAMPurchaseFlagPack
-import hierarchy.ProtocolRAMMarkTapeAgree
+import Hierarchy.ProtocolRAMPurchaseDispatch
+import Hierarchy.ProtocolRAMPurchaseFlagPack
+import Hierarchy.ProtocolRAMMarkTapeAgree
 
 namespace OAI
 /-! # Prefix agreement for the live gate compiler, purchase dispatch and flag pack -/

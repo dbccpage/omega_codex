@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialCartesianCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianCalculus
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 
 namespace OAI

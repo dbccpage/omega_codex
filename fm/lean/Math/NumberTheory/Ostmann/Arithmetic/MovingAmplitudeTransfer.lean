@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeTerms
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeTerms
 
 namespace OAI
 

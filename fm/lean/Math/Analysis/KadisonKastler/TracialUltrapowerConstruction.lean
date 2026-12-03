@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TracialConstantEmbedding
-import analysis.kadison_kastler.TracialVarianceControl
-import analysis.kadison_kastler.PublishedUltrapower
-import analysis.kadison_kastler.TracialSequenceFactor
+import Analysis.KadisonKastler.TracialConstantEmbedding
+import Analysis.KadisonKastler.TracialVarianceControl
+import Analysis.KadisonKastler.PublishedUltrapower
+import Analysis.KadisonKastler.TracialSequenceFactor
 
 namespace OAI
 

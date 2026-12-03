@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.PointedShape
+import Probability.Perceptron.Variational.PointedShape
 
 namespace OAI
 

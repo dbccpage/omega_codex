@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinWindowProfile
-import number_theory.joint_dickman.analysis.MellinLogWindows
+import NumberTheory.JointDickman.Analysis.MellinWindowProfile
+import NumberTheory.JointDickman.Analysis.MellinLogWindows
 
 namespace OAI
 

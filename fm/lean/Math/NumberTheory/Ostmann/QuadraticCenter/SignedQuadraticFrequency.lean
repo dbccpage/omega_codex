@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.IntegerFrequencySplit
-import number_theory.ostmann.quadratic.QuadraticFrequencyTerm
-import number_theory.ostmann.quadratic_center.AmplificationWeight
-import number_theory.ostmann.arithmetic.ScaledPoisson
+import NumberTheory.Ostmann.Arithmetic.IntegerFrequencySplit
+import NumberTheory.Ostmann.Quadratic.QuadraticFrequencyTerm
+import NumberTheory.Ostmann.QuadraticCenter.AmplificationWeight
+import NumberTheory.Ostmann.Arithmetic.ScaledPoisson
 
 namespace OAI
 

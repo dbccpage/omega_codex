@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterSlotInstallDriver
-import computability.integer_multiplication.sm.Output
+import Computability.NearSquareRoot.ScheduleInterpreterSlotInstallDriver
+import Computability.IntegerMultiplication.SM.Output
 
 /-! # The fixed physical scheduler, including its one-time initialization
 

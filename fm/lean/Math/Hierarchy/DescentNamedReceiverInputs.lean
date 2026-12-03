@@ -1,4 +1,4 @@
-import hierarchy.DescentResetReceiverScale
+import Hierarchy.DescentResetReceiverScale
 
 namespace OAI
 /-! # Reducing the full reset aperture to the original schedule, root census, and operand alphabet -/

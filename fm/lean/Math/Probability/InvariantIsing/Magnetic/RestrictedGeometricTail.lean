@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGeometricTail
-import probability.invariant_ising.magnetic.RestrictedFullTail
+import Probability.InvariantIsing.Cavity.CavityGeometricTail
+import Probability.InvariantIsing.Magnetic.RestrictedFullTail
 
 namespace OAI
 

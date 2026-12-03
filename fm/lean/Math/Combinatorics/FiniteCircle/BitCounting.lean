@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.OffsetRecovery
+import Combinatorics.FiniteCircle.OffsetRecovery
 
 namespace OAI
 

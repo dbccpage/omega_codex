@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HistoryRealEvaluation
-import number_theory.ostmann.arithmetic.RealSlotEvaluation
+import NumberTheory.Ostmann.Construction.HistoryRealEvaluation
+import NumberTheory.Ostmann.Arithmetic.RealSlotEvaluation
 
 namespace OAI
 

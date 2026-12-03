@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.ParameterProducts
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ParameterProducts
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 
 /-! # Tuple Representation -/

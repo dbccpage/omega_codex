@@ -1,4 +1,4 @@
-import computability.vpvnp.RankCoordinatePrepareCost
+import Computability.VPVNP.RankCoordinatePrepareCost
 
 /-! # Preparing the actual two Cramer roots from live evaluator inputs
 

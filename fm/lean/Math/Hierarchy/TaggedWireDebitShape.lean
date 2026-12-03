@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireInstallShape
-import hierarchy.ProbeNativeRoleAddress
+import Hierarchy.TaggedWireInstallShape
+import Hierarchy.ProbeNativeRoleAddress
 
 namespace OAI
 /-! # Every consumed physical port belongs to stock or to the original catalyst reserve -/

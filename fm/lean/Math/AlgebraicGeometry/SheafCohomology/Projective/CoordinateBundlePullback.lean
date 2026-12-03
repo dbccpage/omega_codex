@@ -1,8 +1,8 @@
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneCoordinateFraction
-import algebraic_geometry.sheaf_cohomology.projective.SectionCoordinatePullback
-import arithmetic_geometry.ordinary_locus.openness.SectionRatioGluing
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveCoordinateRatios
-import algebraic_geometry.quotients.finite_descent.SectionBase
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneCoordinateFraction
+import AlgebraicGeometry.SheafCohomology.Projective.SectionCoordinatePullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionRatioGluing
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveCoordinateRatios
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionBase
 
 /-! # Coordinate Bundle Pullback -/
 

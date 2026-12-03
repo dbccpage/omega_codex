@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.SegmentNorm
+import Analysis.DiamondDistortion.SegmentNorm
 
 namespace OAI
 

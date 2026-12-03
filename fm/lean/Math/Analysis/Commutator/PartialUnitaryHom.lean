@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.PartialUnitaryCompletion
-import analysis.commutator.PartialUnitaryWords
+import Analysis.Commutator.PartialUnitaryCompletion
+import Analysis.Commutator.PartialUnitaryWords
 
 namespace OAI
 

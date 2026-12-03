@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.PrimePowerData
-import geometry.heilbronn_triangle.ZeroAffineShell
+import Geometry.HeilbronnTriangle.PrimePowerData
+import Geometry.HeilbronnTriangle.ZeroAffineShell
 
 namespace OAI
 

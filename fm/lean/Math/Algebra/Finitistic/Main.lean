@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedOrdinaryOrbit
-import algebra.finitistic.selected.SelectedPDConclusion
-import algebra.finitistic.Basic
+import Algebra.Finitistic.Selected.SelectedOrdinaryOrbit
+import Algebra.Finitistic.Selected.SelectedPDConclusion
+import Algebra.Finitistic.Basic
 
 namespace OAI
 noncomputable section

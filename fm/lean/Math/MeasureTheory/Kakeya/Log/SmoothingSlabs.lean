@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.PositiveTime
-import analysis.fourier.local_smoothing.interpolation.Exponents
+import Analysis.Fourier.BochnerRiesz.PositiveTime
+import Analysis.Fourier.LocalSmoothing.Interpolation.Exponents
 
 open OAI.Analysis.Fourier.Wave
 

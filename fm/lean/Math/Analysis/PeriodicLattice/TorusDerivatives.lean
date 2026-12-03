@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.FluidLift
+import Analysis.PeriodicLattice.FluidLift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.SmallNoiseActionLipschitz
-import geometry.rcd.harmonic.CenteredCompactDirection
+import Geometry.RCD.Heat.SmallNoiseActionLipschitz
+import Geometry.RCD.Harmonic.CenteredCompactDirection
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.CubeModeUniformBudget
-import combinatorics.progressions.dynamics.ModeAmplitudeErrorBudget
-import combinatorics.progressions.estimates.BoundedCommonSiteResidual
-import combinatorics.progressions.polynomial.FixedKernelPolynomialCover
+import Combinatorics.Progressions.Dynamics.CubeModeUniformBudget
+import Combinatorics.Progressions.Dynamics.ModeAmplitudeErrorBudget
+import Combinatorics.Progressions.Estimates.BoundedCommonSiteResidual
+import Combinatorics.Progressions.Polynomial.FixedKernelPolynomialCover
 
 namespace OAI
 

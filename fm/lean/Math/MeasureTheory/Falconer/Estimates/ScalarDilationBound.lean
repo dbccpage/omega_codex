@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScalarCoverCount
-import measure_theory.falconer.estimates.ScalarEnergyRefinement
+import MeasureTheory.Falconer.Geometry.ScalarCoverCount
+import MeasureTheory.Falconer.Estimates.ScalarEnergyRefinement
 
 namespace OAI
 

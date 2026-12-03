@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MeanIndexBands
-import analysis.circle_domains.selection.LiftedMeanContinuity
+import Analysis.CircleDomains.Selection.MeanIndexBands
+import Analysis.CircleDomains.Selection.LiftedMeanContinuity
 
 namespace OAI
 

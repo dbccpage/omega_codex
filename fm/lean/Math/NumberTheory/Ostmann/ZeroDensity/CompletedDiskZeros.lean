@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.CharacterCompletedZeros
-import number_theory.ostmann.zero_density.FiniteZeroQuotientNormalized
-import number_theory.ostmann.zero_density.CharacterZeroPartialSums
+import NumberTheory.Ostmann.ZeroDensity.CharacterCompletedZeros
+import NumberTheory.Ostmann.ZeroDensity.FiniteZeroQuotientNormalized
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroPartialSums
 
 namespace OAI
 

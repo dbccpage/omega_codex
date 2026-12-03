@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.DolbeaultBoundary
-import representation_theory.theta.geometric.holomorphic.PicardZero
-import algebraic_geometry.divisor_class.chern.TransitionIntrinsicResolution
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.GlobalGluing
+import RepresentationTheory.Theta.Geometric.DolbeaultBoundary
+import RepresentationTheory.Theta.Geometric.Holomorphic.PicardZero
+import AlgebraicGeometry.DivisorClass.Chern.TransitionIntrinsicResolution
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.GlobalGluing
 
 /-! # Dolbeault Transition -/
 

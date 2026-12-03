@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Types
-import algorithms.subexponential_sat.LocalSpectrum
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Types
+import Algorithms.SubexponentialSAT.LocalSpectrum
 
 namespace OAI.Algorithms
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceScalarLeft
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceScalarRight
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceTestsSourceRight
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseGeneralActual
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceScalarLeft
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceScalarRight
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceTestsSourceRight
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseGeneralActual
 
 namespace OAI
 

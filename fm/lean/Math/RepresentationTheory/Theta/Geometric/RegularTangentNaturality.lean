@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.RegularTangent
-import representation_theory.theta.geometric.affine.TangentNaturality
-import algebraic_geometry.complex_points.analytic.SmoothClosedImmersion
+import RepresentationTheory.Theta.Geometric.RegularTangent
+import RepresentationTheory.Theta.Geometric.Affine.TangentNaturality
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothClosedImmersion
 
 /-! # Regular Tangent Naturality -/
 

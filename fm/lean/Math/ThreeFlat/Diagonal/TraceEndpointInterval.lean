@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceEndpointSlice
+import ThreeFlat.Diagonal.TraceEndpointSlice
 
 namespace OAI
 /-! # Physical intervals and total demand of the genuinely free H endpoint pairs -/

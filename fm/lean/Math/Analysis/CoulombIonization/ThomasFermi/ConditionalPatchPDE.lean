@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.PatchRandomVariables
-import analysis.coulomb_ionization.field_analysis.PatchWeakPoisson
+import Analysis.CoulombIonization.ThomasFermi.PatchRandomVariables
+import Analysis.CoulombIonization.FieldAnalysis.PatchWeakPoisson
 
 namespace OAI
 

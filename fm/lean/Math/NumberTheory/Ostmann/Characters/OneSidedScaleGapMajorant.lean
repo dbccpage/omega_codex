@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.OneSidedScaleGapBilinear
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapBilinear
 
 namespace OAI
 

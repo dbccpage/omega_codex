@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.DiagonalMellin
-import number_theory.ostmann.tree.DifferenceConvolution
+import NumberTheory.Ostmann.Tree.DiagonalMellin
+import NumberTheory.Ostmann.Tree.DifferenceConvolution
 
 namespace OAI
 

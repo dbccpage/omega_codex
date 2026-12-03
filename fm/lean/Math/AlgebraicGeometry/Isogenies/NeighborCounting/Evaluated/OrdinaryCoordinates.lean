@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.ConstructedActiveEvaluation
-import algebraic_geometry.isogenies.neighbor_counting.ConstructedOrdinaryCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.GroupOrdinaryCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationDVROrdinaryCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.ConstructedActiveEvaluation
+import AlgebraicGeometry.Isogenies.NeighborCounting.ConstructedOrdinaryCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupOrdinaryCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationDVROrdinaryCoordinates
 
 /-! # Ordinary Coordinates -/
 

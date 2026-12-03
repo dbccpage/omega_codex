@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Functor
 
 /-! # Intersection Maps -/
 

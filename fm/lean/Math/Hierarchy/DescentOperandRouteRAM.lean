@@ -1,5 +1,5 @@
-import hierarchy.DescentRawFieldOps
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.DescentRawFieldOps
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Native transport of scalar operand word coordinates through an ordinary stage -/

@@ -1,7 +1,7 @@
-import probability.switch_chain.SwitchTV
-import probability.switch_chain.MixingTimeFromTV
-import probability.switch_chain.InitialTVGraph
-import probability.switch_chain.HavelConnectivity
+import Probability.SwitchChain.SwitchTV
+import Probability.SwitchChain.MixingTimeFromTV
+import Probability.SwitchChain.InitialTVGraph
+import Probability.SwitchChain.HavelConnectivity
 
 namespace OAI
 

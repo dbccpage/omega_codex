@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelCharacterBaseChange
-import algebraic_geometry.picard.poincare_bundle.MonoidalScalarPreservation
-import algebraic_geometry.picard.homomorphisms.UnbundledBaseChangePoints
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupFunctor
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelCharacterBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.MonoidalScalarPreservation
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupFunctor
 
 /-! # Kernel Point Base Change -/
 

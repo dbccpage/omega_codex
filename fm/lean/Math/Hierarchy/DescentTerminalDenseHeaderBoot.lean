@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalAppendixNumbers
-import hierarchy.DescentTerminalDenseHeaderRAM
-import hierarchy.DescentStaticWordCheap
-import three_flat.diagonal.TraceBanks
-import three_flat.diagonal.TraceWordTests
+import Hierarchy.DescentTerminalAppendixNumbers
+import Hierarchy.DescentTerminalDenseHeaderRAM
+import Hierarchy.DescentStaticWordCheap
+import ThreeFlat.Diagonal.TraceBanks
+import ThreeFlat.Diagonal.TraceWordTests
 
 namespace OAI
 /-! # Four shared physical dictionaries for all dense width streams -/

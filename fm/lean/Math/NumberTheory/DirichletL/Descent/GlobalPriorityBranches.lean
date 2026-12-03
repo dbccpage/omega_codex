@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.WholePriorityBranches
-import number_theory.dirichlet_l.descent.GlobalPriorityPhysical
+import NumberTheory.DirichletL.Descent.WholePriorityBranches
+import NumberTheory.DirichletL.Descent.GlobalPriorityPhysical
 
 namespace OAI
 

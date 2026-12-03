@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SmoothReciprocalMass
+import NumberTheory.TwoPoint.Bounds.SmoothReciprocalMass
 
 namespace OAI
 

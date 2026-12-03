@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.HilbertCore
+import RepresentationTheory.VertexAlgebra.HilbertCore
 
 namespace OAI
 

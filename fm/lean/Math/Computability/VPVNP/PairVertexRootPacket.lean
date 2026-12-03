@@ -1,6 +1,6 @@
-import computability.vpvnp.PairPendingArguments
-import computability.vpvnp.PairTerminalGatherGeometry
-import computability.vpvnp.PairTerminalLayout
+import Computability.VPVNP.PairPendingArguments
+import Computability.VPVNP.PairTerminalGatherGeometry
+import Computability.VPVNP.PairTerminalLayout
 
 /-!
 # The typed root argument after the native terminal gather

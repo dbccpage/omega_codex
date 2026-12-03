@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.FasterTrace
-import analysis.laughlin_fock.LDL
+import Analysis.LaughlinFock.FasterTrace
+import Analysis.LaughlinFock.LDL
 
 namespace OAI
 

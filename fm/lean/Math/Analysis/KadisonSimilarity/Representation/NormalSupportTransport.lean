@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.SpectralStepDischarge
+import Analysis.KadisonSimilarity.Representation.SpectralStepDischarge
 
 namespace OAI
 

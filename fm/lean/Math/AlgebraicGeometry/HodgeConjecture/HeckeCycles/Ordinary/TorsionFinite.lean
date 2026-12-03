@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.TorsionCounts
-import algebraic_geometry.picard.homomorphisms.FiniteGeometricPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.TorsionCounts
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteGeometricPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Torsion Finite -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentFixedHostGeometry
-import hierarchy.DescentRotorSpecOfRates
+import Hierarchy.DescentFixedHostGeometry
+import Hierarchy.DescentRotorSpecOfRates
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.EpochRotor.HostGeometry

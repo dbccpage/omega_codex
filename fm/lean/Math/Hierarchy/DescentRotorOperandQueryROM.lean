@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorOrientedQuery
-import hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentRotorOrientedQuery
+import Hierarchy.DescentOperandFamilyBook
 
 namespace OAI
 /-! # Reading every private rotor operand from one mounted directed-cable dictionary -/

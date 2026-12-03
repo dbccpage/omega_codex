@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.NoEulerCountersequence
-import geometry.rcd.harmonic.ReplaceHarmonicSequence
-import geometry.rcd.coordinates.FixedResidualNormalization
+import Geometry.RCD.Sobolev.NoEulerCountersequence
+import Geometry.RCD.Harmonic.ReplaceHarmonicSequence
+import Geometry.RCD.Coordinates.FixedResidualNormalization
 
 namespace OAI
 

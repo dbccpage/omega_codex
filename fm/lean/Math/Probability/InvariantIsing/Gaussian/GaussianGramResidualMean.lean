@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianColumnDeviationMean
-import probability.invariant_ising.gaussian.GaussianGramResidualIntegrability
+import Probability.InvariantIsing.Gaussian.GaussianColumnDeviationMean
+import Probability.InvariantIsing.Gaussian.GaussianGramResidualIntegrability
 
 namespace OAI
 

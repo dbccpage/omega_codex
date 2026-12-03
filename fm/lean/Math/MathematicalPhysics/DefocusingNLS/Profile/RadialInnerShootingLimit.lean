@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerShootingFamily
-import mathematical_physics.defocusing_nls.profile.RadialComplexBoundaryConvergence
-import mathematical_physics.defocusing_nls.profile.RadialCompactSubsequence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerShootingFamily
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexBoundaryConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCompactSubsequence
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

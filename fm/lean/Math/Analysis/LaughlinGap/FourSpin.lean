@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.PairDecomposition
+import Analysis.LaughlinGap.PairDecomposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.Intrinsic
-import representation_theory.theta.adelic.DataTheta
+import RepresentationTheory.Theta.Intrinsic
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # One Forms Intrinsic Lattice -/
 

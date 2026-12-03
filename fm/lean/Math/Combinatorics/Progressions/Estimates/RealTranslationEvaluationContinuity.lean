@@ -1,7 +1,7 @@
 import Mathlib.Topology.Algebra.Module.FiniteDimension
 import Mathlib.Topology.Algebra.Module.ModuleTopology
 import Mathlib.Topology.Algebra.MvPolynomial
-import combinatorics.progressions.nilpotent.WeightedTranslationRealBCHCoordinates
+import Combinatorics.Progressions.Nilpotent.WeightedTranslationRealBCHCoordinates
 
 namespace OAI
 

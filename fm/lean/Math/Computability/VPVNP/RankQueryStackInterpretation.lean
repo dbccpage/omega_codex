@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackField
+import Computability.VPVNP.RankQueryStackField
 
 /-!
 # Rank over the advised field from native scalar words

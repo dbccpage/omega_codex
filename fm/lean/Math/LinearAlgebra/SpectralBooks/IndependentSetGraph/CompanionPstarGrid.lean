@@ -1,6 +1,6 @@
-import computability.border_vnp.TransferInteger
-import computability.vpvnp.PolynomialBounds
-import linear_algebra.spectral_books.independent_set_graph.HamiltonianProjectionHardness
+import Computability.BorderVNP.TransferInteger
+import Computability.VPVNP.PolynomialBounds
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.HamiltonianProjectionHardness
 
 /-! # Subcubic independent-set projections onto the companion's signed polynomial -/
 

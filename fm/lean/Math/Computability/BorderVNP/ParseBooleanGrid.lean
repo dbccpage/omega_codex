@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalInitialGridBundle
-import computability.border_vnp.ParseBooleanPowerSites
-import computability.border_vnp.PackedGridBatch
-import computability.border_vnp.PackedGridSlots
+import Computability.BorderVNP.DiagonalInitialGridBundle
+import Computability.BorderVNP.ParseBooleanPowerSites
+import Computability.BorderVNP.PackedGridBatch
+import Computability.BorderVNP.PackedGridSlots
 
 /-! # Conditioned public placement of a physical weighted Boolean verifier -/
 

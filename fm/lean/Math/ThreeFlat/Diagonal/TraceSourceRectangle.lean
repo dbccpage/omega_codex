@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceSourceDigits
+import ThreeFlat.Diagonal.TraceSourceDigits
 
 namespace OAI
 /-! # Partially occupied rectangular hidden-variable slots in each physical lane -/

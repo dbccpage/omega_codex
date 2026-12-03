@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalOperator
-import geometry.prescribed_potential.WirtingerCalculus
+import Geometry.PrescribedPotential.GlobalOperator
+import Geometry.PrescribedPotential.WirtingerCalculus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.Spin
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.Spin
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.Abel

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CubicSevenCornerSymmetry
-import combinatorics.progressions.lattices.NativeIntegerThirds
-import combinatorics.progressions.linear.CubicKernelCorrelation
+import Combinatorics.Progressions.Estimates.CubicSevenCornerSymmetry
+import Combinatorics.Progressions.Lattices.NativeIntegerThirds
+import Combinatorics.Progressions.Linear.CubicKernelCorrelation
 
 namespace OAI
 

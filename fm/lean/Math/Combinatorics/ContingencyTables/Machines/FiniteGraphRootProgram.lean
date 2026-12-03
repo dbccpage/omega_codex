@@ -1,9 +1,9 @@
-import combinatorics.contingency_tables.transport.FiniteGraphRoots
-import combinatorics.contingency_tables.sampling.ProfileExchangeProgram
-import combinatorics.matching_count.complexity.TreePolynomialCollections
-import combinatorics.matching_count.complexity.TreeChoiceCosts
-import combinatorics.matching_count.machines.TreeColex
-import combinatorics.matching_count.sampling.TreeDPCounts
+import Combinatorics.ContingencyTables.Transport.FiniteGraphRoots
+import Combinatorics.ContingencyTables.Sampling.ProfileExchangeProgram
+import Combinatorics.MatchingCount.Complexity.TreePolynomialCollections
+import Combinatorics.MatchingCount.Complexity.TreeChoiceCosts
+import Combinatorics.MatchingCount.Machines.TreeColex
+import Combinatorics.MatchingCount.Sampling.TreeDPCounts
 
 namespace OAI
 

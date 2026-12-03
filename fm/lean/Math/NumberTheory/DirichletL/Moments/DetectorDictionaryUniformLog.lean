@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DetectorDictionaryUniform
-import number_theory.dirichlet_l.moments.Lattice
+import NumberTheory.DirichletL.Moments.DetectorDictionaryUniform
+import NumberTheory.DirichletL.Moments.Lattice
 
 namespace OAI
 

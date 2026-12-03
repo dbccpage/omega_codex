@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeneratedCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedRelationRankCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.FinitePersistence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeneratedCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedRelationRankCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.FinitePersistence
 
 /-! # Saturated Relations -/
 

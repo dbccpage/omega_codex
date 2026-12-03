@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.UnfilteredHistogramEnergy
+import Combinatorics.HadwigerCounterexample.UnfilteredHistogramEnergy
 
 namespace OAI
 

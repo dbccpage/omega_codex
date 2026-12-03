@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderRegularity
+import Analysis.Normed.Function.Holder.C2HolderRegularity
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction

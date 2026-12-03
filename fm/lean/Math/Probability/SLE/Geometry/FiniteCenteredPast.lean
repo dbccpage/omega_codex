@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelCurrentLimit
-import probability.sle.gauge.CoverChangeOfLaw
+import Probability.SLE.Mass.LevelCurrentLimit
+import Probability.SLE.Gauge.CoverChangeOfLaw
 
 namespace OAI
 

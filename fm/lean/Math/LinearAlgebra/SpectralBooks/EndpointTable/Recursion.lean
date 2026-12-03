@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Coupling
-import linear_algebra.spectral_books.DepthLimit
+import LinearAlgebra.SpectralBooks.Coupling
+import LinearAlgebra.SpectralBooks.DepthLimit
 
 /-! # Passing from exterior splits of finite wires to a coupled distance bound
 

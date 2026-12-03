@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.surfaces.DiagonalQuadric
-import geometry.ball_packing.moser.BackgroundDensity
+import Geometry.BallPacking.Surfaces.DiagonalQuadric
+import Geometry.BallPacking.Moser.BackgroundDensity
 
 namespace OAI
 

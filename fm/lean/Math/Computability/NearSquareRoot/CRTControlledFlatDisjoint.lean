@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledFlatSwaps
-import computability.near_square_root.CRTControlledReserve
+import Computability.NearSquareRoot.CRTControlledFlatSwaps
+import Computability.NearSquareRoot.CRTControlledReserve
 
 /-! # Orientation of disjoint address transpositions -/
 

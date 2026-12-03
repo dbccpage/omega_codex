@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.RankinExponentialBound
+import NumberTheory.Ostmann.QuadraticCenter.RankinExponentialBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CurveLowerDistance
-import analysis.circle_domains.topology.CurveHausdorffUpper
+import Analysis.CircleDomains.Topology.CurveLowerDistance
+import Analysis.CircleDomains.Topology.CurveHausdorffUpper
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 namespace OAI

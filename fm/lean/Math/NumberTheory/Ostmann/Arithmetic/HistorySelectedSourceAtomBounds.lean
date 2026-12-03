@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationMomentSelected
-import number_theory.ostmann.construction.SourceRangeSeparationPriors
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationMomentSelected
+import NumberTheory.Ostmann.Construction.SourceRangeSeparationPriors
 
 namespace OAI
 

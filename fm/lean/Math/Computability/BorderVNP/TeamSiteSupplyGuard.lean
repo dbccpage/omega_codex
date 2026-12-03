@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteEvents
-import computability.border_vnp.TeamSiteChunk
+import Computability.BorderVNP.TeamSiteEvents
+import Computability.BorderVNP.TeamSiteChunk
 
 /-! # Terminal and callback cases of the processor guard
 

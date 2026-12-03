@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.WeightedCauchySchwarz
+import Analysis.LipschitzHilbert.Estimates.WeightedCauchySchwarz
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic

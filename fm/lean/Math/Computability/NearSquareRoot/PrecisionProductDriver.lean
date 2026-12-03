@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Task
+import Computability.IntegerMultiplication.Code.Task
 
 /-! # Record-by-record product passes
 

@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.GraphResolventCompression
-import analysis.kadison_kastler.FrequencyCovariance
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
-import analysis.kadison_kastler.ModularConjugationData
-import analysis.kadison_kastler.ModularStateAction
+import Analysis.KadisonKastler.GraphResolventCompression
+import Analysis.KadisonKastler.FrequencyCovariance
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.ModularConjugationData
+import Analysis.KadisonKastler.ModularStateAction
 
 namespace OAI
 

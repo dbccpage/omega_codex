@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireCappedPass
-import hierarchy.TaggedWireOriginalRows
-import hierarchy.TaggedWireVirtualOperands
+import Hierarchy.TaggedWireCappedPass
+import Hierarchy.TaggedWireOriginalRows
+import Hierarchy.TaggedWireVirtualOperands
 
 namespace OAI
 /-! # Intermediate role widths before original commodity overflow traversals -/

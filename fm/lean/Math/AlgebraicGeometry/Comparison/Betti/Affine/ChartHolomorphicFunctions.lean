@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.RegularDifferentialsSpan
-import algebraic_geometry.comparison.betti.holomorphic.FunctionDifferential
+import AlgebraicGeometry.Comparison.Betti.Affine.RegularDifferentialsSpan
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FunctionDifferential
 
 /-! # Chart Holomorphic Functions -/
 

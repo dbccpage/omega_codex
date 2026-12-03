@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACellBankProof
-import computability.border_vnp.CubeGroupWeightPhysicalSchedule
+import Computability.BorderVNP.RoutingISACellBankProof
+import Computability.BorderVNP.CubeGroupWeightPhysicalSchedule
 
 /-! # The two-word receiving-cell directory realizes the physical team assignment -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RationalPowerHeight
-import combinatorics.progressions.geometry.CentralOrbitMetric
+import Combinatorics.Progressions.Estimates.RationalPowerHeight
+import Combinatorics.Progressions.Geometry.CentralOrbitMetric
 
 namespace OAI
 

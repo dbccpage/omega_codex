@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.VectorCauchyRightInverse
+import AlgebraicGeometry.Comparison.Betti.VectorCauchyRightInverse
 
 /-! # Parametric Vector Cauchy -/
 

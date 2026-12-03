@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ProjectionCollisionMean
-import measure_theory.falconer.angular.AngularUniformAbsorption
+import MeasureTheory.Falconer.Geometry.ProjectionCollisionMean
+import MeasureTheory.Falconer.Angular.AngularUniformAbsorption
 
 namespace OAI
 

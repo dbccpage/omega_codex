@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.HeckeObjectClassifier
-import algebraic_geometry.abelian_moduli.reference_family.HeckePairRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.HeckeObjectClassifier
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HeckePairRecovery
 
 /-! # Hecke Pair Class Surjectivity -/
 

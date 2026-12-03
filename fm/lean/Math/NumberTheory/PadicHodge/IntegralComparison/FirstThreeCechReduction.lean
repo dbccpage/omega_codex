@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.MappedTotalNaturality
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.QuotientProjection
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.MappedTotalNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.QuotientProjection
 
 /-! # First Three Cech Reduction -/
 

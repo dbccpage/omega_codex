@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.beams.StripDefinitions
-import geometry.cylinder_covering.convexity.SimilarityDefinitions
+import Geometry.CylinderCovering.Beams.StripDefinitions
+import Geometry.CylinderCovering.Convexity.SimilarityDefinitions
 
 namespace OAI
 

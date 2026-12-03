@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.RieszVerticalWeight
-import number_theory.ostmann.zero_density.RectangleGeometry
-import number_theory.ostmann.zero_density.CharacterZeroMultiplicity
+import NumberTheory.Ostmann.ZeroDensity.RieszVerticalWeight
+import NumberTheory.Ostmann.ZeroDensity.RectangleGeometry
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroMultiplicity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedShortLateFloorCertifiedBadProduct
+import Combinatorics.Progressions.Estimates.PreparedShortLateFloorCertifiedBadProduct
 
 namespace OAI
 

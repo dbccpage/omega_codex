@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.ListBitProposal
-import combinatorics.matching_count.complexity.TreeChoiceCosts
-import combinatorics.matching_count.machines.TreeSum
+import Combinatorics.ContingencyTables.Transport.ListBitProposal
+import Combinatorics.MatchingCount.Complexity.TreeChoiceCosts
+import Combinatorics.MatchingCount.Machines.TreeSum
 
 namespace OAI
 

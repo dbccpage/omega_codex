@@ -1,5 +1,5 @@
-import analysis.calculus.current.fiber.Height
-import analysis.pde.dirichlet.Coercivity
+import Analysis.Calculus.Current.Fiber.Height
+import Analysis.PDE.Dirichlet.Coercivity
 
 /-! A uniform lower bound for the spatial fiber Jacobian. -/
 

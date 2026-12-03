@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalChipSource
-import hierarchy.DescentTerminalExteriorHeaders
+import Hierarchy.DescentTerminalChipSource
+import Hierarchy.DescentTerminalExteriorHeaders
 
 namespace OAI
 /-! # Both adjacent dense-word reads lie in the joined private/public file -/

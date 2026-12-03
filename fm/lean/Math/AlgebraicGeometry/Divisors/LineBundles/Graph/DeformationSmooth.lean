@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.section.DeformationChartSmooth
-import algebraic_geometry.divisors.line_bundles.laurent.ProjectionSmooth
-import algebraic_geometry.divisors.line_bundles.smooth.OpenNeighborhoods
-import algebraic_geometry.divisors.line_bundles.graph.Conormal
-import algebraic_geometry.divisors.line_bundles.section.AffineNeighborhoodInside
+import AlgebraicGeometry.Divisors.LineBundles.Section.DeformationChartSmooth
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.ProjectionSmooth
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.OpenNeighborhoods
+import AlgebraicGeometry.Divisors.LineBundles.Graph.Conormal
+import AlgebraicGeometry.Divisors.LineBundles.Section.AffineNeighborhoodInside
 
 /-! # Deformation Smooth -/
 

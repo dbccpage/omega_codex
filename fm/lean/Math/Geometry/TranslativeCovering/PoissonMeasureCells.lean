@@ -1,4 +1,4 @@
-import geometry.translative_covering.CellCounts
+import Geometry.TranslativeCovering.CellCounts
 
 namespace OAI
 

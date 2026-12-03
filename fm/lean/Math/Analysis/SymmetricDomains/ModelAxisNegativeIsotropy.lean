@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.symmetric_domains.PositiveReal
-import analysis.symmetric_domains.PositiveVertexJets
-import analysis.symmetric_domains.Geometry3
-import analysis.symmetric_domains.CompleteGeneratorTraceAd
-import analysis.symmetric_domains.ModelIsotropyCentralShift
+import Analysis.SymmetricDomains.PositiveReal
+import Analysis.SymmetricDomains.PositiveVertexJets
+import Analysis.SymmetricDomains.Geometry3
+import Analysis.SymmetricDomains.CompleteGeneratorTraceAd
+import Analysis.SymmetricDomains.ModelIsotropyCentralShift
 
 namespace OAI
 

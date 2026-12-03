@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEmittedReportTransport
-import computability.border_vnp.DiagonalNativeSavedPlacement
-import computability.border_vnp.DiagonalSparsePlacementEvidence
+import Computability.BorderVNP.DiagonalEmittedReportTransport
+import Computability.BorderVNP.DiagonalNativeSavedPlacement
+import Computability.BorderVNP.DiagonalSparsePlacementEvidence
 
 /-! # Carrying the selected original call and its geometric receipt together -/
 

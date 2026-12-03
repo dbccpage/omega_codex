@@ -1,5 +1,5 @@
-import hierarchy.ProbeConfiguredFormat
-import hierarchy.ProtocolRAMCalendarDeadlineROM
+import Hierarchy.ProbeConfiguredFormat
+import Hierarchy.ProtocolRAMCalendarDeadlineROM
 
 namespace OAI
 /-! # Native packet and discrepancy digits at every scheduled temperature -/

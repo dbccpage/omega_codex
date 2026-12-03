@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.SupportConnectingComponents
+import AlgebraicTopology.Duality.Poincare.SupportConnectingComponents
 
 /-! # Support Connecting Ambient -/
 

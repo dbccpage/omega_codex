@@ -1,4 +1,4 @@
-import combinatorics.square_difference.SievedFourier
+import Combinatorics.SquareDifference.SievedFourier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumMatrixError
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumMatrixError
 
 namespace OAI
 

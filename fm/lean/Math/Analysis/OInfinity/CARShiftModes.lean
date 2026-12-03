@@ -1,4 +1,4 @@
-import analysis.o_infinity.CARCombination
+import Analysis.OInfinity.CARCombination
 
 namespace OAI
 

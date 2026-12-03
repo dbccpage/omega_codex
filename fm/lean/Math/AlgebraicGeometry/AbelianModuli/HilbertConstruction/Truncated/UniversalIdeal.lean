@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.IdealGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.AffineUniversalData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.IdealGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.AffineUniversalData
 
 /-! # Universal Ideal -/
 

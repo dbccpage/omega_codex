@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import category_theory.SheafCohomologyPair
+import CategoryTheory.SheafCohomologyPair
 import Mathlib.Topology.Sheaves.Abelian
 import Mathlib.Topology.Sets.Closeds
 

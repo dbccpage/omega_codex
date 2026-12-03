@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceBoundaryJointMeasurable
+import Analysis.LipschitzHilbert.Trees.SourceBoundaryJointMeasurable
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.UnitTestVector
-import topology.artin_groups.complexes.BottomScalarCycleZero
+import Topology.ArtinGroups.Quivers.UnitTestVector
+import Topology.ArtinGroups.Complexes.BottomScalarCycleZero
 
 namespace OAI
 

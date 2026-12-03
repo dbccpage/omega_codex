@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.OneParameterDerivativeJoint
-import analysis.symmetric_domains.ProjectedJetSequencesNot
+import Analysis.SymmetricDomains.OneParameterDerivativeJoint
+import Analysis.SymmetricDomains.ProjectedJetSequencesNot
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.affine.OpenBoundaryTransport
-import algebraic_geometry.resolution.blowups.boundary.MonomialTerminal
-import algebraic_geometry.resolution.blowups.DifferentialUnitGluing
-import algebraic_geometry.resolution.blowups.global.CenterSmooth
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenBoundaryTransport
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialTerminal
+import AlgebraicGeometry.Resolution.Blowups.DifferentialUnitGluing
+import AlgebraicGeometry.Resolution.Blowups.Global.CenterSmooth
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Monomial Boundary Atlas -/

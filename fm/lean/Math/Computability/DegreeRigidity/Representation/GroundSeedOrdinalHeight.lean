@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.InternalHeightDomains
-import computability.degree_rigidity.constructibility.RelativeConstruction
+import Computability.DegreeRigidity.Constructibility.InternalHeightDomains
+import Computability.DegreeRigidity.Constructibility.RelativeConstruction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Data.List.Permutation
 import Mathlib.Data.Nat.Factors
-import number_theory.ostmann.characters.ShellPrior
+import NumberTheory.Ostmann.Characters.ShellPrior
 
 namespace OAI
 

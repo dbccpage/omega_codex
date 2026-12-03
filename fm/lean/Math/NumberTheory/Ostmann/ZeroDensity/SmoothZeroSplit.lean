@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.InfiniteHighZeroBound
+import NumberTheory.Ostmann.ZeroDensity.InfiniteHighZeroBound
 
 namespace OAI
 

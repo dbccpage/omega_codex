@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.LayerFrontierGeometry
-import probability.benjamini_schramm.LayerFreshSelection
-import probability.unimodular_percolation.splicing.GapCodes
+import Probability.BenjaminiSchramm.LayerFrontierGeometry
+import Probability.BenjaminiSchramm.LayerFreshSelection
+import Probability.UnimodularPercolation.Splicing.GapCodes
 
 namespace OAI
 

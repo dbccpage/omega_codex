@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.CompactPeakRatio
-import analysis.symmetric_domains.ParameterPeakMaximizer
+import Analysis.SymmetricDomains.CompactPeakRatio
+import Analysis.SymmetricDomains.ParameterPeakMaximizer
 
 namespace OAI
 

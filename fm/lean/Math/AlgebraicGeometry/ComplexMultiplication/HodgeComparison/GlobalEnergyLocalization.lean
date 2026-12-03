@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothEnergyCutoff
-import algebraic_geometry.complex_multiplication.hodge_comparison.GradientEnergyNormalization
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothEnergyCutoff
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GradientEnergyNormalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalLocalization
 
 /-! # Global Energy Localization -/
 

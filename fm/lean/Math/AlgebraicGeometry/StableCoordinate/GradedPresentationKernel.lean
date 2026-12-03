@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.ReesCoefficientCriterion
-import algebraic_geometry.stable_coordinate.WeightedInitialKernel
+import AlgebraicGeometry.StableCoordinate.ReesCoefficientCriterion
+import AlgebraicGeometry.StableCoordinate.WeightedInitialKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nikodym.MetricConnection
+import Geometry.Nikodym.MetricConnection
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

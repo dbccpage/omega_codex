@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualAnchorDriftSum
-import combinatorics.uniform_k_server.ActualAnchorPotential
+import Combinatorics.UniformKServer.ActualAnchorDriftSum
+import Combinatorics.UniformKServer.ActualAnchorPotential
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.HighPrefixKernel
+import NumberTheory.Jacobsthal.Probability.HighPrefixKernel
 
 namespace OAI
 

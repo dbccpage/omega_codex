@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.RotationFactorAction
-import group_theory.polycyclic_recognition.geometry.CartanTangentConjugation
-import group_theory.polycyclic_recognition.geometry.FactorExponentialOverlap
-import group_theory.polycyclic_recognition.algebra.NilpotentAlgebraRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.RotationFactorAction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTangentConjugation
+import GroupTheory.PolycyclicRecognition.Geometry.FactorExponentialOverlap
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentAlgebraRepresentation
 
 namespace OAI
 

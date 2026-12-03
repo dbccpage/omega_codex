@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixCodegreeNoiseExit
+import Combinatorics.TriangleRemoval.Tracking.PrefixCodegreeNoiseExit
 
 namespace OAI
 

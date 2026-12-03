@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.RadialTime
-import geometry.rcd.transport.OptimalRadialTime
-import geometry.rcd.harmonic.RadialDensityEnvelope
+import Geometry.RCD.Harmonic.RadialTime
+import Geometry.RCD.Transport.OptimalRadialTime
+import Geometry.RCD.Harmonic.RadialDensityEnvelope
 
 namespace OAI
 

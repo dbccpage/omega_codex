@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatMassShells
-import geometry.rcd.heat.UniformHeatMassIncrement
+import Geometry.RCD.Heat.ScaledHeatMassShells
+import Geometry.RCD.Heat.UniformHeatMassIncrement
 
 namespace OAI
 

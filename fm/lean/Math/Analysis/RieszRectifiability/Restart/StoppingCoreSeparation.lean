@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.CellRegionStopping
+import Analysis.RieszRectifiability.Restart.CellRegionStopping
 
 namespace OAI
 

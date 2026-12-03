@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondSectorChildren
-import number_theory.dirichlet_l.moments.RestrictedSource
+import NumberTheory.DirichletL.Moments.SecondSectorChildren
+import NumberTheory.DirichletL.Moments.RestrictedSource
 
 namespace OAI
 

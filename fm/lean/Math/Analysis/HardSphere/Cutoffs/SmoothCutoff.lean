@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.SmoothMultiplier
+import Analysis.HardSphere.Geometry.SmoothMultiplier
 
 namespace OAI
 

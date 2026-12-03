@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
-import algebra.finitistic.encoding.QuadraticEncoding
-import algebra.finitistic.rectification.RectificationAcyclic
+import Algebra.Finitistic.Encoding.QuadraticEncoding
+import Algebra.Finitistic.Rectification.RectificationAcyclic
 
 namespace OAI
 

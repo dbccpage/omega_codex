@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.AnnularRadii
-import analysis.circle_domains.topology.DisjointCutoffAverages
+import Analysis.CircleDomains.Selection.AnnularRadii
+import Analysis.CircleDomains.Topology.DisjointCutoffAverages
 
 namespace OAI
 

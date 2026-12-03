@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ActualWordSelection
+import NumberTheory.Jacobsthal.Paths.ActualWordSelection
 
 namespace OAI
 

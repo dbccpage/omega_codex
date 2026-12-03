@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeTerminal
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeTerminal
 
 /-! Actual terminal dispatch for the disjoint counting DFS. The retained ambient
 dimension determines the empty-formula count. The nonterminal command is composed

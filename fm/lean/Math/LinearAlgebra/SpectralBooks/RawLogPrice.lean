@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PriceSelection
-import linear_algebra.spectral_books.site_tensor.Nonzero
+import LinearAlgebra.SpectralBooks.PriceSelection
+import LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
 
 /-!
 # Scaled logarithmic prices on finite-site tensor classes

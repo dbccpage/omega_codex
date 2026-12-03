@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.Sequence
-import algebraic_geometry.resolution.blowups.global_blowup.Dimension
+import AlgebraicGeometry.Resolution.Blowups.Global.Sequence
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Dimension
 
 /-! # Unit Sequence -/
 

@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryWordStepResult
-import three_flat.ram.HistoryWordStepStored
-import three_flat.ram.HistoryStageBankArena
+import ThreeFlat.RAM.HistoryWordStepResult
+import ThreeFlat.RAM.HistoryWordStepStored
+import ThreeFlat.RAM.HistoryStageBankArena
 
 namespace OAI
 /-! # Chronological S12/S13 region bounds of the actual selected word stage -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.LogCellBounds
+import NumberTheory.Ostmann.Construction.LogCellBounds
 
 namespace OAI
 

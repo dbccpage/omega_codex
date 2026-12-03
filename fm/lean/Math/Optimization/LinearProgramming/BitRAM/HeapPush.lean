@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.Heap
-import optimization.linear_programming.bit_ram.IndexScript
+import Optimization.LinearProgramming.BitRAM.Heap
+import Optimization.LinearProgramming.BitRAM.IndexScript
 
 /-! Constant-cost immutable list allocation on the physical RAM. -/
 namespace OAI

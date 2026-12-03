@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sources.TorusMoments
+import Analysis.Conductivity.Sources.TorusMoments
 
 namespace OAI
 

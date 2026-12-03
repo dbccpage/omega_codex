@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.DyadicBochnerSmallness
+import Geometry.RCD.Sobolev.DyadicBochnerSmallness
 
 namespace OAI
 

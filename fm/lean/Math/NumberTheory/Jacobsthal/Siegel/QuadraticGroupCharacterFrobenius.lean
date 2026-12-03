@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.ArithFrobIntegerGlobalCongruence
-import number_theory.jacobsthal.siegel.QuadraticEigencharacter
+import NumberTheory.Jacobsthal.Siegel.ArithFrobIntegerGlobalCongruence
+import NumberTheory.Jacobsthal.Siegel.QuadraticEigencharacter
 
 namespace OAI
 

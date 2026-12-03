@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExternalTensorProjectives
-import algebraic_geometry.cycle_class.thom.tor_algebra.RightRestrictionProjectives
-import algebraic_geometry.cycle_class.thom.tor_algebra.TensorRestrictionSquare
-import algebraic_geometry.cycle_class.thom.tor_algebra.ResolutionViaProjectiveRestriction
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExternalTensorProjectives
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.RightRestrictionProjectives
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.TensorRestrictionSquare
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ResolutionViaProjectiveRestriction
 
 /-! # External Tensor Resolution -/
 

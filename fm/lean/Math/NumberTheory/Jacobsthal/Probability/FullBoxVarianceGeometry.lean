@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.FullBoxTotalLength
+import NumberTheory.Jacobsthal.Partitions.FullBoxTotalLength
 
 namespace OAI
 

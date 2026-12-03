@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.BallPacking
-import combinatorics.ramsey.cycle_clique.CertificateModel
-import combinatorics.ramsey.cycle_clique.FiniteGraphs
-import combinatorics.ramsey.cycle_clique.MatrixBits
+import Combinatorics.Ramsey.CycleClique.BallPacking
+import Combinatorics.Ramsey.CycleClique.CertificateModel
+import Combinatorics.Ramsey.CycleClique.FiniteGraphs
+import Combinatorics.Ramsey.CycleClique.MatrixBits
 
 namespace OAI
 

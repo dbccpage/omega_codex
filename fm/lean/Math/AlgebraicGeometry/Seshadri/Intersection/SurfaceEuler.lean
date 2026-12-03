@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.ClosedPushforwardEuler
-import algebraic_geometry.seshadri.cohomology.SurfaceCohomology
-import algebraic_geometry.seshadri.cohomology.SurfaceH0Finite
-import algebraic_geometry.seshadri.cohomology.SurfaceH1Finite
-import algebraic_geometry.seshadri.cohomology.SurfaceH2Finite
+import AlgebraicGeometry.Seshadri.Sheaves.ClosedPushforwardEuler
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceCohomology
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceH0Finite
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceH1Finite
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceH2Finite
 
 namespace OAI
 

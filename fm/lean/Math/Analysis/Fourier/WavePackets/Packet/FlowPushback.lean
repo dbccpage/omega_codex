@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.packet.FlowValues
-import analysis.fourier.wave_packets.packet.FlowBoundary
+import Analysis.Fourier.WavePackets.Packet.FlowValues
+import Analysis.Fourier.WavePackets.Packet.FlowBoundary
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

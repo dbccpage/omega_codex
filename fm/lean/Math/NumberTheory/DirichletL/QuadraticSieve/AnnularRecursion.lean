@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.GcdReduction
+import NumberTheory.DirichletL.QuadraticSieve.GcdReduction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.ParameterBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.ParameterBaseChange
 
 /-! # Subgroup Model -/
 

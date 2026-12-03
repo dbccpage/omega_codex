@@ -1,7 +1,7 @@
-import hierarchy.GridOrderedSources
-import hierarchy.GridDescription
-import hierarchy.GridNativeEvaluator
-import hierarchy.GridApproximationAdvice
+import Hierarchy.GridOrderedSources
+import Hierarchy.GridDescription
+import Hierarchy.GridNativeEvaluator
+import Hierarchy.GridApproximationAdvice
 
 namespace OAI
 /-! # The grid emitter and its selector-independent cost -/

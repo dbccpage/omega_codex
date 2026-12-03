@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.RandomOrbitAlmostSure
+import Probability.InvariantIsing.Pressure.RandomOrbitAlmostSure
 
 namespace OAI
 

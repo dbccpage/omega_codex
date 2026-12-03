@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.WeightedDivergence
+import Analysis.AffineBernstein.WeightedDivergence
 
 namespace OAI
 

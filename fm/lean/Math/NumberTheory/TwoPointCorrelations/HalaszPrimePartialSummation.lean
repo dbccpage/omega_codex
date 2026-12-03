@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszPrimeMass
-import number_theory.two_point_correlations.PrimePartialSummation
+import NumberTheory.TwoPointCorrelations.HalaszPrimeMass
+import NumberTheory.TwoPointCorrelations.PrimePartialSummation
 
 namespace OAI
 

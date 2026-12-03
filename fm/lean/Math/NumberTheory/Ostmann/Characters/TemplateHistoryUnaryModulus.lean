@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryFrequencyLabelsModulus
-import number_theory.ostmann.characters.TemplateHistoryUnaryRegular
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabelsModulus
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnaryRegular
 
 namespace OAI
 

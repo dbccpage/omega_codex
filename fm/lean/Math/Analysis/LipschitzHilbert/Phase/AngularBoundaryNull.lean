@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularCommonTranslation
+import Analysis.LipschitzHilbert.Phase.AngularCommonTranslation
 
 namespace OAI
 

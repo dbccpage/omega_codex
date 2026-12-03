@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoordinateDualHecke
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Spectrum
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SphericalRadial
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryCoordinate
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoordinateDualHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Spectrum
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SphericalRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryCoordinate
 
 /-! # Auxiliary Hecke -/
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.ProtocolRAMCalendarStockOrigin
-import hierarchy.ProtocolRAMCalendarStockTables
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProtocolRAMCalendarStockOrigin
+import Hierarchy.ProtocolRAMCalendarStockTables
 
 namespace OAI
 /-! # Capped stock on the actual fixed chart and its native reserve operands -/

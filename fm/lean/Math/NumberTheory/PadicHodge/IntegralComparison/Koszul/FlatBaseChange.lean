@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.exterior.ContractionBaseChange
-import number_theory.padic_hodge.integral_comparison.exterior.KoszulHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.ContractionBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KoszulHomotopy
 import Mathlib.Algebra.Homology.Additive
-import algebraic_geometry.crystalline.cohomology.IntrinsicScalarExtensionExact
+import AlgebraicGeometry.Crystalline.Cohomology.IntrinsicScalarExtensionExact
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Flat Base Change -/

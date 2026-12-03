@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_boundary.ResidualUpdate
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.ResidualUpdate
 
 /-! # Uniform Incidence Transform -/
 

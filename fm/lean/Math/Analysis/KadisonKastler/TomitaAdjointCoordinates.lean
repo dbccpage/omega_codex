@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaLinearPolarCoordinates
+import Analysis.KadisonKastler.TomitaLinearPolarCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PointFiberTensorLifts
-import algebraic_geometry.abelian_moduli.reference_family.BaseTangentOverlapDerivations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointFiberTensorLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BaseTangentOverlapDerivations
 
 /-! # Point Fiber Tensor Restriction -/
 

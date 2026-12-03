@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PortTables
-import combinatorics.independent_sets.expansion.ExpanderTables
-import combinatorics.independent_sets.expansion.PoweringLazy
-import combinatorics.independent_sets.pcp.Minimum
+import Combinatorics.IndependentSets.Expansion.PortTables
+import Combinatorics.IndependentSets.Expansion.ExpanderTables
+import Combinatorics.IndependentSets.Expansion.PoweringLazy
+import Combinatorics.IndependentSets.PCP.Minimum
 
 namespace OAI
 

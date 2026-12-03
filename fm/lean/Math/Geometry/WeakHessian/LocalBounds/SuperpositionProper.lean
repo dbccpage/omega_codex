@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ContinuousTimeMarginals
-import geometry.weak_hessian.calculus.CompactAnchoredControl
-import geometry.weak_hessian.transport.JoinPlanPolish
+import Geometry.WeakHessian.LocalBounds.ContinuousTimeMarginals
+import Geometry.WeakHessian.Calculus.CompactAnchoredControl
+import Geometry.WeakHessian.Transport.JoinPlanPolish
 
 namespace OAI
 

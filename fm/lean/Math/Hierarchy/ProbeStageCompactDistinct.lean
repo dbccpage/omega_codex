@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageCompactWindow
-import hierarchy.ProbeStagePhysicalEndpoint
+import Hierarchy.ProbeStageCompactWindow
+import Hierarchy.ProbeStagePhysicalEndpoint
 
 namespace OAI
 /-! # Distinct read and write locations of a staged endpoint update -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.FixedFrequencyExpansion
+import NumberTheory.DirichletL.Eisenstein.FixedFrequencyExpansion
 
 namespace OAI
 

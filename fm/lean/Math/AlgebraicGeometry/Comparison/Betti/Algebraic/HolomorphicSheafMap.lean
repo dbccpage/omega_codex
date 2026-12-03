@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.HolomorphicPresheaf
-import algebraic_geometry.comparison.betti.holomorphic.SheafComplex
+import AlgebraicGeometry.Comparison.Betti.Algebraic.HolomorphicPresheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SheafComplex
 
 /-! # Holomorphic Sheaf Map -/
 

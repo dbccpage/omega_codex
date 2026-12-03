@@ -1,5 +1,5 @@
-import hierarchy.ABPFirstCutAvoid
-import hierarchy.GraphContractions
+import Hierarchy.ABPFirstCutAvoid
+import Hierarchy.GraphContractions
 import Mathlib.Data.Fintype.Powerset
 
 namespace OAI

@@ -1,4 +1,4 @@
-import hierarchy.DescentInstalledTreeRead
+import Hierarchy.DescentInstalledTreeRead
 
 namespace OAI
 /-! # All fields of every installed node in an exceptional reset tree -/

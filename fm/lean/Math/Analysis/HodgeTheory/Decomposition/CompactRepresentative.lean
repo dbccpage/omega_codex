@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorRepresentativeAE
-import algebraic_geometry.complex_multiplication.hodge_comparison.CutoffDifferential
+import Analysis.HodgeTheory.Decomposition.VectorRepresentativeAE
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CutoffDifferential
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 /-! # Compact Representative -/

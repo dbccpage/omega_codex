@@ -1,5 +1,5 @@
-import geometry.hyperbolic_groups.MetricHexagon
-import linear_algebra.spectral_books.PriceBlowup
+import Geometry.HyperbolicGroups.MetricHexagon
+import LinearAlgebra.SpectralBooks.PriceBlowup
 
 namespace OAI
 namespace ThreeFlat

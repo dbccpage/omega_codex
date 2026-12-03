@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularDivisorLogTail
-import number_theory.cubic_moment.estimates.DivisorTailScale
-import number_theory.cubic_moment.estimates.UniformCoreBlockMoment
+import NumberTheory.CubicMoment.Angular.AngularDivisorLogTail
+import NumberTheory.CubicMoment.Estimates.DivisorTailScale
+import NumberTheory.CubicMoment.Estimates.UniformCoreBlockMoment
 
 namespace OAI
 

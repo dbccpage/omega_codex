@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMTurnPrefix
-import hierarchy.ProtocolRAMRankGatherCost
-import hierarchy.ProtocolRAMTurnCost
-import hierarchy.TaggedWireOldOperands
+import Hierarchy.ProtocolRAMTurnPrefix
+import Hierarchy.ProtocolRAMRankGatherCost
+import Hierarchy.ProtocolRAMTurnCost
+import Hierarchy.TaggedWireOldOperands
 
 namespace OAI
 /-! # One charged native prefix for original weighted ranks, physical roles and all settled turn seats -/

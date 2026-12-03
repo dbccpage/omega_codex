@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GaussianCompensation
+import NumberTheory.DirichletL.Detector.GaussianCompensation
 
 namespace OAI
 

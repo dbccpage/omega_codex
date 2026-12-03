@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.FirstProduct
-import number_theory.dirichlet_l.prime_rows.Agreement
-import number_theory.dirichlet_l.prime_rows.MarkedExclusions
+import NumberTheory.DirichletL.PrimeRows.FirstProduct
+import NumberTheory.DirichletL.PrimeRows.Agreement
+import NumberTheory.DirichletL.PrimeRows.MarkedExclusions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.MatrixExponentialVelocity
-import number_theory.duke_prime_degree.dynamics.VelocityRootProjection
+import NumberTheory.DukePrimeDegree.Dynamics.MatrixExponentialVelocity
+import NumberTheory.DukePrimeDegree.Dynamics.VelocityRootProjection
 import Mathlib.Data.Matrix.Basis
 import Mathlib.LinearAlgebra.Matrix.Trace
 

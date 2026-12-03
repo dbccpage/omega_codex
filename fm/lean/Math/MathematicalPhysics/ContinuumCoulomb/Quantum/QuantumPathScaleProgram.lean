@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalPathStep
-import mathematical_physics.continuum_coulomb.programs.RationalSumProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalPathStep
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalSumProgram
 
 namespace OAI
 

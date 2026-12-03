@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Bundle
-import algebraic_geometry.divisors.line_bundles.line_bundle.PullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Bundle
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PullbackIso
 
 /-! # Projective Infinity Chart -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.complex.SheafForget
-import algebraic_geometry.divisor_class.chern.manifold.SheafIntegration
-import algebraic_geometry.divisor_class.chern.abelian.ManifoldDeRham
-import algebraic_geometry.divisor_class.chern.AugmentedResolutionComparison
+import AlgebraicGeometry.DivisorClass.Chern.Complex.SheafForget
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.SheafIntegration
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.ManifoldDeRham
+import AlgebraicGeometry.DivisorClass.Chern.AugmentedResolutionComparison
 
 /-! # Manifold Integration -/
 

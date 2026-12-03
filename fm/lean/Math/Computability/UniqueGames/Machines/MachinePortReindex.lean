@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineFixedDivMod
-import computability.unique_games.machines.MachineUnaryAffineAt
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineFixedDivMod
+import Computability.UniqueGames.Machines.MachineUnaryAffineAt
 
 namespace OAI
 

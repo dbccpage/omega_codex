@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.BoundaryMesh
+import MathematicalPhysics.Heisenberg.BoundaryMesh
 
 namespace OAI
 

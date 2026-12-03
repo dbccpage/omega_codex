@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ConnectingExtDegreeTwo
-import algebraic_geometry.divisor_class.chern.sheaf.BoundaryResolution
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingExtDegreeTwo
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.BoundaryResolution
 
 /-! # Boundary Degree Two -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePairDirectoryModel
+import Computability.BorderVNP.CubePairDirectoryModel
 
 /-! # Native digit scan for an ordered label pair
 

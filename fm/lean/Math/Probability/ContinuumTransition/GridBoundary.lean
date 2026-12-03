@@ -1,4 +1,4 @@
-import probability.continuum_transition.KacGrid
+import Probability.ContinuumTransition.KacGrid
 
 namespace OAI
 

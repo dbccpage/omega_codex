@@ -1,9 +1,9 @@
 import Mathlib.Tactic.Linarith
-import number_theory.catalan.analysis.ManuscriptNormLogPGroup023
-import number_theory.catalan.analysis.ManuscriptNormLogPGroup024
-import number_theory.catalan.analysis.ManuscriptNormLogPGroup025
-import number_theory.catalan.analysis.ManuscriptNormLogPGroup026
-import number_theory.catalan.estimates.ManuscriptCaseOneX4PointRounding
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogPGroup023
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogPGroup024
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogPGroup025
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogPGroup026
+import NumberTheory.Catalan.Estimates.ManuscriptCaseOneX4PointRounding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.OverGeneratorRestriction
-import algebraic_geometry.sheaf_cohomology.projective.FrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.OverGeneratorRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.FrameSections
 
 /-! # Framed Local Hom -/
 

@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.sphere.layout.Sharing
-import linear_algebra.matrix_exponent.sphere.footprint.Load
-import linear_algebra.matrix_exponent.sphere.order.Hub
-import linear_algebra.matrix_exponent.sphere.surface.Pull
-import linear_algebra.matrix_exponent.sphere.layout.Angular
-import linear_algebra.matrix_exponent.sphere.layout.Squares
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Sharing
+import LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
+import LinearAlgebra.MatrixExponent.Sphere.Order.Hub
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Angular
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
 
 /-!
 # Finite keys for the motion history

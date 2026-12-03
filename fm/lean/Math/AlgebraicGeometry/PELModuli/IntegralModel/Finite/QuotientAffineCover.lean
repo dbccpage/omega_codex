@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.Invariant
+import AlgebraicGeometry.Quotients.FiniteDescent.Invariant
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-! # Quotient Affine Cover -/

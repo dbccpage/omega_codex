@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafSuccessorCode
+import Computability.VPVNP.PairSimulationLeafSuccessorCode
 
 /-!
 # Successor fields in the serialized incident buffer

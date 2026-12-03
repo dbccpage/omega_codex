@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.RouteFrozen
-import analysis.hard_sphere.comparison.ActualOutside
+import Analysis.HardSphere.Bridges.RouteFrozen
+import Analysis.HardSphere.Comparison.ActualOutside
 
 namespace OAI
 

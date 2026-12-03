@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.CoordinateFieldApply
+import Analysis.SymmetricDomains.CoordinateFieldApply
 
 namespace OAI
 

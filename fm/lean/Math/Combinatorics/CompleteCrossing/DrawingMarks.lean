@@ -1,13 +1,13 @@
-import combinatorics.complete_crossing.Drawing
-import combinatorics.crossing.AffineSubdivisionRefinement
-import combinatorics.crossing.DrawingEdgeWalkTrace
-import combinatorics.crossing.EmbeddedGraphPaths
-import combinatorics.crossing.GraphSequenceWalk
-import combinatorics.crossing.OrderedAffineSubdivision
-import combinatorics.crossing.OrderedKnotCover
-import combinatorics.crossing.PathSubarc
-import combinatorics.crossing.SortedMarkedParameters
-import combinatorics.crossing.SubdivisionSegments
+import Combinatorics.CompleteCrossing.Drawing
+import Combinatorics.Crossing.AffineSubdivisionRefinement
+import Combinatorics.Crossing.DrawingEdgeWalkTrace
+import Combinatorics.Crossing.EmbeddedGraphPaths
+import Combinatorics.Crossing.GraphSequenceWalk
+import Combinatorics.Crossing.OrderedAffineSubdivision
+import Combinatorics.Crossing.OrderedKnotCover
+import Combinatorics.Crossing.PathSubarc
+import Combinatorics.Crossing.SortedMarkedParameters
+import Combinatorics.Crossing.SubdivisionSegments
 
 namespace OAI
 

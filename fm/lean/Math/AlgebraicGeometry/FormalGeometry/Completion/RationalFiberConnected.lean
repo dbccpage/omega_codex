@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.NormalizationFiberConnected
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizationFiberConnected
 
 /-! # Rational Fiber Connected -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.GnomonicCap
-import measure_theory.falconer.angular.SphereRotations
+import MeasureTheory.Falconer.Angular.GnomonicCap
+import MeasureTheory.Falconer.Angular.SphereRotations
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 namespace OAI

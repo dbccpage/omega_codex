@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.FiberDisintegrate
+import Analysis.HardSphere.Conditioning.FiberDisintegrate
 
 namespace OAI
 

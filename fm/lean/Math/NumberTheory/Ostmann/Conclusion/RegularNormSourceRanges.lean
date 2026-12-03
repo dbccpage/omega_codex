@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightCounts
-import number_theory.ostmann.construction.SourceAssignmentSupportCells
-import number_theory.ostmann.construction.SourceRangeSeparation
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightCounts
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupportCells
+import NumberTheory.Ostmann.Construction.SourceRangeSeparation
 
 namespace OAI
 

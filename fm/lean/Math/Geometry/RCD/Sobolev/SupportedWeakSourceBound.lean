@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeakSourceGradientBound
+import Geometry.RCD.Sobolev.WeakSourceGradientBound
 
 namespace OAI
 

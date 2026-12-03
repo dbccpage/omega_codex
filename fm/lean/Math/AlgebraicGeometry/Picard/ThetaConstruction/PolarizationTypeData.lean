@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.DefinitionsIntegral
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlternatingPolarization
+import AlgebraicGeometry.Picard.ThetaConstruction.DefinitionsIntegral
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlternatingPolarization
 
 /-! # Polarization Type Data -/
 

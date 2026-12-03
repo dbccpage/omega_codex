@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.DegreeCover
+import Computability.DirectedFeedback.Games.DegreeCover
 
 namespace OAI
 

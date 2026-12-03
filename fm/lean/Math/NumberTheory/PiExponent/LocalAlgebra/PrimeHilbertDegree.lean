@@ -3,7 +3,7 @@ import Mathlib.Analysis.Normed.Group.Rat
 import Mathlib.Analysis.Polynomial.Basic
 import Mathlib.RingTheory.Ideal.Prime
 import Mathlib.Tactic
-import number_theory.pi_exponent.local_algebra.QuotientSections
+import NumberTheory.PiExponent.LocalAlgebra.QuotientSections
 
 namespace OAI
 

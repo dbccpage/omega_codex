@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSelectedSymmetrization
-import number_theory.ostmann.arithmetic.MovingOriginalPhaseStatisticBound
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedSymmetrization
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalPhaseStatisticBound
 
 namespace OAI
 

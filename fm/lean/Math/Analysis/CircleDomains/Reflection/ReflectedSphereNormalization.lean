@@ -1,6 +1,6 @@
-import analysis.circle_domains.reflection.ReflectedLimitHolomorphic
-import analysis.circle_domains.topology.PlaneHomeomorphFromSphere
-import analysis.circle_domains.modulus.MobiusNormalization
+import Analysis.CircleDomains.Reflection.ReflectedLimitHolomorphic
+import Analysis.CircleDomains.Topology.PlaneHomeomorphFromSphere
+import Analysis.CircleDomains.Modulus.MobiusNormalization
 
 namespace OAI
 

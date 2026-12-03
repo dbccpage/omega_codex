@@ -1,5 +1,5 @@
-import hierarchy.DescentOverlapRAM
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentOverlapRAM
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Changing lane width on all reset actor sheets in one paid pass -/

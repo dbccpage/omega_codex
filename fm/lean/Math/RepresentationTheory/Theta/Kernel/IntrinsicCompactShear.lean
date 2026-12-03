@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicCompactFrameComparison
-import representation_theory.theta.kernel.IntrinsicPositionMatrices
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactFrameComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicPositionMatrices
 
 /-! # Intrinsic Compact Shear -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.CanonicalDensityFourier
+import Combinatorics.Progressions.Fourier.CanonicalDensityFourier
 
 namespace OAI
 

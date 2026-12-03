@@ -1,4 +1,4 @@
-import probability.signed_sweeps.SpectralGap
+import Probability.SignedSweeps.SpectralGap
 
 namespace OAI
 

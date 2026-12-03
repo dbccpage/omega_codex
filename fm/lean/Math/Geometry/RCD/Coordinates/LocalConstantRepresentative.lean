@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.OpenRegularCutoff
-import geometry.rcd.sobolev.FiniteEnergyRepresentatives
+import Geometry.RCD.Coordinates.OpenRegularCutoff
+import Geometry.RCD.Sobolev.FiniteEnergyRepresentatives
 
 namespace OAI
 

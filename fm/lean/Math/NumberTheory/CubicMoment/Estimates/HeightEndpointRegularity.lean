@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SharpHeightMultiplier
-import number_theory.cubic_moment.estimates.HeightBilinearValue
+import NumberTheory.CubicMoment.Estimates.SharpHeightMultiplier
+import NumberTheory.CubicMoment.Estimates.HeightBilinearValue
 
 namespace OAI
 

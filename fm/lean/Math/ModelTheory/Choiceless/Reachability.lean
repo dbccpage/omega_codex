@@ -1,4 +1,4 @@
-import model_theory.choiceless.Interpretations
+import ModelTheory.Choiceless.Interpretations
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentObservedHardware
-import hierarchy.DescentResetTraffic
+import Hierarchy.DescentObservedHardware
+import Hierarchy.DescentResetTraffic
 
 namespace OAI
 /-! # Convert the account of an actual marked bit into unit-width physical wiring -/

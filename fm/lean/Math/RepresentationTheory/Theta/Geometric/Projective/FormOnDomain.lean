@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.PeriodTests
-import representation_theory.theta.geometric.SmoothPullbackFaithfulness
+import RepresentationTheory.Theta.Geometric.Projective.PeriodTests
+import RepresentationTheory.Theta.Geometric.SmoothPullbackFaithfulness
 
 /-! # Form On Domain -/
 

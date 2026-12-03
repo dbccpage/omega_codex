@@ -1,7 +1,7 @@
-import hierarchy.TaggedDigitValues
-import hierarchy.TaggedRadixOrder
-import hierarchy.TaggedSortedKeys
-import hierarchy.TaggedStableObservations
+import Hierarchy.TaggedDigitValues
+import Hierarchy.TaggedRadixOrder
+import Hierarchy.TaggedSortedKeys
+import Hierarchy.TaggedStableObservations
 
 namespace OAI
 /-! # Refining the numerical key from digit observations of canonical words -/

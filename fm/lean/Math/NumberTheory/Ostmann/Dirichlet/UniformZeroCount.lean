@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.primes.DirichletZeroPenalty
-import number_theory.ostmann.dirichlet.GrowthIntegral
-import number_theory.ostmann.dirichlet.LocalZeroCount
+import NumberTheory.Jacobsthal.Primes.DirichletZeroPenalty
+import NumberTheory.Ostmann.Dirichlet.GrowthIntegral
+import NumberTheory.Ostmann.Dirichlet.LocalZeroCount
 
 namespace OAI
 

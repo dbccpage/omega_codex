@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.JointAffineL1Parameter
+import Combinatorics.Progressions.Lattices.JointAffineL1Parameter
 
 namespace OAI
 

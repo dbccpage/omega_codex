@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorBlockProgram
-import computability.vpvnp.CompressorSelectorGroupPost
-import computability.vpvnp.PairSimulationSelectorStart
-import computability.vpvnp.PairSimulationWorkspaceSelectorInterval
+import Computability.VPVNP.CompressorBlockProgram
+import Computability.VPVNP.CompressorSelectorGroupPost
+import Computability.VPVNP.PairSimulationSelectorStart
+import Computability.VPVNP.PairSimulationWorkspaceSelectorInterval
 
 /-! # The selected term packet at its physical workspace boundary
 

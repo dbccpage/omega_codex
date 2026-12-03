@@ -1,6 +1,6 @@
-import algebraic_geometry.cycles.functoriality.CompactDiagram
-import algebraic_geometry.cycles.functoriality.BoundaryContainment
-import algebraic_geometry.cycles.functoriality.IntrinsicCompactDegree
+import AlgebraicGeometry.Cycles.Functoriality.CompactDiagram
+import AlgebraicGeometry.Cycles.Functoriality.BoundaryContainment
+import AlgebraicGeometry.Cycles.Functoriality.IntrinsicCompactDegree
 
 /-! # Compact Compatibility -/
 

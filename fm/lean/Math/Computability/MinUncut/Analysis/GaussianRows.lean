@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.OuterRemainder
-import computability.min_uncut.estimates.RowListBridge
+import Computability.MinUncut.Estimates.OuterRemainder
+import Computability.MinUncut.Estimates.RowListBridge
 
 namespace OAI
 

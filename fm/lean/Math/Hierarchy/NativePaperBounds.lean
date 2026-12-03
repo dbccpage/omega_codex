@@ -1,6 +1,6 @@
-import hierarchy.FlatDiagonal
-import hierarchy.SeparationFromFlats
-import hierarchy.SquareDivisionExponent
+import Hierarchy.FlatDiagonal
+import Hierarchy.SeparationFromFlats
+import Hierarchy.SquareDivisionExponent
 
 namespace OAI
 /-! # Arithmetic consequences of the three constructions of the flat argument -/

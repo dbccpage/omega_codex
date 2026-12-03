@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.currents.CountableTests
+import Geometry.IntegralFillings.Currents.CountableTests
 
 namespace OAI
 

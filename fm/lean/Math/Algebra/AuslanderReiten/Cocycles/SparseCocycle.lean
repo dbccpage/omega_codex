@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.algebras.TMultiplication
-import algebra.auslander_reiten.cocycles.SparseParity
+import Algebra.AuslanderReiten.Algebras.TMultiplication
+import Algebra.AuslanderReiten.Cocycles.SparseParity
 
 namespace OAI
 

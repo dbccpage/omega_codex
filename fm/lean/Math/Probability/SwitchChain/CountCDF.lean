@@ -1,4 +1,4 @@
-import probability.switch_chain.CountCoupling
+import Probability.SwitchChain.CountCoupling
 
 namespace OAI
 

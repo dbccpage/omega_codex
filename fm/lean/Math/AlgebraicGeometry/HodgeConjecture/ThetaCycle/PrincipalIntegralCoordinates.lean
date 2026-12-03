@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.LatticeCoefficientBounds
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalColumnBounds
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalBallCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.LatticeCoefficientBounds
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalColumnBounds
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalBallCoordinates
 
 /-! # Principal Integral Coordinates -/
 

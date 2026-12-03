@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Partitions
+import Combinatorics.ThinTrees.Partitions
 
 namespace OAI
 

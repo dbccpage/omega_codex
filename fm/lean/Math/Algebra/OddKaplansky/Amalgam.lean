@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.Diagrams
+import Algebra.OddKaplansky.Diagrams
 
 namespace OAI
 

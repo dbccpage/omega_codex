@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.Model
-import combinatorics.sharp_ramsey.geometry.SpanPairLine
+import Combinatorics.SharpRamsey.Model
+import Combinatorics.SharpRamsey.Geometry.SpanPairLine
 
 namespace OAI
 

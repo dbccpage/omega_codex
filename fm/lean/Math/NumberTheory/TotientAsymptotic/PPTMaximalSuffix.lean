@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTTrivialFibers
+import NumberTheory.TotientAsymptotic.PPTTrivialFibers
 
 namespace OAI
 

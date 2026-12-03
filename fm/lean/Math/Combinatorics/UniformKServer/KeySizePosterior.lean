@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.HiddenFlow
-import combinatorics.uniform_k_server.KeySizeTracker
+import Combinatorics.UniformKServer.HiddenFlow
+import Combinatorics.UniformKServer.KeySizeTracker
 
 namespace OAI
 

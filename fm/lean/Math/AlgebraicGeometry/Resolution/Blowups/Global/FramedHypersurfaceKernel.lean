@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.affine.BlowupClosedKernel
-import algebraic_geometry.resolution.blowups.global_blowup.StrictComparison
-import algebraic_geometry.resolution.blowups.global_controlled.BaseChangeCharts
-import algebraic_geometry.resolution.blowups.ClosedCarrierCenters
-import algebraic_geometry.resolution.blowups.affine.ComplexNaturality
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupClosedKernel
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.StrictComparison
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.BaseChangeCharts
+import AlgebraicGeometry.Resolution.Blowups.ClosedCarrierCenters
+import AlgebraicGeometry.Resolution.Blowups.Affine.ComplexNaturality
 
 /-! # Framed Hypersurface Kernel -/
 

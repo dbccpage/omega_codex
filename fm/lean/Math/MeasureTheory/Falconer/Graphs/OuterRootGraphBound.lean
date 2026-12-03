@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.OuterChildProfileBound
-import measure_theory.falconer.estimates.OuterRootEquation21
-import measure_theory.falconer.estimates.ActualDistanceEquation12
+import MeasureTheory.Falconer.Estimates.OuterChildProfileBound
+import MeasureTheory.Falconer.Estimates.OuterRootEquation21
+import MeasureTheory.Falconer.Estimates.ActualDistanceEquation12
 
 namespace OAI
 

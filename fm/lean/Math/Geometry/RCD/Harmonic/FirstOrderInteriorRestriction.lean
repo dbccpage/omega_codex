@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderLocalization
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Harmonic.FirstOrderLocalization
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

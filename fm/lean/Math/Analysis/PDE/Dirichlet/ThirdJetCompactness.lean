@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.closed.JetCompactness
-import analysis.pde.dirichlet.LocalJetCompactness
-import analysis.pde.dirichlet.LocalSolutionLimit
+import Analysis.PDE.Dirichlet.Closed.JetCompactness
+import Analysis.PDE.Dirichlet.LocalJetCompactness
+import Analysis.PDE.Dirichlet.LocalSolutionLimit
 
 open Set Metric Filter
 open scoped Topology

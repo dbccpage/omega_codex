@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialFixedJet
-import geometry.taming_compatibility.differential_forms.RadialErrorSources
+import Geometry.TamingCompatibility.DifferentialForms.RadialFixedJet
+import Geometry.TamingCompatibility.DifferentialForms.RadialErrorSources
 
 namespace OAI
 

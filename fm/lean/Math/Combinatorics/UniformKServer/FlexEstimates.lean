@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RankData
-import combinatorics.uniform_k_server.FineCaps
+import Combinatorics.UniformKServer.RankData
+import Combinatorics.UniformKServer.FineCaps
 
 namespace OAI
 

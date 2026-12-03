@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.SmoothAnnularCellComparison
+import Analysis.RieszRectifiability.Nets.SmoothAnnularCellComparison
 
 namespace OAI
 

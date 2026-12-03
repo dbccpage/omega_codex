@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeDPRepresentation
-import combinatorics.matching_count.machines.TreeClippedRun
-import combinatorics.matching_count.sampling.ClippedEnvelope
+import Combinatorics.MatchingCount.Sampling.TreeDPRepresentation
+import Combinatorics.MatchingCount.Machines.TreeClippedRun
+import Combinatorics.MatchingCount.Sampling.ClippedEnvelope
 
 namespace OAI
 

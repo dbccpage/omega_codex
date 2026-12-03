@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.SmoothIntersection
-import algebraic_geometry.cycle_class.thom.IntrinsicIrreducibleIntersection
-import algebraic_geometry.cycle_class.thom.ReducedLocalIntersection
+import AlgebraicGeometry.CycleClass.Thom.SmoothIntersection
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicIrreducibleIntersection
+import AlgebraicGeometry.CycleClass.Thom.ReducedLocalIntersection
 
 /-! # Smooth Serre Intersection -/
 

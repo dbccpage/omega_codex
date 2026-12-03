@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.CommonPrimeMass
-import number_theory.totient_asymptotic.RemovePrimeFactor
-import number_theory.totient_asymptotic.LargestPrimeCofactor
+import NumberTheory.TotientAsymptotic.CommonPrimeMass
+import NumberTheory.TotientAsymptotic.RemovePrimeFactor
+import NumberTheory.TotientAsymptotic.LargestPrimeCofactor
 
 namespace OAI
 

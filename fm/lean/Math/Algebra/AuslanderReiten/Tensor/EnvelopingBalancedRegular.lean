@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.EnvelopingBalancedMap
+import Algebra.AuslanderReiten.Tensor.EnvelopingBalancedMap
 
 namespace OAI
 

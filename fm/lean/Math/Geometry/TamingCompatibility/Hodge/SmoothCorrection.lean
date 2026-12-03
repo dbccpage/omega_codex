@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.currents.UnitMeasureBound
-import geometry.taming_compatibility.differential_forms.SmoothGeometricInverse
+import Geometry.TamingCompatibility.Currents.UnitMeasureBound
+import Geometry.TamingCompatibility.DifferentialForms.SmoothGeometricInverse
 
 namespace OAI
 

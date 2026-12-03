@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorBounds
-import computability.near_square_root.InterchangeRecurrence
+import Computability.NearSquareRoot.ScheduleGeneratorBounds
+import Computability.NearSquareRoot.InterchangeRecurrence
 
 /-! # Effective choice of a contracting interchange arity -/
 

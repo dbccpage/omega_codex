@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.TerminalDerivative
+import Probability.SphericalField.Heat.TerminalDerivative
 
 namespace OAI
 

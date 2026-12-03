@@ -1,4 +1,4 @@
-import computability.mean_payoff.ErrorBounds
+import Computability.MeanPayoff.ErrorBounds
 
 namespace OAI
 

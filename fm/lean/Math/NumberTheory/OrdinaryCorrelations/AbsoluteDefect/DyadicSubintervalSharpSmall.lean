@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicWeightRemoval
-import number_theory.ordinary_correlations.absolute_defect.LogBorderCard
-import number_theory.ordinary_correlations.absolute_defect.SharpWindowIocAdd
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicWeightRemoval
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LogBorderCard
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SharpWindowIocAdd
 
 namespace OAI
 

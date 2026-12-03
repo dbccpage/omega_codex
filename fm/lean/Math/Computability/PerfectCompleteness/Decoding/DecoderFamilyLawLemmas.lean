@@ -1,5 +1,5 @@
-import computability.perfect_completeness.algebra.DecoderRankSplit
-import computability.perfect_completeness.foundations.ProjectedFiberSquare
+import Computability.PerfectCompleteness.Algebra.DecoderRankSplit
+import Computability.PerfectCompleteness.Foundations.ProjectedFiberSquare
 
 namespace OAI
 

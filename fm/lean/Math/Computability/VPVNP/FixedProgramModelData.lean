@@ -1,7 +1,7 @@
-import computability.vpvnp.FixedNativeProgram
-import computability.vpvnp.LiveProgramAdviceCapacity
-import computability.vpvnp.EvaluatorProgramRawInput
-import computability.vpvnp.RAMTapePhysicalHalting
+import Computability.VPVNP.FixedNativeProgram
+import Computability.VPVNP.LiveProgramAdviceCapacity
+import Computability.VPVNP.EvaluatorProgramRawInput
+import Computability.VPVNP.RAMTapePhysicalHalting
 
 /-!
 # The shared advice and paths of the fixed diagonal program

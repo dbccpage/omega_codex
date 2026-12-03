@@ -1,5 +1,5 @@
-import analysis.pde.concentration.input.Density
-import analysis.pde.concentration.SectorCutoffs
+import Analysis.PDE.Concentration.Input.Density
+import Analysis.PDE.Concentration.SectorCutoffs
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

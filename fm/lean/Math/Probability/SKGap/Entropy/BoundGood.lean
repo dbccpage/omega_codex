@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.entropy.ParameterMapWeight
-import probability.sk_gap.gaussian.SquareTail2
+import Probability.SKGap.Entropy.ParameterMapWeight
+import Probability.SKGap.Gaussian.SquareTail2
 
 namespace OAI
 

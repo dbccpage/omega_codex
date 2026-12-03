@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarHardware
+import Hierarchy.ProtocolRAMCalendarHardware
 
 namespace OAI
 /-! # Linear-time accounting for the concrete strata, histograms and settlement -/

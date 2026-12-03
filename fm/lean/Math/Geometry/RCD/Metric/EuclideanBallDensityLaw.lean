@@ -1,6 +1,6 @@
-import geometry.rcd.metric.EuclideanBallDensity
-import geometry.rcd.metric.DensityLawSupport
-import geometry.rcd.metric.TranslatedDensityLaw
+import Geometry.RCD.Metric.EuclideanBallDensity
+import Geometry.RCD.Metric.DensityLawSupport
+import Geometry.RCD.Metric.TranslatedDensityLaw
 
 namespace OAI
 

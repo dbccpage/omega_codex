@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateTerminalUnitRoot
+import NumberTheory.Ostmann.Characters.TemplateTerminalUnitRoot
 
 namespace OAI
 

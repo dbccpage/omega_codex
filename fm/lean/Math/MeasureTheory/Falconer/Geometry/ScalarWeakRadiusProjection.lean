@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.ScalarBoundedProjection
-import measure_theory.falconer.geometry.ScalarMaxRatioProjection
-import measure_theory.falconer.estimates.ScalarRatioFamily
+import MeasureTheory.Falconer.Geometry.ScalarBoundedProjection
+import MeasureTheory.Falconer.Geometry.ScalarMaxRatioProjection
+import MeasureTheory.Falconer.Estimates.ScalarRatioFamily
 
 namespace OAI
 

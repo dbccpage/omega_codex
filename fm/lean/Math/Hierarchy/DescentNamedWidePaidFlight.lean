@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedWidePaidHistory
-import hierarchy.DescentTerminalObservedFlight
+import Hierarchy.DescentNamedWidePaidHistory
+import Hierarchy.DescentTerminalObservedFlight
 
 namespace OAI
 /-! # Flight observations from the actual counted, relocated and contracted paid terminal input -/

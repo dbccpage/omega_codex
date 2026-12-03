@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakSprinklingCost
-import probability.benjamini_schramm.RestrictedMomentHolder
+import Probability.BenjaminiSchramm.PeakSprinklingCost
+import Probability.BenjaminiSchramm.RestrictedMomentHolder
 
 namespace OAI
 

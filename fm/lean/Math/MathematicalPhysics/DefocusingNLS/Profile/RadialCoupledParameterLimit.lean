@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialCoupledParameterBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoupledParameterBound
 import Mathlib.Topology.MetricSpace.UniformConvergence
 
 namespace OAI

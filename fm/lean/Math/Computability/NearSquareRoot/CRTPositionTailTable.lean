@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionDescriptor
-import computability.near_square_root.CRTPositionTailFold
+import Computability.NearSquareRoot.CRTPositionDescriptor
+import Computability.NearSquareRoot.CRTPositionTailFold
 
 /-! # Computing the bulk restriction and its remaining individual exchanges
 

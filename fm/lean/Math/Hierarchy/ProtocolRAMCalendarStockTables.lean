@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStockActual
-import hierarchy.ProtocolRAMCalendarOccurrenceFormat
+import Hierarchy.ProtocolRAMCalendarStockActual
+import Hierarchy.ProtocolRAMCalendarOccurrenceFormat
 
 namespace OAI
 /-! # Stock-step ports and half-table words from the original public tape -/

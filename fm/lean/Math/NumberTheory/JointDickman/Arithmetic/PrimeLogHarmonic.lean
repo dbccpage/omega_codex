@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.MonotoneSumComparison
-import number_theory.joint_dickman.amplification.GcdReciprocalMean
+import NumberTheory.JointDickman.Amplification.MonotoneSumComparison
+import NumberTheory.JointDickman.Amplification.GcdReciprocalMean
 import Mathlib.NumberTheory.Chebyshev
 
 namespace OAI

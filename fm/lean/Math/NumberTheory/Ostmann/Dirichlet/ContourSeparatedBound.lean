@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.ContourZeroSet
+import NumberTheory.Ostmann.Dirichlet.ContourZeroSet
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.collision.CollisionConservation
-import mathematical_physics.boltzmann.collision.CollisionDissipation
-import mathematical_physics.boltzmann.compactness.KineticDensityMeasurable
+import MathematicalPhysics.Boltzmann.Collision.CollisionConservation
+import MathematicalPhysics.Boltzmann.Collision.CollisionDissipation
+import MathematicalPhysics.Boltzmann.Compactness.KineticDensityMeasurable
 
 namespace OAI
 

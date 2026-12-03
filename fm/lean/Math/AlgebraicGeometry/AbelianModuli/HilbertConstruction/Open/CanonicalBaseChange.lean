@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ChangeOfLeftAdjoint
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.BaseChangeMate
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.BaseChangeMateIdentification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ChangeOfLeftAdjoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.BaseChangeMate
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.BaseChangeMateIdentification
 
 /-! # Canonical Base Change -/
 

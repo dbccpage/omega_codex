@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.ContinuousOnShiftRpow
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ContinuousOnShiftRpow
 
 namespace OAI
 

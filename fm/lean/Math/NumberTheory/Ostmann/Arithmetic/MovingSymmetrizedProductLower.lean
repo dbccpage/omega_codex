@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedBulkSupport
-import number_theory.ostmann.arithmetic.MovingFullHarmonicCost
+import NumberTheory.Ostmann.Construction.SelectedBulkSupport
+import NumberTheory.Ostmann.Arithmetic.MovingFullHarmonicCost
 
 namespace OAI
 

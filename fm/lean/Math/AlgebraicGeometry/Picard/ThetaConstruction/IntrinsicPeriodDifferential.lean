@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.PeriodModel
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Maps
-import algebraic_geometry.complex_points.analytic.IntrinsicDerivativeScalars
+import AlgebraicGeometry.Picard.ThetaConstruction.PeriodModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Maps
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicDerivativeScalars
 
 /-! # Intrinsic Period Differential -/
 

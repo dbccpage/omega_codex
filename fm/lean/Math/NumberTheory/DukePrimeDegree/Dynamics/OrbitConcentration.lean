@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.OrbitSupport
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitSupport
 
 namespace OAI
 

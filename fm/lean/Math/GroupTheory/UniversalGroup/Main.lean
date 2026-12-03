@@ -1,4 +1,4 @@
-import group_theory.universal_group.UniverseTransport
+import GroupTheory.UniversalGroup.UniverseTransport
 
 namespace OAI
 

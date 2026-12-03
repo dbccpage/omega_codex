@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import analysis.laughlin.finite_flux.ComputeLDL050511
-import analysis.laughlin.finite_flux.ComputeLDL11
+import Analysis.Laughlin.FiniteFlux.ComputeLDL050511
+import Analysis.Laughlin.FiniteFlux.ComputeLDL11
 
 namespace OAI
 

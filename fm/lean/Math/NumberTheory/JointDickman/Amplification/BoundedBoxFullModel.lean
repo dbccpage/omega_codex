@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.GeometricFullModel
-import number_theory.joint_dickman.amplification.WeightedGeometricError
+import NumberTheory.JointDickman.Amplification.GeometricFullModel
+import NumberTheory.JointDickman.Amplification.WeightedGeometricError
 
 namespace OAI
 

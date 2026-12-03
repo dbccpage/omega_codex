@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.SectionPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.Transitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.SectionPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.Transitions
 
 /-! # Pulled Back Frame Units -/
 

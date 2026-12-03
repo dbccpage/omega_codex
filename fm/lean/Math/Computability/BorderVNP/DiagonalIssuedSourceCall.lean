@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveOwnedReportSource
-import computability.border_vnp.DiagonalPositiveReportMap
+import Computability.BorderVNP.DiagonalPositiveOwnedReportSource
+import Computability.BorderVNP.DiagonalPositiveReportMap
 
 /-! # Issue the actual sparse dispatch from its returned logical inputs -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.SheafificationBasis
+import AlgebraicGeometry.Comparison.Betti.SheafificationBasis
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.Free
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Localization
 

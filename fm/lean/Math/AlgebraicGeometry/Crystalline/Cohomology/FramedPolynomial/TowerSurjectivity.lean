@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.StructureSections
-import algebraic_geometry.crystalline.cohomology.SheafInjectives
-import algebraic_geometry.crystalline.cohomology.SheafInjective
-import algebraic_geometry.crystalline.cohomology.PDInverseLimitExact
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.StructureSections
+import AlgebraicGeometry.Crystalline.Cohomology.SheafInjectives
+import AlgebraicGeometry.Crystalline.Cohomology.SheafInjective
+import AlgebraicGeometry.Crystalline.Cohomology.PDInverseLimitExact
 
 /-! # Tower Surjectivity -/
 

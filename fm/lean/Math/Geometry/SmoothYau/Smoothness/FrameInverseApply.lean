@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.NormalFamilyPhase
-import geometry.smooth_yau.geometry.ActualMetricSuperpositionSmallBall
+import Geometry.SmoothYau.Estimates.NormalFamilyPhase
+import Geometry.SmoothYau.Geometry.ActualMetricSuperpositionSmallBall
 
 namespace OAI
 

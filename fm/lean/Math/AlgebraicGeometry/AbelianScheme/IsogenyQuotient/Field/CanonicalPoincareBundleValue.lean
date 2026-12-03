@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PoincareWeilFrames
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TorsionValueComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ZeroScalarFrame
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SliceIdentityUnits
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PoincareWeilFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TorsionValueComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ZeroScalarFrame
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SliceIdentityUnits
 
 /-! # Canonical Poincare Bundle Value -/
 

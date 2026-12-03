@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.CompositeAngle
+import Probability.LogConcave.Numerics.CompositeAngle
 
 namespace OAI
 

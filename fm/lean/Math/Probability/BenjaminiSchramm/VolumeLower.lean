@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.ProbabilityLower
-import probability.benjamini_schramm.OperatorSusceptibility
+import Probability.BenjaminiSchramm.ProbabilityLower
+import Probability.BenjaminiSchramm.OperatorSusceptibility
 
 namespace OAI
 

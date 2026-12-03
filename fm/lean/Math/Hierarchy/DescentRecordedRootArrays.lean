@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedRootSnapshot
-import hierarchy.DescentResetStemClosedStencil
+import Hierarchy.DescentRecordedRootSnapshot
+import Hierarchy.DescentResetStemClosedStencil
 
 namespace OAI
 /-! # Original fallback arrays from the recorded signed receiver -/

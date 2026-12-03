@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.MellinPoisson
+import NumberTheory.DirichletL.Detector.MellinPoisson
 
 namespace OAI
 

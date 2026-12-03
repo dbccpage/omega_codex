@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.EdgeProducts
+import Combinatorics.MatchingPSD.EdgeProducts
 
 namespace OAI
 

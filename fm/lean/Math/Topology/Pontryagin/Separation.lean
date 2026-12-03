@@ -1,4 +1,4 @@
-import topology.pontryagin.Bochner
+import Topology.Pontryagin.Bochner
 
 /-! # Separation -/
 

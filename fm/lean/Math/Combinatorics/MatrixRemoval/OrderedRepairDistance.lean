@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.OrderedSampledSelection
-import combinatorics.matrix_removal.HostRepairDistance
+import Combinatorics.MatrixRemoval.OrderedSampledSelection
+import Combinatorics.MatrixRemoval.HostRepairDistance
 
 namespace OAI
 

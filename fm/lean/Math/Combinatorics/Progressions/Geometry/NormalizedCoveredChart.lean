@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CanonicalCoefficientCoverLift
-import combinatorics.progressions.linear.KernelLiftChart
+import Combinatorics.Progressions.Estimates.CanonicalCoefficientCoverLift
+import Combinatorics.Progressions.Linear.KernelLiftChart
 
 namespace OAI
 

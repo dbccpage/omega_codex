@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELPerfectPairing
-import algebraic_geometry.abelian_scheme.tate_comparison.PerfectPairingScalarExtension
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELPerfectPairing
+import AlgebraicGeometry.AbelianScheme.TateComparison.PerfectPairingScalarExtension
 
 /-! # PEL Weil Self Duality -/
 

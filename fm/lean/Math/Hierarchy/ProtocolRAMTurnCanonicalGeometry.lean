@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnEdges
-import hierarchy.ProtocolRAMTurnInstalled
+import Hierarchy.ProtocolRAMTurnEdges
+import Hierarchy.ProtocolRAMTurnInstalled
 
 namespace OAI
 /-! # The raw boundary chart enumerates every boundary of the settled walk -/

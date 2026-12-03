@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedRecordSums
+import Analysis.LipschitzHilbert.Trees.SourceSelectedRecordSums
 
 namespace OAI
 

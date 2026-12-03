@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.MatrixBarLimits
-import analysis.bounded_hochschild.FiniteBarHomotopy
+import Analysis.BoundedHochschild.MatrixBarLimits
+import Analysis.BoundedHochschild.FiniteBarHomotopy
 
 namespace OAI
 

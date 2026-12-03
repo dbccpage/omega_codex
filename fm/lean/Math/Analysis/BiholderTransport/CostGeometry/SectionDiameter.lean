@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.oscillation.SectionOscillation
-import analysis.biholder_transport.regularity.LiftedSections
+import Analysis.BiholderTransport.Oscillation.SectionOscillation
+import Analysis.BiholderTransport.Regularity.LiftedSections
 
 namespace OAI
 

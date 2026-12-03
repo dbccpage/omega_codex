@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.SecondCechResolutionCoordinates
-import algebraic_geometry.divisor_class.chern.cech.RefinementGlobal
+import AlgebraicGeometry.DivisorClass.Chern.SecondCechResolutionCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Cech.RefinementGlobal
 
 /-! # Second Cech Resolution Refinement -/
 

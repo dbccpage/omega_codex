@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedCompressions
+import Analysis.Pureness.Completion.CompletedCompressions
 
 namespace OAI
 noncomputable section

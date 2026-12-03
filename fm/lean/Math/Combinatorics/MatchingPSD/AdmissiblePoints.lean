@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.CrossSelection
+import Combinatorics.MatchingPSD.CrossSelection
 
 namespace OAI
 

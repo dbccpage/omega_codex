@@ -1,4 +1,4 @@
-import computability.vpvnp.CursorNetwork
+import Computability.VPVNP.CursorNetwork
 
 /-!
 # Reindexing cursor fields by physical RAM sends

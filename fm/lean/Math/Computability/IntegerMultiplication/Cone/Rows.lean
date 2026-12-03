@@ -1,4 +1,4 @@
-import computability.integer_multiplication.cone.Loop
+import Computability.IntegerMultiplication.Cone.Loop
 
 namespace OAI
 namespace Computability

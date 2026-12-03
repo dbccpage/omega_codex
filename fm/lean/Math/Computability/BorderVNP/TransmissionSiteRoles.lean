@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionSiteWiring
-import computability.border_vnp.TeamSiteProcessorRoles
+import Computability.BorderVNP.TransmissionSiteWiring
+import Computability.BorderVNP.TeamSiteProcessorRoles
 
 /-! # Real owner roles in the pinned processor literal and its wired interior stream -/
 

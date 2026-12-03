@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.split.FilteredFactorInclusions
-import number_theory.arithmetic_groups.lattices.FilteredOperatorKernel
+import NumberTheory.ArithmeticGroups.Lattices.Split.FilteredFactorInclusions
+import NumberTheory.ArithmeticGroups.Lattices.FilteredOperatorKernel
 
 /-! # Filtered Projection -/
 

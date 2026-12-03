@@ -1,4 +1,4 @@
-import analysis.disk_maximal.AbsoluteContinuity
+import Analysis.DiskMaximal.AbsoluteContinuity
 
 namespace OAI
 

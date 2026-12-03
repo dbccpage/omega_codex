@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointFaithfulness
 
 /-! # Dual Map Faithfulness -/
 

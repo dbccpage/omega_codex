@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCoreSpillTraversal
-import hierarchy.ProtocolRAMCoreFeedTraversal
-import hierarchy.ProtocolRAMRepairCommodity
-import hierarchy.ProtocolRAMCalendarFeedRead
+import Hierarchy.ProtocolRAMCoreSpillTraversal
+import Hierarchy.ProtocolRAMCoreFeedTraversal
+import Hierarchy.ProtocolRAMRepairCommodity
+import Hierarchy.ProtocolRAMCalendarFeedRead
 
 namespace OAI
 /-! # Uniform native word cost and identity of each earlier-spill commodity lane -/

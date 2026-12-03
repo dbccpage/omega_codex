@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanProfileAnchors
-import group_theory.polycyclic_recognition.geometry.CartanUniformSuffixMetric
-import group_theory.polycyclic_recognition.geometry.CartanBoxScaling
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialRate
-import group_theory.polycyclic_recognition.algebra.WordExponentBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProfileAnchors
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformSuffixMetric
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxScaling
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialRate
+import GroupTheory.PolycyclicRecognition.Algebra.WordExponentBounds
 
 namespace OAI
 

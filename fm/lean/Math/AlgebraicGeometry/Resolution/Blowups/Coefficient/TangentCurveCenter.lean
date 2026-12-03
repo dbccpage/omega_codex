@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coefficient.TangentNaturality
-import algebraic_geometry.resolution.blowups.curve.IntrinsicCoefficientCenter
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.TangentNaturality
+import AlgebraicGeometry.Resolution.Blowups.Curve.IntrinsicCoefficientCenter
 
 /-! # Tangent Curve Center -/
 

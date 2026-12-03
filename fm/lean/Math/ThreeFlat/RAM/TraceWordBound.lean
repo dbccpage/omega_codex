@@ -1,4 +1,4 @@
-import three_flat.diagonal.DefectBudget
+import ThreeFlat.Diagonal.DefectBudget
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.Algebra.Polynomial.Degree.Support
 import Mathlib.Tactic.Ring

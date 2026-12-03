@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarRootProfile
+import Hierarchy.DescentCalendarRootProfile
 
 namespace OAI
 /-! # Reading both dated private pages from the original numerical stencil and signed ports -/

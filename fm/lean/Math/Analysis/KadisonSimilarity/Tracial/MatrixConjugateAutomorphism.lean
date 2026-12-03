@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.FreeProductMatrixExtension
+import Analysis.KadisonSimilarity.FreeProduct.FreeProductMatrixExtension
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

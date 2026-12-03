@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrefixRecovery
-import number_theory.totient_asymptotic.LargestPrimeCount
+import NumberTheory.TotientAsymptotic.PrefixRecovery
+import NumberTheory.TotientAsymptotic.LargestPrimeCount
 
 namespace OAI
 

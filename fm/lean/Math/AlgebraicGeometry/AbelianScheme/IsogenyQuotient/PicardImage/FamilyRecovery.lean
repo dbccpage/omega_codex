@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageLine
-import algebraic_geometry.picard.poincare_bundle.FirstBiextensionFactor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageLine
+import AlgebraicGeometry.Picard.PoincareBundle.FirstBiextensionFactor
 
 /-! # Family Recovery -/
 

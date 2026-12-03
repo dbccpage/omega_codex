@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.AlgebraicForms
-import number_theory.padic_hodge.geometric_comparison.integral.ExteriorPowerBaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.AlgebraicForms
+import NumberTheory.PadicHodge.GeometricComparison.Integral.ExteriorPowerBaseChange
 import Mathlib.RingTheory.Etale.Kaehler
 
 /-! # Kaehler Base Change -/

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.DyadicCompletion
-import computability.quantum_factoring.ListTransition
-import computability.quantum_factoring.OrderTransition
+import Computability.QuantumFactoring.DyadicCompletion
+import Computability.QuantumFactoring.ListTransition
+import Computability.QuantumFactoring.OrderTransition
 
 namespace OAI
 

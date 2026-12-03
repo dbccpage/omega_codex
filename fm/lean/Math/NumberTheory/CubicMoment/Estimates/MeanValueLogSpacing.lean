@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PolynomialMeanValue
+import NumberTheory.CubicMoment.Estimates.PolynomialMeanValue
 
 namespace OAI
 

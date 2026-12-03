@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionPhaseComposition
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseComposition
 
 namespace OAI
 

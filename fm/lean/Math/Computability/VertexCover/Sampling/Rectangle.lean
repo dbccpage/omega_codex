@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.games.Basic
-import computability.vertex_cover.sampling.Basic
-import computability.vertex_cover.sampling.FiniteTrials
-import computability.vertex_cover.sampling.ThresholdPartition
+import Computability.VertexCover.Games.Basic
+import Computability.VertexCover.Sampling.Basic
+import Computability.VertexCover.Sampling.FiniteTrials
+import Computability.VertexCover.Sampling.ThresholdPartition
 
 namespace OAI
 

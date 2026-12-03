@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.SourceBundleHaarImage
-import group_theory.polycyclic_recognition.algebra.BundleParameterCharts
-import group_theory.polycyclic_recognition.algebra.SequenceSuccessfulParameterMass
-import group_theory.polycyclic_recognition.analysis.SequenceSampledSuccessfulVolume
+import GroupTheory.PolycyclicRecognition.Analysis.SourceBundleHaarImage
+import GroupTheory.PolycyclicRecognition.Algebra.BundleParameterCharts
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSuccessfulParameterMass
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceSampledSuccessfulVolume
 
 namespace OAI
 

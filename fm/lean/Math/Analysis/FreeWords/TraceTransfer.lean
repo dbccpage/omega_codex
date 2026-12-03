@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.TraceTransferDefinitions
+import Analysis.FreeWords.TraceTransferDefinitions
 
 namespace OAI
 

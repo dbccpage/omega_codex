@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.CoherentTwistInjections
-import algebraic_geometry.formal_geometry.completion.PolynomialComparison
+import AlgebraicGeometry.FormalGeometry.Completion.CoherentTwistInjections
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialComparison
 
 /-! # Coherent Hilbert Leading -/
 

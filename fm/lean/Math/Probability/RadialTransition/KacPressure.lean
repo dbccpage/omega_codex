@@ -1,4 +1,4 @@
-import probability.radial_transition.KacDeletion
+import Probability.RadialTransition.KacDeletion
 
 namespace OAI
 

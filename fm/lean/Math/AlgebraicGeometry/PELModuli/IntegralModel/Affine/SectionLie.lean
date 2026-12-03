@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberCoefficients
-import algebraic_geometry.pel_moduli.integral_model.section.DualPointCoefficients
-import algebraic_geometry.pel_moduli.integral_model.relative.DualLifts
-import algebraic_geometry.pel_moduli.integral_model.affine.ConormalRestriction
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupFunctor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.DualPointCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.DualLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.ConormalRestriction
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupFunctor
 
 /-! # Section Lie -/
 

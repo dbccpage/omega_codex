@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseTrialAcceptance
+import Combinatorics.ContingencyTables.Dense.DenseTrialAcceptance
 import Mathlib.Data.Rat.Floor
 
 namespace OAI

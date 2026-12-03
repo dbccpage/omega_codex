@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingMain
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderEnergyIdentity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingMain
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderEnergyIdentity
 
 namespace OAI
 

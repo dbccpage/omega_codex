@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.ComplexBlockCard
-import algebraic_geometry.pel_moduli.cm_points.ComplexBlockEtale
-import algebraic_geometry.pel_moduli.cm_points.EtaleRank
+import AlgebraicGeometry.PELModuli.CMPoints.ComplexBlockCard
+import AlgebraicGeometry.PELModuli.CMPoints.ComplexBlockEtale
+import AlgebraicGeometry.PELModuli.CMPoints.EtaleRank
 
 /-! # Complex Block Rank -/
 

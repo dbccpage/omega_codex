@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.RationalSingularChains
-import algebraic_geometry.cycle_class.geometric.SmallSingularQuasiIso
-import algebraic_topology.duality.poincare.ConnectingRepresentatives
+import AlgebraicGeometry.CycleClass.Geometric.RationalSingularChains
+import AlgebraicGeometry.CycleClass.Geometric.SmallSingularQuasiIso
+import AlgebraicTopology.Duality.Poincare.ConnectingRepresentatives
 import Mathlib.Algebra.Homology.HomologicalComplexBiprod
 
 /-! # Rational Homology Mayer Vietoris -/

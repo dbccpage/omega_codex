@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeClassBound
-import analysis.lipschitz_hilbert.estimates.MeasureClassLog
-import analysis.lipschitz_hilbert.estimates.FiniteClassRegroup
+import Analysis.LipschitzHilbert.Estimates.AmplitudeClassBound
+import Analysis.LipschitzHilbert.Estimates.MeasureClassLog
+import Analysis.LipschitzHilbert.Estimates.FiniteClassRegroup
 
 namespace OAI
 

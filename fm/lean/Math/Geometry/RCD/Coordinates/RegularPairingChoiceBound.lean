@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPairingShiftedBound
-import geometry.rcd.coordinates.RegularHessianCore
+import Geometry.RCD.Coordinates.RegularPairingShiftedBound
+import Geometry.RCD.Coordinates.RegularHessianCore
 
 namespace OAI
 

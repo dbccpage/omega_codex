@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.RationalPairValue
+import NumberTheory.Ostmann.Tree.RationalPairValue
 
 namespace OAI
 

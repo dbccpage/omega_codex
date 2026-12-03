@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaInvertedFourier
-import number_theory.cubic_moment.theta.CubicThetaCuspRemainder
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspRemainder
 
 namespace OAI
 

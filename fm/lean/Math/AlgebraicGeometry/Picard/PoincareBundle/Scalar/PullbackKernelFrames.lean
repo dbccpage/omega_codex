@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.ScalarProductIso
-import algebraic_geometry.picard.poincare_bundle.IsomorphicKernelFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.ScalarProductIso
+import AlgebraicGeometry.Picard.PoincareBundle.IsomorphicKernelFrames
 
 /-! # Pullback Kernel Frames -/
 

@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.Incomparable
+import Analysis.DiamondDistortion.Incomparable
 
 namespace OAI
 

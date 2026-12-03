@@ -1,8 +1,8 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralClassicalFluxAE
-import mathematical_physics.defocusing_nls.spectrum.SpectralClosedSource
-import mathematical_physics.defocusing_nls.spectrum.SpectralCutoffFluxTrace
-import mathematical_physics.defocusing_nls.spectrum.SpectralEndpointTest
-import mathematical_physics.defocusing_nls.spectrum.SpectralBoundaryFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClassicalFluxAE
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClosedSource
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCutoffFluxTrace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEndpointTest
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBoundaryFlux
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GlobalTraceSection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.DegreeBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GlobalTraceSection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.DegreeBaseChange
 
 /-! # Trace Pullback Frame -/
 

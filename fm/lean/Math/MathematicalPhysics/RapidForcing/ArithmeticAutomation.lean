@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.IntegerPrimrec
+import MathematicalPhysics.RapidForcing.IntegerPrimrec
 
 namespace OAI
 

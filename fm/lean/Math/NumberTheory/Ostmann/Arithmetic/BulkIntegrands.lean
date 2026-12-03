@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.CoordinateAverages
+import NumberTheory.Ostmann.Tree.CoordinateAverages
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.HomogeneousGeneratorImage
-import arithmetic_geometry.ordinary_locus.openness.FilteredModuleFiniteFrame
+import ArithmeticGeometry.OrdinaryLocus.Openness.HomogeneousGeneratorImage
+import ArithmeticGeometry.OrdinaryLocus.Openness.FilteredModuleFiniteFrame
 
 /-! # Weighted Section Rank Bounds -/
 

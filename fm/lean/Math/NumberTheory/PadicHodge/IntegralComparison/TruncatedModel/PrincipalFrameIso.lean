@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFrameSections
-import number_theory.padic_hodge.geometric_comparison.FixedDiagramInverse
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFrameSections
+import NumberTheory.PadicHodge.GeometricComparison.FixedDiagramInverse
 
 /-! # Principal Frame Iso -/
 

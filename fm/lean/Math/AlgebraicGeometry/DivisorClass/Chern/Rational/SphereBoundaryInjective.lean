@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ProductDoubleBoundary
+import AlgebraicGeometry.DivisorClass.Chern.ProductDoubleBoundary
 
 /-! # Sphere Boundary Injective -/
 

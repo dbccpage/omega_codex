@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.SerializedChronologyFormulas
-import set_theory.partition_principle.transfinite.CodedMainPrefixSystems
+import SetTheory.PartitionPrinciple.Definability.SerializedChronologyFormulas
+import SetTheory.PartitionPrinciple.Transfinite.CodedMainPrefixSystems
 
 namespace OAI
 

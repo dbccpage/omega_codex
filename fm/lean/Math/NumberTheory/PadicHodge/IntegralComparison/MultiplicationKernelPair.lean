@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.Left
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Left
 
 /-! # Multiplication Kernel Pair -/
 

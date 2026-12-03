@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.SamplingMoments
-import number_theory.joint_dickman.amplification.ProductComparison
+import NumberTheory.JointDickman.Counting.SamplingMoments
+import NumberTheory.JointDickman.Amplification.ProductComparison
 
 namespace OAI
 

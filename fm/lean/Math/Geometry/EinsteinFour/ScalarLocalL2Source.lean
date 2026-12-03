@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelLocalTests
+import Geometry.EinsteinFour.ScalarPoissonKernelLocalTests
 
 namespace OAI
 

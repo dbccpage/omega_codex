@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.nilpotent.ApexNetDefinitions
-import geometry.ruled_covering.Model
+import Geometry.CylinderCovering.Nilpotent.ApexNetDefinitions
+import Geometry.RuledCovering.Model
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RescaledGradientExpectation
-import geometry.nodal_sets.waves.FixedDomainLatticeDerivativeMoments
-import geometry.nodal_sets.waves.LatticeGradientExpectation
+import Geometry.NodalSets.Elliptic.RescaledGradientExpectation
+import Geometry.NodalSets.Waves.FixedDomainLatticeDerivativeMoments
+import Geometry.NodalSets.Waves.LatticeGradientExpectation
 
 namespace OAI
 

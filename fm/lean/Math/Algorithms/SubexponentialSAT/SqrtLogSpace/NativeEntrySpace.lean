@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeEntry
-import algorithms.subexponential_sat.sqrt_log_space.NativeSetupSpace
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSVisit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeEntry
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeSetupSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSVisit
 
 /-! Every-prefix space composition for the actual canonical frontend and
 fixed-cutoff dispatcher. The large evaluation is a concrete subsequent run;

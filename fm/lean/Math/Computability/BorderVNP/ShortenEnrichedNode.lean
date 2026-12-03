@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEnrichedKernelPins
-import computability.border_vnp.ShortenPublicNamedOperands
+import Computability.BorderVNP.ShortenEnrichedKernelPins
+import Computability.BorderVNP.ShortenPublicNamedOperands
 
 /-!
 # Scheduled named-state form of the actual selected combining circuit

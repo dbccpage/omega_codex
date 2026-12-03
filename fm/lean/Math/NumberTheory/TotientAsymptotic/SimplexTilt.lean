@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SimplexVolume
+import NumberTheory.TotientAsymptotic.SimplexVolume
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateResidentDate
-import hierarchy.DescentDepotResidentRoom
+import Hierarchy.DescentPrivateResidentDate
+import Hierarchy.DescentDepotResidentRoom
 
 namespace OAI
 /-! # Run the immutable table installation, dated geometry, and native ordinary donor gather -/

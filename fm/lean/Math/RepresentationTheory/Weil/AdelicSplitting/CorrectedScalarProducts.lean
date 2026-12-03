@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.WeightedGaussianReciprocity
-import representation_theory.weil.adelic_splitting.RationalNormalizationCharacters
-import representation_theory.weil.adelic_splitting.RationalFourier
+import RepresentationTheory.Weil.AdelicSplitting.WeightedGaussianReciprocity
+import RepresentationTheory.Weil.AdelicSplitting.RationalNormalizationCharacters
+import RepresentationTheory.Weil.AdelicSplitting.RationalFourier
 
 /-! # Corrected Scalar Products -/
 

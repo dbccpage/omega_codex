@@ -1,6 +1,6 @@
-import probability.free_ising.cavity.Array
-import probability.free_ising.estimates.ThresholdArithmetic
-import probability.free_ising.posterior.FieldL2Limit
+import Probability.FreeIsing.Cavity.Array
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
+import Probability.FreeIsing.Posterior.FieldL2Limit
 
 namespace OAI
 

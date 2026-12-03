@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.AlbaneseExt
+import AlgebraicGeometry.AbelianScheme.CentralAction.AlbaneseExt
 
 /-! # Albanese End Ext -/
 

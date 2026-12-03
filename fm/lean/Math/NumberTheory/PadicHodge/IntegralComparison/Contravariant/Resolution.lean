@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionShift
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionHomologyData
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionShift
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionHomologyData
 
 /-! # Resolution -/
 

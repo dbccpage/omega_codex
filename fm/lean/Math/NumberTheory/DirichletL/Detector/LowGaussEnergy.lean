@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowRayAmplitude
-import number_theory.dirichlet_l.moments.ReflectedChild
+import NumberTheory.DirichletL.Detector.LowRayAmplitude
+import NumberTheory.DirichletL.Moments.ReflectedChild
 
 namespace OAI
 

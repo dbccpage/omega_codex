@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QSegmentDomain
-import geometry.isometric_immersion.metrics.StateCoefficientTube
+import Geometry.IsometricImmersion.Darboux.QSegmentDomain
+import Geometry.IsometricImmersion.Metrics.StateCoefficientTube
 
 namespace OAI
 

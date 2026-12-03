@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.TwistedEnvelopingEndpoint
-import algebra.auslander_reiten.tensor.BalancedTensorFiniteEvaluation
-import algebra.auslander_reiten.tensor.BalancedTensorFunctorExt
+import Algebra.AuslanderReiten.Tensor.TwistedEnvelopingEndpoint
+import Algebra.AuslanderReiten.Tensor.BalancedTensorFiniteEvaluation
+import Algebra.AuslanderReiten.Tensor.BalancedTensorFunctorExt
 
 namespace OAI
 

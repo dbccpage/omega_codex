@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.NaturalPrimitive
-import number_theory.dirichlet_l.moments.ReflectionDeletion
-import number_theory.dirichlet_l.hecke.Conjugation
+import NumberTheory.DirichletL.Moments.NaturalPrimitive
+import NumberTheory.DirichletL.Moments.ReflectionDeletion
+import NumberTheory.DirichletL.Hecke.Conjugation
 
 namespace OAI
 

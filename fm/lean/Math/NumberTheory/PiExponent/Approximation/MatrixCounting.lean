@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.MatrixArithmetic
-import number_theory.pi_exponent.polynomials.SimplexRational
+import NumberTheory.PiExponent.Approximation.MatrixArithmetic
+import NumberTheory.PiExponent.Polynomials.SimplexRational
 
 namespace OAI
 

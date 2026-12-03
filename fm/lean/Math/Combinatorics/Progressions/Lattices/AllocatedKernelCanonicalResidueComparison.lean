@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.OriginalKernelResidueRetained
-import combinatorics.progressions.linear.AllocatedKernelSlowBudget
-import combinatorics.progressions.linear.CanonicalKernelSlowParameter
+import Combinatorics.Progressions.Lattices.OriginalKernelResidueRetained
+import Combinatorics.Progressions.Linear.AllocatedKernelSlowBudget
+import Combinatorics.Progressions.Linear.CanonicalKernelSlowParameter
 
 namespace OAI
 

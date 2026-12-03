@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatStrongGradient
-import geometry.rcd.heat.HeatActionStrongGradient
+import Geometry.RCD.Heat.CompactHeatStrongGradient
+import Geometry.RCD.Heat.HeatActionStrongGradient
 
 namespace OAI
 

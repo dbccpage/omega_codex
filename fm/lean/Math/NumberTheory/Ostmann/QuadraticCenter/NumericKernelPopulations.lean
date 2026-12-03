@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.NumericKernelPopulationsFinite
-import number_theory.ostmann.quadratic_center.NumericKernelPopulationsGrowth
+import NumberTheory.Ostmann.QuadraticCenter.NumericKernelPopulationsFinite
+import NumberTheory.Ostmann.QuadraticCenter.NumericKernelPopulationsGrowth
 
 namespace OAI
 

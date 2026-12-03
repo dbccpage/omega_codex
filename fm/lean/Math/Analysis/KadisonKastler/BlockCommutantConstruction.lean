@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CompleteCommutantDistance
+import Analysis.KadisonKastler.CompleteCommutantDistance
 
 namespace OAI
 

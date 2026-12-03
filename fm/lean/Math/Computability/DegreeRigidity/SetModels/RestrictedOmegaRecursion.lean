@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OmegaRecursionSchemas
+import Computability.DegreeRigidity.OrdinalCodes.OmegaRecursionSchemas
 
 namespace OAI
 

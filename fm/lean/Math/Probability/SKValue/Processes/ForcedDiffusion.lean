@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.ForcedGenerator
-import probability.sk_value.processes.ForcedExpectation
+import Probability.SKValue.Equations.ForcedGenerator
+import Probability.SKValue.Processes.ForcedExpectation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.PolynomialCharts
+import AlgebraicGeometry.NumericalDimension.PolynomialCharts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.RegularCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.RegularCocycle
 
 /-! # Common Open Regular Difference -/
 

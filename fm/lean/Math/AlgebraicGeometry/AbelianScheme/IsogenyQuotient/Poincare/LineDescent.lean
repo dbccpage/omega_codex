@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BundleSelfAnnihilator
-import algebraic_geometry.picard.poincare_bundle.TorsionPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BundleSelfAnnihilator
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionPairing
 
 /-! # Line Descent -/
 

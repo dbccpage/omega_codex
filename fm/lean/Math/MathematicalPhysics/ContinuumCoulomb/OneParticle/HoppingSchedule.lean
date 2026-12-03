@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.HoppingQuadrature
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HoppingQuadrature
 
 namespace OAI
 

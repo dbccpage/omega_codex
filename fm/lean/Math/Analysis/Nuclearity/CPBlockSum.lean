@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.TwoMatrixNuclear
-import analysis.jiang_su.nuclearity.CompletelyPositiveOperations
+import Analysis.PureInfiniteness.TwoMatrixNuclear
+import Analysis.JiangSu.Nuclearity.CompletelyPositiveOperations
 
 namespace OAI
 

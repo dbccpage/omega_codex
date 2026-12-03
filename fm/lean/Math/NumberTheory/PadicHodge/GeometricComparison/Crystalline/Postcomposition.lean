@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.FramePostcomposition
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FramePostcomposition
 
 /-! # Postcomposition -/
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.RealWeightedPositiveDiagonal
+import Analysis.IrrationalRotation.Rotation.RealWeightedPositiveDiagonal
 
 namespace OAI
 

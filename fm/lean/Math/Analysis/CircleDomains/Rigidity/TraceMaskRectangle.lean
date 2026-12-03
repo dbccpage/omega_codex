@@ -1,7 +1,7 @@
-import analysis.circle_domains.modulus.NormedAffineLinePayment
-import analysis.circle_domains.rigidity.TracePrimitiveMeasurability
-import analysis.circle_domains.selection.RectangleSliceData
-import analysis.circle_domains.sobolev.WeightedSobolevTransport
+import Analysis.CircleDomains.Modulus.NormedAffineLinePayment
+import Analysis.CircleDomains.Rigidity.TracePrimitiveMeasurability
+import Analysis.CircleDomains.Selection.RectangleSliceData
+import Analysis.CircleDomains.Sobolev.WeightedSobolevTransport
 
 namespace OAI
 

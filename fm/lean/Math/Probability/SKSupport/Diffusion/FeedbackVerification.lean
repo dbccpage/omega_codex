@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.diffusion.ExpectedFeedbackStep
+import Probability.SKSupport.Diffusion.ExpectedFeedbackStep
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialExpectationBound
-import analysis.operator_algebra.TracialTensorFiniteSum
+import Analysis.OperatorAlgebra.TracialExpectationBound
+import Analysis.OperatorAlgebra.TracialTensorFiniteSum
 
 namespace OAI
 

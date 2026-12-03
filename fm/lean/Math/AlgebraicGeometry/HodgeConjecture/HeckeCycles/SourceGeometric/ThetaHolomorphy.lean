@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaRationalMaps
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.CovarianceTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaRationalMaps
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.CovarianceTransport
 
 /-! # Theta Holomorphy -/
 

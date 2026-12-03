@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkDimension
-import algebraic_geometry.intersection_theory.projection_formula.tor.Euler
-import algebraic_geometry.intersection_theory.projection_formula.TotalTorCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Euler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.TotalTorCoefficient
 
 /-! # Tor Cutoff -/
 

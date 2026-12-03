@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedDonorOutputs
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentDatedDonorOutputs
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Execution and two-sided frame of the public donor publisher on arbitrary registers -/

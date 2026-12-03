@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HomotopyCone
+import MathematicalPhysics.DefocusingNLS.Certificates.HomotopyCone
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.RawIndexGrouping
+import NumberTheory.DirichletL.Detector.RawIndexGrouping
 
 namespace OAI
 

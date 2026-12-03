@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.OverProduct
-import algebraic_geometry.comparison.betti.OverRingedMorphism
+import AlgebraicGeometry.Comparison.Betti.OverProduct
+import AlgebraicGeometry.Comparison.Betti.OverRingedMorphism
 
 /-! # Over Ringed Composition -/
 

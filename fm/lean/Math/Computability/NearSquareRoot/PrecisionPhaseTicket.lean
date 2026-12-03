@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionActualPhaseClock
-import computability.near_square_root.FixedLayerTickets
+import Computability.NearSquareRoot.PrecisionActualPhaseClock
+import Computability.NearSquareRoot.FixedLayerTickets
 
 /-! # Framed execution from the phase ticket used by the layer interpreter -/
 

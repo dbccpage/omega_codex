@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.interpolation.SKAdaptiveContinuity
+import Probability.SKBarriers.Interpolation.SKAdaptiveContinuity
 
 namespace OAI
 

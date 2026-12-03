@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemMetadata
+import Hierarchy.DescentResetStemMetadata
 
 namespace OAI
 /-! # The exact seven stem fields at every signed slot, including holes -/

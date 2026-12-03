@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.HarmonicOperatorEvolution
-import geometry.rcd.harmonic.IntegratedPolarization
-import geometry.rcd.heat.KernelDensityTime
+import Geometry.RCD.Harmonic.HarmonicOperatorEvolution
+import Geometry.RCD.Harmonic.IntegratedPolarization
+import Geometry.RCD.Heat.KernelDensityTime
 
 namespace OAI
 

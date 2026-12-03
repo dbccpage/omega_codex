@@ -1,7 +1,7 @@
-import number_theory.two_point.short_intervals.MRTGeneralWitnessed
-import number_theory.two_point.short_intervals.MRTGeneralSmallEnergy
-import number_theory.two_point.short_intervals.MRTFirstBinSum
-import number_theory.two_point.short_intervals.MRTLaterBinSum
+import NumberTheory.TwoPoint.ShortIntervals.MRTGeneralWitnessed
+import NumberTheory.TwoPoint.ShortIntervals.MRTGeneralSmallEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTFirstBinSum
+import NumberTheory.TwoPoint.ShortIntervals.MRTLaterBinSum
 
 namespace OAI
 

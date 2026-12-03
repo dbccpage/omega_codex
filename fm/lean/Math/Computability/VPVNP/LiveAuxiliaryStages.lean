@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveAuxiliaryHeaderPreparation
-import computability.vpvnp.LiveCountedStage
-import computability.vpvnp.LiveHeaderBounded
-import computability.vpvnp.LiveHeaderSchedule
-import computability.vpvnp.LiveNominationSweep
+import Computability.VPVNP.LiveAuxiliaryHeaderPreparation
+import Computability.VPVNP.LiveCountedStage
+import Computability.VPVNP.LiveHeaderBounded
+import Computability.VPVNP.LiveHeaderSchedule
+import Computability.VPVNP.LiveNominationSweep
 
 /-!
 # Stage tables for nomination and auxiliary header preparation

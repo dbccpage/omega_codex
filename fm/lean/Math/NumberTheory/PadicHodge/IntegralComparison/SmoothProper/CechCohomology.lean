@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.CechResolution
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DeRhamZariski
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CechResolution
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DeRhamZariski
 
 /-! # Cech Cohomology -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.CircleCoordinates
-import representation_theory.theta.adelic.UltraCayleyNormalization
+import RepresentationTheory.Theta.Adelic.CircleCoordinates
+import RepresentationTheory.Theta.Adelic.UltraCayleyNormalization
 
 /-! # Intrinsic Cayley Pairing -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CapCoordinates
-import measure_theory.falconer.estimates.RotatedNonstationary
+import MeasureTheory.Falconer.Angular.CapCoordinates
+import MeasureTheory.Falconer.Estimates.RotatedNonstationary
 
 namespace OAI
 

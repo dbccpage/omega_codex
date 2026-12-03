@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.SquareSobolev
-import geometry.weak_hessian.local_bounds.CoreAlgebra
+import Geometry.WeakHessian.Sobolev.SquareSobolev
+import Geometry.WeakHessian.LocalBounds.CoreAlgebra
 
 namespace OAI
 

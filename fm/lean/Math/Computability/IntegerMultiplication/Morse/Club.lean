@@ -1,4 +1,4 @@
-import computability.integer_multiplication.morse.Pilot
+import Computability.IntegerMultiplication.Morse.Pilot
 
 namespace OAI
 namespace Computability

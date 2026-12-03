@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.IdealSelection
-import computability.degree_rigidity.representation.GenericCodingBorel
+import Computability.DegreeRigidity.SetModels.IdealSelection
+import Computability.DegreeRigidity.Representation.GenericCodingBorel
 
 namespace OAI
 

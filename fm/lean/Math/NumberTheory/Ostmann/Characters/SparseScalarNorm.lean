@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Basic
-import number_theory.ostmann.characters.SparseKernelNumerics
+import NumberTheory.Ostmann.Characters.SparseKernelNumerics
 
 namespace OAI
 

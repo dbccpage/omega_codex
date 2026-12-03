@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ImageExteriorNormalRestriction
-import algebraic_geometry.cycle_class.thom.ImageIntersectionCup
+import AlgebraicGeometry.CycleClass.Thom.ImageExteriorNormalRestriction
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionCup
 
 /-! # Normal Restriction -/
 

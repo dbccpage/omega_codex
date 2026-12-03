@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.prefix_flows.Effective
+import MathematicalPhysics.PrefixFlows.Effective
 
 namespace OAI
 

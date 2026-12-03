@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.ManifoldSmoothPresheaf
-import algebraic_topology.cohomology.singular.Formulas
-import algebraic_topology.de_rham.comparison.SmallSingularCochains
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothPresheaf
+import AlgebraicTopology.Cohomology.Singular.Formulas
+import AlgebraicTopology.DeRham.Comparison.SmallSingularCochains
 
 /-! # Manifold Smooth Small -/
 

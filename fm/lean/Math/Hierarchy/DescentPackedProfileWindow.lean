@@ -1,5 +1,5 @@
-import hierarchy.DescentSIMDLookup
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentSIMDLookup
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # Packed local profiles from a chronological two-word window -/

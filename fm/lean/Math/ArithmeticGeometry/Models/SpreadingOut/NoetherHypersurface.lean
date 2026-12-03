@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.HypersurfaceChart
+import ArithmeticGeometry.Models.SpreadingOut.HypersurfaceChart
 
 /-! # Noether Hypersurface -/
 

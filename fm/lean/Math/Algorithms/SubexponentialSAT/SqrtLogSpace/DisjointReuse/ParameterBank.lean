@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.ArithmeticCalls
-import algorithms.subexponential_sat.PowerCalls
-import algorithms.subexponential_sat.ArithmeticExpressionSupport
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.BinaryClogProgram
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.BinaryCompareProgram
-import algorithms.subexponential_sat.CounterPredProgram
-import algorithms.subexponential_sat.SaturatingSubtractionProgram
+import Algorithms.SubexponentialSAT.ArithmeticCalls
+import Algorithms.SubexponentialSAT.PowerCalls
+import Algorithms.SubexponentialSAT.ArithmeticExpressionSupport
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.BinaryClogProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.BinaryCompareProgram
+import Algorithms.SubexponentialSAT.CounterPredProgram
+import Algorithms.SubexponentialSAT.SaturatingSubtractionProgram
 
 /-! Fixed Boolean-stack arithmetic in a 19-word data bank and 13 scratch stacks. -/
 

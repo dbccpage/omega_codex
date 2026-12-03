@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.CechNormalization
-import ring_theory.multiplicity.TensorTotalHomologyProperty
+import RingTheory.Multiplicity.CechNormalization
+import RingTheory.Multiplicity.TensorTotalHomologyProperty
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationDVRLifts
-import algebraic_geometry.pel_moduli.integral_model.group.BaseChangeComparisons
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.BaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationDVRLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.BaseChangeComparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.BaseChange
 
 /-! # Block Splitting -/
 

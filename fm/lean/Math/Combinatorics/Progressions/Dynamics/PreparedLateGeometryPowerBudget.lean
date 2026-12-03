@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PreparedEarlyLateSamplerGeometry
+import Combinatorics.Progressions.Sampling.PreparedEarlyLateSamplerGeometry
 
 namespace OAI
 

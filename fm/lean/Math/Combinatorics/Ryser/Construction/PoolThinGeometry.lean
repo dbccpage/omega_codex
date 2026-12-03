@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.CoverPencil
-import combinatorics.ryser.geometry.Cardinality
-import combinatorics.ryser.probability.Finite
+import Combinatorics.Ryser.Construction.CoverPencil
+import Combinatorics.Ryser.Geometry.Cardinality
+import Combinatorics.Ryser.Probability.Finite
 import Mathlib.Algebra.Group.Prod
 
 namespace OAI

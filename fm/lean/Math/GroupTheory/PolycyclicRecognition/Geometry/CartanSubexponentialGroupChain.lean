@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanSubexponentialSuffixSequence
-import group_theory.polycyclic_recognition.geometry.CartanRootBoxes
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialRate
-import group_theory.polycyclic_recognition.finiteness.SequenceVanishingRate
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSubexponentialSuffixSequence
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRootBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialRate
+import GroupTheory.PolycyclicRecognition.Finiteness.SequenceVanishingRate
 
 namespace OAI
 

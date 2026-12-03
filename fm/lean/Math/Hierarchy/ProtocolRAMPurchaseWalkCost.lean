@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchasePathColumns
+import Hierarchy.ProtocolRAMPurchasePathColumns
 
 namespace OAI
 /-! # Candidate scan cost independent of the number of physical CT rows -/

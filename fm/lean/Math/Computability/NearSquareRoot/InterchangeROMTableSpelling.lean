@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMTableArithmetic
-import computability.near_square_root.ScheduleGeneratorSyntax
+import Computability.NearSquareRoot.InterchangeROMTableArithmetic
+import Computability.NearSquareRoot.ScheduleGeneratorSyntax
 
 /-! # Effective spellings of literal bank tables
 

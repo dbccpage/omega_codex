@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.AffineClosedAnnihilatedDescent
-import number_theory.pi_exponent.approximation.ClosedImmersionModules
-import number_theory.pi_exponent.approximation.ClosedPullbackUnitRestriction
-import number_theory.pi_exponent.approximation.ModulePullbackCoherent
+import NumberTheory.PiExponent.Approximation.AffineClosedAnnihilatedDescent
+import NumberTheory.PiExponent.Approximation.ClosedImmersionModules
+import NumberTheory.PiExponent.Approximation.ClosedPullbackUnitRestriction
+import NumberTheory.PiExponent.Approximation.ModulePullbackCoherent
 
 namespace OAI
 

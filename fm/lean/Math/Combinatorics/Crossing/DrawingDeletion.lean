@@ -1,4 +1,4 @@
-import combinatorics.crossing.DrawingRestriction
+import Combinatorics.Crossing.DrawingRestriction
 
 namespace OAI
 

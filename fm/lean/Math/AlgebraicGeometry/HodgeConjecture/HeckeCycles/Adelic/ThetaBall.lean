@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.Prerequisites
-import representation_theory.theta.adelic.Data
+import RepresentationTheory.Theta.Adelic.Prerequisites
+import RepresentationTheory.Theta.Adelic.Data
 
 /-! # Theta Ball -/
 

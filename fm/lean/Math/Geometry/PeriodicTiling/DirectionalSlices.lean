@@ -1,7 +1,7 @@
-import geometry.periodic_tiling.ConfigurationDifferenceReduction
-import geometry.periodic_tiling.ForwardDifference
-import geometry.periodic_tiling.FiniteMasks
-import geometry.periodic_tiling.PlaneLattices
+import Geometry.PeriodicTiling.ConfigurationDifferenceReduction
+import Geometry.PeriodicTiling.ForwardDifference
+import Geometry.PeriodicTiling.FiniteMasks
+import Geometry.PeriodicTiling.PlaneLattices
 import Mathlib.Topology.Instances.AddCircle.Defs
 import Mathlib.Tactic.Choose
 import Mathlib.Tactic.Linarith

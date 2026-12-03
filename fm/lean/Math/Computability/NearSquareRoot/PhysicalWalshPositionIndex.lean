@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionProgramNative
-import computability.near_square_root.SynchronizedBitAddress
+import Computability.NearSquareRoot.CRTPositionProgramNative
+import Computability.NearSquareRoot.SynchronizedBitAddress
 
 /-! # Numeric read direction of the native position program
 

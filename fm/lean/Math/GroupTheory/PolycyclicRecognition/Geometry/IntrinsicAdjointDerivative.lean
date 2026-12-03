@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ChartedExponentialFlow
-import group_theory.polycyclic_recognition.geometry.LieAdjointSmoothness
+import GroupTheory.PolycyclicRecognition.Geometry.ChartedExponentialFlow
+import GroupTheory.PolycyclicRecognition.Geometry.LieAdjointSmoothness
 
 namespace OAI
 

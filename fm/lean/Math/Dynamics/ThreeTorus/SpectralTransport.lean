@@ -1,4 +1,4 @@
-import dynamics.three_torus.PhysicalBasis
+import Dynamics.ThreeTorus.PhysicalBasis
 
 namespace OAI
 

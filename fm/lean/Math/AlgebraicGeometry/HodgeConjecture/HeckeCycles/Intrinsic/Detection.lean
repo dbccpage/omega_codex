@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Locus
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FiberGeneration
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductDetection
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseProduct
-import arithmetic_geometry.ordinary_locus.openness.SmoothReduced
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Locus
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FiberGeneration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductDetection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseProduct
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothReduced
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChange
 
 /-! # Detection -/
 

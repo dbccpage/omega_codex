@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialDegenerationComposition
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialWitnessProduct
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialDegenerationComposition
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialWitnessProduct
 import Mathlib.Tactic.Ring
 
 namespace OAI

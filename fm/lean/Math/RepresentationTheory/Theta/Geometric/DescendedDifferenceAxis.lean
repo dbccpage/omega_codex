@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.AxisFrameDescent
-import representation_theory.theta.geometric.DifferenceDescentAxisFrame
-import representation_theory.theta.geometric.DescentKernelPairCompatibility
+import RepresentationTheory.Theta.Geometric.AxisFrameDescent
+import RepresentationTheory.Theta.Geometric.DifferenceDescentAxisFrame
+import RepresentationTheory.Theta.Geometric.DescentKernelPairCompatibility
 
 /-! # Descended Difference Axis -/
 

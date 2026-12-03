@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.ProjectiveCoefficientHomology
-import group_theory.polycyclic_recognition.finiteness.QuotientResolutionHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectiveCoefficientHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.QuotientResolutionHomology
 
 namespace OAI
 

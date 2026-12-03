@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.PairChartCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.PairChartCover
 
 /-! # Pair Chart Pullback -/
 

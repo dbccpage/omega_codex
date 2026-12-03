@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorIncidenceTable
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorIncidenceTable
 
 namespace OAI
 

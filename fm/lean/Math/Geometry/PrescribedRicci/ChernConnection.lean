@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.ChernLuAlgebra
-import geometry.prescribed_ricci.MatrixWirtingerExtra
-import geometry.prescribed_ricci.MatrixWirtingerSecond
+import Geometry.PrescribedRicci.ChernLuAlgebra
+import Geometry.PrescribedRicci.MatrixWirtingerExtra
+import Geometry.PrescribedRicci.MatrixWirtingerSecond
 
 namespace OAI
 

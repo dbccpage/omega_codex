@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.TreePathMetric
+import Topology.ArtinGroups.ParabolicIntersections.TreePathMetric
 import Mathlib.Data.Set.Card
 import Mathlib.Order.Interval.Finset.Nat
 

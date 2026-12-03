@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.RescaledBandWitness
-import analysis.circle_domains.sobolev.SobolevCapacityMass
-import analysis.circle_domains.sobolev.AffineLIntegral
+import Analysis.CircleDomains.Selection.RescaledBandWitness
+import Analysis.CircleDomains.Sobolev.SobolevCapacityMass
+import Analysis.CircleDomains.Sobolev.AffineLIntegral
 
 namespace OAI
 

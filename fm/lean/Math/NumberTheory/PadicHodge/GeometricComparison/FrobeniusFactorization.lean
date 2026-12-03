@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.finite.FieldFrobeniusGeometry
+import NumberTheory.PadicHodge.GeometricComparison.Finite.FieldFrobeniusGeometry
 
 /-! # Frobenius Factorization -/
 

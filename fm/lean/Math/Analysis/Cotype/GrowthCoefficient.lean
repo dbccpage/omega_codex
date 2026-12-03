@@ -1,4 +1,4 @@
-import analysis.cotype.GrowthScalarData
+import Analysis.Cotype.GrowthScalarData
 
 namespace OAI
 

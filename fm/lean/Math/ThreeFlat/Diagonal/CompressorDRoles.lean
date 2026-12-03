@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorBundleCounts
+import ThreeFlat.Diagonal.CompressorBundleCounts
 
 namespace OAI
 /-! # The three kinds of endpoint opposite the assigned thin end

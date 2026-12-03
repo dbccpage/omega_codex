@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineKernelMaximal
-import analysis.lipschitz_hilbert.fourier.DyadicLineNesting
+import Analysis.LipschitzHilbert.Fourier.LineKernelMaximal
+import Analysis.LipschitzHilbert.Fourier.DyadicLineNesting
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.HankelGammaCoefficients
+import NumberTheory.JointDickman.Counting.HankelGammaCoefficients
 
 namespace OAI
 

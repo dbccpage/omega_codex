@@ -1,5 +1,5 @@
-import representation_theory.hecke.GeometricParameters
-import representation_theory.hecke.GaloisValuationSatake
+import RepresentationTheory.Hecke.GeometricParameters
+import RepresentationTheory.Hecke.GaloisValuationSatake
 
 /-! # Parameters -/
 

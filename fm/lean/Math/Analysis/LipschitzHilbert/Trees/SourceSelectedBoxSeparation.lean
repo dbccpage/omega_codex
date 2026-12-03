@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.geometry.SourceSelectionRecords
-import analysis.lipschitz_hilbert.geometry.SourceSelectionBoxGeometry
-import analysis.lipschitz_hilbert.trees.SourceGramGeometry
+import Analysis.LipschitzHilbert.Geometry.SourceSelectionRecords
+import Analysis.LipschitzHilbert.Geometry.SourceSelectionBoxGeometry
+import Analysis.LipschitzHilbert.Trees.SourceGramGeometry
 
 namespace OAI
 

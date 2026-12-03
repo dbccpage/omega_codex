@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.CommonSeedTrace
+import Combinatorics.EditApproximation.Geometry.CommonSeedTrace
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

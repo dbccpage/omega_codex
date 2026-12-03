@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.GeometricTheta
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
-import algebraic_geometry.complex_multiplication.HomBaseChange
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.GeometricTheta
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
+import AlgebraicGeometry.ComplexMultiplication.HomBaseChange
 
 /-! # Forms -/
 

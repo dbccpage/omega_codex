@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.CbDilation
-import analysis.commutator.FactorMetric
-import analysis.commutator.GramBounds
-import analysis.commutator.TriangularCb
-import analysis.commutator.TriangularMetric
+import Analysis.Commutator.CbDilation
+import Analysis.Commutator.FactorMetric
+import Analysis.Commutator.GramBounds
+import Analysis.Commutator.TriangularCb
+import Analysis.Commutator.TriangularMetric
 
 namespace OAI
 

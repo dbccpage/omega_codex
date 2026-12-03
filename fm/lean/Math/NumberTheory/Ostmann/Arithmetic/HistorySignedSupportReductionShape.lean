@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedSupportReductionArithmetic
-import number_theory.ostmann.construction.CanonicalLabels
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSupportReductionArithmetic
+import NumberTheory.Ostmann.Construction.CanonicalLabels
 
 namespace OAI
 

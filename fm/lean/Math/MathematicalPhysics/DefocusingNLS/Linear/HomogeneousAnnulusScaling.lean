@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSymbolBound
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSymbolBound
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

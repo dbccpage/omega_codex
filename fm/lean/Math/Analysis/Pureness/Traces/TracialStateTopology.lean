@@ -1,4 +1,4 @@
-import analysis.pureness.traces.TracialStates
+import Analysis.Pureness.Traces.TracialStates
 import Mathlib.Analysis.Normed.Module.WeakDual
 
 namespace OAI

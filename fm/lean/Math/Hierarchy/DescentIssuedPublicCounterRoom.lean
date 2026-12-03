@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicMeterAny
-import hierarchy.DescentNamedMeterCode
+import Hierarchy.DescentPublicMeterAny
+import Hierarchy.DescentNamedMeterCode
 
 namespace OAI
 /-! # From the original per-date allocation to the public counter footprint -/

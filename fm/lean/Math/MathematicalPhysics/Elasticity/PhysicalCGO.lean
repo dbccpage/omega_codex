@@ -1,5 +1,5 @@
-import mathematical_physics.elasticity.CommonExterior
-import mathematical_physics.elasticity.Recovery
+import MathematicalPhysics.Elasticity.CommonExterior
+import MathematicalPhysics.Elasticity.Recovery
 
 namespace OAI
 

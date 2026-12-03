@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.StandardEmbeddingAssembly
-import analysis.kadison_similarity.representation.NormalRepresentationReduction
+import Analysis.KadisonSimilarity.Representation.StandardEmbeddingAssembly
+import Analysis.KadisonSimilarity.Representation.NormalRepresentationReduction
 
 namespace OAI
 

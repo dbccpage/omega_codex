@@ -1,4 +1,4 @@
-import computability.fourier_transform.MeasuredFit
+import Computability.FourierTransform.MeasuredFit
 
 namespace OAI
 

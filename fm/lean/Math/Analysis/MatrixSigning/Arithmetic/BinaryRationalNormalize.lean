@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.BinaryGCD
-import analysis.matrix_signing.complexity.BinaryGCDCost
+import Analysis.MatrixSigning.Arithmetic.BinaryGCD
+import Analysis.MatrixSigning.Complexity.BinaryGCDCost
 
 namespace OAI
 

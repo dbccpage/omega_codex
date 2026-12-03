@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSampleDerivativeBound
-import mathematical_physics.defocusing_nls.nonlinear.CutoffSymbolSampling
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSampleDerivativeBound
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffSymbolSampling
 
 namespace OAI
 

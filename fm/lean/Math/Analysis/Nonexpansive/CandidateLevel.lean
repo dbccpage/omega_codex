@@ -1,5 +1,5 @@
-import analysis.nonexpansive.CandidateSelection
-import analysis.nonexpansive.FrontierFromGroups
+import Analysis.Nonexpansive.CandidateSelection
+import Analysis.Nonexpansive.FrontierFromGroups
 
 namespace OAI
 

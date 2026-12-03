@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineLookupSpec
-import combinatorics.independent_sets.machines.MachineLookupDiscard
+import Combinatorics.IndependentSets.Machines.MachineLookupSpec
+import Combinatorics.IndependentSets.Machines.MachineLookupDiscard
 
 namespace OAI
 

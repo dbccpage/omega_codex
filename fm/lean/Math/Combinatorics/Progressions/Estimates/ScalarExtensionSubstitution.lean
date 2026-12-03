@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RealPolynomialEvaluationMass
+import Combinatorics.Progressions.Polynomial.RealPolynomialEvaluationMass
 
 namespace OAI
 

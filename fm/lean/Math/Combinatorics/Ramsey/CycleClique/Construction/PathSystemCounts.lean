@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.ChainCounts
+import Combinatorics.Ramsey.CycleClique.Construction.ChainCounts
 
 namespace OAI
 

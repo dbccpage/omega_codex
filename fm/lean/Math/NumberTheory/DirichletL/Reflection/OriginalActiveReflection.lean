@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.OriginalSplitReflection
-import number_theory.dirichlet_l.reflection.OriginalChoicePhysical
+import NumberTheory.DirichletL.Reflection.OriginalSplitReflection
+import NumberTheory.DirichletL.Reflection.OriginalChoicePhysical
 
 namespace OAI
 

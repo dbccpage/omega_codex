@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackEngineAssembly
-import computability.vpvnp.RankQueryGramAlias
+import Computability.VPVNP.RankQueryStackEngineAssembly
+import Computability.VPVNP.RankQueryGramAlias
 
 /-! # The shared determinant and scalar-reader ports for the weighted Gram matrix -/
 

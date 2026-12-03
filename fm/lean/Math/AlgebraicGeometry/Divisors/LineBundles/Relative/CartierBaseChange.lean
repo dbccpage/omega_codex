@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.relative.CartierChartBaseChange
-import algebraic_geometry.divisors.line_bundles.cartier.IdealSubopenEquation
-import algebraic_geometry.divisors.line_bundles.closed.PullbackAffineKernel
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierChartBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealSubopenEquation
+import AlgebraicGeometry.Divisors.LineBundles.Closed.PullbackAffineKernel
 
 /-! # Cartier Base Change -/
 

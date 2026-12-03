@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.analysis.Deletion
-import computability.directed_feedback.analysis.MatrixCharacters
+import Computability.DirectedFeedback.Analysis.Deletion
+import Computability.DirectedFeedback.Analysis.MatrixCharacters
 
 namespace OAI
 

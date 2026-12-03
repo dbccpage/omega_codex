@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.FiniteConnectingProducts
+import Algebra.AuslanderReiten.Coordinates.FiniteConnectingProducts
 
 namespace OAI
 

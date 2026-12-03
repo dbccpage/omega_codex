@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.global_component.Monotonicity
-import algebraic_geometry.resolution.blowups.global_component.EtaleNaturality
-import algebraic_geometry.resolution.blowups.global_component.Blowup
-import algebraic_geometry.resolution.blowups.global_component.FiniteBound
-import algebraic_geometry.resolution.blowups.IsomorphicBlowupClearance
-import algebraic_geometry.resolution.blowups.global.OrderBoundPreservation
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.Monotonicity
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.EtaleNaturality
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.Blowup
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.FiniteBound
+import AlgebraicGeometry.Resolution.Blowups.IsomorphicBlowupClearance
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderBoundPreservation
 
 /-! # Clearance -/
 

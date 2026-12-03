@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.PivotStageRAM
+import Optimization.LinearProgramming.Geometry.PivotStageRAM
 
 /-! Explicit monomial majorants for composing the numeric pivot routine with the label RAM. -/
 namespace OAI

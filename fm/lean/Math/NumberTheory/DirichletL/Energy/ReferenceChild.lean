@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.ReferenceReflection
-import number_theory.dirichlet_l.energy.AllocatedChildren
-import number_theory.dirichlet_l.energy.SlotHeight
-import number_theory.dirichlet_l.energy.Profiles
+import NumberTheory.DirichletL.Energy.ReferenceReflection
+import NumberTheory.DirichletL.Energy.AllocatedChildren
+import NumberTheory.DirichletL.Energy.SlotHeight
+import NumberTheory.DirichletL.Energy.Profiles
 
 namespace OAI
 

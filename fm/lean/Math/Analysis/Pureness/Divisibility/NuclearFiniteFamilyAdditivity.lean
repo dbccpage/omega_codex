@@ -1,6 +1,6 @@
-import analysis.pureness.tensor.FiniteMatrixNuclearity
-import analysis.pureness.states.FiniteFamilyAmplification
-import analysis.pureness.states.FiniteFamilyMatrixRank
+import Analysis.Pureness.Tensor.FiniteMatrixNuclearity
+import Analysis.Pureness.States.FiniteFamilyAmplification
+import Analysis.Pureness.States.FiniteFamilyMatrixRank
 
 namespace OAI
 noncomputable section

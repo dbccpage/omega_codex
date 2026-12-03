@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.HomFunctorMap
-import algebra.homology.HomComplexSingle
+import AlgebraicGeometry.ComplexMultiplication.HomFunctorMap
+import Algebra.Homology.HomComplexSingle
 
 /-! # Hom Functor Single -/
 

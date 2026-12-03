@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SignWireAddressEnvelope
-import optimization.linear_programming.compression.SignWireTagProgram
-import optimization.linear_programming.ram.CallableLocal
+import Optimization.LinearProgramming.Compression.SignWireAddressEnvelope
+import Optimization.LinearProgramming.Compression.SignWireTagProgram
+import Optimization.LinearProgramming.RAM.CallableLocal
 
 /-! The numerical comparator's native address bound grows additively under
 repeated calls, including when the caller bank has no finite-support bound. -/

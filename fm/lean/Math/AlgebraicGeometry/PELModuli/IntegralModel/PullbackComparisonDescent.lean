@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.ComparisonDescent
-import algebraic_geometry.pel_moduli.integral_model.reduced.PolarizedRigidityDescent
-import algebraic_geometry.pel_moduli.integral_model.polarized.IsoRigidity
-import algebraic_geometry.abelian_moduli.reference_family.pullback.PicardFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ComparisonDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.PolarizedRigidityDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.IsoRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.PicardFunctions
 
 /-! # Pullback Comparison Descent -/
 

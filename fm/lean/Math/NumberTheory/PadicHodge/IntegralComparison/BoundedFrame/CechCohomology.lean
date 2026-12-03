@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.Ext
-import number_theory.padic_hodge.integral_comparison.bounded_frame.CechComplex
-import number_theory.padic_hodge.integral_comparison.bounded_frame.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.Ext
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.CechComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.ResolutionCohomology
 
 /-! # Cech Cohomology -/
 

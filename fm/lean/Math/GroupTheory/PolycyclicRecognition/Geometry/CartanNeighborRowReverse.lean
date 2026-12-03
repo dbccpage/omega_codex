@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformNeighborLabels
-import group_theory.polycyclic_recognition.geometry.CartanNeighborRowBasis
-import group_theory.polycyclic_recognition.geometry.CartanNeighborRowProfile
-import group_theory.polycyclic_recognition.geometry.CartanReverseNeighborLaw
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformNeighborLabels
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNeighborRowBasis
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNeighborRowProfile
+import GroupTheory.PolycyclicRecognition.Geometry.CartanReverseNeighborLaw
 
 namespace OAI
 

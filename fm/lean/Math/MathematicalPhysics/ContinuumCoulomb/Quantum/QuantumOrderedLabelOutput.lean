@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelCorrectness
 
 namespace OAI
 

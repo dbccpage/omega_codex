@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.SlabOriginProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.SlabOriginProgram
 
 namespace OAI
 

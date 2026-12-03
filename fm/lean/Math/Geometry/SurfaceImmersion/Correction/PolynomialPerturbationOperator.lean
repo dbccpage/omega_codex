@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.ConjugatedOperatorBounds
-import geometry.surface_immersion.correction.PolynomialPerturbationBounds
-import geometry.surface_immersion.geometry.SupportedTupleOperators
+import Geometry.SurfaceImmersion.Geometry.ConjugatedOperatorBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialPerturbationBounds
+import Geometry.SurfaceImmersion.Geometry.SupportedTupleOperators
 
 namespace OAI
 

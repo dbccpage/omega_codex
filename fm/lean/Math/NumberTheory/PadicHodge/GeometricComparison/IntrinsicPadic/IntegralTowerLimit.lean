@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PrincipalTower
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCechLimit
-import number_theory.padic_hodge.geometric_comparison.CoefficientLimitCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Coefficient
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCechCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PrincipalTower
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCechLimit
+import NumberTheory.PadicHodge.GeometricComparison.CoefficientLimitCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Coefficient
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCechCoordinates
 
 /-! # Integral Tower Limit -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_mtw.potentials.IntermediateDuality
-import geometry.weak_mtw.potentials.ReverseGeodesic
-import geometry.weak_mtw.potentials.IntermediateCoordinates
-import geometry.weak_mtw.potentials.SmoothEnvelope
+import Geometry.WeakMTW.Potentials.IntermediateDuality
+import Geometry.WeakMTW.Potentials.ReverseGeodesic
+import Geometry.WeakMTW.Potentials.IntermediateCoordinates
+import Geometry.WeakMTW.Potentials.SmoothEnvelope
 
 namespace OAI
 

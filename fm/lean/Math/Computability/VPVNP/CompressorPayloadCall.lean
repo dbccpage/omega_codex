@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorPayloadWrite
+import Computability.VPVNP.CompressorPayloadWrite
 
 /-!
 # A native descriptor call from a stored repetition count

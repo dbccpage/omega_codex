@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Coefficients
+import Combinatorics.Sidorenko.Coefficients
 
 namespace OAI
 

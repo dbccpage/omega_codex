@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SeparationCoefficients
-import combinatorics.chromatic.walls.CenterLineSpecialization
-import combinatorics.chromatic.shuffle.LaurentLeading
-import combinatorics.chromatic.walls.LaurentLinearNaturality
-import combinatorics.chromatic.graded_algebra.LaurentProductNaturality
+import Combinatorics.Chromatic.Shuffle.SeparationCoefficients
+import Combinatorics.Chromatic.Walls.CenterLineSpecialization
+import Combinatorics.Chromatic.Shuffle.LaurentLeading
+import Combinatorics.Chromatic.Walls.LaurentLinearNaturality
+import Combinatorics.Chromatic.GradedAlgebra.LaurentProductNaturality
 
 namespace OAI
 

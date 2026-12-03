@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.ConductivityGlobalEnergy
+import Analysis.CircleDomains.Rigidity.ConductivityGlobalEnergy
 
 namespace OAI
 

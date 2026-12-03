@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverSurfaceMotionDegree
-import computability.border_vnp.CoverSiteRounding
+import Computability.BorderVNP.CoverSurfaceMotionDegree
+import Computability.BorderVNP.CoverSiteRounding
 
 /-!
 # Uniform fan-in and fan-out at the final site rounding

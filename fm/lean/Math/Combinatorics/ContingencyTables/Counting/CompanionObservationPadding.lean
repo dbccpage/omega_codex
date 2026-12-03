@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionPhaseTrialLaw
-import combinatorics.contingency_tables.counting.CompanionRestartPadding
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseTrialLaw
+import Combinatorics.ContingencyTables.Counting.CompanionRestartPadding
 
 namespace OAI
 

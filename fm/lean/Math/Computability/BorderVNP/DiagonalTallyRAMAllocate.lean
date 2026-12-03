@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMEvaluation
+import Computability.BorderVNP.DiagonalTallyRAMEvaluation
 
 /-! # Installing count-dependent tally pointers by native word arithmetic -/
 

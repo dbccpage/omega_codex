@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.family.PointEq
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointEq
 
 /-! # Group Cover Zero -/
 

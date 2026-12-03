@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicFrameDeterminant
-import algebraic_geometry.hodge_conjecture.theta_cycle.TotalGraphSlots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicFrameDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TotalGraphSlots
 
 /-! # Total Adapted Dual Slots -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.BalancedWireLayout
-import computability.vpvnp.SpectralInterpolation
+import Computability.VPVNP.BalancedWireLayout
+import Computability.VPVNP.SpectralInterpolation
 import Mathlib.Order.CountableDenseLinearOrder
 
 /-!

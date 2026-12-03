@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkTable
-import three_flat.diagonal.RefreshFixedGrid
+import ThreeFlat.Diagonal.ShrinkTable
+import ThreeFlat.Diagonal.RefreshFixedGrid
 
 namespace OAI
 /-! # Alphabet sizes of fixed physical record tables -/

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.MovingExponentialWeights
-import analysis.lipschitz_hilbert.estimates.SegmentWeights
+import Analysis.LipschitzHilbert.Estimates.MovingExponentialWeights
+import Analysis.LipschitzHilbert.Estimates.SegmentWeights
 
 namespace OAI
 

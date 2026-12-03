@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointFormulaTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointFormulaTransport
 
 /-! # Mapped Neighbor Formula -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteCalibratedPinned
-import computability.border_vnp.DiagonalSelectedRouteTable
-import computability.border_vnp.RoutingISASignedAdmittedWriters
+import Computability.BorderVNP.CubeRouteCalibratedPinned
+import Computability.BorderVNP.DiagonalSelectedRouteTable
+import Computability.BorderVNP.RoutingISASignedAdmittedWriters
 
 /-! # Calibrating the signed shared wire at the actual published guard inputs -/
 

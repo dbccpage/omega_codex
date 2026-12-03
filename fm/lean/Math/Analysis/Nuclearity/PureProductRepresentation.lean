@@ -1,6 +1,6 @@
-import analysis.nuclearity.PureStateRepresentation
-import analysis.nuclearity.SpatialEvaluation
-import analysis.operator_algebra.TotalTensorVectors
+import Analysis.Nuclearity.PureStateRepresentation
+import Analysis.Nuclearity.SpatialEvaluation
+import Analysis.OperatorAlgebra.TotalTensorVectors
 
 namespace OAI
 

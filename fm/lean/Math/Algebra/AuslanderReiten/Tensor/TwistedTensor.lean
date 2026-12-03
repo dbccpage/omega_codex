@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.TwistedBimodule
-import algebra.auslander_reiten.tensor.BalancedTensorFunctor
+import Algebra.AuslanderReiten.Modules.TwistedBimodule
+import Algebra.AuslanderReiten.Tensor.BalancedTensorFunctor
 
 namespace OAI
 

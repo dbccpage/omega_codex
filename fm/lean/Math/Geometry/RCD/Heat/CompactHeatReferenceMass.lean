@@ -1,7 +1,7 @@
-import geometry.rcd.metric.CanonicalBallMassLower
-import geometry.rcd.sobolev.CompactRestrictedLaw
-import geometry.rcd.heat.CompactHeatFactors
-import geometry.rcd.heat.SmallNoiseLogBounds
+import Geometry.RCD.Metric.CanonicalBallMassLower
+import Geometry.RCD.Sobolev.CompactRestrictedLaw
+import Geometry.RCD.Heat.CompactHeatFactors
+import Geometry.RCD.Heat.SmallNoiseLogBounds
 
 namespace OAI
 

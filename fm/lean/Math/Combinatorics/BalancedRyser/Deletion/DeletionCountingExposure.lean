@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.probability.CountingExposurePosterior
-import combinatorics.balanced_ryser.probability.CoverCountingExposure
-import combinatorics.balanced_ryser.probability.FiniteUniformTower
+import Combinatorics.BalancedRyser.Probability.CountingExposurePosterior
+import Combinatorics.BalancedRyser.Probability.CoverCountingExposure
+import Combinatorics.BalancedRyser.Probability.FiniteUniformTower
 
 namespace OAI
 

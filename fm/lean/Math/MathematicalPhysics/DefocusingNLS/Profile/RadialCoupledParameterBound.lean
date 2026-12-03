@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialSmallInverseBoundary
-import mathematical_physics.defocusing_nls.profile.RadialCoupledUniqueness
-import mathematical_physics.defocusing_nls.profile.RadialPotentialParameter
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSmallInverseBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoupledUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPotentialParameter
 
 namespace OAI
 

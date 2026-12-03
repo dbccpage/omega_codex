@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PolarizationExistence
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.FamilyRosati
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PolarizationExistence
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.FamilyRosati
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PELBaseChange
 
 /-! # PEL Existence -/
 

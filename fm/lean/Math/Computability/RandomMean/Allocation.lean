@@ -1,4 +1,4 @@
-import computability.random_mean.Loop
+import Computability.RandomMean.Loop
 
 namespace OAI
 

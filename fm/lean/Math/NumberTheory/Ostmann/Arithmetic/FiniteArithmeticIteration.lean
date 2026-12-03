@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.FiniteArithmeticStep
+import NumberTheory.Ostmann.Arithmetic.FiniteArithmeticStep
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.HermPartUnit
+import Analysis.SymmetricDomains.HermPartUnit
 
 namespace OAI
 

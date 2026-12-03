@@ -1,5 +1,5 @@
-import computability.logspace.EstimatorMachine
-import computability.logspace.IterationSchedule
+import Computability.Logspace.EstimatorMachine
+import Computability.Logspace.IterationSchedule
 
 namespace OAI
 

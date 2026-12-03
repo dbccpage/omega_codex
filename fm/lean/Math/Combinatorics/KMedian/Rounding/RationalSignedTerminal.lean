@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseMap
-import combinatorics.k_median.rounding.RationalSignedStep
-import combinatorics.k_median.sparse.SparseBernoulliSupport
+import Combinatorics.KMedian.Sparse.SparseMap
+import Combinatorics.KMedian.Rounding.RationalSignedStep
+import Combinatorics.KMedian.Sparse.SparseBernoulliSupport
 
 namespace OAI
 

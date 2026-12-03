@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PointGlobalEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.RatioFieldCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.FinitePointSectionAvoidance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PointGlobalEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.RatioFieldCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FinitePointSectionAvoidance
 
 /-! # Section Point Separation -/
 

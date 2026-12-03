@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PointedGeodesicWithin
-import geometry.rcd.harmonic.PointedRadialDistance
+import Geometry.RCD.Transport.PointedGeodesicWithin
+import Geometry.RCD.Harmonic.PointedRadialDistance
 
 namespace OAI
 

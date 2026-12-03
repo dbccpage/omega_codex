@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.ExteriorPair
+import Analysis.HodgeTheory.Decomposition.ExteriorPair
 
 /-! # Projective Form Metric -/
 

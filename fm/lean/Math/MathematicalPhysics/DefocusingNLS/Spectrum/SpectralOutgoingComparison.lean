@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarReflection
-import mathematical_physics.defocusing_nls.spectrum.SpectralOscillatoryWeight
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleFrequencyJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarReflection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOscillatoryWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleFrequencyJet
 
 namespace OAI
 

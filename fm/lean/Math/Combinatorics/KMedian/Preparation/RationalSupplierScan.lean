@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalCompletedCost
-import combinatorics.k_median.preparation.RationalPreparedScan
-import combinatorics.k_median.rounding.RationalRoundParameters
-import combinatorics.k_median.sparse.SparseSupplierSupport
+import Combinatorics.KMedian.Geometry.RationalCompletedCost
+import Combinatorics.KMedian.Preparation.RationalPreparedScan
+import Combinatorics.KMedian.Rounding.RationalRoundParameters
+import Combinatorics.KMedian.Sparse.SparseSupplierSupport
 
 namespace OAI
 

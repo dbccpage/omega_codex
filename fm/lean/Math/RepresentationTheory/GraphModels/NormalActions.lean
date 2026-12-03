@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.graph_models.Regular
+import RepresentationTheory.GraphModels.Regular
 
 namespace OAI
 

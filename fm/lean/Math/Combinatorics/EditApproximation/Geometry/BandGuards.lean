@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.ComparisonBandCoverage
+import Combinatorics.EditApproximation.Geometry.ComparisonBandCoverage
 
 namespace OAI
 

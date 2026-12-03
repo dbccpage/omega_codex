@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.GraphNumber
-import computability.vertex_cover.machines.BinaryOutput
+import Computability.VertexCover.Machines.GraphNumber
+import Computability.VertexCover.Machines.BinaryOutput
 
 namespace OAI
 

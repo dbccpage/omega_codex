@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeCellDensity
+import Analysis.LipschitzHilbert.Trees.SourceTreeCellDensity
 
 namespace OAI
 

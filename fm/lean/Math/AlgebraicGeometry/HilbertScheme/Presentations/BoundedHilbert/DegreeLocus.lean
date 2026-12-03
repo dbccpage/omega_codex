@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded.HomogeneousFlatLocus
-import algebraic_geometry.hilbert_scheme.presentations.local.RankTest
+import AlgebraicGeometry.HilbertScheme.Presentations.Bounded.HomogeneousFlatLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.RankTest
 
 /-! # Degree Locus -/
 

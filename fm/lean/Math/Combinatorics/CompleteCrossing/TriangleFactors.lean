@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.Triangle
+import Combinatorics.CompleteCrossing.Triangle
 import Mathlib.Algebra.MvPolynomial.Funext
 import Mathlib.Order.Interval.Finset.Fin
 

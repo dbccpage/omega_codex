@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.DifferentiatedEquation
-import analysis.pde.weak.elliptic.Divergence
+import Analysis.PDE.Weak.Elliptic.DifferentiatedEquation
+import Analysis.PDE.Weak.Elliptic.Divergence
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

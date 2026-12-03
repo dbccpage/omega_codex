@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.k_median.preparation.AssignmentCopies
-import combinatorics.k_median.geometry.RationalCompletedCost
-import combinatorics.k_median.rounding.RationalRoundParameters
-import combinatorics.k_median.geometry.RationalNearestCopies
-import combinatorics.k_median.geometry.RationalHistorySelection
+import Combinatorics.KMedian.Preparation.AssignmentCopies
+import Combinatorics.KMedian.Geometry.RationalCompletedCost
+import Combinatorics.KMedian.Rounding.RationalRoundParameters
+import Combinatorics.KMedian.Geometry.RationalNearestCopies
+import Combinatorics.KMedian.Geometry.RationalHistorySelection
 
 namespace OAI
 

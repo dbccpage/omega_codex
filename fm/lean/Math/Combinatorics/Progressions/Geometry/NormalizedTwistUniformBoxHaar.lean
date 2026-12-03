@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.MajorPhaseLowFourierExtraction
-import combinatorics.progressions.fourier.NormalizedTwistSingleSiteFourierHaar
+import Combinatorics.Progressions.Fourier.MajorPhaseLowFourierExtraction
+import Combinatorics.Progressions.Fourier.NormalizedTwistSingleSiteFourierHaar
 
 namespace OAI
 

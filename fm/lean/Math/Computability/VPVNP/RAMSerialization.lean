@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMLayout
-import computability.vpvnp.RAMWordBounds
+import Computability.VPVNP.RAMLayout
+import Computability.VPVNP.RAMWordBounds
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 

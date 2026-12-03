@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.RepresentativeExclusion
-import combinatorics.ramsey.cycle_clique.construction.BallWeights
-import combinatorics.ramsey.cycle_clique.construction.PackingOptions
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativeExclusion
+import Combinatorics.Ramsey.CycleClique.Construction.BallWeights
+import Combinatorics.Ramsey.CycleClique.Construction.PackingOptions
 
 namespace OAI
 

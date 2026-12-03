@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.ControllerReachable
+import Analysis.MatrixSigning.Machines.ControllerReachable
 
 namespace OAI
 

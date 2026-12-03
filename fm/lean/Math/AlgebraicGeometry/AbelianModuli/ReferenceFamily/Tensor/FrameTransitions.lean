@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.FramesFrame
+import AlgebraicGeometry.DivisorClass.Chern.FramesFrame
 import Mathlib.LinearAlgebra.TensorProduct.Map
 
 /-! # Frame Transitions -/

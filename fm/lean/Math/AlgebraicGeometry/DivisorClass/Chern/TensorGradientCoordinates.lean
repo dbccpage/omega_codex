@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.GradientTensorReconstruction
+import AlgebraicGeometry.DivisorClass.Chern.GradientTensorReconstruction
 
 /-! # Tensor Gradient Coordinates -/
 

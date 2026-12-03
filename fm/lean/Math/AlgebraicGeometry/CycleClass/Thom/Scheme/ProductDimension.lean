@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.affine.ProductDimension
-import algebraic_geometry.cycle_class.thom.scheme.ProductIntegral
+import AlgebraicGeometry.CycleClass.Thom.Affine.ProductDimension
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProductIntegral
 
 /-! # Product Dimension -/
 

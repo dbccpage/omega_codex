@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.Bar
+import Algebra.Finitistic.Bar.Bar
 
 namespace OAI
 open scoped TensorProduct

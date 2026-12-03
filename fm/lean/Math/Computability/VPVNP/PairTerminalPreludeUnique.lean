@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationTerminalBlocks
-import computability.vpvnp.PairSimulationTerminalTraceEquiv
-import computability.vpvnp.PairSimulationTerminalDeterministic
+import Computability.VPVNP.PairSimulationTerminalBlocks
+import Computability.VPVNP.PairSimulationTerminalTraceEquiv
+import Computability.VPVNP.PairSimulationTerminalDeterministic
 
 /-!
 # Uniqueness of independently verified terminal setup records

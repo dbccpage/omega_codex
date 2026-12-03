@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.RequestRAMPacked
-import optimization.linear_programming.compression.RequestBasisSize
-import optimization.linear_programming.compression.RequestQueries
+import Optimization.LinearProgramming.Compression.RequestRAMPacked
+import Optimization.LinearProgramming.Compression.RequestBasisSize
+import Optimization.LinearProgramming.Compression.RequestQueries
 import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-! A single concrete RAM trace for the basis inspection in a native minor request,

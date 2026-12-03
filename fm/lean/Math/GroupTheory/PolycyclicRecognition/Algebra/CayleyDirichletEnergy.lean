@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CayleyWordBallAlgebra
+import GroupTheory.PolycyclicRecognition.Analysis.CayleyWordBallAlgebra
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring

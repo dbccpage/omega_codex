@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.TotalComplexEdge
+import AlgebraicGeometry.Comparison.Betti.TotalComplexEdge
 
 /-! # Total Comparison -/
 

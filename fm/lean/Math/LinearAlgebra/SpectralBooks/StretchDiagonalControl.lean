@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.StretchPriceUpper
-import linear_algebra.spectral_books.StretchProducts
+import LinearAlgebra.SpectralBooks.StretchPriceUpper
+import LinearAlgebra.SpectralBooks.StretchProducts
 
 /-! # Price of the diagonal used to control the tagged permutations -/
 

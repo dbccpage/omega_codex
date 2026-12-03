@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.CriticalPeakComparison
-import probability.benjamini_schramm.RestrictedMomentHolder
+import Probability.BenjaminiSchramm.CriticalPeakComparison
+import Probability.BenjaminiSchramm.RestrictedMomentHolder
 
 namespace OAI
 

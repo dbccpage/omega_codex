@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryNormalizedOuter
+import Computability.BorderVNP.PackedHistoryNormalizedOuter
 
 /-! # Exact profile transcripts of repeated enriched site epochs
 

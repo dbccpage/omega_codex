@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.LimitConformality
-import analysis.circle_domains.uniformization.ConformalInverse
+import Analysis.CircleDomains.Uniformization.LimitConformality
+import Analysis.CircleDomains.Uniformization.ConformalInverse
 
 namespace OAI
 

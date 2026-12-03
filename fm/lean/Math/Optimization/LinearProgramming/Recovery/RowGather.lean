@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.UniformTable
-import optimization.linear_programming.recovery.ConstraintBases
+import Optimization.LinearProgramming.Geometry.UniformTable
+import Optimization.LinearProgramming.Recovery.ConstraintBases
 
 /-! A dimension-independent RAM program writes the packed basis row-major, using
 an address-valued selection table produced by the independent-row mask scan. -/

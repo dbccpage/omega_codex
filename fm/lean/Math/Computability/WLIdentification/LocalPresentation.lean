@@ -1,4 +1,4 @@
-import computability.wl_identification.PresentationArithmetic
+import Computability.WLIdentification.PresentationArithmetic
 
 namespace OAI
 

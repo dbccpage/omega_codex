@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.DiagonalDefectModel
+import Geometry.SurfaceImmersion.Correction.DiagonalDefectModel
 
 namespace OAI
 

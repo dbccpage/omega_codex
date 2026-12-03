@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeSupportCompile
-import computability.near_square_root.InterchangeAddress
-import computability.near_square_root.InterchangeStageRoute
+import Computability.NearSquareRoot.InterchangeSupportCompile
+import Computability.NearSquareRoot.InterchangeAddress
+import Computability.NearSquareRoot.InterchangeStageRoute
 
 /-!
 # Realizing full field permutations in the physical address domain

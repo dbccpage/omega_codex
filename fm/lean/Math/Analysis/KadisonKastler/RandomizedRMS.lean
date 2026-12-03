@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RandomizedRows
+import Analysis.KadisonKastler.RandomizedRows
 
 namespace OAI
 

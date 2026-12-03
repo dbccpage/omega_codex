@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.ZeroCenter
-import algebraic_geometry.resolution.blowups.IntrinsicBoundaryIntegralSequence
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.ZeroCenter
+import AlgebraicGeometry.Resolution.Blowups.IntrinsicBoundaryIntegralSequence
 
 /-! # Permissibility -/
 

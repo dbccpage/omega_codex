@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.FrozenHeavyCover
-import measure_theory.falconer.estimates.TroublesomePair
+import MeasureTheory.Falconer.Incidence.FrozenHeavyCover
+import MeasureTheory.Falconer.Estimates.TroublesomePair
 
 namespace OAI
 

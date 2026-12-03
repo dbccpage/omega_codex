@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.TruncatedSecondTransfer
+import NumberTheory.DirichletL.QuadraticSieve.TruncatedSecondTransfer
 
 namespace OAI
 

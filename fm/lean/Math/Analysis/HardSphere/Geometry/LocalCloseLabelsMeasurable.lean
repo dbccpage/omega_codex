@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.SpatialSeparatedCloseJoint
+import Analysis.HardSphere.Allocation.SpatialSeparatedCloseJoint
 
 namespace OAI
 

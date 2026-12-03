@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GroupedFixedPivotPair
+import NumberTheory.Ostmann.Construction.GroupedFixedPivotPair
 
 namespace OAI
 

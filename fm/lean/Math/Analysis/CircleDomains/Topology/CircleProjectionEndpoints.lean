@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.QuarterCircleSignedSubstitution
-import analysis.circle_domains.rigidity.AxialChordInterior
+import Analysis.CircleDomains.Topology.QuarterCircleSignedSubstitution
+import Analysis.CircleDomains.Rigidity.AxialChordInterior
 
 namespace OAI
 

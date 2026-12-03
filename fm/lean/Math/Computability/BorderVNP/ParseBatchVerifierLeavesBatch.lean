@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchVerifierLeaves
-import computability.border_vnp.TeamSorting
+import Computability.BorderVNP.ParseBatchVerifierLeaves
+import Computability.BorderVNP.TeamSorting
 
 /-! # Near-linear leaf checks on a batch of coefficient queries -/
 

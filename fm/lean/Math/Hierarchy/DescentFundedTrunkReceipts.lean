@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedCensusRoles
-import hierarchy.DescentRecordedStencilCell
-import hierarchy.DescentFundedArrivals
+import Hierarchy.DescentFundedCensusRoles
+import Hierarchy.DescentRecordedStencilCell
+import Hierarchy.DescentFundedArrivals
 
 namespace OAI
 /-! # The two charged trunk columns from real prior counts and the signed census -/

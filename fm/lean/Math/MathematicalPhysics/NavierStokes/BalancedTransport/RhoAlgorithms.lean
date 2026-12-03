@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.balanced_transport.FlatBounds
-import mathematical_physics.navier_stokes.balanced_transport.EffectiveExp
-import mathematical_physics.navier_stokes.balanced_transport.RelativeForce
+import MathematicalPhysics.NavierStokes.BalancedTransport.FlatBounds
+import MathematicalPhysics.NavierStokes.BalancedTransport.EffectiveExp
+import MathematicalPhysics.NavierStokes.BalancedTransport.RelativeForce
 
 namespace OAI
 

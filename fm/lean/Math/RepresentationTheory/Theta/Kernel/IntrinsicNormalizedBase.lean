@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicChartSections
-import representation_theory.theta.kernel.IntrinsicCompactZero
+import RepresentationTheory.Theta.Kernel.IntrinsicChartSections
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactZero
 
 /-! # Intrinsic Normalized Base -/
 

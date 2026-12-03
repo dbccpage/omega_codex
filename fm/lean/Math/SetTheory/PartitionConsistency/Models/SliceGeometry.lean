@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.OrderedSections
+import SetTheory.PartitionConsistency.Models.OrderedSections
 
 namespace OAI
 

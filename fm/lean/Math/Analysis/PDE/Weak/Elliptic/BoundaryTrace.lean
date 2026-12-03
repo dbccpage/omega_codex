@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.BoundaryTraceEnergy
-import analysis.pde.weak.elliptic.BoundaryTraceBox
+import Analysis.PDE.Weak.Elliptic.BoundaryTraceEnergy
+import Analysis.PDE.Weak.Elliptic.BoundaryTraceBox
 
 noncomputable section
 open Set _root_.MeasureTheory Filter

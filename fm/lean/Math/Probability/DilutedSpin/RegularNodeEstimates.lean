@@ -1,5 +1,5 @@
-import probability.diluted_spin.PoissonSmoothing
-import probability.diluted_spin.RegularNodeGeometry
+import Probability.DilutedSpin.PoissonSmoothing
+import Probability.DilutedSpin.RegularNodeGeometry
 
 namespace OAI
 

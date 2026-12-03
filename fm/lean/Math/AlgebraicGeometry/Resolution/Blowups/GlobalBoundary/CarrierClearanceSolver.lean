@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_boundary.CarrierClearance
-import algebraic_geometry.resolution.blowups.global_coefficient.Permissibility
-import algebraic_geometry.resolution.blowups.global_boundary.IntersectionCanonical
-import algebraic_geometry.resolution.blowups.boundary.IntegralSequenceReplacement
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.CarrierClearance
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.Permissibility
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.IntersectionCanonical
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IntegralSequenceReplacement
 
 /-! # Carrier Clearance Solver -/
 

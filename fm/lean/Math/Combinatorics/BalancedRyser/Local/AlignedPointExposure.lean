@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedFreeCoordinates
-import combinatorics.balanced_ryser.local.InjectionAuxiliaryExposure
+import Combinatorics.BalancedRyser.Local.AlignedFreeCoordinates
+import Combinatorics.BalancedRyser.Local.InjectionAuxiliaryExposure
 
 namespace OAI
 

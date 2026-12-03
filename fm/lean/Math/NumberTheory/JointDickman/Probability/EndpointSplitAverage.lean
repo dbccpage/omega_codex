@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.BlockCandidates
-import number_theory.joint_dickman.probability.ArithmeticSplitWeights
-import number_theory.joint_dickman.amplification.SubsetThinning
+import NumberTheory.JointDickman.Counting.BlockCandidates
+import NumberTheory.JointDickman.Probability.ArithmeticSplitWeights
+import NumberTheory.JointDickman.Amplification.SubsetThinning
 
 namespace OAI
 

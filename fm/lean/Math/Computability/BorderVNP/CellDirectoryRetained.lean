@@ -1,6 +1,6 @@
-import computability.border_vnp.CellDirectoryMerge
-import computability.border_vnp.CellDirectoryBoxRebase
-import computability.border_vnp.PackedBankBoxOrdinal
+import Computability.BorderVNP.CellDirectoryMerge
+import Computability.BorderVNP.CellDirectoryBoxRebase
+import Computability.BorderVNP.PackedBankBoxOrdinal
 
 /-! # Retaining a site's private records through box-table relocation
 

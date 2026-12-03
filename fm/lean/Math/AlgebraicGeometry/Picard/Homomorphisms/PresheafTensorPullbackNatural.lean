@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.PresheafTensorPullback
+import AlgebraicGeometry.Picard.Homomorphisms.PresheafTensorPullback
 
 /-! # Presheaf Tensor Pullback Natural -/
 

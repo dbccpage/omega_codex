@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.RationalDivisorSupplyAlgebra
-import number_theory.egyptian_fractions.MarkedGroupingUnits
+import NumberTheory.EgyptianFractions.RationalDivisorSupplyAlgebra
+import NumberTheory.EgyptianFractions.MarkedGroupingUnits
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import measure_theory.kakeya.log.Kernel
-import measure_theory.kakeya.log.Profile
+import MeasureTheory.Kakeya.Log.Kernel
+import MeasureTheory.Kakeya.Log.Profile
 
 open OAI.Analysis.Fourier.Wave
 

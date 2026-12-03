@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalHostPurchase
-import hierarchy.DescentStageDateResources
-import hierarchy.DescentTerminalHostWords
+import Hierarchy.DescentOriginalHostPurchase
+import Hierarchy.DescentStageDateResources
+import Hierarchy.DescentTerminalHostWords
 
 namespace OAI
 /-! # Startup cost and physical word fields at the compiler's common cutoff -/

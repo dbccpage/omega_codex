@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothContours
-import analysis.circle_domains.sobolev.ComplexWeakGradient
+import Analysis.CircleDomains.Sobolev.SmoothContours
+import Analysis.CircleDomains.Sobolev.ComplexWeakGradient
 
 namespace OAI
 

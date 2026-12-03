@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.biextension.AxisData
-import algebraic_geometry.picard.poincare_bundle.biextension.Square
-import algebraic_geometry.picard.poincare_bundle.FiberFrameRatios
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.AxisData
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.Square
+import AlgebraicGeometry.Picard.PoincareBundle.FiberFrameRatios
 
 /-! # Compatibility -/
 

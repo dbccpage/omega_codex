@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CompatibleMatrixFrames
-import analysis.kadison_kastler.IncreasingGroupEmbedding
+import Analysis.KadisonKastler.CompatibleMatrixFrames
+import Analysis.KadisonKastler.IncreasingGroupEmbedding
 
 namespace OAI
 

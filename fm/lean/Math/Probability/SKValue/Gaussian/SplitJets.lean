@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.gaussian.SplitShape
-import probability.sk_value.equations.UniformPolynomial
+import Probability.SKValue.Gaussian.SplitShape
+import Probability.SKValue.Equations.UniformPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.CascadeWeakEnd
+import Analysis.Conductivity.Branching.CascadeWeakEnd
 
 namespace OAI
 

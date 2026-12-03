@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.PacketAngularPartition
-import analysis.lipschitz_hilbert.packets.PacketDataIntrinsicReverse
-import analysis.lipschitz_hilbert.estimates.OrdinaryModelConstructionCost
+import Analysis.LipschitzHilbert.Phase.PacketAngularPartition
+import Analysis.LipschitzHilbert.Packets.PacketDataIntrinsicReverse
+import Analysis.LipschitzHilbert.Estimates.OrdinaryModelConstructionCost
 
 namespace OAI
 

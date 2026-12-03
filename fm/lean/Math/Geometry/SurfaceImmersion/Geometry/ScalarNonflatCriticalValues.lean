@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ScalarCriticalCurve
+import Geometry.SurfaceImmersion.Geometry.ScalarCriticalCurve
 
 namespace OAI
 

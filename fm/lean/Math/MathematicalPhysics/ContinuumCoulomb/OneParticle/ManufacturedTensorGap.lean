@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.TensorComplementGap
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedPreciseResidual
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedFockStates
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorComplementGap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedPreciseResidual
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedFockStates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNative
-import computability.border_vnp.RoutingMessages
+import Computability.BorderVNP.DiagonalNative
+import Computability.BorderVNP.RoutingMessages
 
 /-!
 # Literal, pin and link positions of the border diagonal

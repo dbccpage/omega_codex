@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankConcrete
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankConcrete
 
 /-! # The recursive-call ledger of the compiled auxiliary sweeps -/
 

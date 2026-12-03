@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SubtreeUnionWeightNonneg
-import number_theory.ordinary_correlations.high_trace.AvgAdd
+import NumberTheory.OrdinaryCorrelations.HighTrace.SubtreeUnionWeightNonneg
+import NumberTheory.OrdinaryCorrelations.HighTrace.AvgAdd
 
 namespace OAI
 

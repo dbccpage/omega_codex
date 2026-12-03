@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.LogarithmicControl
-import number_theory.dirichlet_l.hecke.LogarithmicInput
+import NumberTheory.DirichletL.LogarithmicControl
+import NumberTheory.DirichletL.Hecke.LogarithmicInput
 
 namespace OAI
 

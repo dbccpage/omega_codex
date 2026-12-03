@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.IteratedTorBounds
-import algebraic_geometry.intersection_theory.projection_formula.tensor.ConvergenceEuler
-import algebraic_geometry.intersection_theory.projection_formula.EulerWeights
-import algebraic_geometry.intersection_theory.projection_formula.tensor.Permutation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IteratedTorBounds
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.ConvergenceEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.EulerWeights
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.Permutation
 
 /-! # Iterated Tor Euler -/
 

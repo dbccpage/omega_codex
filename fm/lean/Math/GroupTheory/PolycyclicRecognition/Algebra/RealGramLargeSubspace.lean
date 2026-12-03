@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RealGramSimultaneousDiagonal
-import group_theory.polycyclic_recognition.analysis.HarmonicSpectralSubspace
+import GroupTheory.PolycyclicRecognition.Algebra.RealGramSimultaneousDiagonal
+import GroupTheory.PolycyclicRecognition.Analysis.HarmonicSpectralSubspace
 
 namespace OAI
 

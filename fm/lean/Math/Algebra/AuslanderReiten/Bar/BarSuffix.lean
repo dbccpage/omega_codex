@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.BarCochain
+import Algebra.AuslanderReiten.Bar.BarCochain
 
 namespace OAI
 

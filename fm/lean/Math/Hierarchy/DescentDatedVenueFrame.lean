@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentDatedStageVenue
 
 namespace OAI
 /-! # The exact memory footprint of the reached date's source observations -/

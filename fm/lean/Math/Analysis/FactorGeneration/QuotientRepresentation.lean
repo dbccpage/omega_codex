@@ -2,8 +2,8 @@ import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import Mathlib.Analysis.Normed.Algebra.Exponential
 import Mathlib.Analysis.Normed.Operator.Extend
 import Mathlib.Topology.ContinuousMap.Bounded.Star
-import analysis.factor_generation.OperatorLimits
-import analysis.factor_generation.QuotientHilbert
+import Analysis.FactorGeneration.OperatorLimits
+import Analysis.FactorGeneration.QuotientHilbert
 
 namespace OAI
 

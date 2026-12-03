@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ExteriorApproximation
+import Geometry.SurfaceImmersion.Geometry.ExteriorApproximation
 
 namespace OAI
 

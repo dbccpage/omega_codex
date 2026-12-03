@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.OrderedPrimeBoundary
-import number_theory.joint_dickman.arithmetic.OrderedPrimeSubsets
+import NumberTheory.JointDickman.Arithmetic.OrderedPrimeBoundary
+import NumberTheory.JointDickman.Arithmetic.OrderedPrimeSubsets
 
 namespace OAI
 

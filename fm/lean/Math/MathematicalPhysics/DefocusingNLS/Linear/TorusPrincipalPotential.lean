@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPrincipalPotential
-import mathematical_physics.defocusing_nls.linear.TorusFourierIsometry
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPrincipalPotential
+import MathematicalPhysics.DefocusingNLS.Linear.TorusFourierIsometry
 
 namespace OAI
 

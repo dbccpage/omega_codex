@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.InitialAlphabet
-import combinatorics.k_median.machines.AlphabetSpec
-import combinatorics.k_median.machines.TablePromises
+import Combinatorics.KMedian.CookLevin.InitialAlphabet
+import Combinatorics.KMedian.Machines.AlphabetSpec
+import Combinatorics.KMedian.Machines.TablePromises
 
 namespace OAI
 

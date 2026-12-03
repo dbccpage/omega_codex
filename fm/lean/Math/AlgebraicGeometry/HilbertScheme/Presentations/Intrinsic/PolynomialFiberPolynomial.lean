@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialPointEmbedding
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ProjectivePresentation
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialNaturality
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.PointIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialPointEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ProjectivePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.PointIdeal
 
 /-! # Polynomial Fiber Polynomial -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.FrozenWalk
-import geometry.hyperbolic_groups.DipoleStepChain
-import geometry.hyperbolic_groups.MappedCancellation
-import geometry.hyperbolic_groups.FullWalkNormal
+import Geometry.HyperbolicGroups.FrozenWalk
+import Geometry.HyperbolicGroups.DipoleStepChain
+import Geometry.HyperbolicGroups.MappedCancellation
+import Geometry.HyperbolicGroups.FullWalkNormal
 
 namespace OAI
 

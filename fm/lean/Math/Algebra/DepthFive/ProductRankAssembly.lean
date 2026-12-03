@@ -1,6 +1,6 @@
-import algebra.depth_five.Bidegree
-import algebra.depth_five.DegreeDiscrepancy
-import algebra.depth_five.RankMeasure
+import Algebra.DepthFive.Bidegree
+import Algebra.DepthFive.DegreeDiscrepancy
+import Algebra.DepthFive.RankMeasure
 
 namespace OAI
 

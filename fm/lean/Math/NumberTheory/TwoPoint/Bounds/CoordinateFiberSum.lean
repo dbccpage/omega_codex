@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.FamilyPatternSum
+import NumberTheory.TwoPoint.Bounds.FamilyPatternSum
 
 namespace OAI
 

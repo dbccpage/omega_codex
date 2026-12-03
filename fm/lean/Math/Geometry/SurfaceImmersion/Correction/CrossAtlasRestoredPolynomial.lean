@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CrossAtlasRestoredPolynomialRead
+import Geometry.SurfaceImmersion.Correction.CrossAtlasRestoredPolynomialRead
 
 namespace OAI
 

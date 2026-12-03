@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSelected
-import computability.near_square_root.InterchangeROMRepairPhysicalRealize
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBankLedger
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelected
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalRealize
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBankLedger
 
 /-! # Native forward and backward transitions on a selected numeric template -/
 

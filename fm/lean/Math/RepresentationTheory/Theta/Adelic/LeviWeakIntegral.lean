@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.LeviCayleyPhase
-import representation_theory.theta.adelic.LeviFourierFiber
-import representation_theory.theta.adelic.ShiftedTestProduct
-import representation_theory.theta.adelic.LeviPairing
+import RepresentationTheory.Theta.Adelic.LeviCayleyPhase
+import RepresentationTheory.Theta.Adelic.LeviFourierFiber
+import RepresentationTheory.Theta.Adelic.ShiftedTestProduct
+import RepresentationTheory.Theta.Adelic.LeviPairing
 
 /-! # Levi Weak Integral -/
 

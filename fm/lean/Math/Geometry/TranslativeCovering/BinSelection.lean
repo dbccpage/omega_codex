@@ -1,4 +1,4 @@
-import geometry.translative_covering.ActivityBins
+import Geometry.TranslativeCovering.ActivityBins
 
 namespace OAI
 

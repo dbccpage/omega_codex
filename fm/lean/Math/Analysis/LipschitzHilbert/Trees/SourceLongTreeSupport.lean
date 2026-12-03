@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceWhitneyDensityTest
+import Analysis.LipschitzHilbert.Trees.SourceWhitneyDensityTest
 
 namespace OAI
 

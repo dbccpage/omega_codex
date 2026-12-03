@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.BlockFamilyDecoding
-import number_theory.two_point.bounds.ObservedColumnNames
+import NumberTheory.TwoPoint.Walks.BlockFamilyDecoding
+import NumberTheory.TwoPoint.Bounds.ObservedColumnNames
 
 namespace OAI
 

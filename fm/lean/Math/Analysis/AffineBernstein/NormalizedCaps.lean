@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.NormedCompactInterior
+import Analysis.AffineBernstein.NormedCompactInterior
 
 namespace OAI
 

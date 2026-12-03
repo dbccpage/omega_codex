@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.poisson.Superposition
-import probability.spherical_field.gibbs.Thermal
+import Probability.SphericalField.Poisson.Superposition
+import Probability.SphericalField.Gibbs.Thermal
 
 namespace OAI
 

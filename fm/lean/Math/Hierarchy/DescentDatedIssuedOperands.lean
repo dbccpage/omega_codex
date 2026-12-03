@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandOrdinalFields
-import hierarchy.DescentNamedOperandComplete
-import hierarchy.DescentDatedPublicValues
+import Hierarchy.DescentDatedOperandOrdinalFields
+import Hierarchy.DescentNamedOperandComplete
+import Hierarchy.DescentDatedPublicValues
 
 namespace OAI
 /-! Read the actually issued query and retained value at a single seven-field output ordinal. -/

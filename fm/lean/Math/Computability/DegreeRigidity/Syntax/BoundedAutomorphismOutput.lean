@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.AutomorphismOutputSentence
+import Computability.DegreeRigidity.Representation.AutomorphismOutputSentence
 
 namespace OAI
 

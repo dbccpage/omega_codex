@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeParameterLocal
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSecondParameterLocal
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeParameterLocal
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSecondParameterLocal
 
 namespace OAI
 

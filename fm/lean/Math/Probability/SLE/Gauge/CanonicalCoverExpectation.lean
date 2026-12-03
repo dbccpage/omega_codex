@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedCoverExpectation
-import probability.sle.mass.CanonicalPhysicalMass
+import Probability.SLE.Gauge.PrescribedCoverExpectation
+import Probability.SLE.Mass.CanonicalPhysicalMass
 
 namespace OAI
 

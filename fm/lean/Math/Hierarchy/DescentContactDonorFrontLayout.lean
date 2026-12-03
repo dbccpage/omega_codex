@@ -1,6 +1,6 @@
-import hierarchy.DescentContactDonorShape
-import hierarchy.DescentContactSenderDate
-import hierarchy.DescentResetSignedHaloLayout
+import Hierarchy.DescentContactDonorShape
+import Hierarchy.DescentContactSenderDate
+import Hierarchy.DescentResetSignedHaloLayout
 
 namespace OAI
 /-! # Contiguous layout of the earlier donor and original-domain halo data -/

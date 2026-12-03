@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ChartUnitaryData
-import geometry.taming_compatibility.hodge.HodgeGeometricCoefficients
-import geometry.taming_compatibility.charts.MetricCalculus
+import Geometry.TamingCompatibility.Charts.ChartUnitaryData
+import Geometry.TamingCompatibility.Hodge.HodgeGeometricCoefficients
+import Geometry.TamingCompatibility.Charts.MetricCalculus
 
 namespace OAI
 

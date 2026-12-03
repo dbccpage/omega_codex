@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedCountTail
-import number_theory.joint_dickman.amplification.RegularityUnionBound
+import NumberTheory.JointDickman.Amplification.WeightedCountTail
+import NumberTheory.JointDickman.Amplification.RegularityUnionBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDyadicPartition
-import mathematical_physics.defocusing_nls.profile.RadianFourierLocalization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDyadicPartition
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierLocalization
 
 namespace OAI
 

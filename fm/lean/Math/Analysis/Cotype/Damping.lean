@@ -1,5 +1,5 @@
-import analysis.cotype.BinaryRank
-import analysis.cotype.BiasedFourier
+import Analysis.Cotype.BinaryRank
+import Analysis.Cotype.BiasedFourier
 
 namespace OAI
 

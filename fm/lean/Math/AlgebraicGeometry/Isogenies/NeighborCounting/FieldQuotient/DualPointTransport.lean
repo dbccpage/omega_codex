@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.field_quotient.DualTransportNaturality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FamilyPointIsomorphisms
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldQuotient.DualTransportNaturality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FamilyPointIsomorphisms
 
 /-! # Dual Point Transport -/
 

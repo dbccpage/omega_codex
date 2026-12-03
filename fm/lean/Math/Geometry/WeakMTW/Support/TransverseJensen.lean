@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.ActionHessian
+import Geometry.WeakMTW.Variations.ActionHessian
 
 namespace OAI
 

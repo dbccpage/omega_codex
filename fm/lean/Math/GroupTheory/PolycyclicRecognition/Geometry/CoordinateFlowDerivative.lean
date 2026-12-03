@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SmoothFlowTest
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothFlowTest
 import Mathlib.Analysis.Calculus.Deriv.CompMul
 
 namespace OAI

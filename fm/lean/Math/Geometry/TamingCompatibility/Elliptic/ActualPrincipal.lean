@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.MetricOperatorInner
+import Geometry.TamingCompatibility.DifferentialForms.MetricOperatorInner
 
 namespace OAI
 

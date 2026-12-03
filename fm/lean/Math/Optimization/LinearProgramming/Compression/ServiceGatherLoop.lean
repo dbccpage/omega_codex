@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.UniformIndex
+import Optimization.LinearProgramming.Compression.UniformIndex
 
 /-! A native gather with a runtime row stride and a contiguous scalar destination. -/
 namespace OAI

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FppfPowerComplement
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ParameterKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Finite
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Construction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FppfPowerComplement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ParameterKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Finite
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Construction
 
 /-! # Scalar Complement -/
 

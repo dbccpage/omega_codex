@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.FastKernelReabsorptionControl
-import combinatorics.progressions.linear.FormalKernelAbsorption
+import Combinatorics.Progressions.Linear.FastKernelReabsorptionControl
+import Combinatorics.Progressions.Linear.FormalKernelAbsorption
 
 namespace OAI
 

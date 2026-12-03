@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstTailAggregate
-import number_theory.dirichlet_l.moments.FirstEnergy
+import NumberTheory.DirichletL.Moments.FirstTailAggregate
+import NumberTheory.DirichletL.Moments.FirstEnergy
 
 namespace OAI
 

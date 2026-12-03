@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeSquareDisk
-import number_theory.cubic_moment.estimates.HeckePrimeIdealEstimate
+import NumberTheory.CubicMoment.Estimates.HeckeSquareDisk
+import NumberTheory.CubicMoment.Estimates.HeckePrimeIdealEstimate
 
 namespace OAI
 

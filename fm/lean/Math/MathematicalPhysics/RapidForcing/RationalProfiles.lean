@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.EffectiveProfiles
+import MathematicalPhysics.RapidForcing.EffectiveProfiles
 
 namespace OAI
 

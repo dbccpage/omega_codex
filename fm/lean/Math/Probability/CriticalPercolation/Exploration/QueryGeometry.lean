@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.exploration.SequentialExposure
+import Probability.CriticalPercolation.Exploration.SequentialExposure
 
 namespace OAI
 

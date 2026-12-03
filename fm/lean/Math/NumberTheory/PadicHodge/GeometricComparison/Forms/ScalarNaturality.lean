@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.forms.ScalarMap
+import NumberTheory.PadicHodge.GeometricComparison.Forms.ScalarMap
 
 /-! # Scalar Naturality -/
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.fourier.MajorArcBandAvoidance
-import number_theory.two_point.short_intervals.MRTWorkingParameters
-import number_theory.two_point.fourier.MinorArcWorkingBound
+import NumberTheory.TwoPoint.Fourier.MajorArcBandAvoidance
+import NumberTheory.TwoPoint.ShortIntervals.MRTWorkingParameters
+import NumberTheory.TwoPoint.Fourier.MinorArcWorkingBound
 
 namespace OAI
 

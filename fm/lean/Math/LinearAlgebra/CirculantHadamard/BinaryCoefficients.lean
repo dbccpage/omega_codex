@@ -1,4 +1,4 @@
-import linear_algebra.circulant_hadamard.Basic
+import LinearAlgebra.CirculantHadamard.Basic
 import Mathlib.Data.Finsupp.Basic
 import Mathlib.Data.Finsupp.SMulWithZero
 import Mathlib.Basic.Complex.Basic

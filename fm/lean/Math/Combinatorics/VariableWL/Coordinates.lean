@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.PrefixGame
+import Combinatorics.VariableWL.PrefixGame
 
 namespace OAI
 

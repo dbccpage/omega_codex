@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Machine
-import computability.vpvnp.RAMTapeWordSimple
+import Computability.MultitapeWeakETH.Machine
+import Computability.VPVNP.RAMTapeWordSimple
 import Mathlib.Data.Fin.Rev
 
 /-! # Low-end block arithmetic for the folded difference processors

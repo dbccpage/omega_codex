@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.EtaleSubgroupStability
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.EtaleSubgroupStability
 
 /-! # Stable Subgroup -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RPCRankUniqueness
+import Probability.JammingConcavity.RPCRankUniqueness
 
 namespace OAI
 

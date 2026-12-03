@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.FinitePowerSaving
+import NumberTheory.EgyptianFractions.FinitePowerSaving

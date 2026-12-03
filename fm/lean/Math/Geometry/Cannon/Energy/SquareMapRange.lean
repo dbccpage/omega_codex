@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.energy.SquareMap
+import Geometry.Cannon.Energy.SquareMap
 
 namespace OAI
 

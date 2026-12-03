@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.algebraic.PullbackComposition
-import algebraic_geometry.comparison.betti.derived.SingleComposition
-import algebraic_geometry.comparison.betti.analytic.CohomologyNaturality
+import AlgebraicGeometry.Comparison.Betti.Algebraic.PullbackComposition
+import AlgebraicGeometry.Comparison.Betti.Derived.SingleComposition
+import AlgebraicGeometry.Comparison.Betti.Analytic.CohomologyNaturality
 
 /-! # Cohomology Composition -/
 

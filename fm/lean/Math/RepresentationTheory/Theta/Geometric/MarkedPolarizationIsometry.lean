@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HermitianMarking
-import algebraic_geometry.abelian_moduli.reference_family.TraceIsometries
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HermitianMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TraceIsometries
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
 
 /-! # Marked Polarization Isometry -/
 

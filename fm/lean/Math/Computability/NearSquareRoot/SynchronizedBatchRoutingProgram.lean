@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedBatchMatching
-import computability.near_square_root.SynchronizedRoutingProgram
-import computability.integer_multiplication.param.Base
-import computability.near_square_root.SynchronizedPlacementTape
+import Computability.NearSquareRoot.SynchronizedBatchMatching
+import Computability.NearSquareRoot.SynchronizedRoutingProgram
+import Computability.IntegerMultiplication.Param.Base
+import Computability.NearSquareRoot.SynchronizedPlacementTape
 
 /-! # Preparing the full routing tables of a borrowing batch from its dimensions -/
 

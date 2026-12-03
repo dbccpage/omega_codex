@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic_center.ParameterAuxiliaryChoice
-import number_theory.ostmann.quadratic_center.ParameterCostBounds
-import number_theory.ostmann.quadratic_center.ParameterGridBounds
-import number_theory.ostmann.quadratic_center.ParameterTupleBounds
+import NumberTheory.Ostmann.QuadraticCenter.ParameterAuxiliaryChoice
+import NumberTheory.Ostmann.QuadraticCenter.ParameterCostBounds
+import NumberTheory.Ostmann.QuadraticCenter.ParameterGridBounds
+import NumberTheory.Ostmann.QuadraticCenter.ParameterTupleBounds
 
 namespace OAI
 

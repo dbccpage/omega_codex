@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.SourceWeakPowers
-import analysis.bounded_hochschild.FiniteMoments
+import Analysis.KadisonSimilarity.Tracial.SourceWeakPowers
+import Analysis.BoundedHochschild.FiniteMoments
 
 namespace OAI
 

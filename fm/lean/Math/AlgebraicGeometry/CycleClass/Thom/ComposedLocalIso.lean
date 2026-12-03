@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.NestedSupport
-import algebraic_geometry.cycle_class.thom.immersion.RetractionComparison
+import AlgebraicGeometry.CycleClass.Thom.NestedSupport
+import AlgebraicGeometry.CycleClass.Thom.Immersion.RetractionComparison
 
 /-! # Composed Local Iso -/
 

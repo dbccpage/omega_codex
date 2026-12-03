@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CellVars
-import combinatorics.chromatic.graded_algebra.LaurentInfinity
+import Combinatorics.Chromatic.Shuffle.CellVars
+import Combinatorics.Chromatic.GradedAlgebra.LaurentInfinity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.NilpotentProductEquivariance
-import number_theory.arithmetic_groups.lattices.ContractingInverseFunctionTheorem
+import NumberTheory.ArithmeticGroups.Lattices.NilpotentProductEquivariance
+import NumberTheory.ArithmeticGroups.Lattices.ContractingInverseFunctionTheorem
 
 /-! # Nilpotent Product Homeomorphism -/
 

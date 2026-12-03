@@ -1,6 +1,6 @@
 import Mathlib.Data.Int.Interval
-import combinatorics.progressions.estimates.RepresentativeWindowPatch
-import combinatorics.progressions.sampling.FixedPathSlicedGridMeshBudget
+import Combinatorics.Progressions.Estimates.RepresentativeWindowPatch
+import Combinatorics.Progressions.Sampling.FixedPathSlicedGridMeshBudget
 
 namespace OAI
 

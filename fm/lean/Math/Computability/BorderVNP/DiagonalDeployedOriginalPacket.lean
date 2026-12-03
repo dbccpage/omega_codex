@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenSignedDeployment
+import Computability.BorderVNP.DiagonalFrozenSignedDeployment
 
 /-! # The actual signed verifier body at its receiving team -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaEven
-import number_theory.cubic_gram.Reciprocity
+import NumberTheory.CubicMoment.Theta.CubicThetaEven
+import NumberTheory.CubicGram.Reciprocity
 
 namespace OAI
 

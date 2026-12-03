@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global.DeformationOneFiber
-import algebraic_geometry.divisors.line_bundles.graph.CenterEndpointFibers
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationOneFiber
+import AlgebraicGeometry.Divisors.LineBundles.Graph.CenterEndpointFibers
 
 /-! # Deformation One Betti -/
 

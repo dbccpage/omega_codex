@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.KoszulTermIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.Cohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Addition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.KoszulTermIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.Cohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Addition
 
 /-! # Power Koszul Acyclicity -/
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.local.FrameGenerators
-import representation_theory.weil.local.RealGenerators
+import RepresentationTheory.Weil.Local.FrameGenerators
+import RepresentationTheory.Weil.Local.RealGenerators
 
 /-! # Frame Gaussian Action -/
 

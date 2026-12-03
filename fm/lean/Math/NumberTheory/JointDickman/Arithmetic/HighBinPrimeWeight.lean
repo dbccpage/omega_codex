@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.BinMarginalGenerating
-import number_theory.joint_dickman.arithmetic.PrimeDegreeRestriction
+import NumberTheory.JointDickman.Amplification.BinMarginalGenerating
+import NumberTheory.JointDickman.Arithmetic.PrimeDegreeRestriction
 
 namespace OAI
 

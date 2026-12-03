@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.PackingFormulas
+import RingTheory.DirectFiniteness.PackingFormulas
 
 namespace OAI
 

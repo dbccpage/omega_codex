@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Removal
-import combinatorics.k_median_recovery.strictness.StrictnessGap
+import Combinatorics.KMedianRecovery.Recovery.Removal
+import Combinatorics.KMedianRecovery.Strictness.StrictnessGap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.FractionField
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Affine.FractionField
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 
 /-! # Regular Function -/
 

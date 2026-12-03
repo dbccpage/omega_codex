@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.GradedHaar
-import group_theory.polycyclic_recognition.geometry.GradedHeight
-import group_theory.polycyclic_recognition.geometry.RescaledFlowLipschitz
-import group_theory.polycyclic_recognition.geometry.CartanDProfiles
+import GroupTheory.PolycyclicRecognition.Analysis.GradedHaar
+import GroupTheory.PolycyclicRecognition.Geometry.GradedHeight
+import GroupTheory.PolycyclicRecognition.Geometry.RescaledFlowLipschitz
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDProfiles
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalSignedIndexRange
-import computability.border_vnp.PackedSewnRecordMeasures
-import computability.border_vnp.PackedTerminalShape
+import Computability.BorderVNP.PackedTerminalSignedIndexRange
+import Computability.BorderVNP.PackedSewnRecordMeasures
+import Computability.BorderVNP.PackedTerminalShape
 
 /-! # The signed packet's actual two schemas and all its native word fits -/
 

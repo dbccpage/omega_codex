@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.StageNumerics
-import combinatorics.ramsey_five.marking.ReciprocalStageArithmetic
-import combinatorics.ramsey_five.geometry.CompressionRecurrence
+import Combinatorics.RamseyFive.Entropy.StageNumerics
+import Combinatorics.RamseyFive.Marking.ReciprocalStageArithmetic
+import Combinatorics.RamseyFive.Geometry.CompressionRecurrence
 
 namespace OAI
 

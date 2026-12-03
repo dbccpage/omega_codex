@@ -1,9 +1,9 @@
-import hierarchy.DescentCalendarPublicSocketField
-import hierarchy.DescentClosedDeviceArgumentKeys
-import hierarchy.DescentFallbackRootLanePort
-import hierarchy.DescentOperandApertureOrder
-import hierarchy.DescentTreeOperandReply
-import hierarchy.DescentResetTrunkOperandPrefix
+import Hierarchy.DescentCalendarPublicSocketField
+import Hierarchy.DescentClosedDeviceArgumentKeys
+import Hierarchy.DescentFallbackRootLanePort
+import Hierarchy.DescentOperandApertureOrder
+import Hierarchy.DescentTreeOperandReply
+import Hierarchy.DescentResetTrunkOperandPrefix
 
 namespace OAI
 /-! # The original stem selected by an exceptional root operand -/

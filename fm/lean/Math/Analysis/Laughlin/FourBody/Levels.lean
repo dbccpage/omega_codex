@@ -1,7 +1,7 @@
-import analysis.laughlin.four_body.MiddleForm
-import analysis.laughlin.four_body.NormalForm
-import analysis.laughlin.operators.RowNormalSquare
-import analysis.laughlin.spin.TwoBodyCertificateHaar
+import Analysis.Laughlin.FourBody.MiddleForm
+import Analysis.Laughlin.FourBody.NormalForm
+import Analysis.Laughlin.Operators.RowNormalSquare
+import Analysis.Laughlin.Spin.TwoBodyCertificateHaar
 
 namespace OAI
 

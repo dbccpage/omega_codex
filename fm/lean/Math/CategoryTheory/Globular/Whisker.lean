@@ -1,4 +1,4 @@
-import category_theory.globular.RelativeLifting
+import CategoryTheory.Globular.RelativeLifting
 
 namespace OAI
 

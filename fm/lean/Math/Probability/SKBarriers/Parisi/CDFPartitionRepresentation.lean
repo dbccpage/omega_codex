@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFChainAverage
-import probability.sk_barriers.scalar.PartitionChain
+import Probability.SKBarriers.Parisi.CDFChainAverage
+import Probability.SKBarriers.Scalar.PartitionChain
 
 namespace OAI
 

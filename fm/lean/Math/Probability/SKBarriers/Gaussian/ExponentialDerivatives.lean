@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.ExponentialGrowth
+import Probability.SKBarriers.Gaussian.ExponentialGrowth
 
 namespace OAI
 

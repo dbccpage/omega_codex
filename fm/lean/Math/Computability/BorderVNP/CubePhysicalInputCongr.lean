@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPhysicalAssignments
+import Computability.BorderVNP.DiagonalPhysicalAssignments
 
 /-! # Changing unused inputs on an assigned physical cube path -/
 

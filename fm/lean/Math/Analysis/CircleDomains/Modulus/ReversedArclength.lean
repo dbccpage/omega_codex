@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.ReversedPhysicalLength
-import analysis.circle_domains.selection.ReversedResidualBounds
-import analysis.circle_domains.probability.PathOccupation
+import Analysis.CircleDomains.Modulus.ReversedPhysicalLength
+import Analysis.CircleDomains.Selection.ReversedResidualBounds
+import Analysis.CircleDomains.Probability.PathOccupation
 
 namespace OAI
 

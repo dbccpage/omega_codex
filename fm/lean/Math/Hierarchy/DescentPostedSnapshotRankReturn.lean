@@ -1,8 +1,8 @@
-import hierarchy.DescentPostedSnapshotRankWords
-import hierarchy.DescentPhysicalResetActorOutput
-import hierarchy.DescentNamedIngressCode
-import hierarchy.DescentPriorArchiveDate
-import hierarchy.DescentPhysicalDateHistory
+import Hierarchy.DescentPostedSnapshotRankWords
+import Hierarchy.DescentPhysicalResetActorOutput
+import Hierarchy.DescentNamedIngressCode
+import Hierarchy.DescentPriorArchiveDate
+import Hierarchy.DescentPhysicalDateHistory
 
 namespace OAI
 /-! # The actor census read after the complete posted reset -/

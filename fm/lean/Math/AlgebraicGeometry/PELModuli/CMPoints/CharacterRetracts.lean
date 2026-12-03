@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
-import algebraic_geometry.pel_moduli.cm_points.RetractIso
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
+import AlgebraicGeometry.PELModuli.CMPoints.RetractIso
 
 /-! # Character Retracts -/
 

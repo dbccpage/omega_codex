@@ -1,5 +1,5 @@
-import three_flat.ram.FetchWords
-import three_flat.ram.DeterministicBlock
+import ThreeFlat.RAM.FetchWords
+import ThreeFlat.RAM.DeterministicBlock
 
 namespace OAI
 /-! # Emitting interval offsets for external-pair buckets

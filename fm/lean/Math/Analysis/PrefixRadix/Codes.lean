@@ -1,5 +1,5 @@
 import Mathlib
-import computability.interspersed.Stacks
+import Computability.Interspersed.Stacks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedStoredEstimate
+import Combinatorics.ContingencyTables.Rooted.RootedStoredEstimate
 import Mathlib.Data.List.GetD
 
 namespace OAI

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.LaplacianBounds
+import MeasureTheory.Falconer.Estimates.LaplacianBounds
 
 namespace OAI
 

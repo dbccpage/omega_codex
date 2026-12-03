@@ -1,7 +1,7 @@
-import hierarchy.DescentCapturedActorEvent
-import hierarchy.DescentNamedCapturedActorBounds
-import hierarchy.DescentOriginalCapturedRanks
-import hierarchy.DescentNamedStemSector
+import Hierarchy.DescentCapturedActorEvent
+import Hierarchy.DescentNamedCapturedActorBounds
+import Hierarchy.DescentOriginalCapturedRanks
+import Hierarchy.DescentNamedStemSector
 
 namespace OAI
 /-! # Posted actor venue from a named reset with its measured original input packet -/

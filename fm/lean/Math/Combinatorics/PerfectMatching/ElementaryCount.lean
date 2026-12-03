@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.CountCorrect
+import Combinatorics.PerfectMatching.CountCorrect
 
 namespace OAI
 

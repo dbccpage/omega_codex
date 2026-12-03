@@ -1,5 +1,5 @@
-import computability.vpvnp.UniversalCountAdvice
-import computability.vpvnp.AdviceCountAdapter
+import Computability.VPVNP.UniversalCountAdvice
+import Computability.VPVNP.AdviceCountAdapter
 
 /-!
 # Executable coefficient queries for the universal path-count family

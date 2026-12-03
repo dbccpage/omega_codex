@@ -1,4 +1,4 @@
-import analysis.strict_means.CanonicalIndex
+import Analysis.StrictMeans.CanonicalIndex
 
 namespace OAI
 

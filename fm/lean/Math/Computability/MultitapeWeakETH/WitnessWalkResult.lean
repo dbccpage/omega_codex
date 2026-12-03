@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.WitnessWalkClock
+import Computability.MultitapeWeakETH.WitnessWalkClock
 
 /-! # Acceptance of the polynomially clocked witness traversal -/
 

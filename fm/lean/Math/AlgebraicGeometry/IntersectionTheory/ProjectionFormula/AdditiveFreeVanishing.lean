@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.Projectives
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Projectives
 import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-! # Additive Free Vanishing -/

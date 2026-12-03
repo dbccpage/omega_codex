@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.RigidifiedUniqueness
+import AlgebraicGeometry.Isogenies.NeighborCounting.RigidifiedUniqueness
 
 /-! # Normalized Squares -/
 

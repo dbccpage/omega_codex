@@ -1,7 +1,7 @@
-import geometry.nikodym.GeodesicFlow
-import geometry.nikodym.SprayDerivative
-import geometry.nikodym.jacobi.ODE
-import analysis.ode.smooth_flow.Variation
+import Geometry.Nikodym.GeodesicFlow
+import Geometry.Nikodym.SprayDerivative
+import Geometry.Nikodym.Jacobi.ODE
+import Analysis.ODE.SmoothFlow.Variation
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

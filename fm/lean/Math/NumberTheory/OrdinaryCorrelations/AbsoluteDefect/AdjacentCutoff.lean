@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.BinQ
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BinQ
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.projective.ModuleClosure
+import AlgebraicGeometry.Comparison.Betti.Projective.ModuleClosure
 
 /-! # Negative Power Sums -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachinePaddedOverlay
+import Computability.MaxCut.Machines.MachinePaddedOverlay
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.GuardedTransfer
+import ThreeFlat.Diagonal.GuardedTransfer
 
 namespace OAI
 /-! # Logical rows of physical transitions with a shared auxiliary register -/

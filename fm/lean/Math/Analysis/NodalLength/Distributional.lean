@@ -1,4 +1,4 @@
-import analysis.nodal_length.Regularization
+import Analysis.NodalLength.Regularization
 
 namespace OAI
 

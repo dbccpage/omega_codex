@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.semilinear.ZeroNaturality
-import algebraic_geometry.crystalline.cohomology.semilinear.PositiveNaturality
-import algebraic_geometry.crystalline.cohomology.acyclic.AllDegreesComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.ZeroNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.PositiveNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.AllDegreesComparison
 
 /-! # All Degrees Naturality -/
 

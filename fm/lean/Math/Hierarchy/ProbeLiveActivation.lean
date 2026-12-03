@@ -1,6 +1,6 @@
-import hierarchy.ProbePurchasedRoots
-import hierarchy.ProbeActivation
-import hierarchy.ProbePurchaseScale
+import Hierarchy.ProbePurchasedRoots
+import Hierarchy.ProbeActivation
+import Hierarchy.ProbePurchaseScale
 
 namespace OAI
 /-! # Activating the actual selected CT probe slots in the adaptive potential -/

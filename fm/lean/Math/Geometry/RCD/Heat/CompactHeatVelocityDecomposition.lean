@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatVelocityPotential
-import geometry.rcd.metric.FixedGaugeScaledPotential
-import geometry.rcd.metric.InwardLocality
+import Geometry.RCD.Heat.CompactHeatVelocityPotential
+import Geometry.RCD.Metric.FixedGaugeScaledPotential
+import Geometry.RCD.Metric.InwardLocality
 
 namespace OAI
 

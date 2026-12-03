@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.criticality.FavoredFinite
-import probability.critical_percolation.graph_geometry.EllipseExit
-import probability.critical_percolation.graph_geometry.GraphBalls
+import Probability.CriticalPercolation.Criticality.FavoredFinite
+import Probability.CriticalPercolation.GraphGeometry.EllipseExit
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.pd.EnvelopeReduction
-import algebraic_geometry.crystalline.cohomology.pd.Truncation
-import algebraic_geometry.crystalline.cohomology.pd.Thickening
-import algebraic_geometry.crystalline.cohomology.Site
+import AlgebraicGeometry.Crystalline.Cohomology.PD.EnvelopeReduction
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Truncation
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Thickening
+import AlgebraicGeometry.Crystalline.Cohomology.Site
 import Mathlib.Algebra.MvPolynomial.Eval
 
 /-! # Envelope Thickening P -/

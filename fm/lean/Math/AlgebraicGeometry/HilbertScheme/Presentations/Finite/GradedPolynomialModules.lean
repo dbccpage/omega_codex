@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.Free
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Free
 import Mathlib.Algebra.Exact.Basic
 
 /-! # Graded Polynomial Modules -/

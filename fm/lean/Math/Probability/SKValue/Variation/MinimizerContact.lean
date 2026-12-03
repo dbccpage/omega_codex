@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_value.variation.ContactOrigin
-import probability.sk_value.coercivity.CurvatureMoment
-import probability.sk_value.coercivity.GapBoundary
-import probability.sk_value.coercivity.ZeroGapHump
+import Probability.SKValue.Variation.ContactOrigin
+import Probability.SKValue.Coercivity.CurvatureMoment
+import Probability.SKValue.Coercivity.GapBoundary
+import Probability.SKValue.Coercivity.ZeroGapHump
 
 namespace OAI
 

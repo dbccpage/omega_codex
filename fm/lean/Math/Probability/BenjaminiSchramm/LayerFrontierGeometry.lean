@@ -1,8 +1,8 @@
-import probability.benjamini_schramm.IntrinsicBallExposure
-import probability.benjamini_schramm.FreshSlabCrossing
-import probability.benjamini_schramm.ClusterExposure
-import probability.benjamini_schramm.PhaseInput
-import probability.benjamini_schramm.LayerMomentDecomposition
+import Probability.BenjaminiSchramm.IntrinsicBallExposure
+import Probability.BenjaminiSchramm.FreshSlabCrossing
+import Probability.BenjaminiSchramm.ClusterExposure
+import Probability.BenjaminiSchramm.PhaseInput
+import Probability.BenjaminiSchramm.LayerMomentDecomposition
 
 namespace OAI
 

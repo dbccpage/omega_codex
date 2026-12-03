@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_tower.Duality
-import number_theory.padic_hodge.integral_comparison.NegativeTerms
-import number_theory.padic_hodge.integral_comparison.trace.SerreTotal
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.Duality
+import NumberTheory.PadicHodge.IntegralComparison.NegativeTerms
+import NumberTheory.PadicHodge.IntegralComparison.Trace.SerreTotal
 
 /-! # Total -/
 

@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.AnalyzingBilinear
-import analysis.lipschitz_hilbert.packets.PacketDataModelEstimate
-import analysis.lipschitz_hilbert.packets.PacketDataCoefficient
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedDuality
+import Analysis.LipschitzHilbert.Packets.AnalyzingBilinear
+import Analysis.LipschitzHilbert.Packets.PacketDataModelEstimate
+import Analysis.LipschitzHilbert.Packets.PacketDataCoefficient
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedDuality
 
 namespace OAI
 

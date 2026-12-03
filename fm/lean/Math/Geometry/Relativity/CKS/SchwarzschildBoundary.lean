@@ -1,6 +1,6 @@
-import geometry.relativity.cks.SchwarzschildCoordinates
-import geometry.relativity.cks.BoundarySmooth
-import geometry.relativity.cks.InducedMetric
+import Geometry.Relativity.CKS.SchwarzschildCoordinates
+import Geometry.Relativity.CKS.BoundarySmooth
+import Geometry.Relativity.CKS.InducedMetric
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupFiberPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TransportedGeometricPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupFiberPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TransportedGeometricPoints
 
 /-! # Point Transport Detection -/
 

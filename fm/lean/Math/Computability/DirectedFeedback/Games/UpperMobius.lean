@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.KMSAnalyticHybridEnergyMixed
-import computability.directed_feedback.games.SubmoduleInterval
+import Computability.DirectedFeedback.Games.KMSAnalyticHybridEnergyMixed
+import Computability.DirectedFeedback.Games.SubmoduleInterval
 
 namespace OAI
 

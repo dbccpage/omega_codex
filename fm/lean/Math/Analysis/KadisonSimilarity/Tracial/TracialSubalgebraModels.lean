@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialEmbeddingTransport
-import analysis.kadison_similarity.free_product.TracialHomCompression
+import Analysis.KadisonSimilarity.Tracial.TracialEmbeddingTransport
+import Analysis.KadisonSimilarity.FreeProduct.TracialHomCompression
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.dynamics.ProjectionComparison
+import Probability.LatticeSurface.Dynamics.ProjectionComparison
 
 namespace OAI
 

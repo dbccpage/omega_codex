@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.BaseChangeRefinement
-import number_theory.padic_hodge.integral_comparison.intrinsic.ModuleTraceHomology
-import number_theory.padic_hodge.integral_comparison.intrinsic.RefinedTransferTrace
+import NumberTheory.PadicHodge.IntegralComparison.Cech.BaseChangeRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ModuleTraceHomology
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.RefinedTransferTrace
 
 /-! # Module Trace Refinement -/
 

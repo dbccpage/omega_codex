@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.CountableFiberTests
+import Analysis.KadisonSimilarity.Representation.CountableFiberTests
 import Mathlib.Topology.Bases
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveStripPairing
-import number_theory.cubic_moment.theta.CubicThetaPositiveStripFourierSeparation
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveStripPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveStripFourierSeparation
 
 namespace OAI
 

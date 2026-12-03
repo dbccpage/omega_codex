@@ -1,4 +1,4 @@
-import hierarchy.DescentAtomSchedule
+import Hierarchy.DescentAtomSchedule
 
 namespace OAI
 /-! # Ordinary group addresses before and after a full-width reset -/

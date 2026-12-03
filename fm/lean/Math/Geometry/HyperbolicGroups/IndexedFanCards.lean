@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.IndexedFanCounts
+import Geometry.HyperbolicGroups.IndexedFanCounts
 
 namespace OAI
 

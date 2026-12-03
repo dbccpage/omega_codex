@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.Main
+import NumberTheory.PrimeGaps.Main
 
 namespace OAI
 

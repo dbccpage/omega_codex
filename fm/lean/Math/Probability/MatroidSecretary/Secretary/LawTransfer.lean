@@ -1,4 +1,4 @@
-import probability.matroid_prophet.Main
+import Probability.MatroidProphet.Main
 import Mathlib.Probability.Independence.Basic
 import Mathlib.MeasureTheory.Measure.Prod
 

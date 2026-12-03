@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.InfiniteProjectionAveraging
-import analysis.kadison_kastler.FiniteProjectionAveraging
+import Analysis.KadisonKastler.InfiniteProjectionAveraging
+import Analysis.KadisonKastler.FiniteProjectionAveraging
 
 namespace OAI
 

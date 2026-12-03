@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.SemialgebraicAnalyticLocalInverse
-import analysis.symmetric_domains.GenericNormalGraphProjection
+import Analysis.SymmetricDomains.SemialgebraicAnalyticLocalInverse
+import Analysis.SymmetricDomains.GenericNormalGraphProjection
 
 namespace OAI
 

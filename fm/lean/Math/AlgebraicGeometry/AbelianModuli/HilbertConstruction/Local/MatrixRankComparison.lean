@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.CokernelSplittingEquation
+import AlgebraicGeometry.HilbertScheme.Presentations.CokernelSplittingEquation
 import Mathlib.RingTheory.LocalRing.Module
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveOutsideTailStages
-import computability.vpvnp.LiveLinkedEvaluatorRouteCost
+import Computability.VPVNP.LiveOutsideTailStages
+import Computability.VPVNP.LiveLinkedEvaluatorRouteCost
 
 /-! # Applying the actual outside-stage budgets to the tail path count
 

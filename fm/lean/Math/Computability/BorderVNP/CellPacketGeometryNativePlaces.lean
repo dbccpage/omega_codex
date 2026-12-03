@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryPublishedCell
-import computability.border_vnp.CellTeamGeometryCharge
+import Computability.BorderVNP.CellPacketGeometryPublishedCell
+import Computability.BorderVNP.CellTeamGeometryCharge
 
 /-! # Typed cell placements at the two marker ranges of the actual terminal emitter -/
 

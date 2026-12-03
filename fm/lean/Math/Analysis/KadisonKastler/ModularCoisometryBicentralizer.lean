@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProjectionCentralScalar
-import analysis.kadison_kastler.StateBicentralizerTests
+import Analysis.KadisonKastler.ProjectionCentralScalar
+import Analysis.KadisonKastler.StateBicentralizerTests
 
 namespace OAI
 

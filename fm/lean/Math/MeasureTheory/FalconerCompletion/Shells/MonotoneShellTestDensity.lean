@@ -1,10 +1,10 @@
 import Mathlib
-import measure_theory.falconer.fourier.SchwartzLpTests
-import measure_theory.falconer.measures.DistributionAbsoluteContinuity
-import measure_theory.falconer.Model
-import measure_theory.falconer.shells.ShellKernels
-import measure_theory.falconer.shells.ShellSummability
-import measure_theory.falconer_completion.graphs.ComplexOfPositiveFinite
+import MeasureTheory.Falconer.Fourier.SchwartzLpTests
+import MeasureTheory.Falconer.Measures.DistributionAbsoluteContinuity
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Shells.ShellKernels
+import MeasureTheory.Falconer.Shells.ShellSummability
+import MeasureTheory.FalconerCompletion.Graphs.ComplexOfPositiveFinite
 
 namespace OAI
 

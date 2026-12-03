@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.path_bounds.ShiftInteracting
-import analysis.hard_sphere.path_bounds.PhysicalVisitTails
+import Analysis.HardSphere.PathBounds.ShiftInteracting
+import Analysis.HardSphere.PathBounds.PhysicalVisitTails
 
 namespace OAI
 

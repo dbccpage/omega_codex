@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.Kernel
-import representation_theory.weil.adelic_splitting.FourierRelations
-import representation_theory.weil.adelic_splitting.Scalars
+import RepresentationTheory.Weil.UnitarySplitting.Kernel
+import RepresentationTheory.Weil.AdelicSplitting.FourierRelations
+import RepresentationTheory.Weil.AdelicSplitting.Scalars
 
 /-! # Local Kernel -/
 

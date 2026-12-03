@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.LatticeComparison
-import number_theory.arithmetic_groups.lattices.StabilizerRestriction
+import NumberTheory.ArithmeticGroups.Lattices.LatticeComparison
+import NumberTheory.ArithmeticGroups.Lattices.StabilizerRestriction
 
 /-! # Lattice Stabilizers -/
 

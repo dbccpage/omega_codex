@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.OuterFamilies
-import combinatorics.progression_coloring.OuterWordTests
-import combinatorics.progression_coloring.RecordedSupport
+import Combinatorics.ProgressionColoring.OuterFamilies
+import Combinatorics.ProgressionColoring.OuterWordTests
+import Combinatorics.ProgressionColoring.RecordedSupport
 
 namespace OAI
 

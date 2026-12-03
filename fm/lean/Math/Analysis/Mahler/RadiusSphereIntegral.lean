@@ -1,4 +1,4 @@
-import analysis.mahler.ComplexSphereIntegral
+import Analysis.Mahler.ComplexSphereIntegral
 
 namespace OAI
 

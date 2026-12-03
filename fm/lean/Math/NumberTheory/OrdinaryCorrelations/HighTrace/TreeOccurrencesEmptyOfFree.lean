@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.FixedCharges
-import number_theory.ordinary_correlations.high_trace.RecordedTops
-import number_theory.ordinary_correlations.high_trace.SingleEdgeWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.FixedCharges
+import NumberTheory.OrdinaryCorrelations.HighTrace.RecordedTops
+import NumberTheory.OrdinaryCorrelations.HighTrace.SingleEdgeWeight
 
 namespace OAI
 

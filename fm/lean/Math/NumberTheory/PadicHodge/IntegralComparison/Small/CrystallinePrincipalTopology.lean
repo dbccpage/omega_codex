@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.small.CrystallineCocontinuous
+import NumberTheory.PadicHodge.IntegralComparison.Small.CrystallineCocontinuous
 
 /-! # Crystalline Principal Topology -/
 

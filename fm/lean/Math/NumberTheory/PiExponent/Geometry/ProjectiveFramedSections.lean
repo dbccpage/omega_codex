@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.ProjectiveEmbeddingCharts
+import NumberTheory.PiExponent.Geometry.ProjectiveEmbeddingCharts
 
 namespace OAI
 

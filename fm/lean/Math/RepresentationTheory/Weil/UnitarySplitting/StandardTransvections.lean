@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ComplementIsometry
-import representation_theory.weil.unitary_splitting.FrameTransport
+import RepresentationTheory.Weil.UnitarySplitting.ComplementIsometry
+import RepresentationTheory.Weil.UnitarySplitting.FrameTransport
 
 /-! # Standard Transvections -/
 

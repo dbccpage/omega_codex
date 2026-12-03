@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitProbeWidth
-import optimization.linear_programming.lattice.BitProbeCodes
+import Optimization.LinearProgramming.Lattice.BitProbeWidth
+import Optimization.LinearProgramming.Lattice.BitProbeCodes
 
 /-! Physical tape lengths of all continuations and actions in the adaptive probe. -/
 

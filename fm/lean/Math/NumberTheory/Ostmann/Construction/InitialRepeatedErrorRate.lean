@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RepeatedTupleEntropy
+import NumberTheory.Ostmann.Construction.RepeatedTupleEntropy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.Nonvanishing
 
 /-! # Module Restriction Is -/
 

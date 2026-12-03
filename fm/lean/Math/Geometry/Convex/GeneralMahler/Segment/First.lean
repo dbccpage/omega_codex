@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.segment.Disp
+import Geometry.Convex.GeneralMahler.Segment.Disp
 
 namespace OAI
 /-! Combine chord and endpoint variation using pointwise U star. -/

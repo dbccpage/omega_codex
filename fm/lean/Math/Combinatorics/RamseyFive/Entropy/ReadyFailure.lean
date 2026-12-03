@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.GuardedNode
+import Combinatorics.RamseyFive.Geometry.GuardedNode
 
 namespace OAI
 

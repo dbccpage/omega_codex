@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.rotation.RotationSmallSupport
+import Analysis.IrrationalRotation.Rotation.RotationSmallSupport
 
 namespace OAI
 

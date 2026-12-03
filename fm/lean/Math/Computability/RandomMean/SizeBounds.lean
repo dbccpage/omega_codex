@@ -1,4 +1,4 @@
-import computability.random_mean.DispatchBounds
+import Computability.RandomMean.DispatchBounds
 
 namespace OAI
 

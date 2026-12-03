@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.ExternalBarFreeAugmentation
-import algebra.auslander_reiten.tensor.ExternalTensorAugmentation
+import Algebra.AuslanderReiten.Bar.ExternalBarFreeAugmentation
+import Algebra.AuslanderReiten.Tensor.ExternalTensorAugmentation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.congruence.Basic
-import group_theory.congruence.Patterns
+import GroupTheory.Congruence.Basic
+import GroupTheory.Congruence.Patterns
 
 namespace OAI
 

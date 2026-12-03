@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleBlockGrowth
+import RepresentationTheory.VertexAlgebra.ModuleBlockGrowth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.spin.Representation
-import analysis.laughlin.tensor.WeightProducts
+import Analysis.Laughlin.Spin.Representation
+import Analysis.Laughlin.Tensor.WeightProducts
 
 namespace OAI
 

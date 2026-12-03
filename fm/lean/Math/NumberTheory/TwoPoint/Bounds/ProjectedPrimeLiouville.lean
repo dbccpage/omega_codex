@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeLiouvilleQuadratic
-import number_theory.two_point.bounds.ProjectedLiouvilleVector
+import NumberTheory.TwoPoint.Bounds.PrimeLiouvilleQuadratic
+import NumberTheory.TwoPoint.Bounds.ProjectedLiouvilleVector
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.RectangularGridCharacter
-import combinatorics.progressions.lattices.PhysicalSubboxResidueSlice
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Lattices.PhysicalSubboxResidueSlice
 
 namespace OAI
 

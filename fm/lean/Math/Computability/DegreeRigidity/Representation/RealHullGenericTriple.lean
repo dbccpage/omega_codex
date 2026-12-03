@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.RealHullIteration
-import computability.degree_rigidity.representation.SameExtensionGenericTriple
+import Computability.DegreeRigidity.Representation.RealHullIteration
+import Computability.DegreeRigidity.Representation.SameExtensionGenericTriple
 
 namespace OAI
 

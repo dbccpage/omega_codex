@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.CoefficientFlip
-import probability.sk_gap.matrix.DiscreteMatrixCalculus
+import Probability.SKGap.Localization.CoefficientFlip
+import Probability.SKGap.Matrix.DiscreteMatrixCalculus
 
 namespace OAI
 

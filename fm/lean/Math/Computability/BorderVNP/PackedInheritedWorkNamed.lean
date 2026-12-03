@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkNamedKernel
-import computability.border_vnp.PackedInheritedWorkReceipt
-import computability.border_vnp.PackedInheritedWorkSave
+import Computability.BorderVNP.PackedInheritedWorkNamedKernel
+import Computability.BorderVNP.PackedInheritedWorkReceipt
+import Computability.BorderVNP.PackedInheritedWorkSave
 
 /-! # The true width and port image of the fixed named node -/
 

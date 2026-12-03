@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.collision.AngularPairTests
+import MathematicalPhysics.Boltzmann.Collision.AngularPairTests
 
 namespace OAI
 

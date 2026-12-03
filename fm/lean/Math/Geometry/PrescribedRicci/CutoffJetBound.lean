@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.ChartTransport
-import geometry.prescribed_ricci.JetTrim
+import Geometry.PrescribedPotential.ChartTransport
+import Geometry.PrescribedRicci.JetTrim
 
 namespace OAI
 

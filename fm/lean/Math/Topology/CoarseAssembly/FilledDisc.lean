@@ -1,7 +1,7 @@
-import topology.coarse_assembly.LatticeHat
-import topology.coarse_assembly.ConcreteSpaces
-import topology.coarse_assembly.RipsPaths
-import topology.coarse_assembly.HomotopyFilling
+import Topology.CoarseAssembly.LatticeHat
+import Topology.CoarseAssembly.ConcreteSpaces
+import Topology.CoarseAssembly.RipsPaths
+import Topology.CoarseAssembly.HomotopyFilling
 
 namespace OAI
 

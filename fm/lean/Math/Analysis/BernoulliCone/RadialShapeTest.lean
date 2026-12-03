@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HarmonicKernel
+import Analysis.BernoulliCone.HarmonicKernel
 
 namespace OAI
 

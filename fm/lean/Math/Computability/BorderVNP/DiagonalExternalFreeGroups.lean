@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewPorts
-import computability.border_vnp.PackedDirectoryKeys
+import Computability.BorderVNP.DiagonalExternalSewPorts
+import Computability.BorderVNP.PackedDirectoryKeys
 
 /-! # The real literal and pin fields as one public word per team and grid tile
 

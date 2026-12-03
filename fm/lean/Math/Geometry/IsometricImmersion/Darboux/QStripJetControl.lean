@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QActualSegmentTransfer
-import geometry.isometric_immersion.energy.MultiplierIntegral
+import Geometry.IsometricImmersion.Darboux.QActualSegmentTransfer
+import Geometry.IsometricImmersion.Energy.MultiplierIntegral
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

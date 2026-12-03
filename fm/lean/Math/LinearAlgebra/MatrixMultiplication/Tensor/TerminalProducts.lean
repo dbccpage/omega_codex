@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.arithmetic.CommonDimensions
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixMultiplication.Arithmetic.CommonDimensions
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
 
 namespace OAI
 

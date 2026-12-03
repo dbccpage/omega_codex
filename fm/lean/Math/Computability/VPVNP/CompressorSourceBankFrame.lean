@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorScriptSnapshot
-import computability.vpvnp.CompressorOnlinePeel
-import computability.vpvnp.CompressorSourceWalk
-import computability.vpvnp.CompressorRecordsOnlineWorkspace
+import Computability.VPVNP.CompressorScriptSnapshot
+import Computability.VPVNP.CompressorOnlinePeel
+import Computability.VPVNP.CompressorSourceWalk
+import Computability.VPVNP.CompressorRecordsOnlineWorkspace
 
 /-! # The physical pointer bank across all calls of a descriptor row
 

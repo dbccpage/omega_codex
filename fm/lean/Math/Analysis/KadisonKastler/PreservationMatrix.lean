@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.IncidenceMatrices
-import analysis.kadison_kastler.ProjectionMatrices
-import analysis.kadison_kastler.ScalarAmplification
+import Analysis.KadisonKastler.IncidenceMatrices
+import Analysis.KadisonKastler.ProjectionMatrices
+import Analysis.KadisonKastler.ScalarAmplification
 
 namespace OAI
 

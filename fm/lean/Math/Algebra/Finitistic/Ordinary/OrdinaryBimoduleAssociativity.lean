@@ -1,8 +1,8 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleTensorFunctor
-import algebra.finitistic.ordinary.OrdinaryTensorRightRestriction
-import algebra.finitistic.ordinary.OrdinaryBalancedAssociativity
-import algebra.finitistic.ordinary.OrdinaryBalancedCongruence
-import algebra.finitistic.ordinary.OrdinaryLeftTensorMaps
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTensorFunctor
+import Algebra.Finitistic.Ordinary.OrdinaryTensorRightRestriction
+import Algebra.Finitistic.Ordinary.OrdinaryBalancedAssociativity
+import Algebra.Finitistic.Ordinary.OrdinaryBalancedCongruence
+import Algebra.Finitistic.Ordinary.OrdinaryLeftTensorMaps
 
 namespace OAI
 noncomputable section

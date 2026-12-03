@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackWords
+import Computability.VPVNP.RankQueryStackWords
 
 /-!
 # Fixed arithmetic code for Schur node dispatch

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QualitativeSquareWindows
-import number_theory.two_point.bounds.SmoothWindowBound
+import NumberTheory.TwoPoint.Bounds.QualitativeSquareWindows
+import NumberTheory.TwoPoint.Bounds.SmoothWindowBound
 import Mathlib.Algebra.Order.Floor.Semifield
 
 namespace OAI

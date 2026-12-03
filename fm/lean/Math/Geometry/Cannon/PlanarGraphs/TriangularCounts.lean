@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.planar_graphs.Support
-import geometry.cannon.plane_topology.NoncutEdgeTwoFaces
+import Geometry.Cannon.PlanarGraphs.Support
+import Geometry.Cannon.PlaneTopology.NoncutEdgeTwoFaces
 
 namespace OAI
 

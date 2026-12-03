@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FlagArrangementControl
+import GroupTheory.SimpleAmenable.PolygonGeometry.FlagArrangementControl
 
 namespace OAI
 

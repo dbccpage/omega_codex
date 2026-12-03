@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.SemisimpleLieCharacters
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleLieCharacters
 
 /-! # Perfect Scalar Extension -/
 

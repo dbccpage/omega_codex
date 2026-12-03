@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.SourceCuspKernels
+import NumberTheory.DirichletL.Eisenstein.SourceCuspKernels
 
 namespace OAI
 

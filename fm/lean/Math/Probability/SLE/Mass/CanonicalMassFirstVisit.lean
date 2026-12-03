@@ -1,4 +1,4 @@
-import probability.sle.mass.CanonicalMassRemaining
+import Probability.SLE.Mass.CanonicalMassRemaining
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.active.Basis
-import representation_theory.theta.geometric.CosetShift
+import RepresentationTheory.Theta.Geometric.Active.Basis
+import RepresentationTheory.Theta.Geometric.CosetShift
 
 /-! # Double Coset Fibers -/
 

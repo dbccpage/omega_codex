@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.companion_cnf.CompanionSignedWitnessCNF
-import computability.border_vnp.SignedCNF
+import LinearAlgebra.FiniteFourier.CompanionCNF.CompanionSignedWitnessCNF
+import Computability.BorderVNP.SignedCNF
 
 /-! # Polynomial choice tables for the companion's signed family
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.DenominatorIdealEq
+import AlgebraicGeometry.Quotients.FiniteDescent.DenominatorIdealEq
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import Mathlib.RingTheory.Ideal.Maps
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableLayerIndex
-import computability.near_square_root.CRTTableFullLevel
+import Computability.NearSquareRoot.CRTTableLayerIndex
+import Computability.NearSquareRoot.CRTTableFullLevel
 
 /-! # Padded CRT routing by the levels of physical lookup tables -/
 

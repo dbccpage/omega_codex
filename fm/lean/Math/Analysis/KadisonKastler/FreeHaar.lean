@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ConjugatedDiagonal
+import Analysis.KadisonKastler.ConjugatedDiagonal
 import Mathlib.Data.List.ChainOfFn
 
 namespace OAI

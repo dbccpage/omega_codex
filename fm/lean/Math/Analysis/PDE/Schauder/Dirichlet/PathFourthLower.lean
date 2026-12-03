@@ -1,8 +1,8 @@
-import analysis.pde.dirichlet.ThirdHolderHalf
-import analysis.pde.elliptic.boundary.SubtractedChartHolder
-import analysis.pde.elliptic.calculus.boundary.RemainderJets
-import analysis.normed.function.holder.C2HolderCompactLimit
-import analysis.pde.elliptic.boundary.PathLowerAssembly
+import Analysis.PDE.Dirichlet.ThirdHolderHalf
+import Analysis.PDE.Elliptic.Boundary.SubtractedChartHolder
+import Analysis.PDE.Elliptic.Calculus.Boundary.RemainderJets
+import Analysis.Normed.Function.Holder.C2HolderCompactLimit
+import Analysis.PDE.Elliptic.Boundary.PathLowerAssembly
 
 noncomputable section
 open Set Module

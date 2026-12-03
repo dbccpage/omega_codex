@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ModuleLocalUnitLifts
-import algebraic_geometry.picard.poincare_bundle.ModuleLocality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ModuleLocalUnitLifts
+import AlgebraicGeometry.Picard.PoincareBundle.ModuleLocality
 import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.LocallyFree
 import Mathlib.CategoryTheory.Sites.Spaces

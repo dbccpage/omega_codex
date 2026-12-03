@@ -1,9 +1,9 @@
-import geometry.riemannian.harmonic_core.EnergyStability
-import geometry.riemannian.harmonic_core.SobolevSix
-import geometry.riemannian.harmonic_core.VolumeRatio
-import geometry.riemannian.harmonic_core.TransferOperator
-import geometry.riemannian.harmonic_core.WarpingBounds
-import geometry.riemannian.harmonic_core.Frequency
+import Geometry.Riemannian.HarmonicCore.EnergyStability
+import Geometry.Riemannian.HarmonicCore.SobolevSix
+import Geometry.Riemannian.HarmonicCore.VolumeRatio
+import Geometry.Riemannian.HarmonicCore.TransferOperator
+import Geometry.Riemannian.HarmonicCore.WarpingBounds
+import Geometry.Riemannian.HarmonicCore.Frequency
 
 namespace OAI
 

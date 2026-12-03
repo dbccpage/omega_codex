@@ -1,4 +1,4 @@
-import probability.radial_transition.DensityMixtures
+import Probability.RadialTransition.DensityMixtures
 
 namespace OAI
 

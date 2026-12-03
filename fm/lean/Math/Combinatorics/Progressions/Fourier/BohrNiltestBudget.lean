@@ -1,11 +1,11 @@
-import combinatorics.progressions.dynamics.LocalizedAverageScaleBudget
-import combinatorics.progressions.estimates.NativeSpaceMap
-import combinatorics.progressions.estimates.RealificationModuleTopology
-import combinatorics.progressions.fourier.BohrTorusApproximation
-import combinatorics.progressions.fourier.RealQuarterTorusExtension
-import combinatorics.progressions.geometry.CoordinateQuotientModel
-import combinatorics.progressions.geometry.StepOneCoordinateMetric
-import combinatorics.progressions.lattices.RationalLatticeFunctional
+import Combinatorics.Progressions.Dynamics.LocalizedAverageScaleBudget
+import Combinatorics.Progressions.Estimates.NativeSpaceMap
+import Combinatorics.Progressions.Estimates.RealificationModuleTopology
+import Combinatorics.Progressions.Fourier.BohrTorusApproximation
+import Combinatorics.Progressions.Fourier.RealQuarterTorusExtension
+import Combinatorics.Progressions.Geometry.CoordinateQuotientModel
+import Combinatorics.Progressions.Geometry.StepOneCoordinateMetric
+import Combinatorics.Progressions.Lattices.RationalLatticeFunctional
 
 namespace OAI
 

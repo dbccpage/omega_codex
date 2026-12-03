@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.MassVersionsCore
-import probability.sle_gauge.RadonKernels
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.MassVersionsCore
+import Probability.SLEGauge.RadonKernels
 
 namespace OAI
 

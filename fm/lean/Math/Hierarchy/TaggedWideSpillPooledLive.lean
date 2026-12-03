@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSpillPooledGeometry
-import hierarchy.TaggedWideSpillPooledRoles
-import hierarchy.TaggedWideSpillPooledFields
+import Hierarchy.TaggedWideSpillPooledGeometry
+import Hierarchy.TaggedWideSpillPooledRoles
+import Hierarchy.TaggedWideSpillPooledFields
 
 namespace OAI
 /-! # Signed role and absolute address on a physical live row of the dated spill RAM -/

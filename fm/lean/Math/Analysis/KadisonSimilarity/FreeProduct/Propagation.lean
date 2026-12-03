@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tensor.TensorSlices
+import Analysis.KadisonSimilarity.Tensor.TensorSlices
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.Tactic
 

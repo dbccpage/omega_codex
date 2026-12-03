@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.control.Continuity
+import Probability.SphericalField.Control.Continuity
 
 namespace OAI
 

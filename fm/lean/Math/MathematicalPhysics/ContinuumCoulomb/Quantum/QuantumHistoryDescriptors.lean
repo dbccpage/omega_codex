@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFirstUseProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedReference
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFirstUseProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedReference
 
 namespace OAI
 

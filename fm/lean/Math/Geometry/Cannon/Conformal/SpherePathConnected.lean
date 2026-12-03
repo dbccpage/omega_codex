@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.modulus.Weights
-import geometry.cannon.modulus.PathCellIndices
-import geometry.cannon.energy.StripCrossing
+import Geometry.Cannon.Modulus.Weights
+import Geometry.Cannon.Modulus.PathCellIndices
+import Geometry.Cannon.Energy.StripCrossing
 
 namespace OAI
 

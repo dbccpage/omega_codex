@@ -1,4 +1,4 @@
-import probability.first_passage.FiniteNet
+import Probability.FirstPassage.FiniteNet
 
 namespace OAI
 

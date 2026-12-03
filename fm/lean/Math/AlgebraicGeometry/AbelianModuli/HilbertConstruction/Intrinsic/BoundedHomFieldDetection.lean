@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.HomFieldPullbackDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.IntrinsicMonoidHom
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.PullbackMapEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.HomFieldPullbackDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.IntrinsicMonoidHom
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.PullbackMapEquality
 
 /-! # Bounded Hom Field Detection -/
 

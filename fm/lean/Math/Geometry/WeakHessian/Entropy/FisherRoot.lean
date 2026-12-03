@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.entropy.FisherDensity
-import geometry.weak_hessian.entropy.FisherEpsilon
-import geometry.weak_hessian.sobolev.SobolevPairing
+import Geometry.WeakHessian.Entropy.FisherDensity
+import Geometry.WeakHessian.Entropy.FisherEpsilon
+import Geometry.WeakHessian.Sobolev.SobolevPairing
 
 namespace OAI
 

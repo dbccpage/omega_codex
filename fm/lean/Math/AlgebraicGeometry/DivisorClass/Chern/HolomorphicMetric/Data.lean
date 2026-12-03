@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.HermitianPair
-import algebraic_geometry.divisor_class.chern.SmoothCoverFunctions
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.HermitianPair
+import AlgebraicGeometry.DivisorClass.Chern.SmoothCoverFunctions
 
 /-! # Data -/
 

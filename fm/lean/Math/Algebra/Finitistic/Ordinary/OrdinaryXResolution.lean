@@ -1,9 +1,9 @@
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalComplexMaps
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalProjective
-import algebra.finitistic.ordinary.OrdinaryRetainedRestriction
-import algebra.finitistic.ordinary.OrdinaryBimoduleAugmentationQuasiIso
-import algebra.finitistic.ordinary.OrdinaryBimoduleResolutionProjective
-import algebra.finitistic.ordinary.OrdinaryRightProjective
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalComplexMaps
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalProjective
+import Algebra.Finitistic.Ordinary.OrdinaryRetainedRestriction
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleAugmentationQuasiIso
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleResolutionProjective
+import Algebra.Finitistic.Ordinary.OrdinaryRightProjective
 
 namespace OAI
 noncomputable section

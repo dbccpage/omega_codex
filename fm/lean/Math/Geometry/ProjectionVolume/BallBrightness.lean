@@ -1,4 +1,4 @@
-import geometry.projection_volume.Brightness
+import Geometry.ProjectionVolume.Brightness
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 

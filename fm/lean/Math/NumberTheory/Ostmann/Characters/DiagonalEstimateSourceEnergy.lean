@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateFrequencyScales
-import number_theory.ostmann.characters.DiagonalEstimateSourceDefs
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsActual
+import NumberTheory.Ostmann.Characters.DiagonalEstimateFrequencyScales
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSourceDefs
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsActual
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.Law
-import probability.parisi_finite.SquareKernel
+import Probability.ParisiFinite.Law
+import Probability.ParisiFinite.SquareKernel
 
 namespace OAI
 

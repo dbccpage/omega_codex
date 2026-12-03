@@ -1,9 +1,9 @@
-import number_theory.pi_exponent.approximation.WeightedSliceDegree
-import number_theory.pi_exponent.jets.NormalBasisProducts
-import number_theory.pi_exponent.jets.TransverseWeightedMultiplicity
-import number_theory.pi_exponent.local_algebra.PrimeFrameMultiplicity
-import number_theory.pi_exponent.local_algebra.PrimeWeightedBezout
-import number_theory.pi_exponent.local_algebra.WeightedBezoutBound
+import NumberTheory.PiExponent.Approximation.WeightedSliceDegree
+import NumberTheory.PiExponent.Jets.NormalBasisProducts
+import NumberTheory.PiExponent.Jets.TransverseWeightedMultiplicity
+import NumberTheory.PiExponent.LocalAlgebra.PrimeFrameMultiplicity
+import NumberTheory.PiExponent.LocalAlgebra.PrimeWeightedBezout
+import NumberTheory.PiExponent.LocalAlgebra.WeightedBezoutBound
 
 namespace OAI
 

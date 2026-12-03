@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarCoefficientProbability
-import probability.invariant_ising.cavity.CavityCompressionLimitGeometry
-import probability.invariant_ising.cavity.CavitySchurFiniteR
+import Probability.InvariantIsing.Cavity.CavityHaarCoefficientProbability
+import Probability.InvariantIsing.Cavity.CavityCompressionLimitGeometry
+import Probability.InvariantIsing.Cavity.CavitySchurFiniteR
 
 namespace OAI
 

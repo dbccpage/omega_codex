@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialCoreIdentification
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoreIdentification
 import Mathlib.Order.Filter.AtTopBot.CountablyGenerated
 
 namespace OAI

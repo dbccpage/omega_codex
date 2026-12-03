@@ -1,5 +1,5 @@
-import probability.sle.gauge.ConditionalRibbonStep
-import probability.sle.gauge.ExtendedExperimentStop
+import Probability.SLE.Gauge.ConditionalRibbonStep
+import Probability.SLE.Gauge.ExtendedExperimentStop
 
 namespace OAI
 

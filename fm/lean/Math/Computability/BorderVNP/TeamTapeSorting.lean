@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeSortingGuard
+import Computability.BorderVNP.TeamTapeSortingGuard
 
 /-! # Physical team sorter and boundary verifier
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.DriftCutoff
+import Probability.GaussianInformation.Kernel.DriftCutoff
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

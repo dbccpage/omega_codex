@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReportCutLayoutCast
+import Computability.BorderVNP.DiagonalReportCutLayoutCast
 
 /-! # A report proposal on the concrete common chart of a returned team -/
 

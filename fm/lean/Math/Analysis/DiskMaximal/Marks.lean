@@ -1,4 +1,4 @@
-import analysis.disk_maximal.GreenBounds
+import Analysis.DiskMaximal.GreenBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorTemperatureDerivative
-import probability.invariant_ising.arrays.FullPerturbationMinima
+import Probability.InvariantIsing.Arrays.TensorTemperatureDerivative
+import Probability.InvariantIsing.Arrays.FullPerturbationMinima
 
 namespace OAI
 

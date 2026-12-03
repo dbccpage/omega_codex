@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.batch_descent.Pieces
-import linear_algebra.matrix_exponent.batch_descent.PortRelay
-import linear_algebra.matrix_exponent.batch_descent.Header
-import linear_algebra.matrix_exponent.batch_descent.Dictionary
-import linear_algebra.matrix_exponent.batch_descent.exterior.Strips
+import LinearAlgebra.MatrixExponent.BatchDescent.Pieces
+import LinearAlgebra.MatrixExponent.BatchDescent.PortRelay
+import LinearAlgebra.MatrixExponent.BatchDescent.Header
+import LinearAlgebra.MatrixExponent.BatchDescent.Dictionary
+import LinearAlgebra.MatrixExponent.BatchDescent.Exterior.Strips
 
 /-! # Checking short bin controls while hiding the unique anchor tape -/
 

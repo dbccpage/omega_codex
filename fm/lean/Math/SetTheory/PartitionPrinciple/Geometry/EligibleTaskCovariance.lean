@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.BatchAttachmentRealization
-import set_theory.partition_principle.forcing.TaskTransportCodes
+import SetTheory.PartitionPrinciple.Definability.BatchAttachmentRealization
+import SetTheory.PartitionPrinciple.Forcing.TaskTransportCodes
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.markov_type.ChartAveraging
-import analysis.markov_type.ChartTransport
-import analysis.markov_type.MarkedLetters
+import Analysis.MarkovType.ChartAveraging
+import Analysis.MarkovType.ChartTransport
+import Analysis.MarkovType.MarkedLetters
 
 namespace OAI
 

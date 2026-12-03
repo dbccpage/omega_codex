@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedCanonicalBirthRegisters
-import hierarchy.DescentReachedRootRegister
+import Hierarchy.DescentDatedCanonicalBirthRegisters
+import Hierarchy.DescentReachedRootRegister
 
 namespace OAI
 /-! # The reached root packet and the dated primitive role registers -/

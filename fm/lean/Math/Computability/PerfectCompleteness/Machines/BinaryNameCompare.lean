@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.BinaryNameMachine
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineCopy
+import Computability.PerfectCompleteness.Machines.BinaryNameMachine
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineCopy
 
 namespace OAI
 

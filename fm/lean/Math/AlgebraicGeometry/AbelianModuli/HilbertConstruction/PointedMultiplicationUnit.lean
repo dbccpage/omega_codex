@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointedMonoidAxes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointedMonoidAxes
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 

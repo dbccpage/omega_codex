@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedResidueSystem
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedResidueSystem
 
 namespace OAI
 

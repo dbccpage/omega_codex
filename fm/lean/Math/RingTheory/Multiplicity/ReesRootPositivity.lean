@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.CartierTowerDevissage
-import ring_theory.multiplicity.ReesRootLayerTotal
-import ring_theory.multiplicity.ReesRootPowerPath
+import RingTheory.Multiplicity.CartierTowerDevissage
+import RingTheory.Multiplicity.ReesRootLayerTotal
+import RingTheory.Multiplicity.ReesRootPowerPath
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundNiceSupportEvaluation
-import set_theory.partition_principle.geometry.GroundOrdinarySubmodelReflection
+import SetTheory.PartitionPrinciple.Forcing.GroundNiceSupportEvaluation
+import SetTheory.PartitionPrinciple.Geometry.GroundOrdinarySubmodelReflection
 
 namespace OAI
 

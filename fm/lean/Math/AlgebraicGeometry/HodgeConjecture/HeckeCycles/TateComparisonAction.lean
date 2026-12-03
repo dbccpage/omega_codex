@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparison
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparison
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
 
 /-! # Tate Comparison Action -/
 

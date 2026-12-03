@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimePairHaarRegularity
+import NumberTheory.Ostmann.Arithmetic.PrimePairHaarRegularity
 
 namespace OAI
 

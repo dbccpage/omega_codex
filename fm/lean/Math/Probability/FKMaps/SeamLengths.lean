@@ -1,4 +1,4 @@
-import probability.fk_maps.UniformSeams
+import Probability.FKMaps.UniformSeams
 
 namespace OAI
 

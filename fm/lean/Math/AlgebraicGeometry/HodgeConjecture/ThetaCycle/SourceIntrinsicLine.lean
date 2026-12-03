@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceScales
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalBallCoordinates
-import representation_theory.theta.adelic.GeometricGroup
-import representation_theory.theta.adelic.BallNatural
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceScales
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalBallCoordinates
+import RepresentationTheory.Theta.Adelic.GeometricGroup
+import RepresentationTheory.Theta.Adelic.BallNatural
 
 /-! # Source Intrinsic Line -/
 

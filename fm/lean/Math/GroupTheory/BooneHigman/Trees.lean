@@ -1,4 +1,4 @@
-import group_theory.boone_higman.TwistedSimplicity
+import GroupTheory.BooneHigman.TwistedSimplicity
 
 namespace OAI
 

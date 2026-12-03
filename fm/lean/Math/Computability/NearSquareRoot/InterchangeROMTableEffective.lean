@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMTableSpelling
-import computability.near_square_root.ScheduleGeneratorSyntaxFold
+import Computability.NearSquareRoot.InterchangeROMTableSpelling
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxFold
 
 /-! # Compiling arbitrary effective finite bank operations -/
 

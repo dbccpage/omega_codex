@@ -1,4 +1,4 @@
-import analysis.daugavet.EquivalentNorm
+import Analysis.Daugavet.EquivalentNorm
 
 namespace OAI
 

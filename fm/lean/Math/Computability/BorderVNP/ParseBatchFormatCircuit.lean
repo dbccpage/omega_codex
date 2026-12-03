@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchRecordsPacked
-import computability.border_vnp.ParseBatchSortCompare
+import Computability.BorderVNP.ParseBatchRecordsPacked
+import Computability.BorderVNP.ParseBatchSortCompare
 
 /-!
 # A fixed-width Boolean expression for the local field checks

@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryCapturePaths
+import Hierarchy.DescentOrdinaryCapturePaths
 
 namespace OAI
 /-! # Each positive raw edge has both genuine rooted endpoint walks, including captures -/

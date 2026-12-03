@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleLogScale
-import number_theory.cubic_moment.estimates.LowHeightLogIntegral
+import NumberTheory.CubicMoment.Estimates.LargeTupleLogScale
+import NumberTheory.CubicMoment.Estimates.LowHeightLogIntegral
 
 namespace OAI
 

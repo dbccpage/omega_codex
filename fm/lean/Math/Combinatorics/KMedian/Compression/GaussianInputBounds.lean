@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalIntervals
-import combinatorics.k_median.compression.GaussianListSize
+import Combinatorics.KMedian.Geometry.RationalIntervals
+import Combinatorics.KMedian.Compression.GaussianListSize
 
 namespace OAI
 

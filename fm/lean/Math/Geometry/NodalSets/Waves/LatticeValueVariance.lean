@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.GaussianWaveJet
-import geometry.nodal_sets.waves.LatticeNormalizedWeights
+import Geometry.NodalSets.Waves.GaussianWaveJet
+import Geometry.NodalSets.Waves.LatticeNormalizedWeights
 
 namespace OAI
 

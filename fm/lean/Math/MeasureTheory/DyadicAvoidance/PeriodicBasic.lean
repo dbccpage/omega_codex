@@ -1,4 +1,4 @@
-import measure_theory.dyadic_avoidance.Model
+import MeasureTheory.DyadicAvoidance.Model
 
 namespace OAI
 

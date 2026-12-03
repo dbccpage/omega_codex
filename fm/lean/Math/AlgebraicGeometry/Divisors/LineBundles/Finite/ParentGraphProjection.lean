@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.finite.ParentOpenFibers
-import algebraic_geometry.divisors.line_bundles.finite.ParentThomCoordinates
-import algebraic_geometry.divisors.line_bundles.scheme.GraphGenericProjection
-import algebraic_geometry.cycle_class.thom.integral.IntrinsicFiniteSurjective
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentOpenFibers
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentThomCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GraphGenericProjection
+import AlgebraicGeometry.CycleClass.Thom.Integral.IntrinsicFiniteSurjective
 
 /-! # Parent Graph Projection -/
 

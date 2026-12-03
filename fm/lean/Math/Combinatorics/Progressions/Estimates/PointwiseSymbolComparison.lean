@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SymbolCommonCorrections
-import combinatorics.progressions.linear.OrdinarySymbolBasisDimension
+import Combinatorics.Progressions.Estimates.SymbolCommonCorrections
+import Combinatorics.Progressions.Linear.OrdinarySymbolBasisDimension
 
 namespace OAI
 

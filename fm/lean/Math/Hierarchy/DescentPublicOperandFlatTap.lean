@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicOperandCarrier
-import hierarchy.DescentOperandApertureOrder
-import hierarchy.DescentFallbackPhysicalColumns
+import Hierarchy.DescentPublicOperandCarrier
+import Hierarchy.DescentOperandApertureOrder
+import Hierarchy.DescentFallbackPhysicalColumns
 
 namespace OAI
 /-! # The public rotor lookup addresses the actual chronological socket p-word -/

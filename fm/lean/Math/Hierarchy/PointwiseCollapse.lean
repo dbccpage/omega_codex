@@ -1,4 +1,4 @@
-import hierarchy.Catalyst
+import Hierarchy.Catalyst
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 

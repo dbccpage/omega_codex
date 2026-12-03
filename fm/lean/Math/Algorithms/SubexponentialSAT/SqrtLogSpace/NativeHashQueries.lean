@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeHashQuerySetup
-import algorithms.subexponential_sat.sqrt_log_space.HashQueryCount
-import algorithms.subexponential_sat.sqrt_log_space.AcceptedQueryEntryFrame
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryCorrect
-import algorithms.subexponential_sat.sqrt_log_space.NativeQuerySpaceBounds
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryTimeBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeHashQuerySetup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashQueryCount
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AcceptedQueryEntryFrame
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQuerySpaceBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryTimeBounds
 
 /-! Literal marked and accepted query continuations for the actual prepared
 leaf. Shadow execution preserves unrestricted caller words for time; the

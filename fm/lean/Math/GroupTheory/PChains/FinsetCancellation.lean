@@ -1,5 +1,5 @@
-import group_theory.p_chains.Core
-import combinatorics.order.ChainToggle
+import GroupTheory.PChains.Core
+import Combinatorics.Order.ChainToggle
 
 namespace OAI
 

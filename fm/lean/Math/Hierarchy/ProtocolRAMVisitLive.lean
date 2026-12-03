@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMVisitColumns
+import Hierarchy.ProtocolRAMVisitColumns
 
 namespace OAI
 /-! # Recovering endpoint sites on live predecessor chains -/

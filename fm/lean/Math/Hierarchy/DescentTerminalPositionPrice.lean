@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPositionProgram
-import hierarchy.DescentPackedPayloadBudget
+import Hierarchy.DescentTerminalPositionProgram
+import Hierarchy.DescentPackedPayloadBudget
 
 namespace OAI
 /-! # Paid physical clocks and immutable advice for actual terminal scalar field assembly -/

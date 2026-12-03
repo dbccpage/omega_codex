@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceTheta
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DeepSource
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.ThetaRestriction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DeepSource
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.ThetaRestriction
 
 /-! # Matched Source -/
 

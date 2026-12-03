@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CycleExistence
-import number_theory.ostmann.tree.CycleSigned
+import NumberTheory.Ostmann.Tree.CycleExistence
+import NumberTheory.Ostmann.Tree.CycleSigned
 
 namespace OAI
 

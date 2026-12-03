@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.weak.Pullback
+import Analysis.PDE.Weak.Boundary.Weak.Pullback
 
 /-! The bounded distortion estimate required to pull L² and Sobolev
 functions through a boundary-flattening chart. -/

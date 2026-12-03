@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalResidueRAMPathSum
-import computability.border_vnp.RoutingISAEvaluator
+import Computability.BorderVNP.DiagonalResidueRAMPathSum
+import Computability.BorderVNP.RoutingISAEvaluator
 
 /-! # Team zero executes the residue reader exactly once -/
 

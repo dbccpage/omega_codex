@@ -1,4 +1,4 @@
-import model_theory.categoricity.Partition
+import ModelTheory.Categoricity.Partition
 
 namespace OAI
 

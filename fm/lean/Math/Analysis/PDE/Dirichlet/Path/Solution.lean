@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.DensityPath
-import analysis.pde.dirichlet.closed.Admissible
+import Analysis.PDE.Dirichlet.DensityPath
+import Analysis.PDE.Dirichlet.Closed.Admissible
 
 open Set Module
 open scoped ComplexOrder

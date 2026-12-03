@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.FieldAdelicCharacter
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FieldAdelicCharacter
 import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 
 /-! # Rational Finite Coordinates -/

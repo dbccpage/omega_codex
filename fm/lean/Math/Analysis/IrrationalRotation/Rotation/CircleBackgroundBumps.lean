@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.BackgroundData
-import analysis.irrational_rotation.analysis.BackgroundBumps
-import analysis.irrational_rotation.analysis.BackgroundCost
+import Analysis.IrrationalRotation.Model.BackgroundData
+import Analysis.IrrationalRotation.Analysis.BackgroundBumps
+import Analysis.IrrationalRotation.Analysis.BackgroundCost
 
 namespace OAI
 

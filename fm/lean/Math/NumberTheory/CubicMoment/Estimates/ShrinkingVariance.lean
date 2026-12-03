@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBFiniteProfile
-import number_theory.cubic_moment.estimates.ShrinkingProfile
+import NumberTheory.CubicMoment.Estimates.SmallBFiniteProfile
+import NumberTheory.CubicMoment.Estimates.ShrinkingProfile
 
 namespace OAI
 

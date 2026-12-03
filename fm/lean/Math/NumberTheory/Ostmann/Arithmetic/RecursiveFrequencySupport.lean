@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RecursiveTransferWeight
-import number_theory.ostmann.arithmetic.SingleFrequencyTree
+import NumberTheory.Ostmann.Construction.RecursiveTransferWeight
+import NumberTheory.Ostmann.Arithmetic.SingleFrequencyTree
 
 namespace OAI
 

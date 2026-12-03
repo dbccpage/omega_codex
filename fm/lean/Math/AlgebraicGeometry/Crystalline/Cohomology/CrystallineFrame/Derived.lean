@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SheafResolution
-import algebraic_geometry.crystalline.cohomology.PolynomialDerived
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.PolynomialDerived
 
 /-! # Derived -/
 

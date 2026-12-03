@@ -1,8 +1,8 @@
-import three_flat.diagonal.TraceRepeatedAdmission
-import hierarchy.TraceIterationPlacement
-import hierarchy.TraceIterationClock
-import three_flat.diagonal.TraceStageConstants
-import hierarchy.TraceNativePorts
+import ThreeFlat.Diagonal.TraceRepeatedAdmission
+import Hierarchy.TraceIterationPlacement
+import Hierarchy.TraceIterationClock
+import ThreeFlat.Diagonal.TraceStageConstants
+import Hierarchy.TraceNativePorts
 
 namespace OAI
 /-! # The actual native history loop at the grid width

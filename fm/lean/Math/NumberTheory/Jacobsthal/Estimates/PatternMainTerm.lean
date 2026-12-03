@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.PrimeProductOmissions
-import number_theory.jacobsthal.sieve.SourcePairSieve
+import NumberTheory.Jacobsthal.Primes.PrimeProductOmissions
+import NumberTheory.Jacobsthal.Sieve.SourcePairSieve
 
 namespace OAI
 

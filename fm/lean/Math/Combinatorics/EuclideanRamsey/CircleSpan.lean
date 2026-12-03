@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.CircleInterpolation
+import Combinatorics.EuclideanRamsey.CircleInterpolation
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.SubmoduleResidueDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.SubmoduleResidueDetection
 import Mathlib.Algebra.Module.FinitePresentation
 
 /-! # Generation Residues -/

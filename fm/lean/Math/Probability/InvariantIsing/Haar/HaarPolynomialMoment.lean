@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarExponentialLimit
-import probability.invariant_ising.haar.HerbstDifferential
+import Probability.InvariantIsing.Haar.HaarExponentialLimit
+import Probability.InvariantIsing.Haar.HerbstDifferential
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.IndependentPrefixBounds
-import geometry.surface_immersion.primitive.UniformConvexCircularAtlas
-import geometry.surface_immersion.primitive.CircularDiskTopology
+import Geometry.SurfaceImmersion.Geometry.IndependentPrefixBounds
+import Geometry.SurfaceImmersion.Primitive.UniformConvexCircularAtlas
+import Geometry.SurfaceImmersion.Primitive.CircularDiskTopology
 
 namespace OAI
 

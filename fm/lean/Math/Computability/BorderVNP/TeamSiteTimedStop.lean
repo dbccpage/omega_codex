@@ -1,7 +1,7 @@
-import computability.border_vnp.TeamSiteTimedFrame
-import computability.border_vnp.TeamSiteTimedBurst
-import computability.border_vnp.TeamSiteTimedSupply
-import computability.border_vnp.TeamSiteStop
+import Computability.BorderVNP.TeamSiteTimedFrame
+import Computability.BorderVNP.TeamSiteTimedBurst
+import Computability.BorderVNP.TeamSiteTimedSupply
+import Computability.BorderVNP.TeamSiteStop
 
 /-! # Physical stopping cases for the trusted-clock team loop
 

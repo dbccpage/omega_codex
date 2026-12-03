@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceMoments
-import analysis.lipschitz_hilbert.packets.SourceSupportedMoments
-import analysis.lipschitz_hilbert.packets.SourceFrozenSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceReferenceMoments
+import Analysis.LipschitzHilbert.Packets.SourceSupportedMoments
+import Analysis.LipschitzHilbert.Packets.SourceFrozenSpectrum
 
 namespace OAI
 

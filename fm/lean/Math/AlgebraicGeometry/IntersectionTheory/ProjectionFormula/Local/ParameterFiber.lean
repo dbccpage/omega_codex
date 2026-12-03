@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterFiber
 
 /-! # Parameter Fiber -/
 

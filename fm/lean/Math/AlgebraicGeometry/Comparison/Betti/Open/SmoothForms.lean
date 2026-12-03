@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.SmoothEvaluation
-import algebraic_geometry.comparison.betti.GlobalSmoothCochain
-import analysis.differential_forms.manifold.IntrinsicOpenDeRham
+import AlgebraicGeometry.Comparison.Betti.Open.SmoothEvaluation
+import AlgebraicGeometry.Comparison.Betti.GlobalSmoothCochain
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenDeRham
 
 /-! # Smooth Forms -/
 

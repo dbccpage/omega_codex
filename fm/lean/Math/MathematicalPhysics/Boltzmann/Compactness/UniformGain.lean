@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.ChartPointLift
+import MathematicalPhysics.Boltzmann.Branching.ChartPointLift
 import Mathlib.Analysis.SpecialFunctions.Exp
 
 namespace OAI

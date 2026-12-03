@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PrincipalSmoothApproximation
-import analysis.circle_domains.topology.PrincipalHomeomorphBounds
-import geometry.cannon.beltrami.ContinuousMemLpRestrict
+import Analysis.CircleDomains.Sobolev.PrincipalSmoothApproximation
+import Analysis.CircleDomains.Topology.PrincipalHomeomorphBounds
+import Geometry.Cannon.Beltrami.ContinuousMemLpRestrict
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.stability.GridCavityError
+import Combinatorics.TriangleRemoval.Stability.GridCavityError
 
 namespace OAI
 

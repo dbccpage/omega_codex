@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSmoothFamily
+import Probability.InvariantIsing.Fields.FieldSmoothFamily
 
 namespace OAI
 

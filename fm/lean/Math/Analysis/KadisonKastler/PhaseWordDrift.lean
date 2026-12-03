@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PhaseQuotient
-import analysis.kadison_kastler.RandomizedPairing
+import Analysis.KadisonKastler.PhaseQuotient
+import Analysis.KadisonKastler.RandomizedPairing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideInstalledGates
+import Hierarchy.TaggedWideInstalledGates
 
 namespace OAI
 /-! # Dense native observation after a second physically installed reporting phase -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.LargeAdditionAvailability
-import number_theory.joint_dickman.counting.LargeAdditionWindow
+import NumberTheory.JointDickman.Amplification.LargeAdditionAvailability
+import NumberTheory.JointDickman.Counting.LargeAdditionWindow
 
 namespace OAI
 

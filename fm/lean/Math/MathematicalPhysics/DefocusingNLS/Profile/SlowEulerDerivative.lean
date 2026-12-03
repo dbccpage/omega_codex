@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowPositiveRay
+import MathematicalPhysics.DefocusingNLS.Profile.SlowPositiveRay
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

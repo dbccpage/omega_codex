@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CoordinatePartialJets
-import geometry.nodal_sets.elliptic.RealCutoffIntegralsLemmas
+import Geometry.NodalSets.Elliptic.CoordinatePartialJets
+import Geometry.NodalSets.Elliptic.RealCutoffIntegralsLemmas
 
 namespace OAI
 

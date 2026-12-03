@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.ContractingKernel
+import NumberTheory.Ostmann.Supply.ContractingKernel
 
 namespace OAI
 

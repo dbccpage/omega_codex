@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.frame.Map
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Scheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Map
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Scheme
 import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 
 /-! # Finiteness -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.TreeDecoder
-import combinatorics.sharp_ramsey.entropy.ProtocolEntropy
+import Combinatorics.SharpRamsey.Trees.TreeDecoder
+import Combinatorics.SharpRamsey.Entropy.ProtocolEntropy
 
 namespace OAI
 

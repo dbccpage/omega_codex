@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.RawBlocks
-import analysis.hyperbolic_cones.CongruenceMaps
+import Analysis.HyperbolicCones.RawBlocks
+import Analysis.HyperbolicCones.CongruenceMaps
 
 namespace OAI
 

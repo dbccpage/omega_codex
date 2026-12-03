@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduleGrains
-import hierarchy.DescentEpochHistory
+import Hierarchy.DescentScheduleGrains
+import Hierarchy.DescentEpochHistory
 
 namespace OAI
 /-! # One common calendar and one immutable rotor format in the actual epoch -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPhysicalSchedule
-import computability.border_vnp.DiagonalJointWords
-import computability.border_vnp.TransmissionChosenArenaRate
+import Computability.BorderVNP.DiagonalPhysicalSchedule
+import Computability.BorderVNP.DiagonalJointWords
+import Computability.BorderVNP.TransmissionChosenArenaRate
 
 /-! # The field chart, native reader and startup arena for the chosen schedule -/
 

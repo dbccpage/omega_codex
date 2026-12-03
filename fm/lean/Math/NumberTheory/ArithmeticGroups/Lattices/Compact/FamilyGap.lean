@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.InvariantGap
+import NumberTheory.ArithmeticGroups.Lattices.InvariantGap
 
 /-! # Family Gap -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeCellWalk
-import geometry.hyperbolic_groups.ExteriorTarget
-import geometry.hyperbolic_groups.PolygonBoundaryList
-import geometry.hyperbolic_groups.PolygonDiskProducer
+import Geometry.HyperbolicGroups.ConeCellWalk
+import Geometry.HyperbolicGroups.ExteriorTarget
+import Geometry.HyperbolicGroups.PolygonBoundaryList
+import Geometry.HyperbolicGroups.PolygonDiskProducer
 
 namespace OAI
 

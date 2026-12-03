@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenReportK
-import computability.border_vnp.DiagonalSelectedLookupBuilders
+import Computability.BorderVNP.DiagonalCalendarFrozenReportK
+import Computability.BorderVNP.DiagonalSelectedLookupBuilders
 
 /-! # Forming the frozen report certificate from its selected frame -/
 

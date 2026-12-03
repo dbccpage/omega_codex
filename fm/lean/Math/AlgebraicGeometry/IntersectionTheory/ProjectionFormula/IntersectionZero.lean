@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.Support
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.Support
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Intersection Zero -/
 

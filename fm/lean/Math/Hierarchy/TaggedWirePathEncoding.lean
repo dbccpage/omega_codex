@@ -1,4 +1,4 @@
-import hierarchy.TaggedWirePathCore
+import Hierarchy.TaggedWirePathCore
 
 namespace OAI
 noncomputable section

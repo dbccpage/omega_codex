@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalRandomGlobalQuery
-import combinatorics.edit_approximation.refinement.PhysicalRandomSourceCost
-import combinatorics.edit_approximation.refinement.ComputedSourceReadBudget
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomGlobalQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomSourceCost
+import Combinatorics.EditApproximation.Refinement.ComputedSourceReadBudget
 
 namespace OAI
 

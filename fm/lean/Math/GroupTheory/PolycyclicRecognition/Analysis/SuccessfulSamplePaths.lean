@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SuccessfulWordPaths
+import GroupTheory.PolycyclicRecognition.Analysis.SuccessfulWordPaths
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.WalkEnergy
+import Computability.VPVNP.WalkEnergy
 import Mathlib.Data.Fintype.BigOperators
 
 /-!

@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.FormalAssociatedAction
+import RepresentationTheory.RestrictedTilting.FormalAssociatedAction
 
 namespace OAI
 

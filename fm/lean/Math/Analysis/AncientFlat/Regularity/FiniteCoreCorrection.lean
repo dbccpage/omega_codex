@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.FiniteCoreApply
-import analysis.ancient_flat.regularity.CoreCorrectionHolder
+import Analysis.AncientFlat.Evolution.FiniteCoreApply
+import Analysis.AncientFlat.Regularity.CoreCorrectionHolder
 
 namespace OAI
 noncomputable section

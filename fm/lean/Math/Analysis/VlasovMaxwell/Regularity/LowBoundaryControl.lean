@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.local_pde.PicardBoundary
-import analysis.vlasov_maxwell.retarded.UniformDatumKernel
+import Analysis.VlasovMaxwell.LocalPDE.PicardBoundary
+import Analysis.VlasovMaxwell.Retarded.UniformDatumKernel
 
 namespace OAI
 

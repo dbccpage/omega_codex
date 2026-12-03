@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.IntrinsicAbelianAnalyticGroup
-import algebraic_geometry.complex_multiplication.ManifoldScalarRestriction
-import analysis.differential_forms.manifold.ComplexCharts
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicAbelianAnalyticGroup
+import AlgebraicGeometry.ComplexMultiplication.ManifoldScalarRestriction
+import Analysis.DifferentialForms.Manifold.ComplexCharts
 
 /-! # Intrinsic Abelian Real Group -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Poincare
-import algebraic_geometry.hodge_conjecture.Kunneth
-import algebraic_topology.duality.poincare.Euclidean
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Poincare
+import AlgebraicGeometry.HodgeConjecture.Kunneth
+import AlgebraicTopology.Duality.Poincare.Euclidean
 
 /-! # Top Trace -/
 

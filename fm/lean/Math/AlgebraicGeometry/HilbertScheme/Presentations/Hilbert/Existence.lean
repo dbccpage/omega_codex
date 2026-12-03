@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.MonomialBasis
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.MonomialBasis
 import Mathlib.Data.Finsupp.Multiset
 import Mathlib.Data.Sym.NatCard
 import Mathlib.Combinatorics.Enumerative.InclusionExclusion

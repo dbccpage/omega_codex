@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.TriangleKernel
-import number_theory.two_point.bounds.PaddingDifferenceLaw
+import NumberTheory.TwoPoint.Bounds.TriangleKernel
+import NumberTheory.TwoPoint.Bounds.PaddingDifferenceLaw
 
 namespace OAI
 

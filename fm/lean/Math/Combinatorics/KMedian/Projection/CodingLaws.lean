@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.amplification.PoweringObjects
-import combinatorics.k_median.projection.CSPProjection
-import combinatorics.k_median.projection.SeedCombinators
+import Combinatorics.KMedian.Amplification.PoweringObjects
+import Combinatorics.KMedian.Projection.CSPProjection
+import Combinatorics.KMedian.Projection.SeedCombinators
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import number_theory.ostmann.construction.InitialCellSchedule
+import NumberTheory.Ostmann.Construction.InitialCellSchedule
 
 namespace OAI
 

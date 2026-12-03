@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ComparisonChosenLayerBasis
+import Combinatorics.Progressions.Linear.ComparisonChosenLayerBasis
 
 namespace OAI
 

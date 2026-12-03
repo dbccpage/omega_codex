@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.BitStack
-import optimization.linear_programming.oracle_spec.ArithmeticEncoding
+import Optimization.LinearProgramming.OracleSpec.BitStack
+import Optimization.LinearProgramming.OracleSpec.ArithmeticEncoding
 
 /-! An oracle dialogue with one pure dispatch between each pair of consecutive oracle calls.
 The finite machine stores the suspended state as first-order `Carry` data in a fixed encoding. -/

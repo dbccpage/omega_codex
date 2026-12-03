@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.GlobalAngleBudget
-import probability.sle_gauge.FutureSupport
-import probability.sle_gauge.FiniteProductLimit
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.GlobalAngleBudget
+import Probability.SLEGauge.FutureSupport
+import Probability.SLEGauge.FiniteProductLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityTreeCutoffMeasurability
-import probability.invariant_ising.cavity.CavityOriginalRadialCutoff
+import Probability.InvariantIsing.Cavity.CavityTreeCutoffMeasurability
+import Probability.InvariantIsing.Cavity.CavityOriginalRadialCutoff
 
 namespace OAI
 

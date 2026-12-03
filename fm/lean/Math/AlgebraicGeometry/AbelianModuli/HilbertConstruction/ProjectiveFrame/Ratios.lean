@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.RatioSubopens
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CommonCoordinateOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.RatioSubopens
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CommonCoordinateOpen
 
 /-! # Ratios -/
 

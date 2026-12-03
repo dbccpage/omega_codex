@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.FixedAtlasSmallIncrement
-import geometry.surface_immersion.correction.GeometricAtlasAdjustedMean
+import Geometry.SurfaceImmersion.Atlas.FixedAtlasSmallIncrement
+import Geometry.SurfaceImmersion.Correction.GeometricAtlasAdjustedMean
 
 namespace OAI
 

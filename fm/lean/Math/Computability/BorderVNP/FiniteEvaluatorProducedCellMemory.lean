@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorReturnedTerminalOperands
-import computability.border_vnp.CellPacketSourceSize
+import Computability.BorderVNP.FiniteEvaluatorReturnedTerminalOperands
+import Computability.BorderVNP.CellPacketSourceSize
 
 /-! # The finite task's descriptor marker span and private prepass memory -/
 

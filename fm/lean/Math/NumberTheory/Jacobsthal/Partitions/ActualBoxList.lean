@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.LiteralSourceList
-import number_theory.jacobsthal.sieve.ActualCofactorArithmetic
+import NumberTheory.Jacobsthal.Estimates.LiteralSourceList
+import NumberTheory.Jacobsthal.Sieve.ActualCofactorArithmetic
 
 namespace OAI
 

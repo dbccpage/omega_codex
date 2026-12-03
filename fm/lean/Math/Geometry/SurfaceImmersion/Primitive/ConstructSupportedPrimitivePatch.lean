@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.SupportedPrimitivePatch
-import geometry.surface_immersion.primitive.AdaptedPrimitiveGeometry
+import Geometry.SurfaceImmersion.Primitive.SupportedPrimitivePatch
+import Geometry.SurfaceImmersion.Primitive.AdaptedPrimitiveGeometry
 
 namespace OAI
 

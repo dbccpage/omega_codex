@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.regular.LineGluing
-import algebraic_geometry.divisor_class.chern.regular.LineSectionModules
+import AlgebraicGeometry.DivisorClass.Chern.Regular.LineGluing
+import AlgebraicGeometry.DivisorClass.Chern.Regular.LineSectionModules
 
 /-! # Line Module Sheaf -/
 

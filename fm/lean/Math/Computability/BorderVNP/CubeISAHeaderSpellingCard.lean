@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAHeaderSpelling
+import Computability.BorderVNP.CubeISAHeaderSpelling
 
 /-! # Completeness of the compact cube broadcast representation
 

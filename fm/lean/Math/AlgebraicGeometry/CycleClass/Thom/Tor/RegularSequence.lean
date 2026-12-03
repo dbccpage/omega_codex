@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor.RegularQuotient
+import AlgebraicGeometry.CycleClass.Thom.Tor.RegularQuotient
 import Mathlib.RingTheory.Regular.RegularSequence
 
 /-! # Regular Sequence -/

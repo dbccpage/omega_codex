@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.ActualCrossingInvariant
-import geometry.surface_immersion.geometry.CompactCurveAvoidance
+import Geometry.SurfaceImmersion.Primitive.ActualCrossingInvariant
+import Geometry.SurfaceImmersion.Geometry.CompactCurveAvoidance
 
 namespace OAI
 

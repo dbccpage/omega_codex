@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.pulses.PulseNeighborhood
-import geometry.isometric_immersion.metrics.MetricPatchOpen
+import Geometry.IsometricImmersion.Pulses.PulseNeighborhood
+import Geometry.IsometricImmersion.Metrics.MetricPatchOpen
 
 namespace OAI
 

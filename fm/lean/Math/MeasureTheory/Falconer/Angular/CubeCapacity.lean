@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DyadicTree
-import measure_theory.falconer.frostman.GeometricCapacity
+import MeasureTheory.Falconer.Estimates.DyadicTree
+import MeasureTheory.Falconer.Frostman.GeometricCapacity
 
 namespace OAI
 

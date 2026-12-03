@@ -1,5 +1,5 @@
-import probability.sle.geometry.NormalizedReflectedSlit
-import probability.sle.geometry.ConjugateInversionChart
+import Probability.SLE.Geometry.NormalizedReflectedSlit
+import Probability.SLE.Geometry.ConjugateInversionChart
 
 namespace OAI
 

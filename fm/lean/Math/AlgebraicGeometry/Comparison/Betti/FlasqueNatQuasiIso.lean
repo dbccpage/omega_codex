@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FlasqueBoundedExactness
-import algebraic_geometry.comparison.betti.FlasqueBiproduct
+import AlgebraicGeometry.Comparison.Betti.FlasqueBoundedExactness
+import AlgebraicGeometry.Comparison.Betti.FlasqueBiproduct
 
 /-! # Flasque Nat Quasi Iso -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.CoordinateEquiv
-import algebraic_geometry.divisors.line_bundles.integral.FiberComposition
-import algebraic_geometry.divisors.line_bundles.affine_line.Space
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.CoordinateEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberComposition
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.Space
 
 /-! # Cycle Coordinates -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiTensorAlgebra
+import Geometry.PrescribedPotential.CalabiTensorAlgebra
 
 namespace OAI
 

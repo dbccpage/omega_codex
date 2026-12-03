@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.RigidifiedLine
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
-import algebraic_geometry.picard.homomorphisms.LineBundleDual
-import algebraic_geometry.picard.homomorphisms.RelativeGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.RigidifiedLine
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundleDual
+import AlgebraicGeometry.Picard.Homomorphisms.RelativeGroup
 
 /-! # Relative Rigidified Operations -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedSupportTransportFamilies
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTransportFamilies
 
 namespace OAI
 

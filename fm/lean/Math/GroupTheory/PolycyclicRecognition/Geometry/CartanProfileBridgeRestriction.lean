@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.ConeAdaptedPathBasis
-import group_theory.polycyclic_recognition.geometry.CartanIntrinsicBridge
-import group_theory.polycyclic_recognition.geometry.CartanProfileEndpointLifts
-import group_theory.polycyclic_recognition.algebra.ConeIdealStrictWidth
+import GroupTheory.PolycyclicRecognition.Analysis.ConeAdaptedPathBasis
+import GroupTheory.PolycyclicRecognition.Geometry.CartanIntrinsicBridge
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProfileEndpointLifts
+import GroupTheory.PolycyclicRecognition.Algebra.ConeIdealStrictWidth
 
 namespace OAI
 

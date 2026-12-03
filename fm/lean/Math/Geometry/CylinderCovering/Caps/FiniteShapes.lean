@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.caps.FiniteDefinitions
-import geometry.cylinder_covering.caps.TrapezoidShapes
-import geometry.cylinder_covering.radial.Riemann
+import Geometry.CylinderCovering.Caps.FiniteDefinitions
+import Geometry.CylinderCovering.Caps.TrapezoidShapes
+import Geometry.CylinderCovering.Radial.Riemann
 
 namespace OAI
 

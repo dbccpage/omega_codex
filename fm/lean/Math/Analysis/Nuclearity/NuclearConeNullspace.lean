@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.ConjugateGeneratedCone
-import analysis.nuclearity.TensorFixedElement
-import analysis.nuclearity.PositiveSquareNullSpace
+import Analysis.PureInfiniteness.ConjugateGeneratedCone
+import Analysis.Nuclearity.TensorFixedElement
+import Analysis.Nuclearity.PositiveSquareNullSpace
 
 namespace OAI
 

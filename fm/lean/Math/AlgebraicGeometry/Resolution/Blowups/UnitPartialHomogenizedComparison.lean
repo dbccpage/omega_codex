@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.TwoPresentationComparison
-import algebraic_geometry.resolution.blowups.etale.CoordinateReplacement
+import AlgebraicGeometry.Resolution.Blowups.TwoPresentationComparison
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoordinateReplacement
 
 /-! # Unit Partial Homogenized Comparison -/
 

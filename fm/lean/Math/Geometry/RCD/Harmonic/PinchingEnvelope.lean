@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.WeightedConvolution
+import Geometry.RCD.Coordinates.WeightedConvolution
 import Mathlib.Data.Nat.Dist
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 

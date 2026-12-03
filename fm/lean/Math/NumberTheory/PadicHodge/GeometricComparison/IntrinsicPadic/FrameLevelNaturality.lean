@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameLevelMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameFunctor
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.RingSquare
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameLevelSquare
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.OpenFrameLevelSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameFunctor
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.RingSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameLevelSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.OpenFrameLevelSquare
 
 /-! # Frame Level Naturality -/
 

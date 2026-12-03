@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.TailScales
+import NumberTheory.DirichletL.PrimeRows.TailScales
 
 namespace OAI
 

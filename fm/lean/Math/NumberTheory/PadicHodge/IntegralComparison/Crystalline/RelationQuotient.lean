@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided_power.Relations
-import number_theory.padic_hodge.integral_comparison.small.CrystallineLocalization
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.Relations
+import NumberTheory.PadicHodge.IntegralComparison.Small.CrystallineLocalization
 
 /-! # Relation Quotient -/
 

@@ -1,7 +1,7 @@
-import analysis.differential_forms.manifold.Holomorphic
-import analysis.differential_forms.manifold.PullbackLaws
-import analysis.differential_forms.manifold.CovectorAction
-import algebraic_topology.de_rham.comparison.TopBidegree
+import Analysis.DifferentialForms.Manifold.Holomorphic
+import Analysis.DifferentialForms.Manifold.PullbackLaws
+import Analysis.DifferentialForms.Manifold.CovectorAction
+import AlgebraicTopology.DeRham.Comparison.TopBidegree
 
 /-! # Pure Pullback -/
 

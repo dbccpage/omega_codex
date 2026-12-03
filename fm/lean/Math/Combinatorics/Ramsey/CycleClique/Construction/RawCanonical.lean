@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.CanonicalProfiles
-import combinatorics.ramsey.cycle_clique.construction.AssignedProfileOperations
-import combinatorics.ramsey.cycle_clique.construction.RawPermutation
+import Combinatorics.Ramsey.CycleClique.Construction.CanonicalProfiles
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedProfileOperations
+import Combinatorics.Ramsey.CycleClique.Construction.RawPermutation
 import Mathlib.Data.List.Perm.Basic
 
 namespace OAI

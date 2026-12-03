@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ChernSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChernSheaf
 
 /-! # Log Integral Boundary -/
 

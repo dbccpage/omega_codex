@@ -1,4 +1,4 @@
-import computability.vpvnp.CircuitComposition
+import Computability.VPVNP.CircuitComposition
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Ring
 

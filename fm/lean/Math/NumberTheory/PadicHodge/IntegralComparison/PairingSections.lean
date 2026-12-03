@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.NeighborhoodPairing
-import number_theory.padic_hodge.integral_comparison.SectionCurrying
-import number_theory.padic_hodge.integral_comparison.incoming.SectionPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.NeighborhoodPairing
+import NumberTheory.PadicHodge.IntegralComparison.SectionCurrying
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.SectionPresheaf
 
 /-! # Pairing Sections -/
 

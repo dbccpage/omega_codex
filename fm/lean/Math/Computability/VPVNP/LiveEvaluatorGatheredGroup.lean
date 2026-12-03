@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorRAMMalformed
-import computability.vpvnp.LiveConfigGatherImage
+import Computability.VPVNP.LiveEvaluatorRAMMalformed
+import Computability.VPVNP.LiveConfigGatherImage
 
 /-!
 # Tail-group path count after gathering both cut fields

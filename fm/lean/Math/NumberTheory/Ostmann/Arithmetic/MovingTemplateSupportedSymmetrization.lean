@@ -1,9 +1,9 @@
-import number_theory.ostmann.arithmetic.MovingTemplateDiagonal
-import number_theory.ostmann.arithmetic.MovingGroupedBulkAverage
-import number_theory.ostmann.arithmetic.MovingHarmonicGroupedEnergy
-import number_theory.ostmann.construction.SelectedBulkSupport
-import number_theory.ostmann.arithmetic.MovingHarmonicDiagonal
-import number_theory.ostmann.construction.SmoothGiantPrior
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateDiagonal
+import NumberTheory.Ostmann.Arithmetic.MovingGroupedBulkAverage
+import NumberTheory.Ostmann.Arithmetic.MovingHarmonicGroupedEnergy
+import NumberTheory.Ostmann.Construction.SelectedBulkSupport
+import NumberTheory.Ostmann.Arithmetic.MovingHarmonicDiagonal
+import NumberTheory.Ostmann.Construction.SmoothGiantPrior
 
 namespace OAI
 

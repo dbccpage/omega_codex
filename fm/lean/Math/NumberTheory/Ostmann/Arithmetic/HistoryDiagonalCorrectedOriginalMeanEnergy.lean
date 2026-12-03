@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalCorrectedOriginalMeanEnergyTerms
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallOriginalMeanEnergyFinite
-import number_theory.ostmann.construction.DiagonalHistoryCovariance
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalCorrectedOriginalMeanEnergyTerms
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallOriginalMeanEnergyFinite
+import NumberTheory.Ostmann.Construction.DiagonalHistoryCovariance
 
 namespace OAI
 

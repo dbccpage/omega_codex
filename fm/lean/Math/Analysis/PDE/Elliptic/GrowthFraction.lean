@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.Growth
+import Analysis.PDE.Elliptic.Growth
 
 open Set _root_.MeasureTheory _root_.MeasureTheory.Measure
 noncomputable section

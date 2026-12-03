@@ -1,4 +1,4 @@
-import measure_theory.self_similar.Bernoulli
+import MeasureTheory.SelfSimilar.Bernoulli
 
 namespace OAI
 

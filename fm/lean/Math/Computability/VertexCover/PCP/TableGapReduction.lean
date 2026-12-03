@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.TableIteration
-import computability.vertex_cover.pcp.RoundTableGap
+import Computability.VertexCover.PCP.TableIteration
+import Computability.VertexCover.PCP.RoundTableGap
 
 namespace OAI
 

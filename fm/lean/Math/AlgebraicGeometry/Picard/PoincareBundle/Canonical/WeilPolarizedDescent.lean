@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilData
-import algebraic_geometry.picard.poincare_bundle.StandardWeilPolarizedDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilData
+import AlgebraicGeometry.Picard.PoincareBundle.StandardWeilPolarizedDescent
 
 /-! # Weil Polarized Descent -/
 

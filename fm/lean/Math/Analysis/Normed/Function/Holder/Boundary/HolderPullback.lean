@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.banach.Construct
+import Analysis.Normed.Function.Holder.Banach.Construct
 
 /-! Quantitative Hölder pullback by a fixed Lipschitz coordinate map. -/
 

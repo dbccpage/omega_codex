@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.ZeroDivisor
-import algebraic_geometry.divisors.line_bundles.affine_line.Support
-import algebraic_geometry.divisors.line_bundles.closed.ImageRegularFunction
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiber
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ZeroDivisor
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.Support
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ImageRegularFunction
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiber
 
 /-! # Cartier Left Inverse -/
 

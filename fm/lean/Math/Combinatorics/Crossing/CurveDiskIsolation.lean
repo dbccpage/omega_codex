@@ -1,5 +1,5 @@
-import combinatorics.crossing.ParameterNeighborhoods
-import combinatorics.crossing.MarkedCurveDisks
+import Combinatorics.Crossing.ParameterNeighborhoods
+import Combinatorics.Crossing.MarkedCurveDisks
 
 namespace OAI
 

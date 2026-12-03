@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedCenteredBilinear
-import number_theory.cubic_moment.theta.CubicThetaCentralStoppedCorrectedDispersion
+import NumberTheory.CubicMoment.Decomposition.StoppedCenteredBilinear
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralStoppedCorrectedDispersion
 
 namespace OAI
 

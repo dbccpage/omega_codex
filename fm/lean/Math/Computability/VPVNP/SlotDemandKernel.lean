@@ -1,5 +1,5 @@
-import computability.vpvnp.SlotDemandEnergy
-import computability.vpvnp.NetworkKernel
+import Computability.VPVNP.SlotDemandEnergy
+import Computability.VPVNP.NetworkKernel
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

@@ -1,6 +1,6 @@
-import topology.coarse_assembly.RipsLocalization
-import topology.coarse_assembly.MultiplierBoundaryClass
-import topology.coarse_assembly.FiniteCompactRoe
+import Topology.CoarseAssembly.RipsLocalization
+import Topology.CoarseAssembly.MultiplierBoundaryClass
+import Topology.CoarseAssembly.FiniteCompactRoe
 
 namespace OAI
 

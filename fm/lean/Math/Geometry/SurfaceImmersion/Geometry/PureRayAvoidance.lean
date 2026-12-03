@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CompactCrossingPreservation
+import Geometry.SurfaceImmersion.Primitive.CompactCrossingPreservation
 
 namespace OAI
 

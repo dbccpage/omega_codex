@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CanonicalLongBins
+import NumberTheory.DirichletL.Descent.CanonicalLongBins
 
 namespace OAI
 

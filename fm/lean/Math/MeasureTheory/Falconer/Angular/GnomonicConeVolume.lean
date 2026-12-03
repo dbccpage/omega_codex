@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ConeSections
-import measure_theory.falconer.radial.ConeRadialIntegral
+import MeasureTheory.Falconer.Estimates.ConeSections
+import MeasureTheory.Falconer.Radial.ConeRadialIntegral
 
 namespace OAI
 

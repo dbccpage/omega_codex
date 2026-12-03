@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionBlocks
-import number_theory.ostmann.arithmetic.HistoryBulkSourceCollisionOrdered
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionBlocks
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceCollisionOrdered
 
 namespace OAI
 

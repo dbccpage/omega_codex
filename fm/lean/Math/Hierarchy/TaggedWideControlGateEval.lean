@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControlGate
-import hierarchy.TaggedWideObservedBits
+import Hierarchy.TaggedWideControlGate
+import Hierarchy.TaggedWideObservedBits
 
 namespace OAI
 /-! # Normalization of a physical control gate through native executions -/

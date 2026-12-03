@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedBallots
-import hierarchy.TaggedWirePreDebit
+import Hierarchy.TaggedWireFundedBallots
+import Hierarchy.TaggedWirePreDebit
 
 namespace OAI
 /-! # Pre-funding of every actual ordinary width on a completed funded continuation -/

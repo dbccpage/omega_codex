@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTaggedProgramModels
-import computability.border_vnp.PackedInheritedFlatValue
-import computability.border_vnp.DiagonalExternalSewNormalized
+import Computability.BorderVNP.DiagonalTaggedProgramModels
+import Computability.BorderVNP.PackedInheritedFlatValue
+import Computability.BorderVNP.DiagonalExternalSewNormalized
 
 /-! # Physical birth-tag predicates on the terminal flattened copy and port order -/
 

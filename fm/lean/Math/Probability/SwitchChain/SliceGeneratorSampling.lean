@@ -1,5 +1,5 @@
-import probability.switch_chain.SliceEuclideanGenerator
-import probability.switch_chain.SliceGenerator
+import Probability.SwitchChain.SliceEuclideanGenerator
+import Probability.SwitchChain.SliceGenerator
 
 namespace OAI
 

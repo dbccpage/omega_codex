@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentReferenceTransportScalar
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentReferenceTransportScalar
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanLaws
 
 namespace OAI
 

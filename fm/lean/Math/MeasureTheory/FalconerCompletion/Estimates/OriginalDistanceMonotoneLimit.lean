@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.measures.PairDistanceContinuous
+import MeasureTheory.FalconerCompletion.Measures.PairDistanceContinuous
 
 namespace OAI
 

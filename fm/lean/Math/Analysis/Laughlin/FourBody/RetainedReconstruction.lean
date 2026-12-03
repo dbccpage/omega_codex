@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.RetainedSum
-import analysis.laughlin.four_body.Support
+import Analysis.Laughlin.FourBody.RetainedSum
+import Analysis.Laughlin.FourBody.Support
 
 namespace OAI
 

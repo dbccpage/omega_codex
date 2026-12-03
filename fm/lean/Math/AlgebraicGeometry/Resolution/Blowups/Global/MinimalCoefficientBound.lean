@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_component.FiniteBound
-import algebraic_geometry.resolution.blowups.MinimalCoefficientBound
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.FiniteBound
+import AlgebraicGeometry.Resolution.Blowups.MinimalCoefficientBound
 
 /-! # Minimal Coefficient Bound -/
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageVisitFrame
-import hierarchy.ProbeStageProgramCost
+import Hierarchy.ProbeStageVisitFrame
+import Hierarchy.ProbeStageProgramCost
 
 namespace OAI
 /-! # Chronological conservation of the concrete ordinal allocator state -/

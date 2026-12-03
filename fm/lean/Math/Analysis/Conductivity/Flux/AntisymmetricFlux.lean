@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.CascadeGeometry
-import analysis.conductivity.branching.CascadeStreams
+import Analysis.Conductivity.Branching.CascadeGeometry
+import Analysis.Conductivity.Branching.CascadeStreams
 
 namespace OAI
 

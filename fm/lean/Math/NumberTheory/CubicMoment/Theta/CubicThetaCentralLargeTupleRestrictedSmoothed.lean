@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleRestrictedSmoothed
-import number_theory.cubic_moment.theta.CubicThetaCentralPrimeProductSmoothedBilinear
+import NumberTheory.CubicMoment.Estimates.LargeTupleRestrictedSmoothed
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralPrimeProductSmoothedBilinear
 
 namespace OAI
 

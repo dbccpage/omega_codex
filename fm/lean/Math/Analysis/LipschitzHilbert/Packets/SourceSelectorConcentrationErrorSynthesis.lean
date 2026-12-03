@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationErrorNeighborhood
-import analysis.lipschitz_hilbert.estimates.ErrorSynthesisVariation
-import analysis.lipschitz_hilbert.packets.PlanarPacketContinuity
-import analysis.lipschitz_hilbert.estimates.TopWeightedPair
-import analysis.lipschitz_hilbert.estimates.TopWeightedInterval
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationErrorNeighborhood
+import Analysis.LipschitzHilbert.Estimates.ErrorSynthesisVariation
+import Analysis.LipschitzHilbert.Packets.PlanarPacketContinuity
+import Analysis.LipschitzHilbert.Estimates.TopWeightedPair
+import Analysis.LipschitzHilbert.Estimates.TopWeightedInterval
 
 namespace OAI
 

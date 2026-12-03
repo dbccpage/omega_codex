@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.matrices.LinCLM
-import probability.sk_ratio.matrices.SandShift
-import probability.sk_ratio.matrices.Vectorize
+import Probability.SKRatio.Matrices.LinCLM
+import Probability.SKRatio.Matrices.SandShift
+import Probability.SKRatio.Matrices.Vectorize
 
 namespace OAI
 

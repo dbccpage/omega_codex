@@ -1,6 +1,6 @@
-import computability.vpvnp.OracleBinaryTarget
-import computability.vpvnp.FixedLabelReadback
-import computability.vpvnp.LiveHeaderBits
+import Computability.VPVNP.OracleBinaryTarget
+import Computability.VPVNP.FixedLabelReadback
+import Computability.VPVNP.LiveHeaderBits
 
 /-!
 # A signed coefficient circuit for the fixed motif rows

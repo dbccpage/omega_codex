@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.QuasiProjectiveChowCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.ImmersionFiniteCoefficientDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.CompositionMorphism
-import arithmetic_geometry.descent.cm_variety.CoefficientObjectBaseChange
-import arithmetic_geometry.models.spreading_out.ProperCoproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.QuasiProjectiveChowCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ImmersionFiniteCoefficientDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.CompositionMorphism
+import ArithmeticGeometry.Descent.CMVariety.CoefficientObjectBaseChange
+import ArithmeticGeometry.Models.SpreadingOut.ProperCoproducts
 
 /-! # Finite Coefficient Descent -/
 

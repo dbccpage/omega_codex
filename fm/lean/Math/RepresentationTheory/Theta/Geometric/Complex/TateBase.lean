@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitFrameTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.Cohomology
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitFrameTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.Cohomology
 
 /-! # Tate Base -/
 

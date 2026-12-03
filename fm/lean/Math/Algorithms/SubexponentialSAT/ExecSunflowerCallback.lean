@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecSunflowerCandidateProgram
-import algorithms.subexponential_sat.ExecCNFFirstWitness
-import algorithms.subexponential_sat.CandidatePrepareProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecSunflowerCandidateProgram
+import Algorithms.SubexponentialSAT.ExecCNFFirstWitness
+import Algorithms.SubexponentialSAT.CandidatePrepareProgram
 
 namespace OAI.Algorithms
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.UniformNormal
-import geometry.weak_mtw.coordinates.NormalCurve
-import geometry.weak_mtw.coordinates.CoordinateLocal
+import Geometry.WeakMTW.Geodesics.UniformNormal
+import Geometry.WeakMTW.Coordinates.NormalCurve
+import Geometry.WeakMTW.Coordinates.CoordinateLocal
 
 namespace OAI
 

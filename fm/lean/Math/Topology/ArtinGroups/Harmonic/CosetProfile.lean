@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.PositiveSupportComponent
-import topology.artin_groups.harmonic.CosetSum
-import topology.artin_groups.geometry.SphericalCartanPos2
+import Topology.ArtinGroups.Harmonic.PositiveSupportComponent
+import Topology.ArtinGroups.Harmonic.CosetSum
+import Topology.ArtinGroups.Geometry.SphericalCartanPos2
 
 namespace OAI
 

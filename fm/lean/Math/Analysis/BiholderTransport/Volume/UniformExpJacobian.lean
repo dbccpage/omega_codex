@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ChartCostJets
-import analysis.biholder_transport.linear_algebra.CompactCrossing
+import Analysis.BiholderTransport.Coordinates.ChartCostJets
+import Analysis.BiholderTransport.LinearAlgebra.CompactCrossing
 
 namespace OAI
 

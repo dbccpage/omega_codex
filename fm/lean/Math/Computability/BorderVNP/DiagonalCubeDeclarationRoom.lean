@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointPacketOccurrences
-import computability.border_vnp.RoutingISACubeArenaGeometryRate
+import Computability.BorderVNP.DiagonalJointPacketOccurrences
+import Computability.BorderVNP.RoutingISACubeArenaGeometryRate
 
 /-! # Capacity of the cube declaration on the calibrated physical layout -/
 

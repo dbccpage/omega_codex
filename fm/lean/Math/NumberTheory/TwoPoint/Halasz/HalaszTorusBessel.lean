@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszVinogradovRealMoment
-import number_theory.two_point.short_intervals.MRTSparseGram
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovRealMoment
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparseGram
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

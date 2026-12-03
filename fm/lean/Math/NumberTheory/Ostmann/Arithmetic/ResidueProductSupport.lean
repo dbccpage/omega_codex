@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticProductSupport
-import number_theory.ostmann.arithmetic.ArithmeticResidueReversal
+import NumberTheory.Ostmann.Arithmetic.ArithmeticProductSupport
+import NumberTheory.Ostmann.Arithmetic.ArithmeticResidueReversal
 
 namespace OAI
 

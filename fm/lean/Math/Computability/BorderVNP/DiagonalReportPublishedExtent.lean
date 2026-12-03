@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorReportPublishedWidths
-import computability.border_vnp.PackedRoutingOwnedArrays
+import Computability.BorderVNP.FiniteEvaluatorReportPublishedWidths
+import Computability.BorderVNP.PackedRoutingOwnedArrays
 
 /-! # The two report widths after private placement and demand publication -/
 

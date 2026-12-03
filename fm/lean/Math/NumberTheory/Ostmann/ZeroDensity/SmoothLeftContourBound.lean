@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.SmoothLeftContourWeight
+import NumberTheory.Ostmann.ZeroDensity.SmoothLeftContourWeight
 
 namespace OAI
 

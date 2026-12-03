@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.IdealSectionBoxCoordinates
-import group_theory.polycyclic_recognition.analysis.ChainProducts
+import GroupTheory.PolycyclicRecognition.Analysis.IdealSectionBoxCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.ChainProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.OverlapDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.OverlapDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PullbackIso
 
 /-! # Concrete Overlap Descent -/
 

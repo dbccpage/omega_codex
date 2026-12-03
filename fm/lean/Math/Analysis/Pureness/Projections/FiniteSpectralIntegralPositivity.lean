@@ -1,5 +1,5 @@
-import analysis.pureness.projections.FiniteSpectralIntegralBounds
-import analysis.pureness.divisibility.FiniteLscComparison
+import Analysis.Pureness.Projections.FiniteSpectralIntegralBounds
+import Analysis.Pureness.Divisibility.FiniteLscComparison
 
 namespace OAI
 noncomputable section

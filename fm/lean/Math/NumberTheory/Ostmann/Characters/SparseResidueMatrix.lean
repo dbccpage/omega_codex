@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.FiniteBlockMatrix
+import NumberTheory.Ostmann.Preliminaries.FiniteBlockMatrix
 
 namespace OAI
 

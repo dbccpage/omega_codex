@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusInjectiveGlobal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCechLevel
-import number_theory.padic_hodge.geometric_comparison.BicomplexComponent
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusInjectiveGlobal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCechLevel
+import NumberTheory.PadicHodge.GeometricComparison.BicomplexComponent
 
 /-! # Frobenius Target Coordinates -/
 

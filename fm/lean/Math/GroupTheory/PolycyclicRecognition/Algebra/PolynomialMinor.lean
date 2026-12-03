@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.PolynomialDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialDifferential
 import Mathlib.Algebra.MvPolynomial.Degrees
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic

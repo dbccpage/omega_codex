@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.RationalWeakTheta
-import representation_theory.weil.adelic_splitting.AnyRankFourier
-import representation_theory.weil.adelic_splitting.CorrectedScalarProducts
-import representation_theory.weil.adelic_splitting.BaseChange
+import RepresentationTheory.Weil.AdelicSplitting.RationalWeakTheta
+import RepresentationTheory.Weil.AdelicSplitting.AnyRankFourier
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedScalarProducts
+import RepresentationTheory.Weil.AdelicSplitting.BaseChange
 
 /-! # Normalized Rational Families -/
 

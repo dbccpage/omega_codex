@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProductBicentralizer
+import Analysis.KadisonKastler.ProductBicentralizer
 
 namespace OAI
 

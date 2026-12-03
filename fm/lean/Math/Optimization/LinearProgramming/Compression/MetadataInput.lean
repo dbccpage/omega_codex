@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.MetadataFinish
-import optimization.linear_programming.compression.MetadataNat
-import optimization.linear_programming.compression.MetadataRepeat
-import optimization.linear_programming.compression.InnerWire
+import Optimization.LinearProgramming.Compression.MetadataFinish
+import Optimization.LinearProgramming.Compression.MetadataNat
+import Optimization.LinearProgramming.Compression.MetadataRepeat
+import Optimization.LinearProgramming.Compression.InnerWire
 import Mathlib.Tactic.Ring
 
 /-! The actual native metadata word handed to the two-LLL compression service.

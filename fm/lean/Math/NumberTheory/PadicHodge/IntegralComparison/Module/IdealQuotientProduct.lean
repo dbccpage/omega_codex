@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotient
-import number_theory.padic_hodge.integral_comparison.BilinearQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotient
+import NumberTheory.PadicHodge.IntegralComparison.BilinearQuotient
 
 /-! # Ideal Quotient Product -/
 

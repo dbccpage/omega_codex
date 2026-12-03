@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.metrics.SmoothMetricRestriction
-import geometry.isometric_immersion.comparison.ComparisonCoefficientBounds
-import geometry.isometric_immersion.darboux.QContainingRectangle
+import Geometry.IsometricImmersion.Metrics.SmoothMetricRestriction
+import Geometry.IsometricImmersion.Comparison.ComparisonCoefficientBounds
+import Geometry.IsometricImmersion.Darboux.QContainingRectangle
 
 namespace OAI
 

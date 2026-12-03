@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CoreBounds
-import geometry.prescribed_ricci.JetTrim
+import Geometry.PrescribedPotential.CoreBounds
+import Geometry.PrescribedRicci.JetTrim
 
 namespace OAI
 

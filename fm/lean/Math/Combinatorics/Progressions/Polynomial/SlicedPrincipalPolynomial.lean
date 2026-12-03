@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SlicedPrincipalInverse
+import Combinatorics.Progressions.Estimates.SlicedPrincipalInverse
 
 namespace OAI
 

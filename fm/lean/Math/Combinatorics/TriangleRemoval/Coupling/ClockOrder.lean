@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.probability.TrueProbabilityMap
-import combinatorics.triangle_removal.coupling.OrderLaw
+import Combinatorics.TriangleRemoval.Probability.TrueProbabilityMap
+import Combinatorics.TriangleRemoval.Coupling.OrderLaw
 
 namespace OAI
 

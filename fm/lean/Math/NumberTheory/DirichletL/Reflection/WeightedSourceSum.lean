@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.ActualWeightedEnergy
+import NumberTheory.DirichletL.Reflection.ActualWeightedEnergy
 
 namespace OAI
 

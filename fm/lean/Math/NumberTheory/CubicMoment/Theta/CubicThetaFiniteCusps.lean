@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspDisjointness
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspDisjointness
 import Mathlib.Data.Set.Finite.Basic
 
 namespace OAI

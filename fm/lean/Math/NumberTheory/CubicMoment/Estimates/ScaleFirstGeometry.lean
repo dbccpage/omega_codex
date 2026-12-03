@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ScaleFirstTuple
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTuple
 
 namespace OAI
 

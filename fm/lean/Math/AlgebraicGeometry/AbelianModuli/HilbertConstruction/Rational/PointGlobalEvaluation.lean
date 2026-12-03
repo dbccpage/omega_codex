@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.AlgebraRationalPointIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.StalkScalarResidue
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.AlgebraRationalPointIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.StalkScalarResidue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsPushforward
 import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-! # Point Global Evaluation -/

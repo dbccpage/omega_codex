@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.FiniteDerivationColumns
+import Analysis.KadisonSimilarity.Derivation.FiniteDerivationColumns
 
 namespace OAI
 

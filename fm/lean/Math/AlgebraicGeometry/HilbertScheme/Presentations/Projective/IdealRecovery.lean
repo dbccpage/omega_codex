@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.Quotient
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Localization
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Quotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Localization
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 
 /-! # Ideal Recovery -/

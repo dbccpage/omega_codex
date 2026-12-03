@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.CartesianProjectiveComparisons
-import algebraic_geometry.hilbert_scheme.presentations.projective.AutomorphismPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.CartesianProjectiveComparisons
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.AutomorphismPolynomial
 
 /-! # Exact Canonical Fiber Polynomial -/
 

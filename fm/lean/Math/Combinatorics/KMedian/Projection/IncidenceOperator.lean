@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.Cloud
-import combinatorics.k_median.projection.Operator
+import Combinatorics.KMedian.Expanders.Cloud
+import Combinatorics.KMedian.Projection.Operator
 
 namespace OAI
 

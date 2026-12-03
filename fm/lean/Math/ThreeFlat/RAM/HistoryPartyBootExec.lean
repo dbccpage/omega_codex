@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryPartyBatch
-import three_flat.ram.PhysicalExactRun
-import three_flat.ram.FormulaMemoryAgreement
+import ThreeFlat.RAM.HistoryPartyBatch
+import ThreeFlat.RAM.PhysicalExactRun
+import ThreeFlat.RAM.FormulaMemoryAgreement
 
 namespace OAI
 /-! # Executing the selected party's 37-word boot and dyadic preparation -/

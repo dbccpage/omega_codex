@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixVectorTrace
-import analysis.commutator.RowOperator
+import Analysis.Commutator.MatrixVectorTrace
+import Analysis.Commutator.RowOperator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryCallbackPolynomial
-import combinatorics.edit_approximation.refinement.ComputedLocalKernelWork
+import Combinatorics.EditApproximation.Queries.QueryCallbackPolynomial
+import Combinatorics.EditApproximation.Refinement.ComputedLocalKernelWork
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.gotsman_linial.Model
+import Combinatorics.GotsmanLinial.Model
 
 namespace OAI
 

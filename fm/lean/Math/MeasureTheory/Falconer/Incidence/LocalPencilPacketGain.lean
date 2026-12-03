@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.CenteredPacketGain
+import MeasureTheory.Falconer.Estimates.CenteredPacketGain
 
 namespace OAI
 

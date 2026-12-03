@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FiniteHankel
-import analysis.commutator.ReducingRepresentation
+import Analysis.Commutator.FiniteHankel
+import Analysis.Commutator.ReducingRepresentation
 
 namespace OAI
 

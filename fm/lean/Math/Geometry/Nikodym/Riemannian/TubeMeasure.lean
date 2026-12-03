@@ -1,8 +1,8 @@
-import geometry.riemannian.NikodymRiemannianLevelNull
-import geometry.nikodym.riemannian.LocalNullMeasure
-import geometry.nikodym.SublevelMaximal
-import geometry.nikodym.CompactCurveDistance
-import geometry.nikodym.CurveDistanceSlice
+import Geometry.Riemannian.NikodymRiemannianLevelNull
+import Geometry.Nikodym.Riemannian.LocalNullMeasure
+import Geometry.Nikodym.SublevelMaximal
+import Geometry.Nikodym.CompactCurveDistance
+import Geometry.Nikodym.CurveDistanceSlice
 
 noncomputable section
 open Set Metric _root_.MeasureTheory Manifold Bundle

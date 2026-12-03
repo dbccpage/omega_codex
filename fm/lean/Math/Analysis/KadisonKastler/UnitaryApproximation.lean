@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FiniteNeighbor
-import analysis.kadison_kastler.UnitaryLifts
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.FiniteNeighbor
+import Analysis.KadisonKastler.UnitaryLifts
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
 
 namespace OAI
 

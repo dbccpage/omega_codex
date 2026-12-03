@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.DualPair
-import representation_theory.weil.unitary_splitting.Weak
-import representation_theory.weil.unitary_splitting.StrongTopology
+import RepresentationTheory.Weil.UnitarySplitting.DualPair
+import RepresentationTheory.Weil.UnitarySplitting.Weak
+import RepresentationTheory.Weil.UnitarySplitting.StrongTopology
 
 /-! # Group Topology -/
 

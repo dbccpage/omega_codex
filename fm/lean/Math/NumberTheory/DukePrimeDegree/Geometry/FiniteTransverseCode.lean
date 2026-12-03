@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.FirstCoverCode
-import number_theory.duke_prime_degree.geometry.QuantitativeQuotientCover
+import NumberTheory.DukePrimeDegree.Geometry.FirstCoverCode
+import NumberTheory.DukePrimeDegree.Geometry.QuantitativeQuotientCover
 
 namespace OAI
 

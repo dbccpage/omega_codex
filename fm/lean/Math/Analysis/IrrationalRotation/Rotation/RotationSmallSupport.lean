@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.analysis.SmallSupportStrongApproximation
-import analysis.irrational_rotation.rotation.RotationMeasurable
-import analysis.irrational_rotation.rotation.RotationFourierDensity
+import Analysis.IrrationalRotation.Analysis.SmallSupportStrongApproximation
+import Analysis.IrrationalRotation.Rotation.RotationMeasurable
+import Analysis.IrrationalRotation.Rotation.RotationFourierDensity
 
 namespace OAI
 

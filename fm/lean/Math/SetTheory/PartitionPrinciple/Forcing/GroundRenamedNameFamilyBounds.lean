@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundLiftedRowTupleProvenance
-import set_theory.partition_principle.definability.GroundNiceVisibilityGraphs
-import set_theory.partition_principle.models.GroundRefinementQuotientNames
+import SetTheory.PartitionPrinciple.Definability.GroundLiftedRowTupleProvenance
+import SetTheory.PartitionPrinciple.Definability.GroundNiceVisibilityGraphs
+import SetTheory.PartitionPrinciple.Models.GroundRefinementQuotientNames
 
 namespace OAI
 

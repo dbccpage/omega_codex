@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.CoordinateKernelDetection
-import algebraic_geometry.isogenies.neighbor_counting.parameter.ImageComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.CoordinateKernelDetection
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.ImageComparison
 
 /-! # Active Ambient Comparison Data -/
 

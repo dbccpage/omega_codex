@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedNativeCaps
-import hierarchy.DescentTerminalPopulationIssue
+import Hierarchy.DescentNamedNativeCaps
+import Hierarchy.DescentTerminalPopulationIssue
 
 namespace OAI
 /-! # Paid terminal scalar-node populations in the physically named seed chronology -/

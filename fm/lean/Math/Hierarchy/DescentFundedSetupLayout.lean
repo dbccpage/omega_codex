@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSignedArea
-import hierarchy.DescentOverlapTables
-import hierarchy.DescentSignedCableFields
-import hierarchy.DescentFundedCensusLayout
+import Hierarchy.DescentDatedSignedArea
+import Hierarchy.DescentOverlapTables
+import Hierarchy.DescentSignedCableFields
+import Hierarchy.DescentFundedCensusLayout
 
 namespace OAI
 /-! # One preceding funded channel and the shared incoming-port table -/

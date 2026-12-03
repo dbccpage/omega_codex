@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.RelativeModelSyntax
-import computability.degree_rigidity.set_models.ElementarySatisfaction
+import Computability.DegreeRigidity.Constructibility.RelativeModelSyntax
+import Computability.DegreeRigidity.SetModels.ElementarySatisfaction
 
 namespace OAI
 

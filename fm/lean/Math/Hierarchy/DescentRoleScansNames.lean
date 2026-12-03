@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedRoleScans
+import Hierarchy.DescentSignedRoleScans
 
 namespace OAI
 /-! Literal code size of an original role-dependent SIMD scan. -/

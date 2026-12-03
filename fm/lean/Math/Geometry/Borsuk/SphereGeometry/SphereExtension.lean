@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.support.FullSupport
+import Geometry.Borsuk.Support.FullSupport
 
 namespace OAI
 

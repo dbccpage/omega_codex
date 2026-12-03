@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ClippedPositivePower
+import Geometry.RCD.Sobolev.ClippedPositivePower
 
 namespace OAI
 

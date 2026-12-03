@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.Matching
+import Combinatorics.SecondNeighborhood.Matching
 import Mathlib.Combinatorics.Hall.Finite
 
 namespace OAI

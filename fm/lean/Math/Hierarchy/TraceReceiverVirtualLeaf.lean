@@ -1,8 +1,8 @@
-import hierarchy.TraceReceiverTemplateMount
-import three_flat.diagonal.TraceVirtualSource
-import three_flat.diagonal.TraceBucketReady
-import three_flat.diagonal.TraceBucketRomFits
-import three_flat.ram.TraceRawLookup
+import Hierarchy.TraceReceiverTemplateMount
+import ThreeFlat.Diagonal.TraceVirtualSource
+import ThreeFlat.Diagonal.TraceBucketReady
+import ThreeFlat.Diagonal.TraceBucketRomFits
+import ThreeFlat.RAM.TraceRawLookup
 
 namespace OAI
 /-! # Native metadata readback at the physical cursor leaves -/

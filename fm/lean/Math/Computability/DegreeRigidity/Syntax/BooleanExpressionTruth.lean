@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.BooleanExpressionCoverage
-import computability.degree_rigidity.syntax.BoundedTruthRecursion
+import Computability.DegreeRigidity.Syntax.BooleanExpressionCoverage
+import Computability.DegreeRigidity.Syntax.BoundedTruthRecursion
 
 namespace OAI
 

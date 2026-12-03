@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileNodeRouted
-import computability.near_square_root.PhysicalWalshCompileNodeQualitative
+import Computability.NearSquareRoot.PhysicalWalshCompileNodeRouted
+import Computability.NearSquareRoot.PhysicalWalshCompileNodeQualitative
 
 /-! # Totality and the sharp clock for an externally selected physical program -/
 

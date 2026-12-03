@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LocalOriginalExceptions
+import NumberTheory.TotientAsymptotic.LocalOriginalExceptions
 
 namespace OAI
 

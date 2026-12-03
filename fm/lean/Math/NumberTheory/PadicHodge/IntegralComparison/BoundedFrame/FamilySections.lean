@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.frame.OpenSectionNaturality
-import number_theory.padic_hodge.geometric_comparison.FixedFrameDiagonalNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Frame.OpenSectionNaturality
+import NumberTheory.PadicHodge.GeometricComparison.FixedFrameDiagonalNaturality
 
 /-! # Family Sections -/
 

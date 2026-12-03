@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.HasPrimitives
-import geometry.cannon.beltrami.CauchySymbol
+import Geometry.Cannon.Beltrami.CauchySymbol
 
 namespace OAI
 

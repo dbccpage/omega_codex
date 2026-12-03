@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ProductLattice
-import representation_theory.theta.geometric.torus.Data
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import RepresentationTheory.Theta.Geometric.ProductLattice
+import RepresentationTheory.Theta.Geometric.Torus.Data
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Product Period Data -/
 

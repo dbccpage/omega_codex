@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideHistoryUnit
-import hierarchy.TaggedWidePlacement
-import hierarchy.TaggedWideCalendarFrame
-import hierarchy.TaggedWideDataCost
+import Hierarchy.TaggedWideHistoryUnit
+import Hierarchy.TaggedWidePlacement
+import Hierarchy.TaggedWideCalendarFrame
+import Hierarchy.TaggedWideDataCost
 
 namespace OAI
 /-! # Counting the four literal workspace blocks over the actual packed directory -/

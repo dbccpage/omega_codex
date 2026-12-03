@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.DescentEquations
-import algebraic_geometry.picard.poincare_bundle.affine.GluingPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.DescentEquations
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.GluingPullback
 
 /-! # Intrinsic Comparison -/
 

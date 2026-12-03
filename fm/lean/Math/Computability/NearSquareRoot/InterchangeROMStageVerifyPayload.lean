@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageVerifyLayout
-import computability.near_square_root.InterchangeROMRepairPhysicalPayload
+import Computability.NearSquareRoot.InterchangeROMStageVerifyLayout
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalPayload
 
 /-! # Verified native repair of an arbitrary-width packet using a selected template -/
 

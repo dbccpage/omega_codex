@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ConstantPointMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ConstantPointMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Constant Point Embedding -/

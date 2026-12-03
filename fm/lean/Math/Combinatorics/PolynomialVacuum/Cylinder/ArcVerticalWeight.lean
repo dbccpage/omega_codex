@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.HalfArcs
+import Combinatorics.PolynomialVacuum.Cylinder.HalfArcs
 
 namespace OAI
 

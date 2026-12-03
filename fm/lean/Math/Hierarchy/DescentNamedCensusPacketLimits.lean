@@ -1,8 +1,8 @@
-import hierarchy.DescentClosedReset
-import hierarchy.DescentPackedCensusInvoice
-import hierarchy.DescentWalshPrecisionNumbers
-import hierarchy.DescentRoundQuota
-import hierarchy.DescentFallbackShapeTable
+import Hierarchy.DescentClosedReset
+import Hierarchy.DescentPackedCensusInvoice
+import Hierarchy.DescentWalshPrecisionNumbers
+import Hierarchy.DescentRoundQuota
+import Hierarchy.DescentFallbackShapeTable
 
 namespace OAI
 /-! # Incoming census coefficients and original donor digits fit the scheduled packet -/

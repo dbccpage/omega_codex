@@ -1,11 +1,11 @@
-import mathematical_physics.boltzmann.branching.ClippedColdTime
-import mathematical_physics.boltzmann.branching.FamilyHotBounds
-import mathematical_physics.boltzmann.branching.HotPhysicalSource
-import mathematical_physics.boltzmann.branching.PhaseDecompositionNorm
-import mathematical_physics.boltzmann.branching.RebuiltHotInitial
-import mathematical_physics.boltzmann.branching.WeightedJetStability
-import mathematical_physics.boltzmann.jets.ColdFamilyGlobalStabilityAE
-import mathematical_physics.boltzmann.jets.ColdMildRepresentative
+import MathematicalPhysics.Boltzmann.Branching.ClippedColdTime
+import MathematicalPhysics.Boltzmann.Branching.FamilyHotBounds
+import MathematicalPhysics.Boltzmann.Branching.HotPhysicalSource
+import MathematicalPhysics.Boltzmann.Branching.PhaseDecompositionNorm
+import MathematicalPhysics.Boltzmann.Branching.RebuiltHotInitial
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetStability
+import MathematicalPhysics.Boltzmann.Jets.ColdFamilyGlobalStabilityAE
+import MathematicalPhysics.Boltzmann.Jets.ColdMildRepresentative
 
 namespace OAI
 

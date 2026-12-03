@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FixedPatchFunction
-import combinatorics.progressions.polynomial.PolynomialPatchMarkedChartRestoration
-import combinatorics.progressions.probability.MassBoundedShearBudget
+import Combinatorics.Progressions.Estimates.FixedPatchFunction
+import Combinatorics.Progressions.Polynomial.PolynomialPatchMarkedChartRestoration
+import Combinatorics.Progressions.Probability.MassBoundedShearBudget
 
 namespace OAI
 

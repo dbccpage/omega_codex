@@ -1,9 +1,9 @@
 import Mathlib
-import number_theory.pi_exponent.approximation.AdmissibleParameters
-import number_theory.pi_exponent.approximation.Comparison
-import number_theory.pi_exponent.approximation.MatrixArithmetic
-import number_theory.pi_exponent.approximation.MatrixCounting
-import number_theory.pi_exponent.Statement
+import NumberTheory.PiExponent.Approximation.AdmissibleParameters
+import NumberTheory.PiExponent.Approximation.Comparison
+import NumberTheory.PiExponent.Approximation.MatrixArithmetic
+import NumberTheory.PiExponent.Approximation.MatrixCounting
+import NumberTheory.PiExponent.Statement
 
 namespace OAI
 

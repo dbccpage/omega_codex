@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedTerminalSliceLayout
-import hierarchy.DescentNamedPrimitivePalette
-import hierarchy.DescentDatedSeedActualTokens
-import hierarchy.DescentDatedSeedIssuedArchive
-import hierarchy.DescentSeedLoaderHeld
-import hierarchy.DescentRegisterArchiveSeedClaim
+import Hierarchy.DescentNamedTerminalSliceLayout
+import Hierarchy.DescentNamedPrimitivePalette
+import Hierarchy.DescentDatedSeedActualTokens
+import Hierarchy.DescentDatedSeedIssuedArchive
+import Hierarchy.DescentSeedLoaderHeld
+import Hierarchy.DescentRegisterArchiveSeedClaim
 
 namespace OAI
 /-! # The complete original two-plus-seven field archive after the real seed prelude -/

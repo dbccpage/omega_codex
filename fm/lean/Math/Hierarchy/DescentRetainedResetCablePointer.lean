@@ -1,8 +1,8 @@
-import hierarchy.DescentRetainedCableBlock
-import hierarchy.DescentRetainedResetPinPointer
-import hierarchy.DescentRetainedOriginalLanding
-import hierarchy.DescentResetOriginRank
-import hierarchy.DescentResetEmittedFirstCable
+import Hierarchy.DescentRetainedCableBlock
+import Hierarchy.DescentRetainedResetPinPointer
+import Hierarchy.DescentRetainedOriginalLanding
+import Hierarchy.DescentResetOriginRank
+import Hierarchy.DescentResetEmittedFirstCable
 
 namespace OAI
 /-! # The normalized end of a retained reset cable, at the original argument ordinal -/

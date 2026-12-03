@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSubdivisionSlices
-import computability.border_vnp.PackedRetainedWork
+import Computability.BorderVNP.PackedSubdivisionSlices
+import Computability.BorderVNP.PackedRetainedWork
 
 /-! # Observation fibers of a retained subdivided site -/
 

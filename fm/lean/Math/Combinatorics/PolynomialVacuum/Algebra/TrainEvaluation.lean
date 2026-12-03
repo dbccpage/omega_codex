@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.NaturalCandidateEndpoints
-import combinatorics.polynomial_vacuum.algebra.CupPointwiseSlide
+import Combinatorics.PolynomialVacuum.Algebra.NaturalCandidateEndpoints
+import Combinatorics.PolynomialVacuum.Algebra.CupPointwiseSlide
 
 namespace OAI
 

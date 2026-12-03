@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AffineParameterSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AffineParameterSupport
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! # Affine Closed Support -/

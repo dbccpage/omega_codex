@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.contraction.CompactDomainsCore
-import representation_theory.universal_square.support.NumericalSupport
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Contraction.CompactDomainsCore
+import RepresentationTheory.UniversalSquare.Support.NumericalSupport
 
 namespace OAI
 

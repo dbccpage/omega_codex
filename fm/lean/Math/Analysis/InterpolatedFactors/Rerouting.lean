@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Polar
+import Analysis.InterpolatedFactors.Polar
 
 namespace OAI
 

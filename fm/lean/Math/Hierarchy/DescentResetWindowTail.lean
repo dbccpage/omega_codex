@@ -1,4 +1,4 @@
-import hierarchy.DescentResetFieldReceipt
+import Hierarchy.DescentResetFieldReceipt
 
 namespace OAI
 /-! # Shared reset-field formatting and complete signed-panel publication at a fixed numeric date -/

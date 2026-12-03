@@ -1,8 +1,8 @@
-import dynamics.entropy_counterexample.RealizedConstruction
-import dynamics.entropy_counterexample.ConcreteContinuity
-import dynamics.entropy_counterexample.MapTerminalEntropy
-import dynamics.entropy_counterexample.TopologicalAttraction
-import dynamics.entropy_counterexample.ConcreteErasureLimit
+import Dynamics.EntropyCounterexample.RealizedConstruction
+import Dynamics.EntropyCounterexample.ConcreteContinuity
+import Dynamics.EntropyCounterexample.MapTerminalEntropy
+import Dynamics.EntropyCounterexample.TopologicalAttraction
+import Dynamics.EntropyCounterexample.ConcreteErasureLimit
 
 namespace OAI
 

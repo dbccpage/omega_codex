@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.BlowupSectionDescent
-import algebraic_geometry.seshadri.blowup.BlowupLineDescent
-import algebraic_geometry.seshadri.local_algebra.PointIdealMembership
-import algebraic_geometry.seshadri.sheaves.PullbackSectionLinear
-import algebraic_geometry.seshadri.jets.SectionJetDimensions
+import AlgebraicGeometry.Seshadri.Blowup.BlowupSectionDescent
+import AlgebraicGeometry.Seshadri.Blowup.BlowupLineDescent
+import AlgebraicGeometry.Seshadri.LocalAlgebra.PointIdealMembership
+import AlgebraicGeometry.Seshadri.Sheaves.PullbackSectionLinear
+import AlgebraicGeometry.Seshadri.Jets.SectionJetDimensions
 
 namespace OAI
 

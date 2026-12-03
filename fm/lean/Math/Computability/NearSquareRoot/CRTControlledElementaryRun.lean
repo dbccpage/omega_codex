@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledElementary
+import Computability.NearSquareRoot.CRTControlledElementary
 
 /-! # Linear time and space for a two-position operation on whole records -/
 

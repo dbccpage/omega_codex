@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointKernelExpansion
-import probability.sle.multipoint.MultipointTupleNull
+import Probability.SLE.Multipoint.MultipointKernelExpansion
+import Probability.SLE.Multipoint.MultipointTupleNull
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 
 namespace OAI

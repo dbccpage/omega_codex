@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideRowPrefixes
-import hierarchy.TaggedWideBondSum
+import Hierarchy.TaggedWideRowPrefixes
+import Hierarchy.TaggedWideBondSum
 
 namespace OAI
 /-! # The joint positive and private endpoint assignment on every reported link -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PairedComplexification
-import representation_theory.theta.adelic.IntrinsicGeometricAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PairedComplexification
+import RepresentationTheory.Theta.Adelic.IntrinsicGeometricAction
 
 /-! # Intrinsic Paired Action -/
 

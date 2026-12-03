@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMAddressWordRaw
-import computability.near_square_root.InterchangeROMAddressStepClock
-import computability.near_square_root.InterchangeROMWordPrice
+import Computability.NearSquareRoot.InterchangeROMAddressWordRaw
+import Computability.NearSquareRoot.InterchangeROMAddressStepClock
+import Computability.NearSquareRoot.InterchangeROMWordPrice
 
 /-! # Frozen numerical cost of an effective native movement word -/
 

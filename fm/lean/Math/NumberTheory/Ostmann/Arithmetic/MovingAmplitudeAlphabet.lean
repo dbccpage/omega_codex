@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingAlphabetRestriction
-import number_theory.ostmann.arithmetic.MovingTemplateAmplitude
+import NumberTheory.Ostmann.Arithmetic.MovingAlphabetRestriction
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateAmplitude
 
 namespace OAI
 

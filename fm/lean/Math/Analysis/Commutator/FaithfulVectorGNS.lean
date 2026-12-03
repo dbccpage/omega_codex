@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FaithfulNormalStateProducer
-import analysis.commutator.GNSVectorEmbedding
-import analysis.commutator.InfiniteAmplification
+import Analysis.Commutator.FaithfulNormalStateProducer
+import Analysis.Commutator.GNSVectorEmbedding
+import Analysis.Commutator.InfiniteAmplification
 
 namespace OAI
 

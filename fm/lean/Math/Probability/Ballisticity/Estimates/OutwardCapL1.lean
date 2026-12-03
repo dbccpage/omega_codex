@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.entropy.OutwardOrder
+import Probability.Ballisticity.Entropy.OutwardOrder
 
 namespace OAI
 

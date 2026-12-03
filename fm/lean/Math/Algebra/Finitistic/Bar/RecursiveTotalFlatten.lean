@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.TotalMap
+import Algebra.Finitistic.Bar.TotalMap
 import Mathlib.Algebra.Category.ModuleCat.Products
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.InitialRoughData
-import number_theory.totient_asymptotic.CollisionPrimeCount
+import NumberTheory.TotientAsymptotic.InitialRoughData
+import NumberTheory.TotientAsymptotic.CollisionPrimeCount
 
 namespace OAI
 

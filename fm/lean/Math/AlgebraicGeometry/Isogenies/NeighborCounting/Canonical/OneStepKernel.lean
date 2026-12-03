@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.OrdinaryFamilies
-import algebraic_geometry.isogenies.neighbor_counting.canonical.Nondegeneracy
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.CompactKernelComponents
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ChosenFamilyProperties
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelLabels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.OrdinaryFamilies
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.Nondegeneracy
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.CompactKernelComponents
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ChosenFamilyProperties
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelLabels
 
 /-! # One Step Kernel -/
 

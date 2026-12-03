@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.AnnularSelector
+import Analysis.LipschitzHilbert.Fourier.AnnularSelector
 import Mathlib.Analysis.Fourier.FourierTransformDeriv
 
 namespace OAI

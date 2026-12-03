@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedLeafBookRoom
-import hierarchy.DescentTerminalPublicGroup
+import Hierarchy.DescentNamedLeafBookRoom
+import Hierarchy.DescentTerminalPublicGroup
 
 namespace OAI
 /-! # Original terminal site and port order for a reached named epoch -/

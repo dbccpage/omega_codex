@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternPrimeNormRate
-import number_theory.ostmann.construction.NestedPrimePrior
-import number_theory.ostmann.arithmetic.MovingPatternPrimeNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeNormRate
+import NumberTheory.Ostmann.Construction.NestedPrimePrior
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeNorm
 
 namespace OAI
 

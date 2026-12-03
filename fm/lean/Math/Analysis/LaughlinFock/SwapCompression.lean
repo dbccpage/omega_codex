@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.ScalarAction
+import Analysis.LaughlinFock.ScalarAction
 
 namespace OAI
 

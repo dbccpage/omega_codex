@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.HLayer
+import Geometry.Convex.GeneralMahler.HLayer
 
 namespace OAI
 /-! Uniform cone hypotheses for the full-real-line estimates.

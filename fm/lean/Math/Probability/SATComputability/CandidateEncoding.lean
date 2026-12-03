@@ -1,5 +1,5 @@
-import probability.sat_computability.RelaxedCandidates
-import probability.sat_computability.VariableDeletion
+import Probability.SATComputability.RelaxedCandidates
+import Probability.SATComputability.VariableDeletion
 
 namespace OAI
 

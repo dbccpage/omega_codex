@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMFrontBound
-import computability.near_square_root.KernelComputableAddress
+import Computability.NearSquareRoot.InterchangeROMFrontBound
+import Computability.NearSquareRoot.KernelComputableAddress
 
 /-! # The exact prelude contribution in the recursive request ledger -/
 

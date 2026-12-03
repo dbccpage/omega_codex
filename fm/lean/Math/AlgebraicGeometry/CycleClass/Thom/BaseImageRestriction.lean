@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.normalization.BaseImage
+import AlgebraicGeometry.CycleClass.Thom.Normalization.BaseImage
 
 /-! # Base Image Restriction -/
 

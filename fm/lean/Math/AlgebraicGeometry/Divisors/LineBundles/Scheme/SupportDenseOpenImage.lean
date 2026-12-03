@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.RegularOpen
-import algebraic_geometry.cycle_class.thom.scheme.SmoothSupportOpen
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.RegularOpen
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SmoothSupportOpen
 
 /-! # Support Dense Open Image -/
 

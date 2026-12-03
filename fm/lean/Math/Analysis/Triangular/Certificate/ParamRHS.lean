@@ -1,4 +1,4 @@
-import analysis.triangular.certificate.ParamInterval
+import Analysis.Triangular.Certificate.ParamInterval
 
 namespace OAI
 

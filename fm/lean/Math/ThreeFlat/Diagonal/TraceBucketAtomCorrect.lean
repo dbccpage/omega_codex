@@ -1,10 +1,10 @@
-import three_flat.diagonal.TraceBucketComparisonRecord
-import three_flat.diagonal.TraceBucketOriginalRecord
-import three_flat.diagonal.TraceBucketHoleRecord
-import three_flat.diagonal.TraceBucketRelayCorrect
-import three_flat.ram.TraceBucketAtomValue
-import three_flat.ram.TraceBucketPublicROM
-import three_flat.diagonal.TraceBitHeaderOffsets
+import ThreeFlat.Diagonal.TraceBucketComparisonRecord
+import ThreeFlat.Diagonal.TraceBucketOriginalRecord
+import ThreeFlat.Diagonal.TraceBucketHoleRecord
+import ThreeFlat.Diagonal.TraceBucketRelayCorrect
+import ThreeFlat.RAM.TraceBucketAtomValue
+import ThreeFlat.RAM.TraceBucketPublicROM
+import ThreeFlat.Diagonal.TraceBitHeaderOffsets
 
 namespace OAI
 /-! # Literal-free compiler for the first and every later physical history atom -/

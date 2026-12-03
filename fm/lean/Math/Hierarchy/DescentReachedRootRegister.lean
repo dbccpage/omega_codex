@@ -1,10 +1,10 @@
-import hierarchy.DescentPreparedMatrixFrame
-import hierarchy.DescentReachedPrimitiveRoot
-import hierarchy.DescentRecordedRotationWord
-import hierarchy.DescentPreparedPrimitiveObservation
-import hierarchy.DescentResetPeerGoodInputs
-import hierarchy.DescentRecordedRotorBatchRoom
-import hierarchy.DescentRecordedGoodBaseFlag
+import Hierarchy.DescentPreparedMatrixFrame
+import Hierarchy.DescentReachedPrimitiveRoot
+import Hierarchy.DescentRecordedRotationWord
+import Hierarchy.DescentPreparedPrimitiveObservation
+import Hierarchy.DescentResetPeerGoodInputs
+import Hierarchy.DescentRecordedRotorBatchRoom
+import Hierarchy.DescentRecordedGoodBaseFlag
 
 namespace OAI
 /-! # Reading a physical root operation from its admitted prior role packet -/

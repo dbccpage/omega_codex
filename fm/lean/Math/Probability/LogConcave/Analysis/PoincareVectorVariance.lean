@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.ClosedFieldMean
+import Probability.LogConcave.Sampling.ClosedFieldMean
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.FixedDetLattice
-import geometry.heilbronn_triangle.AnisotropicEstimate
-import geometry.heilbronn_triangle.RowLatticeVolume
-import geometry.heilbronn_triangle.OrbitRowLattice
+import Geometry.HeilbronnTriangle.FixedDetLattice
+import Geometry.HeilbronnTriangle.AnisotropicEstimate
+import Geometry.HeilbronnTriangle.RowLatticeVolume
+import Geometry.HeilbronnTriangle.OrbitRowLattice
 
 namespace OAI
 

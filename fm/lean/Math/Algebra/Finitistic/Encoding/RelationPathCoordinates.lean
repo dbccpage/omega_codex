@@ -1,4 +1,4 @@
-import algebra.finitistic.encoding.PathBasisIso
+import Algebra.Finitistic.Encoding.PathBasisIso
 
 namespace OAI
 noncomputable section

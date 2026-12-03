@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularPrimeIndicatorMomentTransfer
-import number_theory.cubic_moment.angular.AngularCommonNormalizedExponents
-import number_theory.cubic_moment.estimates.ExplicitMomentAbsorption
+import NumberTheory.CubicMoment.Angular.AngularPrimeIndicatorMomentTransfer
+import NumberTheory.CubicMoment.Angular.AngularCommonNormalizedExponents
+import NumberTheory.CubicMoment.Estimates.ExplicitMomentAbsorption
 
 namespace OAI
 

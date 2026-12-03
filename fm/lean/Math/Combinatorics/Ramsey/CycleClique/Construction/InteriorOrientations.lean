@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.InteriorSystemSelection
-import combinatorics.ramsey.cycle_clique.construction.RawOrientations
+import Combinatorics.Ramsey.CycleClique.Construction.InteriorSystemSelection
+import Combinatorics.Ramsey.CycleClique.Construction.RawOrientations
 
 namespace OAI
 

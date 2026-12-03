@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.DualWaveCoefficient
-import geometry.nodal_sets.coefficients.GaussianCoefficientVariance
-import geometry.nodal_sets.elliptic.RealPhaseJet
+import Geometry.NodalSets.Coefficients.DualWaveCoefficient
+import Geometry.NodalSets.Coefficients.GaussianCoefficientVariance
+import Geometry.NodalSets.Elliptic.RealPhaseJet
 
 namespace OAI
 

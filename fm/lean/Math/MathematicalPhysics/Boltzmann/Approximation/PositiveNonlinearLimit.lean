@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.CapWeightedNonlinearLimit
-import mathematical_physics.boltzmann.branching.WindowLocalizedSource
-import mathematical_physics.boltzmann.compactness.PairRepresentative
+import MathematicalPhysics.Boltzmann.Approximation.CapWeightedNonlinearLimit
+import MathematicalPhysics.Boltzmann.Branching.WindowLocalizedSource
+import MathematicalPhysics.Boltzmann.Compactness.PairRepresentative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondPass
+import NumberTheory.DirichletL.Descent.SecondPass
 
 namespace OAI
 

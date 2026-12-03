@@ -1,4 +1,4 @@
-import geometry.arnold.Obstruction
+import Geometry.Arnold.Obstruction
 
 namespace OAI
 

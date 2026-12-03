@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.IncidenceCenters
-import algebraic_geometry.resolution.blowups.control_prefix.FixedLabelComposition
+import AlgebraicGeometry.Resolution.Blowups.Surface.IncidenceCenters
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.FixedLabelComposition
 
 /-! # Incidence Surface Program -/
 

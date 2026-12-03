@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.CenterSubunions
-import algebraic_geometry.resolution.blowups.global.UniformIncidenceTransform
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterSubunions
+import AlgebraicGeometry.Resolution.Blowups.Global.UniformIncidenceTransform
 
 /-! # Incidence Center -/
 

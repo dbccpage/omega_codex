@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
-import algebraic_geometry.sheaf_cohomology.ProjectiveAffineVanishing
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
+import AlgebraicGeometry.SheafCohomology.ProjectiveAffineVanishing
 
 /-! # Cech Acyclic Intersections -/
 

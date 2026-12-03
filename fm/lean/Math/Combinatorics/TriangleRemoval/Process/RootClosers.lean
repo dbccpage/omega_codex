@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.BirthGraph
-import combinatorics.triangle_removal.tracking.PrefixEmbeddings
-import combinatorics.triangle_removal.process.LookupGraph
-import combinatorics.triangle_removal.process.BornEdges
+import Combinatorics.TriangleRemoval.Embeddings.BirthGraph
+import Combinatorics.TriangleRemoval.Tracking.PrefixEmbeddings
+import Combinatorics.TriangleRemoval.Process.LookupGraph
+import Combinatorics.TriangleRemoval.Process.BornEdges
 
 namespace OAI
 

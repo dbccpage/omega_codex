@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalModulationRadius
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalModulationBound
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalModulationCoordinates
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalModulationRadius
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalModulationBound
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalModulationCoordinates
 
 namespace OAI
 

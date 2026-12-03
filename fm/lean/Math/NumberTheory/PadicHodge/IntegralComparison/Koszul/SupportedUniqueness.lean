@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.SupportedUniqueness
-import number_theory.padic_hodge.integral_comparison.koszul.PuncturedHomRows
-import number_theory.padic_hodge.integral_comparison.koszul_partial.PartialClass
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.SupportedUniqueness
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.PuncturedHomRows
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.PartialClass
 
 /-! # Supported Uniqueness -/
 

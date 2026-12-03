@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFeasiblePost
-import computability.border_vnp.RoutingISAScheduleClockWindows
+import Computability.BorderVNP.DiagonalCalendarFeasiblePost
+import Computability.BorderVNP.RoutingISAScheduleClockWindows
 
 /-! # The chosen argument budget at the actual number of calendar teams -/
 

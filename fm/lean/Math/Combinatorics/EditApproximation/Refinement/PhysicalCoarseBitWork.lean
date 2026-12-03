@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseEntryCostSum
-import combinatorics.edit_approximation.refinement.PhysicalCoarseInputWork
+import Combinatorics.EditApproximation.Coarse.CoarseEntryCostSum
+import Combinatorics.EditApproximation.Refinement.PhysicalCoarseInputWork
 
 namespace OAI
 

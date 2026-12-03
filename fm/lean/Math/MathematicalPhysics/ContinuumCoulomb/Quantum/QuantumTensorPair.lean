@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTensorAction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTensorAction
 
 namespace OAI
 

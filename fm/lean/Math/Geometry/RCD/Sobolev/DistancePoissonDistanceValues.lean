@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.DistancePoissonValueL1
-import geometry.rcd.sobolev.DistancePoissonRepresentative
-import geometry.rcd.coordinates.NormalizedSupportedCompression
+import Geometry.RCD.Sobolev.DistancePoissonValueL1
+import Geometry.RCD.Sobolev.DistancePoissonRepresentative
+import Geometry.RCD.Coordinates.NormalizedSupportedCompression
 
 namespace OAI
 

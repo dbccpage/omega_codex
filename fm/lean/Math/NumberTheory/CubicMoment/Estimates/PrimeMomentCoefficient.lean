@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SquarefreeTwists
-import number_theory.cubic_moment.estimates.CubicNumeratorCharacter
+import NumberTheory.CubicMoment.Estimates.SquarefreeTwists
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorCharacter
 
 namespace OAI
 

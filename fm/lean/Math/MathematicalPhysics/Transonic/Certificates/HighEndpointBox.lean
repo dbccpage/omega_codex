@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.certificates.SonicEndpointBox
-import mathematical_physics.transonic.certificates.FixedHighJet
+import MathematicalPhysics.Transonic.Certificates.SonicEndpointBox
+import MathematicalPhysics.Transonic.Certificates.FixedHighJet
 
 namespace OAI
 

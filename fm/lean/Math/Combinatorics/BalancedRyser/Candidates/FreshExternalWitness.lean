@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.candidates.CandidateRootCount
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.probability.FiniteUniformFibers
-import combinatorics.balanced_ryser.probability.FreshDoublePrescription
-import combinatorics.balanced_ryser.probability.FreshWitnessConditional
+import Combinatorics.BalancedRyser.Candidates.CandidateRootCount
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Probability.FiniteUniformFibers
+import Combinatorics.BalancedRyser.Probability.FreshDoublePrescription
+import Combinatorics.BalancedRyser.Probability.FreshWitnessConditional
 
 namespace OAI
 

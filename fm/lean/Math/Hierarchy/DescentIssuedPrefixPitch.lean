@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredPrefixRooms
-import hierarchy.DescentDatePortArchivePitchRoom
+import Hierarchy.DescentRegisteredPrefixRooms
+import Hierarchy.DescentDatePortArchivePitchRoom
 
 namespace OAI
 /-! # Both original operand pitches on the actual returned register at a chronological cut -/

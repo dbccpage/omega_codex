@@ -1,4 +1,4 @@
-import computability.vpvnp.UniversalMachine
+import Computability.VPVNP.UniversalMachine
 
 /-!
 # Clock and length bounds for compiled payload queries

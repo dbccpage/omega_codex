@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorOnlineBranchCut
-import computability.vpvnp.CompressorSourceBankFrame
+import Computability.VPVNP.CompressorOnlineBranchCut
+import Computability.VPVNP.CompressorSourceBankFrame
 
 /-! # Native branch cuts through the six-word online workspace frame
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszDenominatorCalculus
+import NumberTheory.TwoPoint.Halasz.HalaszDenominatorCalculus
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereIndexedContinuity
-import geometry.nodal_sets.charts.SphereIndexedGapSimplicityLemmas
+import Geometry.NodalSets.Charts.SphereIndexedContinuity
+import Geometry.NodalSets.Charts.SphereIndexedGapSimplicityLemmas
 
 namespace OAI
 

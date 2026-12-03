@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.middle.Bound2
-import geometry.convex.general_mahler.segment.Phase
+import Geometry.Convex.GeneralMahler.Middle.Bound2
+import Geometry.Convex.GeneralMahler.Segment.Phase
 
 namespace OAI
 /-! Center profiles for direct evaluation in compact region. -/

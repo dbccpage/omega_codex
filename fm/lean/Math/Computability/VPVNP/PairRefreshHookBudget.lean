@@ -1,7 +1,7 @@
-import computability.vpvnp.PairRefreshHookSite
-import computability.vpvnp.PairRefreshTraversalQuiet
-import computability.vpvnp.PairMapSuccessBudget
-import computability.vpvnp.PairVertexOrdinalRoleCost
+import Computability.VPVNP.PairRefreshHookSite
+import Computability.VPVNP.PairRefreshTraversalQuiet
+import Computability.VPVNP.PairMapSuccessBudget
+import Computability.VPVNP.PairVertexOrdinalRoleCost
 
 /-! # The cost of the selected refresh reader
 

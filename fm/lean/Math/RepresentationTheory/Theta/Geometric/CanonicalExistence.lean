@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.AlbaneseLift
-import representation_theory.theta.geometric.CanonicalPeriodGerms
-import representation_theory.theta.geometric.PeriodClosed
-import representation_theory.theta.geometric.CanonicalUniqueness
+import RepresentationTheory.Theta.Geometric.AlbaneseLift
+import RepresentationTheory.Theta.Geometric.CanonicalPeriodGerms
+import RepresentationTheory.Theta.Geometric.PeriodClosed
+import RepresentationTheory.Theta.Geometric.CanonicalUniqueness
 
 /-! # Canonical Existence -/
 

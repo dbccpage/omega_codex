@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.product_metric.ThreeInteriorMeridianNormedSpace
+import Geometry.SmoothYau.ProductMetric.ThreeInteriorMeridianNormedSpace
 
 namespace OAI
 

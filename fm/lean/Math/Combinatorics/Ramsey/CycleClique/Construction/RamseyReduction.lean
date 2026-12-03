@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.Reduction
-import combinatorics.ramsey.cycle_clique.construction.Monotonicity
+import Combinatorics.Ramsey.CycleClique.Construction.Reduction
+import Combinatorics.Ramsey.CycleClique.Construction.Monotonicity
 
 namespace OAI
 

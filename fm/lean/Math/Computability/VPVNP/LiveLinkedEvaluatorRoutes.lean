@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveLinkedEvaluatorGather
-import computability.vpvnp.LiveLinkedEvaluatorSentinel
-import computability.vpvnp.LiveProgramHandoffs
+import Computability.VPVNP.LiveLinkedEvaluatorGather
+import Computability.VPVNP.LiveLinkedEvaluatorSentinel
+import Computability.VPVNP.LiveProgramHandoffs
 
 /-!
 # From the two tail routers to their evaluator banks

@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenCubeEnumeration
-import computability.border_vnp.ShortenEpochSampleVariance
-import computability.border_vnp.ShortenPlacedStep
+import Computability.BorderVNP.ShortenCubeEnumeration
+import Computability.BorderVNP.ShortenEpochSampleVariance
+import Computability.BorderVNP.ShortenPlacedStep
 
 /-!
 # Variance controlled by the tracked concentration of each child pack

@@ -1,4 +1,4 @@
-import computability.mean_payoff.InputCode
+import Computability.MeanPayoff.InputCode
 
 namespace OAI
 

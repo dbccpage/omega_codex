@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.RootOrderConditionals
+import NumberTheory.DukePrimeDegree.Entropy.RootOrderConditionals
 
 namespace OAI
 

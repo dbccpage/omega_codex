@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AveragedModeledPatchTransfer
-import combinatorics.progressions.geometry.CoefficientDeckChartRecovery
+import Combinatorics.Progressions.Estimates.AveragedModeledPatchTransfer
+import Combinatorics.Progressions.Geometry.CoefficientDeckChartRecovery
 
 namespace OAI
 

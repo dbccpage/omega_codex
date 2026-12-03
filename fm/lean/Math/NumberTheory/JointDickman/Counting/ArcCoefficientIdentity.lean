@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.ReducedArcLifts
-import number_theory.joint_dickman.probability.FiniteKernelOrthogonality
-import number_theory.joint_dickman.counting.OscillatoryCoefficientLaw
-import number_theory.joint_dickman.arithmetic.SmoothCoefficientMinorArc
+import NumberTheory.JointDickman.Amplification.ReducedArcLifts
+import NumberTheory.JointDickman.Probability.FiniteKernelOrthogonality
+import NumberTheory.JointDickman.Counting.OscillatoryCoefficientLaw
+import NumberTheory.JointDickman.Arithmetic.SmoothCoefficientMinorArc
 
 namespace OAI
 

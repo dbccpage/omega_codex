@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.FramedHomNaturality
-import number_theory.padic_hodge.integral_comparison.affine_open.Resolution
-import number_theory.padic_hodge.integral_comparison.projective_resolution.Transport
-import number_theory.padic_hodge.integral_comparison.projective_resolution.HomotopyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FramedHomNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.Transport
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.HomotopyNaturality
 
 /-! # Resolution -/
 

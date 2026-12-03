@@ -1,6 +1,6 @@
-import hierarchy.DescentResidentDonorFields
-import hierarchy.DescentDonorLayoutBit
-import hierarchy.DescentPrivateDepotClock
+import Hierarchy.DescentResidentDonorFields
+import Hierarchy.DescentDonorLayoutBit
+import Hierarchy.DescentPrivateDepotClock
 
 namespace OAI
 /-! # The six actual native expressions in one ordinary donor event -/

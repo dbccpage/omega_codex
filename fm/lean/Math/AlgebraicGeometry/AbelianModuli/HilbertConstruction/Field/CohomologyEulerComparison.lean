@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ScalarEulerComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ScalarEulerComparison
 
 /-! # Cohomology Euler Comparison -/
 

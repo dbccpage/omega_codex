@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.OrdinaryPolynomialEq
-import algebraic_geometry.crystalline.cohomology.polynomial.FormMonomialBasis
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryPolynomialEq
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.FormMonomialBasis
 
 /-! # Ordinary Polynomial Symbol -/
 

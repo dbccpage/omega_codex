@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.OccupiedAxes
-import linear_algebra.finite_fourier.OccupiedWord
+import LinearAlgebra.FiniteFourier.OccupiedAxes
+import LinearAlgebra.FiniteFourier.OccupiedWord
 
 /-! # Parallel axis calls on a common occupied workspace
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_sieve.ComplexJacobiMoment
+import NumberTheory.Ostmann.QuadraticSieve.ComplexJacobiMoment
 
 namespace OAI
 

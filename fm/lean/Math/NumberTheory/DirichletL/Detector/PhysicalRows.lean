@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GaussianTuple
-import number_theory.dirichlet_l.detector.Windows
+import NumberTheory.DirichletL.Detector.GaussianTuple
+import NumberTheory.DirichletL.Detector.Windows
 
 namespace OAI
 

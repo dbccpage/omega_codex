@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalFrozenSignedTask
-import computability.border_vnp.DiagonalFrozenSignedLiteral
-import computability.border_vnp.DiagonalSignedGeometryPacket
-import computability.border_vnp.DiagonalSignedDeploymentBase
-import computability.border_vnp.DiagonalSignedProfilePlacement
+import Computability.BorderVNP.DiagonalFrozenSignedTask
+import Computability.BorderVNP.DiagonalFrozenSignedLiteral
+import Computability.BorderVNP.DiagonalSignedGeometryPacket
+import Computability.BorderVNP.DiagonalSignedDeploymentBase
+import Computability.BorderVNP.DiagonalSignedProfilePlacement
 
 /-! # One installed signed site table for all exterior assignments and pins -/
 

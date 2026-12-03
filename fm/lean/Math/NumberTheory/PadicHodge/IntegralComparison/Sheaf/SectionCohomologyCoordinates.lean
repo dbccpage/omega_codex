@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionComplex
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Section Cohomology Coordinates -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.LearningExperts
+import Optimization.LinearProgramming.PriceGame.LearningExperts
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.Multiset.Pi
 

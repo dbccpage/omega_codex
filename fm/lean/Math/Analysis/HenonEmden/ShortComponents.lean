@@ -1,4 +1,4 @@
-import analysis.henon_emden.ComponentWeights
+import Analysis.HenonEmden.ComponentWeights
 
 namespace OAI
 

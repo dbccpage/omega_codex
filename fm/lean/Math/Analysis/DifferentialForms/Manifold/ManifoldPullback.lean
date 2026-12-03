@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.Derivative
-import analysis.differential_forms.manifold.Alternatization
+import Analysis.DifferentialForms.Manifold.Derivative
+import Analysis.DifferentialForms.Manifold.Alternatization
 
 /-! # Manifold Pullback -/
 

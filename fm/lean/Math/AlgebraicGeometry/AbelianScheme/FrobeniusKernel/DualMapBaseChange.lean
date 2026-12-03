@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardMapBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizationComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardMapBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizationComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Dual Map Base Change -/
 

@@ -1,4 +1,4 @@
-import analysis.cotype.EquivariantLifts
+import Analysis.Cotype.EquivariantLifts
 
 namespace OAI
 

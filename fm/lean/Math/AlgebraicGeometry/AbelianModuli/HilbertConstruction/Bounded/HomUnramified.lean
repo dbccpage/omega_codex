@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidParameterDiagonal
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.HomFiberFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveProducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedQuasiFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidParameterDiagonal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.HomFiberFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedQuasiFinite
 
 /-! # Hom Unramified -/
 

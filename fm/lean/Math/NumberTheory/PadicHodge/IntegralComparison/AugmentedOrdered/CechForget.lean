@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechZero
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechFunctor
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatBoundary
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechZero
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechFunctor
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatBoundary
 
 /-! # Cech Forget -/
 

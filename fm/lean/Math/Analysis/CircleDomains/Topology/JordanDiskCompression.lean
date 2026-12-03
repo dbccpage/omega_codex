@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RadialDiskCompression
-import analysis.circle_domains.topology.CellularJordanNeighborhood
+import Analysis.CircleDomains.Topology.RadialDiskCompression
+import Analysis.CircleDomains.Topology.CellularJordanNeighborhood
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

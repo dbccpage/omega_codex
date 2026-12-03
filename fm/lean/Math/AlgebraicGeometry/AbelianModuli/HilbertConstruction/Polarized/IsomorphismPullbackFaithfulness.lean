@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.IsomorphismUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.IsomorphismUniqueness
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 
 /-! # Isomorphism Pullback Faithfulness -/

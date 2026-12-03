@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.control.StripRegularity
-import probability.sk_value.control.PhiRegularity
+import Probability.SKValue.Control.StripRegularity
+import Probability.SKValue.Control.PhiRegularity
 
 namespace OAI
 

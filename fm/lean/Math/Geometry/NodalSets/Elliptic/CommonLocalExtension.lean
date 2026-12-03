@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.LocalMetricChart
+import Geometry.NodalSets.Charts.LocalMetricChart
 
 namespace OAI
 

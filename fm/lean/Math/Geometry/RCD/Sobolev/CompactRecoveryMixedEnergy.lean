@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeightedMixedEnergy
+import Geometry.RCD.Sobolev.WeightedMixedEnergy
 
 namespace OAI
 

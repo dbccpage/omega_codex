@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! A fixed RAM program for a deterministic successor/reward table. On entry,
 address 0 contains the start pointer and address 1 the vertex count. Each

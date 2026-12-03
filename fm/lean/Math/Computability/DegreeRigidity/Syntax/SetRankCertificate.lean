@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.BoundedRelations
+import Computability.DegreeRigidity.Syntax.BoundedRelations
 import Mathlib.SetTheory.ZFC.Rank
 
 namespace OAI

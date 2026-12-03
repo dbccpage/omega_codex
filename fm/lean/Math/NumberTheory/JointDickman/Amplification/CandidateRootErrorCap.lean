@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CandidateKernelMass
+import NumberTheory.JointDickman.Probability.CandidateKernelMass
 
 namespace OAI
 

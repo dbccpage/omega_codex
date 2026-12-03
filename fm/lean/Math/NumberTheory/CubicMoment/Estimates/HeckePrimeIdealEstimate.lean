@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeFullPrimeEstimate
-import number_theory.cubic_moment.estimates.PrimePowerAbsorption
+import NumberTheory.CubicMoment.Estimates.HeckeFullPrimeEstimate
+import NumberTheory.CubicMoment.Estimates.PrimePowerAbsorption
 
 namespace OAI
 

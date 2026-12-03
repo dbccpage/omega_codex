@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.SummandTransport
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ThetaClass
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntrinsicHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SummandTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ThetaClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntrinsicHecke
 
 /-! # Comparison Intrinsic Class -/
 

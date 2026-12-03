@@ -1,4 +1,4 @@
-import analysis.kls.sobolev.TestFunctions
+import Analysis.KLS.Sobolev.TestFunctions
 import Mathlib.MeasureTheory.Measure.Tilted
 
 namespace OAI

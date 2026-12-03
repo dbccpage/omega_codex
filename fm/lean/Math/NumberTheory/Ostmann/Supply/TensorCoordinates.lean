@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.CenteredProjection
+import NumberTheory.Ostmann.Supply.CenteredProjection
 
 namespace OAI
 

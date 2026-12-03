@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.ContDiff.Comp
-import geometry.nodal_sets.elliptic.AnchoredCubeBound
+import Geometry.NodalSets.Elliptic.AnchoredCubeBound
 
 namespace OAI
 

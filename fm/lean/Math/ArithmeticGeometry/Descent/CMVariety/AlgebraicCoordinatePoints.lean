@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.QuasiFinitePoints
+import ArithmeticGeometry.Descent.CMVariety.QuasiFinitePoints
 import Mathlib.FieldTheory.IntermediateField.Algebraic
 import Mathlib.Algebra.MvPolynomial.Eval
 

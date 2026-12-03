@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseMarketResult
+import Hierarchy.ProtocolRAMPurchaseMarketResult
 
 namespace OAI
 /-! # Binary values at every address of the packed purchase flag bank -/

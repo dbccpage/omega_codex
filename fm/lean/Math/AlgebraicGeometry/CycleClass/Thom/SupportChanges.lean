@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.closed.SupportResolution
-import algebraic_geometry.hodge_conjecture.degree_two.SupportSectionChanges
+import AlgebraicGeometry.CycleClass.Thom.Closed.SupportResolution
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportSectionChanges
 
 /-! # Support Changes -/
 

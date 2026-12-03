@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalUnitLift
-import algebraic_geometry.hodge_conjecture.cm_extraction.PrimeUnramified
-import representation_theory.hecke.radial_dilation.IndexedPrimeBareLift
-import representation_theory.hecke.radial_dilation.ReindexedPowerBound
-import representation_theory.hecke.radial_dilation.LocalSwapTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalUnitLift
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PrimeUnramified
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeBareLift
+import RepresentationTheory.Hecke.RadialDilation.ReindexedPowerBound
+import RepresentationTheory.Hecke.RadialDilation.LocalSwapTopology
 
 /-! # Integral Scalar -/
 

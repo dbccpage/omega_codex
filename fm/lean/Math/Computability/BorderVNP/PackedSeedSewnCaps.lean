@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSeedBoxRate
-import computability.border_vnp.DiagonalExternalSewResourceScale
+import Computability.BorderVNP.PackedSeedBoxRate
+import Computability.BorderVNP.DiagonalExternalSewResourceScale
 
 /-!
 # Sewn record budgets at the actual seed description and channel widths

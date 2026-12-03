@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanModel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanModel
 import Mathlib.LinearAlgebra.Charpoly.ToMatrix
 import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
 

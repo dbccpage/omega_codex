@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PuncturedParametricDbar
-import algebraic_geometry.divisor_class.chern.OneFormCauchyElimination
+import AlgebraicGeometry.Comparison.Betti.PuncturedParametricDbar
+import AlgebraicGeometry.DivisorClass.Chern.OneFormCauchyElimination
 
 /-! # Line One Form Elimination -/
 

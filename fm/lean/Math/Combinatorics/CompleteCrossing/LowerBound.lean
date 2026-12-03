@@ -1,6 +1,6 @@
-import combinatorics.complete_crossing.Isotropy
-import combinatorics.complete_crossing.TriangleFactors
-import combinatorics.complete_crossing.VertexEvaluation
+import Combinatorics.CompleteCrossing.Isotropy
+import Combinatorics.CompleteCrossing.TriangleFactors
+import Combinatorics.CompleteCrossing.VertexEvaluation
 
 namespace OAI
 

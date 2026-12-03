@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.coordinate.CenterBlowup
-import algebraic_geometry.resolution.blowups.ReesPresentation
-import algebraic_geometry.resolution.blowups.blowup.FlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.CenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.ReesPresentation
+import AlgebraicGeometry.Resolution.Blowups.Blowup.FlatBaseChange
 
 /-! # Coordinate Blowup -/
 

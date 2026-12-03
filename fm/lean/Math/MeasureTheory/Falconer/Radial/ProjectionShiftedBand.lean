@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.ActualAngularTests
-import measure_theory.falconer.geometry.BinEstimates
+import MeasureTheory.Falconer.Angular.ActualAngularTests
+import MeasureTheory.Falconer.Geometry.BinEstimates
 
 namespace OAI
 

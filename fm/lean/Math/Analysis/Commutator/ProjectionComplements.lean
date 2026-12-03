@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.ProjectionAddition
+import Analysis.Commutator.ProjectionAddition
 
 namespace OAI
 

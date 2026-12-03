@@ -1,7 +1,7 @@
-import set_theory.partition_principle.forcing.RefinementAssignmentActionLaws
-import set_theory.partition_principle.forcing.RelationActionFamilies
-import set_theory.partition_principle.forcing.StageThreeAssignmentTestActions
-import set_theory.partition_principle.geometry.GroundBinaryUnionFamilies
+import SetTheory.PartitionPrinciple.Forcing.RefinementAssignmentActionLaws
+import SetTheory.PartitionPrinciple.Forcing.RelationActionFamilies
+import SetTheory.PartitionPrinciple.Forcing.StageThreeAssignmentTestActions
+import SetTheory.PartitionPrinciple.Geometry.GroundBinaryUnionFamilies
 
 namespace OAI
 

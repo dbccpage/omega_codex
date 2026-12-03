@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TateKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Construction
-import algebraic_geometry.abelian_scheme.tate_comparison.FiniteGeneration
-import algebraic_geometry.abelian_scheme.torsion_quotient.Group
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TateKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Construction
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiniteGeneration
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Group
 
 /-! # Tate Finiteness -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevDistribution
-import analysis.conductivity.sources.NestedLimits
-import analysis.conductivity.walls.CriticalWall
+import Analysis.Conductivity.Sobolev.SobolevDistribution
+import Analysis.Conductivity.Sources.NestedLimits
+import Analysis.Conductivity.Walls.CriticalWall
 
 namespace OAI
 

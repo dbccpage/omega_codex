@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.FlatPoints
-import combinatorics.ramsey_five.entropy.Map
-import combinatorics.ramsey_five.geometry.GeometricRestriction
+import Combinatorics.RamseyFive.Geometry.FlatPoints
+import Combinatorics.RamseyFive.Entropy.Map
+import Combinatorics.RamseyFive.Geometry.GeometricRestriction
 
 namespace OAI
 

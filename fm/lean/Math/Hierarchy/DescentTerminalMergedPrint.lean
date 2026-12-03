@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalLeafHeap
-import hierarchy.DescentTerminalPrintedFieldsRAM
+import Hierarchy.DescentTerminalLeafHeap
+import Hierarchy.DescentTerminalPrintedFieldsRAM
 
 namespace OAI
 /-! # Reading a scalar header from the merged cells of the terminal shelf -/

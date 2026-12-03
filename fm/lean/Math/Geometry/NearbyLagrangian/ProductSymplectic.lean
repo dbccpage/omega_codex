@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.LiouvilleDifferentials
-import geometry.nearby_lagrangian.CotangentProducts
+import Geometry.NearbyLagrangian.LiouvilleDifferentials
+import Geometry.NearbyLagrangian.CotangentProducts
 
 namespace OAI
 

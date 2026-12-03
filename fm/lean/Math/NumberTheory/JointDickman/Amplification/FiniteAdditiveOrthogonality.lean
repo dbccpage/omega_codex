@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AdditivePhaseBridge
+import NumberTheory.JointDickman.Amplification.AdditivePhaseBridge
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

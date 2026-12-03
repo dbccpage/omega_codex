@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBootLookupInputs
-import computability.border_vnp.DiagonalReferenceOwnedSources
-import computability.border_vnp.DiagonalSourceOwnedLookup
+import Computability.BorderVNP.DiagonalBootLookupInputs
+import Computability.BorderVNP.DiagonalReferenceOwnedSources
+import Computability.BorderVNP.DiagonalSourceOwnedLookup
 
 /-! # The real copied subtotal at the recovered table lookup's own source -/
 

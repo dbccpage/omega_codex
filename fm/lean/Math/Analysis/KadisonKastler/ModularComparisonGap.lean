@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.AmenableEmbedding
+import Analysis.KadisonKastler.AmenableEmbedding
 
 namespace OAI
 

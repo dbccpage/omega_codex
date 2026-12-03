@@ -1,4 +1,4 @@
-import computability.unique_games.inverse.EqualityFiber
+import Computability.UniqueGames.Inverse.EqualityFiber
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilDerivative
 
 namespace OAI
 

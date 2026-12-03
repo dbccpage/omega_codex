@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedStageFormat
+import Hierarchy.DescentSignedStageFormat
 
 namespace OAI
 /-! # Bit width of the fields at an ordinary signed transition -/

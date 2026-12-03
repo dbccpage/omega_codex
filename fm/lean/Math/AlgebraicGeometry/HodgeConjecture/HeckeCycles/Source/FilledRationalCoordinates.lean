@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FilledSupport
-import algebraic_geometry.hodge_conjecture.cm_extraction.CoefficientVectorCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FilledSupport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CoefficientVectorCoordinates
 
 /-! # Filled Rational Coordinates -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.Energy
+import MeasureTheory.Falconer.Graphs.Energy
 import Mathlib.MeasureTheory.Measure.Support
 
 namespace OAI

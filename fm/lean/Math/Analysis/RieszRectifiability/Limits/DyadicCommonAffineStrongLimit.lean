@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.AffineHeightRigidity
-import analysis.riesz_rectifiability.rigidity.DyadicCommonFractionalEquation
-import analysis.riesz_rectifiability.limits.BoundedAffineStrongLimit
+import Analysis.RieszRectifiability.Rigidity.AffineHeightRigidity
+import Analysis.RieszRectifiability.Rigidity.DyadicCommonFractionalEquation
+import Analysis.RieszRectifiability.Limits.BoundedAffineStrongLimit
 
 namespace OAI
 

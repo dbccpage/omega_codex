@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.ConditionalMain
-import combinatorics.ramsey.cycle_clique.construction.CEHamiltonicity
+import Combinatorics.Ramsey.CycleClique.Construction.ConditionalMain
+import Combinatorics.Ramsey.CycleClique.Construction.CEHamiltonicity
 
 namespace OAI
 

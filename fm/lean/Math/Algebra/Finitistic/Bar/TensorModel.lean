@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.Balanced
-import algebra.finitistic.bar.ChainSplitting
+import Algebra.Finitistic.Bar.Balanced
+import Algebra.Finitistic.Bar.ChainSplitting
 
 namespace OAI
 open scoped TensorProduct DirectSum

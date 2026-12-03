@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeBatchParameters
-import linear_algebra.finite_fourier.PrimeStrictSaving
-import linear_algebra.finite_fourier.PrimeHermiteTransform
+import LinearAlgebra.FiniteFourier.PrimeBatchParameters
+import LinearAlgebra.FiniteFourier.PrimeStrictSaving
+import LinearAlgebra.FiniteFourier.PrimeHermiteTransform
 
 /-! # The fixed Fourier batch from its ordinary pencil stage
 

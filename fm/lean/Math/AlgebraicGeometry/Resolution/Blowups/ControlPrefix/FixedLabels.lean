@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.control_prefix.CanonicalBoundaryAtlas
-import algebraic_geometry.resolution.blowups.control_prefix.CanonicalBoundaryNaturality
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CanonicalBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CanonicalBoundaryNaturality
 
 /-! # Fixed Labels -/
 

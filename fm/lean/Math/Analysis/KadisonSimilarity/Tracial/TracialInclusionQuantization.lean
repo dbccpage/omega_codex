@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialInclusionModel
-import analysis.kadison_similarity.tracial.RelativeMatrixQuantization
+import Analysis.KadisonSimilarity.Tracial.TracialInclusionModel
+import Analysis.KadisonSimilarity.Tracial.RelativeMatrixQuantization
 
 namespace OAI
 

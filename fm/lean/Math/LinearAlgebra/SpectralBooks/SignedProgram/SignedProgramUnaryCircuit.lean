@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramUnary
-import computability.quantum_factoring.BooleanFold
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramUnary
+import Computability.QuantumFactoring.BooleanFold
 
 /-! # Boolean verification of a self-delimiting sequence of fields
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentEqualityRangeDigits
-import hierarchy.DescentFallbackPhysicalColumns
-import hierarchy.DescentMeasuredFallbackLane
-import hierarchy.DescentOperandApertureOrder
+import Hierarchy.DescentEqualityRangeDigits
+import Hierarchy.DescentFallbackPhysicalColumns
+import Hierarchy.DescentMeasuredFallbackLane
+import Hierarchy.DescentOperandApertureOrder
 
 namespace OAI
 /-! # The exceptional-tree operand columns repeat the range of the actual gate lane -/

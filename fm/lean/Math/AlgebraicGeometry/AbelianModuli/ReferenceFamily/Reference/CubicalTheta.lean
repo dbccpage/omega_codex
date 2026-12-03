@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.Embedding
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.Translation
-import algebraic_geometry.abelian_moduli.reference_family.reference.CubicalFactor
-import representation_theory.theta.geometric.intrinsic.CubicalClass
-import representation_theory.theta.geometric.QuotientPicardClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.Embedding
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.Translation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.CubicalFactor
+import RepresentationTheory.Theta.Geometric.Intrinsic.CubicalClass
+import RepresentationTheory.Theta.Geometric.QuotientPicardClass
 
 /-! # Cubical Theta -/
 

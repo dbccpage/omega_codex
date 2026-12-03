@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcDyadicSieve
-import number_theory.two_point.fourier.MinorArcDyadicWindows
+import NumberTheory.TwoPoint.Fourier.MinorArcDyadicSieve
+import NumberTheory.TwoPoint.Fourier.MinorArcDyadicWindows
 
 namespace OAI
 

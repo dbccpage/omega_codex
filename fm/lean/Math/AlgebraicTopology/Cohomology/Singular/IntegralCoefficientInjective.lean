@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.Chains
+import AlgebraicTopology.Cohomology.Singular.Chains
 import Mathlib.Algebra.Category.Grp.Injective
 import Mathlib.Basic.Complex.Basic
 

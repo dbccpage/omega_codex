@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.JordanDiskImages
-import analysis.circle_domains.topology.AnchoredJordanLimits
+import Analysis.CircleDomains.Topology.JordanDiskImages
+import Analysis.CircleDomains.Topology.AnchoredJordanLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.local.ConstantFamilyFrames
-import representation_theory.theta.geometric.FiberLineTrivialityPullback
+import RepresentationTheory.Theta.Geometric.Local.ConstantFamilyFrames
+import RepresentationTheory.Theta.Geometric.FiberLineTrivialityPullback
 
 /-! # Base Change Frames -/
 

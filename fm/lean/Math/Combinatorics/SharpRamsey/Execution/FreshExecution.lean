@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.FreshFamilies
-import combinatorics.sharp_ramsey.trees.ChronologicalTree
+import Combinatorics.SharpRamsey.Selection.FreshFamilies
+import Combinatorics.SharpRamsey.Trees.ChronologicalTree
 
 namespace OAI
 

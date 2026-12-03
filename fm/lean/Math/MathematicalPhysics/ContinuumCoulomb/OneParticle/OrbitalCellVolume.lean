@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ExceptionalCellVolume
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedDensityMoment
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ExceptionalCellVolume
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedDensityMoment
 
 namespace OAI
 

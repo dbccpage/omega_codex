@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.AutomaticSmoothAlgebraHom
-import group_theory.polycyclic_recognition.algebra.ChartedVectorFieldBracket
+import GroupTheory.PolycyclicRecognition.Geometry.AutomaticSmoothAlgebraHom
+import GroupTheory.PolycyclicRecognition.Algebra.ChartedVectorFieldBracket
 import Mathlib.Algebra.Lie.OfAssociative
 import Mathlib.Tactic.NoncommRing
 

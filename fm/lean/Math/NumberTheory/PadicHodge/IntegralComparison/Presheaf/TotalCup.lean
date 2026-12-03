@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.CechDifferential
-import number_theory.padic_hodge.integral_comparison.cosimplicial.BilinearDegrees
-import number_theory.padic_hodge.integral_comparison.BicomplexPairing
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Total
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CechDifferential
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.BilinearDegrees
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexPairing
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Total
 
 /-! # Total Cup -/
 

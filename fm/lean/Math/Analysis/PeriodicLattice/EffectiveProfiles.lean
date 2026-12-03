@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.EffectiveDerivatives
+import Analysis.PeriodicLattice.EffectiveDerivatives
 
 namespace OAI
 

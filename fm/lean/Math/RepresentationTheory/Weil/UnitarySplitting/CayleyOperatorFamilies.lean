@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.LocallyConstantFourierFamilies
-import representation_theory.weil.unitary_splitting.UltraCayleyOperator
+import RepresentationTheory.Weil.UnitarySplitting.LocallyConstantFourierFamilies
+import RepresentationTheory.Weil.UnitarySplitting.UltraCayleyOperator
 
 /-! # Cayley Operator Families -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaInvertedRows
-import number_theory.cubic_moment.theta.CubicThetaRowMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedRows
+import NumberTheory.CubicMoment.Theta.CubicThetaRowMellin
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.GraphDimension
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.GraphDimension
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
 
 /-! # Prime Image Point -/
 

@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.PathLifts
+import Geometry.KahlerSplitting.PathLifts
 
 namespace OAI
 

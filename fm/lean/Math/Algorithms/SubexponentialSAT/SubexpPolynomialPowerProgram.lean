@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPolynomialIterationControl
-import algorithms.subexponential_sat.SubexpPolynomialMultiplyService
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPolynomialIterationControl
+import Algorithms.SubexponentialSAT.SubexpPolynomialMultiplyService
 
 namespace OAI.Algorithms
 

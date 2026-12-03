@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.MarkingBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.DualIdentification
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualMapBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.MarkingBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.DualIdentification
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualMapBaseChange
 
 /-! # PEL Isogeny Specialization -/
 

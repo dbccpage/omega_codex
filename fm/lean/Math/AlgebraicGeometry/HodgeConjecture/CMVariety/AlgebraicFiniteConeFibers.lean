@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicImageCharts
-import geometry.complex_torus.riemann_projectivity.CompactAnalyticAt
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicConeProjection
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicImageCharts
+import Geometry.ComplexTorus.RiemannProjectivity.CompactAnalyticAt
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicConeProjection
 
 /-! # Algebraic Finite Cone Fibers -/
 

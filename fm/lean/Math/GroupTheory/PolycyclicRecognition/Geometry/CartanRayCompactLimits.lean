@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanRayFactorContraction
-import group_theory.polycyclic_recognition.analysis.CoarseRayQuotientLimits
-import group_theory.polycyclic_recognition.analysis.NegativePathWords
-import group_theory.polycyclic_recognition.geometry.CartanWeights
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayFactorContraction
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseRayQuotientLimits
+import GroupTheory.PolycyclicRecognition.Analysis.NegativePathWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWeights
 
 namespace OAI
 

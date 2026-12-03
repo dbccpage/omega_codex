@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.FiniteModuleNaturality
-import algebra.auslander_reiten.stable.CanonicalCosyzygyShift
+import Algebra.AuslanderReiten.Modules.FiniteModuleNaturality
+import Algebra.AuslanderReiten.Stable.CanonicalCosyzygyShift
 
 namespace OAI
 

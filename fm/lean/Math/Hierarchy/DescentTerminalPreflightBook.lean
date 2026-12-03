@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPreflightRooms
-import hierarchy.DescentTerminalBookBoardInput
+import Hierarchy.DescentTerminalPreflightRooms
+import Hierarchy.DescentTerminalBookBoardInput
 
 namespace OAI
 /-! # The allocated Book fetches original comparators, f0/f1 columns and signed wings -/

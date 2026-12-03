@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.FreeRootClassification
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeRootClassification
 
 namespace OAI
 

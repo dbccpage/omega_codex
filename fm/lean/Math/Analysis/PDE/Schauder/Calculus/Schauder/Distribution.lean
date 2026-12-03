@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.DeltaMass
+import Analysis.PDE.Schauder.Calculus.Schauder.DeltaMass
 
 /-! The actual distributional Hessian of the Newtonian kernel, with its delta term. -/
 

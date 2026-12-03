@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.InitialSignedBoundaryDensity
-import analysis.vlasov_maxwell.regularity.AbsolutelyContinuousIntervalContinuousDerivative
+import Analysis.VlasovMaxwell.Population.InitialSignedBoundaryDensity
+import Analysis.VlasovMaxwell.Regularity.AbsolutelyContinuousIntervalContinuousDerivative
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.ProductTangentLie
-import number_theory.quaternion.arithmetic.PrimeBlockInfinitesimal
+import NumberTheory.Quaternion.Arithmetic.ProductTangentLie
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockInfinitesimal
 
 /-! # Prime Block Tangent -/
 

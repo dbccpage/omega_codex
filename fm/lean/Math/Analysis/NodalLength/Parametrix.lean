@@ -1,4 +1,4 @@
-import analysis.nodal_length.Potential
+import Analysis.NodalLength.Potential
 
 namespace OAI
 

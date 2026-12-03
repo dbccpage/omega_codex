@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedPhysicalGibbsSplit
-import probability.invariant_ising.cavity.CavityIncrementComparison
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalGibbsSplit
+import Probability.InvariantIsing.Cavity.CavityIncrementComparison
 
 namespace OAI
 

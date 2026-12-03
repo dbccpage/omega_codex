@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationTarget
-import computability.near_square_root.SynchronizedPlacedPermutationTape
-import computability.integer_multiplication.carry.Figure
+import Computability.NearSquareRoot.SynchronizedPermutationTarget
+import Computability.NearSquareRoot.SynchronizedPlacedPermutationTape
+import Computability.IntegerMultiplication.Carry.Figure
 
 /-! # Generation of the physical source coordinates for both permutation opcodes
 

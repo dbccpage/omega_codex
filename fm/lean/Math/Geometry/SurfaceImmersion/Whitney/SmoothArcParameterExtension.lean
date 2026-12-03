@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CompactArcLocalNeighborhood
-import geometry.surface_immersion.atlas.SurfaceCurveCoordinates
+import Geometry.SurfaceImmersion.Whitney.CompactArcLocalNeighborhood
+import Geometry.SurfaceImmersion.Atlas.SurfaceCurveCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedFiniteNestedSourceRelativeInitializerBounds
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedSourceRelativeInitializerBounds
 
 namespace OAI
 

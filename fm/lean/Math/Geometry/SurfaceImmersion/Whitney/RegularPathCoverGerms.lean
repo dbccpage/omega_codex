@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.FiniteRegularPathCover
+import Geometry.SurfaceImmersion.Whitney.FiniteRegularPathCover
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

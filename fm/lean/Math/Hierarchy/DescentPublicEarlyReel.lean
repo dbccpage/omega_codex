@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicRotationROM
-import hierarchy.DescentPublicExteriorRelocation
+import Hierarchy.DescentPublicRotationROM
+import Hierarchy.DescentPublicExteriorRelocation
 
 namespace OAI
 /-! # Run the initial cumulative exterior matrix before the terminal cohort is measured -/

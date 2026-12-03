@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalOpenVoltage
-import analysis.conductivity.sobolev.OriginalSmoothMultiplier
+import Analysis.Conductivity.Variational.PhysicalOpenVoltage
+import Analysis.Conductivity.Sobolev.OriginalSmoothMultiplier
 
 namespace OAI
 

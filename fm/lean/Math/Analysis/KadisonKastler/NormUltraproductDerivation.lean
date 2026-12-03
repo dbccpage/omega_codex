@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RestrictedInnerDerivation
-import analysis.kadison_kastler.NormUltraproductMaps
-import analysis.kadison_kastler.UniformNormDetection
+import Analysis.KadisonKastler.RestrictedInnerDerivation
+import Analysis.KadisonKastler.NormUltraproductMaps
+import Analysis.KadisonKastler.UniformNormDetection
 
 namespace OAI
 

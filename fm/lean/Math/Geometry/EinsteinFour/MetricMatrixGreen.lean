@@ -1,5 +1,5 @@
-import geometry.einstein_four.MatrixSlotOperator
-import geometry.einstein_four.OperatorGreen
+import Geometry.EinsteinFour.MatrixSlotOperator
+import Geometry.EinsteinFour.OperatorGreen
 
 namespace OAI
 

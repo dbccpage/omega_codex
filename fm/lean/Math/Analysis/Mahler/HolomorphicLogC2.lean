@@ -1,5 +1,5 @@
-import analysis.mahler.LogNormSquare
-import analysis.mahler.HolomorphicRegularity
+import Analysis.Mahler.LogNormSquare
+import Analysis.Mahler.HolomorphicRegularity
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

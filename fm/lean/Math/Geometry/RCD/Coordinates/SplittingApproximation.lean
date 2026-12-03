@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ProductFactorDiameter
-import geometry.rcd.harmonic.NearbyMeanGrams
+import Geometry.RCD.Metric.ProductFactorDiameter
+import Geometry.RCD.Harmonic.NearbyMeanGrams
 
 namespace OAI
 

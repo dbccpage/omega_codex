@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log.HornerProgramServices
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyRingBounds
-import algorithms.subexponential_sat.sqrt_log.LeafRingSetupProgramDegree
-import algorithms.subexponential_sat.sqrt_log.IdempotentPreparationProgram
-import algorithms.subexponential_sat.sqrt_log.RingProgramTableModel
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLog.HornerProgramServices
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyRingBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LeafRingSetupProgramDegree
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentPreparationProgram
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramTableModel
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 /-! Native ternary arithmetic retains fixed-width residues and polynomial-size
 multiplication tables. The local time bound controls temporary stack growth;

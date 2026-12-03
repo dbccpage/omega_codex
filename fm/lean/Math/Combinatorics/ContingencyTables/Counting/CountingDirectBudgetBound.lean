@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingDirectSemantics
-import combinatorics.contingency_tables.counting.CountingDirectWordBound
-import combinatorics.contingency_tables.counting.CountingMarkerBounds
+import Combinatorics.ContingencyTables.Counting.CountingDirectSemantics
+import Combinatorics.ContingencyTables.Counting.CountingDirectWordBound
+import Combinatorics.ContingencyTables.Counting.CountingMarkerBounds
 
 namespace OAI
 

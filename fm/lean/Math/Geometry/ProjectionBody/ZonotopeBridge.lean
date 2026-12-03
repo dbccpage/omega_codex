@@ -1,6 +1,6 @@
-import geometry.projection_body.Definitions
-import geometry.projection_body.UnitSupport
-import geometry.zonotope.Euclidean
+import Geometry.ProjectionBody.Definitions
+import Geometry.ProjectionBody.UnitSupport
+import Geometry.Zonotope.Euclidean
 
 namespace OAI
 

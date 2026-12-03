@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.analysis.GaussianDistance
+import Computability.MinUncut.Analysis.GaussianDistance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMNativePaidReporter
-import hierarchy.ProtocolRAMFinalInstalledWidths
-import hierarchy.ProtocolRAMCalendarWhole
+import Hierarchy.ProtocolRAMNativePaidReporter
+import Hierarchy.ProtocolRAMFinalInstalledWidths
+import Hierarchy.ProtocolRAMCalendarWhole
 
 namespace OAI
 /-! # The final priced graph from the actual archived installations and terminal stocks -/

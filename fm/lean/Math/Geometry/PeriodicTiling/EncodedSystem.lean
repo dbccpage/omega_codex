@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.ConstraintCycles
-import geometry.periodic_tiling.ActivationTiles
+import Geometry.PeriodicTiling.ConstraintCycles
+import Geometry.PeriodicTiling.ActivationTiles
 
 namespace OAI
 

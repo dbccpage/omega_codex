@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.PicardPaths
+import Geometry.NearbyLagrangian.PicardPaths
 
 namespace OAI
 

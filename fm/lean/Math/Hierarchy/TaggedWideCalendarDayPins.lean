@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCalendarEndpointDay
-import hierarchy.TaggedWideFundedIndexedRouted
-import hierarchy.TaggedWidePathOuterBits
+import Hierarchy.TaggedWideCalendarEndpointDay
+import Hierarchy.TaggedWideFundedIndexedRouted
+import Hierarchy.TaggedWidePathOuterBits
 
 namespace OAI
 /-! # Literal native and tensor arguments of a single original calendar site -/

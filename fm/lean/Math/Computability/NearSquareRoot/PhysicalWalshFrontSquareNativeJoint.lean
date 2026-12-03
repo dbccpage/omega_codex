@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshFrontSquareElementaryJoint
-import computability.near_square_root.PhysicalWalshCompileInteriorLarge
-import computability.near_square_root.PhysicalWalshCompileSelected
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareElementaryJoint
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorLarge
+import Computability.NearSquareRoot.PhysicalWalshCompileSelected
 
 /-! # Termination and sharp bounds for a generated canonical XOR command -/
 

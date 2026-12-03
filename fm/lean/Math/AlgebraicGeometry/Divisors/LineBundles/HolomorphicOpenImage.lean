@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.HolomorphicHomeomorphInverse
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
+import AlgebraicGeometry.Divisors.LineBundles.HolomorphicHomeomorphInverse
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
 
 /-! # Holomorphic Open Image -/
 

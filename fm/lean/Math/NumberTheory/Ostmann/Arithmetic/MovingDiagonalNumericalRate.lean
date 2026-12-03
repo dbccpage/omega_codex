@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternInternalError
-import number_theory.ostmann.arithmetic.MovingPatternGiantErrorRate
-import number_theory.ostmann.arithmetic.MovingDiagonalOuterWeight
+import NumberTheory.Ostmann.Arithmetic.MovingPatternInternalError
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantErrorRate
+import NumberTheory.Ostmann.Arithmetic.MovingDiagonalOuterWeight
 
 namespace OAI
 

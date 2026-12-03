@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDirectoryOccupiedRoom
+import Computability.BorderVNP.PackedDirectoryOccupiedRoom
 
 /-! # Native publication using the occupied private and live placement words -/
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.BoundaryPolarMeasurable
-import analysis.kadison_kastler.StandardTracialPosition
-import analysis.kadison_kastler.NonsingularBoundary
-import analysis.kadison_kastler.HilbertCoefficientMeasurable
+import Analysis.KadisonKastler.BoundaryPolarMeasurable
+import Analysis.KadisonKastler.StandardTracialPosition
+import Analysis.KadisonKastler.NonsingularBoundary
+import Analysis.KadisonKastler.HilbertCoefficientMeasurable
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

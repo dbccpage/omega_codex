@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ActiveHull
-import analysis.biholder_transport.regularity.AERademacher
+import Analysis.BiholderTransport.Coordinates.ActiveHull
+import Analysis.BiholderTransport.Regularity.AERademacher
 
 namespace OAI
 

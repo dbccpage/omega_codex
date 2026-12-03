@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorFunctoriality
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorFunctoriality
 
 /-! # Tensor Unit -/
 

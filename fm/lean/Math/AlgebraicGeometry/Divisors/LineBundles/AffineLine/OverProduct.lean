@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.Charts
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.Charts
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Over Product -/

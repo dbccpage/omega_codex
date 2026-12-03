@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceSlotWarm
-import optimization.linear_programming.compression.ServiceSlotWord
+import Optimization.LinearProgramming.Compression.ServiceSlotWarm
+import Optimization.LinearProgramming.Compression.ServiceSlotWord
 
 /-! The bounded native sweep processes the pair at each row/column position, from the last
 padded cell to the first.  When minor orders agree its result is their true suffix ordering. -/

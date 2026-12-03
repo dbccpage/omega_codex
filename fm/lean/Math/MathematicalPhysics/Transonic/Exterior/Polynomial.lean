@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.exterior.Scaled
+import MathematicalPhysics.Transonic.Exterior.Scaled
 
 namespace OAI
 

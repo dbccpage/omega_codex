@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularPatchMassSum
+import Geometry.RCD.Coordinates.RegularPatchMassSum
 
 namespace OAI
 

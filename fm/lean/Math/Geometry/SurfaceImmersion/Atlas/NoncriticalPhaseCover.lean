@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ExtendedPhaseChart
-import geometry.surface_immersion.atlas.CompactPhasePartition
+import Geometry.SurfaceImmersion.Atlas.ExtendedPhaseChart
+import Geometry.SurfaceImmersion.Atlas.CompactPhasePartition
 
 namespace OAI
 

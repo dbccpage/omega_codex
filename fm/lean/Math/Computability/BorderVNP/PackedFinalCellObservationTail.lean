@@ -1,7 +1,7 @@
-import computability.border_vnp.CellGuardedObservations
-import computability.border_vnp.PackedInheritedMergeRows
-import computability.border_vnp.PackedFinalCellFields
-import computability.border_vnp.PackedInheritedPlacementBoxes
+import Computability.BorderVNP.CellGuardedObservations
+import Computability.BorderVNP.PackedInheritedMergeRows
+import Computability.BorderVNP.PackedFinalCellFields
+import Computability.BorderVNP.PackedInheritedPlacementBoxes
 
 /-! # The original signed observation list is independent of the guessed report tail -/
 

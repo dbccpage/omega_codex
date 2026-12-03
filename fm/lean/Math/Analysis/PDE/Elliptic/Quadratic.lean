@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.Scaling
+import Analysis.PDE.Elliptic.Scaling
 
 open InnerProductSpace
 noncomputable section

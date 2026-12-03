@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackComplex
-import number_theory.padic_hodge.integral_comparison.sheaf.AugmentationTransport
-import number_theory.padic_hodge.integral_comparison.bounded.SheafificationStructure
-import number_theory.padic_hodge.integral_comparison.bounded_frame.PullbackAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackComplex
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.AugmentationTransport
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SheafificationStructure
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.PullbackAugmentation
 
 /-! # Pullback Sheaf -/
 

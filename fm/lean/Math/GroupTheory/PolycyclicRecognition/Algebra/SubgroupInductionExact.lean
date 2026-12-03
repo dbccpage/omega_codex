@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SubgroupInductionCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.SubgroupInductionCoordinates
 import Mathlib.CategoryTheory.Abelian.Exact
 import Mathlib.CategoryTheory.Preadditive.Projective.Resolution
 

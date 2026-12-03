@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ClockDerivativeContinuous
+import Probability.SKFluctuations.ClockDerivativeContinuous
 
 namespace OAI
 

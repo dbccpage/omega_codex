@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.WeakLimits
+import Geometry.Riemannian.HarmonicCore.WeakLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixAveraging
-import analysis.kadison_kastler.BlockMatrices
+import Analysis.KadisonKastler.MatrixAveraging
+import Analysis.KadisonKastler.BlockMatrices
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 
 namespace OAI

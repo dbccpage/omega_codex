@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FinitelyManyTranslationRelations
+import GroupTheory.SimpleAmenable.CentralCovers.FinitelyManyTranslationRelations
 
 namespace OAI
 

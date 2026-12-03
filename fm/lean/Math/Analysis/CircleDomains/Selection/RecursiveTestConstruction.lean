@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RecursiveTestBudget
-import analysis.circle_domains.topology.SavedSeparatingFamily
+import Analysis.CircleDomains.Modulus.RecursiveTestBudget
+import Analysis.CircleDomains.Topology.SavedSeparatingFamily
 
 namespace OAI
 

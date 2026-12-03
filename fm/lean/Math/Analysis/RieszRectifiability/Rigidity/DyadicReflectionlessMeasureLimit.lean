@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.DyadicPlanarMeasureLimit
-import analysis.riesz_rectifiability.rigidity.LimitReflectionlessness
+import Analysis.RieszRectifiability.Limits.DyadicPlanarMeasureLimit
+import Analysis.RieszRectifiability.Rigidity.LimitReflectionlessness
 
 namespace OAI
 

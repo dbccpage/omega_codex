@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedPrimeIntervals
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimeIntervals
 
 namespace OAI
 

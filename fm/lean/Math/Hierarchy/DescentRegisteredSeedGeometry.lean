@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredSeedRooms
-import hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentRegisteredSeedRooms
+import Hierarchy.DescentRegisteredGeometry
 
 namespace OAI
 /-! # All three original bank families at the first native instruction -/

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.UpperRootLongBoxes
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootLongBoxes
 
 namespace OAI
 

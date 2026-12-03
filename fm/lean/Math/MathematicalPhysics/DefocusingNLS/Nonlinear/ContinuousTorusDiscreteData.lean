@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.ContinuousTorusLinearStep
-import mathematical_physics.defocusing_nls.linear.TorusDiscreteRadius
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ContinuousTorusLinearStep
+import MathematicalPhysics.DefocusingNLS.Linear.TorusDiscreteRadius
 
 namespace OAI
 

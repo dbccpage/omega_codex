@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.LP
+import Optimization.LinearProgramming.Recovery.LP
 
 /-! Size of the inputs to the actual repeated subspace calls in Section 2.3. -/
 namespace OAI

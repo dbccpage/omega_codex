@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ProductCycleDescent
-import algebraic_geometry.intersection_theory.projection_formula.general.PullbackOnCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ProductCycleDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.PullbackOnCycles
 
 /-! # Chow Pullback -/
 

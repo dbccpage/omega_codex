@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystArchiveVerdict
-import hierarchy.ProtocolRAMMachine
+import Hierarchy.ProtocolRAMCatalystArchiveVerdict
+import Hierarchy.ProtocolRAMMachine
 
 namespace OAI
 /-! # Native machine return for the funded chronological reserve controller -/

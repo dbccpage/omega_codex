@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.TriangleWidth
-import linear_algebra.spectral_books.WidthSphere
-import probability.perceptron.sphere.GaussianPolar
+import LinearAlgebra.SpectralBooks.TriangleWidth
+import LinearAlgebra.SpectralBooks.WidthSphere
+import Probability.Perceptron.Sphere.GaussianPolar
 
 /-! # Gaussian and spherical forms of mean width -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.FlatExtension
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.FlatExtension
 import Mathlib.RingTheory.Support
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.Flat.Localization

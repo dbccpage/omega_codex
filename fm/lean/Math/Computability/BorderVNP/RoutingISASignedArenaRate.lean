@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedReaderArena
-import computability.border_vnp.RoutingISACubeArenaRate
+import Computability.BorderVNP.RoutingISASignedReaderArena
+import Computability.BorderVNP.RoutingISACubeArenaRate
 
 /-! # A single word bound for the routed signed task, tally and entry arrays -/
 

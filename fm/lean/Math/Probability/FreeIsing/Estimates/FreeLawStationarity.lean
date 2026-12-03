@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.CylinderAutomorphism
-import probability.free_ising.estimates.FreeLawUnique
-import probability.free_ising.estimates.RelabelMeasure
+import Probability.FreeIsing.Estimates.CylinderAutomorphism
+import Probability.FreeIsing.Estimates.FreeLawUnique
+import Probability.FreeIsing.Estimates.RelabelMeasure
 
 namespace OAI
 

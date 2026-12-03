@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PositiveUnitaryTransport
-import analysis.kadison_kastler.NormalizedPositivePinching
+import Analysis.KadisonKastler.PositiveUnitaryTransport
+import Analysis.KadisonKastler.NormalizedPositivePinching
 
 namespace OAI
 

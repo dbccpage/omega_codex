@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.probability.PmfMeanAffineSq
+import Combinatorics.TriangleRemoval.Probability.PmfMeanAffineSq
 
 namespace OAI
 

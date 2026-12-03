@@ -1,11 +1,11 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.recursion.PrefixShellLeSourceShellSuccessor
-import measure_theory.falconer_completion.shells.PrefixParallelMem
-import measure_theory.falconer_completion.shells.PrefixPhasedGlobalBound
-import measure_theory.falconer_completion.shells.PrefixShell
-import measure_theory.falconer_completion.shells.ShellEffectiveScale2
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Recursion.PrefixShellLeSourceShellSuccessor
+import MeasureTheory.FalconerCompletion.Shells.PrefixParallelMem
+import MeasureTheory.FalconerCompletion.Shells.PrefixPhasedGlobalBound
+import MeasureTheory.FalconerCompletion.Shells.PrefixShell
+import MeasureTheory.FalconerCompletion.Shells.ShellEffectiveScale2
 
 namespace OAI
 

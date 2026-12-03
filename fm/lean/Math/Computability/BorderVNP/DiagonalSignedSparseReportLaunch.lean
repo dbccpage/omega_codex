@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedSparseCell
-import computability.border_vnp.RoutingISASignedPhysicalRoomStride
+import Computability.BorderVNP.DiagonalPublishedSparseCell
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomStride
 
 /-! # A returned signed report launches its authentic compact native cell -/
 

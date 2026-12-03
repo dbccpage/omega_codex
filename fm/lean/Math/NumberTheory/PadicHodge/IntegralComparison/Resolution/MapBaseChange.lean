@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_resolution.BaseChange
-import number_theory.padic_hodge.integral_comparison.resolution.CohomologyMaps
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.BaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Resolution.CohomologyMaps
 
 /-! # Map Base Change -/
 

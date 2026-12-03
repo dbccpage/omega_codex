@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.diagram.Permute
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Diagram.Permute
 
 section
 /-! # Checking wider payloads against the same tags -/

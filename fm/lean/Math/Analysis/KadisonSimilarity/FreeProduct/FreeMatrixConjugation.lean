@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.TracialWordIsometry
-import analysis.kadison_similarity.tracial.MatrixConjugateAutomorphism
+import Analysis.KadisonSimilarity.FreeProduct.TracialWordIsometry
+import Analysis.KadisonSimilarity.Tracial.MatrixConjugateAutomorphism
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ComplexMixedJets
+import Geometry.SurfaceImmersion.Geometry.ComplexMixedJets
 
 namespace OAI
 

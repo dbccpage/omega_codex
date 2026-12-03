@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.AdicKernel
+import AlgebraicGeometry.FormalGeometry.Completion.AdicKernel
 
 /-! # Compatible Reduced Kernels -/
 

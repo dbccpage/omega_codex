@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.TensorSectionBilinear
-import algebraic_geometry.sheaf_cohomology.projective.RankOneMapCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.TensorSectionBilinear
+import AlgebraicGeometry.SheafCohomology.Projective.RankOneMapCoordinates
 
 /-! # Framed Tensor Map -/
 

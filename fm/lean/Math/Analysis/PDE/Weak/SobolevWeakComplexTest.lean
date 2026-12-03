@@ -1,4 +1,4 @@
-import analysis.pde.weak.SobolevWeakCompactTest
+import Analysis.PDE.Weak.SobolevWeakCompactTest
 
 open Set _root_.MeasureTheory Filter
 open scoped Topology

@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryUnfundedArity
-import hierarchy.DescentDatedPhysicalOperandBanks
-import hierarchy.DescentDatedOrdinaryCountRoof
+import Hierarchy.DescentOrdinaryUnfundedArity
+import Hierarchy.DescentDatedPhysicalOperandBanks
+import Hierarchy.DescentDatedOrdinaryCountRoof
 
 namespace OAI
 /-! # The ordinary node checkpoint reads the true f6 page of each retained operand -/

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularStoppedDistinguishedIdentity
-import number_theory.cubic_moment.decomposition.StoppedEmptyTuple
-import number_theory.cubic_moment.decomposition.StoppedLargestRoles
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularStoppedDistinguishedIdentity
+import NumberTheory.CubicMoment.Decomposition.StoppedEmptyTuple
+import NumberTheory.CubicMoment.Decomposition.StoppedLargestRoles
 
 namespace OAI
 

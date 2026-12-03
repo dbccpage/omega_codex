@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.HomotopyFunctor
-import group_theory.finite_type.SingularPrism
+import GroupTheory.FiniteType.HomotopyFunctor
+import GroupTheory.FiniteType.SingularPrism
 
 namespace OAI
 

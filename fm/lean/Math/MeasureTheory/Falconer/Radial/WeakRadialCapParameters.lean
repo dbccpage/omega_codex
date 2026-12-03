@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileTelescoping
+import MeasureTheory.Falconer.Recursion.ProfileTelescoping
 
 namespace OAI
 

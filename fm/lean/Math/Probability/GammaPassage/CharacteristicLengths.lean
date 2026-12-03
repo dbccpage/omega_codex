@@ -1,5 +1,5 @@
-import probability.gamma_passage.ShortCrossingProbability
-import probability.gamma_passage.RecordScales
+import Probability.GammaPassage.ShortCrossingProbability
+import Probability.GammaPassage.RecordScales
 
 namespace OAI
 

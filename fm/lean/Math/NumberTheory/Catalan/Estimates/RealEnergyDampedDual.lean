@@ -1,6 +1,6 @@
-import number_theory.catalan.analysis.RealEnergyKernelSeries
-import number_theory.catalan.estimates.RealEnergyTrialDamping
-import number_theory.catalan.estimates.TwoAdicQuadratic
+import NumberTheory.Catalan.Analysis.RealEnergyKernelSeries
+import NumberTheory.Catalan.Estimates.RealEnergyTrialDamping
+import NumberTheory.Catalan.Estimates.TwoAdicQuadratic
 
 namespace OAI
 

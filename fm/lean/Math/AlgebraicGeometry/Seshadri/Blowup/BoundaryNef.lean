@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.BlowupEffectiveBound
-import algebraic_geometry.seshadri.blowup.BlowupIntersection
-import algebraic_geometry.seshadri.intersection.PositiveSquareEffectivity
-import algebraic_geometry.seshadri.blowup.NefPerturbation
+import AlgebraicGeometry.Seshadri.Blowup.BlowupEffectiveBound
+import AlgebraicGeometry.Seshadri.Blowup.BlowupIntersection
+import AlgebraicGeometry.Seshadri.Intersection.PositiveSquareEffectivity
+import AlgebraicGeometry.Seshadri.Blowup.NefPerturbation
 
 namespace OAI
 

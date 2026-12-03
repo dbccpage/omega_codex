@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.BundleRankOne
-import geometry.smooth_yau.spectrum.BilinearTransverse
+import Geometry.SmoothYau.Smoothness.BundleRankOne
+import Geometry.SmoothYau.Spectrum.BilinearTransverse
 
 namespace OAI
 

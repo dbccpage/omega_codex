@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchTableConstruction
-import computability.border_vnp.ResidueEntryCircuitTable
-import computability.border_vnp.HittingSetHasseCircuit
+import Computability.BorderVNP.BranchTableConstruction
+import Computability.BorderVNP.ResidueEntryCircuitTable
+import Computability.BorderVNP.HittingSetHasseCircuit
 
 /-!
 # Circuits for the actual branch equations

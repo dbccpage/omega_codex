@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.LocalTopSwitch
-import algebraic_geometry.hodge_conjecture.cm_reduction.SelectSlots
-import algebraic_geometry.hodge_conjecture.cm_reduction.PackedPermutation
+import AlgebraicGeometry.HodgeConjecture.CMReduction.LocalTopSwitch
+import AlgebraicGeometry.HodgeConjecture.CMReduction.SelectSlots
+import AlgebraicGeometry.HodgeConjecture.CMReduction.PackedPermutation
 
 /-! # Two Slots -/
 

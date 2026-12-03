@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.SmoothComplexPoint
+import AlgebraicGeometry.Foundations.Scheme.SmoothComplexPoint
 import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 

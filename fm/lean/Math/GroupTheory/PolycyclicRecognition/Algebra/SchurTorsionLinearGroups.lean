@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteTypeTorsionLinearGroups
-import group_theory.polycyclic_recognition.algebra.FiniteCoefficientField
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteTypeTorsionLinearGroups
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteCoefficientField
 
 namespace OAI
 

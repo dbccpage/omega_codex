@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.PoweringTableSemantics
+import Computability.MaxCut.PCP.PoweringTableSemantics
 
 namespace OAI
 

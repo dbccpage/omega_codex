@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.Alternatization
-import analysis.differential_forms.manifold.Bidegree
+import Analysis.DifferentialForms.Manifold.Alternatization
+import Analysis.DifferentialForms.Manifold.Bidegree
 import Mathlib.Analysis.Normed.Operator.Mul
 
 /-! # Covector Wedge -/

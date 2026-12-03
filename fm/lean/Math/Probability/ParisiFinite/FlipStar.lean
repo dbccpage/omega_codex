@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.MovingTensorInsertionLimit
-import probability.parisi_finite.ReverseWord
+import Probability.ParisiFinite.MovingTensorInsertionLimit
+import Probability.ParisiFinite.ReverseWord
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.ProgramBits
+import ThreeFlat.RAM.ProgramBits
 
 namespace OAI
 /-! # Uniform text capacity at the diagonal trace scale -/

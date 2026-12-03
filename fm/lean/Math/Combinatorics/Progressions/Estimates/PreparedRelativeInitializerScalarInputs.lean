@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PreparedEarlyStructuralPowerBudget
+import Combinatorics.Progressions.Dynamics.PreparedEarlyStructuralPowerBudget
 
 namespace OAI
 

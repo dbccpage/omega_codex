@@ -1,5 +1,5 @@
-import computability.border_vnp.GeometryOutput
-import computability.border_vnp.GeometryOutputModel
+import Computability.BorderVNP.GeometryOutput
+import Computability.BorderVNP.GeometryOutputModel
 
 /-! # Native output of a typed geometry table
 

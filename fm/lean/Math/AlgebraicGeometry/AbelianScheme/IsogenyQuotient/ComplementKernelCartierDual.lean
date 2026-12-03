@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.PreimageSheaf
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LagrangianCokernelDual
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RepresentedGroupIsoReflection
-import algebraic_geometry.cartier_duality.PolarizedTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.PreimageSheaf
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LagrangianCokernelDual
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RepresentedGroupIsoReflection
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
 
 /-! # Complement Kernel Cartier Dual -/
 

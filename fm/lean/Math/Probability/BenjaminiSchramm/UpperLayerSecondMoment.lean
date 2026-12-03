@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.LayerSecondMomentDecomposition
+import Probability.BenjaminiSchramm.LayerSecondMomentDecomposition
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.ConcentrationChart
-import geometry.taming_compatibility.differential_forms.EuclideanAngularRadial
-import geometry.taming_compatibility.differential_forms.UnitTransversePair
-import geometry.taming_compatibility.differential_forms.PlaneFirstVariation
+import Geometry.TamingCompatibility.Concentration.ConcentrationChart
+import Geometry.TamingCompatibility.DifferentialForms.EuclideanAngularRadial
+import Geometry.TamingCompatibility.DifferentialForms.UnitTransversePair
+import Geometry.TamingCompatibility.DifferentialForms.PlaneFirstVariation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStarsPrice
+import Computability.NearSquareRoot.InterchangeROMStarsPrice
 
 /-! # Priced reserve stage for the recursive native request controller -/
 

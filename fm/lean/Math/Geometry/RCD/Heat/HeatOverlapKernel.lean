@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatCappedOverlap
-import geometry.rcd.heat.HeatDensityConvolution
+import Geometry.RCD.Heat.HeatCappedOverlap
+import Geometry.RCD.Heat.HeatDensityConvolution
 import Mathlib.Topology.Semicontinuity.Basic
 
 namespace OAI

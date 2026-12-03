@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCalendarElection
-import hierarchy.ProtocolRAMCalendarElectionGuard
-import hierarchy.ProtocolRAMCalendarStripPrivate
-import hierarchy.TaggedWireCalendarShelf
-import hierarchy.ProtocolRAMPurchaseMarketBelow
+import Hierarchy.ProtocolRAMCalendarElection
+import Hierarchy.ProtocolRAMCalendarElectionGuard
+import Hierarchy.ProtocolRAMCalendarStripPrivate
+import Hierarchy.TaggedWireCalendarShelf
+import Hierarchy.ProtocolRAMPurchaseMarketBelow
 
 namespace OAI
 /-! # Election on the actual chronological strip layout -/

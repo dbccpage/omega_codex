@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityProjectionLimit
-import probability.invariant_ising.cavity.CavityConditioning
+import Probability.InvariantIsing.Cavity.CavityProjectionLimit
+import Probability.InvariantIsing.Cavity.CavityConditioning
 
 namespace OAI
 

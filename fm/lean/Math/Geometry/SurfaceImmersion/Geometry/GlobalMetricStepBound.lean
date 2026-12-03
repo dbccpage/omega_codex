@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.GlobalMetricStep
-import geometry.surface_immersion.correction.ChartedAtlasQuadraticResidual
+import Geometry.SurfaceImmersion.Geometry.GlobalMetricStep
+import Geometry.SurfaceImmersion.Correction.ChartedAtlasQuadraticResidual
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.projection_moments.Graph
+import Probability.ProjectionMoments.Graph
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.hecke.DetectorBatchCount
-import number_theory.dirichlet_l.hecke.DetectorAmplitudeFirst
-import number_theory.dirichlet_l.hecke.DetectorClassBudget
-import number_theory.dirichlet_l.hecke.DetectorRowCountEndpoint
+import NumberTheory.DirichletL.Hecke.DetectorBatchCount
+import NumberTheory.DirichletL.Hecke.DetectorAmplitudeFirst
+import NumberTheory.DirichletL.Hecke.DetectorClassBudget
+import NumberTheory.DirichletL.Hecke.DetectorRowCountEndpoint
 
 namespace OAI
 

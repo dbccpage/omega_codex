@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Charts
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Charts
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Overlaps -/

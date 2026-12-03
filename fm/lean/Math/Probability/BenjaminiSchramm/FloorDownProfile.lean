@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.HalfspaceFiniteShiftProfile
-import probability.benjamini_schramm.UpwardFractionalSlabProfile
-import probability.benjamini_schramm.LayerMonotoneLimit
+import Probability.BenjaminiSchramm.HalfspaceFiniteShiftProfile
+import Probability.BenjaminiSchramm.UpwardFractionalSlabProfile
+import Probability.BenjaminiSchramm.LayerMonotoneLimit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.CompactMixedTransfer
-import geometry.rcd.sobolev.SupportedWeightedGamma
-import geometry.rcd.sobolev.RescaledLocalEnergyBound
-import geometry.rcd.sobolev.MeasuredRadialCutoff
+import Geometry.RCD.Harmonic.CompactMixedTransfer
+import Geometry.RCD.Sobolev.SupportedWeightedGamma
+import Geometry.RCD.Sobolev.RescaledLocalEnergyBound
+import Geometry.RCD.Sobolev.MeasuredRadialCutoff
 
 namespace OAI
 

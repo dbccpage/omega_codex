@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CoefficientSubtraction
-import number_theory.joint_dickman.counting.CoefficientDomination
+import NumberTheory.JointDickman.Counting.CoefficientSubtraction
+import NumberTheory.JointDickman.Counting.CoefficientDomination
 
 namespace OAI
 

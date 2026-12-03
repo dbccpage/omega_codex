@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpConcreteMomentPhase
-import algorithms.subexponential_sat.SubexpDenseOperandBounds
-import algorithms.subexponential_sat.SubexpDenseServiceBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpConcreteMomentPhase
+import Algorithms.SubexponentialSAT.SubexpDenseOperandBounds
+import Algorithms.SubexponentialSAT.SubexpDenseServiceBounds
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.SameExtensionIteration
-import computability.degree_rigidity.representation.GroundIteratedTriple
-import computability.degree_rigidity.effective.TriplePrefix
+import Computability.DegreeRigidity.Representation.SameExtensionIteration
+import Computability.DegreeRigidity.Representation.GroundIteratedTriple
+import Computability.DegreeRigidity.Effective.TriplePrefix
 
 namespace OAI
 

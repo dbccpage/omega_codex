@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SelectedRegularFiber
+import MeasureTheory.Falconer.Estimates.SelectedRegularFiber
 
 namespace OAI
 

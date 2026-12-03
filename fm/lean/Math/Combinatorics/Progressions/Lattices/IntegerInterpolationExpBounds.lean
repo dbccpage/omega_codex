@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.IntegerPolynomialInterpolation
+import Combinatorics.Progressions.Polynomial.IntegerPolynomialInterpolation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.ColumnProperties
+import Algebra.Finitistic.Rectification.ColumnProperties
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 namespace OAI

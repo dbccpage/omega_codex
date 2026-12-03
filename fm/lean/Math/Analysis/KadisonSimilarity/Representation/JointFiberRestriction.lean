@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.JointFiberCommutants
-import analysis.kadison_similarity.representation.UnitizationProjection
+import Analysis.KadisonSimilarity.Representation.JointFiberCommutants
+import Analysis.KadisonSimilarity.Representation.UnitizationProjection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISALocalRowArena
-import computability.border_vnp.CubeISAHeaderGeometryRun
-import computability.border_vnp.RoutingISACubePowers
+import Computability.BorderVNP.CubeISALocalRowArena
+import Computability.BorderVNP.CubeISAHeaderGeometryRun
+import Computability.BorderVNP.RoutingISACubePowers
 
 /-! # Row setup words from the actual power-table and public-header returns
 

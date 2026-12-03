@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPublicCoordinateRows
-import hierarchy.DescentDatedPublicMenuRows
-import hierarchy.DescentResetRecordedPrimary
+import Hierarchy.DescentDatedPublicCoordinateRows
+import Hierarchy.DescentDatedPublicMenuRows
+import Hierarchy.DescentResetRecordedPrimary
 
 namespace OAI
 /-! The five mounted input families of the public operand lookup, on the same reset. -/

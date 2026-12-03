@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.pcp.Occurrences
-import computability.min_uncut.graphs.GraphOutput
-import computability.min_uncut.estimates.PolynomialRecursor
+import Computability.MinUncut.PCP.Occurrences
+import Computability.MinUncut.Graphs.GraphOutput
+import Computability.MinUncut.Estimates.PolynomialRecursor
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedSignedDate
-import hierarchy.DescentNextStagePitch
-import hierarchy.DescentStageVenueChange
-import hierarchy.DescentCensusPrecision
+import Hierarchy.DescentNamedSignedDate
+import Hierarchy.DescentNextStagePitch
+import Hierarchy.DescentStageVenueChange
+import Hierarchy.DescentCensusPrecision
 
 namespace OAI
 /-! # Numeric successor venues at a fixed original ordinary date -/

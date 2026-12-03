@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.rational.Potential
+import Geometry.CylinderCovering.Rational.Potential
 
 namespace OAI
 

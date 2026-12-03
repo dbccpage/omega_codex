@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.ExtendedIdealCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ExtendedIdealCoefficients
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 
 /-! # Extended Ideal Tensor Coefficients -/

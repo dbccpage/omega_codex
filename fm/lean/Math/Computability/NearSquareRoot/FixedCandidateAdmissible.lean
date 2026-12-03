@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedCandidateArrays
+import Computability.NearSquareRoot.FixedCandidateArrays
 
 /-! # The admitted working domain of each physical transform call -/
 

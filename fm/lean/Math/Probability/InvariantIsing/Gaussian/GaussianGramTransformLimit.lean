@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianGramTransformError
-import probability.invariant_ising.gaussian.GaussianPatternAspect
+import Probability.InvariantIsing.Gaussian.GaussianGramTransformError
+import Probability.InvariantIsing.Gaussian.GaussianPatternAspect
 
 namespace OAI
 

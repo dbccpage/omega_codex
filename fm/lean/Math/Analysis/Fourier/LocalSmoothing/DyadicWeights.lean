@@ -1,4 +1,4 @@
-import analysis.fourier.local_smoothing.DyadicCutoff
+import Analysis.Fourier.LocalSmoothing.DyadicCutoff
 import Mathlib.Analysis.PSeries
 import Mathlib.Analysis.SpecificLimits.Normed
 

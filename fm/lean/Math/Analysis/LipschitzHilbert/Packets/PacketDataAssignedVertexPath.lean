@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedStoppedBound
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedStoppedBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.ComplexifiedPolynomialOperator
-import geometry.surface_immersion.atlas.SupportedPhaseOperators
-import geometry.surface_immersion.geometry.ConjugatedMultilinearBounds
+import Geometry.SurfaceImmersion.Correction.ComplexifiedPolynomialOperator
+import Geometry.SurfaceImmersion.Atlas.SupportedPhaseOperators
+import Geometry.SurfaceImmersion.Geometry.ConjugatedMultilinearBounds
 
 namespace OAI
 

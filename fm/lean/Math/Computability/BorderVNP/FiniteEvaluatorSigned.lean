@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorStatic
-import computability.border_vnp.FiniteScalarLibraryCalls
+import Computability.BorderVNP.FiniteEvaluatorStatic
+import Computability.BorderVNP.FiniteScalarLibraryCalls
 
 /-! # Signed private validation inside the combined finite-field library -/
 

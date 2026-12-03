@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.CanonicalAffineSection
-import arithmetic_geometry.descent.cm_variety.LocalizedSectionCharts
-import arithmetic_geometry.descent.cm_variety.FiberChartProjection
+import ArithmeticGeometry.Descent.CMVariety.CanonicalAffineSection
+import ArithmeticGeometry.Descent.CMVariety.LocalizedSectionCharts
+import ArithmeticGeometry.Descent.CMVariety.FiberChartProjection
 
 /-! # Canonical Identity -/
 

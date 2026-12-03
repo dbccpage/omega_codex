@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.TorsorFrame
+import Algebra.AffineCancellation.TorsorFrame
 
 namespace OAI
 

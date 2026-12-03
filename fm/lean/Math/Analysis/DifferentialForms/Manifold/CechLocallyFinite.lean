@@ -1,7 +1,7 @@
-import analysis.differential_forms.manifold.CechContraction
-import analysis.differential_forms.manifold.CechLocallyFiniteAlgebra
-import analysis.differential_forms.manifold.ManifoldLocallyFiniteSum
-import analysis.differential_forms.manifold.FinitePartition
+import Analysis.DifferentialForms.Manifold.CechContraction
+import Analysis.DifferentialForms.Manifold.CechLocallyFiniteAlgebra
+import Analysis.DifferentialForms.Manifold.ManifoldLocallyFiniteSum
+import Analysis.DifferentialForms.Manifold.FinitePartition
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 

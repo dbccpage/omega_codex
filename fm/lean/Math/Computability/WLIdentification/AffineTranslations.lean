@@ -1,4 +1,4 @@
-import computability.wl_identification.BijectionGames
+import Computability.WLIdentification.BijectionGames
 
 namespace OAI
 

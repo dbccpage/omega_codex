@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.evolution.GridConvergence
-import probability.sk_value.evolution.HeatTimeBound
-import probability.sk_value.evolution.DerivativeLimit
+import Probability.SKValue.Evolution.GridConvergence
+import Probability.SKValue.Evolution.HeatTimeBound
+import Probability.SKValue.Evolution.DerivativeLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalShellEnergy
-import mathematical_physics.defocusing_nls.spectrum.SpectralShellGoodPoint
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalShellEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralShellGoodPoint
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.DominatedVariation
+import Analysis.BernoulliCone.DominatedVariation
 
 namespace OAI
 

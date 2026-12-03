@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded.IncomingChartRestriction
-import number_theory.padic_hodge.integral_comparison.bounded_section.RestrictionComposition
-import number_theory.padic_hodge.integral_comparison.bounded.ResolutionComposition
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.IncomingChartRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.RestrictionComposition
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ResolutionComposition
 
 /-! # Incoming Geometric Restriction -/
 

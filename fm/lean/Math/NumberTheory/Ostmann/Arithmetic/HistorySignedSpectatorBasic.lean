@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedDecodeBasic
-import number_theory.ostmann.construction.BaseFactors
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeBasic
+import NumberTheory.Ostmann.Construction.BaseFactors
 
 namespace OAI
 

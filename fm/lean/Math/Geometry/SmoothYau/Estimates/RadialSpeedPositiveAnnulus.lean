@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.geometry.ProfilePeriodizeFirst
+import Geometry.SmoothYau.Geometry.ProfilePeriodizeFirst
 
 namespace OAI
 

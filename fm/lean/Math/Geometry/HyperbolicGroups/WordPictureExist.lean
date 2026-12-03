@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.WordPictureBase
-import geometry.hyperbolic_groups.WordPictureAppend
+import Geometry.HyperbolicGroups.WordPictureBase
+import Geometry.HyperbolicGroups.WordPictureAppend
 
 namespace OAI
 

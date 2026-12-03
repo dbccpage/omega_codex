@@ -1,6 +1,6 @@
-import information_theory.photon_number.SpectralForms
-import information_theory.photon_number.SpectralLog
-import information_theory.photon_number.Continuity
+import InformationTheory.PhotonNumber.SpectralForms
+import InformationTheory.PhotonNumber.SpectralLog
+import InformationTheory.PhotonNumber.Continuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.CodeCandidateProgram
-import algorithms.subexponential_sat.sqrt_log_space.SparseCodeProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CodeCandidateProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SparseCodeProgram
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.SparseCodeSearch
 

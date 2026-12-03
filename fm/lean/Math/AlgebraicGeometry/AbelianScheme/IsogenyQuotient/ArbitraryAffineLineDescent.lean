@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.PresentationFlatDescent
-import algebraic_geometry.picard.poincare_bundle.ordinary.AffineSchemeEffectivity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.PresentationFlatDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.AffineSchemeEffectivity
 
 /-! # Arbitrary Affine Line Descent -/
 

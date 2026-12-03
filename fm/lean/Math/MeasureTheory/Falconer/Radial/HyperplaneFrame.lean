@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.HyperplaneSliceEnergy
-import measure_theory.falconer.radial.HyperplaneEnergy
-import measure_theory.falconer.fourier.ConeIntegration
+import MeasureTheory.Falconer.Slicing.HyperplaneSliceEnergy
+import MeasureTheory.Falconer.Radial.HyperplaneEnergy
+import MeasureTheory.Falconer.Fourier.ConeIntegration
 import Mathlib.Analysis.Calculus.ContDiff.WithLp
 
 namespace OAI

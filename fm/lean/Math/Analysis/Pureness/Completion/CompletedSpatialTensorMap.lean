@@ -1,6 +1,6 @@
-import analysis.pureness.completion.DenseStarCompletionMap
-import analysis.pureness.tensor.SpatialTensorFunctoriality
-import analysis.pureness.operators.CStarHomClosedRange
+import Analysis.Pureness.Completion.DenseStarCompletionMap
+import Analysis.Pureness.Tensor.SpatialTensorFunctoriality
+import Analysis.Pureness.Operators.CStarHomClosedRange
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 
 namespace OAI

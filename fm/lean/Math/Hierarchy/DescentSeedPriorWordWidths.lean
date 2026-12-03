@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedReaderWidths
-import hierarchy.DescentSeedPrintedPitch
+import Hierarchy.DescentSeedReaderWidths
+import Hierarchy.DescentSeedPrintedPitch
 
 namespace OAI
 /-! # The two original predecessor banks fit the true first ordinary retile -/

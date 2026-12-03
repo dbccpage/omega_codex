@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMBuckets
-import computability.vpvnp.RAMExecution
-import computability.vpvnp.RAMMemory
+import Computability.VPVNP.RAMBuckets
+import Computability.VPVNP.RAMExecution
+import Computability.VPVNP.RAMMemory
 
 /-!
 # Chronological probe records of a burst RAM execution

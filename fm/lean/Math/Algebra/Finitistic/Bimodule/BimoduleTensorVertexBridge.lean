@@ -1,6 +1,6 @@
-import algebra.finitistic.rectification.LeftVertexHomology
-import algebra.finitistic.tensor.BalancedVertexFunctor
-import algebra.finitistic.bimodule.BimoduleTensorUnderlying
+import Algebra.Finitistic.Rectification.LeftVertexHomology
+import Algebra.Finitistic.Tensor.BalancedVertexFunctor
+import Algebra.Finitistic.Bimodule.BimoduleTensorUnderlying
 
 namespace OAI
 noncomputable section

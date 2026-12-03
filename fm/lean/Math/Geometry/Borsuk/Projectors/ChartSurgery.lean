@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.borsuk.support.BalancedChart
-import geometry.borsuk.support.MixedHits
-import geometry.borsuk.projectors.CompactTargetHits
-import geometry.borsuk.matrix_geometry.TraceHomotopy
-import geometry.borsuk.projectors.CompactLocalHomotopy
+import Geometry.Borsuk.Support.BalancedChart
+import Geometry.Borsuk.Support.MixedHits
+import Geometry.Borsuk.Projectors.CompactTargetHits
+import Geometry.Borsuk.MatrixGeometry.TraceHomotopy
+import Geometry.Borsuk.Projectors.CompactLocalHomotopy
 
 namespace OAI
 

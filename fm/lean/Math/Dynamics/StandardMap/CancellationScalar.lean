@@ -1,4 +1,4 @@
-import dynamics.standard_map.SliceCancellation
+import Dynamics.StandardMap.SliceCancellation
 
 namespace OAI
 

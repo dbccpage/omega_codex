@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelComputableAddress
-import computability.near_square_root.PrecisionRecursiveWalsh
+import Computability.NearSquareRoot.KernelComputableAddress
+import Computability.NearSquareRoot.PrecisionRecursiveWalsh
 
 /-! # A computable working-range threshold for a recursive Walsh template
 

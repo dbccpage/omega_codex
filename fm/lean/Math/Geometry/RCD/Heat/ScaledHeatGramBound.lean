@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.HeatFrameGramBound
+import Geometry.RCD.Coordinates.HeatFrameGramBound
 
 namespace OAI
 

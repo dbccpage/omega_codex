@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.QuotientZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.QuotientZero
 
 /-! # Projective Coefficients -/
 

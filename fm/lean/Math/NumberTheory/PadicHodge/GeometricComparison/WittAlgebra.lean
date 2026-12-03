@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.SurjectiveBase
-import number_theory.padic_hodge.geometric_comparison.Residue
+import NumberTheory.PadicHodge.GeometricComparison.SurjectiveBase
+import NumberTheory.PadicHodge.GeometricComparison.Residue
 import Mathlib.RingTheory.Smooth.Basic
 
 /-! # Witt Algebra -/

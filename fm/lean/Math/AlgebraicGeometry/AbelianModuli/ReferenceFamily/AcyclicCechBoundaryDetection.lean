@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.cech.SheafBoundaries
-import algebraic_geometry.sheaf_cohomology.Cech
+import AlgebraicGeometry.DivisorClass.Chern.Cech.SheafBoundaries
+import AlgebraicGeometry.SheafCohomology.Cech
 
 /-! # Acyclic Cech Boundary Detection -/
 

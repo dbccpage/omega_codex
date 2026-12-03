@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformation
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformation
 
 /-! # Recovery with a common jet height
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.MainWithoutSummandSize
-import number_theory.ostmann.zero_density.SiegelBoundProof
+import NumberTheory.Ostmann.MainWithoutSummandSize
+import NumberTheory.Ostmann.ZeroDensity.SiegelBoundProof
 
 namespace OAI
 

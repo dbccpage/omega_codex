@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.CorrelationFamilies
-import representation_theory.weil.adelic_splitting.WeylCoefficientTransport
-import representation_theory.weil.unitary_splitting.UltraWeylCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.CorrelationFamilies
+import RepresentationTheory.Weil.AdelicSplitting.WeylCoefficientTransport
+import RepresentationTheory.Weil.UnitarySplitting.UltraWeylCoefficients
 
 /-! # Weyl Vacuum -/
 

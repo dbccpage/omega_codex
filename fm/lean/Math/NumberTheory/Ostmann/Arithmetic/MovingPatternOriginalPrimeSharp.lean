@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternOriginalPrimeArithmetic
-import number_theory.ostmann.arithmetic.MovingPatternInternalError
-import number_theory.ostmann.arithmetic.MovingPatternPrimeNormBudget
+import NumberTheory.Ostmann.Arithmetic.MovingPatternOriginalPrimeArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternInternalError
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeNormBudget
 
 namespace OAI
 

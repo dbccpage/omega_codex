@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.ConcaveAlternative
-import combinatorics.thin_trees.continuation.PartitionLattice
+import Combinatorics.ThinTrees.Continuation.ConcaveAlternative
+import Combinatorics.ThinTrees.Continuation.PartitionLattice
 
 namespace OAI
 

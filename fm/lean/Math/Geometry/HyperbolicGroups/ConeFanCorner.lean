@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeCellTarget
+import Geometry.HyperbolicGroups.ConeCellTarget
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.branching.TranslatedCoreKernel
-import mathematical_physics.boltzmann.branching.TwoCoreLimit
-import mathematical_physics.boltzmann.collision.AxialBandMeasure
-import mathematical_physics.boltzmann.collision.AxialSecondMismatch
-import mathematical_physics.boltzmann.jets.CoreDensityTranslation
-import mathematical_physics.boltzmann.jets.FreeCoreMismatch
-import mathematical_physics.boltzmann.jets.JetCoreConvergence
+import MathematicalPhysics.Boltzmann.Branching.TranslatedCoreKernel
+import MathematicalPhysics.Boltzmann.Branching.TwoCoreLimit
+import MathematicalPhysics.Boltzmann.Collision.AxialBandMeasure
+import MathematicalPhysics.Boltzmann.Collision.AxialSecondMismatch
+import MathematicalPhysics.Boltzmann.Jets.CoreDensityTranslation
+import MathematicalPhysics.Boltzmann.Jets.FreeCoreMismatch
+import MathematicalPhysics.Boltzmann.Jets.JetCoreConvergence
 
 namespace OAI
 

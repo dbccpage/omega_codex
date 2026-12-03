@@ -1,5 +1,5 @@
-import probability.signed_sweeps.UnitaryTensorSpan
-import probability.signed_sweeps.MatrixTwirl
+import Probability.SignedSweeps.UnitaryTensorSpan
+import Probability.SignedSweeps.MatrixTwirl
 
 namespace OAI
 

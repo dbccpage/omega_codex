@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TypeIIIConstantNorm
-import analysis.kadison_kastler.SpatialProjectionCorners
-import analysis.kadison_kastler.VonNeumannProjectionCommutation
+import Analysis.KadisonKastler.TypeIIIConstantNorm
+import Analysis.KadisonKastler.SpatialProjectionCorners
+import Analysis.KadisonKastler.VonNeumannProjectionCommutation
 
 namespace OAI
 

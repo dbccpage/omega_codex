@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorProxyCacheVisit
-import optimization.linear_programming.primal_dual.OutputSetup
+import Optimization.LinearProgramming.Compression.MinorProxyCacheVisit
+import Optimization.LinearProgramming.PrimalDual.OutputSetup
 
 /-! Uniform batched logarithm calls on the retained positive minors, producing the
 stable physical cache consumed by signed-form queries. -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.SourcePowerHilbertPolynomial
+import AlgebraicGeometry.PELModuli.IntegralModel.SourcePowerHilbertPolynomial
 
 /-! # Scaled Twist Hilbert Polynomial -/
 

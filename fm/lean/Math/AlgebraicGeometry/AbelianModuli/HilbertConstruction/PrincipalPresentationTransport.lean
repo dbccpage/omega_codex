@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.ImmersionPresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.BaseChangeComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.ImmersionPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.BaseChangeComparison
 
 /-! # Principal Presentation Transport -/
 

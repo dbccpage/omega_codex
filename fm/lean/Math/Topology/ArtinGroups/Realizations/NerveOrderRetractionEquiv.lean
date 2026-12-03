@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.functors.Index
-import topology.artin_groups.realizations.NerveOrderMap
+import Topology.ArtinGroups.Functors.Index
+import Topology.ArtinGroups.Realizations.NerveOrderMap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNativeSocketScale
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! The positive original selected chunk pays the width used in the dated

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSymmetrizedMaskedKernel
+import NumberTheory.Ostmann.Arithmetic.MovingSymmetrizedMaskedKernel
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import probability.sk_ratio.certificates.CertifiedMomentsJ0
-import probability.sk_ratio.certificates.CertifiedMomentsJ1
-import probability.sk_ratio.certificates.CertifiedMomentsJ2
-import probability.sk_ratio.certificates.CertifiedMomentsJ3
-import probability.sk_ratio.certificates.CertifiedMomentsJ4
-import probability.sk_ratio.certificates.CertifiedEndpoints
+import Probability.SKRatio.Certificates.CertifiedMomentsJ0
+import Probability.SKRatio.Certificates.CertifiedMomentsJ1
+import Probability.SKRatio.Certificates.CertifiedMomentsJ2
+import Probability.SKRatio.Certificates.CertifiedMomentsJ3
+import Probability.SKRatio.Certificates.CertifiedMomentsJ4
+import Probability.SKRatio.Certificates.CertifiedEndpoints
 
 namespace OAI
 

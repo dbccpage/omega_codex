@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SurfacePairDerivative
+import Geometry.SurfaceImmersion.Whitney.SurfacePairDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstituentRootCoefficient
+import NumberTheory.Ostmann.Construction.ConstituentRootCoefficient
 
 namespace OAI
 

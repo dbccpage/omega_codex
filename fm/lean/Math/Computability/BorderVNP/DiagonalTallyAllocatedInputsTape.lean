@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyAllocatedInputsDirectory
-import computability.border_vnp.DiagonalTallyReportChoiceCover
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsDirectory
+import Computability.BorderVNP.DiagonalTallyReportChoiceCover
 
 /-! # The original received and allocated inputs support every possible report tape -/
 

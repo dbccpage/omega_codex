@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RescaledTomitaGraph
-import analysis.kadison_kastler.ResolventCutBound
+import Analysis.KadisonKastler.RescaledTomitaGraph
+import Analysis.KadisonKastler.ResolventCutBound
 
 namespace OAI
 

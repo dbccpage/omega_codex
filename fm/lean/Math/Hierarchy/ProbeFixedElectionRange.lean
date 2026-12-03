@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMMenuCodeRange
-import hierarchy.ProbeFixedElectionPages
-import hierarchy.ProbeFixedPacketAtom
-import hierarchy.ProbeFixedCalendarParameters
+import Hierarchy.ProtocolRAMMenuCodeRange
+import Hierarchy.ProbeFixedElectionPages
+import Hierarchy.ProbeFixedPacketAtom
+import Hierarchy.ProbeFixedCalendarParameters
 
 namespace OAI
 /-! # A nonzero recommendation in either authentic native ballot has a positive measured alphabet -/

@@ -1,5 +1,5 @@
-import geometry.nikodym.abstract.ChartMetric
-import geometry.nikodym.IsometryBeltrami
+import Geometry.Nikodym.Abstract.ChartMetric
+import Geometry.Nikodym.IsometryBeltrami
 
 noncomputable section
 open Set Filter

@@ -1,4 +1,4 @@
-import computability.random_mean.SizeBounds
+import Computability.RandomMean.SizeBounds
 
 namespace OAI
 

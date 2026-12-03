@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.BulkModel
-import probability.perceptron.variational.DilationExpansion
-import probability.perceptron.brownian.CavityGaussianFields
+import Probability.Perceptron.Cavity.BulkModel
+import Probability.Perceptron.Variational.DilationExpansion
+import Probability.Perceptron.Brownian.CavityGaussianFields
 
 namespace OAI
 

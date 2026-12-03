@@ -1,4 +1,4 @@
-import analysis.quasitrace.Extension
+import Analysis.Quasitrace.Extension
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Topology.Compactness.Compact
 

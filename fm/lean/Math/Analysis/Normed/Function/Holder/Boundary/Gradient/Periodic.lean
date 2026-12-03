@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.boundary.gradient.Periodicity
-import analysis.pde.dirichlet.periodic.LocalHolder
+import Analysis.Normed.Function.Holder.Boundary.Gradient.Periodicity
+import Analysis.PDE.Dirichlet.Periodic.LocalHolder
 
 /-! A bounded gradient lift obtained from local stored-jet bounds. The
 periodic globalization shifts both points by the same lattice vector. -/

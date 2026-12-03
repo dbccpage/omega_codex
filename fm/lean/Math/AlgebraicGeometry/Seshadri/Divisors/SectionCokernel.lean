@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.CurveFinite
-import algebraic_geometry.seshadri.sheaves.SupportedSheaf
-import algebraic_geometry.seshadri.divisors.CartierSection
+import AlgebraicGeometry.Seshadri.Geometry.CurveFinite
+import AlgebraicGeometry.Seshadri.Sheaves.SupportedSheaf
+import AlgebraicGeometry.Seshadri.Divisors.CartierSection
 
 namespace OAI
 

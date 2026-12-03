@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticHornerPrepare
-import computability.vpvnp.SliceArithmeticRound
+import Computability.VPVNP.SliceArithmeticHornerPrepare
+import Computability.VPVNP.SliceArithmeticRound
 
 /-!
 # Uniform bit-stack multiplication in the advised polynomial basis

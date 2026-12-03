@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.CommonRows
+import NumberTheory.CubicGram.CommonRows
 
 namespace OAI
 

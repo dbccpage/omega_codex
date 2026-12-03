@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.ExponentialCharts
+import Analysis.PathSelection.ExponentialCharts
 
 namespace OAI
 

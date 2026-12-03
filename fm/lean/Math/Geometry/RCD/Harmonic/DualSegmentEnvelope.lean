@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.QuadraticSegmentCost
+import Geometry.RCD.Harmonic.QuadraticSegmentCost
 import Mathlib.Topology.MetricSpace.Basic
 
 namespace OAI

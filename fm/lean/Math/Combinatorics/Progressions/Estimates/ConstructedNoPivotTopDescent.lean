@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UniformFrozenDescent
-import combinatorics.progressions.linear.KernelProjectionNoPivotGlobalization
+import Combinatorics.Progressions.Estimates.UniformFrozenDescent
+import Combinatorics.Progressions.Linear.KernelProjectionNoPivotGlobalization
 
 namespace OAI
 

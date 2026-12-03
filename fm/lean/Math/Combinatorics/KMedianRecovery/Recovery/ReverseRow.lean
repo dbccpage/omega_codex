@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.DataHeight
+import Combinatorics.KMedianRecovery.Recovery.DataHeight
 
 namespace OAI
 

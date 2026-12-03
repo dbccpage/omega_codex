@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.ShuffleTensorLinear
+import Combinatorics.Chromatic.Walls.ShuffleTensorLinear
 
 namespace OAI
 

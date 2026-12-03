@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericCoefficientOpen
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericCoefficientIso
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenDivisor
-import algebraic_geometry.divisors.line_bundles.module.OpenSectionPullback
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericCoefficientOpen
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericCoefficientIso
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Module.OpenSectionPullback
 
 /-! # Open Pullback Coefficient -/
 

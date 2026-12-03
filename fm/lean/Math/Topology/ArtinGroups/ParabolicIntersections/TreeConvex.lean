@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.OrbitEdgeGraph
+import Topology.ArtinGroups.ParabolicIntersections.OrbitEdgeGraph
 
 namespace OAI
 

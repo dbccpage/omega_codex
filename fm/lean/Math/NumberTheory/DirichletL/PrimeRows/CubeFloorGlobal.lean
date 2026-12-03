@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CubeFloorArithmetic
-import number_theory.dirichlet_l.prime_rows.CubeFloorDyadic
+import NumberTheory.DirichletL.PrimeRows.CubeFloorArithmetic
+import NumberTheory.DirichletL.PrimeRows.CubeFloorDyadic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexEqualSummandASI
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexEqualSummandASI
 
 namespace OAI
 

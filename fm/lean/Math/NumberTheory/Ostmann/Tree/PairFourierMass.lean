@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.ConjugatedPairMeans
-import number_theory.ostmann.characters.QuartetSpectrumBound
+import NumberTheory.Ostmann.Characters.ConjugatedPairMeans
+import NumberTheory.Ostmann.Characters.QuartetSpectrumBound
 
 namespace OAI
 

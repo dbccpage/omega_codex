@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.ModuleGlobalSectionsForget
-import algebraic_geometry.divisor_class.chern.rational.ComplexSheafMap
-import algebraic_topology.cohomology.singular.LeftExactHomologyComposition
+import AlgebraicGeometry.DivisorClass.Chern.ModuleGlobalSectionsForget
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ComplexSheafMap
+import AlgebraicTopology.Cohomology.Singular.LeftExactHomologyComposition
 
 /-! # Global Coefficient Sheafification -/
 

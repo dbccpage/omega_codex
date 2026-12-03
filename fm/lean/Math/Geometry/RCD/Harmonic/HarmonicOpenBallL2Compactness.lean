@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.HarmonicOpenBallCompactness
-import geometry.rcd.coordinates.NormalizedUniformL2
-import geometry.rcd.sobolev.HarmonicGradientConstruction
+import Geometry.RCD.Harmonic.HarmonicOpenBallCompactness
+import Geometry.RCD.Coordinates.NormalizedUniformL2
+import Geometry.RCD.Sobolev.HarmonicGradientConstruction
 
 namespace OAI
 

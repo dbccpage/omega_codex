@@ -1,4 +1,4 @@
-import analysis.o_infinity.BufferAbsorption
+import Analysis.OInfinity.BufferAbsorption
 
 namespace OAI
 

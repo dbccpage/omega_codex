@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.DegreeShift
-import algebraic_geometry.hilbert_scheme.presentations.cech.AugmentationDegree
-import algebraic_geometry.hilbert_scheme.presentations.cech.FlatAugmentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.DegreeShift
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.AugmentationDegree
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.FlatAugmentation
 
 /-! # Eventual Degree Flatness -/
 

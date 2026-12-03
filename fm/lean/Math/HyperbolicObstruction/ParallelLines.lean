@@ -1,4 +1,4 @@
-import hyperbolic_obstruction.ParallelShift
+import HyperbolicObstruction.ParallelShift
 
 namespace OAI
 /-! # Squared distances between calibrated parallel lines

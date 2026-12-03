@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.immersions.ActualHeight
-import geometry.isometric_immersion.immersions.InducedMetric
+import Geometry.IsometricImmersion.Immersions.ActualHeight
+import Geometry.IsometricImmersion.Immersions.InducedMetric
 import Mathlib.Tactic.Ring
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.PointedLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedLifts
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 
 /-! # Pointed Lifts -/

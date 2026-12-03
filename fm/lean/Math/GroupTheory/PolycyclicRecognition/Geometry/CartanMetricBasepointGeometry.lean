@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanMetricLogChartShift
-import group_theory.polycyclic_recognition.geometry.CartanBasepointGeometryOfBounds
-import group_theory.polycyclic_recognition.algebra.PositiveWidthSmallLog
-import group_theory.polycyclic_recognition.analysis.WordChartLogBound
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMetricLogChartShift
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBasepointGeometryOfBounds
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveWidthSmallLog
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartLogBound
 
 namespace OAI
 

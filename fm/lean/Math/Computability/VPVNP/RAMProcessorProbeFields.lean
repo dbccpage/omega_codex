@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.RAMTapeWordOperands
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeWordOperands
 
 /-!
 # Staging ports for external reads, writes, and call returns

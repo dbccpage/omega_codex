@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.GnomonicChart
+import MeasureTheory.Falconer.Angular.GnomonicChart
 import Mathlib.Analysis.InnerProductSpace.GramMatrix
 import Mathlib.Analysis.Matrix.PosDef
 

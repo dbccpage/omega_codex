@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ChartControlChain
-import group_theory.simple_amenable.polygon_geometry.LabelShiftedCharts
+import GroupTheory.SimpleAmenable.Homology.ChartControlChain
+import GroupTheory.SimpleAmenable.PolygonGeometry.LabelShiftedCharts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireElectionRows
+import Hierarchy.TaggedWireElectionRows
 
 namespace OAI
 /-! # The real branch deposit for a packet elected before its raw tape is read -/

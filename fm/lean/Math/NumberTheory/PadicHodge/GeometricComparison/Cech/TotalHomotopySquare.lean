@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cech.TotalHomotopyOne
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalHomotopyOne
 
 /-! # Total Homotopy Square -/
 

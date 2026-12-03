@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ActionWordFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.ActionWordFiltration
 
 namespace OAI
 

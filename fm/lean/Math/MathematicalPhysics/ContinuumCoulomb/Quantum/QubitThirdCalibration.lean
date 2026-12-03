@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdFamilyBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdFamilyBounds
 
 namespace OAI
 

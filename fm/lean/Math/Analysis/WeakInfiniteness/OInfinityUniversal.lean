@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.FullGroupAlgebra
-import analysis.weak_infiniteness.SmallCStar
-import analysis.weak_infiniteness.States
+import Analysis.WeakInfiniteness.FullGroupAlgebra
+import Analysis.WeakInfiniteness.SmallCStar
+import Analysis.WeakInfiniteness.States
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedDiagonalDecay
-import number_theory.ostmann.construction.SelectedDiagonalGoodAbsorption
+import NumberTheory.Ostmann.Construction.SelectedDiagonalDecay
+import NumberTheory.Ostmann.Construction.SelectedDiagonalGoodAbsorption
 
 namespace OAI
 

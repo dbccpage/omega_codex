@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceAssignedPacketSum
-import analysis.lipschitz_hilbert.trees.SourceSelectedTopEstimate
-import analysis.lipschitz_hilbert.packets.SourceSizeOnePacket
+import Analysis.LipschitzHilbert.Packets.SourceAssignedPacketSum
+import Analysis.LipschitzHilbert.Trees.SourceSelectedTopEstimate
+import Analysis.LipschitzHilbert.Packets.SourceSizeOnePacket
 
 namespace OAI
 

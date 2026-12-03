@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Shears
+import Geometry.LatticeCovering.Shears
 
 namespace OAI
 

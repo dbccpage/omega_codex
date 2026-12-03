@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.RealCharacterConjugateZeros
+import NumberTheory.Ostmann.ZeroDensity.RealCharacterConjugateZeros
 
 namespace OAI
 

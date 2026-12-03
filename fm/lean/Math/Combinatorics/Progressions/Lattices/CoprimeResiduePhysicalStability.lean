@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.CoordinateTreeRelabel
-import combinatorics.progressions.lattices.AffineResidueCoordinateEquiv
-import combinatorics.progressions.polynomial.PrimeStabilityPolynomialBudget
+import Combinatorics.Progressions.Geometry.CoordinateTreeRelabel
+import Combinatorics.Progressions.Lattices.AffineResidueCoordinateEquiv
+import Combinatorics.Progressions.Polynomial.PrimeStabilityPolynomialBudget
 
 namespace OAI
 

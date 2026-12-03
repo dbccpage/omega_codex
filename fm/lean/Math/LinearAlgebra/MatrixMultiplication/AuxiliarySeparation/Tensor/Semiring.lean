@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.DirectSum
-import linear_algebra.matrix_multiplication.auxiliary_separation.arithmetic.RankExponent
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.DirectSum
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Arithmetic.RankExponent
 import Mathlib.Order.Antisymmetrization
 import Mathlib.Algebra.Order.Ring.Defs
 

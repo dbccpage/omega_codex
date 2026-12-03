@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.PullbackSquare
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.QuasicoherenceLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.PullbackSquare
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.QuasicoherenceLocality
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Morphism Quasicoherent Pullback -/

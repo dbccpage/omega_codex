@@ -1,5 +1,5 @@
-import probability.diluted_spin.ConcentrationRate
-import probability.diluted_spin.FirstMomentConditional
+import Probability.DilutedSpin.ConcentrationRate
+import Probability.DilutedSpin.FirstMomentConditional
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableStageMachine
-import computability.near_square_root.BoxFin
+import Computability.NearSquareRoot.CRTTableStageMachine
+import Computability.NearSquareRoot.BoxFin
 
 /-! # Correct ordered CRT switch programs for the generated mixed-radix box -/
 

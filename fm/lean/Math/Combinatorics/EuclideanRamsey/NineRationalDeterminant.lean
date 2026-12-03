@@ -1,5 +1,5 @@
-import combinatorics.euclidean_ramsey.NineGridDeterminant
-import combinatorics.euclidean_ramsey.IndependentTensor
+import Combinatorics.EuclideanRamsey.NineGridDeterminant
+import Combinatorics.EuclideanRamsey.IndependentTensor
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 

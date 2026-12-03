@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.kernels.ExposedPhysicalPair
+import Analysis.HardSphere.Kernels.ExposedPhysicalPair
 
 namespace OAI
 

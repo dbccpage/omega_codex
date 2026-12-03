@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.CriticalNormalizedJet
-import geometry.taming_compatibility.currents.CriticalAffineDensity
+import Geometry.TamingCompatibility.Functional.CriticalNormalizedJet
+import Geometry.TamingCompatibility.Currents.CriticalAffineDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.CrossingEvents
+import Probability.GammaPassage.CrossingEvents
 
 namespace OAI
 

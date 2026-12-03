@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryChosenTableGeometry
+import Computability.BorderVNP.PackedHistoryChosenTableGeometry
 
 /-! # The chosen timed processor starts the gate-padded geometry circuit
 

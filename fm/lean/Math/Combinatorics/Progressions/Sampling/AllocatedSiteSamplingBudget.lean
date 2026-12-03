@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.NormalizedTupleLargerBudget
-import combinatorics.progressions.dynamics.SiteReferenceErrorBudget
-import combinatorics.progressions.fourier.AllocatedSiteBufferFourier
+import Combinatorics.Progressions.Dynamics.NormalizedTupleLargerBudget
+import Combinatorics.Progressions.Dynamics.SiteReferenceErrorBudget
+import Combinatorics.Progressions.Fourier.AllocatedSiteBufferFourier
 
 namespace OAI
 

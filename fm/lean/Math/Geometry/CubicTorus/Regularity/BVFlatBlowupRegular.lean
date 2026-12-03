@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVSecondaryPlanarData
+import Geometry.CubicTorus.Estimates.BVSecondaryPlanarData
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireElectedOperands
-import hierarchy.ProbeFixedWidePacketMiddle
+import Hierarchy.TaggedWireElectedOperands
+import Hierarchy.ProbeFixedWidePacketMiddle
 
 namespace OAI
 /-! # Intermediate columns of the actually selected native strip -/

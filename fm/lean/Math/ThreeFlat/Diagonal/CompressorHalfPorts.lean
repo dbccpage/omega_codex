@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorHalfValues
-import linear_algebra.spectral_books.PortWiring
+import ThreeFlat.Diagonal.CompressorHalfValues
+import LinearAlgebra.SpectralBooks.PortWiring
 
 namespace OAI
 /-! # Match the physical ordinal of a half-record to its port in the contraction -/

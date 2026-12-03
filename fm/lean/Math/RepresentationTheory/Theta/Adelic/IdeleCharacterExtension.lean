@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.IdeleClassEmbedding
-import topology.pontryagin.CharacterExtension
+import RepresentationTheory.Theta.Adelic.IdeleClassEmbedding
+import Topology.Pontryagin.CharacterExtension
 
 /-! # Idele Character Extension -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallGlobalLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallineRestrictionExt
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallineRestrictionPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallineRestrictionExt
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallineRestrictionPullback
 
 /-! # Integral Pullback Criterion -/
 

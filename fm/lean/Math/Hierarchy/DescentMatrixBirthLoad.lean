@@ -1,4 +1,4 @@
-import hierarchy.DescentMergedSiteLoad
+import Hierarchy.DescentMergedSiteLoad
 
 namespace OAI
 /-! # Charging the six newly recorded matrix atoms at each actual selected site -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.WalkEndpoints
+import Analysis.BoundedHochschild.WalkEndpoints
 
 namespace OAI
 

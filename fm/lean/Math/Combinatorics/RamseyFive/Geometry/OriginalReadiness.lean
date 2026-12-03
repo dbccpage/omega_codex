@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.LevelTreeTrims
-import combinatorics.ramsey_five.entropy.LevelDensity
+import Combinatorics.RamseyFive.Entropy.LevelTreeTrims
+import Combinatorics.RamseyFive.Entropy.LevelDensity
 
 namespace OAI
 

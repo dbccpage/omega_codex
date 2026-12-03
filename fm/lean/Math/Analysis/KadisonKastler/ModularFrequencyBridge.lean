@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularSeparatedCuts
-import analysis.kadison_kastler.FrequencyActionAlignment
+import Analysis.KadisonKastler.ModularSeparatedCuts
+import Analysis.KadisonKastler.FrequencyActionAlignment
 
 namespace OAI
 

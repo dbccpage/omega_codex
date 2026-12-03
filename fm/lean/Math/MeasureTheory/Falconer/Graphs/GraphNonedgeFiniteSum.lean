@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphNonedgeIndexCount
+import MeasureTheory.Falconer.Graphs.GraphNonedgeIndexCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.CountableSetFormulas
+import SetTheory.PartitionPrinciple.Definability.CountableSetFormulas
 
 namespace OAI
 

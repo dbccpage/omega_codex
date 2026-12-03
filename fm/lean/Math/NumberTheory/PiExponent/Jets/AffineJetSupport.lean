@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.BlowupJetSurjectivity
-import number_theory.pi_exponent.approximation.ProjectionFormula
-import number_theory.pi_exponent.approximation.TwistSections
+import NumberTheory.PiExponent.Ampleness.BlowupJetSurjectivity
+import NumberTheory.PiExponent.Approximation.ProjectionFormula
+import NumberTheory.PiExponent.Approximation.TwistSections
 
 namespace OAI
 

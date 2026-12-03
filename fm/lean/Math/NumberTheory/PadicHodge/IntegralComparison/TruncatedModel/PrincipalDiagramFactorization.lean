@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFactorizationData
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFunctors
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFactorizationData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFunctors
 
 /-! # Principal Diagram Factorization -/
 

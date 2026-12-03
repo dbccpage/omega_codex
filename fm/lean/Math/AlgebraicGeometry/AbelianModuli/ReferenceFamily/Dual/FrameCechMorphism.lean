@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CechMorphismCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.RestrictedSquareFrameTransitions
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameDualCech
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CechMorphismCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RestrictedSquareFrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameDualCech
 
 /-! # Frame Cech Morphism -/
 

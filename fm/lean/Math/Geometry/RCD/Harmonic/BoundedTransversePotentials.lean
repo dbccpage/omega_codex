@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.TransverseFrameData
+import Geometry.RCD.Coordinates.TransverseFrameData
 
 namespace OAI
 

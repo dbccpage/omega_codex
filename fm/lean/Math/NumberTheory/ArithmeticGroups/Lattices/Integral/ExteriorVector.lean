@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.integral.Polynomial
-import number_theory.arithmetic_groups.lattices.ExteriorLattice
-import number_theory.arithmetic_groups.lattices.LatticeComparison
+import NumberTheory.ArithmeticGroups.Lattices.Integral.Polynomial
+import NumberTheory.ArithmeticGroups.Lattices.ExteriorLattice
+import NumberTheory.ArithmeticGroups.Lattices.LatticeComparison
 
 /-! # Exterior Vector -/
 

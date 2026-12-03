@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ProperAffine
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperAffine
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 

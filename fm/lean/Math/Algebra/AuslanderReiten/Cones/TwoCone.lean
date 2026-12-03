@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cones.ConeExactness
+import Algebra.AuslanderReiten.Cones.ConeExactness
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex

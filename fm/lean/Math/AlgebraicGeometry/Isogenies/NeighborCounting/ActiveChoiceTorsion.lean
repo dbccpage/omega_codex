@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.TypedKernelTorsion
-import algebraic_geometry.isogenies.neighbor_counting.HeckeExponents
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Assembly
+import AlgebraicGeometry.Isogenies.NeighborCounting.TypedKernelTorsion
+import AlgebraicGeometry.Isogenies.NeighborCounting.HeckeExponents
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Assembly
 
 /-! # Active Choice Torsion -/
 

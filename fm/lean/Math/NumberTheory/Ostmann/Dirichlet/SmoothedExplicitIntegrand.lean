@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.SmoothedExplicitInversion
-import number_theory.ostmann.dirichlet.Zeros
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitInversion
+import NumberTheory.Ostmann.Dirichlet.Zeros
 
 namespace OAI
 

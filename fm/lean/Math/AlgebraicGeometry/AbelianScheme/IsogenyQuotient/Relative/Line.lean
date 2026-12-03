@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.KernelPair
-import algebraic_geometry.formal_geometry.completion.EffectiveLineDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.KernelPair
+import AlgebraicGeometry.FormalGeometry.Completion.EffectiveLineDescent
 
 /-! # Line -/
 

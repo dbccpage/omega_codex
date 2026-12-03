@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.InfiniteFieldBound
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CoverModule
+import AlgebraicGeometry.HilbertScheme.Presentations.InfiniteFieldBound
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CoverModule
 
 /-! # Change Quotient -/
 

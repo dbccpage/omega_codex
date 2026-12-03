@@ -1,5 +1,5 @@
-import hierarchy.ProbePacketSite
-import hierarchy.TaggedWideHost
+import Hierarchy.ProbePacketSite
+import Hierarchy.TaggedWideHost
 
 namespace OAI
 /-! # Fixed named pins of the one-copy LUT and the stable stream controls -/

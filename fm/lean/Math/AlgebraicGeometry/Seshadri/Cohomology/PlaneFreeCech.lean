@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.LaurentPlane
-import algebraic_geometry.seshadri.cohomology.PlaneCechLinear
+import AlgebraicGeometry.Seshadri.Cohomology.LaurentPlane
+import AlgebraicGeometry.Seshadri.Cohomology.PlaneCechLinear
 
 namespace OAI
 

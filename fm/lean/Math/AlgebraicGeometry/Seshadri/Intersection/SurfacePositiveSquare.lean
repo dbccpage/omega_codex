@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.PullbackSectionOpenExact
-import algebraic_geometry.seshadri.geometry.SurfaceTopGrowth
+import AlgebraicGeometry.Seshadri.Sheaves.PullbackSectionOpenExact
+import AlgebraicGeometry.Seshadri.Geometry.SurfaceTopGrowth
 
 namespace OAI
 

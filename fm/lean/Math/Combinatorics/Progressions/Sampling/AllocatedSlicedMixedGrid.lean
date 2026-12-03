@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedSlicedDiscreteIdeal
+import Combinatorics.Progressions.Estimates.AllocatedSlicedDiscreteIdeal
 
 namespace OAI
 

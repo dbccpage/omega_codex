@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.NoOrthant
-import analysis.affine_bernstein.ModelCenteringFurther
-import analysis.affine_bernstein.AffineImageCoordinates
+import Analysis.AffineBernstein.NoOrthant
+import Analysis.AffineBernstein.ModelCenteringFurther
+import Analysis.AffineBernstein.AffineImageCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.scalar_limits.CompactVariationRegion
+import Geometry.Cannon.ScalarLimits.CompactVariationRegion
 
 namespace OAI
 

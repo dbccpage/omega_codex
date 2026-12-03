@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.Augmentation
-import number_theory.padic_hodge.integral_comparison.crystalline.RelativeIso
-import number_theory.padic_hodge.integral_comparison.crystalline.DividedCoordinates
-import number_theory.padic_hodge.integral_comparison.additive.Poincare
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.Augmentation
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RelativeIso
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.DividedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Additive.Poincare
 
 /-! # Poincare -/
 

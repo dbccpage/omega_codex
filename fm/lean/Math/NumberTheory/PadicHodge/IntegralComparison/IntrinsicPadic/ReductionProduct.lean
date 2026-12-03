@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.SmallProductMap
-import number_theory.padic_hodge.integral_comparison.AffineQuotientInverseProduct
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.OrdinaryReductionProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.SmallProductMap
+import NumberTheory.PadicHodge.IntegralComparison.AffineQuotientInverseProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.OrdinaryReductionProduct
 
 /-! # Reduction Product -/
 

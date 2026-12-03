@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.prime_rows.Character
-import number_theory.dirichlet_l.hecke.RowNonprincipal
-import number_theory.dirichlet_l.hecke.UnitRows
-import number_theory.dirichlet_l.UnitSexticWitness
+import NumberTheory.DirichletL.PrimeRows.Character
+import NumberTheory.DirichletL.Hecke.RowNonprincipal
+import NumberTheory.DirichletL.Hecke.UnitRows
+import NumberTheory.DirichletL.UnitSexticWitness
 
 namespace OAI
 

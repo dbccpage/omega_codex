@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactRegularLevelContours
-import analysis.circle_domains.selection.RegularContours
+import Analysis.CircleDomains.Topology.CompactRegularLevelContours
+import Analysis.CircleDomains.Selection.RegularContours
 import Mathlib.Geometry.Manifold.Instances.Sphere
 import Mathlib.Geometry.Manifold.Diffeomorph
 import Mathlib.Analysis.Normed.Module.Connected

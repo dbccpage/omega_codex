@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.DescentObjectIso
-import algebraic_geometry.picard.poincare_bundle.PullbackFiberComposition
-import algebraic_geometry.picard.poincare_bundle.cech.MateNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.DescentObjectIso
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackFiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.MateNormalization
 
 /-! # Ordinary Datum -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularBochnerFrameDefect
-import geometry.rcd.sobolev.ScalarBochnerConstruction
+import Geometry.RCD.Coordinates.RegularBochnerFrameDefect
+import Geometry.RCD.Sobolev.ScalarBochnerConstruction
 
 namespace OAI
 

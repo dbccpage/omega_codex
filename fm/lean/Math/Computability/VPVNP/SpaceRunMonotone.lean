@@ -1,4 +1,4 @@
-import computability.vpvnp.UniversalCountStackBounds
+import Computability.VPVNP.UniversalCountStackBounds
 
 /-! # Enlarging a bound on the height of each machine stack -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszFirstDerivative
+import NumberTheory.TwoPoint.Halasz.HalaszFirstDerivative
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

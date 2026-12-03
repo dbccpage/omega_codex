@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ProductTailTrimming
-import analysis.irrational_rotation.model.ProductSampling
-import analysis.irrational_rotation.product.ProductCocycle
+import Analysis.IrrationalRotation.Model.ProductTailTrimming
+import Analysis.IrrationalRotation.Model.ProductSampling
+import Analysis.IrrationalRotation.Product.ProductCocycle
 import Mathlib.Probability.Independence.InfinitePi
 import Mathlib.Probability.Independence.Integration
 import Mathlib.MeasureTheory.Measure.WithDensity

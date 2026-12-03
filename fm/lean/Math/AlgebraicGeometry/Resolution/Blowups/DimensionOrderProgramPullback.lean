@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.dimension.HistoryProgramPullback
-import algebraic_geometry.resolution.blowups.PositiveDimensionHas
+import AlgebraicGeometry.Resolution.Blowups.Dimension.HistoryProgramPullback
+import AlgebraicGeometry.Resolution.Blowups.PositiveDimensionHas
 
 /-! # Dimension Order Program Pullback -/
 

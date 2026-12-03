@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryInitialGuardWork
-import combinatorics.edit_approximation.binary.BinaryPreparedListBounds
-import combinatorics.edit_approximation.binary.BinaryInitialMinimumWork
+import Combinatorics.EditApproximation.Binary.BinaryInitialGuardWork
+import Combinatorics.EditApproximation.Binary.BinaryPreparedListBounds
+import Combinatorics.EditApproximation.Binary.BinaryInitialMinimumWork
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorProgramNative
-import computability.border_vnp.DiagonalNativeSignedTags
-import computability.border_vnp.DiagonalNativePhaseLimits
+import Computability.BorderVNP.FiniteEvaluatorProgramNative
+import Computability.BorderVNP.DiagonalNativeSignedTags
+import Computability.BorderVNP.DiagonalNativePhaseLimits
 
 /-! # Field weights of the real preparation paths
 

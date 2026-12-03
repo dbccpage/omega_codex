@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.InterpolationCacheProgramModel
-import algorithms.subexponential_sat.sqrt_log.RingModelNodes
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramSourceTyped
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.InterpolationCacheProgramModel
+import Algorithms.SubexponentialSAT.SqrtLog.RingModelNodes
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramSourceTyped
 
 namespace OAI.Algorithms
 

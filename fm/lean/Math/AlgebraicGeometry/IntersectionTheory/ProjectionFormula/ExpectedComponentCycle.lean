@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.component.SerreVanishing
-import algebraic_geometry.intersection_theory.projection_formula.GlobalParameterWeightDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.SerreVanishing
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GlobalParameterWeightDimension
 
 /-! # Expected Component Cycle -/
 

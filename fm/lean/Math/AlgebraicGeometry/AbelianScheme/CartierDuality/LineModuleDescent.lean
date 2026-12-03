@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.affine.Descent
-import algebraic_geometry.picard.poincare_bundle.affine.Invariant
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Descent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.Invariant
 import Mathlib.RingTheory.Flat.Equalizer
 
 /-! # Line Module Descent -/

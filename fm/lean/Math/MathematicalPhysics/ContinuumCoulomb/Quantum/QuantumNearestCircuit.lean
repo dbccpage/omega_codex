@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumNearestGate
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumNearestGate
 
 namespace OAI
 

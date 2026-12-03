@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ProgressionTupleSliceRiemann
+import Combinatorics.Progressions.Estimates.ProgressionTupleSliceRiemann
 
 namespace OAI
 

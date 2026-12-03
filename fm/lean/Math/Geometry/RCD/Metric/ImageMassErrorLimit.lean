@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ImageMassDensityBound
+import Geometry.RCD.Metric.ImageMassDensityBound
 
 namespace OAI
 

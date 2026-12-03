@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_component.Center
-import algebraic_geometry.resolution.blowups.IsomorphicBlowupEquiv
+import AlgebraicGeometry.Resolution.Blowups.GlobalComponent.Center
+import AlgebraicGeometry.Resolution.Blowups.IsomorphicBlowupEquiv
 
 /-! # Blowup -/
 

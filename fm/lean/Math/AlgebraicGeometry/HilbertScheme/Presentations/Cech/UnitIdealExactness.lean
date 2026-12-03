@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.VariableTorsion
-import algebraic_geometry.hilbert_scheme.presentations.cech.ScalarVariables
-import algebraic_geometry.hilbert_scheme.presentations.cech.Boundaries
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.VariableTorsion
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.ScalarVariables
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.Boundaries
 import Mathlib.RingTheory.Ideal.Operations
 
 /-! # Unit Ideal Exactness -/

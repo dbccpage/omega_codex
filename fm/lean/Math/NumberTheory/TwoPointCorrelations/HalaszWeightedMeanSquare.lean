@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTMeanSquare
+import NumberTheory.TwoPointCorrelations.MRTMeanSquare
 
 namespace OAI
 

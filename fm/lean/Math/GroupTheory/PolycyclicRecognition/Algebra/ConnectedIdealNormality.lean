@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialBasisGeneration
-import group_theory.polycyclic_recognition.algebra.IntrinsicIdealNormality
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBasisGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.IntrinsicIdealNormality
 
 namespace OAI
 

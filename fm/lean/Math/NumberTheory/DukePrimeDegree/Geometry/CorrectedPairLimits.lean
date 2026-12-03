@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.CorrectedGenericPairs
-import number_theory.duke_prime_degree.dynamics.GenericMeanOscillation
+import NumberTheory.DukePrimeDegree.Dynamics.CorrectedGenericPairs
+import NumberTheory.DukePrimeDegree.Dynamics.GenericMeanOscillation
 
 namespace OAI
 

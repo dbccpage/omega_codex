@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeRawFourier
-import linear_algebra.finite_fourier.AtTwoFourierInverse
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeRawFourier
+import LinearAlgebra.FiniteFourier.AtTwoFourierInverse
 
 /-! # Synchronized words on the two signed Fourier rows
 

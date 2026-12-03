@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BitRankedNormalize
-import combinatorics.edit_approximation.binary.BitMemoWork
+import Combinatorics.EditApproximation.Binary.BitRankedNormalize
+import Combinatorics.EditApproximation.Binary.BitMemoWork
 
 namespace OAI
 

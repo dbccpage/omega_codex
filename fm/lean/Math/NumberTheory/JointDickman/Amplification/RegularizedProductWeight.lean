@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.CandidateRetentionKernel
-import number_theory.joint_dickman.counting.CoefficientRegularization
+import NumberTheory.JointDickman.Probability.CandidateRetentionKernel
+import NumberTheory.JointDickman.Counting.CoefficientRegularization
 
 namespace OAI
 

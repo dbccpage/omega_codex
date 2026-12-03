@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.ReverseMoments
-import probability.sle_gauge.BrownianShifts
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.ReverseMoments
+import Probability.SLEGauge.BrownianShifts
 
 namespace OAI
 

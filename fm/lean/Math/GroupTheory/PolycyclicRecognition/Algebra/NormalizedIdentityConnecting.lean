@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalizedIdentityClass
-import group_theory.polycyclic_recognition.finiteness.ResolutionCoefficientSequence
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedIdentityClass
+import GroupTheory.PolycyclicRecognition.Finiteness.ResolutionCoefficientSequence
 
 namespace OAI
 

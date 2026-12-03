@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SectionDataBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.SectionCompletenessOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SectionDataBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.SectionCompletenessOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.Sections
 
 /-! # Base Change -/
 

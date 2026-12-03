@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalEndSmoothEnergy
+import Analysis.Conductivity.Variational.PhysicalEndSmoothEnergy
 
 namespace OAI
 

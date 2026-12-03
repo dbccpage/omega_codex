@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.LocalParameterSmoothness
+import GroupTheory.PolycyclicRecognition.Geometry.LocalParameterSmoothness
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 
 namespace OAI

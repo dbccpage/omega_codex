@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorPicard
-import mathematical_physics.defocusing_nls.profile.RadialExteriorTailDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorPicard
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorTailDerivative
 
 namespace OAI
 

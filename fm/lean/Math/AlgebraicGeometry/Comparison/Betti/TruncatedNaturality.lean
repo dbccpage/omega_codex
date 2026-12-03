@@ -1,9 +1,9 @@
-import algebraic_geometry.comparison.betti.algebraic.FiltrationExtension
-import algebraic_geometry.comparison.betti.projective.Truncated
-import algebraic_geometry.comparison.betti.ReferenceDerivedNormalization
-import algebraic_geometry.comparison.betti.CoefficientDerivedNaturality
-import algebraic_geometry.comparison.betti.ImageAdjointNaturality
-import algebraic_geometry.comparison.betti.ImageExtensionSquare
+import AlgebraicGeometry.Comparison.Betti.Algebraic.FiltrationExtension
+import AlgebraicGeometry.Comparison.Betti.Projective.Truncated
+import AlgebraicGeometry.Comparison.Betti.ReferenceDerivedNormalization
+import AlgebraicGeometry.Comparison.Betti.CoefficientDerivedNaturality
+import AlgebraicGeometry.Comparison.Betti.ImageAdjointNaturality
+import AlgebraicGeometry.Comparison.Betti.ImageExtensionSquare
 
 /-! # Truncated Naturality -/
 

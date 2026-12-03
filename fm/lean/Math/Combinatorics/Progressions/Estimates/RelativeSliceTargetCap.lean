@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.RelativeFullSliceLaw
+import Combinatorics.Progressions.Probability.RelativeFullSliceLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.physical.TrianglesDefinitions
-import geometry.cylinder_covering.physical.Finite
+import Geometry.CylinderCovering.Physical.TrianglesDefinitions
+import Geometry.CylinderCovering.Physical.Finite
 
 namespace OAI
 

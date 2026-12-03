@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineClone100Certified
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.pcp.Clone100
+import Computability.UniqueGames.Machines.MachineClone100Certified
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.PCP.Clone100
 
 namespace OAI
 

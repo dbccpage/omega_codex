@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ScalarExtension
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.ScalarExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
 import Mathlib.RingTheory.MvPolynomial.Basic
 
 /-! # Coefficient Quotient Retraction -/

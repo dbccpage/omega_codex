@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.AffineAction
-import group_theory.polycyclic_recognition.analysis.AmenableCorrection
-import group_theory.polycyclic_recognition.analysis.MeanSubgroup
+import GroupTheory.PolycyclicRecognition.Analysis.AffineAction
+import GroupTheory.PolycyclicRecognition.Analysis.AmenableCorrection
+import GroupTheory.PolycyclicRecognition.Analysis.MeanSubgroup
 
 namespace OAI
 

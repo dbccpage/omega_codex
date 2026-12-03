@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.sheaf.CochainPullback
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CochainPullback
 
 /-! # Open Forms -/
 

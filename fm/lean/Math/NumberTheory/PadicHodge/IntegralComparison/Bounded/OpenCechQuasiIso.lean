@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.ConeReferenceQuasiIso
-import number_theory.padic_hodge.integral_comparison.bounded.GlobalSectionTop
-import number_theory.padic_hodge.geometric_comparison.bounded.CechConeGlobal
-import number_theory.padic_hodge.integral_comparison.open.SectionCechNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.ConeReferenceQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GlobalSectionTop
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.CechConeGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionCechNaturality
 
 /-! # Open Cech Quasi Iso -/
 

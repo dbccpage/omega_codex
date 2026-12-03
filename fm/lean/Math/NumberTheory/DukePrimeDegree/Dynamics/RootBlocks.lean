@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.CanonicalRootCoefficients
+import NumberTheory.DukePrimeDegree.Geometry.CanonicalRootCoefficients
 
 namespace OAI
 

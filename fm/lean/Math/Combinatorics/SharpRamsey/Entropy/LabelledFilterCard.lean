@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.CompleteProgramWeight
+import Combinatorics.SharpRamsey.Entropy.CompleteProgramWeight
 
 namespace OAI
 

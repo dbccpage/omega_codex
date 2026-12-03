@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.TensorFiberCoordinates
-import geometry.surface_immersion.atlas.PhaseBasisPerturbation
+import Geometry.SurfaceImmersion.Atlas.TensorFiberCoordinates
+import Geometry.SurfaceImmersion.Atlas.PhaseBasisPerturbation
 
 namespace OAI
 

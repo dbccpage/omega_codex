@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.mapped.SingleGlobalSource
-import number_theory.padic_hodge.integral_comparison.principal.PresheafCover
-import number_theory.padic_hodge.integral_comparison.cech.SingleFunctorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.SingleGlobalSource
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PresheafCover
+import NumberTheory.PadicHodge.IntegralComparison.Cech.SingleFunctorCoordinates
 
 /-! # Mapped Single Global -/
 

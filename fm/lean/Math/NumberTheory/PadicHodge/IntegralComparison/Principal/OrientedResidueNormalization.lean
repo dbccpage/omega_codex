@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.OrientedResidueNormalizationBase
-import number_theory.padic_hodge.integral_comparison.koszul.NormalPurity
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedResidueNormalizationBase
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.NormalPurity
 
 /-! # Oriented Residue Normalization -/
 

@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryResolutionModels
-import algebra.finitistic.ordinary.OrdinaryXAugmentation
-import algebra.finitistic.ordinary.OrdinaryShiftDerivedTensor
+import Algebra.Finitistic.Ordinary.OrdinaryResolutionModels
+import Algebra.Finitistic.Ordinary.OrdinaryXAugmentation
+import Algebra.Finitistic.Ordinary.OrdinaryShiftDerivedTensor
 
 namespace OAI
 noncomputable section

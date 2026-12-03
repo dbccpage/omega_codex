@@ -1,4 +1,4 @@
-import group_theory.universal_group.AscendingTorus
+import GroupTheory.UniversalGroup.AscendingTorus
 
 namespace OAI
 

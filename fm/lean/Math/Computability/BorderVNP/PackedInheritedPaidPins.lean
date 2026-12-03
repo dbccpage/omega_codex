@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedPaidModel
-import computability.border_vnp.PackedBankPaidInstall
-import computability.border_vnp.PackedInheritedFields
+import Computability.BorderVNP.PackedInheritedPaidModel
+import Computability.BorderVNP.PackedBankPaidInstall
+import Computability.BorderVNP.PackedInheritedFields
 
 /-! # Intrinsic seed-packet pins of each paid site
 

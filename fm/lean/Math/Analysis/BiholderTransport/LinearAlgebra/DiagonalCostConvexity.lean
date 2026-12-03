@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.NormLower
+import Analysis.BiholderTransport.Regularity.NormLower
 
 namespace OAI
 

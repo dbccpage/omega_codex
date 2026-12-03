@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.CharacterSeparationEq
+import Geometry.ComplexTorus.RiemannProjectivity.CharacterSeparationEq
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 
 /-! # Affine Vanishing -/

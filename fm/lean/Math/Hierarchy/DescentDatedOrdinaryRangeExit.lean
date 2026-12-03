@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOrdinaryArgumentExit
-import hierarchy.DescentRangeRegisterFrame
-import hierarchy.DescentDatedRangeRegisters
-import hierarchy.DescentPhysicalDateHistory
+import Hierarchy.DescentDatedOrdinaryArgumentExit
+import Hierarchy.DescentRangeRegisterFrame
+import Hierarchy.DescentDatedRangeRegisters
+import Hierarchy.DescentPhysicalDateHistory
 
 namespace OAI
 /-! The registered range at a real ordinary date reads the operand scan before its two counters. -/

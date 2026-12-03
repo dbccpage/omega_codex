@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionFixedSchedule
-import computability.near_square_root.CRTPositionLayerTable
+import Computability.NearSquareRoot.CRTPositionFixedSchedule
+import Computability.NearSquareRoot.CRTPositionLayerTable
 
 /-! # One native round on three equal chunks
 

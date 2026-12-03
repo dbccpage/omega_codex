@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CoreBounds
-import geometry.prescribed_potential.ParameterSchwartz
+import Geometry.PrescribedPotential.CoreBounds
+import Geometry.PrescribedPotential.ParameterSchwartz
 
 namespace OAI
 

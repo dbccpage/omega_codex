@@ -1,8 +1,8 @@
-import hierarchy.DescentAtomSchedule
-import hierarchy.DescentSeedNativeStartup
-import hierarchy.DescentDatedNodeMetadataSeed
-import hierarchy.DescentSeedNodeChart
-import hierarchy.DescentPrivateHeader
+import Hierarchy.DescentAtomSchedule
+import Hierarchy.DescentSeedNativeStartup
+import Hierarchy.DescentDatedNodeMetadataSeed
+import Hierarchy.DescentSeedNodeChart
+import Hierarchy.DescentPrivateHeader
 
 namespace OAI
 /-! Exact memory after the seed census, private header clear and the two metadata pages. -/

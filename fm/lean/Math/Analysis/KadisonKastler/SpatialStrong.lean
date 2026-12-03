@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SpatialProduct
+import Analysis.KadisonKastler.SpatialProduct
 import Mathlib.Topology.MetricSpace.Equicontinuity
 
 namespace OAI

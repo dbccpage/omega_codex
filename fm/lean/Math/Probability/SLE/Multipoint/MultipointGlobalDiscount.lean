@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointUniformCost
-import probability.sle.multipoint.MultipointIntegratedCost
+import Probability.SLE.Multipoint.MultipointUniformCost
+import Probability.SLE.Multipoint.MultipointIntegratedCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.coordinate_sweeps.Perturbation
+import Probability.CoordinateSweeps.Perturbation
 
 namespace OAI
 

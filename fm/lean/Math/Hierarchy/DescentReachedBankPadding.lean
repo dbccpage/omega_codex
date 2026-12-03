@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalRelayPadding
-import hierarchy.DescentMeasuredTreeAbsent
+import Hierarchy.DescentOriginalRelayPadding
+import Hierarchy.DescentMeasuredTreeAbsent
 
 namespace OAI
 /-! # The empty native gate ordinal of an occupied bank site -/

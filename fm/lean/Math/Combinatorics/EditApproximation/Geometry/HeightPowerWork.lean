@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.IntegerPreprocessing
+import Combinatorics.EditApproximation.Binary.IntegerPreprocessing
 
 namespace OAI
 

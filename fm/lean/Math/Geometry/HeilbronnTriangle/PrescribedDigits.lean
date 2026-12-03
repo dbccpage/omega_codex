@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.DesignatedCoefficient
-import geometry.heilbronn_triangle.DeterminantCoefficients
+import Geometry.HeilbronnTriangle.DesignatedCoefficient
+import Geometry.HeilbronnTriangle.DeterminantCoefficients
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ProductScaleSampling
-import analysis.irrational_rotation.product.ProductScaleConsequences
-import analysis.irrational_rotation.product.ProductScaleConstruction
-import analysis.irrational_rotation.analysis.SeparatedPowers
+import Analysis.IrrationalRotation.Model.ProductScaleSampling
+import Analysis.IrrationalRotation.Product.ProductScaleConsequences
+import Analysis.IrrationalRotation.Product.ProductScaleConstruction
+import Analysis.IrrationalRotation.Analysis.SeparatedPowers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.gaussian_regression.Transfer
-import probability.gaussian_regression.Rotational
+import Probability.GaussianRegression.Transfer
+import Probability.GaussianRegression.Rotational
 
 namespace OAI
 

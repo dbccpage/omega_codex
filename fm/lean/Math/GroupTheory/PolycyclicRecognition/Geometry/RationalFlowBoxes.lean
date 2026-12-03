@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FlowLineLabels
+import GroupTheory.PolycyclicRecognition.Geometry.FlowLineLabels
 import Mathlib.Topology.MetricSpace.Thickening
 import Mathlib.Topology.Instances.Rat
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.CommonIntegerSiteResidual
+import Combinatorics.Progressions.Lattices.CommonIntegerSiteResidual
 
 namespace OAI
 

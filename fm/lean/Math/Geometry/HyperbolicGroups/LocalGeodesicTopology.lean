@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.LocalGeodesicCover
-import geometry.hyperbolic_groups.LocalGeodesicContraction
+import Geometry.HyperbolicGroups.LocalGeodesicCover
+import Geometry.HyperbolicGroups.LocalGeodesicContraction
 
 namespace OAI
 

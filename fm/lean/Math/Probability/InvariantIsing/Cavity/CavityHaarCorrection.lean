@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarBoundedLimit
-import probability.invariant_ising.cavity.CavityGaussianContinuity
+import Probability.InvariantIsing.Cavity.CavityHaarBoundedLimit
+import Probability.InvariantIsing.Cavity.CavityGaussianContinuity
 
 namespace OAI
 

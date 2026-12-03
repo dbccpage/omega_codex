@@ -1,4 +1,4 @@
-import probability.gamma_passage.PathSubpaths
+import Probability.GammaPassage.PathSubpaths
 
 namespace OAI
 

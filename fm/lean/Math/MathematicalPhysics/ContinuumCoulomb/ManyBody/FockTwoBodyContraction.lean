@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.FockOneBodyIntegral
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockOneBodyIntegral
 
 namespace OAI
 

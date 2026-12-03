@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FrequencySmoothing
+import Analysis.KadisonKastler.FrequencySmoothing
 
 namespace OAI
 

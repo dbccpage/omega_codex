@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.ParameterCircleReindex
-import analysis.irrational_rotation.analysis.InfiniteRatioCaps
-import analysis.irrational_rotation.analysis.RationalGraphTrimming
+import Analysis.IrrationalRotation.Rotation.ParameterCircleReindex
+import Analysis.IrrationalRotation.Analysis.InfiniteRatioCaps
+import Analysis.IrrationalRotation.Analysis.RationalGraphTrimming
 
 namespace OAI
 

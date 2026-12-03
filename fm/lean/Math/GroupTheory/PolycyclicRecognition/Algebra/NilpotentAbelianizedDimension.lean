@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentFiniteRankRootCore
-import group_theory.polycyclic_recognition.geometry.NilpotentRootDimension
-import group_theory.polycyclic_recognition.algebra.AbelianNormalFiniteDimension
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentFiniteRankRootCore
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentRootDimension
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianNormalFiniteDimension
 
 namespace OAI
 

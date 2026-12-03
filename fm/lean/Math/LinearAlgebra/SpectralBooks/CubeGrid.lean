@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.BookCAT0
+import LinearAlgebra.SpectralBooks.BookCAT0
 
 /-! # Finite approximations to the doubled coordinate cube
 

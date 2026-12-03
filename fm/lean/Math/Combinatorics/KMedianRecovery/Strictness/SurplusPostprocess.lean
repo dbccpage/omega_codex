@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.RoundingArithmetic
-import combinatorics.k_median_recovery.strictness.SortedDual
-import combinatorics.k_median_recovery.recovery.InitialProject
-import combinatorics.k_median_recovery.geometry.LocalRefineMachine
+import Combinatorics.KMedianRecovery.Geometry.RoundingArithmetic
+import Combinatorics.KMedianRecovery.Strictness.SortedDual
+import Combinatorics.KMedianRecovery.Recovery.InitialProject
+import Combinatorics.KMedianRecovery.Geometry.LocalRefineMachine
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.NormalDiagonal
-import analysis.pde.weak.boundary.weak.Vector
+import Analysis.PDE.Weak.Boundary.NormalDiagonal
+import Analysis.PDE.Weak.Boundary.Weak.Vector
 
 /-! Full normal weak differentiation of the H¹ gradient, from its
 tangential weak derivatives and the elliptic equation. -/

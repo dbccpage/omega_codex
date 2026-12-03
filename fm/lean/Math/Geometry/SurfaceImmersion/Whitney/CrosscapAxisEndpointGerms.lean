@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapAxisFinishGerm
+import Geometry.SurfaceImmersion.Whitney.CrosscapAxisFinishGerm
 
 namespace OAI
 

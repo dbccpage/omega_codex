@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOperandMeasuredRead
+import Hierarchy.DescentDatedOperandMeasuredRead
 
 namespace OAI
 /-! # On arbitrary input words the five native selectors stay inside their physical reservation -/

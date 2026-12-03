@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.SpecialPlaneRotation
-import probability.invariant_ising.spectral.SpectralCountComparison
+import Probability.InvariantIsing.Haar.SpecialPlaneRotation
+import Probability.InvariantIsing.Spectral.SpectralCountComparison
 
 namespace OAI
 

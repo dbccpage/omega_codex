@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkHistory
-import computability.vpvnp.PairNodeArguments
+import Computability.VPVNP.CompressorRecordsShrinkHistory
+import Computability.VPVNP.PairNodeArguments
 
 /-!
 # Private fields for absorbed edges in a shrinking pass

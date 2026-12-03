@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.WellCapRegularity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.WellCapRegularity
 
 namespace OAI
 

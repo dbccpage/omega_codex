@@ -1,4 +1,4 @@
-import analysis.rotation_weights.PhaseWeights
+import Analysis.RotationWeights.PhaseWeights
 
 namespace OAI
 

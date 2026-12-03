@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionPrimeCollisions
-import linear_algebra.finite_fourier.ConvolutionDyadicErrors
+import LinearAlgebra.FiniteFourier.ConvolutionPrimeCollisions
+import LinearAlgebra.FiniteFourier.ConvolutionDyadicErrors
 
 /-! # Large dyadic lists of primes with disjoint odd supports
 

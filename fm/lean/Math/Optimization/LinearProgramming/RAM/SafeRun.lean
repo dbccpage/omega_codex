@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableBase
-import optimization.linear_programming.ram.EvalWeaken
+import Optimization.LinearProgramming.RAM.CallableBase
+import Optimization.LinearProgramming.RAM.EvalWeaken
 
 namespace OAI
 namespace Optimization

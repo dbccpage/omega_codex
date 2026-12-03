@@ -3,9 +3,9 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega
-import algorithms.subexponential_sat.RemovalCharging
-import algorithms.subexponential_sat.BranchTree
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparsePriority
+import Algorithms.SubexponentialSAT.RemovalCharging
+import Algorithms.SubexponentialSAT.BranchTree
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparsePriority
 
 /-! Appendix A, insertion recurrence and the resulting path budgets. -/
 

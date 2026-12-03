@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.IntegralGridInputs
-import linear_algebra.finite_fourier.OpenConvolutionBilinear
+import LinearAlgebra.FiniteFourier.IntegralGridInputs
+import LinearAlgebra.FiniteFourier.OpenConvolutionBilinear
 
 /-! # Change of coefficient ring for open convolution reductions
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalArchiveRowFields
-import three_flat.ram.HistoryNodeDirectoryRow
-import three_flat.diagonal.TickScratchRegion
+import ThreeFlat.Diagonal.PhysicalArchiveRowFields
+import ThreeFlat.RAM.HistoryNodeDirectoryRow
+import ThreeFlat.Diagonal.TickScratchRegion
 
 namespace OAI
 /-! # The registered receiver state read by selected native stage kernels -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ComparisonPolynomialRoom
+import Probability.SKFluctuations.ComparisonPolynomialRoom
 
 namespace OAI
 

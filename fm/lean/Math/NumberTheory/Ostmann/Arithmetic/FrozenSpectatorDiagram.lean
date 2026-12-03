@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkSlotFieldBridge
+import NumberTheory.Ostmann.Arithmetic.BulkSlotFieldBridge
 
 namespace OAI
 

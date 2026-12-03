@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.Group.Subgroup.Ker
-import number_theory.ostmann.construction.ArrangementProducts
+import NumberTheory.Ostmann.Construction.ArrangementProducts
 
 namespace OAI
 

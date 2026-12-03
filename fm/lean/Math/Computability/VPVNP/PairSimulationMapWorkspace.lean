@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapCallSetup
-import computability.vpvnp.PairSimulationNodeFieldSpace
+import Computability.VPVNP.PairSimulationMapCallSetup
+import Computability.VPVNP.PairSimulationNodeFieldSpace
 
 /-!
 # Physical workspace of a selected map call

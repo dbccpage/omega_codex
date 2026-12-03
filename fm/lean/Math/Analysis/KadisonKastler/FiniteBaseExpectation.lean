@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PublishedIndependence
+import Analysis.KadisonKastler.PublishedIndependence
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 namespace OAI

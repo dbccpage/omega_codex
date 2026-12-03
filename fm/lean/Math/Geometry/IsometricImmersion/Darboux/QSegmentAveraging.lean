@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QSegmentMargins
+import Geometry.IsometricImmersion.Darboux.QSegmentMargins
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 import Mathlib.Algebra.BigOperators.Pi
 

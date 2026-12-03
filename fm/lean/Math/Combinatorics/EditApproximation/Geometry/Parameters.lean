@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ParameterSlack
-import combinatorics.edit_approximation.probability.ExactSampling
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.ParameterSlack
+import Combinatorics.EditApproximation.Probability.ExactSampling
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

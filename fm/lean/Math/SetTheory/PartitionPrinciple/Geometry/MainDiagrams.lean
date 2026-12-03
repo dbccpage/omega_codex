@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.AgreementLimits
+import SetTheory.PartitionPrinciple.Transfinite.AgreementLimits
 
 namespace OAI
 

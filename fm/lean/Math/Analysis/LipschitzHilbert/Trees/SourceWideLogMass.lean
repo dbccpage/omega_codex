@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceWeightPointwiseBudget
-import analysis.lipschitz_hilbert.phase.SourcePhaseParameters
+import Analysis.LipschitzHilbert.Trees.SourceWeightPointwiseBudget
+import Analysis.LipschitzHilbert.Phase.SourcePhaseParameters
 
 namespace OAI
 

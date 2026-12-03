@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanSpace
-import representation_theory.weil.unitary_splitting.WeylSynthesis
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanSpace
+import RepresentationTheory.Weil.UnitarySplitting.WeylSynthesis
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 /-! # Weyl Synthesis Analysis -/

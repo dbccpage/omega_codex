@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.OccupiedRadialTree
+import MeasureTheory.Falconer.Radial.OccupiedRadialTree
 
 namespace OAI
 

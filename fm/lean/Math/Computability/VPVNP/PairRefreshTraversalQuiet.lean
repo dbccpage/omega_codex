@@ -1,4 +1,4 @@
-import computability.vpvnp.PairRefreshTraversalAction
+import Computability.VPVNP.PairRefreshTraversalAction
 
 /-! # Choice and external-memory frames of the canonical refresh action
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedProfileNumber
-import hierarchy.DescentPackedLayoutSum
-import hierarchy.DescentPackedLayoutCPU
-import hierarchy.DescentTerminalProfileCodes
-import hierarchy.ProtocolRAMEndpointPrefixCheap
+import Hierarchy.DescentPackedProfileNumber
+import Hierarchy.DescentPackedLayoutSum
+import Hierarchy.DescentPackedLayoutCPU
+import Hierarchy.DescentTerminalProfileCodes
+import Hierarchy.ProtocolRAMEndpointPrefixCheap
 
 namespace OAI
 /-! # One native geometry bit from all the authentic packed matching pages -/

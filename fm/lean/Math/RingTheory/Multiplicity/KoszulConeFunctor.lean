@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.PowerSeriesFlatVariables
+import RingTheory.Multiplicity.PowerSeriesFlatVariables
 
 namespace OAI
 

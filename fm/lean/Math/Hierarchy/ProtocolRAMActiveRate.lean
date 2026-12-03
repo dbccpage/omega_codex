@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMSelectedTape
-import hierarchy.ProtocolRAMCommonCopies
-import hierarchy.ProbePublicRate
+import Hierarchy.ProtocolRAMSelectedTape
+import Hierarchy.ProtocolRAMCommonCopies
+import Hierarchy.ProbePublicRate
 
 namespace OAI
 /-! # Uniform curvature and copy counts for the actually selected ports -/

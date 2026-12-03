@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.LocalPeriodCharts
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizationFactor
-import representation_theory.theta.geometric.AntiholomorphicPotential
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultComparison
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.LocalPeriodCharts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizationFactor
+import RepresentationTheory.Theta.Geometric.AntiholomorphicPotential
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultComparison
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
 
 /-! # Period Lift Displacements -/
 

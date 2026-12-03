@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.StoredArrayCells
-import combinatorics.low_space_subset_sum.representation.RepresentationSortCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredArrayCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSortCells
 
 namespace OAI
 

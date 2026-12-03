@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.DenseRationalLatticeReflections
-import algebraic_geometry.abelian_moduli.reference_family.MatrixFormScaling
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DenseRationalLatticeReflections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.MatrixFormScaling
 
 /-! # Rational Reflection Norm Level -/
 

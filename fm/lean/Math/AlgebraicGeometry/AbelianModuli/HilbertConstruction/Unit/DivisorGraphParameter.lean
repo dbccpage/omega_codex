@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.DivisorParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GraphPowerParameterRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.DivisorParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GraphPowerParameterRestriction
 
 /-! # Divisor Graph Parameter -/
 

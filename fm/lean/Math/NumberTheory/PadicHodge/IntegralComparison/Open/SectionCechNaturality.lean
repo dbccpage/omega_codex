@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalSquare
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalSquare
 import Mathlib.Algebra.Homology.Functor
 import Mathlib.Algebra.Homology.QuasiIso
 

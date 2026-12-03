@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.programs.BranchProgram
-import combinatorics.k_median.programs.FinalSelectionProgram
-import combinatorics.k_median.binary.InstanceParserProgram
+import Combinatorics.KMedian.Programs.BranchProgram
+import Combinatorics.KMedian.Programs.FinalSelectionProgram
+import Combinatorics.KMedian.Binary.InstanceParserProgram
 
 namespace OAI
 

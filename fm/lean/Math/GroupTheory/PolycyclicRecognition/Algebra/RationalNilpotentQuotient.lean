@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RationalCentralLayers
+import GroupTheory.PolycyclicRecognition.Algebra.RationalCentralLayers
 import Mathlib.LinearAlgebra.Pi
 
 namespace OAI

@@ -1,7 +1,7 @@
-import algebraic_geometry.plane_curves.HomogeneousFamilies
-import algebraic_geometry.plane_curves.NormalSpecialization
-import algebraic_geometry.plane_curves.SectionOrder
-import algebraic_geometry.plane_curves.UniversalFamilies
+import AlgebraicGeometry.PlaneCurves.HomogeneousFamilies
+import AlgebraicGeometry.PlaneCurves.NormalSpecialization
+import AlgebraicGeometry.PlaneCurves.SectionOrder
+import AlgebraicGeometry.PlaneCurves.UniversalFamilies
 
 namespace OAI
 

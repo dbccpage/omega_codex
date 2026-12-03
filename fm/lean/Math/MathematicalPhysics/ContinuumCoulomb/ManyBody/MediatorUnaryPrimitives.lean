@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.MediatorListProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorListProgram
 
 namespace OAI
 

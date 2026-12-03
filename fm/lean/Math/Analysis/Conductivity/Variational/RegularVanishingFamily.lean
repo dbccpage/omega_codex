@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.ParametricGlobalCorrection
-import analysis.conductivity.sources.ParametricSymmetricSources
+import Analysis.Conductivity.Variational.ParametricGlobalCorrection
+import Analysis.Conductivity.Sources.ParametricSymmetricSources
 
 namespace OAI
 

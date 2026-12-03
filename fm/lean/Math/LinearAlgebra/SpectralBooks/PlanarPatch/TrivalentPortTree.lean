@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPrune
-import linear_algebra.spectral_books.port_graph.PortTreeCover
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPrune
+import LinearAlgebra.SpectralBooks.PortGraph.PortTreeCover
 
 /-! # Internal port graph of a pruned trivalent tensor tree
 

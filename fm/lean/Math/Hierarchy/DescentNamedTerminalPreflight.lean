@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPreflightBook
-import hierarchy.DescentTerminalPreflightRate
-import hierarchy.DescentNamedPublicWidthRows
-import hierarchy.DescentExteriorPrintedCalendar
+import Hierarchy.DescentTerminalPreflightBook
+import Hierarchy.DescentTerminalPreflightRate
+import Hierarchy.DescentNamedPublicWidthRows
+import Hierarchy.DescentExteriorPrintedCalendar
 
 namespace OAI
 /-! # One branch-independent terminal address program for the selected named compiler -/

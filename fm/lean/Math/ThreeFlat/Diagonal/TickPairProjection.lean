@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickAuxProjection
-import three_flat.ram.TickPairHeader
+import ThreeFlat.Diagonal.TickAuxProjection
+import ThreeFlat.RAM.TickPairHeader
 
 namespace OAI
 /-! # The two contiguous physical halves of one group's pair proposal -/

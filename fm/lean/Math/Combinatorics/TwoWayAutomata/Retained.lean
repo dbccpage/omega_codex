@@ -1,4 +1,4 @@
-import combinatorics.two_way_automata.Amplification
+import Combinatorics.TwoWayAutomata.Amplification
 
 namespace OAI
 

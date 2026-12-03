@@ -1,4 +1,4 @@
-import geometry.relativity.cks.ScaledJetOutput
+import Geometry.Relativity.CKS.ScaledJetOutput
 
 namespace OAI
 

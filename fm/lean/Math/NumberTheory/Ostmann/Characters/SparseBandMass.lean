@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.FavorableMassAlternative
-import number_theory.ostmann.supply.SieveBudgetParameters
+import NumberTheory.Ostmann.Supply.FavorableMassAlternative
+import NumberTheory.Ostmann.Supply.SieveBudgetParameters
 
 namespace OAI
 

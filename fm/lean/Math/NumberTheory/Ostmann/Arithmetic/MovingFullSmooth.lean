@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSmoothPolynomials
-import number_theory.ostmann.arithmetic.MovingFullFourier
+import NumberTheory.Ostmann.Arithmetic.MovingSmoothPolynomials
+import NumberTheory.Ostmann.Arithmetic.MovingFullFourier
 
 namespace OAI
 

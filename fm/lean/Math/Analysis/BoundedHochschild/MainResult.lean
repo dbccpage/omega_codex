@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.Main
+import Analysis.BoundedHochschild.Main
 
 namespace OAI
 

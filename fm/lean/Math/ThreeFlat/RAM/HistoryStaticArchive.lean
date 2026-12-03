@@ -1,6 +1,6 @@
-import three_flat.diagonal.ConstantKernelLUT
-import three_flat.ram.HistoryCompiledRows
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.ConstantKernelLUT
+import ThreeFlat.RAM.HistoryCompiledRows
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Read-only packed descriptor pages for the finitely many base LUTs

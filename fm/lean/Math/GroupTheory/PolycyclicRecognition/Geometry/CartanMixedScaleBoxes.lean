@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanOrdinaryBoxCover
-import group_theory.polycyclic_recognition.analysis.MixedScaleBasisBound
+import GroupTheory.PolycyclicRecognition.Geometry.CartanOrdinaryBoxCover
+import GroupTheory.PolycyclicRecognition.Analysis.MixedScaleBasisBound
 
 namespace OAI
 

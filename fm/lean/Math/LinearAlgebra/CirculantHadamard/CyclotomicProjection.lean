@@ -1,7 +1,7 @@
-import linear_algebra.circulant_hadamard.CyclicPolynomial
-import linear_algebra.circulant_hadamard.CyclicProjectionPolynomial
-import linear_algebra.circulant_hadamard.CyclicEvaluationAt
-import linear_algebra.circulant_hadamard.CyclotomicRemainder
+import LinearAlgebra.CirculantHadamard.CyclicPolynomial
+import LinearAlgebra.CirculantHadamard.CyclicProjectionPolynomial
+import LinearAlgebra.CirculantHadamard.CyclicEvaluationAt
+import LinearAlgebra.CirculantHadamard.CyclotomicRemainder
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 namespace OAI

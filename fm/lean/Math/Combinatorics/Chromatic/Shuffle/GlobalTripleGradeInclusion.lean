@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SignedCoproductGridGrade
-import combinatorics.chromatic.shuffle.UnitalCoproductCoassociative
+import Combinatorics.Chromatic.Shuffle.SignedCoproductGridGrade
+import Combinatorics.Chromatic.Shuffle.UnitalCoproductCoassociative
 
 namespace OAI
 

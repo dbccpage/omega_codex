@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallHeader
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.compression.ServiceAddressPlan
+import Optimization.LinearProgramming.RAM.CallHeader
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.Compression.ServiceAddressPlan
 
 /-! Set the four numerical parameter words and the odd physical source cursor. -/
 

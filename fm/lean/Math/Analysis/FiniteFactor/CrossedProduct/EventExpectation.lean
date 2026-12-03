@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.TruncatedBound
+import Analysis.FiniteFactor.CrossedProduct.TruncatedBound
 
 namespace OAI
 

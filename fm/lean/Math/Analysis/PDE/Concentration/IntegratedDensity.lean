@@ -1,5 +1,5 @@
-import analysis.pde.concentration.packet.L2
-import analysis.pde.concentration.SmoothingMass
+import Analysis.PDE.Concentration.Packet.L2
+import Analysis.PDE.Concentration.SmoothingMass
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

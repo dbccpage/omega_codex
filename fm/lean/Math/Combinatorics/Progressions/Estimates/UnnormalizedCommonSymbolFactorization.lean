@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.CommonInitialBudget
-import combinatorics.progressions.dynamics.CommonTerminalBudget
-import combinatorics.progressions.dynamics.TerminalCompositionBudget
-import combinatorics.progressions.estimates.TerminalControlledFactorization
-import combinatorics.progressions.geometry.FullFastCoefficientCoordinates
+import Combinatorics.Progressions.Dynamics.CommonInitialBudget
+import Combinatorics.Progressions.Dynamics.CommonTerminalBudget
+import Combinatorics.Progressions.Dynamics.TerminalCompositionBudget
+import Combinatorics.Progressions.Estimates.TerminalControlledFactorization
+import Combinatorics.Progressions.Geometry.FullFastCoefficientCoordinates
 
 namespace OAI
 

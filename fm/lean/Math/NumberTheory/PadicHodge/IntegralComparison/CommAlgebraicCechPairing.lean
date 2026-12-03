@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.AugmentationCohomology
-import number_theory.padic_hodge.integral_comparison.cosimplicial.ModuleCup
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChange
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.AugmentationCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.ModuleCup
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChange
 
 /-! # Comm Algebraic Cech Pairing -/
 

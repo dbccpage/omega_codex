@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.projection.IncidenceOperator
-import combinatorics.k_median.projection.Rounding
-import combinatorics.k_median.projection.Repeat
+import Combinatorics.KMedian.Projection.IncidenceOperator
+import Combinatorics.KMedian.Projection.Rounding
+import Combinatorics.KMedian.Projection.Repeat
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentDonorSiteOrder
-import hierarchy.DescentOldHostBall
-import hierarchy.DescentCableDonorNames
-import hierarchy.DescentColoredHost
-import hierarchy.DescentStageEdgeReceipt
-import hierarchy.DescentHubDirectory
+import Hierarchy.DescentDonorSiteOrder
+import Hierarchy.DescentOldHostBall
+import Hierarchy.DescentCableDonorNames
+import Hierarchy.DescentColoredHost
+import Hierarchy.DescentStageEdgeReceipt
+import Hierarchy.DescentHubDirectory
 
 namespace OAI
 /-! # Bounded real donors of ordinary normalized cable children -/

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TailBounds
-import number_theory.totient_asymptotic.Arithmetic
+import NumberTheory.TotientAsymptotic.TailBounds
+import NumberTheory.TotientAsymptotic.Arithmetic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.FiniteOrbitSubspace
-import analysis.kadison_similarity.similarity.KirchbergUniformBound
+import Analysis.KadisonSimilarity.Representation.FiniteOrbitSubspace
+import Analysis.KadisonSimilarity.Similarity.KirchbergUniformBound
 
 namespace OAI
 

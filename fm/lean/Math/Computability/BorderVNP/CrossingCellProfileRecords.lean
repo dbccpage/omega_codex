@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingCellProfile
-import computability.border_vnp.CellSparseSemantics
+import Computability.BorderVNP.CrossingCellProfile
+import Computability.BorderVNP.CellSparseSemantics
 
 /-!
 # Sparse records for the profile origin and its terminals

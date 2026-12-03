@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PhysicalSobolevLipschitzCover
+import Analysis.CircleDomains.Sobolev.PhysicalSobolevLipschitzCover
 
 namespace OAI
 

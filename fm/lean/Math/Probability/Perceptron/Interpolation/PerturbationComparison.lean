@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.CouplingDerivative
-import probability.perceptron.sphere.CoordinateBoxBound
+import Probability.Perceptron.Variational.CouplingDerivative
+import Probability.Perceptron.Sphere.CoordinateBoxBound
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MetricDefinitions
-import analysis.biholder_transport.calculus.SecondTaylorComposition
-import analysis.biholder_transport.coordinates.ChartLipschitz
+import Analysis.BiholderTransport.Regularity.MetricDefinitions
+import Analysis.BiholderTransport.Calculus.SecondTaylorComposition
+import Analysis.BiholderTransport.Coordinates.ChartLipschitz
 
 namespace OAI
 

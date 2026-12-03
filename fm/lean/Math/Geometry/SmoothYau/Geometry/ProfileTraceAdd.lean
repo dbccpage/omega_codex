@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.estimates.RadialLeadingTrace
-import geometry.smooth_yau.estimates.RadialTraceAbsorption
-import geometry.smooth_yau.estimates.RadialTransitionPositive
-import geometry.smooth_yau.limits.CompactFullProfileMargin
+import Geometry.SmoothYau.Estimates.RadialLeadingTrace
+import Geometry.SmoothYau.Estimates.RadialTraceAbsorption
+import Geometry.SmoothYau.Estimates.RadialTransitionPositive
+import Geometry.SmoothYau.Limits.CompactFullProfileMargin
 
 namespace OAI
 

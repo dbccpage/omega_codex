@@ -1,4 +1,4 @@
-import analysis.hard_sphere.CondensationDefinitions
+import Analysis.HardSphere.CondensationDefinitions
 
 namespace OAI
 

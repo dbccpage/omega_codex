@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexProjections
-import algebraic_topology.de_rham.comparison.DoubleComplexRows
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexProjections
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexRows
 
 /-! # Double Complex Support -/
 

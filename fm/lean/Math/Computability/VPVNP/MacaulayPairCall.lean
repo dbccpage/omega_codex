@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayPairPower
+import Computability.VPVNP.MacaulayPairPower
 
 /-! # Physical Macaulay entry arms with restored scratch banks
 

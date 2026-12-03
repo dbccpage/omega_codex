@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.PolynomialJets
+import RepresentationTheory.RestrictedTilting.PolynomialJets
 
 namespace OAI
 

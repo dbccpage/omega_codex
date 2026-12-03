@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalTransport
-import geometry.prescribed_potential.IntegerBounds
-import geometry.prescribed_potential.PatchCutoffs
+import Geometry.PrescribedPotential.GlobalTransport
+import Geometry.PrescribedPotential.IntegerBounds
+import Geometry.PrescribedPotential.PatchCutoffs
 
 namespace OAI
 

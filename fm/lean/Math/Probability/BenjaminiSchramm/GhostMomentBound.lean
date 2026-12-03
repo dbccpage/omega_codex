@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.GhostCluster
+import Probability.BenjaminiSchramm.GhostCluster
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.LaurentLinearNaturality
-import combinatorics.chromatic.shuffle.ShuffleProjection
-import combinatorics.chromatic.shuffle.FourColumns
+import Combinatorics.Chromatic.Walls.LaurentLinearNaturality
+import Combinatorics.Chromatic.Shuffle.ShuffleProjection
+import Combinatorics.Chromatic.Shuffle.FourColumns
 
 namespace OAI
 

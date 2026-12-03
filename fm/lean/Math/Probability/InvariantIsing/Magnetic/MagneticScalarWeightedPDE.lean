@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticHeatWeighted
-import probability.invariant_ising.magnetic.MagneticScalarSlabEndpoint
-import probability.invariant_ising.magnetic.MagneticScalarFourJet
+import Probability.InvariantIsing.Magnetic.MagneticHeatWeighted
+import Probability.InvariantIsing.Magnetic.MagneticScalarSlabEndpoint
+import Probability.InvariantIsing.Magnetic.MagneticScalarFourJet
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.log_concave.sampling.MeanMaterialVector
-import probability.log_concave.numerics.LogMeshLength
-import probability.log_concave.sampling.Jet
-import probability.log_concave.numerics.BasisDerivative
+import Probability.LogConcave.Sampling.MeanMaterialVector
+import Probability.LogConcave.Numerics.LogMeshLength
+import Probability.LogConcave.Sampling.Jet
+import Probability.LogConcave.Numerics.BasisDerivative
 
 namespace OAI
 

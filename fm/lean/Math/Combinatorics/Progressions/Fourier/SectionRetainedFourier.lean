@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.AnchoredCubeCongruenceRemoval
-import combinatorics.progressions.fourier.AnchoredCoefficientFourierNormalization
-import combinatorics.progressions.fourier.SectionPolynomialCharacter
-import combinatorics.progressions.lattices.AffineCoveredSiteValues
-import combinatorics.progressions.linear.FixedKernelGeometricCover
+import Combinatorics.Progressions.Estimates.AnchoredCubeCongruenceRemoval
+import Combinatorics.Progressions.Fourier.AnchoredCoefficientFourierNormalization
+import Combinatorics.Progressions.Fourier.SectionPolynomialCharacter
+import Combinatorics.Progressions.Lattices.AffineCoveredSiteValues
+import Combinatorics.Progressions.Linear.FixedKernelGeometricCover
 
 namespace OAI
 

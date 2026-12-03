@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.InjectiveFlasque
-import analysis.differential_forms.manifold.DeRhamResolution
-import algebraic_geometry.comparison.betti.analytic.De
+import AlgebraicGeometry.Comparison.Betti.InjectiveFlasque
+import Analysis.DifferentialForms.Manifold.DeRhamResolution
+import AlgebraicGeometry.Comparison.Betti.Analytic.De
 
 /-! # Constant Sheaf Sections -/
 

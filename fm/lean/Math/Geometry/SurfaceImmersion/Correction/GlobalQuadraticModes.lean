@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.MetricChartReconstruction
-import geometry.surface_immersion.correction.GlobalModeDifferential
-import geometry.surface_immersion.correction.QuadratureMean
+import Geometry.SurfaceImmersion.Atlas.MetricChartReconstruction
+import Geometry.SurfaceImmersion.Correction.GlobalModeDifferential
+import Geometry.SurfaceImmersion.Correction.QuadratureMean
 
 namespace OAI
 

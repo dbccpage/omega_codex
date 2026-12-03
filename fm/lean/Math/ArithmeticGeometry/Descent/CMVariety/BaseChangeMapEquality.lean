@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.FiniteCoefficientEqualities
+import ArithmeticGeometry.Descent.CMVariety.FiniteCoefficientEqualities
 
 /-! # Base Change Map Equality -/
 

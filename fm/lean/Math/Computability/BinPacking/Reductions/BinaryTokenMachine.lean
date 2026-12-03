@@ -1,7 +1,7 @@
 import Mathlib.Data.Nat.Size
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.reductions.BinaryNameCompare
+import Computability.BinPacking.Reductions.BinaryNameCompare
 
 namespace OAI
 

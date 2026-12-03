@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FieldCharacterTransport
-import representation_theory.theta.adelic.RealFieldWeilConstant
+import RepresentationTheory.Theta.Adelic.FieldCharacterTransport
+import RepresentationTheory.Theta.Adelic.RealFieldWeilConstant
 
 /-! # Field Normalizing Scalars -/
 

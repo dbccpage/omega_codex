@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ContinuousRunningMaximum
-import analysis.circle_domains.topology.LooplessPath
+import Analysis.CircleDomains.Selection.ContinuousRunningMaximum
+import Analysis.CircleDomains.Topology.LooplessPath
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 namespace OAI

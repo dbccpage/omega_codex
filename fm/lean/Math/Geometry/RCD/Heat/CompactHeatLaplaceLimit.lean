@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CanonicalRowLogLimit
-import geometry.rcd.heat.CompactHeatDualLimit
-import geometry.rcd.heat.WeightedLaplaceLimit
+import Geometry.RCD.Heat.CanonicalRowLogLimit
+import Geometry.RCD.Heat.CompactHeatDualLimit
+import Geometry.RCD.Heat.WeightedLaplaceLimit
 
 namespace OAI
 

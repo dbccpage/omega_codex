@@ -1,4 +1,4 @@
-import analysis.rotation_weights.CrossingEstimates
+import Analysis.RotationWeights.CrossingEstimates
 
 namespace OAI
 

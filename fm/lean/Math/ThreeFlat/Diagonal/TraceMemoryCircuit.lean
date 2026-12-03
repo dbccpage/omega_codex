@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceSortTerminal
-import three_flat.diagonal.TraceSlotValid
-import three_flat.diagonal.TraceSortFieldMap
-import three_flat.diagonal.TraceSortReplay
+import ThreeFlat.Diagonal.TraceSortTerminal
+import ThreeFlat.Diagonal.TraceSlotValid
+import ThreeFlat.Diagonal.TraceSortFieldMap
+import ThreeFlat.Diagonal.TraceSortReplay
 import Mathlib.Data.Nat.Choose.Bounds
 
 namespace OAI

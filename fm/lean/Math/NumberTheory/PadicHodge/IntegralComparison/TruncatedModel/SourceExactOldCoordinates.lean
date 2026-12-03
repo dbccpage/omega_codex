@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicSourceOldCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicSourceIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicSourceOldCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicSourceIsoCoordinates
 
 /-! # Source Exact Old Coordinates -/
 

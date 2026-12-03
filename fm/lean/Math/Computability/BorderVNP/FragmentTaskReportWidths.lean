@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepReportAllocation
-import computability.border_vnp.RoutingISASignedTaskArena
+import Computability.BorderVNP.RoutingISASignedPrepReportAllocation
+import Computability.BorderVNP.RoutingISASignedTaskArena
 
 /-! # Typed task-source extents in the actual returned report memory -/
 

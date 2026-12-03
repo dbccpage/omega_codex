@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarPlaneFrame
+import Probability.InvariantIsing.Haar.HaarPlaneFrame
 
 namespace OAI
 

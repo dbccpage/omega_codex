@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFactorPrefixLoop
-import algorithms.subexponential_sat.SubexpFactorPrefixGrouping
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFactorPrefixLoop
+import Algorithms.SubexponentialSAT.SubexpFactorPrefixGrouping
 
 namespace OAI.Algorithms
 

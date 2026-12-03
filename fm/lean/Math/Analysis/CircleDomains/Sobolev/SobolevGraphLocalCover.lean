@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.LocalGraphCapacity
-import analysis.circle_domains.selection.CountableGraphCover
-import analysis.circle_domains.sobolev.SobolevGraphEnergy
+import Analysis.CircleDomains.Modulus.LocalGraphCapacity
+import Analysis.CircleDomains.Selection.CountableGraphCover
+import Analysis.CircleDomains.Sobolev.SobolevGraphEnergy
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerResolventDavies
-import geometry.weak_hessian.local_bounds.AbsGammaLipschitz
-import geometry.weak_hessian.local_bounds.WeightedPairing
-import geometry.weak_hessian.sobolev.QuadraticGradient
+import Geometry.WeakHessian.HeatFlow.CheegerResolventDavies
+import Geometry.WeakHessian.LocalBounds.AbsGammaLipschitz
+import Geometry.WeakHessian.LocalBounds.WeightedPairing
+import Geometry.WeakHessian.Sobolev.QuadraticGradient
 
 namespace OAI
 

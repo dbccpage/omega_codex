@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FaithfulRepresentation
-import analysis.factor_generation.Bicommutant
+import Analysis.KadisonKastler.FaithfulRepresentation
+import Analysis.FactorGeneration.Bicommutant
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 
 namespace OAI

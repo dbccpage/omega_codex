@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszWindowPairCount
-import number_theory.two_point.halasz.HalaszFrequencyBox
+import NumberTheory.TwoPoint.Halasz.HalaszWindowPairCount
+import NumberTheory.TwoPoint.Halasz.HalaszFrequencyBox
 
 namespace OAI
 

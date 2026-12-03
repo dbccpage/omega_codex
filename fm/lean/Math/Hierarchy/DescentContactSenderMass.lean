@@ -1,4 +1,4 @@
-import hierarchy.DescentContactSenderPrice
+import Hierarchy.DescentContactSenderPrice
 
 namespace OAI
 /-! # One shared count table for all directed contact sockets on the old high-block raster -/

@@ -1,4 +1,4 @@
-import probability.sle.geometry.FrontSuccessMeasurability
+import Probability.SLE.Geometry.FrontSuccessMeasurability
 
 namespace OAI
 

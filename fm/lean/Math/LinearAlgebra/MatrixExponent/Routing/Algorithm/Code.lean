@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.transport.System
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Transport.System
 
 section
 /-!

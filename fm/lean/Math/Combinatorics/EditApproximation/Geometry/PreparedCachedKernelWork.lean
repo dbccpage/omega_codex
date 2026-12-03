@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.PreparedKernelPolynomial
+import Combinatorics.EditApproximation.Geometry.PreparedKernelPolynomial
 
 namespace OAI
 
