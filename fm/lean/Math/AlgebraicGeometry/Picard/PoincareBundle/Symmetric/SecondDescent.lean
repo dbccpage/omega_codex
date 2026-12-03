@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.FirstBiextensionDescent
+import AlgebraicGeometry.Picard.PoincareBundle.FirstBiextensionDescent
 import Mathlib.CategoryTheory.Monoidal.Braided.Basic
 
 /-! # Second Descent -/

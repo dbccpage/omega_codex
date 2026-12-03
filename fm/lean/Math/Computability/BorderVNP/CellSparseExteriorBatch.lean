@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExteriorNative
-import computability.border_vnp.CellSparseExteriorDriver
-import computability.border_vnp.RoutingISATypedBatchEntry
+import Computability.BorderVNP.CellSparseExteriorNative
+import Computability.BorderVNP.CellSparseExteriorDriver
+import Computability.BorderVNP.RoutingISATypedBatchEntry
 
 /-! # Replacing the live external pointer in the seven-word typed call rows
 

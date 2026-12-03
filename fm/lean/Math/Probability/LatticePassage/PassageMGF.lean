@@ -1,5 +1,5 @@
-import probability.lattice_passage.PassageVariance
-import probability.lattice_passage.ExponentialEnergy
+import Probability.LatticePassage.PassageVariance
+import Probability.LatticePassage.ExponentialEnergy
 import Mathlib.Probability.Moments.MGFAnalytic
 
 namespace OAI

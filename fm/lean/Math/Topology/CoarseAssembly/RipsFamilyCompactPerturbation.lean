@@ -1,5 +1,5 @@
-import topology.coarse_assembly.PartitionCompactPerturbation
-import topology.coarse_assembly.SeparatedFamilyPerturbation
+import Topology.CoarseAssembly.PartitionCompactPerturbation
+import Topology.CoarseAssembly.SeparatedFamilyPerturbation
 
 namespace OAI
 

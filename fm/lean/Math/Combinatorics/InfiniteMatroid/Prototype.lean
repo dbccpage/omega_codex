@@ -1,4 +1,4 @@
-import combinatorics.infinite_matroid.Separation
+import Combinatorics.InfiniteMatroid.Separation
 
 namespace OAI
 

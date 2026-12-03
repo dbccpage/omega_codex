@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalWriterPostRequest
+import Computability.BorderVNP.DiagonalWriterPostRequest
 
 /-! # Recover the native post-call charge across the installed layout equality -/
 

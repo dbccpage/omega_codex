@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SeparatedLabelExtension
-import combinatorics.progressions.fourier.ParametricQuarterTorusExtension
+import Combinatorics.Progressions.Estimates.SeparatedLabelExtension
+import Combinatorics.Progressions.Fourier.ParametricQuarterTorusExtension
 
 namespace OAI
 

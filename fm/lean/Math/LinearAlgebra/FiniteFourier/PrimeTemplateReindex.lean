@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeTemplate
+import LinearAlgebra.FiniteFourier.PrimeTemplate
 
 /-! # Wiring prime Fourier templates -/
 

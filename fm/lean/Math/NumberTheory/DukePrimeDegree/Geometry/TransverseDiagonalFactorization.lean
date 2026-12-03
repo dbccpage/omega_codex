@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.TransverseDiagonalData
+import NumberTheory.DukePrimeDegree.Geometry.TransverseDiagonalData
 
 namespace OAI
 

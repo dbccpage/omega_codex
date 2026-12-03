@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.Analytic
-import analysis.irrational_rotation.analysis.CountableFiberAtoms
+import Analysis.IrrationalRotation.Model.Analytic
+import Analysis.IrrationalRotation.Analysis.CountableFiberAtoms
 
 namespace OAI
 

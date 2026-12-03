@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.PrimeProductBound
+import NumberTheory.EgyptianFractions.PrimeProductBound
 
 namespace OAI
 open scoped BigOperators

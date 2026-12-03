@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.TotientSummability
-import number_theory.joint_dickman.probability.RamanujanResidueFactor
+import NumberTheory.JointDickman.Arithmetic.TotientSummability
+import NumberTheory.JointDickman.Probability.RamanujanResidueFactor
 import Mathlib.NumberTheory.EulerProduct.Basic
 import Mathlib.Topology.Algebra.InfiniteSum.Order
 

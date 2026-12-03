@@ -1,5 +1,5 @@
-import topology.coarse_assembly.BlockOperators
-import topology.coarse_assembly.RoeRows
+import Topology.CoarseAssembly.BlockOperators
+import Topology.CoarseAssembly.RoeRows
 import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 
 namespace OAI

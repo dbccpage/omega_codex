@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.IntegerSpectralSpan
-import number_theory.arithmetic_groups.lattices.EigenbasisMatrixSpectral
+import NumberTheory.Quaternion.Arithmetic.IntegerSpectralSpan
+import NumberTheory.ArithmeticGroups.Lattices.EigenbasisMatrixSpectral
 
 /-! # Spectral Matrix Span -/
 

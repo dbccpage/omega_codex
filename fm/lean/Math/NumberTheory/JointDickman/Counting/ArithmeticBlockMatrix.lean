@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.BlockMatrixIndices
-import number_theory.joint_dickman.counting.SamplingTransfer
+import NumberTheory.JointDickman.Counting.BlockMatrixIndices
+import NumberTheory.JointDickman.Counting.SamplingTransfer
 
 namespace OAI
 

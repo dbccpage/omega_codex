@@ -1,7 +1,7 @@
-import computability.vpvnp.IteratedCompression
-import computability.vpvnp.ShrinkProcedureWitness
-import computability.vpvnp.RefreshProcedureWitness
-import computability.vpvnp.CursorStateCount
+import Computability.VPVNP.IteratedCompression
+import Computability.VPVNP.ShrinkProcedureWitness
+import Computability.VPVNP.RefreshProcedureWitness
+import Computability.VPVNP.CursorStateCount
 
 /-!
 # Monomial paths in the iterated compression of the RAM network

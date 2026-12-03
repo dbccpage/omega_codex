@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PrivateProducts
+import LinearAlgebra.SpectralBooks.PrivateProducts
 
 /-! # Recognizing the private tensors in a doubled-grid selection
 

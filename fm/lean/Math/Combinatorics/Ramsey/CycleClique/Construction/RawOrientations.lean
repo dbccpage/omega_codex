@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.RawReverse
+import Combinatorics.Ramsey.CycleClique.Construction.RawReverse
 
 namespace OAI
 

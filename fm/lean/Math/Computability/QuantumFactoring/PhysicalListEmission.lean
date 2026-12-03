@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.TensorEmission
-import computability.quantum_factoring.CompletionPreparationEmission
-import computability.quantum_factoring.ListSamplerEmission
+import Computability.QuantumFactoring.TensorEmission
+import Computability.QuantumFactoring.CompletionPreparationEmission
+import Computability.QuantumFactoring.ListSamplerEmission
 
 namespace OAI
 

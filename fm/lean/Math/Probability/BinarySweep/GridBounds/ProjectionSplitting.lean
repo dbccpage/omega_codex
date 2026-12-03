@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.matrix_bounds.SchattenTriangle
+import Probability.BinarySweep.MatrixBounds.SchattenTriangle
 
 namespace OAI
 

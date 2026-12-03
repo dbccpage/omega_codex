@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.GluingComparison
-import algebraic_geometry.picard.poincare_bundle.GluingTransport
+import AlgebraicGeometry.Picard.PoincareBundle.GluingComparison
+import AlgebraicGeometry.Picard.PoincareBundle.GluingTransport
 
 /-! # Gluing Pullback -/
 

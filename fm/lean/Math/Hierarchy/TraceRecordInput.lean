@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistogramRegister
-import three_flat.ram.PackWordBoot
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.Diagonal.HistogramRegister
+import ThreeFlat.RAM.PackWordBoot
+import ThreeFlat.RAM.PhysicalProcedure
 
 namespace OAI
 /-! # Mounting the history prefix for all subsequent physical stages

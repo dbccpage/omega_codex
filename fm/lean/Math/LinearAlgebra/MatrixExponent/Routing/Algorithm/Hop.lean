@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.routing.algorithm.Padding
-import linear_algebra.matrix_exponent.routing.control.Compatible
-import linear_algebra.matrix_exponent.protocol.ReplayRel
-import linear_algebra.matrix_exponent.protocol.Wired
-import linear_algebra.matrix_exponent.routing.algorithm.Computability
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Padding
+import LinearAlgebra.MatrixExponent.Routing.Control.Compatible
+import LinearAlgebra.MatrixExponent.Protocol.ReplayRel
+import LinearAlgebra.MatrixExponent.Protocol.Wired
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
 
 /-!
 # Agreement of branch kernels for arbitrary actions

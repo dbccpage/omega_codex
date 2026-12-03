@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.NormalFamilyCanonicalSmallBall
-import geometry.smooth_yau.geometry.UniformPhysicalWavesCoordinates
+import Geometry.SmoothYau.Estimates.NormalFamilyCanonicalSmallBall
+import Geometry.SmoothYau.Geometry.UniformPhysicalWavesCoordinates
 
 namespace OAI
 

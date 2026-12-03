@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingOuterJointComparison
+import NumberTheory.Ostmann.Arithmetic.MovingOuterJointComparison
 
 namespace OAI
 

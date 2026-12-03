@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.HomogeneousEntirePolynomial
-import algebraic_geometry.comparison.betti.NegativeCoefficientVanishing
+import AlgebraicGeometry.Comparison.Betti.HomogeneousEntirePolynomial
+import AlgebraicGeometry.Comparison.Betti.NegativeCoefficientVanishing
 
 /-! # Coefficient Polynomials -/
 

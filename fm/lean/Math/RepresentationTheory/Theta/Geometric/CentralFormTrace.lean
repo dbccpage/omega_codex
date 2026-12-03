@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.GraphFormTrace
-import representation_theory.theta.geometric.rational.FormsPullback
+import RepresentationTheory.Theta.Geometric.GraphFormTrace
+import RepresentationTheory.Theta.Geometric.Rational.FormsPullback
 
 /-! # Central Form Trace -/
 

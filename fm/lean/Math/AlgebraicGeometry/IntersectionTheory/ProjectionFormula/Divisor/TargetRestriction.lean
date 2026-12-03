@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.ProductRestriction
-import algebraic_geometry.intersection_theory.projection_formula.clopen.SmoothTarget
-import algebraic_geometry.intersection_theory.projection_formula.SourceGraphRestriction
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Chow
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.SmoothTarget
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SourceGraphRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Chow
 
 /-! # Target Restriction -/
 

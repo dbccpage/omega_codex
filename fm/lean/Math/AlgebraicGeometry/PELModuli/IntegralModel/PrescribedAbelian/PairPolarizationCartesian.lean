@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairCover
-import algebraic_geometry.pel_moduli.integral_model.integral.PolarizationRelation
-import algebraic_geometry.pel_moduli.integral_model.family.QuotientOf
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.PolarizationRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.QuotientOf
 
 /-! # Pair Polarization Cartesian -/
 

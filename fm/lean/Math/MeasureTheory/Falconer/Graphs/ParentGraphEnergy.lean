@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.ParentBinFamily
-import measure_theory.falconer.graphs.DistanceGraphCross
-import measure_theory.falconer.shells.OriginalShellIntegral
+import MeasureTheory.Falconer.Recursion.ParentBinFamily
+import MeasureTheory.Falconer.Graphs.DistanceGraphCross
+import MeasureTheory.Falconer.Shells.OriginalShellIntegral
 
 namespace OAI
 

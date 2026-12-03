@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.CriticalEndpointProfiles
-import probability.benjamini_schramm.FullspaceFractionalRecurrence
+import Probability.BenjaminiSchramm.CriticalEndpointProfiles
+import Probability.BenjaminiSchramm.FullspaceFractionalRecurrence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import geometry.nodal_sets.elliptic.CorrugationWellChoice
+import Geometry.NodalSets.Elliptic.CorrugationWellChoice
 
 namespace OAI
 

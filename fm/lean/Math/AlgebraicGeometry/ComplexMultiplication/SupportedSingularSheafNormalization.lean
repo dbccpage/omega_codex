@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.OpenSupportedCohomologyNormalization
-import algebraic_topology.support.SingularCohomologySheafComparison
+import AlgebraicGeometry.ComplexMultiplication.OpenSupportedCohomologyNormalization
+import AlgebraicTopology.Support.SingularCohomologySheafComparison
 
 /-! # Supported Singular Sheaf Normalization -/
 

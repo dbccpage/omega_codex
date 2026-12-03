@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.PrimeProductDetector
-import number_theory.cubic_moment.decomposition.DistinguishedNoStop
+import NumberTheory.CubicMoment.Decomposition.PrimeProductDetector
+import NumberTheory.CubicMoment.Decomposition.DistinguishedNoStop
 
 namespace OAI
 

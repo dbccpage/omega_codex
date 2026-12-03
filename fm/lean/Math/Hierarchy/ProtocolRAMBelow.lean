@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Agreement below a public address cutoff for native finite scans -/

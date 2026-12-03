@@ -1,6 +1,6 @@
-import combinatorics.gotsman_linial.PolynomialDegree
-import combinatorics.gotsman_linial.CoordinateMultipliers
-import combinatorics.gotsman_linial.Walsh
+import Combinatorics.GotsmanLinial.PolynomialDegree
+import Combinatorics.GotsmanLinial.CoordinateMultipliers
+import Combinatorics.GotsmanLinial.Walsh
 
 namespace OAI
 

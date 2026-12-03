@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetDateOutput
-import hierarchy.DescentRetainedTargetPlacementRead
+import Hierarchy.DescentPhysicalResetDateOutput
+import Hierarchy.DescentRetainedTargetPlacementRead
 
 namespace OAI
 /-! # Actual retained roles, paid cells, span digits and birth guards are addressable -/

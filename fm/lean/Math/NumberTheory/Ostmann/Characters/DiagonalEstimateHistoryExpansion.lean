@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateMass
-import number_theory.ostmann.characters.DiagonalEstimateRootPairs
+import NumberTheory.Ostmann.Characters.DiagonalEstimateMass
+import NumberTheory.Ostmann.Characters.DiagonalEstimateRootPairs
 
 namespace OAI
 

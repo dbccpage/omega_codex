@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.ConvolutionPacketSpectrum
+import Analysis.LipschitzHilbert.Packets.ConvolutionPacketSpectrum
 
 namespace OAI
 

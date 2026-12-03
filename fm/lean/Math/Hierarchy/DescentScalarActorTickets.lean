@@ -1,6 +1,6 @@
-import hierarchy.DescentScalarVenueMask
-import hierarchy.DescentPackedActorHeadRAM
-import hierarchy.DescentPackedActorPath
+import Hierarchy.DescentScalarVenueMask
+import Hierarchy.DescentPackedActorHeadRAM
+import Hierarchy.DescentPackedActorPath
 
 namespace OAI
 /-! # Read old and six-party scalar venue tickets from the actual owner register -/

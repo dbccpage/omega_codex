@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimePartition
-import number_theory.cubic_moment.estimates.OverlapScale
-import number_theory.cubic_moment.estimates.FixedScalePowers
+import NumberTheory.CubicMoment.Estimates.SemiprimePartition
+import NumberTheory.CubicMoment.Estimates.OverlapScale
+import NumberTheory.CubicMoment.Estimates.FixedScalePowers
 
 namespace OAI
 

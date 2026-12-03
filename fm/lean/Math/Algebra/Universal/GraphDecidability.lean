@@ -1,4 +1,4 @@
-import algebra.universal.GraphCriterion
+import Algebra.Universal.GraphCriterion
 import Mathlib.Data.Fintype.Powerset
 
 namespace OAI

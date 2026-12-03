@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.probability.IntegralForcedHits
-import combinatorics.ramsey_five.decoding.RichCentersCard
-import combinatorics.ramsey_five.geometry.MomentCutoffPolynomialTail
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Probability.IntegralForcedHits
+import Combinatorics.RamseyFive.Decoding.RichCentersCard
+import Combinatorics.RamseyFive.Geometry.MomentCutoffPolynomialTail
 
 namespace OAI
 

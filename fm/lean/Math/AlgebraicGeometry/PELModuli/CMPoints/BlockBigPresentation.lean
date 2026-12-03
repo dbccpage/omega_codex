@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.HeightUniqueness
-import algebraic_geometry.pel_moduli.cm_points.IntegralBlockRank
+import AlgebraicGeometry.PELModuli.CMPoints.HeightUniqueness
+import AlgebraicGeometry.PELModuli.CMPoints.IntegralBlockRank
 
 /-! # Block Big Presentation -/
 

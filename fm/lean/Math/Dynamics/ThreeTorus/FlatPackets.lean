@@ -1,6 +1,6 @@
-import dynamics.three_torus.PacketAlgebra
-import dynamics.three_torus.SymmetricPackets
-import dynamics.three_torus.Whitening
+import Dynamics.ThreeTorus.PacketAlgebra
+import Dynamics.ThreeTorus.SymmetricPackets
+import Dynamics.ThreeTorus.Whitening
 
 namespace OAI
 

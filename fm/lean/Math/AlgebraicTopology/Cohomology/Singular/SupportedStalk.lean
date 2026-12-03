@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.RelativeSupportedNaturality
-import algebraic_topology.cohomology.singular.RelativeStalk
-import algebraic_topology.cohomology.singular.SheafSectionStalk
+import AlgebraicTopology.Cohomology.Singular.RelativeSupportedNaturality
+import AlgebraicTopology.Cohomology.Singular.RelativeStalk
+import AlgebraicTopology.Cohomology.Singular.SheafSectionStalk
 
 /-! # Supported Stalk -/
 

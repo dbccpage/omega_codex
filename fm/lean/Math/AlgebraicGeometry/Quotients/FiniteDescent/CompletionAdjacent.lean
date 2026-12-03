@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ShortComplexComm
+import AlgebraicGeometry.Quotients.FiniteDescent.ShortComplexComm
 
 /-! # Completion Adjacent -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.UniformProfileConcentration
-import group_theory.polycyclic_recognition.analysis.AffineSheetAgreement
+import GroupTheory.PolycyclicRecognition.Analysis.UniformProfileConcentration
+import GroupTheory.PolycyclicRecognition.Analysis.AffineSheetAgreement
 
 namespace OAI
 

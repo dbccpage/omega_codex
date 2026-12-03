@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.growth.CosetSparseGrowth
+import Probability.CriticalPercolation.Growth.CosetSparseGrowth
 
 namespace OAI
 

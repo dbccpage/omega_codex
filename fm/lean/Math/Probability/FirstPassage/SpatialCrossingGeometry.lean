@@ -1,5 +1,5 @@
-import probability.first_passage.SpatialChunkWitness
-import probability.first_passage.PathColumnCrossing
+import Probability.FirstPassage.SpatialChunkWitness
+import Probability.FirstPassage.PathColumnCrossing
 
 namespace OAI
 

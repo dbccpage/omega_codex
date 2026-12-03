@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PoissonPathDefectBound
+import Geometry.RCD.Sobolev.PoissonPathDefectBound
 
 namespace OAI
 

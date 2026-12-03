@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalGraphRows
-import hierarchy.DescentTerminalRowBooks
+import Hierarchy.DescentTerminalGraphRows
+import Hierarchy.DescentTerminalRowBooks
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

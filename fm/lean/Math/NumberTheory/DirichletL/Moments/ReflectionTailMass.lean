@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ReflectionMass
-import number_theory.dirichlet_l.moments.ReflectionNegligible
+import NumberTheory.DirichletL.Moments.ReflectionMass
+import NumberTheory.DirichletL.Moments.ReflectionNegligible
 
 namespace OAI
 

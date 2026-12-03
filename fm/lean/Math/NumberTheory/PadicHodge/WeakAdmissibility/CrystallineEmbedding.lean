@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.ComparisonKernel
-import number_theory.padic_hodge.weak_admissibility.InvariantComparison
+import NumberTheory.PadicHodge.WeakAdmissibility.ComparisonKernel
+import NumberTheory.PadicHodge.WeakAdmissibility.InvariantComparison
 
 /-! # Crystalline Embedding -/
 

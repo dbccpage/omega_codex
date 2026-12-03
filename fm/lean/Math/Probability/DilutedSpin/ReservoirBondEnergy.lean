@@ -1,6 +1,6 @@
-import probability.diluted_spin.CavityInsertionFunctional
-import probability.diluted_spin.CavityProxy
-import probability.diluted_spin.ReservoirEnergyBounds
+import Probability.DilutedSpin.CavityInsertionFunctional
+import Probability.DilutedSpin.CavityProxy
+import Probability.DilutedSpin.ReservoirEnergyBounds
 
 namespace OAI
 

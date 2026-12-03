@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.ZeroReflectionSupport
-import number_theory.dirichlet_l.moments.UniformOriginalEnergy
-import number_theory.dirichlet_l.energy.ReferenceHomogeneous
-import number_theory.dirichlet_l.moments.OriginalReflectionErrorMass
+import NumberTheory.DirichletL.Energy.ZeroReflectionSupport
+import NumberTheory.DirichletL.Moments.UniformOriginalEnergy
+import NumberTheory.DirichletL.Energy.ReferenceHomogeneous
+import NumberTheory.DirichletL.Moments.OriginalReflectionErrorMass
 
 namespace OAI
 

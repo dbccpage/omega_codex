@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramMiddle
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramEntry
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramControl
-import algorithms.subexponential_sat.sqrt_log.HornerProgramServices
-import algorithms.subexponential_sat.sqrt_log.DensePolynomialProgramFixed
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramMiddle
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramEntry
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramControl
+import Algorithms.SubexponentialSAT.SqrtLog.HornerProgramServices
+import Algorithms.SubexponentialSAT.SqrtLog.DensePolynomialProgramFixed
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgram
 
 namespace OAI.Algorithms
 

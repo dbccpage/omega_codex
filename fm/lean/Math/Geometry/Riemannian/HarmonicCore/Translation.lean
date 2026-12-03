@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.Multipliers
-import geometry.riemannian.harmonic_core.WeakDerivative
+import Geometry.Riemannian.HarmonicCore.Multipliers
+import Geometry.Riemannian.HarmonicCore.WeakDerivative
 
 namespace OAI
 

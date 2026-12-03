@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.ResidualMoving
-import algebraic_geometry.intersection_theory.projection_formula.component.ProperSupportCycles
-import algebraic_geometry.intersection_theory.projection_formula.Supports
-import algebraic_geometry.intersection_theory.projection_formula.ProductDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.ResidualMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.ProperSupportCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDimension
 
 /-! # Chow Moving -/
 

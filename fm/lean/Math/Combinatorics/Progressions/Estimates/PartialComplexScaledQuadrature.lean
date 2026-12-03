@@ -1,7 +1,7 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import combinatorics.progressions.estimates.LocalAverageAmplitude
-import combinatorics.progressions.geometry.CompactBoxIntegral
-import combinatorics.progressions.lattices.IntegerFiberCount
+import Combinatorics.Progressions.Estimates.LocalAverageAmplitude
+import Combinatorics.Progressions.Geometry.CompactBoxIntegral
+import Combinatorics.Progressions.Lattices.IntegerFiberCount
 
 namespace OAI
 

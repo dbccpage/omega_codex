@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.CorrectionBoundary
-import topology.artin_groups.complexes.NegativeHomTransformReflect
-import topology.artin_groups.quivers.OrthogonalVertices
+import Topology.ArtinGroups.Complexes.CorrectionBoundary
+import Topology.ArtinGroups.Complexes.NegativeHomTransformReflect
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
 
 namespace OAI
 

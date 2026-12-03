@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementTerm
-import linear_algebra.spectral_books.port_graph.BoundedPatchReplacementPrescribed
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementTerm
+import LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementPrescribed
 
 /-! # The record-indexed list of planar replacements
 

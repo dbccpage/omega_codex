@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.BoundedBinarySearch
-import combinatorics.contingency_tables.machines.NetworkFeasibilityProgram
+import Combinatorics.ContingencyTables.Machines.BoundedBinarySearch
+import Combinatorics.ContingencyTables.Machines.NetworkFeasibilityProgram
 
 namespace OAI
 

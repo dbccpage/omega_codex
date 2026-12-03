@@ -1,5 +1,5 @@
-import algebra.depth_five.FactorialPositive
-import algebra.depth_five.OccupationExpansion
+import Algebra.DepthFive.FactorialPositive
+import Algebra.DepthFive.OccupationExpansion
 
 namespace OAI
 

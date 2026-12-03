@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.EvaluationField
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.EvaluationField
 
 /-! # Parameter Points -/
 

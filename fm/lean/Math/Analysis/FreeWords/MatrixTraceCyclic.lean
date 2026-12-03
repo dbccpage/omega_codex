@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.MatrixConditionalExpectation
+import Analysis.FreeWords.MatrixConditionalExpectation
 
 namespace OAI
 

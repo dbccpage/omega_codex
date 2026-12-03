@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedFieldPointDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldExtensionReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedFieldPointDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldExtensionReflection
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Unramified Geometric Point Detection -/

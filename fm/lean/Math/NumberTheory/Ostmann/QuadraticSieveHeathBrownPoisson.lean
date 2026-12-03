@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveGauss
-import number_theory.ostmann.QuadraticSievePoissonDilation
+import NumberTheory.Ostmann.QuadraticSieveGauss
+import NumberTheory.Ostmann.QuadraticSievePoissonDilation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.atoll.Order
-import computability.integer_multiplication.echo.Pad
+import Computability.IntegerMultiplication.Atoll.Order
+import Computability.IntegerMultiplication.Echo.Pad
 
 namespace OAI
 namespace Computability

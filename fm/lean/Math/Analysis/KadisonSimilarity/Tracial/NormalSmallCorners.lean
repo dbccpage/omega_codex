@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.TracialMatrixDiffuse
-import analysis.kadison_similarity.free_product.ConcreteHaarDischarge
-import analysis.kadison_similarity.free_product.SmallFreeCornerTransport
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixDiffuse
+import Analysis.KadisonSimilarity.FreeProduct.ConcreteHaarDischarge
+import Analysis.KadisonSimilarity.FreeProduct.SmallFreeCornerTransport
 
 namespace OAI
 

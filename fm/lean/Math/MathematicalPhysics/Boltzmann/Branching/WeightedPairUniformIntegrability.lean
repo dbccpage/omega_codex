@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.AccessAngleStability
-import mathematical_physics.boltzmann.branching.MarginalUniformIntegrability
-import mathematical_physics.boltzmann.compactness.NormalizedCollisionRates
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Branching.AccessAngleStability
+import MathematicalPhysics.Boltzmann.Branching.MarginalUniformIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedCollisionRates
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
 
 namespace OAI
 

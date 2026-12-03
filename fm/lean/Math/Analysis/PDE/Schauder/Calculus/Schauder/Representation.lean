@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.PoissonSharp
+import Analysis.PDE.Schauder.Calculus.Schauder.PoissonSharp
 
 /-! The Newtonian inverse is also a left inverse on compactly supported C² functions. -/
 

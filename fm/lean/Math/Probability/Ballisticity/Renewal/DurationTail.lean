@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.geometry.StripTimeTail
-import probability.ballisticity.estimates.WidthGridTail
-import probability.ballisticity.estimates.RapidDecaySubsequence
+import Probability.Ballisticity.Geometry.StripTimeTail
+import Probability.Ballisticity.Estimates.WidthGridTail
+import Probability.Ballisticity.Estimates.RapidDecaySubsequence
 
 namespace OAI
 

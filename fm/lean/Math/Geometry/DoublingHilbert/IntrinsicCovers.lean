@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.doubling_hilbert.CompactModel
+import Geometry.DoublingHilbert.CompactModel
 
 namespace OAI
 

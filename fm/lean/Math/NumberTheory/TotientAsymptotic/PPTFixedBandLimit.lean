@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FixedBandExceptions
-import number_theory.totient_asymptotic.FordScaleUpper
-import number_theory.totient_asymptotic.PPTStructureInput
+import NumberTheory.TotientAsymptotic.FixedBandExceptions
+import NumberTheory.TotientAsymptotic.FordScaleUpper
+import NumberTheory.TotientAsymptotic.PPTStructureInput
 
 namespace OAI
 

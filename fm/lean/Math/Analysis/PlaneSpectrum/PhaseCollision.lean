@@ -1,4 +1,4 @@
-import analysis.plane_spectrum.PhaseEncoding
+import Analysis.PlaneSpectrum.PhaseEncoding
 
 namespace OAI
 

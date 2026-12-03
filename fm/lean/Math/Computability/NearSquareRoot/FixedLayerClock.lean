@@ -1,7 +1,7 @@
-import computability.near_square_root.IntegerBudget
-import computability.near_square_root.PhysicalBoxPhase
-import computability.near_square_root.PhysicalWalshSparseSweep
-import computability.near_square_root.SynchronizedPermutationBudgetPhysical
+import Computability.NearSquareRoot.IntegerBudget
+import Computability.NearSquareRoot.PhysicalBoxPhase
+import Computability.NearSquareRoot.PhysicalWalshSparseSweep
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetPhysical
 
 /-! # Charging the full directed word to the original operand length
 

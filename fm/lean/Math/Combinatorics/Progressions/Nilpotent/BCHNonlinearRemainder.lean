@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.TruncatedSeriesFiltration
-import combinatorics.progressions.geometry.LieCoordinateScalarExtension
+import Combinatorics.Progressions.Estimates.TruncatedSeriesFiltration
+import Combinatorics.Progressions.Geometry.LieCoordinateScalarExtension
 
 namespace OAI
 

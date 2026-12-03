@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalCommutatorAverage
-import analysis.lipschitz_hilbert.fourier.FiniteTimeKernelMoment
+import Analysis.LipschitzHilbert.Fourier.VerticalCommutatorAverage
+import Analysis.LipschitzHilbert.Fourier.FiniteTimeKernelMoment
 
 namespace OAI
 

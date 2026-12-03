@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.RelativeGenericSmooth
-import arithmetic_geometry.descent.cm_variety.AbelianCoefficientComparison
+import ArithmeticGeometry.Descent.CMVariety.RelativeGenericSmooth
+import ArithmeticGeometry.Descent.CMVariety.AbelianCoefficientComparison
 import Mathlib.Algebra.CharP.Algebra
 
 /-! # Smooth Coefficient Parameter -/

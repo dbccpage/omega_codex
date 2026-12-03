@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenCalendarWitness
-import computability.border_vnp.DiagonalCommonRouteHeader
-import computability.border_vnp.DiagonalBootedJointClock
+import Computability.BorderVNP.DiagonalFrozenCalendarWitness
+import Computability.BorderVNP.DiagonalCommonRouteHeader
+import Computability.BorderVNP.DiagonalBootedJointClock
 
 /-! # Uniform route and header bounds on each selected calendar reader -/
 

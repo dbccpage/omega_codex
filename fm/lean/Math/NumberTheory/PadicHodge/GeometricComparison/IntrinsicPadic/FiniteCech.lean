@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralGlobalOne
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.TypedIntegralOneCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.TypedRefinement
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.GlobalCohomology
-import number_theory.padic_hodge.geometric_comparison.RefinedGlobalSquare
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralGlobalOne
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.TypedIntegralOneCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.TypedRefinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.GlobalCohomology
+import NumberTheory.PadicHodge.GeometricComparison.RefinedGlobalSquare
 
 /-! # Finite Cech -/
 

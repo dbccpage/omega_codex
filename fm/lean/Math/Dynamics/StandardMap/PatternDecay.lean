@@ -1,4 +1,4 @@
-import dynamics.standard_map.RealScarcityCover
+import Dynamics.StandardMap.RealScarcityCover
 
 namespace OAI
 

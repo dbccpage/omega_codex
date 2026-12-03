@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.CompactNorm
+import Analysis.Fourier.BochnerRiesz.CompactNorm
 
 open OAI.Analysis.Fourier.Wave
 

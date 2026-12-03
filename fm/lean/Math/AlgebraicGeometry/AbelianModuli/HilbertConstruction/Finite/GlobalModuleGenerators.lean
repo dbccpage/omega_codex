@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EpimorphicCoproductFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EpimorphicCoproductFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.LineBundles
 
 /-! # Global Module Generators -/
 

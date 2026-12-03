@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.MetricModel
-import geometry.surface_immersion.correction.ExactCorrectionLimit
+import Geometry.Immersion.ClosedSurface.MetricModel
+import Geometry.SurfaceImmersion.Correction.ExactCorrectionLimit
 
 namespace OAI
 

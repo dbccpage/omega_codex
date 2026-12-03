@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilyProgram
-import combinatorics.edit_approximation.geometry.ChargedRandomMemoWork
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyProgram
+import Combinatorics.EditApproximation.Geometry.ChargedRandomMemoWork
 
 namespace OAI
 

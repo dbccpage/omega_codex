@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.ClippedAbsThreeHalves
-import probability.ballisticity.estimates.IidListProcess
-import probability.ballisticity.estimates.SharedEndpointTests
+import Probability.Ballisticity.Estimates.ClippedAbsThreeHalves
+import Probability.Ballisticity.Estimates.IidListProcess
+import Probability.Ballisticity.Estimates.SharedEndpointTests
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.RawLinear
+import Dynamics.ConditionalShuffle.RawLinear
 
 namespace OAI
 

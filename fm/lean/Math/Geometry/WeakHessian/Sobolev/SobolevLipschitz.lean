@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.DensityMeasure
-import geometry.weak_hessian.geodesics.SquareControl
-import geometry.weak_hessian.local_bounds.SetDensities
+import Geometry.WeakHessian.Transport.DensityMeasure
+import Geometry.WeakHessian.Geodesics.SquareControl
+import Geometry.WeakHessian.LocalBounds.SetDensities
 
 namespace OAI
 

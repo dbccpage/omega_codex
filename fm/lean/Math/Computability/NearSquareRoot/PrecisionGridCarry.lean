@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGridRecover
-import computability.near_square_root.PrecisionCarry
+import Computability.NearSquareRoot.PrecisionGridRecover
+import Computability.NearSquareRoot.PrecisionCarry
 
 /-! # Passing a recovered coefficient stream to the carry program
 

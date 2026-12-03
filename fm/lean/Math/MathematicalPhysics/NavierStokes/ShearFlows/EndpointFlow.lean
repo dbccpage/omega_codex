@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.Localization
+import MathematicalPhysics.NavierStokes.ShearFlows.Localization
 
 namespace OAI
 

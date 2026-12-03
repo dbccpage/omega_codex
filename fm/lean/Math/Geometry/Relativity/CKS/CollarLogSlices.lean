@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarThinInputs
-import geometry.relativity.cks.AngularCoefficientBounds
+import Geometry.Relativity.CKS.CollarThinInputs
+import Geometry.Relativity.CKS.AngularCoefficientBounds
 
 namespace OAI
 

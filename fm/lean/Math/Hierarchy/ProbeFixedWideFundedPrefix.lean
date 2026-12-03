@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideFunded
-import hierarchy.ProbeFixedWideRetainedPrefix
+import Hierarchy.ProbeFixedWideFunded
+import Hierarchy.ProbeFixedWideRetainedPrefix
 
 namespace OAI
 /-! # Authenticated selector through the fixed original paid and reserve reporters -/

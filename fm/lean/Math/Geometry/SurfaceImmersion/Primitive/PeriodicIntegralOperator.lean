@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PeriodicCalculus
-import geometry.surface_immersion.geometry.CovarianceParameter
+import Geometry.SurfaceImmersion.Primitive.PeriodicCalculus
+import Geometry.SurfaceImmersion.Geometry.CovarianceParameter
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlListMedianOrder
-import optimization.linear_programming.price_game.LearningGroupingSort
-import optimization.linear_programming.price_game.ControlAssemblyValue
+import Optimization.LinearProgramming.PriceGame.ControlListMedianOrder
+import Optimization.LinearProgramming.PriceGame.LearningGroupingSort
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyValue
 
 namespace OAI
 namespace Optimization

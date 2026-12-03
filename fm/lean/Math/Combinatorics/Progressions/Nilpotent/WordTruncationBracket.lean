@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FreeLieTreeCoefficientBounds
+import Combinatorics.Progressions.Estimates.FreeLieTreeCoefficientBounds
 
 namespace OAI
 

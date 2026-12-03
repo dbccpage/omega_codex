@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.cutting.FreshGallery
-import algebraic_geometry.character_varieties.foundation.VertexFrames
+import AlgebraicGeometry.CharacterVarieties.Cutting.FreshGallery
+import AlgebraicGeometry.CharacterVarieties.Foundation.VertexFrames
 
 namespace OAI
 

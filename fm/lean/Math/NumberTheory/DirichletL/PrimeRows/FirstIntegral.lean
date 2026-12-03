@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.FirstJoint
-import number_theory.dirichlet_l.prime_rows.WZTransport
+import NumberTheory.DirichletL.PrimeRows.FirstJoint
+import NumberTheory.DirichletL.PrimeRows.WZTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.recorder_radix.Intervals
+import Analysis.RecorderRadix.Intervals
 
 namespace OAI
 

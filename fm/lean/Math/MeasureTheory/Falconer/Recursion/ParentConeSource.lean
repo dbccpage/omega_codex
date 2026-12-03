@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ParentBinSelection
-import measure_theory.falconer.estimates.DistanceFormRemoval
+import MeasureTheory.Falconer.Recursion.ParentBinSelection
+import MeasureTheory.Falconer.Estimates.DistanceFormRemoval
 
 namespace OAI
 

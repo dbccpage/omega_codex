@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeLogErrorEnergy
+import NumberTheory.CubicMoment.Estimates.PrimeLogErrorEnergy
 
 namespace OAI
 

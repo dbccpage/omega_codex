@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FiberOpenSource
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FiberCartesianComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FiberOpenSource
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FiberCartesianComparison
 
 /-! # Fiber Restriction -/
 

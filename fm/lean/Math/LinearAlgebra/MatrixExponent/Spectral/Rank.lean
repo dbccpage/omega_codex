@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.spectral.Semiring
+import LinearAlgebra.MatrixExponent.Spectral.Semiring
 import Mathlib.Logic.Equiv.Prod
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.Logic.Equiv.Fin.Basic
-import linear_algebra.matrix_exponent.prices.Padding
+import LinearAlgebra.MatrixExponent.Prices.Padding
 
 /-!
 # Adding trivial sites and closing them with local covectors

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGramDenominatorIntegrable
-import number_theory.cubic_moment.theta.CubicThetaGramCubePrimePart
+import NumberTheory.CubicMoment.Theta.CubicThetaGramDenominatorIntegrable
+import NumberTheory.CubicMoment.Theta.CubicThetaGramCubePrimePart
 
 namespace OAI
 

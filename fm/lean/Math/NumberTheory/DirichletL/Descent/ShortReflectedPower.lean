@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ShortReflectedEnergy
+import NumberTheory.DirichletL.Descent.ShortReflectedEnergy
 
 namespace OAI
 

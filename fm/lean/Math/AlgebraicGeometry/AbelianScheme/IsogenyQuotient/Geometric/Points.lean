@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.EtaleDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.EtaleDetection
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure

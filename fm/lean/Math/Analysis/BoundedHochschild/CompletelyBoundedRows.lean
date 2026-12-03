@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteRightAveraging
+import Analysis.BoundedHochschild.FiniteRightAveraging
 
 namespace OAI
 

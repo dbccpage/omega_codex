@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactSourceGrid
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactSourceGrid
 
 namespace OAI
 

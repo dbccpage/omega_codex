@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPeerCalibration
-import hierarchy.DescentResetStemKeyColumns
-import hierarchy.DescentResetStemIssuedWindows
-import hierarchy.DescentResetStemClosedWindow
+import Hierarchy.DescentResetPeerCalibration
+import Hierarchy.DescentResetStemKeyColumns
+import Hierarchy.DescentResetStemIssuedWindows
+import Hierarchy.DescentResetStemClosedWindow
 
 namespace OAI
 /-! # The physical predecessor's signed columns supply the three-port reset directory -/

@@ -1,8 +1,8 @@
-import hierarchy.DescentFundedCompactPlanes
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentOrdinaryResultSteps
-import hierarchy.DescentDatePortPaidRoom
-import hierarchy.DescentDatedOrdinaryMaterial
+import Hierarchy.DescentFundedCompactPlanes
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentOrdinaryResultSteps
+import Hierarchy.DescentDatePortPaidRoom
+import Hierarchy.DescentDatedOrdinaryMaterial
 
 namespace OAI
 /-! # Physical room of the two issued successor rasters in an ordinary date -/

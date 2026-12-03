@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.FunctionsConnectedness
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.GlobalFunctionsPushout
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.ConnectedReducedConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ReducedFibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.FunctionsConnectedness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.GlobalFunctionsPushout
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.ConnectedReducedConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ReducedFibers
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 
 /-! # Global Functions Connectedness -/

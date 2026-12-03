@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SmoothAnnularNormalPotential
-import analysis.riesz_rectifiability.flatness.NormalHyperplaneTangent
+import Analysis.RieszRectifiability.Foundations.SmoothAnnularNormalPotential
+import Analysis.RieszRectifiability.Flatness.NormalHyperplaneTangent
 
 namespace OAI
 

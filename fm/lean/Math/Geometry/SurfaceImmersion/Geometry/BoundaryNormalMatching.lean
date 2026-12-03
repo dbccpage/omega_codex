@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.BoundaryJetPositivity
-import geometry.surface_immersion.primitive.CrossingPositivePairing
+import Geometry.SurfaceImmersion.Geometry.BoundaryJetPositivity
+import Geometry.SurfaceImmersion.Primitive.CrossingPositivePairing
 
 namespace OAI
 

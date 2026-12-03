@@ -1,6 +1,6 @@
-import geometry.nikodym.IsometryGeodesic
-import geometry.nikodym.beltrami.ConstructedConnection
-import geometry.nikodym.beltrami.Geodesic
+import Geometry.Nikodym.IsometryGeodesic
+import Geometry.Nikodym.Beltrami.ConstructedConnection
+import Geometry.Nikodym.Beltrami.Geodesic
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

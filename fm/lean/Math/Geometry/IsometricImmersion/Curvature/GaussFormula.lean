@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.curvature.GaussConnection
-import geometry.isometric_immersion.immersions.NormalSpace
+import Geometry.IsometricImmersion.Curvature.GaussConnection
+import Geometry.IsometricImmersion.Immersions.NormalSpace
 
 namespace OAI
 

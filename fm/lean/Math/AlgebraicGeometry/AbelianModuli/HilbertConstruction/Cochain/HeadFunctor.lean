@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.Head
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.Head
 import Mathlib.Algebra.Homology.Additive
 
 /-! # Head Functor -/

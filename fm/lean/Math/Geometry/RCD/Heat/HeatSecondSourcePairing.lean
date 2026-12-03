@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatGeneratorAmplitude
-import geometry.rcd.harmonic.ProbabilityDensityPairing
+import Geometry.RCD.Heat.HeatGeneratorAmplitude
+import Geometry.RCD.Harmonic.ProbabilityDensityPairing
 
 namespace OAI
 

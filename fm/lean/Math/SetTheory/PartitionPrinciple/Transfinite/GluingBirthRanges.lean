@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.OutwardSchedule
-import set_theory.partition_principle.transfinite.SuccessorBirths
+import SetTheory.PartitionPrinciple.Geometry.OutwardSchedule
+import SetTheory.PartitionPrinciple.Transfinite.SuccessorBirths
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.Coefficients
-import algebraic_topology.cohomology.singular.Functor
+import AlgebraicTopology.Cohomology.Singular.Coefficients
+import AlgebraicTopology.Cohomology.Singular.Functor
 
 /-! # Formulas -/
 

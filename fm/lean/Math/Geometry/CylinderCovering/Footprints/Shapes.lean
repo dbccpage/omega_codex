@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.footprints.ShapesDefinitions
-import geometry.cylinder_covering.radial.Triangle
-import geometry.cylinder_covering.footprints.Footprints
+import Geometry.CylinderCovering.Footprints.ShapesDefinitions
+import Geometry.CylinderCovering.Radial.Triangle
+import Geometry.CylinderCovering.Footprints.Footprints
 
 namespace OAI
 

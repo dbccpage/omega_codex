@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CrossPolynomiality
-import combinatorics.chromatic.walls.CenterLineNaturality
+import Combinatorics.Chromatic.Shuffle.CrossPolynomiality
+import Combinatorics.Chromatic.Walls.CenterLineNaturality
 
 namespace OAI
 

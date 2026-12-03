@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Branches
-import algebraic_geometry.abelian_moduli.reference_family.SchemeSplitting
+import AlgebraicGeometry.AbelianScheme.TateComparison.Branches
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeSplitting
 
 /-! # Branch Splitting -/
 

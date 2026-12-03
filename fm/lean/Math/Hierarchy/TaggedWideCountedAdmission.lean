@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarCompactRun
-import hierarchy.TaggedWideControlProcedure
+import Hierarchy.ProtocolRAMCalendarCompactRun
+import Hierarchy.TaggedWideControlProcedure
 
 namespace OAI
 /-! # Authenticated admission through the counted subdivision and original checker -/

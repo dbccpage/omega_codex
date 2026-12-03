@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CotangentTheta
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FrameThetaAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.ProjectiveCotangent
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CotangentTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FrameThetaAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ProjectiveCotangent
 
 /-! # Cotangent Covariance -/
 

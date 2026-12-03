@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ActualRelativeHessianBound
-import analysis.biholder_transport.calculus.ScalarInverseJet
-import analysis.biholder_transport.convexity.TranslatedMinorant
+import Analysis.BiholderTransport.LinearAlgebra.ActualRelativeHessianBound
+import Analysis.BiholderTransport.Calculus.ScalarInverseJet
+import Analysis.BiholderTransport.Convexity.TranslatedMinorant
 
 namespace OAI
 

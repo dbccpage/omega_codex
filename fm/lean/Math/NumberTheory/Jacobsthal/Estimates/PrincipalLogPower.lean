@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.PrincipalPrimePowers
+import NumberTheory.Jacobsthal.Primes.PrincipalPrimePowers
 
 namespace OAI
 

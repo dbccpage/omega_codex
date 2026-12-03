@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackGramPorts
-import computability.vpvnp.RankQueryDescribeAdapter
+import Computability.VPVNP.RankQueryStackGramPorts
+import Computability.VPVNP.RankQueryDescribeAdapter
 
 /-!
 # The fixed Schur determinant machine for weighted Gram coefficients

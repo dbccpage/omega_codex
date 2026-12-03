@@ -1,4 +1,4 @@
-import probability.critical_z3.FiniteTrails
+import Probability.CriticalZ3.FiniteTrails
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.TelescopeKernel
-import topology.homotopy.FiberKernel
+import Geometry.NearbyLagrangian.TelescopeKernel
+import Topology.Homotopy.FiberKernel
 
 namespace OAI
 

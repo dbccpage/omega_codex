@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.HeightAttachment
+import SetTheory.PartitionPrinciple.Geometry.HeightAttachment
 
 namespace OAI
 

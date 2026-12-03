@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveLocalHecke
-import representation_theory.hecke.radial_dilation.ConcreteFinite
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveLocalHecke
+import RepresentationTheory.Hecke.RadialDilation.ConcreteFinite
 
 /-! # Coordinate Local Hecke -/
 

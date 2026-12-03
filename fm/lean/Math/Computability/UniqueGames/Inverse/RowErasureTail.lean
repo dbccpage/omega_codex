@@ -1,4 +1,4 @@
-import computability.unique_games.inverse.RowErasureConcentration
+import Computability.UniqueGames.Inverse.RowErasureConcentration
 
 namespace OAI
 

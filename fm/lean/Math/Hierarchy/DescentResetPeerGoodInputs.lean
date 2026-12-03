@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerRootPages
-import hierarchy.DescentPreparedReservations
+import Hierarchy.DescentResetPeerRootPages
+import Hierarchy.DescentPreparedReservations
 
 namespace OAI
 /-! # The three measured operands of each private good-root page -/

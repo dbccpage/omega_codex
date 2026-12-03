@@ -1,6 +1,6 @@
-import hierarchy.DescentStateBounds
-import hierarchy.DescentGroupSiteOrder
-import hierarchy.DescentGraphPairing
+import Hierarchy.DescentStateBounds
+import Hierarchy.DescentGroupSiteOrder
+import Hierarchy.DescentGraphPairing
 
 namespace OAI
 /-! # Physically named ordinary stage reached along a branch -/

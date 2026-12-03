@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.LinePullbackFormula
-import algebraic_geometry.abelian_scheme.central_action.FunctionDescent
-import algebraic_geometry.abelian_scheme.central_action.FramedLineIso
+import AlgebraicGeometry.AbelianScheme.CentralAction.LinePullbackFormula
+import AlgebraicGeometry.AbelianScheme.CentralAction.FunctionDescent
+import AlgebraicGeometry.AbelianScheme.CentralAction.FramedLineIso
 
 /-! # Pull Hom Scalars -/
 

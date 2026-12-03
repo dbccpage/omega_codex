@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityAmplitudePenalty
-import probability.invariant_ising.arrays.TensorMinimumPressure
+import Probability.InvariantIsing.Cavity.CavityAmplitudePenalty
+import Probability.InvariantIsing.Arrays.TensorMinimumPressure
 
 namespace OAI
 

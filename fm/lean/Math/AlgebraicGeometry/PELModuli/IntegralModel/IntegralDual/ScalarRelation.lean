@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.ScalarPoints
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.ScalarTransport
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.RelationPoints
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.Point
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.ScalarPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.ScalarTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.RelationPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.Point
 
 /-! # Scalar Relation -/
 

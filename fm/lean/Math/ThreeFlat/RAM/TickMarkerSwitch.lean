@@ -1,4 +1,4 @@
-import three_flat.ram.TickControlHeader
+import ThreeFlat.RAM.TickControlHeader
 
 namespace OAI
 /-! # Native branch selection from the physically supplied auxiliary endpoints -/

@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.MonomialMultilinear
-import representation_theory.foulkes_howe.FoulkesDiagonal
+import RepresentationTheory.FoulkesHowe.MonomialMultilinear
+import RepresentationTheory.FoulkesHowe.FoulkesDiagonal
 
 namespace OAI
 

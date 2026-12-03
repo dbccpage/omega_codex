@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.HomFieldPullbackDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.HomFieldPullbackDetection
 
 /-! # Intrinsic Bounded Hom Detection -/
 

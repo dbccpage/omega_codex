@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InsertedConstituentWords
-import number_theory.ostmann.construction.WordPrimeCheckBound
+import NumberTheory.Ostmann.Construction.InsertedConstituentWords
+import NumberTheory.Ostmann.Construction.WordPrimeCheckBound
 
 namespace OAI
 

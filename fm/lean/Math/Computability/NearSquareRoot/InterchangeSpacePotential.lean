@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeSpace
+import Computability.NearSquareRoot.InterchangeSpace
 
 /-!
 # A local space allowance for recursive interchange

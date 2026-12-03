@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkResidueNormSumFrequency
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorReferenceRawSamples
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseIndependentReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueNormSumFrequency
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorReferenceRawSamples
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseIndependentReference
 
 namespace OAI
 

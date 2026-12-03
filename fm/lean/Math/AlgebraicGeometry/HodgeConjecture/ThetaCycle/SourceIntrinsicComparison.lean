@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicHalfRatio
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicReference
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicHalfRatio
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicReference
 
 /-! # Source Intrinsic Comparison -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.ClippedEnclosure
-import analysis.lipschitz_hilbert.geometry.RectangleIndicator
+import Analysis.LipschitzHilbert.Geometry.ClippedEnclosure
+import Analysis.LipschitzHilbert.Geometry.RectangleIndicator
 
 namespace OAI
 

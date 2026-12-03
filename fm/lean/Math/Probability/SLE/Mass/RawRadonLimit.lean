@@ -1,4 +1,4 @@
-import probability.sle.mass.CanonicalRadonLimit
+import Probability.SLE.Mass.CanonicalRadonLimit
 
 namespace OAI
 

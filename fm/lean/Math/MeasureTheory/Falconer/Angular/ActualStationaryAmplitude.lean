@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.StationaryChartAmplitude
-import measure_theory.falconer.fourier.ActualSymbolEstimates
+import MeasureTheory.Falconer.Angular.StationaryChartAmplitude
+import MeasureTheory.Falconer.Fourier.ActualSymbolEstimates
 
 namespace OAI
 

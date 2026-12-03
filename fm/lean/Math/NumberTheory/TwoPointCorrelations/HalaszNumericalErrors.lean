@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszParameters
+import NumberTheory.TwoPointCorrelations.HalaszParameters
 
 namespace OAI
 

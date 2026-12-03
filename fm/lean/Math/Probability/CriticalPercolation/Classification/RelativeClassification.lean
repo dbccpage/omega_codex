@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.growth.CosetIndicability
-import probability.critical_percolation.growth.CosetIntegerKernel
-import probability.critical_percolation.growth.CosetKernelDescent
-import probability.critical_percolation.growth.CosetNormalPromotion
-import probability.critical_percolation.growth.CosetSubgroupGenerators
-import probability.critical_percolation.growth.CosetFiniteCore
+import Probability.CriticalPercolation.Growth.CosetIndicability
+import Probability.CriticalPercolation.Growth.CosetIntegerKernel
+import Probability.CriticalPercolation.Growth.CosetKernelDescent
+import Probability.CriticalPercolation.Growth.CosetNormalPromotion
+import Probability.CriticalPercolation.Growth.CosetSubgroupGenerators
+import Probability.CriticalPercolation.Growth.CosetFiniteCore
 
 namespace OAI
 

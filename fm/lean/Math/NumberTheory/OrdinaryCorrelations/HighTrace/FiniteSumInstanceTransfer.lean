@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.UsedPrimeReciprocal
-import number_theory.ordinary_correlations.high_trace.TokenSlot
-import number_theory.ordinary_correlations.high_trace.FactorialTotal
-import number_theory.ordinary_correlations.high_trace.ChargePivotAbsorption
+import NumberTheory.OrdinaryCorrelations.HighTrace.UsedPrimeReciprocal
+import NumberTheory.OrdinaryCorrelations.HighTrace.TokenSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.FactorialTotal
+import NumberTheory.OrdinaryCorrelations.HighTrace.ChargePivotAbsorption
 
 namespace OAI
 

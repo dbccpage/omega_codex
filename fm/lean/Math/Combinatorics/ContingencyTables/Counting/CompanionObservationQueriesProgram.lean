@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedLabelWeightProgram
-import combinatorics.contingency_tables.machines.BooleanChunkProgram
+import Combinatorics.ContingencyTables.Rooted.RootedLabelWeightProgram
+import Combinatorics.ContingencyTables.Machines.BooleanChunkProgram
 
 namespace OAI
 

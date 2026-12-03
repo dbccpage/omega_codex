@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MeasurableArcIndex
-import analysis.circle_domains.topology.BoundaryStieltjes
+import Analysis.CircleDomains.Probability.MeasurableArcIndex
+import Analysis.CircleDomains.Topology.BoundaryStieltjes
 
 namespace OAI
 

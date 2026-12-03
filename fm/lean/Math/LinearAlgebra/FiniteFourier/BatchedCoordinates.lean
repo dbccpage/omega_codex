@@ -1,9 +1,9 @@
-import linear_algebra.finite_fourier.Batched
-import linear_algebra.finite_fourier.BatchedListBlocks
-import linear_algebra.finite_fourier.BatchedListSpecialization
-import linear_algebra.finite_fourier.InverseComplexity
-import linear_algebra.finite_fourier.GroupReindex
-import linear_algebra.finite_fourier.CharacterExtension
+import LinearAlgebra.FiniteFourier.Batched
+import LinearAlgebra.FiniteFourier.BatchedListBlocks
+import LinearAlgebra.FiniteFourier.BatchedListSpecialization
+import LinearAlgebra.FiniteFourier.InverseComplexity
+import LinearAlgebra.FiniteFourier.GroupReindex
+import LinearAlgebra.FiniteFourier.CharacterExtension
 
 /-! # Symmetric coordinates for the transposed input-output list -/
 

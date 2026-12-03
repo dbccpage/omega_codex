@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.UniformLipschitzL2Limit
+import Geometry.RCD.Sobolev.UniformLipschitzL2Limit
 
 namespace OAI
 

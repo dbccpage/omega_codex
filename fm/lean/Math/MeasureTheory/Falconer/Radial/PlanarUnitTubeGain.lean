@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.PlanarSlopeBalls
-import measure_theory.falconer.estimates.PlanarGain
+import MeasureTheory.Falconer.Geometry.PlanarSlopeBalls
+import MeasureTheory.Falconer.Estimates.PlanarGain
 
 namespace OAI
 

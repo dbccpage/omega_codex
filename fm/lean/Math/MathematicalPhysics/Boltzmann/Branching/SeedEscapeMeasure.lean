@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.BoundedGeometricBlock
-import mathematical_physics.boltzmann.branching.EuclideanKineticMap
-import mathematical_physics.boltzmann.branching.LargeOutput
-import mathematical_physics.boltzmann.branching.SmallFirstGain
-import mathematical_physics.boltzmann.compactness.LocalizedDampedBalance
+import MathematicalPhysics.Boltzmann.Branching.BoundedGeometricBlock
+import MathematicalPhysics.Boltzmann.Branching.EuclideanKineticMap
+import MathematicalPhysics.Boltzmann.Branching.LargeOutput
+import MathematicalPhysics.Boltzmann.Branching.SmallFirstGain
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedDampedBalance
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 namespace OAI

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Basic
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.PolynomialOverhead
-import linear_algebra.matrix_multiplication.entropy.ComplexTypeEntropy
-import linear_algebra.matrix_multiplication.entropy.ConditionalContinuity
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.PolynomialOverhead
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexTypeEntropy
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalContinuity
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

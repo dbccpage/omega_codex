@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.L1FourierConvolution
+import Analysis.LipschitzHilbert.Fourier.L1FourierConvolution
 
 namespace OAI
 

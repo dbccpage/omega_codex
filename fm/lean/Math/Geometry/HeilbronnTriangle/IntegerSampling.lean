@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.Definitions
-import geometry.heilbronn_triangle.CRTLifting
-import geometry.heilbronn_triangle.LiftingProbability
+import Geometry.HeilbronnTriangle.Definitions
+import Geometry.HeilbronnTriangle.CRTLifting
+import Geometry.HeilbronnTriangle.LiftingProbability
 
 namespace OAI
 

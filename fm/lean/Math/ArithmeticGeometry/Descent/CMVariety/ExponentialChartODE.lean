@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialM
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialM
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GluingHeights
+import SetTheory.PartitionPrinciple.Geometry.GluingHeights
 
 namespace OAI
 

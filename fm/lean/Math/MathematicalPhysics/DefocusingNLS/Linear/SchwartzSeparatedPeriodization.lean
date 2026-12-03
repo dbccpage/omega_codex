@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzPhysicalSampling
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPhysicalSampling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.Label
-import combinatorics.independent_sets.expansion.PreprocessingOverlayWords
+import Combinatorics.IndependentSets.Machines.Label
+import Combinatorics.IndependentSets.Expansion.PreprocessingOverlayWords
 
 namespace OAI
 

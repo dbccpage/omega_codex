@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Variation
-import geometry.convex.general_mahler.Contact
+import Geometry.Convex.GeneralMahler.Variation
+import Geometry.Convex.GeneralMahler.Contact
 
 namespace OAI
 /-! Variation identities. -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.FixedProgramTailInitialization
-import computability.vpvnp.LiveTailContinuation
+import Computability.VPVNP.FixedProgramTailInitialization
+import Computability.VPVNP.LiveTailContinuation
 
 /-!
 # The fixed diagonal program realizes its model's evaluator half

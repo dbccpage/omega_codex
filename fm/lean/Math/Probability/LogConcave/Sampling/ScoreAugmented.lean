@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.analysis.InterpolationPotential
-import probability.log_concave.sampling.DirectionalBasisSum
+import Probability.LogConcave.Analysis.InterpolationPotential
+import Probability.LogConcave.Sampling.DirectionalBasisSum
 
 namespace OAI
 

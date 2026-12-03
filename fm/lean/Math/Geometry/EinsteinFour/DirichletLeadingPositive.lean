@@ -1,4 +1,4 @@
-import geometry.einstein_four.DirichletEndpointInvertible
+import Geometry.EinsteinFour.DirichletEndpointInvertible
 
 namespace OAI
 

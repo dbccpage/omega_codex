@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.FiniteCellObservation
+import Analysis.CoulombIonization.Localization.FiniteCellObservation
 
 namespace OAI
 

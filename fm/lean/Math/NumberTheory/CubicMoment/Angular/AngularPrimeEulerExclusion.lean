@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeIdealEulerExclusion
-import number_theory.cubic_moment.estimates.PrimeIdealPrimaryTransfer
-import number_theory.cubic_moment.angular.AngularHeckeCharacter
+import NumberTheory.CubicMoment.Estimates.PrimeIdealEulerExclusion
+import NumberTheory.CubicMoment.Estimates.PrimeIdealPrimaryTransfer
+import NumberTheory.CubicMoment.Angular.AngularHeckeCharacter
 
 namespace OAI
 

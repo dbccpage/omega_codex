@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.DoubleCollisionTests
-import mathematical_physics.boltzmann.branching.SquareIntegralToL1
-import mathematical_physics.boltzmann.compactness.PairTranslatedProduct
+import MathematicalPhysics.Boltzmann.Branching.DoubleCollisionTests
+import MathematicalPhysics.Boltzmann.Branching.SquareIntegralToL1
+import MathematicalPhysics.Boltzmann.Compactness.PairTranslatedProduct
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

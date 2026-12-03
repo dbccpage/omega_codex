@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineProductSpectrum
-import analysis.lipschitz_hilbert.estimates.FiniteEnergySchur
+import Analysis.LipschitzHilbert.Fourier.LineProductSpectrum
+import Analysis.LipschitzHilbert.Estimates.FiniteEnergySchur
 import Mathlib.Data.Int.Interval
 
 namespace OAI

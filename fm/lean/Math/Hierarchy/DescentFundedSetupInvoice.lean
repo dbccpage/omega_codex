@@ -1,7 +1,7 @@
-import hierarchy.DescentFundedMixerReturn
-import hierarchy.DescentFundedCensusInvoice
-import hierarchy.DescentOverlapTariff
-import hierarchy.DescentPackedMatchedAll
+import Hierarchy.DescentFundedMixerReturn
+import Hierarchy.DescentFundedCensusInvoice
+import Hierarchy.DescentOverlapTariff
+import Hierarchy.DescentPackedMatchedAll
 
 namespace OAI
 /-! # Native clocks and program size of the complete paid input transformation -/

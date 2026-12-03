@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.BridgeTopIntrinsicComparison
+import AlgebraicGeometry.HodgeConjecture.CMReduction.BridgeTopIntrinsicComparison
 
 /-! # Bridge Top Identity -/
 

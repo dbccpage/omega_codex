@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedCellGroup
-import combinatorics.edit_approximation.binary.BinaryPreparedUnskippedWork
-import combinatorics.edit_approximation.binary.BinaryCellCentersWork
-import combinatorics.edit_approximation.binary.BinarySelectedGroupWork
+import Combinatorics.EditApproximation.Binary.BinaryPreparedCellGroup
+import Combinatorics.EditApproximation.Binary.BinaryPreparedUnskippedWork
+import Combinatorics.EditApproximation.Binary.BinaryCellCentersWork
+import Combinatorics.EditApproximation.Binary.BinarySelectedGroupWork
 
 namespace OAI
 

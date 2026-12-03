@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.RootTowerRemainderExponent
-import ring_theory.multiplicity.RootTowerRootWeight
-import ring_theory.multiplicity.SignedCechBicRow
+import RingTheory.Multiplicity.RootTowerRemainderExponent
+import RingTheory.Multiplicity.RootTowerRootWeight
+import RingTheory.Multiplicity.SignedCechBicRow
 
 namespace OAI
 

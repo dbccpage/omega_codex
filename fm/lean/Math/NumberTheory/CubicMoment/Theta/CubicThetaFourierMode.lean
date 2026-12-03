@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaLogHeight
-import number_theory.cubic_moment.theta.CubicThetaRowGaussBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaLogHeight
+import NumberTheory.CubicMoment.Theta.CubicThetaRowGaussBounds
 import Mathlib.Analysis.Fourier.FourierTransformDeriv
 
 namespace OAI

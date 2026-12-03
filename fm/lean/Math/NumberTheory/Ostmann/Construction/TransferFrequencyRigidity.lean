@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.TransferFrequencyRange
+import NumberTheory.Ostmann.Construction.TransferFrequencyRange
 
 namespace OAI
 

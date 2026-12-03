@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientUnitLogarithms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientUnitLogarithms
 import Mathlib.LinearAlgebra.Dual.Basis
 
 /-! # Conormal Unit Log Coordinates -/

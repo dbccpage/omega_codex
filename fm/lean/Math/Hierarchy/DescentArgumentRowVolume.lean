@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredSectionPopulation
-import hierarchy.DescentArgumentWordRectangle
+import Hierarchy.DescentRegisteredSectionPopulation
+import Hierarchy.DescentArgumentWordRectangle
 
 namespace OAI
 /-! # Joint row budget for the old chip, new chip and compact registered resolve -/

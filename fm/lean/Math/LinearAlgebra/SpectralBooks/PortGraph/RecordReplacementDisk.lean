@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementTemplate
-import linear_algebra.spectral_books.port_graph.RecordContourSmallReturn
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyReturn
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementTemplate
+import LinearAlgebra.SpectralBooks.PortGraph.RecordContourSmallReturn
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyReturn
 
 /-! # The disk certificate of each actual replacement term
 

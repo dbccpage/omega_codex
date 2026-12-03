@@ -1,4 +1,4 @@
-import analysis.pureness.operators.CompressionCompatibility
+import Analysis.Pureness.Operators.CompressionCompatibility
 
 namespace OAI
 noncomputable section

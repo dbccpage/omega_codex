@@ -1,5 +1,5 @@
-import computability.loop_matching.Model
-import computability.loop_matching.CountDecomposition
+import Computability.LoopMatching.Model
+import Computability.LoopMatching.CountDecomposition
 
 namespace OAI
 

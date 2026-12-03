@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.DeterminantDerivative
-import algebraic_geometry.complex_multiplication.hodge_comparison.Metric
-import analysis.hodge_theory.decomposition.MetricPullbackCurve
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DeterminantDerivative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Metric
+import Analysis.HodgeTheory.Decomposition.MetricPullbackCurve
 
 /-! # Metric Density Derivative -/
 

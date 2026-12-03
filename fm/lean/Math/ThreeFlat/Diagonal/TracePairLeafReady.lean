@@ -1,7 +1,7 @@
-import three_flat.diagonal.TracePairLeaf
-import three_flat.diagonal.TraceBucketReady
-import three_flat.ram.TraceSuffixValue
-import three_flat.ram.PhysicalScanLink
+import ThreeFlat.Diagonal.TracePairLeaf
+import ThreeFlat.Diagonal.TraceBucketReady
+import ThreeFlat.RAM.TraceSuffixValue
+import ThreeFlat.RAM.PhysicalScanLink
 
 namespace OAI
 /-! # Native initial records for only the genuinely independent H endpoint bits -/

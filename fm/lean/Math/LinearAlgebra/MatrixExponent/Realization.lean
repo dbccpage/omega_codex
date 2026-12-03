@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.Obstruction
-import linear_algebra.matrix_exponent.batch_descent.Hard
-import linear_algebra.matrix_exponent.rounds.Install
+import LinearAlgebra.MatrixExponent.Obstruction
+import LinearAlgebra.MatrixExponent.BatchDescent.Hard
+import LinearAlgebra.MatrixExponent.Rounds.Install
 
 /-!
 # Reduction to the compression installation

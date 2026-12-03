@@ -1,4 +1,4 @@
-import representation_theory.weil.local.ArchimedeanNorm
+import RepresentationTheory.Weil.Local.ArchimedeanNorm
 
 /-! # Complex Transported Norm -/
 

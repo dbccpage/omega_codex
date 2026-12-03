@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedGradientLipschitz
-import geometry.rcd.heat.HeatReversePoincare
+import Geometry.RCD.Sobolev.BoundedGradientLipschitz
+import Geometry.RCD.Heat.HeatReversePoincare
 
 namespace OAI
 

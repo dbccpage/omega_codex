@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.SelectedMixedModels
-import analysis.circle_domains.selection.RestrictedMeanExclusion
+import Analysis.CircleDomains.Transfer.SelectedMixedModels
+import Analysis.CircleDomains.Selection.RestrictedMeanExclusion
 
 namespace OAI
 

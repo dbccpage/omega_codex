@@ -1,4 +1,4 @@
-import analysis.free_entropy.MonomialSeries
+import Analysis.FreeEntropy.MonomialSeries
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.Augmentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CechIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.Augmentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CechIntersections
 
 /-! # Augmentation Injectivity -/
 

@@ -1,4 +1,4 @@
-import geometry.relativity.cks.OuterBounds
+import Geometry.Relativity.CKS.OuterBounds
 
 namespace OAI
 

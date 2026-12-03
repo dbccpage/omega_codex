@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleLoadCommand
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleNative
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleLoadCommand
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleNative
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorProgram
 
 /-! The fixed actual attained-signature tuple command. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleComplete

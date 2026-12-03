@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.GlobalInputRecurrence
+import Geometry.SurfaceImmersion.Geometry.GlobalInputRecurrence
 
 namespace OAI
 

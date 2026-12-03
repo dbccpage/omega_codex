@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.CovarianceE
+import Analysis.MatrixSigning.Potential.CovarianceE
 
 namespace OAI
 

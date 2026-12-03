@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingProtection
-import computability.near_square_root.ScheduleChunkGuardInit
+import Computability.NearSquareRoot.ScheduleStagingProtection
+import Computability.NearSquareRoot.ScheduleChunkGuardInit
 
 /-! # Simultaneous installation of the two fence layers
 

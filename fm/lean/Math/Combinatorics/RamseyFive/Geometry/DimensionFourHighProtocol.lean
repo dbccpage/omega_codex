@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.FiniteFamily
+import Combinatorics.RamseyFive.Geometry.FiniteFamily
 
 namespace OAI
 

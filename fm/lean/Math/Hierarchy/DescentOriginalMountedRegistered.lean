@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalFundedBallot
-import hierarchy.DescentProfiledMountedDateRows
-import hierarchy.DescentOriginalRoleMount
+import Hierarchy.DescentOriginalFundedBallot
+import Hierarchy.DescentProfiledMountedDateRows
+import Hierarchy.DescentOriginalRoleMount
 
 namespace OAI
 /-! # The terminal raster rows on the original appended and checked ballot -/

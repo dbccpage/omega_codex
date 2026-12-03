@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactGlobalSeparation
-import mathematical_physics.continuum_coulomb.one_particle.ContactExtent
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactGlobalSeparation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactExtent
 
 namespace OAI
 

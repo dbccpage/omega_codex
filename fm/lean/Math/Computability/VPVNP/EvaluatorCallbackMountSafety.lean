@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorCallbackSafety
-import computability.vpvnp.EvaluatorWeightedSafety
+import Computability.VPVNP.EvaluatorCallbackSafety
+import Computability.VPVNP.EvaluatorWeightedSafety
 
 /-! # Mounting the streamed readers in the digit scheduler
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.FixedShiftPowerCount
-import number_theory.ostmann.preliminaries.FixedShiftRootCutoff
-import number_theory.ostmann.supply.NaturalPrimeSupportSieve
+import NumberTheory.Ostmann.Preliminaries.FixedShiftPowerCount
+import NumberTheory.Ostmann.Preliminaries.FixedShiftRootCutoff
+import NumberTheory.Ostmann.Supply.NaturalPrimeSupportSieve
 
 namespace OAI
 

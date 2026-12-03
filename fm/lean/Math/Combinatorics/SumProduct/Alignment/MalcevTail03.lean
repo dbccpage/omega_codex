@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.MalcevTail02
-import combinatorics.sum_product.alignment.SmoothBinomial01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.MalcevTail02
+import Combinatorics.SumProduct.Alignment.SmoothBinomial01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

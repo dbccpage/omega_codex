@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialVoronoi
-import number_theory.cubic_moment.theta.CubicThetaRadialResidue
-import number_theory.cubic_moment.theta.CubicThetaAveragedVoronoi
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialVoronoi
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaAveragedVoronoi
 
 namespace OAI
 

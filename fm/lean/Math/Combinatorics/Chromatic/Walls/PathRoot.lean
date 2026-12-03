@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularScheduledRoots
+import Combinatorics.Chromatic.Walls.TriangularScheduledRoots
 
 namespace OAI
 

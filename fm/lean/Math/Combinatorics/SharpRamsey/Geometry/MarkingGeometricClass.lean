@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.MarkingClassSelection
-import combinatorics.sharp_ramsey.marking.MarkingFiniteClasses
+import Combinatorics.SharpRamsey.Marking.MarkingClassSelection
+import Combinatorics.SharpRamsey.Marking.MarkingFiniteClasses
 
 namespace OAI
 

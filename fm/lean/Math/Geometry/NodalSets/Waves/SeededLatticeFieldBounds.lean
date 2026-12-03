@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.SeedDerivativeBounds
-import geometry.nodal_sets.waves.LatticeFieldBounds
+import Geometry.NodalSets.Elliptic.SeedDerivativeBounds
+import Geometry.NodalSets.Waves.LatticeFieldBounds
 
 namespace OAI
 

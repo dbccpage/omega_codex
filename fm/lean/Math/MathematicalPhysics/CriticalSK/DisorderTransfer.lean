@@ -1,6 +1,6 @@
-import mathematical_physics.critical_sk.CubeRestriction
-import mathematical_physics.critical_sk.GOESpectrum
-import mathematical_physics.critical_sk.Gibbs
+import MathematicalPhysics.CriticalSK.CubeRestriction
+import MathematicalPhysics.CriticalSK.GOESpectrum
+import MathematicalPhysics.CriticalSK.Gibbs
 
 namespace OAI
 

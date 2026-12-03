@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.SingleAdditiveCoordinates
-import number_theory.padic_hodge.integral_comparison.functor.HomologySquare
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechForget
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechHomotopyEquiv
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.SingleAdditiveCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Functor.HomologySquare
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechForget
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechHomotopyEquiv
 
 /-! # Coefficient Projection -/
 

@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.StandardBorelCountable
+import Probability.StrongRayleigh.StandardBorelCountable
 
 namespace OAI
 

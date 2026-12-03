@@ -1,7 +1,7 @@
-import category_theory.thomason.simplicial.HornWeakEquivalences
-import category_theory.thomason.simplicial.RealizationTopology
-import category_theory.thomason.simplicial.TruncationQuotientComposition
-import category_theory.thomason.transfer.HornRealizationGluing
+import CategoryTheory.Thomason.Simplicial.HornWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.RealizationTopology
+import CategoryTheory.Thomason.Simplicial.TruncationQuotientComposition
+import CategoryTheory.Thomason.Transfer.HornRealizationGluing
 import Mathlib.Geometry.Convex.ConvexSpace.CompactSpaceStdSimplex
 import Mathlib.Topology.Homeomorph.Lemmas
 

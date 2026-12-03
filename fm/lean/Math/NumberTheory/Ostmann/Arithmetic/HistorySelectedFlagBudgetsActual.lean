@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedFlagBudgetsNumerics
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusActualScales
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedFlagBudgetsNumerics
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusActualScales
 
 namespace OAI
 

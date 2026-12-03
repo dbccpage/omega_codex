@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.AmplitudeGeOne
-import number_theory.ordinary_correlations.high_trace.LocalUnlitCount
+import NumberTheory.OrdinaryCorrelations.HighTrace.AmplitudeGeOne
+import NumberTheory.OrdinaryCorrelations.HighTrace.LocalUnlitCount
 
 namespace OAI
 

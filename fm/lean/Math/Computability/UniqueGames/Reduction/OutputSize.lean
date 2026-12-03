@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Polynomial.Eval.Defs
-import computability.unique_games.reduction.CanonicalBodyTemplateLemmas
-import computability.unique_games.reduction.GameEncodingSizeLemmas
-import computability.unique_games.reduction.OuterCompletenessLemmas
+import Computability.UniqueGames.Reduction.CanonicalBodyTemplateLemmas
+import Computability.UniqueGames.Reduction.GameEncodingSizeLemmas
+import Computability.UniqueGames.Reduction.OuterCompletenessLemmas
 
 namespace OAI
 

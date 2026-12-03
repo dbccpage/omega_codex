@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.OneStepAbelianRange
+import Analysis.PureInfiniteness.OneStepAbelianRange
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.QuadraticValueGradientBound
-import geometry.rcd.harmonic.RadialDerivativeError
+import Geometry.RCD.Sobolev.QuadraticValueGradientBound
+import Geometry.RCD.Harmonic.RadialDerivativeError
 
 namespace OAI
 

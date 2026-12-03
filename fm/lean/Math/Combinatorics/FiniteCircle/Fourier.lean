@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.DeficitLower
+import Combinatorics.FiniteCircle.DeficitLower
 
 namespace OAI
 

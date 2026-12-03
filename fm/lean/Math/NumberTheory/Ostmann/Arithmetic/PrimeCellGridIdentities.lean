@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeCellAssignedSmooth
+import NumberTheory.Ostmann.Arithmetic.PrimeCellAssignedSmooth
 
 namespace OAI
 

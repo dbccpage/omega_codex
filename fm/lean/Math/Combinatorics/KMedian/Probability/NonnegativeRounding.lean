@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalRounding
+import Combinatorics.KMedian.Rounding.RationalRounding
 
 namespace OAI
 

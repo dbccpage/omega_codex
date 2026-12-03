@@ -1,6 +1,6 @@
-import computability.vpvnp.StarProfile
-import computability.vpvnp.TensorExtensionMatching
-import computability.vpvnp.TensorFlatteningPoint
+import Computability.VPVNP.StarProfile
+import Computability.VPVNP.TensorExtensionMatching
+import Computability.VPVNP.TensorFlatteningPoint
 
 /-!
 # Exact extension for a prescribed width profile

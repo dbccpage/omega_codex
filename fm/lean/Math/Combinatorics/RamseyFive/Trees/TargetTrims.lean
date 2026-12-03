@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.TreeTrims
+import Combinatorics.RamseyFive.Geometry.TreeTrims
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.UntruncatedCount
-import number_theory.totient_asymptotic.SmoothCutoffTail
-import number_theory.totient_asymptotic.MassUpper
+import NumberTheory.TotientAsymptotic.UntruncatedCount
+import NumberTheory.TotientAsymptotic.SmoothCutoffTail
+import NumberTheory.TotientAsymptotic.MassUpper
 
 namespace OAI
 

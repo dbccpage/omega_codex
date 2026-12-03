@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.PoweringTableSemantics
+import Computability.MinUncut.PCP.PoweringTableSemantics
 
 namespace OAI
 

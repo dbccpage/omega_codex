@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.ResolventMomentIdentification
+import Probability.InvariantIsing.Spectral.ResolventMomentIdentification
 import Mathlib.MeasureTheory.Measure.FiniteMeasureExt
 
 namespace OAI

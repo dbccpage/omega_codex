@@ -1,11 +1,11 @@
-import computability.border_vnp.DiagonalCalendarReturnedWriterAtExterior
-import computability.border_vnp.DiagonalCalendarIssuedNativeGuess
-import computability.border_vnp.DiagonalCalendarIssuedObservedAt
-import computability.border_vnp.DiagonalCalendarPlannerPostOperands
-import computability.border_vnp.DiagonalCalendarRoutedSourceExterior
-import computability.border_vnp.DiagonalCalendarRoutedInputs
-import computability.border_vnp.DiagonalCalendarOwnerAdmission
-import computability.border_vnp.DiagonalReturnedSourceExterior
+import Computability.BorderVNP.DiagonalCalendarReturnedWriterAtExterior
+import Computability.BorderVNP.DiagonalCalendarIssuedNativeGuess
+import Computability.BorderVNP.DiagonalCalendarIssuedObservedAt
+import Computability.BorderVNP.DiagonalCalendarPlannerPostOperands
+import Computability.BorderVNP.DiagonalCalendarRoutedSourceExterior
+import Computability.BorderVNP.DiagonalCalendarRoutedInputs
+import Computability.BorderVNP.DiagonalCalendarOwnerAdmission
+import Computability.BorderVNP.DiagonalReturnedSourceExterior
 
 /-! # The physical writer on an original field of the enrolled calendar -/
 

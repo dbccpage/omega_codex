@@ -1,7 +1,7 @@
-import hierarchy.ConnectedFormulaForcing
-import hierarchy.FormulaWirePartitions
-import hierarchy.PathBlockGrowth
-import hierarchy.PathFormulaTransfer
+import Hierarchy.ConnectedFormulaForcing
+import Hierarchy.FormulaWirePartitions
+import Hierarchy.PathBlockGrowth
+import Hierarchy.PathFormulaTransfer
 
 namespace OAI
 /-! # Fixed connected graphs and the formula lower bound on growing paths -/

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.FlowOccupation
+import NumberTheory.DukePrimeDegree.Dynamics.FlowOccupation
 
 namespace OAI
 

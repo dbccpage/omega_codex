@@ -1,6 +1,6 @@
-import probability.free_ising.gibbs.PosteriorSymmetry
-import probability.free_ising.posterior.InteriorLocalization
-import probability.free_ising.posterior.ProgressiveIsingPosterior
+import Probability.FreeIsing.Gibbs.PosteriorSymmetry
+import Probability.FreeIsing.Posterior.InteriorLocalization
+import Probability.FreeIsing.Posterior.ProgressiveIsingPosterior
 
 namespace OAI
 

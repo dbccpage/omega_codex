@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineRegularOwnerBody
-import combinatorics.independent_sets.expansion.PreprocessingRegularBounds
-import combinatorics.independent_sets.machines.MachineRegularExecutionBounds
+import Combinatorics.IndependentSets.Machines.MachineRegularOwnerBody
+import Combinatorics.IndependentSets.Expansion.PreprocessingRegularBounds
+import Combinatorics.IndependentSets.Machines.MachineRegularExecutionBounds
 
 namespace OAI
 

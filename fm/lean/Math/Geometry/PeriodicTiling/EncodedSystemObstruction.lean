@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.EncodedSystem
-import geometry.periodic_tiling.Activation
-import geometry.periodic_tiling.SystemObstruction
+import Geometry.PeriodicTiling.EncodedSystem
+import Geometry.PeriodicTiling.Activation
+import Geometry.PeriodicTiling.SystemObstruction
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import combinatorics.ramsey.cycle_clique.construction.TerminalEndpointGeometry
-import combinatorics.ramsey.cycle_clique.construction.StartingIncident
-import combinatorics.ramsey.cycle_clique.construction.OrientedSingleton
-import combinatorics.ramsey.cycle_clique.construction.MissingCoverage
-import combinatorics.ramsey.cycle_clique.construction.TerminalClassification
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalEndpointGeometry
+import Combinatorics.Ramsey.CycleClique.Construction.StartingIncident
+import Combinatorics.Ramsey.CycleClique.Construction.OrientedSingleton
+import Combinatorics.Ramsey.CycleClique.Construction.MissingCoverage
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalClassification
 
 namespace OAI
 

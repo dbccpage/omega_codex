@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.UniformPinchingGap
+import Analysis.KadisonKastler.UniformPinchingGap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.PublishedHeavyPlates
-import measure_theory.falconer.estimates.UniformLowerPlanes
+import MeasureTheory.Falconer.Radial.PublishedHeavyPlates
+import MeasureTheory.Falconer.Estimates.UniformLowerPlanes
 
 namespace OAI
 

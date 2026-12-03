@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SubsequenceAmplifiedProfile
-import number_theory.joint_dickman.amplification.PositiveArithmeticGraph
+import NumberTheory.JointDickman.Amplification.SubsequenceAmplifiedProfile
+import NumberTheory.JointDickman.Amplification.PositiveArithmeticGraph
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.matrix.Definitions
+import Analysis.MutuallyUnbiased.Matrix.Definitions
 
 namespace OAI
 

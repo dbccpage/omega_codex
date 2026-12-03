@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeStructureUnit
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeStructureUnit
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafRestriction
 
 /-! # Relative Structure Square -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.AffineSheafIso
-import algebraic_geometry.abelian_scheme.cartier_duality.GroupRepresentatives
-import algebraic_geometry.abelian_scheme.cartier_duality.FiniteLocallyFreeCoordinates
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffineSheafIso
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GroupRepresentatives
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FiniteLocallyFreeCoordinates
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

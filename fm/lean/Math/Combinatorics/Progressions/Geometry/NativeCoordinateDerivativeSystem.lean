@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FastHorizontalFactorization
-import combinatorics.progressions.linear.LayerOneProjectionMatrixBounds
+import Combinatorics.Progressions.Estimates.FastHorizontalFactorization
+import Combinatorics.Progressions.Linear.LayerOneProjectionMatrixBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PrimitiveSlowErrorProfiles
+import Geometry.SurfaceImmersion.Primitive.PrimitiveSlowErrorProfiles
 
 namespace OAI
 

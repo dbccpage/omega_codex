@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CalibratedCollarData
-import geometry.surface_immersion.primitive.JetVelocityLoop
+import Geometry.SurfaceImmersion.Whitney.CalibratedCollarData
+import Geometry.SurfaceImmersion.Primitive.JetVelocityLoop
 
 namespace OAI
 

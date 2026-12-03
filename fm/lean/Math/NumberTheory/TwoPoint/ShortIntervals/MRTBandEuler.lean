@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTBandCancellation
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandCancellation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.GenericLatticeStabilizer
-import number_theory.prime_packets.InverseEntropy
+import NumberTheory.DukePrimeDegree.Dynamics.GenericLatticeStabilizer
+import NumberTheory.PrimePackets.InverseEntropy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicCompactPositionMatrices
-import representation_theory.theta.kernel.IntrinsicCompactActionParameter
-import representation_theory.theta.kernel.IntrinsicParameterGraph
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactPositionMatrices
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactActionParameter
+import RepresentationTheory.Theta.Kernel.IntrinsicParameterGraph
 
 /-! # Intrinsic Compact Frame Comparison -/
 

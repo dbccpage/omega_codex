@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.InitialMovingCoefficient
-import number_theory.ostmann.arithmetic.MovingTemplateEnumeration
-import number_theory.ostmann.arithmetic.MovingTransferSupport
-import number_theory.ostmann.arithmetic.MovingInitialCoefficient
+import NumberTheory.Ostmann.Construction.InitialMovingCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateEnumeration
+import NumberTheory.Ostmann.Arithmetic.MovingTransferSupport
+import NumberTheory.Ostmann.Arithmetic.MovingInitialCoefficient
 
 namespace OAI
 

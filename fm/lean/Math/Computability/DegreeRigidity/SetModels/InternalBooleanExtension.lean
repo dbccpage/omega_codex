@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalBooleanName
-import computability.degree_rigidity.set_models.InternalNameEvaluation
+import Computability.DegreeRigidity.SetModels.InternalBooleanName
+import Computability.DegreeRigidity.SetModels.InternalNameEvaluation
 
 namespace OAI
 

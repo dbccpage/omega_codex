@@ -1,7 +1,7 @@
-import computability.near_square_root.BoxMaskHeader
-import computability.near_square_root.BoxMask
-import computability.near_square_root.InterchangeSignMachine
-import computability.near_square_root.PrecisionWalshWidth
+import Computability.NearSquareRoot.BoxMaskHeader
+import Computability.NearSquareRoot.BoxMask
+import Computability.NearSquareRoot.InterchangeSignMachine
+import Computability.NearSquareRoot.PrecisionWalshWidth
 
 /-! # Fixed-tape linear-time generation of the entire validity mask
 

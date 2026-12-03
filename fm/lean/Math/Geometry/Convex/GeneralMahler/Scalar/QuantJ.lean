@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.BoxJ
+import Geometry.Convex.GeneralMahler.Scalar.BoxJ
 
 namespace OAI
 /-! Towers for q, N profiles and field composition identities. -/

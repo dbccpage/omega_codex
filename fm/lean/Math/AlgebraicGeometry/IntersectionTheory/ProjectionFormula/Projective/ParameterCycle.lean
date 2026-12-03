@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.PositiveParameterFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.PositiveParameterFiber
 
 /-! # Parameter Cycle -/
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.Algebraic
+import NumberTheory.ArithmeticGroups.Lattices.Algebraic
 
 /-! # Polynomial Action -/
 

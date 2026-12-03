@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCoverGroup
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCoverGroup
 import Mathlib.GroupTheory.Complement
 
 namespace OAI

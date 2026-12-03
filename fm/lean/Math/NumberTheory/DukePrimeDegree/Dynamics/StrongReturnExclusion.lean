@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.geometry.NeutralAction
-import number_theory.duke_prime_degree.dynamics.RootOrbitConcentration
-import number_theory.duke_prime_degree.geometry.RootPairCoordinates
-import number_theory.prime_packets.ErgodicDecomposition
+import NumberTheory.DukePrimeDegree.Geometry.NeutralAction
+import NumberTheory.DukePrimeDegree.Dynamics.RootOrbitConcentration
+import NumberTheory.DukePrimeDegree.Geometry.RootPairCoordinates
+import NumberTheory.PrimePackets.ErgodicDecomposition
 
 namespace OAI
 

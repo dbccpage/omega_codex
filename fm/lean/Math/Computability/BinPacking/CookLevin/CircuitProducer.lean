@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.cook_levin.CircuitEncodingBridge
+import Computability.BinPacking.CookLevin.CircuitEncodingBridge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.posterior_replicas.Model
+import Probability.PosteriorReplicas.Model
 
 namespace OAI
 

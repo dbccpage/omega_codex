@@ -1,4 +1,4 @@
-import analysis.nuclearity.MinimalTensorAlgebraic
+import Analysis.Nuclearity.MinimalTensorAlgebraic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularUniformLattice
-import number_theory.cubic_moment.estimates.LogarithmicWeightFamily
+import NumberTheory.CubicMoment.Angular.AngularUniformLattice
+import NumberTheory.CubicMoment.Estimates.LogarithmicWeightFamily
 
 namespace OAI
 

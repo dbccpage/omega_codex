@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CayleyTheorem
+import Probability.BenjaminiSchramm.CayleyTheorem
 
 namespace OAI
 

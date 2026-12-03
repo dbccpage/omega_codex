@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTGeneralTypical
-import number_theory.two_point_correlations.MRTCofactorMean
+import NumberTheory.TwoPointCorrelations.MRTGeneralTypical
+import NumberTheory.TwoPointCorrelations.MRTCofactorMean
 
 namespace OAI
 

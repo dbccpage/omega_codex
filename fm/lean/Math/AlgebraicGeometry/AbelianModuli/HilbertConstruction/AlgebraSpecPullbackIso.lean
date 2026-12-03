@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ComparisonIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.MapRealizationIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ComparisonIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.MapRealizationIso
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 import Mathlib.CategoryTheory.Comma.Over.Pullback
 import Mathlib.AlgebraicGeometry.Group.Affine

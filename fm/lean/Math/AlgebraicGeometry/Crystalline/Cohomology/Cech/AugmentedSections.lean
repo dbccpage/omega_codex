@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.cech.SectionsExactness
-import algebraic_geometry.crystalline.cohomology.CochainAugmentation
-import algebraic_geometry.crystalline.cohomology.LocalizedLeft
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.SectionsExactness
+import AlgebraicGeometry.Crystalline.Cohomology.CochainAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.LocalizedLeft
 
 /-! # Augmented Sections -/
 

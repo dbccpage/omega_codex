@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphDensityRadius
+import MeasureTheory.Falconer.Graphs.GraphDensityRadius
 
 namespace OAI
 

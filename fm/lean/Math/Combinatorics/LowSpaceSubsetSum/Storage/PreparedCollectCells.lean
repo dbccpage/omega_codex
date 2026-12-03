@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.storage.ComputedFuelCells
-import combinatorics.low_space_subset_sum.storage.PreparedBuildCells
-import combinatorics.low_space_subset_sum.storage.PreparedParentCells
-import combinatorics.low_space_subset_sum.search.PreparedReaderBounds
+import Combinatorics.LowSpaceSubsetSum.Storage.ComputedFuelCells
+import Combinatorics.LowSpaceSubsetSum.Storage.PreparedBuildCells
+import Combinatorics.LowSpaceSubsetSum.Storage.PreparedParentCells
+import Combinatorics.LowSpaceSubsetSum.Search.PreparedReaderBounds
 
 namespace OAI
 

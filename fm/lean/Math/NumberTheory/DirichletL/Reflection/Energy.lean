@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.ActualBounds
-import number_theory.dirichlet_l.reflection.FamilyFactorization
-import number_theory.dirichlet_l.descent.Sharp
+import NumberTheory.DirichletL.Reflection.ActualBounds
+import NumberTheory.DirichletL.Reflection.FamilyFactorization
+import NumberTheory.DirichletL.Descent.Sharp
 
 namespace OAI
 

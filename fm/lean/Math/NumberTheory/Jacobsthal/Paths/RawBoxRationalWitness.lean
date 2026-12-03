@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ParentProductReadout
+import NumberTheory.Jacobsthal.Estimates.ParentProductReadout
 
 namespace OAI
 

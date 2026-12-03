@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePacketNeighbor
-import hierarchy.TaggedWideCarried
-import hierarchy.TaggedWideRoleScatter
+import Hierarchy.TaggedWirePacketNeighbor
+import Hierarchy.TaggedWideCarried
+import Hierarchy.TaggedWideRoleScatter
 
 namespace OAI
 /-! # Each positive historical row recovers its true degree slot in the expanded port partition -/

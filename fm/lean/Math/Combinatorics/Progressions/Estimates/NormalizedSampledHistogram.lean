@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
-import combinatorics.progressions.lattices.CompactLatticeApproximation
-import combinatorics.progressions.probability.NormalizedDensityL1
+import Combinatorics.Progressions.Lattices.CompactLatticeApproximation
+import Combinatorics.Progressions.Probability.NormalizedDensityL1
 
 namespace OAI
 

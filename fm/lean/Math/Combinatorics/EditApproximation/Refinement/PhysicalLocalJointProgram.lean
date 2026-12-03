@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalLocalProgramLaw
-import combinatorics.edit_approximation.refinement.PhysicalRawOnlineProgram
-import combinatorics.edit_approximation.refinement.PhysicalRawGroupProgram
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalProgramLaw
+import Combinatorics.EditApproximation.Refinement.PhysicalRawOnlineProgram
+import Combinatorics.EditApproximation.Refinement.PhysicalRawGroupProgram
 
 namespace OAI
 

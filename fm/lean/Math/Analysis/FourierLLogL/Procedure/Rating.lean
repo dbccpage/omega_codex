@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.procedure.Score
+import Analysis.FourierLLogL.Procedure.Score
 
 /-! # The score includes sizeable payments even conditional on the actual input -/
 

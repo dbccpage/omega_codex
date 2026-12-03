@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.LocalContraction
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.ZeroCycleStalks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.LocalContraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.ZeroCycleStalks
 
 /-! # Positive Cycle Stalks -/
 

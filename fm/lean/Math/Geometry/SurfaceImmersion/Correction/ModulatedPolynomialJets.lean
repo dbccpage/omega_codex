@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.WeightedComplexMixedJets
-import geometry.surface_immersion.atlas.WeightedModulatedJets
+import Geometry.SurfaceImmersion.Atlas.WeightedComplexMixedJets
+import Geometry.SurfaceImmersion.Atlas.WeightedModulatedJets
 
 namespace OAI
 

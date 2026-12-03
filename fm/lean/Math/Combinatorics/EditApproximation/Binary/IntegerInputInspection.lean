@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.IntegerOccurrenceIndex
-import combinatorics.edit_approximation.probability.ExactSuffixDPWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.IntegerOccurrenceIndex
+import Combinatorics.EditApproximation.Probability.ExactSuffixDPWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

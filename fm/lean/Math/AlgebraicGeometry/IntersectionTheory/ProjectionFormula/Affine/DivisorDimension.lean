@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.HeightOneDimension
+import AlgebraicGeometry.DivisorClass.Chern.HeightOneDimension
 import Mathlib.RingTheory.RamificationInertia.Inertia
-import algebraic_geometry.foundations.scheme.TranscendenceDegreeTransfer
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDegreeTransfer
 
 /-! # Divisor Dimension -/
 

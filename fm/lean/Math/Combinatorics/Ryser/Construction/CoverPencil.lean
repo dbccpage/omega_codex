@@ -1,4 +1,4 @@
-import combinatorics.ryser.geometry.ProjectiveJoins
+import Combinatorics.Ryser.Geometry.ProjectiveJoins
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 namespace OAI

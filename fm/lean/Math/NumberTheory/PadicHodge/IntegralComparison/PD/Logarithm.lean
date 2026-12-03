@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.pd.OneForms
-import number_theory.padic_hodge.integral_comparison.divided_power.Nilpotence
+import AlgebraicGeometry.Crystalline.Cohomology.PD.OneForms
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.Nilpotence
 import Mathlib.Algebra.Ring.GeomSum
 
 /-! # Logarithm -/

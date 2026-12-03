@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedElectedPartyRead
-import hierarchy.ProbeFixedFundedHistCounter
-import hierarchy.ProbeFixedFundedSocket
-import hierarchy.TaggedWideCalendarPartyWords
+import Hierarchy.ProbeFixedElectedPartyRead
+import Hierarchy.ProbeFixedFundedHistCounter
+import Hierarchy.ProbeFixedFundedSocket
+import Hierarchy.TaggedWideCalendarPartyWords
 
 namespace OAI
 /-! # The signed matrix entry at a genuinely occupied original ballot site -/

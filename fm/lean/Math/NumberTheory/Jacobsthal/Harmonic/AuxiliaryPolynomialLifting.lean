@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.CoefficientHeightChoice
-import number_theory.jacobsthal.primes.PrimeProductLifting
-import number_theory.jacobsthal.sieve.LineCongruenceConstruction
+import NumberTheory.Jacobsthal.Estimates.CoefficientHeightChoice
+import NumberTheory.Jacobsthal.Primes.PrimeProductLifting
+import NumberTheory.Jacobsthal.Sieve.LineCongruenceConstruction
 
 namespace OAI
 

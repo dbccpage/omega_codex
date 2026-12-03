@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineBinaryFormula
+import Computability.MinUncut.Machines.MachineBinaryFormula
 
 namespace OAI
 

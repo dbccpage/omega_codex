@@ -1,7 +1,7 @@
-import probability.free_ising.energy.DiscrepancyRowEnergy
-import probability.free_ising.energy.NormalizedInfiniteTimeEnergy
-import probability.free_ising.ising.ObservationComparison
-import probability.free_ising.ising.ObservationPosteriorTransport
+import Probability.FreeIsing.Energy.DiscrepancyRowEnergy
+import Probability.FreeIsing.Energy.NormalizedInfiniteTimeEnergy
+import Probability.FreeIsing.Ising.ObservationComparison
+import Probability.FreeIsing.Ising.ObservationPosteriorTransport
 
 namespace OAI
 

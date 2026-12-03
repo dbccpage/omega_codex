@@ -1,7 +1,7 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.SchwarzschildEqualityDefinitions
-import geometry.relativity.cks.SchwarzschildAreaDefinitions
-import geometry.relativity.cks.BoundaryBridge
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.SchwarzschildEqualityDefinitions
+import Geometry.Relativity.CKS.SchwarzschildAreaDefinitions
+import Geometry.Relativity.CKS.BoundaryBridge
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.QuotientTensor
-import algebraic_geometry.intersection_theory.projection_formula.parameter.TensorRegular
-import algebraic_geometry.intersection_theory.projection_formula.PrimeFiltrationEuler
-import algebraic_geometry.intersection_theory.projection_formula.tor.EulerTransport
-import algebraic_geometry.intersection_theory.projection_formula.parameter.PrimeEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.QuotientTensor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.TensorRegular
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PrimeFiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.EulerTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.PrimeEuler
 
 /-! # Quotient Euler -/
 

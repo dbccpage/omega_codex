@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallForms
-import analysis.hodge_theory.Pure
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallForms
+import Analysis.HodgeTheory.Pure
 
 /-! # Ball Closed -/
 

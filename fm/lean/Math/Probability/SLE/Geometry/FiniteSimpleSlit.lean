@@ -1,4 +1,4 @@
-import probability.sle.geometry.SimpleArcComplement
+import Probability.SLE.Geometry.SimpleArcComplement
 
 namespace OAI
 

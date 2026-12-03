@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Order.Compact
-import combinatorics.progressions.geometry.FiniteUnitCoordinate
-import combinatorics.progressions.polynomial.FiniteMomentPolynomial
+import Combinatorics.Progressions.Geometry.FiniteUnitCoordinate
+import Combinatorics.Progressions.Polynomial.FiniteMomentPolynomial
 
 namespace OAI
 

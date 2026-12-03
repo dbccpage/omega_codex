@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.FiniteTerm
+import Computability.DegreeRigidity.Syntax.FiniteTerm
 
 namespace OAI
 

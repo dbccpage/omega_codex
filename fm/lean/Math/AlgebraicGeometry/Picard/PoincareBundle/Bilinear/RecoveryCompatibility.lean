@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.RecoveryGluing
-import algebraic_geometry.picard.poincare_bundle.bilinear.BilinearPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.RecoveryGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.BilinearPullback
 
 /-! # Recovery Compatibility -/
 

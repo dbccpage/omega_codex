@@ -1,8 +1,8 @@
-import hierarchy.DescentSenderBoardHeight
-import hierarchy.DescentResetMiddleCalendar
-import hierarchy.DescentResetRosterFunctions
-import hierarchy.DescentDenseHostOrder
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentSenderBoardHeight
+import Hierarchy.DescentResetMiddleCalendar
+import Hierarchy.DescentResetRosterFunctions
+import Hierarchy.DescentDenseHostOrder
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # The actual sender lookup fields fit their common packed word -/

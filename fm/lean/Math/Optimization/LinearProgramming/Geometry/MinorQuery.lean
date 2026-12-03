@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderWire
-import optimization.linear_programming.geometry.OracleSegments
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Geometry.BorderWire
+import Optimization.LinearProgramming.Geometry.OracleSegments
+import Optimization.LinearProgramming.RAM.Array
 
 /-! The actual minor-query instruction, including its memory update and per-word charge. -/
 namespace OAI

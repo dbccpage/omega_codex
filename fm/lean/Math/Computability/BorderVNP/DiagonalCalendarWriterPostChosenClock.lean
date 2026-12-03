@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarWriterPostBareClock
-import computability.border_vnp.DiagonalPostInputMap
+import Computability.BorderVNP.DiagonalCalendarWriterPostBareClock
+import Computability.BorderVNP.DiagonalPostInputMap
 
 /-! # The chosen clock on the original native writer's post -/
 

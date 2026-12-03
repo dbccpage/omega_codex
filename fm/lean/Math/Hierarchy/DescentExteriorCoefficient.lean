@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorService
+import Hierarchy.DescentExteriorService
 
 namespace OAI
 /-! # Exact coefficient and common price of the physical exterior verifier -/

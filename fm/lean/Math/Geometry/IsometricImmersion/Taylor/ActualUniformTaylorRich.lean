@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.taylor.ActualUniformTaylorPulse
-import geometry.isometric_immersion.pulses.PulseMomentError
+import Geometry.IsometricImmersion.Taylor.ActualUniformTaylorPulse
+import Geometry.IsometricImmersion.Pulses.PulseMomentError
 
 namespace OAI
 

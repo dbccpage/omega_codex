@@ -1,5 +1,5 @@
-import analysis.cotype.UniformL1
-import analysis.cotype.RademacherComparison
+import Analysis.Cotype.UniformL1
+import Analysis.Cotype.RademacherComparison
 
 namespace OAI
 

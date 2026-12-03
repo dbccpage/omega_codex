@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.RepeatedUnlitTotalEqFixed
-import number_theory.ordinary_correlations.high_trace.AllCoreLit
-import number_theory.ordinary_correlations.high_trace.EdgeInjective
-import number_theory.ordinary_correlations.high_trace.PostGapErrorSum
-import number_theory.ordinary_correlations.high_trace.ComponentBoundAfterGap
+import NumberTheory.OrdinaryCorrelations.HighTrace.RepeatedUnlitTotalEqFixed
+import NumberTheory.OrdinaryCorrelations.HighTrace.AllCoreLit
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.PostGapErrorSum
+import NumberTheory.OrdinaryCorrelations.HighTrace.ComponentBoundAfterGap
 
 namespace OAI
 

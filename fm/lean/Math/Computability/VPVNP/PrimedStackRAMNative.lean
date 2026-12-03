@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMVisit
+import Computability.VPVNP.PrimedStackRAMVisit
 
 /-!
 # Acceptance of the native preorder-node program

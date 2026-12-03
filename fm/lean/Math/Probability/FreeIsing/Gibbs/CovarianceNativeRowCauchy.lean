@@ -1,4 +1,4 @@
-import probability.free_ising.gibbs.CovarianceCriticalRowConvergence
+import Probability.FreeIsing.Gibbs.CovarianceCriticalRowConvergence
 
 namespace OAI
 

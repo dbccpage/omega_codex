@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.UniformOrdinalDefinitionName
-import computability.degree_rigidity.set_models.InternalOrderIsoTransport
+import Computability.DegreeRigidity.Constructibility.UniformOrdinalDefinitionName
+import Computability.DegreeRigidity.SetModels.InternalOrderIsoTransport
 
 namespace OAI
 

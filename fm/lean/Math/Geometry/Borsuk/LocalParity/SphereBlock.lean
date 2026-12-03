@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.local_parity.ChartRegular
-import geometry.borsuk.local_parity.LocalRegular
+import Geometry.Borsuk.LocalParity.ChartRegular
+import Geometry.Borsuk.LocalParity.LocalRegular
 
 namespace OAI
 

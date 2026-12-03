@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorContactAsymptotic
-import probability.invariant_ising.arrays.TensorZeroFieldPressure
+import Probability.InvariantIsing.Arrays.TensorContactAsymptotic
+import Probability.InvariantIsing.Arrays.TensorZeroFieldPressure
 
 namespace OAI
 

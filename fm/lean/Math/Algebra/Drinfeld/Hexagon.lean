@@ -1,4 +1,4 @@
-import algebra.drinfeld.Flatness
+import Algebra.Drinfeld.Flatness
 
 namespace OAI
 

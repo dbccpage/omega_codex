@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.UnitalFiltration
-import combinatorics.chromatic.walls.TensorMiddleFiltration
+import Combinatorics.Chromatic.Shuffle.UnitalFiltration
+import Combinatorics.Chromatic.Walls.TensorMiddleFiltration
 
 namespace OAI
 

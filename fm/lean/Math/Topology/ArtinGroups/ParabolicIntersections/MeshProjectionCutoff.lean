@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.MeshProjectionInduction
+import Topology.ArtinGroups.ParabolicIntersections.MeshProjectionInduction
 
 namespace OAI
 

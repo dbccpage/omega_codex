@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSignedBoot
-import hierarchy.ProtocolRAMCatalystArchiveMasterAll
+import Hierarchy.ProbeFixedWideSignedBoot
+import Hierarchy.ProtocolRAMCatalystArchiveMasterAll
 
 namespace OAI
 /-! # The original kind and pointer entries in the checked fixed signed calendar -/

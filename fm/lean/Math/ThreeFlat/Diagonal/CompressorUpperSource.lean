@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorDemandInput
-import three_flat.diagonal.CompressorDenseMotifs
-import three_flat.diagonal.CompressorDemandROM
+import ThreeFlat.Diagonal.CompressorDemandInput
+import ThreeFlat.Diagonal.CompressorDenseMotifs
+import ThreeFlat.Diagonal.CompressorDemandROM
 
 namespace OAI
 /-! # Inverting the high digits of an actual old source before demand admission -/

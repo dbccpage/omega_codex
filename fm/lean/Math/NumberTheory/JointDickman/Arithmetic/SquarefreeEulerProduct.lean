@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.ArithmeticInputs
-import number_theory.joint_dickman.arithmetic.PrimeIntervalSums
-import number_theory.joint_dickman.amplification.LogProductBounds
+import NumberTheory.JointDickman.Amplification.ArithmeticInputs
+import NumberTheory.JointDickman.Arithmetic.PrimeIntervalSums
+import NumberTheory.JointDickman.Amplification.LogProductBounds
 import Mathlib.Analysis.SpecialFunctions.Log.Summable
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 

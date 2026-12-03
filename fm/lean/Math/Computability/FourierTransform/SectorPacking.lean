@@ -1,5 +1,5 @@
-import computability.fourier_transform.TensorIndexing
-import computability.fourier_transform.Cost
+import Computability.FourierTransform.TensorIndexing
+import Computability.FourierTransform.Cost
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeGroupRawExact
-import computability.border_vnp.CubePhysicalGroupLoad
-import computability.border_vnp.CubeGroupWeightLayout
-import computability.border_vnp.CubeISAOwnedPacketCount
-import computability.border_vnp.CubeISALengthImage
+import Computability.BorderVNP.CubeGroupRawExact
+import Computability.BorderVNP.CubePhysicalGroupLoad
+import Computability.BorderVNP.CubeGroupWeightLayout
+import Computability.BorderVNP.CubeISAOwnedPacketCount
+import Computability.BorderVNP.CubeISALengthImage
 
 /-! # Physical meaning of the native group-weight histogram
 

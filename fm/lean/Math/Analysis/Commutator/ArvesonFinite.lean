@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.ChoiGNS
-import analysis.commutator.ChoiRecovery
-import analysis.commutator.CpCompression
+import Analysis.Commutator.ChoiGNS
+import Analysis.Commutator.ChoiRecovery
+import Analysis.Commutator.CpCompression
 
 namespace OAI
 

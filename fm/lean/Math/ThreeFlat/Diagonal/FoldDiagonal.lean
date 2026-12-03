@@ -1,5 +1,5 @@
-import three_flat.diagonal.NetworkDiagonal
-import three_flat.diagonal.ApproximateImage
+import ThreeFlat.Diagonal.NetworkDiagonal
+import ThreeFlat.Diagonal.ApproximateImage
 
 namespace OAI
 /-! # The rank gap on the shared row-major folding input

@@ -1,4 +1,4 @@
-import information_theory.entanglement.CausalIndependence
+import InformationTheory.Entanglement.CausalIndependence
 
 namespace OAI
 

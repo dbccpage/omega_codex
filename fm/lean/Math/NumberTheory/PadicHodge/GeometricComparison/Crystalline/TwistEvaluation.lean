@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.CrystallineTwistCohomology
-import number_theory.padic_hodge.period_invariants.ExtTransport
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineTwistCohomology
+import NumberTheory.PadicHodge.PeriodInvariants.ExtTransport
 
 /-! # Twist Evaluation -/
 

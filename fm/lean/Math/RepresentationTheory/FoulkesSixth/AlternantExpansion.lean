@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.LookupExtraction
+import RepresentationTheory.FoulkesSixth.LookupExtraction
 
 namespace OAI
 

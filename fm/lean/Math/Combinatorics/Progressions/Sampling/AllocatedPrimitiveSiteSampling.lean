@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.AllocatedSiteSpectrumBudget
-import combinatorics.progressions.lattices.AllocatedResidueSitePrimitiveAverage
+import Combinatorics.Progressions.Fourier.AllocatedSiteSpectrumBudget
+import Combinatorics.Progressions.Lattices.AllocatedResidueSitePrimitiveAverage
 
 namespace OAI
 

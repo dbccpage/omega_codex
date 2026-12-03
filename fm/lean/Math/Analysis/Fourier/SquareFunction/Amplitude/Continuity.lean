@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.amplitude.Reconstruction
+import Analysis.Fourier.SquareFunction.Amplitude.Reconstruction
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.Definitions
-import analysis.hodge_theory.decomposition.Constructions
+import Analysis.HodgeTheory.Decomposition.Definitions
+import Analysis.HodgeTheory.Decomposition.Constructions
 
 /-! # Hodge Filtration -/
 

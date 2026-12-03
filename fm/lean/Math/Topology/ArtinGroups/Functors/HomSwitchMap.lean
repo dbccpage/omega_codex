@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.functors.LeftHomPlacement
+import Topology.ArtinGroups.Functors.LeftHomPlacement
 
 namespace OAI
 

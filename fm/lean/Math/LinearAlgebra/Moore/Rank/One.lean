@@ -1,5 +1,5 @@
-import linear_algebra.moore.Basic
-import analysis.pde.energy.Algebra
+import LinearAlgebra.Moore.Basic
+import Analysis.PDE.Energy.Algebra
 
 /-! Rank-one affineness of the signed quaternionic determinant polynomial. -/
 

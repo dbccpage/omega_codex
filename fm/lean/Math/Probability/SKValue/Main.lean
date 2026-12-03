@@ -1,13 +1,13 @@
 import Mathlib
-import probability.sk_value.gaussian.IntegralPositiveMulGaussian
-import probability.sk_value.processes.TestExpectation
-import probability.sk_value.processes.ForcedExpectation
-import probability.sk_value.processes.ForcedDiffusion
-import probability.sk_value.equations.PolynomialForced
-import probability.sk_value.evolution.HeatConvexity
-import probability.sk_value.evolution.TerminalAlgebra
-import probability.sk_value.evolution.TestStrip
-import probability.sk_value.ground_state.MainConclusions
+import Probability.SKValue.Gaussian.IntegralPositiveMulGaussian
+import Probability.SKValue.Processes.TestExpectation
+import Probability.SKValue.Processes.ForcedExpectation
+import Probability.SKValue.Processes.ForcedDiffusion
+import Probability.SKValue.Equations.PolynomialForced
+import Probability.SKValue.Evolution.HeatConvexity
+import Probability.SKValue.Evolution.TerminalAlgebra
+import Probability.SKValue.Evolution.TestStrip
+import Probability.SKValue.GroundState.MainConclusions
 
 namespace OAI
 

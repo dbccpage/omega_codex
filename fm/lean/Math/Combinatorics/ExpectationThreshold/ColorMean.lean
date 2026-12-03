@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.ScaleBounds
+import Combinatorics.ExpectationThreshold.ScaleBounds
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring

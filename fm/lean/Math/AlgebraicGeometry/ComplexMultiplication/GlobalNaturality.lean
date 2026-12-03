@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.GlobalSections
-import algebraic_geometry.complex_multiplication.HomPostcomp
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.GlobalSections
+import AlgebraicGeometry.ComplexMultiplication.HomPostcomp
+import Algebra.Homology.Notation
 
 /-! # Global Naturality -/
 

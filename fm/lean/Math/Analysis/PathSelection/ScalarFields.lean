@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.TupleTaylor
+import Analysis.PathSelection.TupleTaylor
 
 namespace OAI
 

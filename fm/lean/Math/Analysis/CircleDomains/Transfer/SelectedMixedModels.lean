@@ -1,8 +1,8 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.selection.ExactRealSelections
-import analysis.circle_domains.selection.PresentedRealCoordinates
-import analysis.circle_domains.selection.RestrictedSelectedFamily
-import analysis.circle_domains.uniformization.MixedAssignedLimit
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Selection.ExactRealSelections
+import Analysis.CircleDomains.Selection.PresentedRealCoordinates
+import Analysis.CircleDomains.Selection.RestrictedSelectedFamily
+import Analysis.CircleDomains.Uniformization.MixedAssignedLimit
 
 namespace OAI
 

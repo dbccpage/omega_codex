@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimeCount
-import number_theory.ordinary_correlations.absolute_defect.TupleProduct
-import number_theory.ordinary_correlations.absolute_defect.Collect
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeCount
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TupleProduct
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Collect
 
 namespace OAI
 

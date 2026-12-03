@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperGlobalProjection
-import algebraic_geometry.divisors.line_bundles.proper.ChowNe
-import algebraic_geometry.divisors.line_bundles.line_bundle.FiniteSupportProjection
-import algebraic_geometry.divisors.line_bundles.line_bundle.Intersection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperGlobalProjection
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ChowNe
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.FiniteSupportProjection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Intersection
 
 /-! # Proper Projection On -/
 

@@ -1,4 +1,4 @@
-import probability.sat_computability.UniformFreeMoment
+import Probability.SATComputability.UniformFreeMoment
 
 namespace OAI
 

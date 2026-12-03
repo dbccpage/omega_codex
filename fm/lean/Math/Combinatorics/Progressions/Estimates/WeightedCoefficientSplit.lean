@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CoordinateConstantDecomposition
-import combinatorics.progressions.probability.CoefficientProductLaw
+import Combinatorics.Progressions.Geometry.CoordinateConstantDecomposition
+import Combinatorics.Progressions.Probability.CoefficientProductLaw
 
 namespace OAI
 

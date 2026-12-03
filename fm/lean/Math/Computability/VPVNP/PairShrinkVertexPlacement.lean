@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkVertexLinks
-import computability.vpvnp.PairVertexSiteSegments
+import Computability.VPVNP.PairShrinkVertexLinks
+import Computability.VPVNP.PairVertexSiteSegments
 
 /-!
 # The shrinking role's labels and register frame in the terminal vertex image

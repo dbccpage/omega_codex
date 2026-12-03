@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.ContinuousL2Multiplication
+import Analysis.KadisonSimilarity.Representation.ContinuousL2Multiplication
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 
 namespace OAI

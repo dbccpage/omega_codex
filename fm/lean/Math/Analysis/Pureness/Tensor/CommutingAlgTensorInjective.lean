@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.CommutingTensorCoefficients
+import Analysis.Pureness.Tensor.CommutingTensorCoefficients
 import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.Basis.VectorSpace

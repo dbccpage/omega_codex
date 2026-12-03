@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileInitial
-import mathematical_physics.defocusing_nls.linear.HomogeneousWeakNorm
-import mathematical_physics.defocusing_nls.linear.HomogeneousLocalizationPhysical
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileInitial
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousWeakNorm
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLocalizationPhysical
 
 namespace OAI
 

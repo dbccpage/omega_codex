@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedFlatOrder
+import Computability.BorderVNP.PackedInheritedFlatOrder
 
 /-! # Retaining the final site programs at flat copy-and-port labels -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.LocalPowerIn
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.LocalPowerIn
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Surjective Reduction Eq -/

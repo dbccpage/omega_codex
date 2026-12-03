@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.foulkes_sixth.QuadraticInjection
-import representation_theory.foulkes_sixth.BlockVanishing
+import RepresentationTheory.FoulkesSixth.QuadraticInjection
+import RepresentationTheory.FoulkesSixth.BlockVanishing
 
 namespace OAI
 

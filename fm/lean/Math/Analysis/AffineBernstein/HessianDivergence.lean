@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.Basic
-import analysis.affine_bernstein.PiolaDifferential
+import Analysis.AffineBernstein.Basic
+import Analysis.AffineBernstein.PiolaDifferential
 
 namespace OAI
 

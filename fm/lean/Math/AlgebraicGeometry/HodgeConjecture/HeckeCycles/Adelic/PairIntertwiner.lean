@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.Heisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SymplecticProduct
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.AdelicPairGroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.Heisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SymplecticProduct
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.AdelicPairGroup
 
 /-! # Pair Intertwiner -/
 

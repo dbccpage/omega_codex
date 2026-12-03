@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafAssignmentMergeProgramNative
-import algorithms.subexponential_sat.sqrt_log.MomentsAssemblyProgramABI
-import algorithms.subexponential_sat.subexp.MatrixProgramSupport
-import algorithms.subexponential_sat.WorkspaceCleanupProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafAssignmentMergeProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsAssemblyProgramABI
+import Algorithms.SubexponentialSAT.Subexp.MatrixProgramSupport
+import Algorithms.SubexponentialSAT.WorkspaceCleanupProgram
 
 namespace OAI.Algorithms
 

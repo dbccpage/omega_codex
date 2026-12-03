@@ -1,5 +1,5 @@
-import geometry.nikodym.riemannian.Coordinates
-import geometry.nikodym.riemannian.Volume
+import Geometry.Nikodym.Riemannian.Coordinates
+import Geometry.Nikodym.Riemannian.Volume
 import Mathlib.MeasureTheory.Measure.Comap
 
 noncomputable section

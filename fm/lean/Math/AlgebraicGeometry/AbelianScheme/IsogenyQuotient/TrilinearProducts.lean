@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BilinearFlip
-import algebraic_geometry.picard.homomorphisms.TensorAssociativity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BilinearFlip
+import AlgebraicGeometry.Picard.Homomorphisms.TensorAssociativity
 
 /-! # Trilinear Products -/
 

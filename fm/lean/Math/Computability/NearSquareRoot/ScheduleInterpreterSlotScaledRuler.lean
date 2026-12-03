@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterSlotScaledSeed
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ScheduleInterpreterSlotScaledSeed
+import Computability.NearSquareRoot.ShortWordSpace
 import Mathlib.Tactic.DeriveFintype
 
 /-!

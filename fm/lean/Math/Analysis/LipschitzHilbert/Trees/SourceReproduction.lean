@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SchwartzDilation
-import analysis.lipschitz_hilbert.packets.SchwartzPacketDecay
+import Analysis.LipschitzHilbert.Fourier.SchwartzDilation
+import Analysis.LipschitzHilbert.Packets.SchwartzPacketDecay
 import Mathlib.Analysis.Fourier.Convolution
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 

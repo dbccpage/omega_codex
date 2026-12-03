@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.packets.PhysicalSimultaneousInverse
-import analysis.coulomb_radii.propagation.PropagationBarrierBounds
+import Analysis.CoulombRadii.Packets.PhysicalSimultaneousInverse
+import Analysis.CoulombRadii.Propagation.PropagationBarrierBounds
 
 namespace OAI
 

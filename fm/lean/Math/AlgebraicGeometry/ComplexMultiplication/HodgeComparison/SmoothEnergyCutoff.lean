@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothEnergyChart
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartGradientIdentity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothEnergyChart
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartGradientIdentity
 
 /-! # Smooth Energy Cutoff -/
 

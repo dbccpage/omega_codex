@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.ActionUnramified
-import algebraic_geometry.abelian_moduli.reference_family.FieldPrescribedPELFine
-import algebraic_geometry.abelian_moduli.reference_family.QuasiProjectiveAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.QuasiProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.ActionUnramified
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FieldPrescribedPELFine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.QuasiProjectiveAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.QuasiProjectivePresentation
 
 /-! # Projective PEL Fine Construction -/
 

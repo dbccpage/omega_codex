@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.DuttaEulerLimit
-import ring_theory.multiplicity.PerfectionModuleLengthFinite
-import ring_theory.multiplicity.RobertsPerfectResidue
+import RingTheory.Multiplicity.DuttaEulerLimit
+import RingTheory.Multiplicity.PerfectionModuleLengthFinite
+import RingTheory.Multiplicity.RobertsPerfectResidue
 
 namespace OAI
 

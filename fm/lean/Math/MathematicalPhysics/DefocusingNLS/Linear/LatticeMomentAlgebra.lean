@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingMultiplication
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMultiplication
 
 namespace OAI
 

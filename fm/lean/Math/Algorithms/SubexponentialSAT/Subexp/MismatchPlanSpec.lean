@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MismatchPlanProgram
-import algorithms.subexponential_sat.subexp.ReadPlan
-import algorithms.subexponential_sat.SubexpRowInterpolation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MismatchPlanProgram
+import Algorithms.SubexponentialSAT.Subexp.ReadPlan
+import Algorithms.SubexponentialSAT.SubexpRowInterpolation
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCellAddressScatter
-import computability.border_vnp.PackedWordCircuit
+import Computability.BorderVNP.PackedCellAddressScatter
+import Computability.BorderVNP.PackedWordCircuit
 
 /-! # Actual supplied offsets and sizes for the routing directory
 

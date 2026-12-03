@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.PrincipalComplexBeltrami
+import Analysis.CircleDomains.Reflection.PrincipalComplexBeltrami
 
 namespace OAI
 

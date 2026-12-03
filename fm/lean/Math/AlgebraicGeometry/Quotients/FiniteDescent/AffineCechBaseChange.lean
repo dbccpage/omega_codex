@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.OrdinaryAffineTwo
-import algebraic_geometry.quotients.finite_descent.OrdinaryCechOne
-import algebraic_geometry.quotients.finite_descent.ScalarShort
+import AlgebraicGeometry.Quotients.FiniteDescent.OrdinaryAffineTwo
+import AlgebraicGeometry.Quotients.FiniteDescent.OrdinaryCechOne
+import AlgebraicGeometry.Quotients.FiniteDescent.ScalarShort
 
 /-! # Affine Cech Base Change -/
 

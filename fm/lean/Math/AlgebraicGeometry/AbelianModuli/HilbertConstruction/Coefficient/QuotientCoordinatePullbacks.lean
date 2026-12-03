@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.CoefficientPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.SectionPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.CoefficientPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.SectionPullbackComposition
 
 /-! # Quotient Coordinate Pullbacks -/
 

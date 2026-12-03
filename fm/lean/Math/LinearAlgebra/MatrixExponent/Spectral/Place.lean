@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.spectral.Semiring
-import linear_algebra.matrix_exponent.valued.Restriction
-import linear_algebra.matrix_exponent.spectral.Transport
+import LinearAlgebra.MatrixExponent.Spectral.Semiring
+import LinearAlgebra.MatrixExponent.Valued.Restriction
+import LinearAlgebra.MatrixExponent.Spectral.Transport
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Basic.Real.Basic
-import linear_algebra.matrix_exponent.spectral.Rank
-import linear_algebra.matrix_exponent.spectral.Wire
+import LinearAlgebra.MatrixExponent.Spectral.Rank
+import LinearAlgebra.MatrixExponent.Spectral.Wire
 
 /-!
 # Grouping local coordinates by a map of sites

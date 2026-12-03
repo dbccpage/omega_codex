@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSiteRecords
-import computability.border_vnp.PackedDenseFactory
-import computability.border_vnp.ShortenEpochRoundDenseExecutionRecords
+import Computability.BorderVNP.PackedSiteRecords
+import Computability.BorderVNP.PackedDenseFactory
+import Computability.BorderVNP.ShortenEpochRoundDenseExecutionRecords
 
 /-! # Retained metadata of the public sorted outer history
 

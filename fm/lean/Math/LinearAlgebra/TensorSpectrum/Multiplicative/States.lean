@@ -1,5 +1,5 @@
-import linear_algebra.tensor_spectrum.additive.States
-import linear_algebra.tensor_spectrum.multiplicative.Projective
+import LinearAlgebra.TensorSpectrum.Additive.States
+import LinearAlgebra.TensorSpectrum.Multiplicative.Projective
 
 /-!
 # State preservation by normalized multiplication

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceReal
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalJoin
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceReal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalJoin
 
 namespace OAI
 

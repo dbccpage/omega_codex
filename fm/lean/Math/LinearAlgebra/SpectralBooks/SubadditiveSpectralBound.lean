@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PolynomialOverhead
-import linear_algebra.spectral_books.MultinomialExpansion
+import LinearAlgebra.SpectralBooks.PolynomialOverhead
+import LinearAlgebra.SpectralBooks.MultinomialExpansion
 import Mathlib.Analysis.SpecialFunctions.Pow.NNReal
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 

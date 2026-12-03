@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.PoissonHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.PoissonHolder
 
 /-! Decay at infinity of the actual Newtonian and Poisson solutions. -/
 

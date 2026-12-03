@@ -1,5 +1,5 @@
-import analysis.finite_factor.diffuse.SupportTrace
-import analysis.finite_factor.diffuse.ProjectionTrace
+import Analysis.FiniteFactor.Diffuse.SupportTrace
+import Analysis.FiniteFactor.Diffuse.ProjectionTrace
 
 namespace OAI
 

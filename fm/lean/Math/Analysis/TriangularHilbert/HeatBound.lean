@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.AbsCost
+import Analysis.TriangularHilbert.AbsCost
 
 namespace OAI
 

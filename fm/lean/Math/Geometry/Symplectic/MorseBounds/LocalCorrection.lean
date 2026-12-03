@@ -1,6 +1,6 @@
-import geometry.symplectic.morse_bounds.ProductLocal
-import geometry.symplectic.morse_bounds.CotangentFlow
-import geometry.symplectic.morse_bounds.Composition
+import Geometry.Symplectic.MorseBounds.ProductLocal
+import Geometry.Symplectic.MorseBounds.CotangentFlow
+import Geometry.Symplectic.MorseBounds.Composition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.SmoothCompact
-import analysis.coulomb_radii.field_analysis.PairRegroup
+import Analysis.CoulombRadii.FormDomain.SmoothCompact
+import Analysis.CoulombRadii.FieldAnalysis.PairRegroup
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.RAMChain
 
 /-!
 # Chronological source kernels in external memory

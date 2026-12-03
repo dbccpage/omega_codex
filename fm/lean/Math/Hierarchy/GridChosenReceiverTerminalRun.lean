@@ -1,10 +1,10 @@
-import hierarchy.GridChosenReceiverTerminalScalars
-import hierarchy.GridChosenReceiverWriters
-import hierarchy.GridChosenReceiverWriterSpending
-import hierarchy.GridChosenReceiverEndpoints
-import hierarchy.TraceReceiverTerminalReturn
-import hierarchy.TraceReceiverJournalMaps
-import hierarchy.TraceReceiverElectedSites
+import Hierarchy.GridChosenReceiverTerminalScalars
+import Hierarchy.GridChosenReceiverWriters
+import Hierarchy.GridChosenReceiverWriterSpending
+import Hierarchy.GridChosenReceiverEndpoints
+import Hierarchy.TraceReceiverTerminalReturn
+import Hierarchy.TraceReceiverJournalMaps
+import Hierarchy.TraceReceiverElectedSites
 
 namespace OAI
 /-! # The installed terminal program reaches its actual weighted-field input -/

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumClockCells
-import mathematical_physics.continuum_coulomb.quantum.QuantumDistributedFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumClockCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDistributedFamily
 
 namespace OAI
 

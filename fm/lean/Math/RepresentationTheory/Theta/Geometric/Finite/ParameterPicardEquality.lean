@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.finite.AbelianFamilyIsoDescent
-import representation_theory.theta.geometric.normalized.ParameterClassEquality
+import RepresentationTheory.Theta.Geometric.Finite.AbelianFamilyIsoDescent
+import RepresentationTheory.Theta.Geometric.Normalized.ParameterClassEquality
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Parameter Picard Equality -/

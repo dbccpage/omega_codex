@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamBurstCallbackSetup
-import computability.border_vnp.TeamLink
+import Computability.BorderVNP.TeamBurstCallbackSetup
+import Computability.BorderVNP.TeamLink
 
 /-! # Installing the guarded variable-length burst callback
 

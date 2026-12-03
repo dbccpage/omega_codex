@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMStripEdgeIDs
+import Hierarchy.ProtocolRAMStripEdgeIDs
 
 namespace OAI
 /-! # The original strip expressions and their equality at a native ballot -/

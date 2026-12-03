@@ -1,9 +1,9 @@
 import Mathlib
-import computability.vertex_cover.pcp.AlphabetGraphBounds
-import computability.vertex_cover.pcp.AmplificationRound
-import computability.vertex_cover.pcp.GraphGap
-import computability.vertex_cover.pcp.PoweringGap
-import computability.vertex_cover.pcp.PoweringFinalConstants
+import Computability.VertexCover.PCP.AlphabetGraphBounds
+import Computability.VertexCover.PCP.AmplificationRound
+import Computability.VertexCover.PCP.GraphGap
+import Computability.VertexCover.PCP.PoweringGap
+import Computability.VertexCover.PCP.PoweringFinalConstants
 
 namespace OAI
 

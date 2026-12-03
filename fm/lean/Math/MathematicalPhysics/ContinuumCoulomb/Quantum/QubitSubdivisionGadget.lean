@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionGround
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionCalibration
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionGround
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionCalibration
 
 namespace OAI
 

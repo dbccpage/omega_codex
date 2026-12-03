@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveComplementCorrelationsError
-import number_theory.ostmann.QuadraticSieveSquarefreeDyadic
+import NumberTheory.Ostmann.QuadraticSieveComplementCorrelationsError
+import NumberTheory.Ostmann.QuadraticSieveSquarefreeDyadic
 
 namespace OAI
 

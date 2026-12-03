@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedActualRange
-import number_theory.cubic_moment.decomposition.StoppedDyadPartition
-import number_theory.cubic_moment.estimates.CentralProductSupport
+import NumberTheory.CubicMoment.Decomposition.StoppedActualRange
+import NumberTheory.CubicMoment.Decomposition.StoppedDyadPartition
+import NumberTheory.CubicMoment.Estimates.CentralProductSupport
 
 namespace OAI
 

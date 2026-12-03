@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.DensityLimits
+import Geometry.BallPacking.Necessity.DensityLimits
 
 namespace OAI
 

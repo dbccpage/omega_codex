@@ -1,5 +1,5 @@
-import computability.border_vnp.CellCQFMeter
-import computability.border_vnp.CellCQFPairCost
+import Computability.BorderVNP.CellCQFMeter
+import Computability.BorderVNP.CellCQFPairCost
 
 /-! # Charging a quoted pair at its actual component words -/
 

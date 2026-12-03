@@ -1,4 +1,4 @@
-import computability.mean_payoff.BinaryData
+import Computability.MeanPayoff.BinaryData
 
 namespace OAI
 

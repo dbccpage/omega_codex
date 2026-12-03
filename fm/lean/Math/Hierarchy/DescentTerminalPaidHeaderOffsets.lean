@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalHeaderGroupSlots
+import Hierarchy.DescentTerminalHeaderGroupSlots
 
 namespace OAI
 /-! # Identifying each purchased source row with its true cable or public header -/

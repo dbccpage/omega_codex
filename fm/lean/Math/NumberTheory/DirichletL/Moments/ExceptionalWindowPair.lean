@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PlainWindowEnergy
-import number_theory.dirichlet_l.moments.ExceptionalKernel
+import NumberTheory.DirichletL.Moments.PlainWindowEnergy
+import NumberTheory.DirichletL.Moments.ExceptionalKernel
 
 namespace OAI
 

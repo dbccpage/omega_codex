@@ -1,4 +1,4 @@
-import combinatorics.crossing.CircleChords
+import Combinatorics.Crossing.CircleChords
 
 namespace OAI
 

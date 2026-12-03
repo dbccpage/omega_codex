@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.EdgeComparison
+import CategoryTheory.Thomason.EdgeComparison
 
 namespace OAI
 

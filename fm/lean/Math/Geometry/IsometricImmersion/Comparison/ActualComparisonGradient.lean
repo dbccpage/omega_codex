@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.metrics.SmoothMetricRestriction
-import geometry.isometric_immersion.comparison.ComparisonGradientSlice
+import Geometry.IsometricImmersion.Metrics.SmoothMetricRestriction
+import Geometry.IsometricImmersion.Comparison.ComparisonGradientSlice
 
 namespace OAI
 

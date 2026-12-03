@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.ComplexLocalPurityNaturality
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
-import algebraic_geometry.cycle_class.geometric.RelativeUniversalCoefficientNaturality
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalPurityNaturality
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
+import AlgebraicGeometry.CycleClass.Geometric.RelativeUniversalCoefficientNaturality
 
 /-! # Homology Coordinates -/
 

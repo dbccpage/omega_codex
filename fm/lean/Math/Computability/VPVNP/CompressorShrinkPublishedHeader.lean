@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkHeaderReads
+import Computability.VPVNP.CompressorShrinkHeaderReads
 
 /-!
 # Reading the shrinking term header from the tight block layout

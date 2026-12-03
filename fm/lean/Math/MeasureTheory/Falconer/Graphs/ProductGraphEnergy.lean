@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.ProductTransformPartition
-import measure_theory.falconer.measures.FiniteProductIntegral
-import measure_theory.falconer.angular.AngularProductEnergyIntegral
-import measure_theory.falconer.graphs.GraphOriginalNonedgePower
+import MeasureTheory.Falconer.Estimates.ProductTransformPartition
+import MeasureTheory.Falconer.Measures.FiniteProductIntegral
+import MeasureTheory.Falconer.Angular.AngularProductEnergyIntegral
+import MeasureTheory.Falconer.Graphs.GraphOriginalNonedgePower
 
 namespace OAI
 

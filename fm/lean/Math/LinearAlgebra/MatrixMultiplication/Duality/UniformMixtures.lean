@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.completion.ColorLaws
-import linear_algebra.matrix_multiplication.tensor.UniformCoordinate
-import linear_algebra.matrix_multiplication.duality.EntropyHelpers
+import LinearAlgebra.MatrixMultiplication.Completion.ColorLaws
+import LinearAlgebra.MatrixMultiplication.Tensor.UniformCoordinate
+import LinearAlgebra.MatrixMultiplication.Duality.EntropyHelpers
 
 namespace OAI
 

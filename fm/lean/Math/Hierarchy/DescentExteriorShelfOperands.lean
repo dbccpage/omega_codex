@@ -1,4 +1,4 @@
-import hierarchy.DescentExteriorHeader
+import Hierarchy.DescentExteriorHeader
 
 namespace OAI
 /-! # Operand planes and row addresses for the three exterior passes -/

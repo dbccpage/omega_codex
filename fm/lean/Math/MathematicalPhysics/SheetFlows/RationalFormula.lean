@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.sheet_flows.BoxJets
+import MathematicalPhysics.SheetFlows.BoxJets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.transfinite.GroundChronologyLayerRelation
-import set_theory.partition_principle.transfinite.GroundChronologyPairRanks
+import SetTheory.PartitionPrinciple.Transfinite.GroundChronologyLayerRelation
+import SetTheory.PartitionPrinciple.Transfinite.GroundChronologyPairRanks
 
 namespace OAI
 

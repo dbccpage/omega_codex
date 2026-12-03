@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.AllocatedComparisonPolynomial
+import Combinatorics.Progressions.Polynomial.AllocatedComparisonPolynomial
 
 namespace OAI
 

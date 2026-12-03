@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketAugmentSolver
-import optimization.linear_programming.price_game.MarketNumberBounds
-import optimization.linear_programming.price_game.MarketExistence
+import Optimization.LinearProgramming.PriceGame.MarketAugmentSolver
+import Optimization.LinearProgramming.PriceGame.MarketNumberBounds
+import Optimization.LinearProgramming.PriceGame.MarketExistence
 
 /-! # Intermediate values of binary-scaled market transshipment -/
 

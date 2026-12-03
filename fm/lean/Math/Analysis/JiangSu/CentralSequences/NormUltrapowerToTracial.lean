@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.NormUltrapowerBasic
-import analysis.jiang_su.nonunital.LimitTraceRestriction
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.NormUltrapowerBasic
+import Analysis.JiangSu.Nonunital.LimitTraceRestriction
 
 namespace OAI
 

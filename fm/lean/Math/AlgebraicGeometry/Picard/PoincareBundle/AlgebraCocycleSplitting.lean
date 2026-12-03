@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.AlgebraCocycleAssociativity
+import AlgebraicGeometry.Picard.PoincareBundle.AlgebraCocycleAssociativity
 
 /-! # Algebra Cocycle Splitting -/
 

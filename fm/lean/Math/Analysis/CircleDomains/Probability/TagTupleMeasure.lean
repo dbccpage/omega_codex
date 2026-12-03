@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.TagCodeSpace
+import Analysis.CircleDomains.Selection.TagCodeSpace
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

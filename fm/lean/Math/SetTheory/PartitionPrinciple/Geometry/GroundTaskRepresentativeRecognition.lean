@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundEligibleTaskSetRecognition
-import set_theory.partition_principle.forcing.GroundRecursiveActions
+import SetTheory.PartitionPrinciple.Definability.GroundEligibleTaskSetRecognition
+import SetTheory.PartitionPrinciple.Forcing.GroundRecursiveActions
 
 namespace OAI
 

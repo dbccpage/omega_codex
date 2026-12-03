@@ -1,4 +1,4 @@
-import hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentHaloWalkRAM
 import Mathlib.Tactic
 
 namespace OAI

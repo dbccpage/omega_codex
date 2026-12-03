@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Cauchy
+import NumberTheory.DirichletL.Moments.Cauchy
 
 namespace OAI
 

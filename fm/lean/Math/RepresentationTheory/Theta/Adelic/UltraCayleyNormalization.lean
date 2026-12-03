@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.UltraWeakUnitary
-import representation_theory.weil.adelic_splitting.CorrectedNormalizationAnalysis
-import representation_theory.weil.unitary_splitting.CanonicalCayleyLift
+import RepresentationTheory.Weil.AdelicSplitting.UltraWeakUnitary
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalizationAnalysis
+import RepresentationTheory.Weil.UnitarySplitting.CanonicalCayleyLift
 
 /-! # Ultra Cayley Normalization -/
 

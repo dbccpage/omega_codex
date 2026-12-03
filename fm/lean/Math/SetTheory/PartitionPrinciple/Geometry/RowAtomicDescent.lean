@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.RowSupportDescent
+import SetTheory.PartitionPrinciple.Forcing.RowSupportDescent
 
 namespace OAI
 

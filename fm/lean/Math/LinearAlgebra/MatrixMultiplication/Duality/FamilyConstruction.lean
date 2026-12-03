@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.duality.ExponentConsumer
-import linear_algebra.matrix_multiplication.duality.FiniteRates
-import linear_algebra.matrix_multiplication.entropy.ConditionalContinuity
+import LinearAlgebra.MatrixMultiplication.Duality.ExponentConsumer
+import LinearAlgebra.MatrixMultiplication.Duality.FiniteRates
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalContinuity
 
 namespace OAI
 

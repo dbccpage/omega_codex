@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.GenericPrimitive
+import ArithmeticGeometry.Models.SpreadingOut.GenericPrimitive
 import Mathlib.Algebra.Module.Torsion.Basic
 import Mathlib.RingTheory.Flat.Basic
 

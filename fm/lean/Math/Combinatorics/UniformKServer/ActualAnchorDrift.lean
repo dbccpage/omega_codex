@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.AnchorScalar
-import combinatorics.uniform_k_server.SelectedParkCoefficients
-import combinatorics.uniform_k_server.PrefixMovement
+import Combinatorics.UniformKServer.AnchorScalar
+import Combinatorics.UniformKServer.SelectedParkCoefficients
+import Combinatorics.UniformKServer.PrefixMovement
 
 namespace OAI
 

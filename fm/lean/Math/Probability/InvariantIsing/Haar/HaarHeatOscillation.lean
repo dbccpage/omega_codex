@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarReflectionConnectivity
-import probability.invariant_ising.haar.HaarHeatVanishingGradient
+import Probability.InvariantIsing.Haar.HaarReflectionConnectivity
+import Probability.InvariantIsing.Haar.HaarHeatVanishingGradient
 
 namespace OAI
 

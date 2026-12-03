@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousConvolutionWeights
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousConvolutionWeights
 
 namespace OAI
 

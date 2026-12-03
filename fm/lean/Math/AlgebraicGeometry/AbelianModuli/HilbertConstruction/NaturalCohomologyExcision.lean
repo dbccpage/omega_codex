@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.InjectiveSectionsNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InjectiveSectionsNaturality
 
 /-! # Natural Cohomology Excision -/
 

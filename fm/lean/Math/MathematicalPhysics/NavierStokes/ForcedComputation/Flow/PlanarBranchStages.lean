@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarSchedule
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarSchedule
 
 namespace OAI
 

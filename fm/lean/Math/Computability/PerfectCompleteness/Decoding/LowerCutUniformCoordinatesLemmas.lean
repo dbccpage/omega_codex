@@ -1,8 +1,8 @@
-import computability.perfect_completeness.algebra.FixedRankContradiction
-import computability.perfect_completeness.decoding.FixedLowerUniformCollision
-import computability.perfect_completeness.decoding.LowerCutPairLemmas
-import computability.perfect_completeness.machines.LowerCutInstalledInput
-import computability.perfect_completeness.reduction.PreliminaryAveraging
+import Computability.PerfectCompleteness.Algebra.FixedRankContradiction
+import Computability.PerfectCompleteness.Decoding.FixedLowerUniformCollision
+import Computability.PerfectCompleteness.Decoding.LowerCutPairLemmas
+import Computability.PerfectCompleteness.Machines.LowerCutInstalledInput
+import Computability.PerfectCompleteness.Reduction.PreliminaryAveraging
 
 namespace OAI
 

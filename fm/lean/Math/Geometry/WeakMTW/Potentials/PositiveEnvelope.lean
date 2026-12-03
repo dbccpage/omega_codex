@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.CoerciveMetric
-import geometry.weak_mtw.variations.MajorantHessian
-import geometry.weak_mtw.potentials.SmoothEnvelope
+import Geometry.WeakMTW.Coordinates.CoerciveMetric
+import Geometry.WeakMTW.Variations.MajorantHessian
+import Geometry.WeakMTW.Potentials.SmoothEnvelope
 
 namespace OAI
 

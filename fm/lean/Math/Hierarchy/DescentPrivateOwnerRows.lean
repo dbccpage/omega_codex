@@ -1,5 +1,5 @@
-import hierarchy.DescentHistoryPrivateLedger
-import hierarchy.DescentClosedReset
+import Hierarchy.DescentHistoryPrivateLedger
+import Hierarchy.DescentClosedReset
 
 namespace OAI
 /-! # Reblocking the closed reset does not hide any additional cables -/

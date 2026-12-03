@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.BindingSums
-import analysis.coulomb_ionization.variational.BindingResidual
+import Analysis.CoulombIonization.FormDomain.BindingSums
+import Analysis.CoulombIonization.Variational.BindingResidual
 
 namespace OAI
 

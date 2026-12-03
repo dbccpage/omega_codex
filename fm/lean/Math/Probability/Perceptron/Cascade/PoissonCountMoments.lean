@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.StableLogIntensity
+import Probability.Perceptron.Variational.StableLogIntensity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutationLogCompletion
-import combinatorics.chromatic.graded_algebra.RealRootCoordinates
+import Combinatorics.Chromatic.Walls.MutationLogCompletion
+import Combinatorics.Chromatic.GradedAlgebra.RealRootCoordinates
 
 namespace OAI
 

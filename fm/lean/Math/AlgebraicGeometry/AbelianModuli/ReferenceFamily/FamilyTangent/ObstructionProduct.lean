@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.NormalizedProduct
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.PrimitiveCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.NormalizedProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.PrimitiveCriterion
 
 /-! # Obstruction Product -/
 

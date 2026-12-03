@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.CascadeNormalization
+import Probability.JammingConcavity.CascadeNormalization
 
 namespace OAI
 

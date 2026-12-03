@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGroupGaussian
-import probability.invariant_ising.cavity.CavityProjectionLimit
+import Probability.InvariantIsing.Cavity.CavityGroupGaussian
+import Probability.InvariantIsing.Cavity.CavityProjectionLimit
 
 namespace OAI
 

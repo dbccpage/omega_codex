@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.brownian.PathCutoff
-import probability.sk_gap.matrix.MatrixWordRegularity
+import Probability.SKGap.Brownian.PathCutoff
+import Probability.SKGap.Matrix.MatrixWordRegularity
 
 namespace OAI
 

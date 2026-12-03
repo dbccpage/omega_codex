@@ -1,4 +1,4 @@
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.VPVNP.VerifierMachineNetwork
 
 namespace OAI
 /-! # Selecting the verifier for the current RAM instruction

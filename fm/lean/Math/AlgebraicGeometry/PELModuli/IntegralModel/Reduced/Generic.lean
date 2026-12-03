@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.ScalarRestriction
-import algebraic_geometry.pel_moduli.integral_model.reduced.Iff
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.ScalarRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.Iff
 
 /-! # Generic -/
 

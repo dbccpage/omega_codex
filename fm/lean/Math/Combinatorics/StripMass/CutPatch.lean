@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.PatchReplacement
-import combinatorics.strip_mass.PairingSurgery
+import Combinatorics.StripMass.PatchReplacement
+import Combinatorics.StripMass.PairingSurgery
 
 namespace OAI
 

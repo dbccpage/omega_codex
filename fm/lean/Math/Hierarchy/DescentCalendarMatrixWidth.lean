@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarMatrixOrigins
-import hierarchy.DescentNamedRootReindex
+import Hierarchy.DescentCalendarMatrixOrigins
+import Hierarchy.DescentNamedRootReindex
 
 namespace OAI
 /-! # Root rows measured at the public two-piece width of the physical stencil -/

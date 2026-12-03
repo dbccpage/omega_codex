@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.ClassicalLinearIdentification
-import analysis.pde.dirichlet.UnconditionalLinear
-import analysis.pde.dirichlet.periodic.MooreBarrier
-import analysis.pde.weak.PeriodicDirichletSublevel
+import Analysis.PDE.Dirichlet.ClassicalLinearIdentification
+import Analysis.PDE.Dirichlet.UnconditionalLinear
+import Analysis.PDE.Dirichlet.Periodic.MooreBarrier
+import Analysis.PDE.Weak.PeriodicDirichletSublevel
 
 /-! A classical C² solution inherits the quantitative closed C²,α estimate
 from the genuine Dirichlet inverse. This does not assume Hölder continuity

@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.CompatibleRealInner
+import Analysis.HodgeTheory.Decomposition.CompatibleRealInner
 
 /-! # Complex Operator Lift -/
 

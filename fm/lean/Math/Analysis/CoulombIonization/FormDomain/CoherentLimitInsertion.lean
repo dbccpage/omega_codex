@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.CoherentKinetic
-import analysis.coulomb_ionization.thomas_fermi.CoherentFiniteInsertion
-import analysis.coulomb_ionization.variational.SpinEnergy
+import Analysis.CoulombIonization.Localization.CoherentKinetic
+import Analysis.CoulombIonization.ThomasFermi.CoherentFiniteInsertion
+import Analysis.CoulombIonization.Variational.SpinEnergy
 
 namespace OAI
 

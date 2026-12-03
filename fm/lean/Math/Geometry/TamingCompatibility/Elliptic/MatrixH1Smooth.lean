@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.PrincipalDerivativeError
-import geometry.taming_compatibility.differential_forms.NegativeWeightMoment
+import Geometry.TamingCompatibility.Elliptic.PrincipalDerivativeError
+import Geometry.TamingCompatibility.DifferentialForms.NegativeWeightMoment
 
 namespace OAI
 

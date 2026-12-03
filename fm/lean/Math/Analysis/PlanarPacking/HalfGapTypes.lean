@@ -1,6 +1,6 @@
-import analysis.planar_packing.SignCaps
-import analysis.planar_packing.RationalEnvelopes
-import analysis.planar_packing.HalfGapAnalytic
+import Analysis.PlanarPacking.SignCaps
+import Analysis.PlanarPacking.RationalEnvelopes
+import Analysis.PlanarPacking.HalfGapAnalytic
 
 namespace OAI
 

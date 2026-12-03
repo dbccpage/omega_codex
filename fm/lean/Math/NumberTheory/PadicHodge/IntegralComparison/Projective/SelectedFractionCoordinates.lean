@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.SectionSourceCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.SelectedFractionRestriction
-import number_theory.padic_hodge.integral_comparison.principal.SymbolPushforward
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.SectionSourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SelectedFractionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SymbolPushforward
 
 /-! # Selected Fraction Coordinates -/
 

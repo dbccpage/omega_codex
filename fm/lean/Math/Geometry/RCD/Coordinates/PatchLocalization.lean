@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.PatchCover
+import Geometry.RCD.Coordinates.PatchCover
 import Mathlib.Topology.Algebra.Support
 import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
 import Mathlib.Analysis.SpecialFunctions.Pow.Real

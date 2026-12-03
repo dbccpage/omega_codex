@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPostImage
+import ThreeFlat.Diagonal.CompressorPostImage
 
 namespace OAI
 /-! # Preservation of the selected graph and widths through the site-directory sweeps -/

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ControlledFreeHaar
-import analysis.kadison_kastler.MatrixLiftBounds
+import Analysis.KadisonKastler.ControlledFreeHaar
+import Analysis.KadisonKastler.MatrixLiftBounds
 
 namespace OAI
 

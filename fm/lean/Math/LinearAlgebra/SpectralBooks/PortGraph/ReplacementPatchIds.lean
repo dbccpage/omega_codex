@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementAssembly
-import linear_algebra.spectral_books.port_graph.CompleteMapLabels
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssembly
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabels
 
 /-! # Recovering the canonical old patches after expansion
 

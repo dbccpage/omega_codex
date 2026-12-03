@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceBundle
-import algebraic_geometry.picard.theta_construction.RelativeTranslationClasses
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.BaseBundleTriviality
-import algebraic_geometry.picard.homomorphisms.RelativeGroup
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceBundle
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeTranslationClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.BaseBundleTriviality
+import AlgebraicGeometry.Picard.Homomorphisms.RelativeGroup
 
 /-! # Relative Difference Eq -/
 

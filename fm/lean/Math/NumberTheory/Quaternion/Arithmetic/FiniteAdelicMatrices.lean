@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.FiniteAdelicPolynomialValues
-import number_theory.quaternion.arithmetic.LocalAdeles
-import number_theory.quaternion.arithmetic.PolynomialGaloisNorm
+import NumberTheory.Quaternion.Arithmetic.FiniteAdelicPolynomialValues
+import NumberTheory.Quaternion.Arithmetic.LocalAdeles
+import NumberTheory.Quaternion.Arithmetic.PolynomialGaloisNorm
 
 /-! # Finite Adelic Matrices -/
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordLargestPrime
-import number_theory.totient_asymptotic.CoordinateThreshold
+import NumberTheory.TotientAsymptotic.FordLargestPrime
+import NumberTheory.TotientAsymptotic.CoordinateThreshold
 
 namespace OAI
 

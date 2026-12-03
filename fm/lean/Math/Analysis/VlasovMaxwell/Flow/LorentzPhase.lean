@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.ParticleBySpacetime
+import Analysis.VlasovMaxwell.Geometry.ParticleBySpacetime
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.FiniteLawTheorem
-import combinatorics.uniform_k_server.FiniteFlowMinimax
+import Combinatorics.UniformKServer.FiniteLawTheorem
+import Combinatorics.UniformKServer.FiniteFlowMinimax
 
 namespace OAI
 

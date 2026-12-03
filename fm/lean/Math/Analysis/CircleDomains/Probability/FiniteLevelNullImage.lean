@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SobolevLevelOscillation
-import analysis.circle_domains.probability.NullImage
+import Analysis.CircleDomains.Sobolev.SobolevLevelOscillation
+import Analysis.CircleDomains.Probability.NullImage
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

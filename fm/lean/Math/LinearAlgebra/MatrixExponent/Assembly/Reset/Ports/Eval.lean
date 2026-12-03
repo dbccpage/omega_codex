@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.assembly.reset.ports.Correspondence
-import linear_algebra.matrix_exponent.assembly.reset.child.Follow
-import linear_algebra.matrix_exponent.assembly.reset.Repost
-import linear_algebra.matrix_exponent.assembly.reset.Move
-import linear_algebra.matrix_exponent.assembly.reset.child.Width
-import linear_algebra.matrix_exponent.assembly.reset.raw.Local
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.assembly.reset.child.Headers
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Correspondence
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Repost
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Move
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Width
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Raw.Local
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
 
 /-! # Old vertices and exterior spans resident at a reset station -/
 

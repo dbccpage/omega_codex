@@ -1,8 +1,8 @@
-import category_theory.thomason.chains.FiniteChainMesh
-import category_theory.thomason.simplicial.ExhaustionWeakEquivalence
-import category_theory.thomason.simplicial.FinitePosetCoordinates
-import category_theory.thomason.simplicial.FixedInternalPathMaps
-import category_theory.thomason.simplicial.RealizationSubcomplexSemantics
+import CategoryTheory.Thomason.Chains.FiniteChainMesh
+import CategoryTheory.Thomason.Simplicial.ExhaustionWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.FinitePosetCoordinates
+import CategoryTheory.Thomason.Simplicial.FixedInternalPathMaps
+import CategoryTheory.Thomason.Simplicial.RealizationSubcomplexSemantics
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

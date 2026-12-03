@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveProgramPairStages
+import Computability.VPVNP.LiveProgramPairStages
 
 /-! # Path and cap at a terminal ordinary stage of the live table -/
 

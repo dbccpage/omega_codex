@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordRefreshBuild
-import computability.vpvnp.DegreeRefreshEntries
+import Computability.VPVNP.CompressorRecordRefreshBuild
+import Computability.VPVNP.DegreeRefreshEntries
 
 /-!
 # Reading the port-local coefficient from a constructed refresh

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanSegmentError
+import Geometry.RCD.Metric.EuclideanSegmentError
 
 namespace OAI
 

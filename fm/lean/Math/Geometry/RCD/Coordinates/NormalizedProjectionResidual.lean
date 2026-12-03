@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FramedAffineProjection
-import geometry.rcd.harmonic.LocalAffineMoments
+import Geometry.RCD.Coordinates.FramedAffineProjection
+import Geometry.RCD.Harmonic.LocalAffineMoments
 
 namespace OAI
 

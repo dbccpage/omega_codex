@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistorySupportReductionBasic
-import number_theory.ostmann.construction.CanonicalLabels
-import number_theory.ostmann.construction.SourceAssignmentSupport
-import number_theory.ostmann.construction.SourceFrequencyBoundsFamily
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReductionBasic
+import NumberTheory.Ostmann.Construction.CanonicalLabels
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupport
+import NumberTheory.Ostmann.Construction.SourceFrequencyBoundsFamily
 
 namespace OAI
 

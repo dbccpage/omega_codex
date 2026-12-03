@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkLayerRows
-import three_flat.diagonal.PhysicalStateHalfRows
+import ThreeFlat.Diagonal.ShrinkLayerRows
+import ThreeFlat.Diagonal.PhysicalStateHalfRows
 
 namespace OAI
 /-! # Scalar capacities and the published half-edge rows of a shrink step -/

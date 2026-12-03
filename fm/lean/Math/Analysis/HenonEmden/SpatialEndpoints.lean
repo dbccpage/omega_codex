@@ -1,4 +1,4 @@
-import analysis.henon_emden.WeightedEndpoints
+import Analysis.HenonEmden.WeightedEndpoints
 
 namespace OAI
 

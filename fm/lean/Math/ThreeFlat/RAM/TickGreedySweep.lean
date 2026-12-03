@@ -1,5 +1,5 @@
-import three_flat.ram.TickGreedySweepModel
-import three_flat.ram.TickGreedyRowValue
+import ThreeFlat.RAM.TickGreedySweepModel
+import ThreeFlat.RAM.TickGreedyRowValue
 
 namespace OAI
 /-! # A fixed-ROM sweep publishing every greedy group and slot -/

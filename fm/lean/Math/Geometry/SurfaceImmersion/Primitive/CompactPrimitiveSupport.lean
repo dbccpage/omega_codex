@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.PhaseDiskSupport
-import geometry.surface_immersion.atlas.SurfacePhaseCharts
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Atlas.PhaseDiskSupport
+import Geometry.SurfaceImmersion.Atlas.SurfacePhaseCharts
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.concentration.packet.UniformBound
-import analysis.pde.concentration.BoundaryGeometry
+import Analysis.PDE.Concentration.Packet.UniformBound
+import Analysis.PDE.Concentration.BoundaryGeometry
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

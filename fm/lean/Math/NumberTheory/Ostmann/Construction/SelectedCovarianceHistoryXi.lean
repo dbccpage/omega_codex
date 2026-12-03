@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.SelectedCovarianceComplex
-import number_theory.ostmann.construction.ActualHistoryPairXi
+import NumberTheory.Ostmann.Conclusion.SelectedCovarianceComplex
+import NumberTheory.Ostmann.Construction.ActualHistoryPairXi
 
 namespace OAI
 

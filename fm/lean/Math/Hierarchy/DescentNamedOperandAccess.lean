@@ -1,9 +1,9 @@
-import hierarchy.DescentPhysicalResetOperandRoom
-import hierarchy.DescentNamedSheetAccess
-import hierarchy.DescentPhysicalOperandCuts
-import hierarchy.DescentPreparedSavedRegister
-import hierarchy.DescentPhysicalOperandSetupRoom
-import hierarchy.DescentResetPublicCuts
+import Hierarchy.DescentPhysicalResetOperandRoom
+import Hierarchy.DescentNamedSheetAccess
+import Hierarchy.DescentPhysicalOperandCuts
+import Hierarchy.DescentPreparedSavedRegister
+import Hierarchy.DescentPhysicalOperandSetupRoom
+import Hierarchy.DescentResetPublicCuts
 
 namespace OAI
 /-! The preceding root, actor and rank charts give all operands of the reset's final seven-field receiver. -/

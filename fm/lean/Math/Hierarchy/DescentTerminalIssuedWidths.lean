@@ -1,9 +1,9 @@
-import hierarchy.DescentTerminalWidthRun
-import hierarchy.DescentTerminalRoleChannel
-import hierarchy.DescentTerminalMaskAllocation
-import hierarchy.DescentTerminalBundleRows
-import hierarchy.DescentBundleTerminal
-import hierarchy.DescentLivePrivateWords
+import Hierarchy.DescentTerminalWidthRun
+import Hierarchy.DescentTerminalRoleChannel
+import Hierarchy.DescentTerminalMaskAllocation
+import Hierarchy.DescentTerminalBundleRows
+import Hierarchy.DescentBundleTerminal
+import Hierarchy.DescentLivePrivateWords
 
 namespace OAI
 /-! # A literal scan supplies the widths of the live private terminal words -/

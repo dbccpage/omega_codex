@@ -1,4 +1,4 @@
-import probability.matroid_prophet.Main
+import Probability.MatroidProphet.Main
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

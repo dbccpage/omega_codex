@@ -1,4 +1,4 @@
-import computability.integer_multiplication.cap.Harmony
+import Computability.IntegerMultiplication.Cap.Harmony
 
 namespace OAI
 namespace Computability

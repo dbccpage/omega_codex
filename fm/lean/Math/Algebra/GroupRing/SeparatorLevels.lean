@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.GraphQuotient
+import Algebra.GroupRing.GraphQuotient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceAxisMaximal
+import Analysis.LipschitzHilbert.Trees.SourceAxisMaximal
 
 namespace OAI
 

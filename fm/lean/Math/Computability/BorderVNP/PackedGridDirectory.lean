@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridBoxFactors
-import computability.border_vnp.PackedGridLocalBounds
+import Computability.BorderVNP.PackedGridBoxFactors
+import Computability.BorderVNP.PackedGridLocalBounds
 
 /-! # One private box directory for all copies at an initial grid cell
 

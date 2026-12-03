@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OrdinalCut
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalCut
 
 namespace OAI
 

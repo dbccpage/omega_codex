@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.HeatBath
+import MathematicalPhysics.CriticalSK.HeatBath
 
 namespace OAI
 

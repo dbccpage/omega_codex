@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedAccuracyReferenceMass
-import combinatorics.progressions.probability.AllocatedRecenteredDensityMass
+import Combinatorics.Progressions.Probability.AllocatedAccuracyReferenceMass
+import Combinatorics.Progressions.Probability.AllocatedRecenteredDensityMass
 
 namespace OAI
 

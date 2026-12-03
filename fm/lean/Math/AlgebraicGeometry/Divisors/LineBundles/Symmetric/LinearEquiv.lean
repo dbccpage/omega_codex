@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.GradedMap
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.GradedMap
 
 /-! # Linear Equiv -/
 

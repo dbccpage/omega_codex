@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.HomGlobal
-import number_theory.padic_hodge.integral_comparison.finite_etale.FormSheafDuality
-import number_theory.padic_hodge.integral_comparison.closed.InternalHom
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.HomGlobal
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FormSheafDuality
+import NumberTheory.PadicHodge.IntegralComparison.Closed.InternalHom
 
 /-! # Etale Adjunction -/
 

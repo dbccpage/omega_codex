@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedCensusIngressBill
-import hierarchy.DescentPackedOrdinaryHardware
+import Hierarchy.DescentPackedCensusIngressBill
+import Hierarchy.DescentPackedOrdinaryHardware
 
 namespace OAI
 /-! # Code size of the native ordinary program from signed old rows -/

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HoleDefectCharge
+import Geometry.RCD.Harmonic.HoleDefectCharge
 
 namespace OAI
 

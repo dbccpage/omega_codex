@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moments.RearrangementBounds
+import Geometry.BallPacking.Moments.RearrangementBounds
 
 namespace OAI
 

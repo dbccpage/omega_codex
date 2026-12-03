@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshCursorLayout
-import three_flat.diagonal.RefreshScanPlan
+import ThreeFlat.Diagonal.RefreshCursorLayout
+import ThreeFlat.Diagonal.RefreshScanPlan
 
 namespace OAI
 /-! # Linear refresh time at the actual immutable chronological header -/

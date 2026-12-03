@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeGroupNativeEventually
-import computability.border_vnp.DiagonalFixedCube
+import Computability.BorderVNP.CubeGroupNativeEventually
+import Computability.BorderVNP.DiagonalFixedCube
 
 /-! # The finite evaluator's capacity guard for its selected cube
 

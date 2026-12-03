@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseCompletionTest
+import Combinatorics.ContingencyTables.Dense.DenseCompletionTest
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.unique_games.gadgets.ActualGadgetLemmas
-import computability.unique_games.gadgets.BaseConstruction
-import computability.unique_games.reduction.ActualSourceLemmas
+import Computability.UniqueGames.Gadgets.ActualGadgetLemmas
+import Computability.UniqueGames.Gadgets.BaseConstruction
+import Computability.UniqueGames.Reduction.ActualSourceLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.dual.BaseChangeReduction
+import RepresentationTheory.Theta.Geometric.Dual.BaseChangeReduction
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Reduction Opens -/

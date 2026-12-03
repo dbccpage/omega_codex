@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.SpreadingOutCapstones
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.OpenLocalization
-import arithmetic_geometry.models.spreading_out.SplitComponentsBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.SpreadingOutCapstones
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.OpenLocalization
+import ArithmeticGeometry.Models.SpreadingOut.SplitComponentsBaseChange
 
 /-! # Split Localized Models -/
 

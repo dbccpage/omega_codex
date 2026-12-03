@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoRatioFiniteSites
-import analysis.kadison_kastler.PointedFiniteBlock
+import Analysis.KadisonKastler.TwoRatioFiniteSites
+import Analysis.KadisonKastler.PointedFiniteBlock
 
 namespace OAI
 

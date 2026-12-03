@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepEffective
-import computability.near_square_root.SynchronizedPermutationSweepRow
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffective
+import Computability.NearSquareRoot.SynchronizedPermutationSweepRow
 
 /-! # Effective batched Fourier permutations on the natural record list -/
 

@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.SamplingBounds
+import Combinatorics.ListHadwiger.SamplingBounds
 
 namespace OAI
 

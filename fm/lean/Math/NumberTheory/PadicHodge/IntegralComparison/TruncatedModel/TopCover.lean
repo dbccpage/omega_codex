@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.mapped.SingleGlobalSource
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelAdditiveTop
-import number_theory.padic_hodge.integral_comparison.ordered.SingleGlobalSourceCoefficients
-import number_theory.padic_hodge.integral_comparison.open.CoverRefinementQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.SingleGlobalSource
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelAdditiveTop
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.SingleGlobalSourceCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Open.CoverRefinementQuasiIso
 
 /-! # Top Cover -/
 

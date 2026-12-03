@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.WrapperBoot
-import combinatorics.uniform_k_server.StackCoins
-import combinatorics.uniform_k_server.WrapperPrefix
+import Combinatorics.UniformKServer.WrapperBoot
+import Combinatorics.UniformKServer.StackCoins
+import Combinatorics.UniformKServer.WrapperPrefix
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.InstrumentBound
+import Dynamics.ConditionalShuffle.InstrumentBound
 
 namespace OAI
 

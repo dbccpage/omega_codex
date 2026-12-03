@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.StrongLaplacian
-import algebraic_geometry.divisor_class.chern.holomorphic.LaplacianClosedForcing
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.StrongLaplacian
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LaplacianClosedForcing
 
 /-! # Dolbeault Solve -/
 

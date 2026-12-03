@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.AdicKernelScalarRestriction
-import algebraic_geometry.formal_geometry.completion.CochainScalarRestriction
-import algebraic_geometry.formal_geometry.completion.finite.FiniteModelCompletion
+import AlgebraicGeometry.FormalGeometry.Completion.AdicKernelScalarRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.CochainScalarRestriction
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.FiniteModelCompletion
 
 /-! # Cycles Transport -/
 

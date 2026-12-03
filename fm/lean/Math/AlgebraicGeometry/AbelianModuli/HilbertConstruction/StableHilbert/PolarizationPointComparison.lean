@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationPointEnhancement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationPointEnhancement
 
 /-! # Polarization Point Comparison -/
 

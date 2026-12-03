@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BitQuery
-import combinatorics.edit_approximation.binary.BinaryWarmupAverage
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitQuery
+import Combinatorics.EditApproximation.Binary.BinaryWarmupAverage
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

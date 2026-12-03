@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketBitStack
-import optimization.linear_programming.price_game.MarketContextMap
+import Optimization.LinearProgramming.PriceGame.MarketBitStack
+import Optimization.LinearProgramming.PriceGame.MarketContextMap
 import Mathlib.Data.Nat.Size
 
 /-! A uniform serialized Bellman computation. Graph rows contain a terminal integer payoff and

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_variety.CupGeneration
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
-import algebraic_geometry.complex_multiplication.CMCore
+import AlgebraicGeometry.AbelianVariety.CupGeneration
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
+import AlgebraicGeometry.ComplexMultiplication.CMCore
 import Mathlib.LinearAlgebra.Multilinear.Basis
 
 /-! # Exterior Cohomology Complex Cup -/

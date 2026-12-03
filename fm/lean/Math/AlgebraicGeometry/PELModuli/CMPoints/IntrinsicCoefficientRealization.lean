@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicCoefficientCoordinates
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicPeriodHodge
-import algebraic_geometry.pel_moduli.cm_points.TypeTransport
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicCoefficientCoordinates
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicPeriodHodge
+import AlgebraicGeometry.PELModuli.CMPoints.TypeTransport
 
 /-! # Intrinsic Coefficient Realization -/
 

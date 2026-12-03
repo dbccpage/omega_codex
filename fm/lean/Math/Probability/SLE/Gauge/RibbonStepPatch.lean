@@ -1,6 +1,6 @@
-import probability.sle.gauge.RibbonAccessGuide
-import probability.sle.gauge.RibbonRouteLifting
-import probability.sle.gauge.RibbonLimitPassageGeometry
+import Probability.SLE.Gauge.RibbonAccessGuide
+import Probability.SLE.Gauge.RibbonRouteLifting
+import Probability.SLE.Gauge.RibbonLimitPassageGeometry
 
 namespace OAI
 

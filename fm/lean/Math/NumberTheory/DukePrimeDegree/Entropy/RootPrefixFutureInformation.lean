@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.RootPrefixFutureEntropy
-import number_theory.duke_prime_degree.entropy.FutureFiberInformation
+import NumberTheory.DukePrimeDegree.Entropy.RootPrefixFutureEntropy
+import NumberTheory.DukePrimeDegree.Entropy.FutureFiberInformation
 
 namespace OAI
 

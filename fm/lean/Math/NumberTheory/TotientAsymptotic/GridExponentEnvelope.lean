@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CoordinateActivePrefix
-import number_theory.totient_asymptotic.PositiveGridCount
+import NumberTheory.TotientAsymptotic.CoordinateActivePrefix
+import NumberTheory.TotientAsymptotic.PositiveGridCount
 
 namespace OAI
 

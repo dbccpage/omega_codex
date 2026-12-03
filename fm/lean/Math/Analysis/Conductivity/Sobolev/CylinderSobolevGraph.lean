@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.CylinderPolynomial
+import Analysis.Conductivity.Geometry.CylinderPolynomial
 
 namespace OAI
 

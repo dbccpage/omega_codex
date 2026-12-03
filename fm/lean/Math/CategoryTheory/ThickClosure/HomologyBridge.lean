@@ -1,4 +1,4 @@
-import category_theory.thick_closure.GradedSplit
+import CategoryTheory.ThickClosure.GradedSplit
 
 namespace OAI
 

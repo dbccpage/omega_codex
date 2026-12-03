@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceFixedSource
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceDyadicWindowEnergy
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceFixedSource
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceDyadicWindowEnergy
 
 namespace OAI
 

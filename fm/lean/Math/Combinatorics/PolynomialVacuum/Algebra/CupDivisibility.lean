@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.CupSurface
+import Combinatorics.PolynomialVacuum.Algebra.CupSurface
 
 namespace OAI
 

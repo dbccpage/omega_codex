@@ -1,6 +1,6 @@
-import analysis.calculus.current.physical.Background
-import analysis.calculus.current.physical.Compact
-import analysis.pde.concentration.BarrierDeterminant
+import Analysis.Calculus.Current.Physical.Background
+import Analysis.Calculus.Current.Physical.Compact
+import Analysis.PDE.Concentration.BarrierDeterminant
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

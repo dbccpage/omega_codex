@@ -1,6 +1,6 @@
 import Mathlib.Data.List.FinRange
-import number_theory.ostmann.arithmetic.MovingBulkNodup
-import number_theory.ostmann.arithmetic.BulkSlotFieldBridge
+import NumberTheory.Ostmann.Arithmetic.MovingBulkNodup
+import NumberTheory.Ostmann.Arithmetic.BulkSlotFieldBridge
 
 namespace OAI
 

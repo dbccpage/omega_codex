@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.PrescribedAngleConditional
+import Analysis.IrrationalRotation.PrescribedAngleConditional
 
 namespace OAI
 

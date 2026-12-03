@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairedFrequencyAverageRingUnit
+import NumberTheory.Ostmann.Arithmetic.HistoryPairedFrequencyAverageRingUnit
 
 namespace OAI
 

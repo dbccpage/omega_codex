@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.OneCoordinateCoupling
+import Analysis.IrrationalRotation.Model.OneCoordinateCoupling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.finite.ProjectivePresentation
-import representation_theory.theta.geometric.SmoothProjectiveCovering
+import RepresentationTheory.Theta.Geometric.Finite.ProjectivePresentation
+import RepresentationTheory.Theta.Geometric.SmoothProjectiveCovering
 
 /-! # Etale Analytic Cover -/
 

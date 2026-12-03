@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableBenesQuery
-import computability.near_square_root.CRTControlledBenesMask
+import Computability.NearSquareRoot.CRTTableBenesQuery
+import Computability.NearSquareRoot.CRTControlledBenesMask
 
 /-! # Transporting a CRT header to a prepared prefix and a selected batch -/
 

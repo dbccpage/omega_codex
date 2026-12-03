@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingMove
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortCrossingSelection
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingMove
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortCrossingSelection
 
 namespace OAI
 

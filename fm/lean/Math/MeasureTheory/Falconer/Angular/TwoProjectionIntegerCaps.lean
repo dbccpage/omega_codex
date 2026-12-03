@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.TwoProjectionPiecePair
-import measure_theory.falconer.angular.PublishedIntegerCaps
+import MeasureTheory.Falconer.Geometry.TwoProjectionPiecePair
+import MeasureTheory.Falconer.Angular.PublishedIntegerCaps
 
 namespace OAI
 

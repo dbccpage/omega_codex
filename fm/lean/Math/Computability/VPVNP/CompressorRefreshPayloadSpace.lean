@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBlockLevelFit
+import Computability.VPVNP.CompressorBlockLevelFit
 
 /-!
 # Physical intervals of a selected refresh

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.SeparableRepresentationTests
+import Analysis.KadisonSimilarity.Representation.SeparableRepresentationTests
 import Mathlib.Algebra.Group.Submonoid.Membership
 import Mathlib.Topology.Algebra.Module.Basic
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetSceneRead
-import hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentPhysicalResetSceneRead
+import Hierarchy.DescentTerminalExecUnique
 
 namespace OAI
 /-! # The genuine reset peer catalogue is read after the subsequent public passes -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.PolynomialProjectiveBaseChange
+import AlgebraicGeometry.Resolution.Blowups.PolynomialProjectiveBaseChange
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 
 /-! # Projective Proportional Maps -/

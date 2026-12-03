@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpAlphabetProgram
-import algorithms.subexponential_sat.SubexpNodeCost
-import algorithms.subexponential_sat.CounterNormalizeProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpAlphabetProgram
+import Algorithms.SubexponentialSAT.SubexpNodeCost
+import Algorithms.SubexponentialSAT.CounterNormalizeProgram
 
 namespace OAI.Algorithms
 

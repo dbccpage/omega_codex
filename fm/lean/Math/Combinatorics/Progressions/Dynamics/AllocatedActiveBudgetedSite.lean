@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedInactiveNaturalCases
-import combinatorics.progressions.estimates.AllocatedPeriodicAmbientSiteExpansion
-import combinatorics.progressions.fourier.AllocatedSiteSpectrumBudget
+import Combinatorics.Progressions.Estimates.AllocatedInactiveNaturalCases
+import Combinatorics.Progressions.Estimates.AllocatedPeriodicAmbientSiteExpansion
+import Combinatorics.Progressions.Fourier.AllocatedSiteSpectrumBudget
 
 namespace OAI
 

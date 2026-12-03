@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.ProjectionDilation
-import analysis.fourier.bochner_riesz.Basic
+import Analysis.Fourier.BochnerRiesz.ProjectionDilation
+import Analysis.Fourier.BochnerRiesz.Basic
 
 open OAI.Analysis.Fourier.Wave
 

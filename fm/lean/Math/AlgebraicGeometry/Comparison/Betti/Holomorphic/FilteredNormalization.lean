@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.TruncatedNaturality
-import algebraic_geometry.comparison.betti.holomorphic.DeRham
-import algebraic_geometry.comparison.betti.smooth.ReferenceCongruence
-import algebraic_geometry.comparison.betti.holomorphic.FilteredDerivedImage
+import AlgebraicGeometry.Comparison.Betti.TruncatedNaturality
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DeRham
+import AlgebraicGeometry.Comparison.Betti.Smooth.ReferenceCongruence
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredDerivedImage
 
 /-! # Filtered Normalization -/
 

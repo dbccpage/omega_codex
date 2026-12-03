@@ -1,4 +1,4 @@
-import computability.integer_multiplication.TMModel
+import Computability.IntegerMultiplication.TMModel
 import Mathlib.Tactic
 
 /-! # A single tape measures the unsigned distance of an arbitrary physical head -/

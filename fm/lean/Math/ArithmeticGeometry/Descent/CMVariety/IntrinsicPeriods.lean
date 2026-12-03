@@ -1,10 +1,10 @@
-import arithmetic_geometry.descent.cm_variety.FamilyChartData
-import arithmetic_geometry.descent.cm_variety.ChartPeriodBases
-import arithmetic_geometry.descent.cm_variety.IntrinsicLocalPeriods
-import arithmetic_geometry.descent.cm_variety.IntrinsicFiberCompactness
-import arithmetic_geometry.descent.cm_variety.ChartPeriodLattice
-import arithmetic_geometry.descent.cm_variety.PeriodBases
-import arithmetic_geometry.descent.cm_variety.ClosedIdentitySection
+import ArithmeticGeometry.Descent.CMVariety.FamilyChartData
+import ArithmeticGeometry.Descent.CMVariety.ChartPeriodBases
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicLocalPeriods
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFiberCompactness
+import ArithmeticGeometry.Descent.CMVariety.ChartPeriodLattice
+import ArithmeticGeometry.Descent.CMVariety.PeriodBases
+import ArithmeticGeometry.Descent.CMVariety.ClosedIdentitySection
 
 /-! # Intrinsic Periods -/
 

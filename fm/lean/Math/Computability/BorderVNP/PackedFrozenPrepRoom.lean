@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkPrep
+import Computability.BorderVNP.PackedInheritedWorkPrep
 
 /-! # Width of the actual subdivision banks at a compiled epoch input
 

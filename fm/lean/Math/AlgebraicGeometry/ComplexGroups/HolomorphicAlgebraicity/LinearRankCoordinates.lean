@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.FiniteHolomorphicRank
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.FiniteHolomorphicRank
 import Mathlib.LinearAlgebra.Projection
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 

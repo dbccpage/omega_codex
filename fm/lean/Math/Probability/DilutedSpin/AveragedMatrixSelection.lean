@@ -1,5 +1,5 @@
-import probability.diluted_spin.JointGridSelection
-import probability.diluted_spin.SpinRootData
+import Probability.DilutedSpin.JointGridSelection
+import Probability.DilutedSpin.SpinRootData
 
 namespace OAI
 

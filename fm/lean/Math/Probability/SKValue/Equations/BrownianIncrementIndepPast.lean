@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.GradientStrip
-import probability.sk_value.equations.InitialMax
+import Probability.SKValue.Equations.GradientStrip
+import Probability.SKValue.Equations.InitialMax
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.CountableAmplification
-import analysis.kadison_similarity.representation.ReducingRepresentationTransfer
+import Analysis.KadisonSimilarity.Representation.CountableAmplification
+import Analysis.KadisonSimilarity.Representation.ReducingRepresentationTransfer
 
 namespace OAI
 

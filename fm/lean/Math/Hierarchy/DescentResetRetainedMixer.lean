@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRetainedBasis
+import Hierarchy.DescentResetRetainedBasis
 
 namespace OAI
 /-! # The remixed original channels at the receiving aperture -/

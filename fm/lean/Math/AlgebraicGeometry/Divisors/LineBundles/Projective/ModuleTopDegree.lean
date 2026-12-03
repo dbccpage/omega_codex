@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.free.ProjectiveChartTopDegree
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Localization
-import algebraic_geometry.divisors.line_bundles.augmented.ProjectiveProperties
-import algebraic_geometry.divisors.line_bundles.augmented.BasisSourceCharts
-import algebraic_geometry.divisors.line_bundles.affine_source.RankCommonOpen
+import AlgebraicGeometry.Divisors.LineBundles.Free.ProjectiveChartTopDegree
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Localization
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.ProjectiveProperties
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.BasisSourceCharts
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.RankCommonOpen
 
 /-! # Module Top Degree -/
 

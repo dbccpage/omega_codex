@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.WedgeIntegrability
+import Analysis.CircleDomains.Sobolev.WedgeIntegrability
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.Topology.Instances.Real.Lemmas
 

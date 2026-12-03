@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourceQuestionReconstruction
-import computability.perfect_completeness.foundations.CutSlotAssembly
+import Computability.PerfectCompleteness.Construction.SourceQuestionReconstruction
+import Computability.PerfectCompleteness.Foundations.CutSlotAssembly
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.boolean_functions.Blocks
+import Combinatorics.BooleanFunctions.Blocks
 
 namespace OAI
 

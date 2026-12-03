@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.Bonferroni
+import NumberTheory.TwoPointCorrelations.Bonferroni
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Data.Fintype.Pi
 

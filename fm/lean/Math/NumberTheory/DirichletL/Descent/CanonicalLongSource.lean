@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ReopenedBins
-import number_theory.dirichlet_l.descent.FirstDyadicFullEnergy
+import NumberTheory.DirichletL.Descent.ReopenedBins
+import NumberTheory.DirichletL.Descent.FirstDyadicFullEnergy
 
 namespace OAI
 

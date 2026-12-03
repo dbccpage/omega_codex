@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Edge
-import geometry.convex.general_mahler.LogDet
+import Geometry.Convex.GeneralMahler.Edge
+import Geometry.Convex.GeneralMahler.LogDet
 
 namespace OAI
 /-! The cone-valued maps in the entropy bound. Use cutoffs proven earlier

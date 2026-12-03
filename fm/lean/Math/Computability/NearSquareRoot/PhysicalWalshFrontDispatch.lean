@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshFrontBranch
-import computability.near_square_root.PhysicalWalshFrontClock
-import computability.near_square_root.PhysicalWalshFrontSelector
-import computability.near_square_root.PhysicalWalshXorInterior
-import computability.near_square_root.PhysicalWalshNodeConjugate
+import Computability.NearSquareRoot.PhysicalWalshFrontBranch
+import Computability.NearSquareRoot.PhysicalWalshFrontClock
+import Computability.NearSquareRoot.PhysicalWalshFrontSelector
+import Computability.NearSquareRoot.PhysicalWalshXorInterior
+import Computability.NearSquareRoot.PhysicalWalshNodeConjugate
 
 /-! # The canonical front XOR at all recursion depths
 

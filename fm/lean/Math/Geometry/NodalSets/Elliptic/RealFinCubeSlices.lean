@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.Deriv.Pi
-import geometry.nodal_sets.elliptic.RealCoordinateEllipticLemmas
+import Geometry.NodalSets.Elliptic.RealCoordinateEllipticLemmas
 
 namespace OAI
 

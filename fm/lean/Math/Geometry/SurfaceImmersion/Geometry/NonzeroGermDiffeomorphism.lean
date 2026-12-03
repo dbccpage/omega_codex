@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LocalMonotoneTransition
+import Geometry.SurfaceImmersion.Geometry.LocalMonotoneTransition
 
 namespace OAI
 

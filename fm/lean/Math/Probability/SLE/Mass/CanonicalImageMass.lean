@@ -1,4 +1,4 @@
-import probability.sle.mass.ConformalMassTransport
+import Probability.SLE.Mass.ConformalMassTransport
 
 namespace OAI
 

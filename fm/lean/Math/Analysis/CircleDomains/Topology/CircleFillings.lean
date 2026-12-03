@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CirclePatching
+import Analysis.CircleDomains.Topology.CirclePatching
 
 namespace OAI
 

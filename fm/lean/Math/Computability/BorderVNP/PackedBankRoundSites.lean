@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankProfileBirthCharges
-import computability.border_vnp.PackedInheritedPaidModel
+import Computability.BorderVNP.PackedBankProfileBirthCharges
+import Computability.BorderVNP.PackedInheritedPaidModel
 
 /-! # The site programs installed by a complete selected crossing round
 

@@ -1,5 +1,5 @@
-import analysis.hot_spots.Douglas
-import analysis.hot_spots.GreenOperator
+import Analysis.HotSpots.Douglas
+import Analysis.HotSpots.GreenOperator
 
 namespace OAI
 

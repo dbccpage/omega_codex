@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.projection.Transport
+import AlgebraicGeometry.CycleClass.Thom.Projection.Transport
 
 /-! # Projection Even Intersection -/
 

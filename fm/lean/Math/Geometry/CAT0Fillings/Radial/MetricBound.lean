@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.radial.SpatialBound
-import geometry.cat0_fillings.radial.MetricDerivative
+import Geometry.CAT0Fillings.Radial.SpatialBound
+import Geometry.CAT0Fillings.Radial.MetricDerivative
 
 namespace OAI
 

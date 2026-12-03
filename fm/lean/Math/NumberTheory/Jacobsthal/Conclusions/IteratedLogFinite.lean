@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.conclusions.IteratedLogScales
-import number_theory.jacobsthal.conclusions.JacobsthalFinite
+import NumberTheory.Jacobsthal.Conclusions.IteratedLogScales
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalFinite
 
 namespace OAI
 

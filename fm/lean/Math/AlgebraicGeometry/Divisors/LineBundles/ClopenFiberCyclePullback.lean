@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.integral.ClopenComponents
-import algebraic_geometry.divisors.line_bundles.FiberFundamentalCycle
-import algebraic_geometry.divisors.line_bundles.ClopenCoverBaseChange
-import algebraic_geometry.divisors.line_bundles.integral.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClopenComponents
+import AlgebraicGeometry.Divisors.LineBundles.FiberFundamentalCycle
+import AlgebraicGeometry.Divisors.LineBundles.ClopenCoverBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberGenericPoint
 
 /-! # Clopen Fiber Cycle Pullback -/
 

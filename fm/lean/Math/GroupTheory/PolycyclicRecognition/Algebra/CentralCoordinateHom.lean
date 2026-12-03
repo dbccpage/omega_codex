@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangularBilinearFactor
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularBilinearFactor
 
 namespace OAI
 

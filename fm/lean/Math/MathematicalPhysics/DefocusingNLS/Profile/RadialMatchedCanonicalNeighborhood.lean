@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCanonicalValueDet
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCanonicalAnalytic
-import mathematical_physics.defocusing_nls.profile.RadialFreeValueContinuity
-import mathematical_physics.defocusing_nls.spectrum.SpectralJointNonzero
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCanonicalValueDet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCanonicalAnalytic
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeValueContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralJointNonzero
 
 namespace OAI
 

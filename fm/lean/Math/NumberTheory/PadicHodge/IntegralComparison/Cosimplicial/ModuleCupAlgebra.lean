@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cosimplicial.ModuleCup
-import number_theory.padic_hodge.integral_comparison.cosimplicial.CupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.ModuleCup
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.CupAlgebra
 
 /-! # Module Cup Algebra -/
 

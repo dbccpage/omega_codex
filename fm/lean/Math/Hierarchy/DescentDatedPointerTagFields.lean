@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedPointerDecode
+import Hierarchy.DescentDatedPointerDecode
 
 namespace OAI
 /-! # Decoding the observed prior pointer while allowing unused reset columns -/

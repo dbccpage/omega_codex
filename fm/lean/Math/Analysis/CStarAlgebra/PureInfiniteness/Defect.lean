@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.FourChoices
+import Analysis.CStarAlgebra.PureInfiniteness.FourChoices
 
 namespace OAI
 

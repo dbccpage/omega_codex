@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.InitialMajorant
+import NumberTheory.DirichletL.Detector.InitialMajorant
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

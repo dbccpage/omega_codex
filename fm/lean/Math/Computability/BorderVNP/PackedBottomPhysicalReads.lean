@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomReportAcceptance
-import computability.border_vnp.PackedGridWitnessAlive
+import Computability.BorderVNP.PackedBottomReportAcceptance
+import Computability.BorderVNP.PackedGridWitnessAlive
 
 /-! # Recovering the true conditioned fine-site inputs from a passing bottom box
 

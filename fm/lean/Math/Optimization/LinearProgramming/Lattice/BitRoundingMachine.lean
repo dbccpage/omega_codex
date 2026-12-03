@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitRoundControl
-import optimization.linear_programming.lattice.BitRoundingKernels
+import Optimization.LinearProgramming.Lattice.BitRoundControl
+import Optimization.LinearProgramming.Lattice.BitRoundingKernels
 
 /-! The single physical sign-rounding machine, with its literal projection,
 integer LLL, and signed radix procedures in the transition table. -/

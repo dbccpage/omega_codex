@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.DirichletGrowth
+import NumberTheory.PrimeGaps.DirichletGrowth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentWalshLaneMedian
-import hierarchy.DescentResetDigits
+import Hierarchy.DescentWalshLaneMedian
+import Hierarchy.DescentResetDigits
 
 namespace OAI
 /-! # The real first-reset lane choice either fits every group or pays the short fields -/

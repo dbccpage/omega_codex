@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ClassBadRecombination
+import MeasureTheory.Falconer.Estimates.ClassBadRecombination
 
 namespace OAI
 

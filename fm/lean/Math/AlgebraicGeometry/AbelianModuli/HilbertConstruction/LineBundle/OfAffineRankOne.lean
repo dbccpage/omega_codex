@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.RankOneLocalFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.RestrictionFrameImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.RankOneLocalFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RestrictionFrameImage
 
 /-! # Of Affine Rank One -/
 

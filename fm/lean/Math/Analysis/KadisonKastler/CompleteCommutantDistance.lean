@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.AmplifiedCommutatorClosure
-import analysis.kadison_kastler.FiniteOrbitDistance
-import analysis.factor_generation.MatrixSequence
+import Analysis.KadisonKastler.AmplifiedCommutatorClosure
+import Analysis.KadisonKastler.FiniteOrbitDistance
+import Analysis.FactorGeneration.MatrixSequence
 
 namespace OAI
 

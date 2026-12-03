@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.MergedReader
+import Combinatorics.LowSpaceSubsetSum.Streams.MergedReader
 import Mathlib.Data.List.Destutter
 
 namespace OAI

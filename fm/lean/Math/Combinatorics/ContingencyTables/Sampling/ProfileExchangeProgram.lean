@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.transport.IntegerExchangeArithmetic
-import combinatorics.matching_count.machines.TreeFastLookup
-import combinatorics.matching_count.complexity.TreePolynomialLists
-import combinatorics.matching_count.complexity.TreeCostMeasure
+import Combinatorics.ContingencyTables.Transport.IntegerExchangeArithmetic
+import Combinatorics.MatchingCount.Machines.TreeFastLookup
+import Combinatorics.MatchingCount.Complexity.TreePolynomialLists
+import Combinatorics.MatchingCount.Complexity.TreeCostMeasure
 
 namespace OAI
 

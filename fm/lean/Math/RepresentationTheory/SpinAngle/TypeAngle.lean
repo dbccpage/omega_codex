@@ -1,4 +1,4 @@
-import representation_theory.spin_angle.Compression
+import RepresentationTheory.SpinAngle.Compression
 
 namespace OAI
 

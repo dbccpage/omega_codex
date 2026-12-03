@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.DyadicIntegralSplitting
+import MeasureTheory.Falconer.Measures.DyadicIntegralSplitting
 
 namespace OAI
 

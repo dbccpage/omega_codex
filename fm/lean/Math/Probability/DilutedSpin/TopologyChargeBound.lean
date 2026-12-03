@@ -1,4 +1,4 @@
-import probability.diluted_spin.ScheduledRelativeCharge
+import Probability.DilutedSpin.ScheduledRelativeCharge
 
 namespace OAI
 

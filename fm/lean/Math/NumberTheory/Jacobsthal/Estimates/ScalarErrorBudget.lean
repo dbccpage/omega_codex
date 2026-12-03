@@ -1,10 +1,10 @@
 import Mathlib.Data.Nat.Factorization.Induction
 import Mathlib.Data.Nat.GCD.Basic
 import Mathlib.NumberTheory.ArithmeticFunction.Misc
-import number_theory.jacobsthal.partitions.DilationCoordinates
-import number_theory.jacobsthal.primes.PrimePowerBound
-import number_theory.jacobsthal.sieve.KloostermanCRT
-import number_theory.jacobsthal.sieve.ResidueGCDBounds
+import NumberTheory.Jacobsthal.Partitions.DilationCoordinates
+import NumberTheory.Jacobsthal.Primes.PrimePowerBound
+import NumberTheory.Jacobsthal.Sieve.KloostermanCRT
+import NumberTheory.Jacobsthal.Sieve.ResidueGCDBounds
 
 namespace OAI
 

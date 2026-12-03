@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.tapes.TreeSparseCertificate
-import combinatorics.matching_count.algorithm.OnlineTrial
+import Combinatorics.MatchingCount.Tapes.TreeSparseCertificate
+import Combinatorics.MatchingCount.Algorithm.OnlineTrial
 
 namespace OAI
 

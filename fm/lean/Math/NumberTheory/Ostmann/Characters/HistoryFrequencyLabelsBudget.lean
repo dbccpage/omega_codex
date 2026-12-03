@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HistoryFrequencyLabels
-import number_theory.ostmann.characters.HistoryFrequencyLabelsNodes
-import number_theory.ostmann.characters.TemplateResidueExposure
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabels
+import NumberTheory.Ostmann.Characters.HistoryFrequencyLabelsNodes
+import NumberTheory.Ostmann.Characters.TemplateResidueExposure
 
 namespace OAI
 

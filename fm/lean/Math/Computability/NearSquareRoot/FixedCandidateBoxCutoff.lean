@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateThreshold
-import computability.near_square_root.SynchronizedPermutationBudgetBox
+import Computability.NearSquareRoot.FixedCandidateThreshold
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetBox
 
 /-! # Effective space for every pair of Fourier permutation reserve degrees -/
 

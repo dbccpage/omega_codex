@@ -1,6 +1,6 @@
-import probability.free_ising.trees.BranchingExtinction
-import probability.free_ising.trees.ConeSurvival
-import probability.free_ising.trees.PercolationFiniteness
+import Probability.FreeIsing.Trees.BranchingExtinction
+import Probability.FreeIsing.Trees.ConeSurvival
+import Probability.FreeIsing.Trees.PercolationFiniteness
 
 namespace OAI
 

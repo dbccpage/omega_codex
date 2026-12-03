@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.GOERegression
-import probability.sk_ratio.gaussian.ExponentialEvents
+import Probability.SKRatio.Matrices.GOERegression
+import Probability.SKRatio.Gaussian.ExponentialEvents
 
 namespace OAI
 

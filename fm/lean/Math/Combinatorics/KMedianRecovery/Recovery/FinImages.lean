@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.RationalBottomIndices
+import Combinatorics.KMedianRecovery.Encoding.RationalBottomIndices
 
 namespace OAI
 

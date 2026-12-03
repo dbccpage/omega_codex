@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ExteriorCircleEnergy
+import Analysis.CircleDomains.Sobolev.ExteriorCircleEnergy
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

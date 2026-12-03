@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.GoodRetainedWordSum
+import NumberTheory.TwoPoint.Bounds.GoodRetainedWordSum
 
 namespace OAI
 

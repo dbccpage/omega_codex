@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.SpectralProjectionPairing
+import NumberTheory.Ostmann.Supply.SpectralProjectionPairing
 
 namespace OAI
 

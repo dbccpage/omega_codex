@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.SchemeStalkNormalization
-import algebraic_geometry.comparison.betti.holomorphic.RingedStalkCharts
+import AlgebraicGeometry.Comparison.Betti.Affine.SchemeStalkNormalization
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.RingedStalkCharts
 
 /-! # Scheme Stalk Centers -/
 

@@ -1,4 +1,4 @@
-import computability.wl_identification.NumericRefinement
+import Computability.WLIdentification.NumericRefinement
 
 namespace OAI
 

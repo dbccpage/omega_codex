@@ -1,8 +1,8 @@
 import Mathlib.Tactic.Linarith
-import computability.unique_games.inverse.KMSAnalyticHybridEnergyImageTransportCoreLemmas
-import computability.unique_games.inverse.KMSFourthMomentMixedScalarLemmas
-import computability.unique_games.inverse.KMSFourthMomentZoomInAlgebraLemmas
-import computability.unique_games.inverse.KMSKernelOrbitsFourierLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridEnergyImageTransportCoreLemmas
+import Computability.UniqueGames.Inverse.KMSFourthMomentMixedScalarLemmas
+import Computability.UniqueGames.Inverse.KMSFourthMomentZoomInAlgebraLemmas
+import Computability.UniqueGames.Inverse.KMSKernelOrbitsFourierLemmas
 
 namespace OAI
 

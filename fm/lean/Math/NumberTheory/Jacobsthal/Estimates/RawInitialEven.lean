@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.BranchWordEndpoint
+import NumberTheory.Jacobsthal.Paths.BranchWordEndpoint
 
 namespace OAI
 

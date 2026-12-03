@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.ampleness.ExceptionalPowerPresentation
-import number_theory.pi_exponent.ampleness.LineAmpleOperations
-import number_theory.pi_exponent.approximation.ModuleLinePowerLaws
-import number_theory.pi_exponent.approximation.ProjectionFormula
-import number_theory.pi_exponent.local_algebra.IdealPullbackMap
+import NumberTheory.PiExponent.Ampleness.ExceptionalPowerPresentation
+import NumberTheory.PiExponent.Ampleness.LineAmpleOperations
+import NumberTheory.PiExponent.Approximation.ModuleLinePowerLaws
+import NumberTheory.PiExponent.Approximation.ProjectionFormula
+import NumberTheory.PiExponent.LocalAlgebra.IdealPullbackMap
 
 namespace OAI
 

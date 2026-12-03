@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite.ProjectiveTensorDual
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.ProjectiveTensorDual
 import Mathlib.LinearAlgebra.Quotient.Basic
 import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
 

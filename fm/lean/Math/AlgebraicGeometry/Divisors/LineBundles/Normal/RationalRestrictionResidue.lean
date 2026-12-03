@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.RationalNormalUnitRestriction
-import algebraic_geometry.divisors.line_bundles.support.PrincipalLaws
+import AlgebraicGeometry.Divisors.LineBundles.RationalNormalUnitRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Support.PrincipalLaws
 
 /-! # Rational Restriction Residue -/
 

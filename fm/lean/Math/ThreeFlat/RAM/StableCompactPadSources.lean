@@ -1,7 +1,7 @@
 import Batteries.Tactic.OpenPrivate
-import three_flat.ram.StableCompactPadProgram
-import three_flat.ram.ContractionMemory
-import three_flat.routing.StableCompactionPadRows
+import ThreeFlat.RAM.StableCompactPadProgram
+import ThreeFlat.RAM.ContractionMemory
+import ThreeFlat.Routing.StableCompactionPadRows
 
 namespace OAI
 /-! # Physical addresses of pin-restricted compaction cells -/

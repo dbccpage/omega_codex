@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.affine.IdealChartDescent
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealChartDescent
 
 /-! # Unit Open Restriction -/
 

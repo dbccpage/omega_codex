@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.surfaces.DiagonalQuadric
+import Geometry.BallPacking.Surfaces.DiagonalQuadric
 
 namespace OAI
 

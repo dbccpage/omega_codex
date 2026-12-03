@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.reduction.PrivateProjectionGroupLower
+import Computability.VertexCover.Reduction.PrivateProjectionGroupLower
 
 namespace OAI
 

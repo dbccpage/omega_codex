@@ -1,4 +1,4 @@
-import computability.logspace.ProbabilityAtoms
+import Computability.Logspace.ProbabilityAtoms
 
 namespace OAI
 

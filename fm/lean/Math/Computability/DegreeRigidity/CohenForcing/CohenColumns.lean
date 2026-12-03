@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenConservative
-import computability.degree_rigidity.effective.CodingOnePoint
-import computability.degree_rigidity.effective.CodingExtraction
+import Computability.DegreeRigidity.CohenForcing.CohenConservative
+import Computability.DegreeRigidity.Effective.CodingOnePoint
+import Computability.DegreeRigidity.Effective.CodingExtraction
 import Mathlib.Data.Finset.Lattice.Fold
 
 namespace OAI

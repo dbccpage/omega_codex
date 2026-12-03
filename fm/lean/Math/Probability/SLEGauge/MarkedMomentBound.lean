@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.MomentGauge
-import probability.sle_gauge.ConformalRestartMap
+import Probability.SLE.MomentGauge
+import Probability.SLEGauge.ConformalRestartMap
 
 namespace OAI
 

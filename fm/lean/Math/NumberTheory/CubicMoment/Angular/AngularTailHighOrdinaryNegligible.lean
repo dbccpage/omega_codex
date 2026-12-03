@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularTailPrimeOrdinaryTuple
-import number_theory.cubic_moment.angular.AngularTailHighDecomposition
-import number_theory.cubic_moment.estimates.LargeTupleCount
+import NumberTheory.CubicMoment.Angular.AngularTailPrimeOrdinaryTuple
+import NumberTheory.CubicMoment.Angular.AngularTailHighDecomposition
+import NumberTheory.CubicMoment.Estimates.LargeTupleCount
 
 namespace OAI
 

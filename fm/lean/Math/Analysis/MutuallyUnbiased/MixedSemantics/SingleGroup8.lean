@@ -1,20 +1,20 @@
-import analysis.mutually_unbiased.mixed_semantics.GroupedColumns
-import analysis.mutually_unbiased.mixed_semantics.Nodes2
-import analysis.mutually_unbiased.mixed_semantics.SingleRules
-import analysis.mutually_unbiased.pair_semantics.Canonical159
-import analysis.mutually_unbiased.pair_semantics.Canonical160
-import analysis.mutually_unbiased.pair_semantics.Canonical162
-import analysis.mutually_unbiased.pair_semantics.Canonical163
-import analysis.mutually_unbiased.pair_semantics.Canonical249
-import analysis.mutually_unbiased.pair_semantics.Canonical4
-import analysis.mutually_unbiased.pair_semantics.Canonical5
-import analysis.mutually_unbiased.pair_semantics.Canonical6
-import analysis.mutually_unbiased.pair_semantics.Sound0
-import analysis.mutually_unbiased.pair_semantics.Sound1
-import analysis.mutually_unbiased.pair_semantics.Sound2
-import analysis.mutually_unbiased.pair_semantics.Sound24
-import analysis.mutually_unbiased.pair_semantics.Sound3
-import analysis.mutually_unbiased.pair_semantics.Sound6
+import Analysis.MutuallyUnbiased.MixedSemantics.GroupedColumns
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes2
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleRules
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical159
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical160
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical162
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical163
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical249
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical4
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical5
+import Analysis.MutuallyUnbiased.PairSemantics.Canonical6
+import Analysis.MutuallyUnbiased.PairSemantics.Sound0
+import Analysis.MutuallyUnbiased.PairSemantics.Sound1
+import Analysis.MutuallyUnbiased.PairSemantics.Sound2
+import Analysis.MutuallyUnbiased.PairSemantics.Sound24
+import Analysis.MutuallyUnbiased.PairSemantics.Sound3
+import Analysis.MutuallyUnbiased.PairSemantics.Sound6
 
 namespace OAI
 

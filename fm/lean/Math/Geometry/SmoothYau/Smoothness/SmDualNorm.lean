@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.geometry.PrepDualNorm
-import geometry.smooth_yau.smoothness.ContinuousCompactSmoothJets
+import Geometry.SmoothYau.Geometry.PrepDualNorm
+import Geometry.SmoothYau.Smoothness.ContinuousCompactSmoothJets
 
 namespace OAI
 

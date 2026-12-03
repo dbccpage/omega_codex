@@ -1,4 +1,4 @@
-import geometry.translative_covering.ConeStretch
+import Geometry.TranslativeCovering.ConeStretch
 
 namespace OAI
 

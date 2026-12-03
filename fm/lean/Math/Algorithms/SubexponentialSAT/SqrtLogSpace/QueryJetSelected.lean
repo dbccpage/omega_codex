@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryJetCanonical
-import algorithms.subexponential_sat.sqrt_log_space.TruncatedRingProgram
-import algorithms.subexponential_sat.sqrt_log.LeafProgramAssignmentSemanticsSelected
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeSemanticsCode
-import algorithms.subexponential_sat.sqrt_log.ResidualEmbeddingSource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryJetCanonical
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRingProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramAssignmentSemanticsSelected
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeSemanticsCode
+import Algorithms.SubexponentialSAT.SqrtLog.ResidualEmbeddingSource
 
 /-! Exact dense semantics of the native selected-factor run after immediate
 Boolean specialization. The common lifting marker remains through products. -/

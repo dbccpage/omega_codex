@@ -1,6 +1,6 @@
-import hierarchy.DescentResetActorScale
-import hierarchy.DescentResetSelectedRootRooms
-import hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentResetActorScale
+import Hierarchy.DescentResetSelectedRootRooms
+import Hierarchy.DescentNamedResetDateInputs
 
 namespace OAI
 /-! The selected root pitch pays the real actor body on the original old hosts. -/

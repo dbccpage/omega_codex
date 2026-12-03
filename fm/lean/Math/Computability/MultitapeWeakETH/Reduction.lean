@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Tables
+import Computability.MultitapeWeakETH.Tables
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Data.Nat.Sqrt
 

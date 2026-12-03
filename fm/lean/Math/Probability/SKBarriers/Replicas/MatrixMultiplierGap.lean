@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.MatrixSKGuerra
-import probability.sk_barriers.scalar.VectorMultiplier
+import Probability.SKBarriers.Replicas.MatrixSKGuerra
+import Probability.SKBarriers.Scalar.VectorMultiplier
 
 namespace OAI
 

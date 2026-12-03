@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.SelectedNonaxialLimit
-import mathematical_physics.boltzmann.approximation.CapColdBounds
+import MathematicalPhysics.Boltzmann.Compactness.SelectedNonaxialLimit
+import MathematicalPhysics.Boltzmann.Approximation.CapColdBounds
 
 namespace OAI
 

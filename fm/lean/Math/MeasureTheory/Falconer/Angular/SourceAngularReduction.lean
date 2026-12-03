@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SourceAngularDirect
-import measure_theory.falconer.angular.AngularStateNearFar
+import MeasureTheory.Falconer.Angular.SourceAngularDirect
+import MeasureTheory.Falconer.Angular.AngularStateNearFar
 
 namespace OAI
 

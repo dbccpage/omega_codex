@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.DivisorComplement
-import algebraic_geometry.cycle_class.thom.normalization.ParentGraphImage
-import algebraic_geometry.cycle_class.thom.open.AmbientImage
-import algebraic_geometry.cycle_class.thom.scheme_divisor.IntersectionPullback
-import algebraic_geometry.cycle_class.thom.ImageIntersectionTo
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.DivisorComplement
+import AlgebraicGeometry.CycleClass.Thom.Normalization.ParentGraphImage
+import AlgebraicGeometry.CycleClass.Thom.Open.AmbientImage
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.IntersectionPullback
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionTo
 
 /-! # Intersection Support -/
 

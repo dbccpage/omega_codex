@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.MarginalBase
-import probability.strong_rayleigh.FiniteFieldTilt
+import Probability.StrongRayleigh.MarginalBase
+import Probability.StrongRayleigh.FiniteFieldTilt
 
 namespace OAI
 

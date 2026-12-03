@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ExtendedCoordinates
-import representation_theory.theta.geometric.PowerGauge
+import RepresentationTheory.Theta.Geometric.ExtendedCoordinates
+import RepresentationTheory.Theta.Geometric.PowerGauge
 
 /-! # Transformed Gauge -/
 

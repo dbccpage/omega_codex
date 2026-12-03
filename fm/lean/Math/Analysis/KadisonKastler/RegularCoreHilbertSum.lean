@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCoreOperators
-import analysis.kadison_kastler.InfiniteCornerInflation
+import Analysis.KadisonKastler.RegularCoreOperators
+import Analysis.KadisonKastler.InfiniteCornerInflation
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 
 namespace OAI

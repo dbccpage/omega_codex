@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.localization.ConfigSupported
-import analysis.coulomb_radii.localization.RadialCut
+import Analysis.CoulombRadii.Localization.ConfigSupported
+import Analysis.CoulombRadii.Localization.RadialCut
 
 namespace OAI
 

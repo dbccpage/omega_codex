@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.isotropic.VerticalProduct
-import algebraic_geometry.picard.poincare_bundle.poincare.CentralFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.VerticalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.CentralFrames
 
 /-! # Vertical Product -/
 

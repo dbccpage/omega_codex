@@ -1,4 +1,4 @@
-import analysis.segment_lenses.HeadTests
+import Analysis.SegmentLenses.HeadTests
 
 namespace OAI
 

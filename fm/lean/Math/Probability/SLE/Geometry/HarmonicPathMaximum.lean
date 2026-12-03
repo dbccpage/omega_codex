@@ -1,4 +1,4 @@
-import probability.sle.geometry.HarmonicStopSamples
+import Probability.SLE.Geometry.HarmonicStopSamples
 
 namespace OAI
 

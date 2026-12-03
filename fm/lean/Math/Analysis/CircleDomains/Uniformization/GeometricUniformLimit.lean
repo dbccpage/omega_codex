@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RecursiveComponentShrink
+import Analysis.CircleDomains.Topology.RecursiveComponentShrink
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.UniformSpace.UniformApproximation
 

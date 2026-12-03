@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.SectionWeightedBoxes
-import group_theory.polycyclic_recognition.algebra.PositiveWidthAbsorption
-import group_theory.polycyclic_recognition.algebra.SubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Geometry.SectionWeightedBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveWidthAbsorption
+import GroupTheory.PolycyclicRecognition.Algebra.SubexponentialOperations
 
 namespace OAI
 

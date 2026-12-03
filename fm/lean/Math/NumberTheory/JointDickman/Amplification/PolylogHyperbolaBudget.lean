@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RationalPrimeHyperbola
+import NumberTheory.JointDickman.Arithmetic.RationalPrimeHyperbola
 
 namespace OAI
 

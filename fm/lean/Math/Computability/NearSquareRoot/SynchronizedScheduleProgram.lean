@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedLayers
-import computability.near_square_root.SynchronizedAxisWord
-import computability.near_square_root.PhaseProgramRelease
+import Computability.NearSquareRoot.SynchronizedLayers
+import Computability.NearSquareRoot.SynchronizedAxisWord
+import Computability.NearSquareRoot.PhaseProgramRelease
 
 /-! # A fixed-tape generator for synchronized slot descriptors
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.SourceRawPrimeMass
-import number_theory.jacobsthal.probability.SingletonEventMass
+import NumberTheory.Jacobsthal.Primes.SourceRawPrimeMass
+import NumberTheory.Jacobsthal.Probability.SingletonEventMass
 
 namespace OAI
 

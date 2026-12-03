@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressionParameters
+import Computability.VPVNP.CompressionParameters
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!

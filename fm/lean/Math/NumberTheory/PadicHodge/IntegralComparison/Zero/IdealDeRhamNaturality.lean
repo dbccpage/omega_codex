@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.OrdinaryDeRhamFunctor
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamComplexMap
-import algebraic_geometry.crystalline.cohomology.ZeroIdeal
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryDeRhamFunctor
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamComplexMap
+import AlgebraicGeometry.Crystalline.Cohomology.ZeroIdeal
 
 /-! # Ideal De Rham Naturality -/
 

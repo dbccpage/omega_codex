@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.AnchorProperties
-import combinatorics.matrix_removal.AnchorRigidity
+import Combinatorics.MatrixRemoval.AnchorProperties
+import Combinatorics.MatrixRemoval.AnchorRigidity
 
 namespace OAI
 

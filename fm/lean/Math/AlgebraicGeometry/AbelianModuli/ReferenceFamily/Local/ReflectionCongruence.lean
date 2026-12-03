@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.MatrixReflectionEmbedding
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.ReflectionCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.MatrixReflectionEmbedding
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.ReflectionCoefficients
 
 /-! # Reflection Congruence -/
 

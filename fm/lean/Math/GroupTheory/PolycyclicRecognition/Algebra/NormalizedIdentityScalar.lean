@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NormalizedIdentityClass
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedIdentityClass
 
 namespace OAI
 

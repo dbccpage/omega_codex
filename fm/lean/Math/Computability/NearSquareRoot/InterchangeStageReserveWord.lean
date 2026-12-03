@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeStageConjugate
-import computability.near_square_root.InterchangeSupport
-import computability.near_square_root.InterchangeSupportedToken
+import Computability.NearSquareRoot.InterchangeStageConjugate
+import Computability.NearSquareRoot.InterchangeSupport
+import Computability.NearSquareRoot.InterchangeSupportedToken
 
 /-!
 # A supported word for the occupied-reserve exchange

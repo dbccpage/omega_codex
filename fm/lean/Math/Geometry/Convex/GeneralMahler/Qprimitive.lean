@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Kernel
+import Geometry.Convex.GeneralMahler.Kernel
 
 namespace OAI
 /-! Eq13 mixed derivative kernel, proof via rectangle cumulative

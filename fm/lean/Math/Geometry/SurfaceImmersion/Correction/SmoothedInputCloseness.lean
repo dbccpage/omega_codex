@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CoupledSmoothing
-import geometry.surface_immersion.correction.TensorMeanCoordinates
+import Geometry.SurfaceImmersion.Correction.CoupledSmoothing
+import Geometry.SurfaceImmersion.Correction.TensorMeanCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.PhysicalRefinement
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinement
 
 namespace OAI
 

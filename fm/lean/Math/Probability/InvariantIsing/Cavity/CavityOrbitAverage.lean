@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityProjectorStabilizer
+import Probability.InvariantIsing.Cavity.CavityProjectorStabilizer
 
 namespace OAI
 

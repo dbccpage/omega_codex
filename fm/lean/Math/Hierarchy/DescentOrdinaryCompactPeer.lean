@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedChildNeighborMachine
+import Hierarchy.DescentPackedChildNeighborMachine
 
 namespace OAI
 /-! # Native two-stage peer lookup on the compact successor roster -/

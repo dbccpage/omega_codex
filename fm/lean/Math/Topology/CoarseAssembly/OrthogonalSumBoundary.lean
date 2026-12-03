@@ -1,5 +1,5 @@
-import topology.coarse_assembly.NonunitalUnitaryExtension
-import topology.coarse_assembly.RelativeMultiplication
+import Topology.CoarseAssembly.NonunitalUnitaryExtension
+import Topology.CoarseAssembly.RelativeMultiplication
 
 namespace OAI
 

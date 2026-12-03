@@ -1,7 +1,7 @@
-import computability.vpvnp.complexity_lib.Bounds
-import computability.vpvnp.complexity_lib.Circuit
-import computability.vpvnp.complexity_lib.Renaming
-import computability.vpvnp.complexity_lib.Witness
+import Computability.VPVNP.ComplexityLib.Bounds
+import Computability.VPVNP.ComplexityLib.Circuit
+import Computability.VPVNP.ComplexityLib.Renaming
+import Computability.VPVNP.ComplexityLib.Witness
 import Complexity.Foundations.Data.Nat.PolynomialBound.Closure
 
 /-!

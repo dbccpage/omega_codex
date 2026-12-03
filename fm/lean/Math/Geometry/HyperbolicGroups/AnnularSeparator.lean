@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.BFSLevels
-import geometry.hyperbolic_groups.ConnectedLevels
+import Geometry.HyperbolicGroups.BFSLevels
+import Geometry.HyperbolicGroups.ConnectedLevels
 
 namespace OAI
 

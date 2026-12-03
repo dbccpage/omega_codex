@@ -1,6 +1,6 @@
-import probability.spanning_forest.CodedInclusion
-import probability.spanning_forest.WeightedTreeResponse
-import probability.spanning_forest.IncidenceResponse
+import Probability.SpanningForest.CodedInclusion
+import Probability.SpanningForest.WeightedTreeResponse
+import Probability.SpanningForest.IncidenceResponse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.CechAugmentation
-import algebraic_geometry.crystalline.cohomology.ScalarRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.CechAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.ScalarRestriction
 
 /-! # Witt Forms -/
 

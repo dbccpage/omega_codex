@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.MonomialGgAtMinimum
+import Probability.IsingPerceptron.MonomialGgAtMinimum
 
 namespace OAI
 

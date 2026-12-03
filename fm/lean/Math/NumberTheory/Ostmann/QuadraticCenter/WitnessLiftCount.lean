@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.LiftProductCount
-import number_theory.ostmann.quadratic_center.NumericProductLift
-import number_theory.ostmann.quadratic_center.WitnessEvent
+import NumberTheory.Ostmann.QuadraticCenter.LiftProductCount
+import NumberTheory.Ostmann.QuadraticCenter.NumericProductLift
+import NumberTheory.Ostmann.QuadraticCenter.WitnessEvent
 
 namespace OAI
 

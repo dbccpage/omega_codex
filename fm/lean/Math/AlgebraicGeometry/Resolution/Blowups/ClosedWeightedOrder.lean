@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.WeightedCoefficientIdeal
-import algebraic_geometry.resolution.blowups.etale.ClosedOrder
-import algebraic_geometry.resolution.blowups.DifferentialCoefficientOrder
+import AlgebraicGeometry.Resolution.Blowups.WeightedCoefficientIdeal
+import AlgebraicGeometry.Resolution.Blowups.Etale.ClosedOrder
+import AlgebraicGeometry.Resolution.Blowups.DifferentialCoefficientOrder
 
 /-! # Closed Weighted Order -/
 

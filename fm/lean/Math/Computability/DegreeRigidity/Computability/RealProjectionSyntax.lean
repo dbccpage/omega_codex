@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.ConstructionInputData
-import computability.degree_rigidity.set_models.SetModelJoin
+import Computability.DegreeRigidity.Constructibility.ConstructionInputData
+import Computability.DegreeRigidity.SetModels.SetModelJoin
 
 namespace OAI
 

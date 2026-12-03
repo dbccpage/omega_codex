@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.SignedPairProgram
-import combinatorics.contingency_tables.rooted.RootedCutReindex
+import Combinatorics.ContingencyTables.Machines.SignedPairProgram
+import Combinatorics.ContingencyTables.Rooted.RootedCutReindex
 
 namespace OAI
 

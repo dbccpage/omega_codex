@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyFuel
-import optimization.linear_programming.compression.ParameterPolynomialRAM
+import Optimization.LinearProgramming.Compression.ProxyFuel
+import Optimization.LinearProgramming.Compression.ParameterPolynomialRAM
 
 /-! Executable ascending coefficients of the manuscript's fixed cutoff polynomial. -/
 

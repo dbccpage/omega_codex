@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleScalarTensorMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleScalarTensorMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionTensorComparison
 
 /-! # Tensor Linearity -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.etale.RegularRing
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.RegularRing
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkDimension
 import Mathlib.RingTheory.RegularLocalRing.Polynomial
 
 /-! # Stalk Regular -/

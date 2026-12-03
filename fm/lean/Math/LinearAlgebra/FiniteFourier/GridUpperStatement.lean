@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.GridFactor
-import linear_algebra.finite_fourier.Circuit
+import LinearAlgebra.FiniteFourier.GridFactor
+import LinearAlgebra.FiniteFourier.Circuit
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-! # The uniform geometric grid upper estimate -/

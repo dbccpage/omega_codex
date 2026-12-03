@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.HomologyBaseChange
-import number_theory.padic_hodge.geometric_comparison.SingularFinitenessOf
-import number_theory.padic_hodge.geometric_comparison.finite.FiniteScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.HomologyBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.SingularFinitenessOf
+import NumberTheory.PadicHodge.GeometricComparison.Finite.FiniteScalarExtension
 
 /-! # Singular Finite Descent -/
 

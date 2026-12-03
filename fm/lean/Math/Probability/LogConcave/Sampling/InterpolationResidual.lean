@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.JointInterpolationLaw
+import Probability.LogConcave.Sampling.JointInterpolationLaw
 
 namespace OAI
 

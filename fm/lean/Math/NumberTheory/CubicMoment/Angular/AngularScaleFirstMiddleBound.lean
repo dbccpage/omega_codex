@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ScaleFirstMiddleRange
-import number_theory.cubic_moment.angular.AngularLargeTupleGroupKernel
-import number_theory.cubic_moment.estimates.LargeTupleKernelRegroup
+import NumberTheory.CubicMoment.Estimates.ScaleFirstMiddleRange
+import NumberTheory.CubicMoment.Angular.AngularLargeTupleGroupKernel
+import NumberTheory.CubicMoment.Estimates.LargeTupleKernelRegroup
 
 namespace OAI
 

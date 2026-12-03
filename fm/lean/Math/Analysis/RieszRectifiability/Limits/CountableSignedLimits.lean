@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.LipschitzMomentConvergence
-import analysis.riesz_rectifiability.kernel.CountableLocalization
+import Analysis.RieszRectifiability.Limits.LipschitzMomentConvergence
+import Analysis.RieszRectifiability.Kernel.CountableLocalization
 
 namespace OAI
 

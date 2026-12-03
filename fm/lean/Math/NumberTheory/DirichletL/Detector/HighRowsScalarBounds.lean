@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsRegion
+import NumberTheory.DirichletL.Detector.HighRowsRegion
 
 namespace OAI
 

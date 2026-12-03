@@ -1,4 +1,4 @@
-import analysis.planar_packing.certificate.TransformedPowers60
+import Analysis.PlanarPacking.Certificate.TransformedPowers60
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedLocalDonorDigit
-import hierarchy.DescentDatedPriorHeaderReceipt
-import hierarchy.DescentOrdinaryRawObservedWords
+import Hierarchy.DescentDatedLocalDonorDigit
+import Hierarchy.DescentDatedPriorHeaderReceipt
+import Hierarchy.DescentOrdinaryRawObservedWords
 
 namespace OAI
 /-! # The receiver's original raw rank and the local private operand name -/

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.UnconditionalLinear
-import analysis.pde.dirichlet.boundary.OperatorLower
+import Analysis.PDE.Dirichlet.UnconditionalLinear
+import Analysis.PDE.Dirichlet.Boundary.OperatorLower
 
 noncomputable section
 open Set Module Filter

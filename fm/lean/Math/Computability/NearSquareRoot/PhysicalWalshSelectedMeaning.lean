@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshPieceIdeal
-import computability.near_square_root.PhysicalWalshPadProjection
-import computability.near_square_root.PrecisionFlatWalshWindowMatrix
-import computability.near_square_root.PrecisionFlatWalshWindowRows
-import computability.near_square_root.PrecisionButterflyMatrix
+import Computability.NearSquareRoot.PhysicalWalshPieceIdeal
+import Computability.NearSquareRoot.PhysicalWalshPadProjection
+import Computability.NearSquareRoot.PrecisionFlatWalshWindowMatrix
+import Computability.NearSquareRoot.PrecisionFlatWalshWindowRows
+import Computability.NearSquareRoot.PrecisionButterflyMatrix
 
 /-! # The selected Walsh matrix realized by the complete contiguous schedule -/
 

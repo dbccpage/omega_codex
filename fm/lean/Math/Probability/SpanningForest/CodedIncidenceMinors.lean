@@ -1,6 +1,6 @@
-import probability.spanning_forest.FiniteIncidenceBridge
-import probability.spanning_forest.IncidenceMinorClassification
-import probability.spanning_forest.CauchyBinet
+import Probability.SpanningForest.FiniteIncidenceBridge
+import Probability.SpanningForest.IncidenceMinorClassification
+import Probability.SpanningForest.CauchyBinet
 
 namespace OAI
 

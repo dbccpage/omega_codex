@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.BridgeTop
-import algebraic_geometry.hodge_conjecture.cm_reduction.BridgeRegroup
+import AlgebraicGeometry.HodgeConjecture.CMReduction.BridgeTop
+import AlgebraicGeometry.HodgeConjecture.CMReduction.BridgeRegroup
 
 /-! # Bridge Top Intrinsic Comparison -/
 

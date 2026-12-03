@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.PairedOrbitSupport
+import NumberTheory.DukePrimeDegree.Dynamics.PairedOrbitSupport
 
 namespace OAI
 

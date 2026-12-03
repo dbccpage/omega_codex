@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorStoredWidths
-import three_flat.diagonal.CompressorStageHeader
+import ThreeFlat.Diagonal.CompressorStoredWidths
+import ThreeFlat.Diagonal.CompressorStageHeader
 
 namespace OAI
 /-! # Reading the split displacement fields of a numbered old graph -/

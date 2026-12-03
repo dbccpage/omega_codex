@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialScheduledPrior
-import number_theory.ostmann.construction.SelectedCompensationPrior
+import NumberTheory.Ostmann.Construction.InitialScheduledPrior
+import NumberTheory.Ostmann.Construction.SelectedCompensationPrior
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.GridFullReceiverHardware
-import hierarchy.GridReceiverBanks
-import hierarchy.GridReceiverLayoutScale
-import hierarchy.TraceReceiverLeafSetup
-import hierarchy.TraceReceiverInstalled
+import Hierarchy.GridFullReceiverHardware
+import Hierarchy.GridReceiverBanks
+import Hierarchy.GridReceiverLayoutScale
+import Hierarchy.TraceReceiverLeafSetup
+import Hierarchy.TraceReceiverInstalled
 
 namespace OAI
 /-! # The one receiving program installed on all cells of the diagonal -/

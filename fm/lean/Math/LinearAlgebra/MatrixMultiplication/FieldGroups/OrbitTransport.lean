@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_groups.OrbitData
-import linear_algebra.matrix_multiplication.field_history.GroupedRecovery
-import linear_algebra.matrix_multiplication.joint_extraction.OrbitFibers
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitData
+import LinearAlgebra.MatrixMultiplication.FieldHistory.GroupedRecovery
+import LinearAlgebra.MatrixMultiplication.JointExtraction.OrbitFibers
 
 namespace OAI
 

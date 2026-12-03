@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.AffineParameterFamily
-import algebraic_geometry.hilbert_scheme.presentations.MapStalkDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.AffineParameterFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.MapStalkDetection
 
 /-! # Affine Parameter Coordinates -/
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireRoleProgramCore
-import hierarchy.TaggedWireOriginalTableData
-import hierarchy.ProtocolRAMCatalogueRowFields
-import hierarchy.ProtocolRAMHistogram
+import Hierarchy.TaggedWireRoleProgramCore
+import Hierarchy.TaggedWireOriginalTableData
+import Hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProtocolRAMHistogram
 
 namespace OAI
 /-! # Original signed socket expressions from the public seven-column metadata -/

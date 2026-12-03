@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.WeightedFresnelOperators
-import representation_theory.weil.adelic_splitting.GaussianOneReciprocity
+import RepresentationTheory.Weil.AdelicSplitting.WeightedFresnelOperators
+import RepresentationTheory.Weil.AdelicSplitting.GaussianOneReciprocity
 
 /-! # Weighted Gaussian Reciprocity -/
 

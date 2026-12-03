@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.NegativePathWords
+import GroupTheory.PolycyclicRecognition.Analysis.NegativePathWords
 
 namespace OAI
 

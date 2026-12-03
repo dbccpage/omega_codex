@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebra.ring.Basic
+import Algebra.Ring.Basic
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 

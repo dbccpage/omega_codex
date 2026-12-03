@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RegularWalkEnergyLowerBound
-import group_theory.polycyclic_recognition.analysis.PolynomialEnergyScales
-import group_theory.polycyclic_recognition.analysis.UnitaryApproximateHarmonic
+import GroupTheory.PolycyclicRecognition.Algebra.RegularWalkEnergyLowerBound
+import GroupTheory.PolycyclicRecognition.Analysis.PolynomialEnergyScales
+import GroupTheory.PolycyclicRecognition.Analysis.UnitaryApproximateHarmonic
 
 namespace OAI
 

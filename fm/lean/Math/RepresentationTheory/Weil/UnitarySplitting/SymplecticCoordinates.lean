@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.SymplecticPlane
-import representation_theory.weil.unitary_splitting.TracePairing
-import representation_theory.weil.unitary_splitting.Oscillator
+import RepresentationTheory.Weil.UnitarySplitting.SymplecticPlane
+import RepresentationTheory.Weil.UnitarySplitting.TracePairing
+import RepresentationTheory.Weil.UnitarySplitting.Oscillator
 
 /-! # Symplectic Coordinates -/
 

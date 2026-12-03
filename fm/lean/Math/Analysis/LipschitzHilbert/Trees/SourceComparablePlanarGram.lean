@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceRestrictedGram
-import analysis.lipschitz_hilbert.trees.SourcePlanarGramSchur
+import Analysis.LipschitzHilbert.Trees.SourceRestrictedGram
+import Analysis.LipschitzHilbert.Trees.SourcePlanarGramSchur
 
 namespace OAI
 

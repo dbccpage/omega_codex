@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.NumericalCohenSets
-import computability.degree_rigidity.cohen_forcing.InternalCohenValue
+import Computability.DegreeRigidity.OrdinalCodes.NumericalCohenSets
+import Computability.DegreeRigidity.CohenForcing.InternalCohenValue
 
 namespace OAI
 

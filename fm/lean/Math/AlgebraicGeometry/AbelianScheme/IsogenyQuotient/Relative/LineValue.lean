@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Normalization
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FppfSheafRestriction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Normalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FppfSheafRestriction
 
 /-! # Line Value -/
 

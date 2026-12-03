@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.IntrinsicComparison
-import number_theory.padic_hodge.ExtremeSlopesNewtonSummands
+import NumberTheory.PadicHodge.IntrinsicComparison
+import NumberTheory.PadicHodge.ExtremeSlopesNewtonSummands
 
 /-! # Extreme Slopes Geometric Forced -/
 

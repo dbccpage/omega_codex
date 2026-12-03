@@ -1,6 +1,6 @@
-import geometry.rcd.metric.PositiveSquaredDistance
-import geometry.rcd.metric.InwardLocality
-import geometry.rcd.metric.DyadicDistanceSources
+import Geometry.RCD.Metric.PositiveSquaredDistance
+import Geometry.RCD.Metric.InwardLocality
+import Geometry.RCD.Metric.DyadicDistanceSources
 
 namespace OAI
 

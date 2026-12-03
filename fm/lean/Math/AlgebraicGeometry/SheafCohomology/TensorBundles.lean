@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.Sheaves
-import algebraic_geometry.sheaf_cohomology.SheafRestriction
+import AlgebraicGeometry.SheafCohomology.Sheaves
+import AlgebraicGeometry.SheafCohomology.SheafRestriction
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.PushforwardZeroMonoidal
 
 /-! # Tensor Bundles -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.oracle_programs.TerminalMean
+import Probability.LogConcave.OraclePrograms.TerminalMean
 
 namespace OAI
 

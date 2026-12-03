@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.Intersection
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.Intersection
 import Mathlib.RingTheory.Filtration
 import Mathlib.RingTheory.Ideal.Maps
 

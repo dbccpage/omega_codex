@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SheafPairingAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SheafPairingAdjoints
 
 /-! # Sheaf Pairing Transport -/
 

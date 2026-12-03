@@ -1,4 +1,4 @@
-import analysis.character_criterion.HereditaryTransport
+import Analysis.CharacterCriterion.HereditaryTransport
 
 namespace OAI
 

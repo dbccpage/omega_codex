@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreeEulerAnalytic
-import number_theory.joint_dickman.analysis.ZetaPoleBranch
+import NumberTheory.JointDickman.Analysis.SquarefreeEulerAnalytic
+import NumberTheory.JointDickman.Analysis.ZetaPoleBranch
 
 namespace OAI
 

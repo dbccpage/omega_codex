@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.SourcePromise
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePromise
 
 namespace OAI
 

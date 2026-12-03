@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeVertexMoment
-import analysis.lipschitz_hilbert.trees.SourceVertexConstantBudget
+import Analysis.LipschitzHilbert.Trees.SourceTreeVertexMoment
+import Analysis.LipschitzHilbert.Trees.SourceVertexConstantBudget
 
 namespace OAI
 

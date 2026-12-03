@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateIntegerPriorSource
-import number_theory.ostmann.characters.TemplateOneSidedSupportSurvivingOrigins
-import number_theory.ostmann.characters.TemplateOneSidedSupportTransportPrior
+import NumberTheory.Ostmann.Characters.DiagonalEstimateIntegerPriorSource
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportSurvivingOrigins
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTransportPrior
 
 namespace OAI
 

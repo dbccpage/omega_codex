@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeDecay
+import Dynamics.StandardMap.BridgeDecay
 
 namespace OAI
 

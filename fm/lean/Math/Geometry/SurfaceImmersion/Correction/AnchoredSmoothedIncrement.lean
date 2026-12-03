@@ -1,9 +1,9 @@
-import geometry.surface_immersion.atlas.AnchoredAtlasIncrement
-import geometry.surface_immersion.geometry.ReadJetBallBounds
-import geometry.surface_immersion.correction.PolynomialSmoothingProfiles
-import geometry.surface_immersion.correction.PolynomialReadProfiles
-import geometry.surface_immersion.correction.TensorSmoothingSymmetry
-import geometry.surface_immersion.correction.GlobalSmoothedMetricStep
+import Geometry.SurfaceImmersion.Atlas.AnchoredAtlasIncrement
+import Geometry.SurfaceImmersion.Geometry.ReadJetBallBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialSmoothingProfiles
+import Geometry.SurfaceImmersion.Correction.PolynomialReadProfiles
+import Geometry.SurfaceImmersion.Correction.TensorSmoothingSymmetry
+import Geometry.SurfaceImmersion.Correction.GlobalSmoothedMetricStep
 
 namespace OAI
 

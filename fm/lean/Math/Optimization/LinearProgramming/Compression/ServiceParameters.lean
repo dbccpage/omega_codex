@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.AddressCapacity
-import optimization.linear_programming.compression.BitBudget
-import optimization.linear_programming.compression.AdaptiveRequests
-import optimization.linear_programming.compression.ServiceGeneratorTable
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.Compression.AddressCapacity
+import Optimization.LinearProgramming.Compression.BitBudget
+import Optimization.LinearProgramming.Compression.AdaptiveRequests
+import Optimization.LinearProgramming.Compression.ServiceGeneratorTable
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Ring
 

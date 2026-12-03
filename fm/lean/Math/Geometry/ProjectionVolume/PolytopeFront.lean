@@ -1,6 +1,6 @@
-import geometry.projection_volume.PolytopeDefinitions
-import geometry.projection_volume.SimplexProjection
-import geometry.projection_volume.ProjectionJacobian
+import Geometry.ProjectionVolume.PolytopeDefinitions
+import Geometry.ProjectionVolume.SimplexProjection
+import Geometry.ProjectionVolume.ProjectionJacobian
 
 namespace OAI
 

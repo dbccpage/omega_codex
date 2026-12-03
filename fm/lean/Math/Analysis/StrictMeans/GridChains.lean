@@ -1,4 +1,4 @@
-import analysis.strict_means.PlaneRectangle
+import Analysis.StrictMeans.PlaneRectangle
 
 namespace OAI
 

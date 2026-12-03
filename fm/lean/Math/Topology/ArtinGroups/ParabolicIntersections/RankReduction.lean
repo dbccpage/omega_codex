@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.StabilizerDescent
+import Topology.ArtinGroups.ParabolicIntersections.StabilizerDescent
 
 namespace OAI
 

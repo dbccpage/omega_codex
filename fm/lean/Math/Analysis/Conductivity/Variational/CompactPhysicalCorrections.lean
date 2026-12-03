@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sources.SymmetricCutoffSources
-import analysis.conductivity.geometry.RegularPotentialCoordinates
+import Analysis.Conductivity.Sources.SymmetricCutoffSources
+import Analysis.Conductivity.Geometry.RegularPotentialCoordinates
 
 namespace OAI
 

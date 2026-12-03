@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameCohomologyProduct
-import number_theory.padic_hodge.integral_comparison.crystalline.CoefficientCohomologyCup
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameCohomologyProduct
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CoefficientCohomologyCup
 
 /-! # Frame Product -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ConditionalRankAlgebra
-import probability.sk_gap.matrix.GOEBlockExpansion
+import Probability.SKGap.Localization.ConditionalRankAlgebra
+import Probability.SKGap.Matrix.GOEBlockExpansion
 
 namespace OAI
 

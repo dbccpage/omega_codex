@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedCenteredMeasurableBadTail
+import Combinatorics.Progressions.Estimates.AllocatedCenteredMeasurableBadTail
 
 namespace OAI
 

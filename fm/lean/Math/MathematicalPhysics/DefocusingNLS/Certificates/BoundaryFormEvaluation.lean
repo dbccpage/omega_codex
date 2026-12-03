@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryDiagonalCertificate
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryDiagonalCertificate
 import Mathlib.Topology.Algebra.Polynomial
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.DegreeBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.PicardKernelTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.DegreeBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.PicardKernelTorsion
 
 /-! # Degree Parameter Torsion -/
 

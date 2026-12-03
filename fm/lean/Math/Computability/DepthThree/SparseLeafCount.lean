@@ -1,5 +1,5 @@
-import computability.depth_three.SparseStreams
-import computability.depth_three.Entropy
+import Computability.DepthThree.SparseStreams
+import Computability.DepthThree.Entropy
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

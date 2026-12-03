@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.CharacterEvaluation
-import algebraic_geometry.picard.poincare_bundle.CartierTorsionRepresentative
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.CharacterEvaluation
+import AlgebraicGeometry.Picard.PoincareBundle.CartierTorsionRepresentative
 
 /-! # Torsion Character -/
 

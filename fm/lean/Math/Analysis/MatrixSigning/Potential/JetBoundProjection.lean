@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.Parameters
-import analysis.matrix_signing.potential.NormTCoord
-import analysis.matrix_signing.matrices.JetBoundTightPart
+import Analysis.MatrixSigning.Potential.Parameters
+import Analysis.MatrixSigning.Potential.NormTCoord
+import Analysis.MatrixSigning.Matrices.JetBoundTightPart
 
 namespace OAI
 

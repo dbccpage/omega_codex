@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.affine.CechInvariantMaps
-import algebraic_geometry.picard.poincare_bundle.geometric.CechMorphismDescent
-import algebraic_geometry.picard.poincare_bundle.RecoveryComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CechInvariantMaps
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechMorphismDescent
+import AlgebraicGeometry.Picard.PoincareBundle.RecoveryComparison
 
 /-! # Cech Effectivity -/
 

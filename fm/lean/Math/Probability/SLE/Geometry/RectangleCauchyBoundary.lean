@@ -1,4 +1,4 @@
-import probability.sle.geometry.RectangleWedgeSplit
+import Probability.SLE.Geometry.RectangleWedgeSplit
 
 namespace OAI
 

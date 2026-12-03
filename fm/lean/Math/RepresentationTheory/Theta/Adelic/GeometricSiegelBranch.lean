@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.SiegelSquareRoot
-import representation_theory.theta.adelic.GeometricAutomorphy
-import representation_theory.theta.adelic.SymplecticContinuity
+import RepresentationTheory.Theta.Adelic.SiegelSquareRoot
+import RepresentationTheory.Theta.Adelic.GeometricAutomorphy
+import RepresentationTheory.Theta.Adelic.SymplecticContinuity
 
 /-! # Geometric Siegel Branch -/
 

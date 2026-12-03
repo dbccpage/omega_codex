@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RowRepresentationContraction
+import Analysis.KadisonKastler.RowRepresentationContraction
 
 namespace OAI
 

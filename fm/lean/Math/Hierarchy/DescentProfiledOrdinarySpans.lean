@@ -1,10 +1,10 @@
-import hierarchy.ProofField
-import hierarchy.DescentCutStoredPointerSites
-import hierarchy.DescentRegisteredOriginalGrain
-import hierarchy.DescentProfiledOrdinaryHeaderSources
-import hierarchy.DescentCutAcquiredSources
-import hierarchy.DescentPrefixPostedSlots
-import hierarchy.DescentProfiledOrdinaryPopulation
+import Hierarchy.ProofField
+import Hierarchy.DescentCutStoredPointerSites
+import Hierarchy.DescentRegisteredOriginalGrain
+import Hierarchy.DescentProfiledOrdinaryHeaderSources
+import Hierarchy.DescentCutAcquiredSources
+import Hierarchy.DescentPrefixPostedSlots
+import Hierarchy.DescentProfiledOrdinaryPopulation
 
 namespace OAI
 /-! # The three range digits returned by the selected ordinary argument writer -/

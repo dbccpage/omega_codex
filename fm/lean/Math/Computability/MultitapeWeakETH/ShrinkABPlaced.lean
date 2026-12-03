@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.ShrinkABTape
+import Computability.MultitapeWeakETH.ShrinkABTape
 
 /-! # The assembled AB word on the actual child assignment of a resident -/
 

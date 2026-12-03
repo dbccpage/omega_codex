@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentTerminalResetDatedFields
-import hierarchy.DescentSignedCandidatePage
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentTerminalResetDatedFields
+import Hierarchy.DescentSignedCandidatePage
 
 namespace OAI
 /-! All seven stored candidate words on the original reached reset. -/

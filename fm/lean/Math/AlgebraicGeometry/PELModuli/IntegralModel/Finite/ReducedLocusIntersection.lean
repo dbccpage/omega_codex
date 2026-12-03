@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.LocallyClosedSubscheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.LocallyClosedSubscheme
 
 /-! # Reduced Locus Intersection -/
 

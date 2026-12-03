@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.InfiniteRepresentedAverages
-import analysis.bounded_hochschild.NormalFactorCandidates
-import analysis.bounded_hochschild.NormalGNSConvergence
+import Analysis.BoundedHochschild.InfiniteRepresentedAverages
+import Analysis.BoundedHochschild.NormalFactorCandidates
+import Analysis.BoundedHochschild.NormalGNSConvergence
 
 namespace OAI
 

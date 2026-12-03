@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTWindowPlancherel
+import NumberTheory.TwoPoint.ShortIntervals.MRTWindowPlancherel
 
 namespace OAI
 

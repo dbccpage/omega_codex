@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.EnvelopeRegion
-import geometry.nodal_sets.waves.EuclideanGaussianSmallBall
-import geometry.nodal_sets.waves.GaussianJet
+import Geometry.NodalSets.Elliptic.EnvelopeRegion
+import Geometry.NodalSets.Waves.EuclideanGaussianSmallBall
+import Geometry.NodalSets.Waves.GaussianJet
 
 namespace OAI
 

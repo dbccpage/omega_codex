@@ -1,4 +1,4 @@
-import analysis.numerical_range.TestingAlgebra
+import Analysis.NumericalRange.TestingAlgebra
 
 namespace OAI
 

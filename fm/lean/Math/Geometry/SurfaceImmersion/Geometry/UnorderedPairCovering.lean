@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.UnorderedPairChart
+import Geometry.SurfaceImmersion.Atlas.UnorderedPairChart
 import Mathlib.Topology.Homotopy.Lifting
 
 namespace OAI

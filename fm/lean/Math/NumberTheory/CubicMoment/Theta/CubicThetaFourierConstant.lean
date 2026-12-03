@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.RadialCubing
+import NumberTheory.CubicMoment.Estimates.RadialCubing
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

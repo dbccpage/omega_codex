@@ -1,4 +1,4 @@
-import analysis.operator_algebra.TracialMinimalMultiplication
+import Analysis.OperatorAlgebra.TracialMinimalMultiplication
 
 namespace OAI
 

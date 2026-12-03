@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveLogGrowth
+import NumberTheory.TwoPoint.Fourier.ModFiveLogGrowth
 
 namespace OAI
 

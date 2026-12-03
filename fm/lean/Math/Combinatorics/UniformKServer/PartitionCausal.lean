@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.CausalLevel
-import combinatorics.uniform_k_server.ActualPartitions
-import combinatorics.uniform_k_server.CausalShort
-import combinatorics.uniform_k_server.ActualLevelPilot
+import Combinatorics.UniformKServer.CausalLevel
+import Combinatorics.UniformKServer.ActualPartitions
+import Combinatorics.UniformKServer.CausalShort
+import Combinatorics.UniformKServer.ActualLevelPilot
 
 namespace OAI
 

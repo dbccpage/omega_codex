@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.machines.CachedTerminalCount
-import combinatorics.contingency_tables.sampling.ProfileTransitionCountSemantics
-import combinatorics.contingency_tables.transport.IntegerPushTransport
-import combinatorics.contingency_tables.transport.ListedOutputSemantics
+import Combinatorics.ContingencyTables.Machines.CachedTerminalCount
+import Combinatorics.ContingencyTables.Sampling.ProfileTransitionCountSemantics
+import Combinatorics.ContingencyTables.Transport.IntegerPushTransport
+import Combinatorics.ContingencyTables.Transport.ListedOutputSemantics
 
 namespace OAI
 

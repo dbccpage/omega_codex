@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineExpanderFamily
-import computability.unique_games.machines.MachineOverlayTable
-import computability.unique_games.machines.MachineVertexPadding
-import computability.unique_games.pcp.PreprocessingTablesLemmas
+import Computability.UniqueGames.Machines.MachineExpanderFamily
+import Computability.UniqueGames.Machines.MachineOverlayTable
+import Computability.UniqueGames.Machines.MachineVertexPadding
+import Computability.UniqueGames.PCP.PreprocessingTablesLemmas
 
 namespace OAI
 

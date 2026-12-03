@@ -1,5 +1,5 @@
-import probability.free_ising.trees.Cardinality
-import probability.free_ising.trees.SpinEncoding
+import Probability.FreeIsing.Trees.Cardinality
+import Probability.FreeIsing.Trees.SpinEncoding
 
 namespace OAI
 

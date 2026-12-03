@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComplexAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.FrameBilinearExt
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RingSymplecticPairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComplexAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.FrameBilinearExt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RingSymplecticPairing
 
 /-! # Complex Pairing -/
 

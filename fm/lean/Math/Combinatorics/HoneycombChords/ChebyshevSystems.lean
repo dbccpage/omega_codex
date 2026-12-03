@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.StripGram
+import Combinatorics.HoneycombChords.StripGram
 
 namespace OAI
 

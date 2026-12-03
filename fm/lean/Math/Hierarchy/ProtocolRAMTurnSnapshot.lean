@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMTurnLiveRead
+import Hierarchy.ProtocolRAMTurnLiveRead
 
 namespace OAI
 /-! # Total numeric bank semantics for a history with arbitrary dormant entries -/

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFixedAdmission
-import hierarchy.TaggedWireActiveRouting
-import hierarchy.ProbeCatalystArchiveRows
+import Hierarchy.TaggedWireFixedAdmission
+import Hierarchy.TaggedWireActiveRouting
+import Hierarchy.ProbeCatalystArchiveRows
 
 namespace OAI
 /-! # The signed native routing and its exact selector language at every matching -/

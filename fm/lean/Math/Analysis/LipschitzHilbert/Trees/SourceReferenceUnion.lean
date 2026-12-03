@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReferenceRestriction
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceReferenceRestriction
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
 import Mathlib.Logic.Equiv.Sum
 
 namespace OAI

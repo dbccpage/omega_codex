@@ -1,4 +1,4 @@
-import geometry.hirsch.Tracks
+import Geometry.Hirsch.Tracks
 
 noncomputable section
 

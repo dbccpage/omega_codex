@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.SentenceInlining
-import computability.degree_rigidity.set_models.SetModelAddition
+import Computability.DegreeRigidity.Syntax.SentenceInlining
+import Computability.DegreeRigidity.SetModels.SetModelAddition
 
 namespace OAI
 

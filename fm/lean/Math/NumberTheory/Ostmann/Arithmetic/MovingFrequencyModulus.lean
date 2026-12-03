@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingUnitPeriodBound
-import number_theory.ostmann.arithmetic.MovingPatternBulkBudgets
-import number_theory.ostmann.arithmetic.BulkResidueCoprime
+import NumberTheory.Ostmann.Arithmetic.MovingUnitPeriodBound
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkBudgets
+import NumberTheory.Ostmann.Arithmetic.BulkResidueCoprime
 
 namespace OAI
 

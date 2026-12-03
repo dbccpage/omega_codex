@@ -1,5 +1,5 @@
-import hierarchy.DescentWeightColumnRAM
-import hierarchy.DescentGLGeometryRAM
+import Hierarchy.DescentWeightColumnRAM
+import Hierarchy.DescentGLGeometryRAM
 
 namespace OAI
 /-! # Chronological construction of the physical GL input columns -/

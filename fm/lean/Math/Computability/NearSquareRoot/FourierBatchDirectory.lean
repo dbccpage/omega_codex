@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTablePrefixProgram
-import computability.near_square_root.SynchronizedPackedPorts
+import Computability.NearSquareRoot.CRTTablePrefixProgram
+import Computability.NearSquareRoot.SynchronizedPackedPorts
 
 /-! # Little-endian physical positions of active MSF block-switch ports -/
 

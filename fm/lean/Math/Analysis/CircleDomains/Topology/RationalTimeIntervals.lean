@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ResidualConstraints
+import Analysis.CircleDomains.Selection.ResidualConstraints
 import Mathlib.Topology.Instances.Rat
 
 namespace OAI

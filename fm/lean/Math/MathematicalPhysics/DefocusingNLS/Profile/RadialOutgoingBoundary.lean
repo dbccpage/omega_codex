@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialScalarBoundary
-import mathematical_physics.defocusing_nls.profile.RadialCoefficientTail
+import MathematicalPhysics.DefocusingNLS.Profile.RadialScalarBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoefficientTail
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

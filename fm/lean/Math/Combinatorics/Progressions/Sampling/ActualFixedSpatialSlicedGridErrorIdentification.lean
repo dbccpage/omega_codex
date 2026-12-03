@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ActualFixedSpatialSlicedDataComparison
+import Combinatorics.Progressions.Geometry.ActualFixedSpatialSlicedDataComparison
 
 namespace OAI
 

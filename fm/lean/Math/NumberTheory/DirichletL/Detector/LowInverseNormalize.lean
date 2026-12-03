@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowCentralGeometry
+import NumberTheory.DirichletL.Detector.LowCentralGeometry
 
 namespace OAI
 

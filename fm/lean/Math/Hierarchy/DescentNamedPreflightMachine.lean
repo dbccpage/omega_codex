@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedFundedPreflight
-import hierarchy.DescentNamedFixedBook
-import hierarchy.DescentTerminalOperandPadding
-import hierarchy.DescentTerminalPreflightPointerPages
-import hierarchy.DescentNamedTerminalPointerPins
-import hierarchy.DescentTerminalPrimitivePublicPair
+import Hierarchy.DescentNamedFundedPreflight
+import Hierarchy.DescentNamedFixedBook
+import Hierarchy.DescentTerminalOperandPadding
+import Hierarchy.DescentTerminalPreflightPointerPages
+import Hierarchy.DescentNamedTerminalPointerPins
+import Hierarchy.DescentTerminalPrimitivePublicPair
 
 namespace OAI
 /-! # Fixed original terminal preprocessing, including every field and decoder -/

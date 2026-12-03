@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedOrdinaryVenue
-import hierarchy.DescentDatedDonorOutputs
-import hierarchy.DescentDatedPhysicalOrdinary
-import hierarchy.DescentPackedEpochBill
-import hierarchy.DescentNamedMeterCode
+import Hierarchy.DescentNamedOrdinaryVenue
+import Hierarchy.DescentDatedDonorOutputs
+import Hierarchy.DescentDatedPhysicalOrdinary
+import Hierarchy.DescentPackedEpochBill
+import Hierarchy.DescentNamedMeterCode
 
 namespace OAI
 /-! # Public parameters for turning a selected ordinary edge into a native date -/

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.CharZeroTangent
-import number_theory.arithmetic_groups.lattices.MatrixDifferential
+import NumberTheory.ArithmeticGroups.Lattices.CharZeroTangent
+import NumberTheory.ArithmeticGroups.Lattices.MatrixDifferential
 
 /-! # Matrix Derivation -/
 

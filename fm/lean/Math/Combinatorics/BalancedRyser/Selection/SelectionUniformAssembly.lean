@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionProcessScales
-import combinatorics.balanced_ryser.selection.SelectionTailPotential
+import Combinatorics.BalancedRyser.Selection.SelectionProcessScales
+import Combinatorics.BalancedRyser.Selection.SelectionTailPotential
 
 namespace OAI
 

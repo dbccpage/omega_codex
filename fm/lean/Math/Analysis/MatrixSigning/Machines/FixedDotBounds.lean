@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalAddCorrect
-import analysis.matrix_signing.encoding.SumEncodingSize
-import analysis.matrix_signing.machines.FixedDotMachine
+import Analysis.MatrixSigning.Arithmetic.RationalAddCorrect
+import Analysis.MatrixSigning.Encoding.SumEncodingSize
+import Analysis.MatrixSigning.Machines.FixedDotMachine
 
 namespace OAI
 

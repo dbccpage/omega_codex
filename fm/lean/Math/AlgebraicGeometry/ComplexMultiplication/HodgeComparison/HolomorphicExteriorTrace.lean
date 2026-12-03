@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.TwoFormChartCoefficients
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicMixedDerivative
-import analysis.hodge_theory.decomposition.SupportedCoordinates
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.TwoFormChartCoefficients
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicMixedDerivative
+import Analysis.HodgeTheory.Decomposition.SupportedCoordinates
 
 /-! # Holomorphic Exterior Trace -/
 

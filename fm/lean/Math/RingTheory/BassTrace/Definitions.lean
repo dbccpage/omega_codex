@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.TraceCoefficients
+import RingTheory.BassTrace.TraceCoefficients
 
 namespace OAI
 

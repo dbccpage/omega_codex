@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.PoweringOpinionTables
+import Computability.MaxCut.PCP.PoweringOpinionTables
 
 namespace OAI
 

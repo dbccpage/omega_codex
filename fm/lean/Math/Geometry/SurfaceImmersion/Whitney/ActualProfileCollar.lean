@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.ActualProfileCurve
+import Geometry.SurfaceImmersion.Primitive.ActualProfileCurve
 
 namespace OAI
 

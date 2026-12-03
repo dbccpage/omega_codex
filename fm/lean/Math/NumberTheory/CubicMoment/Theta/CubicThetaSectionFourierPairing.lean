@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeBranchFourier
-import number_theory.cubic_moment.theta.CubicThetaSectionMeanPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeBranchFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaSectionMeanPairing
 
 namespace OAI
 

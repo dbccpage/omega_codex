@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.processes.TestDiffusion
-import probability.sk_value.equations.TestPatch
-import probability.sk_value.evolution.TestStrip
+import Probability.SKValue.Processes.TestDiffusion
+import Probability.SKValue.Equations.TestPatch
+import Probability.SKValue.Evolution.TestStrip
 
 namespace OAI
 

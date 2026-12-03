@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldProductSpinAveraging
-import probability.invariant_ising.fields.FieldCanonicalVectorMoments
+import Probability.InvariantIsing.Fields.FieldProductSpinAveraging
+import Probability.InvariantIsing.Fields.FieldCanonicalVectorMoments
 
 namespace OAI
 

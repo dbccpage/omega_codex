@@ -1,6 +1,6 @@
-import hierarchy.TaggedAmplification
-import hierarchy.TaggedAmplificationScale
-import hierarchy.TaggedExactFeasible
+import Hierarchy.TaggedAmplification
+import Hierarchy.TaggedAmplificationScale
+import Hierarchy.TaggedExactFeasible
 
 namespace OAI
 /-! # Amplification for bitonic tagged verifiers on all allowed batches -/

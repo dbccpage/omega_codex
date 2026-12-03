@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingFrameCNF
-import computability.border_vnp.CrossingSplitQuery
+import Computability.BorderVNP.CrossingFrameCNF
+import Computability.BorderVNP.CrossingSplitQuery
 
 /-! # Specializing the universal signed family to a weighted Boolean frame
 

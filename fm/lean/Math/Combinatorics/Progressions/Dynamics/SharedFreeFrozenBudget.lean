@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SharedFreeFrozenComparison
+import Combinatorics.Progressions.Estimates.SharedFreeFrozenComparison
 
 namespace OAI
 

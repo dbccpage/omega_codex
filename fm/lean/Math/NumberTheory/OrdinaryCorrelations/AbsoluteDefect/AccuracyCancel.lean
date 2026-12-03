@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.PhaseNatMul
-import number_theory.ordinary_correlations.absolute_defect.MajorWidth
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PhaseNatMul
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.MajorWidth
 
 namespace OAI
 

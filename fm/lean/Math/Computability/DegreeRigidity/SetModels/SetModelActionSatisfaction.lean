@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SetModelIdealSatisfaction
+import Computability.DegreeRigidity.SetModels.SetModelIdealSatisfaction
 
 namespace OAI
 

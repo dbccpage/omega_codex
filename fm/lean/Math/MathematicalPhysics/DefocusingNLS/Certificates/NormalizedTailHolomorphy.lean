@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowLaguerreHolomorphy
-import mathematical_physics.defocusing_nls.certificates.AnalyticMatchingColumn
+import MathematicalPhysics.DefocusingNLS.Profile.SlowLaguerreHolomorphy
+import MathematicalPhysics.DefocusingNLS.Certificates.AnalyticMatchingColumn
 
 namespace OAI
 

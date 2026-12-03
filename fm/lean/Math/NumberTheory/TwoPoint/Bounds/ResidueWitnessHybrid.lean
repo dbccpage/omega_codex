@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ResidueNumericalWitnesses
+import NumberTheory.TwoPoint.Bounds.ResidueNumericalWitnesses
 
 namespace OAI
 

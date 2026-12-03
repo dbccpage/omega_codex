@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.CharacterIdempotents
+import RingTheory.DirectFiniteness.CharacterIdempotents
 
 namespace OAI
 

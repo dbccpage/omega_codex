@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialCoefficientRecursion
-import geometry.surface_immersion.geometry.FiniteFastBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialCoefficientRecursion
+import Geometry.SurfaceImmersion.Geometry.FiniteFastBounds
 
 namespace OAI
 

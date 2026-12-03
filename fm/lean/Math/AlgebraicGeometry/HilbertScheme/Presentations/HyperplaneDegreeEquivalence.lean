@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.Hyperplane
-import algebraic_geometry.hilbert_scheme.presentations.graded.Exactness
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.Hyperplane
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Exactness
 
 /-! # Hyperplane Degree Equivalence -/
 

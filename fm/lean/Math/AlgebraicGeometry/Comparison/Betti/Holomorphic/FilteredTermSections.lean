@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.FilteredSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredSheaf
 
 /-! # Filtered Term Sections -/
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.EvaluatedCubicCover
-import algebra.auslander_reiten.resolutions.ResolutionCokernel
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCubicCover
+import Algebra.AuslanderReiten.Resolutions.ResolutionCokernel
 
 namespace OAI
 

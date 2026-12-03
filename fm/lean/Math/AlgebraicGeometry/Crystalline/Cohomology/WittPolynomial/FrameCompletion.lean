@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.Residue
-import algebraic_geometry.crystalline.cohomology.PadicFrame
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialOperators
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.Residue
+import AlgebraicGeometry.Crystalline.Cohomology.PadicFrame
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialOperators
 
 /-! # Frame Completion -/
 

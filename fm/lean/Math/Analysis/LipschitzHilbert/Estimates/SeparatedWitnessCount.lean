@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.WitnessBinCount
-import analysis.lipschitz_hilbert.phase.AngularBinTransfer
+import Analysis.LipschitzHilbert.Estimates.WitnessBinCount
+import Analysis.LipschitzHilbert.Phase.AngularBinTransfer
 
 namespace OAI
 

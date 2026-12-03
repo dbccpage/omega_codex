@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramBound
-import number_theory.dirichlet_l.detector.LowSlotPolynomial
+import NumberTheory.DirichletL.Detector.GramBound
+import NumberTheory.DirichletL.Detector.LowSlotPolynomial
 
 namespace OAI
 

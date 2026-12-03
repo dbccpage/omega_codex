@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCommutatorSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCommutatorSymbol
 
 namespace OAI
 

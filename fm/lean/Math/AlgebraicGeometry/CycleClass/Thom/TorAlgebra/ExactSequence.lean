@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.Flat
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Flat
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Homology.HomologySequence
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian

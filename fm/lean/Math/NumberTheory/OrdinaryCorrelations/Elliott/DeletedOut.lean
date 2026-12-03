@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.LocalIndicator
-import number_theory.ordinary_correlations.absolute_defect.DeletedWeightMean
-import number_theory.ordinary_correlations.elliott.DivisorForm
+import NumberTheory.OrdinaryCorrelations.HighTrace.LocalIndicator
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DeletedWeightMean
+import NumberTheory.OrdinaryCorrelations.Elliott.DivisorForm
 
 namespace OAI
 

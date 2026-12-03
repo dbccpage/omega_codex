@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedCandidateArena
+import Computability.NearSquareRoot.FixedCandidateArena
 
 /-! # Effective assembly when every candidate uses linear space -/
 

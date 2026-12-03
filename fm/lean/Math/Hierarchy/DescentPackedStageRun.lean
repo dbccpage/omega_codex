@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedPhasePrice
-import hierarchy.DescentPackedGroupChoices
-import hierarchy.DescentGroupedCellRank
+import Hierarchy.DescentPackedPhasePrice
+import Hierarchy.DescentPackedGroupChoices
+import Hierarchy.DescentGroupedCellRank
 
 namespace OAI
 /-! # The measured grouped six-party stage in the real packed chooser -/

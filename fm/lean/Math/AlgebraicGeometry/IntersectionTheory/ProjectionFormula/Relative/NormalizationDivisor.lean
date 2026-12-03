@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.NormalizationStalkFields
-import algebraic_geometry.intersection_theory.projection_formula.affine.NormFields
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardFiber
-import algebraic_geometry.intersection_theory.projection_formula.divisor.StalkIso
-import algebraic_geometry.intersection_theory.projection_formula.relative.NormalizationNorm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.NormalizationStalkFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.NormFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.StalkIso
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.NormalizationNorm
 
 /-! # Normalization Divisor -/
 

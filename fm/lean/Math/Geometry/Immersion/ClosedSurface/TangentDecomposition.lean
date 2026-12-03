@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.MetricAmplitude
-import geometry.immersion.closed_surface.MetricCoordinates
+import Geometry.Immersion.ClosedSurface.MetricAmplitude
+import Geometry.Immersion.ClosedSurface.MetricCoordinates
 
 namespace OAI
 

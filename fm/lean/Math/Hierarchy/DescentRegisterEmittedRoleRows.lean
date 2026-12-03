@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisterRoleRows
+import Hierarchy.DescentRegisterRoleRows
 
 namespace OAI
 /-! # The previous native date provides the original role rows at each reset -/

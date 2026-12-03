@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.MarketAugmentMachineEncoding
-import optimization.linear_programming.price_game.MarketBitStackCanonicalCore
-import optimization.linear_programming.price_game.MarketFlowMachineGraph
-import optimization.linear_programming.price_game.MarketCompute
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineEncoding
+import Optimization.LinearProgramming.PriceGame.MarketBitStackCanonicalCore
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineGraph
+import Optimization.LinearProgramming.PriceGame.MarketCompute
 
 /-! A fresh zero-terminal Bellman table computes the final dummy-normalized prices
 from the optimal integral flow. -/

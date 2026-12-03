@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeVague
+import Dynamics.StandardMap.BridgeVague
 
 namespace OAI
 

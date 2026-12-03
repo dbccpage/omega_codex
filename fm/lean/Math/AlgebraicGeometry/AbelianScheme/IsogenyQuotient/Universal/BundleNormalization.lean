@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.ClassIsoDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldBaseChangeConstants
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.ClassIsoDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldBaseChangeConstants
 
 /-! # Bundle Normalization -/
 

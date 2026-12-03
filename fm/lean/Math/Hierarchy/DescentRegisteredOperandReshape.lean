@@ -1,5 +1,5 @@
-import hierarchy.DescentCompactedOperandHeaders
-import hierarchy.DescentGatheredVectorReshape
+import Hierarchy.DescentCompactedOperandHeaders
+import Hierarchy.DescentGatheredVectorReshape
 
 namespace OAI
 /-! # The seven-field normal form at every padded numerical receiver address -/

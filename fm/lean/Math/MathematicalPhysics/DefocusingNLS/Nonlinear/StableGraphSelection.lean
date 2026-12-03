@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphContinuity
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphRecurrence
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphRecurrence
 
 namespace OAI
 

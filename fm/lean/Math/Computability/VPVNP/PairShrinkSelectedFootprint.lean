@@ -1,10 +1,10 @@
-import computability.vpvnp.PairSelectedPacketGeometry
-import computability.vpvnp.PairShrinkPhysicalSiteBank
-import computability.vpvnp.PairShrinkRoleMapStartReads
-import computability.vpvnp.PairShrinkCanonicalFootprint
-import computability.vpvnp.PairShrinkSiteLocatorFootprint
-import computability.vpvnp.PairShrinkSiteStartFootprint
-import computability.vpvnp.PairShrinkSitePhysical
+import Computability.VPVNP.PairSelectedPacketGeometry
+import Computability.VPVNP.PairShrinkPhysicalSiteBank
+import Computability.VPVNP.PairShrinkRoleMapStartReads
+import Computability.VPVNP.PairShrinkCanonicalFootprint
+import Computability.VPVNP.PairShrinkSiteLocatorFootprint
+import Computability.VPVNP.PairShrinkSiteStartFootprint
+import Computability.VPVNP.PairShrinkSitePhysical
 
 /-!
 # External reads at a selected shrinking vertex

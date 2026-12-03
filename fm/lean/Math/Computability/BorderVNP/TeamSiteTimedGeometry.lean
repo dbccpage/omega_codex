@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteProcessorScale
-import computability.border_vnp.TeamSiteTimedCoefficient
-import computability.border_vnp.DiagonalSewnTape
+import Computability.BorderVNP.FiniteProcessorScale
+import Computability.BorderVNP.TeamSiteTimedCoefficient
+import Computability.BorderVNP.DiagonalSewnTape
 
 /-! # Physical geometry for the trusted private timer and the sewn parse table -/
 

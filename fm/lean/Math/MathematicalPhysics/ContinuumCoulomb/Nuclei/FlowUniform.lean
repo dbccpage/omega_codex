@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowActualBound
-import mathematical_physics.continuum_coulomb.nuclei.FlowActualFirstBound
-import mathematical_physics.continuum_coulomb.nuclei.FlowLiouville
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowActualBound
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowActualFirstBound
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowLiouville
 
 namespace OAI
 

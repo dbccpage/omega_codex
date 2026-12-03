@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalBatchFacts
-import combinatorics.k_median.process.PhysicalBatchProgram
-import combinatorics.k_median.process.BatchOrdinalArrays
+import Combinatorics.KMedian.Rounding.RationalBatchFacts
+import Combinatorics.KMedian.Process.PhysicalBatchProgram
+import Combinatorics.KMedian.Process.BatchOrdinalArrays
 
 namespace OAI
 

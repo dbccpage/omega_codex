@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.NormQuadraticIntegrals
+import RepresentationTheory.Weil.UnitarySplitting.NormQuadraticIntegrals
 
 /-! # Character Cutoffs -/
 

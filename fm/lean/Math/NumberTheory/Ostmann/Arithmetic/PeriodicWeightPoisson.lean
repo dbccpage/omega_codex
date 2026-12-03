@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AmplificationMean
-import number_theory.ostmann.construction.PhysicalAmplification
+import NumberTheory.Ostmann.QuadraticCenter.AmplificationMean
+import NumberTheory.Ostmann.Construction.PhysicalAmplification
 
 namespace OAI
 

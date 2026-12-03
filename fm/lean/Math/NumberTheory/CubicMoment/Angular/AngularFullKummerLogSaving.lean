@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularKummerPrimeFactorization
-import number_theory.cubic_moment.angular.AngularExcludedKummerLogSaving
-import number_theory.cubic_moment.estimates.FullPrimeErrorSaving
-import number_theory.cubic_moment.estimates.IndependentPrimeSaving
+import NumberTheory.CubicMoment.Angular.AngularKummerPrimeFactorization
+import NumberTheory.CubicMoment.Angular.AngularExcludedKummerLogSaving
+import NumberTheory.CubicMoment.Estimates.FullPrimeErrorSaving
+import NumberTheory.CubicMoment.Estimates.IndependentPrimeSaving
 
 namespace OAI
 

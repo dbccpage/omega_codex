@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.DVR
-import number_theory.padic_hodge.geometric_comparison.AbelianCrystallineAdapter
-import number_theory.padic_hodge.geometric_comparison.SemilinearCharpolyTo
-import algebraic_geometry.crystalline.cohomology.GoodReductionOperators
+import NumberTheory.PadicHodge.GeometricComparison.DVR
+import NumberTheory.PadicHodge.GeometricComparison.AbelianCrystallineAdapter
+import NumberTheory.PadicHodge.GeometricComparison.SemilinearCharpolyTo
+import AlgebraicGeometry.Crystalline.Cohomology.GoodReductionOperators
 
 /-! # Good -/
 

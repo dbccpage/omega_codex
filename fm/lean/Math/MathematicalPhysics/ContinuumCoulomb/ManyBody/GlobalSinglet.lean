@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.Singlet
-import mathematical_physics.continuum_coulomb.one_particle.DiagonalPenalty
-import mathematical_physics.continuum_coulomb.reduction.Perturbation
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.Singlet
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.DiagonalPenalty
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Perturbation
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

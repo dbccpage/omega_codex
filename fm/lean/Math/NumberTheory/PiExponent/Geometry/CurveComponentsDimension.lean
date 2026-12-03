@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AmpleDivisorDimensionBase
-import number_theory.pi_exponent.geometry.CurveComponentMultiplicity
+import NumberTheory.PiExponent.Ampleness.AmpleDivisorDimensionBase
+import NumberTheory.PiExponent.Geometry.CurveComponentMultiplicity
 
 namespace OAI
 

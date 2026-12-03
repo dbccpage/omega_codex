@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AutomorphicFamilies
-import representation_theory.theta.geometric.finite.AutomorphyTrace
+import RepresentationTheory.Theta.Geometric.AutomorphicFamilies
+import RepresentationTheory.Theta.Geometric.Finite.AutomorphyTrace
 
 /-! # Automorphic Family Constructors -/
 

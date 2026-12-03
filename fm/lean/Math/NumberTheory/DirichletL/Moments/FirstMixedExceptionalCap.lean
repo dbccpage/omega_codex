@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstMixedChild
-import number_theory.dirichlet_l.moments.FirstMixedNormalizationActual
+import NumberTheory.DirichletL.Moments.FirstMixedChild
+import NumberTheory.DirichletL.Moments.FirstMixedNormalizationActual
 
 namespace OAI
 

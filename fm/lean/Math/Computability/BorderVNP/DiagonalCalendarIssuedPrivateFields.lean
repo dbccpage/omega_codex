@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarLocatedEmitter
-import computability.border_vnp.DiagonalCalendarIssuedReportGeometry
-import computability.border_vnp.DiagonalCalendarPacketNumerals
-import computability.border_vnp.PackedLocatedEmitterOperands
-import computability.border_vnp.PackedFrozenPreparedPacket
-import computability.border_vnp.DiagonalCalendarPreparedPacket
+import Computability.BorderVNP.DiagonalCalendarLocatedEmitter
+import Computability.BorderVNP.DiagonalCalendarIssuedReportGeometry
+import Computability.BorderVNP.DiagonalCalendarPacketNumerals
+import Computability.BorderVNP.PackedLocatedEmitterOperands
+import Computability.BorderVNP.PackedFrozenPreparedPacket
+import Computability.BorderVNP.DiagonalCalendarPreparedPacket
 
 /-! # The private-view word array on the issued geometry return -/
 

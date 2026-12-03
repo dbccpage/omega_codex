@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleOutgoingBranch
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBBranchAmplitude
-import mathematical_physics.defocusing_nls.spectrum.SpectralOscillatoryWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleOutgoingBranch
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBBranchAmplitude
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOscillatoryWeight
 
 namespace OAI
 

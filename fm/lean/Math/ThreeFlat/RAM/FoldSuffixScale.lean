@@ -1,6 +1,6 @@
-import three_flat.ram.FoldSuffixAdvice
-import three_flat.diagonal.FoldTraceNative
-import three_flat.diagonal.DefectBudget
+import ThreeFlat.RAM.FoldSuffixAdvice
+import ThreeFlat.Diagonal.FoldTraceNative
+import ThreeFlat.Diagonal.DefectBudget
 
 namespace OAI
 /-! # A common self-advice reservation for the three padded machines -/

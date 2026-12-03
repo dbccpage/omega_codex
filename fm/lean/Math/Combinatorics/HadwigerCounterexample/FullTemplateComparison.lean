@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FixedPositionTests
+import Combinatorics.HadwigerCounterexample.FixedPositionTests
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedTicketNativeRows
-import hierarchy.DescentDatedTicketSocketCore
+import Hierarchy.DescentDatedTicketNativeRows
+import Hierarchy.DescentDatedTicketSocketCore
 
 namespace OAI
 /-! # The raw selector address of the unique ordinary donor seat -/

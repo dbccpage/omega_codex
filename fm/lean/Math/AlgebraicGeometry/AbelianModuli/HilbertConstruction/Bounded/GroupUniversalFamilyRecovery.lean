@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FamilyGroupIntrinsicUniversal
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.OperationGroupIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FamilyGroupIntrinsicUniversal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.OperationGroupIsomorphisms
 
 /-! # Group Universal Family Recovery -/
 

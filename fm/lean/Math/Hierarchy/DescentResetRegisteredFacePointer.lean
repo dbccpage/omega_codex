@@ -1,5 +1,5 @@
-import hierarchy.DescentResetEmittedArgument
-import hierarchy.DescentResetEmittedFirstCable
+import Hierarchy.DescentResetEmittedArgument
+import Hierarchy.DescentResetEmittedFirstCable
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

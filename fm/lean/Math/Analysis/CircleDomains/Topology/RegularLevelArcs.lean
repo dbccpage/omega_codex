@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RegularContours
-import analysis.circle_domains.modulus.FiniteCostChartPaths
+import Analysis.CircleDomains.Selection.RegularContours
+import Analysis.CircleDomains.Modulus.FiniteCostChartPaths
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 namespace OAI

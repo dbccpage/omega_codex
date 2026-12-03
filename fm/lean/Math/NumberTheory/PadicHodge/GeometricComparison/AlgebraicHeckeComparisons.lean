@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.AbelianComparisonNaturality
-import number_theory.padic_hodge.geometric_comparison.HeckeScalarNaturality
+import NumberTheory.PadicHodge.GeometricComparison.AbelianComparisonNaturality
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalarNaturality
 
 /-! # Algebraic Hecke Comparisons -/
 

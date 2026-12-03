@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialPortProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumListScheduleBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumCoefficientPrograms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialPortProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListScheduleBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCoefficientPrograms
 
 namespace OAI
 

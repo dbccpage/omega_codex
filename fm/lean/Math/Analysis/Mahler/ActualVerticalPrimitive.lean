@@ -1,5 +1,5 @@
-import analysis.mahler.RadialPrimitiveDeriv
-import analysis.mahler.VerticalRadius
+import Analysis.Mahler.RadialPrimitiveDeriv
+import Analysis.Mahler.VerticalRadius
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

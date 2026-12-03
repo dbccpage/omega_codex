@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.affine.PairSectionAlgebraPullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralAlgebra
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralBaseIso
+import NumberTheory.PadicHodge.GeometricComparison.Affine.PairSectionAlgebraPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralAlgebra
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralBaseIso
 
 /-! # Base Iso -/
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlWireState
-import optimization.linear_programming.price_game.ControlEncodingPackets
-import optimization.linear_programming.price_game.ControlEncodingShape
+import Optimization.LinearProgramming.PriceGame.ControlWireState
+import Optimization.LinearProgramming.PriceGame.ControlEncodingPackets
+import Optimization.LinearProgramming.PriceGame.ControlEncodingShape
 
 /-! Total size of a reachable serialized program counter plus all saved frames, measured
 on the actual numeric packets. Structural bounds follow from the interpreter's transitions. -/

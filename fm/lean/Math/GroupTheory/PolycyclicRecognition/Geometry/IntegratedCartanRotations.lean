@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.ComplexWeightFactorModel
-import group_theory.polycyclic_recognition.geometry.IntegratedNilradicalRotations
-import group_theory.polycyclic_recognition.geometry.RealTorusAdjoint
-import group_theory.polycyclic_recognition.algebra.FactorAutomorphismDescent
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexWeightFactorModel
+import GroupTheory.PolycyclicRecognition.Geometry.IntegratedNilradicalRotations
+import GroupTheory.PolycyclicRecognition.Geometry.RealTorusAdjoint
+import GroupTheory.PolycyclicRecognition.Algebra.FactorAutomorphismDescent
 
 namespace OAI
 

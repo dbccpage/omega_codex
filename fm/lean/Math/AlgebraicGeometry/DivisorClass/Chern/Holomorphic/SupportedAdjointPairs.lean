@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.SupportedCovariantAdjoint
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointPointPairs
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SupportedCovariantAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointPointPairs
 
 /-! # Supported Adjoint Pairs -/
 

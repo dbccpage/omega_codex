@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.GeometricPrimeBins
-import number_theory.cubic_moment.estimates.PrimeNormEndpoints
+import NumberTheory.CubicMoment.Estimates.GeometricPrimeBins
+import NumberTheory.CubicMoment.Estimates.PrimeNormEndpoints
 
 namespace OAI
 

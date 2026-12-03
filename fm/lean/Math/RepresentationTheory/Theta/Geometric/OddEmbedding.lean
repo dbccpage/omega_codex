@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.AutomorphicFamilyConstructors
-import representation_theory.theta.geometric.OddSections
-import representation_theory.theta.geometric.torus.Root
+import RepresentationTheory.Theta.Geometric.AutomorphicFamilyConstructors
+import RepresentationTheory.Theta.Geometric.OddSections
+import RepresentationTheory.Theta.Geometric.Torus.Root
 
 /-! # Odd Embedding -/
 

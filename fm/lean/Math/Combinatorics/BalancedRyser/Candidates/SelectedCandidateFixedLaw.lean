@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateOccupancyBridge
-import combinatorics.balanced_ryser.candidates.SelectionCandidateLaw
-import combinatorics.balanced_ryser.deletion.SelectedDeletionKernel
+import Combinatorics.BalancedRyser.Candidates.CandidateOccupancyBridge
+import Combinatorics.BalancedRyser.Candidates.SelectionCandidateLaw
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletionKernel
 
 namespace OAI
 

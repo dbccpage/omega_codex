@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.DipoleChain
-import geometry.hyperbolic_groups.IndexedFace
-import geometry.hyperbolic_groups.MappedCancellation
+import Geometry.HyperbolicGroups.DipoleChain
+import Geometry.HyperbolicGroups.IndexedFace
+import Geometry.HyperbolicGroups.MappedCancellation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleStagingFallbackLayout
-import computability.near_square_root.ScheduleStagingSource
-import computability.near_square_root.ProductCanonical
-import computability.near_square_root.ScheduleGeneratorCandidate
+import Computability.NearSquareRoot.ScheduleStagingFallbackLayout
+import Computability.NearSquareRoot.ScheduleStagingSource
+import Computability.NearSquareRoot.ProductCanonical
+import Computability.NearSquareRoot.ScheduleGeneratorCandidate
 
 /-! # The schoolbook fallback on exactly the shared public ports and alphabet -/
 

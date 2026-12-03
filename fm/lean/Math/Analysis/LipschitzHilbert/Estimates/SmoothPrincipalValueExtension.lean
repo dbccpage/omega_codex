@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.SmoothPrincipalValueBound
-import analysis.lipschitz_hilbert.fourier.SmoothPrincipalValueLinear
+import Analysis.LipschitzHilbert.Estimates.SmoothPrincipalValueBound
+import Analysis.LipschitzHilbert.Fourier.SmoothPrincipalValueLinear
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 import Mathlib.Analysis.Normed.Operator.Extend
 

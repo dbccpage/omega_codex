@@ -1,5 +1,5 @@
-import probability.sle.angle.AngleEigenSource
-import probability.sle.FiniteStoppedLaw
+import Probability.SLE.Angle.AngleEigenSource
+import Probability.SLE.FiniteStoppedLaw
 
 namespace OAI
 

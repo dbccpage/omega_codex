@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateGeneratorPairMoments
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceTests
+import Combinatorics.BalancedRyser.Candidates.CandidateGeneratorPairMoments
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceTests
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailRealLength
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailRealLength
 
 namespace OAI
 

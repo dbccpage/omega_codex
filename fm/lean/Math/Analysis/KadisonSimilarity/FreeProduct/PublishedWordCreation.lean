@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.TracialCreationCoordinates
-import analysis.kadison_similarity.free_product.ReducedWordModel
-import analysis.kadison_similarity.free_product.TracialFreeCompression
+import Analysis.KadisonSimilarity.Tracial.TracialCreationCoordinates
+import Analysis.KadisonSimilarity.FreeProduct.ReducedWordModel
+import Analysis.KadisonSimilarity.FreeProduct.TracialFreeCompression
 
 namespace OAI
 

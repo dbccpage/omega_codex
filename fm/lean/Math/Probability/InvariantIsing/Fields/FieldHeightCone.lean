@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldHeightJoint
+import Probability.InvariantIsing.Fields.FieldHeightJoint
 
 namespace OAI
 

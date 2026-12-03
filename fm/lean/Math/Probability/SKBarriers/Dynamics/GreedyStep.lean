@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.dynamics.Crossing
-import probability.sk_barriers.dynamics.ConflictSuffix
-import probability.sk_barriers.dynamics.ProtectedStep
+import Probability.SKBarriers.Dynamics.Crossing
+import Probability.SKBarriers.Dynamics.ConflictSuffix
+import Probability.SKBarriers.Dynamics.ProtectedStep
 
 namespace OAI
 

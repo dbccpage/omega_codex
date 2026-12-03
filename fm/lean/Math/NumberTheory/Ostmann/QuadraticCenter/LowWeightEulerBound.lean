@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import number_theory.ostmann.quadratic_center.DivisorCorrelationEuler
+import NumberTheory.Ostmann.QuadraticCenter.DivisorCorrelationEuler
 
 namespace OAI
 

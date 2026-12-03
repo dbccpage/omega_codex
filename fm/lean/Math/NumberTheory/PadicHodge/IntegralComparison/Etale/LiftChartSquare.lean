@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.LiftCharts
+import NumberTheory.PadicHodge.IntegralComparison.Etale.LiftCharts
 
 /-! # Lift Chart Square -/
 

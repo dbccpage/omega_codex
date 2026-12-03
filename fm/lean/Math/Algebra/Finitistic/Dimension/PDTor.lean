@@ -1,5 +1,5 @@
-import algebra.finitistic.dimension.PDTensorFunctor
-import algebra.finitistic.dimension.PDMinimalResolution
+import Algebra.Finitistic.Dimension.PDTensorFunctor
+import Algebra.Finitistic.Dimension.PDMinimalResolution
 import Mathlib.CategoryTheory.Abelian.LeftDerived
 
 namespace OAI

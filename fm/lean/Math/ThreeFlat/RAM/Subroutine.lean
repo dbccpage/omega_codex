@@ -1,4 +1,4 @@
-import three_flat.ram.Weighted
+import ThreeFlat.RAM.Weighted
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

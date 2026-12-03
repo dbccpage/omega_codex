@@ -1,4 +1,4 @@
-import probability.posterior_replicas.regression.GramFactorization
+import Probability.PosteriorReplicas.Regression.GramFactorization
 
 namespace OAI
 

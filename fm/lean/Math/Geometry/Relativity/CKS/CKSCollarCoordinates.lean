@@ -1,7 +1,7 @@
-import geometry.relativity.cks.CKSCollarSourceData
-import geometry.relativity.cks.CKSPhysicalSmooth
-import geometry.relativity.cks.CollarLogRegular
-import geometry.relativity.cks.CollarFieldRegion
+import Geometry.Relativity.CKS.CKSCollarSourceData
+import Geometry.Relativity.CKS.CKSPhysicalSmooth
+import Geometry.Relativity.CKS.CollarLogRegular
+import Geometry.Relativity.CKS.CollarFieldRegion
 
 namespace OAI
 

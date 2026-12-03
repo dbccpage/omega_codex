@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSlowAsymptotic
-import mathematical_physics.defocusing_nls.spectrum.SpectralExpansionUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSlowAsymptotic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralExpansionUniqueness
 
 namespace OAI
 

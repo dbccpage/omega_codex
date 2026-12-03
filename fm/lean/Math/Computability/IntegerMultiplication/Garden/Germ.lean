@@ -1,5 +1,5 @@
-import computability.integer_multiplication.garden.Air
-import computability.integer_multiplication.fourier.RestoreTable
+import Computability.IntegerMultiplication.Garden.Air
+import Computability.IntegerMultiplication.Fourier.RestoreTable
 import Mathlib.Data.Nat.Choose.Bounds
 
 namespace OAI

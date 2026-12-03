@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.WedgeNaturality
-import algebraic_geometry.crystalline.cohomology.pd.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.WedgeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRham
 
 /-! # De Rham Wedge -/
 

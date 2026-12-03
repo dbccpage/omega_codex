@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PotentialRectangleSobolev
-import analysis.circle_domains.transfer.PotentialPrescribedChartBound
-import analysis.circle_domains.probability.GlobalSphericalDensity
+import Analysis.CircleDomains.Sobolev.PotentialRectangleSobolev
+import Analysis.CircleDomains.Transfer.PotentialPrescribedChartBound
+import Analysis.CircleDomains.Probability.GlobalSphericalDensity
 
 namespace OAI
 

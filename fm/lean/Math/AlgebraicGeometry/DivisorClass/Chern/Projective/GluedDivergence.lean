@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.TensorSmooth
-import algebraic_geometry.divisor_class.chern.projective.FrameScalarGlue
-import algebraic_geometry.divisor_class.chern.projective.RoughEnergyDensity
+import AlgebraicGeometry.DivisorClass.Chern.Projective.TensorSmooth
+import AlgebraicGeometry.DivisorClass.Chern.Projective.FrameScalarGlue
+import AlgebraicGeometry.DivisorClass.Chern.Projective.RoughEnergyDensity
 
 /-! # Glued Divergence -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteEndpointRuns
+import Computability.BorderVNP.TeamSiteEndpointRuns
 
 /-!
 # Propagating an already accepted processor through its physical endpoint

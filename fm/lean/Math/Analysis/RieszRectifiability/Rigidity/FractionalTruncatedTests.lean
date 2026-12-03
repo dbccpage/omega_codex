@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalSchwartzContinuity
+import Analysis.RieszRectifiability.Rigidity.FractionalSchwartzContinuity
 
 namespace OAI
 

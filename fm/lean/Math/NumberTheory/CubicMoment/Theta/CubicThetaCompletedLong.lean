@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaHeightVoronoi
-import number_theory.cubic_moment.transform.MetaplecticNaturalCutoff
-import number_theory.cubic_moment.transform.MetaplecticRetainedSubpower
-import number_theory.cubic_moment.transform.MetaplecticTailTruncation
+import NumberTheory.CubicMoment.Theta.CubicThetaHeightVoronoi
+import NumberTheory.CubicMoment.Transform.MetaplecticNaturalCutoff
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedSubpower
+import NumberTheory.CubicMoment.Transform.MetaplecticTailTruncation
 
 namespace OAI
 

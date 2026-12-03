@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.OrientedDoubleChartArc
-import geometry.surface_immersion.whitney.DoubleLocusSmoothStructure
+import Geometry.SurfaceImmersion.Whitney.OrientedDoubleChartArc
+import Geometry.SurfaceImmersion.Whitney.DoubleLocusSmoothStructure
 import Mathlib.Topology.UnitInterval
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyRound
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.CountModel
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyRound
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.CountModel
 
 /-! Exact reference values for the payload and full natural score physically
 produced by the native candidate attempt. These accessors are proof objects;

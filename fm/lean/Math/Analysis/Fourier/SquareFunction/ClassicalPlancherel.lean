@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.shell.L2
-import analysis.fourier.bochner_riesz.MultiplierCompatibility
+import Analysis.Fourier.SquareFunction.Shell.L2
+import Analysis.Fourier.BochnerRiesz.MultiplierCompatibility
 
 open OAI.Analysis.Fourier.Wave
 

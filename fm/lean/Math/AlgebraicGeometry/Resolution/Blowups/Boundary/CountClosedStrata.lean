@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.CountReduction
-import algebraic_geometry.resolution.blowups.ClosedWeightedOrder
-import algebraic_geometry.resolution.blowups.etale.ClosedOrder
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CountReduction
+import AlgebraicGeometry.Resolution.Blowups.ClosedWeightedOrder
+import AlgebraicGeometry.Resolution.Blowups.Etale.ClosedOrder
 import Mathlib.Data.Nat.Find
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 

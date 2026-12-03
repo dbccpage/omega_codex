@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.sampling.CircleRationalSamplingIndex
-import analysis.irrational_rotation.sampling.CircleSamplingGraphLimits
-import analysis.irrational_rotation.analysis.RationalGraphTrimmingMeasure
-import analysis.irrational_rotation.rotation.CircleRationalGraphTransfer
-import analysis.irrational_rotation.sampling.TrimmedCircleSamplingGraph
+import Analysis.IrrationalRotation.Sampling.CircleRationalSamplingIndex
+import Analysis.IrrationalRotation.Sampling.CircleSamplingGraphLimits
+import Analysis.IrrationalRotation.Analysis.RationalGraphTrimmingMeasure
+import Analysis.IrrationalRotation.Rotation.CircleRationalGraphTransfer
+import Analysis.IrrationalRotation.Sampling.TrimmedCircleSamplingGraph
 
 namespace OAI
 

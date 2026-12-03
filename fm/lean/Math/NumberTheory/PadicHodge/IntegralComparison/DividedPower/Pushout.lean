@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided_power.PowerEnvelope
-import number_theory.padic_hodge.integral_comparison.divided_power.Relations
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.PowerEnvelope
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.Relations
 
 /-! # Pushout -/
 

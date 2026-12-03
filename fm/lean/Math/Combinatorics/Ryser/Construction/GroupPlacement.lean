@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.CosetDirections
-import combinatorics.ryser.construction.ExtraDirections
+import Combinatorics.Ryser.Construction.CosetDirections
+import Combinatorics.Ryser.Construction.ExtraDirections
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.crossing.RankDetector
+import Combinatorics.Crossing.RankDetector
 
 namespace OAI
 

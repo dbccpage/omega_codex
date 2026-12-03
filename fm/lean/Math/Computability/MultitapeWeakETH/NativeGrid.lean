@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.NativeScale
-import computability.multitape_weak_eth.InitialBoundary
-import computability.vpvnp.CompressorNativeLocatedRuns
-import computability.vpvnp.CompressorBlockCapacity
+import Computability.MultitapeWeakETH.NativeScale
+import Computability.MultitapeWeakETH.InitialBoundary
+import Computability.VPVNP.CompressorNativeLocatedRuns
+import Computability.VPVNP.CompressorBlockCapacity
 
 /-! # Physical descriptor passes for the formula graph at the sparse volume scale -/
 

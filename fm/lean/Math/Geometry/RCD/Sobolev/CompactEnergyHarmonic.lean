@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.LocalLipschitzGreenTrace
-import geometry.rcd.sobolev.GradientQuadraticEnergy
-import geometry.rcd.sobolev.EnergyAffineRigidity
+import Geometry.RCD.Sobolev.LocalLipschitzGreenTrace
+import Geometry.RCD.Sobolev.GradientQuadraticEnergy
+import Geometry.RCD.Sobolev.EnergyAffineRigidity
 
 namespace OAI
 

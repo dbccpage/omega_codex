@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.CoordinateBasis
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.CoordinateBasis
 
 /-! # Linear Completeness -/
 

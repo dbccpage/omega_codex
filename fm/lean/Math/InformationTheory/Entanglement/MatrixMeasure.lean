@@ -1,4 +1,4 @@
-import information_theory.entanglement.DensityGap
+import InformationTheory.Entanglement.DensityGap
 
 namespace OAI
 

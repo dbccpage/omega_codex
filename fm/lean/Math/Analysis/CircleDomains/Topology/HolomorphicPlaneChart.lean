@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.AnalyticJordanParametrization
-import analysis.circle_domains.sobolev.HolomorphicInjOnDerivative
+import Analysis.CircleDomains.Reflection.AnalyticJordanParametrization
+import Analysis.CircleDomains.Sobolev.HolomorphicInjOnDerivative
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Topology.OpenPartialHomeomorph.Basic
 

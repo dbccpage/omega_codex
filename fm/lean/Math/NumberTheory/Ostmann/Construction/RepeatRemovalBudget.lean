@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.construction.WeightedRepeatRemoval
+import NumberTheory.Ostmann.Construction.WeightedRepeatRemoval
 
 namespace OAI
 

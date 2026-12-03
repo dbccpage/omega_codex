@@ -1,4 +1,4 @@
-import hierarchy.DescentRawFieldOps
+import Hierarchy.DescentRawFieldOps
 
 namespace OAI
 /-! # Publishing one raw field with fixed capacities and physically stored active counts -/

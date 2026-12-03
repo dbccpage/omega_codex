@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreIntegralReplacement
-import number_theory.ostmann.arithmetic.HistoryBulkFibreIntegralReplacementFrameDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreIntegralReplacement
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreIntegralReplacementFrameDefs
 
 namespace OAI
 

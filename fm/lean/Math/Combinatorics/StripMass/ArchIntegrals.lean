@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.PfaffianConfluentLimit
+import Combinatorics.StripMass.PfaffianConfluentLimit
 
 namespace OAI
 

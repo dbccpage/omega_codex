@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTrunkInstalledKeys
-import hierarchy.DescentRetainedCableBlock
-import hierarchy.DescentResetOriginRank
+import Hierarchy.DescentResetTrunkInstalledKeys
+import Hierarchy.DescentRetainedCableBlock
+import Hierarchy.DescentResetOriginRank
 
 namespace OAI
 /-! # Named original arguments at the relay and router sites of a reset installation -/

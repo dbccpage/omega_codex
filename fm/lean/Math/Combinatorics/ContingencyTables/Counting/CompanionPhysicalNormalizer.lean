@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.BalancedPhysicalPartition
-import combinatorics.contingency_tables.rooted.TreeMarginalEnumeration
-import combinatorics.contingency_tables.transport.TransversalCount
+import Combinatorics.ContingencyTables.Transport.BalancedPhysicalPartition
+import Combinatorics.ContingencyTables.Rooted.TreeMarginalEnumeration
+import Combinatorics.ContingencyTables.Transport.TransversalCount
 
 namespace OAI
 

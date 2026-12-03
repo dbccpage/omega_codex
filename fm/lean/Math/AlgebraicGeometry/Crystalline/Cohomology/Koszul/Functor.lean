@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.koszul.TensorMap
-import algebraic_geometry.crystalline.cohomology.ComplexAssemblyQuasi
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.TensorMap
+import AlgebraicGeometry.Crystalline.Cohomology.ComplexAssemblyQuasi
 
 /-! # Functor -/
 

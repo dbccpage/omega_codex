@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.graded.ChartAddition
+import AlgebraicGeometry.Divisors.LineBundles.Graded.ChartAddition
 import Mathlib.Algebra.Ring.NonZeroDivisors
 
 /-! # Chart Regular -/

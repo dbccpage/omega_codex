@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.NormalLineNeighborhood
-import algebraic_geometry.resolution.blowups.etale_line.IntrinsicTangentBoundCover
-import algebraic_geometry.resolution.blowups.coefficient.TangentBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Smooth.NormalLineNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.IntrinsicTangentBoundCover
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.TangentBaseChange
 
 /-! # Surface Tangent Bound Cover -/
 

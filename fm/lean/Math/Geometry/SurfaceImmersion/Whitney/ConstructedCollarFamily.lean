@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CalibratedCollarFamily
-import geometry.surface_immersion.primitive.ConstructedSurfaceLoop
+import Geometry.SurfaceImmersion.Whitney.CalibratedCollarFamily
+import Geometry.SurfaceImmersion.Primitive.ConstructedSurfaceLoop
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChange
-import algebraic_geometry.pel_moduli.integral_model.PointedLifts
-import algebraic_geometry.abelian_scheme.torsion_quotient.Power
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedLifts
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Power
 
 /-! # End Torsion Free -/
 

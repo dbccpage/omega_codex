@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ExcessRelocation
-import geometry.weak_hessian.transport.CdEntropyPlanBounded
-import geometry.weak_hessian.entropy.CenteredMulLogDeriv
+import Geometry.WeakHessian.LocalBounds.ExcessRelocation
+import Geometry.WeakHessian.Transport.CdEntropyPlanBounded
+import Geometry.WeakHessian.Entropy.CenteredMulLogDeriv
 
 namespace OAI
 

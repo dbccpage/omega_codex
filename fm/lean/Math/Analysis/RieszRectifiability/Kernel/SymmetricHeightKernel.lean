@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalTruncatedRepresentation
+import Analysis.RieszRectifiability.Rigidity.FractionalTruncatedRepresentation
 
 namespace OAI
 

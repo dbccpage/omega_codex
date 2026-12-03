@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.CechComplex
-import algebraic_geometry.hilbert_scheme.presentations.finite.CohomologyRepresentatives
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.CechComplex
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.CohomologyRepresentatives
 
 /-! # Module Cech Criterion -/
 

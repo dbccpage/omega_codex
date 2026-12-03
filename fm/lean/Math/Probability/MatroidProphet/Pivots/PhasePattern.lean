@@ -1,4 +1,4 @@
-import probability.matroid_prophet.pivots.Phases
+import Probability.MatroidProphet.Pivots.Phases
 
 namespace OAI
 

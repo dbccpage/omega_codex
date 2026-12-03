@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.PeriodCoordinates
+import RepresentationTheory.Theta.Adelic.PeriodCoordinates
 
 /-! # Siegel Restriction -/
 

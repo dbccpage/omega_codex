@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalAddressPlan
-import hierarchy.DescentDatedChronology
+import Hierarchy.DescentTerminalAddressPlan
+import Hierarchy.DescentDatedChronology
 
 namespace OAI
 /-! # One final word-size bound for the actual accumulated calendar and the native terminal -/

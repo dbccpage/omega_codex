@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPivotWordPath
-import group_theory.polycyclic_recognition.geometry.CartanDirectionalVisits
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPivotWordPath
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDirectionalVisits
 
 namespace OAI
 

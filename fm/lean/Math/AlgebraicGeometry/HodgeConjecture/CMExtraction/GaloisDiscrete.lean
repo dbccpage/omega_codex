@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalEmbedding
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalEmbedding
 
 /-! # Galois Discrete -/
 

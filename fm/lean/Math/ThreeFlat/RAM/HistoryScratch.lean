@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.RAM.PhysicalPinsNat
 import Mathlib.Tactic.Ring
 
 namespace OAI

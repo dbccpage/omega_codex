@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.RationalDivisorSupplyAlgebra
+import NumberTheory.EgyptianFractions.RationalDivisorSupplyAlgebra
 
 namespace OAI
 noncomputable section

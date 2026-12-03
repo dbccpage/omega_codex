@@ -1,4 +1,4 @@
-import computability.fourier_circuit.GraphBlocks
+import Computability.FourierCircuit.GraphBlocks
 
 namespace OAI
 

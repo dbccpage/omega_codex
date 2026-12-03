@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationEndpointBits
-import computability.vpvnp.PairNodeArguments
+import Computability.VPVNP.PairSimulationEndpointBits
+import Computability.VPVNP.PairNodeArguments
 
 /-! # Addresses and words gathered by a terminal vertex
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.MetricQuasiEquivalence
-import group_theory.polycyclic_recognition.analysis.CoarseEquivalence
+import GroupTheory.PolycyclicRecognition.Analysis.MetricQuasiEquivalence
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseEquivalence
 
 namespace OAI
 

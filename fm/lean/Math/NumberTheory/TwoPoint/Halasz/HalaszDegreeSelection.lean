@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszBoundedDegrees
-import number_theory.two_point.halasz.HalaszLargeDegrees
-import number_theory.two_point.halasz.HalaszSelectedDoubleMoment
+import NumberTheory.TwoPoint.Halasz.HalaszBoundedDegrees
+import NumberTheory.TwoPoint.Halasz.HalaszLargeDegrees
+import NumberTheory.TwoPoint.Halasz.HalaszSelectedDoubleMoment
 
 namespace OAI
 

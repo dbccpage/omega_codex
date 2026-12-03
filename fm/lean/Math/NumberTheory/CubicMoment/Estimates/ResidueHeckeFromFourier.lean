@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ResidueGaussianScale
-import number_theory.cubic_moment.estimates.ResidueThetaCompletion
+import NumberTheory.CubicMoment.Estimates.ResidueGaussianScale
+import NumberTheory.CubicMoment.Estimates.ResidueThetaCompletion
 
 namespace OAI
 

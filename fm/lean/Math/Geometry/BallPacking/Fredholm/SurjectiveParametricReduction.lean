@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.fredholm.NonlinearReduction
+import Geometry.BallPacking.Fredholm.NonlinearReduction
 
 namespace OAI
 

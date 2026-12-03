@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingFiniteRetention
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingFiniteBudget
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingFiniteRetention
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingFiniteBudget
 
 namespace OAI
 

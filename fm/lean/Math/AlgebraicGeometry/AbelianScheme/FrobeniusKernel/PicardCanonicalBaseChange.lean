@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierPicardBaseChange
-import algebraic_geometry.picard.homomorphisms.CanonicalDualData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierPicardBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualData
 
 /-! # Picard Canonical Base Change -/
 

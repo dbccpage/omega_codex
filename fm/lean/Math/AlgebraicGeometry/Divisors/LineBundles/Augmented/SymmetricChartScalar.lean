@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricChartGenerators
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricChartGenerators
 
 /-! # Symmetric Chart Scalar -/
 

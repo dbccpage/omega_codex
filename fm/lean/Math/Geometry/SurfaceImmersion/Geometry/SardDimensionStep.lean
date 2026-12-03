@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.RegularCoordinateSard
-import geometry.surface_immersion.atlas.TargetCoordinateChoice
-import geometry.surface_immersion.geometry.LinearEquivNullImage
+import Geometry.SurfaceImmersion.Atlas.RegularCoordinateSard
+import Geometry.SurfaceImmersion.Atlas.TargetCoordinateChoice
+import Geometry.SurfaceImmersion.Geometry.LinearEquivNullImage
 
 namespace OAI
 

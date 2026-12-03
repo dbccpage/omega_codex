@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticRetainedPowers
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedPowers
 
 namespace OAI
 

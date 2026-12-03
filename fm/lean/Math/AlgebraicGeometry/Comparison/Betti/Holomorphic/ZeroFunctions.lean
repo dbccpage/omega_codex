@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.holomorphic.ScalarCoefficients
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicModules
-import analysis.differential_forms.manifold.SectionCoordinates
-import analysis.differential_forms.manifold.LocallyConstant
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ScalarCoefficients
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicModules
+import Analysis.DifferentialForms.Manifold.SectionCoordinates
+import Analysis.DifferentialForms.Manifold.LocallyConstant
 
 /-! # Zero Functions -/
 

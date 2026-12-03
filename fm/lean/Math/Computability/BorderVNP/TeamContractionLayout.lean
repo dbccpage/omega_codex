@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalLayout
+import Computability.BorderVNP.DiagonalLayout
 
 /-! # Independent team sums in the signed diagonal contraction
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.UnreducedRational
-import combinatorics.edit_approximation.binary.SignedBinaryOrderWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.UnreducedRational
+import Combinatorics.EditApproximation.Binary.SignedBinaryOrderWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

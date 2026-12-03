@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.PositiveInvariant
-import algebra.affine_cancellation.RelativeClearing
+import Algebra.AffineCancellation.PositiveInvariant
+import Algebra.AffineCancellation.RelativeClearing
 
 namespace OAI
 

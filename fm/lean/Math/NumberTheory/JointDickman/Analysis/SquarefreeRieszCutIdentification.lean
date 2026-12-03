@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.ZetaRectanglePrincipal
-import number_theory.joint_dickman.analysis.SquarefreeRieszHankelExpansion
+import NumberTheory.JointDickman.Analysis.ZetaRectanglePrincipal
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszHankelExpansion
 
 namespace OAI
 

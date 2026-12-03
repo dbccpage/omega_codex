@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SeparatedPrimeBands
+import NumberTheory.Ostmann.Construction.SeparatedPrimeBands
 
 namespace OAI
 

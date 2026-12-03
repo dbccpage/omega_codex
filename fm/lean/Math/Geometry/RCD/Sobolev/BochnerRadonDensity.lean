@@ -1,5 +1,5 @@
-import geometry.rcd.metric.FiniteSignedRadon
-import geometry.rcd.coordinates.CoordinateBilinear
+import Geometry.RCD.Metric.FiniteSignedRadon
+import Geometry.RCD.Coordinates.CoordinateBilinear
 
 namespace OAI
 

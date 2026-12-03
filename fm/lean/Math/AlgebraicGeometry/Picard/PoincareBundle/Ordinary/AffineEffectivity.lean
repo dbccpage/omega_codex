@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.AffineOverlap
-import algebraic_geometry.picard.poincare_bundle.geometric.OverlapPresentation
-import algebraic_geometry.picard.poincare_bundle.affine.CechEffectivity
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.AffineOverlap
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.OverlapPresentation
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.CechEffectivity
 
 /-! # Affine Effectivity -/
 

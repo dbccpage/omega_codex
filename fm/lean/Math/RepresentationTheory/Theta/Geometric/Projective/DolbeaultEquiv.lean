@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ClosedPureDolbeaultMap
-import representation_theory.theta.geometric.AntiholomorphicClosedRepresentative
+import RepresentationTheory.Theta.Geometric.ClosedPureDolbeaultMap
+import RepresentationTheory.Theta.Geometric.AntiholomorphicClosedRepresentative
 
 /-! # Dolbeault Equiv -/
 

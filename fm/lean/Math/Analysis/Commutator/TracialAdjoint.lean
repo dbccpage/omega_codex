@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CenteredSpace
-import analysis.commutator.TracialCommutation
+import Analysis.Commutator.CenteredSpace
+import Analysis.Commutator.TracialCommutation
 
 namespace OAI
 

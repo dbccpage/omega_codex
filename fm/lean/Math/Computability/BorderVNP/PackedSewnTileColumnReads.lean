@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedEndpointViews
+import Computability.BorderVNP.PackedInheritedEndpointViews
 
 /-! # Both physical endpoints of a sewn cable in the virtual singleton-site address scan -/
 

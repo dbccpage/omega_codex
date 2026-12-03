@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.DyadicAnnuli
+import Analysis.RieszRectifiability.Kernel.DyadicAnnuli
 
 namespace OAI
 

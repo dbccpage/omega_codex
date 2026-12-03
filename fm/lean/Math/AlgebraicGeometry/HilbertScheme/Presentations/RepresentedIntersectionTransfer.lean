@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.SubfunctorRepresentations
+import AlgebraicGeometry.HilbertScheme.Presentations.SubfunctorRepresentations
 import Mathlib.CategoryTheory.Subfunctor.Image
 
 /-! # Represented Intersection Transfer -/

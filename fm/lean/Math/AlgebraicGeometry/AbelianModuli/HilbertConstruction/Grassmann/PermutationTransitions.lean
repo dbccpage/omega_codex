@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.OverlapDeterminants
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.PermutationCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.SubmoduleBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ChartMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.ChartInverses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.OverlapDeterminants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.PermutationCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.SubmoduleBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ChartMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.ChartInverses
 
 /-! # Permutation Transitions -/
 

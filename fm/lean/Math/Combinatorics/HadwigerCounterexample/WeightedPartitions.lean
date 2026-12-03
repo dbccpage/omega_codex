@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FinitePhaseAlternative
+import Combinatorics.HadwigerCounterexample.FinitePhaseAlternative
 
 namespace OAI
 

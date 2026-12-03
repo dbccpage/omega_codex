@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.OrthonormalHeightComparisonDefinitions
-import geometry.cylinder_covering.radial.JointFailure
+import Geometry.CylinderCovering.Convexity.OrthonormalHeightComparisonDefinitions
+import Geometry.CylinderCovering.Radial.JointFailure
 
 namespace OAI
 

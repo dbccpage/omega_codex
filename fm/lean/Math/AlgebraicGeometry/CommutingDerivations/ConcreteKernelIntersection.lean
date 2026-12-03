@@ -1,5 +1,5 @@
-import algebraic_geometry.commuting_derivations.LocalizationSetup
-import algebraic_geometry.commuting_derivations.ExtendedParameterRetraction
+import AlgebraicGeometry.CommutingDerivations.LocalizationSetup
+import AlgebraicGeometry.CommutingDerivations.ExtendedParameterRetraction
 
 namespace OAI
 

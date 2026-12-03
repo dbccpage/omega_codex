@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.MachineVertexPadding
+import Computability.BinPacking.Computation.MachineVertexPadding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProductiveFrozenMajorDetection
+import Combinatorics.Progressions.Estimates.AllocatedProductiveFrozenMajorDetection
 
 namespace OAI
 

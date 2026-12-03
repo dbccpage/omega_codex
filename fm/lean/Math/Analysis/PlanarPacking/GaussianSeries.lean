@@ -1,4 +1,4 @@
-import analysis.triangular.energy.Theta
+import Analysis.Triangular.Energy.Theta
 
 namespace OAI
 

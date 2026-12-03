@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.third.NormalRecovery
-import analysis.normed.function.holder.boundary.LogCoefficient
+import Analysis.PDE.Elliptic.Boundary.Third.NormalRecovery
+import Analysis.Normed.Function.Holder.Boundary.LogCoefficient
 
 /-! Quantitative recovery of the missing pure-normal third derivative.
 The recovered field is a genuine Hölder extension of the derivative of

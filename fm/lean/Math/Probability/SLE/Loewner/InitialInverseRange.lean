@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialInverseCommonDomain
+import Probability.SLE.Loewner.InitialInverseCommonDomain
 import Mathlib.Topology.Order.DenselyOrdered
 
 namespace OAI

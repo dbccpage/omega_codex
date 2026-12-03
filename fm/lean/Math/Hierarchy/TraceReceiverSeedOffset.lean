@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverSeedWords
-import hierarchy.GridPinReceiverPrefix
+import Hierarchy.TraceReceiverSeedWords
+import Hierarchy.GridPinReceiverPrefix
 
 namespace OAI
 /-! # The actual first assigned word of each nonempty receiver interval -/

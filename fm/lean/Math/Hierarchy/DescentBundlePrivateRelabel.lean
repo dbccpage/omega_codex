@@ -1,6 +1,6 @@
-import hierarchy.DescentBundleCombine
-import hierarchy.DescentBundleTerminal
-import hierarchy.DescentPackedPrivateAliases
+import Hierarchy.DescentBundleCombine
+import Hierarchy.DescentBundleTerminal
+import Hierarchy.DescentPackedPrivateAliases
 
 namespace OAI
 /-! # Relabeling every occupied private word through a genuine bundle contraction -/

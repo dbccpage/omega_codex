@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.PartitionBounds
+import Probability.ThorpShuffle.PartitionBounds
 
 namespace OAI
 

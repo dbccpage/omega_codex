@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationTerminalSiteStart
-import computability.vpvnp.PairSimulationDFSDecode
+import Computability.VPVNP.PairSimulationTerminalSiteStart
+import Computability.VPVNP.PairSimulationDFSDecode
 
 /-! # Exact traces and private stack for the terminal-site guard -/
 

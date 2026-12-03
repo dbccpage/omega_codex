@@ -1,5 +1,5 @@
-import analysis.mahler.RescaledHolomorphic
-import analysis.mahler.MassTarget
+import Analysis.Mahler.RescaledHolomorphic
+import Analysis.Mahler.MassTarget
 import Mathlib.Analysis.Analytic.Polynomial
 
 namespace OAI

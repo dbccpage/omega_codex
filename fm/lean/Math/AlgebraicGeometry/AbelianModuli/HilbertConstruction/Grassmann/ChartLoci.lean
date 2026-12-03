@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.IncidenceIdeals
-import algebraic_geometry.hilbert_scheme.presentations.quotient.ChartClassifyingMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.IncidenceIdeals
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.ChartClassifyingMap
 
 /-! # Chart Loci -/
 

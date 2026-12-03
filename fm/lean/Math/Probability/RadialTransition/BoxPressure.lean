@@ -1,4 +1,4 @@
-import probability.radial_transition.GridPressure
+import Probability.RadialTransition.GridPressure
 
 namespace OAI
 

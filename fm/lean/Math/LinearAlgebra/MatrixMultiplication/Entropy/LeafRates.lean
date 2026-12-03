@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.ExactStatisticWords
-import linear_algebra.matrix_multiplication.entropy.ComplexTypeEntropy
+import LinearAlgebra.MatrixMultiplication.Tensor.ExactStatisticWords
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexTypeEntropy
 
 namespace OAI
 

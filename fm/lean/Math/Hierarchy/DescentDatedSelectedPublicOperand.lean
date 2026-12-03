@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedSelectedBoard
-import hierarchy.DescentActualPublicOperand
+import Hierarchy.DescentDatedSignedSelectedBoard
+import Hierarchy.DescentActualPublicOperand
 
 namespace OAI
 /-! Pointwise public pointer at the authentic registered ordinary source and its retained W. -/

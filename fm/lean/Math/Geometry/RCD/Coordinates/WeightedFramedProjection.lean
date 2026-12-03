@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FramedAffineProjection
+import Geometry.RCD.Coordinates.FramedAffineProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenCechDegreeZero
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenCechDegreeZero
 
 /-! # Open Cech Cocycles -/
 

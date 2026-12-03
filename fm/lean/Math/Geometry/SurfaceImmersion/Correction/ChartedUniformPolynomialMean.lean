@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ChartedPolynomialMean
+import Geometry.SurfaceImmersion.Correction.ChartedPolynomialMean
 
 namespace OAI
 

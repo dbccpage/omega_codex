@@ -1,7 +1,7 @@
-import probability.first_passage.CompanionModel
-import probability.first_passage.LatticeLimitExtension
-import probability.first_passage.TimeConstantObligation
-import probability.lattice_passage.TimeConstantNorm
+import Probability.FirstPassage.CompanionModel
+import Probability.FirstPassage.LatticeLimitExtension
+import Probability.FirstPassage.TimeConstantObligation
+import Probability.LatticePassage.TimeConstantNorm
 
 namespace OAI
 

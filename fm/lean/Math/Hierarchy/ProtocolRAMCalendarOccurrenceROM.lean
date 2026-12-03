@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarJointHeader
-import hierarchy.ProtocolRAMPortROMTable
+import Hierarchy.ProtocolRAMCalendarJointHeader
+import Hierarchy.ProtocolRAMPortROMTable
 
 namespace OAI
 /-! # A common finite input tape for every public occurrence directory -/

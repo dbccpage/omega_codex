@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CechIntersections
-import number_theory.padic_hodge.integral_comparison.affine.FrobeniusCoherence
-import number_theory.padic_hodge.integral_comparison.frobenius.SheafOpenRestriction
-import number_theory.padic_hodge.integral_comparison.module.FiniteTypeIso
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CechIntersections
+import NumberTheory.PadicHodge.IntegralComparison.Affine.FrobeniusCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.SheafOpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Module.FiniteTypeIso
 
 /-! # Frobenius Charts -/
 

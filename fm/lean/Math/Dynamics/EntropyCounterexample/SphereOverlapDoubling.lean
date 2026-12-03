@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.SphereCoverGeometry
-import dynamics.entropy_counterexample.CircleClockDoubling
-import dynamics.entropy_counterexample.SphereDoublingCharts
+import Dynamics.EntropyCounterexample.SphereCoverGeometry
+import Dynamics.EntropyCounterexample.CircleClockDoubling
+import Dynamics.EntropyCounterexample.SphereDoublingCharts
 
 namespace OAI
 

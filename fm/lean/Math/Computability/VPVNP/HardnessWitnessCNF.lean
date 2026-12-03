@@ -1,4 +1,4 @@
-import computability.vpvnp.HardnessCNF
+import Computability.VPVNP.HardnessCNF
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Sum
 

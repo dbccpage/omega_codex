@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log.ExecutionHashBounds
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyUniform
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyCandidate
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyExecution
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyStagedSpace
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionHashBounds
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyUniform
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyCandidate
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyStagedSpace
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyBudgets
 open SqrtLog HashGreedyProgram

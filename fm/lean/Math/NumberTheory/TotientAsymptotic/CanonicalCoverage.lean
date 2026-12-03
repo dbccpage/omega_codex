@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordHead
-import number_theory.totient_asymptotic.ValueOmega
+import NumberTheory.TotientAsymptotic.FordHead
+import NumberTheory.TotientAsymptotic.ValueOmega
 
 namespace OAI
 

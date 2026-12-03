@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CorrectionScaleAlgebra
+import Geometry.SurfaceImmersion.Correction.CorrectionScaleAlgebra
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.rules.TemplateHierarchy
+import GroupTheory.PeriodicGroups.Rules.TemplateHierarchy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.FiniteSumPowerBound
+import Computability.DegreeRigidity.Effective.FiniteSumPowerBound
 
 namespace OAI
 

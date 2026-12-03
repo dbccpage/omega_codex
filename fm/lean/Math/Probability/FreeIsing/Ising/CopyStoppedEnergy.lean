@@ -1,5 +1,5 @@
-import probability.free_ising.ising.ObservationComparison
-import probability.free_ising.martingales.StoppedDiscrepancyEnergy
+import Probability.FreeIsing.Ising.ObservationComparison
+import Probability.FreeIsing.Martingales.StoppedDiscrepancyEnergy
 
 namespace OAI
 

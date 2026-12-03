@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.Product
-import algebraic_geometry.picard.poincare_bundle.product.ParameterRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.Product
+import AlgebraicGeometry.Picard.PoincareBundle.Product.ParameterRecovery
 
 /-! # Fiber Product -/
 

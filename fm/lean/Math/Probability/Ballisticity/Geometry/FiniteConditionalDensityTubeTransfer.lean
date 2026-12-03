@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.WeightedConditionedTubeTransfer
-import probability.ballisticity.estimates.RawConditionedWeight
+import Probability.Ballisticity.Geometry.WeightedConditionedTubeTransfer
+import Probability.Ballisticity.Estimates.RawConditionedWeight
 
 namespace OAI
 

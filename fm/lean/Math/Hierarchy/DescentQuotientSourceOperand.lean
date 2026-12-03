@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateOccurrenceRoute
-import hierarchy.DescentOrdinaryNodeOrder
+import Hierarchy.DescentPrivateOccurrenceRoute
+import Hierarchy.DescentOrdinaryNodeOrder
 
 namespace OAI
 /-! Source node, source argument and surviving public word at an arbitrary occurrence of two coalescences. -/

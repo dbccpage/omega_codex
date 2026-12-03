@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.VariableCharts
-import algebraic_geometry.hilbert_scheme.presentations.PiRestrictionLift
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Square
+import AlgebraicGeometry.HilbertScheme.Presentations.VariableCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.PiRestrictionLift
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Square
 
 /-! # Homogeneous Lift -/
 

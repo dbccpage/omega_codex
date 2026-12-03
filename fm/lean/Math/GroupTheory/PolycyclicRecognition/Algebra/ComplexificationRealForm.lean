@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ComplexAdjointWeights
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexAdjointWeights
 import Mathlib.Algebra.Lie.Weights.Cartan
 
 namespace OAI

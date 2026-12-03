@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.graph_geometry.EquivariantCoordinates
-import probability.critical_percolation.graph_geometry.GraphActionCoordinates
-import probability.critical_percolation.graph_geometry.ActionCoordinates
-import probability.critical_percolation.graph_geometry.CriticalCoordinates
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.GraphGeometry.EquivariantCoordinates
+import Probability.CriticalPercolation.GraphGeometry.GraphActionCoordinates
+import Probability.CriticalPercolation.GraphGeometry.ActionCoordinates
+import Probability.CriticalPercolation.GraphGeometry.CriticalCoordinates
 
 namespace OAI
 

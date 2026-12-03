@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorResidentHeader
+import ThreeFlat.Diagonal.CompressorResidentHeader
 
 namespace OAI
 /-! # Shrink-step read footprint through graph, key and issued-width sweeps -/

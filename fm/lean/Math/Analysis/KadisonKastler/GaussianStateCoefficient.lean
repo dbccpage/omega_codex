@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConjugationIntegral
-import analysis.kadison_kastler.ProductStateCentralizer
+import Analysis.KadisonKastler.ConjugationIntegral
+import Analysis.KadisonKastler.ProductStateCentralizer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamSemilinearA
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamGlobal
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamSemilinearA
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamGlobal
 
 /-! # De Rham Semilinear Map -/
 

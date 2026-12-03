@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ScaledConcentration
-import number_theory.totient_asymptotic.EnlargementTail
-import number_theory.totient_asymptotic.BandComparison
+import NumberTheory.TotientAsymptotic.ScaledConcentration
+import NumberTheory.TotientAsymptotic.EnlargementTail
+import NumberTheory.TotientAsymptotic.BandComparison
 
 namespace OAI
 

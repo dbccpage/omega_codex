@@ -1,5 +1,5 @@
-import computability.integer_multiplication.rivulet.Pass
-import computability.integer_multiplication.scale.Deeds
+import Computability.IntegerMultiplication.Rivulet.Pass
+import Computability.IntegerMultiplication.Scale.Deeds
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.boundary.gradient.Local
+import Analysis.Normed.Function.Holder.Boundary.Gradient.Local
 
 noncomputable section
 open Set Metric

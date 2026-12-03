@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PicardClassIso
-import algebraic_geometry.formal_geometry.completion.rigidified.IsoPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PicardClassIso
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.IsoPullback
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Rigidified Line -/

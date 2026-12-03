@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.tensor.Semiring
-import linear_algebra.matrix_exponent.integral.upper.PolynomialTensor
-import linear_algebra.matrix_exponent.integral.upper.character.Dots
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.Tensor.Semiring
+import LinearAlgebra.MatrixExponent.Integral.Upper.PolynomialTensor
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.Dots
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.Multiset.AddSub
 import Mathlib.Tactic.FinCases

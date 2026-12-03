@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedPreparedView
+import Computability.BorderVNP.CubeISAOwnedPreparedView
 
 /-! # Inputs of the actual diagonal team view
 

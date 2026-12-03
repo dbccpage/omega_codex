@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ControlledFiniteChains
-import group_theory.polycyclic_recognition.algebra.FiniteRepresentationQuotients
+import GroupTheory.PolycyclicRecognition.Analysis.ControlledFiniteChains
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteRepresentationQuotients
 import Mathlib.RepresentationTheory.Subrepresentation
 
 namespace OAI

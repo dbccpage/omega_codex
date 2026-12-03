@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.GraphActualQuadCells
-import measure_theory.falconer.graphs.GraphParentDiameter
-import measure_theory.falconer.measures.DyadicIntegralSplitting
+import MeasureTheory.Falconer.Graphs.GraphActualQuadCells
+import MeasureTheory.Falconer.Graphs.GraphParentDiameter
+import MeasureTheory.Falconer.Measures.DyadicIntegralSplitting
 
 namespace OAI
 

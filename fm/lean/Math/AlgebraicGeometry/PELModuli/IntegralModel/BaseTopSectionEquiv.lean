@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseGlobalRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.BaseGlobalRestriction
 
 /-! # Base Top Section Equiv -/
 

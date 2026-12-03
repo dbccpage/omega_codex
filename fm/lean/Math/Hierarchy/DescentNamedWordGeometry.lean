@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalBoardGeometry
-import hierarchy.DescentNamedScalarLayout
-import hierarchy.DescentNamedOriginalScalarFit
-import hierarchy.DescentCalendarOriginalWordRead
+import Hierarchy.DescentOriginalBoardGeometry
+import Hierarchy.DescentNamedScalarLayout
+import Hierarchy.DescentNamedOriginalScalarFit
+import Hierarchy.DescentCalendarOriginalWordRead
 
 namespace OAI
 /-! # Calendar dimensions of the four physical original-number passes -/

@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.InverseEndpointCoefficientEq
-import measure_theory.falconer_completion.graphs.PairMaskProduct
-import measure_theory.falconer_completion.shells.AngularCorrelation
+import MeasureTheory.FalconerCompletion.Angular.InverseEndpointCoefficientEq
+import MeasureTheory.FalconerCompletion.Graphs.PairMaskProduct
+import MeasureTheory.FalconerCompletion.Shells.AngularCorrelation
 
 namespace OAI
 

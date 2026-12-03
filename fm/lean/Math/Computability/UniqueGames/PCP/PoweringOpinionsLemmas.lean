@@ -1,6 +1,6 @@
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.ExpandersLemmas
-import computability.unique_games.pcp.PoweringLabelsLemmas
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.ExpandersLemmas
+import Computability.UniqueGames.PCP.PoweringLabelsLemmas
 
 namespace OAI
 

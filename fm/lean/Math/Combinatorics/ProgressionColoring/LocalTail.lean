@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.Parameters
-import combinatorics.progression_coloring.GenericAsymptotics
+import Combinatorics.ProgressionColoring.Parameters
+import Combinatorics.ProgressionColoring.GenericAsymptotics
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Order.Interval.Finset.Nat
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas

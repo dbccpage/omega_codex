@@ -1,7 +1,7 @@
-import probability.spanning_forest.IntrinsicTreeDrift
-import probability.spanning_forest.PosteriorTiltLimit
-import probability.spanning_forest.FiniteUSTIntegrals
-import probability.spanning_forest.FUSFExistenceReduction
+import Probability.SpanningForest.IntrinsicTreeDrift
+import Probability.SpanningForest.PosteriorTiltLimit
+import Probability.SpanningForest.FiniteUSTIntegrals
+import Probability.SpanningForest.FUSFExistenceReduction
 
 namespace OAI
 

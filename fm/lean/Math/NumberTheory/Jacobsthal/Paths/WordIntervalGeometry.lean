@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.SourcePrimeProductData
+import NumberTheory.Jacobsthal.Primes.SourcePrimeProductData
 
 namespace OAI
 

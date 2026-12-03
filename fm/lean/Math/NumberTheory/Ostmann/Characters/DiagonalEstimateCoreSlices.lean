@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalEnd
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalPhaseIdentity
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinFullDisintegration
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalEnd
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalPhaseIdentity
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinFullDisintegration
 
 namespace OAI
 

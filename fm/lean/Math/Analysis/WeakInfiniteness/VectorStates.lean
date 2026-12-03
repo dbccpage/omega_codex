@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CStarClosedRange
-import analysis.weak_infiniteness.PureStates
+import Analysis.WeakInfiniteness.CStarClosedRange
+import Analysis.WeakInfiniteness.PureStates
 
 namespace OAI
 

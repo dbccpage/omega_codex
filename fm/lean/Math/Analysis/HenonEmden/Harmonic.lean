@@ -1,4 +1,4 @@
-import analysis.henon_emden.FundamentalSolution
+import Analysis.HenonEmden.FundamentalSolution
 
 namespace OAI
 

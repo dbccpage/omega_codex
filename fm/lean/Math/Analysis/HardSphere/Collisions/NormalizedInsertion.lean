@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.EnergyInsertionJet
-import analysis.hard_sphere.geometry.CoordinateLineConsSucc
+import Analysis.HardSphere.FormDomain.EnergyInsertionJet
+import Analysis.HardSphere.Geometry.CoordinateLineConsSucc
 
 namespace OAI
 

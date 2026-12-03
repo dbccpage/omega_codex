@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.OpenRefinement
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.ParameterBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.OpenRefinement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.ParameterBaseChange
 
 /-! # Refinement Chart Recovery -/
 

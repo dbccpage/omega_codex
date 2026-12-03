@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.FiniteReduction
+import Geometry.BallPacking.Necessity.FiniteReduction
 
 namespace OAI
 

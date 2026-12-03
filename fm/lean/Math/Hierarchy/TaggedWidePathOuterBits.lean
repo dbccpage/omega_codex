@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideCalendarOuterCarried
-import hierarchy.TaggedWideCalendarReceipt
-import hierarchy.TaggedWidePathRoleCells
-import hierarchy.TaggedWideCalendarLeaf
-import hierarchy.ProbeFixedWideNeighborCapacity
+import Hierarchy.TaggedWideCalendarOuterCarried
+import Hierarchy.TaggedWideCalendarReceipt
+import Hierarchy.TaggedWidePathRoleCells
+import Hierarchy.TaggedWideCalendarLeaf
+import Hierarchy.ProbeFixedWideNeighborCapacity
 
 namespace OAI
 /-! # Physical party bits on both sides of the selected calendar date -/

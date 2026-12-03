@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PairDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PairDifferential
 
 /-! # Scheme Dual Products -/
 

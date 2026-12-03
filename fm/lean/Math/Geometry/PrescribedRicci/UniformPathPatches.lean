@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.UniformCoefficientExtension
-import geometry.prescribed_ricci.UniformCoefficientOscillation
+import Geometry.PrescribedRicci.UniformCoefficientExtension
+import Geometry.PrescribedRicci.UniformCoefficientOscillation
 
 namespace OAI
 

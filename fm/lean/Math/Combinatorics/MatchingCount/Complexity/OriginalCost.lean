@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.AlgorithmLaw
-import combinatorics.matching_count.complexity.ComputeCost
+import Combinatorics.MatchingCount.Algorithm.AlgorithmLaw
+import Combinatorics.MatchingCount.Complexity.ComputeCost
 
 namespace OAI
 

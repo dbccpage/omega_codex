@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FiniteBiasPopulation
-import number_theory.ostmann.quadratic.QuadraticKernelDecomposition
+import NumberTheory.Ostmann.Construction.FiniteBiasPopulation
+import NumberTheory.Ostmann.Quadratic.QuadraticKernelDecomposition
 
 namespace OAI
 

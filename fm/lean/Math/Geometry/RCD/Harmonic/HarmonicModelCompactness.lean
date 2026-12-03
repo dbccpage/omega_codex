@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.CurvatureHarmonicLimit
-import geometry.rcd.harmonic.HarmonicValueAffineCompactness
+import Geometry.RCD.Harmonic.CurvatureHarmonicLimit
+import Geometry.RCD.Harmonic.HarmonicValueAffineCompactness
 
 namespace OAI
 

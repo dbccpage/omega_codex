@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.CompactKernels
-import algebraic_geometry.isogenies.neighbor_counting.KernelDetection
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.CompactKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.KernelDetection
 
 /-! # Kernel Comparison -/
 

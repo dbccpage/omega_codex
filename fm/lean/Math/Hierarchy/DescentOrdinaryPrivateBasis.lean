@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateRawLabels
-import hierarchy.DescentPrivateOldDonors
-import hierarchy.DescentLocalPrivateNames
+import Hierarchy.DescentPrivateRawLabels
+import Hierarchy.DescentPrivateOldDonors
+import Hierarchy.DescentLocalPrivateNames
 
 namespace OAI
 /-! # Finite local keys for all live private words in a real ordinary branch -/

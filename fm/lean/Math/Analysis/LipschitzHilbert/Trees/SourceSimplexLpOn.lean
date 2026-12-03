@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLpExhaustion
+import Analysis.LipschitzHilbert.Trees.SourceLpExhaustion
 
 namespace OAI
 

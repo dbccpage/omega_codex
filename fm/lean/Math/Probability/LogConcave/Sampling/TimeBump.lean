@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.ProbabilityVelocity
-import probability.log_concave.dynamics.VariationalField
+import Probability.LogConcave.Sampling.ProbabilityVelocity
+import Probability.LogConcave.Dynamics.VariationalField
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.SusceptibilityUpper
-import probability.unimodular_percolation.kernel.RussoRows
+import Probability.BenjaminiSchramm.SusceptibilityUpper
+import Probability.UnimodularPercolation.Kernel.RussoRows
 
 namespace OAI
 

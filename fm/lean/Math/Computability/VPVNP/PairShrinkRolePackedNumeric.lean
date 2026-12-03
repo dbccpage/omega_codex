@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkHistoryDirectory
-import computability.vpvnp.PairShrinkCallCapacity
-import computability.vpvnp.PairTerminalPackedBudget
+import Computability.VPVNP.CompressorShrinkHistoryDirectory
+import Computability.VPVNP.PairShrinkCallCapacity
+import Computability.VPVNP.PairTerminalPackedBudget
 
 /-! # Word and wire bounds for the children of a packed shrinking pass -/
 

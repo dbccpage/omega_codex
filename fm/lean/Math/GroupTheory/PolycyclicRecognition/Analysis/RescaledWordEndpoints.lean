@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SwitchEndpoints
-import group_theory.polycyclic_recognition.geometry.RescaledLieFamily
+import GroupTheory.PolycyclicRecognition.Analysis.SwitchEndpoints
+import GroupTheory.PolycyclicRecognition.Geometry.RescaledLieFamily
 
 namespace OAI
 

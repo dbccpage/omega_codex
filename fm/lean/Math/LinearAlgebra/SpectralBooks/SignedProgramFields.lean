@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SignedProgramPadding
+import LinearAlgebra.SpectralBooks.SignedProgramPadding
 import Mathlib.Data.List.OfFn
 
 /-! # Fixed field positions for the signed program prefix

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstMixedAllowance
-import number_theory.dirichlet_l.moments.CommonRadiusSaving
+import NumberTheory.DirichletL.Moments.FirstMixedAllowance
+import NumberTheory.DirichletL.Moments.CommonRadiusSaving
 
 namespace OAI
 

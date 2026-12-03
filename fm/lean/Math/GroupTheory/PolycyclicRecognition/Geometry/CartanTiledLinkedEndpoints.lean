@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanTiledProbeChains
-import group_theory.polycyclic_recognition.analysis.ConeProbeIntrinsicTiles
-import group_theory.polycyclic_recognition.geometry.CartanLinkedProbeChains
-import group_theory.polycyclic_recognition.geometry.CartanTiledProbeEndpoints
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledProbeChains
+import GroupTheory.PolycyclicRecognition.Analysis.ConeProbeIntrinsicTiles
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLinkedProbeChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTiledProbeEndpoints
 
 namespace OAI
 

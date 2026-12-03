@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralThreeRegionBounds
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralThreeRegionBounds
 
 namespace OAI
 

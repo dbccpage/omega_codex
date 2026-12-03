@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.ClearedCoefficientFlags
-import number_theory.ostmann.arithmetic.HistoryOccurrenceRows
-import number_theory.ostmann.arithmetic.HistoryRepeatedRenamingPattern
+import NumberTheory.Ostmann.Arithmetic.ClearedCoefficientFlags
+import NumberTheory.Ostmann.Arithmetic.HistoryOccurrenceRows
+import NumberTheory.Ostmann.Arithmetic.HistoryRepeatedRenamingPattern
 
 namespace OAI
 

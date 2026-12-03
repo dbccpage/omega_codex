@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.MappingConeTotal
-import algebra.auslander_reiten.cones.ConeCohomology
-import algebra.auslander_reiten.hom_complex.FullHomExt
+import Algebra.AuslanderReiten.Cones.MappingConeTotal
+import Algebra.AuslanderReiten.Cones.ConeCohomology
+import Algebra.AuslanderReiten.HomComplex.FullHomExt
 
 namespace OAI
 

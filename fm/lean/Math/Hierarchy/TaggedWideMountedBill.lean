@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControlDense
-import hierarchy.TaggedWideCPUBill
+import Hierarchy.TaggedWideControlDense
+import Hierarchy.TaggedWideCPUBill
 
 namespace OAI
 /-! # Exact control-circuit price of a mounted RAM procedure -/

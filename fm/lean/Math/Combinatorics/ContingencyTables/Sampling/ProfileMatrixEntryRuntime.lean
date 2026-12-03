@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.ProfileMatrixEntry
+import Combinatorics.ContingencyTables.Sampling.ProfileMatrixEntry
 
 namespace OAI
 

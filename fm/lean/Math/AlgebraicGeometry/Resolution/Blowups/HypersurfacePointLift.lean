@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.MvPolynomialRetraction
+import AlgebraicGeometry.Resolution.Blowups.MvPolynomialRetraction
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 
 /-! # Hypersurface Point Lift -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_psd.OrthogonalCone
-import combinatorics.matching_psd.DeterminantNormalization
+import Combinatorics.MatchingPSD.OrthogonalCone
+import Combinatorics.MatchingPSD.DeterminantNormalization
 
 namespace OAI
 

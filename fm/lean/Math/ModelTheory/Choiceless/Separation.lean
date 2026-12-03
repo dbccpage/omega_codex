@@ -1,4 +1,4 @@
-import model_theory.choiceless.QueryMachine
+import ModelTheory.Choiceless.QueryMachine
 
 namespace OAI
 

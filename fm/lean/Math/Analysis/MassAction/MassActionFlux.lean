@@ -1,5 +1,5 @@
-import analysis.mass_action.Model
-import analysis.mass_action.CutFlux
+import Analysis.MassAction.Model
+import Analysis.MassAction.CutFlux
 
 namespace OAI
 

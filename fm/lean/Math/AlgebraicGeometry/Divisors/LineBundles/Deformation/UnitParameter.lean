@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.deformation.CenterPolynomial
-import algebraic_geometry.divisors.line_bundles.global.DeformationProperties
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.CenterPolynomial
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationProperties
 
 /-! # Unit Parameter -/
 

@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.BinaryPosteriorResponseBound
-import probability.free_ising.posterior.NormalizedPosteriorRowConvergence
+import Probability.FreeIsing.Gaussian.BinaryPosteriorResponseBound
+import Probability.FreeIsing.Posterior.NormalizedPosteriorRowConvergence
 
 namespace OAI
 

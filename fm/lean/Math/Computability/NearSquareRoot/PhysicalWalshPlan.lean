@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshOpen
-import computability.near_square_root.PhysicalWalshBank
-import computability.near_square_root.KernelPass
+import Computability.NearSquareRoot.PhysicalWalshOpen
+import Computability.NearSquareRoot.PhysicalWalshBank
+import Computability.NearSquareRoot.KernelPass
 
 /-! # A space-aware compiler for the normalized stream grammar
 

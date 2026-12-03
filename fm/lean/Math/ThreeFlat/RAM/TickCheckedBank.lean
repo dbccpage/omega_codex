@@ -1,6 +1,6 @@
-import three_flat.ram.TickCheckSetup
-import three_flat.ram.TickGenerateTable
-import three_flat.ram.ChunkRequestLink
+import ThreeFlat.RAM.TickCheckSetup
+import ThreeFlat.RAM.TickGenerateTable
+import ThreeFlat.RAM.ChunkRequestLink
 
 namespace OAI
 /-! # A finite native ROM for a continuing generated comparison -/

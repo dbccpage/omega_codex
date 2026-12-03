@@ -1,5 +1,5 @@
-import hierarchy.DescentContactHaloLimits
-import hierarchy.DescentContactOutputObservation
+import Hierarchy.DescentContactHaloLimits
+import Hierarchy.DescentContactOutputObservation
 
 namespace OAI
 /-! # Four attained receiver fields from the preceding ordered sensor pages -/

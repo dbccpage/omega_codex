@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryIncidence
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedRawBlock
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelPacking
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListDegree
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryIncidence
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedRawBlock
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelPacking
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListDegree
 
 namespace OAI
 

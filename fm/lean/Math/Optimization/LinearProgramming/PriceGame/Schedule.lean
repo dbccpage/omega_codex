@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.Computation
-import optimization.linear_programming.price_game.Experts
-import optimization.linear_programming.price_game.FixedShare
-import optimization.linear_programming.price_game.Majority
+import Optimization.LinearProgramming.PriceGame.Computation
+import Optimization.LinearProgramming.PriceGame.Experts
+import Optimization.LinearProgramming.PriceGame.FixedShare
+import Optimization.LinearProgramming.PriceGame.Majority
 
 /-! Executable outer fixed-share schedule. Every trial uses the retained probe history and
 the weights and expert identifiers produced by the preceding trial. -/

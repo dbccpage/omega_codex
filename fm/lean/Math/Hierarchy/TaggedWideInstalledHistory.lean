@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideTimelineWidthPins
-import hierarchy.TaggedWideFullGates
-import hierarchy.TaggedWideWindowResident
-import hierarchy.TaggedWideParentTariffs
+import Hierarchy.TaggedWideTimelineWidthPins
+import Hierarchy.TaggedWideFullGates
+import Hierarchy.TaggedWideWindowResident
+import Hierarchy.TaggedWideParentTariffs
 
 namespace OAI
 /-! # The complete history padding circuit at the actual parent's dated role tables -/

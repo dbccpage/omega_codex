@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CechTupleValues
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechComparison
+import AlgebraicGeometry.Quotients.FiniteDescent.CechTupleValues
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechComparison
 
 /-! # Cech Differential Values -/
 

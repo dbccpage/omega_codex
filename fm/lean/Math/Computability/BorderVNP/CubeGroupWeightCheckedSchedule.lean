@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeGroupWeightPhysicalSchedule
-import computability.border_vnp.CubeTeamBudgetGuard
+import Computability.BorderVNP.CubeGroupWeightPhysicalSchedule
+import Computability.BorderVNP.CubeTeamBudgetGuard
 
 /-! # Checked native group schedules and their exact aggregate load -/
 

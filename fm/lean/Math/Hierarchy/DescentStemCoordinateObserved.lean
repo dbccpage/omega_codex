@@ -1,5 +1,5 @@
-import hierarchy.DescentStemCoordinateBook
-import hierarchy.DescentResetStemObservedInputs
+import Hierarchy.DescentStemCoordinateBook
+import Hierarchy.DescentResetStemObservedInputs
 
 namespace OAI
 /-! # The selected-matrix coordinate book supplies three literal numbered-stem registers -/

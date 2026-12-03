@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticVaryingGauss
-import number_theory.ostmann.quadratic.QuadraticSmoothDivisor
+import NumberTheory.Ostmann.Quadratic.QuadraticVaryingGauss
+import NumberTheory.Ostmann.Quadratic.QuadraticSmoothDivisor
 
 namespace OAI
 

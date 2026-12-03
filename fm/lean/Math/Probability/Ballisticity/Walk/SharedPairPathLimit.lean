@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.coupling.QuenchedMoments
-import probability.ballisticity.estimates.SharedLimitOccupation
-import probability.ballisticity.estimates.PairWeakUniqueness
+import Probability.Ballisticity.Coupling.QuenchedMoments
+import Probability.Ballisticity.Estimates.SharedLimitOccupation
+import Probability.Ballisticity.Estimates.PairWeakUniqueness
 
 namespace OAI
 

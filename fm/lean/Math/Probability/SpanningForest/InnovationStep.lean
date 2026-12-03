@@ -1,5 +1,5 @@
-import probability.spanning_forest.InnovationAdapted
-import probability.spanning_forest.ConditionalInnovation
+import Probability.SpanningForest.InnovationAdapted
+import Probability.SpanningForest.ConditionalInnovation
 
 namespace OAI
 

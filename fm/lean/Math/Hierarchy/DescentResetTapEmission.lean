@@ -1,5 +1,5 @@
-import hierarchy.DescentResetLaneIssue
-import hierarchy.DescentPackedResetRotorRoles
+import Hierarchy.DescentResetLaneIssue
+import Hierarchy.DescentPackedResetRotorRoles
 
 namespace OAI
 /-! # A tap's true raw role from the presence of its original selected arm -/

@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.AllocatedSiteSpectrumBudget
-import combinatorics.progressions.linear.AllocatedAveragedCoarseKernelComparison
-import combinatorics.progressions.polynomial.AllocatedIdealScalePolynomial
+import Combinatorics.Progressions.Fourier.AllocatedSiteSpectrumBudget
+import Combinatorics.Progressions.Linear.AllocatedAveragedCoarseKernelComparison
+import Combinatorics.Progressions.Polynomial.AllocatedIdealScalePolynomial
 
 namespace OAI
 

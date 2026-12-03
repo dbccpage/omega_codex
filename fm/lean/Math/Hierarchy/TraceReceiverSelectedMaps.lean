@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverMapExecution
-import hierarchy.TraceReceiverPublishedRoot
-import hierarchy.TraceReceiverPreparationRoom
-import hierarchy.GridReceiverDirectoryFrame
+import Hierarchy.TraceReceiverMapExecution
+import Hierarchy.TraceReceiverPublishedRoot
+import Hierarchy.TraceReceiverPreparationRoom
+import Hierarchy.GridReceiverDirectoryFrame
 
 namespace OAI
 /-! # Starting the terminal root loop at the elected tick's genuine task image -/

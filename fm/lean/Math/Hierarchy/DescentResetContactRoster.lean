@@ -1,4 +1,4 @@
-import hierarchy.DescentResetLocalOverflow
+import Hierarchy.DescentResetLocalOverflow
 
 namespace OAI
 /-! # Both directed contacts of every host slot in an issued reciprocal roster -/

@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.PairedFiniteField
-import probability.free_ising.posterior.Fields
+import Probability.FreeIsing.Estimates.PairedFiniteField
+import Probability.FreeIsing.Posterior.Fields
 
 namespace OAI
 

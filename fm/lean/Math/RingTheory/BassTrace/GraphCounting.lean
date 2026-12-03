@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.BallComparison
+import RingTheory.BassTrace.BallComparison
 
 namespace OAI
 

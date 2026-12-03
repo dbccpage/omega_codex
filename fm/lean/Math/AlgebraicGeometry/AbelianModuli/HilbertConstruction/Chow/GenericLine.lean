@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.AmpleLine
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictionPushforward
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.IsoImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.AmpleLine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictionPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.IsoImage
 
 /-! # Generic Line -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import set_theory.partition_consistency.logic.Proofs
-import set_theory.partition_consistency.logic.SetLanguage
-import set_theory.partition_consistency.forcing.ForcingQuotient
+import SetTheory.PartitionConsistency.Logic.Proofs
+import SetTheory.PartitionConsistency.Logic.SetLanguage
+import SetTheory.PartitionConsistency.Forcing.ForcingQuotient
 
 namespace OAI
 

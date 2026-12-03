@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PathEndpoints
+import Analysis.CircleDomains.Topology.PathEndpoints
 
 namespace OAI
 

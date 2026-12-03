@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.CoreFan
-import geometry.hyperbolic_groups.Presentation
-import geometry.hyperbolic_groups.PermEuler
-import geometry.hyperbolic_groups.MappedPicture
+import Geometry.HyperbolicGroups.CoreFan
+import Geometry.HyperbolicGroups.Presentation
+import Geometry.HyperbolicGroups.PermEuler
+import Geometry.HyperbolicGroups.MappedPicture
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.GradedPolynomialCech
-import number_theory.pi_exponent.polynomials.GradedLocalizationFree
+import NumberTheory.PiExponent.Cohomology.GradedPolynomialCech
+import NumberTheory.PiExponent.Polynomials.GradedLocalizationFree
 
 namespace OAI
 

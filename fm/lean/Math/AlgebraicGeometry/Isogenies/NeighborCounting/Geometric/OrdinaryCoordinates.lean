@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.CoordinateSpecialKernels
-import algebraic_geometry.isogenies.neighbor_counting.MultiplicativeBlockBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ActiveEtaleTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.CoordinateSpecialKernels
+import AlgebraicGeometry.Isogenies.NeighborCounting.MultiplicativeBlockBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ActiveEtaleTransport
 
 /-! # Ordinary Coordinates -/
 

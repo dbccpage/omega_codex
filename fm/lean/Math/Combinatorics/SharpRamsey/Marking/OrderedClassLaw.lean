@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.MarkingGeometricClass
+import Combinatorics.SharpRamsey.Geometry.MarkingGeometricClass
 
 namespace OAI
 

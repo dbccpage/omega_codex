@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Degree
-import algebraic_geometry.hodge_conjecture.cm_extraction.Retraction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Degree
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Retraction
 
 /-! # Degree Zero -/
 

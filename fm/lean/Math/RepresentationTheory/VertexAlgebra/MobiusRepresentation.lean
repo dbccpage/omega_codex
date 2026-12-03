@@ -1,7 +1,7 @@
-import representation_theory.vertex_algebra.MobiusGroup
-import representation_theory.vertex_algebra.MobiusVacuum
-import representation_theory.vertex_algebra.DiffeomorphismContinuity
-import representation_theory.vertex_algebra.AlgebraCovariance
+import RepresentationTheory.VertexAlgebra.MobiusGroup
+import RepresentationTheory.VertexAlgebra.MobiusVacuum
+import RepresentationTheory.VertexAlgebra.DiffeomorphismContinuity
+import RepresentationTheory.VertexAlgebra.AlgebraCovariance
 
 namespace OAI
 

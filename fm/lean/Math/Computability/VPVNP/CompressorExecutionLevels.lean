@@ -1,4 +1,4 @@
-import computability.vpvnp.CursorDescriptorUnits
+import Computability.VPVNP.CursorDescriptorUnits
 
 /-!
 # Selected compressor levels for the descriptor passes

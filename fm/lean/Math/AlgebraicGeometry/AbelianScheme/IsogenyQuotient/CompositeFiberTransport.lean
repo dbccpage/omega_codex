@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GlobalFiberIsoTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GlobalFiberIsoTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberProductOrigin
 
 /-! # Composite Fiber Transport -/
 

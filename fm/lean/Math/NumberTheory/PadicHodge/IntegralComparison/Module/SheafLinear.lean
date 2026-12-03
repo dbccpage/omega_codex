@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.LinearAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.LinearAdjunction
 import Mathlib.CategoryTheory.Sites.Abelian
 import Mathlib.CategoryTheory.Sites.ConstantSheaf
 import Mathlib.Algebra.Category.ModuleCat.Sheaf

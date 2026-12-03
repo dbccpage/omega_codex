@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.pairing.DecoratedStack
-import combinatorics.polynomial_vacuum.cylinder.StackSeams
+import Combinatorics.PolynomialVacuum.Pairing.DecoratedStack
+import Combinatorics.PolynomialVacuum.Cylinder.StackSeams
 
 namespace OAI
 

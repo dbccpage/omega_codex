@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarActualClusterGain
-import measure_theory.falconer.estimates.ScalarPrefixEntropy
+import MeasureTheory.Falconer.Estimates.ScalarActualClusterGain
+import MeasureTheory.Falconer.Estimates.ScalarPrefixEntropy
 
 namespace OAI
 

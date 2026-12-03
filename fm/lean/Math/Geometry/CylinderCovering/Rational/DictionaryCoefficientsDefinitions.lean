@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.DictionaryCostDefinitions
-import geometry.cylinder_covering.rational.EnergyIntegralDefinitions
-import geometry.cylinder_covering.rational.CeilingIntegralDefinitions
+import Geometry.CylinderCovering.Rational.DictionaryCostDefinitions
+import Geometry.CylinderCovering.Rational.EnergyIntegralDefinitions
+import Geometry.CylinderCovering.Rational.CeilingIntegralDefinitions
 
 namespace OAI
 

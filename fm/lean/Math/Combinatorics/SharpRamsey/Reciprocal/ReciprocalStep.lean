@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalOrdered
-import combinatorics.sharp_ramsey.windows.SuppliedBook
-import combinatorics.sharp_ramsey.exposure.RestrictionGeometry
-import combinatorics.sharp_ramsey.execution.OutputRebase
-import combinatorics.sharp_ramsey.marking.StepCost
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalOrdered
+import Combinatorics.SharpRamsey.Windows.SuppliedBook
+import Combinatorics.SharpRamsey.Exposure.RestrictionGeometry
+import Combinatorics.SharpRamsey.Execution.OutputRebase
+import Combinatorics.SharpRamsey.Marking.StepCost
 
 namespace OAI
 

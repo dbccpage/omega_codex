@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.Gauss
+import NumberTheory.DirichletL.CubicSieve.Gauss
 
 namespace OAI
 

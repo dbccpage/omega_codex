@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeConvolutionBounds
-import number_theory.cubic_moment.estimates.LargeSquareSupport
+import NumberTheory.CubicMoment.Estimates.PrimeConvolutionBounds
+import NumberTheory.CubicMoment.Estimates.LargeSquareSupport
 
 namespace OAI
 

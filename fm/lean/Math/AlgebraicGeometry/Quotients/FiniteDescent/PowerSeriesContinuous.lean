@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.PowerSeriesSubst
-import algebraic_geometry.quotients.finite_descent.PowerSeriesMonomial
+import AlgebraicGeometry.Quotients.FiniteDescent.PowerSeriesSubst
+import AlgebraicGeometry.Quotients.FiniteDescent.PowerSeriesMonomial
 
 /-! # Power Series Continuous -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentAcceptedOrdinaryTagSources
-import hierarchy.DescentRegisteredAcceptedArguments
-import hierarchy.DescentNamedProfiledOrdinaryAdvance
-import hierarchy.DescentProfiledOrdinaryArchiveEntry
+import Hierarchy.DescentAcceptedOrdinaryTagSources
+import Hierarchy.DescentRegisteredAcceptedArguments
+import Hierarchy.DescentNamedProfiledOrdinaryAdvance
+import Hierarchy.DescentProfiledOrdinaryArchiveEntry
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed

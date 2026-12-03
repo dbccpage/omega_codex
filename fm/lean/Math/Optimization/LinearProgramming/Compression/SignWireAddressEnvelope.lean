@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableOddBase
-import optimization.linear_programming.ram.Footprint
+import Optimization.LinearProgramming.RAM.CallableOddBase
+import Optimization.LinearProgramming.RAM.Footprint
 
 /-! The doubled register layout has an address envelope over every base type. -/
 namespace OAI

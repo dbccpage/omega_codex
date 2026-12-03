@@ -1,6 +1,6 @@
-import hierarchy.CheapISABanks
-import hierarchy.TaggedShorterCheapCPU
-import three_flat.ram.DeterministicBlock
+import Hierarchy.CheapISABanks
+import Hierarchy.TaggedShorterCheapCPU
+import ThreeFlat.RAM.DeterministicBlock
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Tactic.FinCases
 

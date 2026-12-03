@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.MetricProduct
+import Geometry.HyperbolicGroups.MetricProduct
 
 /-!
 # Placement prices on a pointed metric ultralimit

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.BilinearRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.BilinearRestriction
 
 /-! # Bifunctor -/
 

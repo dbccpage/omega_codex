@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralDensityContinuity
+import Probability.InvariantIsing.Spectral.SpectralDensityContinuity
 
 namespace OAI
 

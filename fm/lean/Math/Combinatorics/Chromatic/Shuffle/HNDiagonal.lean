@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.UnitalFiltration
+import Combinatorics.Chromatic.Shuffle.UnitalFiltration
 
 namespace OAI
 

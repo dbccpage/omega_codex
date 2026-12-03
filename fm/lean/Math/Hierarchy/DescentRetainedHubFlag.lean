@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTrunkScalar
-import hierarchy.DescentResetStemHeaders
+import Hierarchy.DescentResetTrunkScalar
+import Hierarchy.DescentResetStemHeaders
 
 namespace OAI
 /-! # The predecessor trunk flag from the shared scalar header and original lane mask -/

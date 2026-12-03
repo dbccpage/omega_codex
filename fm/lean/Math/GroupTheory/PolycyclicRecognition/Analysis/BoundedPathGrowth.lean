@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CoarseMultiplicity
-import group_theory.polycyclic_recognition.algebra.GromovInput
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseMultiplicity
+import GroupTheory.PolycyclicRecognition.Algebra.GromovInput
 import Mathlib.Analysis.Normed.Module.Basic
 
 namespace OAI

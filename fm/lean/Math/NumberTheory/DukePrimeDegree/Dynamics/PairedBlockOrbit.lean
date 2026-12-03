@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ScalarOrbitCommutant
-import number_theory.duke_prime_degree.dynamics.OpenSubgroupOrbit
+import NumberTheory.DukePrimeDegree.Dynamics.ScalarOrbitCommutant
+import NumberTheory.DukePrimeDegree.Dynamics.OpenSubgroupOrbit
 
 namespace OAI
 

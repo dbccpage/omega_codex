@@ -1,5 +1,5 @@
-import analysis.pureness.completion.CStarNormNonUnitalPullback
-import analysis.pureness.completion.CStarNormBoundEquality
+import Analysis.Pureness.Completion.CStarNormNonUnitalPullback
+import Analysis.Pureness.Completion.CStarNormBoundEquality
 import Mathlib.Data.Matrix.Basis
 import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 

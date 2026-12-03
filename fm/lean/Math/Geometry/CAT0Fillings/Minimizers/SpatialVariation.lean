@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.radial.WholeMass
-import geometry.cat0_fillings.radial.SeriesDerivative
-import geometry.cat0_fillings.calculus.AbsoluteValue
-import geometry.cat0_fillings.calculus.ChainSet
+import Geometry.CAT0Fillings.Radial.WholeMass
+import Geometry.CAT0Fillings.Radial.SeriesDerivative
+import Geometry.CAT0Fillings.Calculus.AbsoluteValue
+import Geometry.CAT0Fillings.Calculus.ChainSet
 
 namespace OAI
 

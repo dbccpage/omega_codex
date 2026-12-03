@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.BoundaryShuffle
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.CupSymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.BoundaryShuffle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.CupSymmetry
 
 /-! # Cup Closed Sections -/
 

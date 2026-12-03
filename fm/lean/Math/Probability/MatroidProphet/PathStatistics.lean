@@ -1,6 +1,6 @@
-import probability.matroid_prophet.RankCost
-import probability.matroid_prophet.residual.Statistics
-import probability.matroid_prophet.ConditionalThinning
+import Probability.MatroidProphet.RankCost
+import Probability.MatroidProphet.Residual.Statistics
+import Probability.MatroidProphet.ConditionalThinning
 
 namespace OAI
 

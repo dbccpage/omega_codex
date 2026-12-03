@@ -1,4 +1,4 @@
-import geometry.projection_volume.PrismVolume
+import Geometry.ProjectionVolume.PrismVolume
 
 namespace OAI
 

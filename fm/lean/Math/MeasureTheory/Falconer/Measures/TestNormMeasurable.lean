@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.TestNormRepresentation
-import measure_theory.falconer.measures.FiniteLpIntegral
+import MeasureTheory.Falconer.Measures.TestNormRepresentation
+import MeasureTheory.Falconer.Measures.FiniteLpIntegral
 
 namespace OAI
 

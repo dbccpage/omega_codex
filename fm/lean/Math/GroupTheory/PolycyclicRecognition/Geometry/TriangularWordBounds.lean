@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangularMatrixHeight
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularMatrixHeight
 
 namespace OAI
 

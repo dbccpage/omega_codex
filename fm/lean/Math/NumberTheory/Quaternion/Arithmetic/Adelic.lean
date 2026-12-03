@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.AdelicGroup
-import number_theory.quaternion.arithmetic.OpenSubgroupQuotient
-import number_theory.quaternion.arithmetic.CompactQuotientProjection
+import NumberTheory.Quaternion.Arithmetic.AdelicGroup
+import NumberTheory.Quaternion.Arithmetic.OpenSubgroupQuotient
+import NumberTheory.Quaternion.Arithmetic.CompactQuotientProjection
 
 /-! # Adelic -/
 

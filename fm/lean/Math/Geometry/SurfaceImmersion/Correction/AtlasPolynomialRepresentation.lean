@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasRestoredPolynomialRepresentation
-import geometry.surface_immersion.correction.PolynomialFiniteAssembly
-import geometry.surface_immersion.correction.AtlasPolynomialMetric
+import Geometry.SurfaceImmersion.Correction.AtlasRestoredPolynomialRepresentation
+import Geometry.SurfaceImmersion.Correction.PolynomialFiniteAssembly
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialMetric
 
 namespace OAI
 

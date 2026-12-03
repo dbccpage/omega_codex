@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.radial.Coordinates
-import geometry.cylinder_covering.angular.Taylor
+import Geometry.CylinderCovering.Radial.Coordinates
+import Geometry.CylinderCovering.Angular.Taylor
 
 namespace OAI
 

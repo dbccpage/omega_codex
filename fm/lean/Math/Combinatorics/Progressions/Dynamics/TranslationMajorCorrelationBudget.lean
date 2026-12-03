@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.NiltestComplement
+import Combinatorics.Progressions.Nilpotent.NiltestComplement
 
 namespace OAI
 

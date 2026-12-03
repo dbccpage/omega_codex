@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.AssignmentQueryFormulas
-import set_theory.partition_principle.transfinite.GroundStructuralFullIndexSize
+import SetTheory.PartitionPrinciple.Definability.AssignmentQueryFormulas
+import SetTheory.PartitionPrinciple.Transfinite.GroundStructuralFullIndexSize
 
 namespace OAI
 

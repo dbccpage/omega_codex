@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.TagAffineConditions
+import NumberTheory.Jacobsthal.Paths.TagAffineConditions
 
 namespace OAI
 

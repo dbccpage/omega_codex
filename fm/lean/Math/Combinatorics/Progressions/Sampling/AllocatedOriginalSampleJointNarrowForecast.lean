@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedNarrowPrincipalMeanComparison
-import combinatorics.progressions.lattices.AllocatedOriginalSampleResidueMixtureForecast
-import combinatorics.progressions.linear.AllocatedKernelRootBudget
+import Combinatorics.Progressions.Estimates.AllocatedNarrowPrincipalMeanComparison
+import Combinatorics.Progressions.Lattices.AllocatedOriginalSampleResidueMixtureForecast
+import Combinatorics.Progressions.Linear.AllocatedKernelRootBudget
 
 namespace OAI
 

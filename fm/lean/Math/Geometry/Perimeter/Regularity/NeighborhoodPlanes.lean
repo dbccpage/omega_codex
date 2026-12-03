@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.SlabScaling
-import geometry.perimeter.regularity.TangentPlanes
+import Geometry.Perimeter.Regularity.SlabScaling
+import Geometry.Perimeter.Regularity.TangentPlanes
 
 namespace OAI
 

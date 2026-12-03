@@ -1,5 +1,5 @@
-import computability.border_vnp.GeometryAdvicePipeline
-import computability.border_vnp.GeometryAdviceRate
+import Computability.BorderVNP.GeometryAdvicePipeline
+import Computability.BorderVNP.GeometryAdviceRate
 
 /-! # Physical evaluation of every output of the Section 6 geometry frame -/
 

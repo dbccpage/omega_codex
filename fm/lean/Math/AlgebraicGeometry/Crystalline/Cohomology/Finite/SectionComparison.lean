@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SectionComparison
-import algebraic_geometry.crystalline.cohomology.finite.WittFrames
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SectionComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.WittFrames
 
 /-! # Section Comparison -/
 

@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.PolarProductEntropy
+import Dynamics.EntropyCounterexample.PolarProductEntropy
 
 namespace OAI
 

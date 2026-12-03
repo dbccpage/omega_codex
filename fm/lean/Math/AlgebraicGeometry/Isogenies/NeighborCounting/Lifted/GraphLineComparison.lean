@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.GraphIndependentLine
-import algebraic_geometry.isogenies.neighbor_counting.geometric.BlockInclusions
-import algebraic_geometry.isogenies.neighbor_counting.lifted.OrdinarySplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.GraphIndependentLine
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.BlockInclusions
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.OrdinarySplitting
 
 /-! # Graph Line Comparison -/
 

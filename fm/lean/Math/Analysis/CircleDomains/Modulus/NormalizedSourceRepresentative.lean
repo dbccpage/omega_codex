@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.GatedQuotientMap
-import analysis.circle_domains.sobolev.SmoothSphereCharts
+import Analysis.CircleDomains.Topology.GatedQuotientMap
+import Analysis.CircleDomains.Sobolev.SmoothSphereCharts
 
 namespace OAI
 

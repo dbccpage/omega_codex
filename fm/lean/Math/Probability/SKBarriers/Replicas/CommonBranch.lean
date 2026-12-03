@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.VectorAverage
+import Probability.SKBarriers.Scalar.VectorAverage
 
 namespace OAI
 

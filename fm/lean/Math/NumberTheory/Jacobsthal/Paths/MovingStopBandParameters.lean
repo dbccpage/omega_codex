@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.CandidateLengthBand
+import NumberTheory.Jacobsthal.Estimates.CandidateLengthBand
 
 namespace OAI
 

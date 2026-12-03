@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalResidualHeight
-import number_theory.totient_asymptotic.PrimeMassSplit
+import NumberTheory.TotientAsymptotic.LocalResidualHeight
+import NumberTheory.TotientAsymptotic.PrimeMassSplit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.EpisodeCounterChain
-import probability.ballisticity.stationary.EpisodeExponential
+import Probability.Ballisticity.Stationary.EpisodeCounterChain
+import Probability.Ballisticity.Stationary.EpisodeExponential
 
 namespace OAI
 

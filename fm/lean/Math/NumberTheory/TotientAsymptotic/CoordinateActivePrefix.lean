@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ThirdPrimeSize
-import number_theory.totient_asymptotic.ComparisonErrorBudget
+import NumberTheory.TotientAsymptotic.ThirdPrimeSize
+import NumberTheory.TotientAsymptotic.ComparisonErrorBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularLogarithmicFirstStructuredMoment
-import number_theory.cubic_moment.estimates.FixedScalePowers
+import NumberTheory.CubicMoment.Angular.AngularLogarithmicFirstStructuredMoment
+import NumberTheory.CubicMoment.Estimates.FixedScalePowers
 
 namespace OAI
 

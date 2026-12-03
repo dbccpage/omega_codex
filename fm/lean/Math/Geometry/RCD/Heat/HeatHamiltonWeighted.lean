@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatReverseEntropy
-import geometry.rcd.transport.EntropyGapUpper
+import Geometry.RCD.Heat.HeatReverseEntropy
+import Geometry.RCD.Transport.EntropyGapUpper
 
 namespace OAI
 

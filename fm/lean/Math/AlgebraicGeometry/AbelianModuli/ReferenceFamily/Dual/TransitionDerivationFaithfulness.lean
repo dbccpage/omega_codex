@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TransitionDerivationLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TransitionDerivationLaws
 
 /-! # Transition Derivation Faithfulness -/
 

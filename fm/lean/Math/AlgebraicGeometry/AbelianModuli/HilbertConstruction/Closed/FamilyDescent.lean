@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DensePolynomialDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ClosedFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.CoordinateBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DensePolynomialDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ClosedFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.CoordinateBaseChange
 
 /-! # Family Descent -/
 

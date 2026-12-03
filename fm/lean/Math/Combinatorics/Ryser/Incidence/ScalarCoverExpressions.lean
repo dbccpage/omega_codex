@@ -1,4 +1,4 @@
-import combinatorics.ryser.incidence.ScalarCover
+import Combinatorics.Ryser.Incidence.ScalarCover
 import Mathlib.Algebra.Group.Pointwise.Finset.Scalar
 import Mathlib.Order.Monotone.Basic
 import Lean.Elab.Tactic.Omega

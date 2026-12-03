@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRemixTariff
-import hierarchy.DescentResetEndpointLedger
+import Hierarchy.DescentResetRemixTariff
+import Hierarchy.DescentResetEndpointLedger
 
 namespace OAI
 /-! # Combined instruction, lookup and clock bill for the actual middle of the physical reset -/

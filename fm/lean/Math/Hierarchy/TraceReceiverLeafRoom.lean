@@ -1,6 +1,6 @@
-import hierarchy.TraceSeedCharge
-import three_flat.diagonal.TraceBucketImage
-import three_flat.ram.TraceBucketImageSize
+import Hierarchy.TraceSeedCharge
+import ThreeFlat.Diagonal.TraceBucketImage
+import ThreeFlat.RAM.TraceBucketImageSize
 
 namespace OAI
 /-! # Uniform native operand bounds for every selected verifier leaf -/

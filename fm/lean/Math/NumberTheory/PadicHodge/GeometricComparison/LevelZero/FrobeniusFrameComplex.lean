@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.CrystallineFrobenius
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameComplexFunctor
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrameFrobeniusForms
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.CrystallineFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameComplexFunctor
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrameFrobeniusForms
 
 /-! # Frobenius Frame Complex -/
 

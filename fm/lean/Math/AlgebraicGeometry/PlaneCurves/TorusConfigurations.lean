@@ -4,10 +4,10 @@ import Mathlib.Algebra.Order.AbsoluteValue.Basic
 import Mathlib.Data.Rat.Floor
 import Mathlib.Data.Set.Finite.Lattice
 import Mathlib.Logic.Equiv.Fin.Basic
-import algebraic_geometry.plane_curves.CollisionBounds
-import algebraic_geometry.plane_curves.LineSmoothness
-import algebraic_geometry.plane_curves.MarkedPoints
-import algebraic_geometry.plane_curves.TorusCharts
+import AlgebraicGeometry.PlaneCurves.CollisionBounds
+import AlgebraicGeometry.PlaneCurves.LineSmoothness
+import AlgebraicGeometry.PlaneCurves.MarkedPoints
+import AlgebraicGeometry.PlaneCurves.TorusCharts
 
 namespace OAI
 

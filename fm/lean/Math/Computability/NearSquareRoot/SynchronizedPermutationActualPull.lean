@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationActual
+import Computability.NearSquareRoot.SynchronizedPermutationActual
 
 /-! # Reading a native batched switch through the declared operand width -/
 

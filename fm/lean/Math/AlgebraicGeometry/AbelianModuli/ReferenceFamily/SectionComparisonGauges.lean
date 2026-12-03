@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicComparisonGauges
-import algebraic_geometry.abelian_moduli.reference_family.SectionChernComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicComparisonGauges
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SectionChernComparison
 
 /-! # Section Comparison Gauges -/
 

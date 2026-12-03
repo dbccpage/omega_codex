@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.SharpGammaHorizontal
+import NumberTheory.Ostmann.ZeroDensity.SharpGammaHorizontal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorProductMixedBasic
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorReferenceRawSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorProductMixedBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorReferenceRawSource
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RemainingEuclideanCoordinates
-import number_theory.duke_prime_degree.geometry.RootRowProduct
+import NumberTheory.DukePrimeDegree.Geometry.RemainingEuclideanCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.RootRowProduct
 
 namespace OAI
 

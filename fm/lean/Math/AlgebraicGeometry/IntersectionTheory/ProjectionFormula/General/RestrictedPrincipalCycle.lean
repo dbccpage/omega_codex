@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.NestedGenericRestriction
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NestedGenericRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Restricted Principal Cycle -/
 

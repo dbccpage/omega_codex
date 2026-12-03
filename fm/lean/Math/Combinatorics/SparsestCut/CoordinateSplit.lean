@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.Smoothing
+import Combinatorics.SparsestCut.Smoothing
 
 namespace OAI
 

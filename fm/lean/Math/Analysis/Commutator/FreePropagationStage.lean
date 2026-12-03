@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CornerWeakZero
-import analysis.commutator.FreeLetterIntertwine
-import analysis.commutator.FreePropagationCorner
+import Analysis.Commutator.CornerWeakZero
+import Analysis.Commutator.FreeLetterIntertwine
+import Analysis.Commutator.FreePropagationCorner
 
 namespace OAI
 

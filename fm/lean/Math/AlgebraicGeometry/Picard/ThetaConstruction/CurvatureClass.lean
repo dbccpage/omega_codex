@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.ConnectionThetaCech
-import algebraic_geometry.picard.theta_construction.LogarithmicDefect
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveCurvatureDefect
+import AlgebraicGeometry.Picard.ThetaConstruction.ConnectionThetaCech
+import AlgebraicGeometry.Picard.ThetaConstruction.LogarithmicDefect
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveCurvatureDefect
 
 /-! # Curvature Class -/
 

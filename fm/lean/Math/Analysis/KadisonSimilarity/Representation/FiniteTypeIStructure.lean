@@ -1,8 +1,8 @@
-import analysis.kadison_similarity.representation.ProperlyInfiniteStructure
-import analysis.kadison_similarity.tracial.FiniteFactorTrace
-import analysis.kadison_similarity.representation.FactorAssembly
-import analysis.bounded_hochschild.FiniteTypeIPieces
-import analysis.factor_generation.MatrixUnits
+import Analysis.KadisonSimilarity.Representation.ProperlyInfiniteStructure
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorTrace
+import Analysis.KadisonSimilarity.Representation.FactorAssembly
+import Analysis.BoundedHochschild.FiniteTypeIPieces
+import Analysis.FactorGeneration.MatrixUnits
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.DyadicCover
+import Analysis.PDE.Elliptic.DyadicCover
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 open Set BoxIntegral _root_.MeasureTheory

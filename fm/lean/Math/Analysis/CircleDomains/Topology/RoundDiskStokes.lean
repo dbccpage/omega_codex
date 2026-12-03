@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.FiniteOffsetStokes
-import analysis.circle_domains.topology.RoundDiskDistance
+import Analysis.CircleDomains.Sobolev.FiniteOffsetStokes
+import Analysis.CircleDomains.Topology.RoundDiskDistance
 
 namespace OAI
 

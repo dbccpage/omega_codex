@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.L2ProductConvergence
-import analysis.circle_domains.sobolev.SmoothPlaneSobolev
+import Analysis.CircleDomains.Sobolev.L2ProductConvergence
+import Analysis.CircleDomains.Sobolev.SmoothPlaneSobolev
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 
 namespace OAI

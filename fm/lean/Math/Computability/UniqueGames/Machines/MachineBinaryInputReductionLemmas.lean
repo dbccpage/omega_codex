@@ -1,11 +1,11 @@
-import computability.unique_games.games.FinishBoundsLemmas
-import computability.unique_games.machines.MachineBinaryParsingLemmas
-import computability.unique_games.machines.MachineBinaryRenameMachine
-import computability.unique_games.machines.MachineBinaryTotalInputMachine
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.Model
-import computability.unique_games.reduction.RealTargetLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
+import Computability.UniqueGames.Machines.MachineBinaryParsingLemmas
+import Computability.UniqueGames.Machines.MachineBinaryRenameMachine
+import Computability.UniqueGames.Machines.MachineBinaryTotalInputMachine
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Model
+import Computability.UniqueGames.Reduction.RealTargetLemmas
 
 namespace OAI
 

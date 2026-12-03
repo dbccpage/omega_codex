@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedObservationStart
+import Combinatorics.ContingencyTables.Rooted.RootedObservationStart
 
 namespace OAI
 

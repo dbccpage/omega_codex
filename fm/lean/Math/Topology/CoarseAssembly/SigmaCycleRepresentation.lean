@@ -1,6 +1,6 @@
 import Mathlib.Analysis.CStarAlgebra.Spectrum
-import topology.coarse_assembly.SigmaFunctionNorms
-import topology.coarse_assembly.ProjectionBlocks
+import Topology.CoarseAssembly.SigmaFunctionNorms
+import Topology.CoarseAssembly.ProjectionBlocks
 
 namespace OAI
 

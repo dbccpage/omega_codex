@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.SignedMarginTranslation
+import Combinatorics.ContingencyTables.Transport.SignedMarginTranslation
 
 namespace OAI
 

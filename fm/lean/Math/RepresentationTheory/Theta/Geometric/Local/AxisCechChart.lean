@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.CechAxisFunctional
+import RepresentationTheory.Theta.Geometric.CechAxisFunctional
 import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-! # Axis Cech Chart -/

@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.DyadicTransforms
-import measure_theory.falconer.fourier.OscillatoryExpansion
+import MeasureTheory.Falconer.Fourier.DyadicTransforms
+import MeasureTheory.Falconer.Fourier.OscillatoryExpansion
 
 namespace OAI
 

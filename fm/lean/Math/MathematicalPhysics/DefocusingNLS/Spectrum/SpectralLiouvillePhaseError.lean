@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvillePhaseApprox
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBConstruction
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvillePhaseApprox
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBConstruction
 
 namespace OAI
 

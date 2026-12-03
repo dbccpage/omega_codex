@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBTerminalError
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBFrameValue
-import mathematical_physics.defocusing_nls.spectrum.SpectralFrameBranch
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBTerminalError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBFrameValue
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFrameBranch
 
 namespace OAI
 

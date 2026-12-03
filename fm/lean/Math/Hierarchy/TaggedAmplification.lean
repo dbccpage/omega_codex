@@ -1,5 +1,5 @@
-import hierarchy.CorrectionGap
-import hierarchy.CorrectionSize
+import Hierarchy.CorrectionGap
+import Hierarchy.CorrectionSize
 
 namespace OAI
 /-! # Physical sparse amplification with an arbitrary exact verifier -/

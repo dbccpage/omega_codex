@@ -1,10 +1,10 @@
-import linear_algebra.finite_fourier.FieldKernelBound
-import linear_algebra.finite_fourier.PrimeBatchDescent
-import linear_algebra.finite_fourier.PrimeCoefficientRing
-import linear_algebra.finite_fourier.PrimeKernelSpecialization
-import linear_algebra.finite_fourier.PrimeCyclotomicRepair
-import linear_algebra.finite_fourier.PrimeRectangleSpecialize
-import linear_algebra.finite_fourier.PrimeStrictSaving
+import LinearAlgebra.FiniteFourier.FieldKernelBound
+import LinearAlgebra.FiniteFourier.PrimeBatchDescent
+import LinearAlgebra.FiniteFourier.PrimeCoefficientRing
+import LinearAlgebra.FiniteFourier.PrimeKernelSpecialization
+import LinearAlgebra.FiniteFourier.PrimeCyclotomicRepair
+import LinearAlgebra.FiniteFourier.PrimeRectangleSpecialize
+import LinearAlgebra.FiniteFourier.PrimeStrictSaving
 
 /-! # Uniform recursion and coefficient descent for the prime Fourier kernel
 

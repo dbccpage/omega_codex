@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SmoothTopology
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SmoothTopology
 import Mathlib.Topology.UniformSpace.CompactConvergence
 
 /-! # Smooth Convergence -/

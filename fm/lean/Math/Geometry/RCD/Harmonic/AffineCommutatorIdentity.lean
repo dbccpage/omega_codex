@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.TwoCenterCommutator
+import Geometry.RCD.Harmonic.TwoCenterCommutator
 import Mathlib.Tactic.Module
 
 namespace OAI

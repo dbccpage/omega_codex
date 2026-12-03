@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.RationalQuartetValue
+import NumberTheory.Ostmann.Tree.RationalQuartetValue
 
 namespace OAI
 

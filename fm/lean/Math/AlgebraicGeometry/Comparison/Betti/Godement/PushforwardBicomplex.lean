@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.godement.ImageBicomplex
-import algebraic_geometry.comparison.betti.finite.Total
+import AlgebraicGeometry.Comparison.Betti.Godement.ImageBicomplex
+import AlgebraicGeometry.Comparison.Betti.Finite.Total
 import Mathlib.CategoryTheory.Preadditive.Biproducts
 
 /-! # Pushforward Bicomplex -/

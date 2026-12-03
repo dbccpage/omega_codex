@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.DualProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical.DualIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.DualProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Canonical.DualIsomorphisms
 
 /-! # Canonical Dual Isomorphisms -/
 

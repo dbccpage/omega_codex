@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.Sectors
-import group_theory.simple_amenable.polygon_geometry.OffsetFrames
-import group_theory.simple_amenable.central_covers.FrameCentrality
+import GroupTheory.SimpleAmenable.PolygonGeometry.Sectors
+import GroupTheory.SimpleAmenable.PolygonGeometry.OffsetFrames
+import GroupTheory.SimpleAmenable.CentralCovers.FrameCentrality
 
 namespace OAI
 

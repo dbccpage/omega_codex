@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.FramesFrame
-import algebraic_geometry.divisor_class.chern.AnalyticTransitions
-import algebraic_geometry.complex_points.analytic.OpenImmersion
+import AlgebraicGeometry.DivisorClass.Chern.FramesFrame
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticTransitions
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
 
 /-! # Analytic Cover -/
 

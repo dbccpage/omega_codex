@@ -1,4 +1,4 @@
-import representation_theory.saxl.YoungRule
+import RepresentationTheory.Saxl.YoungRule
 
 namespace OAI
 

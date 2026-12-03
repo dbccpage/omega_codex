@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.KernelSections
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.KernelSections
 import Mathlib.Algebra.Category.Grp.EpiMono
 
 /-! # Subobject Detection -/

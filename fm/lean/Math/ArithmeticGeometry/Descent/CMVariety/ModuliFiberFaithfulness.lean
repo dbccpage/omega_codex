@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.StandardModuli
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
 
 /-! # Moduli Fiber Faithfulness -/
 

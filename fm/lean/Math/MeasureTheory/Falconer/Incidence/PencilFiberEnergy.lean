@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.PlanarCriticalPotential
-import measure_theory.falconer.estimates.CommonTubePower
-import measure_theory.falconer.estimates.TubeSecondMoment
+import MeasureTheory.Falconer.Recursion.PlanarCriticalPotential
+import MeasureTheory.Falconer.Estimates.CommonTubePower
+import MeasureTheory.Falconer.Estimates.TubeSecondMoment
 
 namespace OAI
 

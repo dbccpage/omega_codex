@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPacketRankEntry
-import hierarchy.DescentNamedOperandActorGeometry
+import Hierarchy.DescentNamedPacketRankEntry
+import Hierarchy.DescentNamedOperandActorGeometry
 
 namespace OAI
 /-! # Literal actor directory dimensions for a selected reset -/

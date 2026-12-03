@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.SeedDerivativeBounds
-import geometry.nodal_sets.elliptic.SpatialJetFamily
-import geometry.nodal_sets.elliptic.UniformSmoothBounds
+import Geometry.NodalSets.Elliptic.SeedDerivativeBounds
+import Geometry.NodalSets.Elliptic.SpatialJetFamily
+import Geometry.NodalSets.Elliptic.UniformSmoothBounds
 
 namespace OAI
 

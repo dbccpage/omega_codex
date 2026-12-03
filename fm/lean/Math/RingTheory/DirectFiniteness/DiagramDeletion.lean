@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.BoundarySplitting
+import RingTheory.DirectFiniteness.BoundarySplitting
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteTimedChunk
-import computability.border_vnp.TeamSiteProcessorRowReadout
+import Computability.BorderVNP.TeamSiteTimedChunk
+import Computability.BorderVNP.TeamSiteProcessorRowReadout
 
 /-! # Reading a true timed RAM certificate from a physical site terminal -/
 

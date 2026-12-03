@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceInitialSums
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceInitialSums
 
 namespace OAI
 

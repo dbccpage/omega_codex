@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundCoinitialOperations
+import SetTheory.PartitionPrinciple.Transfinite.GroundCoinitialOperations
 
 namespace OAI
 

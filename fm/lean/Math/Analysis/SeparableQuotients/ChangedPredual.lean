@@ -1,4 +1,4 @@
-import analysis.separable_quotients.SeparableSubspaces
+import Analysis.SeparableQuotients.SeparableSubspaces
 
 namespace OAI
 

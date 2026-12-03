@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CentralLayerTensor
-import group_theory.polycyclic_recognition.geometry.RootCoreAbelianRank
-import group_theory.polycyclic_recognition.geometry.CentralExtensionRootCore
+import GroupTheory.PolycyclicRecognition.Algebra.CentralLayerTensor
+import GroupTheory.PolycyclicRecognition.Geometry.RootCoreAbelianRank
+import GroupTheory.PolycyclicRecognition.Geometry.CentralExtensionRootCore
 
 namespace OAI
 

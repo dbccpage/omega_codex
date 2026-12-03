@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorComparison
-import probability.invariant_ising.arrays.PerturbationWeights
+import Probability.InvariantIsing.Arrays.NSpinTensorComparison
+import Probability.InvariantIsing.Arrays.PerturbationWeights
 
 namespace OAI
 

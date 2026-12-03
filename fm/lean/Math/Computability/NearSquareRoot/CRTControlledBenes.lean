@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Iter
+import Computability.IntegerMultiplication.Code.Iter
 import Mathlib.Combinatorics.Hall.Finite
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Data.Fintype.Prod

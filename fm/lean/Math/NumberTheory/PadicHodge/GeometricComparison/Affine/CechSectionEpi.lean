@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.affine.CechAcyclic
-import number_theory.padic_hodge.geometric_comparison.affine.SectionLifting
-import number_theory.padic_hodge.geometric_comparison.PrincipalAffine
-import number_theory.padic_hodge.geometric_comparison.OpenSheafOf
+import NumberTheory.PadicHodge.GeometricComparison.Affine.CechAcyclic
+import NumberTheory.PadicHodge.GeometricComparison.Affine.SectionLifting
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalAffine
+import NumberTheory.PadicHodge.GeometricComparison.OpenSheafOf
 
 /-! # Cech Section Epi -/
 

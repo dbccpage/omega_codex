@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.QuotientSeparatingCuts
-import number_theory.duke_prime_degree.entropy.DiagonalConditionalEntropy
+import NumberTheory.DukePrimeDegree.Geometry.QuotientSeparatingCuts
+import NumberTheory.DukePrimeDegree.Entropy.DiagonalConditionalEntropy
 
 namespace OAI
 

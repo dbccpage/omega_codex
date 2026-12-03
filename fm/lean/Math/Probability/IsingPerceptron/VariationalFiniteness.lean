@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.ContactFaces
+import Probability.IsingPerceptron.ContactFaces
 
 namespace OAI
 

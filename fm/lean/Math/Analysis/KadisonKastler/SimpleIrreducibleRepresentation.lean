@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SimpleAlgebraIdealSeparation
-import analysis.naimark.States
+import Analysis.KadisonKastler.SimpleAlgebraIdealSeparation
+import Analysis.Naimark.States
 
 namespace OAI
 

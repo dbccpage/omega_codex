@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FreeDiagonalCompression
+import Analysis.KadisonKastler.FreeDiagonalCompression
 
 namespace OAI
 

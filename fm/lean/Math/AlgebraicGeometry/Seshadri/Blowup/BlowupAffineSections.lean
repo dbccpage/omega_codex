@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.RelativeReesSections
+import AlgebraicGeometry.Seshadri.Blowup.RelativeReesSections
 
 namespace OAI
 

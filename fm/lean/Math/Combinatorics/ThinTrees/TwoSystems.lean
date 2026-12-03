@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.SpectralSplit
+import Combinatorics.ThinTrees.SpectralSplit
 
 namespace OAI
 

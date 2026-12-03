@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodePacketBoundaryBound
-import algorithms.subexponential_sat.SubexpNodePacketReady
-import algorithms.subexponential_sat.SubexpNodeCacheTyped
-import algorithms.subexponential_sat.subexp.NodeOriginBytes
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodePacketBoundaryBound
+import Algorithms.SubexponentialSAT.SubexpNodePacketReady
+import Algorithms.SubexponentialSAT.SubexpNodeCacheTyped
+import Algorithms.SubexponentialSAT.Subexp.NodeOriginBytes
 
 namespace OAI.Algorithms
 

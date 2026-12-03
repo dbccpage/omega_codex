@@ -1,4 +1,4 @@
-import probability.spanning_forest.DeterminantalResponse
+import Probability.SpanningForest.DeterminantalResponse
 
 namespace OAI
 

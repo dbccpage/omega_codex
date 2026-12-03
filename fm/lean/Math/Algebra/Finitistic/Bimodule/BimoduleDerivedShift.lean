@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleShiftCoherence
-import algebra.finitistic.localization.NativeBoundedDerived
+import Algebra.Finitistic.Bimodule.BimoduleShiftCoherence
+import Algebra.Finitistic.Localization.NativeBoundedDerived
 import Mathlib.CategoryTheory.Shift.Localization
 
 namespace OAI

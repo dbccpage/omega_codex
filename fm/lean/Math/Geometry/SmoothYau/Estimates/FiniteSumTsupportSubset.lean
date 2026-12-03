@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.NormIteratedFDerivCompLinear
+import Geometry.SmoothYau.Smoothness.NormIteratedFDerivCompLinear
 
 namespace OAI
 

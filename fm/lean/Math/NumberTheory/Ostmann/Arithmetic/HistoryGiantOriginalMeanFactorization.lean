@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanFactorizationDefs
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanNonzeroOriginal
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanFactorizationDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanNonzeroOriginal
 
 namespace OAI
 

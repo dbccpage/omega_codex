@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.SheafificationStalkComplex
+import AlgebraicGeometry.Comparison.Betti.SheafificationStalkComplex
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Sheafification Stalk -/

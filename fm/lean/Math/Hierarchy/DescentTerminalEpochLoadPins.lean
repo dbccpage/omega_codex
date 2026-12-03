@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEpochHeader
-import three_flat.diagonal.TraceBanks
+import Hierarchy.DescentTerminalEpochHeader
+import ThreeFlat.Diagonal.TraceBanks
 
 namespace OAI
 /-! # Physical bit projection on the fixed profile shelves -/

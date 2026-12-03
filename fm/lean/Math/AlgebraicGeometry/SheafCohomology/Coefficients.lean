@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.CoefficientFlatness
-import algebraic_geometry.sheaf_cohomology.Sheaves
-import algebraic_geometry.sheaf_cohomology.ExtAdjunction
+import AlgebraicGeometry.SheafCohomology.CoefficientFlatness
+import AlgebraicGeometry.SheafCohomology.Sheaves
+import AlgebraicGeometry.SheafCohomology.ExtAdjunction
 import Mathlib.Algebra.Category.ModuleCat.AB
 import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.EnoughInjectives

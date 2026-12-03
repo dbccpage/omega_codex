@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.AdaptiveFutureLifts
-import number_theory.duke_prime_degree.geometry.QuotientLogProper
+import NumberTheory.DukePrimeDegree.Entropy.AdaptiveFutureLifts
+import NumberTheory.DukePrimeDegree.Geometry.QuotientLogProper
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

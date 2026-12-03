@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.RankThreeEmbeddingCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RankThreeEmbeddingCoordinates
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Embedding Matrix Transport -/

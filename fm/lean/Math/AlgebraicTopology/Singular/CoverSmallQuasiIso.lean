@@ -14,8 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SubdivisionAffineIteration
-import algebraic_topology.singular.ExcisionCoverSmallProjective
+import AlgebraicTopology.Singular.SubdivisionAffineIteration
+import AlgebraicTopology.Singular.ExcisionCoverSmallProjective
 import Mathlib.Algebra.Category.Grp.Zero
 import Mathlib.Algebra.Homology.HomologicalComplexLimits
 import Mathlib.Algebra.Homology.ShortComplex.Ab

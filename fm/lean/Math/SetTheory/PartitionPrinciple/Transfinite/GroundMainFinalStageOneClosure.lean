@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundMainFinalStageOneForcing
-import set_theory.partition_principle.forcing.GroundStageOneFlatConditions
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalStageOneForcing
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneFlatConditions
 
 namespace OAI
 

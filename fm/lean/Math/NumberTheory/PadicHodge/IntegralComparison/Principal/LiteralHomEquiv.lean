@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.LiteralHomEquiv
-import number_theory.padic_hodge.integral_comparison.affine_principal.Sections
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LiteralHomEquiv
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Sections
 import Mathlib.RingTheory.TensorProduct.Basic
 
 /-! # Literal Hom Equiv -/

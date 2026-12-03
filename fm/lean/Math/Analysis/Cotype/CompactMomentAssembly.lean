@@ -1,5 +1,5 @@
-import analysis.cotype.CompactQuotient
-import analysis.cotype.L2Sequence
+import Analysis.Cotype.CompactQuotient
+import Analysis.Cotype.L2Sequence
 
 namespace OAI
 

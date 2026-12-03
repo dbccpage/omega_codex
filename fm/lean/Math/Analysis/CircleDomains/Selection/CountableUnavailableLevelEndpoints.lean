@@ -1,8 +1,8 @@
-import analysis.circle_domains.probability.PriorPositiveBarrierLaw
-import analysis.circle_domains.selection.RecursiveEndpointCountability
-import analysis.circle_domains.selection.UngatedCodes
-import analysis.circle_domains.modulus.LevelBarrierRebase
-import analysis.circle_domains.modulus.UngatedBarrier
+import Analysis.CircleDomains.Probability.PriorPositiveBarrierLaw
+import Analysis.CircleDomains.Selection.RecursiveEndpointCountability
+import Analysis.CircleDomains.Selection.UngatedCodes
+import Analysis.CircleDomains.Modulus.LevelBarrierRebase
+import Analysis.CircleDomains.Modulus.UngatedBarrier
 
 namespace OAI
 

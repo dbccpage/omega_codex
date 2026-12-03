@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.InternalRelationSelection
-import number_theory.two_point.bounds.ComparisonRelationSelection
-import number_theory.two_point.bounds.OrderedPrimeSystems
+import NumberTheory.TwoPoint.Bounds.InternalRelationSelection
+import NumberTheory.TwoPoint.Bounds.ComparisonRelationSelection
+import NumberTheory.TwoPoint.Bounds.OrderedPrimeSystems
 
 namespace OAI
 

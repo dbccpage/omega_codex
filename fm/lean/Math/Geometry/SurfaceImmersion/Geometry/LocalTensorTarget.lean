@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.WeightedPolynomialBounds
-import geometry.immersion.closed_surface.MeanSupport
-import geometry.surface_immersion.correction.PrimitiveMeanStep
+import Geometry.SurfaceImmersion.Correction.WeightedPolynomialBounds
+import Geometry.Immersion.ClosedSurface.MeanSupport
+import Geometry.SurfaceImmersion.Correction.PrimitiveMeanStep
 
 namespace OAI
 

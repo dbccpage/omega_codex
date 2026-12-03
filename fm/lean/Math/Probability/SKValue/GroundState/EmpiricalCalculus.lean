@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.QuadraticSK
+import Probability.SKValue.GroundState.QuadraticSK
 
 namespace OAI
 

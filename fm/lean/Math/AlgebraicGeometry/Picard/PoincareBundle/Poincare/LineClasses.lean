@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.ClassComparison
-import algebraic_geometry.picard.poincare_bundle.biextension.PowerClasses
-import algebraic_geometry.picard.homomorphisms.SchemePullback
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.ClassComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.PowerClasses
+import AlgebraicGeometry.Picard.Homomorphisms.SchemePullback
 
 /-! # Line Classes -/
 

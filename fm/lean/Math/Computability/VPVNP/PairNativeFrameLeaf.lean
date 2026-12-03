@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeFrameRun
-import computability.vpvnp.PairSimulationLeafGeometryLoad
+import Computability.VPVNP.PairNativeFrameRun
+import Computability.VPVNP.PairSimulationLeafGeometryLoad
 
 /-! # Reading the leaf's fixed operands from the installed geometry
 

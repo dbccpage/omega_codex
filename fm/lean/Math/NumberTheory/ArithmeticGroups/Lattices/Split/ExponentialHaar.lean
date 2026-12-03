@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.split.ChamberFiniteMeasure
-import number_theory.arithmetic_groups.lattices.positive.ContinuousDensity
-import number_theory.arithmetic_groups.lattices.HomeomorphMeasureFiniteness
+import NumberTheory.ArithmeticGroups.Lattices.Split.ChamberFiniteMeasure
+import NumberTheory.ArithmeticGroups.Lattices.Positive.ContinuousDensity
+import NumberTheory.ArithmeticGroups.Lattices.HomeomorphMeasureFiniteness
 
 /-! # Exponential Haar -/
 

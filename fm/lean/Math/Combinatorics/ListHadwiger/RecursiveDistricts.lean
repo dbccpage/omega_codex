@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.RecursiveGeometry
+import Combinatorics.ListHadwiger.RecursiveGeometry
 
 namespace OAI
 

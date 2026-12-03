@@ -1,4 +1,4 @@
-import analysis.calculus.current.physical.Inverse
+import Analysis.Calculus.Current.Physical.Inverse
 
 /-! A fixed compact parameter ball for the physical fibers. -/
 

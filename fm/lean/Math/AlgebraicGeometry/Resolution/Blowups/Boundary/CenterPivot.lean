@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.FramedBoundaryClearance
-import algebraic_geometry.resolution.blowups.AdaptedEtaleFrame
+import AlgebraicGeometry.Resolution.Blowups.FramedBoundaryClearance
+import AlgebraicGeometry.Resolution.Blowups.AdaptedEtaleFrame
 
 /-! # Center Pivot -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.SymmetricCubeMeasure
+import Combinatorics.Progressions.Probability.SymmetricCubeMeasure
 
 namespace OAI
 

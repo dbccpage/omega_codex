@@ -1,10 +1,10 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ConcurrentGeometry
-import group_theory.simple_amenable.central_covers.IndividualGridSplits
-import group_theory.simple_amenable.central_covers.GridFormalPatching
-import group_theory.simple_amenable.central_covers.ConcurrentCellSlopeAction
-import group_theory.simple_amenable.central_covers.CrossingCellActions
-import group_theory.simple_amenable.central_covers.ConstantCellTemplates
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentGeometry
+import GroupTheory.SimpleAmenable.CentralCovers.IndividualGridSplits
+import GroupTheory.SimpleAmenable.CentralCovers.GridFormalPatching
+import GroupTheory.SimpleAmenable.CentralCovers.ConcurrentCellSlopeAction
+import GroupTheory.SimpleAmenable.CentralCovers.CrossingCellActions
+import GroupTheory.SimpleAmenable.CentralCovers.ConstantCellTemplates
 
 namespace OAI
 

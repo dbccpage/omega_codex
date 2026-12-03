@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterLogScale
-import number_theory.joint_dickman.analysis.LaplaceMovingCutoff
+import NumberTheory.JointDickman.Analysis.CharacterLogScale
+import NumberTheory.JointDickman.Analysis.LaplaceMovingCutoff
 
 namespace OAI
 

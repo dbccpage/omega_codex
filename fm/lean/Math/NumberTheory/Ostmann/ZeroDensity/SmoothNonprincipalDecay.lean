@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.SmoothFamilyEnvelopes
-import number_theory.ostmann.construction.SmoothMeanDecayRates
-import number_theory.ostmann.zero_density.RetainedLowZeroDecay
+import NumberTheory.Ostmann.ZeroDensity.SmoothFamilyEnvelopes
+import NumberTheory.Ostmann.Construction.SmoothMeanDecayRates
+import NumberTheory.Ostmann.ZeroDensity.RetainedLowZeroDecay
 
 namespace OAI
 

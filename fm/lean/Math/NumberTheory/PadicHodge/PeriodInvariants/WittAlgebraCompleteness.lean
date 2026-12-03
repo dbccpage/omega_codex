@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.WittAlgebraFunctor
+import NumberTheory.PadicHodge.PeriodInvariants.WittAlgebraFunctor
 import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-! # Witt Algebra Completeness -/

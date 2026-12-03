@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedActivePlateauAverage
-import combinatorics.progressions.estimates.AllocatedMaskedProfileCap
-import combinatorics.progressions.fourier.AllocatedProbabilityFourier
-import combinatorics.progressions.sampling.AllocatedGridlessWindowMajorant
+import Combinatorics.Progressions.Estimates.AllocatedActivePlateauAverage
+import Combinatorics.Progressions.Estimates.AllocatedMaskedProfileCap
+import Combinatorics.Progressions.Fourier.AllocatedProbabilityFourier
+import Combinatorics.Progressions.Sampling.AllocatedGridlessWindowMajorant
 
 namespace OAI
 

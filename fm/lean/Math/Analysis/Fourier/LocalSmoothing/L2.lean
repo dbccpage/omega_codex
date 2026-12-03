@@ -1,4 +1,4 @@
-import analysis.fourier.wave.Schwartz
+import Analysis.Fourier.Wave.Schwartz
 
 open OAI.Analysis.Fourier.Wave
 

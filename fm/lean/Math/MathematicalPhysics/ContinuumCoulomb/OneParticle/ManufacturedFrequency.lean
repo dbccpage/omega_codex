@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.GaussianFrequency
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.GaussianFrequency
 
 namespace OAI
 

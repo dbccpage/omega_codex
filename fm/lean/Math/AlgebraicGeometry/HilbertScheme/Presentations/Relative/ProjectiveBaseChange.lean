@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ProjectiveBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialAmbient
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ProjectiveBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialAmbient
 
 /-! # Projective Base Change -/
 

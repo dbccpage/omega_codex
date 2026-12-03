@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedSignedDate
-import hierarchy.DescentSignedFormatRoom
-import hierarchy.DescentDatedScheduleSpace
-import hierarchy.DescentDatedOrdinarySignedExtent
+import Hierarchy.DescentNamedSignedDate
+import Hierarchy.DescentSignedFormatRoom
+import Hierarchy.DescentDatedScheduleSpace
+import Hierarchy.DescentDatedOrdinarySignedExtent
 
 namespace OAI
 /-! # The complete signed memory region in the original ordinary calendar -/

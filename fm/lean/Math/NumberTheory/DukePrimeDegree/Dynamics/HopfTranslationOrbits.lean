@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.HopfContracting
-import number_theory.duke_prime_degree.entropy.ConditionalPairs
+import NumberTheory.DukePrimeDegree.Dynamics.HopfContracting
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalPairs
 
 namespace OAI
 

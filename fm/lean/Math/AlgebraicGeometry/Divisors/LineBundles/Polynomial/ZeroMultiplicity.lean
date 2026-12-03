@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine.PrincipalPrimeStalk
-import algebraic_geometry.divisors.line_bundles.RegularDivisor
-import algebraic_geometry.divisors.line_bundles.FlatOrderEq
+import AlgebraicGeometry.Divisors.LineBundles.Affine.PrincipalPrimeStalk
+import AlgebraicGeometry.Divisors.LineBundles.RegularDivisor
+import AlgebraicGeometry.Divisors.LineBundles.FlatOrderEq
 
 /-! # Zero Multiplicity -/
 

@@ -1,5 +1,5 @@
-import probability.sat_computability.HierarchyEncoding
-import mathematical_physics.rapid_forcing.BoundsPrograms
+import Probability.SATComputability.HierarchyEncoding
+import MathematicalPhysics.RapidForcing.BoundsPrograms
 
 namespace OAI
 

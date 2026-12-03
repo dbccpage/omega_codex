@@ -1,4 +1,4 @@
-import hierarchy.DescentRowScore
+import Hierarchy.DescentRowScore
 
 namespace OAI
 /-! # Common integer scaling for all candidates in a conditional row step -/

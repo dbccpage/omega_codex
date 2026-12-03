@@ -1,10 +1,10 @@
-import three_flat.diagonal.PhysicalBlockLength
-import hierarchy.TraceNativePorts
-import hierarchy.TraceRetainedScale
-import hierarchy.PhysicalTracePlan
-import three_flat.diagonal.ProgramDirectory
-import three_flat.diagonal.PhysicalRunWidth
-import three_flat.diagonal.PhysicalBlockWidthCost
+import ThreeFlat.Diagonal.PhysicalBlockLength
+import Hierarchy.TraceNativePorts
+import Hierarchy.TraceRetainedScale
+import Hierarchy.PhysicalTracePlan
+import ThreeFlat.Diagonal.ProgramDirectory
+import ThreeFlat.Diagonal.PhysicalRunWidth
+import ThreeFlat.Diagonal.PhysicalBlockWidthCost
 
 namespace OAI
 /-! # Uniform bounds on the actual predecessor widths and heap allocations -/

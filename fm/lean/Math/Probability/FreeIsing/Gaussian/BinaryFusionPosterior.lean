@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.FiniteBayesCondExp
-import probability.free_ising.gaussian.BinaryFusion
-import probability.free_ising.spins.Kernel
+import Probability.FreeIsing.Conditioning.FiniteBayesCondExp
+import Probability.FreeIsing.Gaussian.BinaryFusion
+import Probability.FreeIsing.Spins.Kernel
 
 namespace OAI
 

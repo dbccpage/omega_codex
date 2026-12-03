@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationEnergy
+import NumberTheory.DirichletL.Hecke.InverseAmplificationEnergy
 
 namespace OAI
 

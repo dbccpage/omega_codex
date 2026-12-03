@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualEditIntegration
-import combinatorics.uniform_k_server.ActualEditFinance
+import Combinatorics.UniformKServer.ActualEditIntegration
+import Combinatorics.UniformKServer.ActualEditFinance
 
 namespace OAI
 

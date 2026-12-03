@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ImageLatticeSubgroup
+import Combinatorics.Progressions.Lattices.ImageLatticeSubgroup
 
 namespace OAI
 

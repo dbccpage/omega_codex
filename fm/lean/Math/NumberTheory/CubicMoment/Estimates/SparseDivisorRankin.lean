@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmoothRankinSaving
+import NumberTheory.CubicMoment.Estimates.SmoothRankinSaving
 
 namespace OAI
 

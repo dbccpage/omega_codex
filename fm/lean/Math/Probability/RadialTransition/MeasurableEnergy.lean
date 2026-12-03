@@ -1,4 +1,4 @@
-import probability.radial_transition.MeasurableProducts
+import Probability.RadialTransition.MeasurableProducts
 
 namespace OAI
 

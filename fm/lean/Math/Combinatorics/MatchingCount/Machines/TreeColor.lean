@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeColoredIndex
-import combinatorics.matching_count.machines.TreeInitial
+import Combinatorics.MatchingCount.Machines.TreeColoredIndex
+import Combinatorics.MatchingCount.Machines.TreeInitial
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.LatticeMoments
+import Combinatorics.EuclideanRamsey.LatticeMoments
 
 namespace OAI
 

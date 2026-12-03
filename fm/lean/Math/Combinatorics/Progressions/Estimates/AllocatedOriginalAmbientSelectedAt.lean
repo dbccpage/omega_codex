@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCommonWeightedOriginal
-import combinatorics.progressions.estimates.AllocatedUnitSiteFactors
+import Combinatorics.Progressions.Estimates.AllocatedCommonWeightedOriginal
+import Combinatorics.Progressions.Estimates.AllocatedUnitSiteFactors
 
 namespace OAI
 

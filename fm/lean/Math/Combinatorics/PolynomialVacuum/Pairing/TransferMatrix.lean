@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.pairing.RowKernel
-import combinatorics.polynomial_vacuum.algebra.RowEigenvector
+import Combinatorics.PolynomialVacuum.Pairing.RowKernel
+import Combinatorics.PolynomialVacuum.Algebra.RowEigenvector
 
 namespace OAI
 

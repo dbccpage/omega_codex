@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.Model
-import analysis.biholder_transport.coordinates.CompactEventuallyFiberwise
-import analysis.biholder_transport.calculus.PartialDerivatives
+import Analysis.BiholderTransport.Model
+import Analysis.BiholderTransport.Coordinates.CompactEventuallyFiberwise
+import Analysis.BiholderTransport.Calculus.PartialDerivatives
 
 namespace OAI
 

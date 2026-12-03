@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PrimitiveGeometricGeneration
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveGeometricGeneration
 
 namespace OAI
 

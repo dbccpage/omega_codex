@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTreeFrontier
+import Computability.VPVNP.PairTreeFrontier
 
 /-!
 # Word headroom for every pending vertex

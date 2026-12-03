@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.VariationDifference
-import analysis.lipschitz_hilbert.estimates.MeanOscillation
+import Analysis.LipschitzHilbert.Estimates.VariationDifference
+import Analysis.LipschitzHilbert.Estimates.MeanOscillation
 
 namespace OAI
 

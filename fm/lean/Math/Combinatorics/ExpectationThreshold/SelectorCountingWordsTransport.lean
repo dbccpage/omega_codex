@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.SelectorCountingWords
+import Combinatorics.ExpectationThreshold.SelectorCountingWords
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

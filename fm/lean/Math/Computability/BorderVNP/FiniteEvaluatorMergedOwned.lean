@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorMergedRaw
-import computability.border_vnp.FiniteDiagonalPublicTerms
-import computability.border_vnp.FiniteEvaluatorTaskMatrices
+import Computability.BorderVNP.FiniteEvaluatorMergedRaw
+import Computability.BorderVNP.FiniteDiagonalPublicTerms
+import Computability.BorderVNP.FiniteEvaluatorTaskMatrices
 
 /-! # Independent scalar-report matrices for the real owned host rows -/
 

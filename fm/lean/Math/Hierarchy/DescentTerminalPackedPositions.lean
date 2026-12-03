@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalClippedFields
+import Hierarchy.DescentTerminalClippedFields
 
 namespace OAI
 /-! # Consecutive genuinely occupied vertices across short packed predecessor shelves -/

@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.CompensatedSquareLimit
-import probability.free_ising.ising.ObservationPosteriorTransport
-import probability.free_ising.posterior.TimeL2Continuity
+import Probability.FreeIsing.Estimates.CompensatedSquareLimit
+import Probability.FreeIsing.Ising.ObservationPosteriorTransport
+import Probability.FreeIsing.Posterior.TimeL2Continuity
 
 namespace OAI
 

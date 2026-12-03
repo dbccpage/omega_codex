@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteModuleObstruction
+import Analysis.KadisonKastler.FiniteModuleObstruction
 
 namespace OAI
 

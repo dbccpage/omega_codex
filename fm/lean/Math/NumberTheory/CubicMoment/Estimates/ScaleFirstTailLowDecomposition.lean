@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ScaleFirstTailAggregation
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailAggregation
 
 namespace OAI
 

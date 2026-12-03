@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealCutoffBallIntegrals
+import Geometry.NodalSets.Elliptic.RealCutoffBallIntegrals
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.GlobalSectionMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.CoefficientEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.SpecGlobalSectionIdentities
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.GlobalSectionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.CoefficientEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SpecGlobalSectionIdentities
 
 /-! # Coefficient Recovery -/
 

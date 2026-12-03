@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPreparedBins
-import computability.border_vnp.ShortenFramedPacks
-import computability.border_vnp.ShortenEpochNeighbors
+import Computability.BorderVNP.ShortenPreparedBins
+import Computability.BorderVNP.ShortenFramedPacks
+import Computability.BorderVNP.ShortenEpochNeighbors
 
 /-!
 # Actual catalog labels, moved cable placement and mean coverage

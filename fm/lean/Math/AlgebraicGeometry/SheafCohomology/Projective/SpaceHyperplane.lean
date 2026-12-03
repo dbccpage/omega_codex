@@ -6,7 +6,7 @@ Authors: AINTLIB ModularCurves project
 ForMathlib (OURS, not vendored): upstream candidate.
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.MvPolynomialClosure
+import AlgebraicGeometry.SheafCohomology.Projective.MvPolynomialClosure
 
 /-! # Space Hyperplane -/
 

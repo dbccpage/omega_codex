@@ -1,5 +1,5 @@
-import geometry.rcd.transport.SobolevPlanDerivative
-import geometry.rcd.heat.HeatOffDiagonalL2
+import Geometry.RCD.Transport.SobolevPlanDerivative
+import Geometry.RCD.Heat.HeatOffDiagonalL2
 
 namespace OAI
 

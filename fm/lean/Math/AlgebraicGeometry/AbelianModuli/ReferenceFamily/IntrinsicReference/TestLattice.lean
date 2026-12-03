@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestRationalMarking
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestRationalMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralMaps
 
 /-! # Test Lattice -/
 

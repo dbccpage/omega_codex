@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeConvolutionBounds
-import number_theory.cubic_moment.estimates.PrimePowerConvolution
+import NumberTheory.CubicMoment.Estimates.PrimeConvolutionBounds
+import NumberTheory.CubicMoment.Estimates.PrimePowerConvolution
 
 namespace OAI
 

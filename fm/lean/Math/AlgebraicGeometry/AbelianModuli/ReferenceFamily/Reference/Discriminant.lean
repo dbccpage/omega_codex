@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.Lattice
-import representation_theory.theta.geometric.IntegralDualLattice
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Lattice
+import RepresentationTheory.Theta.Geometric.IntegralDualLattice
 
 /-! # Discriminant -/
 

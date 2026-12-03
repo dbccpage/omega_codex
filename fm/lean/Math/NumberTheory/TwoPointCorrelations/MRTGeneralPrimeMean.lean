@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTGeneralPrimeError
+import NumberTheory.TwoPointCorrelations.MRTGeneralPrimeError
 
 namespace OAI
 

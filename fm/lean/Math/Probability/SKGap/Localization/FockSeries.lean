@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.OrdinaryGraph
-import probability.sk_gap.matrix.LoopPrediction
+import Probability.SKGap.Stability.OrdinaryGraph
+import Probability.SKGap.Matrix.LoopPrediction
 
 namespace OAI
 

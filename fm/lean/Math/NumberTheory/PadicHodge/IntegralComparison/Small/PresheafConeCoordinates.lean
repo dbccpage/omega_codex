@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.small.OrdinaryCechCoefficientUnit
-import number_theory.padic_hodge.integral_comparison.presheaf.OrdinaryOrderedEdge
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeProduct
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Small.OrdinaryCechCoefficientUnit
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrdinaryOrderedEdge
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeProduct
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeNaturality
 
 /-! # Presheaf Cone Coordinates -/
 

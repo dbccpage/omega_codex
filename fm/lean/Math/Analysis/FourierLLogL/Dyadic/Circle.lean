@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.dyadic.Discrete
+import Analysis.FourierLLogL.Dyadic.Discrete
 /-! # Grid distance and elementary counting -/
 
 open Function Set Filter

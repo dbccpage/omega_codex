@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.SelectedChildren
+import Computability.MultitapeWeakETH.SelectedChildren
 
 /-! # Computing addresses in any selected chronological pass -/
 

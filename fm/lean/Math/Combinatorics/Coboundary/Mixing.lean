@@ -1,7 +1,7 @@
-import combinatorics.coboundary.LinkSpectrum
-import combinatorics.coboundary.FatLadders
-import combinatorics.coboundary.Spectral
-import group_theory.congruence.Elementary
+import Combinatorics.Coboundary.LinkSpectrum
+import Combinatorics.Coboundary.FatLadders
+import Combinatorics.Coboundary.Spectral
+import GroupTheory.Congruence.Elementary
 
 namespace OAI
 

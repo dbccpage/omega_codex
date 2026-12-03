@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.fourier.RectangularTorusAtlas
-import analysis.conductivity.geometry.AffineBoxPoincare
-import analysis.conductivity.variational.OverlapPoincare
+import Analysis.Conductivity.Fourier.RectangularTorusAtlas
+import Analysis.Conductivity.Geometry.AffineBoxPoincare
+import Analysis.Conductivity.Variational.OverlapPoincare
 
 namespace OAI
 

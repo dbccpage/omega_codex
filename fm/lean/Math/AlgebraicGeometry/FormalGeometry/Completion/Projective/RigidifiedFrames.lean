@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameMonomorphism
-import algebraic_geometry.formal_geometry.completion.projective.LineBundleTrivialization
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameMonomorphism
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.LineBundleTrivialization
 
 /-! # Rigidified Frames -/
 

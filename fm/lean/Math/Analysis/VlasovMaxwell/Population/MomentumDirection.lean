@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.ActualCutoffCoordinates
+import Analysis.VlasovMaxwell.Geometry.ActualCutoffCoordinates
 
 namespace OAI
 

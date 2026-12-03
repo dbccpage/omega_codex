@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CappedDensityPairing
-import analysis.riesz_rectifiability.limits.ScalarRieszDensityLimit
+import Analysis.RieszRectifiability.Kernel.CappedDensityPairing
+import Analysis.RieszRectifiability.Limits.ScalarRieszDensityLimit
 
 namespace OAI
 

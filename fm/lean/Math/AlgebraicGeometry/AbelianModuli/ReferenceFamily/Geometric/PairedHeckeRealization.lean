@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.HeckeEtale
-import algebraic_geometry.abelian_moduli.reference_family.geometric.PairedKernelModule
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELPolarization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HeckeEtale
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.PairedKernelModule
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELPolarization
 
 /-! # Paired Hecke Realization -/
 

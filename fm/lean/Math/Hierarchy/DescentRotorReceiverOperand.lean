@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorCandidateIssue
-import hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentRotorCandidateIssue
+import Hierarchy.DescentClosedRosterCoverage
 
 namespace OAI
 /-! # A native rotor pointer is an authentic local receiver record ordinal -/

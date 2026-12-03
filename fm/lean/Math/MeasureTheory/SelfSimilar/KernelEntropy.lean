@@ -1,4 +1,4 @@
-import measure_theory.self_similar.WordAverage
+import MeasureTheory.SelfSimilar.WordAverage
 
 namespace OAI
 

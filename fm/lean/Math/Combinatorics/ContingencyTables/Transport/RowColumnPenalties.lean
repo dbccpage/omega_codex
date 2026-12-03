@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.NestedPenaltyApplication
-import combinatorics.contingency_tables.Model
+import Combinatorics.ContingencyTables.Transport.NestedPenaltyApplication
+import Combinatorics.ContingencyTables.Model
 
 namespace OAI
 

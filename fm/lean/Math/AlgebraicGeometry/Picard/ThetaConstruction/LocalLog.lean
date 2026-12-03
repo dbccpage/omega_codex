@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.Connection
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import AlgebraicGeometry.Picard.ThetaConstruction.Connection
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 
 /-! # Local Log -/

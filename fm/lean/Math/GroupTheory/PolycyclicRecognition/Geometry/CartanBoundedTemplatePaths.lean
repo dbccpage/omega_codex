@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanTemplateCoding
-import group_theory.polycyclic_recognition.algebra.BoundedInverseCoding
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTemplateCoding
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedInverseCoding
 
 namespace OAI
 

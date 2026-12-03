@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.GlobalTupleLaw
-import combinatorics.balanced_ryser.probability.RootConditioning
+import Combinatorics.BalancedRyser.Probability.GlobalTupleLaw
+import Combinatorics.BalancedRyser.Probability.RootConditioning
 
 namespace OAI
 

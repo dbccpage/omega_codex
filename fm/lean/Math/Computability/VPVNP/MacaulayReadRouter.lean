@@ -1,7 +1,7 @@
-import computability.vpvnp.MacaulayReadPorts
-import computability.vpvnp.RankQueryGramReadSpace
-import computability.vpvnp.RankQueryTagSpace
-import computability.vpvnp.RegisterTable
+import Computability.VPVNP.MacaulayReadPorts
+import Computability.VPVNP.RankQueryGramReadSpace
+import Computability.VPVNP.RankQueryTagSpace
+import Computability.VPVNP.RegisterTable
 
 /-! # Calling the three physical Macaulay entry routines
 

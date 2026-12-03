@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale_line.NormalDerivation
-import algebraic_geometry.resolution.blowups.retracted.BlowupFiber
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.NormalDerivation
+import AlgebraicGeometry.Resolution.Blowups.Retracted.BlowupFiber
 
 /-! # Retraction Step -/
 

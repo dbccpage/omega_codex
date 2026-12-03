@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.AtomicGapScale
+import Analysis.CoulombRadii.FieldAnalysis.AtomicGapScale
 
 namespace OAI
 

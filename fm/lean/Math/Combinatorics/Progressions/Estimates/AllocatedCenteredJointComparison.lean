@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedCenteredJointStatement
+import Combinatorics.Progressions.Estimates.AllocatedCenteredJointStatement
 
 namespace OAI
 

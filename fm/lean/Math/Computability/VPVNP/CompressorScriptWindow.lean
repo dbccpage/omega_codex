@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSourceOnline
+import Computability.VPVNP.CompressorSourceOnline
 
 /-!
 # Embedding a contiguous native substep in the fixed block program

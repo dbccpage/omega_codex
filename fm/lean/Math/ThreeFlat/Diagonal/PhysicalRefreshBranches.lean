@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshImage
-import three_flat.diagonal.RefreshChoiceImage
+import ThreeFlat.Diagonal.PhysicalRefreshImage
+import ThreeFlat.Diagonal.RefreshChoiceImage
 
 namespace OAI
 /-! # Numeric table choices of the physical refresh transition -/

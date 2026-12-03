@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.EigenbasisMatrixSpectral
-import number_theory.arithmetic_groups.lattices.NormalizedTraceSpectrum
-import number_theory.arithmetic_groups.lattices.SpectralGaloisDescent
-import number_theory.arithmetic_groups.lattices.SemisimpleScalingElement
+import NumberTheory.ArithmeticGroups.Lattices.EigenbasisMatrixSpectral
+import NumberTheory.ArithmeticGroups.Lattices.NormalizedTraceSpectrum
+import NumberTheory.ArithmeticGroups.Lattices.SpectralGaloisDescent
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleScalingElement
 
 /-! # Rational Spectral Scaling -/
 

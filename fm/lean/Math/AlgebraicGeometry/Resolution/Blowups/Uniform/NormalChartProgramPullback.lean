@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.uniform.CoefficientProgramPullback
-import algebraic_geometry.resolution.blowups.pointed.ModeledNormalChartPullback
-import algebraic_geometry.resolution.blowups.global.HomogenizationEtalePullback
-import algebraic_geometry.resolution.blowups.IntrinsicCarrierRestriction
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CoefficientProgramPullback
+import AlgebraicGeometry.Resolution.Blowups.Pointed.ModeledNormalChartPullback
+import AlgebraicGeometry.Resolution.Blowups.Global.HomogenizationEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.IntrinsicCarrierRestriction
 
 /-! # Normal Chart Program Pullback -/
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.CompactPhaseDiskTopology
-import geometry.surface_immersion.atlas.PhaseBoundaryCurve
-import geometry.surface_immersion.atlas.PreferredNormalPhasePullback
+import Geometry.SurfaceImmersion.Atlas.CompactPhaseDiskTopology
+import Geometry.SurfaceImmersion.Atlas.PhaseBoundaryCurve
+import Geometry.SurfaceImmersion.Atlas.PreferredNormalPhasePullback
 
 namespace OAI
 

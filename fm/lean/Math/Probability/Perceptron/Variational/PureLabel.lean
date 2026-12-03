@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.pressure.EnrichedPatternMean
-import probability.perceptron.sphere.GaussianAffineCoordinate
+import Probability.Perceptron.Pressure.EnrichedPatternMean
+import Probability.Perceptron.Sphere.GaussianAffineCoordinate
 
 namespace OAI
 

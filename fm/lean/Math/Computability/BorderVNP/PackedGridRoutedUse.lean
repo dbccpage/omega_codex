@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridSelectedRead
-import computability.border_vnp.PackedGridRoutedFactors
+import Computability.BorderVNP.PackedGridSelectedRead
+import Computability.BorderVNP.PackedGridRoutedFactors
 
 /-! # Following a successful original unary report through equality subdivision -/
 

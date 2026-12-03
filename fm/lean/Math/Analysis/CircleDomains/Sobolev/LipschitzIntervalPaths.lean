@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LipschitzArclengthBounds
+import Analysis.CircleDomains.Sobolev.LipschitzArclengthBounds
 import Mathlib.Analysis.Normed.Affine.AddTorsor
 
 namespace OAI

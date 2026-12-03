@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.base.ProperAffineCover
+import AlgebraicGeometry.Crystalline.Cohomology.Base.ProperAffineCover
 
 /-! # Affine Geometric Refinement -/
 

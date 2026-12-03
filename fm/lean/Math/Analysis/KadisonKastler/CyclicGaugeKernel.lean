@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularCyclicGroup
-import analysis.kadison_kastler.CharacterContinuity
-import analysis.kadison_kastler.L2KernelSwap
+import Analysis.KadisonKastler.ModularCyclicGroup
+import Analysis.KadisonKastler.CharacterContinuity
+import Analysis.KadisonKastler.L2KernelSwap
 
 namespace OAI
 

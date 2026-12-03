@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ConnectedComponentSections
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientSheaf
+import NumberTheory.PadicHodge.IntegralComparison.ConnectedComponentSections
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientSheaf
 
 /-! # Sections -/
 

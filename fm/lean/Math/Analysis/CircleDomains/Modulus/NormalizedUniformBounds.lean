@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ExteriorSeparation
-import analysis.circle_domains.selection.ScaledExteriorBounds
+import Analysis.CircleDomains.Topology.ExteriorSeparation
+import Analysis.CircleDomains.Selection.ScaledExteriorBounds
 
 namespace OAI
 

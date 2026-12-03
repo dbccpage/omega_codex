@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalRealComponents
-import analysis.riesz_rectifiability.foundations.BoundedDensityWeights
-import analysis.riesz_rectifiability.flatness.BoundedAffineConstant
-import analysis.riesz_rectifiability.rigidity.AffineHeightRigidity
-import analysis.riesz_rectifiability.rigidity.FractionalHeightPairingContinuity
+import Analysis.RieszRectifiability.Rigidity.FractionalRealComponents
+import Analysis.RieszRectifiability.Foundations.BoundedDensityWeights
+import Analysis.RieszRectifiability.Flatness.BoundedAffineConstant
+import Analysis.RieszRectifiability.Rigidity.AffineHeightRigidity
+import Analysis.RieszRectifiability.Rigidity.FractionalHeightPairingContinuity
 
 namespace OAI
 

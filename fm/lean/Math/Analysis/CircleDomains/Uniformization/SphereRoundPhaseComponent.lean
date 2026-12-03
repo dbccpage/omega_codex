@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RoundPhaseComponent
-import analysis.circle_domains.topology.EmbeddingComponent
+import Analysis.CircleDomains.Topology.RoundPhaseComponent
+import Analysis.CircleDomains.Topology.EmbeddingComponent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstMarkedZeroSource
-import number_theory.dirichlet_l.descent.ReopenedPhysicalEnergy
+import NumberTheory.DirichletL.Descent.FirstMarkedZeroSource
+import NumberTheory.DirichletL.Descent.ReopenedPhysicalEnergy
 
 namespace OAI
 

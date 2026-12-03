@@ -1,5 +1,5 @@
 import Mathlib.Tactic
-import combinatorics.progressions.dynamics.LayerRemovalBudgets
+import Combinatorics.Progressions.Dynamics.LayerRemovalBudgets
 
 namespace OAI
 

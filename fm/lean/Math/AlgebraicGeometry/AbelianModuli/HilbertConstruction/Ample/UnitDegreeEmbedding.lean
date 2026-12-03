@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.TensorEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.GlobalGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.TensorEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.GlobalGeneration
 
 /-! # Unit Degree Embedding -/
 

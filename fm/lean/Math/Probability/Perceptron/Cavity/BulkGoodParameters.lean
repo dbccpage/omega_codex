@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkReplicaStein
-import probability.perceptron.variational.DiagonalDeviation
+import Probability.Perceptron.Cavity.BulkReplicaStein
+import Probability.Perceptron.Variational.DiagonalDeviation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Subgroups
-import algebraic_geometry.abelian_scheme.central_action.Scalar
+import AlgebraicGeometry.AbelianScheme.TateComparison.Subgroups
+import AlgebraicGeometry.AbelianScheme.CentralAction.Scalar
 
 /-! # Kernels -/
 

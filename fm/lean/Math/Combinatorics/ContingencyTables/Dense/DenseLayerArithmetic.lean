@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseMixing
+import Combinatorics.ContingencyTables.Dense.DenseMixing
 import Mathlib.Algebra.Order.Field.GeomSum
 
 namespace OAI

@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.cohomology.singular.ManifoldSmoothPresheaf
-import algebraic_topology.cohomology.singular.IncreasingCochains
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothPresheaf
+import AlgebraicTopology.Cohomology.Singular.IncreasingCochains
 
 /-! # Manifold Smooth Open Reflection -/
 

@@ -1,4 +1,4 @@
-import analysis.quasitrace.Basic
+import Analysis.Quasitrace.Basic
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 import Mathlib.Data.Matrix.Basis
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleTensorTotal
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTensorTotal
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 namespace OAI

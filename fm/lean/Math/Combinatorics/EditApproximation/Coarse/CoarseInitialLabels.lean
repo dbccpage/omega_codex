@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseLabelWork
-import combinatorics.edit_approximation.coarse.CoarseInitialWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseLabelWork
+import Combinatorics.EditApproximation.Coarse.CoarseInitialWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

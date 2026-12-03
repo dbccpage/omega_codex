@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper.ProperIntersectionClass
-import algebraic_geometry.cycle_class.thom.PrincipalDescent
+import AlgebraicGeometry.CycleClass.Thom.Proper.ProperIntersectionClass
+import AlgebraicGeometry.CycleClass.Thom.PrincipalDescent
 
 /-! # Core -/
 

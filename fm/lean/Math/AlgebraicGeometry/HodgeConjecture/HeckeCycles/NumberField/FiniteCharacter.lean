@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.StrongApproximation
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import RepresentationTheory.Weil.AdelicSplitting.StrongApproximation
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Finite Character -/
 

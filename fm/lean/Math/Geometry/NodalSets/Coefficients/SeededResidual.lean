@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.OperatorAddition
-import geometry.nodal_sets.waves.FiniteWaveSupport
+import Geometry.NodalSets.Elliptic.OperatorAddition
+import Geometry.NodalSets.Waves.FiniteWaveSupport
 
 namespace OAI
 

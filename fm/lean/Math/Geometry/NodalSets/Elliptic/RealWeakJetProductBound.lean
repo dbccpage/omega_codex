@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.RealFintypeCoefficientBound
-import geometry.nodal_sets.elliptic.RealWeakJetProducts
+import Geometry.NodalSets.Coefficients.RealFintypeCoefficientBound
+import Geometry.NodalSets.Elliptic.RealWeakJetProducts
 
 namespace OAI
 

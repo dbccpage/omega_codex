@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.StreamTransport
-import combinatorics.sharp_ramsey.marking.HighRankExperiment
-import combinatorics.sharp_ramsey.marking.HighRankClass
+import Combinatorics.SharpRamsey.Exposure.StreamTransport
+import Combinatorics.SharpRamsey.Marking.HighRankExperiment
+import Combinatorics.SharpRamsey.Marking.HighRankClass
 
 namespace OAI
 

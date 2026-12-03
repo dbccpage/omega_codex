@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ModuleSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleSections
 
 /-! # Module Scalar -/
 

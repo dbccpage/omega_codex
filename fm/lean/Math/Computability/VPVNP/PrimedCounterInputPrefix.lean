@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterInputPrefixCall
-import computability.vpvnp.PrimedCounterPostHistory
-import computability.vpvnp.PrimedCounterLength
+import Computability.VPVNP.PrimedCounterInputPrefixCall
+import Computability.VPVNP.PrimedCounterPostHistory
+import Computability.VPVNP.PrimedCounterLength
 
 /-!
 # The input prefix in the complete coefficient counter

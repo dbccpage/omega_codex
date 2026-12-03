@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import number_theory.ostmann.construction.HistorySmoothFactor
+import NumberTheory.Ostmann.Construction.HistorySmoothFactor
 
 namespace OAI
 

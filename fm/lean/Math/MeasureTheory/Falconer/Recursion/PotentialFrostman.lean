@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PotentialScale
+import MeasureTheory.Falconer.Recursion.PotentialScale
 
 namespace OAI
 

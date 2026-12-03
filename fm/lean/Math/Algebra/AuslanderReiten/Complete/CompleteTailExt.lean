@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.complete.CompleteTailFunctor
-import algebra.auslander_reiten.hom_complex.FullHomAugmentedExt
-import algebra.auslander_reiten.homology.NatComparisonFunctor
+import Algebra.AuslanderReiten.Complete.CompleteTailFunctor
+import Algebra.AuslanderReiten.HomComplex.FullHomAugmentedExt
+import Algebra.AuslanderReiten.Homology.NatComparisonFunctor
 
 namespace OAI
 

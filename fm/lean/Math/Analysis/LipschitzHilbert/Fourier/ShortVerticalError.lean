@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.ShortVerticalDifferenceL1
-import analysis.lipschitz_hilbert.estimates.ShortTimeAverageL1
+import Analysis.LipschitzHilbert.Fourier.ShortVerticalDifferenceL1
+import Analysis.LipschitzHilbert.Estimates.ShortTimeAverageL1
 
 namespace OAI
 

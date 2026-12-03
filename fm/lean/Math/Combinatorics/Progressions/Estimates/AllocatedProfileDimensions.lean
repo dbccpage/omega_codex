@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PhysicalJetCoverCancellation
-import combinatorics.progressions.linear.KernelScalarEnvelope
+import Combinatorics.Progressions.Estimates.PhysicalJetCoverCancellation
+import Combinatorics.Progressions.Linear.KernelScalarEnvelope
 
 namespace OAI
 

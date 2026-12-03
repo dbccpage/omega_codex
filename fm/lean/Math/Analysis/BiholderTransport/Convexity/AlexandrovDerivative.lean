@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.SubgradientDifferential
-import analysis.biholder_transport.coordinates.Taylor
+import Analysis.BiholderTransport.Contact.SubgradientDifferential
+import Analysis.BiholderTransport.Coordinates.Taylor
 
 namespace OAI
 

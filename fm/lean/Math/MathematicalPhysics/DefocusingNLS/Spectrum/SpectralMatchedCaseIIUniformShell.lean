@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCaseIIUniformComparisons
-import mathematical_physics.defocusing_nls.spectrum.SpectralNaturalRadius
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedUniformShellLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCaseIIUniformComparisons
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNaturalRadius
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedUniformShellLimit
 
 namespace OAI
 

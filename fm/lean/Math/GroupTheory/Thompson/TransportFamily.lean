@@ -1,5 +1,5 @@
-import group_theory.thompson.GlobalColors
-import group_theory.thompson.AffineTransport
+import GroupTheory.Thompson.GlobalColors
+import GroupTheory.Thompson.AffineTransport
 import Mathlib.Data.Finset.Union
 
 namespace OAI

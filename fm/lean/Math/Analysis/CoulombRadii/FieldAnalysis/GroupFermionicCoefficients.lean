@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.Translate
+import Analysis.CoulombRadii.FormDomain.Translate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryMaterialRaw
-import hierarchy.DescentOrdinaryParentShelf
+import Hierarchy.DescentOrdinaryMaterialRaw
+import Hierarchy.DescentOrdinaryParentShelf
 
 namespace OAI
 /-! The actual original rack/seat is the address used by the normalized parent roster on both receiving faces. -/

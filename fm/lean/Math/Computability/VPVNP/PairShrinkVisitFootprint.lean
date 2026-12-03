@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkNodeStageCost
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PairShrinkNodeStageCost
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Read-only support of a complete shrinking vertex visit

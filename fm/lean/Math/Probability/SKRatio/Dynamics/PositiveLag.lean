@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.dynamics.Propagation
+import Probability.SKRatio.Dynamics.Propagation
 
 namespace OAI
 

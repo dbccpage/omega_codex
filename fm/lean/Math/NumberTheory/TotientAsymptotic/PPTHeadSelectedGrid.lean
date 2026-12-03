@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTSelectedGrid
-import number_theory.totient_asymptotic.PPTHeadResidualFamily
+import NumberTheory.TotientAsymptotic.PPTSelectedGrid
+import NumberTheory.TotientAsymptotic.PPTHeadResidualFamily
 
 namespace OAI
 

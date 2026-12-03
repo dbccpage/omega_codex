@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteCalibratedPreparation
-import computability.border_vnp.CubeRouteExteriorOwners
-import computability.border_vnp.CubeRoutePackedDemands
+import Computability.BorderVNP.CubeRouteCalibratedPreparation
+import Computability.BorderVNP.CubeRouteExteriorOwners
+import Computability.BorderVNP.CubeRoutePackedDemands
 
 /-! # Equality of the actual ordered tables and physical wire layouts across exteriors -/
 

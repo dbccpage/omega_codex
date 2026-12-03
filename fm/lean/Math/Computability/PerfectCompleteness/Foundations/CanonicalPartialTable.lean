@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.LocalCompletionFamily
-import computability.perfect_completeness.foundations.CanonicalCoarseningErasure
+import Computability.PerfectCompleteness.Construction.LocalCompletionFamily
+import Computability.PerfectCompleteness.Foundations.CanonicalCoarseningErasure
 
 namespace OAI
 

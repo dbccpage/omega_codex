@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ResolutionDiagram
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicResolutionDiagram
-import number_theory.padic_hodge.geometric_comparison.module.SheafCoproducts
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ResolutionDiagram
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicResolutionDiagram
+import NumberTheory.PadicHodge.GeometricComparison.Module.SheafCoproducts
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalLevelMap
 
 /-! # Cech Diagram -/
 

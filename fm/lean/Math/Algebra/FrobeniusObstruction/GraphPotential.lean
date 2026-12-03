@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.MovingCharts
+import Algebra.FrobeniusObstruction.MovingCharts
 
 namespace OAI
 

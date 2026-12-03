@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelPass
-import computability.near_square_root.KernelNormalization
-import computability.near_square_root.SynchronizedLayerTensor
+import Computability.NearSquareRoot.KernelPass
+import Computability.NearSquareRoot.KernelNormalization
+import Computability.NearSquareRoot.SynchronizedLayerTensor
 
 /-! # Exact normalized transforms and slot reindexings in stream plans
 

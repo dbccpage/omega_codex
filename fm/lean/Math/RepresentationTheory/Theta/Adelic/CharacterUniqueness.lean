@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CharacterProduct
-import representation_theory.weil.adelic_splitting.StrongApproximation
+import RepresentationTheory.Weil.AdelicSplitting.CharacterProduct
+import RepresentationTheory.Weil.AdelicSplitting.StrongApproximation
 
 /-! # Character Uniqueness -/
 

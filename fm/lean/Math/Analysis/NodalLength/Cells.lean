@@ -1,4 +1,4 @@
-import analysis.nodal_length.Lattice
+import Analysis.NodalLength.Lattice
 
 namespace OAI
 

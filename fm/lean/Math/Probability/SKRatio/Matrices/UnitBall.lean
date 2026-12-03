@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_ratio.matrices.GaussianQuadraticSupComparison
-import probability.sk_ratio.matrices.GaussianAffineGaussianSup
-import probability.sk_ratio.matrices.DiagonalSqrt
-import probability.sk_ratio.matrices.GaussianQuadratic
+import Probability.SKRatio.Matrices.GaussianQuadraticSupComparison
+import Probability.SKRatio.Matrices.GaussianAffineGaussianSup
+import Probability.SKRatio.Matrices.DiagonalSqrt
+import Probability.SKRatio.Matrices.GaussianQuadratic
 
 namespace OAI
 

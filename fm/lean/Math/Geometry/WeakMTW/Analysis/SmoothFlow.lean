@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.analysis.IntegralEquation
+import Geometry.WeakMTW.Analysis.IntegralEquation
 
 namespace OAI
 

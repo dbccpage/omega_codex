@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialPressurePrimitive
-import mathematical_physics.defocusing_nls.profile.RadialPlateauPotential
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressurePrimitive
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPlateauPotential
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.PhysicalRestart
+import Optimization.LinearProgramming.Recovery.PhysicalRestart
 
 /-! The marked-subspace kernel, including its real scalar sign guard. The price
 learner and compressor ROMs are fixed before the row matrices; only the correctness

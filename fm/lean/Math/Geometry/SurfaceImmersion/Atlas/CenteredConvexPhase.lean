@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SpatialPhaseBasis
+import Geometry.SurfaceImmersion.Atlas.SpatialPhaseBasis
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRefreshSelectorInput
-import computability.vpvnp.CompressorRefreshCoreHeader
-import computability.vpvnp.CompressorBlockIndex
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorTermWorkerDispatch
+import Computability.VPVNP.CompressorRefreshSelectorInput
+import Computability.VPVNP.CompressorRefreshCoreHeader
+import Computability.VPVNP.CompressorBlockIndex
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorTermWorkerDispatch
 
 /-! # The physical selector packet at the degree-refresh cut
 

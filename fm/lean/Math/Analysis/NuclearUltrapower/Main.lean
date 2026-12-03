@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.Obstruction
-import analysis.nuclear_ultrapower.CuntzNuclearity
+import Analysis.NuclearUltrapower.Obstruction
+import Analysis.NuclearUltrapower.CuntzNuclearity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.ArrivalKernelGeometry
+import NumberTheory.Jacobsthal.Probability.ArrivalKernelGeometry
 
 namespace OAI
 

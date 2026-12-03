@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Prod
-import combinatorics.progressions.estimates.NestedProgressionReindex
-import combinatorics.progressions.geometry.SampledCommonBox
+import Combinatorics.Progressions.Estimates.NestedProgressionReindex
+import Combinatorics.Progressions.Geometry.SampledCommonBox
 
 namespace OAI
 

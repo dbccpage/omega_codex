@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.coordinate.LaurentAmbient
-import algebraic_geometry.comparison.betti.laurent.SectorTo
+import AlgebraicGeometry.Comparison.Betti.Coordinate.LaurentAmbient
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectorTo
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
 
 /-! # Laurent Sectors -/

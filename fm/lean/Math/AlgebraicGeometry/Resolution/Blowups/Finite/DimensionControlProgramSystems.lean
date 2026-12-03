@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.DimensionControlProgramSystem
-import algebraic_geometry.resolution.blowups.surface.ControlProgramSystem
+import AlgebraicGeometry.Resolution.Blowups.DimensionControlProgramSystem
+import AlgebraicGeometry.Resolution.Blowups.Surface.ControlProgramSystem
 
 /-! # Dimension Control Program Systems -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.TensorFlatteningPoint
+import Computability.VPVNP.TensorFlatteningPoint
 
 /-!
 # Identity wires across a flattening cut

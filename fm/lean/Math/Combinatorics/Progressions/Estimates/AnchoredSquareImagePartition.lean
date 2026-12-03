@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.SquareImagePathRecovery
+import Combinatorics.Progressions.Dynamics.SquareImagePathRecovery
 
 namespace OAI
 

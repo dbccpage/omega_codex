@@ -1,5 +1,5 @@
-import computability.vpvnp.SharpPowerObstruction
-import computability.vpvnp.TensorPowerLayout
+import Computability.VPVNP.SharpPowerObstruction
+import Computability.VPVNP.TensorPowerLayout
 
 /-!
 # Cube-witness comparison at the original circuit exponent

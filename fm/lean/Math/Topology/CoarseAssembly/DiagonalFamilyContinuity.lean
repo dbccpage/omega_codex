@@ -1,4 +1,4 @@
-import topology.coarse_assembly.DiagonalSpatialFamily
+import Topology.CoarseAssembly.DiagonalSpatialFamily
 
 namespace OAI
 

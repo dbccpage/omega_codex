@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOrdinalSource
-import hierarchy.DescentDatedIssuedOperands
+import Hierarchy.DescentResetOrdinalSource
+import Hierarchy.DescentDatedIssuedOperands
 
 namespace OAI
 /-! Only a fetched, nonzero contribution to an existing positive field needs a sum bound. -/

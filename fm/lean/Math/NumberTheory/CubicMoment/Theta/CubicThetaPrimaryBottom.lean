@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaExtendedAutomorphy
-import number_theory.cubic_moment.theta.CubicThetaShiftedInvertedRows
+import NumberTheory.CubicMoment.Theta.CubicThetaExtendedAutomorphy
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedInvertedRows
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPhysicalClaimFinish
-import computability.border_vnp.DiagonalReturnedFinishWindow
-import computability.border_vnp.DiagonalTallyGadgetOperands
-import computability.border_vnp.DiagonalTallySignedHeaderRoom
+import Computability.BorderVNP.DiagonalPhysicalClaimFinish
+import Computability.BorderVNP.DiagonalReturnedFinishWindow
+import Computability.BorderVNP.DiagonalTallyGadgetOperands
+import Computability.BorderVNP.DiagonalTallySignedHeaderRoom
 
 /-! # A returning team's signed finish from its own received packet and reports -/
 

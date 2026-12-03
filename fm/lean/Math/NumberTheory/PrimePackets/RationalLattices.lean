@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.ProjectivePeriods
+import NumberTheory.PrimePackets.ProjectivePeriods
 
 namespace OAI
 

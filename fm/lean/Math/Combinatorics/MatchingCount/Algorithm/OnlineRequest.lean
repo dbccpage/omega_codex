@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OnlineStage
-import combinatorics.matching_count.algorithm.OnlineScheduleNat
+import Combinatorics.MatchingCount.Algorithm.OnlineStage
+import Combinatorics.MatchingCount.Algorithm.OnlineScheduleNat
 
 namespace OAI
 

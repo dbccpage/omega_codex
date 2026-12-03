@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.ManifoldSmooth
-import algebraic_topology.de_rham.comparison.ManifoldCubeIntegration
-import algebraic_topology.de_rham.comparison.CubeNeighborhoodExtension
-import algebraic_topology.de_rham.comparison.DuffyCoordinates
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmooth
+import AlgebraicTopology.DeRham.Comparison.ManifoldCubeIntegration
+import AlgebraicTopology.DeRham.Comparison.CubeNeighborhoodExtension
+import AlgebraicTopology.DeRham.Comparison.DuffyCoordinates
 
 /-! # Manifold Simplex Cube -/
 

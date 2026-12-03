@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SobolevRangeBound
-import analysis.circle_domains.topology.BoundedCompactCutoff
+import Analysis.CircleDomains.Sobolev.SobolevRangeBound
+import Analysis.CircleDomains.Topology.BoundedCompactCutoff
 
 namespace OAI
 

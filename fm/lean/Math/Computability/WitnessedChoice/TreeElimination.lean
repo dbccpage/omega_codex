@@ -1,4 +1,4 @@
-import computability.witnessed_choice.GuardedProgram
+import Computability.WitnessedChoice.GuardedProgram
 
 namespace OAI
 

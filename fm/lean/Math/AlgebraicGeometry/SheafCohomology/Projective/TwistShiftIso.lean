@@ -4,10 +4,10 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.TensorPowerCancellation
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleEvaluation
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleCancellationPairing
+import AlgebraicGeometry.SheafCohomology.Projective.TensorPowerCancellation
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleCancellationPairing
 
 /-! # Twist Shift Iso -/
 

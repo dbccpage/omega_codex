@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyOperandArray
+import Computability.BorderVNP.DiagonalTallyOperandArray
 
 /-! # Native descriptor and bit-reference expressions for compact cell reports -/
 

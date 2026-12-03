@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.simplicial.FineCrossMap
-import geometry.borsuk.simplicial.BoolCubeConstant
-import geometry.borsuk.simplicial.ContigSimplexBoundary
+import Geometry.Borsuk.Simplicial.FineCrossMap
+import Geometry.Borsuk.Simplicial.BoolCubeConstant
+import Geometry.Borsuk.Simplicial.ContigSimplexBoundary
 
 namespace OAI
 

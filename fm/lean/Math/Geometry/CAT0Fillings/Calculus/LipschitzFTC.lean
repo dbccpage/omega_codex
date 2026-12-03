@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.AffineCalculus
-import geometry.cat0_fillings.calculus.Smoothing
+import Geometry.CAT0Fillings.Currents.AffineCalculus
+import Geometry.CAT0Fillings.Calculus.Smoothing
 
 namespace OAI
 

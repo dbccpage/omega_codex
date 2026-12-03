@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPins
-import computability.border_vnp.RoutingISARuns
+import Computability.BorderVNP.TransmissionPins
+import Computability.BorderVNP.RoutingISARuns
 
 /-! # Signs of the physical pin-handling branches -/
 

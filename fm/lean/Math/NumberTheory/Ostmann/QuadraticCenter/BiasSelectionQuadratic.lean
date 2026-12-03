@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.LegendreSymbol.JacobiSymbol
-import number_theory.ostmann.characters.QuadraticClassification
-import number_theory.ostmann.preliminaries.WindowTestStability
+import NumberTheory.Ostmann.Characters.QuadraticClassification
+import NumberTheory.Ostmann.Preliminaries.WindowTestStability
 
 namespace OAI
 

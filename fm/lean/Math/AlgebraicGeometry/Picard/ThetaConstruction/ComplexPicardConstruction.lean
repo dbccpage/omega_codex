@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.ComplexBijection
-import algebraic_geometry.picard.theta_construction.DualInjectivity
-import representation_theory.theta.geometric.ArbitraryTestPicardInjectivity
-import representation_theory.theta.geometric.ParameterizedHomogeneousPicard
+import AlgebraicGeometry.Picard.ThetaConstruction.ComplexBijection
+import AlgebraicGeometry.Picard.ThetaConstruction.DualInjectivity
+import RepresentationTheory.Theta.Geometric.ArbitraryTestPicardInjectivity
+import RepresentationTheory.Theta.Geometric.ParameterizedHomogeneousPicard
 
 /-! # Complex Picard Construction -/
 

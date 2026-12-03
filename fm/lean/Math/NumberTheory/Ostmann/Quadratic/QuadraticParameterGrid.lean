@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Prod
-import number_theory.ostmann.quadratic_center.FiniteQuadraticScale
+import NumberTheory.Ostmann.QuadraticCenter.FiniteQuadraticScale
 
 namespace OAI
 

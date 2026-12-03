@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.reduction.CompletionEnumeration
-import combinatorics.k_median.reduction.DeletionEndpoint
-import combinatorics.k_median.reduction.RationalDeletion
+import Combinatorics.KMedian.Reduction.CompletionEnumeration
+import Combinatorics.KMedian.Reduction.DeletionEndpoint
+import Combinatorics.KMedian.Reduction.RationalDeletion
 
 namespace OAI
 

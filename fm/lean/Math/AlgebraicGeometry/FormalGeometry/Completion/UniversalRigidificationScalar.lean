@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameScalar
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameScalar
 
 /-! # Universal Rigidification Scalar -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListAccuracy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListAccuracy
 
 namespace OAI
 

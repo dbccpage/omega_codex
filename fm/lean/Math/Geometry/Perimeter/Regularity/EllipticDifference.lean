@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticLinearStep
-import geometry.perimeter.regularity.EllipticSecant
+import Geometry.Perimeter.Regularity.EllipticLinearStep
+import Geometry.Perimeter.Regularity.EllipticSecant
 
 namespace OAI
 

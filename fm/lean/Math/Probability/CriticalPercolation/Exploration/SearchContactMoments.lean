@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.CutEdges
-import probability.critical_percolation.product_measure.ForceClosed
+import Probability.CriticalPercolation.GraphGeometry.CutEdges
+import Probability.CriticalPercolation.ProductMeasure.ForceClosed
 
 namespace OAI
 

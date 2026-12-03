@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityStrictCascadeLimit
+import Probability.InvariantIsing.Cavity.CavityStrictCascadeLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.SmoothCoordinates
-import algebraic_geometry.divisor_class.chern.SmoothRepresentativeSupport
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.SmoothCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.SmoothRepresentativeSupport
 
 /-! # Schwartz Coordinates -/
 

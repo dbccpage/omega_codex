@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MinimalCyclicExpectation
+import Analysis.KadisonKastler.MinimalCyclicExpectation
 
 namespace OAI
 

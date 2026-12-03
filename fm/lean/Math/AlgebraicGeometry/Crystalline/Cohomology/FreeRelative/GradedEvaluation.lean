@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.free_relative.PowerWords
-import algebraic_geometry.crystalline.cohomology.pd.FormsTensor
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.PowerWords
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormsTensor
 
 /-! # Graded Evaluation -/
 

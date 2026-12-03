@@ -1,4 +1,4 @@
-import probability.matroid_prophet.BatchReveal
+import Probability.MatroidProphet.BatchReveal
 
 namespace OAI
 

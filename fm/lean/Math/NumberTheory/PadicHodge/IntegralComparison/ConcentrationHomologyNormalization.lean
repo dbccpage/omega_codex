@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.CohomologyConcentrationSingle
+import NumberTheory.PadicHodge.IntegralComparison.CohomologyConcentrationSingle
 
 /-! # Concentration Homology Normalization -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.KMSAnalyticSmallInvariant
+import Computability.MaxCut.Games.KMSAnalyticSmallInvariant
 
 namespace OAI
 

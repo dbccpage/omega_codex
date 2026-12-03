@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.ZeroStar
+import Analysis.TriangularHilbert.ZeroStar
 
 namespace OAI
 

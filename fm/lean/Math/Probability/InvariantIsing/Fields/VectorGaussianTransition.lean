@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedFieldFactorization
-import probability.invariant_ising.core.TiltedRelativeEntropy
+import Probability.InvariantIsing.Magnetic.RestrictedFieldFactorization
+import Probability.InvariantIsing.Core.TiltedRelativeEntropy
 
 namespace OAI
 

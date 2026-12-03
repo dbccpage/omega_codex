@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SelectedRealSmallness
-import analysis.circle_domains.modulus.RealAnchoredBarriers
+import Analysis.CircleDomains.Selection.SelectedRealSmallness
+import Analysis.CircleDomains.Modulus.RealAnchoredBarriers
 
 namespace OAI
 

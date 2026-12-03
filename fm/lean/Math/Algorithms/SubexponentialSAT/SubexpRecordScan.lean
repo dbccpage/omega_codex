@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.StructuredCalls
-import algorithms.subexponential_sat.ParserProgram
-import algorithms.subexponential_sat.ExecCNFRecords
-import algorithms.subexponential_sat.StackRoutines
-import algorithms.subexponential_sat.ExecClauseCost
-import algorithms.subexponential_sat.SubexpSymbolicCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.StructuredCalls
+import Algorithms.SubexponentialSAT.ParserProgram
+import Algorithms.SubexponentialSAT.ExecCNFRecords
+import Algorithms.SubexponentialSAT.StackRoutines
+import Algorithms.SubexponentialSAT.ExecClauseCost
+import Algorithms.SubexponentialSAT.SubexpSymbolicCost
 
 namespace OAI.Algorithms
 

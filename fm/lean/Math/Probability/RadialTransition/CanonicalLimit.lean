@@ -1,4 +1,4 @@
-import probability.radial_transition.ThermodynamicLimit
+import Probability.RadialTransition.ThermodynamicLimit
 
 namespace OAI
 

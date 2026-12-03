@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.KeyEdits
-import combinatorics.uniform_k_server.TierRetirement
-import combinatorics.uniform_k_server.SortedRoster
+import Combinatorics.UniformKServer.KeyEdits
+import Combinatorics.UniformKServer.TierRetirement
+import Combinatorics.UniformKServer.SortedRoster
 
 namespace OAI
 

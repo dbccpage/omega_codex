@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpInputBitProgram
-import algorithms.subexponential_sat.SubexpTaylorRowCorrectness
-import algorithms.subexponential_sat.SubexpSourceReference
-import algorithms.subexponential_sat.SubexpMomentStep
-import algorithms.subexponential_sat.SubexpArgumentProducer
-import algorithms.subexponential_sat.SubexpScalarLiteralProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpInputBitProgram
+import Algorithms.SubexponentialSAT.SubexpTaylorRowCorrectness
+import Algorithms.SubexponentialSAT.SubexpSourceReference
+import Algorithms.SubexponentialSAT.SubexpMomentStep
+import Algorithms.SubexponentialSAT.SubexpArgumentProducer
+import Algorithms.SubexponentialSAT.SubexpScalarLiteralProgram
 
 namespace OAI.Algorithms
 

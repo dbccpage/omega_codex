@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Concert
+import Computability.IntegerMultiplication.Loom.Concert
 
 namespace OAI
 namespace Computability

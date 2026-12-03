@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.NormalizedSpatialAmplitudeShift
-import combinatorics.progressions.probability.ShiftedSmoothProductLaw
+import Combinatorics.Progressions.Geometry.NormalizedSpatialAmplitudeShift
+import Combinatorics.Progressions.Probability.ShiftedSmoothProductLaw
 
 namespace OAI
 

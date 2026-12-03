@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.HierarchyBuilder
+import Combinatorics.ThinTrees.HierarchyBuilder
 
 namespace OAI
 

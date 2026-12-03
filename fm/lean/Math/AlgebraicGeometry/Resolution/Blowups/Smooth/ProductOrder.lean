@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.ClosedPointChartTransport
-import algebraic_geometry.resolution.blowups.ideal.ProductOrder
-import algebraic_geometry.resolution.blowups.MarkedIdealIntersection
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ClosedPointChartTransport
+import AlgebraicGeometry.Resolution.Blowups.Ideal.ProductOrder
+import AlgebraicGeometry.Resolution.Blowups.MarkedIdealIntersection
 
 /-! # Product Order -/
 

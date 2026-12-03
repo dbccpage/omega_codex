@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveMatchedProjection
-import analysis.riesz_rectifiability.restart.ActiveRegionLowMatchedProjection
-import analysis.riesz_rectifiability.restart.ActiveRegionLargeMatchedProjection
-import analysis.riesz_rectifiability.restart.ActiveRegionHighMatchedProjection
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveMatchedProjection
+import Analysis.RieszRectifiability.Restart.ActiveRegionLowMatchedProjection
+import Analysis.RieszRectifiability.Restart.ActiveRegionLargeMatchedProjection
+import Analysis.RieszRectifiability.Restart.ActiveRegionHighMatchedProjection
 
 namespace OAI
 

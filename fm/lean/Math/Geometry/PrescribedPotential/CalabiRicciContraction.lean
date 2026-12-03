@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiConnection
+import Geometry.PrescribedPotential.CalabiConnection
 
 namespace OAI
 

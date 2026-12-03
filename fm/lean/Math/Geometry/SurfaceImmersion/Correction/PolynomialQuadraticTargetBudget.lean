@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CutoffQuadraticBounds
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Atlas.CutoffQuadraticBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarWeakRefinement
+import MeasureTheory.Falconer.Estimates.ScalarWeakRefinement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppingProductSlice
-import number_theory.cubic_moment.decomposition.StoppingMatrixCollection
+import NumberTheory.CubicMoment.Decomposition.StoppingProductSlice
+import NumberTheory.CubicMoment.Decomposition.StoppingMatrixCollection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 namespace OAI

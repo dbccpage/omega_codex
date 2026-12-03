@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairReducedObject
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.TowerEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairReducedObject
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.TowerEmbedding
 
 /-! # Reduced Family -/
 

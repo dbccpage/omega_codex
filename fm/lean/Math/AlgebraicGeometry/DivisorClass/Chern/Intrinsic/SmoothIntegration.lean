@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.BettiSheafMaps
-import algebraic_geometry.divisor_class.chern.complex.CochainForget
-import algebraic_geometry.divisor_class.chern.GlobalIntegrationSheafification
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.BettiSheafMaps
+import AlgebraicGeometry.DivisorClass.Chern.Complex.CochainForget
+import AlgebraicGeometry.DivisorClass.Chern.GlobalIntegrationSheafification
 
 /-! # Smooth Integration -/
 

@@ -1,8 +1,8 @@
-import hierarchy.TaggedRadixScatter
-import hierarchy.TaggedSortRelation
-import hierarchy.TaggedPassState
-import hierarchy.TaggedPassShell
-import hierarchy.TaggedLocalDestination
+import Hierarchy.TaggedRadixScatter
+import Hierarchy.TaggedSortRelation
+import Hierarchy.TaggedPassState
+import Hierarchy.TaggedPassShell
+import Hierarchy.TaggedLocalDestination
 
 namespace OAI
 /-! # Evaluation of a full packed radix pass with three tagged calls -/

@@ -1,4 +1,4 @@
-import analysis.modular_theory.AlgebraicNormalForm
+import Analysis.ModularTheory.AlgebraicNormalForm
 
 namespace OAI
 

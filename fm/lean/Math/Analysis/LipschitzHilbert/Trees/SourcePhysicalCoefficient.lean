@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLatticeSpectrum
-import analysis.lipschitz_hilbert.estimates.SlicedIntegral
+import Analysis.LipschitzHilbert.Trees.SourceLatticeSpectrum
+import Analysis.LipschitzHilbert.Estimates.SlicedIntegral
 
 namespace OAI
 

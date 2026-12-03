@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.flows.FlowCurvature
-import geometry.isometric_immersion.darboux.ActualDriftEquation
-import geometry.isometric_immersion.darboux.TransverseCoefficient
+import Geometry.IsometricImmersion.Flows.FlowCurvature
+import Geometry.IsometricImmersion.Darboux.ActualDriftEquation
+import Geometry.IsometricImmersion.Darboux.TransverseCoefficient
 
 namespace OAI
 

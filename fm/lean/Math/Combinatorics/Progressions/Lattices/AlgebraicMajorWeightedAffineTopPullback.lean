@@ -1,6 +1,6 @@
-import combinatorics.progressions.polynomial.MajorTranslationPolynomialSymbolDegree
-import combinatorics.progressions.polynomial.TranslationPhaseQuotient
-import combinatorics.progressions.polynomial.TranslationTopDegree
+import Combinatorics.Progressions.Polynomial.MajorTranslationPolynomialSymbolDegree
+import Combinatorics.Progressions.Polynomial.TranslationPhaseQuotient
+import Combinatorics.Progressions.Polynomial.TranslationTopDegree
 
 namespace OAI
 

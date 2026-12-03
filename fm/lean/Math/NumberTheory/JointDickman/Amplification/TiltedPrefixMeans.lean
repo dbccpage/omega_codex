@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.ConditionalPrimeParameters
-import number_theory.joint_dickman.arithmetic.PrimeIndicatorErrors
+import NumberTheory.JointDickman.Arithmetic.ConditionalPrimeParameters
+import NumberTheory.JointDickman.Arithmetic.PrimeIndicatorErrors
 
 namespace OAI
 

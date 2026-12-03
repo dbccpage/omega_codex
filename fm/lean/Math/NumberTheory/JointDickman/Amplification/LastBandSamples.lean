@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinEndpointScales
-import number_theory.joint_dickman.arithmetic.GrowingPrimeSamples
+import NumberTheory.JointDickman.Analysis.MellinEndpointScales
+import NumberTheory.JointDickman.Arithmetic.GrowingPrimeSamples
 
 namespace OAI
 

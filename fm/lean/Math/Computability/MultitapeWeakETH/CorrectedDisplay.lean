@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.FoldedDisplay
+import Computability.MultitapeWeakETH.FoldedDisplay
 
 /-! # Corrected singleton slices display the shifted payload at both endpoints -/
 

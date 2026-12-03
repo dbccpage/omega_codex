@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleIso
-import number_theory.pi_exponent.approximation.FramedPullback
-import number_theory.pi_exponent.approximation.LinePullbackPowers
+import NumberTheory.PiExponent.Ampleness.AmpleIso
+import NumberTheory.PiExponent.Approximation.FramedPullback
+import NumberTheory.PiExponent.Approximation.LinePullbackPowers
 
 namespace OAI
 

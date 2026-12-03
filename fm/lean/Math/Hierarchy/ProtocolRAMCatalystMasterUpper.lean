@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystArchiveMasterAll
-import hierarchy.ProtocolRAMBootHigh
+import Hierarchy.ProtocolRAMCatalystArchiveMasterAll
+import Hierarchy.ProtocolRAMBootHigh
 
 namespace OAI
 /-! # High private words survive the original charged boot and all six mounted ROMs -/

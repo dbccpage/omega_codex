@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.PartialSchwartzFourier
+import RepresentationTheory.Weil.UnitarySplitting.PartialSchwartzFourier
 
 /-! # Coordinate Partial Fourier -/
 

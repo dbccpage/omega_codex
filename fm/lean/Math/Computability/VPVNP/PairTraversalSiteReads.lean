@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalSiteWorker
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PairTraversalSiteWorker
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # External read addresses of a placement-fiber worker

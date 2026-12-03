@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryBornDigits
-import hierarchy.DescentBundlePrivateRelabel
-import hierarchy.DescentPrivateOldDonors
+import Hierarchy.DescentOrdinaryBornDigits
+import Hierarchy.DescentBundlePrivateRelabel
+import Hierarchy.DescentPrivateOldDonors
 import Mathlib.Data.List.FinRange
 
 namespace OAI

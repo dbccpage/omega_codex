@@ -2,7 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.LinearAlgebra.Matrix.SesquilinearForm
 import Mathlib.Tactic.FieldSimp
-import geometry.nodal_sets.elliptic.BasisDivergence
+import Geometry.NodalSets.Elliptic.BasisDivergence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.FirstPaperFeasibility
+import Combinatorics.ContingencyTables.Sampling.FirstPaperFeasibility
 
 namespace OAI
 

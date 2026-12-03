@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakHarmonicRadialPairing
-import geometry.rcd.metric.EuclideanInteriorSmoothExtension
+import Geometry.RCD.Sobolev.WeakHarmonicRadialPairing
+import Geometry.RCD.Metric.EuclideanInteriorSmoothExtension
 
 namespace OAI
 

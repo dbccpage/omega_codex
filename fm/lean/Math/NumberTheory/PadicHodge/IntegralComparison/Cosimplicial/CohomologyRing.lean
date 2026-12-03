@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cosimplicial.ModuleCupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.ModuleCupAlgebra
 import Mathlib.Algebra.DirectSum.Algebra
 
 /-! # Cohomology Ring -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSource
+import NumberTheory.DirichletL.Moments.FirstPhysicalSource
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.SmallReturnRefinement
-import number_theory.duke_prime_degree.dynamics.ExponentialReturnRefinement
+import NumberTheory.DukePrimeDegree.Dynamics.SmallReturnRefinement
+import NumberTheory.DukePrimeDegree.Dynamics.ExponentialReturnRefinement
 
 namespace OAI
 

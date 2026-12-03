@@ -1,4 +1,4 @@
-import analysis.mahler.StripRegularValues
+import Analysis.Mahler.StripRegularValues
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CyclicShortShiftSet
-import combinatorics.progressions.estimates.UnitExpansionCorrelation
-import combinatorics.progressions.geometry.BoxDetectionExponents
+import Combinatorics.Progressions.Estimates.CyclicShortShiftSet
+import Combinatorics.Progressions.Estimates.UnitExpansionCorrelation
+import Combinatorics.Progressions.Geometry.BoxDetectionExponents
 
 namespace OAI
 

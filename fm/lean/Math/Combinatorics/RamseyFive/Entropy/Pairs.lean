@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.PairPoints
+import Combinatorics.RamseyFive.Decoding.PairPoints
 
 namespace OAI
 

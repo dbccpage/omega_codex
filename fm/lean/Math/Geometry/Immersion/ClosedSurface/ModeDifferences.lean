@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.ModeBounds
-import geometry.immersion.closed_surface.QuadraticMean
+import Geometry.Immersion.ClosedSurface.ModeBounds
+import Geometry.Immersion.ClosedSurface.QuadraticMean
 
 namespace OAI
 

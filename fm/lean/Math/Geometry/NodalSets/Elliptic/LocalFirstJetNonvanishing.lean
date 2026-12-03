@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.HighRegionNonvanishing
-import geometry.nodal_sets.elliptic.LowRegionSeedDominance
+import Geometry.NodalSets.Elliptic.HighRegionNonvanishing
+import Geometry.NodalSets.Elliptic.LowRegionSeedDominance
 
 namespace OAI
 

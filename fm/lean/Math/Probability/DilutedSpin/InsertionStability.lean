@@ -1,5 +1,5 @@
-import probability.diluted_spin.CompoundPoisson
-import probability.diluted_spin.PhysicalInsertionLimit
+import Probability.DilutedSpin.CompoundPoisson
+import Probability.DilutedSpin.PhysicalInsertionLimit
 
 namespace OAI
 

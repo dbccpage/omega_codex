@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.SplitLocalizedModels
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ComplexComparison
-import algebraic_geometry.pel_moduli.cm_points.AbelianModelDimension
-import algebraic_geometry.pel_moduli.cm_points.GroupMapReflection
+import AlgebraicGeometry.PELModuli.IntegralModel.SplitLocalizedModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ComplexComparison
+import AlgebraicGeometry.PELModuli.CMPoints.AbelianModelDimension
+import AlgebraicGeometry.PELModuli.CMPoints.GroupMapReflection
 
 /-! # Abelian Diagram Spreading -/
 

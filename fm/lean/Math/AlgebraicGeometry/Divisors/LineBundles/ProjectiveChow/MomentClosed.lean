@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.projective_chow.Filtration
-import algebraic_geometry.divisors.line_bundles.ChowPowerComposition
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowPowerVanishing
-import algebraic_geometry.divisors.line_bundles.free.InfinityChartsChowDegree
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowOverProjection
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.Filtration
+import AlgebraicGeometry.Divisors.LineBundles.ChowPowerComposition
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowPowerVanishing
+import AlgebraicGeometry.Divisors.LineBundles.Free.InfinityChartsChowDegree
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowOverProjection
 
 /-! # Moment Closed -/
 

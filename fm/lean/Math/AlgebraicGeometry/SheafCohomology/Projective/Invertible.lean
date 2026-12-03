@@ -7,8 +7,8 @@ This file has been modified.
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.Monoidal
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
 import Mathlib.AlgebraicGeometry.Modules.Sheaf
-import algebraic_geometry.sheaf_cohomology.projective.OpensMap
-import algebraic_geometry.sheaf_cohomology.projective.OfModulesMonoidal
+import AlgebraicGeometry.SheafCohomology.Projective.OpensMap
+import AlgebraicGeometry.SheafCohomology.Projective.OfModulesMonoidal
 
 /-! # Invertible -/
 

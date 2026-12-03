@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.AffineCoarea
+import RingTheory.BassTrace.AffineCoarea
 
 namespace OAI
 

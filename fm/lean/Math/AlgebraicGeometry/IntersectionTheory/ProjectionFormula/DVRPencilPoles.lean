@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.PositiveOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PositiveOrder
 
 /-! # DVR Pencil Poles -/
 

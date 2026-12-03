@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalSelectedDeclaredOwnerRead
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalSelectedDeclaredOwnerRead
 
 /-! # The owning team at each declared cell of the attained calendar frame -/
 

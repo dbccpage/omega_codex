@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHoppingBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHoppingBounds
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

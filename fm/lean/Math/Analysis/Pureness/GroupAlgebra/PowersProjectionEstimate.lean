@@ -1,4 +1,4 @@
-import analysis.pureness.operators.OrthogonalOperatorSums
+import Analysis.Pureness.Operators.OrthogonalOperatorSums
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Tactic.LinearCombination
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricDivision
-import algebraic_geometry.abelian_scheme.tate_comparison.Marking
-import algebraic_geometry.pel_moduli.integral_model.PoincareClass
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricDivision
+import AlgebraicGeometry.AbelianScheme.TateComparison.Marking
+import AlgebraicGeometry.PELModuli.IntegralModel.PoincareClass
 
 /-! # Multiplication PEL Isogeny -/
 

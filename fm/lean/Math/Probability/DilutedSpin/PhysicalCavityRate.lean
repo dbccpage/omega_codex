@@ -1,6 +1,6 @@
-import probability.diluted_spin.CavityInsertionFunctional
-import probability.diluted_spin.CavitySiteMean
-import probability.diluted_spin.CompoundRateAverage
+import Probability.DilutedSpin.CavityInsertionFunctional
+import Probability.DilutedSpin.CavitySiteMean
+import Probability.DilutedSpin.CompoundRateAverage
 
 namespace OAI
 

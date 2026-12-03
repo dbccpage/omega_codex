@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.planar.PlanarDescription
+import Combinatorics.SharpRamsey.Planar.PlanarDescription
 
 namespace OAI
 

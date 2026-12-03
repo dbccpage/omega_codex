@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.GlobalMetricStepBound
-import geometry.surface_immersion.geometry.GlobalShiftedLinearMetricBound
-import geometry.surface_immersion.correction.CoupledSmoothing
+import Geometry.SurfaceImmersion.Geometry.GlobalMetricStepBound
+import Geometry.SurfaceImmersion.Geometry.GlobalShiftedLinearMetricBound
+import Geometry.SurfaceImmersion.Correction.CoupledSmoothing
 
 namespace OAI
 

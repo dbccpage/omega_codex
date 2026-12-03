@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.PrincipalPrimes
-import algebraic_geometry.intersection_theory.projection_formula.support.FractionIdentity
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PrimeOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.PrincipalPrimes
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.FractionIdentity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PrimeOrder
 
 /-! # Prime Fractions -/
 

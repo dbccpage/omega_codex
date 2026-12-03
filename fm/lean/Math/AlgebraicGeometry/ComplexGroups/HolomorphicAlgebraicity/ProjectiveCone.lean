@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeEq
-import algebraic_geometry.complex_points.analytic.ProjectiveZeroLocus
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeEq
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveZeroLocus
 
 /-! # Projective Cone -/
 

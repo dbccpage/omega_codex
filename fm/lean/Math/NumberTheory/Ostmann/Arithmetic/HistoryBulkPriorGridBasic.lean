@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.PrimeCellJointReplacementPrior
-import number_theory.ostmann.construction.InitialSourceChoice
-import number_theory.ostmann.construction.LogLogPrimeBandSupport
+import NumberTheory.Ostmann.Arithmetic.PrimeCellJointReplacementPrior
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
+import NumberTheory.Ostmann.Construction.LogLogPrimeBandSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.TaskCapFamilyCodes
+import SetTheory.PartitionPrinciple.Definability.TaskCapFamilyCodes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.TotalBarResolution
+import Algebra.Finitistic.Bar.TotalBarResolution
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits

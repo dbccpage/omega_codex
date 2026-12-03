@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.ActualSectorPlateau
-import analysis.coulomb_ionization.localization.UniformDyadicEvent
+import Analysis.CoulombIonization.Variational.ActualSectorPlateau
+import Analysis.CoulombIonization.Localization.UniformDyadicEvent
 
 namespace OAI
 

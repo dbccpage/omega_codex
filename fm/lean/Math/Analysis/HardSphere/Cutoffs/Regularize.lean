@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.FieldApply
+import Analysis.HardSphere.Orbitals.FieldApply
 
 namespace OAI
 

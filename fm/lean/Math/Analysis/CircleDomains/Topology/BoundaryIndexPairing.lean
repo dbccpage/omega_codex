@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PeriodicBoundaryPairing
-import analysis.circle_domains.topology.BoundaryIndexMean
+import Analysis.CircleDomains.Topology.PeriodicBoundaryPairing
+import Analysis.CircleDomains.Topology.BoundaryIndexMean
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

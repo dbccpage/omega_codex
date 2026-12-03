@@ -1,4 +1,4 @@
-import analysis.integral_means.AffineLaw
+import Analysis.IntegralMeans.AffineLaw
 
 namespace OAI
 

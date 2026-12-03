@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceTestsFrequencySource
-import number_theory.ostmann.arithmetic.HistorySignedSupportReductionResidue
-import number_theory.ostmann.arithmetic.HistorySupportReductionSources
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceTestsFrequencySource
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSupportReductionResidue
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReductionSources
 
 namespace OAI
 

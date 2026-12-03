@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.polynomial.EnvelopeBaseQuotient
-import algebraic_geometry.crystalline.cohomology.pd.FormSurjective
-import algebraic_geometry.crystalline.cohomology.pd.CoordinateBasis
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamTensor
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.EnvelopeBaseQuotient
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormSurjective
+import AlgebraicGeometry.Crystalline.Cohomology.PD.CoordinateBasis
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamTensor
 
 /-! # Envelope Quotient Forms -/
 

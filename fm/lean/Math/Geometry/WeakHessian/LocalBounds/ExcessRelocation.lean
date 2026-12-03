@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.geodesics.GeodesicPlanSupportedBall
+import Geometry.WeakHessian.Geodesics.GeodesicPlanSupportedBall
 
 namespace OAI
 

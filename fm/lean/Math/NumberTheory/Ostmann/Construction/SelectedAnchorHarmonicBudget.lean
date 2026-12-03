@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedAnchorMatchingCount
-import number_theory.ostmann.construction.ScheduledAnchorHarmonicBudget
+import NumberTheory.Ostmann.Construction.SelectedAnchorMatchingCount
+import NumberTheory.Ostmann.Construction.ScheduledAnchorHarmonicBudget
 
 namespace OAI
 

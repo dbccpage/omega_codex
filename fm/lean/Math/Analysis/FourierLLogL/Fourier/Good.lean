@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.fourier.Dirichlet
+import Analysis.FourierLLogL.Fourier.Dirichlet
 /-! # GoodBound from the dyadic lemma -/
 
 open MeasureTheory Filter Set Function

@@ -1,5 +1,5 @@
-import analysis.brenier.ConvexDensity
-import analysis.brenier.Quantiles
+import Analysis.Brenier.ConvexDensity
+import Analysis.Brenier.Quantiles
 
 namespace OAI
 

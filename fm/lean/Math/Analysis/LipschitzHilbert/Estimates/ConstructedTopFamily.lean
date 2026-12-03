@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ConstructedTopNeighborhood
+import Analysis.LipschitzHilbert.Estimates.ConstructedTopNeighborhood
 
 namespace OAI
 

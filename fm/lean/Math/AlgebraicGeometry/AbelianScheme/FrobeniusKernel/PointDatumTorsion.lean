@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointData
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
 
 /-! # Point Datum Torsion -/
 

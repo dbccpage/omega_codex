@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.TierLifetimes
-import combinatorics.uniform_k_server.CooldownLabels
+import Combinatorics.UniformKServer.TierLifetimes
+import Combinatorics.UniformKServer.CooldownLabels
 
 namespace OAI
 

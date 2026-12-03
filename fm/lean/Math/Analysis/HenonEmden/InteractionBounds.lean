@@ -1,4 +1,4 @@
-import analysis.henon_emden.RealInteraction
+import Analysis.HenonEmden.RealInteraction
 
 namespace OAI
 

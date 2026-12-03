@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.Witness
+import Optimization.LinearProgramming.Recovery.Witness
 
 /-! Section 2.3 over explicit finite matrices. A presentation yields all `B z` with
 `A z = 0`. To set a coordinate of `B z` to zero, use that row of `B` as an additional

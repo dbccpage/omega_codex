@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TraceHilbertActions
+import Analysis.KadisonKastler.TraceHilbertActions
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

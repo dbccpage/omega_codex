@@ -1,8 +1,8 @@
-import measure_theory.dyadic_avoidance.WindowLocalFactor
-import measure_theory.dyadic_avoidance.WindowLocalHit
-import measure_theory.dyadic_avoidance.FiniteLocalHit
-import measure_theory.dyadic_avoidance.CenterRouteExposure
-import measure_theory.dyadic_avoidance.ExceptionalCenters
+import MeasureTheory.DyadicAvoidance.WindowLocalFactor
+import MeasureTheory.DyadicAvoidance.WindowLocalHit
+import MeasureTheory.DyadicAvoidance.FiniteLocalHit
+import MeasureTheory.DyadicAvoidance.CenterRouteExposure
+import MeasureTheory.DyadicAvoidance.ExceptionalCenters
 
 namespace OAI
 

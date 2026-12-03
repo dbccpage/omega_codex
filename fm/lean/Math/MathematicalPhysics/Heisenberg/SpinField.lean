@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.MatrixWeights
+import MathematicalPhysics.Heisenberg.MatrixWeights
 
 namespace OAI
 

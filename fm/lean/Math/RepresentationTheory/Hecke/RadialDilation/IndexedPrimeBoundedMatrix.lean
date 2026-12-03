@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.IndexedPrimePowerStabilization
-import representation_theory.hecke.radial_dilation.ReindexedPowerBound
-import representation_theory.hecke.radial_dilation.LocalSwapTopology
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimePowerStabilization
+import RepresentationTheory.Hecke.RadialDilation.ReindexedPowerBound
+import RepresentationTheory.Hecke.RadialDilation.LocalSwapTopology
 
 /-! # Indexed Prime Bounded Matrix -/
 

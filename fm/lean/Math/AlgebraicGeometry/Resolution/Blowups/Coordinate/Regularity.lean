@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.DifferentialCoefficientOrder
+import AlgebraicGeometry.Resolution.Blowups.DifferentialCoefficientOrder
 import Mathlib.RingTheory.Filtration
 import Mathlib.RingTheory.Noetherian.Basic
 

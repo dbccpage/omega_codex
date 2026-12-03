@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.EuclideanGraphResidual
-import combinatorics.progressions.estimates.SymbolAbsorptionBounds
+import Combinatorics.Progressions.Estimates.EuclideanGraphResidual
+import Combinatorics.Progressions.Estimates.SymbolAbsorptionBounds
 
 namespace OAI
 

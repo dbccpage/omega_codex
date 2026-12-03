@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkCallFields
-import computability.vpvnp.CompressorFormulaFootprint
+import Computability.VPVNP.PairShrinkCallFields
+import Computability.VPVNP.CompressorFormulaFootprint
 
 /-!
 # External cells used to form a shrinking map descriptor

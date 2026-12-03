@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenPrepBatch
-import computability.border_vnp.PackedFrozenSelectedSchemas
-import computability.border_vnp.PackedInheritedWorkPrep
+import Computability.BorderVNP.PackedFrozenPrepBatch
+import Computability.BorderVNP.PackedFrozenSelectedSchemas
+import Computability.BorderVNP.PackedInheritedWorkPrep
 
 /-! # The actual width and frozen-record pre-frame of the selected outer machine -/
 

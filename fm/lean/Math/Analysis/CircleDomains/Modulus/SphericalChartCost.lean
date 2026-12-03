@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.SphericalSliceDensity
-import analysis.circle_domains.modulus.WeightedPhysicalChart
+import Analysis.CircleDomains.Probability.SphericalSliceDensity
+import Analysis.CircleDomains.Modulus.WeightedPhysicalChart
 
 namespace OAI
 

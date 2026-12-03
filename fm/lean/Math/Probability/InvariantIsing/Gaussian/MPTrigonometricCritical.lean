@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.MPTrigonometricIntegral
+import Probability.InvariantIsing.Gaussian.MPTrigonometricIntegral
 
 namespace OAI
 

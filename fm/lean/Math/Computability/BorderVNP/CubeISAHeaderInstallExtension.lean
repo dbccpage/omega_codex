@@ -1,6 +1,6 @@
-import computability.border_vnp.GeometryAdviceAllocation
-import computability.border_vnp.TransmissionJointHeaderBoot
-import computability.border_vnp.CubePhysicalDeclarationWords
+import Computability.BorderVNP.GeometryAdviceAllocation
+import Computability.BorderVNP.TransmissionJointHeaderBoot
+import Computability.BorderVNP.CubePhysicalDeclarationWords
 
 /-! # Pinned operands for the cube's secondary-header constructor
 

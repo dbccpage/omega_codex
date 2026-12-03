@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.ChooseCoordinate
-import analysis.matrix_signing.potential.StencilScalarBounds
-import analysis.matrix_signing.optimization.ShiftedHessian
+import Analysis.MatrixSigning.Potential.ChooseCoordinate
+import Analysis.MatrixSigning.Potential.StencilScalarBounds
+import Analysis.MatrixSigning.Optimization.ShiftedHessian
 
 namespace OAI
 

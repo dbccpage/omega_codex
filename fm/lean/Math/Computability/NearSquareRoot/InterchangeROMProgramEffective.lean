@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMEffective
-import computability.near_square_root.InterchangeROMProgram
+import Computability.NearSquareRoot.InterchangeROMEffective
+import Computability.NearSquareRoot.InterchangeROMProgram
 
 /-! # Quoting complete physical interchange stage programs -/
 

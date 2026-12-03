@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ProjectionDensity
+import MeasureTheory.Falconer.Radial.ProjectionDensity
 
 namespace OAI
 

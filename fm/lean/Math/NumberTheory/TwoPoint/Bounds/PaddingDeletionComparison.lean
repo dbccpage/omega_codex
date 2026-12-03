@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.StateCostComparison
-import number_theory.two_point.bounds.DegreeCostComparison
-import number_theory.two_point.bounds.PaddingDeletionIdentity
-import number_theory.two_point.bounds.PrimeRowSecondMoment
+import NumberTheory.TwoPoint.Bounds.StateCostComparison
+import NumberTheory.TwoPoint.Bounds.DegreeCostComparison
+import NumberTheory.TwoPoint.Bounds.PaddingDeletionIdentity
+import NumberTheory.TwoPoint.Bounds.PrimeRowSecondMoment
 
 namespace OAI
 

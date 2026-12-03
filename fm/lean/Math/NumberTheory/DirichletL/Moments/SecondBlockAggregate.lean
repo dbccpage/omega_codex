@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.SecondRetainedAggregate
-import number_theory.dirichlet_l.moments.SecondRetainedRows
-import number_theory.dirichlet_l.moments.SecondActiveDyadic
-import number_theory.dirichlet_l.moments.SecondPhysicalBlock
-import number_theory.dirichlet_l.moments.ActiveSource
+import NumberTheory.DirichletL.Moments.SecondRetainedAggregate
+import NumberTheory.DirichletL.Moments.SecondRetainedRows
+import NumberTheory.DirichletL.Moments.SecondActiveDyadic
+import NumberTheory.DirichletL.Moments.SecondPhysicalBlock
+import NumberTheory.DirichletL.Moments.ActiveSource
 
 namespace OAI
 

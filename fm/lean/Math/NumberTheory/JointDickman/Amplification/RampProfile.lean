@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RampDensity
+import NumberTheory.JointDickman.Amplification.RampDensity
 
 namespace OAI
 

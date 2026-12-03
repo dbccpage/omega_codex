@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLocalLabelVectorEnergy
-import analysis.lipschitz_hilbert.estimates.SeparatedPlanarSynthesis
+import Analysis.LipschitzHilbert.Trees.SourceLocalLabelVectorEnergy
+import Analysis.LipschitzHilbert.Estimates.SeparatedPlanarSynthesis
 
 namespace OAI
 

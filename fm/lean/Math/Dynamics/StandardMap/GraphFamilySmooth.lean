@@ -1,4 +1,4 @@
-import dynamics.standard_map.FixedPointFamily
+import Dynamics.StandardMap.FixedPointFamily
 
 namespace OAI
 

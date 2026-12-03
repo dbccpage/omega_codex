@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.LinkComponents
-import algebra.group_ring.TypeWeights
+import Algebra.GroupRing.LinkComponents
+import Algebra.GroupRing.TypeWeights
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.parameter.Derivative
+import Analysis.PDE.Schauder.Calculus.Parameter.Derivative
 
 open Set Filter
 open scoped Topology ContDiff

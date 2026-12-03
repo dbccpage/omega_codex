@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.LipschitzRiemannSum
-import number_theory.joint_dickman.analysis.MellinSieveIntegral
-import number_theory.joint_dickman.analysis.MellinSieveRemainder
+import NumberTheory.JointDickman.Amplification.LipschitzRiemannSum
+import NumberTheory.JointDickman.Analysis.MellinSieveIntegral
+import NumberTheory.JointDickman.Analysis.MellinSieveRemainder
 
 namespace OAI
 

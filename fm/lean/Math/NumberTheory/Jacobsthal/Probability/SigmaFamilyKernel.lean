@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RawReturnBound
+import NumberTheory.Jacobsthal.Estimates.RawReturnBound
 
 namespace OAI
 

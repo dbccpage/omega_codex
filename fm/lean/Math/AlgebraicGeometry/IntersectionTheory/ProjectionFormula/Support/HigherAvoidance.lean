@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowMoving
-import algebraic_geometry.intersection_theory.projection_formula.finite.ClosedComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ClosedComponents
 
 /-! # Higher Avoidance -/
 

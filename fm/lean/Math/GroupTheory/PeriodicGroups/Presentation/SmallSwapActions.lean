@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.periodic_groups.frames.ExteriorComplex
-import group_theory.periodic_groups.presentation.MatrixStabilizers
+import GroupTheory.PeriodicGroups.Frames.ExteriorComplex
+import GroupTheory.PeriodicGroups.Presentation.MatrixStabilizers
 
 namespace OAI
 

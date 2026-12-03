@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.SectionSum
-import algebraic_geometry.cycle_class.thom.normalization.OpenSupported
-import algebraic_geometry.cycle_class.thom.normalization.SupportedCoefficientComparison
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.SectionSum
+import AlgebraicGeometry.CycleClass.Thom.Normalization.OpenSupported
+import AlgebraicGeometry.CycleClass.Thom.Normalization.SupportedCoefficientComparison
 
 /-! # Section Supported -/
 

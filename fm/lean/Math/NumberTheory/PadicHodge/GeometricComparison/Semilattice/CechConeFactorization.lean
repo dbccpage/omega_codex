@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.CechAugmentation
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.AugmentationNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.CechAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.AugmentationNaturality
 
 /-! # Cech Cone Factorization -/
 

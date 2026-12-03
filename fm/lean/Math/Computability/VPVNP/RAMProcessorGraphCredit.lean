@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorGraphRuns
+import Computability.VPVNP.RAMProcessorGraphRuns
 
 /-!
 # Charging transitions of the linked site graph

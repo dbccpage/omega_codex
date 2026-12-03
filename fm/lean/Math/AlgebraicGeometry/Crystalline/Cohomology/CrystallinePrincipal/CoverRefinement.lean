@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.OpenRefinement
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Covers
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.OpenRefinement
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Covers
 
 /-! # Cover Refinement -/
 

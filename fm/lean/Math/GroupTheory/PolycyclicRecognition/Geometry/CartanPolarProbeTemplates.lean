@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoxExponents
-import group_theory.polycyclic_recognition.algebra.ConePolarTemplate
-import group_theory.polycyclic_recognition.analysis.ConeIdealBoxCalculus
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxExponents
+import GroupTheory.PolycyclicRecognition.Algebra.ConePolarTemplate
+import GroupTheory.PolycyclicRecognition.Analysis.ConeIdealBoxCalculus
 
 namespace OAI
 

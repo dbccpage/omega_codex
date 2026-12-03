@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumAxisSample
-import mathematical_physics.continuum_coulomb.programs.MediatorProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAxisSample
+import MathematicalPhysics.ContinuumCoulomb.Programs.MediatorProgram
 
 namespace OAI
 

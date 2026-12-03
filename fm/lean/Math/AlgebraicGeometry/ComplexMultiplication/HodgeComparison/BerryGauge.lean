@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveGluing
-import analysis.differential_forms.manifold.IntrinsicOpenEquivalence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveGluing
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenEquivalence
 
 /-! # Berry Gauge -/
 

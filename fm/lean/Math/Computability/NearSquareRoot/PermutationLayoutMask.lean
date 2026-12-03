@@ -1,5 +1,5 @@
-import computability.near_square_root.PermutationLayoutSlots
-import computability.near_square_root.CRTControlledFlat
+import Computability.NearSquareRoot.PermutationLayoutSlots
+import Computability.NearSquareRoot.CRTControlledFlat
 
 /-! # Physical bit positions of a prepared sparse switch stage -/
 

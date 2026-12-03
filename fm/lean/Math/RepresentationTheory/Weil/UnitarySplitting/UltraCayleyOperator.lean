@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.CayleySynthesisPairing
-import representation_theory.weil.unitary_splitting.WeakGaussianNonzero
+import RepresentationTheory.Weil.UnitarySplitting.CayleySynthesisPairing
+import RepresentationTheory.Weil.UnitarySplitting.WeakGaussianNonzero
 
 /-! # Ultra Cayley Operator -/
 

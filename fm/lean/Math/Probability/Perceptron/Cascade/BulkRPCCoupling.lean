@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkDiagonalLimit
-import probability.perceptron.variational.MarkedGraphLaw
+import Probability.Perceptron.Cavity.BulkDiagonalLimit
+import Probability.Perceptron.Variational.MarkedGraphLaw
 
 namespace OAI
 

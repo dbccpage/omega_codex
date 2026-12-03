@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderSpatialCalculus
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneTimeRegularity
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneFluid
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderSpatialCalculus
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneTimeRegularity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneFluid
 
 namespace OAI
 

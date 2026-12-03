@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.PairOrbit
+import Analysis.LaughlinFock.PairOrbit
 
 namespace OAI
 

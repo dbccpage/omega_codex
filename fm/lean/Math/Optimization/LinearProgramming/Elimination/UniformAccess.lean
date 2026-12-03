@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.UniformIndex
+import Optimization.LinearProgramming.Compression.UniformIndex
 
 /-! Uniform row-major loads and stores. The register indices in these instruction lists are
 fixed at compile time; dimensions, indices and base addresses are read from the address bank. -/

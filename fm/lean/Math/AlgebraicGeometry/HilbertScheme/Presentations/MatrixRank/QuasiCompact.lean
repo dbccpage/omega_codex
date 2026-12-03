@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_rank.Immersion
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixRank.Immersion
 
 /-! # Quasi Compact -/
 

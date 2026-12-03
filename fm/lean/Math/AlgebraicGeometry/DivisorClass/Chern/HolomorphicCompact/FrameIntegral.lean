@@ -1,9 +1,9 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.ChartField
-import algebraic_geometry.divisor_class.chern.projective.GlobalPairCoordinates
-import algebraic_geometry.divisor_class.chern.line.TensorMetricTest
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointPointPairs
-import algebraic_geometry.divisor_class.chern.projective.MetricAdjoint
-import analysis.hodge_theory.decomposition.ChartIntegral
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.ChartField
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GlobalPairCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Line.TensorMetricTest
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointPointPairs
+import AlgebraicGeometry.DivisorClass.Chern.Projective.MetricAdjoint
+import Analysis.HodgeTheory.Decomposition.ChartIntegral
 
 /-! # Frame Integral -/
 

@@ -1,4 +1,4 @@
-import probability.classical_on.CylindricalGeometry
+import Probability.ClassicalON.CylindricalGeometry
 
 namespace OAI
 

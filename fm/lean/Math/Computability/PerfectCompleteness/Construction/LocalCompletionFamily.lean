@@ -1,4 +1,4 @@
-import computability.perfect_completeness.reduction.CanonicalGameLemmas
+import Computability.PerfectCompleteness.Reduction.CanonicalGameLemmas
 
 namespace OAI
 

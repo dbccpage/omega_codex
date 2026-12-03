@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.OsgoodIntegration
+import Probability.FreeIsing.Estimates.OsgoodIntegration
 
 namespace OAI
 

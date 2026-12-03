@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.SourceSectors
+import NumberTheory.DirichletL.Reflection.SourceSectors
 
 namespace OAI
 

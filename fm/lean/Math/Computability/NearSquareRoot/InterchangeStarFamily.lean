@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeStarProduct
-import computability.near_square_root.InterchangeStarGather
-import computability.near_square_root.InterchangeSpecialization
+import Computability.NearSquareRoot.InterchangeStarProduct
+import Computability.NearSquareRoot.InterchangeStarGather
+import Computability.NearSquareRoot.InterchangeSpecialization
 
 /-!
 # One prime radix for a finite family of address changes

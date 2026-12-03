@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.CapHotUndamped
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
-import mathematical_physics.boltzmann.jets.GeometricMesh
-import mathematical_physics.boltzmann.jets.JetFamilyBounds
+import MathematicalPhysics.Boltzmann.Approximation.CapHotUndamped
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Jets.GeometricMesh
+import MathematicalPhysics.Boltzmann.Jets.JetFamilyBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.WordFrames
-import algebra.group_ring.PictureChains
+import Algebra.GroupRing.WordFrames
+import Algebra.GroupRing.PictureChains
 
 namespace OAI
 

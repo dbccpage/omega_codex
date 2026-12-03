@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPackedStencil
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentPackedPayloadBudget
+import Hierarchy.DescentResetPackedStencil
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentPackedPayloadBudget
 
 namespace OAI
 /-! # Gathering the reset source fields and executing the leaf lookup at a common lane pitch -/

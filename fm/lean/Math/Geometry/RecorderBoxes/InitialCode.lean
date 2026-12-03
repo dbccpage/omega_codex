@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.recorder_radix.Tape
-import computability.solenoidal_recorder.Checkpoints
+import Analysis.RecorderRadix.Tape
+import Computability.SolenoidalRecorder.Checkpoints
 
 namespace OAI
 

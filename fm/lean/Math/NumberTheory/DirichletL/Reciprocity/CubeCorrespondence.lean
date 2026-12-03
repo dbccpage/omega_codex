@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.ReflectedCuspMellin
+import NumberTheory.DirichletL.Eisenstein.ReflectedCuspMellin
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.polar_products.PeriodicSolutions
+import Geometry.PolarProducts.PeriodicSolutions
 
 namespace OAI
 

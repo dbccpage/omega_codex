@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.IntegrationCocycleNormalization
-import algebraic_geometry.comparison.betti.NonnegativeResolutionClasses
+import AlgebraicGeometry.Comparison.Betti.IntegrationCocycleNormalization
+import AlgebraicGeometry.Comparison.Betti.NonnegativeResolutionClasses
 
 /-! # Integration Derived Normalization -/
 

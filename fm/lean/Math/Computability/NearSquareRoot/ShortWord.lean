@@ -1,7 +1,7 @@
-import computability.integer_multiplication.Foundation
-import computability.near_square_root.ShortWordClock
-import computability.near_square_root.ShortWordCall
-import computability.near_square_root.ShortWordFixedPoint
+import Computability.IntegerMultiplication.Foundation
+import Computability.NearSquareRoot.ShortWordClock
+import Computability.NearSquareRoot.ShortWordCall
+import Computability.NearSquareRoot.ShortWordFixedPoint
 
 /-!
 # Integer products inside an array record

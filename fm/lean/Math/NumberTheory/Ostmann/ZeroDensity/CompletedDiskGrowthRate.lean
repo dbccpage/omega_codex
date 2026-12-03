@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CompletedDiskZeros
-import number_theory.ostmann.characters.CharacterCompletedLogGrowth
+import NumberTheory.Ostmann.ZeroDensity.CompletedDiskZeros
+import NumberTheory.Ostmann.Characters.CharacterCompletedLogGrowth
 
 namespace OAI
 

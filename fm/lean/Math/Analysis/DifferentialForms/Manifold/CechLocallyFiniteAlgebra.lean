@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.CechContractionAlgebra
+import Analysis.DifferentialForms.Manifold.CechContractionAlgebra
 import Mathlib.Algebra.BigOperators.Finprod
 
 /-! # Cech Locally Finite Algebra -/

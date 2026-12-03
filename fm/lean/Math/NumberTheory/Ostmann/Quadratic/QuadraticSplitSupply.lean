@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.KernelPrimeCutoffs
+import NumberTheory.Ostmann.Quadratic.KernelPrimeCutoffs
 
 namespace OAI
 

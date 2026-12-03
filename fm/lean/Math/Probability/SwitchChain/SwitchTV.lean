@@ -1,7 +1,7 @@
-import probability.switch_chain.FiniteKernelTV
-import probability.switch_chain.FiniteKernelAlgebra
-import probability.switch_chain.SwitchFoundations
-import probability.switch_chain.KernelNormalization
+import Probability.SwitchChain.FiniteKernelTV
+import Probability.SwitchChain.FiniteKernelAlgebra
+import Probability.SwitchChain.SwitchFoundations
+import Probability.SwitchChain.KernelNormalization
 
 namespace OAI
 

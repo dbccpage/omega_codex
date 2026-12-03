@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeBatch
+import LinearAlgebra.FiniteFourier.PrimeBatch
 import Mathlib.Algebra.Order.Floor.Div
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.SpecificLimits.Basic

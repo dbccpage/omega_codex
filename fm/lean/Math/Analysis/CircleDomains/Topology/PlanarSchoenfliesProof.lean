@@ -1,7 +1,7 @@
 import Schoenflies.JordanSchoenflies
-import analysis.circle_domains.topology.CircleIntervalTraversal
-import analysis.circle_domains.topology.PhysicalPlaneCoordinates
-import analysis.circle_domains.topology.JordanContours
+import Analysis.CircleDomains.Topology.CircleIntervalTraversal
+import Analysis.CircleDomains.Topology.PhysicalPlaneCoordinates
+import Analysis.CircleDomains.Topology.JordanContours
 
 namespace OAI
 

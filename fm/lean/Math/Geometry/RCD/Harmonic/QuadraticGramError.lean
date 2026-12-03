@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.QuadraticCoordinateGradient
+import Geometry.RCD.Coordinates.QuadraticCoordinateGradient
 
 namespace OAI
 

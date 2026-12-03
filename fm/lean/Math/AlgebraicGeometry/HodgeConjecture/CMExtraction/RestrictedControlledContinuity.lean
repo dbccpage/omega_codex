@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.RestrictedLimits
+import RepresentationTheory.Weil.AdelicSplitting.RestrictedLimits
 
 /-! # Restricted Controlled Continuity -/
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.WireTransport
-import three_flat.CrossingBudget
-import linear_algebra.spectral_books.WireIdentity
+import LinearAlgebra.SpectralBooks.WireTransport
+import ThreeFlat.CrossingBudget
+import LinearAlgebra.SpectralBooks.WireIdentity
 
 namespace OAI
 /-! # Routing the remainder after repeating a crossing tile

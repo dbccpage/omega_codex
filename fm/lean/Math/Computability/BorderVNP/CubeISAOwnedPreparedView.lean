@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedRowAllocation
+import Computability.BorderVNP.CubeISAOwnedRowAllocation
 
 /-! # Deriving a native side's inputs from the actual outer row preparation -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.LaurentCohomologyResidue
-import number_theory.padic_hodge.integral_comparison.projective.SectionIntersections
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechFunctor
+import NumberTheory.PadicHodge.IntegralComparison.LaurentCohomologyResidue
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SectionIntersections
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechFunctor
 
 /-! # Twist Residue Coordinates -/
 

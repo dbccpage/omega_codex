@@ -1,8 +1,8 @@
 import Mathlib
-import ring_theory.multiplicity.ReesRootEulerFunction
-import ring_theory.multiplicity.ReesRootLayerCech
-import ring_theory.multiplicity.SymmetricAffine
-import ring_theory.multiplicity.TensorCechRankEuler
+import RingTheory.Multiplicity.ReesRootEulerFunction
+import RingTheory.Multiplicity.ReesRootLayerCech
+import RingTheory.Multiplicity.SymmetricAffine
+import RingTheory.Multiplicity.TensorCechRankEuler
 
 namespace OAI
 

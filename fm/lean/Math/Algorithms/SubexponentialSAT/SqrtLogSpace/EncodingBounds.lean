@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.BinaryArithmetic
+import Algorithms.SubexponentialSAT.BinaryArithmetic
 import Mathlib.Data.Nat.Digits.Lemmas
 import Mathlib.Data.Nat.Size
 

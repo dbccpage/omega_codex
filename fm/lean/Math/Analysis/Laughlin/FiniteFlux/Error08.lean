@@ -1,7 +1,7 @@
-import analysis.laughlin.finite_flux.Row08
-import analysis.laughlin.finite_flux.Row082
-import analysis.laughlin.finite_flux.Row083
-import analysis.laughlin.four_body.Symmetry
+import Analysis.Laughlin.FiniteFlux.Row08
+import Analysis.Laughlin.FiniteFlux.Row082
+import Analysis.Laughlin.FiniteFlux.Row083
+import Analysis.Laughlin.FourBody.Symmetry
 
 namespace OAI
 

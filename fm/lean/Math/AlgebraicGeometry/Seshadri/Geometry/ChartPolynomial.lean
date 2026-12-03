@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.PolynomialSections
-import algebraic_geometry.seshadri.sheaves.ChartModuleMap
+import AlgebraicGeometry.Seshadri.Divisors.PolynomialSections
+import AlgebraicGeometry.Seshadri.Sheaves.ChartModuleMap
 
 namespace OAI
 

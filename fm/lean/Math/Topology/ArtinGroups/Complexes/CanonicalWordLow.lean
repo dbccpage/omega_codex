@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.InverseWordAction
-import topology.artin_groups.complexes.TargetLow
+import Topology.ArtinGroups.Complexes.InverseWordAction
+import Topology.ArtinGroups.Complexes.TargetLow
 
 namespace OAI
 

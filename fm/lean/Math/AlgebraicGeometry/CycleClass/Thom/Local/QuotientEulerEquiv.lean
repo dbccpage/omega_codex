@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.FlatLength
-import algebraic_geometry.cycle_class.thom.tor_algebra.IsolatedEuler
-import algebraic_geometry.cycle_class.thom.tor_algebra.EulerTransport
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.FlatLength
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.IsolatedEuler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.EulerTransport
 import Mathlib.RingTheory.TensorProduct.Quotient
 
 /-! # Quotient Euler Equiv -/

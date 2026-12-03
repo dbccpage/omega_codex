@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.LogHeatJets
+import Probability.SKValue.Evolution.LogHeatJets
 
 namespace OAI
 

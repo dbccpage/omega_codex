@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterArchiveValues
-import hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentRegisterArchiveValues
+import Hierarchy.DescentRetainedRangeDigits
 
 namespace OAI
 /-! # Original interval words including slots beyond the allocated operand capacity -/

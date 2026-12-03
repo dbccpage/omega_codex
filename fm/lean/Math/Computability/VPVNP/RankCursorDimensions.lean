@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCursorDepth
-import computability.vpvnp.RankQueryGramReadSpace
+import Computability.VPVNP.RankCursorDepth
+import Computability.VPVNP.RankQueryGramReadSpace
 
 /-! # Initializing a rank scan from the two binary matrix dimensions
 

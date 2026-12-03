@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOperandDigits
-import hierarchy.DescentDonorWindow
-import hierarchy.DescentPackedOperand
-import hierarchy.DescentDatedOperandLookup
+import Hierarchy.DescentDatedOperandDigits
+import Hierarchy.DescentDonorWindow
+import Hierarchy.DescentPackedOperand
+import Hierarchy.DescentDatedOperandLookup
 
 namespace OAI
 /-! # Physical ordinary operand reads from the donor word retained by the matcher -/

@@ -1,4 +1,4 @@
-import analysis.littlewood.FiniteRank
+import Analysis.Littlewood.FiniteRank
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.PointFrameCutoffData
-import algebraic_geometry.divisor_class.chern.CutoffUnitSourceSupport
-import algebraic_geometry.divisor_class.chern.LogSourceNormBound
-import algebraic_geometry.divisor_class.chern.holomorphic.ZeroChartValues
+import AlgebraicGeometry.DivisorClass.Chern.PointFrameCutoffData
+import AlgebraicGeometry.DivisorClass.Chern.CutoffUnitSourceSupport
+import AlgebraicGeometry.DivisorClass.Chern.LogSourceNormBound
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ZeroChartValues
 
 /-! # Point Cutoff Section Data -/
 

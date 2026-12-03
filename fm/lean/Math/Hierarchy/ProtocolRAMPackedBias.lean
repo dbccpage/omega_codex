@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Log
-import hierarchy.ProtocolRAMScan
-import three_flat.ram.PhysicalInputPhases
+import Hierarchy.ProtocolRAMScan
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # The one-dimensional static row-to-counter offset table -/

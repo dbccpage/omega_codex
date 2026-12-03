@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMapFurther
-import geometry.hyperbolic_groups.PermErasePair
+import Geometry.HyperbolicGroups.PictureMapFurther
+import Geometry.HyperbolicGroups.PermErasePair
 
 namespace OAI
 

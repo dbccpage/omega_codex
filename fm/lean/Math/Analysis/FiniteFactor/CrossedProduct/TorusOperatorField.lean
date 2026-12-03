@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.WeightedShiftField
-import analysis.finite_factor.crossed_product.TorusModel
+import Analysis.FiniteFactor.CrossedProduct.WeightedShiftField
+import Analysis.FiniteFactor.CrossedProduct.TorusModel
 
 namespace OAI
 

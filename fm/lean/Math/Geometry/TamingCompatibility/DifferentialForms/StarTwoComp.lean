@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.ChartMetric
-import geometry.taming_compatibility.differential_forms.UnitaryVectors
+import Geometry.TamingCompatibility.Charts.ChartMetric
+import Geometry.TamingCompatibility.DifferentialForms.UnitaryVectors
 
 namespace OAI
 

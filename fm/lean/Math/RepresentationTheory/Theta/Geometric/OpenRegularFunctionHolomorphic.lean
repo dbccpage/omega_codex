@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.OpenRegularFunctionValues
-import representation_theory.theta.geometric.intrinsic.OpenDifferentiableLift
+import RepresentationTheory.Theta.Geometric.OpenRegularFunctionValues
+import RepresentationTheory.Theta.Geometric.Intrinsic.OpenDifferentiableLift
 
 /-! # Open Regular Function Holomorphic -/
 

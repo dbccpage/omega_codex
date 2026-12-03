@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardKernelTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardKernelTorsion
 
 /-! # Picard Kernel Torsion -/
 

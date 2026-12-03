@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBPhaseOrder
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBPhaseOrder
 
 namespace OAI
 

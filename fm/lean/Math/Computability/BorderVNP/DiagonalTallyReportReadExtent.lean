@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyReportResident
-import computability.border_vnp.DiagonalTallyRAMAllocatedRun
+import Computability.BorderVNP.DiagonalTallyReportResident
+import Computability.BorderVNP.DiagonalTallyRAMAllocatedRun
 
 /-! # Locating every word probed by an emitted cell operand -/
 

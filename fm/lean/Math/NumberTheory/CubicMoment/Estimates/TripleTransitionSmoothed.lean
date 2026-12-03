@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.TripleTransitionCentered
-import number_theory.cubic_moment.estimates.TripleTransitionHeight
-import number_theory.cubic_moment.decomposition.PrimeProductCenteredTail
-import number_theory.cubic_moment.estimates.SemiprimeLowWindow
+import NumberTheory.CubicMoment.Estimates.TripleTransitionCentered
+import NumberTheory.CubicMoment.Estimates.TripleTransitionHeight
+import NumberTheory.CubicMoment.Decomposition.PrimeProductCenteredTail
+import NumberTheory.CubicMoment.Estimates.SemiprimeLowWindow
 
 namespace OAI
 

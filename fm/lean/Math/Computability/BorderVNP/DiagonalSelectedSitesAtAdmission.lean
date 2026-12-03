@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCheckedRouteReadback
+import Computability.BorderVNP.DiagonalCheckedRouteReadback
 
 /-! # The selected sites at a registered route's admitted declaration -/
 

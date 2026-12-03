@@ -1,5 +1,5 @@
-import probability.switch_chain.PairCrossToggleTransport
-import probability.switch_chain.SliceNormalizedFamily
+import Probability.SwitchChain.PairCrossToggleTransport
+import Probability.SwitchChain.SliceNormalizedFamily
 
 namespace OAI
 

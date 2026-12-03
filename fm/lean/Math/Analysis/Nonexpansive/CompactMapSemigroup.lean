@@ -1,5 +1,5 @@
-import analysis.nonexpansive.WeakSelfMap
-import analysis.nonexpansive.PointwiseWeakApproximation
+import Analysis.Nonexpansive.WeakSelfMap
+import Analysis.Nonexpansive.PointwiseWeakApproximation
 import Mathlib.Topology.Algebra.Semigroup
 import Mathlib.Topology.MetricSpace.Lipschitz
 

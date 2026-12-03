@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.LocalAgreement
+import Computability.DegreeRigidity.Effective.LocalAgreement
 
 namespace OAI
 

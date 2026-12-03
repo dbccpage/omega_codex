@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.CoordinateOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.AxisFrameOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarVerticalAxis
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.CoordinateOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.AxisFrameOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarVerticalAxis
 
 /-! # Symmetry Axis -/
 

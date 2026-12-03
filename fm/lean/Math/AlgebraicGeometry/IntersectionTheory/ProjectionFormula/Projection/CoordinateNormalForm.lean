@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.LinearFormAutomorphism
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearFormAutomorphism
 
 /-! # Coordinate Normal Form -/
 

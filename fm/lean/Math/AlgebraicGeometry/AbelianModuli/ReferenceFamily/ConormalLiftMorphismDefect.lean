@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.ConormalCocycle
-import algebraic_geometry.abelian_moduli.reference_family.regular.GroupConormalNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.ConormalCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.GroupConormalNaturality
 
 /-! # Conormal Lift Morphism Defect -/
 

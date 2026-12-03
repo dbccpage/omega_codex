@@ -1,7 +1,7 @@
-import computability.vpvnp.LivePairStageConditions
-import computability.vpvnp.LiveOutsidePreparedPair
-import computability.vpvnp.LiveProgramPairNominationOrder
-import computability.vpvnp.LiveLocalGroupCount
+import Computability.VPVNP.LivePairStageConditions
+import Computability.VPVNP.LiveOutsidePreparedPair
+import Computability.VPVNP.LiveProgramPairNominationOrder
+import Computability.VPVNP.LiveLocalGroupCount
 
 /-!
 # From a native compressed pair call to the physical first-half continuation

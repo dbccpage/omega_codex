@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationCutoff
+import Geometry.NodalSets.Elliptic.CorrugationCutoff
 
 namespace OAI
 

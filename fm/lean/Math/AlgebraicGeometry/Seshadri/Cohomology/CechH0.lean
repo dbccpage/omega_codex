@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.CechPresentation
+import AlgebraicGeometry.Seshadri.Cohomology.CechPresentation
 
 namespace OAI
 

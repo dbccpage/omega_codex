@@ -1,8 +1,8 @@
-import geometry.heilbronn_triangle.OrbitEstimate
-import geometry.heilbronn_triangle.RowLattice
-import geometry.heilbronn_triangle.MinorInvariant
-import geometry.heilbronn_triangle.TwoByTwoSmith
-import geometry.heilbronn_triangle.PivotAssembly
+import Geometry.HeilbronnTriangle.OrbitEstimate
+import Geometry.HeilbronnTriangle.RowLattice
+import Geometry.HeilbronnTriangle.MinorInvariant
+import Geometry.HeilbronnTriangle.TwoByTwoSmith
+import Geometry.HeilbronnTriangle.PivotAssembly
 
 namespace OAI
 

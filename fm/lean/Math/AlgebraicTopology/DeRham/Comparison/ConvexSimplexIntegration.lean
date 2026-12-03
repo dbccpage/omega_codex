@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ConvexSimplexCriterion
-import algebraic_topology.de_rham.comparison.ManifoldOpenIntegration
+import AlgebraicTopology.DeRham.Comparison.ConvexSimplexCriterion
+import AlgebraicTopology.DeRham.Comparison.ManifoldOpenIntegration
 
 /-! # Convex Simplex Integration -/
 

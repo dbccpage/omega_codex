@@ -1,4 +1,4 @@
-import geometry.pinned_distances.Variance
+import Geometry.PinnedDistances.Variance
 
 namespace OAI
 

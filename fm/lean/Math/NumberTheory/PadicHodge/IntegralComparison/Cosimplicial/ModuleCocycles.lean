@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cosimplicial.ModuleComplex
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.ModuleComplex
 
 /-! # Module Cocycles -/
 

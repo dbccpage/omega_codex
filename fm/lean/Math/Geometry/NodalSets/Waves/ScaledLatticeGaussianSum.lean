@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.HalfScaleLemmas
-import geometry.nodal_sets.waves.LatticeCount
-import geometry.nodal_sets.waves.ShiftedGaussianSum
+import Geometry.NodalSets.Elliptic.HalfScaleLemmas
+import Geometry.NodalSets.Waves.LatticeCount
+import Geometry.NodalSets.Waves.ShiftedGaussianSum
 
 namespace OAI
 

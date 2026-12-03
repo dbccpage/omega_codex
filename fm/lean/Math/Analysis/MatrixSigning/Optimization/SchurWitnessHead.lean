@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.NegativeDivision
+import Analysis.MatrixSigning.Arithmetic.NegativeDivision
 
 namespace OAI
 

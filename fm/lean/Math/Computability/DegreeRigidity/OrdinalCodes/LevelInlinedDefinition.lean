@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.ConstructionStageBound
-import computability.degree_rigidity.constructibility.RelativeModelPower
-import computability.degree_rigidity.constructibility.PersistentConstruction
+import Computability.DegreeRigidity.Constructibility.ConstructionStageBound
+import Computability.DegreeRigidity.Constructibility.RelativeModelPower
+import Computability.DegreeRigidity.Constructibility.PersistentConstruction
 
 namespace OAI
 

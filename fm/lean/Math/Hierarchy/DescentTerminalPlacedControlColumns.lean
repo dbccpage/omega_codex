@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPlacedHeaderColumns
-import hierarchy.DescentTerminalNativeHeaderField
-import hierarchy.DescentTerminalChipBootWords
-import hierarchy.DescentTerminalEmittedChip
+import Hierarchy.DescentTerminalPlacedHeaderColumns
+import Hierarchy.DescentTerminalNativeHeaderField
+import Hierarchy.DescentTerminalChipBootWords
+import Hierarchy.DescentTerminalEmittedChip
 
 namespace OAI
 /-! # Both dated header scatters in one terminal chip -/

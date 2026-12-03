@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.NonunitalFunctionalRepresentation
+import Analysis.PureInfiniteness.NonunitalFunctionalRepresentation
 
 namespace OAI
 

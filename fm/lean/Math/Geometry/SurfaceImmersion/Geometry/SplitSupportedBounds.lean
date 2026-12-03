@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SplitSupportedTarget
-import geometry.surface_immersion.correction.WeightedPolynomialBounds
+import Geometry.SurfaceImmersion.Geometry.SplitSupportedTarget
+import Geometry.SurfaceImmersion.Correction.WeightedPolynomialBounds
 
 namespace OAI
 

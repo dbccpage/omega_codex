@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.PowerEnergyRates
-import geometry.rcd.sobolev.PowerEnergyComparison
-import geometry.rcd.heat.PowerLogSourceIntegral
+import Geometry.RCD.Sobolev.PowerEnergyRates
+import Geometry.RCD.Sobolev.PowerEnergyComparison
+import Geometry.RCD.Heat.PowerLogSourceIntegral
 
 namespace OAI
 

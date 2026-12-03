@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.FluxPotentialSymbol
+import Analysis.Conductivity.Flux.FluxPotentialSymbol
 
 namespace OAI
 

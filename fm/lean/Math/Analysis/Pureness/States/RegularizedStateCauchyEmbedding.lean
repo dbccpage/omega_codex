@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteQuasitraceCauchyValue
-import analysis.pureness.quasitrace.QuasitraceQuotientRealImag
+import Analysis.Pureness.States.FiniteQuasitraceCauchyValue
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientRealImag
 
 namespace OAI
 noncomputable section

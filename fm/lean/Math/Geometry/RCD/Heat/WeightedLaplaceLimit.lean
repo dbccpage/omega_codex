@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactLaplaceLimit
-import geometry.rcd.heat.CenteredWeightedPartition
-import geometry.rcd.sobolev.UniformRealAlgebra
+import Geometry.RCD.Heat.CompactLaplaceLimit
+import Geometry.RCD.Heat.CenteredWeightedPartition
+import Geometry.RCD.Sobolev.UniformRealAlgebra
 
 namespace OAI
 

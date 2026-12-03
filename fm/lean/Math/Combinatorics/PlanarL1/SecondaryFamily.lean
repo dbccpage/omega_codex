@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.MainFamily
-import combinatorics.planar_l1.SecondaryBatch
+import Combinatorics.PlanarL1.MainFamily
+import Combinatorics.PlanarL1.SecondaryBatch
 
 namespace OAI
 

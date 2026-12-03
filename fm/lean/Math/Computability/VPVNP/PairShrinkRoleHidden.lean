@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkRoleStages
-import computability.vpvnp.PairNodeChildStage
-import computability.vpvnp.PairShrinkHiddenDecode
-import computability.vpvnp.PairShrinkHiddenCost
+import Computability.VPVNP.PairShrinkRoleStages
+import Computability.VPVNP.PairNodeChildStage
+import Computability.VPVNP.PairShrinkHiddenDecode
+import Computability.VPVNP.PairShrinkHiddenCost
 
 /-!
 # The hidden-field stage of a shrinking vertex

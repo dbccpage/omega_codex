@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceBitHeaderOffsets
-import three_flat.diagonal.TraceBucketCandidate
-import three_flat.diagonal.TraceBucketCompare
-import three_flat.diagonal.TraceBucketMasks
+import ThreeFlat.Diagonal.TraceBitHeaderOffsets
+import ThreeFlat.Diagonal.TraceBucketCandidate
+import ThreeFlat.Diagonal.TraceBucketCompare
+import ThreeFlat.Diagonal.TraceBucketMasks
 
 namespace OAI
 /-! # The physical emitted-variable test in each initial comparison row -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ResidueIntervals
+import NumberTheory.Ostmann.Arithmetic.ResidueIntervals
 
 namespace OAI
 

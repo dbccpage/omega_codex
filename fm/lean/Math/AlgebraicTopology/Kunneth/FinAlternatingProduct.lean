@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.WedgeAlternating
+import AlgebraicTopology.Kunneth.WedgeAlternating
 
 /-! # Fin Alternating Product -/
 

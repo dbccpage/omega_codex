@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.SimilarityRepresentation
+import Analysis.Crouzeix.SimilarityRepresentation
 
 namespace OAI
 

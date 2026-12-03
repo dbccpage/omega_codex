@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.VariableHeatODE
+import Analysis.RCDHeat.VariableHeatODE
 
 namespace OAI
 

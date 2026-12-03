@@ -1,5 +1,5 @@
-import probability.sle.stochastic.PlanarCutoffStop
-import probability.sle.loewner.SmoothDomainExhaustion
+import Probability.SLE.Stochastic.PlanarCutoffStop
+import Probability.SLE.Loewner.SmoothDomainExhaustion
 
 namespace OAI
 

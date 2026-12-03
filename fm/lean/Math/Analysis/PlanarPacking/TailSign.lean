@@ -1,5 +1,5 @@
-import analysis.planar_packing.TailHeadClose
-import analysis.planar_packing.TailBarrier
+import Analysis.PlanarPacking.TailHeadClose
+import Analysis.PlanarPacking.TailBarrier
 
 namespace OAI
 

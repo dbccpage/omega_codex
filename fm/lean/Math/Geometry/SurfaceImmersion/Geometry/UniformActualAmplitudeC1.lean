@@ -1,8 +1,8 @@
-import geometry.surface_immersion.geometry.ReferenceAmplitudeParameterBounds
-import geometry.surface_immersion.atlas.ReferencePhaseC1
-import geometry.surface_immersion.primitive.PrimitiveCoordinateDerivative
-import geometry.surface_immersion.primitive.PrimitiveAmplitudeZero
-import geometry.surface_immersion.atlas.CoordinateC1Bounds
+import Geometry.SurfaceImmersion.Geometry.ReferenceAmplitudeParameterBounds
+import Geometry.SurfaceImmersion.Atlas.ReferencePhaseC1
+import Geometry.SurfaceImmersion.Primitive.PrimitiveCoordinateDerivative
+import Geometry.SurfaceImmersion.Primitive.PrimitiveAmplitudeZero
+import Geometry.SurfaceImmersion.Atlas.CoordinateC1Bounds
 
 namespace OAI
 

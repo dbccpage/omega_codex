@@ -1,7 +1,7 @@
-import computability.border_vnp.CoverConfigurationLaw
-import computability.border_vnp.CoverProductSamplesDeck
-import computability.border_vnp.CoverHeckeDensity
-import computability.border_vnp.CoverHeckeDenominators
+import Computability.BorderVNP.CoverConfigurationLaw
+import Computability.BorderVNP.CoverProductSamplesDeck
+import Computability.BorderVNP.CoverHeckeDensity
+import Computability.BorderVNP.CoverHeckeDenominators
 
 /-!
 # Actual pack-motion means in the product host

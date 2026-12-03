@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.dyadic_coefficient_tower.DyadicCoefficientsAxis
-import linear_algebra.finite_fourier.deformation.DyadicPrimeAxisWords
-import linear_algebra.finite_fourier.dyadic_coefficient_tower.DyadicFourierAxis
+import LinearAlgebra.FiniteFourier.DyadicCoefficientTower.DyadicCoefficientsAxis
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeAxisWords
+import LinearAlgebra.FiniteFourier.DyadicCoefficientTower.DyadicFourierAxis
 
 /-! # Uniform cost of the prime-axis transforms on a protected dyadic list -/
 

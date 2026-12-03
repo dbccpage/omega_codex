@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryStageCombinatorResources
-import three_flat.ram.HistorySelectedOps
-import three_flat.ram.TraceRawLookup
+import ThreeFlat.RAM.HistoryStageCombinatorResources
+import ThreeFlat.RAM.HistorySelectedOps
+import ThreeFlat.RAM.TraceRawLookup
 
 namespace OAI
 /-! # Resource bounds for virtual endpoint rows and ready tapes -/

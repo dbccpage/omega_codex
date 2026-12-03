@@ -1,6 +1,6 @@
-import probability.free_ising.energy.ProgressiveIsingCovariance
-import probability.free_ising.estimates.ProgressivePrimitiveFubini
-import probability.free_ising.martingales.ArtanhMartingaleFormula
+import Probability.FreeIsing.Energy.ProgressiveIsingCovariance
+import Probability.FreeIsing.Estimates.ProgressivePrimitiveFubini
+import Probability.FreeIsing.Martingales.ArtanhMartingaleFormula
 
 namespace OAI
 

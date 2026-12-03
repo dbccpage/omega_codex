@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.VerticalSecantEnergy
-import analysis.lipschitz_hilbert.fourier.VerticalBinEnergy
-import analysis.lipschitz_hilbert.fourier.PlanarSliceFourierDerivative
+import Analysis.LipschitzHilbert.Fourier.VerticalSecantEnergy
+import Analysis.LipschitzHilbert.Fourier.VerticalBinEnergy
+import Analysis.LipschitzHilbert.Fourier.PlanarSliceFourierDerivative
 
 namespace OAI
 

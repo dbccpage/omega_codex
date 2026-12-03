@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricChartDegreeOne
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricChartDegreeOne
 import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-! # Symmetric Polynomial -/

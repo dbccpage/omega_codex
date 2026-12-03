@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.SymbolProductBounds
+import MeasureTheory.Falconer.Fourier.SymbolProductBounds
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Algebra.Order.Floor.Ring
 

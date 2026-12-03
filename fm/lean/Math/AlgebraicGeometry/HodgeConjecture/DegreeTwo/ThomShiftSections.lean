@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueSectionCokernels
-import algebraic_geometry.hodge_conjecture.degree_two.GoodShiftFunctor
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueSectionCokernels
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GoodShiftFunctor
 
 /-! # Thom Shift Sections -/
 

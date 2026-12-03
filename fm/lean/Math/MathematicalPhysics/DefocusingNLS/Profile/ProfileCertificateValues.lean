@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.ProfileCertificateRecipe
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileCertificateRecipe
 
 namespace OAI
 

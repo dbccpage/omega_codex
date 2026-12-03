@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.CanonicalHeightCutoff
-import probability.ballisticity.walk.FiniteOutwardRowApproximation
+import Probability.Ballisticity.Crossings.CanonicalHeightCutoff
+import Probability.Ballisticity.Walk.FiniteOutwardRowApproximation
 
 namespace OAI
 

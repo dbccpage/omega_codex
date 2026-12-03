@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ActiveCoordinateEquiv
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.PointBaseChangeIso
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.LevelPointBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ActiveCoordinateEquiv
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointBaseChangeIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.LevelPointBaseChange
 
 /-! # Prime Block Comparison -/
 

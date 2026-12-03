@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabHighAspectRatio
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedOrbitalResidual
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabHighAspectRatio
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedOrbitalResidual
 
 namespace OAI
 

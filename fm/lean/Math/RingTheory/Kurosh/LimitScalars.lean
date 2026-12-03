@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.kurosh.ScheduledTowers
-import ring_theory.kurosh.Ultraproduct
+import RingTheory.Kurosh.ScheduledTowers
+import RingTheory.Kurosh.Ultraproduct
 
 namespace OAI
 

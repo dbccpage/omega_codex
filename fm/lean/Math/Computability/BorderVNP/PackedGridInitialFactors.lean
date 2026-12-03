@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridDirectory
-import computability.border_vnp.PackedGridBatch
-import computability.border_vnp.ParseBatchInitialTags
+import Computability.BorderVNP.PackedGridDirectory
+import Computability.BorderVNP.PackedGridBatch
+import Computability.BorderVNP.ParseBatchInitialTags
 
 /-! # Boolean and unary rows of the initial polynomial batch
 

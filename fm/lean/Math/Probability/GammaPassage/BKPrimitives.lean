@@ -1,6 +1,6 @@
-import probability.gamma_passage.CrossingLocalized
-import probability.gamma_passage.BKForcing
-import probability.gamma_passage.DyadicRanks
+import Probability.GammaPassage.CrossingLocalized
+import Probability.GammaPassage.BKForcing
+import Probability.GammaPassage.DyadicRanks
 
 namespace OAI
 

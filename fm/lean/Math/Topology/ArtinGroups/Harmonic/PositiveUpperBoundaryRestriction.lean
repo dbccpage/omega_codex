@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.RestrictedCellEmbedding
-import topology.artin_groups.realizations.PositiveFullCell
+import Topology.ArtinGroups.Realizations.RestrictedCellEmbedding
+import Topology.ArtinGroups.Realizations.PositiveFullCell
 
 namespace OAI
 

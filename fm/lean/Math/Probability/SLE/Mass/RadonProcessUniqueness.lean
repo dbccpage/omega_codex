@@ -1,5 +1,5 @@
-import probability.sle.mass.MassKernelUniqueness
-import probability.sle.mass.RadonTestDetermines
+import Probability.SLE.Mass.MassKernelUniqueness
+import Probability.SLE.Mass.RadonTestDetermines
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.QuotientHorizontalProduct
-import algebraic_geometry.picard.poincare_bundle.TransverseTargetTranslations
+import AlgebraicGeometry.Picard.PoincareBundle.QuotientHorizontalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.TransverseTargetTranslations
 
 /-! # Quotient Transverse Product -/
 

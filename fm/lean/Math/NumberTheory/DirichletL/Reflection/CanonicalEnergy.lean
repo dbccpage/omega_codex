@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.MemberGeometry
-import number_theory.dirichlet_l.reflection.CanonicalParameters
-import number_theory.dirichlet_l.reflection.OriginalCellBounds
+import NumberTheory.DirichletL.Reflection.MemberGeometry
+import NumberTheory.DirichletL.Reflection.CanonicalParameters
+import NumberTheory.DirichletL.Reflection.OriginalCellBounds
 
 namespace OAI
 

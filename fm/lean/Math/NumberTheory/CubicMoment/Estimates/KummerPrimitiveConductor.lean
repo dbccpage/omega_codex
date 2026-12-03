@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicNumeratorNoncube
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorNoncube
 
 namespace OAI
 

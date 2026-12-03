@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedScatterPacket
-import computability.border_vnp.CubeScatterTrialPrefix
+import Computability.BorderVNP.CubeISAOwnedScatterPacket
+import Computability.BorderVNP.CubeScatterTrialPrefix
 
 /-! # Copying and validating arbitrary received selector digits
 

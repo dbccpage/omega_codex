@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorContactMinimum
-import probability.ising_perceptron.TimeIncrement
+import Probability.InvariantIsing.Arrays.TensorContactMinimum
+import Probability.IsingPerceptron.TimeIncrement
 
 namespace OAI
 

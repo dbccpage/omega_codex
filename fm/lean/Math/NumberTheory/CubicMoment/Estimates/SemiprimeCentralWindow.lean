@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeLowWindow
-import number_theory.cubic_moment.estimates.PrimeModelLogTail
+import NumberTheory.CubicMoment.Estimates.SemiprimeLowWindow
+import NumberTheory.CubicMoment.Estimates.PrimeModelLogTail
 
 namespace OAI
 

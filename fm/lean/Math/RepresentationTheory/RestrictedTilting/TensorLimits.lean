@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.restricted_tilting.RepresentationMaps
-import representation_theory.restricted_tilting.SL2Definitions
+import RepresentationTheory.RestrictedTilting.RepresentationMaps
+import RepresentationTheory.RestrictedTilting.SL2Definitions
 
 namespace OAI
 

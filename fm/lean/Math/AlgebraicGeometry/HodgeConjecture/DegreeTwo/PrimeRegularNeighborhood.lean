@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PrimeDivisorCycleSupport
-import algebraic_geometry.divisor_class.chern.AnalyticUniformizerSupport
-import algebraic_geometry.complex_points.analytic.RegularLocusComplement
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PrimeDivisorCycleSupport
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticUniformizerSupport
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularLocusComplement
 
 /-! # Prime Regular Neighborhood -/
 

@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutTriplePreparationProgram
-import algorithms.subexponential_sat.sqrt_log.LayoutCoefficientRecurrenceFormula
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramScalarTotal
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramMagnitude
-import algorithms.subexponential_sat.sqrt_log.RowSelectionProgramTotal
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutTriplePreparationProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutCoefficientRecurrenceFormula
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScalarTotal
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramMagnitude
+import Algorithms.SubexponentialSAT.SqrtLog.RowSelectionProgramTotal
 
 namespace OAI.Algorithms
 

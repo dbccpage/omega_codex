@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealCompactLipschitzFamily
+import Geometry.NodalSets.Elliptic.RealCompactLipschitzFamily
 
 namespace OAI
 

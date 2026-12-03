@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.RunSegments
-import number_theory.two_point.walks.ColumnRunEncoding
+import NumberTheory.TwoPoint.Bounds.RunSegments
+import NumberTheory.TwoPoint.Walks.ColumnRunEncoding
 import Mathlib.Data.List.Destutter
 import Mathlib.Data.List.NodupEquivFin
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.models.RationalSlack
+import Geometry.BallPacking.Models.RationalSlack
 
 namespace OAI
 

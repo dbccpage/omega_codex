@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.homology.DoubleCoordinates
-import group_theory.simple_amenable.homology.RegularLiftFaces
-import group_theory.simple_amenable.simplicial.RegularBlockFaces
+import GroupTheory.SimpleAmenable.Homology.DoubleCoordinates
+import GroupTheory.SimpleAmenable.Homology.RegularLiftFaces
+import GroupTheory.SimpleAmenable.Simplicial.RegularBlockFaces
 
 namespace OAI
 

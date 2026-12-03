@@ -1,4 +1,4 @@
-import computability.fourier_transform.DisjointIntervals
+import Computability.FourierTransform.DisjointIntervals
 
 namespace OAI
 

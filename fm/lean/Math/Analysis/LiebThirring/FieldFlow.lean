@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FlowContinuation
+import Analysis.LiebThirring.FlowContinuation
 
 namespace OAI
 

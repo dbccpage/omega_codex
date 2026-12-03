@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorNativeInvoice
-import hierarchy.DescentTerminalCohortRun
-import hierarchy.DescentPrivateGateScale
+import Hierarchy.DescentExteriorNativeInvoice
+import Hierarchy.DescentTerminalCohortRun
+import Hierarchy.DescentPrivateGateScale
 
 namespace OAI
 /-! # Native price of remixed-copy ancestry and the genuine stable frozen roster -/

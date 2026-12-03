@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.IdealMangoldt
+import NumberTheory.DirichletL.IdealMangoldt
 
 namespace OAI
 

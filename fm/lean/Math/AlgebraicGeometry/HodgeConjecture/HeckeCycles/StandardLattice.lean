@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LatticeLevels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LatticeLevels
 import Mathlib.NumberTheory.NumberField.Basic
 
 /-! # Standard Lattice -/

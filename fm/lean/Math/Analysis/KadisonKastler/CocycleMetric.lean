@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.QuadraticIteration
-import analysis.kadison_kastler.BoundaryImprovement
+import Analysis.KadisonKastler.QuadraticIteration
+import Analysis.KadisonKastler.BoundaryImprovement
 import Mathlib.Topology.ContinuousMap.Bounded.Star
 import Mathlib.Topology.Algebra.Star.Unitary
 

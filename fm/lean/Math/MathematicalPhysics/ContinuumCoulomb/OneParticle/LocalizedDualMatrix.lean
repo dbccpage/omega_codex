@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedDuality
-import mathematical_physics.continuum_coulomb.one_particle.CoulombGramApprox
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedDuality
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombGramApprox
 
 namespace OAI
 

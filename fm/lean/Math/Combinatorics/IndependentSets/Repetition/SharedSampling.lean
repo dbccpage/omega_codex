@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Rectangle2
-import combinatorics.independent_sets.repetition.Overlap
+import Combinatorics.IndependentSets.Repetition.Rectangle2
+import Combinatorics.IndependentSets.Repetition.Overlap
 
 namespace OAI
 

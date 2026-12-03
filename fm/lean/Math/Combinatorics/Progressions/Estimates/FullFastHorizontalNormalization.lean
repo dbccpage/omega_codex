@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.HorizontalSeparationTransport
-import combinatorics.progressions.linear.FullFastHorizontalSpanning
+import Combinatorics.Progressions.Geometry.HorizontalSeparationTransport
+import Combinatorics.Progressions.Linear.FullFastHorizontalSpanning
 
 namespace OAI
 

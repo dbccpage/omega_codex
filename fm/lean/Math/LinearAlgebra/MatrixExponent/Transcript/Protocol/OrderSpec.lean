@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.transcript.Seats
-import linear_algebra.matrix_exponent.transcript.route.Packets
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.transcript.protocol.Machine
-import linear_algebra.matrix_exponent.transcript.ram.Calls
+import LinearAlgebra.MatrixExponent.Transcript.Seats
+import LinearAlgebra.MatrixExponent.Transcript.Route.Packets
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.Machine
+import LinearAlgebra.MatrixExponent.Transcript.RAM.Calls
 
 section
 /-! # Canonical allocation of processors with prescribed dyadic levels -/

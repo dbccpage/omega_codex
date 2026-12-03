@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.AssignedStokes
-import analysis.circle_domains.modulus.FiniteBandNorm
+import Analysis.CircleDomains.Selection.AssignedStokes
+import Analysis.CircleDomains.Modulus.FiniteBandNorm
 import Mathlib.Topology.Order.LiminfLimsup
 
 namespace OAI

@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.candidates.CandidateConditionalMean
-import combinatorics.balanced_ryser.probability.FiniteFixedLaw
-import combinatorics.balanced_ryser.probability.PatternMomentsLemmas
-import combinatorics.balanced_ryser.probability.RootSuccess
+import Combinatorics.BalancedRyser.Candidates.CandidateConditionalMean
+import Combinatorics.BalancedRyser.Probability.FiniteFixedLaw
+import Combinatorics.BalancedRyser.Probability.PatternMomentsLemmas
+import Combinatorics.BalancedRyser.Probability.RootSuccess
 
 namespace OAI
 

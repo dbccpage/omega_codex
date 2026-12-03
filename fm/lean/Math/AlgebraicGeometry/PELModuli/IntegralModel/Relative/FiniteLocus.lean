@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.FiniteFiberDescent
-import algebraic_geometry.pel_moduli.integral_model.proper.RelativeFiniteNeighborhood
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FiniteFiberDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.RelativeFiniteNeighborhood
 
 /-! # Finite Locus -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandOriginalHeads
-import hierarchy.DescentDatedSignedParentHeads
+import Hierarchy.DescentDatedOperandOriginalHeads
+import Hierarchy.DescentDatedSignedParentHeads
 
 namespace OAI
 /-! # Original signed-pitch source expressions at every candidate, including the retained parent -/

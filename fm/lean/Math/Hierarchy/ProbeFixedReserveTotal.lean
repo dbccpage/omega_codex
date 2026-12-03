@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedReleasedBits
-import hierarchy.ProbeCatalystDateTotal
-import hierarchy.ProtocolRAMCalendarWhole
+import Hierarchy.ProbeFixedReleasedBits
+import Hierarchy.ProbeCatalystDateTotal
+import Hierarchy.ProtocolRAMCalendarWhole
 
 namespace OAI
 /-! # Terminal accounting for the actual reserved and used catalyst-bit banks -/

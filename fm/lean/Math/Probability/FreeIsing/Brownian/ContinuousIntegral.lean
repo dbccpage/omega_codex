@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.IntegralContinuitySupport
-import probability.free_ising.martingales.L2Closure
+import Probability.FreeIsing.Brownian.IntegralContinuitySupport
+import Probability.FreeIsing.Martingales.L2Closure
 
 namespace OAI
 

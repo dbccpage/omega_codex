@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PolarizationData
-import algebraic_geometry.picard.homomorphisms.SchemePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PolarizationData
+import AlgebraicGeometry.Picard.Homomorphisms.SchemePullback
 
 /-! # Positive Line On -/
 

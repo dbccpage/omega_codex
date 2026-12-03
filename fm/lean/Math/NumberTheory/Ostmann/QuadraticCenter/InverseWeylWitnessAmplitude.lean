@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.InverseWeylWitnessResidues
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylWitnessResidues
 
 namespace OAI
 

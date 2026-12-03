@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.CanonicalDualGroup
-import algebraic_geometry.picard.homomorphisms.DualPullback
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualGroup
+import AlgebraicGeometry.Picard.Homomorphisms.DualPullback
 
 /-! # Dual Homomorphism -/
 

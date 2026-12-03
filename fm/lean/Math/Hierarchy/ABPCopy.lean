@@ -1,4 +1,4 @@
-import hierarchy.Models
+import Hierarchy.Models
 import Mathlib.Algebra.BigOperators.Ring.List
 
 namespace OAI

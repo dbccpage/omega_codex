@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.IteratedShiftNaturality
+import Algebra.AuslanderReiten.Coordinates.IteratedShiftNaturality
 import Mathlib.CategoryTheory.Linear.Basic
 
 namespace OAI

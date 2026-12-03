@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.ForwardChartMutation
+import Combinatorics.Chromatic.Walls.ForwardChartMutation
 
 namespace OAI
 

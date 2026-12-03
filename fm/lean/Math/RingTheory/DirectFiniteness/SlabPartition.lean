@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.SlabKeys
+import RingTheory.DirectFiniteness.SlabKeys
 
 namespace OAI
 

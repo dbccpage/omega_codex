@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedAbsoluteMass
+import NumberTheory.CubicMoment.Decomposition.StoppedAbsoluteMass
 
 namespace OAI
 

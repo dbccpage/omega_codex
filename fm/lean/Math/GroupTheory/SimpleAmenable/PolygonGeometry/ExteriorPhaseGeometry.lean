@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ClippedGerms
-import group_theory.simple_amenable.polygon_geometry.FarClippingGeometry
-import group_theory.simple_amenable.polygon_geometry.LocalClippedBoxFormula
+import GroupTheory.SimpleAmenable.PolygonGeometry.ClippedGerms
+import GroupTheory.SimpleAmenable.PolygonGeometry.FarClippingGeometry
+import GroupTheory.SimpleAmenable.PolygonGeometry.LocalClippedBoxFormula
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.wl_identification.FiniteEncoding
+import Computability.WLIdentification.FiniteEncoding
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.DivisorGrowth
-import number_theory.ostmann.QuadraticSieveMainRemainder
-import number_theory.ostmann.QuadraticSieveSquareRemoval
+import NumberTheory.Ostmann.Arithmetic.DivisorGrowth
+import NumberTheory.Ostmann.QuadraticSieveMainRemainder
+import NumberTheory.Ostmann.QuadraticSieveSquareRemoval
 
 namespace OAI
 

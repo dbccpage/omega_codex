@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.Contraction
-import analysis.hodge_theory.decomposition.ProjectiveFormMetric
+import Analysis.HodgeTheory.Decomposition.Contraction
+import Analysis.HodgeTheory.Decomposition.ProjectiveFormMetric
 
 /-! # Metric Coefficients -/
 

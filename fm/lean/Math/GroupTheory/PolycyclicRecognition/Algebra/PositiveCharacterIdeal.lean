@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PositiveAnnihilatorCriterion
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveAnnihilatorCriterion
 import Mathlib.Algebra.MonoidAlgebra.Ideal
 import Mathlib.RingTheory.Finiteness.Nakayama
 

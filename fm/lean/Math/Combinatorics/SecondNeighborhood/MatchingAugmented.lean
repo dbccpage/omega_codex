@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.MatchingExchange
+import Combinatorics.SecondNeighborhood.MatchingExchange
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastLawNativeRawJointMean
+import Combinatorics.Progressions.Sampling.ForecastLawNativeRawJointMean
 
 namespace OAI
 

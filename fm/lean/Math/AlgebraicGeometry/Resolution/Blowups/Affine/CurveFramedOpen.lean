@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.affine.FramedOpenControlTree
-import algebraic_geometry.resolution.blowups.affine.CurveFixedControlTree
-import algebraic_geometry.resolution.blowups.smooth.DifferentialMap
-import algebraic_geometry.resolution.blowups.smooth.DifferentialOrderBound
+import AlgebraicGeometry.Resolution.Blowups.Affine.FramedOpenControlTree
+import AlgebraicGeometry.Resolution.Blowups.Affine.CurveFixedControlTree
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialMap
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialOrderBound
 
 /-! # Curve Framed Open -/
 

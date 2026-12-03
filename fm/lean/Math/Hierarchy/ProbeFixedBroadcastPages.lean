@@ -1,6 +1,6 @@
-import hierarchy.DiscrepancyPaddedCap
-import hierarchy.ProbeFixedBroadcastCap
-import hierarchy.ProbeFixedRowPages
+import Hierarchy.DiscrepancyPaddedCap
+import Hierarchy.ProbeFixedBroadcastCap
+import Hierarchy.ProbeFixedRowPages
 
 namespace OAI
 /-! # Bounding every word of the initialized selector-price banks, including padding -/

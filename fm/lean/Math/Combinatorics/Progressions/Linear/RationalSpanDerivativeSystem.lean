@@ -1,6 +1,6 @@
 import Mathlib.Analysis.InnerProductSpace.PiL2
-import combinatorics.progressions.estimates.FirstCoefficientDerivativeBounds
-import combinatorics.progressions.geometry.WeightedCoordinateExtraction
+import Combinatorics.Progressions.Estimates.FirstCoefficientDerivativeBounds
+import Combinatorics.Progressions.Geometry.WeightedCoordinateExtraction
 
 namespace OAI
 

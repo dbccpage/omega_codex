@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.BarrierModulus
-import analysis.circle_domains.probability.CountableLawExtraction
+import Analysis.CircleDomains.Modulus.BarrierModulus
+import Analysis.CircleDomains.Probability.CountableLawExtraction
 
 namespace OAI
 

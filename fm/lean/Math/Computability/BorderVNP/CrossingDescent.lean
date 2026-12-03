@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingIdentity
-import computability.border_vnp.BranchSpecializationNumberField
+import Computability.BorderVNP.CrossingIdentity
+import Computability.BorderVNP.BranchSpecializationNumberField
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import Mathlib.RingTheory.Finiteness.Cardinality
 

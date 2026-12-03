@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.SeparationFourColumns
-import analysis.weak_infiniteness.SeparationScalar
+import Analysis.WeakInfiniteness.SeparationFourColumns
+import Analysis.WeakInfiniteness.SeparationScalar
 
 namespace OAI
 

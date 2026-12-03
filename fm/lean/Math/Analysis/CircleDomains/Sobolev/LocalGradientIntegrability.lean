@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocallySobolevCoordinateFTC
+import Analysis.CircleDomains.Sobolev.LocallySobolevCoordinateFTC
 
 namespace OAI
 

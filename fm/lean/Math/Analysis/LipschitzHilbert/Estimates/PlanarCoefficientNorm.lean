@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PlanarPacketFamily
-import analysis.lipschitz_hilbert.packets.AnalyzingCoefficientNorm
+import Analysis.LipschitzHilbert.Packets.PlanarPacketFamily
+import Analysis.LipschitzHilbert.Packets.AnalyzingCoefficientNorm
 
 namespace OAI
 

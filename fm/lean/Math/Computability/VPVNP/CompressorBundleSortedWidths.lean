@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBundleRankedTable
-import computability.vpvnp.CompressorRecordsBundleWidthScatter
+import Computability.VPVNP.CompressorBundleRankedTable
+import Computability.VPVNP.CompressorRecordsBundleWidthScatter
 
 /-!
 # Sorted width rows from the bounded lists of old ports

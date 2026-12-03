@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateCandidateShelf
-import hierarchy.DescentContactCoordinateJoint
+import Hierarchy.DescentPrivateCandidateShelf
+import Hierarchy.DescentContactCoordinateJoint
 
 namespace OAI
 /-! # The original masked private row at every receiver, including unused slots -/

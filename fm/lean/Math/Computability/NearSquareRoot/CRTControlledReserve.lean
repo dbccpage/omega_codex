@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionShort
+import Computability.NearSquareRoot.CRTPositionShort
 import Mathlib.Data.List.FinRange
 
 /-! # Gathering fixed positions at both ends of an address

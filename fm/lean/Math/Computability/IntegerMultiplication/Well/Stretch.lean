@@ -1,4 +1,4 @@
-import computability.integer_multiplication.well.Along
+import Computability.IntegerMultiplication.Well.Along
 
 namespace OAI
 namespace Computability

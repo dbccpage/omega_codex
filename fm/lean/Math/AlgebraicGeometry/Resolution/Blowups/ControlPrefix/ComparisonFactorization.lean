@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorizationTo
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorizationTail
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonHeads
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorizationTo
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorizationTail
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonHeads
 
 /-! # Comparison Factorization -/
 

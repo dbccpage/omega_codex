@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.Grid
-import number_theory.ordinary_correlations.absolute_defect.E
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Grid
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.E
 
 namespace OAI
 

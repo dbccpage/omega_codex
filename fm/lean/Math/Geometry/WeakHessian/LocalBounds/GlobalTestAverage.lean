@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.UniformTestAverage
-import geometry.weak_hessian.local_bounds.UniformWeightedCZero
+import Geometry.WeakHessian.LocalBounds.UniformTestAverage
+import Geometry.WeakHessian.LocalBounds.UniformWeightedCZero
 
 namespace OAI
 

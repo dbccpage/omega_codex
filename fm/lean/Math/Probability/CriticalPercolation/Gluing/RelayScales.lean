@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.TailProduct
-import probability.critical_percolation.gluing.RelayMoves
+import Probability.CriticalPercolation.ProductMeasure.TailProduct
+import Probability.CriticalPercolation.Gluing.RelayMoves
 
 namespace OAI
 

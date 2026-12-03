@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFinalReportFrame
-import computability.border_vnp.PackedFinalCellSupplement
-import computability.border_vnp.CellPacketGeometryFinalDirectory
+import Computability.BorderVNP.PackedFinalReportFrame
+import Computability.BorderVNP.PackedFinalCellSupplement
+import Computability.BorderVNP.CellPacketGeometryFinalDirectory
 
 /-! # Count and private-wire fields in the actual sorted public packet template -/
 

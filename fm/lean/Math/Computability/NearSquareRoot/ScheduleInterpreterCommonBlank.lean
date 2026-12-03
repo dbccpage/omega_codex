@@ -1,4 +1,4 @@
-import computability.near_square_root.VisitedCells
+import Computability.NearSquareRoot.VisitedCells
 
 /-!
 # A common blank for independently coded tape banks

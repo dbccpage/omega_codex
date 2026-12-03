@@ -1,6 +1,6 @@
-import algebraic_topology.integral_homology.Equivalence
-import geometry.complex_bundle.Orthonormal
-import geometry.complex_bundle.ZeroSign
+import AlgebraicTopology.IntegralHomology.Equivalence
+import Geometry.ComplexBundle.Orthonormal
+import Geometry.ComplexBundle.ZeroSign
 
 namespace OAI
 

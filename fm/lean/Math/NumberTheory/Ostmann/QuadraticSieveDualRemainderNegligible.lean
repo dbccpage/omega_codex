@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualRemainderNegligibleBasic
-import number_theory.ostmann.QuadraticSievePoissonDecayOrder
+import NumberTheory.Ostmann.QuadraticSieveDualRemainderNegligibleBasic
+import NumberTheory.Ostmann.QuadraticSievePoissonDecayOrder
 
 namespace OAI
 

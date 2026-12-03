@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationCore
-import number_theory.ostmann.characters.TemplateOneSidedCanonicalGuardsPivot
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationCore
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCanonicalGuardsPivot
 
 namespace OAI
 

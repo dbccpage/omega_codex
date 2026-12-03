@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalBounded
-import computability.near_square_root.InterchangeROMProgramEffective
-import computability.near_square_root.ScheduleGeneratorPhaseLists
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalBounded
+import Computability.NearSquareRoot.InterchangeROMProgramEffective
+import Computability.NearSquareRoot.ScheduleGeneratorPhaseLists
 
 /-! # An effective P192 command file for the full repair schedule -/
 

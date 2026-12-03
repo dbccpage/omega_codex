@@ -1,5 +1,5 @@
-import analysis.operator_algebra.HypertraceFiniteDensity
-import analysis.operator_algebra.ExpectationHypertrace
+import Analysis.OperatorAlgebra.HypertraceFiniteDensity
+import Analysis.OperatorAlgebra.ExpectationHypertrace
 
 namespace OAI
 

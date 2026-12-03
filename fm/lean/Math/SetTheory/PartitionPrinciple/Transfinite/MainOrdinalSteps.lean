@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.MainEndpoints
+import SetTheory.PartitionPrinciple.Geometry.MainEndpoints
 
 namespace OAI
 

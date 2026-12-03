@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.cartesian.FamilyRelation
-import algebraic_geometry.pel_moduli.integral_model.NumberFieldCoefficient
-import algebraic_geometry.pel_moduli.integral_model.OverIsoNaturality
-import algebraic_geometry.pel_moduli.integral_model.cartesian.FunctorComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.FamilyRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.NumberFieldCoefficient
+import AlgebraicGeometry.PELModuli.IntegralModel.OverIsoNaturality
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.FunctorComparison
 
 /-! # Field Cartesian Family Relation -/
 

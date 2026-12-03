@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.GridIndex
+import Analysis.CoulombRadii.FieldAnalysis.GridIndex
 
 namespace OAI
 

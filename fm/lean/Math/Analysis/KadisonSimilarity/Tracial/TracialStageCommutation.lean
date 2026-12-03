@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.tracial.NormalTracialGeometry
-import analysis.kadison_similarity.tracial.GNSTracialGeometry
-import analysis.kadison_similarity.tracial.TracialMatrixTower
-import analysis.kadison_similarity.tracial.MatrixVonNeumannRange
+import Analysis.KadisonSimilarity.Tracial.NormalTracialGeometry
+import Analysis.KadisonSimilarity.Tracial.GNSTracialGeometry
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixTower
+import Analysis.KadisonSimilarity.Tracial.MatrixVonNeumannRange
 
 namespace OAI
 

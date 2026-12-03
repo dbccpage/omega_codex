@@ -1,4 +1,4 @@
-import algebraic_geometry.cartier_sections.PolynomialValuation
+import AlgebraicGeometry.CartierSections.PolynomialValuation
 import Mathlib.RingTheory.MvPowerSeries.NoZeroDivisors
 import Mathlib.Data.Finsupp.Order
 import Mathlib.Data.Finsupp.PWO

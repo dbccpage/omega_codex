@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.CanonicalConormal
-import algebraic_geometry.surface_cones.RestrictionRank
+import AlgebraicGeometry.SurfaceCones.CanonicalConormal
+import AlgebraicGeometry.SurfaceCones.RestrictionRank
 
 namespace OAI
 

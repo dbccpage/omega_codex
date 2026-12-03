@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryProductDimension
-import algebra.finitistic.ordinary.OrdinaryProductSplitting
+import Algebra.Finitistic.Ordinary.OrdinaryProductDimension
+import Algebra.Finitistic.Ordinary.OrdinaryProductSplitting
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 namespace OAI

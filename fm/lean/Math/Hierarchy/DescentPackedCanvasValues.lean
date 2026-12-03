@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedCanvasLift
-import hierarchy.DescentPackedCanvasRows
-import hierarchy.DescentPackedFlowHeader
-import hierarchy.DescentMeasuredPortProof
-import hierarchy.DescentPaddedFlowWalsh
+import Hierarchy.DescentPackedCanvasLift
+import Hierarchy.DescentPackedCanvasRows
+import Hierarchy.DescentPackedFlowHeader
+import Hierarchy.DescentMeasuredPortProof
+import Hierarchy.DescentPaddedFlowWalsh
 
 namespace OAI
 /-! # Value of each occupied or empty readout row at the public pitches -/

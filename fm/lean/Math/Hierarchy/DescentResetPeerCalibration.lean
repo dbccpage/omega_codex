@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPeerOperands
-import hierarchy.DescentResetTrunkActorBits
-import hierarchy.DescentResetPrivateDigits
+import Hierarchy.DescentResetPeerOperands
+import Hierarchy.DescentResetTrunkActorBits
+import Hierarchy.DescentResetPrivateDigits
 
 namespace OAI
 /-! # Reading the four reset peer families from their original physical headers -/

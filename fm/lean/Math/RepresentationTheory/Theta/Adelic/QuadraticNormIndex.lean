@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticLocalSquareComparison
-import representation_theory.weil.local.FiniteSquareClasses
+import RepresentationTheory.Theta.Adelic.QuadraticLocalSquareComparison
+import RepresentationTheory.Weil.Local.FiniteSquareClasses
 
 /-! # Quadratic Norm Index -/
 

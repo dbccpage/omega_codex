@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.ampleness.ComponentAmpleDescentCover
-import number_theory.pi_exponent.ampleness.ComponentAmpleDescentLocal
-import number_theory.pi_exponent.ampleness.ComponentAmpleDescentSupported
-import number_theory.pi_exponent.approximation.ClosedUnitKernel
-import number_theory.pi_exponent.approximation.GlobalClosedAnnihilatedDescent
+import NumberTheory.PiExponent.Ampleness.ComponentAmpleDescentCover
+import NumberTheory.PiExponent.Ampleness.ComponentAmpleDescentLocal
+import NumberTheory.PiExponent.Ampleness.ComponentAmpleDescentSupported
+import NumberTheory.PiExponent.Approximation.ClosedUnitKernel
+import NumberTheory.PiExponent.Approximation.GlobalClosedAnnihilatedDescent
 
 namespace OAI
 

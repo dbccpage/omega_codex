@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.FramedBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.OrdinaryGlobalLineDescent
-import algebraic_geometry.abelian_scheme.cartier_duality.LineRecoveryUniqueness
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FramedBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.OrdinaryGlobalLineDescent
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LineRecoveryUniqueness
 
 /-! # Scalar Descent Symmetry -/
 

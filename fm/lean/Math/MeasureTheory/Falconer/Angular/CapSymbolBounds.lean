@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.QuantitativeCaps
-import measure_theory.falconer.angular.CapAmplitudeDerivatives
-import measure_theory.falconer.angular.CapSupport
+import MeasureTheory.Falconer.Angular.QuantitativeCaps
+import MeasureTheory.Falconer.Angular.CapAmplitudeDerivatives
+import MeasureTheory.Falconer.Angular.CapSupport
 
 namespace OAI
 

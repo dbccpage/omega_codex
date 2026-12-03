@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.CommonFrame
+import MathematicalPhysics.Elasticity.CommonFrame
 
 namespace OAI
 

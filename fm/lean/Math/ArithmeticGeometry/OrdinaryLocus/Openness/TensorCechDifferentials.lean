@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.CechBaseChangeCoordinates
+import ArithmeticGeometry.OrdinaryLocus.Openness.CechBaseChangeCoordinates
 
 /-! # Tensor Cech Differentials -/
 

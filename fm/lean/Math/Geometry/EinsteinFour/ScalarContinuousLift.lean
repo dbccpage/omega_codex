@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarBoundedPairing
+import Geometry.EinsteinFour.ScalarBoundedPairing
 
 namespace OAI
 

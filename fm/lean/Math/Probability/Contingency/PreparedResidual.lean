@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.WeightedSampler
+import Probability.Contingency.WeightedSampler
 
 namespace OAI
 

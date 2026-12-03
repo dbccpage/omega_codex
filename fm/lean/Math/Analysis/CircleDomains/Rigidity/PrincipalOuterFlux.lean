@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PrincipalExteriorGerm
-import analysis.circle_domains.selection.PrincipalQuadrantMean
+import Analysis.CircleDomains.Selection.PrincipalExteriorGerm
+import Analysis.CircleDomains.Selection.PrincipalQuadrantMean
 
 namespace OAI
 

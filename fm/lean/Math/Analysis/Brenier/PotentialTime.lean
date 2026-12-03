@@ -1,4 +1,4 @@
-import analysis.brenier.MaxCalculus
+import Analysis.Brenier.MaxCalculus
 
 namespace OAI
 

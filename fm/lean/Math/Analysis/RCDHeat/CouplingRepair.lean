@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.CompactSquareIntegrability
+import Analysis.RCDHeat.CompactSquareIntegrability
 
 namespace OAI
 

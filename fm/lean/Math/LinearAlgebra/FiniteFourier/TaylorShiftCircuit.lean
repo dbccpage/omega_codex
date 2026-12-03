@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.TaylorShiftPolynomial
-import linear_algebra.finite_fourier.RingFixedConvolution
-import linear_algebra.finite_fourier.CircuitRingCombine
-import linear_algebra.finite_fourier.ConvolutionEnvelope
+import LinearAlgebra.FiniteFourier.TaylorShiftPolynomial
+import LinearAlgebra.FiniteFourier.RingFixedConvolution
+import LinearAlgebra.FiniteFourier.CircuitRingCombine
+import LinearAlgebra.FiniteFourier.ConvolutionEnvelope
 
 /-! # Denominator-free Taylor shifts with a recursive convolution budget
 

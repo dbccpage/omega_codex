@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.CentralCopiesTensor
-import analysis.weak_infiniteness.InnerNorm
-import analysis.weak_infiniteness.MapInner
+import Analysis.WeakInfiniteness.CentralCopiesTensor
+import Analysis.WeakInfiniteness.InnerNorm
+import Analysis.WeakInfiniteness.MapInner
 
 namespace OAI
 

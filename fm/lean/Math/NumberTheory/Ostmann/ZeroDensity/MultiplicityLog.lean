@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.zero_density.OccurrenceCount
+import NumberTheory.Ostmann.ZeroDensity.OccurrenceCount
 
 namespace OAI
 

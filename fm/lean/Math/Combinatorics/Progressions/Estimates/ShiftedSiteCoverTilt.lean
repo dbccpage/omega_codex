@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.ExpandedCoverBudget
-import combinatorics.progressions.lattices.AffineSiteCoverTilt
+import Combinatorics.Progressions.Dynamics.ExpandedCoverBudget
+import Combinatorics.Progressions.Lattices.AffineSiteCoverTilt
 
 namespace OAI
 

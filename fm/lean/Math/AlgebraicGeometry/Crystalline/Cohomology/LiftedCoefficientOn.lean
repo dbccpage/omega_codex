@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.LiftedCoefficientLarge
-import algebraic_geometry.crystalline.cohomology.TwistedHomology
-import algebraic_geometry.crystalline.cohomology.module.TwistedConjugation
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedCoefficientLarge
+import AlgebraicGeometry.Crystalline.Cohomology.TwistedHomology
+import AlgebraicGeometry.Crystalline.Cohomology.Module.TwistedConjugation
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-! # Lifted Coefficient On -/

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildHeatForm
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildHeatForm
 
 namespace OAI
 

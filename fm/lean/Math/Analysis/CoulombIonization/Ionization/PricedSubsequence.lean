@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.ActualUpperDeficitBarrier
-import analysis.coulomb_ionization.ionization.SelectedProfileSubsequence
-import analysis.coulomb_ionization.radial_bounds.SelectionDiagonal
+import Analysis.CoulombIonization.Ionization.ActualUpperDeficitBarrier
+import Analysis.CoulombIonization.Ionization.SelectedProfileSubsequence
+import Analysis.CoulombIonization.RadialBounds.SelectionDiagonal
 
 namespace OAI
 

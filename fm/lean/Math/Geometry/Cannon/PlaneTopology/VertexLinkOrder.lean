@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.IncidentFaces
-import geometry.cannon.planar_graphs.Next
+import Geometry.Cannon.PlaneTopology.IncidentFaces
+import Geometry.Cannon.PlanarGraphs.Next
 
 namespace OAI
 

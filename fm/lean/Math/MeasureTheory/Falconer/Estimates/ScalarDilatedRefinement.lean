@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarMixedRefinement
+import MeasureTheory.Falconer.Estimates.ScalarMixedRefinement
 
 namespace OAI
 

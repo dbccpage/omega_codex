@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.MovingTensorInsertionLimit
+import Probability.ParisiFinite.MovingTensorInsertionLimit
 
 namespace OAI
 

@@ -3,11 +3,11 @@ import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import computability.unique_games.foundations.FiniteTrialsLemmas
-import computability.unique_games.soundness.ActualCanonicalPullbackLemmas
-import computability.unique_games.soundness.ExpectationComparisonLemmas
-import computability.unique_games.soundness.SubsetIntersectionLemmas
-import computability.unique_games.soundness.ZeroInformationLemmas
+import Computability.UniqueGames.Foundations.FiniteTrialsLemmas
+import Computability.UniqueGames.Soundness.ActualCanonicalPullbackLemmas
+import Computability.UniqueGames.Soundness.ExpectationComparisonLemmas
+import Computability.UniqueGames.Soundness.SubsetIntersectionLemmas
+import Computability.UniqueGames.Soundness.ZeroInformationLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.VoltageOriginalH10
+import Analysis.Conductivity.Sobolev.VoltageOriginalH10
 
 namespace OAI
 

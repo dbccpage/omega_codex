@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.SourceOrderStep
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.SourceOrderStep
 
 /-! # Residual Source Equiv -/
 

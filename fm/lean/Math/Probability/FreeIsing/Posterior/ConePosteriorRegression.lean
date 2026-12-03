@@ -1,4 +1,4 @@
-import probability.free_ising.trees.ConeComponentAttenuation
+import Probability.FreeIsing.Trees.ConeComponentAttenuation
 
 namespace OAI
 

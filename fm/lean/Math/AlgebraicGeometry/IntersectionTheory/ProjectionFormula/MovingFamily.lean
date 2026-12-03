@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.ContainedEndpointCoefficient
-import algebraic_geometry.intersection_theory.projection_formula.finite.ClosedComponents
-import algebraic_geometry.intersection_theory.projection_formula.IsolatedGeometricComponents
-import algebraic_geometry.intersection_theory.projection_formula.TotalTorCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ContainedEndpointCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ClosedComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IsolatedGeometricComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.TotalTorCoefficient
 
 /-! # Moving Family -/
 

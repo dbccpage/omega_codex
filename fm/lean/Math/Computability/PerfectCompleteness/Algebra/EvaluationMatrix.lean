@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Pi
-import computability.perfect_completeness.foundations.FiniteRangeInverse
+import Computability.PerfectCompleteness.Foundations.FiniteRangeInverse
 
 namespace OAI
 

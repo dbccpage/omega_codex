@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalFiniteEquiv
-import representation_theory.theta.kernel.Definitions
-import representation_theory.theta.adelic.CompactSupport
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalFiniteEquiv
+import RepresentationTheory.Theta.Kernel.Definitions
+import RepresentationTheory.Theta.Adelic.CompactSupport
 
 /-! # Rational Schwartz Coordinates -/
 

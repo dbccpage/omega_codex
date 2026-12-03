@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StrictPinchingRefinement
-import analysis.kadison_kastler.DecreasingProjectionLimit
+import Analysis.KadisonKastler.StrictPinchingRefinement
+import Analysis.KadisonKastler.DecreasingProjectionLimit
 
 namespace OAI
 

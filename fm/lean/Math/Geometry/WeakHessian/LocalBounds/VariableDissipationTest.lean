@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedHeatVariableDissipation
-import geometry.weak_hessian.heat_flow.WeightedHeatGammaL2
-import geometry.weak_hessian.heat_flow.BoundedSecondGenerator
-import geometry.weak_hessian.calculus.VariableDissipationLimits
+import Geometry.WeakHessian.HeatFlow.WeightedHeatVariableDissipation
+import Geometry.WeakHessian.HeatFlow.WeightedHeatGammaL2
+import Geometry.WeakHessian.HeatFlow.BoundedSecondGenerator
+import Geometry.WeakHessian.Calculus.VariableDissipationLimits
 
 namespace OAI
 

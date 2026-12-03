@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeNormalizer
-import number_theory.joint_dickman.counting.CoefficientWeights
+import NumberTheory.JointDickman.Arithmetic.PrimeNormalizer
+import NumberTheory.JointDickman.Counting.CoefficientWeights
 
 namespace OAI
 

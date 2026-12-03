@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionProgram
-import computability.near_square_root.CRTControlledSizes
-import computability.integer_multiplication.carry.Figure
+import Computability.NearSquareRoot.CRTPositionProgram
+import Computability.NearSquareRoot.CRTControlledSizes
+import Computability.IntegerMultiplication.Carry.Figure
 
 /-! # Preparing the physical dispatch header from a position table
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.HoleTangentMeasure
-import analysis.riesz_rectifiability.kernel.BlowupNormalMomentDecay
-import analysis.riesz_rectifiability.limits.CompactLimitZeroMoments
+import Analysis.RieszRectifiability.Foundations.HoleTangentMeasure
+import Analysis.RieszRectifiability.Kernel.BlowupNormalMomentDecay
+import Analysis.RieszRectifiability.Limits.CompactLimitZeroMoments
 
 namespace OAI
 

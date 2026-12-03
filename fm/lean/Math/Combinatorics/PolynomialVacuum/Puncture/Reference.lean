@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.puncture.Gram
-import combinatorics.polynomial_vacuum.puncture.TraceObligations
+import Combinatorics.PolynomialVacuum.Puncture.Gram
+import Combinatorics.PolynomialVacuum.Puncture.TraceObligations
 
 namespace OAI
 

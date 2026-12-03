@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedDensityLaw
-import geometry.rcd.metric.EuclideanFiniteMeasureCompactness
+import Geometry.RCD.Coordinates.NormalizedDensityLaw
+import Geometry.RCD.Metric.EuclideanFiniteMeasureCompactness
 
 namespace OAI
 

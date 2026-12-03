@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.quivers.Reduction
-import topology.artin_groups.complexes.CoconePlacement
-import topology.artin_groups.complexes.ConeMap
-import topology.artin_groups.quivers.TestTransform
+import Topology.ArtinGroups.Quivers.Reduction
+import Topology.ArtinGroups.Complexes.CoconePlacement
+import Topology.ArtinGroups.Complexes.ConeMap
+import Topology.ArtinGroups.Quivers.TestTransform
 
 namespace OAI
 

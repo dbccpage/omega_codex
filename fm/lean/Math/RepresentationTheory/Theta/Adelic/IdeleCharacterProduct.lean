@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.BaseLocalIdele
-import representation_theory.weil.adelic_splitting.Integral
+import RepresentationTheory.Theta.Adelic.BaseLocalIdele
+import RepresentationTheory.Weil.AdelicSplitting.Integral
 
 /-! # Idele Character Product -/
 

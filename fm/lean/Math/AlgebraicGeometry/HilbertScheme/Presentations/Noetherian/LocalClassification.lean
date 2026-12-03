@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.NoetherianInjectivity
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.LocalChartLift
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.FieldFamily
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.LocalParameter
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.NoetherianInjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.LocalChartLift
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.FieldFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.LocalParameter
 
 /-! # Local Classification -/
 

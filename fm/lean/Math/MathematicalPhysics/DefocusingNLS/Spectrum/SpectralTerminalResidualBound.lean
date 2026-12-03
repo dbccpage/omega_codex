@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarTerminalDuhamel
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarTerminalDuhamel
 
 namespace OAI
 

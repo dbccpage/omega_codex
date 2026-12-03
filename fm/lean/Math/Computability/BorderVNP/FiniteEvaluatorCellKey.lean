@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFinalTieNatural
+import Computability.BorderVNP.PackedFinalTieNatural
 
 /-! # Actual cell bank addresses under an injective public numbering -/
 

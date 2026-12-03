@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.AllDimensions
-import measure_theory.falconer.angular.AngularBootstrap
+import MeasureTheory.Falconer.Estimates.AllDimensions
+import MeasureTheory.Falconer.Angular.AngularBootstrap
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import Mathlib.MeasureTheory.Measure.Support
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure

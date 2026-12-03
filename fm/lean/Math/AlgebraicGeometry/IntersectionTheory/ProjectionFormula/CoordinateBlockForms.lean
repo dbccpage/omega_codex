@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.CoordinateBlockMap
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConeSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoordinateBlockMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConeSupport
 
 /-! # Coordinate Block Forms -/
 

@@ -1,4 +1,4 @@
-import probability.sat_variance.OmissionCompression
+import Probability.SATVariance.OmissionCompression
 
 namespace OAI
 

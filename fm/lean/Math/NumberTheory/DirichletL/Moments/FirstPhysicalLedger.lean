@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstScale
-import number_theory.dirichlet_l.moments.SectorLocalization
-import number_theory.dirichlet_l.moments.FirstExtractedLedger
+import NumberTheory.DirichletL.Moments.FirstScale
+import NumberTheory.DirichletL.Moments.SectorLocalization
+import NumberTheory.DirichletL.Moments.FirstExtractedLedger
 
 namespace OAI
 

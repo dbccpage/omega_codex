@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.CoefficientCechExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SectionCover
-import algebraic_geometry.hilbert_scheme.presentations.projective.Properness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.CoefficientCechExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SectionCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Properness
 
 /-! # Cech Cover -/
 

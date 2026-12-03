@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.FactoringRelabel
+import Computability.QuantumFactoring.FactoringRelabel
 
 namespace OAI
 

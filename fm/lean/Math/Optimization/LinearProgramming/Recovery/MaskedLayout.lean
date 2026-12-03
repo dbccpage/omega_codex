@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.PairBuilderLayout
+import Optimization.LinearProgramming.Recovery.PairBuilderLayout
 
 /-! Addresses of the input, support flags, augmented equations and worker tables. -/
 namespace OAI

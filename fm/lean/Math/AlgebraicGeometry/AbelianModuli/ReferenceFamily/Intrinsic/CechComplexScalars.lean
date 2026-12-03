@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CechDifferential
-import algebraic_geometry.abelian_moduli.reference_family.cech.GlobalScalarCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.Scalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CechDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.GlobalScalarCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.Scalars
 
 /-! # Cech Complex Scalars -/
 

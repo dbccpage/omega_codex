@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierPicardBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicMultiplicationPointComparison
-import algebraic_geometry.abelian_scheme.cartier_duality.TorsionBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierPicardBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicMultiplicationPointComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.TorsionBaseChange
 
 /-! # Reference Base Change -/
 

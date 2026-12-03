@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.first_three.ThreeComplex
-import number_theory.padic_hodge.geometric_comparison.TruncationBoundsGE
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.ThreeComplex
+import NumberTheory.PadicHodge.GeometricComparison.TruncationBoundsGE
 import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.MildScalarMild
+import MathematicalPhysics.NavierStokes.VelocityDetection.MildScalarMild
 
 namespace OAI
 

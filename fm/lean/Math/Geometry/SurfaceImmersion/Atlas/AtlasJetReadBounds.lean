@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
-import geometry.surface_immersion.geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
 
 namespace OAI
 

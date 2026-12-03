@@ -1,8 +1,8 @@
 import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 import Mathlib.LinearAlgebra.Matrix.Trace
-import analysis.factor_generation.MatrixUnits
-import analysis.factor_generation.ProjectionComparison
-import analysis.factor_generation.SpectralApproximation
+import Analysis.FactorGeneration.MatrixUnits
+import Analysis.FactorGeneration.ProjectionComparison
+import Analysis.FactorGeneration.SpectralApproximation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.kernels.TrialKernel
-import analysis.hard_sphere.bridges.GaussianMixture
-import analysis.hard_sphere.conditioning.RouteObservation
+import Analysis.HardSphere.Kernels.TrialKernel
+import Analysis.HardSphere.Bridges.GaussianMixture
+import Analysis.HardSphere.Conditioning.RouteObservation
 
 namespace OAI
 

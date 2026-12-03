@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.MinimizingVectors
-import analysis.biholder_transport.geodesics.MetricGeodesicLift
+import Analysis.BiholderTransport.MinimizingVectors
+import Analysis.BiholderTransport.Geodesics.MetricGeodesicLift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.ResidueDegree
-import algebraic_geometry.intersection_theory.projection_formula.support.Map
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ResidueDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Map
 
 /-! # Fiber Degree -/
 

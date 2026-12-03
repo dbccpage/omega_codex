@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FiniteIndexTrace
-import group_theory.polycyclic_recognition.finiteness.TopHomologyNaturality
-import group_theory.polycyclic_recognition.algebra.RankOneEndomorphisms
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIndexTrace
+import GroupTheory.PolycyclicRecognition.Finiteness.TopHomologyNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.RankOneEndomorphisms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sat_variance.CountMoments
+import Probability.SATVariance.CountMoments
 
 namespace OAI
 

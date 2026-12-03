@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.Polarization
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlgebraicallyClosedLevelDescent
-import algebraic_geometry.abelian_moduli.reference_family.CartesianPolarizedLevelRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.Polarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlgebraicallyClosedLevelDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianPolarizedLevelRecovery
 
 /-! # Polarized Level Model -/
 

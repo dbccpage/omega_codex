@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverFrameBins
+import Computability.BorderVNP.CoverFrameBins
 import Mathlib.MeasureTheory.Measure.FiniteMeasurePi
 
 /-!

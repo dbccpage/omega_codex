@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SpatialErrorWeight
-import analysis.coulomb_ionization.variational.SmoothTransitionBound
+import Analysis.CoulombIonization.Variational.SpatialErrorWeight
+import Analysis.CoulombIonization.Variational.SmoothTransitionBound
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceMass
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceArithmetic
-import number_theory.dirichlet_l.dictionary.InverseRawConjugateGates
-import number_theory.dirichlet_l.inversion.InitialResidualUniformEnergy
-import number_theory.dirichlet_l.inversion.InitialMarkedAssignedGeometry
-import number_theory.dirichlet_l.inversion.InitialMarkedReserve
-import number_theory.dirichlet_l.dictionary.InverseMarkedPadding
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceMass
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceArithmetic
+import NumberTheory.DirichletL.Dictionary.InverseRawConjugateGates
+import NumberTheory.DirichletL.Inversion.InitialResidualUniformEnergy
+import NumberTheory.DirichletL.Inversion.InitialMarkedAssignedGeometry
+import NumberTheory.DirichletL.Inversion.InitialMarkedReserve
+import NumberTheory.DirichletL.Dictionary.InverseMarkedPadding
 
 namespace OAI
 

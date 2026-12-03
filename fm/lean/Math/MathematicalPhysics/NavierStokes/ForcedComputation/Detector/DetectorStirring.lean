@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorInjection
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorInjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Comparison
+import Probability.GaussianReplacement.Comparison
 
 namespace OAI
 

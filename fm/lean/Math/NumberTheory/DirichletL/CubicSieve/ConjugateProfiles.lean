@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.UnrestrictedCharacters
+import NumberTheory.DirichletL.QuadraticSieve.UnrestrictedCharacters
 
 namespace OAI
 

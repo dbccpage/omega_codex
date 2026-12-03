@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorRefreshROM
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.CompressorRefreshROM
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Evaluation of the outgoing and incoming refresh adjacency rows -/

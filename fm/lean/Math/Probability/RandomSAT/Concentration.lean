@@ -1,4 +1,4 @@
-import probability.random_sat.Variance
+import Probability.RandomSAT.Variance
 
 namespace OAI
 

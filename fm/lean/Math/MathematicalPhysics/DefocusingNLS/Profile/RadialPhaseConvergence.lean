@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialVelocityConvergence
-import mathematical_physics.defocusing_nls.profile.RadialIntegralUniform
-import mathematical_physics.defocusing_nls.profile.RadialPressurePrimitive
-import mathematical_physics.defocusing_nls.profile.RadialClampedPhase
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVelocityConvergence
+import MathematicalPhysics.DefocusingNLS.Profile.RadialIntegralUniform
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressurePrimitive
+import MathematicalPhysics.DefocusingNLS.Profile.RadialClampedPhase
 
 namespace OAI
 

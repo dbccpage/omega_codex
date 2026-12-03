@@ -1,4 +1,4 @@
-import number_theory.catalan.analysis.MixedSeries
+import NumberTheory.Catalan.Analysis.MixedSeries
 
 namespace OAI
 

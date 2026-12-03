@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.QuadrilinearPullbackDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.QuadrilinearPullbackDetection
 
 /-! # Quadrilinear Pullback -/
 

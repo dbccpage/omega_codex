@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.local_pde.RelativeCauchyConstant
+import Analysis.VlasovMaxwell.LocalPDE.RelativeCauchyConstant
 
 namespace OAI
 

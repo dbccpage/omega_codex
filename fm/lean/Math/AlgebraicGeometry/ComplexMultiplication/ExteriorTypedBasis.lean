@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.SignSwitch
+import AlgebraicGeometry.ComplexMultiplication.SignSwitch
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-! # Exterior Typed Basis -/

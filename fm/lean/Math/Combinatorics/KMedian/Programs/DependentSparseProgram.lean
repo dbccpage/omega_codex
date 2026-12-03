@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.RoundingStateCompiler
+import Combinatorics.KMedian.Process.RoundingStateCompiler
 
 namespace OAI
 

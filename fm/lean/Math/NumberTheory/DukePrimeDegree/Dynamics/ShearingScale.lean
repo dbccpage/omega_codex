@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.RootShearing
+import NumberTheory.DukePrimeDegree.Dynamics.RootShearing
 
 namespace OAI
 

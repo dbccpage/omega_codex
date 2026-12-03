@@ -1,4 +1,4 @@
-import probability.radial_transition.CellIntegral
+import Probability.RadialTransition.CellIntegral
 
 namespace OAI
 

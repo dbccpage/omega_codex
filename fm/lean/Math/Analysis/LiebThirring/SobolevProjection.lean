@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.CutoffEnergy
+import Analysis.LiebThirring.CutoffEnergy
 
 namespace OAI
 

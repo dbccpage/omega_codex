@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimeCount
-import number_theory.ordinary_correlations.absolute_defect.PrincipalDivergence
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeCount
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrincipalDivergence
 
 namespace OAI
 

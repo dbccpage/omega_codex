@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.product.CoverBaseChange
-import algebraic_geometry.formal_geometry.completion.NormalizedLocalFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.Product.CoverBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedLocalFunctions
 
 /-! # Normalized Local Product Map -/
 

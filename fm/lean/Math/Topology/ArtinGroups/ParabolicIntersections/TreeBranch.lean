@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.TreeFixedPaths
+import Topology.ArtinGroups.ParabolicIntersections.TreeFixedPaths
 
 namespace OAI
 

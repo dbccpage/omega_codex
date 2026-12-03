@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedActorHeaders
+import Hierarchy.DescentDatedActorHeaders
 
 namespace OAI
 /-! The measured actor machine runs at its declared clock on arbitrary input RAM. -/

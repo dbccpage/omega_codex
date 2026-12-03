@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.CauchyExtensionOn
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.LocalPreparation
+import Geometry.ComplexTorus.RiemannProjectivity.CauchyExtensionOn
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.LocalPreparation
 
 /-! # Local Bounded -/
 

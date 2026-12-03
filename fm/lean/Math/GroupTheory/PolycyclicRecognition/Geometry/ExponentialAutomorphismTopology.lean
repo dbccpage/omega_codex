@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentAutomorphism
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentAutomorphism
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.LLLIndependence
+import Optimization.LinearProgramming.Lattice.LLLIndependence
 import Mathlib.Data.Nat.Size
 
 /-! Initial sizes and the swap count in the Gram-determinant potential argument of Appendix A. -/

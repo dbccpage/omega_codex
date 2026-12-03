@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.QuadraticCutoffBounds
-import geometry.immersion.closed_surface.WeightedBounds
+import Geometry.SurfaceImmersion.Atlas.QuadraticCutoffBounds
+import Geometry.Immersion.ClosedSurface.WeightedBounds
 
 namespace OAI
 

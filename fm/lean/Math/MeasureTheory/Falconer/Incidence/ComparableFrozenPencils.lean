@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.CoarsePencilSize
-import measure_theory.falconer.incidence.FrozenCoarseConfiguration
+import MeasureTheory.Falconer.Incidence.CoarsePencilSize
+import MeasureTheory.Falconer.Incidence.FrozenCoarseConfiguration
 
 namespace OAI
 

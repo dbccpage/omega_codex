@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePassSites
-import hierarchy.ProbeBroadcastReadout
+import Hierarchy.TaggedWidePassSites
+import Hierarchy.ProbeBroadcastReadout
 
 namespace OAI
 /-! # Active ballot bits in a site-disjoint pass use the low original chord digits -/

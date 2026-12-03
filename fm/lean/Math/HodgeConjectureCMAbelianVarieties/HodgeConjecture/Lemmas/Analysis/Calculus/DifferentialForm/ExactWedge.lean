@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.analysis.normed_space.WedgeCovectors
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Analysis.NormedSpace.WedgeCovectors
 import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 
 namespace OAI.Analysis.DifferentialForms.ExactWedge

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SupportedCubeEquivTransport
+import Combinatorics.Progressions.Geometry.SupportedCubeEquivTransport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.RestrictionSurjective
-import algebraic_geometry.pel_moduli.integral_model.projective.SectionPushforward
-import algebraic_geometry.sheaf_cohomology.projective.DegreeZeroPolynomials
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.RestrictionSurjective
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.SectionPushforward
+import AlgebraicGeometry.SheafCohomology.Projective.DegreeZeroPolynomials
 
 /-! # Polynomial Restriction -/
 

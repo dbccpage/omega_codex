@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AscendingBaseCoordinates
-import group_theory.polycyclic_recognition.analysis.BarChainExhaustion
+import GroupTheory.PolycyclicRecognition.Algebra.AscendingBaseCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.BarChainExhaustion
 
 namespace OAI
 

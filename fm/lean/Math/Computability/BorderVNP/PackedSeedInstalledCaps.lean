@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSeedBaseCaps
+import Computability.BorderVNP.PackedSeedBaseCaps
 
 /-! # Transport of the real birth fields to an installed grid -/
 

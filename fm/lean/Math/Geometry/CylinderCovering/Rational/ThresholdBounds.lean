@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.rational.FieldDefinitions
-import geometry.cylinder_covering.convexity.ThresholdRemainder
+import Geometry.CylinderCovering.Rational.FieldDefinitions
+import Geometry.CylinderCovering.Convexity.ThresholdRemainder
 
 namespace OAI
 

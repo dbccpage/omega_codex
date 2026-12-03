@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.homology.MarkedSigns
-import group_theory.simple_amenable.homology.Face200
-import group_theory.simple_amenable.homology.Face410
-import group_theory.simple_amenable.simplicial.FirstBarComponentsFinite
+import GroupTheory.SimpleAmenable.Homology.MarkedSigns
+import GroupTheory.SimpleAmenable.Homology.Face200
+import GroupTheory.SimpleAmenable.Homology.Face410
+import GroupTheory.SimpleAmenable.Simplicial.FirstBarComponentsFinite
 
 namespace OAI
 

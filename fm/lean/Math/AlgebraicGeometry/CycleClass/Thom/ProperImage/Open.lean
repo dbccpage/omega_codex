@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.proper_image.RestrictionDegree
-import algebraic_geometry.cycle_class.thom.proper_image.DimensionDrop
-import algebraic_geometry.cycle_class.thom.proper_image.IntrinsicEtale
-import algebraic_geometry.complex_points.analytic.IntrinsicOpenDifferential
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.RestrictionDegree
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.DimensionDrop
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.IntrinsicEtale
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicOpenDifferential
 
 /-! # Open -/
 

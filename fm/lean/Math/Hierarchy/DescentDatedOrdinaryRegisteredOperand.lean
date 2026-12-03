@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOrdinaryPostedCut
+import Hierarchy.DescentDatedOrdinaryPostedCut
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

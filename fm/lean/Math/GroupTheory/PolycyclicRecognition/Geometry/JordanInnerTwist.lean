@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.JordanLangTransversal
-import group_theory.polycyclic_recognition.algebra.PolynomialInnerUnipotence
-import group_theory.polycyclic_recognition.algebra.PolynomialDerivationAction
-import group_theory.polycyclic_recognition.geometry.RealLieJordanDecomposition
+import GroupTheory.PolycyclicRecognition.Geometry.JordanLangTransversal
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialInnerUnipotence
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialDerivationAction
+import GroupTheory.PolycyclicRecognition.Geometry.RealLieJordanDecomposition
 
 namespace OAI
 

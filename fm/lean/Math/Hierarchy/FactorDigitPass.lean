@@ -1,5 +1,5 @@
-import hierarchy.FactorBucketPass
-import hierarchy.RectangularWordScan
+import Hierarchy.FactorBucketPass
+import Hierarchy.RectangularWordScan
 
 namespace OAI
 /-! # The whole native threshold pass produces the geometric digits -/

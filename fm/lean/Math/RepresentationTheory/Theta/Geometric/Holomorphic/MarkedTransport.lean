@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.Matrices
-import representation_theory.theta.geometric.FrameMarkingTransport
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.Matrices
+import RepresentationTheory.Theta.Geometric.FrameMarkingTransport
 
 /-! # Marked Transport -/
 

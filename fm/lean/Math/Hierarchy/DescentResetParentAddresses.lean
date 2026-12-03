@@ -1,5 +1,5 @@
-import hierarchy.DescentCensusRAM
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentCensusRAM
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! Addressing and bank bounds for the previous-host directory. -/

@@ -1,5 +1,5 @@
-import analysis.mahler.VerticalSpeed
-import analysis.mahler.AngularGeometry
+import Analysis.Mahler.VerticalSpeed
+import Analysis.Mahler.AngularGeometry
 import Mathlib.Analysis.Calculus.ImplicitContDiff
 import Mathlib.Analysis.Complex.CauchyIntegral
 

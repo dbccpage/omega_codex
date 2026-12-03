@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.ConeMapEval
-import number_theory.jacobsthal.siegel.HilbertSeries
+import NumberTheory.Jacobsthal.Siegel.ConeMapEval
+import NumberTheory.Jacobsthal.Siegel.HilbertSeries
 
 namespace OAI
 

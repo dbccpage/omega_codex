@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseDrawTabulation
+import Combinatorics.ContingencyTables.Dense.DenseDrawTabulation
 
 namespace OAI
 

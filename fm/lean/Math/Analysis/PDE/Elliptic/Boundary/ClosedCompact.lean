@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.ClosedPhysical
-import analysis.pde.elliptic.boundary.InteriorNeighborhood
-import analysis.pde.elliptic.boundary.CompactHolder
+import Analysis.PDE.Elliptic.Boundary.ClosedPhysical
+import Analysis.PDE.Elliptic.Boundary.InteriorNeighborhood
+import Analysis.PDE.Elliptic.Boundary.CompactHolder
 
 /-! Uniform full Hessian Hölder control on arbitrary compact portions of
 the closed domain, for families of actual nonlinear Dirichlet solutions. -/

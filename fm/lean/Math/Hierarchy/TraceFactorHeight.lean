@@ -1,7 +1,7 @@
-import hierarchy.TraceFactorStageBounds
-import three_flat.diagonal.PhysicalShrinkWordDepth
-import three_flat.diagonal.PhysicalProgramAssembly
-import three_flat.diagonal.PhysicalRefreshWordDepth
+import Hierarchy.TraceFactorStageBounds
+import ThreeFlat.Diagonal.PhysicalShrinkWordDepth
+import ThreeFlat.Diagonal.PhysicalProgramAssembly
+import ThreeFlat.Diagonal.PhysicalRefreshWordDepth
 
 namespace OAI
 /-! # Replay depth of the physical terminal factor

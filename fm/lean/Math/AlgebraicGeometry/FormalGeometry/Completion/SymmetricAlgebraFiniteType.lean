@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite.ProjectiveKernelAlgebra
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.ProjectiveKernelAlgebra
 import Mathlib.RingTheory.FiniteType
 
 /-! # Symmetric Algebra Finite Type -/

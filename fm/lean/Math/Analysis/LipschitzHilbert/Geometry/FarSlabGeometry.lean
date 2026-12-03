@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.FarLineLower
+import Analysis.LipschitzHilbert.Geometry.FarLineLower
 
 namespace OAI
 

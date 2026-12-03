@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalNodeArchivePath
-import hierarchy.GridReceiverNodeRegistration
-import three_flat.diagonal.NativeWarmSources
+import ThreeFlat.Diagonal.PhysicalNodeArchivePath
+import Hierarchy.GridReceiverNodeRegistration
+import ThreeFlat.Diagonal.NativeWarmSources
 
 namespace OAI
 /-! # Recovering the selected receiver's chronological node and live stage sources -/

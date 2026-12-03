@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ExtraFactorObstruction
+import Geometry.RCD.Metric.ExtraFactorObstruction
 import Mathlib.Analysis.Normed.Lp.ProdLp
 
 namespace OAI

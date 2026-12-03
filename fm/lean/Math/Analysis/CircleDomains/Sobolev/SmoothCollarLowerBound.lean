@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CollarScalarControl
-import analysis.circle_domains.topology.CollarMeanLowerBound
+import Analysis.CircleDomains.Topology.CollarScalarControl
+import Analysis.CircleDomains.Topology.CollarMeanLowerBound
 
 namespace OAI
 

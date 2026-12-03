@@ -1,5 +1,5 @@
-import probability.gamma_passage.BallTravel
-import probability.gamma_passage.CrossingLocalized
+import Probability.GammaPassage.BallTravel
+import Probability.GammaPassage.CrossingLocalized
 
 namespace OAI
 

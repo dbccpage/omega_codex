@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.periodic.chart.LocalizationUniformLinear
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationUniformLinear
 
 open Set Metric
 open scoped Topology

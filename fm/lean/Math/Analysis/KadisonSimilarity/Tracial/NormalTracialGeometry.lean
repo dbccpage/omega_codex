@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.tracial.TracialNormalSpan
-import analysis.kadison_similarity.tracial.TracialInputTransport
-import analysis.kadison_similarity.tracial.TracialL2Closure
-import analysis.kadison_similarity.free_product.DihedralCutMoments
+import Analysis.KadisonSimilarity.Tracial.TracialNormalSpan
+import Analysis.KadisonSimilarity.Tracial.TracialInputTransport
+import Analysis.KadisonSimilarity.Tracial.TracialL2Closure
+import Analysis.KadisonSimilarity.FreeProduct.DihedralCutMoments
 
 namespace OAI
 

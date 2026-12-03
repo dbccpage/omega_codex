@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ReflectionLength
-import number_theory.dirichlet_l.moments.CommonMaskEnergy
+import NumberTheory.DirichletL.Moments.ReflectionLength
+import NumberTheory.DirichletL.Moments.CommonMaskEnergy
 
 namespace OAI
 

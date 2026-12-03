@@ -1,8 +1,8 @@
-import representation_theory.theta.adelic.PrincipalBallQuotient
-import representation_theory.theta.adelic.PrincipalFiniteCofinal
-import representation_theory.theta.adelic.PrincipalTorsion
-import representation_theory.theta.adelic.TensorSectionDescent
-import representation_theory.theta.adelic.Data
+import RepresentationTheory.Theta.Adelic.PrincipalBallQuotient
+import RepresentationTheory.Theta.Adelic.PrincipalFiniteCofinal
+import RepresentationTheory.Theta.Adelic.PrincipalTorsion
+import RepresentationTheory.Theta.Adelic.TensorSectionDescent
+import RepresentationTheory.Theta.Adelic.Data
 
 /-! # Congruence Descent -/
 

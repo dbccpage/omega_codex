@@ -10,7 +10,7 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import Mathlib.Logic.Equiv.Basic
 import Mathlib.SetTheory.Cardinal.Finite
-import computability.unique_games.inverse.KMSAnalyticHybridCoordinatesRankLemmas
+import Computability.UniqueGames.Inverse.KMSAnalyticHybridCoordinatesRankLemmas
 
 namespace OAI
 

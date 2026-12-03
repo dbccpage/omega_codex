@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.arithmetic.Complexity
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Complexity
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

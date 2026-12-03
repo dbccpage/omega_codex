@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitPhaseLocal
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorPhysical
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitPhaseLocal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorPhysical
 
 namespace OAI
 

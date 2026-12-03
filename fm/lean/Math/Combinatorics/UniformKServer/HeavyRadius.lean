@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.FiniteThreshold
+import Combinatorics.UniformKServer.FiniteThreshold
 
 namespace OAI
 

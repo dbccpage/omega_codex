@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntrinsicTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.ChartPullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.ChartPullbacks
 
 /-! # Compatible Chart Frames -/
 

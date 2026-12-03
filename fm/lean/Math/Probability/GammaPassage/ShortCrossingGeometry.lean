@@ -1,5 +1,5 @@
-import probability.gamma_passage.SourceTilt
-import probability.gamma_passage.SourceConnector
+import Probability.GammaPassage.SourceTilt
+import Probability.GammaPassage.SourceConnector
 
 namespace OAI
 

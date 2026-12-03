@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CRTComparison
-import number_theory.two_point.circuits.FourierCorrection
+import NumberTheory.TwoPoint.Bounds.CRTComparison
+import NumberTheory.TwoPoint.Circuits.FourierCorrection
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Algebra.BigOperators.Ring.Finset

@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentSeedTokenNumbers
 
 namespace OAI
 /-! # Shape and number of entries in the original shared seed role table -/

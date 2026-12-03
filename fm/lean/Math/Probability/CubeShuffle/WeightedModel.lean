@@ -1,4 +1,4 @@
-import probability.cube_shuffle.FourierBound
+import Probability.CubeShuffle.FourierBound
 
 namespace OAI
 

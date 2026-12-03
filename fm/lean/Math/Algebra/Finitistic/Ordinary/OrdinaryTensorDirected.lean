@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryChainDirected
+import Algebra.Finitistic.Ordinary.OrdinaryChainDirected
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

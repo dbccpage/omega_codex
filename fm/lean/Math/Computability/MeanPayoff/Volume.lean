@@ -1,4 +1,4 @@
-import computability.mean_payoff.Tightening
+import Computability.MeanPayoff.Tightening
 
 namespace OAI
 

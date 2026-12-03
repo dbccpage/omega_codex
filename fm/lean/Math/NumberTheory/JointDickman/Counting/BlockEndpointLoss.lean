@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.ShortLagRemoval
+import NumberTheory.JointDickman.Counting.ShortLagRemoval
 
 namespace OAI
 

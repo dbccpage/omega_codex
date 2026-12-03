@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TreeTupleProfiles
-import number_theory.ostmann.characters.HeldCycleAverage
+import NumberTheory.Ostmann.Characters.TreeTupleProfiles
+import NumberTheory.Ostmann.Characters.HeldCycleAverage
 
 namespace OAI
 

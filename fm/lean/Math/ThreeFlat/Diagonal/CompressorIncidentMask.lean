@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorNodeIncident
-import three_flat.diagonal.CompressorDemandEval
+import ThreeFlat.Diagonal.CompressorNodeIncident
+import ThreeFlat.Diagonal.CompressorDemandEval
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.ZMod.Defs
 

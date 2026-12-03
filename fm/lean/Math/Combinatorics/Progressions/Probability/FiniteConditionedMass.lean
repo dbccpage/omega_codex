@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Measure.Real
-import combinatorics.progressions.estimates.FiniteFiberTest
+import Combinatorics.Progressions.Estimates.FiniteFiberTest
 
 namespace OAI
 

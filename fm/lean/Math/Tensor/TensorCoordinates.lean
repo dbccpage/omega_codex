@@ -1,4 +1,4 @@
-import tensor.TensorTomography
+import Tensor.TensorTomography
 
 open Matrix Module
 open scoped BigOperators

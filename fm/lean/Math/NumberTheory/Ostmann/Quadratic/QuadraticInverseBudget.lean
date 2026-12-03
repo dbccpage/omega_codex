@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.quadratic_center.PositiveQuadraticInverse
+import NumberTheory.Ostmann.QuadraticCenter.PositiveQuadraticInverse
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.relativity.cks.LogPhysicalMassJet
-import geometry.relativity.cks.CollarLapseCoefficient
-import geometry.relativity.cks.ConeSupport
+import Geometry.Relativity.CKS.LogPhysicalMassJet
+import Geometry.Relativity.CKS.CollarLapseCoefficient
+import Geometry.Relativity.CKS.ConeSupport
 
 namespace OAI
 

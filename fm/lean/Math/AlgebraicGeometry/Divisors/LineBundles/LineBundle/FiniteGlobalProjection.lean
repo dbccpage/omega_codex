@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.DominantGlobalFrame
-import algebraic_geometry.divisors.line_bundles.line_bundle.GlobalDivisor
-import algebraic_geometry.divisors.line_bundles.finite.DivisorNorm
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DominantGlobalFrame
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GlobalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Finite.DivisorNorm
 
 /-! # Finite Global Projection -/
 

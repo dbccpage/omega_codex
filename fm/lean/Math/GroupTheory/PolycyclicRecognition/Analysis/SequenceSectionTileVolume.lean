@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SectionTileVolume
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Analysis.SectionTileVolume
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

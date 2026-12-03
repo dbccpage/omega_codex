@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeTemplateSearch
-import computability.near_square_root.InterchangeTemplateExists
+import Computability.NearSquareRoot.InterchangeTemplateSearch
+import Computability.NearSquareRoot.InterchangeTemplateExists
 
 /-! # Effective, uniform selection of all recursive interchange instructions -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.OrientedResidueConcentration
-import number_theory.padic_hodge.integral_comparison.principal_residue.Adjunction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedResidueConcentration
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.Adjunction
 
 /-! # Adjunction Concentration -/
 

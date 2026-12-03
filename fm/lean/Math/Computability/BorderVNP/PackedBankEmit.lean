@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankJoint
+import Computability.BorderVNP.PackedBankJoint
 
 /-! # Joint word output of the complete fixed seed-bank packet collection
 

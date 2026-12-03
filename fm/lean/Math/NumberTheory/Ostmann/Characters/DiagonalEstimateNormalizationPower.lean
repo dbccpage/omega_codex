@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.DiagonalEstimateNormalization
+import NumberTheory.Ostmann.Characters.DiagonalEstimateNormalization
 
 namespace OAI
 

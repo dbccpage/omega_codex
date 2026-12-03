@@ -1,6 +1,6 @@
-import hierarchy.DescentParentBoundedKey
-import hierarchy.DescentResetParentAddresses
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentParentBoundedKey
+import Hierarchy.DescentResetParentAddresses
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Unconditional execution of the bounded parent-directory publisher -/

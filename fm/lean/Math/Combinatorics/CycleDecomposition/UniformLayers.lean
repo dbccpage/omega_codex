@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.CostRegrouping
+import Combinatorics.CycleDecomposition.CostRegrouping
 
 namespace OAI
 

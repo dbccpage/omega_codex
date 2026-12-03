@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientSingularSheafNaturality
-import algebraic_geometry.abelian_moduli.reference_family.IntegerSingularSheafComparison
-import algebraic_geometry.divisor_class.chern.ThomSourceOrientation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientSingularSheafNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntegerSingularSheafComparison
+import AlgebraicGeometry.DivisorClass.Chern.ThomSourceOrientation
 
 /-! # Integer Sheaf Augmentation -/
 

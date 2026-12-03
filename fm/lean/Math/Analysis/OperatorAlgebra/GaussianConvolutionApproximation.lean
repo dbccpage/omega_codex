@@ -1,5 +1,5 @@
-import analysis.operator_algebra.ScalarTranslationConvolution
-import analysis.operator_algebra.SmallTimeOperatorAverage
+import Analysis.OperatorAlgebra.ScalarTranslationConvolution
+import Analysis.OperatorAlgebra.SmallTimeOperatorAverage
 
 namespace OAI
 

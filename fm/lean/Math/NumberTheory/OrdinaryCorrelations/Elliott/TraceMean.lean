@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.SourceWitnessErrorBelowTrace
-import number_theory.ordinary_correlations.high_trace.IntegerResiduesAdd
-import number_theory.ordinary_correlations.elliott.Adj
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceWitnessErrorBelowTrace
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntegerResiduesAdd
+import NumberTheory.OrdinaryCorrelations.Elliott.Adj
 
 namespace OAI
 

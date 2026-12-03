@@ -1,4 +1,4 @@
-import analysis.strict_means.AreaCoefficients
+import Analysis.StrictMeans.AreaCoefficients
 
 namespace OAI
 

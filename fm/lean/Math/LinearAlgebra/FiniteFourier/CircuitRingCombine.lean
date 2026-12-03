@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.CircuitComposition
+import LinearAlgebra.FiniteFourier.CircuitComposition
 
 /-! # Combining two integral circuit outputs
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.ComplexCW75Primitive
-import linear_algebra.matrix_multiplication.entropy.ComplexHierarchyEntropy
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.ComplexCW75Primitive
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexHierarchyEntropy
 
 namespace OAI
 

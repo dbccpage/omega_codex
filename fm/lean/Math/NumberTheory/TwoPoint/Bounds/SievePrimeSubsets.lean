@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.GoldbachSelbergBound
-import number_theory.two_point.bounds.SieveGoldbachLocal
+import NumberTheory.EgyptianFractions.GoldbachSelbergBound
+import NumberTheory.TwoPoint.Bounds.SieveGoldbachLocal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.PullbackModuleSections
-import arithmetic_geometry.ordinary_locus.openness.SemilinearScalarExtension
+import ArithmeticGeometry.OrdinaryLocus.Openness.PullbackModuleSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.SemilinearScalarExtension
 
 /-! # Pullback Sections Tensor -/
 

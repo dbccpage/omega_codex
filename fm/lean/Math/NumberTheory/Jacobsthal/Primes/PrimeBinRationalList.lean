@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.ActualCollisionBound
-import number_theory.jacobsthal.primes.HighPrimeRemoval
+import NumberTheory.Jacobsthal.Estimates.ActualCollisionBound
+import NumberTheory.Jacobsthal.Primes.HighPrimeRemoval
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TraceRegisteredPinFloor
-import hierarchy.TraceReceiverAge
-import three_flat.diagonal.PhysicalProgramFreshPrices
+import Hierarchy.TraceRegisteredPinFloor
+import Hierarchy.TraceReceiverAge
+import ThreeFlat.Diagonal.PhysicalProgramFreshPrices
 
 namespace OAI
 /-! # Fresh terminal resources at the native receiver word width

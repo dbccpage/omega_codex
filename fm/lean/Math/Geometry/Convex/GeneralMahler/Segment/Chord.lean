@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.segment.Mean
+import Geometry.Convex.GeneralMahler.Segment.Mean
 
 namespace OAI
 /-! §08 chord kernel W for signed comparison. -/

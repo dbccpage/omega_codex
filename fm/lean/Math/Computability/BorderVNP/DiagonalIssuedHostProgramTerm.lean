@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPhysicalReturnCanonicalEntry
+import Computability.BorderVNP.DiagonalPhysicalReturnCanonicalEntry
 
 /-! # Applying the calibrated host reader to its original native returns -/
 

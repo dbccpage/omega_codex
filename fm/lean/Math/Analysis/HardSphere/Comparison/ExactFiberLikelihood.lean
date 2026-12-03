@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.comparison.ConditionalLikelihood
-import analysis.hard_sphere.conditioning.ProductNormalize
+import Analysis.HardSphere.Comparison.ConditionalLikelihood
+import Analysis.HardSphere.Conditioning.ProductNormalize
 
 namespace OAI
 

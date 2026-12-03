@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Naturality
-import algebraic_geometry.comparison.betti.AdditiveCechPullbackBicomplex
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Naturality
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechPullbackBicomplex
 import Mathlib.Algebra.Category.ModuleCat.Limits
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 import Mathlib.Algebra.Category.ModuleCat.Biproducts

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldFoldedDensity
+import Probability.InvariantIsing.Fields.FieldFoldedDensity
 import Mathlib.MeasureTheory.Group.Integral
 
 namespace OAI

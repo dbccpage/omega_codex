@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantMorphismParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantMorphismParameters
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Family Power -/

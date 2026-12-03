@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.L2Intertwining
-import analysis.kadison_kastler.CyclicGaugeSwap
-import analysis.kadison_kastler.ShiftedFrequencyFields
-import analysis.kadison_kastler.DirectIntegralUnitary
+import Analysis.KadisonKastler.L2Intertwining
+import Analysis.KadisonKastler.CyclicGaugeSwap
+import Analysis.KadisonKastler.ShiftedFrequencyFields
+import Analysis.KadisonKastler.DirectIntegralUnitary
 
 namespace OAI
 

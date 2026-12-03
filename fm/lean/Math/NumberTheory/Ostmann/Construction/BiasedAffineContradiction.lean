@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AffineKernelCount
-import number_theory.ostmann.quadratic_center.FewKernelContradiction
+import NumberTheory.Ostmann.Characters.AffineKernelCount
+import NumberTheory.Ostmann.QuadraticCenter.FewKernelContradiction
 
 namespace OAI
 

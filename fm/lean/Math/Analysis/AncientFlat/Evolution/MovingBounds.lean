@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.MovingScalar
+import Analysis.AncientFlat.Evolution.MovingScalar
 
 namespace OAI
 noncomputable section

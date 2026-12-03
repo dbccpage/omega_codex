@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreeHilbertEntries
-import analysis.commutator.FreeSymmetrization
+import Analysis.Commutator.FreeHilbertEntries
+import Analysis.Commutator.FreeSymmetrization
 
 namespace OAI
 

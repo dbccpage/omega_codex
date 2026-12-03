@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.LogarithmicBoundaryReindex
-import algebraic_geometry.resolution.blowups.DerivativeHypersurfacePersistence
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicBoundaryReindex
+import AlgebraicGeometry.Resolution.Blowups.DerivativeHypersurfacePersistence
 
 /-! # Logarithmic Coordinate Power -/
 

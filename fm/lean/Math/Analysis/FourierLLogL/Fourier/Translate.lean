@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.fourier.Kappa
+import Analysis.FourierLLogL.Fourier.Kappa
 /-! # Translation averaging -/
 
 open MeasureTheory Filter Set Function

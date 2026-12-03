@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.manifold.IntegrationConnecting
-import algebraic_geometry.divisor_class.chern.intrinsic.SectionCohomologyMap
-import algebraic_geometry.divisor_class.chern.manifold.HodgeBoundaryVanishing
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.IntegrationConnecting
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.SectionCohomologyMap
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.HodgeBoundaryVanishing
 
 /-! # Integrated Hodge Sheaf -/
 

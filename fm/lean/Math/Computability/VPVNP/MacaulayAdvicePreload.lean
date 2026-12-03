@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayLeafBudgets
-import computability.vpvnp.MacaulaySignedCoefficient
+import Computability.VPVNP.MacaulayLeafBudgets
+import Computability.VPVNP.MacaulaySignedCoefficient
 
 /-! # Capacity of the actual coefficient-reader advice banks
 

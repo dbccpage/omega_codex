@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CompletedLogDerivativeSeparated
-import number_theory.ostmann.zero_density.GammaHalfStripBound
+import NumberTheory.Ostmann.ZeroDensity.CompletedLogDerivativeSeparated
+import NumberTheory.Ostmann.ZeroDensity.GammaHalfStripBound
 
 namespace OAI
 

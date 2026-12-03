@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.fourier.BandAmplitudeSum
-import analysis.lipschitz_hilbert.phase.DiagonalAmplitudeReconstruction
-import analysis.lipschitz_hilbert.estimates.RetainedAmplitudeMatrix
-import analysis.lipschitz_hilbert.estimates.AmplitudeDisparity
-import analysis.lipschitz_hilbert.estimates.RestrictedStrongForm
+import Analysis.LipschitzHilbert.Fourier.BandAmplitudeSum
+import Analysis.LipschitzHilbert.Phase.DiagonalAmplitudeReconstruction
+import Analysis.LipschitzHilbert.Estimates.RetainedAmplitudeMatrix
+import Analysis.LipschitzHilbert.Estimates.AmplitudeDisparity
+import Analysis.LipschitzHilbert.Estimates.RestrictedStrongForm
 
 namespace OAI
 

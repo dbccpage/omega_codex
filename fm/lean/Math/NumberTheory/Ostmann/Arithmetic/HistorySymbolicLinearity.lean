@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySymbolicEncoding
-import number_theory.ostmann.arithmetic.HistorySymbolicRows
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicEncoding
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicRows
 
 namespace OAI
 

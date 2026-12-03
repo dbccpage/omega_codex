@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireRolePageCore
-import hierarchy.TaggedWirePublicCount
-import hierarchy.ProbePositiveSiteRows
+import Hierarchy.TaggedWireRolePageCore
+import Hierarchy.TaggedWirePublicCount
+import Hierarchy.ProbePositiveSiteRows
 
 namespace OAI
 /-! # Reading the local incident role as a single native word -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projection.RegularInv
-import algebraic_geometry.divisors.line_bundles.ThomProjection
+import AlgebraicGeometry.Divisors.LineBundles.Projection.RegularInv
+import AlgebraicGeometry.Divisors.LineBundles.ThomProjection
 
 /-! # Regular Analytic -/
 

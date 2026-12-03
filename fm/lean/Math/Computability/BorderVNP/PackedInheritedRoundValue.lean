@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedLayerRead
-import computability.border_vnp.PackedInheritedCovers
+import Computability.BorderVNP.PackedInheritedLayerRead
+import Computability.BorderVNP.PackedInheritedCovers
 
 /-! # Persistent inherited tables at an actual combining round
 

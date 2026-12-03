@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.WittFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.WittFrobenius
 import Mathlib.NumberTheory.Padics.RingHoms
 
 /-! # Residue -/

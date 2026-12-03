@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalReachedArity
-import hierarchy.DescentTerminalRoleTableMount
+import Hierarchy.DescentTerminalReachedArity
+import Hierarchy.DescentTerminalRoleTableMount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.line.Fibers
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Fibers
 
 /-! # Pull Section Equality -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedSupportedRecentering
+import Combinatorics.Progressions.Geometry.AllocatedSupportedRecentering
 
 namespace OAI
 

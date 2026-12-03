@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.separation.FiniteCover
+import LinearAlgebra.MatrixMultiplication.Separation.FiniteCover
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.FieldSimp

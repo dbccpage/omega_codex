@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.ClosedAmbientRange
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ProjectivePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.ClosedAmbientRange
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ProjectivePresentation
 
 /-! # Ambient Projective Presentation -/
 

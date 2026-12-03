@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateBlocks
-import number_theory.ostmann.QuadraticSieveDualAggregateNormBlocks
-import number_theory.ostmann.QuadraticSieveFourierRange
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateBlocks
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateNormBlocks
+import NumberTheory.Ostmann.QuadraticSieveFourierRange
 
 namespace OAI
 

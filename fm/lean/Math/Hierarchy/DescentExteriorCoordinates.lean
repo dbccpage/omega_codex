@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorChunks
-import hierarchy.DescentColonyLayout
+import Hierarchy.DescentExteriorChunks
+import Hierarchy.DescentColonyLayout
 
 namespace OAI
 /-! # Exterior hub coordinates through true colony remixes and dyadic grouping -/

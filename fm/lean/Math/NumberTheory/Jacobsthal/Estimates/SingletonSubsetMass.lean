@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.FiniteWeightedChoiceBox
-import number_theory.jacobsthal.primes.PrimeChoiceCoordinateMass
+import NumberTheory.Jacobsthal.Partitions.FiniteWeightedChoiceBox
+import NumberTheory.Jacobsthal.Primes.PrimeChoiceCoordinateMass
 
 namespace OAI
 

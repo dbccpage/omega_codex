@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceHomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafFrameGlobalTarget
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalCohomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafFrameGlobalTarget
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalCohomology
 
 /-! # Morphism Source Homology Coordinates -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.FinalTableFormula
-import combinatorics.independent_sets.machines.FinalCNFStream
-import combinatorics.independent_sets.machines.FinalCNFRowPlan
+import Combinatorics.IndependentSets.Encoding.FinalTableFormula
+import Combinatorics.IndependentSets.Machines.FinalCNFStream
+import Combinatorics.IndependentSets.Machines.FinalCNFRowPlan
 
 namespace OAI
 

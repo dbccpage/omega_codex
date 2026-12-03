@@ -1,5 +1,5 @@
-import computability.perfect_completeness.reduction.OddListGame
-import computability.perfect_completeness.repetition.CutChildCleanLawLemmas
+import Computability.PerfectCompleteness.Reduction.OddListGame
+import Computability.PerfectCompleteness.Repetition.CutChildCleanLawLemmas
 
 namespace OAI
 

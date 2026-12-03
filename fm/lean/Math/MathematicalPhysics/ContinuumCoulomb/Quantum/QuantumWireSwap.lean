@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumDistributedInput
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDistributedInput
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularBoundaryLocality
+import Analysis.LipschitzHilbert.Phase.AngularBoundaryLocality
 
 namespace OAI
 

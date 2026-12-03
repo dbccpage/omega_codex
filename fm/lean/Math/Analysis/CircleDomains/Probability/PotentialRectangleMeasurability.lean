@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PotentialRectangleACL
-import analysis.circle_domains.probability.RectangleMeasurability
+import Analysis.CircleDomains.Sobolev.PotentialRectangleACL
+import Analysis.CircleDomains.Probability.RectangleMeasurability
 
 namespace OAI
 

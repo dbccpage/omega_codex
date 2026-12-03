@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListPathAccuracy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListPathAccuracy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarDormantZero
-import mathematical_physics.navier_stokes.forced_computation.programs.PulsePlateau
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarDormantZero
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PulsePlateau
 
 namespace OAI
 

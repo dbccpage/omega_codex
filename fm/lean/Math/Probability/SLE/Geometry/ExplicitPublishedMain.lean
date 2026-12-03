@@ -1,5 +1,5 @@
-import probability.sle.gauge.GaugeCrosscutDischarge
-import probability.sle.geometry.ActualGeometricTubeSupport
+import Probability.SLE.Gauge.GaugeCrosscutDischarge
+import Probability.SLE.Geometry.ActualGeometricTubeSupport
 
 namespace OAI
 

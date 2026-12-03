@@ -1,5 +1,5 @@
-import hierarchy.DescentInitialHost
-import hierarchy.DescentSeedOriginalVertex
+import Hierarchy.DescentInitialHost
+import Hierarchy.DescentSeedOriginalVertex
 
 namespace OAI
 /-! The original finite sites, immutable incidence arity and inverse padded host names. -/

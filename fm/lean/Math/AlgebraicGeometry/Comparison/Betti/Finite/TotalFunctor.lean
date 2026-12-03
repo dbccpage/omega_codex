@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.TotalExists
+import AlgebraicGeometry.Comparison.Betti.TotalExists
 
 /-! # Total Functor -/
 

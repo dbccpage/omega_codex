@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AmpleFromCover
-import number_theory.pi_exponent.approximation.MixedSectionOpenExtension
+import NumberTheory.PiExponent.Ampleness.AmpleFromCover
+import NumberTheory.PiExponent.Approximation.MixedSectionOpenExtension
 
 namespace OAI
 

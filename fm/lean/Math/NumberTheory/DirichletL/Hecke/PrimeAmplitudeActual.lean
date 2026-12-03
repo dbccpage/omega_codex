@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.PrimeAmplitudeScale
-import number_theory.dirichlet_l.hecke.PrimeScale
+import NumberTheory.DirichletL.Hecke.PrimeAmplitudeScale
+import NumberTheory.DirichletL.Hecke.PrimeScale
 
 namespace OAI
 

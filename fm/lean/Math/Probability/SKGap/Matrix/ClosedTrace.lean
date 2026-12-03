@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.localization.Operation
-import probability.sk_gap.localization.CyclicPrediction
-import probability.sk_gap.matrix.WordFockSeries
-import probability.sk_gap.localization.ClosedPrediction
+import Probability.SKGap.Localization.Operation
+import Probability.SKGap.Localization.CyclicPrediction
+import Probability.SKGap.Matrix.WordFockSeries
+import Probability.SKGap.Localization.ClosedPrediction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.square_difference.InductiveBounds
+import Combinatorics.SquareDifference.InductiveBounds
 
 namespace OAI
 

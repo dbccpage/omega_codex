@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.SheafPairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.SheafPairing
 
 /-! # Sheaf Actions -/
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.FiniteKernelMixture
+import Analysis.IrrationalRotation.Model.FiniteKernelMixture
 import Mathlib.Tactic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.ImageIntersectionCup
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionCup
 
 /-! # Intersection Cup -/
 

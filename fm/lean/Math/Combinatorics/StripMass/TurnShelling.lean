@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.TurnDisk
+import Combinatorics.StripMass.TurnDisk
 
 namespace OAI
 

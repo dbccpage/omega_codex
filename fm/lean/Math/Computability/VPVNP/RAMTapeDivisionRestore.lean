@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeDivisionCore
+import Computability.VPVNP.RAMTapeDivisionCore
 
 /-!
 # Restore scan for binary division

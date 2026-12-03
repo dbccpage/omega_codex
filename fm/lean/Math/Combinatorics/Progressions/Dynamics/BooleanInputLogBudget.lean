@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.BooleanAxisLogEnvelope
-import combinatorics.progressions.estimates.DivergenceExponentialBounds
-import combinatorics.progressions.polynomial.BooleanPolynomialLogBudget
+import Combinatorics.Progressions.Estimates.BooleanAxisLogEnvelope
+import Combinatorics.Progressions.Estimates.DivergenceExponentialBounds
+import Combinatorics.Progressions.Polynomial.BooleanPolynomialLogBudget
 
 namespace OAI
 

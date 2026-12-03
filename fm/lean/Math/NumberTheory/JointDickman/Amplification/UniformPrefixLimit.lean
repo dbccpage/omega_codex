@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.UniformPrefixGrid
+import NumberTheory.JointDickman.Amplification.UniformPrefixGrid
 
 namespace OAI
 

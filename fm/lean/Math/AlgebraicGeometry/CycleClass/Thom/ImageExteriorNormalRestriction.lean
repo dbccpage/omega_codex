@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.ExteriorImageCup
-import algebraic_geometry.cycle_class.thom.product.NormalRestriction
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
+import AlgebraicGeometry.CycleClass.Thom.ExteriorImageCup
+import AlgebraicGeometry.CycleClass.Thom.Product.NormalRestriction
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
 
 /-! # Image Exterior Normal Restriction -/
 

@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.comparison.ActualClassComparisonMoment
-import geometry.isometric_immersion.caps.ActualClassTwoSidedCauchy
-import geometry.isometric_immersion.taylor.ActualTaylorFiniteJets
+import Geometry.IsometricImmersion.Comparison.ActualClassComparisonMoment
+import Geometry.IsometricImmersion.Caps.ActualClassTwoSidedCauchy
+import Geometry.IsometricImmersion.Taylor.ActualTaylorFiniteJets
 
 namespace OAI
 

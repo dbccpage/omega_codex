@@ -1,6 +1,6 @@
-import computability.perfect_completeness.algebra.BucketMatrixResampling
-import computability.perfect_completeness.decoding.TwoResponseCollisionLemmas
-import computability.perfect_completeness.foundations.QuotientTableAgreementLemmas
+import Computability.PerfectCompleteness.Algebra.BucketMatrixResampling
+import Computability.PerfectCompleteness.Decoding.TwoResponseCollisionLemmas
+import Computability.PerfectCompleteness.Foundations.QuotientTableAgreementLemmas
 
 namespace OAI
 

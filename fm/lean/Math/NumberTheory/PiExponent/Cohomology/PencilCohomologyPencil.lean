@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.PencilCohomologyCharts
-import number_theory.pi_exponent.cohomology.PencilCohomologyFiniteCharts
+import NumberTheory.PiExponent.Cohomology.PencilCohomologyCharts
+import NumberTheory.PiExponent.Cohomology.PencilCohomologyFiniteCharts
 
 namespace OAI
 

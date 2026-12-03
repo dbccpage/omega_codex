@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.SubsolutionSourceBound
-import geometry.rcd.sobolev.LocalizedCutoffNorms
-import geometry.rcd.sobolev.InhomogeneousSobolev
+import Geometry.RCD.Sobolev.SubsolutionSourceBound
+import Geometry.RCD.Sobolev.LocalizedCutoffNorms
+import Geometry.RCD.Sobolev.InhomogeneousSobolev
 
 namespace OAI
 

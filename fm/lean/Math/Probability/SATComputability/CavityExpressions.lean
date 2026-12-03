@@ -1,5 +1,5 @@
-import probability.sat_computability.PhysicalExpressions
-import probability.diluted_spin.CavityBounds
+import Probability.SATComputability.PhysicalExpressions
+import Probability.DilutedSpin.CavityBounds
 
 namespace OAI
 

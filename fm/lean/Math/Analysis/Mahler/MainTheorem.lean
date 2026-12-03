@@ -1,5 +1,5 @@
-import analysis.mahler.HomogeneousEndpoint
-import analysis.mahler.HomogeneousMassAssembly
+import Analysis.Mahler.HomogeneousEndpoint
+import Analysis.Mahler.HomogeneousMassAssembly
 
 namespace OAI
 

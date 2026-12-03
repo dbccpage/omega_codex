@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.diffusion.PicardDiffusion
-import probability.sk_support.diffusion.ProgressiveBrownian
-import probability.sk_support.regularity.IntegralTimeStep
+import Probability.SKSupport.Diffusion.PicardDiffusion
+import Probability.SKSupport.Diffusion.ProgressiveBrownian
+import Probability.SKSupport.Regularity.IntegralTimeStep
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.SmallSingularSet
-import algebraic_topology.cohomology.singular.Functor
-import algebraic_topology.cohomology.singular.Coefficients
+import AlgebraicTopology.DeRham.Comparison.SmallSingularSet
+import AlgebraicTopology.Cohomology.Singular.Functor
+import AlgebraicTopology.Cohomology.Singular.Coefficients
 
 /-! # Small Singular Cochains -/
 

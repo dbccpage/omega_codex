@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.RingProgramTableSetup
-import algorithms.subexponential_sat.sqrt_log.RingProgramTableCanonical
-import algorithms.subexponential_sat.sqrt_log.RingTableLayoutProgramService
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramTableSetup
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramTableCanonical
+import Algorithms.SubexponentialSAT.SqrtLog.RingTableLayoutProgramService
 
 namespace OAI.Algorithms
 

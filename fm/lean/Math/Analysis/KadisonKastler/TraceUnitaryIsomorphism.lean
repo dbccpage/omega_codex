@@ -1,9 +1,9 @@
-import analysis.kadison_kastler.TraceTransferBound
-import analysis.kadison_kastler.SpectralJordanMap
-import analysis.kadison_kastler.FactorAnticommuting
-import analysis.kadison_kastler.FiniteFactorPrime
-import analysis.kadison_kastler.FaithfulRepresentation
-import analysis.kadison_kastler.Range
+import Analysis.KadisonKastler.TraceTransferBound
+import Analysis.KadisonKastler.SpectralJordanMap
+import Analysis.KadisonKastler.FactorAnticommuting
+import Analysis.KadisonKastler.FiniteFactorPrime
+import Analysis.KadisonKastler.FaithfulRepresentation
+import Analysis.KadisonKastler.Range
 
 namespace OAI
 

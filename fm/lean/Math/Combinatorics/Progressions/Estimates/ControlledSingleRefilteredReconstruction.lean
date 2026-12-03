@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AdaptedDiagramNativeExternalNet
+import Combinatorics.Progressions.Estimates.AdaptedDiagramNativeExternalNet
 
 namespace OAI
 

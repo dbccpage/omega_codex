@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.CoverPredecessorPacking
-import number_theory.duke_prime_degree.geometry.DistanceCutBounds
+import NumberTheory.DukePrimeDegree.Entropy.CoverPredecessorPacking
+import NumberTheory.DukePrimeDegree.Geometry.DistanceCutBounds
 
 namespace OAI
 

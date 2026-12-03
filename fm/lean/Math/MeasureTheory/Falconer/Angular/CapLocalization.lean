@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CapSupport
-import measure_theory.falconer.estimates.AdaptedFailure
+import MeasureTheory.Falconer.Angular.CapSupport
+import MeasureTheory.Falconer.Estimates.AdaptedFailure
 
 namespace OAI
 

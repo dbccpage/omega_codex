@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.CuspCoercivity
+import NumberTheory.DirichletL.QuadraticSieve.CuspCoercivity
 
 namespace OAI
 

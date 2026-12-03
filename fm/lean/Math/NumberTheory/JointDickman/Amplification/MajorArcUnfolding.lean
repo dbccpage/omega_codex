@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.LiftedRationalEquiv
-import number_theory.joint_dickman.counting.ArcWindowUnfolding
-import number_theory.joint_dickman.amplification.MajorArcPartition
+import NumberTheory.JointDickman.Amplification.LiftedRationalEquiv
+import NumberTheory.JointDickman.Counting.ArcWindowUnfolding
+import NumberTheory.JointDickman.Amplification.MajorArcPartition
 
 namespace OAI
 

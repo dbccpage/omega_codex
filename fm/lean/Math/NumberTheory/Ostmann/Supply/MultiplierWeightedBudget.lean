@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.SquarefreeMultiplierCount
+import NumberTheory.Ostmann.Supply.SquarefreeMultiplierCount
 
 namespace OAI
 

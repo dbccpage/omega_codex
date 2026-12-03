@@ -1,4 +1,4 @@
-import probability.classical_on.PositiveKernel
+import Probability.ClassicalON.PositiveKernel
 
 namespace OAI
 

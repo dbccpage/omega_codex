@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedScalarReshape
+import Hierarchy.DescentReachedScalarReshape
 
 namespace OAI
 /-! # stage live ordinary scalar field from the native old-book and six-party donor pages -/

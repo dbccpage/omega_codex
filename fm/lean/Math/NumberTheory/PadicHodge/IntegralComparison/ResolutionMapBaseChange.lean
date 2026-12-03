@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.resolution.MapBaseChange
-import number_theory.padic_hodge.integral_comparison.LinearHomBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Resolution.MapBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.LinearHomBaseChange
 
 /-! # Resolution Map Base Change -/
 

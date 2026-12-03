@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.schauder.Trace
-import analysis.pde.elliptic.boundary.schauder.Chart
+import Analysis.PDE.Elliptic.Boundary.Schauder.Trace
+import Analysis.PDE.Elliptic.Boundary.Schauder.Chart
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.SheafifiedBinaryCongruence
-import algebraic_geometry.picard.poincare_bundle.tensor.LineBundles
-import algebraic_geometry.picard.poincare_bundle.Homogeneous
+import AlgebraicGeometry.Picard.PoincareBundle.SheafifiedBinaryCongruence
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineBundles
+import AlgebraicGeometry.Picard.PoincareBundle.Homogeneous
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Tensor Congruence -/

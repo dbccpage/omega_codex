@@ -1,5 +1,5 @@
 import Mathlib
-import probability.subsphere.mixture.BetaTheory
+import Probability.Subsphere.Mixture.BetaTheory
 
 namespace OAI
 

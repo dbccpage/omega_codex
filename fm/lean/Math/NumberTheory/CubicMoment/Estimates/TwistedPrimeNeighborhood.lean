@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TwistedConvolutionNeighborhood
-import number_theory.cubic_moment.estimates.TwistedPrimeExpansion
-import number_theory.cubic_moment.estimates.FiniteMomentSaving
+import NumberTheory.CubicMoment.Estimates.TwistedConvolutionNeighborhood
+import NumberTheory.CubicMoment.Estimates.TwistedPrimeExpansion
+import NumberTheory.CubicMoment.Estimates.FiniteMomentSaving
 
 namespace OAI
 

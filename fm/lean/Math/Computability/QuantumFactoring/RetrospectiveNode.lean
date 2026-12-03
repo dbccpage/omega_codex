@@ -1,8 +1,8 @@
 import Mathlib
-import computability.quantum_factoring.RetrospectiveSlots
-import computability.quantum_factoring.FlatDataView
-import computability.quantum_factoring.FlatDataPredicates
-import computability.quantum_factoring.PhysicalNodeSafety
+import Computability.QuantumFactoring.RetrospectiveSlots
+import Computability.QuantumFactoring.FlatDataView
+import Computability.QuantumFactoring.FlatDataPredicates
+import Computability.QuantumFactoring.PhysicalNodeSafety
 
 namespace OAI
 

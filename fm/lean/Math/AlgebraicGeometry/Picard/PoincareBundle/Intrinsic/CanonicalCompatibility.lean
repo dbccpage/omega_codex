@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.intrinsic.PullbackLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.PullbackLineDescent
 
 /-! # Canonical Compatibility -/
 

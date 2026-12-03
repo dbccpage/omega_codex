@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CanonicalExponentialMeasure
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalExponentialMeasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.MetricLimit
-import analysis.rcd_heat.Foundations
+import Geometry.RCD.Metric.MetricLimit
+import Analysis.RCDHeat.Foundations
 import Mathlib.Analysis.Normed.Operator.ContinuousLinearMap
 import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.Tactic.Abel

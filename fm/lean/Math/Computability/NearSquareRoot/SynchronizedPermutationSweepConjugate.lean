@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationSweepMask
-import computability.near_square_root.SynchronizedPermutationSweepPlace
-import computability.near_square_root.InterchangeRectangular
+import Computability.NearSquareRoot.SynchronizedPermutationSweepMask
+import Computability.NearSquareRoot.SynchronizedPermutationSweepPlace
+import Computability.NearSquareRoot.InterchangeRectangular
 
 /-! # A complete bounded prepared batch on the natural, ungrouped array -/
 

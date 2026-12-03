@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticDyadicSelection
+import NumberTheory.Ostmann.Quadratic.QuadraticDyadicSelection
 
 namespace OAI
 

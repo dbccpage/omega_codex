@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RipsRealization
+import Topology.CoarseAssembly.RipsRealization
 import Mathlib.Topology.Instances.AddCircle.Defs
 import Mathlib.Tactic.Linarith
 

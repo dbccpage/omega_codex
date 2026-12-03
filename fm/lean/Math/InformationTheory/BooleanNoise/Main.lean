@@ -1,6 +1,6 @@
-import information_theory.boolean_noise.Attainment
-import information_theory.boolean_noise.Rearrangement
-import information_theory.boolean_noise.Comparison
+import InformationTheory.BooleanNoise.Attainment
+import InformationTheory.BooleanNoise.Rearrangement
+import InformationTheory.BooleanNoise.Comparison
 
 namespace OAI
 

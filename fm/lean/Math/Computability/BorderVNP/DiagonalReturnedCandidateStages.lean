@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReplayReportStages
+import Computability.BorderVNP.DiagonalReplayReportStages
 
 /-! # Reading the reached stages of a selected original report -/
 

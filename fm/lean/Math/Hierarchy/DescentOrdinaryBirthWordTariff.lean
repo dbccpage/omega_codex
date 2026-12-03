@@ -1,7 +1,7 @@
-import hierarchy.DescentArgumentPageWordTariff
-import hierarchy.DescentOrdinaryBirthChip
-import hierarchy.DescentOrdinaryBornTariff
-import hierarchy.DescentOrdinaryRoleControlPrice
+import Hierarchy.DescentArgumentPageWordTariff
+import Hierarchy.DescentOrdinaryBirthChip
+import Hierarchy.DescentOrdinaryBornTariff
+import Hierarchy.DescentOrdinaryRoleControlPrice
 
 namespace OAI
 /-! # The chosen donor chip, original finite birth book, and two physical receiver controls -/

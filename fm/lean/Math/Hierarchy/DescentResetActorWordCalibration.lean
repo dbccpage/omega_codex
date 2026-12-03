@@ -1,9 +1,9 @@
-import hierarchy.DescentResetPublicDepth
-import hierarchy.DescentSenderBoardHeight
-import hierarchy.DescentFallbackActorWordRoom
-import hierarchy.DescentGlobalControlRoom
-import hierarchy.DescentPublicDegreeNumbers
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentResetPublicDepth
+import Hierarchy.DescentSenderBoardHeight
+import Hierarchy.DescentFallbackActorWordRoom
+import Hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # Machine words for the fixed graph and actor indices at each authentic reset -/

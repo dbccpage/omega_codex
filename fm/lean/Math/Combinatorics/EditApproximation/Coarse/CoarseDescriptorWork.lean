@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.coarse.CoarseReadTree
-import combinatorics.edit_approximation.coarse.CoarseIndexedFrameWork
-import combinatorics.edit_approximation.binary.BinaryPowerStorage
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseReadTree
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedFrameWork
+import Combinatorics.EditApproximation.Binary.BinaryPowerStorage
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

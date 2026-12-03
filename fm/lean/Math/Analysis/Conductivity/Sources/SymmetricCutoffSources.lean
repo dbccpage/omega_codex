@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sources.LocalPiola
-import analysis.conductivity.variational.CompactSymmetricMoments
-import analysis.conductivity.flux.CompactFluxDivergence
+import Analysis.Conductivity.Sources.LocalPiola
+import Analysis.Conductivity.Variational.CompactSymmetricMoments
+import Analysis.Conductivity.Flux.CompactFluxDivergence
 
 namespace OAI
 

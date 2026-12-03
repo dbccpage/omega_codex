@@ -1,4 +1,4 @@
-import analysis.pde.green.BoxGreen
+import Analysis.PDE.Green.BoxGreen
 
 /-! A concrete cell Poincaré inequality.  Only one transverse zero trace is
 needed; no artificial boundary condition is imposed on the periodic faces. -/

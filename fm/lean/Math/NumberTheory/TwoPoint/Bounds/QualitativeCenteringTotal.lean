@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QualitativeCanonicalCentering
-import number_theory.two_point.bounds.QualitativeCenteringRate
+import NumberTheory.TwoPoint.Bounds.QualitativeCanonicalCentering
+import NumberTheory.TwoPoint.Bounds.QualitativeCenteringRate
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.MatrixNormTail
-import probability.sk_gap.localization.BoxChaining
+import Probability.SKGap.Gaussian.MatrixNormTail
+import Probability.SKGap.Localization.BoxChaining
 
 namespace OAI
 

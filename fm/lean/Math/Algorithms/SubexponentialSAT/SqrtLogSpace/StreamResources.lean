@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
 
 /-! Uniform storage rules for concrete streaming loops. A local runtime bound
 is used only for one invocation whose entire initial storage is uniformly

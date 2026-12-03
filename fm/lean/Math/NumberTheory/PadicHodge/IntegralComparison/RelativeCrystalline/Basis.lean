@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.Poincare
-import number_theory.padic_hodge.integral_comparison.free.RelativeFormBasis
-import number_theory.padic_hodge.integral_comparison.pd.ConstantShifts
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.Poincare
+import NumberTheory.PadicHodge.IntegralComparison.Free.RelativeFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.PD.ConstantShifts
 
 /-! # Basis -/
 

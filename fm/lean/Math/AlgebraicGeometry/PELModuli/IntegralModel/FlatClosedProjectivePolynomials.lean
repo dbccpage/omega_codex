@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.FlatHilbertPolynomialPartition
-import algebraic_geometry.pel_moduli.integral_model.projective.FieldBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveIdealSheaves
+import AlgebraicGeometry.PELModuli.IntegralModel.FlatHilbertPolynomialPartition
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.FieldBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveIdealSheaves
 
 /-! # Flat Closed Projective Polynomials -/
 

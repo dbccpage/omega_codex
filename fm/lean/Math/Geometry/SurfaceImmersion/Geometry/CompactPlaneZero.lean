@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactPlaneJet
-import geometry.surface_immersion.geometry.CompactAxisRectangle
+import Geometry.SurfaceImmersion.Geometry.CompactPlaneJet
+import Geometry.SurfaceImmersion.Geometry.CompactAxisRectangle
 
 namespace OAI
 

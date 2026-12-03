@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProjectiveCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FieldPullbackEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.BoundedHomFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProjectiveCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FieldPullbackEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.BoundedHomFieldDetection
 
 /-! # Hom Field Detection -/
 

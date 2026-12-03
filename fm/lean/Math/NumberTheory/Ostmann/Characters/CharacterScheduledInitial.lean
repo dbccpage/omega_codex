@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterInitialAmplitude
-import number_theory.ostmann.characters.CharacterFullPrimeCells
-import number_theory.ostmann.construction.ScheduledArithmeticIteration
+import NumberTheory.Ostmann.Characters.CharacterInitialAmplitude
+import NumberTheory.Ostmann.Characters.CharacterFullPrimeCells
+import NumberTheory.Ostmann.Construction.ScheduledArithmeticIteration
 
 namespace OAI
 

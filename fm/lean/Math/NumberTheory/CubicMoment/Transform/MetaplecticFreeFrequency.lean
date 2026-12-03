@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticBlockMean
+import NumberTheory.CubicMoment.Transform.MetaplecticBlockMean
 
 namespace OAI
 

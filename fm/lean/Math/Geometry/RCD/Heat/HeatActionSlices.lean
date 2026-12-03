@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ScaledHeatActionLimit
+import Geometry.RCD.Heat.ScaledHeatActionLimit
 
 namespace OAI
 

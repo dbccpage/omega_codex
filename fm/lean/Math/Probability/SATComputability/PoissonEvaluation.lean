@@ -1,6 +1,6 @@
-import probability.sat_computability.PoissonKilling
-import probability.sat_computability.ArithmeticConstructors
-import probability.sat_computability.EffectiveSums
+import Probability.SATComputability.PoissonKilling
+import Probability.SATComputability.ArithmeticConstructors
+import Probability.SATComputability.EffectiveSums
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.EtaleCoefficientLiftEquivalence
-import algebraic_geometry.abelian_moduli.reference_family.dual.CoefficientLiftNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleCoefficientLiftEquivalence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CoefficientLiftNaturality
 
 /-! # Etale Coefficient Derivation Extension -/
 

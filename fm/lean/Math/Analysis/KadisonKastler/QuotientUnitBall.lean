@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpectralClipping
-import analysis.pureness.completion.ClosedStarIdealQuotientCStar
+import Analysis.KadisonKastler.SpectralClipping
+import Analysis.Pureness.Completion.ClosedStarIdealQuotientCStar
 import Mathlib.Analysis.CStarAlgebra.Hom
 import Mathlib.RingTheory.Congruence.Hom
 

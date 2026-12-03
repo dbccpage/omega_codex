@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.NonunitalFiniteCompression
-import analysis.pure_infiniteness.SpectralCopies
+import Analysis.PureInfiniteness.NonunitalFiniteCompression
+import Analysis.PureInfiniteness.SpectralCopies
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateLabelBridge
-import combinatorics.balanced_ryser.candidates.CandidatePrescriptionTransport
-import combinatorics.balanced_ryser.probability.PatternMomentModel
+import Combinatorics.BalancedRyser.Candidates.CandidateLabelBridge
+import Combinatorics.BalancedRyser.Candidates.CandidatePrescriptionTransport
+import Combinatorics.BalancedRyser.Probability.PatternMomentModel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.NativeIntervalCoordinate
-import combinatorics.progressions.nilpotent.NativeNiltestPartition
-import combinatorics.progressions.nilpotent.NiltestComplement
+import Combinatorics.Progressions.Geometry.NativeIntervalCoordinate
+import Combinatorics.Progressions.Nilpotent.NativeNiltestPartition
+import Combinatorics.Progressions.Nilpotent.NiltestComplement
 
 namespace OAI
 

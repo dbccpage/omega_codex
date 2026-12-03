@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedSourceIssuance
+import Computability.BorderVNP.DiagonalSelectedSourceIssuance
 
 /-! # Issuing the original selected prefix from its reported physical reads -/
 

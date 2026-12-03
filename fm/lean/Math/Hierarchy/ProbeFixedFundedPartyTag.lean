@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedPartyIndex
-import hierarchy.TaggedWireFundedElectedReads
+import Hierarchy.ProbeFixedPartyIndex
+import Hierarchy.TaggedWireFundedElectedReads
 
 namespace OAI
 /-! # The native one-based ballot word selects the genuine fixed signed party at its original site -/

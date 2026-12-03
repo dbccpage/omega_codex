@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.Coproduct
+import AlgebraicGeometry.PELModuli.IntegralModel.Coproduct
 
 /-! # Disjoint Point Cover -/
 

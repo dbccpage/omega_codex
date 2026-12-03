@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalWorkerMemory
-import computability.vpvnp.PrimedCounterRenameRun
-import computability.vpvnp.PrimedCounterAdminExec
+import Computability.VPVNP.PairTraversalWorkerMemory
+import Computability.VPVNP.PrimedCounterRenameRun
+import Computability.VPVNP.PrimedCounterAdminExec
 
 /-!
 # Uniform site worker for the traversal descriptor table

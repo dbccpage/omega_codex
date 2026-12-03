@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshDemandRows
+import ThreeFlat.Diagonal.RefreshDemandRows
 
 namespace OAI
 /-! # Direct physical selection of the canonical refresh tile and its copy count -/

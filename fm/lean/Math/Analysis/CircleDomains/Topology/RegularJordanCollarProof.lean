@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.PositiveRegularJordanBoundary
-import analysis.circle_domains.topology.RegularJordanSideChoice
-import analysis.circle_domains.uniformization.UniformTransverseDisplacement
-import analysis.circle_domains.topology.InwardFieldCollar
+import Analysis.CircleDomains.Topology.PositiveRegularJordanBoundary
+import Analysis.CircleDomains.Topology.RegularJordanSideChoice
+import Analysis.CircleDomains.Uniformization.UniformTransverseDisplacement
+import Analysis.CircleDomains.Topology.InwardFieldCollar
 
 namespace OAI
 

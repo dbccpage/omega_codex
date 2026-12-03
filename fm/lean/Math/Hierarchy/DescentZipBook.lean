@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedZip
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # One literal CPU table for a finite family of packed binary gates -/

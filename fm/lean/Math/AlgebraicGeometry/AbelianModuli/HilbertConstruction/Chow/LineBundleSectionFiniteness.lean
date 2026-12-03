@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.LineBundleSectionFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectiveChowModification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.LineBundleSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectiveChowModification
 
 /-! # Line Bundle Section Finiteness -/
 

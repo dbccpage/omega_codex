@@ -1,5 +1,5 @@
-import hierarchy.DescentEarlyRotationReel
-import hierarchy.DescentDatedPublicFloor
+import Hierarchy.DescentEarlyRotationReel
+import Hierarchy.DescentDatedPublicFloor
 
 namespace OAI
 /-! # The relocated exterior rows precede the terminal cohort's first write -/

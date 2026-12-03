@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.CountableProdBind
+import Probability.Ballisticity.Estimates.CountableProdBind
 
 namespace OAI
 

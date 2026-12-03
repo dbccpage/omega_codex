@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ThreePrimeContinuousFourier
-import number_theory.egyptian_fractions.RationalSupplyReduction
+import NumberTheory.EgyptianFractions.ThreePrimeContinuousFourier
+import NumberTheory.EgyptianFractions.RationalSupplyReduction
 
 namespace OAI
 noncomputable section

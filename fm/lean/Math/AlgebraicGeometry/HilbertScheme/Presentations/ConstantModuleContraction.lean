@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.Contraction
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.Contraction
 import Mathlib.Algebra.Module.Basic
 
 /-! # Constant Module Contraction -/

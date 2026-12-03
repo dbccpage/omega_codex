@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.WindingNormalization
-import algebraic_geometry.cycle_class.thom.scheme.PrincipalDivisorComparison
+import AlgebraicGeometry.CycleClass.Thom.WindingNormalization
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrincipalDivisorComparison
 
 /-! # Equation Divisor -/
 

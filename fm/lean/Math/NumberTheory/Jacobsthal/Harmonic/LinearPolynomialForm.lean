@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RichLinearFactor
+import NumberTheory.Jacobsthal.Estimates.RichLinearFactor
 
 namespace OAI
 

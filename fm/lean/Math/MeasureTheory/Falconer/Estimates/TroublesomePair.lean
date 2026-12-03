@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialTupleTransversality
+import MeasureTheory.Falconer.Radial.RadialTupleTransversality
 
 namespace OAI
 

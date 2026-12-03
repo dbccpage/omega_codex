@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedMaterialPhase
+import Hierarchy.DescentDatedMaterialPhase
 
 namespace OAI
 /-! Address and word-width conditions for the same ordinary material program on every input. -/

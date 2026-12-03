@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Prod
-import number_theory.ostmann.characters.ProductMellinParseval
-import number_theory.ostmann.characters.CycleCoefficient
+import NumberTheory.Ostmann.Characters.ProductMellinParseval
+import NumberTheory.Ostmann.Characters.CycleCoefficient
 
 namespace OAI
 

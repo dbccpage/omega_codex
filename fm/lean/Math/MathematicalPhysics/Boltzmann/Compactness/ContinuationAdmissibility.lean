@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.TimeSourceCumulative
-import mathematical_physics.boltzmann.compactness.LocalAdmissibility
-import mathematical_physics.boltzmann.jets.TorusTransport
+import MathematicalPhysics.Boltzmann.Branching.TimeSourceCumulative
+import MathematicalPhysics.Boltzmann.Compactness.LocalAdmissibility
+import MathematicalPhysics.Boltzmann.Jets.TorusTransport
 import Mathlib.Topology.Piecewise
 
 namespace OAI

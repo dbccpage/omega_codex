@@ -1,5 +1,5 @@
-import hierarchy.DescentBundleScalar
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentBundleScalar
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! Primitive fields read at one inner node of a packed terminal word. -/

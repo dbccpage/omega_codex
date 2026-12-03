@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.HeightCompactness
-import analysis.circle_domains.sobolev.HeightEnergyModulus
-import analysis.circle_domains.topology.HomeomorphicHeightBounds
+import Analysis.CircleDomains.Topology.HeightCompactness
+import Analysis.CircleDomains.Sobolev.HeightEnergyModulus
+import Analysis.CircleDomains.Topology.HomeomorphicHeightBounds
 
 namespace OAI
 

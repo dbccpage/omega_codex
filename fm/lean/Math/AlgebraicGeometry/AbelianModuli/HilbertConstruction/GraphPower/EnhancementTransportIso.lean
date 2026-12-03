@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementFamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementFamilyTransport
 
 /-! # Enhancement Transport Iso -/
 

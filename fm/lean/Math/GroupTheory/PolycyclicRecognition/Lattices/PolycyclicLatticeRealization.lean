@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentByAbelianRealization
-import group_theory.polycyclic_recognition.algebra.PolycyclicExtensionDimension
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentByAbelianRealization
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicExtensionDimension
 
 namespace OAI
 

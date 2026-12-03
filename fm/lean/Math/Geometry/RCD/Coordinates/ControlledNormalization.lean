@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.TransformationInput
+import Geometry.RCD.Coordinates.TransformationInput
 
 namespace OAI
 

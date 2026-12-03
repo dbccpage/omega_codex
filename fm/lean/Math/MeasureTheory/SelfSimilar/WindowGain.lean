@@ -1,4 +1,4 @@
-import measure_theory.self_similar.ScaleGain
+import MeasureTheory.SelfSimilar.ScaleGain
 
 namespace OAI
 

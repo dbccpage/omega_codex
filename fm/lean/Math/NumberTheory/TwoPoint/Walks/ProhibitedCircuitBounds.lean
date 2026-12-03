@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ProhibitedCircuit
+import NumberTheory.TwoPoint.Walks.ProhibitedCircuit
 
 namespace OAI
 

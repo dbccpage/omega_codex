@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeSpectralRequest
-import computability.near_square_root.KernelSwapRepair
-import computability.near_square_root.InterchangeStageRoute
+import Computability.NearSquareRoot.InterchangeSpectralRequest
+import Computability.NearSquareRoot.KernelSwapRepair
+import Computability.NearSquareRoot.InterchangeStageRoute
 
 /-!
 # Restricting physical spectral sweeps to the main fields

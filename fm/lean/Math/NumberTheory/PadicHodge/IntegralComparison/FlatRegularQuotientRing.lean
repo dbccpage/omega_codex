@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.FlatScalarExactness
-import number_theory.padic_hodge.integral_comparison.RegularQuotientScalarExactness
+import NumberTheory.PadicHodge.IntegralComparison.FlatScalarExactness
+import NumberTheory.PadicHodge.IntegralComparison.RegularQuotientScalarExactness
 import Mathlib.RingTheory.RingHom.Flat
 
 /-! # Flat Regular Quotient Ring -/

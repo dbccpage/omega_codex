@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_move.Optimizer
-import mathematical_physics.peps_move.PhaseContinuity
+import MathematicalPhysics.PEPSMove.Optimizer
+import MathematicalPhysics.PEPSMove.PhaseContinuity
 
 namespace OAI
 

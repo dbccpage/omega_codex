@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.GatedCollarSplicing
-import analysis.circle_domains.topology.LocalInterposedCollars
-import analysis.circle_domains.sobolev.SphericalAreaLocalization
-import analysis.circle_domains.selection.FirstEntryRange
+import Analysis.CircleDomains.Topology.GatedCollarSplicing
+import Analysis.CircleDomains.Topology.LocalInterposedCollars
+import Analysis.CircleDomains.Sobolev.SphericalAreaLocalization
+import Analysis.CircleDomains.Selection.FirstEntryRange
 
 namespace OAI
 

@@ -1,11 +1,11 @@
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.fourier.CoefficientEvaluationTorus
-import combinatorics.progressions.lattices.CenteredAffineCoefficient
-import combinatorics.progressions.probability.CanonicalConstantDensityBound
-import combinatorics.progressions.probability.CoefficientProductLaw
-import combinatorics.progressions.sampling.SelectedSamplerNormalization
+import Combinatorics.Progressions.Fourier.CoefficientEvaluationTorus
+import Combinatorics.Progressions.Lattices.CenteredAffineCoefficient
+import Combinatorics.Progressions.Probability.CanonicalConstantDensityBound
+import Combinatorics.Progressions.Probability.CoefficientProductLaw
+import Combinatorics.Progressions.Sampling.SelectedSamplerNormalization
 
 namespace OAI
 

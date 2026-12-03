@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.DimensionIsomorphism
-import algebraic_geometry.complex_points.analytic.CycleStratumRealization
+import AlgebraicGeometry.CycleClass.Geometric.DimensionIsomorphism
+import AlgebraicGeometry.ComplexPoints.Analytic.CycleStratumRealization
 
 /-! # Cycle Isomorphism Dimensions -/
 

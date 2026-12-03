@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorExecutionLevels
+import Computability.VPVNP.CompressorExecutionLevels
 
 /-!
 # Sizes of the actual arrays scanned at a selected compressor level

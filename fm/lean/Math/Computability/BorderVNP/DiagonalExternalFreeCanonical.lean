@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalFreePreparation
-import computability.border_vnp.DiagonalExternalFreePassing
-import computability.border_vnp.DiagonalExternalFreePhysical
+import Computability.BorderVNP.DiagonalExternalFreePreparation
+import Computability.BorderVNP.DiagonalExternalFreePassing
+import Computability.BorderVNP.DiagonalExternalFreePhysical
 
 /-! # The actual received free arguments on a fully assigned sewn path
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.RotationMeeting
+import Probability.ThorpRouting.Casimir.RotationMeeting
 
 namespace OAI
 

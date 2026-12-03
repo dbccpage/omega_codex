@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticCriticalImage
-import number_theory.cubic_moment.theta.CubicThetaPrimePoleFactors
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticCriticalImage
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimePoleFactors
 
 namespace OAI
 

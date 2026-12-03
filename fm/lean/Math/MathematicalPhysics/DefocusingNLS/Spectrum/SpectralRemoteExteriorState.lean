@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteExteriorSymbol
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteExteriorSymbol
 
 namespace OAI
 

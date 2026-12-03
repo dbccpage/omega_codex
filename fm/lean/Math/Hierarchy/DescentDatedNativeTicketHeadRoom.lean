@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedOperandNarrowSockets
-import hierarchy.DescentDatedOperandMatchedFields
-import hierarchy.DescentDatedOperandRawFields
-import hierarchy.DescentDatedSignedHeaderFits
-import hierarchy.DescentDatedSignedAny
-import hierarchy.DescentDatedBookedChip
+import Hierarchy.DescentDatedOperandNarrowSockets
+import Hierarchy.DescentDatedOperandMatchedFields
+import Hierarchy.DescentDatedOperandRawFields
+import Hierarchy.DescentDatedSignedHeaderFits
+import Hierarchy.DescentDatedSignedAny
+import Hierarchy.DescentDatedBookedChip
 
 namespace OAI
 /-! # All physical addresses used by an ordinary operand candidate, for arbitrary input memory -/

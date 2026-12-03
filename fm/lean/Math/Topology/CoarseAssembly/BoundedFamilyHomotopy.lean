@@ -1,6 +1,6 @@
-import topology.coarse_assembly.ControlledRipsCycles
-import topology.coarse_assembly.SampledHomotopyDecomposition
-import topology.coarse_assembly.SampledRipsEstimates
+import Topology.CoarseAssembly.ControlledRipsCycles
+import Topology.CoarseAssembly.SampledHomotopyDecomposition
+import Topology.CoarseAssembly.SampledRipsEstimates
 
 namespace OAI
 

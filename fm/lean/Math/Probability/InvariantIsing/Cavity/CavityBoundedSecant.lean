@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.RandomBoundedDerivative
+import Probability.InvariantIsing.Pressure.RandomBoundedDerivative
 import Mathlib.Probability.Moments.SubGaussian
 
 namespace OAI

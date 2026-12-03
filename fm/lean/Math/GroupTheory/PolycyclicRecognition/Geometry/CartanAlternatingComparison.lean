@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanTerminalComparison
-import group_theory.polycyclic_recognition.analysis.ChronologicalAlternatingHaar
-import group_theory.polycyclic_recognition.algebra.BundleParameterCharts
-import group_theory.polycyclic_recognition.geometry.CanonicalExponentialMeasure
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTerminalComparison
+import GroupTheory.PolycyclicRecognition.Analysis.ChronologicalAlternatingHaar
+import GroupTheory.PolycyclicRecognition.Algebra.BundleParameterCharts
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalExponentialMeasure
 
 namespace OAI
 

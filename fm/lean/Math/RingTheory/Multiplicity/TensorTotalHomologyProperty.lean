@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.LechCokernelComp
-import ring_theory.multiplicity.ProductSourceCoverCechNat
+import RingTheory.Multiplicity.LechCokernelComp
+import RingTheory.Multiplicity.ProductSourceCoverCechNat
 
 namespace OAI
 

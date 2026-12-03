@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Pace
+import Computability.IntegerMultiplication.Code.Pace
 
 namespace OAI
 namespace Computability

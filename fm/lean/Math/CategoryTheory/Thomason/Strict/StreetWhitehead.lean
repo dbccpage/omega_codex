@@ -1,10 +1,10 @@
-import category_theory.thomason.gray.GraySingularPathComparison
-import category_theory.thomason.simplicial.ConstructedExtensionLocalizer
-import category_theory.thomason.simplicial.FiniteRelativeRealizationLifting
-import category_theory.thomason.simplicial.FixedInternalPathMaps
-import category_theory.thomason.simplicial.KanBaseChangeExhaustion
-import category_theory.thomason.simplicial.SingularAcyclicFibers
-import category_theory.thomason.strict.StrictPosetWeakEquivalences
+import CategoryTheory.Thomason.Gray.GraySingularPathComparison
+import CategoryTheory.Thomason.Simplicial.ConstructedExtensionLocalizer
+import CategoryTheory.Thomason.Simplicial.FiniteRelativeRealizationLifting
+import CategoryTheory.Thomason.Simplicial.FixedInternalPathMaps
+import CategoryTheory.Thomason.Simplicial.KanBaseChangeExhaustion
+import CategoryTheory.Thomason.Simplicial.SingularAcyclicFibers
+import CategoryTheory.Thomason.Strict.StrictPosetWeakEquivalences
 
 namespace OAI
 

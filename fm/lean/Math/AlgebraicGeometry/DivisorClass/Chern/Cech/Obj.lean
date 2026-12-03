@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.rational.CechComparison
-import algebraic_topology.cohomology.singular.Augmentation
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicGeometry.DivisorClass.Chern.Rational.CechComparison
+import AlgebraicTopology.Cohomology.Singular.Augmentation
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 
 /-! # Obj -/
 

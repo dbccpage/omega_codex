@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.ControlFinitePrograms
-import algebraic_geometry.resolution.blowups.surface.ResidualProgramEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Surface.ControlFinitePrograms
+import AlgebraicGeometry.Resolution.Blowups.Surface.ResidualProgramEtalePullback
 
 /-! # Control Program System -/
 

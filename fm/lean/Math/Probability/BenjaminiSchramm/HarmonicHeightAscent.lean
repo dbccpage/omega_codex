@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.OrbitTransport
-import probability.critical_percolation.modular.ModularCharacter
+import Probability.BenjaminiSchramm.OrbitTransport
+import Probability.CriticalPercolation.Modular.ModularCharacter
 
 namespace OAI
 

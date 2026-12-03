@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.ParentEndPartition
+import Analysis.Conductivity.Branching.ParentEndPartition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.FlowGreen
+import Geometry.EinsteinFour.FlowGreen
 import Mathlib.Analysis.Calculus.Deriv.Mul
 
 namespace OAI

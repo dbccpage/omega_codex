@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardStructureComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackSectionMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PullbackUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardStructureComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackSectionMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PullbackUnits
 
 /-! # Module Tensor Target -/
 

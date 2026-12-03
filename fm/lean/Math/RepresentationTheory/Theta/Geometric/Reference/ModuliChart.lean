@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.family.IntrinsicChart
-import representation_theory.theta.geometric.local.ReferenceModuliPeriods
-import representation_theory.theta.geometric.universal.HolomorphicTransport
+import RepresentationTheory.Theta.Geometric.Family.IntrinsicChart
+import RepresentationTheory.Theta.Geometric.Local.ReferenceModuliPeriods
+import RepresentationTheory.Theta.Geometric.Universal.HolomorphicTransport
 
 /-! # Moduli Chart -/
 

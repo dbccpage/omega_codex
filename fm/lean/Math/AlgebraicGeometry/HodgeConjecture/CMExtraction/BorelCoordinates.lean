@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Unipotent
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Unipotent
 
 /-! # Borel Coordinates -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.brownian.VectorRiemannGeometry
+import Probability.LatticeSurface.Brownian.VectorRiemannGeometry
 
 namespace OAI
 

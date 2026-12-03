@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.RelativeModelBounds
-import computability.degree_rigidity.constructibility.RelativeModelClosure
+import Computability.DegreeRigidity.Constructibility.RelativeModelBounds
+import Computability.DegreeRigidity.Constructibility.RelativeModelClosure
 
 namespace OAI
 

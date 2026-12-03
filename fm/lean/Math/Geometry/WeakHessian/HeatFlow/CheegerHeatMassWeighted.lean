@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.FormGeneratorSymmetric
-import geometry.weak_hessian.heat_flow.CheegerHeatLaplacianIntegral
-import geometry.weak_hessian.measure.DecayCutoffLp
+import Geometry.WeakHessian.HeatFlow.FormGeneratorSymmetric
+import Geometry.WeakHessian.HeatFlow.CheegerHeatLaplacianIntegral
+import Geometry.WeakHessian.Measure.DecayCutoffLp
 
 namespace OAI
 

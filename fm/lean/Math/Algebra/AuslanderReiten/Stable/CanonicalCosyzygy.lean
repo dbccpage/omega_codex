@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.modules.CoinducedModule
-import algebra.auslander_reiten.complete.FiniteCompleteResolution
-import algebra.auslander_reiten.homology.RestrictionProjective
+import Algebra.AuslanderReiten.Modules.CoinducedModule
+import Algebra.AuslanderReiten.Complete.FiniteCompleteResolution
+import Algebra.AuslanderReiten.Homology.RestrictionProjective
 
 namespace OAI
 

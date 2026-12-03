@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamRAM
+import Computability.BorderVNP.TeamRAM
 import Mathlib.Data.Set.Finite.List
 
 /-! # Finite signed path sums of the charged team RAM

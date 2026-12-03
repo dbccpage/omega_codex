@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.RelativeUniversalCoefficient
+import AlgebraicTopology.Duality.Poincare.RelativeUniversalCoefficient
 
 /-! # Rational Dual Complex -/
 

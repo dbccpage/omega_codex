@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Picard
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Picard
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Picard Character Sheaf -/

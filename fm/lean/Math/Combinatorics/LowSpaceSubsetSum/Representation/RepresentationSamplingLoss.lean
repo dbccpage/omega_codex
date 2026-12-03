@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationHistoryCoupling
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationHistoryCoupling
 
 namespace OAI
 

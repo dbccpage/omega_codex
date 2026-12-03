@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.DualComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.DualComparison
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Poincare Local -/

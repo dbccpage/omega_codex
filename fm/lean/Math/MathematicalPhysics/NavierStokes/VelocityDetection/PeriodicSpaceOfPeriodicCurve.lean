@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicSpaceRestrictRestrict
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicSpaceRestrictRestrict
 
 namespace OAI
 

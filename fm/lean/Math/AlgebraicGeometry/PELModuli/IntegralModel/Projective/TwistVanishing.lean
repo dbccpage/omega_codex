@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.ClosedSerreVanishing
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechVanishingTransfer
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedSerreVanishing
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechVanishingTransfer
 
 /-! # Twist Vanishing -/
 

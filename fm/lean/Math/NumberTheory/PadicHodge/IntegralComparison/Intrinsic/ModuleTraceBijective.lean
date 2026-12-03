@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.ModuleTraceHomology
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ModuleTraceHomology
 
 /-! # Module Trace Bijective -/
 

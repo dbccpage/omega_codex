@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkOutputBuild
-import computability.vpvnp.CursorDescriptorWords
+import Computability.VPVNP.CompressorRecordsShrinkOutputBuild
+import Computability.VPVNP.CursorDescriptorWords
 
 /-!
 # Word capacity of the selected shrinking arithmetic

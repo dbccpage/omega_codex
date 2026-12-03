@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScalarRationalProjection
-import measure_theory.falconer.estimates.ScalarCoefficientMul
+import MeasureTheory.Falconer.Geometry.ScalarRationalProjection
+import MeasureTheory.Falconer.Estimates.ScalarCoefficientMul
 
 namespace OAI
 

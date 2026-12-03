@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.ResidualBudget
-import analysis.lipschitz_hilbert.trees.PathDrops
+import Analysis.LipschitzHilbert.Trees.ResidualBudget
+import Analysis.LipschitzHilbert.Trees.PathDrops
 
 namespace OAI
 

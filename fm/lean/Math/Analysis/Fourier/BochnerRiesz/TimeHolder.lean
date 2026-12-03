@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.Product
-import analysis.fourier.wave_packets.Young
+import Analysis.Fourier.BochnerRiesz.Product
+import Analysis.Fourier.WavePackets.Young
 
 open OAI.Analysis.Fourier.Wave
 

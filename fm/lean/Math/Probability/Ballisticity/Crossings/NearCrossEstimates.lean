@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.crossings.PastCutoffs
+import Probability.Ballisticity.Crossings.PastCutoffs
 
 namespace OAI
 

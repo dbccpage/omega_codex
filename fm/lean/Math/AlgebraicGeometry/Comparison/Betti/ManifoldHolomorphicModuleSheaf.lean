@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicModules
-import algebraic_geometry.comparison.betti.holomorphic.LocalDescent
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicModules
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.LocalDescent
 import Mathlib.Geometry.Manifold.Sheaf.Smooth
 import Mathlib.Algebra.Category.ModuleCat.Sheaf
 

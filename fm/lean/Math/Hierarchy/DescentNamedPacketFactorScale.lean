@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedPacketVolume
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentPacketFactorRate
-import hierarchy.DescentResetReceiptControls
+import Hierarchy.DescentNamedPacketVolume
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentPacketFactorRate
+import Hierarchy.DescentResetReceiptControls
 
 namespace OAI
 /-! # The two actual packet stages have a fixed-exponent date price -/

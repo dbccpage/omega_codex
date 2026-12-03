@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.CoefficientEvaluationHomotopy
-import number_theory.padic_hodge.integral_comparison.quotient.CoefficientEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoefficientEvaluationHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.CoefficientEvaluation
 
 /-! # Coefficient Point Fraction -/
 

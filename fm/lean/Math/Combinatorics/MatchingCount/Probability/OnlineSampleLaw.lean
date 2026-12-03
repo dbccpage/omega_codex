@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.OnlineUniform
-import combinatorics.matching_count.sampling.OnlineSample
+import Combinatorics.MatchingCount.Machines.OnlineUniform
+import Combinatorics.MatchingCount.Sampling.OnlineSample
 
 namespace OAI
 

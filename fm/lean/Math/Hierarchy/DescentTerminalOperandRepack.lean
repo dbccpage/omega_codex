@@ -1,6 +1,6 @@
-import hierarchy.DescentOverlapTariff
-import hierarchy.DescentTerminalPointerGather
-import hierarchy.DescentTerminalPassNames
+import Hierarchy.DescentOverlapTariff
+import Hierarchy.DescentTerminalPointerGather
+import Hierarchy.DescentTerminalPassNames
 
 namespace OAI
 /-! # One shared table reblocks all previous pointer strips to the terminal host order -/

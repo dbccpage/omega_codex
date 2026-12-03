@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.InverseSquareTail
+import NumberTheory.CubicMoment.Estimates.InverseSquareTail
 import Mathlib.Analysis.Complex.RealDeriv
 
 namespace OAI

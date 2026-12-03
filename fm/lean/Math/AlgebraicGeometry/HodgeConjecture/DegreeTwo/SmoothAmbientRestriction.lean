@@ -1,7 +1,7 @@
 import Mathlib.Geometry.Manifold.ContMDiff.Basic
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 import Mathlib.Analysis.Complex.Basic
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairAmbientRestriction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairAmbientRestriction
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 /-! # Smooth Ambient Restriction -/

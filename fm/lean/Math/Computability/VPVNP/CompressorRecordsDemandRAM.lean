@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsBundleWords
-import computability.vpvnp.CompressorSlotOwnerAgreement
+import Computability.VPVNP.CompressorRecordsBundleWords
+import Computability.VPVNP.CompressorSlotOwnerAgreement
 
 /-!
 # Materializing the selected roles of each old shrinking arc

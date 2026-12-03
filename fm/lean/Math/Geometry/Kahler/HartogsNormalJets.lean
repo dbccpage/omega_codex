@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsGauge
+import Geometry.Kahler.HartogsGauge
 
 namespace OAI
 

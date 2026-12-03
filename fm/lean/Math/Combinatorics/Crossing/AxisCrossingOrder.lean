@@ -1,5 +1,5 @@
-import combinatorics.crossing.BalancedAxisDrawing
-import combinatorics.crossing.BalancedRayPairs
+import Combinatorics.Crossing.BalancedAxisDrawing
+import Combinatorics.Crossing.BalancedRayPairs
 
 namespace OAI
 

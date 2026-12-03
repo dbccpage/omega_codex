@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionRestartContinuation
+import Combinatorics.ContingencyTables.Counting.CompanionRestartContinuation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.RawCheckFormulas
+import SetTheory.PartitionPrinciple.Definability.RawCheckFormulas
 
 namespace OAI
 

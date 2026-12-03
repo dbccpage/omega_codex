@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.WindowTableModel
-import measure_theory.dyadic_avoidance.TrialAddresses
+import MeasureTheory.DyadicAvoidance.WindowTableModel
+import MeasureTheory.DyadicAvoidance.TrialAddresses
 
 namespace OAI
 

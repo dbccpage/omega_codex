@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.DiagonalVertex
-import topology.artin_groups.quivers.StringArrow
+import Topology.ArtinGroups.Complexes.DiagonalVertex
+import Topology.ArtinGroups.Quivers.StringArrow
 
 namespace OAI
 

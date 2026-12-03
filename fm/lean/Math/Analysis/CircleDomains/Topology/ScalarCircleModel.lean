@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.topology.RetainedCircleModel
-import analysis.circle_domains.selection.PrescribedScalarSeed
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Topology.RetainedCircleModel
+import Analysis.CircleDomains.Selection.PrescribedScalarSeed
 
 namespace OAI
 

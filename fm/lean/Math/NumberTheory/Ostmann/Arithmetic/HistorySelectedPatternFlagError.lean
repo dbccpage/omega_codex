@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantFrequencyCount
-import number_theory.ostmann.arithmetic.HistorySelectedPatternFlagErrorCounts
-import number_theory.ostmann.arithmetic.ScaleBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantFrequencyCount
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPatternFlagErrorCounts
+import NumberTheory.Ostmann.Arithmetic.ScaleBudget
 
 namespace OAI
 

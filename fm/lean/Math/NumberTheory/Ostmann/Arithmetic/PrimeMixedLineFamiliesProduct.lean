@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeMixedLineFamiliesProbability
-import number_theory.ostmann.arithmetic.RepeatedLabels
+import NumberTheory.Ostmann.Arithmetic.PrimeMixedLineFamiliesProbability
+import NumberTheory.Ostmann.Arithmetic.RepeatedLabels
 
 namespace OAI
 

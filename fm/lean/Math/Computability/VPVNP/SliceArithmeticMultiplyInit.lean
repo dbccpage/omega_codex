@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticCallPorts
-import computability.vpvnp.SliceArithmeticCallCopies
+import Computability.VPVNP.SliceArithmeticCallPorts
+import Computability.VPVNP.SliceArithmeticCallCopies
 
 /-!
 # Initializing the workspace of a slice-field multiplication

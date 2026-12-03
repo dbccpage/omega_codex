@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.ContinuousExistence
-import probability.free_ising.estimates.UniformSampler
-import probability.free_ising.factors.Transfer
+import Probability.FreeIsing.Brownian.ContinuousExistence
+import Probability.FreeIsing.Estimates.UniformSampler
+import Probability.FreeIsing.Factors.Transfer
 
 namespace OAI
 

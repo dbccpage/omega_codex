@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SentenceSupportFormula
+import Computability.DegreeRigidity.Syntax.SentenceSupportFormula
 
 namespace OAI
 

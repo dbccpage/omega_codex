@@ -2,10 +2,10 @@ import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.CharP.Two
 import Mathlib.Algebra.Group.TypeTags.Finite
 import Mathlib.Data.Fintype.Powerset
-import linear_algebra.circulant_hadamard.AlternatingProducts
-import linear_algebra.circulant_hadamard.BinaryCoefficients
-import linear_algebra.circulant_hadamard.CyclicEvaluation
-import linear_algebra.circulant_hadamard.PrimeCharacterEvaluations
+import LinearAlgebra.CirculantHadamard.AlternatingProducts
+import LinearAlgebra.CirculantHadamard.BinaryCoefficients
+import LinearAlgebra.CirculantHadamard.CyclicEvaluation
+import LinearAlgebra.CirculantHadamard.PrimeCharacterEvaluations
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMCalendarVerdict
 
 namespace OAI
 /-! # Retaining a word through the actual post-test writes and stock commit -/

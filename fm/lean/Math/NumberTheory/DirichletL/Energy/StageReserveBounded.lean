@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.StageReserve
+import NumberTheory.DirichletL.Energy.StageReserve
 
 namespace OAI
 

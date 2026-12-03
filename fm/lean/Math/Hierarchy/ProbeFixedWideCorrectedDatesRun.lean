@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWideSpillRolePages
-import hierarchy.ProbeFixedWideCorrectedControl
-import hierarchy.ProbeFixedWideSpillBallotSteps
-import hierarchy.TaggedWideSpillAfterRoles
-import hierarchy.TaggedWideSparsePrefixImage
+import Hierarchy.ProbeFixedWideSpillRolePages
+import Hierarchy.ProbeFixedWideCorrectedControl
+import Hierarchy.ProbeFixedWideSpillBallotSteps
+import Hierarchy.TaggedWideSpillAfterRoles
+import Hierarchy.TaggedWideSparsePrefixImage
 
 namespace OAI
 /-! # One actual execution for all corrected role, ballot and local comparison fields -/

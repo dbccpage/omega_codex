@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.HolomorphicInjOnDerivative
+import Analysis.CircleDomains.Sobolev.HolomorphicInjOnDerivative
 
 namespace OAI
 

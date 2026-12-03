@@ -1,8 +1,8 @@
-import computability.vpvnp.PairSimulationMapResidentRows
-import computability.vpvnp.PairSimulationResidentMapLoop
-import computability.vpvnp.PairShrinkRoleMapLabels
-import computability.vpvnp.PairRefreshTraversalMapBody
-import computability.vpvnp.PairShrinkJobPrepared
+import Computability.VPVNP.PairSimulationMapResidentRows
+import Computability.VPVNP.PairSimulationResidentMapLoop
+import Computability.VPVNP.PairShrinkRoleMapLabels
+import Computability.VPVNP.PairRefreshTraversalMapBody
+import Computability.VPVNP.PairShrinkJobPrepared
 
 /-!
 # Label counts of native shrinking and refresh rows

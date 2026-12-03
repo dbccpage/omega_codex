@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.VerticalBinEnergy
-import analysis.lipschitz_hilbert.fourier.VerticalBinPlateau
-import analysis.lipschitz_hilbert.fourier.L1MultiplierLinearity
+import Analysis.LipschitzHilbert.Fourier.VerticalBinEnergy
+import Analysis.LipschitzHilbert.Fourier.VerticalBinPlateau
+import Analysis.LipschitzHilbert.Fourier.L1MultiplierLinearity
 
 namespace OAI
 

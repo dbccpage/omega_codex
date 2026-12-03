@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.ComplexRectangularASI
+import LinearAlgebra.MatrixFields.Construction.ComplexRectangularASI
 
 namespace OAI
 

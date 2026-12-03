@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCongestion
+import Computability.BorderVNP.PackedCongestion
 import Mathlib.Combinatorics.SimpleGraph.Paths
 import Mathlib.Combinatorics.SimpleGraph.Walk.Maps
 

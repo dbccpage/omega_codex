@@ -1,10 +1,10 @@
-import hierarchy.DescentOrdinaryHeldPrivate
-import hierarchy.DescentRegisteredOrdinaryMeterRoom
-import hierarchy.DescentNamedRegisteredObservation
-import hierarchy.DescentRegisteredDrawPins
-import hierarchy.DescentRegisteredSelectedBoard
-import hierarchy.DescentRegisteredSignedBeforeFull
-import hierarchy.DescentRegisteredMatcherGeometry
+import Hierarchy.DescentOrdinaryHeldPrivate
+import Hierarchy.DescentRegisteredOrdinaryMeterRoom
+import Hierarchy.DescentNamedRegisteredObservation
+import Hierarchy.DescentRegisteredDrawPins
+import Hierarchy.DescentRegisteredSelectedBoard
+import Hierarchy.DescentRegisteredSignedBeforeFull
+import Hierarchy.DescentRegisteredMatcherGeometry
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed

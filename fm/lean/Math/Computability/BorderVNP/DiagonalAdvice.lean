@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.TeamScales
 
 /-!
 # The parameter and advice scales at the border

@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.ClosedStack
-import combinatorics.polynomial_vacuum.cylinder.StackWeight
+import Combinatorics.PolynomialVacuum.Cylinder.ClosedStack
+import Combinatorics.PolynomialVacuum.Cylinder.StackWeight
 
 namespace OAI
 

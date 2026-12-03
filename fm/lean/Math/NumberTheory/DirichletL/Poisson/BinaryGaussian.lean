@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.QuadraticNormalization
+import NumberTheory.DirichletL.GaussSum.QuadraticNormalization
 
 namespace OAI
 

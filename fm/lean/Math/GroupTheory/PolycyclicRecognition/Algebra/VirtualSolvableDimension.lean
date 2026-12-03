@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CyclicJoinDimension
-import group_theory.polycyclic_recognition.algebra.CharacteristicFiniteIndex
-import group_theory.polycyclic_recognition.algebra.TorsionFreeCyclicExtension
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicJoinDimension
+import GroupTheory.PolycyclicRecognition.Algebra.CharacteristicFiniteIndex
+import GroupTheory.PolycyclicRecognition.Algebra.TorsionFreeCyclicExtension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SurfaceChartRepresentative
+import Geometry.SurfaceImmersion.Atlas.SurfaceChartRepresentative
 
 namespace OAI
 

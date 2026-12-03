@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.ScalarFirstJet
+import RepresentationTheory.Theta.Geometric.ScalarFirstJet
 import Mathlib.Analysis.Calculus.FDeriv.Congr
 
 /-! # Scalar First Jet Locality -/

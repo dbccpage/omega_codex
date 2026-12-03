@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.gradient.ClosedLinear
+import Geometry.CAT0Fillings.Gradient.ClosedLinear
 
 namespace OAI
 

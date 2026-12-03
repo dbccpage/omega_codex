@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.GaussianConcentration
-import mathematical_physics.critical_sk.PathEnergy
+import MathematicalPhysics.CriticalSK.GaussianConcentration
+import MathematicalPhysics.CriticalSK.PathEnergy
 
 namespace OAI
 

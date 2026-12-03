@@ -1,4 +1,4 @@
-import analysis.separable_quotients.WindowEstimates
+import Analysis.SeparableQuotients.WindowEstimates
 
 namespace OAI
 

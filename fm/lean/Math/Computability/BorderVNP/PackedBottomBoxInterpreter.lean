@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomGridSite
-import computability.border_vnp.CellSparseSignedResult
+import Computability.BorderVNP.PackedBottomGridSite
+import Computability.BorderVNP.CellSparseSignedResult
 
 /-! # The complete local observation of a repeated bottom box
 

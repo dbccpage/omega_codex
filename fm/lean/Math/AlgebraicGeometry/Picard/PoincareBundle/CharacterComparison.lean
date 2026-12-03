@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.CharacterFamilyFrames
-import algebraic_geometry.picard.poincare_bundle.poincare.PointNormalization
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardInjection
+import AlgebraicGeometry.Picard.PoincareBundle.CharacterFamilyFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.PointNormalization
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardInjection
 
 /-! # Character Comparison -/
 

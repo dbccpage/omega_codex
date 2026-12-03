@@ -1,5 +1,5 @@
-import computability.fourier_transform.SynchronizedAlgorithm
-import computability.fourier_transform.ChineseRemainder
+import Computability.FourierTransform.SynchronizedAlgorithm
+import Computability.FourierTransform.ChineseRemainder
 
 namespace OAI
 

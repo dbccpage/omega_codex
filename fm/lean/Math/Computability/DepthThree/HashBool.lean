@@ -1,4 +1,4 @@
-import computability.depth_three.HashAffine
+import Computability.DepthThree.HashAffine
 
 namespace OAI
 

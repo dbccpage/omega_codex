@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixTensor
+import Analysis.Commutator.MatrixTensor
 
 namespace OAI
 

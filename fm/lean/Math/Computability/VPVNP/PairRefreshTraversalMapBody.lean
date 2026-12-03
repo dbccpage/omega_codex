@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshTraversalPlan
-import computability.vpvnp.PairRefreshResidentKernel
+import Computability.VPVNP.PairRefreshTraversalPlan
+import Computability.VPVNP.PairRefreshResidentKernel
 
 /-!
 # Executing the selected refresh body in the terminal DFS layout

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.RestartLossBudget
-import analysis.riesz_rectifiability.restart.BadBetaStopping
+import Analysis.RieszRectifiability.Restart.RestartLossBudget
+import Analysis.RieszRectifiability.Restart.BadBetaStopping
 
 namespace OAI
 

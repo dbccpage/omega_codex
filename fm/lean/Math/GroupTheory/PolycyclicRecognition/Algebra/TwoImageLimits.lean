@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AlternatingProductSubmersion
-import group_theory.polycyclic_recognition.geometry.NormalizedExponentialLaws
+import GroupTheory.PolycyclicRecognition.Algebra.AlternatingProductSubmersion
+import GroupTheory.PolycyclicRecognition.Geometry.NormalizedExponentialLaws
 import Mathlib.Topology.Sequences
 
 namespace OAI

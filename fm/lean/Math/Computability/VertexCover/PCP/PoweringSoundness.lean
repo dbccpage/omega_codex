@@ -1,9 +1,9 @@
 import Mathlib
-import computability.vertex_cover.pcp.PoweringTest
-import computability.vertex_cover.pcp.ClauseVerifier
-import computability.vertex_cover.pcp.PoweringWitness
-import computability.vertex_cover.pcp.PoweringMomentBound
-import computability.vertex_cover.pcp.PoweringNumeric
+import Computability.VertexCover.PCP.PoweringTest
+import Computability.VertexCover.PCP.ClauseVerifier
+import Computability.VertexCover.PCP.PoweringWitness
+import Computability.VertexCover.PCP.PoweringMomentBound
+import Computability.VertexCover.PCP.PoweringNumeric
 
 namespace OAI
 

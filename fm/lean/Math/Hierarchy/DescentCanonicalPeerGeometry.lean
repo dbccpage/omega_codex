@@ -1,6 +1,6 @@
-import hierarchy.DescentCanonicalFrontSources
-import hierarchy.DescentResetPeerDirectory
-import hierarchy.DescentResetRankFunctions
+import Hierarchy.DescentCanonicalFrontSources
+import Hierarchy.DescentResetPeerDirectory
+import Hierarchy.DescentResetRankFunctions
 
 namespace OAI
 /-! # The selected reset uses the same numerical peer probes as the calendar program -/

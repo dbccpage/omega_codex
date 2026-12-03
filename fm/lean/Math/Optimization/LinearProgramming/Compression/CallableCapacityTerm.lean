@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.CallableQueryBound
-import optimization.linear_programming.primal_dual.RAMBudget
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.CallableQueryBound
+import Optimization.LinearProgramming.PrimalDual.RAMBudget
+import Optimization.LinearProgramming.RAM.Array
 
 /-! The uniform reentrant reset capacity is computed by actual address arithmetic.
 No dimensions, precision-dependent capacities or return addresses are runtime code literals. -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientCechFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientCechFunctor
 
 /-! # Coefficient Cech Bounded -/
 

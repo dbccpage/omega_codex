@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapInline
+import Computability.VPVNP.PairSimulationMapInline
 
 /-!
 # Uniform clocks for the actual shrink and refresh map code

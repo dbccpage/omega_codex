@@ -1,6 +1,6 @@
-import computability.integer_multiplication.carry.Wide
-import computability.integer_multiplication.code.Carry
-import computability.integer_multiplication.code.Dup
+import Computability.IntegerMultiplication.Carry.Wide
+import Computability.IntegerMultiplication.Code.Carry
+import Computability.IntegerMultiplication.Code.Dup
 
 /-!
 # Streaming the three comparisons in one interchange fibre

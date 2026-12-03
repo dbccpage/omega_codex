@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineProductFieldLemmas
-import computability.unique_games.machines.MachineUnaryAddAt
-import computability.unique_games.pcp.SourceAddressArithmeticLemmas
-import computability.unique_games.pcp.SourceLoopInitLemmas
+import Computability.UniqueGames.Machines.MachineProductFieldLemmas
+import Computability.UniqueGames.Machines.MachineUnaryAddAt
+import Computability.UniqueGames.PCP.SourceAddressArithmeticLemmas
+import Computability.UniqueGames.PCP.SourceLoopInitLemmas
 
 namespace OAI
 

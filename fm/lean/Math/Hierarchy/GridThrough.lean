@@ -1,5 +1,5 @@
-import hierarchy.UniversalGrid
-import hierarchy.GridThroughPinCore
+import Hierarchy.UniversalGrid
+import Hierarchy.GridThroughPinCore
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.EntropyWindowStability
+import NumberTheory.JointDickman.Counting.EntropyWindowStability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallablePrepareBase
+import Optimization.LinearProgramming.RAM.CallablePrepareBase
 
 /-! The high-cell loop copies a caller word at odd address to a callee word at even
 address. Its two guards read the original source length headers. -/

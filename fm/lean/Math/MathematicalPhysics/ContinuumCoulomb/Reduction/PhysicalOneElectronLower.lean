@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.SplitIntegratedBounds
-import mathematical_physics.continuum_coulomb.one_particle.ComplexFormSplit
-import mathematical_physics.continuum_coulomb.nuclei.SlabRegularity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SplitIntegratedBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ComplexFormSplit
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabRegularity
 
 namespace OAI
 

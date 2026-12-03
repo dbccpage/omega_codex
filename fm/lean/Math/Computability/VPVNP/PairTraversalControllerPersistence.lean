@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalControllerInputs
+import Computability.VPVNP.PairTraversalControllerInputs
 
 /-!
 # Persistent traversal parameters during the role and row scans

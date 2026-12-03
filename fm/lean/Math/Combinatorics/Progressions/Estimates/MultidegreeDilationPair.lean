@@ -2,10 +2,10 @@ import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.Lie.IdealOperations
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.LinearAlgebra.Pi
-import combinatorics.progressions.estimates.DilationPairFiltration
-import combinatorics.progressions.estimates.LieFiniteProduct
-import combinatorics.progressions.nilpotent.SquarefreeBracketCoefficients
-import combinatorics.progressions.polynomial.SquarefreeBlockDegree
+import Combinatorics.Progressions.Estimates.DilationPairFiltration
+import Combinatorics.Progressions.Estimates.LieFiniteProduct
+import Combinatorics.Progressions.Nilpotent.SquarefreeBracketCoefficients
+import Combinatorics.Progressions.Polynomial.SquarefreeBlockDegree
 
 namespace OAI
 

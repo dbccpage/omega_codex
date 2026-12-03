@@ -1,4 +1,4 @@
-import probability.classical_on.CoarsePaths
+import Probability.ClassicalON.CoarsePaths
 
 namespace OAI
 

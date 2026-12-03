@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.FlowCoefficients
+import Analysis.Fourier.WavePackets.FlowCoefficients
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

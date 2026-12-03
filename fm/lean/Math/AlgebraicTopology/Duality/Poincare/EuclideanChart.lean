@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.Euclidean
-import algebraic_topology.duality.poincare.CompactSupportHomeomorph
-import algebraic_topology.duality.poincare.Property
+import AlgebraicTopology.Duality.Poincare.Euclidean
+import AlgebraicTopology.Duality.Poincare.CompactSupportHomeomorph
+import AlgebraicTopology.Duality.Poincare.Property
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-! # Euclidean Chart -/

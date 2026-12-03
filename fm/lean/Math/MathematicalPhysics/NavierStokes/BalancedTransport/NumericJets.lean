@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.balanced_transport.NumericDifferentiation
-import mathematical_physics.navier_stokes.balanced_transport.NumericScopes
+import MathematicalPhysics.NavierStokes.BalancedTransport.NumericDifferentiation
+import MathematicalPhysics.NavierStokes.BalancedTransport.NumericScopes
 
 namespace OAI
 

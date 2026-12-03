@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.tracial.SmallTraceFrames
-import analysis.kadison_similarity.tracial.TracialHalfProjectionData
-import analysis.kadison_similarity.tracial.TracialCornerTransport
-import analysis.kadison_similarity.tracial.ConcreteHalfProjection
+import Analysis.KadisonSimilarity.Tracial.SmallTraceFrames
+import Analysis.KadisonSimilarity.Tracial.TracialHalfProjectionData
+import Analysis.KadisonSimilarity.Tracial.TracialCornerTransport
+import Analysis.KadisonSimilarity.Tracial.ConcreteHalfProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointData
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointData
 
 /-! # Classifying Data Iso -/
 

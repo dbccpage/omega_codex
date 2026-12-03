@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.DyadicPathApproximation
+import Analysis.CircleDomains.Topology.DyadicPathApproximation
 
 namespace OAI
 

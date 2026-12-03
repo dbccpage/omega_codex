@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SparsePreparation
-import computability.multitape_weak_eth.VariableClock
+import Computability.MultitapeWeakETH.SparsePreparation
+import Computability.MultitapeWeakETH.VariableClock
 
 /-! # Reading the variable count and constructing the dyadic reciprocal sparsification budget -/
 

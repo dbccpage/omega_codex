@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.IntegratedSampledError
-import number_theory.joint_dickman.amplification.LogFrequencyBounds
+import NumberTheory.JointDickman.Amplification.IntegratedSampledError
+import NumberTheory.JointDickman.Amplification.LogFrequencyBounds
 
 namespace OAI
 

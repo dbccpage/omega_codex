@@ -1,6 +1,6 @@
-import computability.degree_rigidity.ordinal_codes.TrimmedProductGraph
-import computability.degree_rigidity.ordinal_codes.TrimmedSumGraph
-import computability.degree_rigidity.ordinal_codes.PaddedOmegaBoundary
+import Computability.DegreeRigidity.OrdinalCodes.TrimmedProductGraph
+import Computability.DegreeRigidity.OrdinalCodes.TrimmedSumGraph
+import Computability.DegreeRigidity.OrdinalCodes.PaddedOmegaBoundary
 
 namespace OAI
 

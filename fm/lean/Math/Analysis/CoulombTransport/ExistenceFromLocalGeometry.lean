@@ -1,7 +1,7 @@
-import analysis.coulomb_transport.SmoothBranchMarginal
-import analysis.coulomb_transport.BranchOptimizer
-import analysis.coulomb_transport.BranchSeparation
-import analysis.coulomb_transport.CompactLiftApproximation
+import Analysis.CoulombTransport.SmoothBranchMarginal
+import Analysis.CoulombTransport.BranchOptimizer
+import Analysis.CoulombTransport.BranchSeparation
+import Analysis.CoulombTransport.CompactLiftApproximation
 
 namespace OAI
 

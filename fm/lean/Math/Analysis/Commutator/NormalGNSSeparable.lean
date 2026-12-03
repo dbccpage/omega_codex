@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.NormalGNSContinuity
-import analysis.commutator.WOTBallSeparable
+import Analysis.Commutator.NormalGNSContinuity
+import Analysis.Commutator.WOTBallSeparable
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzDyadicCutoff
-import mathematical_physics.defocusing_nls.linear.SchwartzOuterAnnulusSampling
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzDyadicCutoff
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzOuterAnnulusSampling
 
 namespace OAI
 

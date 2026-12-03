@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.scalar.ExtensionUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Scalar.ExtensionUnits
 
 /-! # Extended Transition Units -/
 

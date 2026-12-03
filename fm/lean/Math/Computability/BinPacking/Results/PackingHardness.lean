@@ -1,6 +1,6 @@
-import computability.bin_packing.hardness.LiteralSlotGraphComputation
-import computability.bin_packing.hardness.PCPPackingGap
-import computability.bin_packing.machines.GraphPackingMachine
+import Computability.BinPacking.Hardness.LiteralSlotGraphComputation
+import Computability.BinPacking.Hardness.PCPPackingGap
+import Computability.BinPacking.Machines.GraphPackingMachine
 
 namespace OAI
 

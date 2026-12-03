@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.ComplexCubeIntegration
-import algebraic_topology.de_rham.comparison.StokesF
-import analysis.differential_forms.manifold.ExteriorDerivativeSmooth
+import AlgebraicTopology.DeRham.Comparison.ComplexCubeIntegration
+import AlgebraicTopology.DeRham.Comparison.StokesF
+import Analysis.DifferentialForms.Manifold.ExteriorDerivativeSmooth
 import Mathlib.Basic.Complex.BigOperators
 
 /-! # Complex Stokes -/

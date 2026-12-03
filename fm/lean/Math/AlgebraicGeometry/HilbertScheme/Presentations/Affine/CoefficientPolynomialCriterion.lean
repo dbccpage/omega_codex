@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.CanonicalFiberPolynomialCriterion
-import algebraic_geometry.hilbert_scheme.presentations.affine.HomogeneousCoordinateBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.CanonicalFiberPolynomialCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.HomogeneousCoordinateBaseChange
 
 /-! # Coefficient Polynomial Criterion -/
 

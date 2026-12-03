@@ -1,6 +1,6 @@
-import geometry.rcd.transport.UnnormalizedReduced
-import geometry.rcd.transport.CompressedSubplanDensity
-import geometry.rcd.transport.EndpointChordLimit
+import Geometry.RCD.Transport.UnnormalizedReduced
+import Geometry.RCD.Transport.CompressedSubplanDensity
+import Geometry.RCD.Transport.EndpointChordLimit
 import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
 
 namespace OAI

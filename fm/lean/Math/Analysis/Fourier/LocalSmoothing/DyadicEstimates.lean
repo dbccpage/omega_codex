@@ -1,7 +1,7 @@
-import analysis.fourier.local_smoothing.DyadicSupport
-import analysis.fourier.local_smoothing.DyadicWeights
-import analysis.fourier.bessel_potential.Annular
-import analysis.fourier.bessel_potential.AnnularLog
+import Analysis.Fourier.LocalSmoothing.DyadicSupport
+import Analysis.Fourier.LocalSmoothing.DyadicWeights
+import Analysis.Fourier.BesselPotential.Annular
+import Analysis.Fourier.BesselPotential.AnnularLog
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.PositiveBilinearIntegralLower
-import geometry.rcd.sobolev.SobolevWeakEnergyLower
+import Geometry.RCD.Coordinates.PositiveBilinearIntegralLower
+import Geometry.RCD.Sobolev.SobolevWeakEnergyLower
 
 namespace OAI
 

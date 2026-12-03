@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.FourierBasis
-import combinatorics.sharp_threshold.Probability
+import Combinatorics.SharpThreshold.FourierBasis
+import Combinatorics.SharpThreshold.Probability
 
 namespace OAI
 

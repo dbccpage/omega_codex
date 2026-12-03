@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QuerySharedInputs
-import combinatorics.edit_approximation.binary.BinaryGatheredValues
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QuerySharedInputs
+import Combinatorics.EditApproximation.Binary.BinaryGatheredValues
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialMixedLogDyadic
+import Geometry.TamingCompatibility.DifferentialForms.RadialMixedLogDyadic
 
 namespace OAI
 

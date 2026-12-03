@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.DirichletCharacter.Basic
-import number_theory.ostmann.construction.CopyScheduleSupport
-import number_theory.ostmann.construction.ScheduledRegularUnary
+import NumberTheory.Ostmann.Construction.CopyScheduleSupport
+import NumberTheory.Ostmann.Construction.ScheduledRegularUnary
 
 namespace OAI
 

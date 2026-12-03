@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.AtlasPeriodicAnsatz
-import geometry.surface_immersion.atlas.AtlasWeightedBounds
+import Geometry.SurfaceImmersion.Primitive.AtlasPeriodicAnsatz
+import Geometry.SurfaceImmersion.Atlas.AtlasWeightedBounds
 
 namespace OAI
 

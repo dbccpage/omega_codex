@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ModelSelectedTests
-import analysis.circle_domains.uniformization.ModelUniformBounds
+import Analysis.CircleDomains.Transfer.ModelSelectedTests
+import Analysis.CircleDomains.Uniformization.ModelUniformBounds
 
 namespace OAI
 

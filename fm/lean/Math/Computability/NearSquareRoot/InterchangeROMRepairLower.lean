@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangePackedPencil
+import Computability.NearSquareRoot.InterchangePackedPencil
 
 /-! # Ground-field matrix coordinates for the binary repair pencil -/
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.dirichlet.GoodContourRectangleBoundary
-import number_theory.ostmann.dirichlet.SmoothedExplicitContourBound
-import number_theory.ostmann.dirichlet.SmoothedExplicitKernelBounds
-import number_theory.ostmann.dirichlet.SmoothedExplicitTails
+import NumberTheory.Ostmann.Dirichlet.GoodContourRectangleBoundary
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitContourBound
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitKernelBounds
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitTails
 
 namespace OAI
 

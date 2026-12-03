@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PlaneCopying
-import linear_algebra.finite_fourier.CopySwapCoordinates
+import LinearAlgebra.FiniteFourier.PlaneCopying
+import LinearAlgebra.FiniteFourier.CopySwapCoordinates
 
 /-! # Copying both swap labels to the center
 

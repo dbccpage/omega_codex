@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.TorsionHomRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.PointedMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.TorsionHomRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.PointedMorphisms
 
 /-! # Torsion Hom Cancellation -/
 

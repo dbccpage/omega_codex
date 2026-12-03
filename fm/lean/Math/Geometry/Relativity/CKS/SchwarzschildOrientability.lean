@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SourceExteriorDefinitions
+import Geometry.Relativity.CKS.SourceExteriorDefinitions
 
 namespace OAI
 

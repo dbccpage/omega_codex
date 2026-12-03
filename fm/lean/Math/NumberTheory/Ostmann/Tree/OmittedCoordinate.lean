@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.IndependentCoordinate
-import number_theory.ostmann.characters.PolynomialLineBounds
+import NumberTheory.Ostmann.Tree.IndependentCoordinate
+import NumberTheory.Ostmann.Characters.PolynomialLineBounds
 
 namespace OAI
 

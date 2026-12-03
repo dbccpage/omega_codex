@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.TensorHom
+import AlgebraicGeometry.Picard.Homomorphisms.TensorHom
 
 /-! # Trilinear -/
 

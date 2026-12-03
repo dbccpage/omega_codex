@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.StalkCoordinateLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.StalkCoordinateLocalization
 
 /-! # Stalk Localization -/
 

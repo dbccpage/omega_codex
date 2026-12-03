@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RemainingRootCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.RemainingRootCoordinates
 
 namespace OAI
 

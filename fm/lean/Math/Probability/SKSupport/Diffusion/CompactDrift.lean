@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_support.foundations.GradientAbs
-import probability.sk_support.diffusion.ProgressiveBrownian
-import probability.sk_support.diffusion.PicardUniqueness
-import probability.sk_support.regularity.JointRegularity
+import Probability.SKSupport.Foundations.GradientAbs
+import Probability.SKSupport.Diffusion.ProgressiveBrownian
+import Probability.SKSupport.Diffusion.PicardUniqueness
+import Probability.SKSupport.Regularity.JointRegularity
 
 namespace OAI
 

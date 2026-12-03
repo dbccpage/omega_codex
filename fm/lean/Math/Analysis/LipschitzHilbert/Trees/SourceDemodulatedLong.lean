@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceDemodulatedSynthesis
-import analysis.lipschitz_hilbert.trees.SourceLongPrefixes
-import analysis.lipschitz_hilbert.trees.SourceLongCellEnergy
+import Analysis.LipschitzHilbert.Trees.SourceDemodulatedSynthesis
+import Analysis.LipschitzHilbert.Trees.SourceLongPrefixes
+import Analysis.LipschitzHilbert.Trees.SourceLongCellEnergy
 
 namespace OAI
 

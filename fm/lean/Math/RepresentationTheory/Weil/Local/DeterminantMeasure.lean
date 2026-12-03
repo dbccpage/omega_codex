@@ -1,4 +1,4 @@
-import representation_theory.weil.local.LinearSubstitution
+import RepresentationTheory.Weil.Local.LinearSubstitution
 
 /-! # Determinant Measure -/
 

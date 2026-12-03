@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ConstructExponential
-import group_theory.polycyclic_recognition.geometry.RiemannianExponentialInputs
+import GroupTheory.PolycyclicRecognition.Geometry.ConstructExponential
+import GroupTheory.PolycyclicRecognition.Geometry.RiemannianExponentialInputs
 
 namespace OAI
 

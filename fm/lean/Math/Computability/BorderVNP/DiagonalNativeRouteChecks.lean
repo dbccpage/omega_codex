@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalNativeUnit
-import computability.border_vnp.TransmissionImageReturns
-import computability.border_vnp.TransmissionTableAllocation
-import computability.border_vnp.RoutingISAPaddingSchedule
-import computability.border_vnp.RoutingISARelayLoops
+import Computability.BorderVNP.DiagonalNativeUnit
+import Computability.BorderVNP.TransmissionImageReturns
+import Computability.BorderVNP.TransmissionTableAllocation
+import Computability.BorderVNP.RoutingISAPaddingSchedule
+import Computability.BorderVNP.RoutingISARelayLoops
 
 /-! # The padding and relay checks on the scheduler's actual table image
 

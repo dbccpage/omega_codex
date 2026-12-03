@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarProgramBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarProgramBounds
 
 namespace OAI
 

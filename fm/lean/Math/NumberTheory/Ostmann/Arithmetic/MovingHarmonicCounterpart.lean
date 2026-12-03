@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingTemplateHarmonicDiagonal
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateHarmonicDiagonal
 
 namespace OAI
 

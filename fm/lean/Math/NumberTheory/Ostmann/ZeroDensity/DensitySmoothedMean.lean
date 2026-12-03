@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.DensityPartialMean
-import number_theory.ostmann.zero_density.DensitySquareLimit
-import number_theory.ostmann.zero_density.DensityFatou
+import NumberTheory.Ostmann.ZeroDensity.DensityPartialMean
+import NumberTheory.Ostmann.ZeroDensity.DensitySquareLimit
+import NumberTheory.Ostmann.ZeroDensity.DensityFatou
 
 namespace OAI
 

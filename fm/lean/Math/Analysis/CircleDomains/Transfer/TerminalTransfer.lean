@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.RealGridTransfer
-import analysis.circle_domains.modulus.TerminalOscillation
+import Analysis.CircleDomains.Transfer.RealGridTransfer
+import Analysis.CircleDomains.Modulus.TerminalOscillation
 
 namespace OAI
 

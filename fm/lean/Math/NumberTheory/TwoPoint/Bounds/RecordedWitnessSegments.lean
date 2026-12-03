@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WitnessSegmentation
+import NumberTheory.TwoPoint.Walks.WitnessSegmentation
 
 namespace OAI
 

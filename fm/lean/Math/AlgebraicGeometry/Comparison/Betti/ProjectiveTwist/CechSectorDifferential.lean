@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective_twist.CechSectorMaps
-import algebraic_geometry.comparison.betti.AdditiveCechDifferential
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.CechSectorMaps
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechDifferential
 
 /-! # Cech Sector Differential -/
 

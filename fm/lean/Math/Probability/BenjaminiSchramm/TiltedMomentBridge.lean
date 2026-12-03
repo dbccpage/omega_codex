@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.TiltedMoments
-import probability.benjamini_schramm.TiltedGhostSusceptibility
-import probability.benjamini_schramm.CriticalFiniteness
+import Probability.BenjaminiSchramm.TiltedMoments
+import Probability.BenjaminiSchramm.TiltedGhostSusceptibility
+import Probability.BenjaminiSchramm.CriticalFiniteness
 
 namespace OAI
 

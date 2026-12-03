@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.ext.ExternalEvaluationSquare
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationSquare
 
 namespace OAI
 

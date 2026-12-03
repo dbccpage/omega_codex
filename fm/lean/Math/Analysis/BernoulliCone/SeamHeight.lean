@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.CapExtension
+import Analysis.BernoulliCone.CapExtension
 
 namespace OAI
 

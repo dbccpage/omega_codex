@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.CommonHarmonicMass
+import NumberTheory.DirichletL.Moments.CommonHarmonicMass
 
 namespace OAI
 

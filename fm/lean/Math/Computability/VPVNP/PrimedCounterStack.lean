@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterPreorder
+import Computability.VPVNP.PrimedCounterPreorder
 
 /-!
 # Stack execution of the primed parser

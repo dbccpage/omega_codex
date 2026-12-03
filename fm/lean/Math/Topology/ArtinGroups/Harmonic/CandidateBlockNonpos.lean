@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FoldedSphericalPos
-import topology.artin_groups.harmonic.ProbeOrbitAbsent
-import topology.artin_groups.complexes.LevelArrayBelow
+import Topology.ArtinGroups.Harmonic.FoldedSphericalPos
+import Topology.ArtinGroups.Harmonic.ProbeOrbitAbsent
+import Topology.ArtinGroups.Complexes.LevelArrayBelow
 
 namespace OAI
 

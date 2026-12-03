@@ -1,7 +1,7 @@
-import hierarchy.ExcludedCubeExpanders
-import three_flat.diagonal.BlockDegreeSchedule
-import three_flat.diagonal.ShrinkTable
-import three_flat.diagonal.RefreshFixedGrid
+import Hierarchy.ExcludedCubeExpanders
+import ThreeFlat.Diagonal.BlockDegreeSchedule
+import ThreeFlat.Diagonal.ShrinkTable
+import ThreeFlat.Diagonal.RefreshFixedGrid
 
 namespace OAI
 /-! # Fixed shrink and refresh tables from cofinally many expander orders -/

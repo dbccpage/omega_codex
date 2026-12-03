@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.SectorUniqueness
+import Analysis.PathSelection.SectorUniqueness
 
 namespace OAI
 

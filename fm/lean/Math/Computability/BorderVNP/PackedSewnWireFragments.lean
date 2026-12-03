@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSewnFragmentSource
-import computability.border_vnp.PackedInheritedEndpointViews
-import computability.border_vnp.ParseBatchRowFrame
+import Computability.BorderVNP.PackedSewnFragmentSource
+import Computability.BorderVNP.PackedInheritedEndpointViews
+import Computability.BorderVNP.ParseBatchRowFrame
 
 /-! # Public gates for the retained wire intervals of exterior sewing
 

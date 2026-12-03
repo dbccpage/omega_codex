@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedScanSpec
-import computability.border_vnp.ParseBatchWordArithmetic
-import computability.vpvnp.VerifierMachineSplice
+import Computability.BorderVNP.PackedScanSpec
+import Computability.BorderVNP.ParseBatchWordArithmetic
+import Computability.VPVNP.VerifierMachineSplice
 
 /-! # Boolean circuit for segmented prefix sums of sorted wire records
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeQuotientSite
-import number_theory.joint_dickman.amplification.WeightedAmplification
+import NumberTheory.JointDickman.Arithmetic.SquarefreeQuotientSite
+import NumberTheory.JointDickman.Amplification.WeightedAmplification
 
 namespace OAI
 

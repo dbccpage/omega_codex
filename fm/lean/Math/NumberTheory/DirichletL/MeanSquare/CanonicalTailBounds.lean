@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.RetainedDensity
+import NumberTheory.DirichletL.MeanSquare.RetainedDensity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.surface_immersion.whitney.CrosscapAxisDoublePair
-import geometry.surface_immersion.whitney.CrosscapEndpointParameter
-import geometry.surface_immersion.whitney.SignedCrosscapAxis
-import geometry.surface_immersion.whitney.SmoothCompactArc
+import Geometry.SurfaceImmersion.Whitney.CrosscapAxisDoublePair
+import Geometry.SurfaceImmersion.Whitney.CrosscapEndpointParameter
+import Geometry.SurfaceImmersion.Whitney.SignedCrosscapAxis
+import Geometry.SurfaceImmersion.Whitney.SmoothCompactArc
 
 namespace OAI
 

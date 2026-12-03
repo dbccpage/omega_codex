@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.Sheaves
-import number_theory.padic_hodge.integral_comparison.bounded.SheafInjectives
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Sheaves
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SheafInjectives
 
 /-! # Open Cohomology -/
 

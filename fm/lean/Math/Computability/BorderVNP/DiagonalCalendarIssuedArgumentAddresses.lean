@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
 
 /-! # The native argument addresses in the installed signed calendar -/
 

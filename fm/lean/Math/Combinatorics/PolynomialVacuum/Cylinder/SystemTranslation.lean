@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.Translation
-import combinatorics.polynomial_vacuum.cylinder.ClosedDomain
+import Combinatorics.PolynomialVacuum.Cylinder.Translation
+import Combinatorics.PolynomialVacuum.Cylinder.ClosedDomain
 
 namespace OAI
 

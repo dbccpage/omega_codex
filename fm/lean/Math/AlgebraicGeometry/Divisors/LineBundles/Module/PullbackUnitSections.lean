@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.module.OpenPullbackSections
-import algebraic_geometry.divisors.line_bundles.line_bundle.PullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.Module.OpenPullbackSections
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PullbackIso
 
 /-! # Pullback Unit Sections -/
 

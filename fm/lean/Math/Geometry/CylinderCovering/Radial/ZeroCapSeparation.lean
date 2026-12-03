@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.radial.ZeroCapDefinitions
-import geometry.cylinder_covering.radial.ActualEndpoint
+import Geometry.CylinderCovering.Radial.ZeroCapDefinitions
+import Geometry.CylinderCovering.Radial.ActualEndpoint
 
 namespace OAI
 

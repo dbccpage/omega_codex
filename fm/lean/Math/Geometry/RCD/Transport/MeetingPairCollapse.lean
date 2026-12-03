@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MeetingSpliceOptimality
-import geometry.rcd.transport.CompressedPlanMixture
+import Geometry.RCD.Transport.MeetingSpliceOptimality
+import Geometry.RCD.Transport.CompressedPlanMixture
 
 namespace OAI
 

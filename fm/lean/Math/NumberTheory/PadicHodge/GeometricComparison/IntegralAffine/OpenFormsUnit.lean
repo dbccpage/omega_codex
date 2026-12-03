@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.FormsOpenUnit
-import number_theory.padic_hodge.geometric_comparison.integral_affine.FirstThreeUnit
-import number_theory.padic_hodge.geometric_comparison.affine.OpenResolution
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.FormsOpenUnit
+import NumberTheory.PadicHodge.GeometricComparison.IntegralAffine.FirstThreeUnit
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenResolution
 
 /-! # Open Forms Unit -/
 

@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.TracialEmbeddingTransport
-import analysis.kadison_similarity.tracial.TracialUltrapowerConstants
-import analysis.kadison_similarity.tracial.TracialSubalgebraTransfer
+import Analysis.KadisonSimilarity.Tracial.TracialEmbeddingTransport
+import Analysis.KadisonSimilarity.Tracial.TracialUltrapowerConstants
+import Analysis.KadisonSimilarity.Tracial.TracialSubalgebraTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.NormalAffiliation
-import analysis.irrational_rotation.operators.VectorTraceState
+import Analysis.IrrationalRotation.Model.NormalAffiliation
+import Analysis.IrrationalRotation.Operators.VectorTraceState
 
 namespace OAI
 

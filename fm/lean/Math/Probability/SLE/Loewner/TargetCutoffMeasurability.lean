@@ -1,5 +1,5 @@
-import probability.sle.loewner.TargetCutoffTrajectory
-import probability.sle.loewner.TargetDriverContinuation
+import Probability.SLE.Loewner.TargetCutoffTrajectory
+import Probability.SLE.Loewner.TargetDriverContinuation
 
 namespace OAI
 

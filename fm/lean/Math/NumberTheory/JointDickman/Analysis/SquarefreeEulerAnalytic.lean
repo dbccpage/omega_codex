@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeEulerLog
-import number_theory.joint_dickman.analysis.SquarefreeDirichletSeries
+import NumberTheory.JointDickman.Arithmetic.SquarefreeEulerLog
+import NumberTheory.JointDickman.Analysis.SquarefreeDirichletSeries
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CentralCuntzWords
-import analysis.weak_infiniteness.NuclearCP
+import Analysis.WeakInfiniteness.CentralCuntzWords
+import Analysis.WeakInfiniteness.NuclearCP
 
 namespace OAI
 

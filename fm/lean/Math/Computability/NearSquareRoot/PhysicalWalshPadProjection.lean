@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshPadding
-import computability.integer_multiplication.grid.Value
+import Computability.NearSquareRoot.PhysicalWalshPadding
+import Computability.IntegerMultiplication.Grid.Value
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-! # Coordinates and Euclidean error for padded spectator rows

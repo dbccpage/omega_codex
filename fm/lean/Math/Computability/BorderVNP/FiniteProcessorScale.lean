@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteProcessorInstallation
-import computability.border_vnp.FiniteLiteral
-import computability.border_vnp.TeamProcessorUniform
+import Computability.BorderVNP.FiniteProcessorInstallation
+import Computability.BorderVNP.FiniteLiteral
+import Computability.BorderVNP.TeamProcessorUniform
 
 /-! # Finite-field team simulation uniformly over all admissible team sizes
 

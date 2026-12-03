@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteDyadicMartingale
+import Analysis.MarkovType.FiniteDyadicMartingale
 
 namespace OAI
 

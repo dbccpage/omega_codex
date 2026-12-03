@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFrequencyTransportSchedules
-import number_theory.ostmann.arithmetic.HistoryPairedFrequencyAverageBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFrequencyTransportSchedules
+import NumberTheory.Ostmann.Arithmetic.HistoryPairedFrequencyAverageBasic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.star_height.SplitMetadata
+import Computability.StarHeight.SplitMetadata
 
 namespace OAI
 

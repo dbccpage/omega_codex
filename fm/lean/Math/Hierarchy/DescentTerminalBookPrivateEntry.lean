@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBookPrivatePeer
+import Hierarchy.DescentTerminalBookPrivatePeer
 
 namespace OAI
 /-! # Repeated cable operands read the same truthful catalog entry at either endpoint -/

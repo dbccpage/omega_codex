@@ -1,7 +1,7 @@
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentScalarHaloPortROM
-import hierarchy.DescentSortedRosterTariff
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentScalarHaloPortROM
+import Hierarchy.DescentSortedRosterTariff
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Sorting the emitted three-neighbor reset output with its physical receiver -/

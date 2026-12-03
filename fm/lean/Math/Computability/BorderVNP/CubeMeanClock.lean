@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScales
+import Computability.BorderVNP.CubeScales
 
 /-! # Clock and word capacity of the public incident-row label scan
 

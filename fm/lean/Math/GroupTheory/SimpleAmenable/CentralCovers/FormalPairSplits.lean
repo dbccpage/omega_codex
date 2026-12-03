@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.FormalCoordinates
-import group_theory.simple_amenable.central_covers.FormalStarTables
+import GroupTheory.SimpleAmenable.CentralCovers.FormalCoordinates
+import GroupTheory.SimpleAmenable.CentralCovers.FormalStarTables
 
 namespace OAI
 

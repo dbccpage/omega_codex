@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.ReservedTests
+import Combinatorics.TreewidthL1.ReservedTests
 
 namespace OAI
 

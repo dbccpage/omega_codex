@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CubeFixedPrimes
-import number_theory.dirichlet_l.hecke.DetectorPhysicalSelection
+import NumberTheory.DirichletL.PrimeRows.CubeFixedPrimes
+import NumberTheory.DirichletL.Hecke.DetectorPhysicalSelection
 
 namespace OAI
 

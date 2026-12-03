@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.WordDepartures
+import Probability.Ballisticity.Estimates.WordDepartures
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarOccurrenceSource
-import hierarchy.ProtocolRAMCalendarOccurrenceROM
-import hierarchy.ProtocolRAMCalendarHalfBoot
+import Hierarchy.ProtocolRAMCalendarOccurrenceSource
+import Hierarchy.ProtocolRAMCalendarOccurrenceROM
+import Hierarchy.ProtocolRAMCalendarHalfBoot
 
 namespace OAI
 /-! # Real occurrence-directory reads at a chronological purchase or reserve attempt -/

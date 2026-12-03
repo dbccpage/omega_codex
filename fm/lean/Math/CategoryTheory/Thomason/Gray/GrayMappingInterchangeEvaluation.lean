@@ -1,11 +1,11 @@
-import category_theory.thomason.gray.GlobePastingDensity
-import category_theory.thomason.gray.GrayMappingEndpointEvaluation
-import category_theory.thomason.gray.GridGlobeCylinderComparison
-import category_theory.thomason.gray.SimplexCylinderGeneration
-import category_theory.thomason.gray.TopologicalConePrism
-import category_theory.thomason.gray.TripleGlobeAtoms
-import category_theory.thomason.simplicial.HornWeakEquivalences
-import category_theory.thomason.simplicial.TruncationQuotientComposition
+import CategoryTheory.Thomason.Gray.GlobePastingDensity
+import CategoryTheory.Thomason.Gray.GrayMappingEndpointEvaluation
+import CategoryTheory.Thomason.Gray.GridGlobeCylinderComparison
+import CategoryTheory.Thomason.Gray.SimplexCylinderGeneration
+import CategoryTheory.Thomason.Gray.TopologicalConePrism
+import CategoryTheory.Thomason.Gray.TripleGlobeAtoms
+import CategoryTheory.Thomason.Simplicial.HornWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.TruncationQuotientComposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalDilation
-import number_theory.cubic_moment.theta.CubicThetaHorizontalAffine
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalDilation
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalAffine
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.rotation_weights.DigitCouplings
+import Analysis.RotationWeights.DigitCouplings
 
 namespace OAI
 

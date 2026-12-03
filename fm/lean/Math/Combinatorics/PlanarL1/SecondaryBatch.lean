@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.SecondaryStep
-import combinatorics.planar_l1.MainStep
+import Combinatorics.PlanarL1.SecondaryStep
+import Combinatorics.PlanarL1.MainStep
 
 namespace OAI
 

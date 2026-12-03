@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombFarCell
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombFarCell
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

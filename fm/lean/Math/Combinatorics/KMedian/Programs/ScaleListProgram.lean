@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.optimization.MatrixNormalization
-import combinatorics.k_median.binary.BinaryDyadicPowers
-import combinatorics.k_median.optimization.ApproximationListProgram
+import Combinatorics.KMedian.Optimization.MatrixNormalization
+import Combinatorics.KMedian.Binary.BinaryDyadicPowers
+import Combinatorics.KMedian.Optimization.ApproximationListProgram
 
 namespace OAI
 

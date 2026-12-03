@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechAlternating
-import algebraic_geometry.sheaf_cohomology.cech.CochainZeroCycleMaps
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechAlternating
+import AlgebraicGeometry.SheafCohomology.Cech.CochainZeroCycleMaps
 
 /-! # Ordered Base Zero Cycles -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.QuadraticCost
-import geometry.weak_hessian.sobolev.UpperGradientTendstoNorm
+import Geometry.WeakHessian.Transport.QuadraticCost
+import Geometry.WeakHessian.Sobolev.UpperGradientTendstoNorm
 
 namespace OAI
 

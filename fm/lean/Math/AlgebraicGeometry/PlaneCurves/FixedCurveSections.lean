@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.GeometricCollision
-import algebraic_geometry.plane_curves.MarkedCubic
+import AlgebraicGeometry.PlaneCurves.GeometricCollision
+import AlgebraicGeometry.PlaneCurves.MarkedCubic
 
 namespace OAI
 

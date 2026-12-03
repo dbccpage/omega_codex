@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.Basic
-import analysis.fourier.square_function.Multiplier
+import Analysis.Fourier.SquareFunction.Basic
+import Analysis.Fourier.SquareFunction.Multiplier
 
 /-! The exact radius integral in the `p = 2` Stein square-function argument. -/
 

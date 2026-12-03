@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CyclicQuotientDimension
-import group_theory.polycyclic_recognition.analysis.GroupDimensionTransport
-import group_theory.polycyclic_recognition.lattices.LatticeKernelTail
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicQuotientDimension
+import GroupTheory.PolycyclicRecognition.Analysis.GroupDimensionTransport
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeKernelTail
 
 namespace OAI
 

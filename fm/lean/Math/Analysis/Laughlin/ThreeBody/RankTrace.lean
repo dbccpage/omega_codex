@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Matrix.Trace
-import analysis.laughlin.three_body.SpinProjectors
+import Analysis.Laughlin.ThreeBody.SpinProjectors
 
 namespace OAI
 

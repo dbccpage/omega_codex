@@ -1,4 +1,4 @@
-import representation_theory.weil.local.PowerWeightBounds
+import RepresentationTheory.Weil.Local.PowerWeightBounds
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 /-! # Radial Tail Cutoff Bound -/

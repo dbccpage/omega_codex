@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.CoefficientCheckerSemantics
-import algorithms.subexponential_sat.subexp.BlockSearchPredicate
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.CoefficientCheckerSemantics
+import Algorithms.SubexponentialSAT.Subexp.BlockSearchPredicate
 
 namespace OAI.Algorithms
 

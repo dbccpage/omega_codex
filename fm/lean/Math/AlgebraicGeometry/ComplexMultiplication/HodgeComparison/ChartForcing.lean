@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartTestFunction
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricBochnerIntegration
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartTestFunction
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricBochnerIntegration
 
 /-! # Chart Forcing -/
 

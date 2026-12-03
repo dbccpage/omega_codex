@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CanonicalRealOneForms
-import algebraic_geometry.complex_multiplication.hodge_comparison.IntegralPrimitiveCover
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CanonicalRealOneForms
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.IntegralPrimitiveCover
 
 /-! # Holomorphic Period Primitives -/
 

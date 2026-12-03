@@ -1,4 +1,4 @@
-import computability.vpvnp.StarTensor
+import Computability.VPVNP.StarTensor
 
 /-!
 # Transport of a center covector

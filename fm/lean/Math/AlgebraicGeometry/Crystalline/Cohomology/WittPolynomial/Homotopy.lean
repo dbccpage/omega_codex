@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.PolynomialPoincare
-import algebraic_geometry.crystalline.cohomology.SplitCochain
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.PolynomialPoincare
+import AlgebraicGeometry.Crystalline.Cohomology.SplitCochain
 import Mathlib.Algebra.Homology.QuasiIso
 import Mathlib.Algebra.Homology.SingleHomology
 

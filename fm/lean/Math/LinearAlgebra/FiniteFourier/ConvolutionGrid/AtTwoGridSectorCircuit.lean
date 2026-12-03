@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridProduct
-import linear_algebra.finite_fourier.CircuitParallel
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridProduct
+import LinearAlgebra.FiniteFourier.CircuitParallel
 
 /-! # Independent coordinate circuits on all prime-axis sectors
 

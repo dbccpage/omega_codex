@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.FiberUnitKernel
-import algebraic_geometry.abelian_moduli.reference_family.tensor.UnitKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.FiberUnitKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.UnitKernel
 
 /-! # Unit Tensor Comparison -/
 

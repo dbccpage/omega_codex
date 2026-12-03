@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.HomogeneousDegreeExtension
-import computability.degree_rigidity.effective.UniformCohenDefinitionSymmetry
+import Computability.DegreeRigidity.Representation.HomogeneousDegreeExtension
+import Computability.DegreeRigidity.Effective.UniformCohenDefinitionSymmetry
 
 namespace OAI
 

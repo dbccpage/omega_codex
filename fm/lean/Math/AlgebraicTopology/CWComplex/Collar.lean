@@ -1,5 +1,5 @@
-import algebraic_topology.cw_complex.Cover
-import algebraic_topology.cubical.PathChains
+import AlgebraicTopology.CWComplex.Cover
+import AlgebraicTopology.Cubical.PathChains
 import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 import Mathlib.Analysis.Normed.Module.Ball.RadialEquiv
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle

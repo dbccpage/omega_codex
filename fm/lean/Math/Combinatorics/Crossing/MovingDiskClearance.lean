@@ -1,5 +1,5 @@
-import combinatorics.crossing.RoundDiskClearance
-import combinatorics.crossing.MovingSegmentStability
+import Combinatorics.Crossing.RoundDiskClearance
+import Combinatorics.Crossing.MovingSegmentStability
 import Mathlib.Analysis.Convex.PathConnected
 
 namespace OAI

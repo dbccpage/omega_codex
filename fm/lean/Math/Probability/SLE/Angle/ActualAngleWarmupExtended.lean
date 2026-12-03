@@ -1,7 +1,7 @@
-import probability.sle.geometry.ExtendedMarkedAngle
-import probability.sle.geometry.FiniteCenteredConsistency
-import probability.sle.geometry.ConditionalStopExtension
-import probability.sle.loewner.ActualApproachAtRadius
+import Probability.SLE.Geometry.ExtendedMarkedAngle
+import Probability.SLE.Geometry.FiniteCenteredConsistency
+import Probability.SLE.Geometry.ConditionalStopExtension
+import Probability.SLE.Loewner.ActualApproachAtRadius
 
 namespace OAI
 

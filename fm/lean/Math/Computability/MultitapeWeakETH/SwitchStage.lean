@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.SwitchFactor
-import computability.multitape_weak_eth.InitialIncidence
-import computability.vpvnp.PairSimulationLeafCoordinates
+import Computability.MultitapeWeakETH.SwitchFactor
+import Computability.MultitapeWeakETH.InitialIncidence
+import Computability.VPVNP.PairSimulationLeafCoordinates
 
 /-! # Decoding the stage, side, and lane of an original traversal row -/
 

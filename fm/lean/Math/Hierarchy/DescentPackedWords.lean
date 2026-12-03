@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorPackets
+import Hierarchy.DescentRotorPackets
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Algebra.BigOperators.Fin
 

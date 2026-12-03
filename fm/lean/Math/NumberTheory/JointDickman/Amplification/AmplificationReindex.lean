@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.DivisorReindex
+import NumberTheory.JointDickman.Arithmetic.DivisorReindex
 
 namespace OAI
 

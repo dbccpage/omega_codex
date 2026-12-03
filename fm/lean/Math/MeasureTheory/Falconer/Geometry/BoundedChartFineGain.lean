@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.QuarterChartFineGain
+import MeasureTheory.Falconer.Geometry.QuarterChartFineGain
 
 namespace OAI
 

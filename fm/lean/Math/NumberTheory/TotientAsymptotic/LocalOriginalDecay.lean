@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LocalOriginalPruning
-import number_theory.totient_asymptotic.FixedPrefixLower
-import number_theory.totient_asymptotic.FordDimensionScale
+import NumberTheory.TotientAsymptotic.LocalOriginalPruning
+import NumberTheory.TotientAsymptotic.FixedPrefixLower
+import NumberTheory.TotientAsymptotic.FordDimensionScale
 
 namespace OAI
 

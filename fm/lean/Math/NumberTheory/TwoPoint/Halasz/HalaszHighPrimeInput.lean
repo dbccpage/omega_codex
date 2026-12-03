@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszModerateCofactor
+import NumberTheory.TwoPoint.Halasz.HalaszModerateCofactor
 
 namespace OAI
 

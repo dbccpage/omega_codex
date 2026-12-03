@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.DerivedDescent
+import RingTheory.Tachikawa.DerivedDescent
 
 namespace OAI
 

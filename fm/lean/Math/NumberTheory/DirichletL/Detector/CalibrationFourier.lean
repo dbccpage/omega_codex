@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.Calibration
+import NumberTheory.DirichletL.Detector.Calibration
 
 namespace OAI
 

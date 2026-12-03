@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.SecondSectorEnergy
-import number_theory.dirichlet_l.moments.SecondFamilyTransport
-import number_theory.dirichlet_l.moments.RestrictedWindow
-import number_theory.dirichlet_l.moments.LogDyadic
-import number_theory.dirichlet_l.moments.ConjugateWindow
+import NumberTheory.DirichletL.Moments.SecondSectorEnergy
+import NumberTheory.DirichletL.Moments.SecondFamilyTransport
+import NumberTheory.DirichletL.Moments.RestrictedWindow
+import NumberTheory.DirichletL.Moments.LogDyadic
+import NumberTheory.DirichletL.Moments.ConjugateWindow
 
 namespace OAI
 

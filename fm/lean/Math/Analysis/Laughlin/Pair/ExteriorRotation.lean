@@ -1,6 +1,6 @@
-import analysis.laughlin.exterior.SpinUnitary
-import analysis.laughlin.fock.PairNormalization
-import analysis.laughlin.operators.PhysicalPairRotation
+import Analysis.Laughlin.Exterior.SpinUnitary
+import Analysis.Laughlin.Fock.PairNormalization
+import Analysis.Laughlin.Operators.PhysicalPairRotation
 
 namespace OAI
 

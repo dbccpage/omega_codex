@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.Range
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.CoveringTrace
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.Range
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.CoveringTrace
 
 /-! # Cycle Trace -/
 

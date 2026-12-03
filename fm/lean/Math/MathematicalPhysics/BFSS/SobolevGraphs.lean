@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.WeakLimits
+import MathematicalPhysics.BFSS.WeakLimits
 
 namespace OAI
 

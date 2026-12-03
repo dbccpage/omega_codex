@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.EraseBond
-import probability.critical_percolation.graph_geometry.WiredEvent
+import Probability.CriticalPercolation.GraphGeometry.EraseBond
+import Probability.CriticalPercolation.GraphGeometry.WiredEvent
 
 namespace OAI
 

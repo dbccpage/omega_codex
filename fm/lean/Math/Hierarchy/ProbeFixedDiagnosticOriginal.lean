@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedDiagnosticFits
-import hierarchy.ProbeFixedPurchaseHeaderFits
-import hierarchy.ProbeFixedCatalystHeaders
-import hierarchy.ProtocolRAMPaidCatalogueBoard
-import hierarchy.ProtocolRAMCoreRouteSafe
+import Hierarchy.ProbeFixedDiagnosticFits
+import Hierarchy.ProbeFixedPurchaseHeaderFits
+import Hierarchy.ProbeFixedCatalystHeaders
+import Hierarchy.ProtocolRAMPaidCatalogueBoard
+import Hierarchy.ProtocolRAMCoreRouteSafe
 
 namespace OAI
 /-! # Native diagnostic geometry from one public prefix and the genuine parent shelf -/

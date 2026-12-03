@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.PositiveConvolution
+import Analysis.LipschitzHilbert.Fourier.PositiveConvolution
 
 namespace OAI
 

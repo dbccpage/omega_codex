@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.SchemePointUnderlying
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointUnderlying
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 import Mathlib.Analysis.Complex.Polynomial.Basic

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.BerryLogarithmicDescent
-import algebraic_geometry.complex_multiplication.hodge_comparison.ContinuousLogarithmSmooth
-import algebraic_geometry.divisor_class.chern.LogRefinementOpen
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BerryLogarithmicDescent
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ContinuousLogarithmSmooth
+import AlgebraicGeometry.DivisorClass.Chern.LogRefinementOpen
 
 /-! # Projective Logarithmic Cover -/
 

@@ -1,7 +1,7 @@
-import geometry.singular_homology.SingularSubdivisionSmallness
-import geometry.singular_homology.SingularRealizedSmallness
-import geometry.singular_homology.ActualSingularSubdivisionMap
-import geometry.singular_homology.SingularSubdivisionIterateRealization
+import Geometry.SingularHomology.SingularSubdivisionSmallness
+import Geometry.SingularHomology.SingularRealizedSmallness
+import Geometry.SingularHomology.ActualSingularSubdivisionMap
+import Geometry.SingularHomology.SingularSubdivisionIterateRealization
 
 namespace OAI
 

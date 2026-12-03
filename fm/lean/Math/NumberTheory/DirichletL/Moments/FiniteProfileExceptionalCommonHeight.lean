@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalCommonSource
-import number_theory.dirichlet_l.moments.CommonHeightEnvelope
-import number_theory.dirichlet_l.moments.HeckeWindowEnergy
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalCommonSource
+import NumberTheory.DirichletL.Moments.CommonHeightEnvelope
+import NumberTheory.DirichletL.Moments.HeckeWindowEnergy
 
 namespace OAI
 noncomputable section

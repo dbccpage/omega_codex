@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.RationalRectangleProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalRectangleProgram
 
 namespace OAI
 

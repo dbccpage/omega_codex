@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.RelativeHeight
+import Topology.ArtinGroups.ParabolicIntersections.RelativeHeight
 
 namespace OAI
 

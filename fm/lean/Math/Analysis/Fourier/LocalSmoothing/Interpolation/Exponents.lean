@@ -1,4 +1,4 @@
-import analysis.fourier.local_smoothing.Definitions
+import Analysis.Fourier.LocalSmoothing.Definitions
 import Mathlib
 
 open _root_.MeasureTheory

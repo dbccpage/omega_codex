@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.GlobalCharacterLieLocus
-import algebraic_geometry.pel_moduli.integral_model.finite.ReducedLocusIntersection
+import AlgebraicGeometry.PELModuli.IntegralModel.GlobalCharacterLieLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ReducedLocusIntersection
 
 /-! # Simultaneous Character Lie Locus -/
 

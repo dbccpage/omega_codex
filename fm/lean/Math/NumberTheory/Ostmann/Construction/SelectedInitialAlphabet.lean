@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.InitialAmplitudeAlphabet
-import number_theory.ostmann.construction.InitialCellPriors
-import number_theory.ostmann.construction.InitialMovingAverage
-import number_theory.ostmann.construction.SelectedCompensationPrior
+import NumberTheory.Ostmann.Construction.InitialAmplitudeAlphabet
+import NumberTheory.Ostmann.Construction.InitialCellPriors
+import NumberTheory.Ostmann.Construction.InitialMovingAverage
+import NumberTheory.Ostmann.Construction.SelectedCompensationPrior
 
 namespace OAI
 

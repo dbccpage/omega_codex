@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.DifferentialFormFiniteness
-import number_theory.padic_hodge.integral_comparison.pd.FormsBaseQuotient
-import number_theory.padic_hodge.integral_comparison.zero_level.LevelFrame
+import NumberTheory.PadicHodge.IntegralComparison.DifferentialFormFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormsBaseQuotient
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.LevelFrame
 
 /-! # Form Finiteness -/
 

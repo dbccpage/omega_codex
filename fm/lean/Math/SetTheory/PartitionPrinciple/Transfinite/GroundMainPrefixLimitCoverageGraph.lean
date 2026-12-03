@@ -1,5 +1,5 @@
-import set_theory.partition_principle.transfinite.GroundMainPrefixConePreservation
-import set_theory.partition_principle.transfinite.GroundMainPrefixDecoding
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixConePreservation
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixDecoding
 
 namespace OAI
 

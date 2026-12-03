@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTNoSmallSamples
-import number_theory.two_point.short_intervals.MRTAmplificationGrowth
+import NumberTheory.TwoPoint.ShortIntervals.MRTNoSmallSamples
+import NumberTheory.TwoPoint.ShortIntervals.MRTAmplificationGrowth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorArrayDiagonal
-import probability.invariant_ising.arrays.TensorPerturbationObjective
+import Probability.InvariantIsing.Arrays.TensorArrayDiagonal
+import Probability.InvariantIsing.Arrays.TensorPerturbationObjective
 
 namespace OAI
 

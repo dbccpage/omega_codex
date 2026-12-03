@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFConditionalStability
+import Probability.SKBarriers.Parisi.CDFConditionalStability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.frostman.GeometricCapacity
+import MeasureTheory.Falconer.Frostman.GeometricCapacity
 import Mathlib.MeasureTheory.Measure.Dirac.Def
 import Mathlib.MeasureTheory.Measure.Dirac.Basic
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure

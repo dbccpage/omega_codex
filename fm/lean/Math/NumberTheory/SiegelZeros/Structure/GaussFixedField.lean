@@ -3,7 +3,7 @@ import Mathlib.FieldTheory.KrullTopology
 import Mathlib.GroupTheory.Index
 import Mathlib.NumberTheory.Cyclotomic.Gal
 import Mathlib.NumberTheory.DirichletCharacter.Bounds
-import number_theory.siegel_zeros.characters.CharacterLegendre
+import NumberTheory.SiegelZeros.Characters.CharacterLegendre
 
 namespace OAI
 

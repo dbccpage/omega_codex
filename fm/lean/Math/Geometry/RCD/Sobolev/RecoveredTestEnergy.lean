@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.SobolevPointedTestRecovery
+import Geometry.RCD.Sobolev.SobolevPointedTestRecovery
 
 namespace OAI
 

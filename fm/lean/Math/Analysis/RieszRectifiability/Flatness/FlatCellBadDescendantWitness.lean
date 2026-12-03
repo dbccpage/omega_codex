@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.BadCellTestFamily
-import analysis.riesz_rectifiability.flatness.FlatCellChainPropagation
+import Analysis.RieszRectifiability.Nets.BadCellTestFamily
+import Analysis.RieszRectifiability.Flatness.FlatCellChainPropagation
 
 namespace OAI
 

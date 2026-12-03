@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.convexity.MaximumJensen
+import Analysis.BiholderTransport.Convexity.MaximumJensen
 
 namespace OAI
 

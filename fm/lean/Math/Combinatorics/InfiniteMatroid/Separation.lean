@@ -1,4 +1,4 @@
-import combinatorics.infinite_matroid.Zones
+import Combinatorics.InfiniteMatroid.Zones
 
 namespace OAI
 

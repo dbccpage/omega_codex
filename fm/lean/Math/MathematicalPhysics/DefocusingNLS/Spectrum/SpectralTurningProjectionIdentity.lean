@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralComplexSqrtScale
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningScaledNorm
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralComplexSqrtScale
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningScaledNorm
 
 namespace OAI
 

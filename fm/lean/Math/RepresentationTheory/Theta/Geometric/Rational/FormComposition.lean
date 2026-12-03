@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.rational.FormsPullback
-import representation_theory.theta.geometric.rational.ContravariantExtension
+import RepresentationTheory.Theta.Geometric.Rational.FormsPullback
+import RepresentationTheory.Theta.Geometric.Rational.ContravariantExtension
 
 /-! # Form Composition -/
 

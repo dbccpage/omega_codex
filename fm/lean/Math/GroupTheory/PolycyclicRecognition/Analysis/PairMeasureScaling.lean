@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.PairPathMesh
+import GroupTheory.PolycyclicRecognition.Analysis.PairPathMesh
 
 namespace OAI
 

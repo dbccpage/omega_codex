@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.DerivationSpectralDecomposition
-import number_theory.arithmetic_groups.lattices.CommutingSymmetricWeights
-import number_theory.arithmetic_groups.lattices.weight.RaisingNilpotence
+import NumberTheory.ArithmeticGroups.Lattices.DerivationSpectralDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.CommutingSymmetricWeights
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingNilpotence
 
 /-! # Derivation Nilpotence -/
 

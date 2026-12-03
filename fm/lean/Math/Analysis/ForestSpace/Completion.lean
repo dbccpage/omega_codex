@@ -1,4 +1,4 @@
-import analysis.forest_space.Norm
+import Analysis.ForestSpace.Norm
 
 namespace OAI
 

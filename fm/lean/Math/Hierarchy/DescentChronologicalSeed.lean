@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedEarnedLink
-import hierarchy.DescentIssuedChronology
-import hierarchy.DescentPaidGroupSeed
-import hierarchy.DescentSeedRootHeader
+import Hierarchy.DescentSeedEarnedLink
+import Hierarchy.DescentIssuedChronology
+import Hierarchy.DescentPaidGroupSeed
+import Hierarchy.DescentSeedRootHeader
 
 namespace OAI
 /-! # The issued history starts at the actual initialized geometry and census -/

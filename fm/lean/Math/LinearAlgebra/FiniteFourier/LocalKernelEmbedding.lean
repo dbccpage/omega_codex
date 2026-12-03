@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.SynchronizedKernel
-import linear_algebra.finite_fourier.prime_fourier_sectors.FourierSectorPadding
-import linear_algebra.finite_fourier.prime_fourier_sectors.FourierSectorGenerators
-import linear_algebra.finite_fourier.TernaryShearIsolation
+import LinearAlgebra.FiniteFourier.SynchronizedKernel
+import LinearAlgebra.FiniteFourier.PrimeFourierSectors.FourierSectorPadding
+import LinearAlgebra.FiniteFourier.PrimeFourierSectors.FourierSectorGenerators
+import LinearAlgebra.FiniteFourier.TernaryShearIsolation
 
 /-! # Local Fourier words on selected registers
 

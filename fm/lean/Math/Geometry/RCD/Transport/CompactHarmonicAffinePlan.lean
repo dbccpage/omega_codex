@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatHarmonicAffineMean
-import geometry.rcd.heat.CompactHeatActualPlanLimit
-import geometry.rcd.sobolev.ContinuousPathMean
+import Geometry.RCD.Heat.CompactHeatHarmonicAffineMean
+import Geometry.RCD.Heat.CompactHeatActualPlanLimit
+import Geometry.RCD.Sobolev.ContinuousPathMean
 
 namespace OAI
 

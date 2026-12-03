@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OriginalMomentBudget
-import number_theory.ostmann.quadratic.QuadraticKernelCount
+import NumberTheory.Ostmann.Construction.OriginalMomentBudget
+import NumberTheory.Ostmann.Quadratic.QuadraticKernelCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HilbertNormGap
+import Analysis.KadisonKastler.HilbertNormGap
 
 namespace OAI
 

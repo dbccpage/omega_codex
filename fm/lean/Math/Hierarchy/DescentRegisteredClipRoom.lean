@@ -1,9 +1,9 @@
-import hierarchy.DescentOrdinaryClipPathRoom
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentOrdinarySlotDegree
-import hierarchy.DescentRegisteredOrdinaryFits
-import hierarchy.DescentRegisteredDonorExtent
-import hierarchy.DescentDatePortActorRoom
+import Hierarchy.DescentOrdinaryClipPathRoom
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentOrdinarySlotDegree
+import Hierarchy.DescentRegisteredOrdinaryFits
+import Hierarchy.DescentRegisteredDonorExtent
+import Hierarchy.DescentDatePortActorRoom
 
 namespace OAI
 /-! # Admission of a registered ordinary program from its previous published banks -/

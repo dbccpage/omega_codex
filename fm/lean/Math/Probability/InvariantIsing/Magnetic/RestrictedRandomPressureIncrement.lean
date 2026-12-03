@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedTreePressureIncrement
-import probability.invariant_ising.magnetic.RestrictedRandomTreeLogLaw
+import Probability.InvariantIsing.Magnetic.RestrictedTreePressureIncrement
+import Probability.InvariantIsing.Magnetic.RestrictedRandomTreeLogLaw
 
 namespace OAI
 

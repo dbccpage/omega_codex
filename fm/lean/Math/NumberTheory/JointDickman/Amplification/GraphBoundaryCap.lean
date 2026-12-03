@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.ArithmeticGraphPointCap
-import number_theory.joint_dickman.counting.GraphCountingSupport
-import number_theory.joint_dickman.probability.CutNormParameter
-import number_theory.joint_dickman.counting.BlockCutNorm
+import NumberTheory.JointDickman.Amplification.ArithmeticGraphPointCap
+import NumberTheory.JointDickman.Counting.GraphCountingSupport
+import NumberTheory.JointDickman.Probability.CutNormParameter
+import NumberTheory.JointDickman.Counting.BlockCutNorm
 
 namespace OAI
 

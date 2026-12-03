@@ -1,6 +1,6 @@
-import geometry.relativity.cks.IntrinsicEndChart
-import geometry.relativity.cks.CutArea
-import geometry.relativity.cks.ConstraintPhysicalNormalization
+import Geometry.Relativity.CKS.IntrinsicEndChart
+import Geometry.Relativity.CKS.CutArea
+import Geometry.Relativity.CKS.ConstraintPhysicalNormalization
 
 namespace OAI
 

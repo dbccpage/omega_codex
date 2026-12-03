@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedFundedChart
-import hierarchy.DescentResetActorCalendar
+import Hierarchy.DescentNamedFundedChart
+import Hierarchy.DescentResetActorCalendar
 
 namespace OAI
 /-! # The fixed funded cells of a scheduled reset match the issued GL and roster sizes -/

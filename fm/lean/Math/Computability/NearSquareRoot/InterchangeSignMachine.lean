@@ -1,6 +1,6 @@
-import computability.integer_multiplication.Interface
-import computability.near_square_root.InterchangeSignRuns
-import computability.near_square_root.InterchangeSplitVisits
+import Computability.IntegerMultiplication.Interface
+import Computability.NearSquareRoot.InterchangeSignRuns
+import Computability.NearSquareRoot.InterchangeSplitVisits
 
 /-! # Physical realization of the comparison stream
 

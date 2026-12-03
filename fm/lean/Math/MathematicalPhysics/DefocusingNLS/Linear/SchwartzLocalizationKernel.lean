@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.MixedFourierLocalization
-import mathematical_physics.defocusing_nls.linear.SchwartzPeriodization
+import MathematicalPhysics.DefocusingNLS.Certificates.MixedFourierLocalization
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPeriodization
 
 namespace OAI
 

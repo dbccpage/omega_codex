@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandHeader
-import hierarchy.DescentStageVenueDate
+import Hierarchy.DescentDatedOperandHeader
+import Hierarchy.DescentStageVenueDate
 
 namespace OAI
 /-! # Public addresses and widths retained between arithmetic descent dates -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.GraphMoments
-import combinatorics.k_median.process.AveragedDrift
+import Combinatorics.KMedian.Geometry.GraphMoments
+import Combinatorics.KMedian.Process.AveragedDrift
 
 namespace OAI
 

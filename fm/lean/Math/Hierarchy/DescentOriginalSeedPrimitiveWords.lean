@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalCensusRole
-import hierarchy.DescentSeedPrimitiveEncoding
-import hierarchy.DescentEpochTagKeys
-import hierarchy.DescentPrimitivePaletteToken
+import Hierarchy.DescentOriginalCensusRole
+import Hierarchy.DescentSeedPrimitiveEncoding
+import Hierarchy.DescentEpochTagKeys
+import Hierarchy.DescentPrimitivePaletteToken
 
 namespace OAI
 /-! # The primitive role of one public original vertex in one census copy -/

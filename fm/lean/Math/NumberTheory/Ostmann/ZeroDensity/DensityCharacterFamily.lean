@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PrimitiveCharacterCard
-import number_theory.ostmann.zero_density.DensityGaussianFubini
+import NumberTheory.Ostmann.ZeroDensity.PrimitiveCharacterCard
+import NumberTheory.Ostmann.ZeroDensity.DensityGaussianFubini
 
 namespace OAI
 

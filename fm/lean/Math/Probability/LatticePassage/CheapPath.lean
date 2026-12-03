@@ -1,4 +1,4 @@
-import probability.lattice_passage.ExponentialMoment
+import Probability.LatticePassage.ExponentialMoment
 import Mathlib.Combinatorics.SimpleGraph.Paths
 
 namespace OAI

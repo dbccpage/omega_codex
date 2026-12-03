@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CoefficientSupport
+import NumberTheory.Ostmann.Construction.CoefficientSupport
 
 namespace OAI
 

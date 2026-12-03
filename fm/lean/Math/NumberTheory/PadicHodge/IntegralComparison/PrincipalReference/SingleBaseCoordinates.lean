@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.SingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.SingleCoordinates
 
 /-! # Single Base Coordinates -/
 

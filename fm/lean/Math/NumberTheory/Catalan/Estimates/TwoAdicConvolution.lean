@@ -1,4 +1,4 @@
-import number_theory.catalan.polynomial.TwoAdicCoefficients
+import NumberTheory.Catalan.Polynomial.TwoAdicCoefficients
 
 namespace OAI
 

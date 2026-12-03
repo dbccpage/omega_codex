@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.PolynomialRelationPropagates
-import analysis.symmetric_domains.NashParametrizationExtension
-import analysis.symmetric_domains.ComplexificationRankLeReal
+import Analysis.SymmetricDomains.PolynomialRelationPropagates
+import Analysis.SymmetricDomains.NashParametrizationExtension
+import Analysis.SymmetricDomains.ComplexificationRankLeReal
 
 namespace OAI
 

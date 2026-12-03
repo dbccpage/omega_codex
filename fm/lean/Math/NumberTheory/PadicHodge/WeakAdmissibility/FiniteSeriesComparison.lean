@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.weak_admissibility.Coordinates
-import number_theory.padic_hodge.weak_admissibility.DividedPowerCompletion
-import number_theory.padic_hodge.weak_admissibility.BoundedCompletion
-import number_theory.padic_hodge.weak_admissibility.Comparison
+import NumberTheory.PadicHodge.WeakAdmissibility.Coordinates
+import NumberTheory.PadicHodge.WeakAdmissibility.DividedPowerCompletion
+import NumberTheory.PadicHodge.WeakAdmissibility.BoundedCompletion
+import NumberTheory.PadicHodge.WeakAdmissibility.Comparison
 
 /-! # Finite Series Comparison -/
 

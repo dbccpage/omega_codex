@@ -1,14 +1,14 @@
-import analysis.mutually_unbiased.certificate.GramPolynomial
-import analysis.mutually_unbiased.gram_functions.Block1
-import analysis.mutually_unbiased.gram_keys.Block1
-import analysis.mutually_unbiased.gram_keys.Block2
-import analysis.mutually_unbiased.gram_keys.Block3
-import analysis.mutually_unbiased.gram_keys.Block5
-import analysis.mutually_unbiased.gram_keys.Block20
-import analysis.mutually_unbiased.gram_keys.Block21
-import analysis.mutually_unbiased.gram_keys.Block22
-import analysis.mutually_unbiased.gram_keys.Block23
-import analysis.mutually_unbiased.gram_keys.Block24
+import Analysis.MutuallyUnbiased.Certificate.GramPolynomial
+import Analysis.MutuallyUnbiased.GramFunctions.Block1
+import Analysis.MutuallyUnbiased.GramKeys.Block1
+import Analysis.MutuallyUnbiased.GramKeys.Block2
+import Analysis.MutuallyUnbiased.GramKeys.Block3
+import Analysis.MutuallyUnbiased.GramKeys.Block5
+import Analysis.MutuallyUnbiased.GramKeys.Block20
+import Analysis.MutuallyUnbiased.GramKeys.Block21
+import Analysis.MutuallyUnbiased.GramKeys.Block22
+import Analysis.MutuallyUnbiased.GramKeys.Block23
+import Analysis.MutuallyUnbiased.GramKeys.Block24
 
 namespace OAI
 

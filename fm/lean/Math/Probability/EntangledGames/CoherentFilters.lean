@@ -1,4 +1,4 @@
-import probability.entangled_games.SpectralBins
+import Probability.EntangledGames.SpectralBins
 
 namespace OAI
 

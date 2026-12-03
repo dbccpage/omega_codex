@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.bin_packing.information.GamesAdapter
+import Computability.BinPacking.Information.GamesAdapter
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.CupHomologyPairing
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CovectorPeriods
-import algebraic_geometry.abelian_moduli.reference_family.CovectorDeterminant
-import algebraic_geometry.abelian_moduli.reference_family.CupSpanning
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CupHomologyPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CovectorPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CovectorDeterminant
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CupSpanning
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPairing
 
 /-! # Chern Period -/
 

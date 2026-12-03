@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.BoundedGradientLipschitz
+import Geometry.RCD.Sobolev.BoundedGradientLipschitz
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.morse.Valve
+import Computability.IntegerMultiplication.Morse.Valve
 
 namespace OAI
 namespace Computability

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.BilinearClose
-import analysis.biholder_transport.regularity.MaximumEndpoint
-import analysis.biholder_transport.regularity.MovingCenterUpper
-import analysis.biholder_transport.calculus.HopfGradientBound
+import Analysis.BiholderTransport.LinearAlgebra.BilinearClose
+import Analysis.BiholderTransport.Regularity.MaximumEndpoint
+import Analysis.BiholderTransport.Regularity.MovingCenterUpper
+import Analysis.BiholderTransport.Calculus.HopfGradientBound
 
 namespace OAI
 

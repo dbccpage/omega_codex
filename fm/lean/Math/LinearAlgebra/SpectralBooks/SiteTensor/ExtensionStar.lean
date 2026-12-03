@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ContractionPrice
+import LinearAlgebra.SpectralBooks.ContractionPrice
 
 /-! # A pair of wires meeting at one new party
 

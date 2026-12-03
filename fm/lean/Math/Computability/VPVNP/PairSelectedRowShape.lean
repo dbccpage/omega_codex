@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTreeSelectedFrontier
-import computability.vpvnp.PairIndexedLevelChecks
-import computability.vpvnp.PairShrinkRoleDirectory
+import Computability.VPVNP.PairTreeSelectedFrontier
+import Computability.VPVNP.PairIndexedLevelChecks
+import Computability.VPVNP.PairShrinkRoleDirectory
 
 /-!
 # Subtree headroom at each physical shrink and refresh row

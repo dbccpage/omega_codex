@@ -1,4 +1,4 @@
-import geometry.rcd.metric.DominatedProbabilityCompactness
+import Geometry.RCD.Metric.DominatedProbabilityCompactness
 
 namespace OAI
 

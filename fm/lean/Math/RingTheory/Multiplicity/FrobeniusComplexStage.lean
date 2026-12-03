@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ScalarHomologyError
+import RingTheory.Multiplicity.ScalarHomologyError
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTTablePackedAddress
-import computability.near_square_root.CRTTableSchedule
-import computability.near_square_root.CRTTableWordPorts
+import Computability.NearSquareRoot.CRTTablePackedAddress
+import Computability.NearSquareRoot.CRTTableSchedule
+import Computability.NearSquareRoot.CRTTableWordPorts
 
 /-! # Conjugating a whole padded CRT level to controlled permutations of words
 

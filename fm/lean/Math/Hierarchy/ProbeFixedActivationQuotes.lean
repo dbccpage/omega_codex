@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedActivationCoordinates
-import hierarchy.ProbeFixedGuardPages
-import hierarchy.ProbeFixedStockCap
+import Hierarchy.ProbeFixedActivationCoordinates
+import Hierarchy.ProbeFixedGuardPages
+import Hierarchy.ProbeFixedStockCap
 
 namespace OAI
 /-! # Concrete price ROM cells at the measured reserve replay -/

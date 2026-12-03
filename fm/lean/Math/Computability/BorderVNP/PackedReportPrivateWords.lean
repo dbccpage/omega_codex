@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedReportCableTransport
+import Computability.BorderVNP.PackedReportCableTransport
 
 /-! # Word readback of the private views on a report with no trailing outputs -/
 

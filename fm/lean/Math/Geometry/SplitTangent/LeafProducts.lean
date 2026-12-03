@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.LeafPlaques
-import geometry.split_tangent.Basic
-import geometry.split_tangent.SmoothLeafManifold
-import geometry.split_tangent.SmoothLeafProjection
-import geometry.split_tangent.EverywhereSmoothLeafQuotient
-import geometry.split_tangent.ProductCriteria
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.LeafPlaques
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.SmoothLeafManifold
+import Geometry.SplitTangent.SmoothLeafProjection
+import Geometry.SplitTangent.EverywhereSmoothLeafQuotient
+import Geometry.SplitTangent.ProductCriteria
 
 namespace OAI
 

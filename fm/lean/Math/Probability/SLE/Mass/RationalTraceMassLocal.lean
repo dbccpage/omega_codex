@@ -1,5 +1,5 @@
-import probability.sle.mass.RationalTraceMassVariation
-import probability.sle.LoewnerCharts
+import Probability.SLE.Mass.RationalTraceMassVariation
+import Probability.SLE.LoewnerCharts
 
 namespace OAI
 

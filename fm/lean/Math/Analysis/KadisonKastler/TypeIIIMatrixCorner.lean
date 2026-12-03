@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedTypeIIIProjection
-import analysis.kadison_kastler.RegularCoreMatrixData
-import analysis.factor_generation.NormalDimension
+import Analysis.KadisonKastler.PublishedTypeIIIProjection
+import Analysis.KadisonKastler.RegularCoreMatrixData
+import Analysis.FactorGeneration.NormalDimension
 
 namespace OAI
 

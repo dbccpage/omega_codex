@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.ActiveClippedModelActions
+import GroupTheory.SimpleAmenable.CentralCovers.ActiveClippedModelActions
 
 namespace OAI
 

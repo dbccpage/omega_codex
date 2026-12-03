@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingRobin
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalTrace
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingRobin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalTrace
 
 namespace OAI
 

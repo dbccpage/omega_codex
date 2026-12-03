@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.OriginalRealCohenFactorization
-import computability.degree_rigidity.constructibility.OneRealDefinitionSentence
-import computability.degree_rigidity.representation.GroundInclusion
+import Computability.DegreeRigidity.Representation.OriginalRealCohenFactorization
+import Computability.DegreeRigidity.Constructibility.OneRealDefinitionSentence
+import Computability.DegreeRigidity.Representation.GroundInclusion
 
 namespace OAI
 

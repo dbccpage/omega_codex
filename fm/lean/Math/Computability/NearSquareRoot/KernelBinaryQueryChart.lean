@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelBinaryQueries
-import linear_algebra.finite_fourier.PrimeCommonPhysicalQuery
+import Computability.NearSquareRoot.KernelBinaryQueries
+import LinearAlgebra.FiniteFourier.PrimeCommonPhysicalQuery
 
 /-! # The active coordinates and spectators of a binary column query -/
 

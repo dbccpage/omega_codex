@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.SpectatorFiltration
-import combinatorics.polynomial_vacuum.algebra.MarkedDegree
+import Combinatorics.PolynomialVacuum.Algebra.SpectatorFiltration
+import Combinatorics.PolynomialVacuum.Algebra.MarkedDegree
 
 namespace OAI
 

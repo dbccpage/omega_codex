@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.DerivativeFamily
-import analysis.pde.weak.elliptic.SmoothInterior
+import Analysis.PDE.Weak.Boundary.DerivativeFamily
+import Analysis.PDE.Weak.Elliptic.SmoothInterior
 
 noncomputable section
 open Set _root_.MeasureTheory Filter

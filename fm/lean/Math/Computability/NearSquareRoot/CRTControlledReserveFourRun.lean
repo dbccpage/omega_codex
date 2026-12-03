@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledReserveRun
-import computability.near_square_root.CRTControlledReserveIndex
+import Computability.NearSquareRoot.CRTControlledReserveRun
+import Computability.NearSquareRoot.CRTControlledReserveIndex
 
 /-! # Four bounded matching passes from the original position table -/
 

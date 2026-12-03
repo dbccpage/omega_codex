@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.MajorPhaseLowFourierExtraction
+import Combinatorics.Progressions.Fourier.MajorPhaseLowFourierExtraction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.active.BranchTraceModels
-import representation_theory.theta.geometric.AlbaneseBranchPullback
-import representation_theory.theta.geometric.rational.ThetaPullback
+import RepresentationTheory.Theta.Geometric.Active.BranchTraceModels
+import RepresentationTheory.Theta.Geometric.AlbaneseBranchPullback
+import RepresentationTheory.Theta.Geometric.Rational.ThetaPullback
 
 /-! # Branch Sum -/
 

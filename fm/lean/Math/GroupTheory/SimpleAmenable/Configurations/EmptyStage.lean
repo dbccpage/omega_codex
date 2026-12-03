@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.BarContractible
-import group_theory.simple_amenable.simplicial.FiniteSetMonoidal
+import GroupTheory.SimpleAmenable.Simplicial.BarContractible
+import GroupTheory.SimpleAmenable.Simplicial.FiniteSetMonoidal
 
 namespace OAI
 

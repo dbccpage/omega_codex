@@ -1,4 +1,4 @@
-import analysis.free_entropy.TensorHermite
+import Analysis.FreeEntropy.TensorHermite
 
 namespace OAI
 

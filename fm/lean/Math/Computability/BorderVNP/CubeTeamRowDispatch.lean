@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeTeamRowPrepare
-import computability.border_vnp.CubeISAOwnedTrace
+import Computability.BorderVNP.CubeTeamRowPrepare
+import Computability.BorderVNP.CubeISAOwnedTrace
 
 /-! # Dispatch of the two physical row programs on one team
 

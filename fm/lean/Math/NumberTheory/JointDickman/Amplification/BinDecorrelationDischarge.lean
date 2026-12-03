@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.BinDecorrelation
-import number_theory.joint_dickman.amplification.BinCorrelationLimitDischarge
+import NumberTheory.JointDickman.Amplification.BinDecorrelation
+import NumberTheory.JointDickman.Amplification.BinCorrelationLimitDischarge
 
 namespace OAI
 

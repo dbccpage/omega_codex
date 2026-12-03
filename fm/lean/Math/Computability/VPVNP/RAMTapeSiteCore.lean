@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeSiteValidated
-import computability.vpvnp.RAMTapeSitePostEntry
-import computability.vpvnp.RAMTapeSiteEntryView
-import computability.vpvnp.RAMTapeSiteChoiceCard
+import Computability.VPVNP.RAMTapeSiteValidated
+import Computability.VPVNP.RAMTapeSitePostEntry
+import Computability.VPVNP.RAMTapeSiteEntryView
+import Computability.VPVNP.RAMTapeSiteChoiceCard
 
 /-! # Exact private-path count of the site's fixed physical verifier -/
 

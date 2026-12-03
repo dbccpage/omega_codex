@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.calculus.ScalarFamily
-import analysis.biholder_transport.regularity.MaximumDiagonal
-import analysis.biholder_transport.regularity.MaximumReindex
-import analysis.biholder_transport.convexity.JensenAtCenter
-import analysis.biholder_transport.regularity.SampleCenterFamilies
+import Analysis.BiholderTransport.Calculus.ScalarFamily
+import Analysis.BiholderTransport.Regularity.MaximumDiagonal
+import Analysis.BiholderTransport.Regularity.MaximumReindex
+import Analysis.BiholderTransport.Convexity.JensenAtCenter
+import Analysis.BiholderTransport.Regularity.SampleCenterFamilies
 
 namespace OAI
 

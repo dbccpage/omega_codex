@@ -1,4 +1,4 @@
-import computability.mean_payoff.SignedBits
+import Computability.MeanPayoff.SignedBits
 
 namespace OAI
 

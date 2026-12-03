@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.FiniteTranscript
-import computability.degree_rigidity.representation.BorelGeneric
-import computability.degree_rigidity.computability.Joins
+import Computability.DegreeRigidity.Effective.FiniteTranscript
+import Computability.DegreeRigidity.Representation.BorelGeneric
+import Computability.DegreeRigidity.Computability.Joins
 
 namespace OAI
 

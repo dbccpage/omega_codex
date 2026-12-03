@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredLoadRAM
-import hierarchy.DescentMeasuredPortProof
+import Hierarchy.DescentMeasuredLoadRAM
+import Hierarchy.DescentMeasuredPortProof
 
 namespace OAI
 /-! # Joint native row preparation from actual preceding depth, load and neighbor tapes -/

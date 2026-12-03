@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
-import geometry.surface_immersion.correction.AtlasFreeOscillation
-import geometry.surface_immersion.correction.AtlasPolynomialLinearized
-import geometry.surface_immersion.geometry.PerturbedIncrementEstimate
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Correction.AtlasFreeOscillation
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialLinearized
+import Geometry.SurfaceImmersion.Geometry.PerturbedIncrementEstimate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.FiniteFieldLift
-import number_theory.padic_hodge.period_invariants.ComplexResidueP
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteFieldLift
+import NumberTheory.PadicHodge.PeriodInvariants.ComplexResidueP
 
 /-! # Tilt Constants -/
 

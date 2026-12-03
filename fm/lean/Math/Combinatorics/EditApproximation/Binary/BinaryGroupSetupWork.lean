@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryGroupSetup
+import Combinatorics.EditApproximation.Binary.BinaryGroupSetup
 
 namespace OAI
 

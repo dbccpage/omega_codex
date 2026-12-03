@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.WeakSums
+import Analysis.LipschitzEquivalence.WeakSums
 
 namespace OAI
 

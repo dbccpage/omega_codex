@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloRebaseRAM
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentHaloRebaseRAM
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Deduplicated physical four-hop gather of the previous packed donor rows -/

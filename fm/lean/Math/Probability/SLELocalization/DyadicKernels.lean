@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle_localization.WeightedEnergy
+import Probability.SLELocalization.WeightedEnergy
 
 namespace OAI
 

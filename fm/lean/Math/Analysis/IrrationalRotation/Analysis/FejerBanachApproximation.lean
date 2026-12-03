@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.FejerKernel
+import Analysis.IrrationalRotation.Analysis.FejerKernel
 import Mathlib.MeasureTheory.Integral.PeakFunction
 
 namespace OAI

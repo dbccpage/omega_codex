@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SmoothDivisorDecomposition
+import NumberTheory.TwoPoint.Bounds.SmoothDivisorDecomposition
 import Mathlib.NumberTheory.EulerProduct.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 

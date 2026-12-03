@@ -1,7 +1,7 @@
-import combinatorics.crossing.GenericPolygonIntersection
-import combinatorics.crossing.GenericPointFamily
-import combinatorics.crossing.PolygonStability
-import combinatorics.crossing.PeriodicPolygon
+import Combinatorics.Crossing.GenericPolygonIntersection
+import Combinatorics.Crossing.GenericPointFamily
+import Combinatorics.Crossing.PolygonStability
+import Combinatorics.Crossing.PeriodicPolygon
 
 namespace OAI
 

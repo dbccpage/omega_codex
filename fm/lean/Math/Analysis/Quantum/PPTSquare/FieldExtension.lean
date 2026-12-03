@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.Evaluation
+import Analysis.Quantum.PPTSquare.Evaluation
 
 namespace OAI
 

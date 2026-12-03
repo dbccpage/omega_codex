@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.KernelVelocityDistance
+import NumberTheory.DukePrimeDegree.Dynamics.KernelVelocityDistance
 
 namespace OAI
 

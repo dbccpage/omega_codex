@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinarySignedMeta
-import hierarchy.DescentResetWindowFieldRoom
+import Hierarchy.DescentOrdinarySignedMeta
+import Hierarchy.DescentResetWindowFieldRoom
 
 namespace OAI
 /-! The source and target records of the ordinary stage come from a single

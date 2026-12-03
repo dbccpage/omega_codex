@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedBoxPlan
+import Computability.NearSquareRoot.SynchronizedBoxPlan
 
 /-! # Polynomial release and depth of the generated physical box word -/
 

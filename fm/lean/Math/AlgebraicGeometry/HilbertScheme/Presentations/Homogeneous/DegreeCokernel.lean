@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.DegreeMatrix
-import algebraic_geometry.hilbert_scheme.presentations.matrix.CokernelCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.DegreeMatrix
+import AlgebraicGeometry.HilbertScheme.Presentations.Matrix.CokernelCoordinates
 
 /-! # Degree Cokernel -/
 

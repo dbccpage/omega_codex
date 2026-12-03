@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEpochLocalProfiles
-import hierarchy.DescentTerminalTraceSum
+import Hierarchy.DescentTerminalEpochLocalProfiles
+import Hierarchy.DescentTerminalTraceSum
 
 namespace OAI
 /-! # The packed input and structural output may name the same matched pair differently -/

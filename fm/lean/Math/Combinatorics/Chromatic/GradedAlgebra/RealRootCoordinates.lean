@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.MutationCoordinates
+import Combinatorics.Chromatic.GradedAlgebra.MutationCoordinates
 
 namespace OAI
 

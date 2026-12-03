@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.CoreScreenedField
-import analysis.coulomb_radii.field_analysis.CoulombBilinear
+import Analysis.CoulombRadii.Screening.CoreScreenedField
+import Analysis.CoulombRadii.FieldAnalysis.CoulombBilinear
 
 namespace OAI
 

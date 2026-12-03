@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveTopFractionCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryFractionRestriction
-import number_theory.padic_hodge.integral_comparison.augmented_cech.TopCoefficientIso
-import number_theory.padic_hodge.integral_comparison.augmented.TopClassLift
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveTopFractionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryFractionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.TopCoefficientIso
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.TopClassLift
 
 /-! # Ordinary Fraction Lift -/
 

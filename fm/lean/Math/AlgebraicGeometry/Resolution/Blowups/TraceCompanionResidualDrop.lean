@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.TraceCompanionTransport
-import algebraic_geometry.resolution.blowups.control_prefix.OrdinaryBound
+import AlgebraicGeometry.Resolution.Blowups.TraceCompanionTransport
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.OrdinaryBound
 
 /-! # Trace Companion Residual Drop -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.coordinate.Hypersurface
-import algebraic_geometry.resolution.blowups.relative.CoefficientBaseChange
-import algebraic_geometry.resolution.blowups.relative.EtaleNaturality
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.Hypersurface
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Relative.EtaleNaturality
 
 /-! # Quotient Naturality -/
 

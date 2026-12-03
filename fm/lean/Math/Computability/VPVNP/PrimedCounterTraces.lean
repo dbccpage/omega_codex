@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterBits
-import computability.vpvnp.PairCoefficient
+import Computability.VPVNP.PrimedCounterBits
+import Computability.VPVNP.PairCoefficient
 
 /-!
 # The multiplicity of accepting binary preorder traces

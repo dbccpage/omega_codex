@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.holder.KernelSchauder
+import Geometry.BallPacking.Holder.KernelSchauder
 
 namespace OAI
 

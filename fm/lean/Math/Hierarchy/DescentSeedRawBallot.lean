@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedScalarSelectors
-import three_flat.diagonal.TraceWordTests
+import Hierarchy.DescentSeedScalarSelectors
+import ThreeFlat.Diagonal.TraceWordTests
 
 namespace OAI
 /-! # Decoding census counts from the original ballot bits -/

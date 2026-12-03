@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.FixedChart
-import analysis.pde.elliptic.boundary.chart.Coverage
+import Analysis.PDE.Elliptic.Boundary.FixedChart
+import Analysis.PDE.Elliptic.Boundary.Chart.Coverage
 
 /-! A genuine physical-neighborhood boundary C²,α estimate.  The constants
 are uniform over solutions and densities with the stated C²/ellipticity

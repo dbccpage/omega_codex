@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.LocalIso
-import number_theory.padic_hodge.integral_comparison.smooth.NilCommonReduction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.LocalIso
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.NilCommonReduction
 
 /-! # Local Equiv -/
 

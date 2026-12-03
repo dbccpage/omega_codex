@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Projections
+import Combinatorics.Sidorenko.Projections
 
 namespace OAI
 

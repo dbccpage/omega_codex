@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticAmplificationIdentity
+import NumberTheory.Ostmann.Quadratic.QuadraticAmplificationIdentity
 
 namespace OAI
 

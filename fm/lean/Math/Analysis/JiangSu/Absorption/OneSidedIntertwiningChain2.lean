@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.NormMaps
-import analysis.jiang_su.central_sequences.NormUltrapowerUnitaryLift
-import analysis.jiang_su.c_star_algebras.AmbientIdealConjugation
-import analysis.jiang_su.nonunital.IsometricHomLimit
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.NormMaps
+import Analysis.JiangSu.CentralSequences.NormUltrapowerUnitaryLift
+import Analysis.JiangSu.CStarAlgebras.AmbientIdealConjugation
+import Analysis.JiangSu.Nonunital.IsometricHomLimit
 
 namespace OAI
 

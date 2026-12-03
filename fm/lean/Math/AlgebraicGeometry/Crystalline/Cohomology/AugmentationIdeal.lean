@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.base.IdealQuotient
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IdealQuotient
 import Mathlib.RingTheory.DividedPowers.SubDPIdeal
 
 /-! # Augmentation Ideal -/

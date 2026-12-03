@@ -1,4 +1,4 @@
-import probability.gamma_passage.Environment
+import Probability.GammaPassage.Environment
 import Mathlib.Probability.Independence.Basic
 
 namespace OAI

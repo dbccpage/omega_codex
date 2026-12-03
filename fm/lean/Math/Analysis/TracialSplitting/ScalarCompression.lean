@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.SpectralCutoffs
+import Analysis.TracialSplitting.SpectralCutoffs
 
 namespace OAI
 

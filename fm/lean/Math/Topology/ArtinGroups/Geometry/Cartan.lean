@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.TrigPhasePower
+import Topology.ArtinGroups.Geometry.TrigPhasePower
 
 namespace OAI
 

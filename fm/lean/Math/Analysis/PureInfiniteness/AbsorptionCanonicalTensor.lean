@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.AbsorptionFromHalfFlip
-import analysis.nuclearity.MinimalTensorAlgebraic
+import Analysis.PureInfiniteness.AbsorptionFromHalfFlip
+import Analysis.Nuclearity.MinimalTensorAlgebraic
 
 namespace OAI
 

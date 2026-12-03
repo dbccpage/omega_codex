@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HeadIdentifierProgramRun
-import algorithms.subexponential_sat.sqrt_log.HeadScatterProgramTyped
-import algorithms.subexponential_sat.subexp.ReadPlan
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HeadIdentifierProgramRun
+import Algorithms.SubexponentialSAT.SqrtLog.HeadScatterProgramTyped
+import Algorithms.SubexponentialSAT.Subexp.ReadPlan
 
 namespace OAI.Algorithms
 

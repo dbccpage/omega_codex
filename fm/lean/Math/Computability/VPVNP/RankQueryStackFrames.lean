@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackFrameField
-import computability.vpvnp.RankQueryStackCodec
+import Computability.VPVNP.RankQueryStackFrameField
+import Computability.VPVNP.RankQueryStackCodec
 
 /-!
 # Fixed bit-stack controls for Schur continuations

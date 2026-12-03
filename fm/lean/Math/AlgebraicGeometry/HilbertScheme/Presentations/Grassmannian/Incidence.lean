@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.Chart
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.Chart
 
 /-! # Incidence -/
 

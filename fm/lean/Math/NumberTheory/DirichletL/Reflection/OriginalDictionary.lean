@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.OriginalFiber
-import number_theory.dirichlet_l.reflection.ActiveDictionary
-import number_theory.dirichlet_l.reflection.ReindexReflection
+import NumberTheory.DirichletL.Reflection.OriginalFiber
+import NumberTheory.DirichletL.Reflection.ActiveDictionary
+import NumberTheory.DirichletL.Reflection.ReindexReflection
 
 namespace OAI
 

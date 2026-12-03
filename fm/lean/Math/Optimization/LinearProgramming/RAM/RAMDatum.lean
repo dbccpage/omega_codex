@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.RAMIndex
-import optimization.linear_programming.primal_dual.JointDatum
+import Optimization.LinearProgramming.RAM.RAMIndex
+import Optimization.LinearProgramming.PrimalDual.JointDatum
 
 /-! Compile the signed data selection for a word of the joint feasibility instance. -/
 namespace OAI

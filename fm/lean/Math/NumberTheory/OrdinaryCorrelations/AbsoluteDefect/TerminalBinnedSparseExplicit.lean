@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.BinnedStage
-import number_theory.ordinary_correlations.absolute_defect.ExplicitDensityCost
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BinnedStage
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ExplicitDensityCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalRetainedEnergy
-import number_theory.dirichlet_l.moments.OriginalReflectionEnergy
+import NumberTheory.DirichletL.Moments.NaturalRetainedEnergy
+import NumberTheory.DirichletL.Moments.OriginalReflectionEnergy
 
 namespace OAI
 

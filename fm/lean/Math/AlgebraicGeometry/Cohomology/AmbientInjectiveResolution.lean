@@ -14,10 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.sheaf.OpenInjectiveResolution
-import algebraic_geometry.hodge.Filtration
+import AlgebraicTopology.Sheaf.OpenInjectiveResolution
+import AlgebraicGeometry.Hodge.Filtration
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective
-import algebra.homology.Notation
+import Algebra.Homology.Notation
 
 /-! # Ambient Injective Resolution -/
 

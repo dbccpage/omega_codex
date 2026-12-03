@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.principal.MatrixRealization
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallAction
-import number_theory.arithmetic_groups.Diagonal
-import geometry.complex_ball.ArithmeticQuotientBoostBall
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.MatrixRealization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallAction
+import NumberTheory.ArithmeticGroups.Diagonal
+import Geometry.ComplexBall.ArithmeticQuotientBoostBall
 
 /-! # Ball Realization -/
 

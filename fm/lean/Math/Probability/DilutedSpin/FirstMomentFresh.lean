@@ -1,4 +1,4 @@
-import probability.diluted_spin.FirstMomentUpper
+import Probability.DilutedSpin.FirstMomentUpper
 
 namespace OAI
 

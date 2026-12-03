@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.Derivation
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.Derivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberCoefficients
 
 /-! # Map Constant Reduction -/
 

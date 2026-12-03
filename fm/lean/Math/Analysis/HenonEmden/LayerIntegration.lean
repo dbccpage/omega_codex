@@ -1,4 +1,4 @@
-import analysis.henon_emden.CapLoss
+import Analysis.HenonEmden.CapLoss
 
 namespace OAI
 

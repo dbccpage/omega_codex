@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.QuadraticMultiplicityBasis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.QuadraticMultiplicityBasis
 
 /-! # Single Line Trace -/
 

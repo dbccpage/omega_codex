@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GiantCoprimeIntervals
-import number_theory.ostmann.arithmetic.RootCellErrorRates
+import NumberTheory.Ostmann.Construction.GiantCoprimeIntervals
+import NumberTheory.Ostmann.Arithmetic.RootCellErrorRates
 
 namespace OAI
 

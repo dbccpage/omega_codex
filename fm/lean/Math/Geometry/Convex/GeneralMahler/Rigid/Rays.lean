@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.rigid.Support
-import geometry.convex.general_mahler.rigid.Axes
-import geometry.convex.general_mahler.Orthant
+import Geometry.Convex.GeneralMahler.Rigid.Support
+import Geometry.Convex.GeneralMahler.Rigid.Axes
+import Geometry.Convex.GeneralMahler.Orthant
 
 namespace OAI
 /-! Cone image orthant rigidity. -/

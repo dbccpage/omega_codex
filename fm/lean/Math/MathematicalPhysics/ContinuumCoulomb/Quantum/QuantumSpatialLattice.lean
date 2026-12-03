@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialPlanarRealization
-import mathematical_physics.continuum_coulomb.quantum.QuantumLatticeSourceBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialPlanarRealization
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLatticeSourceBounds
 
 namespace OAI
 

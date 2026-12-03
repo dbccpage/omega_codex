@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.sphere.Seam
-import linear_algebra.matrix_exponent.sphere.Interpolation
-import linear_algebra.matrix_exponent.sphere.private.Preparation
+import LinearAlgebra.MatrixExponent.Sphere.Seam
+import LinearAlgebra.MatrixExponent.Sphere.Interpolation
+import LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
 import Mathlib.Data.Fin.Tuple.Basic
-import linear_algebra.matrix_exponent.sphere.private.Install
+import LinearAlgebra.MatrixExponent.Sphere.Private.Install
 
 /-!
 # Sewn pairs of sphere forms

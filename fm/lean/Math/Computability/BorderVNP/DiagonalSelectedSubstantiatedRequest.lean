@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedSubstantiatedWidth
+import Computability.BorderVNP.DiagonalSelectedSubstantiatedWidth
 
 /-! # The completion statement at a fixed original source and layout -/
 

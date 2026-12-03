@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.DyadicExcessSchedule
+import Analysis.RieszRectifiability.Foundations.DyadicExcessSchedule
 
 namespace OAI
 

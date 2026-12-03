@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedPrivateAccumulator
+import Hierarchy.DescentPackedPrivateAccumulator
 
 namespace OAI
 /-! # Exact memory intervals preserved by the native private accumulator -/

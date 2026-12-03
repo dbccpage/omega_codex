@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeCrossFactorization
+import Combinatorics.Progressions.Estimates.NativeCrossFactorization
 
 namespace OAI
 

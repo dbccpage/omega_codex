@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeRomEquality
+import Computability.NearSquareRoot.InterchangeRomEquality
 
 /-!
 # Verifying an atlas from its finite native instruction lists

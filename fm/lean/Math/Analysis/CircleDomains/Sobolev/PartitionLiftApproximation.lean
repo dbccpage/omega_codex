@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.LocalLiftSmoothing
-import analysis.circle_domains.sobolev.WeightedSobolevErrors
-import analysis.circle_domains.sobolev.LocalSmoothPartition
+import Analysis.CircleDomains.Sobolev.LocalLiftSmoothing
+import Analysis.CircleDomains.Sobolev.WeightedSobolevErrors
+import Analysis.CircleDomains.Sobolev.LocalSmoothPartition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PreparedGraphComparison
+import Analysis.KadisonKastler.PreparedGraphComparison
 
 namespace OAI
 

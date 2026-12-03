@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.CountableGaussianVariance
+import Probability.InvariantIsing.Gaussian.CountableGaussianVariance
 
 namespace OAI
 

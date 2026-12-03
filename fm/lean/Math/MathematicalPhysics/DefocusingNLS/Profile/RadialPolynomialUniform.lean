@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPolynomialPowerLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolynomialPowerLimit
 import Mathlib.Analysis.Complex.AbsMax
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 

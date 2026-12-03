@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalScanFacts
+import Hierarchy.DescentTerminalScanFacts
 
 namespace OAI
 /-! Reading a bank at an in-range natural address recovers its physical memory word. -/

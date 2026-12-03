@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.SubexpSetupStorageCost
-import algorithms.subexponential_sat.sqrt_log_space.FactorTableProgram
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SubexpSetupStorageCost
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorTableProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 import Mathlib.Tactic.GCongr
 
 /-! Space for one actual ambient-coordinate table construction. Its unary

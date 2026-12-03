@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.ReindexEmbedding
-import combinatorics.triangle_removal.process.RealCardFiberBound
+import Combinatorics.TriangleRemoval.Embeddings.ReindexEmbedding
+import Combinatorics.TriangleRemoval.Process.RealCardFiberBound
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.SourceCoordinates
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameSheafCoordinates
-import number_theory.padic_hodge.geometric_comparison.frame.SheafSectionNaturality
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafConstantCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.SourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameSheafCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Frame.SheafSectionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafConstantCoordinates
 
 /-! # Frame Source Coordinates -/
 

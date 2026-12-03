@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkPrepCost
-import computability.border_vnp.PackedNamedPortHeaders
-import computability.border_vnp.PackedFrozenHistoryCapacity
+import Computability.BorderVNP.PackedInheritedWorkPrepCost
+import Computability.BorderVNP.PackedNamedPortHeaders
+import Computability.BorderVNP.PackedFrozenHistoryCapacity
 
 /-! # Sparse gate cost of a grouped exterior directory on the selected word width -/
 

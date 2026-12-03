@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledErrorConvolution
-import analysis.lipschitz_hilbert.fourier.ErrorLineConcentration
+import Analysis.LipschitzHilbert.Trees.SourceLabeledErrorConvolution
+import Analysis.LipschitzHilbert.Fourier.ErrorLineConcentration
 
 namespace OAI
 

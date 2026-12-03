@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.regular.LocalOne
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.LocalOne
 import Mathlib.RingTheory.KrullDimension.Regular
 
 /-! # Local Two Parameters -/

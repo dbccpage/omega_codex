@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceUltralimitPositive
-import analysis.pureness.quasitrace.QuasitraceNaturality
+import Analysis.Pureness.Quasitrace.QuasitraceUltralimitPositive
+import Analysis.Pureness.Quasitrace.QuasitraceNaturality
 
 namespace OAI
 noncomputable section

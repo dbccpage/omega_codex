@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionSiteWiring
-import computability.border_vnp.RoutingISAAdviceInput
+import Computability.BorderVNP.TransmissionSiteWiring
+import Computability.BorderVNP.RoutingISAAdviceInput
 
 /-! # Reading the distributed reference index from the physical signed processor literals -/
 

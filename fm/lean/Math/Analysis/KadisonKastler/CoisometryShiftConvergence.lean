@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CoisometryGraphShift
+import Analysis.KadisonKastler.CoisometryGraphShift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineLocalizedMultiplier
-import analysis.lipschitz_hilbert.fourier.LineProjectionLipschitz
+import Analysis.LipschitzHilbert.Fourier.LineLocalizedMultiplier
+import Analysis.LipschitzHilbert.Fourier.LineProjectionLipschitz
 
 namespace OAI
 

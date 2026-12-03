@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourcePool
-import number_theory.dirichlet_l.moments.FirstAmplificationChoice
-import number_theory.dirichlet_l.moments.SourceAllocationEnergy
-import number_theory.dirichlet_l.moments.LiveDomain
-import number_theory.dirichlet_l.moments.CommonPuncture
-import number_theory.dirichlet_l.moments.SecondHeightFamily
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourcePool
+import NumberTheory.DirichletL.Moments.FirstAmplificationChoice
+import NumberTheory.DirichletL.Moments.SourceAllocationEnergy
+import NumberTheory.DirichletL.Moments.LiveDomain
+import NumberTheory.DirichletL.Moments.CommonPuncture
+import NumberTheory.DirichletL.Moments.SecondHeightFamily
 
 namespace OAI
 

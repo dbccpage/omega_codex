@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalHessian
-import geometry.prescribed_potential.GlobalMetricEntries
-import geometry.prescribed_potential.MatrixPositivity
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSobolev
+import Geometry.PrescribedPotential.GlobalHessian
+import Geometry.PrescribedPotential.GlobalMetricEntries
+import Geometry.PrescribedPotential.MatrixPositivity
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSobolev
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.HardyMollifier
-import analysis.coulomb_radii.field_analysis.CubeMeasure
+import Analysis.CoulombRadii.FormDomain.HardyMollifier
+import Analysis.CoulombRadii.FieldAnalysis.CubeMeasure
 
 namespace OAI
 

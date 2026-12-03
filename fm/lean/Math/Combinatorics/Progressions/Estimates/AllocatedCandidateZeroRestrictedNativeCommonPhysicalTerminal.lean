@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.CandidatePhysicalOrdinaryBudget
+import Combinatorics.Progressions.Dynamics.CandidatePhysicalOrdinaryBudget
 
 namespace OAI
 

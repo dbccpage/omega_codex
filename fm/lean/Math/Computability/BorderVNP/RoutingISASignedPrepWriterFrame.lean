@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISASignedPrepFrame
-import computability.border_vnp.RoutingISASignedPrepPublic
-import computability.border_vnp.CubeRouteCompletedPreparation
-import computability.border_vnp.CubeRouteExteriorTables
+import Computability.BorderVNP.RoutingISASignedPrepFrame
+import Computability.BorderVNP.RoutingISASignedPrepPublic
+import Computability.BorderVNP.CubeRouteCompletedPreparation
+import Computability.BorderVNP.CubeRouteExteriorTables
 
 /-! # The signed preparation frame on the actual four published routing stages -/
 

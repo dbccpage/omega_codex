@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralAverageBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralAverageBasic
 
 namespace OAI
 

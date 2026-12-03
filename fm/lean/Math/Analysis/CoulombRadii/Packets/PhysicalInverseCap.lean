@@ -1,12 +1,12 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationAnnulusTail
-import analysis.coulomb_radii.screening.PhysicalSpatialCap
-import analysis.coulomb_radii.random_fields.PosteriorBandOscillation
-import analysis.coulomb_radii.packets.NormalizedInversePoint
-import analysis.coulomb_radii.packets.MeshInverseDeterministic
-import analysis.coulomb_radii.random_fields.FiniteInverseEvent
-import analysis.coulomb_radii.packets.SimultaneousInverseScale
-import analysis.coulomb_radii.random_fields.PhysicalBandEvent
+import Analysis.CoulombRadii.RandomFields.ObservationAnnulusTail
+import Analysis.CoulombRadii.Screening.PhysicalSpatialCap
+import Analysis.CoulombRadii.RandomFields.PosteriorBandOscillation
+import Analysis.CoulombRadii.Packets.NormalizedInversePoint
+import Analysis.CoulombRadii.Packets.MeshInverseDeterministic
+import Analysis.CoulombRadii.RandomFields.FiniteInverseEvent
+import Analysis.CoulombRadii.Packets.SimultaneousInverseScale
+import Analysis.CoulombRadii.RandomFields.PhysicalBandEvent
 
 namespace OAI
 

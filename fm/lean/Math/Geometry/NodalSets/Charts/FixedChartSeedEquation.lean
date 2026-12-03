@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.FixedChartAmbientLaplacian
-import geometry.nodal_sets.spectral.SphericalSeedEigenfunction
+import Geometry.NodalSets.Charts.FixedChartAmbientLaplacian
+import Geometry.NodalSets.Spectral.SphericalSeedEigenfunction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.EtaConcreteHomology
-import number_theory.padic_hodge.period_invariants.ModuleHomologyMaps
-import number_theory.padic_hodge.period_invariants.TorsionQuotientDescent
+import NumberTheory.PadicHodge.PeriodInvariants.EtaConcreteHomology
+import NumberTheory.PadicHodge.PeriodInvariants.ModuleHomologyMaps
+import NumberTheory.PadicHodge.PeriodInvariants.TorsionQuotientDescent
 
 /-! # Eta Cohomology Naturality -/
 

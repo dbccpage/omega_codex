@@ -1,5 +1,5 @@
-import computability.border_vnp.FinitePrivateCall
-import computability.border_vnp.FiniteTeamSelectionReplay
+import Computability.BorderVNP.FinitePrivateCall
+import Computability.BorderVNP.FiniteTeamSelectionReplay
 
 /-! # Exact branch tapes of the physical private compiler
 

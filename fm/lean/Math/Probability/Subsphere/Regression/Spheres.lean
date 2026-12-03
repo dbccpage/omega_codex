@@ -1,7 +1,7 @@
 import Mathlib
-import probability.subsphere.Model
-import probability.subsphere.regression.Model
-import probability.subsphere.regression.Geometry
+import Probability.Subsphere.Model
+import Probability.Subsphere.Regression.Model
+import Probability.Subsphere.Regression.Geometry
 
 namespace OAI
 

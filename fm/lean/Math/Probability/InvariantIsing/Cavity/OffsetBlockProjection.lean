@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.OffsetBlockSymmetry
-import probability.invariant_ising.magnetic.RestrictedDisorderTest
-import probability.invariant_ising.cavity.CavityFullProjectionMoment
+import Probability.InvariantIsing.Cavity.OffsetBlockSymmetry
+import Probability.InvariantIsing.Magnetic.RestrictedDisorderTest
+import Probability.InvariantIsing.Cavity.CavityFullProjectionMoment
 
 namespace OAI
 

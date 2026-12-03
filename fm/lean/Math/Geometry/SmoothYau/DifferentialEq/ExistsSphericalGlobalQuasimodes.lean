@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.nodal_measure.ExistsSupportedBoxNodalQuasimodes
-import geometry.smooth_yau.smoothness.SourceSignBox
-import geometry.smooth_yau.smoothness.ThreeCoupledCleanChartJets
+import Geometry.SmoothYau.NodalMeasure.ExistsSupportedBoxNodalQuasimodes
+import Geometry.SmoothYau.Smoothness.SourceSignBox
+import Geometry.SmoothYau.Smoothness.ThreeCoupledCleanChartJets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTRieszSeries
-import number_theory.two_point.halasz.HalaszSparseSmallPrimes
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszSeries
+import NumberTheory.TwoPoint.Halasz.HalaszSparseSmallPrimes
 
 namespace OAI
 

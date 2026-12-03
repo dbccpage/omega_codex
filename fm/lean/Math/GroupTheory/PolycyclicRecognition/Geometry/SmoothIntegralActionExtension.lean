@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CommutingDerivationAction
-import group_theory.polycyclic_recognition.algebra.PolynomialModelHom
-import group_theory.polycyclic_recognition.lattices.IntegralLatticePowerIndex
+import GroupTheory.PolycyclicRecognition.Algebra.CommutingDerivationAction
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelHom
+import GroupTheory.PolycyclicRecognition.Lattices.IntegralLatticePowerIndex
 
 namespace OAI
 

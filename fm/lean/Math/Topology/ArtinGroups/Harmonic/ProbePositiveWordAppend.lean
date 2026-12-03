@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.harmonic.ProbeCoreInclusion
-import topology.artin_groups.complexes.PositiveWordActionOrthogonal
-import topology.artin_groups.harmonic.RestrictedArtinHom
-import topology.artin_groups.harmonic.MaximalReducedPositivePrefix
+import Topology.ArtinGroups.Harmonic.ProbeCoreInclusion
+import Topology.ArtinGroups.Complexes.PositiveWordActionOrthogonal
+import Topology.ArtinGroups.Harmonic.RestrictedArtinHom
+import Topology.ArtinGroups.Harmonic.MaximalReducedPositivePrefix
 
 namespace OAI
 

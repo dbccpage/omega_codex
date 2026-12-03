@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.CoefficientSystem
+import ArithmeticGeometry.Models.CoefficientSystem
 
 /-! # Integer Base -/
 

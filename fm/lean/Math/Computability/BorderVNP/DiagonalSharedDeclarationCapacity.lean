@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPreparedBroadcastGuards
-import computability.border_vnp.CubePhysicalGreedyTally
-import computability.border_vnp.RoutingISASignedPrepBroadcast
+import Computability.BorderVNP.DiagonalPreparedBroadcastGuards
+import Computability.BorderVNP.CubePhysicalGreedyTally
+import Computability.BorderVNP.RoutingISASignedPrepBroadcast
 
 /-! # The same cube declaration capacity on every prepared positive team -/
 

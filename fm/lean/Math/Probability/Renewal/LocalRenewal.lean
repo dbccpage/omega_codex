@@ -1,5 +1,5 @@
-import probability.renewal.ScaledWindow
-import probability.renewal.Untilt
+import Probability.Renewal.ScaledWindow
+import Probability.Renewal.Untilt
 
 namespace OAI
 

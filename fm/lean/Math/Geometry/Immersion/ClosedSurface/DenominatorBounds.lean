@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.PhaseCoordinates
-import geometry.immersion.closed_surface.DirectionStability
-import geometry.immersion.closed_surface.LengthMargins
+import Geometry.Immersion.ClosedSurface.PhaseCoordinates
+import Geometry.Immersion.ClosedSurface.DirectionStability
+import Geometry.Immersion.ClosedSurface.LengthMargins
 
 namespace OAI
 

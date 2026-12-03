@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeInputLinearity
-import geometry.taming_compatibility.hodge.HodgeCandidateL2Bounds
+import Geometry.TamingCompatibility.Hodge.HodgeInputLinearity
+import Geometry.TamingCompatibility.Hodge.HodgeCandidateL2Bounds
 
 namespace OAI
 

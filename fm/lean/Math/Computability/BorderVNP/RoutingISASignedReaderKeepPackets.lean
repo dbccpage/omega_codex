@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedReaderKeepInputs
-import computability.border_vnp.CellSparseExteriorBatchRun
+import Computability.BorderVNP.RoutingISASignedReaderKeepInputs
+import Computability.BorderVNP.CellSparseExteriorBatchRun
 
 /-! # The row and gate operands through owned rows, sparse exterior and typed calls -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.free.PresentationLinearSections
-import number_theory.padic_hodge.integral_comparison.ext.ZeroPresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.Free.PresentationLinearSections
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroPresheafSections
 
 /-! # Yoneda Ext Zero Evaluation -/
 

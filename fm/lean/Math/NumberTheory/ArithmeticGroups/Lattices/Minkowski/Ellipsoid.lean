@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.OrthogonalStretch
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalStretch
 
 /-! # Ellipsoid -/
 

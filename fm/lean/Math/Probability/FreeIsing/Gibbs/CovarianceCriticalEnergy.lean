@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.SiteInformation
-import probability.free_ising.gibbs.CovarianceWindowEnergy
+import Probability.FreeIsing.Gaussian.SiteInformation
+import Probability.FreeIsing.Gibbs.CovarianceWindowEnergy
 
 namespace OAI
 

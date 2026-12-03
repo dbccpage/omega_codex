@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControlValues
-import hierarchy.TaggedWideSpillLayout
+import Hierarchy.TaggedWideControlValues
+import Hierarchy.TaggedWideSpillLayout
 
 namespace OAI
 /-! # Native spill-only neighbor sums on a different site's whole-role directory -/

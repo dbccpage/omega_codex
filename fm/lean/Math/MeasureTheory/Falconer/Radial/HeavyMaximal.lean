@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.HeavySelection
+import MeasureTheory.Falconer.Radial.HeavySelection
 import Mathlib.Data.Nat.Find
 import Mathlib.Algebra.Order.Floor.Ring
 

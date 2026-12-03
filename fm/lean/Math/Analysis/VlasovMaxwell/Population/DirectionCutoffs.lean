@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.PhysicalProjectedRemainderSourceTruncate
-import analysis.vlasov_maxwell.retarded.DirectForce
-import analysis.vlasov_maxwell.retarded.SourceMajorantFamily
+import Analysis.VlasovMaxwell.Retarded.PhysicalProjectedRemainderSourceTruncate
+import Analysis.VlasovMaxwell.Retarded.DirectForce
+import Analysis.VlasovMaxwell.Retarded.SourceMajorantFamily
 
 namespace OAI
 

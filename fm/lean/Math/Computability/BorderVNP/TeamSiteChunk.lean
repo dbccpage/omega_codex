@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteMeter
-import computability.border_vnp.TeamTapeHandoff
-import computability.border_vnp.TeamBurstProbeReplay
+import Computability.BorderVNP.TeamSiteMeter
+import Computability.BorderVNP.TeamTapeHandoff
+import Computability.BorderVNP.TeamBurstProbeReplay
 
 /-! # Charged local instruction paths before the handoff
 

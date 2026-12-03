@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.exploration.BallIncidence
-import probability.critical_percolation.product_measure.FiniteOpenWitness
-import probability.critical_percolation.product_measure.SusceptibilityMeasure
+import Probability.CriticalPercolation.Exploration.BallIncidence
+import Probability.CriticalPercolation.ProductMeasure.FiniteOpenWitness
+import Probability.CriticalPercolation.ProductMeasure.SusceptibilityMeasure
 
 namespace OAI
 

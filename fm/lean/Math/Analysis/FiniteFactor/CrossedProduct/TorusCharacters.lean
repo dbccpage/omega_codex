@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.TorusModel
-import analysis.finite_factor.crossed_product.AngleRelations
+import Analysis.FiniteFactor.CrossedProduct.TorusModel
+import Analysis.FiniteFactor.CrossedProduct.AngleRelations
 import Mathlib.Analysis.Fourier.AddCircle
 
 namespace OAI

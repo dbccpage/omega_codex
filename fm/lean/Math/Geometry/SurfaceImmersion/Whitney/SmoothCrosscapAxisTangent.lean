@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SmoothCrosscapSourceGeometry
-import geometry.surface_immersion.geometry.IntervalDerivativeZero
+import Geometry.SurfaceImmersion.Whitney.SmoothCrosscapSourceGeometry
+import Geometry.SurfaceImmersion.Geometry.IntervalDerivativeZero
 
 namespace OAI
 

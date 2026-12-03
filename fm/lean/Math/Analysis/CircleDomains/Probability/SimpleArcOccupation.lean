@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.PathHausdorffLength
+import Analysis.CircleDomains.Modulus.PathHausdorffLength
 import Mathlib.MeasureTheory.Measure.Comap
 
 namespace OAI

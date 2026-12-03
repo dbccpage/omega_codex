@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.OriginalHighReflectionSymmetric
-import number_theory.dirichlet_l.energy.OriginalHighReflectionBounded
+import NumberTheory.DirichletL.Energy.OriginalHighReflectionSymmetric
+import NumberTheory.DirichletL.Energy.OriginalHighReflectionBounded
 
 namespace OAI
 

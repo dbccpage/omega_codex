@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.SimilarityGeometry
-import measure_theory.falconer.measures.StartingMeasures
+import MeasureTheory.Falconer.Geometry.SimilarityGeometry
+import MeasureTheory.Falconer.Measures.StartingMeasures
 
 namespace OAI
 

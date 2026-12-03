@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.Map
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Map
 
 /-! # Fiber Degree -/
 

@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ColorLayer
+import Dynamics.ConditionalShuffle.ColorLayer
 
 namespace OAI
 

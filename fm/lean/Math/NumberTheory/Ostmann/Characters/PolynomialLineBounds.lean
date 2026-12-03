@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PolynomialLineFlags
-import number_theory.ostmann.characters.PolynomialVariableSupport
+import NumberTheory.Ostmann.Characters.PolynomialLineFlags
+import NumberTheory.Ostmann.Characters.PolynomialVariableSupport
 
 namespace OAI
 

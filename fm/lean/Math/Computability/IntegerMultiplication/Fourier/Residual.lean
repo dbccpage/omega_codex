@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fourier.Coefficient
+import Computability.IntegerMultiplication.Fourier.Coefficient
 
 namespace OAI
 namespace Computability

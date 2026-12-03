@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.AbelianComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialEdges
-import algebraic_geometry.hodge_conjecture.degree_two.LoopEvaluationEq
-import algebraic_geometry.abelian_variety.InvariantClosed
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AbelianComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialEdges
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LoopEvaluationEq
+import AlgebraicGeometry.AbelianVariety.InvariantClosed
 
 /-! # Abelian Periods To -/
 

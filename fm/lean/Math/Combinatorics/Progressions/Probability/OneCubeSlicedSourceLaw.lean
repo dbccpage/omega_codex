@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedSlicedEndpointIdentity
+import Combinatorics.Progressions.Estimates.AllocatedSlicedEndpointIdentity
 
 namespace OAI
 

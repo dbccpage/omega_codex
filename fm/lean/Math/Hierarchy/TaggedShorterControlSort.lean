@@ -1,9 +1,9 @@
-import hierarchy.TaggedOracleCut
-import hierarchy.TaggedData
-import hierarchy.TaggedShorterFields
-import computability.vpvnp.LiveHeaderBits
-import three_flat.routing.SortStage
-import three_flat.bit_network.PinMap
+import Hierarchy.TaggedOracleCut
+import Hierarchy.TaggedData
+import Hierarchy.TaggedShorterFields
+import Computability.VPVNP.LiveHeaderBits
+import ThreeFlat.Routing.SortStage
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # Stable sorting with exposed address-width tagged checks

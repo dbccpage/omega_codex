@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.machines.Ordered
+import Combinatorics.KMedian.Machines.Ordered
 
 namespace OAI
 

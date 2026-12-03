@@ -1,6 +1,6 @@
-import geometry.rcd.transport.MeasuredTransportData
-import geometry.rcd.transport.PointedOptimalEndpointCompactness
-import geometry.rcd.transport.PlanLimitMarginals
+import Geometry.RCD.Transport.MeasuredTransportData
+import Geometry.RCD.Transport.PointedOptimalEndpointCompactness
+import Geometry.RCD.Transport.PlanLimitMarginals
 
 namespace OAI
 

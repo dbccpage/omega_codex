@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineIsoRatios
-import algebraic_geometry.picard.poincare_bundle.tensor.CompositionForward
-import algebraic_geometry.picard.poincare_bundle.subgroup.TranslationDefect
-import algebraic_geometry.picard.poincare_bundle.NormalizedDefectUnitLaws
-import algebraic_geometry.abelian_moduli.hilbert_construction.CocycleSquareSymmetry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineIsoRatios
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CompositionForward
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.TranslationDefect
+import AlgebraicGeometry.Picard.PoincareBundle.NormalizedDefectUnitLaws
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CocycleSquareSymmetry
 
 /-! # Line Translation -/
 

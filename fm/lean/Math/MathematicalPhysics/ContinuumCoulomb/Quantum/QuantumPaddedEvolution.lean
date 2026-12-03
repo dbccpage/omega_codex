@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedInput
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedInput
 
 namespace OAI
 

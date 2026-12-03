@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.ProductDimension
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
-import algebraic_geometry.intersection_theory.projection_formula.Grading
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Grading
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Graph -/

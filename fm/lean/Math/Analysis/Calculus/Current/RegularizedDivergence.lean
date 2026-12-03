@@ -1,4 +1,4 @@
-import analysis.calculus.current.AverageCompact
+import Analysis.Calculus.Current.AverageCompact
 
 /-! Conservation of the actual compactly averaged, cut off, regularized current. -/
 

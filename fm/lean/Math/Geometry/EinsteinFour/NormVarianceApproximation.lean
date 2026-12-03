@@ -1,4 +1,4 @@
-import geometry.einstein_four.HVarianceApproximation
+import Geometry.EinsteinFour.HVarianceApproximation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.CircularizationSelectedDisks
+import Analysis.CircleDomains.Uniformization.CircularizationSelectedDisks
 
 namespace OAI
 

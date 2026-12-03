@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OriginalPrimeCellExpansion
-import number_theory.ostmann.construction.PrimeGridResidueLift
+import NumberTheory.Ostmann.Construction.OriginalPrimeCellExpansion
+import NumberTheory.Ostmann.Construction.PrimeGridResidueLift
 
 namespace OAI
 

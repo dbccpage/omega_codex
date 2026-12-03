@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingScalarWindows
-import number_theory.ostmann.arithmetic.MovingArithmeticCells
+import NumberTheory.Ostmann.Arithmetic.MovingScalarWindows
+import NumberTheory.Ostmann.Arithmetic.MovingArithmeticCells
 
 namespace OAI
 

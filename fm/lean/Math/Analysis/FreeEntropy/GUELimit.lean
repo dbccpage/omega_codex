@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUECovariance
+import Analysis.FreeEntropy.GUECovariance
 
 namespace OAI
 

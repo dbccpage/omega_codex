@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.SchauderZero
+import Analysis.PDE.Schauder.Calculus.Boundary.SchauderZero
 
 /-! Absorption of a small Hölder error without assuming an attained seminorm. -/
 

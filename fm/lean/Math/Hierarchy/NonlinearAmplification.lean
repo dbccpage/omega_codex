@@ -1,6 +1,6 @@
-import three_flat.ExpanderParameters
-import three_flat.ExpanderCloudIteration
-import three_flat.ExpanderRounding
+import ThreeFlat.ExpanderParameters
+import ThreeFlat.ExpanderCloudIteration
+import ThreeFlat.ExpanderRounding
 
 namespace OAI
 /-! # Amplification of dimension-independent sparse inner kernels

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.MollifierSmooth
-import analysis.pde.schauder.calculus.boundary.AffineDerivatives
+import Analysis.PDE.Schauder.Calculus.Boundary.MollifierSmooth
+import Analysis.PDE.Schauder.Calculus.Boundary.AffineDerivatives
 
 /-! Exact affine covariance and cancellation for the boundary regularization. -/
 

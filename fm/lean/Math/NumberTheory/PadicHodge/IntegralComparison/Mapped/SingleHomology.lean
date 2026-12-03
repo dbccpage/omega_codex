@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.mapped.SingleCoordinates
-import algebraic_geometry.crystalline.cohomology.mapped.LeftHomologyIso
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.SingleCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.LeftHomologyIso
 import Mathlib.Algebra.Homology.SingleHomology
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 

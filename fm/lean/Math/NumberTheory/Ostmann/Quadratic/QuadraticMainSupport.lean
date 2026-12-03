@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticEulerCover
-import number_theory.ostmann.quadratic.QuadraticSquarefreePart
+import NumberTheory.Ostmann.Quadratic.QuadraticEulerCover
+import NumberTheory.Ostmann.Quadratic.QuadraticSquarefreePart
 
 namespace OAI
 

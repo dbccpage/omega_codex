@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PartitionNorm
-import number_theory.dirichlet_l.moments.Forcing
+import NumberTheory.DirichletL.Moments.PartitionNorm
+import NumberTheory.DirichletL.Moments.Forcing
 
 namespace OAI
 

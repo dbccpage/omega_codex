@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.PrimeDivisorValueCount
-import number_theory.totient_asymptotic.DyadicValueBounds
-import number_theory.totient_asymptotic.NormalPrimeMass
-import number_theory.totient_asymptotic.NormalityInput
+import NumberTheory.TotientAsymptotic.PrimeDivisorValueCount
+import NumberTheory.TotientAsymptotic.DyadicValueBounds
+import NumberTheory.TotientAsymptotic.NormalPrimeMass
+import NumberTheory.TotientAsymptotic.NormalityInput
 
 namespace OAI
 

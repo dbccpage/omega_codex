@@ -1,5 +1,5 @@
-import geometry.rcd.heat.LocalLogarithmicGradient
-import geometry.rcd.sobolev.HessianActionLocality
+import Geometry.RCD.Heat.LocalLogarithmicGradient
+import Geometry.RCD.Sobolev.HessianActionLocality
 
 namespace OAI
 

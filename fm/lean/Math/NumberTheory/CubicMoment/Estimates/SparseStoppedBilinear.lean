@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.SparseGeometricStop
-import number_theory.cubic_moment.estimates.SparseBilinearPowers
-import number_theory.cubic_moment.estimates.SmallBStoppedAlphaEnergy
-import number_theory.cubic_moment.transform.MetaplecticWeightedBilinear
+import NumberTheory.CubicMoment.Estimates.SparseGeometricStop
+import NumberTheory.CubicMoment.Estimates.SparseBilinearPowers
+import NumberTheory.CubicMoment.Estimates.SmallBStoppedAlphaEnergy
+import NumberTheory.CubicMoment.Transform.MetaplecticWeightedBilinear
 
 namespace OAI
 

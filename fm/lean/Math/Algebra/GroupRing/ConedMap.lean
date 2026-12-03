@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.TreeCentroid
+import Algebra.GroupRing.TreeCentroid
 
 namespace OAI
 

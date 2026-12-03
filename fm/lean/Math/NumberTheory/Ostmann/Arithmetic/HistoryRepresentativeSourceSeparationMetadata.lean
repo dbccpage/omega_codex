@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryPairRepresentatives
-import number_theory.ostmann.construction.CanonicalHistory
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportSources
-import number_theory.ostmann.construction.SourceAssignmentSupport
+import NumberTheory.Ostmann.Arithmetic.HistoryPairRepresentatives
+import NumberTheory.Ostmann.Construction.CanonicalHistory
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportSources
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupport
 
 namespace OAI
 

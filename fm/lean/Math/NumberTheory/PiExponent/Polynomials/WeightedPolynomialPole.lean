@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.WeightedCurveDegree
-import number_theory.pi_exponent.polynomials.PolynomialPoleBound
+import NumberTheory.PiExponent.Geometry.WeightedCurveDegree
+import NumberTheory.PiExponent.Polynomials.PolynomialPoleBound
 
 namespace OAI
 

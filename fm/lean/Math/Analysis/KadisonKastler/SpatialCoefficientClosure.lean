@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.KaplanskyDensity
+import Analysis.KadisonKastler.KaplanskyDensity
 
 namespace OAI
 

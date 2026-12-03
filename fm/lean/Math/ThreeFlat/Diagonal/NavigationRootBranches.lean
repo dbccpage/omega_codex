@@ -1,6 +1,6 @@
-import three_flat.diagonal.NavigationRootOwners
-import three_flat.diagonal.HistoryBucketRows
-import three_flat.ram.TerminalWireArchive
+import ThreeFlat.Diagonal.NavigationRootOwners
+import ThreeFlat.Diagonal.HistoryBucketRows
+import ThreeFlat.RAM.TerminalWireArchive
 
 namespace OAI
 /-! # Reading terminal charges and publishing root-group and ancestor directories -/

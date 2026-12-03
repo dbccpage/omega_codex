@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCoreCatalogueSource
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMCoreCatalogueSource
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Preserving the checked core catalogue across later native passes -/

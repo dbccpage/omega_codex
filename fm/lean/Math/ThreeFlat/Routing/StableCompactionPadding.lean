@@ -1,5 +1,5 @@
-import three_flat.routing.StableBitCompaction
-import three_flat.routing.StableCompactionPadRows
+import ThreeFlat.Routing.StableBitCompaction
+import ThreeFlat.Routing.StableCompactionPadRows
 
 namespace OAI
 /-! # Stable compaction for arbitrary row counts -/

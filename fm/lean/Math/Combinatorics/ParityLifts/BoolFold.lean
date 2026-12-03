@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.LeafBounds
+import Combinatorics.ParityLifts.LeafBounds
 
 namespace OAI
 

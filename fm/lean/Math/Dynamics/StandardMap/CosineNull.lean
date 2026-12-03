@@ -1,4 +1,4 @@
-import dynamics.standard_map.MeanGrowth
+import Dynamics.StandardMap.MeanGrowth
 
 namespace OAI
 

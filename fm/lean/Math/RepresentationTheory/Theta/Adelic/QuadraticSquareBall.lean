@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.QuadraticNormOperations
+import RepresentationTheory.Theta.Adelic.QuadraticNormOperations
 
 /-! # Quadratic Square Ball -/
 

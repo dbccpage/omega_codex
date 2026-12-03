@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FiniteMarkedTrapping
+import Analysis.CircleDomains.Selection.FiniteMarkedTrapping
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTBandParameters
-import number_theory.two_point.short_intervals.MRTMixedRealBins
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandParameters
+import NumberTheory.TwoPoint.ShortIntervals.MRTMixedRealBins
 
 namespace OAI
 

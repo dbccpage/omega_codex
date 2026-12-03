@@ -1,4 +1,4 @@
-import probability.sle.angle.RadiusAngleKernel
+import Probability.SLE.Angle.RadiusAngleKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterTransmissionPayload
-import computability.border_vnp.TransmissionAssignedPayload
+import Computability.BorderVNP.CubeScatterTransmissionPayload
+import Computability.BorderVNP.TransmissionAssignedPayload
 
 /-! # Reading an assigned cube payload back from the physical transmission
 

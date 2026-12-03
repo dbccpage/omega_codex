@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.LaurentTails
+import AlgebraicGeometry.Seshadri.Cohomology.LaurentTails
 
 namespace OAI
 

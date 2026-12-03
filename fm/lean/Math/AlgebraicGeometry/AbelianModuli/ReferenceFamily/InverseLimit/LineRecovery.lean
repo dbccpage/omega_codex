@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.CocycleFrames
-import algebraic_geometry.abelian_moduli.reference_family.local.FrameIsoRecovery
-import algebraic_geometry.abelian_moduli.reference_family.regular.CechPullbackRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.CocycleFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.FrameIsoRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CechPullbackRecovery
 
 /-! # Line Recovery -/
 

@@ -1,6 +1,6 @@
-import analysis.mahler.PullbackRegularity
-import analysis.mahler.OrientedChartIntegral
-import analysis.mahler.InteriorStokes
+import Analysis.Mahler.PullbackRegularity
+import Analysis.Mahler.OrientedChartIntegral
+import Analysis.Mahler.InteriorStokes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomGridSite
-import computability.border_vnp.CellSourceTableBounds
+import Computability.BorderVNP.PackedBottomGridSite
+import Computability.BorderVNP.CellSourceTableBounds
 
 /-! # Uniform table bounds for the actual initial routed grid site -/
 

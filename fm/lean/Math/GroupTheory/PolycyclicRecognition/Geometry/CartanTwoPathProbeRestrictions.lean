@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.ProbeRestrictionComposition
-import group_theory.polycyclic_recognition.geometry.CartanProfileBridgeRestriction
-import group_theory.polycyclic_recognition.geometry.CartanProfileQuotientRestriction
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeRestrictionComposition
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProfileBridgeRestriction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanProfileQuotientRestriction
 
 namespace OAI
 

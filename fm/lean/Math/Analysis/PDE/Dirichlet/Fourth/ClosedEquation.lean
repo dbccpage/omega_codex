@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.FieldBackground
-import analysis.pde.schauder.calculus.boundary.PathBounds
+import Analysis.PDE.Dirichlet.Fourth.FieldBackground
+import Analysis.PDE.Schauder.Calculus.Boundary.PathBounds
 
 noncomputable section
 open Set Filter Module

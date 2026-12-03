@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.BoundedCollisionBlocks
-import mathematical_physics.boltzmann.branching.BoundedGeometricBlock
+import MathematicalPhysics.Boltzmann.Branching.BoundedCollisionBlocks
+import MathematicalPhysics.Boltzmann.Branching.BoundedGeometricBlock
 
 namespace OAI
 

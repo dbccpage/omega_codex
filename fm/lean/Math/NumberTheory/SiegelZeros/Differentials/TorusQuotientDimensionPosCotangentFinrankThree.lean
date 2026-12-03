@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.local_algebra.PolynomialLaurent
-import number_theory.siegel_zeros.structure.IdealPowLayer
+import NumberTheory.SiegelZeros.LocalAlgebra.PolynomialLaurent
+import NumberTheory.SiegelZeros.Structure.IdealPowLayer
 
 namespace OAI
 

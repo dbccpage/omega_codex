@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.UltrapowerMoments
+import Analysis.BoundedHochschild.UltrapowerMoments
 
 namespace OAI
 

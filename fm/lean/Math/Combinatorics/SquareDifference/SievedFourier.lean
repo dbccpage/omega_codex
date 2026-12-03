@@ -1,4 +1,4 @@
-import combinatorics.square_difference.PrimeGauss
+import Combinatorics.SquareDifference.PrimeGauss
 
 namespace OAI
 

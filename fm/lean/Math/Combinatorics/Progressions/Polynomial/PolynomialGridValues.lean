@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UniformControlledNativeExternalNetsOfRecovery
-import combinatorics.progressions.nilpotent.RealPolynomialBCH
+import Combinatorics.Progressions.Estimates.UniformControlledNativeExternalNetsOfRecovery
+import Combinatorics.Progressions.Nilpotent.RealPolynomialBCH
 
 namespace OAI
 

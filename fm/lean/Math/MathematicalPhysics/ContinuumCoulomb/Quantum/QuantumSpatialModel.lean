@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialOccupancy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialOccupancy
 
 namespace OAI
 

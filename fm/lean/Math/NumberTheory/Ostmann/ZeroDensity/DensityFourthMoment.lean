@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.DensitySmoothedMean
-import number_theory.ostmann.zero_density.DensitySquareConjugation
-import number_theory.ostmann.zero_density.DensityMomentCutoff
+import NumberTheory.Ostmann.ZeroDensity.DensitySmoothedMean
+import NumberTheory.Ostmann.ZeroDensity.DensitySquareConjugation
+import NumberTheory.Ostmann.ZeroDensity.DensityMomentCutoff
 
 namespace OAI
 

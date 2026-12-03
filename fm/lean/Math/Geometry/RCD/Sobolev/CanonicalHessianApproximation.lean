@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CanonicalHeatHessian
-import geometry.rcd.sobolev.BoundedHessianApproximationIndependence
+import Geometry.RCD.Heat.CanonicalHeatHessian
+import Geometry.RCD.Sobolev.BoundedHessianApproximationIndependence
 
 namespace OAI
 

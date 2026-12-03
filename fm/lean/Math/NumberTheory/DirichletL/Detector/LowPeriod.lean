@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowRow
-import number_theory.dirichlet_l.detector.PhysicalAnalytic
+import NumberTheory.DirichletL.Detector.LowRow
+import NumberTheory.DirichletL.Detector.PhysicalAnalytic
 
 namespace OAI
 

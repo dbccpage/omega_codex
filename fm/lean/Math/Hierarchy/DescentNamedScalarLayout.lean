@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalScalarPrefix
-import hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentOriginalScalarPrefix
+import Hierarchy.DescentNamedResetDateInputs
 
 namespace OAI
 /-! # Fixed scalar instruction arguments of the original reset date -/

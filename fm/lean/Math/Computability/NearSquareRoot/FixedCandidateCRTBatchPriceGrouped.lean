@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveMask
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveMask
 
 /-! # Encoded volume of the grouped CRT bit-mask stage -/
 

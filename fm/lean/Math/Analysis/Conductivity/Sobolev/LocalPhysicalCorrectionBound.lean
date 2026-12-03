@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalCorrectionC0
-import analysis.conductivity.variational.CompactPhysicalCorrections
-import analysis.conductivity.sources.PhysicalC1Pullback
+import Analysis.Conductivity.Variational.PhysicalCorrectionC0
+import Analysis.Conductivity.Variational.CompactPhysicalCorrections
+import Analysis.Conductivity.Sources.PhysicalC1Pullback
 
 namespace OAI
 

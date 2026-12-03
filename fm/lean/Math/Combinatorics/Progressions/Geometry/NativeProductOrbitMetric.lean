@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealProductInclusion
-import combinatorics.progressions.geometry.CoordinatewiseLipschitz
+import Combinatorics.Progressions.Estimates.RealProductInclusion
+import Combinatorics.Progressions.Geometry.CoordinatewiseLipschitz
 
 namespace OAI
 

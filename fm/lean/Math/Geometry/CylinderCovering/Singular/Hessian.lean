@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.singular.HessianDefinitions
-import geometry.cylinder_covering.singular.Stream
-import geometry.ruled_covering.Main
+import Geometry.CylinderCovering.Singular.HessianDefinitions
+import Geometry.CylinderCovering.Singular.Stream
+import Geometry.RuledCovering.Main
 
 namespace OAI
 

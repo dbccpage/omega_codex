@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.partial_permutation.Characters
-import representation_theory.partial_permutation.CompleteKernels
-import representation_theory.partial_permutation.RegularRepresentation
+import RepresentationTheory.PartialPermutation.Characters
+import RepresentationTheory.PartialPermutation.CompleteKernels
+import RepresentationTheory.PartialPermutation.RegularRepresentation
 
 namespace OAI
 

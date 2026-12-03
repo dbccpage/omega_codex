@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFrameAmplitude
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFrameAmplitude
 
 namespace OAI
 

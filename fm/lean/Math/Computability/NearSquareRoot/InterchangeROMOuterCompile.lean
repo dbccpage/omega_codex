@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMOuterBody
-import computability.near_square_root.InterchangeROMOuterCost
-import computability.near_square_root.InterchangeROMFrontNode
+import Computability.NearSquareRoot.InterchangeROMOuterBody
+import Computability.NearSquareRoot.InterchangeROMOuterCost
+import Computability.NearSquareRoot.InterchangeROMFrontNode
 
 /-! # Closing the actual selected controller on the entire native request type -/
 

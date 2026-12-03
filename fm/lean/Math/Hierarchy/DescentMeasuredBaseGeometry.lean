@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidResetLayout
-import hierarchy.DescentNativeProfileScan
+import Hierarchy.DescentPaidResetLayout
+import Hierarchy.DescentNativeProfileScan
 
 namespace OAI
 /-! # Base reservations for the actual finite integer profile -/

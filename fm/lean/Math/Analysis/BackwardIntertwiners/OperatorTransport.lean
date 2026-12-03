@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.HilbertClassification
+import Analysis.BackwardIntertwiners.HilbertClassification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshWeightedSeed
-import hierarchy.DescentPackedWalshWeightROM
+import Hierarchy.DescentPackedWalshWeightedSeed
+import Hierarchy.DescentPackedWalshWeightROM
 
 namespace OAI
 /-! # The two physical transforms supply weighted observations on every true original host -/

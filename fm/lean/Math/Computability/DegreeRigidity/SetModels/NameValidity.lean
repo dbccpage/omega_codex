@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalFixedPoint
-import computability.degree_rigidity.set_models.NameUnionCode
+import Computability.DegreeRigidity.SetModels.InternalFixedPoint
+import Computability.DegreeRigidity.SetModels.NameUnionCode
 
 namespace OAI
 

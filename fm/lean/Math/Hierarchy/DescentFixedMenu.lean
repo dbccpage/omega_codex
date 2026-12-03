@@ -1,11 +1,11 @@
-import hierarchy.DescentResetRateNumbers
-import hierarchy.DescentRoundQuota
-import hierarchy.DescentCapacityCalendar
-import hierarchy.DescentCalendarNumbers
-import hierarchy.DescentRotorFamily
-import hierarchy.DescentResetGroupingBounds
-import hierarchy.DescentResetSplicePrice
-import hierarchy.DescentHostDegree
+import Hierarchy.DescentResetRateNumbers
+import Hierarchy.DescentRoundQuota
+import Hierarchy.DescentCapacityCalendar
+import Hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentRotorFamily
+import Hierarchy.DescentResetGroupingBounds
+import Hierarchy.DescentResetSplicePrice
+import Hierarchy.DescentHostDegree
 
 namespace OAI
 /-! # Fixed ordinary and reset parameters in the order required by the compiler -/

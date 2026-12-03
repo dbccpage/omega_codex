@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.L2TensorCoordinates
-import analysis.kadison_kastler.RegularFourierTransport
+import Analysis.KadisonKastler.L2TensorCoordinates
+import Analysis.KadisonKastler.RegularFourierTransport
 
 namespace OAI
 

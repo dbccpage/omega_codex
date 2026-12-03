@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.ObservedProductDensity
+import Combinatorics.Progressions.Probability.ObservedProductDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ShuffleRequirements
+import Computability.DegreeRigidity.SetModels.ShuffleRequirements
 
 namespace OAI
 

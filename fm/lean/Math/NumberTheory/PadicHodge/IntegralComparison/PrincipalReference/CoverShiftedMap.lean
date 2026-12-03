@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.CoverPureMap
-import number_theory.padic_hodge.integral_comparison.global.PureIndexedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.CoverPureMap
+import NumberTheory.PadicHodge.IntegralComparison.Global.PureIndexedCoordinates
 
 /-! # Cover Shifted Map -/
 

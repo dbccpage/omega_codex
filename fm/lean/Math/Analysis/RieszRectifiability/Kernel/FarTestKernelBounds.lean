@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ClosedTailBounds
-import analysis.riesz_rectifiability.kernel.FarKernelDifference
+import Analysis.RieszRectifiability.Kernel.ClosedTailBounds
+import Analysis.RieszRectifiability.Kernel.FarKernelDifference
 
 namespace OAI
 

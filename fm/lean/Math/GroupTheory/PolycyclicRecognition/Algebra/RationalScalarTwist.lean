@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.RationalOrientationCoefficient
-import group_theory.polycyclic_recognition.algebra.RationalTensorNaturality
-import group_theory.polycyclic_recognition.algebra.RationalCharacterCancellation
-import group_theory.polycyclic_recognition.finiteness.NormalHomologyQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.RationalOrientationCoefficient
+import GroupTheory.PolycyclicRecognition.Algebra.RationalTensorNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.RationalCharacterCancellation
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalHomologyQuotient
 
 namespace OAI
 

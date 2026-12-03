@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PicardPullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.PicardPullback
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 

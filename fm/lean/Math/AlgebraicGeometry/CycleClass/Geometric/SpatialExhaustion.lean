@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteCompactRestriction
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteCompactRestriction
 import Mathlib.Topology.Compactness.SigmaCompact
 
 /-! # Spatial Exhaustion -/

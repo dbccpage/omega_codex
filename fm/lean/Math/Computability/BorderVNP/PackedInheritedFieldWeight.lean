@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteCellEntries
+import Computability.BorderVNP.FiniteCellEntries
 
 /-! # Field interpretation of a sparse site's local observations
 

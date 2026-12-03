@@ -1,5 +1,5 @@
-import three_flat.ram.CopyLoop
-import three_flat.ram.ContinuationLink
+import ThreeFlat.RAM.CopyLoop
+import ThreeFlat.RAM.ContinuationLink
 
 namespace OAI
 /-! # Native preloading of public input words

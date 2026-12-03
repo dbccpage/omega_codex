@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.DenseAssembly
-import probability.binary_sweep.finite_laws.SoutheastDimension
+import Probability.BinarySweep.GridBounds.DenseAssembly
+import Probability.BinarySweep.FiniteLaws.SoutheastDimension
 
 namespace OAI
 

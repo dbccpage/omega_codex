@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.reference.WeilPairing
-import algebraic_geometry.picard.poincare_bundle.reference.TypedDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.WeilPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.TypedDescent
 
 /-! # Standard Weil Typed Descent -/
 

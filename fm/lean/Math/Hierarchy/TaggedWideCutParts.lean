@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideElectrical
-import hierarchy.TaggedWideBankCut
-import hierarchy.TaggedShorterCost
-import hierarchy.TaggedWidePoolPrice
+import Hierarchy.TaggedWideElectrical
+import Hierarchy.TaggedWideBankCut
+import Hierarchy.TaggedShorterCost
+import Hierarchy.TaggedWidePoolPrice
 
 namespace OAI
 /-! # The finite wide host with the actual compactors and control cut words -/

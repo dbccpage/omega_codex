@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.JointInsert
+import Analysis.TriangularHilbert.JointInsert
 
 namespace OAI
 

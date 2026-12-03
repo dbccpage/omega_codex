@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PreparedFiniteScheduleGeometryBudget
+import Combinatorics.Progressions.Dynamics.PreparedFiniteScheduleGeometryBudget
 
 namespace OAI
 

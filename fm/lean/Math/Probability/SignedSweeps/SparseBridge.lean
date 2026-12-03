@@ -1,4 +1,4 @@
-import probability.signed_sweeps.ReverseEncounters
+import Probability.SignedSweeps.ReverseEncounters
 
 namespace OAI
 

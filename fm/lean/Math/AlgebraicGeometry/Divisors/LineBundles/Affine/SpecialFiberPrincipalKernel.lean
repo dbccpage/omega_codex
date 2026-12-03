@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.SpecPrincipalImageIdeal
-import algebraic_geometry.divisors.line_bundles.affine.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.SpecPrincipalImageIdeal
+import AlgebraicGeometry.Divisors.LineBundles.Affine.Specialization
 
 /-! # Special Fiber Principal Kernel -/
 

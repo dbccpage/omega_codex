@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.TraceMetrics
+import Geometry.QuadricBundles.TraceMetrics
 
 namespace OAI
 

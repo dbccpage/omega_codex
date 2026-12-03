@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.quotient.DifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.DifferentialBasis
 
 /-! # Structural Form Basis -/
 

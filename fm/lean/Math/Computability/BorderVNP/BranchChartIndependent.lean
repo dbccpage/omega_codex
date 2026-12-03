@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchChart
-import computability.border_vnp.BranchGraphBadLocus
+import Computability.BorderVNP.BranchChart
+import Computability.BorderVNP.BranchGraphBadLocus
 import Mathlib.Algebra.MvPolynomial.Funext
 
 /-! # The independent variables of a projective graph chart

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.HomLocalTrivialization
+import ArithmeticGeometry.OrdinaryLocus.Openness.HomLocalTrivialization
 
 /-! # Line Bundle Dual -/
 

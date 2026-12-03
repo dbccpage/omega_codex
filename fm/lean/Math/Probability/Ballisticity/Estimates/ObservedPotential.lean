@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.SmallTimeExponentialError
-import probability.ballisticity.estimates.SelectedBoundaryRestart
-import probability.ballisticity.crossings.BoundaryFirstHits
+import Probability.Ballisticity.Estimates.SmallTimeExponentialError
+import Probability.Ballisticity.Estimates.SelectedBoundaryRestart
+import Probability.Ballisticity.Crossings.BoundaryFirstHits
 
 namespace OAI
 

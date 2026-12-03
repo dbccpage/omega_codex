@@ -1,7 +1,7 @@
-import probability.gamma_passage.PathIntegrability
-import probability.gamma_passage.MGF
-import probability.gamma_passage.CheapPath
-import probability.first_passage.CoordinateTails
+import Probability.GammaPassage.PathIntegrability
+import Probability.GammaPassage.MGF
+import Probability.GammaPassage.CheapPath
+import Probability.FirstPassage.CoordinateTails
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Data.List.OfFn
 import Mathlib.Algebra.BigOperators.Fin

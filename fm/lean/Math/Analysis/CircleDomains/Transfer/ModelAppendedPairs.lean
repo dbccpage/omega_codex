@@ -1,7 +1,7 @@
-import analysis.circle_domains.transfer.ModelPriorityPairs
-import analysis.circle_domains.rigidity.ModelCompactHeightTrace
-import analysis.circle_domains.selection.AppendedScalarPairs
-import analysis.circle_domains.rigidity.SphereTracePairNull
+import Analysis.CircleDomains.Transfer.ModelPriorityPairs
+import Analysis.CircleDomains.Rigidity.ModelCompactHeightTrace
+import Analysis.CircleDomains.Selection.AppendedScalarPairs
+import Analysis.CircleDomains.Rigidity.SphereTracePairNull
 
 namespace OAI
 

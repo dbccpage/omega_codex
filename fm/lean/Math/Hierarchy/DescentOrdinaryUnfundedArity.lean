@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedNodeMetadataOrdinary
-import hierarchy.DescentPackedNodeDigit
+import Hierarchy.DescentDatedNodeMetadataOrdinary
+import Hierarchy.DescentPackedNodeDigit
 
 namespace OAI
 /-! # Flattened arity at every archived node, including unfunded exterior nodes -/

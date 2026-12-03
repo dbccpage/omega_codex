@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_level.Products
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Symbols
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.Products
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Symbols
 
 /-! # Level Frame Comparison -/
 

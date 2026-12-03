@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CornerStatePullback
+import Analysis.KadisonKastler.CornerStatePullback
 import Mathlib.Analysis.Normed.Module.Normalize
 
 namespace OAI

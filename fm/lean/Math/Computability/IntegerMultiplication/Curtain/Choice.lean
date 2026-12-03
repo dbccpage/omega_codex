@@ -1,5 +1,5 @@
-import computability.integer_multiplication.code.Iter
-import computability.integer_multiplication.curtain.Circle
+import Computability.IntegerMultiplication.Code.Iter
+import Computability.IntegerMultiplication.Curtain.Circle
 
 namespace OAI
 namespace Computability

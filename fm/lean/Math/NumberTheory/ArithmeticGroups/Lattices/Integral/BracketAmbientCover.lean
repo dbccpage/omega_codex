@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.integral.OperatorBracketStability
-import number_theory.arithmetic_groups.lattices.FiniteTensorSiegelCover
+import NumberTheory.ArithmeticGroups.Lattices.Integral.OperatorBracketStability
+import NumberTheory.ArithmeticGroups.Lattices.FiniteTensorSiegelCover
 
 /-! # Bracket Ambient Cover -/
 

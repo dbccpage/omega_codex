@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenChosenPacket
-import computability.border_vnp.DiagonalBootedPublishedWidths
-import computability.border_vnp.DiagonalNativeTimedArena
+import Computability.BorderVNP.PackedFrozenChosenPacket
+import Computability.BorderVNP.DiagonalBootedPublishedWidths
+import Computability.BorderVNP.DiagonalNativeTimedArena
 
 /-! # The signed boot's attained placements on the original frozen history -/
 

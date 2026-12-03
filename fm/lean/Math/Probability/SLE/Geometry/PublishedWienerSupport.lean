@@ -1,5 +1,5 @@
-import probability.sle.MomentGauge
-import probability.sle.geometry.CompactTubeProbability
+import Probability.SLE.MomentGauge
+import Probability.SLE.Geometry.CompactTubeProbability
 import Mathlib.Topology.ContinuousMap.Compact
 
 namespace OAI

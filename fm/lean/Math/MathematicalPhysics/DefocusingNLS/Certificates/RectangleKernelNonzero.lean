@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.RectangleBoundaryLinear
-import mathematical_physics.defocusing_nls.certificates.RectangleRatioSlit
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleBoundaryLinear
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleRatioSlit
 
 namespace OAI
 

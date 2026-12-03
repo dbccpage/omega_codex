@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelScaleBank
-import computability.near_square_root.PrecisionDiagonal
+import Computability.NearSquareRoot.KernelScaleBank
+import Computability.NearSquareRoot.PrecisionDiagonal
 
 /-! # Euclidean gain and numerical accuracy of a selected dyadic scale
 

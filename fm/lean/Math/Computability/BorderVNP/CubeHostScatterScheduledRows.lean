@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeHostScatterPhysicalEnds
-import computability.border_vnp.CubeHostScatterTeamClock
+import Computability.BorderVNP.CubeHostScatterPhysicalEnds
+import Computability.BorderVNP.CubeHostScatterTeamClock
 
 /-! # The scheduled team clock on the actual sparse host cable directory -/
 

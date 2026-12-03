@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.gauss_sum.ActiveConductor
-import number_theory.dirichlet_l.gauss_sum.CubicTrace
+import NumberTheory.DirichletL.GaussSum.ActiveConductor
+import NumberTheory.DirichletL.GaussSum.CubicTrace
 
 namespace OAI
 

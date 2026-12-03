@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLinearTiltMoment
-import probability.invariant_ising.cavity.CavityFactorBound
+import Probability.InvariantIsing.Cavity.CavityLinearTiltMoment
+import Probability.InvariantIsing.Cavity.CavityFactorBound
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 namespace OAI

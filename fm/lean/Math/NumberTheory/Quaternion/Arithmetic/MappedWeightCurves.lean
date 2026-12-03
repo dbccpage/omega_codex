@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.LocalWeightCurves
+import NumberTheory.Quaternion.Arithmetic.LocalWeightCurves
 import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 
 /-! # Mapped Weight Curves -/

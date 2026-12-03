@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.LineEndRigidity
-import algebraic_geometry.abelian_scheme.central_action.GeometricKernelDescent
+import AlgebraicGeometry.AbelianScheme.CentralAction.LineEndRigidity
+import AlgebraicGeometry.AbelianScheme.CentralAction.GeometricKernelDescent
 
 /-! # Line Geometric Ext -/
 

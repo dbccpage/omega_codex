@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.ScaledTime
+import Analysis.Fourier.BochnerRiesz.ScaledTime
 
 open OAI.Analysis.Fourier.Wave
 

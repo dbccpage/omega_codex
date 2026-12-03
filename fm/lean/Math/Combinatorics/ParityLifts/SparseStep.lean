@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.FlowerPrograms
+import Combinatorics.ParityLifts.FlowerPrograms
 
 namespace OAI
 

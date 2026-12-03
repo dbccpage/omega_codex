@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.StatesOracle
+import Optimization.LinearProgramming.PriceGame.StatesOracle
 import Mathlib.Data.List.OfFn
 
 /-! Count the work of constructing the designated query in §§4.3 and 7.4. -/

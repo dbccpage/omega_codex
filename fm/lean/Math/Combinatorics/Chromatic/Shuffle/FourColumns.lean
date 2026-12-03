@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.BothTaylorB
-import combinatorics.chromatic.shuffle.FourAffineKernel
+import Combinatorics.Chromatic.Shuffle.BothTaylorB
+import Combinatorics.Chromatic.Shuffle.FourAffineKernel
 
 namespace OAI
 

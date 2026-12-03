@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalCountLaw
-import combinatorics.k_median.sparse.SparseEnumeratedMixture
-import combinatorics.k_median.sparse.SparseCountInstantiation
+import Combinatorics.KMedian.Process.PhysicalCountLaw
+import Combinatorics.KMedian.Sparse.SparseEnumeratedMixture
+import Combinatorics.KMedian.Sparse.SparseCountInstantiation
 
 namespace OAI
 

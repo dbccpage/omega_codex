@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.HilbertMatrixCorner
-import analysis.commutator.PaulsenExtension
+import Analysis.Commutator.HilbertMatrixCorner
+import Analysis.Commutator.PaulsenExtension
 
 namespace OAI
 

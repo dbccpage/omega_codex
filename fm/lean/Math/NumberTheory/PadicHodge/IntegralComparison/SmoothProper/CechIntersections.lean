@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.DeRhamZariski
-import number_theory.padic_hodge.integral_comparison.affine_open.EtaleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.DeRhamZariski
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.EtaleCoordinates
 
 /-! # Cech Intersections -/
 

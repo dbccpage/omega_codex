@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.arithmetic.EisensteinCoordinates
+import NumberTheory.DirichletL.Arithmetic.EisensteinCoordinates
 
 namespace OAI
 

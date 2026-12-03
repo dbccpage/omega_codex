@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceCircuitArray
+import ThreeFlat.Diagonal.TraceCircuitArray
 
 namespace OAI
 /-! # Padding row verifiers to uniform widths

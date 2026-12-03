@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.BarChainExhaustion
+import GroupTheory.PolycyclicRecognition.Analysis.BarChainExhaustion
 import Mathlib.GroupTheory.Index
 
 namespace OAI

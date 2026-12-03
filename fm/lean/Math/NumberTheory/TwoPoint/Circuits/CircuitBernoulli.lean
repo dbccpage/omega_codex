@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitSemiExact
-import number_theory.two_point.bounds.PaddingSelectionLaw
+import NumberTheory.TwoPoint.Circuits.CircuitSemiExact
+import NumberTheory.TwoPoint.Bounds.PaddingSelectionLaw
 
 namespace OAI
 

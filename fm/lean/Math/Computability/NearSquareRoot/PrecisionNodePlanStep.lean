@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionNodeChild
-import computability.near_square_root.PrecisionPlanMix
-import computability.near_square_root.PrecisionPlanScale
-import computability.near_square_root.PrecisionPlanXor
+import Computability.NearSquareRoot.PrecisionNodeChild
+import Computability.NearSquareRoot.PrecisionPlanMix
+import Computability.NearSquareRoot.PrecisionPlanScale
+import Computability.NearSquareRoot.PrecisionPlanXor
 
 /-! # One recursive template with all of its actual guarded leaves -/
 

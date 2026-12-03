@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.evaluation.CanonicalRegularMap
-import algebra.auslander_reiten.bar.BarTensorRegularIsoCoordinates
-import algebra.auslander_reiten.tensor.ExternalBalancedCoordinates
+import Algebra.AuslanderReiten.Evaluation.CanonicalRegularMap
+import Algebra.AuslanderReiten.Bar.BarTensorRegularIsoCoordinates
+import Algebra.AuslanderReiten.Tensor.ExternalBalancedCoordinates
 
 namespace OAI
 

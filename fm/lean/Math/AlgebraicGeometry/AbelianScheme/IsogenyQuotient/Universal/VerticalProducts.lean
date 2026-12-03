@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.LineProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.LineProducts
 
 /-! # Vertical Products -/
 

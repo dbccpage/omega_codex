@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkHiddenInputs
-import computability.vpvnp.PairShrinkHiddenCost
+import Computability.VPVNP.PairShrinkHiddenInputs
+import Computability.VPVNP.PairShrinkHiddenCost
 
 /-!
 # A native instruction table for the shrinking hidden-field pass

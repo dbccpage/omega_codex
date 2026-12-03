@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.CommutingTensorNorm
+import Analysis.Pureness.Tensor.CommutingTensorNorm
 import Mathlib.Topology.Algebra.StarSubalgebra
 
 namespace OAI

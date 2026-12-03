@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.TwoFluxColumns
+import Analysis.Conductivity.Flux.TwoFluxColumns
 
 namespace OAI
 

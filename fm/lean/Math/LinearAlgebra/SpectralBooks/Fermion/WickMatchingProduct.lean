@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickPoles
+import LinearAlgebra.SpectralBooks.Fermion.WickPoles
 import Mathlib.Algebra.Polynomial.Laurent
 
 /-!

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.VarianceProdMemLp
-import probability.perceptron.variational.EnrichedMoments
+import Probability.Perceptron.Variational.VarianceProdMemLp
+import Probability.Perceptron.Variational.EnrichedMoments
 
 namespace OAI
 

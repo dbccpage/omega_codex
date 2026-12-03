@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedMinimumFrames
-import hierarchy.DescentPackedAffineContribution
-import hierarchy.DescentMultiplierMinimumRAM
+import Hierarchy.DescentPackedMinimumFrames
+import Hierarchy.DescentPackedAffineContribution
+import Hierarchy.DescentMultiplierMinimumRAM
 
 namespace OAI
 /-! # The two stable ordinary-stage choices on the packed native score ledger -/

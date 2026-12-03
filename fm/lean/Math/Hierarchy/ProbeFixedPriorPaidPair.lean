@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPriorPaidCore
-import hierarchy.ProbeFixedWidePaidOperands
-import hierarchy.ProbeFixedForestHeaderBound
-import hierarchy.ProtocolRAMStripForestHeaderFits
+import Hierarchy.ProbeFixedPriorPaidCore
+import Hierarchy.ProbeFixedWidePaidOperands
+import Hierarchy.ProbeFixedForestHeaderBound
+import Hierarchy.ProtocolRAMStripForestHeaderFits
 
 namespace OAI
 /-! # Direct and second-radius debits retain their original edge throughout the calendar -/

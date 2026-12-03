@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.CodingSplitting
+import Computability.DegreeRigidity.Effective.CodingSplitting
 
 namespace OAI
 

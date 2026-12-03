@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.modulus.Ambient
-import geometry.cannon.conformal.Chart
-import geometry.cannon.modulus.SqDiffNormDiff
+import Geometry.Cannon.Modulus.Ambient
+import Geometry.Cannon.Conformal.Chart
+import Geometry.Cannon.Modulus.SqDiffNormDiff
 
 namespace OAI
 

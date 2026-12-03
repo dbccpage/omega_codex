@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOriginalDispatchReportReadback
-import computability.border_vnp.DiagonalReturnedBankReportInputs
+import Computability.BorderVNP.DiagonalOriginalDispatchReportReadback
+import Computability.BorderVNP.DiagonalReturnedBankReportInputs
 
 /-! # The visited native report rows before and after the actual bank assignment -/
 

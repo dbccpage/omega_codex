@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated.PointValueTraceCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.FinitePointValue
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ClosedPoint
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.PointValueTraceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FinitePointValue
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ClosedPoint
 
 /-! # Point Finite Value Formula -/
 

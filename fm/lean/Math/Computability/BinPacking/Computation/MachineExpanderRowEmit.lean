@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.MachineExpanderRowDivision
+import Computability.BinPacking.Computation.MachineExpanderRowDivision
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SmallMajorArcFiniteSum
-import number_theory.joint_dickman.amplification.LocalArcIntegral
+import NumberTheory.JointDickman.Amplification.SmallMajorArcFiniteSum
+import NumberTheory.JointDickman.Amplification.LocalArcIntegral
 
 namespace OAI
 

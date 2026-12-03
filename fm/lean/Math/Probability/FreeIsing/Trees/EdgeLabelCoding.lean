@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.FiniteMarkerRank
-import probability.free_ising.estimates.RelabelMeasure
-import probability.free_ising.trees.Parents
-import probability.free_ising.trees.Regularity
+import Probability.FreeIsing.Estimates.FiniteMarkerRank
+import Probability.FreeIsing.Estimates.RelabelMeasure
+import Probability.FreeIsing.Trees.Parents
+import Probability.FreeIsing.Trees.Regularity
 
 namespace OAI
 

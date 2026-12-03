@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.ActualRadialHarmonic
-import geometry.rcd.sobolev.PoissonDefectBudget
+import Geometry.RCD.Harmonic.ActualRadialHarmonic
+import Geometry.RCD.Sobolev.PoissonDefectBudget
 
 namespace OAI
 

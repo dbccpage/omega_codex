@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.TotallyBoundedRangeOfUniformApproximation
+import Geometry.Perimeter.Regularity.TotallyBoundedRangeOfUniformApproximation
 
 namespace OAI
 

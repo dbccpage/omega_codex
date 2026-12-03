@@ -1,5 +1,5 @@
-import computability.border_vnp.CellProfileAux
-import computability.border_vnp.CellTermCost
+import Computability.BorderVNP.CellProfileAux
+import Computability.BorderVNP.CellTermCost
 
 /-!
 # Private flag blocks with local scope

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.CountingKernelParameters
-import algebraic_geometry.isogenies.neighbor_counting.geometric.ParameterEnumeration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.CountingKernelParameters
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.ParameterEnumeration
 
 /-! # Counting Parameter Coordinates -/
 

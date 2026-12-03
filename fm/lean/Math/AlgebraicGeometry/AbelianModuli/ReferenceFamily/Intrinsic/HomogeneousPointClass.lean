@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.IntrinsicPointLine
-import algebraic_geometry.abelian_moduli.reference_family.ClosedSheafification
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Picard
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicPointLine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ClosedSheafification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Picard
 
 /-! # Homogeneous Point Class -/
 

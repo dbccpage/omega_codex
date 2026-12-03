@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.SquareSide
-import geometry.cannon.boundary.ExpansionGlobalUpper
-import geometry.cannon.plane_topology.Lift
+import Geometry.Cannon.PlaneTopology.SquareSide
+import Geometry.Cannon.Boundary.ExpansionGlobalUpper
+import Geometry.Cannon.PlaneTopology.Lift
 
 namespace OAI
 

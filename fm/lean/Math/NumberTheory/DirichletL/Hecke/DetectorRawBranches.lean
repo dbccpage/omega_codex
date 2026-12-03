@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorRawFiber
+import NumberTheory.DirichletL.Hecke.DetectorRawFiber
 
 namespace OAI
 

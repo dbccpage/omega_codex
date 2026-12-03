@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.FramedGlobalTensorProduct
+import AlgebraicGeometry.SheafCohomology.Projective.FramedGlobalTensorProduct
 
 /-! # Framed Map Generator Coefficient -/
 

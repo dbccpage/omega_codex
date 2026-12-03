@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.QuantitativeQuadraticMean
+import Geometry.RCD.Harmonic.QuantitativeQuadraticMean
 import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
 
 namespace OAI

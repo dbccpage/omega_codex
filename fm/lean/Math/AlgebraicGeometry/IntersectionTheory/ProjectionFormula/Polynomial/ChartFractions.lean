@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projection.ChartFractions
-import algebraic_geometry.intersection_theory.projection_formula.projective.LineParameter
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.ChartFractions
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.LineParameter
 
 /-! # Chart Fractions -/
 

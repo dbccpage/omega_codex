@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.IntegerSampling
-import geometry.heilbronn_triangle.HomogeneousGeometry
-import geometry.heilbronn_triangle.SharedGeometricAlteration
+import Geometry.HeilbronnTriangle.IntegerSampling
+import Geometry.HeilbronnTriangle.HomogeneousGeometry
+import Geometry.HeilbronnTriangle.SharedGeometricAlteration
 
 namespace OAI
 

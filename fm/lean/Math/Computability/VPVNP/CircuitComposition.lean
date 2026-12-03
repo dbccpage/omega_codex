@@ -1,4 +1,4 @@
-import computability.vpvnp.Circuits
+import Computability.VPVNP.Circuits
 
 /-! # Composition of exact arithmetic circuits
 

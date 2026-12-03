@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.Distance
-import combinatorics.planar_l1.Interpolation
+import Combinatorics.PlanarL1.Distance
+import Combinatorics.PlanarL1.Interpolation
 
 namespace OAI
 

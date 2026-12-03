@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSpliceDerivative
-import mathematical_physics.defocusing_nls.profile.RadialExteriorPropagator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpliceDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorPropagator
 import Mathlib.Topology.UniformSpace.UniformConvergence
 
 namespace OAI

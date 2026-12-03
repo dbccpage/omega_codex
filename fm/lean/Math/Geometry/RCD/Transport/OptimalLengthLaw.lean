@@ -1,4 +1,4 @@
-import geometry.rcd.transport.OptimalLengthObservable
+import Geometry.RCD.Transport.OptimalLengthObservable
 
 namespace OAI
 

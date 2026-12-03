@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionFinalLaw
-import combinatorics.balanced_ryser.selection.SelectionFirstAbort
+import Combinatorics.BalancedRyser.Selection.SelectionFinalLaw
+import Combinatorics.BalancedRyser.Selection.SelectionFirstAbort
 
 namespace OAI
 

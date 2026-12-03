@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealInhomogeneousPointwise
-import geometry.nodal_sets.elliptic.RealInhomogeneousWeakEquation
-import geometry.nodal_sets.elliptic.RealTransportQuadratic
+import Geometry.NodalSets.Elliptic.RealInhomogeneousPointwise
+import Geometry.NodalSets.Elliptic.RealInhomogeneousWeakEquation
+import Geometry.NodalSets.Elliptic.RealTransportQuadratic
 
 namespace OAI
 

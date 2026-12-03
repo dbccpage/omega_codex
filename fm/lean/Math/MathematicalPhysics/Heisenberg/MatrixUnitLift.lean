@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.TensorUnitSystem
+import MathematicalPhysics.Heisenberg.TensorUnitSystem
 
 namespace OAI
 

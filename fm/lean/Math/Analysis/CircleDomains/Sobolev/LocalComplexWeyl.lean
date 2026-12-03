@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.LocalComplexWitness
-import analysis.circle_domains.sobolev.LocalMollificationCongruence
-import analysis.circle_domains.sobolev.PhysicalCauchyRiemann
-import analysis.circle_domains.sobolev.UniformLocalMollification
+import Analysis.CircleDomains.Sobolev.LocalComplexWitness
+import Analysis.CircleDomains.Sobolev.LocalMollificationCongruence
+import Analysis.CircleDomains.Sobolev.PhysicalCauchyRiemann
+import Analysis.CircleDomains.Sobolev.UniformLocalMollification
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeResidueLift
-import number_theory.two_point.bounds.IndependentSampling
+import NumberTheory.TwoPoint.Bounds.PrimeResidueLift
+import NumberTheory.TwoPoint.Bounds.IndependentSampling
 
 namespace OAI
 

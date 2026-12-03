@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularLongDistinguishedInterval
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedRow
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedIntervals
-import number_theory.cubic_moment.estimates.LongDistinguishedInterval
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularLongDistinguishedInterval
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedRow
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedIntervals
+import NumberTheory.CubicMoment.Estimates.LongDistinguishedInterval
 
 namespace OAI
 

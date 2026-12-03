@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ProfileMatrixEntry
-import combinatorics.contingency_tables.sampling.ProfileTransitionCountSemantics
-import combinatorics.contingency_tables.sampling.ProfileBoxLaw
+import Combinatorics.ContingencyTables.Sampling.ProfileMatrixEntry
+import Combinatorics.ContingencyTables.Sampling.ProfileTransitionCountSemantics
+import Combinatorics.ContingencyTables.Sampling.ProfileBoxLaw
 
 namespace OAI
 

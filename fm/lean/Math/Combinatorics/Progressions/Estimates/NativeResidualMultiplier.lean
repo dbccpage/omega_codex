@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeCrossFactorization
-import combinatorics.progressions.lattices.NativeIntegerAffinePullbackHom
-import combinatorics.progressions.polynomial.NativeDegreeRankFamily
+import Combinatorics.Progressions.Estimates.NativeCrossFactorization
+import Combinatorics.Progressions.Lattices.NativeIntegerAffinePullbackHom
+import Combinatorics.Progressions.Polynomial.NativeDegreeRankFamily
 
 namespace OAI
 

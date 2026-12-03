@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.CountThreshold
+import Analysis.LipschitzHilbert.Estimates.CountThreshold
 
 namespace OAI
 

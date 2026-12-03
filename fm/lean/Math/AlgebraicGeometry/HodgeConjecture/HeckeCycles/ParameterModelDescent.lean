@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ParameterPointTo
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.SubgroupModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ParameterPointTo
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.SubgroupModel
 
 /-! # Parameter Model Descent -/
 

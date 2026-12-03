@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkResidueIntegral
-import number_theory.ostmann.arithmetic.MovingBulkPageBound
-import number_theory.ostmann.arithmetic.MovingSeparatedAverageNorm
+import NumberTheory.Ostmann.Arithmetic.BulkResidueIntegral
+import NumberTheory.Ostmann.Arithmetic.MovingBulkPageBound
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedAverageNorm
 
 namespace OAI
 

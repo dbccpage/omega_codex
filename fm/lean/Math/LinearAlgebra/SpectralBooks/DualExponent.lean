@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.ArithmeticExponent
-import linear_algebra.spectral_books.Elongated
+import LinearAlgebra.SpectralBooks.ArithmeticExponent
+import LinearAlgebra.SpectralBooks.Elongated
 
 /-! # The dual exponent of formal arithmetic matrix multiplication -/
 

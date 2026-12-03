@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.FiniteGaussianPlanted
-import probability.free_ising.stochastic.FiniteBrownianPosterior
+import Probability.FreeIsing.Gaussian.FiniteGaussianPlanted
+import Probability.FreeIsing.Stochastic.FiniteBrownianPosterior
 
 namespace OAI
 

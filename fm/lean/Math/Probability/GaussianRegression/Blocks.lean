@@ -1,5 +1,5 @@
-import probability.gaussian_regression.Projection
-import probability.gaussian_regression.Support
+import Probability.GaussianRegression.Projection
+import Probability.GaussianRegression.Support
 
 namespace OAI
 

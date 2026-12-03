@@ -1,5 +1,5 @@
-import probability.diluted_spin.FiniteAnalytic
-import probability.diluted_spin.TreeMarkLaw
+import Probability.DilutedSpin.FiniteAnalytic
+import Probability.DilutedSpin.TreeMarkLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.closed.PushforwardExact
-import algebraic_geometry.comparison.betti.ExactDerivedAdjunction
-import algebraic_geometry.comparison.betti.derived.ConstantPullback
+import AlgebraicGeometry.Comparison.Betti.Closed.PushforwardExact
+import AlgebraicGeometry.Comparison.Betti.ExactDerivedAdjunction
+import AlgebraicGeometry.Comparison.Betti.Derived.ConstantPullback
 
 /-! # Derived Image -/
 

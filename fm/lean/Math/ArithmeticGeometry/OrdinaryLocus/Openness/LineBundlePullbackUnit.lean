@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ModulePullbackOpen
-import arithmetic_geometry.ordinary_locus.openness.UniversalGlobalSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModulePullbackOpen
+import ArithmeticGeometry.OrdinaryLocus.Openness.UniversalGlobalSections
 
 /-! # Line Bundle Pullback Unit -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakCoefficients
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFluxSmoothness
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeakRobinC1
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakCoefficients
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFluxSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeakRobinC1
 
 namespace OAI
 

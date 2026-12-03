@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ExactTraceFamily
-import analysis.circle_domains.modulus.NormalizedUniformization
+import Analysis.CircleDomains.Rigidity.ExactTraceFamily
+import Analysis.CircleDomains.Modulus.NormalizedUniformization
 
 namespace OAI
 

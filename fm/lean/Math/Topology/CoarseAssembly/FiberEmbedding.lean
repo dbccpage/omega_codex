@@ -1,6 +1,6 @@
-import topology.coarse_assembly.HilbertSum
-import topology.coarse_assembly.FiberConstants
-import topology.coarse_assembly.Conjugation
+import Topology.CoarseAssembly.HilbertSum
+import Topology.CoarseAssembly.FiberConstants
+import Topology.CoarseAssembly.Conjugation
 
 namespace OAI
 

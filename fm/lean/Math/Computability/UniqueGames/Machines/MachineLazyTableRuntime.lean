@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineCanonicalOutputLemmas
-import computability.unique_games.machines.MachineLazyTable
-import computability.unique_games.pcp.PreprocessingTablesLemmas
+import Computability.UniqueGames.Machines.MachineCanonicalOutputLemmas
+import Computability.UniqueGames.Machines.MachineLazyTable
+import Computability.UniqueGames.PCP.PreprocessingTablesLemmas
 
 namespace OAI
 

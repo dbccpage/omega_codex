@@ -1,12 +1,12 @@
-import hierarchy.DescentDatedSeedLayout
-import hierarchy.DescentCapacityCalendar
-import hierarchy.DescentPrivateDonorUniform
-import hierarchy.DescentSIMDLookup
-import hierarchy.DescentWalshPrecisionNumbers
-import hierarchy.DescentResetDigits
-import hierarchy.DescentPackedWalshLanes
-import hierarchy.DescentOperandWidth
-import hierarchy.DescentGrainCalendar
+import Hierarchy.DescentDatedSeedLayout
+import Hierarchy.DescentCapacityCalendar
+import Hierarchy.DescentPrivateDonorUniform
+import Hierarchy.DescentSIMDLookup
+import Hierarchy.DescentWalshPrecisionNumbers
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentPackedWalshLanes
+import Hierarchy.DescentOperandWidth
+import Hierarchy.DescentGrainCalendar
 
 namespace OAI
 /-! # First physical pitches from the actual chooser and operand resolver -/

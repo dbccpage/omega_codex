@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationBudgetTotal
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetTotal
 
 /-! # Common width budgets for the physical phases of a CRT batch
 

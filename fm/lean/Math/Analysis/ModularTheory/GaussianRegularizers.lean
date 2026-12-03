@@ -1,4 +1,4 @@
-import analysis.modular_theory.TranslationWeight
+import Analysis.ModularTheory.TranslationWeight
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 
 namespace OAI

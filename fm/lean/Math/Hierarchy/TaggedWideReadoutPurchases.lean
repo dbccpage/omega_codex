@@ -1,4 +1,4 @@
-import hierarchy.TaggedWidePurchasedCuts
+import Hierarchy.TaggedWidePurchasedCuts
 
 namespace OAI
 /-! # The charged shorter banks selected before filling their physical input pins -/

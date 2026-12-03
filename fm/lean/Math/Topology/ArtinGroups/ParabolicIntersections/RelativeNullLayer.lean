@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.BoundaryWitness
-import topology.artin_groups.parabolic_intersections.NullBoundary
-import topology.artin_groups.harmonic.CosetOrbitCap
+import Topology.ArtinGroups.ParabolicIntersections.BoundaryWitness
+import Topology.ArtinGroups.ParabolicIntersections.NullBoundary
+import Topology.ArtinGroups.Harmonic.CosetOrbitCap
 
 namespace OAI
 

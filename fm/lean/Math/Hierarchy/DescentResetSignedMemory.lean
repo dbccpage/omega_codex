@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRankCalendar
-import hierarchy.DescentResetRankedReceipt
-import hierarchy.DescentPhysicalResetRankProgram
+import Hierarchy.DescentResetRankCalendar
+import Hierarchy.DescentResetRankedReceipt
+import Hierarchy.DescentPhysicalResetRankProgram
 
 namespace OAI
 /-! # One actual dated issuer from the original mixed cable keys through every signed slot -/

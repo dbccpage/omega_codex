@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.acyclic.LinearHomDerived
+import AlgebraicGeometry.Comparison.Betti.Acyclic.LinearHomDerived
 
 /-! # Linear Acyclic Naturality -/
 

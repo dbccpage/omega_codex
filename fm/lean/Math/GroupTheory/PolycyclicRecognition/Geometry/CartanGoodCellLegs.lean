@@ -1,9 +1,9 @@
-import group_theory.polycyclic_recognition.analysis.WordChartPivot
-import group_theory.polycyclic_recognition.geometry.CartanFactorCharts
-import group_theory.polycyclic_recognition.geometry.SequenceCellFlowLegs
-import group_theory.polycyclic_recognition.geometry.ExponentialGoodCells
-import group_theory.polycyclic_recognition.geometry.CartanBoxExponents
-import group_theory.polycyclic_recognition.analysis.CoordinateChartSampling
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartPivot
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorCharts
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceCellFlowLegs
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialGoodCells
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxExponents
+import GroupTheory.PolycyclicRecognition.Analysis.CoordinateChartSampling
 
 namespace OAI
 

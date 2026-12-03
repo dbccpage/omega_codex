@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.entropy.ParameterMapWeight
+import Probability.SKGap.Entropy.ParameterMapWeight
 
 namespace OAI
 

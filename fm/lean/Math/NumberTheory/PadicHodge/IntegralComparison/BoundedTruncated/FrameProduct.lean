@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated.FrameProduct
-import number_theory.padic_hodge.integral_comparison.truncated.FrameAlgebras
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Diagram
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.FrameAlgebras
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Diagram
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.BinaryProducts
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.ComplexCoordinateComparison
+import AlgebraicGeometry.CycleClass.Geometric.ComplexCoordinateComparison
 import Mathlib.Geometry.Manifold.HasGroupoid
 
 /-! # Complex Open Orientation -/

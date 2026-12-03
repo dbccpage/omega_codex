@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.DescentSwitch
+import AlgebraicGeometry.Picard.PoincareBundle.DescentSwitch
 
 /-! # Cocycle Switch Next -/
 

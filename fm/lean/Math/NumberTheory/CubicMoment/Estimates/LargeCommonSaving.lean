@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeCommonNonzero
-import number_theory.cubic_moment.estimates.CommonNonzeroPower
+import NumberTheory.CubicMoment.Estimates.LargeCommonNonzero
+import NumberTheory.CubicMoment.Estimates.CommonNonzeroPower
 
 namespace OAI
 

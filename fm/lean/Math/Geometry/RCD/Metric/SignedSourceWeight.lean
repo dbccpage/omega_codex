@@ -1,4 +1,4 @@
-import geometry.rcd.metric.SignedSourceDensity
+import Geometry.RCD.Metric.SignedSourceDensity
 import Mathlib.Topology.ContinuousMap.CompactlySupported
 
 namespace OAI

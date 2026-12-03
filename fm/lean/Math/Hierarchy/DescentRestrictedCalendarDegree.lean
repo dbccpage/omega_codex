@@ -1,4 +1,4 @@
-import hierarchy.DescentNextCoordinates
+import Hierarchy.DescentNextCoordinates
 
 namespace OAI
 /-! # The degree of the ten-hop calendar directory

@@ -1,7 +1,7 @@
-import computability.degree_rigidity.cohen_forcing.CohenLiteralAbsorption
-import computability.degree_rigidity.set_models.InternalOrderIsoTransport
-import computability.degree_rigidity.set_models.InternalSingletonColumn
-import computability.degree_rigidity.cohen_forcing.CohenFactorIteration
+import Computability.DegreeRigidity.CohenForcing.CohenLiteralAbsorption
+import Computability.DegreeRigidity.SetModels.InternalOrderIsoTransport
+import Computability.DegreeRigidity.SetModels.InternalSingletonColumn
+import Computability.DegreeRigidity.CohenForcing.CohenFactorIteration
 
 namespace OAI
 

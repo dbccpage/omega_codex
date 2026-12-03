@@ -1,4 +1,4 @@
-import probability.entangled_games.Resolvent
+import Probability.EntangledGames.Resolvent
 
 namespace OAI
 

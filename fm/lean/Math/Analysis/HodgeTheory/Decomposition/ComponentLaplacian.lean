@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ComponentRotationCharts
-import analysis.hodge_theory.decomposition.ProjectiveLocal
-import analysis.hodge_theory.decomposition.ChartCoefficientFaithful
+import Analysis.HodgeTheory.Decomposition.ComponentRotationCharts
+import Analysis.HodgeTheory.Decomposition.ProjectiveLocal
+import Analysis.HodgeTheory.Decomposition.ChartCoefficientFaithful
 
 /-! # Component Laplacian -/
 

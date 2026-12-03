@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorChoiceGridStage
-import computability.vpvnp.CompressorPayloadCall
+import Computability.VPVNP.CompressorChoiceGridStage
+import Computability.VPVNP.CompressorPayloadCall
 
 /-!
 # Constructing a motif term descriptor in external memory

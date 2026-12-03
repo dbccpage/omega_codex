@@ -6,7 +6,7 @@ import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Fin
 import Mathlib.Data.Prod.Lex
 import Mathlib.Order.Interval.Finset.Fin
-import algebraic_geometry.plane_curves.ExponentSets
+import AlgebraicGeometry.PlaneCurves.ExponentSets
 
 namespace OAI
 

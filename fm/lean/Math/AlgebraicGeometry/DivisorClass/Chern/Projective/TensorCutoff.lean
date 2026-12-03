@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.TensorFluxContraction
-import algebraic_geometry.divisor_class.chern.projective.GlobalPairCoordinates
-import algebraic_geometry.divisor_class.chern.projective.GluedDivergence
+import AlgebraicGeometry.DivisorClass.Chern.TensorFluxContraction
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GlobalPairCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GluedDivergence
 
 /-! # Tensor Cutoff -/
 

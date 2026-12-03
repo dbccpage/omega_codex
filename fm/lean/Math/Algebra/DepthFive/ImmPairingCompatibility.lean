@@ -1,5 +1,5 @@
-import algebra.depth_five.ImmPathCompatibility
-import algebra.depth_five.SecondMomentPairing
+import Algebra.DepthFive.ImmPathCompatibility
+import Algebra.DepthFive.SecondMomentPairing
 
 namespace OAI
 

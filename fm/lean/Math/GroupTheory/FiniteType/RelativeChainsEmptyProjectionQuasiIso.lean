@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.ChainShortExact
+import GroupTheory.FiniteType.ChainShortExact
 
 namespace OAI
 

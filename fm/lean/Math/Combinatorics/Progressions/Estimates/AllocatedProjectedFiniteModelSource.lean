@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedRecenteredL1Source
-import combinatorics.progressions.estimates.AllocatedRowsAmbientProjectedFamilyMultiple
-import combinatorics.progressions.sampling.AllocatedFiniteModelSquareSampling
+import Combinatorics.Progressions.Estimates.AllocatedRecenteredL1Source
+import Combinatorics.Progressions.Estimates.AllocatedRowsAmbientProjectedFamilyMultiple
+import Combinatorics.Progressions.Sampling.AllocatedFiniteModelSquareSampling
 
 namespace OAI
 

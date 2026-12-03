@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.optimization.FaceStencil
-import analysis.matrix_signing.realization.ScheduleRealization
-import analysis.matrix_signing.realization.FaceArrayRealization
-import analysis.matrix_signing.realization.PotentialRealization
+import Analysis.MatrixSigning.Optimization.FaceStencil
+import Analysis.MatrixSigning.Realization.ScheduleRealization
+import Analysis.MatrixSigning.Realization.FaceArrayRealization
+import Analysis.MatrixSigning.Realization.PotentialRealization
 
 namespace OAI
 

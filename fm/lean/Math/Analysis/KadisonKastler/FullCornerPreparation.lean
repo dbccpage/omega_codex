@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FullCornerEmbedding
+import Analysis.KadisonKastler.FullCornerEmbedding
 
 namespace OAI
 

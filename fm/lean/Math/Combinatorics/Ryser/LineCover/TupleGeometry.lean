@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.Definitions
-import combinatorics.ryser.geometry.AffineJoins
+import Combinatorics.Ryser.LineCover.Definitions
+import Combinatorics.Ryser.Geometry.AffineJoins
 
 namespace OAI
 

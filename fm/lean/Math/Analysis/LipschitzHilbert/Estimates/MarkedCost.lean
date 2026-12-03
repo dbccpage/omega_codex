@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.MarkedShells
-import analysis.lipschitz_hilbert.trees.UnaryEnergy
+import Analysis.LipschitzHilbert.Estimates.MarkedShells
+import Analysis.LipschitzHilbert.Trees.UnaryEnergy
 
 namespace OAI
 

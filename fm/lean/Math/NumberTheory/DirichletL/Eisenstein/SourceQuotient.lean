@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.SourceProjection
+import NumberTheory.DirichletL.Eisenstein.SourceProjection
 
 namespace OAI
 

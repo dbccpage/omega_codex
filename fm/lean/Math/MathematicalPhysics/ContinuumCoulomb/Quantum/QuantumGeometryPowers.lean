@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistorySizeBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistorySizeBounds
 
 namespace OAI
 

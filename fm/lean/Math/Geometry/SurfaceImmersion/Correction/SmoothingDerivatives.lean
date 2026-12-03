@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothingNormBounds
+import Geometry.SurfaceImmersion.Correction.SmoothingNormBounds
 
 namespace OAI
 

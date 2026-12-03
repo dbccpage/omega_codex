@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryBimodule
+import Algebra.Finitistic.Ordinary.OrdinaryBimodule
 import Mathlib.Algebra.Module.Projective
 import Mathlib.LinearAlgebra.DFinsupp
 

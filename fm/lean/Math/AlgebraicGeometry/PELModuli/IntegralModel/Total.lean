@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ComponentBetti
-import algebraic_geometry.pel_moduli.integral_model.AlbaneseCohomology
+import AlgebraicGeometry.PELModuli.IntegralModel.ComponentBetti
+import AlgebraicGeometry.PELModuli.IntegralModel.AlbaneseCohomology
 
 /-! # Total -/
 

@@ -1,5 +1,5 @@
-import analysis.planar_endpoint.Extension
-import analysis.planar_endpoint.Fourier
+import Analysis.PlanarEndpoint.Extension
+import Analysis.PlanarEndpoint.Fourier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationSelectorLookupClock
+import Computability.VPVNP.PairSimulationSelectorLookupClock
 
 /-!
 # Native scan of the anchor's selector sequence

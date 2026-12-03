@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ScalarLocalLp
-import analysis.circle_domains.sobolev.ComplexSobolevTransport
+import Analysis.CircleDomains.Sobolev.ScalarLocalLp
+import Analysis.CircleDomains.Sobolev.ComplexSobolevTransport
 
 namespace OAI
 

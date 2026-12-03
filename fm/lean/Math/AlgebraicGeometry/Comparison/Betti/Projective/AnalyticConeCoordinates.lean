@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.FrameDomainTransport
-import algebraic_geometry.comparison.betti.projective_twist.Cone
-import algebraic_geometry.comparison.betti.projective_twist.AcyclicCover
+import AlgebraicGeometry.Comparison.Betti.Projective.FrameDomainTransport
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.Cone
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.AcyclicCover
 
 /-! # Analytic Cone Coordinates -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.SuccessfulAverage
-import probability.ballisticity.coupling.QuenchedMoments
+import Probability.Ballisticity.Estimates.SuccessfulAverage
+import Probability.Ballisticity.Coupling.QuenchedMoments
 
 namespace OAI
 

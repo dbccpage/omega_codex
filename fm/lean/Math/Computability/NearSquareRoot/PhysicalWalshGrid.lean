@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshChecked
-import computability.near_square_root.KernelPassMixPhysical
-import computability.near_square_root.KernelScaleBank
+import Computability.NearSquareRoot.PhysicalWalshChecked
+import Computability.NearSquareRoot.KernelPassMixPhysical
+import Computability.NearSquareRoot.KernelScaleBank
 
 /-! # Rounded grid primitives on a shared row-bank header
 

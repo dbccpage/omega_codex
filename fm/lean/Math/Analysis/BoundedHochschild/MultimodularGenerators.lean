@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CountableMatrixSpan
-import analysis.bounded_hochschild.NormalMultimodularClosure
+import Analysis.BoundedHochschild.CountableMatrixSpan
+import Analysis.BoundedHochschild.NormalMultimodularClosure
 
 namespace OAI
 

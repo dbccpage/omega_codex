@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPaidColumns
-import computability.vpvnp.ClassSeparation
+import Computability.BorderVNP.DiagonalPaidColumns
+import Computability.VPVNP.ClassSeparation
 
 namespace OAI.Computability.VPVNP.Standalone
 

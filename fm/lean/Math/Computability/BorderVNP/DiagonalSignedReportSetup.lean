@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedReportEntry
-import computability.border_vnp.RoutingISASignedReaderArena
+import Computability.BorderVNP.DiagonalSignedReportEntry
+import Computability.BorderVNP.RoutingISASignedReaderArena
 
 /-! # The real signed report setup on each returning owned control path -/
 

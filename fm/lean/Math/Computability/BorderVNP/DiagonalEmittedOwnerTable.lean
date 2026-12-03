@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeArgumentRoster
-import computability.border_vnp.DiagonalSparseReportOrdinals
-import computability.border_vnp.DiagonalProducedRoster
-import computability.border_vnp.DiagonalNativeJoinedRows
+import Computability.BorderVNP.DiagonalNativeArgumentRoster
+import Computability.BorderVNP.DiagonalSparseReportOrdinals
+import Computability.BorderVNP.DiagonalProducedRoster
+import Computability.BorderVNP.DiagonalNativeJoinedRows
 
 /-! # The real call owner table after the emitted sparse and typed arguments -/
 

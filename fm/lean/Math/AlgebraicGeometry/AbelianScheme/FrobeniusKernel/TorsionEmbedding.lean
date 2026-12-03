@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionFunctoriality
 
 /-! # Torsion Embedding -/
 

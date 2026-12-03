@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingEnergyComponents
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingEnergyComponents
 
 namespace OAI
 

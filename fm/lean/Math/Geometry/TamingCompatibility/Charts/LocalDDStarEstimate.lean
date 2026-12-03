@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.GeometricScaledJet
+import Geometry.TamingCompatibility.DifferentialForms.GeometricScaledJet
 
 namespace OAI
 

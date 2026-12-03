@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarError
+import Geometry.HyperbolicGroups.StarError
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedPriorFeedReads
-import hierarchy.ProtocolRAMDateSpillBilled
-import hierarchy.TaggedWireWideGoodsChange
-import hierarchy.ProtocolRAMCatalogueCoreMount
+import Hierarchy.ProbeFixedPriorFeedReads
+import Hierarchy.ProtocolRAMDateSpillBilled
+import Hierarchy.TaggedWireWideGoodsChange
+import Hierarchy.ProtocolRAMCatalogueCoreMount
 
 namespace OAI
 /-! # The entire native paid list of a feed is its ordinary clipping traffic -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.LocalHomology
-import algebraic_geometry.cycle_class.geometric.CokernelHomotopyDescent
-import algebraic_topology.cohomology.singular.HomotopyNaturality
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.CokernelHomotopyDescent
+import AlgebraicTopology.Cohomology.Singular.HomotopyNaturality
 import Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance
 
 /-! # Relative Homotopy -/

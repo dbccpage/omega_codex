@@ -1,4 +1,4 @@
-import analysis.nodal_length.Excursions
+import Analysis.NodalLength.Excursions
 
 namespace OAI
 

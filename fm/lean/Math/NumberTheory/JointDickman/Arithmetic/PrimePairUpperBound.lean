@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimePairSieveScale
+import NumberTheory.JointDickman.Arithmetic.PrimePairSieveScale
 
 namespace OAI
 

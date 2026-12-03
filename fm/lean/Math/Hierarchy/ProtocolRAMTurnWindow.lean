@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPackedBias
-import hierarchy.ProtocolRAMTurnDirectory
+import Hierarchy.ProtocolRAMPackedBias
+import Hierarchy.ProtocolRAMTurnDirectory
 
 namespace OAI
 /-! # Space for one chronological route report

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.GridPlacementSum
-import linear_algebra.spectral_books.GridPlacementWidth
-import linear_algebra.spectral_books.GridCornerPrice
+import LinearAlgebra.SpectralBooks.GridPlacementSum
+import LinearAlgebra.SpectralBooks.GridPlacementWidth
+import LinearAlgebra.SpectralBooks.GridCornerPrice
 
 /-! # The diagonal prices in the finite doubled-grid construction
 

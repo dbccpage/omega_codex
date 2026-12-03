@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.SingleFrequencyModulus
-import number_theory.ostmann.arithmetic.ArithmeticResidueSplit
-import number_theory.ostmann.arithmetic.SingleHistorySupport
+import NumberTheory.Ostmann.Arithmetic.SingleFrequencyModulus
+import NumberTheory.Ostmann.Arithmetic.ArithmeticResidueSplit
+import NumberTheory.Ostmann.Arithmetic.SingleHistorySupport
 
 namespace OAI
 

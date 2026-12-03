@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.RefinedGlobalSquare
+import NumberTheory.PadicHodge.GeometricComparison.RefinedGlobalSquare
 
 /-! # Refined Inferred -/
 

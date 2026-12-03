@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.FamilyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.SchemeTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.FamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.SchemeTransport
 
 /-! # Family Transport -/
 

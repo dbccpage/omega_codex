@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Hausdorff
+import MeasureTheory.Kakeya.Hausdorff
 import Mathlib.Topology.MetricSpace.CoveringNumbers
 
 /-! Lower and upper Minkowski dimensions, using the standard critical

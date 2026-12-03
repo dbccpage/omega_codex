@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ScaledLatticeCovolume
-import combinatorics.progressions.linear.EuclideanDerivativeProjection
+import Combinatorics.Progressions.Lattices.ScaledLatticeCovolume
+import Combinatorics.Progressions.Linear.EuclideanDerivativeProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ActualFixedSpatialSlicedForecastSourceLaw
+import Combinatorics.Progressions.Sampling.ActualFixedSpatialSlicedForecastSourceLaw
 
 namespace OAI
 

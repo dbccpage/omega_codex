@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapRowFields
-import computability.vpvnp.PairSimulationMapOffsets
+import Computability.VPVNP.PairSimulationMapRowFields
+import Computability.VPVNP.PairSimulationMapOffsets
 
 /-!
 # One decoded copy of a grouped motif in private RAM

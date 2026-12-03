@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.AscendingQuotientColimit
+import GroupTheory.PolycyclicRecognition.Algebra.AscendingQuotientColimit
 import Mathlib.RepresentationTheory.Coinvariants
 
 namespace OAI

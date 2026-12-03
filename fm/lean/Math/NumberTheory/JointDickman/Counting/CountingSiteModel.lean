@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingCandidateComparison
-import number_theory.joint_dickman.counting.LagSquareSum
-import number_theory.joint_dickman.probability.SingularSeriesMoments
+import NumberTheory.JointDickman.Counting.CountingCandidateComparison
+import NumberTheory.JointDickman.Counting.LagSquareSum
+import NumberTheory.JointDickman.Probability.SingularSeriesMoments
 
 namespace OAI
 

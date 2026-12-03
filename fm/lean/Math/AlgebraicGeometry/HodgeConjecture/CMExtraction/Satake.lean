@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.Iwasawa
-import algebraic_geometry.hodge_conjecture.cm_extraction.RadialSatake
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Iwasawa
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RadialSatake
 
 /-! # Satake -/
 

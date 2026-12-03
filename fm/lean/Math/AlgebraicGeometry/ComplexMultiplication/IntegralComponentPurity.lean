@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeNaturality
-import algebraic_geometry.betti.ProjectivePresentationCohomology
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeNaturality
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Integral Component Purity -/

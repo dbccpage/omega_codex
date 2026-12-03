@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.FiniteSmootherWeighted
+import Geometry.SurfaceImmersion.Correction.FiniteSmootherWeighted
 
 namespace OAI
 

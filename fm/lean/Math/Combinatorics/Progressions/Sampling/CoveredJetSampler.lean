@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CoveredJetReference
-import combinatorics.progressions.estimates.CoveredMixedArrayImage
-import combinatorics.progressions.probability.CoefficientDeckDensityLawCongruence
+import Combinatorics.Progressions.Estimates.CoveredJetReference
+import Combinatorics.Progressions.Estimates.CoveredMixedArrayImage
+import Combinatorics.Progressions.Probability.CoefficientDeckDensityLawCongruence
 
 namespace OAI
 

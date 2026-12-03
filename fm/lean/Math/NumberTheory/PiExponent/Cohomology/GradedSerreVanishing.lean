@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.GradedCechBound
-import number_theory.pi_exponent.polynomials.GradedSerreStep
+import NumberTheory.PiExponent.Cohomology.GradedCechBound
+import NumberTheory.PiExponent.Polynomials.GradedSerreStep
 
 namespace OAI
 

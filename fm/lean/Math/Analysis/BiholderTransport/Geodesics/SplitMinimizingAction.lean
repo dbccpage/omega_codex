@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.MinimizingSubinterval
-import analysis.biholder_transport.cost_geometry.DividedAction
+import Analysis.BiholderTransport.Geodesics.MinimizingSubinterval
+import Analysis.BiholderTransport.CostGeometry.DividedAction
 
 namespace OAI
 

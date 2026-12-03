@@ -1,7 +1,7 @@
-import algebraic_geometry.foundations.scheme.TranscendenceDegreeTransfer
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
-import algebraic_geometry.foundations.scheme.FunctionFieldScalar
-import algebraic_geometry.betti.AffineDimension
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDegreeTransfer
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
+import AlgebraicGeometry.Foundations.Scheme.FunctionFieldScalar
+import AlgebraicGeometry.Betti.AffineDimension
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Closed Immersion Dimension -/

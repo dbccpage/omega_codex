@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.weak_hessian.transport.LocalizedPlanLaw
-import geometry.weak_hessian.heat_flow.WeightedHeatConcentration
-import geometry.weak_hessian.geodesics.MidpointDualTests
-import geometry.weak_hessian.entropy.EntropyDrop
-import geometry.weak_hessian.local_bounds.WeightedInitialLaw
-import geometry.weak_hessian.local_bounds.LocalizedScaling
+import Geometry.WeakHessian.Transport.LocalizedPlanLaw
+import Geometry.WeakHessian.HeatFlow.WeightedHeatConcentration
+import Geometry.WeakHessian.Geodesics.MidpointDualTests
+import Geometry.WeakHessian.Entropy.EntropyDrop
+import Geometry.WeakHessian.LocalBounds.WeightedInitialLaw
+import Geometry.WeakHessian.LocalBounds.LocalizedScaling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.local.SiegelGaussian
-import algebraic_geometry.complex_multiplication.CMSiegelMatrix
+import RepresentationTheory.Weil.Local.SiegelGaussian
+import AlgebraicGeometry.ComplexMultiplication.CMSiegelMatrix
 
 /-! # Positive Siegel Frame -/
 

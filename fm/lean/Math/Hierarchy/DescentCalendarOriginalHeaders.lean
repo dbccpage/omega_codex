@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarOriginalStems
-import hierarchy.DescentReachedCalendarTrunk
+import Hierarchy.DescentCalendarOriginalStems
+import Hierarchy.DescentReachedCalendarTrunk
 
 namespace OAI
 /-! # Original signed-stem and trunk headers on the same attained calendar memory -/

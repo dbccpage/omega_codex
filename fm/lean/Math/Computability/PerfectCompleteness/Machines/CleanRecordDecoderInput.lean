@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.CleanLeftDecoderLemmas
-import computability.perfect_completeness.repetition.CleanPhysicalReplay
-import computability.perfect_completeness.repetition.CleanRecordObservation
+import Computability.PerfectCompleteness.Decoding.CleanLeftDecoderLemmas
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalReplay
+import Computability.PerfectCompleteness.Repetition.CleanRecordObservation
 
 namespace OAI
 

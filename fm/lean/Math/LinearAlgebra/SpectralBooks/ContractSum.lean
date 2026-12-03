@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ContractionPrice
+import LinearAlgebra.SpectralBooks.ContractionPrice
 
 /-! # Contraction of a block direct sum -/
 

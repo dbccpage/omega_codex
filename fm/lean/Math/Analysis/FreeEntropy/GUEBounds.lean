@@ -1,4 +1,4 @@
-import analysis.free_entropy.GUEMoments
+import Analysis.FreeEntropy.GUEMoments
 
 namespace OAI
 

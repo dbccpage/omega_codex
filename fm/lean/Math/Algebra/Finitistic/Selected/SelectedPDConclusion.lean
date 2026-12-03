@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedPDUpperConsumer
-import algebra.finitistic.bar.CountTorBounds
-import algebra.finitistic.selected.SelectedCountExtinction
+import Algebra.Finitistic.Selected.SelectedPDUpperConsumer
+import Algebra.Finitistic.Bar.CountTorBounds
+import Algebra.Finitistic.Selected.SelectedCountExtinction
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductCocycle
-import analysis.irrational_rotation.model.ProductPairIdentity
+import Analysis.IrrationalRotation.Product.ProductCocycle
+import Analysis.IrrationalRotation.Model.ProductPairIdentity
 
 namespace OAI
 

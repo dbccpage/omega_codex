@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ActualDirectBuffer
-import measure_theory.falconer.recursion.ActualPolicyPayments
-import measure_theory.falconer.recursion.InheritedPolicyState
+import MeasureTheory.Falconer.Estimates.ActualDirectBuffer
+import MeasureTheory.Falconer.Recursion.ActualPolicyPayments
+import MeasureTheory.Falconer.Recursion.InheritedPolicyState
 
 namespace OAI
 

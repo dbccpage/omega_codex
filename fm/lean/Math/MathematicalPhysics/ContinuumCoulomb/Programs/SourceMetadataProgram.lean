@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.SourceNormalizationProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.SourceNormalizationProgram
 
 namespace OAI
 

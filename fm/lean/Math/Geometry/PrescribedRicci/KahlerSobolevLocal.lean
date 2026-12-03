@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.AnalyticSupport
-import geometry.prescribed_ricci.KahlerChartGradient
-import geometry.prescribed_ricci.KahlerChartLp
+import Geometry.PrescribedPotential.AnalyticSupport
+import Geometry.PrescribedRicci.KahlerChartGradient
+import Geometry.PrescribedRicci.KahlerChartLp
 
 namespace OAI
 

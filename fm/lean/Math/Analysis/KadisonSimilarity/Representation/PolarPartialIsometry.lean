@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.SpectralStepDischarge
+import Analysis.KadisonSimilarity.Representation.SpectralStepDischarge
 import Mathlib.Analysis.Normed.Operator.Extend
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 

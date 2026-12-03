@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.Picard
-import algebraic_geometry.formal_geometry.completion.StructureSheafBaseChange
-import algebraic_geometry.formal_geometry.completion.PullbackCompositionMap
+import AlgebraicGeometry.Quotients.FiniteDescent.Picard
+import AlgebraicGeometry.FormalGeometry.Completion.StructureSheafBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.PullbackCompositionMap
 
 /-! # Flat Picard Descent -/
 

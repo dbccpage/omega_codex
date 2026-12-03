@@ -1,4 +1,4 @@
-import probability.continuum_transition.BoundarySum
+import Probability.ContinuumTransition.BoundarySum
 
 namespace OAI
 

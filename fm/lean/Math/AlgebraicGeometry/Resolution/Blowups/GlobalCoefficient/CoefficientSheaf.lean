@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.affine.KernelSums
-import algebraic_geometry.resolution.blowups.global.DifferentialPermissibility
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductPullback
-import algebraic_geometry.resolution.blowups.WeightedCoefficientIdeal
-import algebraic_geometry.resolution.blowups.smooth.DifferentialSheafRestriction
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelSums
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialPermissibility
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductPullback
+import AlgebraicGeometry.Resolution.Blowups.WeightedCoefficientIdeal
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialSheafRestriction
 
 /-! # Coefficient Sheaf -/
 

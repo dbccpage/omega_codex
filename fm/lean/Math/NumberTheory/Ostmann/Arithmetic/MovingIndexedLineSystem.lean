@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRepresentativeLineSystem
-import number_theory.ostmann.arithmetic.MovingSampleSizes
+import NumberTheory.Ostmann.Arithmetic.MovingRepresentativeLineSystem
+import NumberTheory.Ostmann.Arithmetic.MovingSampleSizes
 
 namespace OAI
 

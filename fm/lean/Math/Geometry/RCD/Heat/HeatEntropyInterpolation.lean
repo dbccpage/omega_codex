@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.HeatRegularizedEntropy
-import geometry.rcd.heat.BoundedHeatOrder
+import Geometry.RCD.Coordinates.HeatRegularizedEntropy
+import Geometry.RCD.Heat.BoundedHeatOrder
 
 namespace OAI
 

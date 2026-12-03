@@ -1,4 +1,4 @@
-import hierarchy.ProbeInstalledReplayStock
+import Hierarchy.ProbeInstalledReplayStock
 
 namespace OAI
 /-! # Physical price operands at the original frozen purchase and the later native test -/

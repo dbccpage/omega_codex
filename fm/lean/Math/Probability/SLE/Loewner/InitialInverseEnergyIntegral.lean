@@ -1,4 +1,4 @@
-import probability.sle.loewner.InitialInverseEnergyBound
+import Probability.SLE.Loewner.InitialInverseEnergyBound
 
 namespace OAI
 

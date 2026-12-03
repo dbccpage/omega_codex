@@ -1,4 +1,4 @@
-import probability.lattice_passage.PathCounting
+import Probability.LatticePassage.PathCounting
 
 namespace OAI
 

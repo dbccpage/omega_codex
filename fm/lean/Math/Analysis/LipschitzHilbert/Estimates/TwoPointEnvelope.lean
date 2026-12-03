@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PositiveLineKernel
-import analysis.lipschitz_hilbert.estimates.TileLatticeEnvelope
+import Analysis.LipschitzHilbert.Fourier.PositiveLineKernel
+import Analysis.LipschitzHilbert.Estimates.TileLatticeEnvelope
 
 namespace OAI
 

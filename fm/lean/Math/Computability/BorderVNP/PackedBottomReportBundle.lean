@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomSelectedReports
-import computability.border_vnp.PackedBottomBundleHeader
-import computability.border_vnp.DiagonalTallyReportModel
+import Computability.BorderVNP.PackedBottomSelectedReports
+import Computability.BorderVNP.PackedBottomBundleHeader
+import Computability.BorderVNP.DiagonalTallyReportModel
 
 /-! # The scanner's actual immutable payload and weighted-copy choices
 

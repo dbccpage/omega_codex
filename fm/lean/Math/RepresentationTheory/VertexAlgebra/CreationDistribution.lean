@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.CreationBoundaryUniqueness
-import representation_theory.vertex_algebra.Foundations
+import RepresentationTheory.VertexAlgebra.CreationBoundaryUniqueness
+import RepresentationTheory.VertexAlgebra.Foundations
 
 namespace OAI
 

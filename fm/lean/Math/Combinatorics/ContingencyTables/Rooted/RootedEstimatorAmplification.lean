@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedEstimatorWords
-import combinatorics.contingency_tables.counting.CompanionEstimatorAmplification
-import combinatorics.contingency_tables.transport.FiniteMedianConfidence
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorWords
+import Combinatorics.ContingencyTables.Counting.CompanionEstimatorAmplification
+import Combinatorics.ContingencyTables.Transport.FiniteMedianConfidence
 
 namespace OAI
 

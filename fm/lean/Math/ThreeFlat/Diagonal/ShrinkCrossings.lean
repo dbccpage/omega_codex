@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkActualSlots
-import three_flat.diagonal.ShrinkOwnerKernel
-import three_flat.diagonal.GroupedRewrite
+import ThreeFlat.Diagonal.ShrinkActualSlots
+import ThreeFlat.Diagonal.ShrinkOwnerKernel
+import ThreeFlat.Diagonal.GroupedRewrite
 
 namespace OAI
 /-! # Correspondence of the grouped crossing graph with retained supply types -/

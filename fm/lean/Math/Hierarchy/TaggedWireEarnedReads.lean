@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireEarnedReadCore
-import hierarchy.TaggedWireEarnedGoods
-import hierarchy.TaggedWireEarnedStock
-import hierarchy.TaggedWireEarnedPlacement
+import Hierarchy.TaggedWireEarnedReadCore
+import Hierarchy.TaggedWireEarnedGoods
+import Hierarchy.TaggedWireEarnedStock
+import Hierarchy.TaggedWireEarnedPlacement
 
 namespace OAI
 /-! # The generic earned read together with the two mounted strip realizations -/

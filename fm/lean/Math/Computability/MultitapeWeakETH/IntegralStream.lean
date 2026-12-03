@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.IntegralSums
-import computability.multitape_weak_eth.StreamExpansion
+import Computability.MultitapeWeakETH.IntegralSums
+import Computability.MultitapeWeakETH.StreamExpansion
 
 /-! # Exact streamed accumulation in the fixed ring of integers -/
 

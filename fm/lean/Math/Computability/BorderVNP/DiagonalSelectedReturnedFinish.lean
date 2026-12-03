@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCandidatePrefixFinish
-import computability.border_vnp.DiagonalCanonicalSameRows
-import computability.border_vnp.DiagonalFrozenReportReaders
+import Computability.BorderVNP.DiagonalCandidatePrefixFinish
+import Computability.BorderVNP.DiagonalCanonicalSameRows
+import Computability.BorderVNP.DiagonalFrozenReportReaders
 
 /-! # The canonical positive finish on a selected original signed assignment -/
 

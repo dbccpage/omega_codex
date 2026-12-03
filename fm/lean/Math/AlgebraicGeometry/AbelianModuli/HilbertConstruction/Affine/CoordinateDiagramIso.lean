@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoordinateFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSchemeDiagrams
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoordinateFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSchemeDiagrams
 
 /-! # Coordinate Diagram Iso -/
 

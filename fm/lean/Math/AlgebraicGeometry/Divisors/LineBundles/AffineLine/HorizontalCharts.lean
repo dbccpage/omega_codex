@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.GenericPoint
-import algebraic_geometry.divisors.line_bundles.polynomial.GenericFiber
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.GenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.GenericFiber
 
 /-! # Horizontal Charts -/
 

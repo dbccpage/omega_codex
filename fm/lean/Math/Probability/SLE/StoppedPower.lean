@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.SwallowLyapunov
+import Probability.SLE.SwallowLyapunov
 
 namespace OAI
 

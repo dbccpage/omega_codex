@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.EuclideanCover
+import Analysis.PDE.Elliptic.EuclideanCover
 
 open Set BoxIntegral _root_.MeasureTheory _root_.MeasureTheory.Measure
 noncomputable section

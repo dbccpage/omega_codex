@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.GNSVectorUnitary
-import analysis.commutator.MatrixVectorTrace
+import Analysis.Commutator.GNSVectorUnitary
+import Analysis.Commutator.MatrixVectorTrace
 
 namespace OAI
 

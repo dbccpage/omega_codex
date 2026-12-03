@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.PeriodicCalculus
+import MathematicalPhysics.NavierStokes.ShearFlows.PeriodicCalculus
 
 namespace OAI
 

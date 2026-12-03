@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Intervals
-import number_theory.ostmann.characters.OneSidedBilinearProgressions
+import NumberTheory.Ostmann.Characters.OneSidedBilinearProgressions
 
 namespace OAI
 

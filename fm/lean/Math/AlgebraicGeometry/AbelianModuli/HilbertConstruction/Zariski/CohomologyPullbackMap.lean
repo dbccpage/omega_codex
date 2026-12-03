@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CohomologyInverseImage
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.InverseImageComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.Cohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CohomologyInverseImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.InverseImageComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.Cohomology
 
 /-! # Cohomology Pullback Map -/
 

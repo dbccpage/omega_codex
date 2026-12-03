@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.DivisorEnergyNesting
-import number_theory.egyptian_fractions.CompositeSupplySize
-import number_theory.egyptian_fractions.ReducedCollisionFourier
-import number_theory.egyptian_fractions.CollisionCounting
+import NumberTheory.EgyptianFractions.DivisorEnergyNesting
+import NumberTheory.EgyptianFractions.CompositeSupplySize
+import NumberTheory.EgyptianFractions.ReducedCollisionFourier
+import NumberTheory.EgyptianFractions.CollisionCounting
 
 namespace OAI
 noncomputable section

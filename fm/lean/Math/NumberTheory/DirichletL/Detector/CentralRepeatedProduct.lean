@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RowReflectedAllocation
-import number_theory.dirichlet_l.prime_rows.CentralSplit
+import NumberTheory.DirichletL.Detector.RowReflectedAllocation
+import NumberTheory.DirichletL.PrimeRows.CentralSplit
 
 namespace OAI
 

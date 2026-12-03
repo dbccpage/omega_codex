@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.LocallyProductSupportedClass
-import algebraic_geometry.divisors.line_bundles.scheme.AbsoluteProjection
+import AlgebraicGeometry.Divisors.LineBundles.LocallyProductSupportedClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.AbsoluteProjection
 
 /-! # Locally Product Absolute Class -/
 

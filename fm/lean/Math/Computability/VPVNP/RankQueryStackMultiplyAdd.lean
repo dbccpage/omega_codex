@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackAccumulate
-import computability.vpvnp.RankQueryStackEngineSpec
+import Computability.VPVNP.RankQueryStackAccumulate
+import Computability.VPVNP.RankQueryStackEngineSpec
 
 /-!
 # The Schur stack machine's multiply-and-add callback

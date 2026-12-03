@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteProjectionVectorCriterion
+import Analysis.KadisonKastler.FiniteProjectionVectorCriterion
 
 namespace OAI
 

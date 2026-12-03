@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.signed_frame.SignedFrameUnroll
-import linear_algebra.spectral_books.boolean_choice.SignedBooleanVerifier
+import LinearAlgebra.SpectralBooks.SignedFrame.SignedFrameUnroll
+import LinearAlgebra.SpectralBooks.BooleanChoice.SignedBooleanVerifier
 
 /-! # Splitting immutable certificate bits from chronological verifier guesses -/
 

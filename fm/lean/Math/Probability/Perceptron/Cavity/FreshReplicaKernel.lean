@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.interpolation.ArrayGeometry
+import Probability.Perceptron.Interpolation.ArrayGeometry
 
 namespace OAI
 

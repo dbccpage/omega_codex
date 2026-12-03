@@ -1,4 +1,4 @@
-import category_theory.globular.Composition
+import CategoryTheory.Globular.Composition
 
 namespace OAI
 

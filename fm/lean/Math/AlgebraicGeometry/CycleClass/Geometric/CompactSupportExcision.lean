@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.LocalExcision
-import algebraic_geometry.cycle_class.geometric.LocalHomologyPresheaf
+import AlgebraicGeometry.CycleClass.Geometric.LocalExcision
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomologyPresheaf
 
 /-! # Compact Support Excision -/
 

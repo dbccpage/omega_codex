@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.PlaneBranch
-import combinatorics.ramsey_five.decoding.LargeTrainingCell
+import Combinatorics.RamseyFive.Geometry.PlaneBranch
+import Combinatorics.RamseyFive.Decoding.LargeTrainingCell
 
 namespace OAI
 

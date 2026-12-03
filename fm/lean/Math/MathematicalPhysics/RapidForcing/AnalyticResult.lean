@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.NSUniqueness
-import mathematical_physics.rapid_forcing.SchwartzRestriction
+import MathematicalPhysics.RapidForcing.NSUniqueness
+import MathematicalPhysics.RapidForcing.SchwartzRestriction
 
 namespace OAI
 

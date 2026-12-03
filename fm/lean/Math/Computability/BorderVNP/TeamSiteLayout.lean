@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSitePorts
-import computability.border_vnp.TeamPublicStartup
-import computability.border_vnp.TeamTapeInputRouteProcessor
+import Computability.BorderVNP.TeamSitePorts
+import Computability.BorderVNP.TeamPublicStartup
+import Computability.BorderVNP.TeamTapeInputRouteProcessor
 
 /-! # Shared physical port layout of a signed processor
 

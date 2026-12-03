@@ -1,9 +1,9 @@
-import analysis.circle_domains.selection.PhysicalMeanIndexHorizontal
-import analysis.circle_domains.selection.PhysicalMeanIndexVertical
-import analysis.circle_domains.selection.LiftedMeanContinuity
-import analysis.circle_domains.probability.RectangleMeasurability
-import analysis.circle_domains.sobolev.PlanarSobolevTransport
-import analysis.circle_domains.sobolev.DensityL2
+import Analysis.CircleDomains.Selection.PhysicalMeanIndexHorizontal
+import Analysis.CircleDomains.Selection.PhysicalMeanIndexVertical
+import Analysis.CircleDomains.Selection.LiftedMeanContinuity
+import Analysis.CircleDomains.Probability.RectangleMeasurability
+import Analysis.CircleDomains.Sobolev.PlanarSobolevTransport
+import Analysis.CircleDomains.Sobolev.DensityL2
 
 namespace OAI
 

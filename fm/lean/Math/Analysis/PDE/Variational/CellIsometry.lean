@@ -1,5 +1,5 @@
-import analysis.pde.variational.FundamentalDomain
-import analysis.pde.variational.CompletionIsometry
+import Analysis.PDE.Variational.FundamentalDomain
+import Analysis.PDE.Variational.CompletionIsometry
 
 open Set _root_.MeasureTheory
 noncomputable section

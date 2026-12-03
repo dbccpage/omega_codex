@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ProjectiveAwayFixed
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceScalarCalibration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ProjectiveAwayFixed
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceScalarCalibration
 
 /-! # Reference Away Fixed -/
 

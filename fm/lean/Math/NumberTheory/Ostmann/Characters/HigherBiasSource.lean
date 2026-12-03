@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSourceActualWord
-import number_theory.ostmann.characters.HigherBiasSourceAmplitude
-import number_theory.ostmann.characters.HigherBiasSourceFixedConfiguration
+import NumberTheory.Ostmann.Characters.HigherBiasSourceActualWord
+import NumberTheory.Ostmann.Characters.HigherBiasSourceAmplitude
+import NumberTheory.Ostmann.Characters.HigherBiasSourceFixedConfiguration
 
 namespace OAI
 

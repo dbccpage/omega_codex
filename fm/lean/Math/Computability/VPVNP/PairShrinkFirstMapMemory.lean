@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkChildWords
-import computability.vpvnp.PairShrinkCallFrameStores
+import Computability.VPVNP.PairShrinkChildWords
+import Computability.VPVNP.PairShrinkCallFrameStores
 
 /-!
 # Resident inputs immediately after the shrinking hidden scan

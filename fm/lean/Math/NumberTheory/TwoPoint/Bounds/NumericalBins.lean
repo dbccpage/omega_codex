@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PaddingBinMassTotal
-import number_theory.two_point.bounds.BinCutoffGeometry
-import number_theory.two_point.bounds.PrimeTuplePool
+import NumberTheory.TwoPoint.Bounds.PaddingBinMassTotal
+import NumberTheory.TwoPoint.Bounds.BinCutoffGeometry
+import NumberTheory.TwoPoint.Bounds.PrimeTuplePool
 
 namespace OAI
 

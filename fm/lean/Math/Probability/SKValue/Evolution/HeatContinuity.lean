@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.evolution.HeatBounds
+import Probability.SKValue.Evolution.HeatBounds
 
 namespace OAI
 

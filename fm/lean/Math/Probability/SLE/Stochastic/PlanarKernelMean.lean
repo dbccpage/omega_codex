@@ -1,5 +1,5 @@
-import probability.sle.geometry.CompactPlanarGaussian
-import probability.sle.stochastic.PlanarWienerIncrements
+import Probability.SLE.Geometry.CompactPlanarGaussian
+import Probability.SLE.Stochastic.PlanarWienerIncrements
 
 namespace OAI
 

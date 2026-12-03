@@ -1,5 +1,5 @@
-import number_theory.ostmann.FiniteSummands
-import number_theory.ostmann.preliminaries.Residues
+import NumberTheory.Ostmann.FiniteSummands
+import NumberTheory.Ostmann.Preliminaries.Residues
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.SurjectiveScalarHom
-import number_theory.padic_hodge.integral_comparison.HomPresheafDualFrame
+import NumberTheory.PadicHodge.IntegralComparison.SurjectiveScalarHom
+import NumberTheory.PadicHodge.IntegralComparison.HomPresheafDualFrame
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.CategoryTheory.Whiskering
 

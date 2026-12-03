@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral.FormsModules
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FormsModules
 
 /-! # Form Section Unit -/
 

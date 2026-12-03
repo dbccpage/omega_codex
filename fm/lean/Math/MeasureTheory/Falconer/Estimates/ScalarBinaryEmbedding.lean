@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ScalarBinaryBranch
+import MeasureTheory.Falconer.Recursion.ScalarBinaryBranch
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.garden.Flurry
-import computability.integer_multiplication.Winds
+import Computability.IntegerMultiplication.Garden.Flurry
+import Computability.IntegerMultiplication.Winds
 
 namespace OAI
 namespace Computability

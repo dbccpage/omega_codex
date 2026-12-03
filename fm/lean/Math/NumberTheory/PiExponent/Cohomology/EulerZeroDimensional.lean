@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Group.ForwardDiff
 import Mathlib.AlgebraicGeometry.Artinian
-import number_theory.pi_exponent.cohomology.FiniteLineEuler
+import NumberTheory.PiExponent.Cohomology.FiniteLineEuler
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.SubcriticalPowerSum
-import number_theory.egyptian_fractions.SmoothRankin
+import NumberTheory.EgyptianFractions.SubcriticalPowerSum
+import NumberTheory.EgyptianFractions.SmoothRankin
 
 namespace OAI
 noncomputable section

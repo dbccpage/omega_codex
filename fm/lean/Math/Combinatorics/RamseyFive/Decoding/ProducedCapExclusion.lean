@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.probability.PublicCapLaw
-import combinatorics.ramsey_five.entropy.FreshProcess
+import Combinatorics.RamseyFive.Probability.PublicCapLaw
+import Combinatorics.RamseyFive.Entropy.FreshProcess
 
 namespace OAI
 

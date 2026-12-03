@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeScatterPaddingBits
-import computability.border_vnp.CubeScatterPaddingLoop
-import computability.border_vnp.CubeScatterPaddingSetup
-import computability.border_vnp.CubeScatterPaddingStage
+import Computability.BorderVNP.CubeScatterPaddingBits
+import Computability.BorderVNP.CubeScatterPaddingLoop
+import Computability.BorderVNP.CubeScatterPaddingSetup
+import Computability.BorderVNP.CubeScatterPaddingStage
 
 /-! # Exact native check of all padding owned by the executing team -/
 

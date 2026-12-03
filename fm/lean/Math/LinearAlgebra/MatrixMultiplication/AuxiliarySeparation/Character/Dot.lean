@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Basic
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.MultiplicativePower
-import linear_algebra.matrix_multiplication.tensor.ComplexPairingMatrixTensor
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.MultiplicativePower
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexPairingMatrixTensor
 
 namespace OAI
 

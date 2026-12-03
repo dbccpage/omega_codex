@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.SupportMap
-import algebraic_geometry.cycle_class.thom.proper_image.ResidueDegree
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.SupportMap
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.ResidueDegree
 
 /-! # Image -/
 

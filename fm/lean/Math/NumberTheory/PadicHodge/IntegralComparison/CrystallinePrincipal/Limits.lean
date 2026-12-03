@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.Functor
-import number_theory.padic_hodge.integral_comparison.FlatFromNonemptyLimits
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.Functor
+import NumberTheory.PadicHodge.IntegralComparison.FlatFromNonemptyLimits
 
 /-! # Limits -/
 

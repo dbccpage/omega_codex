@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Cm
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Cm
 import Mathlib.Analysis.Convex.PathConnected
 
 /-! # Ball Connected -/

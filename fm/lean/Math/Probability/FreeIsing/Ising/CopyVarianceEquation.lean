@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyEnergyIntegrability
-import probability.free_ising.ising.CopyStoppedEnergy
+import Probability.FreeIsing.Ising.CopyEnergyIntegrability
+import Probability.FreeIsing.Ising.CopyStoppedEnergy
 
 namespace OAI
 

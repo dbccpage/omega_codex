@@ -1,6 +1,6 @@
-import three_flat.diagonal.TickScheduledGroups
-import three_flat.diagonal.PackedGroupPartition
-import three_flat.diagonal.SwitchedContraction
+import ThreeFlat.Diagonal.TickScheduledGroups
+import ThreeFlat.Diagonal.PackedGroupPartition
+import ThreeFlat.Diagonal.SwitchedContraction
 
 namespace OAI
 /-! # Summing the complete seven-phase chronology with shared physical registers -/

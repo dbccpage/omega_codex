@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.EliminationWordEntries
+import NumberTheory.DukePrimeDegree.Geometry.EliminationWordEntries
 
 namespace OAI
 

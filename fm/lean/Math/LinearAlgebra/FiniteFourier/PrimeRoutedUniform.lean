@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.prime_template_program.PrimeRoutedProgram
+import LinearAlgebra.FiniteFourier.PrimeTemplateProgram.PrimeRoutedProgram
 
 /-! # Uniform linear local work across varying digit lengths -/
 

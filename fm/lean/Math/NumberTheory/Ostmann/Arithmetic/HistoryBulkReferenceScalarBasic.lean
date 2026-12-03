@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairMixedReplacementCorrectedBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairMixedReplacementCorrectedBasic
 
 namespace OAI
 

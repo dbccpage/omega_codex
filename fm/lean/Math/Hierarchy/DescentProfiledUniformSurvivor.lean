@@ -1,4 +1,4 @@
-import hierarchy.DescentUniformSurvivorGeometry
+import Hierarchy.DescentUniformSurvivorGeometry
 
 namespace OAI
 /-! The exponent of the five survivor allocations is chosen before the schedule parameters. -/

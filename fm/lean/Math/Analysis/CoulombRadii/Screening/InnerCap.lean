@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.InnerFieldRMS
+import Analysis.CoulombRadii.RandomFields.InnerFieldRMS
 
 namespace OAI
 

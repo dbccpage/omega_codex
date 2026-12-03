@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.FixedCardinalityProgram
+import Combinatorics.ContingencyTables.Machines.FixedCardinalityProgram
 
 namespace OAI
 

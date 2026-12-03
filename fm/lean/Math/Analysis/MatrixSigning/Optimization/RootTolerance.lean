@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.RationalAtoms
-import analysis.matrix_signing.arithmetic.CubeInterval
+import Analysis.MatrixSigning.Optimization.RationalAtoms
+import Analysis.MatrixSigning.Arithmetic.CubeInterval
 
 namespace OAI
 

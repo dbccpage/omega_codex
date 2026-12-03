@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPrivateFunding
-import computability.border_vnp.DiagonalSelectedFundedIntervals
-import computability.border_vnp.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCalendarPrivateFunding
+import Computability.BorderVNP.DiagonalSelectedFundedIntervals
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
 
 /-! # Original report intervals on every funded routed history -/
 

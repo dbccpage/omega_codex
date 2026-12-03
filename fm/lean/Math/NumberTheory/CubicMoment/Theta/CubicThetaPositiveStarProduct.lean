@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveLocalization
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveLocalization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalPlainDefs
-import number_theory.ostmann.arithmetic.HistoryBulkActualRootReferenceFamilyLaws
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantErrorAverageSelectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalPlainDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualRootReferenceFamilyLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantErrorAverageSelectedDefs
 
 namespace OAI
 

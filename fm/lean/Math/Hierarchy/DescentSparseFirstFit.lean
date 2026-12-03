@@ -1,4 +1,4 @@
-import hierarchy.DescentWholeItems
+import Hierarchy.DescentWholeItems
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.Nodup
 

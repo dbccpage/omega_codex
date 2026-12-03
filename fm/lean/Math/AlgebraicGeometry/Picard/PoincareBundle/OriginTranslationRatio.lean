@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.symmetric.ProductOriginTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RightContraction
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.ProductOriginTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RightContraction
 
 /-! # Origin Translation Ratio -/
 

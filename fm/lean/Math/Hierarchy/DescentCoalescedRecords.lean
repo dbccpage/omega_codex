@@ -1,5 +1,5 @@
-import hierarchy.DescentStageAtoms
-import hierarchy.DescentHubCoalescence
+import Hierarchy.DescentStageAtoms
+import Hierarchy.DescentHubCoalescence
 
 namespace OAI
 /-! # The literal retained record array of a merged hub or an ordinary survivor -/

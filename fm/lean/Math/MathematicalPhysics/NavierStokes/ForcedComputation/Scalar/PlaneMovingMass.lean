@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneMovingTest
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneIntegralBounds
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingMassCutoff
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneMovingTest
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneIntegralBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingMassCutoff
 
 namespace OAI
 

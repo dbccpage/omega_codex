@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOperandSlices
-import hierarchy.DescentNextSignedWindow
+import Hierarchy.DescentResetOperandSlices
+import Hierarchy.DescentNextSignedWindow
 
 namespace OAI
 /-! # Recovering the installed child cable at its actual rendered reset position -/

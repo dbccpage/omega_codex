@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.ScalarMaps
-import algebraic_geometry.intersection_theory.projection_formula.etale.FromDifferentials
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.ScalarMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.FromDifferentials
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 

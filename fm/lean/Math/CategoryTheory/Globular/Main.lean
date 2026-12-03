@@ -1,1 +1,1 @@
-import category_theory.globular.HomotopyGroups
+import CategoryTheory.Globular.HomotopyGroups

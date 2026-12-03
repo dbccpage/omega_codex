@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.MinimizerCompactness
-import geometry.weak_mtw.coordinates.TangentScaling
-import geometry.weak_mtw.support.TotalInterior
+import Geometry.WeakMTW.Geodesics.MinimizerCompactness
+import Geometry.WeakMTW.Coordinates.TangentScaling
+import Geometry.WeakMTW.Support.TotalInterior
 
 namespace OAI
 

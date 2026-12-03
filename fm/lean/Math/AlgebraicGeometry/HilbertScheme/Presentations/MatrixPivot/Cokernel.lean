@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.SchurCokernel
+import AlgebraicGeometry.HilbertScheme.Presentations.SchurCokernel
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Cokernel -/

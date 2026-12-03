@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FinCases
-import three_flat.diagonal.TraceBucketRelayRows
-import three_flat.diagonal.TraceBucketRelayMask
-import three_flat.diagonal.TraceBucketRelayFit
+import ThreeFlat.Diagonal.TraceBucketRelayRows
+import ThreeFlat.Diagonal.TraceBucketRelayMask
+import ThreeFlat.Diagonal.TraceBucketRelayFit
 
 namespace OAI
 /-! # The emitted words of every hole and forwarding factor in the initial relay -/

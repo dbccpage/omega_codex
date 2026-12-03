@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.InitializationControl
-import computability.perfect_completeness.machines.InputCellsMachineLemmas
-import computability.perfect_completeness.machines.OrClosure
+import Computability.PerfectCompleteness.Machines.InitializationControl
+import Computability.PerfectCompleteness.Machines.InputCellsMachineLemmas
+import Computability.PerfectCompleteness.Machines.OrClosure
 
 namespace OAI
 

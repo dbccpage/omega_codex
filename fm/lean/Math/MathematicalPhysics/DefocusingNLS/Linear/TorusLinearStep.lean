@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.TorusStableBlocks
-import mathematical_physics.defocusing_nls.linear.TorusFrameNormalization
+import MathematicalPhysics.DefocusingNLS.Linear.TorusStableBlocks
+import MathematicalPhysics.DefocusingNLS.Linear.TorusFrameNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.DoubledCubes
-import linear_algebra.spectral_books.SiteRestrictionBridge
+import LinearAlgebra.SpectralBooks.DoubledCubes
+import LinearAlgebra.SpectralBooks.SiteRestrictionBridge
 
 /-! # The three finite placements of the doubled-grid construction
 

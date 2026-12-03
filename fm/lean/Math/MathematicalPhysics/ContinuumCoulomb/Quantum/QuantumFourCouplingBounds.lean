@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourNorm
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourEffective
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourNorm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourEffective
 
 namespace OAI
 

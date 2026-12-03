@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.HuxleyGaussianKernel
-import number_theory.cubic_moment.estimates.HuxleyPhaseAlgebra
-import number_theory.cubic_moment.estimates.HuxleySchur
+import NumberTheory.CubicMoment.Estimates.HuxleyGaussianKernel
+import NumberTheory.CubicMoment.Estimates.HuxleyPhaseAlgebra
+import NumberTheory.CubicMoment.Estimates.HuxleySchur
 
 namespace OAI
 

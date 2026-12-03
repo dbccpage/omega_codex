@@ -1,5 +1,5 @@
-import combinatorics.automata.Recognition
-import combinatorics.automata.PathNFA
+import Combinatorics.Automata.Recognition
+import Combinatorics.Automata.PathNFA
 
 namespace OAI
 

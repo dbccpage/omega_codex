@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMRecordBlocks
+import Computability.VPVNP.RAMRecordBlocks
 
 /-!
 # Word bounds for burst RAM records

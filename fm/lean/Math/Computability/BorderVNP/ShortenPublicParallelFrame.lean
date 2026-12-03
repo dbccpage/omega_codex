@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicRelativeCharged
-import computability.border_vnp.PackedWordCircuit
+import Computability.BorderVNP.ShortenPublicRelativeCharged
+import Computability.BorderVNP.PackedWordCircuit
 
 /-!
 # Merging public tables from a fixed group of successor packs

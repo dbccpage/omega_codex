@@ -1,4 +1,4 @@
-import probability.directional_walk.RegenerativeTapes
+import Probability.DirectionalWalk.RegenerativeTapes
 
 namespace OAI
 

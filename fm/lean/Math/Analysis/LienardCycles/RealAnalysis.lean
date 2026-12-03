@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.EndpointAlgebra
+import Analysis.LienardCycles.EndpointAlgebra
 
 namespace OAI
 

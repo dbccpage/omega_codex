@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiSchemeRatios
-import geometry.einstein_four.JacobiNormalized
+import Geometry.EinsteinFour.JacobiSchemeRatios
+import Geometry.EinsteinFour.JacobiNormalized
 import Mathlib.Analysis.CStarAlgebra.Matrix
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszVinogradovDiagonal
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovDiagonal
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticFlatPrepare
-import algorithms.subexponential_sat.SubexpQuarticFlatFrame
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticFlatPrepare
+import Algorithms.SubexponentialSAT.SubexpQuarticFlatFrame
 
 namespace OAI.Algorithms
 

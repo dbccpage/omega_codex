@@ -1,4 +1,4 @@
-import combinatorics.ryser.incidence.FourAnchorsCounting
+import Combinatorics.Ryser.Incidence.FourAnchorsCounting
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.BigOperators.Ring.Finset
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzLocalConvolution
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzLocalConvolution
 
 namespace OAI
 

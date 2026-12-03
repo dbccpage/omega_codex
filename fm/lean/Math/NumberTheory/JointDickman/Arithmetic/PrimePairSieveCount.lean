@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.arithmetic.PrimePairLocalSieve
-import number_theory.joint_dickman.arithmetic.SieveInterval
-import number_theory.joint_dickman.arithmetic.BrunUpperSieve
-import number_theory.joint_dickman.arithmetic.MertensDischarge
+import NumberTheory.JointDickman.Arithmetic.PrimePairLocalSieve
+import NumberTheory.JointDickman.Arithmetic.SieveInterval
+import NumberTheory.JointDickman.Arithmetic.BrunUpperSieve
+import NumberTheory.JointDickman.Arithmetic.MertensDischarge
 
 namespace OAI
 

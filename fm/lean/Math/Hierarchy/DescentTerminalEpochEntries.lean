@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalObservedPins
-import hierarchy.DescentTerminalSeedSelectors
-import hierarchy.DescentSeedProjection
-import hierarchy.DescentTerminalBundleMenu
+import Hierarchy.DescentTerminalObservedPins
+import Hierarchy.DescentTerminalSeedSelectors
+import Hierarchy.DescentSeedProjection
+import Hierarchy.DescentTerminalBundleMenu
 
 namespace OAI
 /-! # Seed scalar multiplicities and terminal operand rows on the actual chosen epoch -/

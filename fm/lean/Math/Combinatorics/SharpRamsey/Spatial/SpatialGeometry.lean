@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialBudget
-import combinatorics.sharp_ramsey.geometry.ListSourceRadial
-import combinatorics.sharp_ramsey.geometry.ResidualSourceRadial
+import Combinatorics.SharpRamsey.Spatial.SpatialBudget
+import Combinatorics.SharpRamsey.Geometry.ListSourceRadial
+import Combinatorics.SharpRamsey.Geometry.ResidualSourceRadial
 
 namespace OAI
 

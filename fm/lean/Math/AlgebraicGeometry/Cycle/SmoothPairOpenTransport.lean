@@ -3,9 +3,9 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_geometry.cycle.LocalLocalHomology
-import algebraic_geometry.closed_immersion.SourceOpenIs
-import algebraic_topology.support.NeighborhoodPairImage
+import AlgebraicGeometry.Cycle.LocalLocalHomology
+import AlgebraicGeometry.ClosedImmersion.SourceOpenIs
+import AlgebraicTopology.Support.NeighborhoodPairImage
 
 /-! # Smooth Pair Open Transport -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldFiniteDomain
-import probability.invariant_ising.spectral.SpectralPathLimit
-import probability.ising_perceptron.ContactFaces
+import Probability.InvariantIsing.Fields.FieldFiniteDomain
+import Probability.InvariantIsing.Spectral.SpectralPathLimit
+import Probability.IsingPerceptron.ContactFaces
 
 namespace OAI
 

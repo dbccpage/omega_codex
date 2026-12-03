@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterWordAmplitudeLower
-import number_theory.ostmann.characters.CharacterRepeatRate
-import number_theory.ostmann.construction.FixedBinEndpointRate
+import NumberTheory.Ostmann.Characters.CharacterWordAmplitudeLower
+import NumberTheory.Ostmann.Characters.CharacterRepeatRate
+import NumberTheory.Ostmann.Construction.FixedBinEndpointRate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.c_star_algebra.pure_infiniteness.PositiveFunctional
-import analysis.c_star_algebra.pure_infiniteness.Separation
+import Analysis.CStarAlgebra.PureInfiniteness.PositiveFunctional
+import Analysis.CStarAlgebra.PureInfiniteness.Separation
 
 namespace OAI
 

@@ -10,7 +10,7 @@ import Mathlib.NumberTheory.NumberField.Norm
 import Mathlib.RingTheory.Coprime.Lemmas
 import Mathlib.RingTheory.Ideal.Span
 import Mathlib.Tactic.NormNum
-import number_theory.siegel_zeros.selection.RowReplacement
+import NumberTheory.SiegelZeros.Selection.RowReplacement
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.primal_dual.CallSegmentsCore
-import optimization.linear_programming.primal_dual.Ending
-import optimization.linear_programming.primal_dual.FrameOptimizationCompose
+import Optimization.LinearProgramming.PrimalDual.CallSegmentsCore
+import Optimization.LinearProgramming.PrimalDual.Ending
+import Optimization.LinearProgramming.PrimalDual.FrameOptimizationCompose
 
 namespace OAI
 namespace Optimization

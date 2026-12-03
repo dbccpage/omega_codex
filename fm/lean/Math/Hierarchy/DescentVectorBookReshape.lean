@@ -1,4 +1,4 @@
-import hierarchy.DescentScalarBookReshape
+import Hierarchy.DescentScalarBookReshape
 
 namespace OAI
 /-! # Transposing all operand fields into the successor's block banks

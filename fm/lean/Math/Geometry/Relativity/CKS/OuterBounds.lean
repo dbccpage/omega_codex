@@ -1,5 +1,5 @@
-import geometry.relativity.cks.HeatUniform
-import geometry.relativity.cks.BendingFirstJet
+import Geometry.Relativity.CKS.HeatUniform
+import Geometry.Relativity.CKS.BendingFirstJet
 
 namespace OAI
 

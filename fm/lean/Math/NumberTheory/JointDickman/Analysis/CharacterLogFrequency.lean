@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterDistanceEuler
-import number_theory.joint_dickman.analysis.DirichletGrowth
+import NumberTheory.JointDickman.Analysis.CharacterDistanceEuler
+import NumberTheory.JointDickman.Analysis.DirichletGrowth
 
 namespace OAI
 

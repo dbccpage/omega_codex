@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.UnitInterval
+import Probability.SKRatio.Matrices.UnitInterval
 
 namespace OAI
 

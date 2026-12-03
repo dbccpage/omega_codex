@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.algebras.TrivialExtension
+import Algebra.AuslanderReiten.Algebras.TrivialExtension
 
 namespace OAI
 

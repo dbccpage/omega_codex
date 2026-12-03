@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedPositivePointwise
-import number_theory.cubic_moment.theta.CubicThetaShiftedPositiveConstant
-import number_theory.cubic_moment.theta.CubicThetaShiftedSeriesIdentity
-import number_theory.cubic_moment.theta.CubicThetaShiftedLattice
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedPositivePointwise
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedPositiveConstant
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedSeriesIdentity
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedLattice
 
 namespace OAI
 

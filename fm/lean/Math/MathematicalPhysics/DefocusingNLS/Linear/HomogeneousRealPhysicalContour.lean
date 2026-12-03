@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalRealSpan
-import mathematical_physics.defocusing_nls.nonlinear.FiniteSymmetryDecay
-import mathematical_physics.defocusing_nls.nonlinear.SymmetryRangeGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalRealSpan
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteSymmetryDecay
+import MathematicalPhysics.DefocusingNLS.Nonlinear.SymmetryRangeGenerator
 
 namespace OAI
 

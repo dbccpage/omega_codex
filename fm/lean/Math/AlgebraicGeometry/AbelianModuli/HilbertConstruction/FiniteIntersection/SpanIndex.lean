@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.Unions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.Unions
 
 /-! # Span Index -/
 

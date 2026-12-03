@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.GraphFamilyRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.FamilyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.GraphFamilyRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.FamilyBaseChange
 
 /-! # Graph Recovery -/
 

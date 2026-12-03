@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.PotentialRectangleMeasurability
-import analysis.circle_domains.sobolev.PotentialRectangleDerivativeBounds
-import analysis.circle_domains.sobolev.RectangleSobolev
-import analysis.circle_domains.sobolev.DensityL2
+import Analysis.CircleDomains.Probability.PotentialRectangleMeasurability
+import Analysis.CircleDomains.Sobolev.PotentialRectangleDerivativeBounds
+import Analysis.CircleDomains.Sobolev.RectangleSobolev
+import Analysis.CircleDomains.Sobolev.DensityL2
 
 namespace OAI
 

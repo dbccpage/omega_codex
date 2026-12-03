@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.RationalGeometricField
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ModuliPoint
-import algebraic_geometry.pel_moduli.cm_points.Models
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.RationalGeometricField
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ModuliPoint
+import AlgebraicGeometry.PELModuli.CMPoints.Models
 
 /-! # Points Geometric Point Lift -/
 

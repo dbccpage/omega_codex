@@ -1,4 +1,4 @@
-import algebra.drinfeld.Foundations
+import Algebra.Drinfeld.Foundations
 
 namespace OAI
 

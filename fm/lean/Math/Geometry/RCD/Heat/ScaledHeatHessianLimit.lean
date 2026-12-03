@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatCanonicalHessianControl
-import geometry.rcd.heat.HeatBochnerIdentitySource
-import geometry.rcd.sobolev.ScaledHessianYoungLimit
+import Geometry.RCD.Heat.HeatCanonicalHessianControl
+import Geometry.RCD.Heat.HeatBochnerIdentitySource
+import Geometry.RCD.Sobolev.ScaledHessianYoungLimit
 
 namespace OAI
 

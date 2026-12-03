@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.CoefficientValue
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Localization
-import algebraic_geometry.divisor_class.chern.LpTestSupport
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.CoefficientValue
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Localization
+import AlgebraicGeometry.DivisorClass.Chern.LpTestSupport
 
 /-! # Test Cutoff Independence -/
 

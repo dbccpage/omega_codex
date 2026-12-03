@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshXorRowData
-import computability.near_square_root.CRTControlledPrefixFlatten
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshXorRowData
+import Computability.NearSquareRoot.CRTControlledPrefixFlatten
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Named row preparation and collection for a variable packed XOR window -/
 

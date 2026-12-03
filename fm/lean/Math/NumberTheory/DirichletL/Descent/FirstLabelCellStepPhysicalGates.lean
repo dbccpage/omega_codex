@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstLabelCellStepData
+import NumberTheory.DirichletL.Descent.FirstLabelCellStepData
 
 namespace OAI
 

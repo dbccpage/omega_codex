@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.CircleCost
-import combinatorics.independent_sets.reduction.IntegerEdgeTest
+import Combinatorics.IndependentSets.Reduction.CircleCost
+import Combinatorics.IndependentSets.Reduction.IntegerEdgeTest
 
 namespace OAI
 

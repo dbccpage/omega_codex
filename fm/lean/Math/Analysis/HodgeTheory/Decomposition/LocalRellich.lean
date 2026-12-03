@@ -1,8 +1,8 @@
-import analysis.hodge_theory.decomposition.ManifoldGarding
-import analysis.hodge_theory.decomposition.RellichEnergy
-import analysis.hodge_theory.decomposition.CompactTransfer
-import analysis.hodge_theory.decomposition.SupportedLpDifference
-import analysis.hodge_theory.decomposition.EnergyDomain
+import Analysis.HodgeTheory.Decomposition.ManifoldGarding
+import Analysis.HodgeTheory.Decomposition.RellichEnergy
+import Analysis.HodgeTheory.Decomposition.CompactTransfer
+import Analysis.HodgeTheory.Decomposition.SupportedLpDifference
+import Analysis.HodgeTheory.Decomposition.EnergyDomain
 
 /-! # Local Rellich -/
 

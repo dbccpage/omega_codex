@@ -1,4 +1,4 @@
-import hierarchy.DescentFundedPrimitivePeak
+import Hierarchy.DescentFundedPrimitivePeak
 
 namespace OAI
 /-! Absolute word-key widths for the five stored primitive passes, including empty batches. -/

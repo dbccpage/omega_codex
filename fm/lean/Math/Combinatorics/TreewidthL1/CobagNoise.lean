@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.AnchorEmbedding
+import Combinatorics.TreewidthL1.AnchorEmbedding
 
 namespace OAI
 

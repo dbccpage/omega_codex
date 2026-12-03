@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.ScalarIsogeny
-import algebraic_geometry.abelian_scheme.central_action.TateTorsion
-import algebraic_geometry.abelian_scheme.tate_comparison.Etale
+import AlgebraicGeometry.AbelianScheme.CentralAction.ScalarIsogeny
+import AlgebraicGeometry.AbelianScheme.CentralAction.TateTorsion
+import AlgebraicGeometry.AbelianScheme.TateComparison.Etale
 
 /-! # Tate Geometry -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubePacket
-import computability.border_vnp.RoutingISACubeConstantArena
-import computability.border_vnp.RoutingISAExtendedFrame
+import Computability.BorderVNP.FiniteEvaluatorCubePacket
+import Computability.BorderVNP.RoutingISACubeConstantArena
+import Computability.BorderVNP.RoutingISAExtendedFrame
 
 /-! # Native construction and lookup of the finite-field cube deck
 

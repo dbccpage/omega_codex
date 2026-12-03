@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.SliceSheaves
-import number_theory.padic_hodge.integral_comparison.crystalline.SliceAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.SliceSheaves
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SliceAcyclicity
 
 /-! # Slice Cohomology -/
 

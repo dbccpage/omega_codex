@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.TailGraphs
+import SetTheory.PartitionConsistency.Models.TailGraphs
 
 namespace OAI
 

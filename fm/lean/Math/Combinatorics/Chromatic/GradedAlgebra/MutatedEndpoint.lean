@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutationChamberPaths
+import Combinatorics.Chromatic.Walls.MutationChamberPaths
 
 namespace OAI
 

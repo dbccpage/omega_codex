@@ -1,4 +1,4 @@
-import number_theory.power_free.Model
+import NumberTheory.PowerFree.Model
 
 namespace OAI
 

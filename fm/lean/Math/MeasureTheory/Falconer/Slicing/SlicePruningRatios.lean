@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianPruningLedger
+import MeasureTheory.Falconer.Slicing.GaussianPruningLedger
 
 namespace OAI
 

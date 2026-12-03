@@ -1,4 +1,4 @@
-import analysis.cuntz.Distribution
+import Analysis.Cuntz.Distribution
 
 namespace OAI
 

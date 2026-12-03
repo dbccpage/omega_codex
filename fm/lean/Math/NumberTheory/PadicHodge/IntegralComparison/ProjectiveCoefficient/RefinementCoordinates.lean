@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.DualRefinementResidue
-import number_theory.padic_hodge.integral_comparison.projective_point.CoefficientLocalClass
-import number_theory.padic_hodge.integral_comparison.projective_point.ScalarFraction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.DualRefinementResidue
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.CoefficientLocalClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ScalarFraction
 
 /-! # Refinement Coordinates -/
 

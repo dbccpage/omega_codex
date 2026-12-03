@@ -1,4 +1,4 @@
-import representation_theory.saxl.SpechtClassification
+import RepresentationTheory.Saxl.SpechtClassification
 
 namespace OAI
 

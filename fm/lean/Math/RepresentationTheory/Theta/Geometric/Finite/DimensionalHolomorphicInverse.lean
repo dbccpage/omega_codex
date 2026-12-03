@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.holomorphic.HomeomorphInverse
-import representation_theory.theta.geometric.InjectiveHolomorphicOpen
+import RepresentationTheory.Theta.Geometric.Holomorphic.HomeomorphInverse
+import RepresentationTheory.Theta.Geometric.InjectiveHolomorphicOpen
 
 /-! # Dimensional Holomorphic Inverse -/
 

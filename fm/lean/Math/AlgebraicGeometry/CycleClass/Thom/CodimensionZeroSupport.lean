@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.integral.ProductSupport
-import algebraic_geometry.cycle_class.geometric.ProjectiveComponentDimension
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductSupport
+import AlgebraicGeometry.CycleClass.Geometric.ProjectiveComponentDimension
 
 /-! # Codimension Zero Support -/
 

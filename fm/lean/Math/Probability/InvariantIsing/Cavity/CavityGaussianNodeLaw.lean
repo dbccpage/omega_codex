@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianImage
+import Probability.InvariantIsing.Cavity.CavityGaussianImage
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence
 
 namespace OAI

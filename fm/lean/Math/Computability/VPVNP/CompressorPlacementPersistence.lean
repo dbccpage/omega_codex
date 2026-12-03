@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalScanDirectory
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PairTraversalScanDirectory
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Retaining a completed placement directory through later stages

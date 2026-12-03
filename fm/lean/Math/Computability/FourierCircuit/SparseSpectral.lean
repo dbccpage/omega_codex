@@ -1,4 +1,4 @@
-import computability.fourier_circuit.RationalClearing
+import Computability.FourierCircuit.RationalClearing
 
 namespace OAI
 

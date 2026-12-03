@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanQuadraticEnergy
+import Geometry.RCD.Sobolev.EuclideanQuadraticEnergy
 import Mathlib.Analysis.Calculus.Gradient.Basic
 
 namespace OAI

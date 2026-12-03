@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectiveFormTrace
-import number_theory.padic_hodge.integral_comparison.module_cech.Pushforward
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectiveFormTrace
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.Pushforward
 
 /-! # Top Form Trace -/
 

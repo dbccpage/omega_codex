@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.collision.AxialSecondMismatch
-import mathematical_physics.boltzmann.jets.FreeCoreMismatch
-import mathematical_physics.boltzmann.jets.GeometricMesh
+import MathematicalPhysics.Boltzmann.Collision.AxialSecondMismatch
+import MathematicalPhysics.Boltzmann.Jets.FreeCoreMismatch
+import MathematicalPhysics.Boltzmann.Jets.GeometricMesh
 
 namespace OAI
 

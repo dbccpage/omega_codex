@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticLargeDivisorTail
-import number_theory.ostmann.quadratic.QuadraticMiddleFrequencyTail
+import NumberTheory.Ostmann.Quadratic.QuadraticLargeDivisorTail
+import NumberTheory.Ostmann.Quadratic.QuadraticMiddleFrequencyTail
 
 namespace OAI
 

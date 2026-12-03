@@ -1,4 +1,4 @@
-import analysis.rotation_weights.FourierSampling
+import Analysis.RotationWeights.FourierSampling
 
 namespace OAI
 

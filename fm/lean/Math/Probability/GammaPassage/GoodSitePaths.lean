@@ -1,5 +1,5 @@
-import probability.gamma_passage.GoodSiteEvents
-import probability.gamma_passage.CrossingEndpointBounds
+import Probability.GammaPassage.GoodSiteEvents
+import Probability.GammaPassage.CrossingEndpointBounds
 
 namespace OAI
 

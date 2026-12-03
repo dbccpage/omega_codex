@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenActualTemplate
-import computability.border_vnp.ShortenStageRecords
+import Computability.BorderVNP.ShortenActualTemplate
+import Computability.BorderVNP.ShortenStageRecords
 
 /-!
 # Actual measured stage preparations retaining the record certificate

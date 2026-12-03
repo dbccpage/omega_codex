@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Addition
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Addition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionCoordinates
 
 /-! # Sum Section Coordinates -/
 

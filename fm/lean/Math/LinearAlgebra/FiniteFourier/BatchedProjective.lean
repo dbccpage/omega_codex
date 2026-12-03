@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.BatchedValuation
+import LinearAlgebra.FiniteFourier.BatchedValuation
 
 /-! # Lifting an affine specialization with one projective coordinate -/
 

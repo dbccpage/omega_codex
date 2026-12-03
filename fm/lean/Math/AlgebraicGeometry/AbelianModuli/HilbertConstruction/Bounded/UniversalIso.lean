@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.IsoParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.BoundedHomUnramified
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.IsoParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.BoundedHomUnramified
 
 /-! # Universal Iso -/
 

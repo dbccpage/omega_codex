@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.DirectedPrimePhase
+import NumberTheory.Ostmann.Construction.DirectedPrimePhase
 
 namespace OAI
 

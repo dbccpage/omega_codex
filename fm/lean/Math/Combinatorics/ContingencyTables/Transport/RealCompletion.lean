@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseAffine
+import Combinatorics.ContingencyTables.Dense.DenseAffine
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.FieldSimp
 

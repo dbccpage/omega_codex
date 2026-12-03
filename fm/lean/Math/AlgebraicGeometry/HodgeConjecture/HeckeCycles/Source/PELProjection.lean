@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.IntrinsicActiveClosure
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.ProjectionTopology
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELFiniteGroup
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PhaseCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.IntrinsicActiveClosure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.ProjectionTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELFiniteGroup
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PhaseCoordinates
 
 /-! # PEL Projection -/
 

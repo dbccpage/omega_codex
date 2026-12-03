@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPencilLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactKernelExclusion
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPencilLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactKernelExclusion
 
 namespace OAI
 

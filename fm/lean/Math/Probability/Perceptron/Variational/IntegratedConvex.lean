@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.KernelReplicaGibbs
-import probability.perceptron.pressure.GaussianPressureDerivative
+import Probability.Perceptron.Interpolation.KernelReplicaGibbs
+import Probability.Perceptron.Pressure.GaussianPressureDerivative
 
 namespace OAI
 

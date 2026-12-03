@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.MovingSobolevEvaluation
-import mathematical_physics.defocusing_nls.linear.SobolevForcedEvaluation
+import MathematicalPhysics.DefocusingNLS.Profile.MovingSobolevEvaluation
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevForcedEvaluation
 
 namespace OAI
 

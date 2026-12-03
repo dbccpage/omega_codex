@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ConditionalCellEntropy
+import Combinatorics.HadwigerCounterexample.ConditionalCellEntropy
 
 namespace OAI
 

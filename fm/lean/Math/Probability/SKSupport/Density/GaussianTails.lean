@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.density.FiniteForwardRatio
-import probability.sk_support.density.GaussianDecay
+import Probability.SKSupport.Density.FiniteForwardRatio
+import Probability.SKSupport.Density.GaussianDecay
 
 namespace OAI
 

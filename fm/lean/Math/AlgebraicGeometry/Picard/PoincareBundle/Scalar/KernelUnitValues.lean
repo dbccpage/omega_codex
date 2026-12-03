@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.pulled.KernelUnitValues
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.KernelUnitValues
 
 /-! # Kernel Unit Values -/
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.numerics.NumericalWork
-import combinatorics.edit_approximation.geometry.OnlineActionDraw
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Numerics.NumericalWork
+import Combinatorics.EditApproximation.Geometry.OnlineActionDraw
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.einstein_four.AngularNormal
+import Geometry.EinsteinFour.AngularNormal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.metric.SignedRadonLocal
-import geometry.rcd.sobolev.BochnerMeasureProductLocal
+import Geometry.RCD.Metric.SignedRadonLocal
+import Geometry.RCD.Sobolev.BochnerMeasureProductLocal
 
 namespace OAI
 

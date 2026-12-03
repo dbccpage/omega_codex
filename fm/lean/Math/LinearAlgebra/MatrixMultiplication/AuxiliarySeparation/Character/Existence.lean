@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.spectrum.StateObstruction
-import linear_algebra.matrix_multiplication.auxiliary_separation.spectrum.MultiplicativeStates
-import linear_algebra.matrix_multiplication.auxiliary_separation.spectrum.Obstruction
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.Characters
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.StateObstruction
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.MultiplicativeStates
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Spectrum.Obstruction
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.Characters
 
 namespace OAI
 

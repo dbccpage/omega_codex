@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.radial.PairedActualDefinitions
-import geometry.cylinder_covering.radial.PairedSweep
-import geometry.cylinder_covering.radial.ActualEndpoint
+import Geometry.CylinderCovering.Radial.PairedActualDefinitions
+import Geometry.CylinderCovering.Radial.PairedSweep
+import Geometry.CylinderCovering.Radial.ActualEndpoint
 
 namespace OAI
 

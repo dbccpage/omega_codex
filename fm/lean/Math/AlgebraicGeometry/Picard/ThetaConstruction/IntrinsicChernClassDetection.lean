@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicChernPairing
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPeriod
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicChernPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPeriod
 import Mathlib.LinearAlgebra.Alternating.Basic
 
 /-! # Intrinsic Chern Class Detection -/

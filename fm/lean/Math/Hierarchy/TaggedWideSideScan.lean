@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedOperands
-import hierarchy.TaggedWireOriginalPublicRead
+import Hierarchy.TaggedWideDatedOperands
+import Hierarchy.TaggedWireOriginalPublicRead
 
 namespace OAI
 /-! # A true two-sided RAM scan for each chronological half-edge family -/

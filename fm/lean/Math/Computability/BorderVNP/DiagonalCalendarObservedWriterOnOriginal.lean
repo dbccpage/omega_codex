@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarOwnerAdmission
-import computability.border_vnp.DiagonalOriginalAdmittedObservation
-import computability.border_vnp.DiagonalCalendarOriginalOwnership
+import Computability.BorderVNP.DiagonalCalendarOwnerAdmission
+import Computability.BorderVNP.DiagonalOriginalAdmittedObservation
+import Computability.BorderVNP.DiagonalCalendarOriginalOwnership
 
 /-! # The writer history and the physical owner return of an original calendar field -/
 

@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMTurnShelfProgram
-import hierarchy.ProtocolRAMTurnInstalled
-import hierarchy.ProtocolRAMTurnCursor
-import hierarchy.ProtocolRAMTurnCost
+import Hierarchy.ProtocolRAMTurnShelfProgram
+import Hierarchy.ProtocolRAMTurnInstalled
+import Hierarchy.ProtocolRAMTurnCursor
+import Hierarchy.ProtocolRAMTurnCost
 
 namespace OAI
 /-! # One measured CPU execution from the old role/paid words to every physical gate seat -/

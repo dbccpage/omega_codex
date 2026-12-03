@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.PowerValueRepetition
+import Computability.VertexCover.Analysis.PowerValueRepetition
 
 namespace OAI
 

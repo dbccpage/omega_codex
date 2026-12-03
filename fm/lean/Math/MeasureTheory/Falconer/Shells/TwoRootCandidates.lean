@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.TwoRootMasks
-import measure_theory.falconer.shells.RestoredShellCandidates
+import MeasureTheory.Falconer.Shells.TwoRootMasks
+import MeasureTheory.Falconer.Shells.RestoredShellCandidates
 
 namespace OAI
 

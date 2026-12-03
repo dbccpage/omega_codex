@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Sparsification
+import Combinatorics.ThinTrees.Sparsification
 
 namespace OAI
 

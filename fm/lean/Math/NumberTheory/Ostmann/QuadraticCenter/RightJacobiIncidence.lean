@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.RightJacobiProducts
+import NumberTheory.Ostmann.QuadraticCenter.RightJacobiProducts
 
 namespace OAI
 

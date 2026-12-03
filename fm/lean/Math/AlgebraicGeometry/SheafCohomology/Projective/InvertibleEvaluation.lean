@@ -5,8 +5,8 @@ Authors: Chris Birkbeck
 This file has been modified.
 -/
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
-import algebraic_geometry.sheaf_cohomology.projective.Evaluation
-import algebraic_geometry.sheaf_cohomology.projective.Invertible
+import AlgebraicGeometry.SheafCohomology.Projective.Evaluation
+import AlgebraicGeometry.SheafCohomology.Projective.Invertible
 
 /-! # Invertible Evaluation -/
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PositiveReferenceModular
-import analysis.kadison_kastler.SpatialHaagerupWitnesses
-import analysis.kadison_kastler.SymmetricVectorAngle
+import Analysis.KadisonKastler.PositiveReferenceModular
+import Analysis.KadisonKastler.SpatialHaagerupWitnesses
+import Analysis.KadisonKastler.SymmetricVectorAngle
 
 namespace OAI
 

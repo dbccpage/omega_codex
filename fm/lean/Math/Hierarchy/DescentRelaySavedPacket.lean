@@ -1,8 +1,8 @@
-import hierarchy.DescentResetTrunkSource
-import hierarchy.DescentRelaySocketObserved
-import hierarchy.DescentResetStemRackGeometry
-import hierarchy.DescentDatedPacketParent
-import hierarchy.DescentFundedRootObservation
+import Hierarchy.DescentResetTrunkSource
+import Hierarchy.DescentRelaySocketObserved
+import Hierarchy.DescentResetStemRackGeometry
+import Hierarchy.DescentDatedPacketParent
+import Hierarchy.DescentFundedRootObservation
 
 namespace OAI
 /-! Original compact fallback-packet lookup at the reached relay row. -/

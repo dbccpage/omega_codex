@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.CartierIntersection
+import AlgebraicGeometry.NumericalDimension.CartierIntersection
 
 namespace OAI
 

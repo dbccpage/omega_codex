@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.Equivalence
-import number_theory.padic_hodge.integral_comparison.zero.FrameChartMap
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SectionChange
-import number_theory.padic_hodge.integral_comparison.etale_zero.ComplexMaps
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Equivalence
+import NumberTheory.PadicHodge.IntegralComparison.Zero.FrameChartMap
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SectionChange
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.ComplexMaps
 
 /-! # Frame Geometric Map -/
 

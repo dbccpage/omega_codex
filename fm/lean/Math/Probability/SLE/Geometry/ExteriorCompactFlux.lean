@@ -1,4 +1,4 @@
-import probability.sle.geometry.AnnulusPolarIntegral
+import Probability.SLE.Geometry.AnnulusPolarIntegral
 
 namespace OAI
 

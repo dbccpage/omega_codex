@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ModelHeightDescent
-import analysis.circle_domains.topology.FlattenedEndNeighborhoods
+import Analysis.CircleDomains.Transfer.ModelHeightDescent
+import Analysis.CircleDomains.Topology.FlattenedEndNeighborhoods
 
 namespace OAI
 

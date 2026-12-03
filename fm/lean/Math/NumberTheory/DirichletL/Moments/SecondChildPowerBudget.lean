@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstChildProfileControl
-import number_theory.dirichlet_l.moments.SourceInputTailUniform
+import NumberTheory.DirichletL.Moments.FirstChildProfileControl
+import NumberTheory.DirichletL.Moments.SourceInputTailUniform
 
 namespace OAI
 

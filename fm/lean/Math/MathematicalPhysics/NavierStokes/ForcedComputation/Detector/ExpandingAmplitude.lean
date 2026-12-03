@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingWorkBudget
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingWorkBudget
 
 namespace OAI
 

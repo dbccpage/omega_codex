@@ -1,7 +1,7 @@
-import computability.vpvnp.RankCoordinateTargetPorts
-import computability.vpvnp.RankCoordinateSubmatrix
-import computability.vpvnp.RankQueryTagSpace
-import computability.vpvnp.MacaulayPairBounds
+import Computability.VPVNP.RankCoordinateTargetPorts
+import Computability.VPVNP.RankCoordinateSubmatrix
+import Computability.VPVNP.RankQueryTagSpace
+import Computability.VPVNP.MacaulayPairBounds
 
 /-! # Physical scalar reader for the powered target row
 

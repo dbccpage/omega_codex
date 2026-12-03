@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDatedAddressRate
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Order.Filter.Finite
 

@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.periodic.Infinity
+import Analysis.Calculus.SmoothExtension.Periodic.Infinity
 
 /-! Smooth periodic gluing on an open parameter region. No regularity is
 asserted at the boundary of the parameter region. -/

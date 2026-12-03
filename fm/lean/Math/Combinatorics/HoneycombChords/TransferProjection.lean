@@ -1,6 +1,6 @@
-import combinatorics.honeycomb_chords.ColumnPositivity
-import combinatorics.honeycomb_chords.PlanarRows
-import combinatorics.honeycomb_chords.SpectralRows
+import Combinatorics.HoneycombChords.ColumnPositivity
+import Combinatorics.HoneycombChords.PlanarRows
+import Combinatorics.HoneycombChords.SpectralRows
 
 namespace OAI
 

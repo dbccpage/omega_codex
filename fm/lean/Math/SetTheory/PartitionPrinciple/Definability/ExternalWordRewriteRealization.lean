@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundExternalRewriteSteps
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalRewriteSteps
 
 namespace OAI
 

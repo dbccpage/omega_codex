@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.family.PELCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HermitianMarking
+import RepresentationTheory.Theta.Geometric.Family.PELCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HermitianMarking
 
 /-! # Marked Polarization -/
 

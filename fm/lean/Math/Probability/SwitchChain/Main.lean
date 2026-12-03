@@ -1,11 +1,11 @@
-import probability.switch_chain.Definitions
-import probability.switch_chain.HavelConnectivity
-import probability.switch_chain.MainFromGap
-import probability.switch_chain.ActualTripleSquare
-import probability.switch_chain.LocalGapEndgame
-import probability.switch_chain.PairDisjointAssembly
-import probability.switch_chain.PairActualAffine
-import probability.switch_chain.PairEqualityBudgetUnordered
+import Probability.SwitchChain.Definitions
+import Probability.SwitchChain.HavelConnectivity
+import Probability.SwitchChain.MainFromGap
+import Probability.SwitchChain.ActualTripleSquare
+import Probability.SwitchChain.LocalGapEndgame
+import Probability.SwitchChain.PairDisjointAssembly
+import Probability.SwitchChain.PairActualAffine
+import Probability.SwitchChain.PairEqualityBudgetUnordered
 
 namespace OAI
 

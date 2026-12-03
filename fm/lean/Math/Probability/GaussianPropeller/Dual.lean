@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.Moments
+import Probability.GaussianPropeller.Moments
 
 namespace OAI
 

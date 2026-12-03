@@ -1,5 +1,5 @@
-import algebra.depth_five.FirstOccupationMoment
-import algebra.depth_five.TraceComplexification
+import Algebra.DepthFive.FirstOccupationMoment
+import Algebra.DepthFive.TraceComplexification
 
 namespace OAI
 

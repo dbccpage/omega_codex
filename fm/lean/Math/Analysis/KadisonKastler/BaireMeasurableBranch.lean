@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BaireSelectionHulls
+import Analysis.KadisonKastler.BaireSelectionHulls
 import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 
 namespace OAI

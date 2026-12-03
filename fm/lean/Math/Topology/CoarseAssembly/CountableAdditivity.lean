@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ClopenRestriction
+import Topology.CoarseAssembly.ClopenRestriction
 import Mathlib.Topology.Constructions
 
 namespace OAI

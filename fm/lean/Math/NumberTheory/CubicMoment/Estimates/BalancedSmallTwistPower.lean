@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallTwistPower
-import number_theory.cubic_moment.estimates.BalancedEnvelope
+import NumberTheory.CubicMoment.Estimates.SmallTwistPower
+import NumberTheory.CubicMoment.Estimates.BalancedEnvelope
 
 namespace OAI
 

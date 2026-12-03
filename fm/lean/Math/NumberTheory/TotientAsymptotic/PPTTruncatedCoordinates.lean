@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PPTActualResidual
-import number_theory.totient_asymptotic.PPTGeometricGrid
-import number_theory.totient_asymptotic.PPTResidualSmallness
+import NumberTheory.TotientAsymptotic.PPTActualResidual
+import NumberTheory.TotientAsymptotic.PPTGeometricGrid
+import NumberTheory.TotientAsymptotic.PPTResidualSmallness
 
 namespace OAI
 

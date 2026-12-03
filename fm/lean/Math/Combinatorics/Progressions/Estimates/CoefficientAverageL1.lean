@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.CoefficientDensityAverage
+import Combinatorics.Progressions.Probability.CoefficientDensityAverage
 
 namespace OAI
 

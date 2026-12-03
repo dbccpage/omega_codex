@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSiteProcessorPorts
+import Computability.VPVNP.RAMTapeSiteProcessorPorts
 
 /-!
 # Frame for installing the cut guard and preparing call inputs

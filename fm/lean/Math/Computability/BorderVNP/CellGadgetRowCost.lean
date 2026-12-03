@@ -1,5 +1,5 @@
-import computability.border_vnp.CellGadgetEmit
-import computability.border_vnp.CellEmitStatementCost
+import Computability.BorderVNP.CellGadgetEmit
+import Computability.BorderVNP.CellEmitStatementCost
 
 /-! # The physical charge of one reported subtotal row -/
 

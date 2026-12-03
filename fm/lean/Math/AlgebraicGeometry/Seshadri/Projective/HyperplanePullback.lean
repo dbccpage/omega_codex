@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.HyperplaneIdeal
-import algebraic_geometry.seshadri.divisors.SectionChart
+import AlgebraicGeometry.Seshadri.Projective.HyperplaneIdeal
+import AlgebraicGeometry.Seshadri.Divisors.SectionChart
 
 namespace OAI
 

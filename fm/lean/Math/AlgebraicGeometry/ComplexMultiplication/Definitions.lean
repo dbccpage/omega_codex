@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.Variants
+import AlgebraicGeometry.Foundations.Variants
 import Mathlib.NumberTheory.NumberField.CMField
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 

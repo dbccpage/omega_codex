@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.TraceClosing
-import combinatorics.polynomial_vacuum.geometry.HoneycombVertex
+import Combinatorics.PolynomialVacuum.Algebra.TraceClosing
+import Combinatorics.PolynomialVacuum.Geometry.HoneycombVertex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PresheafExtendedScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PresheafExtendedScalars
 
 /-! # Pushed Scalar Naturality -/
 

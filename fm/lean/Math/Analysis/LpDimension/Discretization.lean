@@ -1,5 +1,5 @@
-import analysis.lp_dimension.ConvexRepresentation
-import analysis.lp_dimension.GridObstruction
+import Analysis.LpDimension.ConvexRepresentation
+import Analysis.LpDimension.GridObstruction
 
 namespace OAI
 

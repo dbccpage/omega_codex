@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.TransformedColumns
+import NumberTheory.DirichletL.MeanSquare.TransformedColumns
 
 namespace OAI
 

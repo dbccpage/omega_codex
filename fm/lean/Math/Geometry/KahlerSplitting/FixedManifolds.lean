@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.RetractCharts
+import Geometry.KahlerSplitting.RetractCharts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMDateSpillColumns
-import hierarchy.ProtocolRAMTurnDirectory
+import Hierarchy.ProtocolRAMDateSpillColumns
+import Hierarchy.ProtocolRAMTurnDirectory
 
 namespace OAI
 /-! # Moving an existing public shelf address directory to the next dated output -/

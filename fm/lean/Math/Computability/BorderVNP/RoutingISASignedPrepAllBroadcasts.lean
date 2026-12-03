@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISASignedPrepSourceRows
+import Computability.BorderVNP.RoutingISASignedPrepSourceRows
 
 /-! # Elimination of every raw cube broadcast in the actual joint pre-call program -/
 

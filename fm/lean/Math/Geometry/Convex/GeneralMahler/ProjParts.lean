@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.HMatrix
+import Geometry.Convex.GeneralMahler.HMatrix
 
 namespace OAI
 /-! Gaussian parts with an affine test; used to make moment continuity

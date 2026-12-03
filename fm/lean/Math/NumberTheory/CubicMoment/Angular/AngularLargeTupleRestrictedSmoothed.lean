@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.LargeTupleKernelIntegral
-import number_theory.cubic_moment.estimates.LargeTupleRestrictedWeights
-import number_theory.cubic_moment.angular.AngularPrimeProductSmoothedBilinear
-import number_theory.cubic_moment.estimates.CenteredProductSymmetry
+import NumberTheory.CubicMoment.Estimates.LargeTupleKernelIntegral
+import NumberTheory.CubicMoment.Estimates.LargeTupleRestrictedWeights
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductSmoothedBilinear
+import NumberTheory.CubicMoment.Estimates.CenteredProductSymmetry
 
 namespace OAI
 

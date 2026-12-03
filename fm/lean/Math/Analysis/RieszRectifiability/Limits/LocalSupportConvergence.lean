@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactWeakConvergence
+import Analysis.RieszRectifiability.Limits.CompactWeakConvergence
 
 namespace OAI
 

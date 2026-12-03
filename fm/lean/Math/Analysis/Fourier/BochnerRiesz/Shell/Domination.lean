@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.shell.Formula
-import analysis.fourier.bochner_riesz.TimeDecay
+import Analysis.Fourier.BochnerRiesz.Shell.Formula
+import Analysis.Fourier.BochnerRiesz.TimeDecay
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameOperators
-import algebraic_geometry.crystalline.cohomology.free_divided.KoszulHomotopy
-import algebraic_geometry.crystalline.cohomology.koszul.ObjectwiseResolution
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameOperators
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.KoszulHomotopy
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.ObjectwiseResolution
 
 /-! # Frame Resolution -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialMeanThreshold
-import geometry.immersion.closed_surface.MeanSupport
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanThreshold
+import Geometry.Immersion.ClosedSurface.MeanSupport
 
 namespace OAI
 

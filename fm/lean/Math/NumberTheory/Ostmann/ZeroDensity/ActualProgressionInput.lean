@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ActualLocalZeros
+import NumberTheory.Ostmann.ZeroDensity.ActualLocalZeros
 
 namespace OAI
 

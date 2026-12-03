@@ -1,6 +1,6 @@
-import number_theory.two_point.circuits.CircuitDyadicApproximation
-import number_theory.two_point.circuits.CircuitDyadicErrors
-import number_theory.two_point.circuits.CircuitApproximationComparison
+import NumberTheory.TwoPoint.Circuits.CircuitDyadicApproximation
+import NumberTheory.TwoPoint.Circuits.CircuitDyadicErrors
+import NumberTheory.TwoPoint.Circuits.CircuitApproximationComparison
 
 namespace OAI
 

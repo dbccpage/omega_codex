@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.CrossModes
-import geometry.immersion.closed_surface.ComplexPullback
+import Geometry.Immersion.ClosedSurface.CrossModes
+import Geometry.Immersion.ClosedSurface.ComplexPullback
 
 namespace OAI
 

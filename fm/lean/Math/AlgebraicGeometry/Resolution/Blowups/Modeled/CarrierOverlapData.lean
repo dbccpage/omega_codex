@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.modeled.TangentCarrierComparison
-import algebraic_geometry.resolution.blowups.TangentCarrierData
-import algebraic_geometry.resolution.blowups.affine.OpenCarrier
+import AlgebraicGeometry.Resolution.Blowups.Modeled.TangentCarrierComparison
+import AlgebraicGeometry.Resolution.Blowups.TangentCarrierData
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenCarrier
 
 /-! # Carrier Overlap Data -/
 

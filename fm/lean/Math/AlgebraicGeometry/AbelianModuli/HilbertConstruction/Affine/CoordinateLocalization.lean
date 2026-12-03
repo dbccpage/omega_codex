@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Localization.Basic
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.BasisCoefficientTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.LineBundleLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.BasisCoefficientTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.LineBundleLocalization
 
 /-! # Coordinate Localization -/
 

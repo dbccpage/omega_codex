@@ -1,8 +1,8 @@
-import number_theory.ostmann.construction.SelectedCompensationCells
-import number_theory.ostmann.construction.TailFourierMass
-import number_theory.ostmann.construction.SupportedPrimePrior
-import number_theory.ostmann.construction.SmoothGiantSupport
-import number_theory.ostmann.construction.InitialHalfListWeights
+import NumberTheory.Ostmann.Construction.SelectedCompensationCells
+import NumberTheory.Ostmann.Construction.TailFourierMass
+import NumberTheory.Ostmann.Construction.SupportedPrimePrior
+import NumberTheory.Ostmann.Construction.SmoothGiantSupport
+import NumberTheory.Ostmann.Construction.InitialHalfListWeights
 
 namespace OAI
 

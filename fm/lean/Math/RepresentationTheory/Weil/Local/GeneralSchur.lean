@@ -1,6 +1,6 @@
-import representation_theory.weil.local.Coordinates
-import representation_theory.weil.local.RealCharacters
-import representation_theory.weil.local.OscillatorSchur
+import RepresentationTheory.Weil.Local.Coordinates
+import RepresentationTheory.Weil.Local.RealCharacters
+import RepresentationTheory.Weil.Local.OscillatorSchur
 
 /-! # General Schur -/
 

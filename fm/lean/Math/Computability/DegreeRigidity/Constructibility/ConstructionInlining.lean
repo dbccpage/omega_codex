@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.SentenceInlining
-import computability.degree_rigidity.constructibility.ConstructionDefinition
+import Computability.DegreeRigidity.Syntax.SentenceInlining
+import Computability.DegreeRigidity.Constructibility.ConstructionDefinition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticHilbert
-import representation_theory.weil.local.SquareIndexTools
+import RepresentationTheory.Theta.Adelic.QuadraticHilbert
+import RepresentationTheory.Weil.Local.SquareIndexTools
 
 /-! # Quadratic Norm Square Quotient -/
 

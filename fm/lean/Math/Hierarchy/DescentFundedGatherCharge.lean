@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryGatherWordTariff
-import hierarchy.DescentFundedArgumentTables
-import hierarchy.DescentOrdinaryRoleControlPrice
+import Hierarchy.DescentOrdinaryGatherWordTariff
+import Hierarchy.DescentFundedArgumentTables
+import Hierarchy.DescentOrdinaryRoleControlPrice
 
 namespace OAI
 /-! # The public operand gather at the true settled date and its selected pitch -/

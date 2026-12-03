@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexGroupTensor
-import linear_algebra.matrix_multiplication.separation.ComplexModularSeparation
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexGroupTensor
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexModularSeparation
 
 namespace OAI
 

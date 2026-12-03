@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ReducedGroupRigidity
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ReducedGroupRigidity
 
 /-! # Dual Group Law -/
 

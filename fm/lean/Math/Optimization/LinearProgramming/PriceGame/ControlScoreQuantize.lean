@@ -1,6 +1,6 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import optimization.linear_programming.oracle_spec.BitStack
-import optimization.linear_programming.price_game.Moment
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Optimization.LinearProgramming.OracleSpec.BitStack
+import Optimization.LinearProgramming.PriceGame.Moment
 
 /-! Compilation of the rational score ceiling in Section 5. The program uses
 finite Boolean stacks, rational arithmetic, a sign test and a signed ceiling. -/

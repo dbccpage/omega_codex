@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.ChildFiniteCallCollisionTransfer
-import computability.perfect_completeness.foundations.ProjectedPrefixComparison
-import computability.perfect_completeness.reduction.FixedComparisonErrorsLemmas
+import Computability.PerfectCompleteness.Decoding.ChildFiniteCallCollisionTransfer
+import Computability.PerfectCompleteness.Foundations.ProjectedPrefixComparison
+import Computability.PerfectCompleteness.Reduction.FixedComparisonErrorsLemmas
 
 namespace OAI
 

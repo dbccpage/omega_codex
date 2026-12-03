@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.finite.TotalFunctor
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalFunctor
 
 /-! # Total Coefficient Coordinates -/
 

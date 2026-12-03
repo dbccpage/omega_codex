@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.ConcreteGNSNormality
-import analysis.bounded_hochschild.NormalVectors
+import Analysis.KadisonSimilarity.Tracial.ConcreteGNSNormality
+import Analysis.BoundedHochschild.NormalVectors
 
 namespace OAI
 

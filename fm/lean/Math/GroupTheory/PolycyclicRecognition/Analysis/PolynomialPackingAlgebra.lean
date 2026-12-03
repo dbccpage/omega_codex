@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.VolumeExponents
+import GroupTheory.PolycyclicRecognition.Analysis.VolumeExponents
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.Tactic
 

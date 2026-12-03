@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeUnitStartup
-import computability.border_vnp.FiniteProcessorWeightEvents
+import Computability.BorderVNP.DiagonalNativeUnitStartup
+import Computability.BorderVNP.FiniteProcessorWeightEvents
 
 /-! # The field product along the zero-tag unit trace of Lemma 8.3
 

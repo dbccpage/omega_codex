@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Prices
-import linear_algebra.spectral_books.SpectralFlatLaw
+import LinearAlgebra.SpectralBooks.Prices
+import LinearAlgebra.SpectralBooks.SpectralFlatLaw
 
 /-! # From normalized finite relocation to synchronized diagonal convexity
 

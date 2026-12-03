@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.OneInputMain
-import analysis.lipschitz_hilbert.geometry.LaceyLiProof
+import Analysis.LipschitzHilbert.OneInputMain
+import Analysis.LipschitzHilbert.Geometry.LaceyLiProof
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.SublinearHeight
+import NumberTheory.DukePrimeDegree.Geometry.SublinearHeight
 
 namespace OAI
 

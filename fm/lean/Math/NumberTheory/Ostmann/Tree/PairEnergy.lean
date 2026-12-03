@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.PairCoordinates
-import number_theory.ostmann.tree.PairMellin
+import NumberTheory.Ostmann.Tree.PairCoordinates
+import NumberTheory.Ostmann.Tree.PairMellin
 
 namespace OAI
 

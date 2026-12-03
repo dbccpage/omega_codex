@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.MotifProgram
+import Computability.MultitapeWeakETH.MotifProgram
 
 /-! # Computing the fixed motif's admission data from unary demand widths -/
 

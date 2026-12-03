@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.shear_flows.Construction
-import mathematical_physics.navier_stokes.shear_flows.Differential
+import MathematicalPhysics.NavierStokes.ShearFlows.Construction
+import MathematicalPhysics.NavierStokes.ShearFlows.Differential
 
 namespace OAI
 

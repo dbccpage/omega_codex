@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.FrameRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisSheafificationIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConstructedCompatibleFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.OpenMapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.FrameRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisSheafificationIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstructedCompatibleFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.OpenMapGluing
 
 /-! # Frame Recognition -/
 

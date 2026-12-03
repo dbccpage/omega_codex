@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RegularColumnNames
+import NumberTheory.TwoPoint.Bounds.RegularColumnNames
 
 namespace OAI
 

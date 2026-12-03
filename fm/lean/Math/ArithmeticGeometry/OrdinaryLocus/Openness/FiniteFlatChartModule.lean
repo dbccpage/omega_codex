@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenSections
-import arithmetic_geometry.ordinary_locus.openness.AffineChartPullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineChartPullback
 import Mathlib.Algebra.Module.FinitePresentation
 
 /-! # Finite Flat Chart Module -/

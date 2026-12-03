@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FiniteRampWeights
+import NumberTheory.JointDickman.Amplification.FiniteRampWeights
 
 namespace OAI
 

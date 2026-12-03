@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.Tape
+import Computability.DirectedFeedback.Machines.Tape
 
 namespace OAI
 

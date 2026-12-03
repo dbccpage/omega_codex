@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorTables
-import hierarchy.NonlinearExpanders
+import Hierarchy.DescentRotorTables
+import Hierarchy.NonlinearExpanders
 
 namespace OAI
 /-! # Uniform configured rotors on the dyadic spectral expander sequence -/

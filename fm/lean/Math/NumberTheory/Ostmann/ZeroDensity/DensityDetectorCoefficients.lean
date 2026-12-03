@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.ArithmeticFunction.Moebius
-import number_theory.ostmann.zero_density.DensityHarmonicDivisors
+import NumberTheory.Ostmann.ZeroDensity.DensityHarmonicDivisors
 
 namespace OAI
 

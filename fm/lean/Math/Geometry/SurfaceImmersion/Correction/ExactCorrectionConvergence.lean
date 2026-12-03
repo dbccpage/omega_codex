@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CorrectionScales
-import geometry.surface_immersion.correction.ExactCorrectionLimit
+import Geometry.SurfaceImmersion.Correction.CorrectionScales
+import Geometry.SurfaceImmersion.Correction.ExactCorrectionLimit
 
 namespace OAI
 

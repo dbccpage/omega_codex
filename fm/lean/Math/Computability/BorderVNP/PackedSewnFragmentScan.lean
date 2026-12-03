@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSewnFragmentPairSpec
+import Computability.BorderVNP.PackedSewnFragmentPairSpec
 
 /-! # Sparse right-to-left coalescing of adjacent physical intervals
 

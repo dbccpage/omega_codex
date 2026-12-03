@@ -2,7 +2,7 @@ import Mathlib.Topology.Algebra.Module.Basic
 import Mathlib.Topology.Algebra.Module.ModuleTopology
 import Mathlib.Topology.DenseEmbedding
 import Mathlib.Topology.Instances.Rat
-import combinatorics.progressions.estimates.RealSubquotientEquiv
+import Combinatorics.Progressions.Estimates.RealSubquotientEquiv
 
 namespace OAI
 

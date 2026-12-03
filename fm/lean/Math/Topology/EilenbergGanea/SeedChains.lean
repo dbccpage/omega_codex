@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.Seed
-import algebraic_topology.simplicial.Chains
+import Topology.EilenbergGanea.Seed
+import AlgebraicTopology.Simplicial.Chains
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.HigherExteriorFreeOrbitBound
-import group_theory.polycyclic_recognition.algebra.LocallyAlgebraicRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.HigherExteriorFreeOrbitBound
+import GroupTheory.PolycyclicRecognition.Algebra.LocallyAlgebraicRepresentation
 
 namespace OAI
 

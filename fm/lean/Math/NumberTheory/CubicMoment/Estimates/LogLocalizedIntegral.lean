@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.NearLogCellIntegrated
+import NumberTheory.CubicMoment.Estimates.NearLogCellIntegrated
 
 namespace OAI
 

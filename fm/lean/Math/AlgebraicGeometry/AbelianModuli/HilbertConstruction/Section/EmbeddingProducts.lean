@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.OverMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ExternalTensorBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.OverMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ExternalTensorBundle
 
 /-! # Embedding Products -/
 

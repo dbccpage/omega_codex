@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.PrimeMaskExponentials
-import number_theory.quaternion.arithmetic.MatrixOpenness
+import NumberTheory.Quaternion.Arithmetic.PrimeMaskExponentials
+import NumberTheory.Quaternion.Arithmetic.MatrixOpenness
 
 /-! # Prime Block Decomposition -/
 

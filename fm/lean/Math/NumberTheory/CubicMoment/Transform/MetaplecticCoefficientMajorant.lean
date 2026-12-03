@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticLocalEuler
-import number_theory.cubic_gram.CommonFactors
-import number_theory.cubic_moment.transform.MetaplecticAuxiliary
+import NumberTheory.CubicMoment.Transform.MetaplecticLocalEuler
+import NumberTheory.CubicGram.CommonFactors
+import NumberTheory.CubicMoment.Transform.MetaplecticAuxiliary
 
 namespace OAI
 

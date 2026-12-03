@@ -1,5 +1,5 @@
-import probability.sle.geometry.HalfPlaneJulia
-import probability.sle.loewner.SlitInverseAtInfinity
+import Probability.SLE.Geometry.HalfPlaneJulia
+import Probability.SLE.Loewner.SlitInverseAtInfinity
 
 namespace OAI
 

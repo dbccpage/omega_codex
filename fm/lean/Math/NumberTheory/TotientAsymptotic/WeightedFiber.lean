@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.CandidateComparison
-import number_theory.totient_asymptotic.WeightedPrimeWindow
-import number_theory.totient_asymptotic.WeightPerturbation
+import NumberTheory.TotientAsymptotic.CandidateComparison
+import NumberTheory.TotientAsymptotic.WeightedPrimeWindow
+import NumberTheory.TotientAsymptotic.WeightPerturbation
 
 namespace OAI
 

@@ -1,11 +1,11 @@
-import hierarchy.DescentTerminalAddressLayout
-import hierarchy.DescentTerminalEmitterCompact
-import hierarchy.DescentTerminalDirectoryArena
-import hierarchy.DescentTerminalAddressInput
-import hierarchy.DescentDatedEmitterBook
-import hierarchy.DescentTerminalEmitterFront
-import hierarchy.DescentTerminalMaskReady
-import hierarchy.DescentTerminalHomeProgram
+import Hierarchy.DescentTerminalAddressLayout
+import Hierarchy.DescentTerminalEmitterCompact
+import Hierarchy.DescentTerminalDirectoryArena
+import Hierarchy.DescentTerminalAddressInput
+import Hierarchy.DescentDatedEmitterBook
+import Hierarchy.DescentTerminalEmitterFront
+import Hierarchy.DescentTerminalMaskReady
+import Hierarchy.DescentTerminalHomeProgram
 
 namespace OAI
 /-! # Literal shared addresses for the complete metered terminal suffix -/

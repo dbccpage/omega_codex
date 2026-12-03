@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ExtractedGrid
-import number_theory.dirichlet_l.descent.OriginalBlock
+import NumberTheory.DirichletL.Descent.ExtractedGrid
+import NumberTheory.DirichletL.Descent.OriginalBlock
 
 namespace OAI
 

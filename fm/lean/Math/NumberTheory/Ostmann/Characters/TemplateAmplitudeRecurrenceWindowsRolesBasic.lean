@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateWords
+import NumberTheory.Ostmann.Characters.TemplateWords
 
 namespace OAI
 

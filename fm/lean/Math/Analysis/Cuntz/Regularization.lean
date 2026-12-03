@@ -1,4 +1,4 @@
-import analysis.cuntz.Cutoff
+import Analysis.Cuntz.Cutoff
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Pi
 import Mathlib.Topology.Semicontinuity.Defs
 

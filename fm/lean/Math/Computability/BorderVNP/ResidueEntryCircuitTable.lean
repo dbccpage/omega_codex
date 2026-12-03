@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchSliceTable
-import computability.border_vnp.ModelHomogenizeGate
-import computability.vpvnp.CircuitSize
+import Computability.BorderVNP.BranchSliceTable
+import Computability.BorderVNP.ModelHomogenizeGate
+import Computability.VPVNP.CircuitSize
 
 /-! # Circuits for a weighted homogeneous parse table
 

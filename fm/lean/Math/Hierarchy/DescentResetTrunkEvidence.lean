@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTrunkShapeRead
-import hierarchy.DescentResetTrunkChip
-import hierarchy.DescentResetPeerFamilySupport
+import Hierarchy.DescentResetTrunkShapeRead
+import Hierarchy.DescentResetTrunkChip
+import Hierarchy.DescentResetPeerFamilySupport
 
 namespace OAI
 /-! # The raw short marker witnesses exactly the real trunk neighbors, even without grains -/

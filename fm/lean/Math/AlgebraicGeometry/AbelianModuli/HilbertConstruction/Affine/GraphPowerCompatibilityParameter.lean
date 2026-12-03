@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeFrameClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.PolarizationGraphPower
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFrameClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.PolarizationGraphPower
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 
 /-! # Graph Power Compatibility Parameter -/
 

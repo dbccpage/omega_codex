@@ -1,8 +1,8 @@
 import Mathlib.Tactic.Linarith
-import computability.perfect_completeness.construction.HiddenChildMixture
-import computability.perfect_completeness.decoding.TwoResponseCollisionLemmas
-import computability.perfect_completeness.repetition.CleanConditioning
-import computability.perfect_completeness.sampling.DensityVariation
+import Computability.PerfectCompleteness.Construction.HiddenChildMixture
+import Computability.PerfectCompleteness.Decoding.TwoResponseCollisionLemmas
+import Computability.PerfectCompleteness.Repetition.CleanConditioning
+import Computability.PerfectCompleteness.Sampling.DensityVariation
 
 namespace OAI
 

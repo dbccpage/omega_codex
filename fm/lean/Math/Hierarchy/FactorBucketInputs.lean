@@ -1,4 +1,4 @@
-import hierarchy.FactorPinIntervals
+import Hierarchy.FactorPinIntervals
 import Mathlib.Data.List.Sort
 
 namespace OAI

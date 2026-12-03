@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalConditionSpec
-import combinatorics.balanced_ryser.probability.SurplusAcyclic
+import Combinatorics.BalancedRyser.Local.LocalConditionSpec
+import Combinatorics.BalancedRyser.Probability.SurplusAcyclic
 
 namespace OAI
 

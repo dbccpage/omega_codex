@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.L2DominatedAeSubsequence
-import analysis.circle_domains.modulus.DominatedLinePayment
+import Analysis.CircleDomains.Sobolev.L2DominatedAeSubsequence
+import Analysis.CircleDomains.Modulus.DominatedLinePayment
 
 namespace OAI
 

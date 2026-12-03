@@ -1,4 +1,4 @@
-import computability.vpvnp.PairNodeChildLoop
+import Computability.VPVNP.PairNodeChildLoop
 
 /-!
 # Reading the map list and term pointers of a shrinking site

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRoutedPackets
-import hierarchy.TaggedWirePacketRoleOrder
+import Hierarchy.TaggedWireRoutedPackets
+import Hierarchy.TaggedWirePacketRoleOrder
 
 namespace OAI
 /-! # Install the actual signed strip with native selector words in the low positions -/

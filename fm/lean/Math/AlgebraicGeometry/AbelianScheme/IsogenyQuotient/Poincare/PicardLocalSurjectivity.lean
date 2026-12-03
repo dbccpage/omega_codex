@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.PicardSheafValue
-import algebraic_geometry.formal_geometry.completion.FppfPairLift
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.PicardSheafValue
+import AlgebraicGeometry.FormalGeometry.Completion.FppfPairLift
 import Mathlib.CategoryTheory.Sites.LocallySurjective
 
 /-! # Picard Local Surjectivity -/

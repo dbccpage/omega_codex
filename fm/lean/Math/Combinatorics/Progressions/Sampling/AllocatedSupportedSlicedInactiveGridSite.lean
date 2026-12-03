@@ -1,8 +1,8 @@
-import combinatorics.progressions.geometry.AllocatedSupportedSlicedInactiveFixedCap
-import combinatorics.progressions.geometry.AllocatedSupportedSlicedPoint
-import combinatorics.progressions.lattices.AffineCubePlateauSite
-import combinatorics.progressions.lattices.AffineModeratePlateauSite
-import combinatorics.progressions.sampling.ForecastInactiveFixedSupport
+import Combinatorics.Progressions.Geometry.AllocatedSupportedSlicedInactiveFixedCap
+import Combinatorics.Progressions.Geometry.AllocatedSupportedSlicedPoint
+import Combinatorics.Progressions.Lattices.AffineCubePlateauSite
+import Combinatorics.Progressions.Lattices.AffineModeratePlateauSite
+import Combinatorics.Progressions.Sampling.ForecastInactiveFixedSupport
 
 namespace OAI
 

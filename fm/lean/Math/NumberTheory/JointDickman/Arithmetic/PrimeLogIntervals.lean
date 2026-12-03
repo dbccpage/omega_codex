@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.MertensDischarge
-import number_theory.joint_dickman.arithmetic.PrimeIntervalSums
+import NumberTheory.JointDickman.Arithmetic.MertensDischarge
+import NumberTheory.JointDickman.Arithmetic.PrimeIntervalSums
 
 namespace OAI
 

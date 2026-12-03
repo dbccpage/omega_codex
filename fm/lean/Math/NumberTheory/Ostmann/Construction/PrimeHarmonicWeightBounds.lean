@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeHarmonicError
+import NumberTheory.Ostmann.Arithmetic.PrimeHarmonicError
 
 namespace OAI
 

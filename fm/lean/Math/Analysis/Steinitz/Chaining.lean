@@ -1,4 +1,4 @@
-import analysis.steinitz.GaussianProcess
+import Analysis.Steinitz.GaussianProcess
 
 namespace OAI
 

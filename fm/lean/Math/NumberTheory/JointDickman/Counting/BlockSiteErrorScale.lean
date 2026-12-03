@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.counting.BlockSiteComparison
-import number_theory.joint_dickman.amplification.AmplificationMultiplier
-import number_theory.joint_dickman.amplification.AuxiliaryScale
-import number_theory.joint_dickman.amplification.ReciprocalTail
+import NumberTheory.JointDickman.Counting.BlockSiteComparison
+import NumberTheory.JointDickman.Amplification.AmplificationMultiplier
+import NumberTheory.JointDickman.Amplification.AuxiliaryScale
+import NumberTheory.JointDickman.Amplification.ReciprocalTail
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentDatedSignedAny
-import hierarchy.DescentDatePortHeaderRoom
-import hierarchy.DescentOrdinaryMarkIssuedRoom
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentDatedSignedAny
+import Hierarchy.DescentDatePortHeaderRoom
+import Hierarchy.DescentOrdinaryMarkIssuedRoom
 
 namespace OAI
 /-! # Fits and final read ranges for the original host count, neighbor and hub registers -/

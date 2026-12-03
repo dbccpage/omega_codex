@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.RemainingSplitRegularity
+import NumberTheory.JointDickman.Probability.RemainingSplitRegularity
 
 namespace OAI
 

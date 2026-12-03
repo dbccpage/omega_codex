@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ContainmentGlobalRepresentation
-import algebraic_geometry.hilbert_scheme.presentations.closed.AmbientIdealNaturality
-import algebraic_geometry.hilbert_scheme.presentations.closed.AmbientProjectivePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ContainmentGlobalRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.AmbientIdealNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.AmbientProjectivePresentation
 
 /-! # Ambient Containment Locus -/
 

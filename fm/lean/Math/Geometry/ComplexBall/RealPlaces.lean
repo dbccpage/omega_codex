@@ -1,6 +1,6 @@
-import geometry.complex_ball.Connected
-import geometry.complex_ball.RealPoints
-import number_theory.arithmetic_groups.lattices.Realizations
+import Geometry.ComplexBall.Connected
+import Geometry.ComplexBall.RealPoints
+import NumberTheory.ArithmeticGroups.Lattices.Realizations
 
 /-! # Real Places -/
 

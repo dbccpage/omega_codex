@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitState
-import optimization.linear_programming.lattice.LLLBitSweep
+import Optimization.LinearProgramming.Lattice.BitState
+import Optimization.LinearProgramming.Lattice.LLLBitSweep
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.Nat.Size
 

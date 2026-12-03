@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryFractionWork
-import combinatorics.edit_approximation.refinement.ComputedNumericalParameters
-import combinatorics.edit_approximation.geometry.ParameterAsymptotics
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryFractionWork
+import Combinatorics.EditApproximation.Refinement.ComputedNumericalParameters
+import Combinatorics.EditApproximation.Geometry.ParameterAsymptotics
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootCoverDegree
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootAverageBound
-import number_theory.cubic_moment.theta.CubicThetaInversionL2Bounds
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootCoverDegree
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootAverageBound
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionL2Bounds
 
 namespace OAI
 

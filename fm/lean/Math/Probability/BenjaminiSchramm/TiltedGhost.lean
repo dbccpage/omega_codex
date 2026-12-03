@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.TiltedMagnetization
+import Probability.BenjaminiSchramm.TiltedMagnetization
 
 namespace OAI
 

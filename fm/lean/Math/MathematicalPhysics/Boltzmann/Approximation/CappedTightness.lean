@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.CappedDensitySequence
-import mathematical_physics.boltzmann.approximation.CutoffLossFrequency
-import mathematical_physics.boltzmann.jets.AnnularTightness
+import MathematicalPhysics.Boltzmann.Approximation.CappedDensitySequence
+import MathematicalPhysics.Boltzmann.Approximation.CutoffLossFrequency
+import MathematicalPhysics.Boltzmann.Jets.AnnularTightness
 
 namespace OAI
 

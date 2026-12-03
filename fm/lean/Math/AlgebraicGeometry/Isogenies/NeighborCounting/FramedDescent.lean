@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.FramedPullback
-import algebraic_geometry.isogenies.neighbor_counting.FunctionDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedPullback
+import AlgebraicGeometry.Isogenies.NeighborCounting.FunctionDescent
 
 /-! # Framed Descent -/
 

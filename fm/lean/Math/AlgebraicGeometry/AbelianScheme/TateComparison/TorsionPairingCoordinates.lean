@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BicharacterTorsionValues
-import algebraic_geometry.abelian_scheme.tate_comparison.RootTorsionCoordinates
-import algebraic_geometry.abelian_scheme.tate_comparison.Evaluation
+import AlgebraicGeometry.AbelianScheme.TateComparison.BicharacterTorsionValues
+import AlgebraicGeometry.AbelianScheme.TateComparison.RootTorsionCoordinates
+import AlgebraicGeometry.AbelianScheme.TateComparison.Evaluation
 
 /-! # Torsion Pairing Coordinates -/
 

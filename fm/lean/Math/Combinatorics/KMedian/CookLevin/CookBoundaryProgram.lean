@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.cook_levin.CookClockProgram
-import combinatorics.k_median.cook_levin.TableauRelationProgram
-import combinatorics.k_median.machines.FiniteBoundaryPrograms
+import Combinatorics.KMedian.CookLevin.CookClockProgram
+import Combinatorics.KMedian.CookLevin.TableauRelationProgram
+import Combinatorics.KMedian.Machines.FiniteBoundaryPrograms
 
 namespace OAI
 

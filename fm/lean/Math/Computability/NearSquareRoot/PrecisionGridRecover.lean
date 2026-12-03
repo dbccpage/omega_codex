@@ -1,5 +1,5 @@
-import computability.integer_multiplication.grid.Value
-import computability.integer_multiplication.ask.Broadcast
+import Computability.IntegerMultiplication.Grid.Value
+import Computability.IntegerMultiplication.Ask.Broadcast
 
 /-! # Reading integral coefficients out of fixed-point records
 

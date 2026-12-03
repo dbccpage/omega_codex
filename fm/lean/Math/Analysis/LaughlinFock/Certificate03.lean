@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.GramCache
-import analysis.laughlin_fock.LDL
+import Analysis.LaughlinFock.GramCache
+import Analysis.LaughlinFock.LDL
 
 namespace OAI
 

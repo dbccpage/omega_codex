@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryMouthPadding
-import hierarchy.DescentOrdinaryOriginPorts
+import Hierarchy.DescentOrdinaryMouthPadding
+import Hierarchy.DescentOrdinaryOriginPorts
 
 namespace OAI
 /-! # Uniform bound for the active mouth role of every returned ordinary job -/

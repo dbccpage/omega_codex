@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.LowTaggedCoordinateRestriction
+import Combinatorics.Progressions.Geometry.LowTaggedCoordinateRestriction
 
 namespace OAI
 

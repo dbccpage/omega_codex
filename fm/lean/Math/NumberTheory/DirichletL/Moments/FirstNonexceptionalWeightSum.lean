@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstNonexceptionalPrefactor
-import number_theory.dirichlet_l.moments.FirstPhysicalDyadicCount
+import NumberTheory.DirichletL.Moments.FirstNonexceptionalPrefactor
+import NumberTheory.DirichletL.Moments.FirstPhysicalDyadicCount
 
 namespace OAI
 

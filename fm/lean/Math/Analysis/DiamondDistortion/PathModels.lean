@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.InfimalCost
+import Analysis.DiamondDistortion.InfimalCost
 
 namespace OAI
 

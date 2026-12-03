@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.AdmissiblePoints
+import Combinatorics.MatchingPSD.AdmissiblePoints
 
 namespace OAI
 

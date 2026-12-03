@@ -1,4 +1,4 @@
-import computability.fourier_circuit.DiagonalBlocks
+import Computability.FourierCircuit.DiagonalBlocks
 
 namespace OAI
 

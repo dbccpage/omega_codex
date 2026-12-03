@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSiteProcessorPorts
+import Computability.VPVNP.RAMTapeSiteProcessorPorts
 
 /-!
 # Initializing the processor's global credit word

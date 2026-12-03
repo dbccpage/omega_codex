@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularNetSeparation
-import geometry.rcd.coordinates.PatchCoverData
+import Geometry.RCD.Coordinates.RegularNetSeparation
+import Geometry.RCD.Coordinates.PatchCoverData
 
 namespace OAI
 

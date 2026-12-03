@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.rational.AffineFormVanishing
+import NumberTheory.PadicHodge.GeometricComparison.Rational.AffineFormVanishing
 
 /-! # Flasque Vanishing -/
 

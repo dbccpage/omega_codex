@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMTableTagged
+import Computability.NearSquareRoot.InterchangeROMTableTagged
 
 /-! # The complete two-output correction on independent packed labels
 

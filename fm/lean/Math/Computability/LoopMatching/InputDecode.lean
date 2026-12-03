@@ -1,4 +1,4 @@
-import computability.loop_matching.InputMachine
+import Computability.LoopMatching.InputMachine
 
 namespace OAI
 

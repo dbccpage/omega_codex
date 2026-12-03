@@ -1,6 +1,6 @@
-import geometry.projection_volume.ProductArea
-import geometry.projection_volume.ProductReconstruction
-import geometry.projection_volume.PolytopeCauchy
+import Geometry.ProjectionVolume.ProductArea
+import Geometry.ProjectionVolume.ProductReconstruction
+import Geometry.ProjectionVolume.PolytopeCauchy
 
 namespace OAI
 

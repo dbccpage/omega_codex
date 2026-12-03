@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.LeafDistances
-import combinatorics.k_median_recovery.recovery.NearMass
+import Combinatorics.KMedianRecovery.Geometry.LeafDistances
+import Combinatorics.KMedianRecovery.Recovery.NearMass
 
 namespace OAI
 

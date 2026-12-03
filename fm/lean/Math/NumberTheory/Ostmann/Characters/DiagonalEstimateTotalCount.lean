@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.DiagonalEstimateTotalCountBasic
+import NumberTheory.Ostmann.Characters.DiagonalEstimateTotalCountBasic
 
 namespace OAI
 

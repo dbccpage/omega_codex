@@ -1,9 +1,9 @@
-import number_theory.ostmann.arithmetic.MovingPatternOriginalNormArithmetic
-import number_theory.ostmann.arithmetic.MovingPatternNormalizedNorm
-import number_theory.ostmann.arithmetic.MovingPatternFrequencyModulus
-import number_theory.ostmann.arithmetic.MovingPatternSupportedArithmetic
-import number_theory.ostmann.arithmetic.MovingPatternObservableCost
-import number_theory.ostmann.arithmetic.MovingInternalErrorRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternOriginalNormArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternNormalizedNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternFrequencyModulus
+import NumberTheory.Ostmann.Arithmetic.MovingPatternSupportedArithmetic
+import NumberTheory.Ostmann.Arithmetic.MovingPatternObservableCost
+import NumberTheory.Ostmann.Arithmetic.MovingInternalErrorRate
 
 namespace OAI
 

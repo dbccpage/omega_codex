@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevTranslation
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevTranslation
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.Analysis.SumIntegralComparisons
 

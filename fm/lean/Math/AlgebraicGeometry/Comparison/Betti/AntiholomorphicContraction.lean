@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.RadialOne
-import analysis.differential_forms.manifold.ComplexDerivativeParts
+import AlgebraicTopology.DeRham.Comparison.RadialOne
+import Analysis.DifferentialForms.Manifold.ComplexDerivativeParts
 
 /-! # Antiholomorphic Contraction -/
 

@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.SpatialAssociativity
-import probability.free_ising.stochastic.StoppedIntegralAssociativity
+import Probability.FreeIsing.Brownian.SpatialAssociativity
+import Probability.FreeIsing.Stochastic.StoppedIntegralAssociativity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeDyadicWeight
+import NumberTheory.CubicMoment.Estimates.PrimeDyadicWeight
 
 namespace OAI
 

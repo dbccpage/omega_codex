@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalOriginalOwnerReplayTerm
-import computability.border_vnp.DiagonalRegisteredHostScan
+import Computability.BorderVNP.DiagonalOriginalOwnerReplayTerm
+import Computability.BorderVNP.DiagonalRegisteredHostScan
 
 /-! # Reading the registered route on the rows actually returned by the writer -/
 

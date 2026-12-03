@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSeparatedOuterFactor
-import number_theory.ostmann.arithmetic.MovingOuterCoprimeComparison
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedOuterFactor
+import NumberTheory.Ostmann.Arithmetic.MovingOuterCoprimeComparison
 
 namespace OAI
 

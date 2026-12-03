@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.BlockPolynomial
+import Analysis.Crouzeix.BlockPolynomial
 
 namespace OAI
 

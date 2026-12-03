@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ValuedEigenlineCones
-import group_theory.polycyclic_recognition.algebra.EventualPingPong
+import GroupTheory.PolycyclicRecognition.Algebra.ValuedEigenlineCones
+import GroupTheory.PolycyclicRecognition.Algebra.EventualPingPong
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.universal.BallInjectivity
-import representation_theory.theta.geometric.holomorphic.DimensionBound
+import RepresentationTheory.Theta.Geometric.Universal.BallInjectivity
+import RepresentationTheory.Theta.Geometric.Holomorphic.DimensionBound
 
 /-! # Dimension Bound -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.FiniteDynkinDifference
-import group_theory.polycyclic_recognition.algebra.NormalizedWordBrackets
-import group_theory.polycyclic_recognition.algebra.PolynomialChartCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteDynkinDifference
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedWordBrackets
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialChartCoordinates
 
 namespace OAI
 

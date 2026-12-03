@@ -1,4 +1,4 @@
-import computability.scheduling.RequestBounds
+import Computability.Scheduling.RequestBounds
 
 namespace OAI
 

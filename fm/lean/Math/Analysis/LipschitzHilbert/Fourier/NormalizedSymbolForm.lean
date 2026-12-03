@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.NormalizedConvolutionForm
-import analysis.lipschitz_hilbert.fourier.FiniteSeparatedSymbolBound
-import analysis.lipschitz_hilbert.estimates.ScaledUnitSelector
+import Analysis.LipschitzHilbert.Fourier.NormalizedConvolutionForm
+import Analysis.LipschitzHilbert.Fourier.FiniteSeparatedSymbolBound
+import Analysis.LipschitzHilbert.Estimates.ScaledUnitSelector
 
 namespace OAI
 

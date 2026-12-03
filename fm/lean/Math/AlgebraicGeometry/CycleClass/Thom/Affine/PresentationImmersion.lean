@@ -1,7 +1,7 @@
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-import algebraic_geometry.cycle_class.thom.PolynomialRegularChart
-import algebraic_geometry.complex_points.analytic.SmoothClosedImmersion
-import algebraic_geometry.complex_points.analytic.FiniteTypeAffineTopology
+import AlgebraicGeometry.CycleClass.Thom.PolynomialRegularChart
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothClosedImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeAffineTopology
 
 /-! # Presentation Immersion -/
 

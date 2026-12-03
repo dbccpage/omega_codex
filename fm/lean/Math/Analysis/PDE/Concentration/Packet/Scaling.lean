@@ -1,4 +1,4 @@
-import analysis.pde.concentration.packet.HalfWave
+import Analysis.PDE.Concentration.Packet.HalfWave
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

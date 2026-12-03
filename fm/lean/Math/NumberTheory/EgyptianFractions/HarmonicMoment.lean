@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.FiniteEulerBound
-import number_theory.egyptian_fractions.DivisorLocalFactor
-import number_theory.egyptian_fractions.PrimeReciprocalBound
+import NumberTheory.EgyptianFractions.FiniteEulerBound
+import NumberTheory.EgyptianFractions.DivisorLocalFactor
+import NumberTheory.EgyptianFractions.PrimeReciprocalBound
 
 namespace OAI
 noncomputable section

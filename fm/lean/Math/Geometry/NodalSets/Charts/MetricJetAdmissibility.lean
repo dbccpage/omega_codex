@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.LocalMetricJetContinuityLemmas
-import geometry.nodal_sets.persistence.LocalAdmissibilityPersistence
+import Geometry.NodalSets.Charts.LocalMetricJetContinuityLemmas
+import Geometry.NodalSets.Persistence.LocalAdmissibilityPersistence
 
 namespace OAI
 

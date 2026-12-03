@@ -1,5 +1,5 @@
-import computability.integer_multiplication.phase.Layout
-import computability.integer_multiplication.dusk.Trail
+import Computability.IntegerMultiplication.Phase.Layout
+import Computability.IntegerMultiplication.Dusk.Trail
 
 namespace OAI
 namespace Computability

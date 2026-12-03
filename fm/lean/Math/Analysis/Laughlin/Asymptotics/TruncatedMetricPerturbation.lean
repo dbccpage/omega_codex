@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.Perturbation
+import Analysis.Laughlin.Fock.Perturbation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.SliceCursor
-import combinatorics.low_space_subset_sum.streams.BinaryPivot
+import Combinatorics.LowSpaceSubsetSum.Streams.SliceCursor
+import Combinatorics.LowSpaceSubsetSum.Streams.BinaryPivot
 import Mathlib.Data.List.TakeDrop
 
 namespace OAI

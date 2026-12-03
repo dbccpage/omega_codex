@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.ScalarComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.MatrixUnitsMap
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.LeviOscillator
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.ScalarComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.MatrixUnitsMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.LeviOscillator
 
 /-! # Levi Operators -/
 

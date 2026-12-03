@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.ReversibleQuiver
-import topology.artin_groups.realizations.WeightInclusion
+import Topology.ArtinGroups.Quivers.ReversibleQuiver
+import Topology.ArtinGroups.Realizations.WeightInclusion
 
 namespace OAI
 

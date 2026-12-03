@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.Splitting
+import Dynamics.SmoothObstruction.Splitting
 
 namespace OAI
 

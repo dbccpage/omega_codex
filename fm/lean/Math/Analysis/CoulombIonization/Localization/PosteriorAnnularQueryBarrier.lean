@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.ObservedPosteriorDensityBarrier
+import Analysis.CoulombIonization.Localization.ObservedPosteriorDensityBarrier
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedClassicalSourcePencil
-import mathematical_physics.defocusing_nls.profile.RadialMatchedPhysicalSourceBoundary
-import mathematical_physics.defocusing_nls.profile.RadialMatchedPhysicalPencil
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedClassicalSourcePencil
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedPhysicalSourceBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedPhysicalPencil
 
 namespace OAI
 

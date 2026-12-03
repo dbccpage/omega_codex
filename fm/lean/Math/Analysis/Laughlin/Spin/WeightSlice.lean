@@ -1,5 +1,5 @@
-import analysis.laughlin.spin.HighestSpace
-import analysis.laughlin.spin.LadderMatrix
+import Analysis.Laughlin.Spin.HighestSpace
+import Analysis.Laughlin.Spin.LadderMatrix
 
 namespace OAI
 

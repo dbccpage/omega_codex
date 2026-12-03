@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Linarith
-import computability.perfect_completeness.machines.BinaryNameCompare
+import Computability.PerfectCompleteness.Machines.BinaryNameCompare
 
 namespace OAI
 

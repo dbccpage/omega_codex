@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.InputCellsMachineLemmas
-import computability.perfect_completeness.machines.PaddingCellsMachine
-import computability.perfect_completeness.machines.PayloadRowsLoop
+import Computability.PerfectCompleteness.Machines.InputCellsMachineLemmas
+import Computability.PerfectCompleteness.Machines.PaddingCellsMachine
+import Computability.PerfectCompleteness.Machines.PayloadRowsLoop
 
 namespace OAI
 

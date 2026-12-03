@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeISAOperand
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.RAMTapeWordComparison
+import Computability.VPVNP.RAMTapeISAOperand
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeWordComparison
 
 /-!
 # Register comparisons for the conditional-jump dispatcher

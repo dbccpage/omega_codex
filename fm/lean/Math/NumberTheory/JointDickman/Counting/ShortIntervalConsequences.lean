@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.PublishedInputs
+import NumberTheory.JointDickman.Amplification.PublishedInputs
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Tactic

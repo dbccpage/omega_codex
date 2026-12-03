@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ConditionalFairSplit
-import number_theory.joint_dickman.amplification.ThinningRanges
+import NumberTheory.JointDickman.Probability.ConditionalFairSplit
+import NumberTheory.JointDickman.Amplification.ThinningRanges
 
 namespace OAI
 

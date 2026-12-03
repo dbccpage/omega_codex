@@ -1,4 +1,4 @@
-import dynamics.standard_map.GraphJacobians
+import Dynamics.StandardMap.GraphJacobians
 
 namespace OAI
 

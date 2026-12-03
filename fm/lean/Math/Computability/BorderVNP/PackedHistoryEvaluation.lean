@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryBootPaths
+import Computability.BorderVNP.PackedHistoryBootPaths
 
 /-! # The adaptive history prefix inside the assembled signed evaluator
 

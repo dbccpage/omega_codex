@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.ChowExtension
-import algebraic_geometry.divisors.line_bundles.affine_space.ChowVanishing
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.ChowExtension
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.ChowVanishing
 
 /-! # Trivialized Affine Space Chow -/
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.BootstrapCutoffs
+import NumberTheory.TotientAsymptotic.BootstrapCutoffs
 
 namespace OAI
 

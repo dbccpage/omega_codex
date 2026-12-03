@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.FamilyIdealVanishing
-import algebraic_geometry.hilbert_scheme.presentations.FamilyEquationParameterIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.FamilyIdealVanishing
+import AlgebraicGeometry.HilbertScheme.Presentations.FamilyEquationParameterIdeal
 
 /-! # Family Equation Locus -/
 

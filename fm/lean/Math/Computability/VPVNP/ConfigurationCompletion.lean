@@ -1,5 +1,5 @@
-import computability.vpvnp.ConfigurationClosure
-import computability.vpvnp.GrassmannCompactness
+import Computability.VPVNP.ConfigurationClosure
+import Computability.VPVNP.GrassmannCompactness
 import Mathlib.Topology.MetricSpace.Completion
 
 /-!

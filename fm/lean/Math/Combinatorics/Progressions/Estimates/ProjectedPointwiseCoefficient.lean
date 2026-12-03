@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealProjectedCoefficientLift
-import combinatorics.progressions.polynomial.ShiftedGradedPolynomial
+import Combinatorics.Progressions.Estimates.RealProjectedCoefficientLift
+import Combinatorics.Progressions.Polynomial.ShiftedGradedPolynomial
 
 namespace OAI
 

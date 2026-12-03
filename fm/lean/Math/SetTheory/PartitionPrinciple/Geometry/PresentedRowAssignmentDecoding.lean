@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.StructuralForcingStageWitnessStep
+import SetTheory.PartitionPrinciple.Forcing.StructuralForcingStageWitnessStep
 
 namespace OAI
 

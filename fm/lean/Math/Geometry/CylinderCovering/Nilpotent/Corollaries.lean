@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.nilpotent.Counterexample
+import Geometry.CylinderCovering.Nilpotent.Counterexample
 
 namespace OAI
 

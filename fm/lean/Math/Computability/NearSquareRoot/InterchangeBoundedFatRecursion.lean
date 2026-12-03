@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeBQuestMixedBranch
-import computability.near_square_root.InterchangeBQuestMixedResolve
-import computability.near_square_root.InterchangeCenterThick
+import Computability.NearSquareRoot.InterchangeBQuestMixedBranch
+import Computability.NearSquareRoot.InterchangeBQuestMixedResolve
+import Computability.NearSquareRoot.InterchangeCenterThick
 
 /-! # Time and space of the recursive interchange on thick requests
 

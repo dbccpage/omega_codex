@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.ParametricSpatialDerivative
+import Analysis.Conductivity.Variational.ParametricSpatialDerivative
 
 namespace OAI
 

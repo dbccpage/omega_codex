@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.family.PointBaseChange
-import algebraic_geometry.pel_moduli.integral_model.group.PointsBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.PointsBaseChange
 
 /-! # Point Eq -/
 

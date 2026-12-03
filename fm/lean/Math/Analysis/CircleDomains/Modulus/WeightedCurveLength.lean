@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CurveHausdorffLower
+import Analysis.CircleDomains.Topology.CurveHausdorffLower
 import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 import Mathlib.MeasureTheory.Integral.IntegrableOn

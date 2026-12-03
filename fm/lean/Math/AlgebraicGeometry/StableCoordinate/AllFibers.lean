@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.NonzeroFiberAssembly
-import algebraic_geometry.stable_coordinate.ZeroFiberExact
-import algebraic_geometry.stable_coordinate.Rectifiability
+import AlgebraicGeometry.StableCoordinate.NonzeroFiberAssembly
+import AlgebraicGeometry.StableCoordinate.ZeroFiberExact
+import AlgebraicGeometry.StableCoordinate.Rectifiability
 
 namespace OAI
 

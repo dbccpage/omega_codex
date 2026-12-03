@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.FiltrationBaseLength
-import algebraic_geometry.intersection_theory.projection_formula.SurfacePrimeEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FiltrationBaseLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SurfacePrimeEuler
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 
 /-! # Prime Filtration Multiplicity -/

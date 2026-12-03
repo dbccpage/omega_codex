@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszZeroRepresentation
+import NumberTheory.TwoPoint.Halasz.HalaszZeroRepresentation
 import Mathlib.Algebra.Order.Chebyshev
 
 namespace OAI

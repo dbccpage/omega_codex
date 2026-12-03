@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRegisterSetupTrace
-import computability.vpvnp.PairSimulationTerminalSplice
-import computability.vpvnp.PairTraversalControllerOrdinal
-import computability.vpvnp.PairTraversalReferenceFootprint
-import computability.vpvnp.PairTraversalControllerPrepare
+import Computability.VPVNP.CompressorRegisterSetupTrace
+import Computability.VPVNP.PairSimulationTerminalSplice
+import Computability.VPVNP.PairTraversalControllerOrdinal
+import Computability.VPVNP.PairTraversalReferenceFootprint
+import Computability.VPVNP.PairTraversalControllerPrepare
 
 /-!
 # External addresses read by the native traversal setup

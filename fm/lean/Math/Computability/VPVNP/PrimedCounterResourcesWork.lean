@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorBounds
-import computability.vpvnp.PrimedInputRAMOpcodeExecutionLayout
+import Computability.VPVNP.CursorBounds
+import Computability.VPVNP.PrimedInputRAMOpcodeExecutionLayout
 
 /-!
 # Private work of the scheduled pair counter

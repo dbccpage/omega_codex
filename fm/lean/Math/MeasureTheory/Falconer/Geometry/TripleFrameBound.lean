@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.TripleColumns
-import measure_theory.falconer.slicing.GaussianRowMap
+import MeasureTheory.Falconer.Estimates.TripleColumns
+import MeasureTheory.Falconer.Slicing.GaussianRowMap
 
 namespace OAI
 

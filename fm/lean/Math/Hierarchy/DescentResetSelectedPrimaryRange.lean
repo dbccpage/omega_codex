@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSelectedRange
-import hierarchy.DescentNativeRangePadding
+import Hierarchy.DescentResetSelectedRange
+import Hierarchy.DescentNativeRangePadding
 
 namespace OAI
 /-! # The three selected reset digits on a retained primary node -/

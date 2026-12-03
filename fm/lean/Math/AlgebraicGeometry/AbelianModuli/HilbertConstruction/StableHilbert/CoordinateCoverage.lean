@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.PolynomialMatrixCoefficients
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.ConfigurationOrbits
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.OrbitNormalization
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffinePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.PolynomialMatrixCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.ConfigurationOrbits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.OrbitNormalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffinePoints
 
 /-! # Coordinate Coverage -/
 

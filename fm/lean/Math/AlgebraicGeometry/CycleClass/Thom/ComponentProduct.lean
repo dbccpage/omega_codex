@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.ClopenIntegralComponent
-import algebraic_geometry.cycle_class.thom.product.SupportTo
-import algebraic_geometry.cycle_class.thom.scheme.ProductIntegral
-import algebraic_geometry.complex_points.analytic.ProjectiveComponent
+import AlgebraicGeometry.CycleClass.Thom.ClopenIntegralComponent
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportTo
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProductIntegral
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveComponent
 
 /-! # Component Product -/
 

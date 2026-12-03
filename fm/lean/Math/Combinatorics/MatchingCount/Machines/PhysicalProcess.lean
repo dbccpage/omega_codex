@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.PhysicalPost
+import Combinatorics.MatchingCount.Machines.PhysicalPost
 
 namespace OAI
 

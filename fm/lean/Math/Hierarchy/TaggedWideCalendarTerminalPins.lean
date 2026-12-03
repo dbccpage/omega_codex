@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideOriginalCalendarPrice
-import hierarchy.TaggedWideCalendarExit
-import hierarchy.TaggedWideWindowWidthCap
+import Hierarchy.TaggedWideOriginalCalendarPrice
+import Hierarchy.TaggedWideCalendarExit
+import Hierarchy.TaggedWideWindowWidthCap
 
 namespace OAI
 /-! # One fixed terminal aperture for all funded purchases and all selectors -/

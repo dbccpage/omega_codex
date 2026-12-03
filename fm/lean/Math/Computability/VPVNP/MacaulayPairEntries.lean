@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayPairCall
+import Computability.VPVNP.MacaulayPairCall
 
 /-! # Reading matrix entries from the physical flags and exponents
 

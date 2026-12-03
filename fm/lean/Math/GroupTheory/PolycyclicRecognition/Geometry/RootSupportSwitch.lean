@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RootSwitchBounds
-import group_theory.polycyclic_recognition.algebra.LogPolynomialBounds
+import GroupTheory.PolycyclicRecognition.Geometry.RootSwitchBounds
+import GroupTheory.PolycyclicRecognition.Algebra.LogPolynomialBounds
 
 namespace OAI
 

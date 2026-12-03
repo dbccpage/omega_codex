@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.SmoothRankin
-import number_theory.egyptian_fractions.DivisorLocalFactor
+import NumberTheory.EgyptianFractions.SmoothRankin
+import NumberTheory.EgyptianFractions.DivisorLocalFactor
 
 namespace OAI
 noncomputable section

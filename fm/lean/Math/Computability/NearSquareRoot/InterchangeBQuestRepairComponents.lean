@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeRepairRunComponents
-import computability.near_square_root.InterchangeBQuestRepairBank
+import Computability.NearSquareRoot.InterchangeRepairRunComponents
+import Computability.NearSquareRoot.InterchangeBQuestRepairBank
 
 /-!
 # Bounded oracle commands on grouped coefficient rows

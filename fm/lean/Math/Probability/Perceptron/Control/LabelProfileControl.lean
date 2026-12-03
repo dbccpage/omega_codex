@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.LabelValue
-import probability.perceptron.control.StepControl
+import Probability.Perceptron.Variational.LabelValue
+import Probability.Perceptron.Control.StepControl
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.KilledGroupEtale
-import algebraic_geometry.abelian_scheme.isogeny_quotient.EtaleSourceMonomorphism
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CartierInjection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.KilledGroupEtale
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.EtaleSourceMonomorphism
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CartierInjection
 
 /-! # Cartier Monomorphism -/
 

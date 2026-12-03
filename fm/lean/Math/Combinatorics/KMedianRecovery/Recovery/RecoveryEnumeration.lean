@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.BranchPrefix
-import combinatorics.k_median_recovery.recovery.RecoveryContext
-import combinatorics.k_median_recovery.geometry.MetricCost2
+import Combinatorics.KMedianRecovery.Branching.BranchPrefix
+import Combinatorics.KMedianRecovery.Recovery.RecoveryContext
+import Combinatorics.KMedianRecovery.Geometry.MetricCost2
 
 namespace OAI
 

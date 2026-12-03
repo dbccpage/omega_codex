@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.reference.CrystallineCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Reference.CrystallineCupNaturality
 
 /-! # Crystalline Bounded Scalar -/
 

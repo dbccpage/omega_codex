@@ -1,4 +1,4 @@
-import measure_theory.falconer.Model
+import MeasureTheory.Falconer.Model
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Topology.MetricSpace.HausdorffDimension
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic

@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.PerspectiveCalculus
-import information_theory.soft_channel.PerspectiveLogTrapezoid
+import InformationTheory.BooleanNoise.PerspectiveCalculus
+import InformationTheory.SoftChannel.PerspectiveLogTrapezoid
 
 namespace OAI
 

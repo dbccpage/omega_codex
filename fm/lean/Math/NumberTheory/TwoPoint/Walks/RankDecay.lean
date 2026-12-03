@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CrudeWordCounting
-import number_theory.two_point.bounds.ReciprocalColumnRank
+import NumberTheory.TwoPoint.Bounds.CrudeWordCounting
+import NumberTheory.TwoPoint.Bounds.ReciprocalColumnRank
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

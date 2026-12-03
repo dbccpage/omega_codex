@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionDataProgram
-import computability.border_vnp.TransmissionScheduled
+import Computability.BorderVNP.TransmissionDataProgram
+import Computability.BorderVNP.TransmissionScheduled
 
 /-! # Reading a compiled data row from the scheduled transmission directory -/
 

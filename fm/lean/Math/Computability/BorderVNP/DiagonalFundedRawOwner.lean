@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalGreedyTally
-import computability.border_vnp.CubeScatterTransmissionRouted
+import Computability.BorderVNP.CubePhysicalGreedyTally
+import Computability.BorderVNP.CubeScatterTransmissionRouted
 
 /-! # The registered owner on the exact routed declaration -/
 

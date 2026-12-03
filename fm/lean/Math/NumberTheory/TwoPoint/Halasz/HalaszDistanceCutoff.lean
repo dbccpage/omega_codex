@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszSmoothBounds
+import NumberTheory.TwoPoint.Halasz.HalaszSmoothBounds
 
 namespace OAI
 

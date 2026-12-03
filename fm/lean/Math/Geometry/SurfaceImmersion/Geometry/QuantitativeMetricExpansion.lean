@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.TangentMetricBounds
-import geometry.surface_immersion.geometry.LocalMetricExpansionWitness
+import Geometry.SurfaceImmersion.Atlas.TangentMetricBounds
+import Geometry.SurfaceImmersion.Geometry.LocalMetricExpansionWitness
 
 namespace OAI
 

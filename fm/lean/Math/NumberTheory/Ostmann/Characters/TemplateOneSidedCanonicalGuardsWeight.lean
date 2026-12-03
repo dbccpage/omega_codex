@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCanonicalGuardsCore
-import number_theory.ostmann.characters.TemplateOneSidedCanonicalGuardsLeaf
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCanonicalGuardsCore
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCanonicalGuardsLeaf
 
 namespace OAI
 

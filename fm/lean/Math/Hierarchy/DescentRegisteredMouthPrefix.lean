@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedOriginTransport
-import hierarchy.DescentDatedRegisteredHeaders
+import Hierarchy.DescentReachedOriginTransport
+import Hierarchy.DescentDatedRegisteredHeaders
 
 namespace OAI
 /-! Reading a newborn role field from the original W page and its measured chip. -/

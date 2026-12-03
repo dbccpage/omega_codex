@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.HoppingSchedule
-import mathematical_physics.continuum_coulomb.programs.NormalizationProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HoppingSchedule
+import MathematicalPhysics.ContinuumCoulomb.Programs.NormalizationProgram
 
 namespace OAI
 

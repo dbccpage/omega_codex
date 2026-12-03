@@ -1,5 +1,5 @@
-import probability.sle.geometry.FiniteCenteredAngleKernel
-import probability.sle.gauge.PrescribedRadiusFinalLaw
+import Probability.SLE.Geometry.FiniteCenteredAngleKernel
+import Probability.SLE.Gauge.PrescribedRadiusFinalLaw
 
 namespace OAI
 

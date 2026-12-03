@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCellAddresses
-import computability.border_vnp.ShortenEpochLocalRecords
+import Computability.BorderVNP.PackedCellAddresses
+import Computability.BorderVNP.ShortenEpochLocalRecords
 
 /-! # Compact bank size is charged to the actual incident records -/
 

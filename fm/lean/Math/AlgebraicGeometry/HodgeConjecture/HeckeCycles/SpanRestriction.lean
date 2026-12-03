@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.MatchedLevelExtraction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.ThetaRestriction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.MatchedLevelExtraction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.ThetaRestriction
 
 /-! # Span Restriction -/
 

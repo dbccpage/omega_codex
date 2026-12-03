@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.ListBounds
+import LinearAlgebra.MatrixExponent.ListBounds
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-! # Iterating compression at one list width -/

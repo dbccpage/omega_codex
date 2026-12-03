@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadianFourierSeries
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierSeries
 
 namespace OAI
 

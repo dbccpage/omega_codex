@@ -1,6 +1,6 @@
-import combinatorics.crossing.OffsetTrack
-import combinatorics.crossing.OffsetBendSegments
-import combinatorics.crossing.ShiftedSegmentStability
+import Combinatorics.Crossing.OffsetTrack
+import Combinatorics.Crossing.OffsetBendSegments
+import Combinatorics.Crossing.ShiftedSegmentStability
 
 namespace OAI
 

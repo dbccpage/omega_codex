@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ArgumentCircleIntegral
-import analysis.circle_domains.selection.FixedCircuitExclusion
+import Analysis.CircleDomains.Sobolev.ArgumentCircleIntegral
+import Analysis.CircleDomains.Selection.FixedCircuitExclusion
 
 namespace OAI
 

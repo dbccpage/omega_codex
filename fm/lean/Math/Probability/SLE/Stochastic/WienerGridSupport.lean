@@ -1,4 +1,4 @@
-import probability.sle.stochastic.WienerGridIndependence
+import Probability.SLE.Stochastic.WienerGridIndependence
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 namespace OAI

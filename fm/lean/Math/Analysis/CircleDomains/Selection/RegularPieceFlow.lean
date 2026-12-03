@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.RegularLevelFlow
+import Analysis.CircleDomains.Selection.RegularLevelFlow
 import Mathlib.Topology.Connected.Clopen
 
 namespace OAI

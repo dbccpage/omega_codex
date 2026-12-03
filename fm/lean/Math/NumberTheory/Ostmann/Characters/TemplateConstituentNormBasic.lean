@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.BinaryPriorExposure
-import number_theory.ostmann.characters.TemplateAdaptedCoordinates
-import number_theory.ostmann.characters.WordSelection
+import NumberTheory.Ostmann.Characters.BinaryPriorExposure
+import NumberTheory.Ostmann.Characters.TemplateAdaptedCoordinates
+import NumberTheory.Ostmann.Characters.WordSelection
 
 namespace OAI
 

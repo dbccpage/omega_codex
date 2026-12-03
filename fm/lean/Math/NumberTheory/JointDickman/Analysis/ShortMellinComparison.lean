@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.LogarithmicWindowFreeze
-import number_theory.joint_dickman.analysis.MellinWindowError
+import NumberTheory.JointDickman.Arithmetic.LogarithmicWindowFreeze
+import NumberTheory.JointDickman.Analysis.MellinWindowError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GodementEmbedding
-import algebraic_geometry.comparison.betti.module.StalkExactFunctor
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GodementEmbedding
+import AlgebraicGeometry.Comparison.Betti.Module.StalkExactFunctor
 
 /-! # Functor -/
 

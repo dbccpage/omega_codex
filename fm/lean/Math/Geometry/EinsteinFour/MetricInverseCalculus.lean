@@ -1,5 +1,5 @@
-import geometry.einstein_four.ChartMetricNondegeneracy
-import geometry.einstein_four.CurvatureMetricSkew
+import Geometry.EinsteinFour.ChartMetricNondegeneracy
+import Geometry.EinsteinFour.CurvatureMetricSkew
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.BlockOriginSum
-import number_theory.joint_dickman.amplification.GraphBoundaryCap
+import NumberTheory.JointDickman.Counting.BlockOriginSum
+import NumberTheory.JointDickman.Amplification.GraphBoundaryCap
 
 namespace OAI
 

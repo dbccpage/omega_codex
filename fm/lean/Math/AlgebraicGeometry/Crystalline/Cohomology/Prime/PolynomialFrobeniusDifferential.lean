@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.prime.PolynomialFrobeniusWeights
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.PolynomialFrobeniusWeights
 
 /-! # Polynomial Frobenius Differential -/
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorAssignmentProgram
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNativeSemantics
-import algorithms.subexponential_sat.sqrt_log_space.MomentsAssemblyFoldRel
-import algorithms.subexponential_sat.sqrt_log_space.TruncatedRingProgram
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorAssignmentProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNativeSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.MomentsAssemblyFoldRel
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRingProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 /-! Relational execution of the fixed specialized factor-record loop. This
 adapts the original FactorLoop reader/while proof to the shared 896-stack ABI

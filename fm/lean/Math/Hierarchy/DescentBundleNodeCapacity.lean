@@ -1,4 +1,4 @@
-import hierarchy.DescentBundleTerminal
+import Hierarchy.DescentBundleTerminal
 
 namespace OAI
 /-! # The retained word capacity at one original scalar node -/

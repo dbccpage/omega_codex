@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.AllocatedPositiveFourierData
-import combinatorics.progressions.linear.AllocatedFixedDensityProjection
+import Combinatorics.Progressions.Fourier.AllocatedPositiveFourierData
+import Combinatorics.Progressions.Linear.AllocatedFixedDensityProjection
 
 namespace OAI
 

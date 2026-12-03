@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ReciprocalEnvelope
+import NumberTheory.Jacobsthal.Estimates.ReciprocalEnvelope
 
 namespace OAI
 

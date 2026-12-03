@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpChunkDescriptorOutput
-import algorithms.subexponential_sat.SubexpChunkDescriptorInput
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpChunkDescriptorOutput
+import Algorithms.SubexponentialSAT.SubexpChunkDescriptorInput
 
 namespace OAI.Algorithms
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedNormalizedChart
-import hierarchy.DescentNamedTerminalArgumentOrigin
-import hierarchy.DescentTerminalArchivePointers
-import hierarchy.DescentNamedPrimitivePalette
-import hierarchy.DescentNamedLeafOrder
+import Hierarchy.DescentNamedNormalizedChart
+import Hierarchy.DescentNamedTerminalArgumentOrigin
+import Hierarchy.DescentTerminalArchivePointers
+import Hierarchy.DescentNamedPrimitivePalette
+import Hierarchy.DescentNamedLeafOrder
 
 namespace OAI
 /-! # The original source names on the normalized common leaf -/

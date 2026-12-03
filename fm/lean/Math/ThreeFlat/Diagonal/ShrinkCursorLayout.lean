@@ -1,6 +1,6 @@
-import three_flat.diagonal.NavigationDirectory
-import three_flat.diagonal.CompressorResidentLayout
-import three_flat.ram.HeaderScanLayout
+import ThreeFlat.Diagonal.NavigationDirectory
+import ThreeFlat.Diagonal.CompressorResidentLayout
+import ThreeFlat.RAM.HeaderScanLayout
 
 namespace OAI
 /-! # Instantiating the shrinking header, immutable input spans and chronological bump allocator -/

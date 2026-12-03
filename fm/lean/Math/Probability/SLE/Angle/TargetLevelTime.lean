@@ -1,5 +1,5 @@
-import probability.sle.angle.TargetClockIdentification
-import probability.sle.geometry.JointRadiusKernel
+import Probability.SLE.Angle.TargetClockIdentification
+import Probability.SLE.Geometry.JointRadiusKernel
 
 namespace OAI
 

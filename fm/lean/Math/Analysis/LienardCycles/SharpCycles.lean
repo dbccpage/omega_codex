@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CycleSection
+import Analysis.LienardCycles.CycleSection
 
 namespace OAI
 

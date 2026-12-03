@@ -1,9 +1,9 @@
-import linear_algebra.circulant_hadamard.IntegerLocalDivisibility
-import linear_algebra.circulant_hadamard.IntegerTwoLocal
-import linear_algebra.circulant_hadamard.CyclotomicIntegerEvaluation
-import linear_algebra.circulant_hadamard.CyclotomicRemainder
-import linear_algebra.circulant_hadamard.DyadicRemainder
-import linear_algebra.circulant_hadamard.RamifiedLocal
+import LinearAlgebra.CirculantHadamard.IntegerLocalDivisibility
+import LinearAlgebra.CirculantHadamard.IntegerTwoLocal
+import LinearAlgebra.CirculantHadamard.CyclotomicIntegerEvaluation
+import LinearAlgebra.CirculantHadamard.CyclotomicRemainder
+import LinearAlgebra.CirculantHadamard.DyadicRemainder
+import LinearAlgebra.CirculantHadamard.RamifiedLocal
 
 namespace OAI
 

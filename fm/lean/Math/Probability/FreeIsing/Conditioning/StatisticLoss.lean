@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.ComponentSignalAttenuation
+import Probability.FreeIsing.Gaussian.ComponentSignalAttenuation
 
 namespace OAI
 

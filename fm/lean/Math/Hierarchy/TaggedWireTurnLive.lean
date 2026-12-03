@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireOldBoardNative
-import hierarchy.TaggedWireRoleSemantics
+import Hierarchy.TaggedWireOldBoardNative
+import Hierarchy.TaggedWireRoleSemantics
 
 namespace OAI
 /-! # The eleven actual turn banks, including dormant source rows -/

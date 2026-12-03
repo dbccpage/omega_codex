@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredPublicBoard
-import hierarchy.DescentIssuedMatrixPacket
-import hierarchy.DescentMeasuredSenderDesk
+import Hierarchy.DescentMeasuredPublicBoard
+import Hierarchy.DescentIssuedMatrixPacket
+import Hierarchy.DescentMeasuredSenderDesk
 
 namespace OAI
 /-! # The board supplied to an actual recorded public socket -/

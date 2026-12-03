@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorFamily
-import hierarchy.DescentAttachmentGraph
+import Hierarchy.DescentRotorFamily
+import Hierarchy.DescentAttachmentGraph
 
 namespace OAI
 /-! # The rotor with one exposed tap for each incident edge and each row -/

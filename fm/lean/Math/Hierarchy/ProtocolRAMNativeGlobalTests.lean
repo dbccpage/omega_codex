@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStripTableTypes
-import hierarchy.ProtocolRAMPurchaseInventory
-import hierarchy.ProtocolRAMGuardAdvice
+import Hierarchy.ProtocolRAMStripTableTypes
+import Hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProtocolRAMGuardAdvice
 
 namespace OAI
 /-! # Native potential and payload scans for the public test board -/

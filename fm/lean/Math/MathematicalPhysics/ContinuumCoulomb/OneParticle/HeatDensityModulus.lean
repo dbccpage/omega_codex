@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.HeatKernelModulus
-import mathematical_physics.continuum_coulomb.one_particle.PlanarForcingModulus
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.HeatKernelModulus
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarForcingModulus
 
 namespace OAI
 

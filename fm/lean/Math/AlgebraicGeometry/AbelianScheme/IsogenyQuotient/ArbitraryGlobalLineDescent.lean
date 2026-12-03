@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ArbitraryAffineLineDescent
-import algebraic_geometry.picard.poincare_bundle.ordinary.GlobalLineDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ArbitraryAffineLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.GlobalLineDescent
 
 /-! # Arbitrary Global Line Descent -/
 

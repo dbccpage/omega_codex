@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.SignedMultiplicity
+import Combinatorics.Chromatic.Walls.SignedMultiplicity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ModelSelectedBounds
-import analysis.circle_domains.transfer.ModelPairWorkingError
+import Analysis.CircleDomains.Transfer.ModelSelectedBounds
+import Analysis.CircleDomains.Transfer.ModelPairWorkingError
 
 namespace OAI
 

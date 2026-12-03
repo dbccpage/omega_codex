@@ -1,6 +1,6 @@
-import analysis.fourier_l_log_l.thermal.History
-import analysis.fourier_l_log_l.dyadic.Snap
-import analysis.fourier_l_log_l.compress.Params
+import Analysis.FourierLLogL.Thermal.History
+import Analysis.FourierLLogL.Dyadic.Snap
+import Analysis.FourierLLogL.Compress.Params
 
 /-! # Applying compression on a subgrid -/
 open Function Set Filter

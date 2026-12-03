@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedReaderImage
-import computability.border_vnp.CubePhysicalNumberedRows
+import Computability.BorderVNP.RoutingISASignedReaderImage
+import Computability.BorderVNP.CubePhysicalNumberedRows
 
 /-! # Exact readback of the scalar coordinates in the typed path assignment -/
 

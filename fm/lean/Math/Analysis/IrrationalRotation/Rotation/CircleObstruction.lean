@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.CircleParameters
-import analysis.irrational_rotation.analysis.ConvolutionUniformConstant
-import analysis.irrational_rotation.analysis.ConvolutionContradiction
+import Analysis.IrrationalRotation.Model.CircleParameters
+import Analysis.IrrationalRotation.Analysis.ConvolutionUniformConstant
+import Analysis.IrrationalRotation.Analysis.ConvolutionContradiction
 
 namespace OAI
 

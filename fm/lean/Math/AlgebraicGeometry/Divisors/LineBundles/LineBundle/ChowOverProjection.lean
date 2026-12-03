@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChowPower
-import algebraic_geometry.divisors.line_bundles.proper.ChowFunctoriality
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChowPower
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ChowFunctoriality
 
 /-! # Chow Over Projection -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DetectorDictionaryProfiles
-import number_theory.dirichlet_l.hecke.DetectorDyadicProfiles
+import NumberTheory.DirichletL.Moments.DetectorDictionaryProfiles
+import NumberTheory.DirichletL.Hecke.DetectorDyadicProfiles
 
 namespace OAI
 

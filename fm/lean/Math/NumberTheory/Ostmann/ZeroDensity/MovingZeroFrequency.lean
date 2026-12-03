@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFrequencyPrimeSquare
-import number_theory.ostmann.construction.WordTransferFullPeriod
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyPrimeSquare
+import NumberTheory.Ostmann.Construction.WordTransferFullPeriod
 
 namespace OAI
 

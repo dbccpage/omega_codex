@@ -1,7 +1,7 @@
-import analysis.triangular.construction.ConcreteSchur
-import analysis.triangular.certificate.ParamActual
-import analysis.triangular.certificate.TargetInterval
-import analysis.triangular.certificate.ParamNorm
+import Analysis.Triangular.Construction.ConcreteSchur
+import Analysis.Triangular.Certificate.ParamActual
+import Analysis.Triangular.Certificate.TargetInterval
+import Analysis.Triangular.Certificate.ParamNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.GenericPolarizedAutomorphismSupport
-import algebraic_geometry.pel_moduli.integral_model.SmoothEquationOpenSupport
+import AlgebraicGeometry.PELModuli.IntegralModel.GenericPolarizedAutomorphismSupport
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothEquationOpenSupport
 
 /-! # Universal Polarized Rigidity -/
 

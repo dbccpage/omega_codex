@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatSquarePairing
+import Geometry.RCD.Heat.HeatSquarePairing
 
 namespace OAI
 

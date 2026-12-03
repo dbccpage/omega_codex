@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteProcessorBank
+import Computability.BorderVNP.TeamSiteProcessorBank
 
 /-! # Running the input and parameter loaders on the full processor
 

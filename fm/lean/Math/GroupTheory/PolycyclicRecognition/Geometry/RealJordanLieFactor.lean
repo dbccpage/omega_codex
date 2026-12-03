@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.JordanLieFactor
-import group_theory.polycyclic_recognition.geometry.ComplexifiedLieAutomorphism
+import GroupTheory.PolycyclicRecognition.Geometry.JordanLieFactor
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexifiedLieAutomorphism
 
 namespace OAI
 

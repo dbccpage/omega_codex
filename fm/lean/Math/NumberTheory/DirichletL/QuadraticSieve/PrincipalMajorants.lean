@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.LogarithmicSectors
-import number_theory.dirichlet_l.cubic_sieve.PrincipalNormalization
+import NumberTheory.DirichletL.QuadraticSieve.LogarithmicSectors
+import NumberTheory.DirichletL.CubicSieve.PrincipalNormalization
 
 namespace OAI
 

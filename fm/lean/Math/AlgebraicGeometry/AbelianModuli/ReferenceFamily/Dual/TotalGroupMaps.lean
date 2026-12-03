@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.TotalMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.TotalMaps
 
 /-! # Total Group Maps -/
 

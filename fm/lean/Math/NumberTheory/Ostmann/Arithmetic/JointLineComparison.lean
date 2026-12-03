@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.JointSampledComparison
-import number_theory.ostmann.arithmetic.ArithmeticLineIntegration
-import number_theory.ostmann.arithmetic.ArithmeticLineComparison
+import NumberTheory.Ostmann.Arithmetic.JointSampledComparison
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLineIntegration
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLineComparison
 
 namespace OAI
 

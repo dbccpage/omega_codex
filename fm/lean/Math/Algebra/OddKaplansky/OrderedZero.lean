@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.CyclicCoset
+import Algebra.OddKaplansky.CyclicCoset
 
 namespace OAI
 

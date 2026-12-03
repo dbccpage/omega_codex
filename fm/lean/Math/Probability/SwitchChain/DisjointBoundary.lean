@@ -1,5 +1,5 @@
-import probability.switch_chain.DisjointReconstruct
-import probability.switch_chain.BinaryAssignments
+import Probability.SwitchChain.DisjointReconstruct
+import Probability.SwitchChain.BinaryAssignments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialLargeFourier
-import number_theory.dirichlet_l.descent.CompleteMarkedPool
+import NumberTheory.DirichletL.Inversion.InitialLargeFourier
+import NumberTheory.DirichletL.Descent.CompleteMarkedPool
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.free_entropy.TensorMatrixModels
+import Analysis.FreeEntropy.TensorMatrixModels
 
 namespace OAI
 

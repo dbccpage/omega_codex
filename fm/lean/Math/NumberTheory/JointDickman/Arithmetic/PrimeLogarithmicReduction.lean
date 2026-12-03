@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.PrimeDivisorReindex
-import number_theory.joint_dickman.arithmetic.SquarefreeLogarithmicIdentity
-import number_theory.joint_dickman.arithmetic.LogarithmicReduction
+import NumberTheory.JointDickman.Arithmetic.PrimeDivisorReindex
+import NumberTheory.JointDickman.Arithmetic.SquarefreeLogarithmicIdentity
+import NumberTheory.JointDickman.Arithmetic.LogarithmicReduction
 
 namespace OAI
 

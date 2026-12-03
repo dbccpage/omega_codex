@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceRestrictedGram
+import Analysis.LipschitzHilbert.Trees.SourceRestrictedGram
 
 namespace OAI
 

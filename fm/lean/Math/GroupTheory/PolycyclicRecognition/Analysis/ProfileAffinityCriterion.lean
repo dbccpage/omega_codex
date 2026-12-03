@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.AffineFromHorizontalLabels
+import GroupTheory.PolycyclicRecognition.Analysis.AffineFromHorizontalLabels
 
 namespace OAI
 

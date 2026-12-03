@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.ResolventSmoothing
-import geometry.weak_hessian.calculus.CompactLipDense
+import Geometry.WeakHessian.HeatFlow.ResolventSmoothing
+import Geometry.WeakHessian.Calculus.CompactLipDense
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.PairRepresentative
+import MathematicalPhysics.Boltzmann.Compactness.PairRepresentative
 
 namespace OAI
 

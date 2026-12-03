@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.CohomologyCup
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.CoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.CohomologyCup
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.CoefficientCoordinates
 
 /-! # Assembly Coefficient Cup -/
 

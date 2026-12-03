@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.StandardArrayLaw
+import Probability.SKGap.Localization.StandardArrayLaw
 
 namespace OAI
 

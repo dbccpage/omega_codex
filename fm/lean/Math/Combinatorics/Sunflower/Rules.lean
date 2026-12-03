@@ -1,4 +1,4 @@
-import combinatorics.sunflower.Basic
+import Combinatorics.Sunflower.Basic
 import Mathlib.Data.Fin.SuccPred
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Tactic.DeriveFintype

@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionRowSafety
-import computability.border_vnp.TransmissionTableChoices
-import computability.border_vnp.TransmissionInverseDispatch
+import Computability.BorderVNP.TransmissionRowSafety
+import Computability.BorderVNP.TransmissionTableChoices
+import Computability.BorderVNP.TransmissionInverseDispatch
 
 /-! # Physical choice multiplicities and acceptance tests for one directory row -/
 

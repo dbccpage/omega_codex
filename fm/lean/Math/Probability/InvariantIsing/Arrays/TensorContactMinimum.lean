@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorContactContinuity
+import Probability.InvariantIsing.Arrays.TensorContactContinuity
 
 namespace OAI
 

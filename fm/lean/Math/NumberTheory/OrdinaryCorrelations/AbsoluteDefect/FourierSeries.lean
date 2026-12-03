@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.LogBin
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LogBin
 
 namespace OAI
 

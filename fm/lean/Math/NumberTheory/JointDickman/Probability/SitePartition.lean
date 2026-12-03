@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SamplingMoments
+import NumberTheory.JointDickman.Counting.SamplingMoments
 import Mathlib.Logic.Equiv.Prod
 
 namespace OAI

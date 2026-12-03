@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedEpochs
-import hierarchy.DescentOrdinaryPublicDegree
-import hierarchy.DescentOrdinaryPhysicalProgram
+import Hierarchy.DescentNamedEpochs
+import Hierarchy.DescentOrdinaryPublicDegree
+import Hierarchy.DescentOrdinaryPhysicalProgram
 
 namespace OAI
 /-! # One public ordinary procedure and clock across every original branch choice -/

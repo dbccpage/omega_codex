@@ -1,4 +1,4 @@
-import analysis.pde.green.BoxGreen
+import Analysis.PDE.Green.BoxGreen
 import Mathlib.LinearAlgebra.Trace
 import Mathlib.MeasureTheory.Function.Jacobian
 

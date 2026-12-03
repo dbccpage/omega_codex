@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.Exactness
-import algebraic_geometry.sheaf_cohomology.projective.GradedCyclicDegreeSequence
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Exactness
+import AlgebraicGeometry.SheafCohomology.Projective.GradedCyclicDegreeSequence
 
 /-! # Graded Cokernel Degree -/
 

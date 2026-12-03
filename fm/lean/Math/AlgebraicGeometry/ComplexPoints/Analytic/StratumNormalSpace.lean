@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothImmersion
-import algebraic_geometry.complex_points.analytic.IntrinsicDerivativeScalars
-import algebraic_geometry.complex_points.analytic.CycleStratumRealization
-import algebraic_geometry.cycle_class.geometric.ComplexNormalEq
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicDerivativeScalars
+import AlgebraicGeometry.ComplexPoints.Analytic.CycleStratumRealization
+import AlgebraicGeometry.CycleClass.Geometric.ComplexNormalEq
 
 /-! # Stratum Normal Space -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.coordinate.BlowupTransform
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BlowupTransform
 
 /-! # Logarithmic Derivation -/
 

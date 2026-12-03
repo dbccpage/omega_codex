@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketProgramArithmetic
-import algorithms.subexponential_sat.SaturatingSubtractionProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramArithmetic
+import Algorithms.SubexponentialSAT.SaturatingSubtractionProgram
 
 namespace OAI.Algorithms
 

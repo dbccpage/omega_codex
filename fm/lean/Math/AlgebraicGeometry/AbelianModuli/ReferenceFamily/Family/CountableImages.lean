@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CountableTransportCover
-import algebraic_geometry.abelian_moduli.reference_family.family.ChartCover
-import representation_theory.theta.geometric.FixedFamilyBaseCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CountableTransportCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.ChartCover
+import RepresentationTheory.Theta.Geometric.FixedFamilyBaseCoordinates
 
 /-! # Countable Images -/
 

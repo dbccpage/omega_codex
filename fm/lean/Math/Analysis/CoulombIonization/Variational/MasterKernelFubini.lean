@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.ExpectedTruncatedControl
-import analysis.coulomb_ionization.localization.OriginalPosteriorKernel
-import analysis.coulomb_ionization.form_domain.FormRawPotential
+import Analysis.CoulombIonization.Variational.ExpectedTruncatedControl
+import Analysis.CoulombIonization.Localization.OriginalPosteriorKernel
+import Analysis.CoulombIonization.FormDomain.FormRawPotential
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.witt.RefinedCechMapCoordinates
-import number_theory.padic_hodge.integral_comparison.witt.ReferenceCechComposite
+import NumberTheory.PadicHodge.IntegralComparison.Witt.RefinedCechMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Witt.ReferenceCechComposite
 
 /-! # Reference Refined Cech Composite -/
 

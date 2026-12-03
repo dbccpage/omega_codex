@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaTypeIProductWindow
-import number_theory.cubic_moment.estimates.SquarefreeTypeIMass
-import number_theory.cubic_moment.estimates.ShortOuterLow
+import NumberTheory.CubicMoment.Theta.CubicThetaTypeIProductWindow
+import NumberTheory.CubicMoment.Estimates.SquarefreeTypeIMass
+import NumberTheory.CubicMoment.Estimates.ShortOuterLow
 
 namespace OAI
 

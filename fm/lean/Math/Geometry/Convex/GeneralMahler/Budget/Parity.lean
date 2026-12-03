@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Eq18
+import Geometry.Convex.GeneralMahler.Eq18
 
 namespace OAI
 /-! Parity of Gaussian fields and coefficient projections. -/

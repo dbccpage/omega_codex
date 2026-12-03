@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.CosetVertex
+import Topology.ArtinGroups.Harmonic.CosetVertex
 
 namespace OAI
 

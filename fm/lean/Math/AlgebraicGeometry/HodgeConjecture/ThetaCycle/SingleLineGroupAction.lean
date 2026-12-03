@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineGeometricTensor
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationGroupAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineGeometricTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationGroupAction
 
 /-! # Single Line Group Action -/
 

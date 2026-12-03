@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Group.AddCircle
-import number_theory.ostmann.SharpSieveParseval
+import NumberTheory.Ostmann.SharpSieveParseval
 
 namespace OAI
 

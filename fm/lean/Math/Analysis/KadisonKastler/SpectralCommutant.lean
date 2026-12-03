@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpectralVectorMeasure
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.SpectralVectorMeasure
+import Analysis.KadisonKastler.Algebra
 import Mathlib.Analysis.CStarAlgebra.Unitary.Span
 
 namespace OAI

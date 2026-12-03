@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.dynamics.ClusterAlgebra
+import Probability.LatticeSurface.Dynamics.ClusterAlgebra
 
 namespace OAI
 

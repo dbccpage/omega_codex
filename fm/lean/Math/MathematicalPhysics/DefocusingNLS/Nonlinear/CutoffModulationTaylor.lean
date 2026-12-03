@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffTimeLipschitz
-import mathematical_physics.defocusing_nls.nonlinear.ExponentialModulationTaylor
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffTimeLipschitz
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ExponentialModulationTaylor
 
 namespace OAI
 

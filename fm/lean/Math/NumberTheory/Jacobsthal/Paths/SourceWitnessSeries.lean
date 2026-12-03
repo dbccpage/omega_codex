@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.JointReturnCylinder
+import NumberTheory.Jacobsthal.Estimates.JointReturnCylinder
 
 namespace OAI
 

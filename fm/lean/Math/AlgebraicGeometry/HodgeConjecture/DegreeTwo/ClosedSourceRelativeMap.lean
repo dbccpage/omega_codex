@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportIs
-import algebraic_geometry.hodge_conjecture.degree_two.SupportSectionChanges
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportIs
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportSectionChanges
 
 /-! # Closed Source Relative Map -/
 

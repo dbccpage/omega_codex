@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.DiagonalComparison
-import group_theory.simple_amenable.simplicial.IntervalEssSurj
-import group_theory.simple_amenable.simplicial.IntervalExtension
-import group_theory.simple_amenable.simplicial.IntervalPullback
+import GroupTheory.SimpleAmenable.Simplicial.DiagonalComparison
+import GroupTheory.SimpleAmenable.Simplicial.IntervalEssSurj
+import GroupTheory.SimpleAmenable.Simplicial.IntervalExtension
+import GroupTheory.SimpleAmenable.Simplicial.IntervalPullback
 
 namespace OAI
 

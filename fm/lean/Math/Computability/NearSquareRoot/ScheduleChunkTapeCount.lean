@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleChunkControl
+import Computability.NearSquareRoot.ScheduleChunkControl
 import Mathlib.Data.Fintype.Card
 import Mathlib.SetTheory.Cardinal.NatCard
 

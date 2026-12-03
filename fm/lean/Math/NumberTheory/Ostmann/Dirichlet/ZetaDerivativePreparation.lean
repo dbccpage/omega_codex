@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.ZetaDisk
+import NumberTheory.Ostmann.Dirichlet.ZetaDisk
 
 namespace OAI
 

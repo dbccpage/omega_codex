@@ -1,5 +1,5 @@
-import geometry.symplectic.morse_bounds.Symplectic
-import geometry.symplectic.morse_bounds.ManifoldFlow
+import Geometry.Symplectic.MorseBounds.Symplectic
+import Geometry.Symplectic.MorseBounds.ManifoldFlow
 
 namespace OAI
 

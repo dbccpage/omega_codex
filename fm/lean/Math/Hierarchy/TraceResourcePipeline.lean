@@ -1,5 +1,5 @@
-import hierarchy.TraceOwnerDestination
-import hierarchy.TraceResourceHandoff
+import Hierarchy.TraceOwnerDestination
+import Hierarchy.TraceResourceHandoff
 
 namespace OAI
 /-! # From archived parent vectors to a registered row in the public matrix -/

@@ -1,7 +1,7 @@
-import analysis.laughlin.fock.OrbitIntegration
-import analysis.laughlin.fock.RankOneHaar
-import analysis.laughlin.operators.WeightedOccupationNorm
-import analysis.laughlin.three_body.FockHaar
+import Analysis.Laughlin.Fock.OrbitIntegration
+import Analysis.Laughlin.Fock.RankOneHaar
+import Analysis.Laughlin.Operators.WeightedOccupationNorm
+import Analysis.Laughlin.ThreeBody.FockHaar
 
 namespace OAI
 

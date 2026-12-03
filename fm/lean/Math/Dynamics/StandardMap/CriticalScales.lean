@@ -1,4 +1,4 @@
-import dynamics.standard_map.FixedDeficit
+import Dynamics.StandardMap.FixedDeficit
 
 namespace OAI
 

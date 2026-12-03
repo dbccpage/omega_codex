@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.CochainEdge
+import NumberTheory.PadicHodge.GeometricComparison.CochainEdge
 
 /-! # Cochain Inverse -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalSliceRaw
-import hierarchy.DescentTerminalPointerPages
-import hierarchy.DescentPriorOperandTerminal
-import hierarchy.DescentTerminalWholeRows
+import Hierarchy.DescentTerminalSliceRaw
+import Hierarchy.DescentTerminalPointerPages
+import Hierarchy.DescentPriorOperandTerminal
+import Hierarchy.DescentTerminalWholeRows
 
 namespace OAI
 /-! Literal RAM readback of the two indices of a packed primitive word. -/

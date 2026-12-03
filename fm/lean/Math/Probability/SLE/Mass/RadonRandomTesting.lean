@@ -1,5 +1,5 @@
-import probability.sle.geometry.RandomSpatialTesting
-import probability.sle.LoewnerCharts
+import Probability.SLE.Geometry.RandomSpatialTesting
+import Probability.SLE.LoewnerCharts
 
 namespace OAI
 

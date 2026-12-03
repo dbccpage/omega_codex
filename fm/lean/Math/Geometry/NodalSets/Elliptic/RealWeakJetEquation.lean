@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealWeakJetLeibniz
+import Geometry.NodalSets.Elliptic.RealWeakJetLeibniz
 
 namespace OAI
 

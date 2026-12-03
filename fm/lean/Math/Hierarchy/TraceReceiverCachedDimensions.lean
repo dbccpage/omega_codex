@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverRegisteredGeometry
-import three_flat.ram.HistoryNodeValue
-import three_flat.ram.TickTerminalRoot
+import Hierarchy.TraceReceiverRegisteredGeometry
+import ThreeFlat.RAM.HistoryNodeValue
+import ThreeFlat.RAM.TickTerminalRoot
 
 namespace OAI
 /-! # Dimensions read from an authentic cache of the issued physical factor -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.CompletedInverse
-import combinatorics.chromatic.walls.QuantumTorusRaySeries
+import Combinatorics.Chromatic.Walls.CompletedInverse
+import Combinatorics.Chromatic.Walls.QuantumTorusRaySeries
 
 namespace OAI
 

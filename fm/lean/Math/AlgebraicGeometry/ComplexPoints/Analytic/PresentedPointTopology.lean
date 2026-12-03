@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.PresentedComplexPoints
-import algebraic_geometry.complex_points.analytic.PresentationPointTopology
+import AlgebraicGeometry.Foundations.Scheme.PresentedComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.PresentationPointTopology
 
 /-! # Presented Point Topology -/
 

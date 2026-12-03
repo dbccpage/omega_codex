@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.encoding.TableKeysCompleteness
+import Computability.MaxCut.Encoding.TableKeysCompleteness
 
 namespace OAI
 

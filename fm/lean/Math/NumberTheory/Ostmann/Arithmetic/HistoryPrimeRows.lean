@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryFieldIndependence
-import number_theory.ostmann.arithmetic.HistoryPatternRows
-import number_theory.ostmann.arithmetic.HistoryResidueRegular
-import number_theory.ostmann.arithmetic.PrimeLineFamiliesProbability
+import NumberTheory.Ostmann.Arithmetic.HistoryFieldIndependence
+import NumberTheory.Ostmann.Arithmetic.HistoryPatternRows
+import NumberTheory.Ostmann.Arithmetic.HistoryResidueRegular
+import NumberTheory.Ostmann.Arithmetic.PrimeLineFamiliesProbability
 
 namespace OAI
 

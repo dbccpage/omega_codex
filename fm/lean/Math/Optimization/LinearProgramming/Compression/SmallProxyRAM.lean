@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SmallProxy
-import optimization.linear_programming.compression.SmallAffineMachine
+import Optimization.LinearProgramming.Compression.SmallProxy
+import Optimization.LinearProgramming.Compression.SmallAffineMachine
 
 /-! Native execution of the all-small case. The two integer arrays contain ordinary
 constructed bits interpreted as scalars; their first pair is the denominator and

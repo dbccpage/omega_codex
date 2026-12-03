@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepReportRows
-import computability.border_vnp.DiagonalNativeReportFiber
+import Computability.BorderVNP.RoutingISASignedPrepReportRows
+import Computability.BorderVNP.DiagonalNativeReportFiber
 
 /-! # Canonical physically received report fields and residual native choices -/
 

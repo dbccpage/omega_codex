@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.Bilinear
-import probability.sk_gap.matrix.WordPartnerContraction
-import probability.sk_gap.localization.ProjectedMarkedIBP
+import Probability.SKGap.Localization.Bilinear
+import Probability.SKGap.Matrix.WordPartnerContraction
+import Probability.SKGap.Localization.ProjectedMarkedIBP
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.KummerProjChart
+import AlgebraicGeometry.SurfaceCones.KummerProjChart
 
 namespace OAI
 

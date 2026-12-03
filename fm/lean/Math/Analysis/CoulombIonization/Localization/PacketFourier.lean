@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.Trace
-import analysis.coulomb_ionization.radial_bounds.WeakWindowMoment
-import analysis.coulomb_ionization.form_domain.WeakL2PartialDerivative
+import Analysis.CoulombIonization.Localization.Trace
+import Analysis.CoulombIonization.RadialBounds.WeakWindowMoment
+import Analysis.CoulombIonization.FormDomain.WeakL2PartialDerivative
 
 namespace OAI
 

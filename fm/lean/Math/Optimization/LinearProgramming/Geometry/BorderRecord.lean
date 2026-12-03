@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderLayout
-import optimization.linear_programming.geometry.BorderWords
-import optimization.linear_programming.geometry.BorderColumns
+import Optimization.LinearProgramming.Geometry.BorderLayout
+import Optimization.LinearProgramming.Geometry.BorderWords
+import Optimization.LinearProgramming.Geometry.BorderColumns
 
 /-! One fully written descriptor and the ordered selector it references. -/
 namespace OAI

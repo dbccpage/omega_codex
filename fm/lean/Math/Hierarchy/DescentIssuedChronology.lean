@@ -1,16 +1,16 @@
-import hierarchy.DescentOriginalSeedArchive
-import hierarchy.DescentOriginalSeedLink
-import hierarchy.DescentSeedPanelReceipt
-import hierarchy.DescentNormalizationNames
-import hierarchy.DescentPublicDegreeNumbers
-import hierarchy.DescentOrdinaryVenueRows
-import hierarchy.DescentSourceSorted
-import hierarchy.DescentHiddenReset
-import hierarchy.DescentClosedReset
-import hierarchy.DescentEpochOrderTypes
-import hierarchy.DescentPackedMatchSourceChart
-import hierarchy.DescentSeedNodeOrder
-import hierarchy.DescentResetNodeChronology
+import Hierarchy.DescentOriginalSeedArchive
+import Hierarchy.DescentOriginalSeedLink
+import Hierarchy.DescentSeedPanelReceipt
+import Hierarchy.DescentNormalizationNames
+import Hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentOrdinaryVenueRows
+import Hierarchy.DescentSourceSorted
+import Hierarchy.DescentHiddenReset
+import Hierarchy.DescentClosedReset
+import Hierarchy.DescentEpochOrderTypes
+import Hierarchy.DescentPackedMatchSourceChart
+import Hierarchy.DescentSeedNodeOrder
+import Hierarchy.DescentResetNodeChronology
 
 namespace OAI
 /-! # One chronological branch of issued native tables

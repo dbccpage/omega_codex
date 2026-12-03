@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.NormalizedCRTPoisson
-import number_theory.ostmann.SchwartzCutoff
+import NumberTheory.Ostmann.Construction.NormalizedCRTPoisson
+import NumberTheory.Ostmann.SchwartzCutoff
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.Clipping
-import optimization.linear_programming.geometry.LabelBasis
-import optimization.linear_programming.geometry.FrameControl
+import Optimization.LinearProgramming.Geometry.Clipping
+import Optimization.LinearProgramming.Geometry.LabelBasis
+import Optimization.LinearProgramming.Geometry.FrameControl
 
 /-! Use a single four-term minor assignment to control the three kinds of
 inner product entering the label decision. -/

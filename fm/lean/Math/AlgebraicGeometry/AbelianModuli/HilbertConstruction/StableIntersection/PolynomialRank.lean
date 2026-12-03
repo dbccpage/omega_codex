@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.PolynomialRankLeft
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.PolynomialRankRight
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.IntersectionAlgebraMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedChartIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.PolynomialRankLeft
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.PolynomialRankRight
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.IntersectionAlgebraMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedChartIntersections
 
 /-! # Polynomial Rank -/
 

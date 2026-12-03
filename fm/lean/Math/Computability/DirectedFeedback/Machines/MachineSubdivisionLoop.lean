@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.machines.RuntimeSpace
-import computability.directed_feedback.machines.MachineSubdivisionInit
+import Computability.DirectedFeedback.Machines.RuntimeSpace
+import Computability.DirectedFeedback.Machines.MachineSubdivisionInit
 
 namespace OAI
 

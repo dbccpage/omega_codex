@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.games.MaskRowKernel
+import Computability.MinUncut.Games.MaskRowKernel
 
 namespace OAI
 

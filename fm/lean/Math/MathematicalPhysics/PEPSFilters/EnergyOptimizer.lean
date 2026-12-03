@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.peps_filters.MarginalLimit
-import mathematical_physics.peps_filters.HamiltonianEnergy
+import MathematicalPhysics.PEPSFilters.MarginalLimit
+import MathematicalPhysics.PEPSFilters.HamiltonianEnergy
 
 namespace OAI
 

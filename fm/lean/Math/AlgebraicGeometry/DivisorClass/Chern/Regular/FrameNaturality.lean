@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.regular.FrameChern
-import algebraic_geometry.hodge_conjecture.degree_two.LogarithmicRestriction
+import AlgebraicGeometry.DivisorClass.Chern.Regular.FrameChern
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LogarithmicRestriction
 
 /-! # Frame Naturality -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.FlatTranslation
+import Geometry.CubicTorus.Profiles.FlatTranslation
 
 namespace OAI
 

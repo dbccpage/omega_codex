@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReplacementErrorBasic
-import number_theory.ostmann.construction.SourcePriorGridDeletion
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReplacementErrorBasic
+import NumberTheory.Ostmann.Construction.SourcePriorGridDeletion
 
 namespace OAI
 

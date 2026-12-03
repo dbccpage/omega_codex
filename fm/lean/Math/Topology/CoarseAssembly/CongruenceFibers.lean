@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CongruenceMaps
+import Topology.CoarseAssembly.CongruenceMaps
 
 namespace OAI
 

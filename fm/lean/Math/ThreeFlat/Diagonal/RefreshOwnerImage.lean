@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshOwnerNative
-import three_flat.diagonal.RefreshRetainedPrefix
+import ThreeFlat.Diagonal.RefreshOwnerNative
+import ThreeFlat.Diagonal.RefreshRetainedPrefix
 
 namespace OAI
 /-! # Retained child and owner arrays after the last two allocator scans -/

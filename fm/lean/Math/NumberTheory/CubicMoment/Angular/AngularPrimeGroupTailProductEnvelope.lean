@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularPrimeProductPolynomialBounds
-import number_theory.cubic_moment.estimates.PrimeGroupTailEnvelope
-import number_theory.cubic_moment.estimates.GroupedPrimeHeight
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductPolynomialBounds
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailEnvelope
+import NumberTheory.CubicMoment.Estimates.GroupedPrimeHeight
 
 namespace OAI
 

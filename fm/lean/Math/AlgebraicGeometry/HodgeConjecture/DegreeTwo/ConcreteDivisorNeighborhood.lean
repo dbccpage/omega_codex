@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorLocalComparison
-import algebraic_geometry.hodge_conjecture.degree_two.PrimeRegularNeighborhood
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorSmooth
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorLocalComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PrimeRegularNeighborhood
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorSmooth
 
 /-! # Concrete Divisor Neighborhood -/
 

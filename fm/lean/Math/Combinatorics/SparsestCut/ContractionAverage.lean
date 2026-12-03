@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.CubeTransfer
+import Combinatorics.SparsestCut.CubeTransfer
 
 namespace OAI
 

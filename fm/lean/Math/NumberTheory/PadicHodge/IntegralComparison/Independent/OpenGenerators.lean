@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.independent.QuasicoherentGluing
+import NumberTheory.PadicHodge.IntegralComparison.Independent.QuasicoherentGluing
 
 /-! # Open Generators -/
 

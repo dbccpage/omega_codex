@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GraphPowerEnhancementUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.IsomorphismUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPowerEnhancementUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.IsomorphismUniqueness
 
 /-! # Enhancement Family Comparison -/
 

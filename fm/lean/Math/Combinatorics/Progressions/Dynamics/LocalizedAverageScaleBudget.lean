@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LocalizedAverageScaleOrder
+import Combinatorics.Progressions.Estimates.LocalizedAverageScaleOrder
 
 namespace OAI
 

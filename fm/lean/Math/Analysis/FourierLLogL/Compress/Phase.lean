@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.compress.Freeze
-import analysis.fourier_l_log_l.finite.Complex
+import Analysis.FourierLLogL.Compress.Freeze
+import Analysis.FourierLLogL.Finite.Complex
 
 open Set Function Filter
 open scoped BigOperators ComplexConjugate

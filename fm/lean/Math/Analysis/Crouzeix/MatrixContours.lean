@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.ResolventBounds
+import Analysis.Crouzeix.ResolventBounds
 
 namespace OAI
 

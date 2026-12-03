@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramResidue
-import number_theory.dirichlet_l.detector.GramPeriodicPoisson
+import NumberTheory.DirichletL.Detector.GramResidue
+import NumberTheory.DirichletL.Detector.GramPeriodicPoisson
 
 namespace OAI
 

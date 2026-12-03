@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeCellReplacementTests
+import NumberTheory.Ostmann.Arithmetic.PrimeCellReplacementTests
 
 namespace OAI
 

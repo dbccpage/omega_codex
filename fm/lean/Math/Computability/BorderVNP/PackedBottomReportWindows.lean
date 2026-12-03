@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBottomReports
+import Computability.BorderVNP.PackedBottomReports
 
 /-! # Relocating the two address windows of a supplemental report record -/
 

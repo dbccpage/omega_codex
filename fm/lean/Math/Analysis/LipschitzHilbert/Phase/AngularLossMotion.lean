@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularMassMotion
+import Analysis.LipschitzHilbert.Phase.AngularMassMotion
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 
 namespace OAI

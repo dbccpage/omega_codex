@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.EligibleRecordedSupport
-import combinatorics.progression_coloring.AnchoredPatterns
+import Combinatorics.ProgressionColoring.EligibleRecordedSupport
+import Combinatorics.ProgressionColoring.AnchoredPatterns
 import Mathlib.Data.Fintype.Sigma
 
 namespace OAI

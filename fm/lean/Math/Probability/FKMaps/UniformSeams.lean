@@ -1,4 +1,4 @@
-import probability.fk_maps.PieceLaws
+import Probability.FKMaps.PieceLaws
 
 namespace OAI
 

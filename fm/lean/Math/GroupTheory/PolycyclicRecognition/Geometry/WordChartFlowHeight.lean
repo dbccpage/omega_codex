@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.WordChartPivot
-import group_theory.polycyclic_recognition.geometry.CoordinateFlowProfileIdentity
-import group_theory.polycyclic_recognition.geometry.GradedFlowLimit
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartPivot
+import GroupTheory.PolycyclicRecognition.Geometry.CoordinateFlowProfileIdentity
+import GroupTheory.PolycyclicRecognition.Geometry.GradedFlowLimit
 
 namespace OAI
 

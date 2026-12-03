@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.path_bounds.VisitCounts
-import analysis.hard_sphere.cutoffs.StandardRegular
+import Analysis.HardSphere.PathBounds.VisitCounts
+import Analysis.HardSphere.Cutoffs.StandardRegular
 
 namespace OAI
 

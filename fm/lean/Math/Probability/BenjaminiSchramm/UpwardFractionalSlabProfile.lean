@@ -1,7 +1,7 @@
-import probability.benjamini_schramm.SlabFractionalProfileShift
-import probability.benjamini_schramm.SlabCountBasic
-import probability.benjamini_schramm.FractionalSlabEstimate
-import probability.benjamini_schramm.CriticalFractionalSlab
+import Probability.BenjaminiSchramm.SlabFractionalProfileShift
+import Probability.BenjaminiSchramm.SlabCountBasic
+import Probability.BenjaminiSchramm.FractionalSlabEstimate
+import Probability.BenjaminiSchramm.CriticalFractionalSlab
 
 namespace OAI
 

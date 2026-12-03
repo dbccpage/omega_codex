@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.boundary.Tangential
+import Analysis.PDE.Dirichlet.Boundary.Tangential
 
 open scoped InnerProductSpace Matrix.Norms.Elementwise
 

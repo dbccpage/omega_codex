@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRouteDimensions
-import hierarchy.DescentTerminalLocalPortNames
-import hierarchy.DescentTerminalGraphPositions
+import Hierarchy.DescentTerminalRouteDimensions
+import Hierarchy.DescentTerminalLocalPortNames
+import Hierarchy.DescentTerminalGraphPositions
 
 namespace OAI
 /-! # Numeric names shared by both orders of a terminal position -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedFrozenNamedEmit
+import Computability.BorderVNP.PackedFrozenNamedEmit
 
 /-! # Gate count and bit values under reindexing of the frozen node's output -/
 

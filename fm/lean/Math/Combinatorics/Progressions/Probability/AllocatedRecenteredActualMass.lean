@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedRecenteredErrorBudget
-import combinatorics.progressions.sampling.AllocatedRecenteredSamplingData
+import Combinatorics.Progressions.Dynamics.AllocatedRecenteredErrorBudget
+import Combinatorics.Progressions.Sampling.AllocatedRecenteredSamplingData
 
 namespace OAI
 

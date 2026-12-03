@@ -1,4 +1,4 @@
-import combinatorics.clique_free.Projection
+import Combinatorics.CliqueFree.Projection
 
 namespace OAI
 

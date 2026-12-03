@@ -1,4 +1,4 @@
-import group_theory.universal_group.TorusHomotopies
+import GroupTheory.UniversalGroup.TorusHomotopies
 
 namespace OAI
 

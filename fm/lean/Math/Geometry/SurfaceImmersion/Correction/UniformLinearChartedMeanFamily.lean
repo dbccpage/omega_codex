@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.UniformLinearChartedMeanData
-import geometry.surface_immersion.correction.UniformGeometricMeanData
-import geometry.surface_immersion.correction.ChartedMeanFamilyData
+import Geometry.SurfaceImmersion.Correction.UniformLinearChartedMeanData
+import Geometry.SurfaceImmersion.Correction.UniformGeometricMeanData
+import Geometry.SurfaceImmersion.Correction.ChartedMeanFamilyData
 
 namespace OAI
 

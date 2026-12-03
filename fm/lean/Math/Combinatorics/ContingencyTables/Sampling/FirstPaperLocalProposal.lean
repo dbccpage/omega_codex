@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.FirstPaperLocalNeighbors
-import combinatorics.contingency_tables.transport.ListBitProposal
-import combinatorics.contingency_tables.sampling.FirstPaperBooleanProposal
+import Combinatorics.ContingencyTables.Sampling.FirstPaperLocalNeighbors
+import Combinatorics.ContingencyTables.Transport.ListBitProposal
+import Combinatorics.ContingencyTables.Sampling.FirstPaperBooleanProposal
 
 namespace OAI
 

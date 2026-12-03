@@ -1,4 +1,4 @@
-import analysis.cotype.CubeFirstChaos
+import Analysis.Cotype.CubeFirstChaos
 
 namespace OAI
 

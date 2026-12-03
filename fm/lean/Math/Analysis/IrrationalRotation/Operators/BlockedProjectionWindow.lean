@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.analysis.BlockedSourceEvent
-import analysis.irrational_rotation.product.ProductScaleCocycleWindow
-import analysis.irrational_rotation.rotation.ProjectionCocycleWindow
-import analysis.irrational_rotation.analysis.FiniteWindowIntegralLower
+import Analysis.IrrationalRotation.Analysis.BlockedSourceEvent
+import Analysis.IrrationalRotation.Product.ProductScaleCocycleWindow
+import Analysis.IrrationalRotation.Rotation.ProjectionCocycleWindow
+import Analysis.IrrationalRotation.Analysis.FiniteWindowIntegralLower
 
 namespace OAI
 

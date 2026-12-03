@@ -1,5 +1,5 @@
-import hierarchy.DecompositionLines
-import hierarchy.GridGraph
+import Hierarchy.DecompositionLines
+import Hierarchy.GridGraph
 
 namespace OAI
 /-! # The square grid has unbounded treewidth

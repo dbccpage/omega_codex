@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.Regrouped
-import number_theory.padic_hodge.integral_comparison.cech_prism.LocalQuasiIso
-import number_theory.padic_hodge.integral_comparison.cech.ConeDiagramQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.Regrouped
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.LocalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConeDiagramQuasiIso
 
 /-! # Regrouped Local Quasi Iso -/
 

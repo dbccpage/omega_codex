@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.PartitionErrorIntegral
+import Analysis.HardSphere.Geometry.PartitionErrorIntegral
 
 namespace OAI
 

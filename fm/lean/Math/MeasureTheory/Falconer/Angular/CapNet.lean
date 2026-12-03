@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.Packing
+import MeasureTheory.Falconer.Estimates.Packing
 import Mathlib.Order.SuccPred.Archimedean
 
 namespace OAI

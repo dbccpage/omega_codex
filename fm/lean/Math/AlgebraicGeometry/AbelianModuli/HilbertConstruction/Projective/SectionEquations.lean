@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SectionBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.LevelFrameParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.EmbeddingPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.LevelFrameParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.EmbeddingPullbackComposition
 
 /-! # Section Equations -/
 

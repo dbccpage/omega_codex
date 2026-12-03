@@ -1,4 +1,4 @@
-import computability.vpvnp.JointScalarCore
+import Computability.VPVNP.JointScalarCore
 
 /-! # Parallel Boolean verifiers on a shared input
 

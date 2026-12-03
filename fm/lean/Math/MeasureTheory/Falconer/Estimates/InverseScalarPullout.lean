@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.ComplexMaskJets
+import MeasureTheory.Falconer.Fourier.ComplexMaskJets
 
 namespace OAI
 

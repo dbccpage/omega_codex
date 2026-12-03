@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.SubgroupChoice
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TupleImages
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.SubgroupChoice
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TupleImages
 
 /-! # Parameter Subgroup Transport -/
 

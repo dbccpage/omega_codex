@@ -3,10 +3,10 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.support.DerivedSectionsNaturality
-import algebraic_topology.support.DerivedSectionsExact
-import category_theory.abelian.KernelCompositionShortExact
+import Algebra.Homology.Notation
+import AlgebraicTopology.Support.DerivedSectionsNaturality
+import AlgebraicTopology.Support.DerivedSectionsExact
+import CategoryTheory.Abelian.KernelCompositionShortExact
 import Mathlib.Algebra.Homology.HomologySequence
 
 /-! # Nested Localization -/

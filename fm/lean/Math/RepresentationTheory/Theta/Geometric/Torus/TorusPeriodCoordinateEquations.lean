@@ -1,9 +1,9 @@
-import representation_theory.theta.geometric.torus.TorusRegularCone
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.TorusFiniteConeFibers
-import representation_theory.theta.geometric.torus.TorusConePolynomialEquations
-import geometry.complex_torus.riemann_projectivity.AnalyticCone
-import representation_theory.theta.geometric.torus.TorusConeSurjectivity
+import RepresentationTheory.Theta.Geometric.Torus.TorusRegularCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusFiniteConeFibers
+import RepresentationTheory.Theta.Geometric.Torus.TorusConePolynomialEquations
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusConeSurjectivity
 
 /-! # Torus Period Coordinate Equations -/
 

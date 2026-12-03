@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalGridBlockHosts
-import computability.border_vnp.DiagonalExternalSewCellBudget
+import Computability.BorderVNP.DiagonalExternalGridBlockHosts
+import Computability.BorderVNP.DiagonalExternalSewCellBudget
 
 /-! # Per-cell sewing costs on the actual group of repeated bottom grids -/
 

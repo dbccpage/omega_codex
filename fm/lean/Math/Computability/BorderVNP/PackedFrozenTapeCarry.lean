@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicParallelNames
-import computability.border_vnp.PackedLookup
-import computability.border_vnp.PackedInheritedLayerEmit
+import Computability.BorderVNP.ShortenPublicParallelNames
+import Computability.BorderVNP.PackedLookup
+import Computability.BorderVNP.PackedInheritedLayerEmit
 
 /-! # Carrying immutable public record fields across a parallel child merge
 

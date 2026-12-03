@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntrinsicHomologyPower
-import algebraic_geometry.abelian_scheme.tate_comparison.PELPolarizationClass
-import algebraic_geometry.abelian_moduli.reference_family.polarization.HomologyForm
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntrinsicHomologyPower
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELPolarizationClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.HomologyForm
 
 /-! # Polarization Homology Similitude -/
 

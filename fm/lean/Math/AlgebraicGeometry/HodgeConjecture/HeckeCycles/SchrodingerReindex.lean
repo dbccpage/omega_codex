@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.PositionReindex
-import representation_theory.hecke.radial_dilation.TensorCommutant
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
 
 /-! # Schrodinger Reindex -/
 

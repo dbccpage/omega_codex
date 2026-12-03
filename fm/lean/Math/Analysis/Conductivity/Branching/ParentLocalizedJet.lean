@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.LocalJoinedH1
-import analysis.conductivity.sobolev.LpFourJet
-import analysis.conductivity.branching.ParentCentralL2
+import Analysis.Conductivity.Sobolev.LocalJoinedH1
+import Analysis.Conductivity.Sobolev.LpFourJet
+import Analysis.Conductivity.Branching.ParentCentralL2
 
 namespace OAI
 

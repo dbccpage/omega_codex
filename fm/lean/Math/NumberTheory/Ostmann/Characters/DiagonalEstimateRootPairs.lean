@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateComplex
-import number_theory.ostmann.construction.RowDiagonal
+import NumberTheory.Ostmann.Characters.DiagonalEstimateComplex
+import NumberTheory.Ostmann.Construction.RowDiagonal
 
 namespace OAI
 

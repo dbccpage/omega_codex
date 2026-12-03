@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverLorentzIndex
+import Computability.BorderVNP.CoverLorentzIndex
 import Mathlib.GroupTheory.OrderOfElement
 
 /-!

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.RealJetPrefixBounds
-import geometry.surface_immersion.geometry.LowJetPrefixBounds
-import geometry.surface_immersion.atlas.LinearPhaseChart
+import Geometry.SurfaceImmersion.Geometry.RealJetPrefixBounds
+import Geometry.SurfaceImmersion.Geometry.LowJetPrefixBounds
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseChart
 
 namespace OAI
 

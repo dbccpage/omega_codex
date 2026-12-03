@@ -1,8 +1,8 @@
-import analysis.circle_domains.probability.PhysicalSliceOccupation
-import analysis.circle_domains.sobolev.SmoothCurveImage
-import analysis.circle_domains.sobolev.SmoothPathIntersections
-import analysis.circle_domains.probability.AffinePhysicalOccupation
-import analysis.circle_domains.topology.IntervalPath
+import Analysis.CircleDomains.Probability.PhysicalSliceOccupation
+import Analysis.CircleDomains.Sobolev.SmoothCurveImage
+import Analysis.CircleDomains.Sobolev.SmoothPathIntersections
+import Analysis.CircleDomains.Probability.AffinePhysicalOccupation
+import Analysis.CircleDomains.Topology.IntervalPath
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

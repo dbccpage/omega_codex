@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CommonNonzeroBound
+import NumberTheory.CubicMoment.Estimates.CommonNonzeroBound
 
 namespace OAI
 

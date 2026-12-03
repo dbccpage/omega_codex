@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedCandidateMean
-import number_theory.joint_dickman.counting.CountingArithmeticFeatures
+import NumberTheory.JointDickman.Amplification.WeightedCandidateMean
+import NumberTheory.JointDickman.Counting.CountingArithmeticFeatures
 
 namespace OAI
 

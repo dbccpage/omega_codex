@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.Incidence
+import NumberTheory.Ostmann.QuadraticCenter.Incidence
 
 namespace OAI
 

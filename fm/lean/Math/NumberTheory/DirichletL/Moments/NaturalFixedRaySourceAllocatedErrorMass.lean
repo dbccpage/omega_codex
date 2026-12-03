@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceAllocatedProfile
-import number_theory.dirichlet_l.moments.OriginalReflectionErrorMass
-import number_theory.dirichlet_l.moments.OriginalRadialComparison
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceAllocatedProfile
+import NumberTheory.DirichletL.Moments.OriginalReflectionErrorMass
+import NumberTheory.DirichletL.Moments.OriginalRadialComparison
 
 namespace OAI
 

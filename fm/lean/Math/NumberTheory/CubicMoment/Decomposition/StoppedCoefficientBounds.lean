@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedCoefficients
-import number_theory.cubic_moment.estimates.PrimeDetectorCutoff
+import NumberTheory.CubicMoment.Decomposition.StoppedCoefficients
+import NumberTheory.CubicMoment.Estimates.PrimeDetectorCutoff
 
 namespace OAI
 

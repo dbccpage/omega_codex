@@ -1,5 +1,5 @@
-import analysis.mass_action.FixedMinimum
-import analysis.mass_action.FixedMinimumEstimates
+import Analysis.MassAction.FixedMinimum
+import Analysis.MassAction.FixedMinimumEstimates
 
 namespace OAI
 

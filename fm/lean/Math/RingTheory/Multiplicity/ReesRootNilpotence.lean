@@ -1,8 +1,8 @@
 import Mathlib
-import ring_theory.multiplicity.IdealFilteredHomotopy
-import ring_theory.multiplicity.KoszulHomologyMap
-import ring_theory.multiplicity.ReesRootG
-import ring_theory.multiplicity.ReesRootIteration
+import RingTheory.Multiplicity.IdealFilteredHomotopy
+import RingTheory.Multiplicity.KoszulHomologyMap
+import RingTheory.Multiplicity.ReesRootG
+import RingTheory.Multiplicity.ReesRootIteration
 
 namespace OAI
 

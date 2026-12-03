@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverHeckeCorrespondenceDomain
-import computability.border_vnp.CoverHeckeCorrespondenceWords
+import Computability.BorderVNP.CoverHeckeCorrespondenceDomain
+import Computability.BorderVNP.CoverHeckeCorrespondenceWords
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 /-!

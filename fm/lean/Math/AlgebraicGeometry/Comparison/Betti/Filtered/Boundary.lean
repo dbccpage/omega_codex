@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.filtered.ComparisonZero
-import algebraic_geometry.comparison.betti.filtered.Below
+import AlgebraicGeometry.Comparison.Betti.Filtered.ComparisonZero
+import AlgebraicGeometry.Comparison.Betti.Filtered.Below
 
 /-! # Boundary -/
 

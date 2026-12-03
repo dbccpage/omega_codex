@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NeutralTransverseCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.NeutralTransverseCoordinates
 
 namespace OAI
 

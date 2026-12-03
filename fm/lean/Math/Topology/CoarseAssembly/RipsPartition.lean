@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.FiniteRips
-import topology.coarse_assembly.FiniteLocalization
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.FiniteRips
+import Topology.CoarseAssembly.FiniteLocalization
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.CStarAlgebra.ContinuousMap
 

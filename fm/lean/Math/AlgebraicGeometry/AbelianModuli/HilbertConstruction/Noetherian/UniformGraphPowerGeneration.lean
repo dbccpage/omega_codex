@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphPowerBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.GraphSquareGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.SectionsProjective
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GraphResidueFiberDimensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphPowerBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.GraphSquareGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.SectionsProjective
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GraphResidueFiberDimensions
 
 /-! # Uniform Graph Power Generation -/
 

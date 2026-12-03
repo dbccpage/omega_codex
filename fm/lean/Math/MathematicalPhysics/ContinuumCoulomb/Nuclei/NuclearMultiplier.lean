@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.RepulsionCross
-import mathematical_physics.continuum_coulomb.nuclei.NuclearRounding
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.RepulsionCross
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearRounding
 
 namespace OAI
 

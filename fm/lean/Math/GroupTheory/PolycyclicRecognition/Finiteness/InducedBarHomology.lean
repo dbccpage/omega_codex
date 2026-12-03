@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InducedBarTranslation
-import group_theory.polycyclic_recognition.finiteness.NormalHomologyAction
+import GroupTheory.PolycyclicRecognition.Algebra.InducedBarTranslation
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalHomologyAction
 
 namespace OAI
 

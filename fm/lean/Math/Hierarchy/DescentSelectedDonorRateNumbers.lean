@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateDonorUniform
-import hierarchy.DescentCalendarNumbers
-import hierarchy.DescentMaximumDegreeQuota
+import Hierarchy.DescentPrivateDonorUniform
+import Hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentMaximumDegreeQuota
 
 namespace OAI
 /-! # Actual uniform prices used by the original donor calendar -/

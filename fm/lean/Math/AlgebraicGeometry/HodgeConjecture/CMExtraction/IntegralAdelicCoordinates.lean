@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalLatticeTopology
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralBasisLattice
-import algebraic_geometry.hodge_conjecture.cm_extraction.DenseAdditiveCompletion
-import representation_theory.weil.adelic_splitting.FiniteCosets
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalLatticeTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralBasisLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DenseAdditiveCompletion
+import RepresentationTheory.Weil.AdelicSplitting.FiniteCosets
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Integral Adelic Coordinates -/
 

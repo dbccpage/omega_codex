@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairKernelReplacementUnnormalizedExact
-import number_theory.ostmann.arithmetic.HistoryPairScaledKernelReplacementBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairKernelReplacementUnnormalizedExact
+import NumberTheory.Ostmann.Arithmetic.HistoryPairScaledKernelReplacementBounds
 
 namespace OAI
 

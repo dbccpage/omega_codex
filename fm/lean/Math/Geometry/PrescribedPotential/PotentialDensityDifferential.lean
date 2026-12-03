@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CompletedVolume
-import geometry.prescribed_potential.NonlinearHessianCommutator
-import geometry.prescribed_potential.PotentialDensity
-import geometry.prescribed_potential.SmoothPotentialDifference
+import Geometry.PrescribedPotential.CompletedVolume
+import Geometry.PrescribedPotential.NonlinearHessianCommutator
+import Geometry.PrescribedPotential.PotentialDensity
+import Geometry.PrescribedPotential.SmoothPotentialDifference
 
 namespace OAI
 

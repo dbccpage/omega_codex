@@ -1,6 +1,6 @@
-import computability.degree_rigidity.ordinal_codes.CanonicalRealsSyntax
-import computability.degree_rigidity.computability.ArithmeticFreeConstruction
-import computability.degree_rigidity.constructibility.FiniteStageDefinition
+import Computability.DegreeRigidity.OrdinalCodes.CanonicalRealsSyntax
+import Computability.DegreeRigidity.Computability.ArithmeticFreeConstruction
+import Computability.DegreeRigidity.Constructibility.FiniteStageDefinition
 
 namespace OAI
 

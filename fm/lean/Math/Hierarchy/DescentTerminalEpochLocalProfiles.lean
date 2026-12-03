@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalNativeChart
-import hierarchy.DescentMatchedRosterCount
+import Hierarchy.DescentTerminalNativeChart
+import Hierarchy.DescentMatchedRosterCount
 
 namespace OAI
 /-! # Each original selector word is the profile of its actually issued matched row -/

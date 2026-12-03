@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortChain
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathVisitProgram
-import computability.quantum_factoring.BitStackDivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortChain
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathVisitProgram
+import Computability.QuantumFactoring.BitStackDivision
 
 namespace OAI
 

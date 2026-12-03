@@ -1,4 +1,4 @@
-import optimization.linear_programming.bit_ram.DispatchPrefix
+import Optimization.LinearProgramming.BitRAM.DispatchPrefix
 
 namespace OAI
 namespace Optimization

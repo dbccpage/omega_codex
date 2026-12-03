@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.CanonicalPoincarePairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.CanonicalAlternation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.PoincareLine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.CanonicalPoincarePairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.CanonicalAlternation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.PoincareLine
 
 /-! # Canonical Poincare Pairing -/
 

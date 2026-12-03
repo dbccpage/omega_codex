@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.Cellular
+import Algebra.GroupRing.Cellular
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.History
-import combinatorics.ramsey_five.marking.HighDomainEndpoints
+import Combinatorics.RamseyFive.Entropy.History
+import Combinatorics.RamseyFive.Marking.HighDomainEndpoints
 
 namespace OAI
 

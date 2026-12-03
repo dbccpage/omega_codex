@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.IntrinsicInvariantDescent
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelCharacterGluing
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IntrinsicInvariantDescent
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelCharacterGluing
 
 /-! # Framed Recovery -/
 

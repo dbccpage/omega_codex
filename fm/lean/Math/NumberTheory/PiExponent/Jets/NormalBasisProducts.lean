@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.jets.NormalBasisRigidity
-import number_theory.pi_exponent.jets.TransverseWeightedMultiplicity
+import NumberTheory.PiExponent.Jets.NormalBasisRigidity
+import NumberTheory.PiExponent.Jets.TransverseWeightedMultiplicity
 
 namespace OAI
 

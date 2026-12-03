@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.AttachedWitnessCatalog
+import NumberTheory.TwoPoint.Walks.AttachedWitnessCatalog
 
 namespace OAI
 

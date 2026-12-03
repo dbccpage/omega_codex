@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.convexity.OpenParallelogramDefinitions
+import Geometry.CylinderCovering.Convexity.OpenParallelogramDefinitions
 
 namespace OAI
 

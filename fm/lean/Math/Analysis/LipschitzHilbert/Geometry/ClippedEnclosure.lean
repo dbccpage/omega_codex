@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ClippedSlopeBox
-import analysis.lipschitz_hilbert.estimates.SlopeAdmissibility
+import Analysis.LipschitzHilbert.Estimates.ClippedSlopeBox
+import Analysis.LipschitzHilbert.Estimates.SlopeAdmissibility
 
 namespace OAI
 

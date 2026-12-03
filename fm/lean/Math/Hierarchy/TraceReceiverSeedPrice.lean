@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverSeedWords
-import hierarchy.TraceSeedCharge
-import three_flat.diagonal.HistoryInitialCharge
+import Hierarchy.TraceReceiverSeedWords
+import Hierarchy.TraceSeedCharge
+import ThreeFlat.Diagonal.HistoryInitialCharge
 
 namespace OAI
 /-! # Physical gate and data-pointer charges for all native seed trees -/

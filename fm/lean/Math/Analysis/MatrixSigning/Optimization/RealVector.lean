@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.Pencil
-import analysis.matrix_signing.arithmetic.ExactStepDecrease
+import Analysis.MatrixSigning.Optimization.Pencil
+import Analysis.MatrixSigning.Arithmetic.ExactStepDecrease
 
 namespace OAI
 

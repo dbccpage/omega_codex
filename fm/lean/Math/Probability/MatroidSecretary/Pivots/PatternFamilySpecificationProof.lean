@@ -1,5 +1,5 @@
-import probability.matroid_secretary.residual.ResidualFamilySpecification
-import probability.matroid_secretary.residual.ResidualFamilyContract
+import Probability.MatroidSecretary.Residual.ResidualFamilySpecification
+import Probability.MatroidSecretary.Residual.ResidualFamilyContract
 
 namespace OAI
 

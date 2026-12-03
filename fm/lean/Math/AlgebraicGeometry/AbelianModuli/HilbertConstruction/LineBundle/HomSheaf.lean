@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.HomZariskiSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.HomLocalSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.IsoSieve
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.FunctionsSubcanonicalSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.HomZariskiSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.HomLocalSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.IsoSieve
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.FunctionsSubcanonicalSheaf
 
 /-! # Hom Sheaf -/
 

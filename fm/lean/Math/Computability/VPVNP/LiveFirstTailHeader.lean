@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveHeaderOutputFrame
-import computability.vpvnp.LiveProgramHeader
-import computability.vpvnp.LiveLinkedEvaluatorGeometry
-import computability.vpvnp.LiveProgramAdviceInputLayout
+import Computability.VPVNP.LiveHeaderOutputFrame
+import Computability.VPVNP.LiveProgramHeader
+import Computability.VPVNP.LiveLinkedEvaluatorGeometry
+import Computability.VPVNP.LiveProgramAdviceInputLayout
 
 /-!
 # The first evaluator group after the initial-state write

@@ -1,8 +1,8 @@
-import analysis.pureness.tensor.SpatialFreeGroupShell
-import analysis.pureness.tensor.SpatialFreeGroupRadial
-import analysis.pureness.group_algebra.GeometricShellSummability
-import analysis.pureness.operators.OperatorSeriesEigenvector
-import analysis.pureness.operators.OperatorApproximationEstimates
+import Analysis.Pureness.Tensor.SpatialFreeGroupShell
+import Analysis.Pureness.Tensor.SpatialFreeGroupRadial
+import Analysis.Pureness.GroupAlgebra.GeometricShellSummability
+import Analysis.Pureness.Operators.OperatorSeriesEigenvector
+import Analysis.Pureness.Operators.OperatorApproximationEstimates
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.IntegralPlaneRows
-import geometry.heilbronn_triangle.PlaneTripleCount
+import Geometry.HeilbronnTriangle.IntegralPlaneRows
+import Geometry.HeilbronnTriangle.PlaneTripleCount
 
 namespace OAI
 

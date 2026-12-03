@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereMeasureChartGeometry
+import Geometry.NodalSets.Charts.SphereMeasureChartGeometry
 
 namespace OAI
 

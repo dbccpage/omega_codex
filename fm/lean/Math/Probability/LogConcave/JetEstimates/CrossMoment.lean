@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.Growth
+import Probability.LogConcave.JetEstimates.Growth
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.DiagonalCoordinateStableOrbit
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalDiagonalCoordinates
+import MathematicalPhysics.DefocusingNLS.Nonlinear.DiagonalCoordinateStableOrbit
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalDiagonalCoordinates
 
 namespace OAI
 

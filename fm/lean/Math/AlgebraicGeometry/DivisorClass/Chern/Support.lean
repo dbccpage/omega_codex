@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.rational.Coordinates
+import AlgebraicGeometry.DivisorClass.Chern.Rational.Coordinates
 import Mathlib.Topology.NoetherianSpace
 import Mathlib.Data.Finsupp.Defs
-import algebraic_geometry.cycle_class.geometric.FiniteSupport
+import AlgebraicGeometry.CycleClass.Geometric.FiniteSupport
 
 /-! # Support -/
 

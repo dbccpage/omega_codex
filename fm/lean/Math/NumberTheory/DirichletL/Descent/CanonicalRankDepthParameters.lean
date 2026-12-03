@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalRankExistenceData
-import number_theory.dirichlet_l.descent.RecursionParameters
+import NumberTheory.DirichletL.Descent.CanonicalRankExistenceData
+import NumberTheory.DirichletL.Descent.RecursionParameters
 
 namespace OAI
 

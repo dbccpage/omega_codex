@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log.HashFamilyPayloadSelect
-import algorithms.subexponential_sat.ExecCNFTupleEnumeration
+import Algorithms.SubexponentialSAT.SqrtLog.HashFamilyPayloadSelect
+import Algorithms.SubexponentialSAT.ExecCNFTupleEnumeration
 import Mathlib.Data.List.SplitLengths
 
 /-!

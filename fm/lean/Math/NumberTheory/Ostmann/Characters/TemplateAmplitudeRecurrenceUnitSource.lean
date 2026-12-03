@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceActualElimination
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceUnitAmplitude
-import number_theory.ostmann.characters.TemplateAmplitudeSourceUnitsSplit
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceActualElimination
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceUnitAmplitude
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeSourceUnitsSplit
 
 namespace OAI
 

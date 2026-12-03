@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.LinearTheta
-import representation_theory.theta.geometric.SphericalGU
+import RepresentationTheory.Theta.Geometric.LinearTheta
+import RepresentationTheory.Theta.Geometric.SphericalGU
 
 /-! # Descent -/
 

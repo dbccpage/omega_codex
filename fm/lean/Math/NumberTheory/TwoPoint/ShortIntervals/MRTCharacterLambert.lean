@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTQuadraticCoefficients
+import NumberTheory.TwoPoint.ShortIntervals.MRTQuadraticCoefficients
 import Mathlib.NumberTheory.TsumDivisorsAntidiagonal
 import Mathlib.Analysis.SpecialFunctions.Exp
 

@@ -1,11 +1,11 @@
 import Mathlib.Algebra.Module.LinearMap.DivisionRing
-import computability.unique_games.decoding.AdviceFibersLemmas
-import computability.unique_games.decoding.PrivateStrategyLemmas
-import computability.unique_games.decoding.TableKeysGame
-import computability.unique_games.inverse.RowErasureLemmas
-import computability.unique_games.reduction.ActualCanonicalLemmas
-import computability.unique_games.reduction.EncodingLemmas
-import computability.unique_games.soundness.RawPrivateTable
+import Computability.UniqueGames.Decoding.AdviceFibersLemmas
+import Computability.UniqueGames.Decoding.PrivateStrategyLemmas
+import Computability.UniqueGames.Decoding.TableKeysGame
+import Computability.UniqueGames.Inverse.RowErasureLemmas
+import Computability.UniqueGames.Reduction.ActualCanonicalLemmas
+import Computability.UniqueGames.Reduction.EncodingLemmas
+import Computability.UniqueGames.Soundness.RawPrivateTable
 
 namespace OAI
 

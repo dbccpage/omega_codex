@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.PassingInformation
+import NumberTheory.GaussianMoat.PassingInformation
 
 namespace OAI
 

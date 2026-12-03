@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.QualitativePrimeScale
-import number_theory.two_point.bounds.QualitativeSieveBoundary
-import number_theory.two_point.bounds.RoughCutoffProbability
-import number_theory.two_point.bounds.WeightedRoughFourier
+import NumberTheory.TwoPoint.Bounds.QualitativePrimeScale
+import NumberTheory.TwoPoint.Bounds.QualitativeSieveBoundary
+import NumberTheory.TwoPoint.Bounds.RoughCutoffProbability
+import NumberTheory.TwoPoint.Bounds.WeightedRoughFourier
 
 namespace OAI
 

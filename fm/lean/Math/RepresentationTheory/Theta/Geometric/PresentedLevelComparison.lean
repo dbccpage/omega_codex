@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.FamilyFrames
-import algebraic_geometry.abelian_moduli.reference_family.level.Stabilizers
+import RepresentationTheory.Theta.Geometric.Intrinsic.FamilyFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Stabilizers
 
 /-! # Presented Level Comparison -/
 

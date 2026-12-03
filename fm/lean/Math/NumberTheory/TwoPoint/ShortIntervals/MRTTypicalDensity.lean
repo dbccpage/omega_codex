@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTBandParameters
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandParameters
 import Mathlib.Data.Fintype.Sets
 
 namespace OAI

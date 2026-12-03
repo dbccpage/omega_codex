@@ -1,5 +1,5 @@
-import probability.signed_sweeps.SubsetInclusion
-import probability.signed_sweeps.SwitchAverages
+import Probability.SignedSweeps.SubsetInclusion
+import Probability.SignedSweeps.SwitchAverages
 
 namespace OAI
 

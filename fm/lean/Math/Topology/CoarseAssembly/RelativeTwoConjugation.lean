@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RelativeTwoDiagonal
+import Topology.CoarseAssembly.RelativeTwoDiagonal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.RAMIndex
-import optimization.linear_programming.primal_dual.CopyRAM
+import Optimization.LinearProgramming.RAM.RAMIndex
+import Optimization.LinearProgramming.PrimalDual.CopyRAM
 import Mathlib.Tactic.Linarith
 
 /-! Move the original optimization input away from scalar register zero before running

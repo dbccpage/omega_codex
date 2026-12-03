@@ -1,4 +1,4 @@
-import number_theory.power_free.AdaptiveRanks
+import NumberTheory.PowerFree.AdaptiveRanks
 
 namespace OAI
 

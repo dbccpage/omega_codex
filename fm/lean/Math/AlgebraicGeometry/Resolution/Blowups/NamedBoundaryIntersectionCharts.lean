@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.LocalSmoothness
+import AlgebraicGeometry.Resolution.Blowups.Boundary.LocalSmoothness
 
 /-! # Named Boundary Intersection Charts -/
 

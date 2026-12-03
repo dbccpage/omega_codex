@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ComplexWaveJetGerm
-import geometry.smooth_yau.smoothness.NormalCoordinateMap
+import Geometry.SmoothYau.Smoothness.ComplexWaveJetGerm
+import Geometry.SmoothYau.Smoothness.NormalCoordinateMap
 
 namespace OAI
 

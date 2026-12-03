@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.VaughanBilinear
+import NumberTheory.EgyptianFractions.VaughanBilinear
 
 namespace OAI
 

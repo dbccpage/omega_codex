@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.SmoothSupportOpen
-import algebraic_geometry.cycle_class.thom.product.SupportTo
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SmoothSupportOpen
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportTo
 
 /-! # Open Support Closure -/
 

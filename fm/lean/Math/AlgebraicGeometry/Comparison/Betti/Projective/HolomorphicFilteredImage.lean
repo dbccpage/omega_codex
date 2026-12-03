@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.DerivedNormalization
-import algebraic_geometry.comparison.betti.holomorphic.FilteredDerivedImage
+import AlgebraicGeometry.Comparison.Betti.Projective.DerivedNormalization
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredDerivedImage
 
 /-! # Holomorphic Filtered Image -/
 

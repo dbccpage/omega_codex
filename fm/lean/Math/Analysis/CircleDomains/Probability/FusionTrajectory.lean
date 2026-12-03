@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.FiniteChoiceLaw
+import Analysis.CircleDomains.Probability.FiniteChoiceLaw
 import Mathlib.Probability.Kernel.IonescuTulcea.Traj
 import Mathlib.Topology.MetricSpace.PiNat
 

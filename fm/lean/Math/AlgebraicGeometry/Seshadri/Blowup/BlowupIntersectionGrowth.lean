@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorPowerDistribution
-import algebraic_geometry.seshadri.blowup.BlowupSectionDimensions
-import algebraic_geometry.seshadri.cohomology.SurfaceH1Growth
-import algebraic_geometry.seshadri.interpolation.PolynomialBounds
+import AlgebraicGeometry.Seshadri.Sheaves.TensorPowerDistribution
+import AlgebraicGeometry.Seshadri.Blowup.BlowupSectionDimensions
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceH1Growth
+import AlgebraicGeometry.Seshadri.Interpolation.PolynomialBounds
 
 namespace OAI
 

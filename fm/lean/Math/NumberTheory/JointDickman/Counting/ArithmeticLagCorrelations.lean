@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ArithmeticKernelMass
+import NumberTheory.JointDickman.Probability.ArithmeticKernelMass
 
 namespace OAI
 

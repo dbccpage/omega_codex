@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitUnitaryCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryCrossMatrix
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitUnitaryCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryCrossMatrix
 
 /-! # Local Unitary Phase -/
 

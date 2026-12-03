@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.NormalizedPrimaryRecipe
-import probability.sk_gap.localization.WeakResidual
+import Probability.SKGap.Matrix.NormalizedPrimaryRecipe
+import Probability.SKGap.Localization.WeakResidual
 
 namespace OAI
 

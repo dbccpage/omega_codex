@@ -1,6 +1,6 @@
-import hierarchy.DescentFreshRoleOccurrences
-import hierarchy.DescentRetainedRangeDigits
-import hierarchy.DescentOrdinarySliceChronology
+import Hierarchy.DescentFreshRoleOccurrences
+import Hierarchy.DescentRetainedRangeDigits
+import Hierarchy.DescentOrdinarySliceChronology
 
 namespace OAI
 /-! # All three physical operand interval digits of an ordinary old or newborn node -/

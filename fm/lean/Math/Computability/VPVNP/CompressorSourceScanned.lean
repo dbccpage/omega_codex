@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorScanProgress
-import computability.vpvnp.CompressorSourceSequence
+import Computability.VPVNP.CompressorScanProgress
+import Computability.VPVNP.CompressorSourceSequence
 
 /-!
 # Using ordinal scan certificates in online source packets

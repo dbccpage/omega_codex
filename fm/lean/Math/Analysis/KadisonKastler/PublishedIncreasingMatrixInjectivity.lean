@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.Amenable
-import analysis.kadison_kastler.IrreducibleMatrixSubfactor
+import Analysis.KadisonKastler.Amenable
+import Analysis.KadisonKastler.IrreducibleMatrixSubfactor
 
 namespace OAI
 

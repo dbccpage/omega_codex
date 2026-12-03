@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedBankPrivateScalarReplay
-import computability.border_vnp.PackedBankLocalPopulation
-import computability.border_vnp.PackedBankPrivateSubdivisionScalars
-import computability.border_vnp.PackedBankPublicHistory
-import computability.border_vnp.PackedFlatCompilerRows
+import Computability.BorderVNP.PackedBankPrivateScalarReplay
+import Computability.BorderVNP.PackedBankLocalPopulation
+import Computability.BorderVNP.PackedBankPrivateSubdivisionScalars
+import Computability.BorderVNP.PackedBankPublicHistory
+import Computability.BorderVNP.PackedFlatCompilerRows
 
 /-! # Scalar fields on every attained outer site program
 

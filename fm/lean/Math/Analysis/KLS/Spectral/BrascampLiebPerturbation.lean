@@ -1,5 +1,5 @@
-import analysis.kls.spectral.BrascampLiebCurvature
-import analysis.kls.convexity.HessianConvexity
+import Analysis.KLS.Spectral.BrascampLiebCurvature
+import Analysis.KLS.Convexity.HessianConvexity
 
 namespace OAI
 

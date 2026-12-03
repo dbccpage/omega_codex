@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.UnitarySubspaceAction
-import group_theory.polycyclic_recognition.algebra.CentralCocycleAverage
+import GroupTheory.PolycyclicRecognition.Algebra.UnitarySubspaceAction
+import GroupTheory.PolycyclicRecognition.Algebra.CentralCocycleAverage
 
 namespace OAI
 

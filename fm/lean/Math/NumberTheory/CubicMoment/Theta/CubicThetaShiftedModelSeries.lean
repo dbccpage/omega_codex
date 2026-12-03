@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedCoefficientNormalization
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedCoefficientNormalization
 
 namespace OAI
 

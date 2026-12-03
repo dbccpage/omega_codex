@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.SheafifiedSourceCoordinates
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameSourceCoordinates
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameSheafProductMap
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SheafifiedSourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameSourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameSheafProductMap
 
 /-! # Frame Section Coordinates -/
 

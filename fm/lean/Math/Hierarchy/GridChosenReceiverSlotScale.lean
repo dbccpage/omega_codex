@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalBlockLength
-import hierarchy.GridChosenReceiverSpending
-import hierarchy.GridChosenReceiverPhases
+import ThreeFlat.Diagonal.PhysicalBlockLength
+import Hierarchy.GridChosenReceiverSpending
+import Hierarchy.GridChosenReceiverPhases
 
 namespace OAI
 /-! # The selected receiver's clock on actual issued factor groups -/

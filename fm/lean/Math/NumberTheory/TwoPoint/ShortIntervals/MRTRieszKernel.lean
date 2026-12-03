@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFivePerronInversion
+import NumberTheory.TwoPoint.Fourier.ModFivePerronInversion
 
 namespace OAI
 

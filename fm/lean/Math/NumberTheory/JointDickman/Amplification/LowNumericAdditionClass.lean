@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.LowAdditionSieve
-import number_theory.joint_dickman.amplification.NumericAdditionClass
+import NumberTheory.JointDickman.Arithmetic.LowAdditionSieve
+import NumberTheory.JointDickman.Amplification.NumericAdditionClass
 
 namespace OAI
 

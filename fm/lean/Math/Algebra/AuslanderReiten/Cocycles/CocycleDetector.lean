@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.ModuleBarCochain
-import algebra.auslander_reiten.algebras.TSimple
-import algebra.auslander_reiten.cocycles.SparseCocycle
+import Algebra.AuslanderReiten.Bar.ModuleBarCochain
+import Algebra.AuslanderReiten.Algebras.TSimple
+import Algebra.AuslanderReiten.Cocycles.SparseCocycle
 
 namespace OAI
 

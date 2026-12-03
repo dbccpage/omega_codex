@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AffineIntervalNormalizedBounds
-import combinatorics.progressions.lattices.RelativeSliceAffineThreeFactorLaw
+import Combinatorics.Progressions.Lattices.AffineIntervalNormalizedBounds
+import Combinatorics.Progressions.Lattices.RelativeSliceAffineThreeFactorLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.SplitSquareSupport
+import NumberTheory.Ostmann.Arithmetic.SplitSquareSupport
 
 namespace OAI
 

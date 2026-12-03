@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.DomainRank
+import AlgebraicGeometry.AbelianScheme.CartierDuality.DomainRank
 
 /-! # Integral Degree -/
 

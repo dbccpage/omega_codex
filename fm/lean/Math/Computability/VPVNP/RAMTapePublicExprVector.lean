@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapePublicExprCompiler
+import Computability.VPVNP.RAMTapePublicExprCompiler
 
 /-! # Preparing the finite vector of public operands for the live instruction table
 

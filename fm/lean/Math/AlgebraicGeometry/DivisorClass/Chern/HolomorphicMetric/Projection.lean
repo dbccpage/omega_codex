@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.OneFormProjection
-import algebraic_geometry.divisor_class.chern.open.FormOrthogonality
-import algebraic_geometry.divisor_class.chern.holomorphic.FormCompletion
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OneFormProjection
+import AlgebraicGeometry.DivisorClass.Chern.Open.FormOrthogonality
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormCompletion
 
 /-! # Projection -/
 

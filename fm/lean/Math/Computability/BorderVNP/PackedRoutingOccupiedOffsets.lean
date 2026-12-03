@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRoutingPrefix
-import computability.border_vnp.PackedDirectoryOccupiedRun
+import Computability.BorderVNP.PackedRoutingPrefix
+import Computability.BorderVNP.PackedDirectoryOccupiedRun
 
 /-! # Receiving offsets from the physical private-placement return
 

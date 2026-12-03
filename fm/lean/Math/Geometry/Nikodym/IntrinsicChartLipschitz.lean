@@ -1,4 +1,4 @@
-import geometry.nikodym.IntrinsicChartMaps
+import Geometry.Nikodym.IntrinsicChartMaps
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.LocalBeltramiChart

@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveCertificateAssembly
-import computability.vpvnp.FixedProgramReaderData
-import computability.vpvnp.FixedProgramParameters
-import computability.vpvnp.FixedProgramOperandFits
+import Computability.VPVNP.LiveCertificateAssembly
+import Computability.VPVNP.FixedProgramReaderData
+import Computability.VPVNP.FixedProgramParameters
+import Computability.VPVNP.FixedProgramOperandFits
 
 /-!
 # Realization at all admissible exceptional lengths

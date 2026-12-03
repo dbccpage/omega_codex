@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.LocalUnusedEventBridge
+import Combinatorics.BalancedRyser.Local.LocalUnusedEventBridge
 
 namespace OAI
 

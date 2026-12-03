@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.FinalFilterLocalization
+import SetTheory.PartitionPrinciple.Forcing.FinalFilterLocalization
 
 namespace OAI
 

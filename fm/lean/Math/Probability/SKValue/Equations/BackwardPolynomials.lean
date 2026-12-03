@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.gaussian.EvenEvolution
-import probability.sk_value.evolution.BurgersJets
-import probability.sk_value.evolution.HeatConvexity
+import Probability.SKValue.Gaussian.EvenEvolution
+import Probability.SKValue.Evolution.BurgersJets
+import Probability.SKValue.Evolution.HeatConvexity
 
 namespace OAI
 

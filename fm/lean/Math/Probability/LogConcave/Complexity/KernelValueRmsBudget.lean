@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.KernelTransportAction
-import probability.log_concave.numerics.KernelCorrectionPicard
+import Probability.LogConcave.Sampling.KernelTransportAction
+import Probability.LogConcave.Numerics.KernelCorrectionPicard
 
 namespace OAI
 

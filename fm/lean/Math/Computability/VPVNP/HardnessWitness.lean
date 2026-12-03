@@ -1,6 +1,6 @@
-import computability.vpvnp.HardnessWeights
-import computability.vpvnp.HardnessWitnessCNF
-import computability.vpvnp.HardnessWitnessMonomial
+import Computability.VPVNP.HardnessWeights
+import Computability.VPVNP.HardnessWitnessCNF
+import Computability.VPVNP.HardnessWitnessMonomial
 
 /-!
 # Eliminating Boolean witness substitutions in a weighted CNF

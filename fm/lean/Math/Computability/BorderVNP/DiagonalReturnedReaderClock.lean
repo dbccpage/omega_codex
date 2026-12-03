@@ -1,8 +1,8 @@
-import computability.border_vnp.RoutingISASignedReaderSources
-import computability.border_vnp.RoutingISASignedReaderKeep
-import computability.border_vnp.DiagonalJointReaderValue
-import computability.border_vnp.DiagonalReturnedClaimClock
-import computability.border_vnp.DiagonalNativeReaderClock
+import Computability.BorderVNP.RoutingISASignedReaderSources
+import Computability.BorderVNP.RoutingISASignedReaderKeep
+import Computability.BorderVNP.DiagonalJointReaderValue
+import Computability.BorderVNP.DiagonalReturnedClaimClock
+import Computability.BorderVNP.DiagonalNativeReaderClock
 
 /-! # Native reader time on a lead-team return with arbitrary other claims -/
 

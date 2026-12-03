@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireGuardedPortRead
-import hierarchy.ProbeFixedPrintedRole
-import hierarchy.ProbeFixedFailureWords
+import Hierarchy.TaggedWireGuardedPortRead
+import Hierarchy.ProbeFixedPrintedRole
+import Hierarchy.ProbeFixedFailureWords
 
 namespace OAI
 /-! # Original stamped physical edge at each fixed ballot's public row and role -/

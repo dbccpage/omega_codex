@@ -1,6 +1,6 @@
-import combinatorics.crossing.AxisFiniteCrossings
-import combinatorics.crossing.AxisGenericPositions
-import combinatorics.crossing.RowCrossingCount
+import Combinatorics.Crossing.AxisFiniteCrossings
+import Combinatorics.Crossing.AxisGenericPositions
+import Combinatorics.Crossing.RowCrossingCount
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalLocalReportAllocation
-import computability.border_vnp.DiagonalFrozenSignedTask
-import computability.border_vnp.RoutingISASignedPhysicalRoomReportRows
-import computability.border_vnp.PackedFrozenNativePort
-import computability.border_vnp.ResidueParseReindex
+import Computability.BorderVNP.DiagonalLocalReportAllocation
+import Computability.BorderVNP.DiagonalFrozenSignedTask
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomReportRows
+import Computability.BorderVNP.PackedFrozenNativePort
+import Computability.BorderVNP.ResidueParseReindex
 
 /-! # The chosen frozen report allocation for one local opening -/
 

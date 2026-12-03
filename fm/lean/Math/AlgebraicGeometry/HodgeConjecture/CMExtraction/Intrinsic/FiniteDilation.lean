@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Multiplicity
-import algebraic_geometry.hodge_conjecture.cm_extraction.ScalarBounds
-import representation_theory.hecke.radial_dilation.ConcreteFinite
-import representation_theory.hecke.radial_dilation.RationalCoordinates
-import representation_theory.theta.geometric.Data
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalUnitaryPhase
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Multiplicity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ScalarBounds
+import RepresentationTheory.Hecke.RadialDilation.ConcreteFinite
+import RepresentationTheory.Hecke.RadialDilation.RationalCoordinates
+import RepresentationTheory.Theta.Geometric.Data
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalUnitaryPhase
 
 /-! # Finite Dilation -/
 

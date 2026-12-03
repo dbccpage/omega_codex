@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.planar_graphs.ClosureRegionInside
+import Geometry.Cannon.PlanarGraphs.ClosureRegionInside
 
 namespace OAI
 

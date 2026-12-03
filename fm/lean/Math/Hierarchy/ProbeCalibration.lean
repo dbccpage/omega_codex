@@ -1,4 +1,4 @@
-import hyperbolic_obstruction.ParallelShift
+import HyperbolicObstruction.ParallelShift
 
 namespace OAI
 /-! # A single signed coordinate shared by parallel oriented axes -/

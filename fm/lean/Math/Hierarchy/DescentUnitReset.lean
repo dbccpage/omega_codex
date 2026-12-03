@@ -1,5 +1,5 @@
-import hierarchy.DescentChosenPhysicalLoads
-import hierarchy.DescentTetherNetwork
+import Hierarchy.DescentChosenPhysicalLoads
+import Hierarchy.DescentTetherNetwork
 
 namespace OAI
 /-! # The one-physical-bit reset selected by the harmonic account -/

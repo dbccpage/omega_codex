@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumDistributedGap
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDistributedGap
 
 namespace OAI
 

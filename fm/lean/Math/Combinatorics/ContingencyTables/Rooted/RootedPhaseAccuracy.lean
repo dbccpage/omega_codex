@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedPhaseOracleError
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseOracleError
 
 namespace OAI
 

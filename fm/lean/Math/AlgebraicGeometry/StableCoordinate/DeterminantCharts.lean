@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.DeterminantRing
+import AlgebraicGeometry.StableCoordinate.DeterminantRing
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.Tactic.LinearCombination

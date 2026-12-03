@@ -1,5 +1,5 @@
-import analysis.finite_factor.Convolution
-import analysis.finite_factor.TailEstimate
+import Analysis.FiniteFactor.Convolution
+import Analysis.FiniteFactor.TailEstimate
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.FullPrimeEventFibres
+import NumberTheory.Jacobsthal.Primes.FullPrimeEventFibres
 
 namespace OAI
 

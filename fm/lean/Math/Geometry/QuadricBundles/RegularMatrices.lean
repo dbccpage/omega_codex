@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.TriangularSections
+import Geometry.QuadricBundles.TriangularSections
 
 namespace OAI
 

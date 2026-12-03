@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicAnalysis
+import RepresentationTheory.Theta.Kernel.IntrinsicAnalysis
 
 /-! # Intrinsic Global Lattice -/
 

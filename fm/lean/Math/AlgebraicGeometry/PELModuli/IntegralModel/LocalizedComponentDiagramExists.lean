@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.ComponentFiniteDiagram
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ModelComplexComparison
-import algebraic_geometry.pel_moduli.integral_model.SplitLocalizedModels
-import algebraic_geometry.pel_moduli.integral_model.SplitGenericConnectedness
+import AlgebraicGeometry.PELModuli.IntegralModel.ComponentFiniteDiagram
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ModelComplexComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.SplitLocalizedModels
+import AlgebraicGeometry.PELModuli.IntegralModel.SplitGenericConnectedness
 
 /-! # Localized Component Diagram Exists -/
 

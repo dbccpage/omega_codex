@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.RescaledHeightLegs
-import group_theory.polycyclic_recognition.analysis.AffineProfileControlledPaths
-import group_theory.polycyclic_recognition.geometry.CartanDirectionalVisits
-import group_theory.polycyclic_recognition.geometry.CartanGradedGeometry
+import GroupTheory.PolycyclicRecognition.Geometry.RescaledHeightLegs
+import GroupTheory.PolycyclicRecognition.Analysis.AffineProfileControlledPaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDirectionalVisits
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGradedGeometry
 
 namespace OAI
 

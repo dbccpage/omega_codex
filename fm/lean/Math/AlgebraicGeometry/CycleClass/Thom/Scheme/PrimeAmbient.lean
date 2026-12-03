@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.scheme.PrimeAmbientNormalPair
-import algebraic_geometry.cycle_class.thom.scheme.SupportedNormalRestriction
-import algebraic_geometry.cycle_class.thom.open.NormalNeighborhoodInverse
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrimeAmbientNormalPair
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SupportedNormalRestriction
+import AlgebraicGeometry.CycleClass.Thom.Open.NormalNeighborhoodInverse
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Prime Ambient -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.PolarizedObjects
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.PolarizedObjects
 
 /-! # Polarized Family Map -/
 

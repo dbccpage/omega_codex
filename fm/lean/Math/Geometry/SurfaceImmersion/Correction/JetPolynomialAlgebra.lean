@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LowJetChainRule
-import geometry.surface_immersion.primitive.LocalPeriodicCalculus
+import Geometry.SurfaceImmersion.Geometry.LowJetChainRule
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicCalculus
 
 namespace OAI
 

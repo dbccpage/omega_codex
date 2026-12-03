@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.coercivity.LiteralCoercivity
+import Probability.SKValue.Coercivity.LiteralCoercivity
 
 namespace OAI
 

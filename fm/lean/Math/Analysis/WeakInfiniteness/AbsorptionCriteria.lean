@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.CentralExactPair
-import analysis.weak_infiniteness.CentralOInfinityCopies
-import analysis.weak_infiniteness.HalfFlipCriterion
+import Analysis.WeakInfiniteness.CentralExactPair
+import Analysis.WeakInfiniteness.CentralOInfinityCopies
+import Analysis.WeakInfiniteness.HalfFlipCriterion
 
 namespace OAI
 

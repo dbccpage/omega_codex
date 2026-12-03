@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationBatchHeader
-import computability.near_square_root.PermutationLayoutConjugate
+import Computability.NearSquareRoot.SynchronizedPermutationBatchHeader
+import Computability.NearSquareRoot.PermutationLayoutConjugate
 
 /-! # Reading the switch bit from the actual relocated physical prefix -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.TraceMaskPrimitive
+import Analysis.CircleDomains.Rigidity.TraceMaskPrimitive
 
 namespace OAI
 

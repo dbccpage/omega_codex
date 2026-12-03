@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.HistoryAdditive
+import Combinatorics.TriangleRemoval.Process.HistoryAdditive
 
 namespace OAI
 

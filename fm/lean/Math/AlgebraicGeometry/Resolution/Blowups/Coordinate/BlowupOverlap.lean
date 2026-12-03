@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.blowup.ChartOverlapCover
-import algebraic_geometry.resolution.blowups.blowup.Overlap
-import algebraic_geometry.resolution.blowups.etale.MonomialFrame
-import algebraic_geometry.resolution.blowups.coordinate.BoundaryTransform
-import algebraic_geometry.resolution.blowups.MonomialResidualTransform
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartOverlapCover
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Overlap
+import AlgebraicGeometry.Resolution.Blowups.Etale.MonomialFrame
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.MonomialResidualTransform
 
 /-! # Blowup Overlap -/
 

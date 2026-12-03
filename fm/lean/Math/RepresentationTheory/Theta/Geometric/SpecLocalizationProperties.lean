@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.StandardSmoothLocalization
+import RepresentationTheory.Theta.Geometric.StandardSmoothLocalization
 import Mathlib.AlgebraicGeometry.AffineScheme
-import algebraic_geometry.formal_geometry.completion.affine.BaseAlgebraPoints
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.BaseAlgebraPoints
 
 /-! # Spec Localization Properties -/
 

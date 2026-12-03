@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedMatcherCharge
-import hierarchy.DescentNamedOrdinaryEntryRoom
-import hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentNamedMatcherCharge
+import Hierarchy.DescentNamedOrdinaryEntryRoom
+import Hierarchy.DescentProfiledOrdinaryOffer
 
 namespace OAI
 /-! # The matcher component of the charged ordinary DateCode at the original physical cut -/

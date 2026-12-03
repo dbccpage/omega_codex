@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyCandidateRAM
-import hierarchy.DescentMultiplierMinimumRAM
+import Hierarchy.DescentColonyCandidateRAM
+import Hierarchy.DescentMultiplierMinimumRAM
 
 namespace OAI
 /-! # The native multiplier score ledger, before reading its first minimizer -/

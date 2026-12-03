@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.CoveredPrincipalDescent
-import algebraic_geometry.intersection_theory.projection_formula.ProperCycleLinearity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoveredPrincipalDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProperCycleLinearity
 
 /-! # Moved Comparison -/
 

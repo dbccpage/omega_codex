@@ -1,5 +1,5 @@
-import probability.first_passage.Translation
-import probability.lattice_passage.Environment
+import Probability.FirstPassage.Translation
+import Probability.LatticePassage.Environment
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

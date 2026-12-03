@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.FunctionNetwork
+import LinearAlgebra.MatrixExponent.FunctionNetwork
 
 /-!
 # Trivalent realization of arbitrary tables

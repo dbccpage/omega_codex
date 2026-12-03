@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.FiniteSectionCombination
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
-import arithmetic_geometry.ordinary_locus.openness.LineBundleQuasicoherent
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteSectionCombination
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleQuasicoherent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
 
 /-! # Affine Scalar Section Cover -/
 

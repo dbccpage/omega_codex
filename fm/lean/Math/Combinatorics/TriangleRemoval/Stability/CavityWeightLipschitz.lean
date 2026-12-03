@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.stability.CavityWeight
-import combinatorics.triangle_removal.tracking.PrefixWeight
-import combinatorics.triangle_removal.process.WitnessMu
+import Combinatorics.TriangleRemoval.Stability.CavityWeight
+import Combinatorics.TriangleRemoval.Tracking.PrefixWeight
+import Combinatorics.TriangleRemoval.Process.WitnessMu
 
 namespace OAI
 

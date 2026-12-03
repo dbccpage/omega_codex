@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.ConsecutiveBlockSplit
+import Probability.InvariantIsing.Cavity.ConsecutiveBlockSplit
 
 namespace OAI
 

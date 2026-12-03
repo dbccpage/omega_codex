@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairProductSupport
-import algebraic_geometry.hodge_conjecture.degree_two.CompactRelativeExteriorCup
-import algebraic_geometry.hodge_conjecture.degree_two.CompactPointNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairProductSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactRelativeExteriorCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactPointNaturality
 
 /-! # Normal Pair Compact Support -/
 

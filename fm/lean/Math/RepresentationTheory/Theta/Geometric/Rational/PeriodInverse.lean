@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.rational.PeriodCM
+import RepresentationTheory.Theta.Geometric.Rational.PeriodCM
 
 /-! # Period Inverse -/
 

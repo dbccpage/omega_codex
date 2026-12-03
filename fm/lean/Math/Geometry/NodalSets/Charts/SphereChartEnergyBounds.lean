@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.IntrinsicRealEllipticity
-import geometry.nodal_sets.elliptic.RealCubeL2EmbeddingLemmas
-import geometry.nodal_sets.spectral.SphereRayleighQuotient
+import Geometry.NodalSets.Elliptic.IntrinsicRealEllipticity
+import Geometry.NodalSets.Elliptic.RealCubeL2EmbeddingLemmas
+import Geometry.NodalSets.Spectral.SphereRayleighQuotient
 
 namespace OAI
 

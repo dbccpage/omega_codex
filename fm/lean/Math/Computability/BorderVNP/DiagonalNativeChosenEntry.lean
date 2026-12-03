@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeExpansionValue
-import computability.border_vnp.TransmissionChosenPacket
+import Computability.BorderVNP.DiagonalNativeExpansionValue
+import Computability.BorderVNP.TransmissionChosenPacket
 
 /-! # The actual checked tally continuation gives the chosen Fourier matrix entry
 

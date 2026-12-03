@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.LocalConditionFibers
+import Combinatorics.BalancedRyser.Local.LocalConditionFibers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.DisjointDerivedHom
-import algebraic_geometry.comparison.betti.CoefficientDerivedNaturality
+import AlgebraicGeometry.Comparison.Betti.DisjointDerivedHom
+import AlgebraicGeometry.Comparison.Betti.CoefficientDerivedNaturality
 
 /-! # Disjoint Hypercohomology Naturality -/
 

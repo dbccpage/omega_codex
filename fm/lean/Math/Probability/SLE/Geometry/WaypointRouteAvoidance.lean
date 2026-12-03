@@ -1,4 +1,4 @@
-import probability.sle.geometry.WaypointRoutes
+import Probability.SLE.Geometry.WaypointRoutes
 
 namespace OAI
 

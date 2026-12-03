@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.LocalCorrelationCutoffSum
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationCutoffSum
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.ReindexSet
-import combinatorics.triangle_removal.process.Within
+import Combinatorics.TriangleRemoval.Process.ReindexSet
+import Combinatorics.TriangleRemoval.Process.Within
 
 namespace OAI
 

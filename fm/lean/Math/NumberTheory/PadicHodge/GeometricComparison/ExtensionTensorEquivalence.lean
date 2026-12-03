@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.HomologyScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.HomologyScalarExtension
 
 /-! # Extension Tensor Equivalence -/
 

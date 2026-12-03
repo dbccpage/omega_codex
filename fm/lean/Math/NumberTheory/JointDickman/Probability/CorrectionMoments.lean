@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughMomentBounds
+import NumberTheory.JointDickman.Arithmetic.RoughMomentBounds
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.EquivariantGlobalProduct
-import algebraic_geometry.picard.poincare_bundle.isotropic.BiextensionLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.EquivariantGlobalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.BiextensionLineDescent
 
 /-! # Global Product -/
 

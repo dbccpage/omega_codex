@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.PowerBits
-import optimization.linear_programming.price_game.Model
+import Optimization.LinearProgramming.Compression.PowerBits
+import Optimization.LinearProgramming.PriceGame.Model
 import Mathlib.Algebra.Order.Round
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Tactic

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.curvature_blowup.BlowupGeodesic
-import linear_algebra.spectral_books.Comparison
+import LinearAlgebra.SpectralBooks.CurvatureBlowup.BlowupGeodesic
+import LinearAlgebra.SpectralBooks.Comparison
 
 /-! # Midpoint comparison in a spectral geodesic space
 

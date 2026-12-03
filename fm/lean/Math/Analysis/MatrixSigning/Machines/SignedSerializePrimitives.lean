@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.encoding.FixedPositiveSerializer
-import analysis.matrix_signing.encoding.WireMagnitude
-import analysis.matrix_signing.arithmetic.CanonicalSubtraction
+import Analysis.MatrixSigning.Encoding.FixedPositiveSerializer
+import Analysis.MatrixSigning.Encoding.WireMagnitude
+import Analysis.MatrixSigning.Arithmetic.CanonicalSubtraction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruentMaps
-import algebraic_geometry.resolution.blowups.ideal_sheaf.AffinePullback
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruentMaps
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.AffinePullback
 
 /-! # Ideal Sheaf Congruence -/
 

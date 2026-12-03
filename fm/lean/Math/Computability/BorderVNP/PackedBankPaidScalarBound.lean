@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankBirthScalarLimits
-import computability.border_vnp.PackedInheritedPaidModel
+import Computability.BorderVNP.PackedBankBirthScalarLimits
+import Computability.BorderVNP.PackedInheritedPaidModel
 
 /-! # Actual operands of a repeated paid site at birth
 

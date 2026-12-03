@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRectangularOperator
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRectangularOperator
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveDualReindexLattice
+import NumberTheory.Ostmann.QuadraticSieveDualReindexLattice
 
 namespace OAI
 

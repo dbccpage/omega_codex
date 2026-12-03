@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.entire_functions.DeletedProduct
-import number_theory.siegel_zeros.structure.AffineFactor
+import NumberTheory.SiegelZeros.EntireFunctions.DeletedProduct
+import NumberTheory.SiegelZeros.Structure.AffineFactor
 
 namespace OAI
 

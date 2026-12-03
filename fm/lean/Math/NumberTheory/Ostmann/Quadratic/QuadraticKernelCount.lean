@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_sieve.SignedQuadraticSieve
-import number_theory.ostmann.quadratic.QuadraticAmplificationBias
-import number_theory.ostmann.quadratic.QuadraticKernelDecomposition
+import NumberTheory.Ostmann.QuadraticSieve.SignedQuadraticSieve
+import NumberTheory.Ostmann.Quadratic.QuadraticAmplificationBias
+import NumberTheory.Ostmann.Quadratic.QuadraticKernelDecomposition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.StepData
-import geometry.nearby_lagrangian.FiberJets
+import Geometry.NearbyLagrangian.StepData
+import Geometry.NearbyLagrangian.FiberJets
 
 namespace OAI
 

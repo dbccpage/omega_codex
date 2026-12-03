@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.DivisorEndpointSymmetry
-import number_theory.two_point.walks.ProhibitedRowComparison
+import NumberTheory.TwoPoint.Bounds.DivisorEndpointSymmetry
+import NumberTheory.TwoPoint.Walks.ProhibitedRowComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.VolumeRegime
+import Geometry.RCD.Metric.VolumeRegime
 
 namespace OAI
 

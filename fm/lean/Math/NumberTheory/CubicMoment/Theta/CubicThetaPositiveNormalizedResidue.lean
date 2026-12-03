@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPositivePoleScaling
-import number_theory.cubic_moment.theta.CubicThetaPrimeArithmeticResidue
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeHighSource
+import NumberTheory.CubicMoment.Theta.CubicThetaPositivePoleScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeArithmeticResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeHighSource
 
 namespace OAI
 

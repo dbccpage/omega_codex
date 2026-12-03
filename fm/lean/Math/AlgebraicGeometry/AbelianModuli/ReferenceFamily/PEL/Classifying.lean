@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Functor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Functor
 
 /-! # Classifying -/
 

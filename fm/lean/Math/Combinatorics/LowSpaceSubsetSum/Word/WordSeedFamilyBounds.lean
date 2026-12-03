@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.word.WordSeedSeparatorPreparation
-import combinatorics.low_space_subset_sum.word.WordSeedScalarBounds
-import combinatorics.low_space_subset_sum.separators.SeparatorStoredSpace
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedSeparatorPreparation
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedScalarBounds
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorStoredSpace
 
 namespace OAI
 

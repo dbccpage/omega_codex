@@ -1,4 +1,4 @@
-import geometry.nikodym.ScaledStripMass
+import Geometry.Nikodym.ScaledStripMass
 
 open OAI.Analysis.Fourier.Wave
 

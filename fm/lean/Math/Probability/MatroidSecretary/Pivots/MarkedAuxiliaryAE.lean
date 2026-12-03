@@ -1,4 +1,4 @@
-import probability.matroid_secretary.pivots.MarkedTransactions
+import Probability.MatroidSecretary.Pivots.MarkedTransactions
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Integral.IntegrableOn
 

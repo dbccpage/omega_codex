@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.LowerParameters
-import combinatorics.edit_distance.LowerDistortion
+import Combinatorics.EditDistance.LowerParameters
+import Combinatorics.EditDistance.LowerDistortion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.BochnerCrossIntegral
-import algebraic_geometry.divisor_class.chern.line.SupportedPairSymmetry
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.BochnerCrossIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Line.SupportedPairSymmetry
 
 /-! # Weak Bochner -/
 

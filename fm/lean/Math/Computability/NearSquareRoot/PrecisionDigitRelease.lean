@@ -1,6 +1,6 @@
-import computability.integer_multiplication.Interface
-import computability.integer_multiplication.code.Carry
-import computability.near_square_root.InterchangeSplitVisits
+import Computability.IntegerMultiplication.Interface
+import Computability.IntegerMultiplication.Code.Carry
+import Computability.NearSquareRoot.InterchangeSplitVisits
 
 /-! # Loading conventional binary operands into a bounded stack computation -/
 

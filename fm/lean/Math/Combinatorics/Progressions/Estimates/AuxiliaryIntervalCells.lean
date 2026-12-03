@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.BoxResiduePartition
+import Combinatorics.Progressions.Lattices.BoxResiduePartition
 
 namespace OAI
 

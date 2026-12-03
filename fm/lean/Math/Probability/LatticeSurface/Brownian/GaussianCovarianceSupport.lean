@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.brownian.GaussianTube
+import Probability.LatticeSurface.Brownian.GaussianTube
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduleWordUnary
+import NumberTheory.Ostmann.Construction.ScheduleWordUnary
 
 namespace OAI
 

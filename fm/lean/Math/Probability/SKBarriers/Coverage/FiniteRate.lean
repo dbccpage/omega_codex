@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.coverage.ThermodynamicLimit
+import Probability.SKBarriers.Coverage.ThermodynamicLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingInternalProbabilityError
-import number_theory.ostmann.preliminaries.FiniteRelativeProductError
+import NumberTheory.Ostmann.Arithmetic.MovingInternalProbabilityError
+import NumberTheory.Ostmann.Preliminaries.FiniteRelativeProductError
 
 namespace OAI
 

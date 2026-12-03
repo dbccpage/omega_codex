@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.CollisionFubini
-import measure_theory.falconer.shells.DistanceLinearization
-import measure_theory.falconer.geometry.BinEstimates
+import MeasureTheory.Falconer.Estimates.CollisionFubini
+import MeasureTheory.Falconer.Shells.DistanceLinearization
+import MeasureTheory.Falconer.Geometry.BinEstimates
 
 namespace OAI
 

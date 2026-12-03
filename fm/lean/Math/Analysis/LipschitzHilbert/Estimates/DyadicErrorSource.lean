@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.DyadicErrorProfile
+import Analysis.LipschitzHilbert.Estimates.DyadicErrorProfile
 
 namespace OAI
 

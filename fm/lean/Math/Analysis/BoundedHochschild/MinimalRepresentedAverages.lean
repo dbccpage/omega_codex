@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.RepresentedAveragingConvexity
+import Analysis.BoundedHochschild.RepresentedAveragingConvexity
 
 namespace OAI
 

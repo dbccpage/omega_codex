@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationLeafStartup
-import computability.vpvnp.RAMTapeSuccessorTotal
-import computability.vpvnp.RAMProcessorChoices
-import computability.vpvnp.RAMTapeSitePostPorts
+import Computability.VPVNP.PairSimulationLeafStartup
+import Computability.VPVNP.RAMTapeSuccessorTotal
+import Computability.VPVNP.RAMProcessorChoices
+import Computability.VPVNP.RAMTapeSitePostPorts
 
 /-! # Successor fields and the private choice bank of a virtual validator -/
 

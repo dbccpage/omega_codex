@@ -1,6 +1,6 @@
-import probability.matroid_prophet.Information
-import probability.matroid_prophet.FiniteBits
-import probability.matroid_prophet.pivots.GreedyScan
+import Probability.MatroidProphet.Information
+import Probability.MatroidProphet.FiniteBits
+import Probability.MatroidProphet.Pivots.GreedyScan
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.PrefixTree
+import Combinatorics.UniformKServer.PrefixTree
 
 namespace OAI
 

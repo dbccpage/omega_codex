@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.ThirdInnerKernel
+import NumberTheory.Jacobsthal.Probability.ThirdInnerKernel
 
 namespace OAI
 

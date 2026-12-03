@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.AuxiliaryCap
-import geometry.heilbronn_triangle.ShortRelations
-import geometry.heilbronn_triangle.AllowedShifts
-import geometry.heilbronn_triangle.CapInBox
+import Geometry.HeilbronnTriangle.AuxiliaryCap
+import Geometry.HeilbronnTriangle.ShortRelations
+import Geometry.HeilbronnTriangle.AllowedShifts
+import Geometry.HeilbronnTriangle.CapInBox
 
 namespace OAI
 

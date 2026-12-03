@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.EndpointResiduePartition
-import number_theory.joint_dickman.probability.ManuscriptHistogramFourier
-import number_theory.joint_dickman.amplification.LogOscillatoryTest
+import NumberTheory.JointDickman.Probability.EndpointResiduePartition
+import NumberTheory.JointDickman.Probability.ManuscriptHistogramFourier
+import NumberTheory.JointDickman.Amplification.LogOscillatoryTest
 import Mathlib.Order.Interval.Set.Union
 
 namespace OAI

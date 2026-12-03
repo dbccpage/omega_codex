@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.CurrentPolynomialDerivativeRemoval
-import combinatorics.progressions.polynomial.PolynomialLiftMatching
+import Combinatorics.Progressions.Polynomial.CurrentPolynomialDerivativeRemoval
+import Combinatorics.Progressions.Polynomial.PolynomialLiftMatching
 
 namespace OAI
 

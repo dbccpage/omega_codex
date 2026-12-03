@@ -1,4 +1,4 @@
-import number_theory.power_free.TwoPoles
+import NumberTheory.PowerFree.TwoPoles
 
 namespace OAI
 

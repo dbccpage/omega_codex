@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SyntaxLists
-import computability.integer_multiplication.carry.Shrink
+import Computability.MultitapeWeakETH.SyntaxLists
+import Computability.IntegerMultiplication.Carry.Shrink
 
 /-! # Charged formula-site and signed-end key generation -/
 

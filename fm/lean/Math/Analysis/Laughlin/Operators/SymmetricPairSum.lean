@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.WeightedReadout
+import Analysis.Laughlin.FourBody.WeightedReadout
 
 namespace OAI
 

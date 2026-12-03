@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PoissonLocality
+import Geometry.RCD.Sobolev.PoissonLocality
 
 namespace OAI
 

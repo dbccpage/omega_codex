@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.SmoothPrimeComparison
-import number_theory.ostmann.characters.LogCutoffPolynomial
-import number_theory.ostmann.characters.PolynomialWeightPair
+import NumberTheory.Ostmann.Arithmetic.SmoothPrimeComparison
+import NumberTheory.Ostmann.Characters.LogCutoffPolynomial
+import NumberTheory.Ostmann.Characters.PolynomialWeightPair
 
 namespace OAI
 

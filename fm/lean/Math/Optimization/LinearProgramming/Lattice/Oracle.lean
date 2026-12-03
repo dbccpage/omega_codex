@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.Selection
-import optimization.linear_programming.lattice.QueryTree
-import optimization.linear_programming.lattice.ProjectionTable
+import Optimization.LinearProgramming.Lattice.Selection
+import Optimization.LinearProgramming.Lattice.QueryTree
+import Optimization.LinearProgramming.Lattice.ProjectionTable
 
 /-! A sign-only program producing a bounded comparison vector. Its free-query-tree cost
 counts each actual sign request; the rational approximation selector runs between queries. -/

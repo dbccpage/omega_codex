@@ -1,4 +1,4 @@
-import geometry.rcd.metric.HausdorffOpenUpper
+import Geometry.RCD.Metric.HausdorffOpenUpper
 
 namespace OAI
 

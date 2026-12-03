@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.tensor_graphs.RankEquiv
-import probability.log_concave.jet_estimates.AllSplitBound
+import Probability.LogConcave.TensorGraphs.RankEquiv
+import Probability.LogConcave.JetEstimates.AllSplitBound
 
 namespace OAI
 

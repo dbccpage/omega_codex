@@ -1,6 +1,6 @@
-import geometry.rcd.transport.OptimalInitialSubmeasure
-import geometry.rcd.coordinates.RenyiNormalizedComparison
-import geometry.rcd.transport.OptimalComponentSeparation
+import Geometry.RCD.Transport.OptimalInitialSubmeasure
+import Geometry.RCD.Coordinates.RenyiNormalizedComparison
+import Geometry.RCD.Transport.OptimalComponentSeparation
 
 namespace OAI
 

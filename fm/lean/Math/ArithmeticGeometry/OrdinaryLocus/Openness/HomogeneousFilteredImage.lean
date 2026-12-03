@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PolynomialFilteredAlgebra
+import ArithmeticGeometry.OrdinaryLocus.Openness.PolynomialFilteredAlgebra
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-! # Homogeneous Filtered Image -/

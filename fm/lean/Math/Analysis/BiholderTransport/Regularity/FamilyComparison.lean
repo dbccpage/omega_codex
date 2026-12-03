@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.PoleLipschitz
-import analysis.biholder_transport.geodesics.ChartLipschitz
-import analysis.biholder_transport.cost_geometry.ActualPole
-import analysis.biholder_transport.convexity.ModifiedEnvelopeRegularity
-import analysis.biholder_transport.convexity.JensenPackage
-import analysis.biholder_transport.convexity.FamilyShortEnvelope
+import Analysis.BiholderTransport.CostGeometry.PoleLipschitz
+import Analysis.BiholderTransport.Geodesics.ChartLipschitz
+import Analysis.BiholderTransport.CostGeometry.ActualPole
+import Analysis.BiholderTransport.Convexity.ModifiedEnvelopeRegularity
+import Analysis.BiholderTransport.Convexity.JensenPackage
+import Analysis.BiholderTransport.Convexity.FamilyShortEnvelope
 
 namespace OAI
 

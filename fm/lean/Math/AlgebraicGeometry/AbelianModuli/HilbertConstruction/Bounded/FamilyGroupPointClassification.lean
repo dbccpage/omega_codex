@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FamilyGroupParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.OperationParameterNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FamilyGroupParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.OperationParameterNaturality
 
 /-! # Family Group Point Classification -/
 

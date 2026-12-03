@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineModerateGeometricApproximation
+import Combinatorics.Progressions.Lattices.AffineModerateGeometricApproximation
 
 namespace OAI
 

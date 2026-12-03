@@ -1,6 +1,6 @@
-import probability.free_ising.ising.ContinuousRootResponse
-import probability.free_ising.ising.MixedFiltering
-import probability.free_ising.ising.ObservationPosteriorTransport
+import Probability.FreeIsing.Ising.ContinuousRootResponse
+import Probability.FreeIsing.Ising.MixedFiltering
+import Probability.FreeIsing.Ising.ObservationPosteriorTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.projection_body.FacetCoordinates
+import Geometry.ProjectionBody.FacetCoordinates
 import Mathlib.Tactic.Abel
 
 namespace OAI

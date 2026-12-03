@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.CombinedMeanChart
-import geometry.surface_immersion.correction.FiniteMeanFamily
+import Geometry.SurfaceImmersion.Correction.CombinedMeanChart
+import Geometry.SurfaceImmersion.Correction.FiniteMeanFamily
 
 namespace OAI
 

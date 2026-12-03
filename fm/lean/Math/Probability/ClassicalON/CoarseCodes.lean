@@ -1,4 +1,4 @@
-import probability.classical_on.CoarseGeometry
+import Probability.ClassicalON.CoarseGeometry
 
 namespace OAI
 

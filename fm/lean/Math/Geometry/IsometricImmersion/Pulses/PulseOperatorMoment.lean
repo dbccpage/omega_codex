@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.PulseTemporalMoment
-import geometry.isometric_immersion.comparison.ActualComparisonEquation
-import geometry.isometric_immersion.caps.EllipticAbsorption
+import Geometry.IsometricImmersion.Pulses.PulseTemporalMoment
+import Geometry.IsometricImmersion.Comparison.ActualComparisonEquation
+import Geometry.IsometricImmersion.Caps.EllipticAbsorption
 
 namespace OAI
 

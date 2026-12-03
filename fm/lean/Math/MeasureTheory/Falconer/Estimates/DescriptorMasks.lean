@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.DescriptorTests
-import measure_theory.falconer.estimates.AnchoredBufferedMasks
-import measure_theory.falconer.angular.SphereNormalization
+import MeasureTheory.Falconer.Estimates.DescriptorTests
+import MeasureTheory.Falconer.Estimates.AnchoredBufferedMasks
+import MeasureTheory.Falconer.Angular.SphereNormalization
 
 namespace OAI
 

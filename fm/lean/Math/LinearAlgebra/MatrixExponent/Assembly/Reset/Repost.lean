@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.packing.HostReset
-import linear_algebra.matrix_exponent.assembly.history.Checks
-import linear_algebra.matrix_exponent.assembly.restore.Rate
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Packing.HostReset
+import LinearAlgebra.MatrixExponent.Assembly.History.Checks
+import LinearAlgebra.MatrixExponent.Assembly.Restore.Rate
 
 /-! # Exposed spans after a host reset -/
 

@@ -1,8 +1,8 @@
-import three_flat.diagonal.SeedNodeRows
-import three_flat.diagonal.CursorSeedSites
-import three_flat.diagonal.InitialSeedMount
-import three_flat.diagonal.NavigationNodeArchive
-import three_flat.diagonal.PhysicalIndividualCharge
+import ThreeFlat.Diagonal.SeedNodeRows
+import ThreeFlat.Diagonal.CursorSeedSites
+import ThreeFlat.Diagonal.InitialSeedMount
+import ThreeFlat.Diagonal.NavigationNodeArchive
+import ThreeFlat.Diagonal.PhysicalIndividualCharge
 
 namespace OAI
 /-! # Real archive mounting and all native starts preceding the chronological loop -/

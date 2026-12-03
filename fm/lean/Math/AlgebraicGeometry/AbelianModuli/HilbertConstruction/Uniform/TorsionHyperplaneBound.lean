@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.PowerTorsionHyperplaneBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphIntersectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.PowerTorsionHyperplaneBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphIntersectionData
 
 /-! # Torsion Hyperplane Bound -/
 

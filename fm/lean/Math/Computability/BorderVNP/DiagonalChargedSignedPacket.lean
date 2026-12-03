@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedProfilePlacement
-import computability.border_vnp.DiagonalSignedProfileClock
-import computability.border_vnp.DiagonalNativeGeometryWindow
+import Computability.BorderVNP.DiagonalSignedProfilePlacement
+import Computability.BorderVNP.DiagonalSignedProfileClock
+import Computability.BorderVNP.DiagonalNativeGeometryWindow
 
 /-! # Installing the charged physical geometry table on the signed evaluation branch -/
 

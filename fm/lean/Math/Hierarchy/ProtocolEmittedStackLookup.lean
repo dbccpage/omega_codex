@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMSerialization
-import hierarchy.ProtocolRAMEmit
-import hierarchy.ProtocolStackLookup
+import Computability.VPVNP.RAMSerialization
+import Hierarchy.ProtocolRAMEmit
+import Hierarchy.ProtocolStackLookup
 
 namespace OAI
 /-! # End-to-end gate-menu lookups from the accepted occurrence descriptor tape -/

@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.DivisorBounds
+import NumberTheory.PrimeGaps.DivisorBounds
 
 namespace OAI
 

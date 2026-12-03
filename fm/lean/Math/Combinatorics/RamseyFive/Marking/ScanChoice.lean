@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.IncidencesDegrees
-import combinatorics.ramsey_five.entropy.LogContractionDrop
-import combinatorics.ramsey_five.marking.ChooseLevel
+import Combinatorics.RamseyFive.Geometry.IncidencesDegrees
+import Combinatorics.RamseyFive.Entropy.LogContractionDrop
+import Combinatorics.RamseyFive.Marking.ChooseLevel
 
 namespace OAI
 

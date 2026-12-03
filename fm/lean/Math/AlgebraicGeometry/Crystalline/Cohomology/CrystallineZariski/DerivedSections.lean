@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.SectionNaturality
-import algebraic_geometry.crystalline.cohomology.ExactInjective
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.SectionNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.ExactInjective
 import Mathlib.CategoryTheory.Adjunction.Additive
 
 /-! # Derived Sections -/

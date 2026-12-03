@@ -1,5 +1,5 @@
-import geometry.rcd.heat.RenyiFisherBounds
-import analysis.rcd_heat.GeodesicCauchy
+import Geometry.RCD.Heat.RenyiFisherBounds
+import Analysis.RCDHeat.GeodesicCauchy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierRestrictionEpi
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EpiFromLift
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierRestrictionEpi
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EpiFromLift
 
 /-! # Intrinsic Character Restriction Epi -/
 

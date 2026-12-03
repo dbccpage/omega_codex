@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedNativeCompleteCode
-import hierarchy.DescentSeedIssuedWordFee
-import hierarchy.DescentSeedNativeTokenInvoice
-import hierarchy.DescentNativeSocketScale
-import hierarchy.DescentOpenSplitStageCount
+import Hierarchy.DescentSeedNativeCompleteCode
+import Hierarchy.DescentSeedIssuedWordFee
+import Hierarchy.DescentSeedNativeTokenInvoice
+import Hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentOpenSplitStageCount
 
 namespace OAI
 /-! # Original initialization at the actual native dyadic socket and terminal bin width -/

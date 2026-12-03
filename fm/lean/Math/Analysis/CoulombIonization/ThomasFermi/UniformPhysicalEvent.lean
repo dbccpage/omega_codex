@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.PricedSelectedMaster
-import analysis.coulomb_ionization.localization.UniformApproximateEvent
+import Analysis.CoulombIonization.Ionization.PricedSelectedMaster
+import Analysis.CoulombIonization.Localization.UniformApproximateEvent
 
 namespace OAI
 

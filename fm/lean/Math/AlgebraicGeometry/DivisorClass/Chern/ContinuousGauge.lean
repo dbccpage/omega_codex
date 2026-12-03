@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.LogGauge
-import algebraic_geometry.divisor_class.chern.LogRefinement
-import algebraic_geometry.divisor_class.chern.open.Logarithms
-import algebraic_geometry.divisor_class.chern.LogRefinementOpen
+import AlgebraicGeometry.DivisorClass.Chern.LogGauge
+import AlgebraicGeometry.DivisorClass.Chern.LogRefinement
+import AlgebraicGeometry.DivisorClass.Chern.Open.Logarithms
+import AlgebraicGeometry.DivisorClass.Chern.LogRefinementOpen
 
 /-! # Continuous Gauge -/
 

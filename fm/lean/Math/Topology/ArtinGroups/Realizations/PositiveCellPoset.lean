@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.PositiveRootCell
-import topology.artin_groups.harmonic.PositiveRegion
+import Topology.ArtinGroups.Realizations.PositiveRootCell
+import Topology.ArtinGroups.Harmonic.PositiveRegion
 
 namespace OAI
 

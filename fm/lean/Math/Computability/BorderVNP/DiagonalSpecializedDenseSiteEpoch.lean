@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSpecializedSiteEpoch
-import computability.border_vnp.DiagonalSpecializedDense
-import computability.border_vnp.ShortenDenseSiteEpoch
-import computability.border_vnp.ShortenEpochRoundDenseExecutionRecords
+import Computability.BorderVNP.DiagonalSpecializedSiteEpoch
+import Computability.BorderVNP.DiagonalSpecializedDense
+import Computability.BorderVNP.ShortenDenseSiteEpoch
+import Computability.BorderVNP.ShortenEpochRoundDenseExecutionRecords
 
 /-! # Cross-field replay on the physical dense site epoch
 

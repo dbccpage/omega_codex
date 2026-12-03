@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.ContractionPoint
+import Topology.ArtinGroups.Realizations.ContractionPoint
 
 namespace OAI
 

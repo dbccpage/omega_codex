@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.DeletionUnionBasic
-import combinatorics.ryser.construction.GroupPlacement
+import Combinatorics.Ryser.Construction.DeletionUnionBasic
+import Combinatorics.Ryser.Construction.GroupPlacement
 
 namespace OAI
 

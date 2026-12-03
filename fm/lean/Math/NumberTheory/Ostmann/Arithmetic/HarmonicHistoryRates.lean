@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.SingleHistoryRates
-import number_theory.ostmann.construction.HarmonicPriorCost
+import NumberTheory.Ostmann.Arithmetic.SingleHistoryRates
+import NumberTheory.Ostmann.Construction.HarmonicPriorCost
 
 namespace OAI
 

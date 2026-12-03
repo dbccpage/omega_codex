@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.MeasuredProbeOffset
-import group_theory.polycyclic_recognition.analysis.CoarsePathConcatenation
-import group_theory.polycyclic_recognition.analysis.ProbeRestrictionComposition
+import GroupTheory.PolycyclicRecognition.Analysis.MeasuredProbeOffset
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathConcatenation
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeRestrictionComposition
 
 namespace OAI
 

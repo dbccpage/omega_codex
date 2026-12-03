@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.PriceEncoding
+import Optimization.LinearProgramming.OracleSpec.PriceEncoding
 import Mathlib.Data.Nat.Log
 import Lean.Elab.Tactic.Omega
 

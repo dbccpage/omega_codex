@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFactorBlockProjection
+import Probability.InvariantIsing.Cavity.CavityFactorBlockProjection
 
 namespace OAI
 

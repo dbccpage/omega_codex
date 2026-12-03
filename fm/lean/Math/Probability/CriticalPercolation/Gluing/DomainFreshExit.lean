@@ -1,12 +1,12 @@
 import Mathlib
-import probability.critical_percolation.product_measure.MonotoneIndicatorUpper
-import probability.critical_percolation.exploration.SliceExploration
-import probability.critical_percolation.criticality.ContractingDomains
-import probability.critical_percolation.criticality.DomainPercolation
-import probability.critical_percolation.gluing.FreshExitContinuity
-import probability.critical_percolation.gluing.FreshExitWitness
-import probability.critical_percolation.gluing.UniformFreshBoundary
-import probability.critical_percolation.modular.ClusterDiscrepancy
+import Probability.CriticalPercolation.ProductMeasure.MonotoneIndicatorUpper
+import Probability.CriticalPercolation.Exploration.SliceExploration
+import Probability.CriticalPercolation.Criticality.ContractingDomains
+import Probability.CriticalPercolation.Criticality.DomainPercolation
+import Probability.CriticalPercolation.Gluing.FreshExitContinuity
+import Probability.CriticalPercolation.Gluing.FreshExitWitness
+import Probability.CriticalPercolation.Gluing.UniformFreshBoundary
+import Probability.CriticalPercolation.Modular.ClusterDiscrepancy
 
 namespace OAI
 

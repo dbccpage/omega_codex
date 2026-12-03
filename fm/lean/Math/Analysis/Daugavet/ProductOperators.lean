@@ -1,4 +1,4 @@
-import analysis.daugavet.FiniteCoordinates
+import Analysis.Daugavet.FiniteCoordinates
 
 namespace OAI
 

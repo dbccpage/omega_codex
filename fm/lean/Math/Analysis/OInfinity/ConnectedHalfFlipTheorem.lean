@@ -1,5 +1,5 @@
-import analysis.nuclearity.TensorHalfFlipApplication
-import analysis.o_infinity.ConnectedGeneratorWitness
+import Analysis.Nuclearity.TensorHalfFlipApplication
+import Analysis.OInfinity.ConnectedGeneratorWitness
 
 namespace OAI
 

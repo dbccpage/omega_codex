@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.JacobianLocalizationAt
-import algebraic_geometry.foundations.scheme.SmoothLocalDomain
+import Geometry.ComplexTorus.RiemannProjectivity.JacobianLocalizationAt
+import AlgebraicGeometry.Foundations.Scheme.SmoothLocalDomain
 
 /-! # Smooth Local -/
 

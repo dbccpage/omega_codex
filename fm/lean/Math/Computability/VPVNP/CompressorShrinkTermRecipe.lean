@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorTermWorkerRecipe
-import computability.vpvnp.CompressorShrinkTermInputs
-import computability.vpvnp.CompressorBundleKeyTable
+import Computability.VPVNP.CompressorTermWorkerRecipe
+import Computability.VPVNP.CompressorShrinkTermInputs
+import Computability.VPVNP.CompressorBundleKeyTable
 
 /-!
 # Online row planners for the shrinking motif gather and selection

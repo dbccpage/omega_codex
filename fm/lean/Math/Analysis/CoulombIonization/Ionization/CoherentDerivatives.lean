@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoherentBessel
+import Analysis.CoulombIonization.Variational.CoherentBessel
 
 namespace OAI
 

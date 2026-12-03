@@ -1,4 +1,4 @@
-import topology.coarse_assembly.FredholmModule
+import Topology.CoarseAssembly.FredholmModule
 import Mathlib.Topology.UniformSpace.HeineCantor
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.duality.DualTensorEvaluation
-import algebra.auslander_reiten.duality.RightDual
+import Algebra.AuslanderReiten.Duality.DualTensorEvaluation
+import Algebra.AuslanderReiten.Duality.RightDual
 
 namespace OAI
 

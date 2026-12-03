@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.SpatialFourierIntegration
-import measure_theory.falconer.estimates.DistanceFormFubini
-import measure_theory.falconer.fourier.InheritedSymbolMeasurability
+import MeasureTheory.Falconer.Fourier.SpatialFourierIntegration
+import MeasureTheory.Falconer.Estimates.DistanceFormFubini
+import MeasureTheory.Falconer.Fourier.InheritedSymbolMeasurability
 
 namespace OAI
 

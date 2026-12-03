@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalBandValueCount
+import NumberTheory.TotientAsymptotic.NormalBandValueCount
 
 namespace OAI
 

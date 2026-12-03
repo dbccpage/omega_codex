@@ -1,4 +1,4 @@
-import hierarchy.DescentRecipeNodeTypes
+import Hierarchy.DescentRecipeNodeTypes
 
 namespace OAI
 /-! # Enumerating the original vertices of a local recipe -/

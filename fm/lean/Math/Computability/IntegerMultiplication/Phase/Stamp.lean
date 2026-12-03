@@ -1,6 +1,6 @@
-import computability.integer_multiplication.phase.Rows
-import computability.integer_multiplication.phase.Son
-import computability.integer_multiplication.phase.Contact
+import Computability.IntegerMultiplication.Phase.Rows
+import Computability.IntegerMultiplication.Phase.Son
+import Computability.IntegerMultiplication.Phase.Contact
 
 namespace OAI
 namespace Computability

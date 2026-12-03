@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalHolderMoment
-import geometry.rcd.sobolev.SobolevLevelChain
+import Geometry.RCD.Sobolev.LocalHolderMoment
+import Geometry.RCD.Sobolev.SobolevLevelChain
 
 namespace OAI
 

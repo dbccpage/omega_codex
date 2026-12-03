@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.AlgebraAutomorphismNaturality
-import algebraic_geometry.abelian_moduli.reference_family.open.ImmersionLiftFibers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.AlgebraAutomorphismNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.ImmersionLiftFibers
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import Mathlib.RingTheory.Spectrum.Prime.RingHom
 

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSliceBound
-import hierarchy.ProbeFixedWideSignedFits
-import hierarchy.ProbeFixedWidePrefixRoom
-import hierarchy.ProbeFixedWidePrefixProgram
+import Hierarchy.ProbeFixedWideSliceBound
+import Hierarchy.ProbeFixedWideSignedFits
+import Hierarchy.ProbeFixedWidePrefixRoom
+import Hierarchy.ProbeFixedWidePrefixProgram
 
 namespace OAI
 /-! # The turn output after every replayed edge, owner, and temporary row -/

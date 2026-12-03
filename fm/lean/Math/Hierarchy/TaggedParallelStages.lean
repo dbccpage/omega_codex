@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixStages
-import hierarchy.CorrectionFrame
+import Hierarchy.TaggedRadixStages
+import Hierarchy.CorrectionFrame
 
 namespace OAI
 /-! # Parallel radix stages with one product socket

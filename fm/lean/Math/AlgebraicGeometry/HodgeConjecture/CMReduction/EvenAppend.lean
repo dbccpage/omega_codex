@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.CupAppend
-import algebraic_geometry.hodge_conjecture.cm_reduction.ComplexOperations
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CupAppend
+import AlgebraicGeometry.HodgeConjecture.CMReduction.ComplexOperations
 
 /-! # Even Append -/
 

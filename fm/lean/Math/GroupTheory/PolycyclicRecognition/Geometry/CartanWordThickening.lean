@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanAmbientWords
-import group_theory.polycyclic_recognition.algebra.WordExtension
+import GroupTheory.PolycyclicRecognition.Geometry.CartanAmbientWords
+import GroupTheory.PolycyclicRecognition.Algebra.WordExtension
 
 namespace OAI
 

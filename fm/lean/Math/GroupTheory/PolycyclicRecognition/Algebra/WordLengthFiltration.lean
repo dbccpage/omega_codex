@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.DerivationEigenvectors
+import GroupTheory.PolycyclicRecognition.Algebra.DerivationEigenvectors
 import Mathlib.Data.List.OfFn
 
 namespace OAI

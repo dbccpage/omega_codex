@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CircularBoundaryRemovalStep
+import Geometry.SurfaceImmersion.Primitive.CircularBoundaryRemovalStep
 
 namespace OAI
 

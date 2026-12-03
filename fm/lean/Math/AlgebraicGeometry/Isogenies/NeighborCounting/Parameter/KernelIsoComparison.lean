@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.parameter.Kernel
-import algebraic_geometry.isogenies.neighbor_counting.GroupKernelIsoTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.Kernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupKernelIsoTransport
 
 /-! # Kernel Iso Comparison -/
 

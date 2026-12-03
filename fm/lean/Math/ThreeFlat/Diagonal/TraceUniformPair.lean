@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceUniformCircuit
-import three_flat.diagonal.TracePairCorrect
+import ThreeFlat.Diagonal.TraceUniformCircuit
+import ThreeFlat.Diagonal.TracePairCorrect
 
 namespace OAI
 /-! # Uniform native instruction dispatch from the physical program text -/

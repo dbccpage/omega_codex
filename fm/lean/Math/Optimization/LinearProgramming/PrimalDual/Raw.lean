@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.OracleRAM
-import optimization.linear_programming.primal_dual.Layout
+import Optimization.LinearProgramming.PrimalDual.OracleRAM
+import Optimization.LinearProgramming.PrimalDual.Layout
 
 /-! Direct transcript theorem for the two-call reduction. Both witnesses, both
 multipliers, the normalization divisor and the optimal value are read from the

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ActualTests
-import number_theory.ostmann.construction.BroadBandBalance
+import NumberTheory.Ostmann.Construction.ActualTests
+import NumberTheory.Ostmann.Construction.BroadBandBalance
 
 namespace OAI
 

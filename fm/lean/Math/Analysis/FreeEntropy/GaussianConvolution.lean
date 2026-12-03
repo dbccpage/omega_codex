@@ -1,4 +1,4 @@
-import analysis.free_entropy.CompactIntegration
+import Analysis.FreeEntropy.CompactIntegration
 
 namespace OAI
 

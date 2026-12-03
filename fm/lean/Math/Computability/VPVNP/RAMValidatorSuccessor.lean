@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMBitTranscript
-import computability.vpvnp.RAMSuccessorDecodeCost
+import Computability.VPVNP.RAMBitTranscript
+import Computability.VPVNP.RAMSuccessorDecodeCost
 
 /-!
 # Reading both successor fields at a site

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedPhaseResident
+import Hierarchy.DescentPackedPhaseResident
 
 namespace OAI
 /-! # Bit selectors of the fixed global ordinary-stage ROM calendar -/

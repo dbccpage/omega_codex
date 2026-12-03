@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.GreedyRowMachine
+import Combinatorics.ContingencyTables.Sampling.GreedyRowMachine
 
 namespace OAI
 

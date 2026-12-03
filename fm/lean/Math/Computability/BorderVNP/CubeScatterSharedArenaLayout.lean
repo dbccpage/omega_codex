@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedArenaSetup
-import computability.border_vnp.CubeScatterArenaDelivered
-import computability.border_vnp.TransmissionDataProgram
+import Computability.BorderVNP.CubeTeamOwnedArenaSetup
+import Computability.BorderVNP.CubeScatterArenaDelivered
+import Computability.BorderVNP.TransmissionDataProgram
 
 /-! # The actual shared interval emitter's ABI and word capacity -/
 

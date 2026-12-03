@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeHostScatterEnd
+import Computability.BorderVNP.CubeHostScatterEnd
 
 /-! # Visiting both physical endpoints of one crossing cable in public row order -/
 

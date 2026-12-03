@@ -6,10 +6,10 @@ import Mathlib.RingTheory.KrullDimension.LocalRing
 import Mathlib.RingTheory.LocalRing.Quotient
 import Mathlib.RingTheory.OrderOfVanishing.Noetherian
 import Mathlib.Tactic
-import number_theory.siegel_zeros.local_algebra.LocalizedFiltrationLength
-import number_theory.siegel_zeros.local_algebra.ParameterKilledFiniteLength
-import number_theory.siegel_zeros.local_algebra.TriangularLocalParametersTransport
-import number_theory.siegel_zeros.structure.EndomorphismEulerAdditivity
+import NumberTheory.SiegelZeros.LocalAlgebra.LocalizedFiltrationLength
+import NumberTheory.SiegelZeros.LocalAlgebra.ParameterKilledFiniteLength
+import NumberTheory.SiegelZeros.LocalAlgebra.TriangularLocalParametersTransport
+import NumberTheory.SiegelZeros.Structure.EndomorphismEulerAdditivity
 
 namespace OAI
 

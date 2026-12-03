@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.BadTriplePower
+import MeasureTheory.Falconer.Estimates.BadTriplePower
 
 namespace OAI
 

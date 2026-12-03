@@ -1,8 +1,8 @@
-import analysis.hodge_theory.Pure
-import analysis.hodge_theory.Integration
-import analysis.hodge_theory.Wedge
-import analysis.differential_forms.manifold.ManifoldBidegree
-import algebraic_geometry.complex_multiplication.hodge_comparison.Conjugation
+import Analysis.HodgeTheory.Pure
+import Analysis.HodgeTheory.Integration
+import Analysis.HodgeTheory.Wedge
+import Analysis.DifferentialForms.Manifold.ManifoldBidegree
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Conjugation
 import Mathlib.MeasureTheory.Constructions.Pi
 
 /-! # Top Forms -/

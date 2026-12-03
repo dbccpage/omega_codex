@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.Support
-import number_theory.dirichlet_l.moments.RankinRadical
-import number_theory.dirichlet_l.CenteredExceptionalCount
+import NumberTheory.DirichletL.Moments.Support
+import NumberTheory.DirichletL.Moments.RankinRadical
+import NumberTheory.DirichletL.CenteredExceptionalCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorParameterLimit
-import mathematical_physics.defocusing_nls.nonlinear.OddPowerMixedIncrement
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorParameterLimit
+import MathematicalPhysics.DefocusingNLS.Nonlinear.OddPowerMixedIncrement
 import Mathlib.Topology.Sequences
 
 namespace OAI

@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.BoundedWordPool
-import analysis.commutator.CornerCenteredEstimates
-import analysis.commutator.PartialUnitaryWords
-import analysis.commutator.RelativeCornerPhase
-import analysis.commutator.RelativeCornerQuantization
+import Analysis.Commutator.BoundedWordPool
+import Analysis.Commutator.CornerCenteredEstimates
+import Analysis.Commutator.PartialUnitaryWords
+import Analysis.Commutator.RelativeCornerPhase
+import Analysis.Commutator.RelativeCornerQuantization
 
 namespace OAI
 

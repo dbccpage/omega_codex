@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalMaskFrames
-import hierarchy.DescentTerminalEmittedCutoff
+import Hierarchy.DescentTerminalMaskFrames
+import Hierarchy.DescentTerminalEmittedCutoff
 
 namespace OAI
 /-! # Both acceptance words, field census and dead exponent survive sparse terminal issuance -/

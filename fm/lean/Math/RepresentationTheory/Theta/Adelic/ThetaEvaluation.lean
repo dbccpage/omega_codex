@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.CompactSupport
-import representation_theory.weil.adelic_splitting.ThetaTest
+import RepresentationTheory.Theta.Adelic.CompactSupport
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
 
 /-! # Theta Evaluation -/
 

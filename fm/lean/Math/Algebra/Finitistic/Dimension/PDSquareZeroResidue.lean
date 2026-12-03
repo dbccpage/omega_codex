@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDSquareZero
+import Algebra.Finitistic.Dimension.PDSquareZero
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.Jacobson.Semiprimary
 

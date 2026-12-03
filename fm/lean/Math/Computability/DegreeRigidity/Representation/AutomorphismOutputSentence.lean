@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.AmbientExtensionBody
+import Computability.DegreeRigidity.Representation.AmbientExtensionBody
 
 namespace OAI
 

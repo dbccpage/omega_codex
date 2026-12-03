@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticWeightedBilinear
+import NumberTheory.CubicMoment.Transform.MetaplecticWeightedBilinear
 
 namespace OAI
 

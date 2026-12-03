@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.Ostrowski
-import representation_theory.hecke.radial_dilation.FiniteCompletionNorm
+import RepresentationTheory.Hecke.RadialDilation.FiniteCompletionNorm
 
 /-! # Finite Norm Padic Comparison -/
 

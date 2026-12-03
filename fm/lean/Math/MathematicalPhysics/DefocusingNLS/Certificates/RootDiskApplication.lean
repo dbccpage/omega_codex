@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.certificates.IntegerPolynomialDisk
-import mathematical_physics.defocusing_nls.certificates.CenteredPolynomial
-import mathematical_physics.defocusing_nls.certificates.PolynomialRootEnumeration
+import MathematicalPhysics.DefocusingNLS.Certificates.IntegerPolynomialDisk
+import MathematicalPhysics.DefocusingNLS.Certificates.CenteredPolynomial
+import MathematicalPhysics.DefocusingNLS.Certificates.PolynomialRootEnumeration
 
 namespace OAI
 

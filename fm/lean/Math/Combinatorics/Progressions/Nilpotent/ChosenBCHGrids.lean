@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.RationalLieQuotientBudget
-import combinatorics.progressions.nilpotent.BCHSubgroupGridExistence
+import Combinatorics.Progressions.Dynamics.RationalLieQuotientBudget
+import Combinatorics.Progressions.Nilpotent.BCHSubgroupGridExistence
 
 namespace OAI
 

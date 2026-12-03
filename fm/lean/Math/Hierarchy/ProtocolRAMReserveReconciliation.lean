@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMSinkData
-import hierarchy.ProtocolRAMReserveUse
-import hierarchy.ProtocolRAMPacked
+import Hierarchy.ProtocolRAMSinkData
+import Hierarchy.ProtocolRAMReserveUse
+import Hierarchy.ProtocolRAMPacked
 
 namespace OAI
 /-! # Native reserve-scatter and route-reporter input records -/

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorCutoff
-import mathematical_physics.defocusing_nls.profile.RadialExteriorFieldDifference
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorCutoff
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorFieldDifference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.continuum_transition.SpatialProducts
+import Probability.ContinuumTransition.SpatialProducts
 
 namespace OAI
 

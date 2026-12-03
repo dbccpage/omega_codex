@@ -1,5 +1,5 @@
-import computability.vpvnp.LabelEvaluator
-import computability.vpvnp.AffineSliceQuery
+import Computability.VPVNP.LabelEvaluator
+import Computability.VPVNP.AffineSliceQuery
 
 /-!
 # The indexed equations of the label evaluator's actual slice

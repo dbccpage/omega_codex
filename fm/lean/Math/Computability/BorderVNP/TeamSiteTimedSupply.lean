@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteTimedMacro
-import computability.border_vnp.TeamSiteSupplyChunk
+import Computability.BorderVNP.TeamSiteTimedMacro
+import Computability.BorderVNP.TeamSiteSupplyChunk
 
 /-! # Chronological branch supplies for a trusted-clock native site
 

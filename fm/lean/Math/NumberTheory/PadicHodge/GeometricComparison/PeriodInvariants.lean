@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.DcrisPullback
-import number_theory.padic_hodge.period_invariants.ModelCrystallineCohomology
+import NumberTheory.PadicHodge.PeriodInvariants.DcrisPullback
+import NumberTheory.PadicHodge.PeriodInvariants.ModelCrystallineCohomology
 
 /-! # Period Invariants -/
 

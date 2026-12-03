@@ -1,4 +1,4 @@
-import combinatorics.ryser.construction.PlacedLines
+import Combinatorics.Ryser.Construction.PlacedLines
 
 namespace OAI
 

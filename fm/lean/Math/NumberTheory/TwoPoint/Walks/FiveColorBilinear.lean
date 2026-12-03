@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.FiveColorOrientation
-import number_theory.two_point.bounds.MatrixAction
+import NumberTheory.TwoPoint.Walks.FiveColorOrientation
+import NumberTheory.TwoPoint.Bounds.MatrixAction
 
 namespace OAI
 

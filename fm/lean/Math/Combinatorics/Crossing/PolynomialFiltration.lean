@@ -1,6 +1,6 @@
-import combinatorics.crossing.Interpolation
-import combinatorics.crossing.AdaptedFamily
-import combinatorics.crossing.PolynomialCoordinates
+import Combinatorics.Crossing.Interpolation
+import Combinatorics.Crossing.AdaptedFamily
+import Combinatorics.Crossing.PolynomialCoordinates
 
 namespace OAI
 

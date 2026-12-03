@@ -1,6 +1,6 @@
-import probability.spanning_forest.CharacteristicRemainder
-import probability.spanning_forest.GaussianBoundedCorrection
-import probability.spanning_forest.GaussianMomentScaling
+import Probability.SpanningForest.CharacteristicRemainder
+import Probability.SpanningForest.GaussianBoundedCorrection
+import Probability.SpanningForest.GaussianMomentScaling
 
 namespace OAI
 

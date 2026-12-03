@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.trace.DualityComplex
-import number_theory.padic_hodge.integral_comparison.projective.TopDuality
-import number_theory.padic_hodge.integral_comparison.projective.NegativeResolution
-import number_theory.padic_hodge.integral_comparison.DualComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.Trace.DualityComplex
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TopDuality
+import NumberTheory.PadicHodge.IntegralComparison.Projective.NegativeResolution
+import NumberTheory.PadicHodge.IntegralComparison.DualComplexHomology
 import Mathlib.Algebra.Category.ModuleCat.Abelian
 
 /-! # Duality -/

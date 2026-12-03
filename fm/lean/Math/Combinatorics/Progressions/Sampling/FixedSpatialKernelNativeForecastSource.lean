@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.AllocatedForecastShortRawDependence
-import combinatorics.progressions.sampling.ForecastDensityPhysicalApproximation
+import Combinatorics.Progressions.Sampling.AllocatedForecastShortRawDependence
+import Combinatorics.Progressions.Sampling.ForecastDensityPhysicalApproximation
 
 namespace OAI
 

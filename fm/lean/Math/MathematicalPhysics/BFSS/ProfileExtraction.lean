@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.NormExhaustion
-import mathematical_physics.bfss.WeightedCompactness
+import MathematicalPhysics.BFSS.NormExhaustion
+import MathematicalPhysics.BFSS.WeightedCompactness
 
 namespace OAI
 

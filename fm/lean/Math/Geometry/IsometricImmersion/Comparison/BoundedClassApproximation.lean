@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.immersions.BoundedHeightClasses
-import geometry.isometric_immersion.comparison.PulseClosureApproximation
+import Geometry.IsometricImmersion.Immersions.BoundedHeightClasses
+import Geometry.IsometricImmersion.Comparison.PulseClosureApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorPostRows
-import three_flat.diagonal.CompressorArcImage
+import ThreeFlat.Diagonal.CompressorPostRows
+import ThreeFlat.Diagonal.CompressorArcImage
 
 namespace OAI
 /-! # The graph-row update returns the six fields of the complete regular successor -/

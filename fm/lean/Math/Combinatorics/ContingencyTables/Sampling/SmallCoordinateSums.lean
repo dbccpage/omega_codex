@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.FiniteExchangeObservables
-import combinatorics.contingency_tables.transport.RectangleCompletions
-import combinatorics.contingency_tables.sampling.SmallContextCoordinates
+import Combinatorics.ContingencyTables.Transport.FiniteExchangeObservables
+import Combinatorics.ContingencyTables.Transport.RectangleCompletions
+import Combinatorics.ContingencyTables.Sampling.SmallContextCoordinates
 
 namespace OAI
 

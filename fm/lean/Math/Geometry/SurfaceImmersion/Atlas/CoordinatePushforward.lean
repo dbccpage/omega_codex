@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ChartPushforward
+import Geometry.SurfaceImmersion.Atlas.ChartPushforward
 
 namespace OAI
 

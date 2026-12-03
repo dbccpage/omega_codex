@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.ParameterLoops
+import Combinatorics.ParityLifts.ParameterLoops
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondKernelMeasure
+import NumberTheory.DirichletL.Descent.SecondKernelMeasure
 
 namespace OAI
 

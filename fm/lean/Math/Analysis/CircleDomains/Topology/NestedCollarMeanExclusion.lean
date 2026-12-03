@@ -1,8 +1,8 @@
-import analysis.circle_domains.selection.RecursiveMeanExclusion
-import analysis.circle_domains.modulus.WeightedCollarTopology
-import analysis.circle_domains.topology.QuotientCollarJordan
-import analysis.circle_domains.topology.QuotientLocalChart
-import analysis.circle_domains.topology.RelativelyClosedGates
+import Analysis.CircleDomains.Selection.RecursiveMeanExclusion
+import Analysis.CircleDomains.Modulus.WeightedCollarTopology
+import Analysis.CircleDomains.Topology.QuotientCollarJordan
+import Analysis.CircleDomains.Topology.QuotientLocalChart
+import Analysis.CircleDomains.Topology.RelativelyClosedGates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SubbinAggregation
+import NumberTheory.Jacobsthal.Estimates.SubbinAggregation
 
 namespace OAI
 

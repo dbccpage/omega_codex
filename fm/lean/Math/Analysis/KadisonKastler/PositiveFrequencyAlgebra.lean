@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FrequencySupport
-import analysis.kadison_kastler.RealNestMultiplier
+import Analysis.KadisonKastler.FrequencySupport
+import Analysis.KadisonKastler.RealNestMultiplier
 
 namespace OAI
 

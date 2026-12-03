@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceBounds
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceFrequencySupport
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceShellPair
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceBounds
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceFrequencySupport
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceShellPair
 
 namespace OAI
 

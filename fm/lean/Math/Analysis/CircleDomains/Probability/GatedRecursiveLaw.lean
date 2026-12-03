@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.PriorPositiveBarrierLaw
-import analysis.circle_domains.probability.RecursiveLawConstruction
-import analysis.circle_domains.modulus.LevelBarrierRebase
-import analysis.circle_domains.topology.RelativelyClosedGates
+import Analysis.CircleDomains.Probability.PriorPositiveBarrierLaw
+import Analysis.CircleDomains.Probability.RecursiveLawConstruction
+import Analysis.CircleDomains.Modulus.LevelBarrierRebase
+import Analysis.CircleDomains.Topology.RelativelyClosedGates
 
 namespace OAI
 

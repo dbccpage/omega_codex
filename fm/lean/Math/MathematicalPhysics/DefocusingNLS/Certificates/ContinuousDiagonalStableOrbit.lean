@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.ContinuousCutoffStableOrbit
-import mathematical_physics.defocusing_nls.certificates.ContinuousDiagonalLinearStep
-import mathematical_physics.defocusing_nls.nonlinear.FiniteCoordinateComplete
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ContinuousCutoffStableOrbit
+import MathematicalPhysics.DefocusingNLS.Certificates.ContinuousDiagonalLinearStep
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteCoordinateComplete
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.relativity.cks.ComparatorDefinitions
+import Geometry.Relativity.CKS.ComparatorDefinitions
 import Mathlib
 
 namespace OAI

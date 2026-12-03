@@ -1,7 +1,7 @@
-import number_theory.catalan.energy.BarrierCoefficientConvolution
-import number_theory.catalan.second_barrier.BarrierCaseTwoXBaseProductCoefficientsData
-import number_theory.catalan.second_barrier.BarrierCaseTwoXExplicit
-import number_theory.catalan.second_barrier.BarrierCaseTwoXTailCoefficientsP
+import NumberTheory.Catalan.Energy.BarrierCoefficientConvolution
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoXBaseProductCoefficientsData
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoXExplicit
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoXTailCoefficientsP
 
 namespace OAI
 

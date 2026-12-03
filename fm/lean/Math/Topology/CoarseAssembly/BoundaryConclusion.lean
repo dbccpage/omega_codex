@@ -1,6 +1,6 @@
-import topology.coarse_assembly.BoundaryAssemblyMaps
-import topology.coarse_assembly.BoundaryLoopMaps
-import topology.coarse_assembly.ProperGeometry
+import Topology.CoarseAssembly.BoundaryAssemblyMaps
+import Topology.CoarseAssembly.BoundaryLoopMaps
+import Topology.CoarseAssembly.ProperGeometry
 
 namespace OAI
 

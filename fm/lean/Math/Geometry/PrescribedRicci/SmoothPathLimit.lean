@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.GlobalHessian
-import geometry.prescribed_ricci.GlobalSmoothCompact
-import geometry.prescribed_ricci.PathUniformHigher
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.GlobalHessian
+import Geometry.PrescribedRicci.GlobalSmoothCompact
+import Geometry.PrescribedRicci.PathUniformHigher
 
 namespace OAI
 

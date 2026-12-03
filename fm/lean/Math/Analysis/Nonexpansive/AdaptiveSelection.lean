@@ -1,6 +1,6 @@
-import analysis.nonexpansive.Basic
-import analysis.nonexpansive.AdaptiveRun
-import analysis.nonexpansive.AdaptiveConvexPrefix
+import Analysis.Nonexpansive.Basic
+import Analysis.Nonexpansive.AdaptiveRun
+import Analysis.Nonexpansive.AdaptiveConvexPrefix
 
 namespace OAI
 

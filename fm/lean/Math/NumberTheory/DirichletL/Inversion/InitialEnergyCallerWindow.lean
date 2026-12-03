@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerPool
-import number_theory.dirichlet_l.inversion.InitialRawDictionary
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerPool
+import NumberTheory.DirichletL.Inversion.InitialRawDictionary
 
 namespace OAI
 

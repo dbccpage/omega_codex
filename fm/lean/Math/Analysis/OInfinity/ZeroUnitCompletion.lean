@@ -1,4 +1,4 @@
-import analysis.o_infinity.NegativeBinary
+import Analysis.OInfinity.NegativeBinary
 
 namespace OAI
 

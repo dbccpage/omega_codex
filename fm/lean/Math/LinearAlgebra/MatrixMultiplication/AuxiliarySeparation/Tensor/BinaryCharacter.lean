@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.CharacterBounds
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.DirectSum
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.CharacterBounds
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.DirectSum
 
 namespace OAI
 

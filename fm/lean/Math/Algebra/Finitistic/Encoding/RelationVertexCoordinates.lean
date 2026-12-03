@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.VertexTensorLinear
+import Algebra.Finitistic.Rectification.VertexTensorLinear
 
 namespace OAI
 noncomputable section

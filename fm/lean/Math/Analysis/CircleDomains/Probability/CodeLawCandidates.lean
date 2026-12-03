@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.CodeLawMixtures
-import analysis.circle_domains.probability.DensityBudgetMixture
-import analysis.circle_domains.probability.CountableSquareLawBounds
-import analysis.circle_domains.selection.VisitCounts
+import Analysis.CircleDomains.Probability.CodeLawMixtures
+import Analysis.CircleDomains.Probability.DensityBudgetMixture
+import Analysis.CircleDomains.Probability.CountableSquareLawBounds
+import Analysis.CircleDomains.Selection.VisitCounts
 
 namespace OAI
 

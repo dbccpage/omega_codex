@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.SplitProper
+import ArithmeticGeometry.Models.SpreadingOut.SplitProper
 
 /-! # Split Connected -/
 

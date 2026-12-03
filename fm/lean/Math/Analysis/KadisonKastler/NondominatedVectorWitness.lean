@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ProjectionVectorDomination
-import analysis.kadison_kastler.PartialIsometryVectorEnergy
-import analysis.kadison_kastler.TypeIIIProjectionComparison
+import Analysis.KadisonKastler.ProjectionVectorDomination
+import Analysis.KadisonKastler.PartialIsometryVectorEnergy
+import Analysis.KadisonKastler.TypeIIIProjectionComparison
 
 namespace OAI
 

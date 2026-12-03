@@ -1,5 +1,5 @@
-import probability.gamma_passage.EnclosingContour
-import probability.gamma_passage.ContourEnumeration
+import Probability.GammaPassage.EnclosingContour
+import Probability.GammaPassage.ContourEnumeration
 import Mathlib.Probability.Independence.Basic
 import Mathlib.Analysis.SpecificLimits.Basic
 

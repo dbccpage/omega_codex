@@ -1,7 +1,7 @@
-import analysis.operator_algebra.SmallTimeOperatorAverage
-import analysis.modular_theory.RightContinuity
-import analysis.modular_theory.CoreDualAction
-import analysis.modular_theory.FourierTranslation
+import Analysis.OperatorAlgebra.SmallTimeOperatorAverage
+import Analysis.ModularTheory.RightContinuity
+import Analysis.ModularTheory.CoreDualAction
+import Analysis.ModularTheory.FourierTranslation
 
 namespace OAI
 

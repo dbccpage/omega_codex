@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.rational_matrix.Gram
-import combinatorics.thin_trees.rational_matrix.Inverse
+import Combinatorics.ThinTrees.RationalMatrix.Gram
+import Combinatorics.ThinTrees.RationalMatrix.Inverse
 
 namespace OAI
 

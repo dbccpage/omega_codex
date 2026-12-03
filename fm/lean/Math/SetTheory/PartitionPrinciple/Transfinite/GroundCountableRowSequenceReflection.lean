@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralPrefixPreparationInputs
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralPrefixPreparationInputs
 
 namespace OAI
 

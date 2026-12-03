@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismNewFrameHomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.TypedCechMapCoordinates
-import number_theory.padic_hodge.integral_comparison.module_cech.TotalMapFactorization
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismNewFrameHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TypedCechMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.TotalMapFactorization
 
 /-! # Morphism New Frame Data -/
 

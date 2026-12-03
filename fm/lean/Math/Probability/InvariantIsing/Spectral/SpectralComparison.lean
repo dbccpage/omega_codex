@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralCountComparison
+import Probability.InvariantIsing.Spectral.SpectralCountComparison
 
 namespace OAI
 

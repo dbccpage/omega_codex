@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticSlabCoefficient
+import Probability.InvariantIsing.Magnetic.MagneticSlabCoefficient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.AngularRotation
+import Geometry.EinsteinFour.AngularRotation
 
 namespace OAI
 

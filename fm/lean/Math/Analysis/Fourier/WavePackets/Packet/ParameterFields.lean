@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.packet.CoefficientExtensions
-import analysis.pde.schauder.calculus.parameter.JetFields
+import Analysis.Fourier.WavePackets.Packet.CoefficientExtensions
+import Analysis.PDE.Schauder.Calculus.Parameter.JetFields
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

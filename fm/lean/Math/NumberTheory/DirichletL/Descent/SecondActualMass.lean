@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondTripleBounds
+import NumberTheory.DirichletL.Descent.SecondTripleBounds
 
 namespace OAI
 

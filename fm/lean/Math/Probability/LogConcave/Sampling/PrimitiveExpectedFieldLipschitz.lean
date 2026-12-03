@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.MeanTree
+import Probability.LogConcave.Numerics.MeanTree
 
 namespace OAI
 

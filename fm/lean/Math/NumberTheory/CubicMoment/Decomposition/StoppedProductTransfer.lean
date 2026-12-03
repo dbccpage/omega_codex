@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedProductIntegral
-import number_theory.cubic_moment.decomposition.StoppedOuterEnergy
+import NumberTheory.CubicMoment.Decomposition.StoppedProductIntegral
+import NumberTheory.CubicMoment.Decomposition.StoppedOuterEnergy
 
 namespace OAI
 

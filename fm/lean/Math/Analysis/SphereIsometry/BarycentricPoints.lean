@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.BarycentricSupport
-import analysis.sphere_isometry.BarycentricMesh
+import Analysis.SphereIsometry.BarycentricSupport
+import Analysis.SphereIsometry.BarycentricMesh
 
 /-!
 # Geometric vertices of barycentric subdivision

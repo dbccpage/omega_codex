@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewEnrichedLayout
-import computability.border_vnp.FinitePrewireGrid
+import Computability.BorderVNP.DiagonalExternalSewEnrichedLayout
+import Computability.BorderVNP.FinitePrewireGrid
 
 /-! # Retained exterior-interval hosts for an arbitrary finite-field candidate
 

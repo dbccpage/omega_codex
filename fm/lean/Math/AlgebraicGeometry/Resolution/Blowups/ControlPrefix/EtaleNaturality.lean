@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.ControlPrefix
-import algebraic_geometry.resolution.blowups.global_blowup.EtaleBoundary
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.EtaleBoundary
 
 /-! # Etale Naturality -/
 

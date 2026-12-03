@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.ChartPeriodLattice
-import arithmetic_geometry.descent.cm_variety.TorsionPeriodCoordinates
-import arithmetic_geometry.descent.cm_variety.LocalPeriod
+import ArithmeticGeometry.Descent.CMVariety.ChartPeriodLattice
+import ArithmeticGeometry.Descent.CMVariety.TorsionPeriodCoordinates
+import ArithmeticGeometry.Descent.CMVariety.LocalPeriod
 
 /-! # Chart Torsion References -/
 

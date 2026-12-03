@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.local_flow.SmoothCoordinateFlow
-import analysis.biholder_transport.coordinates.NormalCoordinates
-import analysis.biholder_transport.local_flow.LocalMetricNormal
-import analysis.biholder_transport.coordinates.TangentLift
-import analysis.biholder_transport.coordinates.FiberwiseHomeomorphism
+import Analysis.BiholderTransport.LocalFlow.SmoothCoordinateFlow
+import Analysis.BiholderTransport.Coordinates.NormalCoordinates
+import Analysis.BiholderTransport.LocalFlow.LocalMetricNormal
+import Analysis.BiholderTransport.Coordinates.TangentLift
+import Analysis.BiholderTransport.Coordinates.FiberwiseHomeomorphism
 
 namespace OAI
 

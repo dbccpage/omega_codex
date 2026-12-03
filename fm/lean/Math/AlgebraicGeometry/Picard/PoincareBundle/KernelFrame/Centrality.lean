@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.neutral.FrameCentrality
-import algebraic_geometry.picard.poincare_bundle.symmetric.TransverseFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Neutral.FrameCentrality
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.TransverseFrames
 
 /-! # Centrality -/
 

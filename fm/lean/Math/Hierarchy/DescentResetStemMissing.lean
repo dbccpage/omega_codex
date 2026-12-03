@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemIncidence
-import hierarchy.DescentResetStemHalo
+import Hierarchy.DescentResetStemIncidence
+import Hierarchy.DescentResetStemHalo
 
 namespace OAI
 /-! # Reading the receiver's old self-neighbor flag from its actual roster -/

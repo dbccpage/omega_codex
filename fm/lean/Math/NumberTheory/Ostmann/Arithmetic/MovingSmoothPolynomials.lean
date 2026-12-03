@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingNodeCutoffFactor
-import number_theory.ostmann.arithmetic.MovingFourierBudget
+import NumberTheory.Ostmann.Arithmetic.MovingNodeCutoffFactor
+import NumberTheory.Ostmann.Arithmetic.MovingFourierBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationCartierIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationCartierIso
 
 /-! # Cartier Map -/
 

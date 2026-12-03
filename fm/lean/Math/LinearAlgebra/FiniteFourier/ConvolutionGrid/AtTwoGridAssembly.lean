@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridTransform
-import linear_algebra.finite_fourier.deformation.AtTwoEndpointSector
-import linear_algebra.finite_fourier.at_two_cost.AtTwoPackedTransformCost
-import linear_algebra.finite_fourier.convolution_grid.PackedAssemblyProduct
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridTransform
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoEndpointSector
+import LinearAlgebra.FiniteFourier.AtTwoCost.AtTwoPackedTransformCost
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.PackedAssemblyProduct
 
 /-! # The complete pair of transforms for the two-local convolution grid -/
 

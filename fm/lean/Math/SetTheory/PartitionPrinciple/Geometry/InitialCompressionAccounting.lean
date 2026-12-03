@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.RepresentativeProductAgreement
-import set_theory.partition_principle.forcing.GroundEligibleBatchActionRecognition
+import SetTheory.PartitionPrinciple.Definability.RepresentativeProductAgreement
+import SetTheory.PartitionPrinciple.Forcing.GroundEligibleBatchActionRecognition
 
 namespace OAI
 

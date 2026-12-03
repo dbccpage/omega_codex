@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.Energy
+import Analysis.PeriodicLattice.Energy
 
 namespace OAI
 

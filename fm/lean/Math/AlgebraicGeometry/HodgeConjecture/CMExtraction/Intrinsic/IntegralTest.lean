@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.IntegralScalar
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnramifiedTensor
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.IntegralScalar
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnramifiedTensor
 
 /-! # Integral Test -/
 

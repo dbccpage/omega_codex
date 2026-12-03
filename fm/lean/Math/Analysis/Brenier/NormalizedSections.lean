@@ -1,4 +1,4 @@
-import analysis.brenier.TriangularSampling
+import Analysis.Brenier.TriangularSampling
 
 namespace OAI
 

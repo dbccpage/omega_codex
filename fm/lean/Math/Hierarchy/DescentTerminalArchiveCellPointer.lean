@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRegisteredHeaderDigit
-import hierarchy.DescentTerminalPointerSource
-import hierarchy.DescentTerminalPointerPages
+import Hierarchy.DescentTerminalRegisteredHeaderDigit
+import Hierarchy.DescentTerminalPointerSource
+import Hierarchy.DescentTerminalPointerPages
 
 namespace OAI
 /-! # Recovering the terminal operand from its four original pointer pages -/

@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketBitStackTable
-import optimization.linear_programming.price_game.LearningGenerationCost
-import optimization.linear_programming.oracle_spec.BitStackDeployment
+import Optimization.LinearProgramming.PriceGame.MarketBitStackTable
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCost
+import Optimization.LinearProgramming.OracleSpec.BitStackDeployment
 
 /-! Construct the complete residual Bellman graph by reading the serialized market,
 current integral flow and terminal values. Both nested loops are bounded by list lengths. -/

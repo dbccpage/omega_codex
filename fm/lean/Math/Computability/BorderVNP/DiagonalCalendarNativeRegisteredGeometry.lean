@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPublishedHostCoordinates
-import computability.border_vnp.DiagonalCalendarPublishedPin
-import computability.border_vnp.DiagonalCalendarArgumentHeader
-import computability.border_vnp.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalPublishedHostCoordinates
+import Computability.BorderVNP.DiagonalCalendarPublishedPin
+import Computability.BorderVNP.DiagonalCalendarArgumentHeader
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
 
 /-! # Header, packet, and publication of a frozen geometry return -/
 

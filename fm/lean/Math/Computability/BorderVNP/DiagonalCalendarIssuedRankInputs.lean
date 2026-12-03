@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarReturnedMarkers
+import Computability.BorderVNP.DiagonalCalendarReturnedMarkers
 
 /-! # Descriptor reads on the attained public history -/
 

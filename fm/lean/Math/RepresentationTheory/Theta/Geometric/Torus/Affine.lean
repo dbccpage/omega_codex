@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.TorusRegularConeNeighborhood
-import geometry.complex_torus.riemann_projectivity.SmoothReferencePoint
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusRegularConeNeighborhood
+import Geometry.ComplexTorus.RiemannProjectivity.SmoothReferencePoint
 
 /-! # Affine -/
 

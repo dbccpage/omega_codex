@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConcreteTraceUniqueness
-import analysis.kadison_kastler.PublishedUltrapower
+import Analysis.KadisonKastler.ConcreteTraceUniqueness
+import Analysis.KadisonKastler.PublishedUltrapower
 
 namespace OAI
 

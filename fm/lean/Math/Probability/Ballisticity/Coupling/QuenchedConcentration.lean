@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.coupling.QuenchedMoments
-import probability.ballisticity.estimates.SecondMomentConcentration
+import Probability.Ballisticity.Coupling.QuenchedMoments
+import Probability.Ballisticity.Estimates.SecondMomentConcentration
 
 namespace OAI
 

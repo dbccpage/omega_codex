@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.TrimIntegerLaw
-import combinatorics.k_median.sparse.SparseIntegerLaw
-import combinatorics.k_median.sparse.SparseAlgorithm
+import Combinatorics.KMedian.Geometry.TrimIntegerLaw
+import Combinatorics.KMedian.Sparse.SparseIntegerLaw
+import Combinatorics.KMedian.Sparse.SparseAlgorithm
 
 namespace OAI
 

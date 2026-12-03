@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.FormPurity
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FormPurity
 
 /-! # Holomorphic Forms -/
 

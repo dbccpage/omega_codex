@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.IntegratedLipschitzControl
-import analysis.coulomb_ionization.radial_bounds.ShellCoulombDuality
+import Analysis.CoulombIonization.Variational.IntegratedLipschitzControl
+import Analysis.CoulombIonization.RadialBounds.ShellCoulombDuality
 
 namespace OAI
 

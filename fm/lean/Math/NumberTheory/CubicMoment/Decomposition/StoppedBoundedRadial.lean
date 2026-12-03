@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedBoundedMellin
-import number_theory.cubic_moment.estimates.FullPrimeMellin
+import NumberTheory.CubicMoment.Decomposition.StoppedBoundedMellin
+import NumberTheory.CubicMoment.Estimates.FullPrimeMellin
 
 namespace OAI
 

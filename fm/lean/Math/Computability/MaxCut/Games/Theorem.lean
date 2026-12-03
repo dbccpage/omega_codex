@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.encoding.MatrixGap
+import Computability.MaxCut.Encoding.MatrixGap
 
 namespace OAI
 

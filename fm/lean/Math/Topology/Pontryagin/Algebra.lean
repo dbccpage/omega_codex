@@ -1,5 +1,5 @@
-import topology.pontryagin.Convolution
-import topology.pontryagin.Density
+import Topology.Pontryagin.Convolution
+import Topology.Pontryagin.Density
 import Mathlib.Analysis.Normed.Operator.Bilinear
 import Mathlib.Analysis.Normed.Operator.Extend
 import Mathlib.Analysis.CStarAlgebra.Basic

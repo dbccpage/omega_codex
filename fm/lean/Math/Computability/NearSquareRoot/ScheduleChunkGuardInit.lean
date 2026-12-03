@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleChunkGuard
-import computability.near_square_root.ScheduleInterpreterInit
+import Computability.NearSquareRoot.ScheduleChunkGuard
+import Computability.NearSquareRoot.ScheduleInterpreterInit
 import Batteries.Tactic.OpenPrivate
 
 /-!

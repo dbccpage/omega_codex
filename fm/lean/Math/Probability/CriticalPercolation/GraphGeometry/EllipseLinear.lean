@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.criticality.DiskWinding
+import Probability.CriticalPercolation.Criticality.DiskWinding
 
 namespace OAI
 

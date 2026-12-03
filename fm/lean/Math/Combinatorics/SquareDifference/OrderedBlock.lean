@@ -1,4 +1,4 @@
-import combinatorics.square_difference.BlockParameters
+import Combinatorics.SquareDifference.BlockParameters
 
 namespace OAI
 

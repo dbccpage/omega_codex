@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientMaps
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientMaps
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Scalar Extension -/

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.ArcFourier
-import analysis.kadison_similarity.free_product.TracialCompression
+import Analysis.KadisonSimilarity.FreeProduct.ArcFourier
+import Analysis.KadisonSimilarity.FreeProduct.TracialCompression
 
 namespace OAI
 

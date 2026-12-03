@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CyclicCoinvariants
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicCoinvariants
 
 namespace OAI
 

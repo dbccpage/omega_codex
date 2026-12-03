@@ -1,5 +1,5 @@
-import probability.diluted_spin.CompoundPhysicalMean
-import probability.diluted_spin.PhysicalInsertionComparison
+import Probability.DilutedSpin.CompoundPhysicalMean
+import Probability.DilutedSpin.PhysicalInsertionComparison
 
 namespace OAI
 

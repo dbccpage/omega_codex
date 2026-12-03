@@ -1,4 +1,4 @@
-import measure_theory.kakeya.DyadicCover
+import MeasureTheory.Kakeya.DyadicCover
 
 open OAI.Analysis.Fourier.Wave
 

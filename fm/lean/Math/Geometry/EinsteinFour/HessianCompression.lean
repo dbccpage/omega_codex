@@ -1,8 +1,8 @@
-import geometry.einstein_four.GradientPairing
-import geometry.einstein_four.GradientCoordinates
-import geometry.einstein_four.RealVectorCost
-import geometry.einstein_four.CoupledCasimir
-import geometry.einstein_four.HighestMinusForm
+import Geometry.EinsteinFour.GradientPairing
+import Geometry.EinsteinFour.GradientCoordinates
+import Geometry.EinsteinFour.RealVectorCost
+import Geometry.EinsteinFour.CoupledCasimir
+import Geometry.EinsteinFour.HighestMinusForm
 
 namespace OAI
 

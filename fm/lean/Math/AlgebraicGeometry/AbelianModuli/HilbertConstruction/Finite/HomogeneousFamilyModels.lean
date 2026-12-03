@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.HomogeneousCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.FiniteEquations
-import algebraic_geometry.hilbert_scheme.presentations.finite.ProjectiveFamilyEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.HomogeneousCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.FiniteEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ProjectiveFamilyEquations
 
 /-! # Homogeneous Family Models -/
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedNormalizedChart
-import hierarchy.DescentTerminalCandidateHistory
-import hierarchy.DescentTerminalShapeData
-import hierarchy.DescentTerminalSeedCircuit
-import hierarchy.DescentWideFullPinInvoice
+import Hierarchy.DescentNamedNormalizedChart
+import Hierarchy.DescentTerminalCandidateHistory
+import Hierarchy.DescentTerminalShapeData
+import Hierarchy.DescentTerminalSeedCircuit
+import Hierarchy.DescentWideFullPinInvoice
 
 namespace OAI
 /-! # The original marked seed circuit on the normalized chart's actual candidate pins -/

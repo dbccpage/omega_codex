@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.BochnerConvex
-import geometry.weak_hessian.local_bounds.EnergyIdentification
+import Geometry.WeakHessian.Sobolev.BochnerConvex
+import Geometry.WeakHessian.LocalBounds.EnergyIdentification
 
 namespace OAI
 

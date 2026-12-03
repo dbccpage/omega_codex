@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RotatedRealEnergy
-import analysis.circle_domains.modulus.FlexibleCirclePayment
+import Analysis.CircleDomains.Sobolev.RotatedRealEnergy
+import Analysis.CircleDomains.Modulus.FlexibleCirclePayment
 
 namespace OAI
 

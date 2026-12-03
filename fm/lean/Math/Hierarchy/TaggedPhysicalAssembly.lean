@@ -1,8 +1,8 @@
-import hierarchy.TaggedPassHistory
-import hierarchy.TaggedPassSockets
-import hierarchy.TaggedRadixTerminal
-import hierarchy.TaggedScheduledPass
-import hierarchy.TaggedPassRunCore
+import Hierarchy.TaggedPassHistory
+import Hierarchy.TaggedPassSockets
+import Hierarchy.TaggedRadixTerminal
+import Hierarchy.TaggedScheduledPass
+import Hierarchy.TaggedPassRunCore
 
 namespace OAI
 /-! # The physical sequence of bounded-digit stable radix passes -/

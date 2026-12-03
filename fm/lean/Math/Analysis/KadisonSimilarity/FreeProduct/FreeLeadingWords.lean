@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.TracialWordIsometry
-import analysis.kadison_similarity.representation.ClosedFamilySpan
+import Analysis.KadisonSimilarity.FreeProduct.TracialWordIsometry
+import Analysis.KadisonSimilarity.Representation.ClosedFamilySpan
 
 namespace OAI
 

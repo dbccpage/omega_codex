@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.PositiveSummability
+import NumberTheory.DirichletL.Moments.PositiveSummability
 
 namespace OAI
 

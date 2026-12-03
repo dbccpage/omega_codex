@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmallBBilinearLog
-import number_theory.cubic_moment.estimates.SmallBStoppedAlphaEnergy
-import number_theory.cubic_moment.estimates.SmallBStoppedEnergy
+import NumberTheory.CubicMoment.Estimates.SmallBBilinearLog
+import NumberTheory.CubicMoment.Estimates.SmallBStoppedAlphaEnergy
+import NumberTheory.CubicMoment.Estimates.SmallBStoppedEnergy
 
 namespace OAI
 

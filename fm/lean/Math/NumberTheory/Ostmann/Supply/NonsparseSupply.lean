@@ -1,7 +1,7 @@
-import number_theory.ostmann.supply.ActualPrimeLower
-import number_theory.ostmann.supply.ActualPrimeUpper
-import number_theory.ostmann.supply.PrimeBandSelection
-import number_theory.ostmann.supply.PrimeEnumeration
+import NumberTheory.Ostmann.Supply.ActualPrimeLower
+import NumberTheory.Ostmann.Supply.ActualPrimeUpper
+import NumberTheory.Ostmann.Supply.PrimeBandSelection
+import NumberTheory.Ostmann.Supply.PrimeEnumeration
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.homomorphisms.DualPullback
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardInjection
-import algebraic_geometry.abelian_scheme.tate_comparison.PEL
-import algebraic_geometry.albanese.construction.Rigidity
+import AlgebraicGeometry.Picard.Homomorphisms.DualPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardInjection
+import AlgebraicGeometry.AbelianScheme.TateComparison.PEL
+import AlgebraicGeometry.Albanese.Construction.Rigidity
 
 /-! # Poincare Dual -/
 

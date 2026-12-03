@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.ModuleFunctor
-import number_theory.padic_hodge.integral_comparison.affine.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleHomology
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 import Mathlib.Algebra.Homology.Functor
 

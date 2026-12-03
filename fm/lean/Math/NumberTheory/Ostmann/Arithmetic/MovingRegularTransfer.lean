@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.TransferTupleCoordinates
-import number_theory.ostmann.characters.NormalizedResidueIndicator
-import number_theory.ostmann.characters.PivotKeyReduction
+import NumberTheory.Ostmann.Construction.TransferTupleCoordinates
+import NumberTheory.Ostmann.Characters.NormalizedResidueIndicator
+import NumberTheory.Ostmann.Characters.PivotKeyReduction
 
 namespace OAI
 

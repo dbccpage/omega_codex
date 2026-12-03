@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairVariableBAverageSources
-import number_theory.ostmann.arithmetic.HistoryPairVariableBSquareErrorSelectedKernel
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportDecodedData
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBAverageSources
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBSquareErrorSelectedKernel
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportDecodedData
 
 namespace OAI
 

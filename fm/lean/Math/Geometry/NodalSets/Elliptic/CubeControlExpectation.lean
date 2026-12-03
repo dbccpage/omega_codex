@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.AnchoredCubeBound
+import Geometry.NodalSets.Elliptic.AnchoredCubeBound
 
 namespace OAI
 

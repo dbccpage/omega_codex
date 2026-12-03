@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.Model
-import geometry.integral_fillings.charts.Reparametrization
+import Geometry.IntegralFillings.Model
+import Geometry.IntegralFillings.Charts.Reparametrization
 
 namespace OAI
 

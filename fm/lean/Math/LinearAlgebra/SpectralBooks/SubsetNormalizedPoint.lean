@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SubsetPriceOrdinary
-import linear_algebra.spectral_books.SpectralNormalization
+import LinearAlgebra.SpectralBooks.SubsetPriceOrdinary
+import LinearAlgebra.SpectralBooks.SpectralNormalization
 
 /-!
 # The spectral point on a noncollapsed subset of sites

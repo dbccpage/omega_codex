@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.LcmFrequencySum
-import number_theory.ostmann.supply.MultiplierWeightedBudget
+import NumberTheory.Ostmann.Arithmetic.LcmFrequencySum
+import NumberTheory.Ostmann.Supply.MultiplierWeightedBudget
 
 namespace OAI
 

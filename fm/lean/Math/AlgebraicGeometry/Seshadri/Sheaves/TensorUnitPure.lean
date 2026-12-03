@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.SectionPullback
-import algebraic_geometry.seshadri.sheaves.PushforwardTensor
+import AlgebraicGeometry.Seshadri.Sheaves.SectionPullback
+import AlgebraicGeometry.Seshadri.Sheaves.PushforwardTensor
 
 namespace OAI
 

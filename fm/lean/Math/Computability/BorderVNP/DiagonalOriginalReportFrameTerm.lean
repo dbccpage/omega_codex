@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPublishedCandidateReportGeometry
+import Computability.BorderVNP.DiagonalPublishedCandidateReportGeometry
 
 /-! # Reading the original report frame from its publication, capacity and opening -/
 

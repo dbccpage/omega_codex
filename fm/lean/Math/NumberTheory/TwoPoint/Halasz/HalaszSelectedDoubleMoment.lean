@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszNormalizedDoubleMoment
+import NumberTheory.TwoPoint.Halasz.HalaszNormalizedDoubleMoment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstWholeKernel
+import NumberTheory.DirichletL.Moments.FirstWholeKernel
 
 namespace OAI
 

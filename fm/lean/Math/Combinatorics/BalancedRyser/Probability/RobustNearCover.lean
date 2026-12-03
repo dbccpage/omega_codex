@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.deletion.RobustDeletionAssembly
-import combinatorics.balanced_ryser.deletion.UniformDeletionTolerance
-import combinatorics.balanced_ryser.probability.NearCoverLimit
+import Combinatorics.BalancedRyser.Deletion.RobustDeletionAssembly
+import Combinatorics.BalancedRyser.Deletion.UniformDeletionTolerance
+import Combinatorics.BalancedRyser.Probability.NearCoverLimit
 
 namespace OAI
 

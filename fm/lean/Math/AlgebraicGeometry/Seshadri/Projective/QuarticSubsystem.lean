@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.RestrictedGenerators
-import algebraic_geometry.seshadri.geometry.SubsystemCoordinates
+import AlgebraicGeometry.Seshadri.Sheaves.RestrictedGenerators
+import AlgebraicGeometry.Seshadri.Geometry.SubsystemCoordinates
 
 namespace OAI
 

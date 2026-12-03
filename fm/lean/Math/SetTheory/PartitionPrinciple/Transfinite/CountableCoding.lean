@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.NodeCoding
+import SetTheory.PartitionPrinciple.Geometry.NodeCoding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.FiniteBranching
+import Probability.SKValue.GroundState.FiniteBranching
 
 namespace OAI
 

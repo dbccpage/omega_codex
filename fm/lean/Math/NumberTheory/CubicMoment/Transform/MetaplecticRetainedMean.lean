@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticActualBlockMean
-import number_theory.cubic_moment.transform.MetaplecticNormDyads
+import NumberTheory.CubicMoment.Transform.MetaplecticActualBlockMean
+import NumberTheory.CubicMoment.Transform.MetaplecticNormDyads
 
 namespace OAI
 

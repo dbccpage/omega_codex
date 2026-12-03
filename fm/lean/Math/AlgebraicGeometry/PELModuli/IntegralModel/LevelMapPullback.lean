@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.UniversalFrames
-import algebraic_geometry.pel_moduli.integral_model.group.SheafBaseChangeConservative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniversalFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.SheafBaseChangeConservative
 
 /-! # Level Map Pullback -/
 

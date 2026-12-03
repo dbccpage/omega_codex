@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkKernelIntegralComparison
-import number_theory.ostmann.arithmetic.BulkSeparatedKernelBound
+import NumberTheory.Ostmann.Arithmetic.BulkKernelIntegralComparison
+import NumberTheory.Ostmann.Arithmetic.BulkSeparatedKernelBound
 
 namespace OAI
 

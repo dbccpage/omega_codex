@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridBasic
-import number_theory.ostmann.arithmetic.HistorySmoothWeightCutoff
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightCutoff
 
 namespace OAI
 

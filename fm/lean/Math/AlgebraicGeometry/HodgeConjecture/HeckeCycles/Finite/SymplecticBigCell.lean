@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.BigCellChoices
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.BigCellChoices
 
 /-! # Symplectic Big Cell -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.FinitePiece01
-import combinatorics.sum_product.alignment.PolynomialLine01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.FinitePiece01
+import Combinatorics.SumProduct.Alignment.PolynomialLine01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

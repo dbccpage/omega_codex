@@ -1,4 +1,4 @@
-import projection_obstruction.curvature.SU2Curvature
+import ProjectionObstruction.Curvature.SU2Curvature
 import WitnessedDifference.ChordSquareRepairPrice
 
 /-!

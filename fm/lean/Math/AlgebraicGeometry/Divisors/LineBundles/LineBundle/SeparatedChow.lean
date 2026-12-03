@@ -1,12 +1,12 @@
-import algebraic_geometry.divisors.line_bundles.finite.DVRApproximation
-import algebraic_geometry.divisors.line_bundles.SeparatedPointValuations
-import algebraic_geometry.divisors.line_bundles.line_bundle.AffineMoving
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperResidueChow
-import algebraic_geometry.divisors.line_bundles.line_bundle.FinitePointProjection
-import algebraic_geometry.divisors.line_bundles.NormalizationDivisorPushforward
-import algebraic_geometry.divisors.line_bundles.NormalizationResidue
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowIntersection
-import algebraic_geometry.divisors.line_bundles.point.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.DVRApproximation
+import AlgebraicGeometry.Divisors.LineBundles.SeparatedPointValuations
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.AffineMoving
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperResidueChow
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.FinitePointProjection
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationDivisorPushforward
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationResidue
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowIntersection
+import AlgebraicGeometry.Divisors.LineBundles.Point.ChowTransport
 
 /-! # Separated Chow -/
 

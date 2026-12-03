@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.CorrugationFixedAmplitude
-import geometry.nodal_sets.elliptic.CorrugationHighAdmissibility
-import geometry.nodal_sets.elliptic.CorrugationLowAdmissibility
-import geometry.nodal_sets.elliptic.NormalizedAdmissibility
+import Geometry.NodalSets.Elliptic.CorrugationFixedAmplitude
+import Geometry.NodalSets.Elliptic.CorrugationHighAdmissibility
+import Geometry.NodalSets.Elliptic.CorrugationLowAdmissibility
+import Geometry.NodalSets.Elliptic.NormalizedAdmissibility
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.walk.CurvePolicyKernel
-import probability.ballisticity.estimates.CurveShortBlock
-import probability.ballisticity.estimates.SuccessfulAverageBind
-import probability.ballisticity.walk.KernelBoundedExpectation
+import Probability.Ballisticity.Walk.CurvePolicyKernel
+import Probability.Ballisticity.Estimates.CurveShortBlock
+import Probability.Ballisticity.Estimates.SuccessfulAverageBind
+import Probability.Ballisticity.Walk.KernelBoundedExpectation
 
 namespace OAI
 

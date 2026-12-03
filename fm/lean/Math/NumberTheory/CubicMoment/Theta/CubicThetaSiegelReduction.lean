@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteCongruenceCover
-import number_theory.cubic_moment.theta.CubicThetaEisensteinCusp
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteCongruenceCover
+import NumberTheory.CubicMoment.Theta.CubicThetaEisensteinCusp
 
 namespace OAI
 

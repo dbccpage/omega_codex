@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.SchwartzNormMonomialIntegrable2
-import measure_theory.falconer_completion.fourier.SphereConeToLp2
+import MeasureTheory.FalconerCompletion.Fourier.SchwartzNormMonomialIntegrable2
+import MeasureTheory.FalconerCompletion.Fourier.SphereConeToLp2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadLoaderCore
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadLoaderCore
 
 /-! The fixed loader call shared by the tuple syntax and its proof. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleLoader

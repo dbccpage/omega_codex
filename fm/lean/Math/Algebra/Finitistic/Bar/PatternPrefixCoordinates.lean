@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.PatternSuffixFaces
-import algebra.finitistic.bar.PatternTensorCoherence
+import Algebra.Finitistic.Bar.PatternSuffixFaces
+import Algebra.Finitistic.Bar.PatternTensorCoherence
 
 namespace OAI
 open CategoryTheory TensorProduct TrivSqZeroExt

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.DriftDefectUniformBound
-import probability.sk_value.equations.GradientStripCore
+import Probability.SKValue.Equations.DriftDefectUniformBound
+import Probability.SKValue.Equations.GradientStripCore
 
 namespace OAI
 

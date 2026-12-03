@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MixedTwoMetric
-import algebraic_geometry.complex_multiplication.hodge_comparison.SesquilinearMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MixedTwoMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SesquilinearMetric
 
 /-! # Mixed Two Chart Metric -/
 

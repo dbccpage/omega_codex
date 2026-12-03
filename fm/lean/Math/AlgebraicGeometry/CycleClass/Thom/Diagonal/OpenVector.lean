@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.open.RangeOver
-import algebraic_geometry.cycle_class.thom.diagonal.OpenEquations
-import algebraic_geometry.cycle_class.thom.affine.DiagonalEvaluation
+import AlgebraicGeometry.CycleClass.Thom.Open.RangeOver
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.OpenEquations
+import AlgebraicGeometry.CycleClass.Thom.Affine.DiagonalEvaluation
 
 /-! # Open Vector -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.Maximum
+import Analysis.PDE.Dirichlet.Maximum
 
 open Set Filter
 open scoped Topology

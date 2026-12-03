@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryOnlineSources
-import combinatorics.edit_approximation.binary.BinaryPreparedOnlineWork
-import combinatorics.edit_approximation.binary.BinaryBandReadCosts
+import Combinatorics.EditApproximation.Queries.QueryOnlineSources
+import Combinatorics.EditApproximation.Binary.BinaryPreparedOnlineWork
+import Combinatorics.EditApproximation.Binary.BinaryBandReadCosts
 
 namespace OAI
 

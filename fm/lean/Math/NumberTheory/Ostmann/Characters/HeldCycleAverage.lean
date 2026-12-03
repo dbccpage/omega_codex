@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.SignedCycleBound
+import NumberTheory.Ostmann.Tree.SignedCycleBound
 
 namespace OAI
 

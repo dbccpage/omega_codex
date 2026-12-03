@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.FarRetainedEqOriginalLabels
+import MeasureTheory.FalconerCompletion.Estimates.FarRetainedEqOriginalLabels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SquareRatioCoefficient
+import NumberTheory.Ostmann.Characters.SquareRatioCoefficient
 
 namespace OAI
 

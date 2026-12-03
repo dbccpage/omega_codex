@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.TopEdge
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicCohomology
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.TopEdge
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicCohomology
 
 /-! # Cohomology -/
 

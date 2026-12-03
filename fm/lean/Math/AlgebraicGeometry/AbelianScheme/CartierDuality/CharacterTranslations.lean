@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.EffectiveKernelCharacters
-import algebraic_geometry.abelian_scheme.cartier_duality.ScalarDescentSymmetry
+import AlgebraicGeometry.AbelianScheme.CartierDuality.EffectiveKernelCharacters
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ScalarDescentSymmetry
 
 /-! # Character Translations -/
 

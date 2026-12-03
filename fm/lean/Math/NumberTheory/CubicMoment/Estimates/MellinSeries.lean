@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MellinSmooth
+import NumberTheory.CubicMoment.Estimates.MellinSmooth
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

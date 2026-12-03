@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPrimePhase
-import number_theory.two_point.fourier.ModFivePrimeNumberTheorem
+import NumberTheory.TwoPoint.Halasz.HalaszPrimePhase
+import NumberTheory.TwoPoint.Fourier.ModFivePrimeNumberTheorem
 
 namespace OAI
 

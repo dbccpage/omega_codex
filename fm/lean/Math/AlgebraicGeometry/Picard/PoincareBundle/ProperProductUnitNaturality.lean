@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.ProperProductLineUnits
+import AlgebraicGeometry.Picard.PoincareBundle.ProperProductLineUnits
 
 /-! # Proper Product Unit Naturality -/
 

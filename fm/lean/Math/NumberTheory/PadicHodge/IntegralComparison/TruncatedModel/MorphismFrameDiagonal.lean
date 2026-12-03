@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameOpen
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismDiagonalCech
-import number_theory.padic_hodge.geometric_comparison.ConstantComplexDiagonal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameOpen
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismDiagonalCech
+import NumberTheory.PadicHodge.GeometricComparison.ConstantComplexDiagonal
 
 /-! # Morphism Frame Diagonal -/
 

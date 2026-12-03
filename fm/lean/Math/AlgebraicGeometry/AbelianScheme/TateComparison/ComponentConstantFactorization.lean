@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ConstantGroup
-import algebraic_geometry.abelian_scheme.tate_comparison.TraceLaws
-import algebraic_geometry.abelian_scheme.tate_comparison.OverCoproduct
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConstantGroup
+import AlgebraicGeometry.AbelianScheme.TateComparison.TraceLaws
+import AlgebraicGeometry.AbelianScheme.TateComparison.OverCoproduct
 
 /-! # Component Constant Factorization -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.functor.ConcentrationMap
+import NumberTheory.PadicHodge.IntegralComparison.Functor.ConcentrationMap
 
 /-! # Concentration Zigzag Single -/
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.AlignedFreshHistory
-import combinatorics.balanced_ryser.local.LocalTiming
-import combinatorics.balanced_ryser.local.LocalUsedEventTiming
+import Combinatorics.BalancedRyser.Local.AlignedFreshHistory
+import Combinatorics.BalancedRyser.Local.LocalTiming
+import Combinatorics.BalancedRyser.Local.LocalUsedEventTiming
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.products.CapBoundary
-import algebraic_topology.products.CupCohomology
+import AlgebraicTopology.Products.CapBoundary
+import AlgebraicTopology.Products.CupCohomology
 
 /-! # Cap Compatibility -/
 

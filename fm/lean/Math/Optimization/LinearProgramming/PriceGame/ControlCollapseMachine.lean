@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
 
 /-! A finite stack program for lifting a designated query through all ancestor price
 tables. The polynomial bound uses the selection property of the median at every level. -/

@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.WeightedSpectrum
+import Combinatorics.MatchingEntropy.WeightedSpectrum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPublishedSublinearHeight
-import group_theory.polycyclic_recognition.geometry.SmallHeightSamplingBall
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPublishedSublinearHeight
+import GroupTheory.PolycyclicRecognition.Geometry.SmallHeightSamplingBall
 
 namespace OAI
 

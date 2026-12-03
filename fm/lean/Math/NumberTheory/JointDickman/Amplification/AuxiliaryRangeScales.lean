@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AuxiliaryLogBins
+import NumberTheory.JointDickman.Amplification.AuxiliaryLogBins
 
 namespace OAI
 

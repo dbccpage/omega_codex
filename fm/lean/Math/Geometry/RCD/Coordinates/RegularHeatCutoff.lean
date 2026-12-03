@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.GaussianVolumeTail
-import geometry.rcd.metric.VolumeRegime
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.GaussianVolumeTail
+import Geometry.RCD.Metric.VolumeRegime
 
 namespace OAI
 

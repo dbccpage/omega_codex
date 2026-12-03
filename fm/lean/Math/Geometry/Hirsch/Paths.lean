@@ -1,4 +1,4 @@
-import geometry.hirsch.Traversals
+import Geometry.Hirsch.Traversals
 
 noncomputable section
 

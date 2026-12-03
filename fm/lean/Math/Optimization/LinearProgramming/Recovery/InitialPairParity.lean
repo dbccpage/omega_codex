@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.InitialPairRun
+import Optimization.LinearProgramming.Recovery.InitialPairRun
 
 /-! One physical callable fragment runs the public LP layout and then the first
 row/complement computation, on the two banks produced by the common parity boot. -/

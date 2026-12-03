@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedEpochRetained
-import hierarchy.DescentTerminalPackedSeedFlags
+import Hierarchy.DescentPackedEpochRetained
+import Hierarchy.DescentTerminalPackedSeedFlags
 
 namespace OAI
 /-! # Seed validation in the same originally mounted full packed epoch image -/

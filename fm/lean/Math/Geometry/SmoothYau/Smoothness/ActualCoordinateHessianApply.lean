@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.SphereImmersionSpans
+import Geometry.SmoothYau.Estimates.SphereImmersionSpans
 
 namespace OAI
 

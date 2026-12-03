@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Module.ZLattice.Basic
 import Mathlib.Analysis.Normed.Group.Quotient
 import Mathlib.MeasureTheory.Measure.Haar.Unique
-import combinatorics.progressions.estimates.LinearQuotientCoverAverage
+import Combinatorics.Progressions.Estimates.LinearQuotientCoverAverage
 
 namespace OAI
 

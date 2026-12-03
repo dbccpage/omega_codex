@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.ActualSingleStationaryKernel
-import measure_theory.falconer.estimates.NoncomparablePower
+import MeasureTheory.Falconer.Angular.ActualSingleStationaryKernel
+import MeasureTheory.Falconer.Estimates.NoncomparablePower
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.crossing.RoundDiskChords
-import combinatorics.crossing.PhysicalVertexChords
-import combinatorics.crossing.SpokePieceIsolation
+import Combinatorics.Crossing.RoundDiskChords
+import Combinatorics.Crossing.PhysicalVertexChords
+import Combinatorics.Crossing.SpokePieceIsolation
 
 namespace OAI
 

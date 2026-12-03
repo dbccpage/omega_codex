@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.AffineBilinear
-import probability.sk_gap.localization.TemplatePatterns
+import Probability.SKGap.Localization.AffineBilinear
+import Probability.SKGap.Localization.TemplatePatterns
 
 namespace OAI
 

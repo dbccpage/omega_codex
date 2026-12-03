@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorRAMSegment
-import computability.vpvnp.RAMSuccessor
+import Computability.VPVNP.LiveEvaluatorRAMSegment
+import Computability.VPVNP.RAMSuccessor
 
 /-!
 # Native evaluator-group costs in the transcript model

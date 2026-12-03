@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.AffineBaseChangeChart
-import algebraic_geometry.abelian_moduli.reference_family.dual.SectionValueTransport
+import RepresentationTheory.Theta.Geometric.Dual.AffineBaseChangeChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.SectionValueTransport
 
 /-! # Constant Point Naturality -/
 

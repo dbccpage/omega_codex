@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarFrozenRouting
-import computability.border_vnp.DiagonalCalendarControlWords
-import computability.border_vnp.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalCalendarFrozenRouting
+import Computability.BorderVNP.DiagonalCalendarControlWords
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
 
 /-! # Address and size bounds for publication on the deployed signed calendar -/
 

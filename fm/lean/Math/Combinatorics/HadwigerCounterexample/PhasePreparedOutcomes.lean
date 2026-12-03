@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PreparedPopulationTrimming
+import Combinatorics.HadwigerCounterexample.PreparedPopulationTrimming
 
 namespace OAI
 

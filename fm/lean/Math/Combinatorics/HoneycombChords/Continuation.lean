@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.FluxBounds
+import Combinatorics.HoneycombChords.FluxBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.cech.Descent
+import AlgebraicGeometry.DivisorClass.Chern.Cech.Descent
 
 /-! # Arbitrary Cech Descent -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketAugmentMachineTerminal
-import optimization.linear_programming.price_game.MarketFlowMachineRows
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineTerminal
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineRows
 
 /-! One complete serialized expert update: write residual rows, run Bellman, update flows,
 and copy the newly computed potential words. -/

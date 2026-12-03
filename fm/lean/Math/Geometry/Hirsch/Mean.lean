@@ -1,4 +1,4 @@
-import geometry.hirsch.Primary
+import Geometry.Hirsch.Primary
 
 noncomputable section
 

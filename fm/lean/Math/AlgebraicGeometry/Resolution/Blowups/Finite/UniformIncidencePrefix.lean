@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.uniform.IncidenceControlPrefix
-import algebraic_geometry.resolution.blowups.disjoint.IncidencePersistence
-import algebraic_geometry.resolution.blowups.finite.DisjointControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.IncidencePersistence
+import AlgebraicGeometry.Resolution.Blowups.Finite.DisjointControlPrefix
 
 /-! # Uniform Incidence Prefix -/
 

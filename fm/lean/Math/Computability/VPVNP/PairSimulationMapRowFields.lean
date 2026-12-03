@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapStream
-import computability.vpvnp.PairSimulationFieldRead
+import Computability.VPVNP.PairSimulationMapStream
+import Computability.VPVNP.PairSimulationFieldRead
 
 /-!
 # Preparing the registers of a fixed motif row

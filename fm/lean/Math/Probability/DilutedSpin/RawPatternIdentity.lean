@@ -1,5 +1,5 @@
-import probability.diluted_spin.PoissonCountThinning
-import probability.diluted_spin.UpperReplicaPatterns
+import Probability.DilutedSpin.PoissonCountThinning
+import Probability.DilutedSpin.UpperReplicaPatterns
 
 namespace OAI
 

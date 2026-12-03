@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.sheaf.ComplexBasisGluingLarge
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.ComplexBasisGluingLarge
 
 /-! # Complex Basis Extension -/
 

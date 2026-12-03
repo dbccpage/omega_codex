@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzTorusSampling
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzTorusSampling
 import Mathlib.Analysis.Real.Pi.Bounds
 
 namespace OAI

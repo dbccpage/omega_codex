@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.TraceMaskRectangle
+import Analysis.CircleDomains.Rigidity.TraceMaskRectangle
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 
 namespace OAI

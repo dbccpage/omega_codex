@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.SmoothCechDoubleComplex
-import algebraic_topology.cohomology.singular.ManifoldSmoothSmallComparison
-import algebraic_topology.de_rham.comparison.DoubleComplexComparison
+import AlgebraicTopology.Cohomology.Singular.SmoothCechDoubleComplex
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSmallComparison
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexComparison
 
 /-! # Manifold Smooth Cech Comparison -/
 

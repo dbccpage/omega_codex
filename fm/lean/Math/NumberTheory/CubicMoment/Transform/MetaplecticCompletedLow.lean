@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticDualScaling
+import NumberTheory.CubicMoment.Transform.MetaplecticDualScaling
 
 namespace OAI
 

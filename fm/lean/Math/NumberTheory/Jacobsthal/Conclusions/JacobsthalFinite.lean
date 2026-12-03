@@ -6,7 +6,7 @@ import Mathlib.Tactic.Choose
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.WLOG
-import number_theory.jacobsthal.conclusions.Targets
+import NumberTheory.Jacobsthal.Conclusions.Targets
 
 namespace OAI
 

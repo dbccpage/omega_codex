@@ -1,5 +1,5 @@
-import geometry.complex_bundle.Replacement
-import geometry.complex_bundle.SmoothLine
+import Geometry.ComplexBundle.Replacement
+import Geometry.ComplexBundle.SmoothLine
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.NamedPackedRate
-import computability.near_square_root.CRTControlledEffectiveTemplate
-import computability.near_square_root.InterchangeROMBinaryInterface
-import computability.near_square_root.BoundedProgramForget
+import Computability.NearSquareRoot.NamedPackedRate
+import Computability.NearSquareRoot.CRTControlledEffectiveTemplate
+import Computability.NearSquareRoot.InterchangeROMBinaryInterface
+import Computability.NearSquareRoot.BoundedProgramForget
 
 /-! # Time and packed mass of the physical binary rectangle -/
 

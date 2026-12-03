@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.MixedPrimitiveData
-import number_theory.cubic_moment.estimates.RamifiedIdealParts
+import NumberTheory.CubicMoment.Estimates.MixedPrimitiveData
+import NumberTheory.CubicMoment.Estimates.RamifiedIdealParts
 
 namespace OAI
 

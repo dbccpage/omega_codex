@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ZeroGrowthConclusion
-import number_theory.dirichlet_l.energy.BackwardSourceRanges
+import NumberTheory.DirichletL.Energy.ZeroGrowthConclusion
+import NumberTheory.DirichletL.Energy.BackwardSourceRanges
 
 namespace OAI
 

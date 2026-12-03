@@ -1,6 +1,6 @@
-import hierarchy.DescentClosedFreshKinds
-import hierarchy.DescentResetOriginRank
-import hierarchy.DescentInstalledRoleCases
+import Hierarchy.DescentClosedFreshKinds
+import Hierarchy.DescentResetOriginRank
+import Hierarchy.DescentInstalledRoleCases
 
 namespace OAI
 /-! # Device identity, numbered original gate and public role at the reached reset node -/

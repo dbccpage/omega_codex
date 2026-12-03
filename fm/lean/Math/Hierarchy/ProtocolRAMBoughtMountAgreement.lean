@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMBankAgreement
-import hierarchy.ProtocolRAMColumnReaderBounds
-import hierarchy.ProtocolRAMCatalogueMount
+import Hierarchy.ProtocolRAMBankAgreement
+import Hierarchy.ProtocolRAMColumnReaderBounds
+import Hierarchy.ProtocolRAMCatalogueMount
 
 namespace OAI
 /-! # The acquired endpoints read only the public directory and the DFS tile banks -/

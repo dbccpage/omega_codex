@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.OpenChartFormNaturality
-import algebraic_geometry.comparison.betti.holomorphic.ChartModuleBases
+import AlgebraicGeometry.Comparison.Betti.Affine.OpenChartFormNaturality
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartModuleBases
 
 /-! # Open Chart Restriction -/
 

@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.HarmonicFrameApproximation
-import geometry.rcd.coordinates.CenteredFrameGramBound
-import geometry.rcd.metric.RescaledBallVolume
+import Geometry.RCD.Coordinates.HarmonicFrameApproximation
+import Geometry.RCD.Coordinates.CenteredFrameGramBound
+import Geometry.RCD.Metric.RescaledBallVolume
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.port.Span
+import Computability.IntegerMultiplication.Port.Span
 
 /-!
 # A single radix for the rational address instructions

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.ReferencePrimeFrame
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.PELFrameGeometry
-import algebraic_geometry.pel_moduli.integral_model.group.BaseChangeComparisons
-import algebraic_geometry.pel_moduli.integral_model.reduced.ReducedComplexPEL
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.ReferencePrimeFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.PELFrameGeometry
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.BaseChangeComparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ReducedComplexPEL
 
 /-! # Complex Cover -/
 

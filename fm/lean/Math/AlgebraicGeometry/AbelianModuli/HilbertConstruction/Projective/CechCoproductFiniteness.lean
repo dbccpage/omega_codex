@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientCech
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.FunctorFiniteCoproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.FunctorFiniteCoproducts
 
 /-! # Cech Coproduct Finiteness -/
 

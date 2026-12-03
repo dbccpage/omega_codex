@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenLayouts
-import computability.border_vnp.RoutingISACubeArenaPreserveGroups
-import computability.border_vnp.RoutingISASignedReaderArena
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenLayouts
+import Computability.BorderVNP.RoutingISACubeArenaPreserveGroups
+import Computability.BorderVNP.RoutingISASignedReaderArena
 
 /-! # Word bounds for the signed bundle and cell-control writers
 

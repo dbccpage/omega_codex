@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.DerivationHom
+import AlgebraicGeometry.Resolution.Blowups.Etale.DerivationHom
 
 /-! # Mapped Dual Frame -/
 

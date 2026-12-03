@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.InnerNativeWords
+import Optimization.LinearProgramming.Compression.InnerNativeWords
 
 /-! A sign row presented by the fixed binary service describes an affine form of its
 proxy coordinates. The same row semantics apply to rational or real input magnitudes. -/

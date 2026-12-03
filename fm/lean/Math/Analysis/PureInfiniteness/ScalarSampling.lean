@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.ColumnReturnEstimates
-import analysis.jiang_su.nonunital.MatrixDiagonal
+import Analysis.PureInfiniteness.ColumnReturnEstimates
+import Analysis.JiangSu.Nonunital.MatrixDiagonal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.Ordered
-import number_theory.ordinary_correlations.high_trace.WitnessTestDescriptor
+import NumberTheory.OrdinaryCorrelations.HighTrace.Ordered
+import NumberTheory.OrdinaryCorrelations.HighTrace.WitnessTestDescriptor
 
 namespace OAI
 

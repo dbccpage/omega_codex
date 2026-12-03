@@ -1,5 +1,5 @@
-import hierarchy.DescentDyadicReductionRead
-import hierarchy.DescentWalshDyadicSums
+import Hierarchy.DescentDyadicReductionRead
+import Hierarchy.DescentWalshDyadicSums
 
 namespace OAI
 /-! # Contiguous dyadic work pages and the finite common reduction header -/

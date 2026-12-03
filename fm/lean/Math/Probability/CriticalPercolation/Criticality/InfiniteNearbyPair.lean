@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.criticality.BandScale
-import probability.critical_percolation.criticality.ExhaustionEvents
-import probability.critical_percolation.criticality.FiniteNearbyPair
-import probability.critical_percolation.exploration.BallIncidence
-import probability.critical_percolation.product_measure.SusceptibilityMeasure
+import Probability.CriticalPercolation.Criticality.BandScale
+import Probability.CriticalPercolation.Criticality.ExhaustionEvents
+import Probability.CriticalPercolation.Criticality.FiniteNearbyPair
+import Probability.CriticalPercolation.Exploration.BallIncidence
+import Probability.CriticalPercolation.ProductMeasure.SusceptibilityMeasure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.RadialCutoffMass
+import Geometry.RCD.Sobolev.RadialCutoffMass
 
 namespace OAI
 

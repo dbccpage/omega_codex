@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.PathLocalToGlobal
-import geometry.hyperbolic_groups.FinitePolyhedronEdgePaths
+import Geometry.HyperbolicGroups.PathLocalToGlobal
+import Geometry.HyperbolicGroups.FinitePolyhedronEdgePaths
 
 namespace OAI
 

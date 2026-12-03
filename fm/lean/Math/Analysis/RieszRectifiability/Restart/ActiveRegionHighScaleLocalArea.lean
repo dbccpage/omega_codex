@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionLargeScaleCharts
-import analysis.riesz_rectifiability.restart.ActiveRegionTransitionDistortion
-import analysis.riesz_rectifiability.surfaces.PlaneChartBallArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionLargeScaleCharts
+import Analysis.RieszRectifiability.Restart.ActiveRegionTransitionDistortion
+import Analysis.RieszRectifiability.Surfaces.PlaneChartBallArea
 
 namespace OAI
 

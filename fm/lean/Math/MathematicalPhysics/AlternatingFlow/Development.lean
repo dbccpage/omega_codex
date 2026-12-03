@@ -1,1 +1,1 @@
-import mathematical_physics.alternating_flow.Main
+import MathematicalPhysics.AlternatingFlow.Main

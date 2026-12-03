@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SurfacePairPatchTranslation
+import Geometry.SurfaceImmersion.Whitney.SurfacePairPatchTranslation
 
 namespace OAI
 

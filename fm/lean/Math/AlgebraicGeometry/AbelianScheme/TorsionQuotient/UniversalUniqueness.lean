@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.UniversalSubgroupEq
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.UniversalSubgroupEq
 
 /-! # Universal Uniqueness -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCanonicalContour
-import mathematical_physics.defocusing_nls.linear.HomogeneousGeneratorEigenvector
-import mathematical_physics.defocusing_nls.linear.HomogeneousSemigroupDecay
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCanonicalContour
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousGeneratorEigenvector
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSemigroupDecay
 
 namespace OAI
 

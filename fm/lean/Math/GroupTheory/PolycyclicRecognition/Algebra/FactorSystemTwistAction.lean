@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FactorSystemTwist
-import group_theory.polycyclic_recognition.algebra.FactorExtensionMap
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemTwist
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionMap
 import Mathlib.GroupTheory.SemidirectProduct
 
 namespace OAI

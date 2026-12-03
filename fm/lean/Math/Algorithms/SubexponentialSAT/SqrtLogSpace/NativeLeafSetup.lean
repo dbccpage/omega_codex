@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramParameters
-import algorithms.subexponential_sat.sqrt_log.CodeParametersProgramBudget
-import algorithms.subexponential_sat.BitProgramSelectedSpace
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramParameters
+import Algorithms.SubexponentialSAT.SqrtLog.CodeParametersProgramBudget
+import Algorithms.SubexponentialSAT.BitProgramSelectedSpace
 
 /-! Actual sparse-code metadata production, with paid polynomial time and every-prefix word bounds. -/
 

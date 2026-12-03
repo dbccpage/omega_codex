@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.CochainCokernel
-import algebra.auslander_reiten.complete.CompleteNullhomotopy
+import Algebra.AuslanderReiten.Cones.CochainCokernel
+import Algebra.AuslanderReiten.Complete.CompleteNullhomotopy
 
 namespace OAI
 

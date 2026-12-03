@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SupportProgramSteps
-import algorithms.subexponential_sat.sqrt_log.SupportProgramAppend
-import algorithms.subexponential_sat.SubexpNodeCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SupportProgramSteps
+import Algorithms.SubexponentialSAT.SqrtLog.SupportProgramAppend
+import Algorithms.SubexponentialSAT.SubexpNodeCost
 
 namespace OAI.Algorithms
 

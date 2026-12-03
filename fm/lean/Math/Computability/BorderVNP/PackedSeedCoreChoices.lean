@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomRetainedCorePass
-import computability.border_vnp.PackedGridSeedNativeNames
+import Computability.BorderVNP.PackedBottomRetainedCorePass
+import Computability.BorderVNP.PackedGridSeedNativeNames
 
 /-! # The original physical weighted-choice bundle at each actual prewired seed -/
 

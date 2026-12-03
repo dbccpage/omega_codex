@@ -1,5 +1,5 @@
-import combinatorics.clique_free.WalkEntropy
-import combinatorics.clique_free.TriangleState
+import Combinatorics.CliqueFree.WalkEntropy
+import Combinatorics.CliqueFree.TriangleState
 
 namespace OAI
 

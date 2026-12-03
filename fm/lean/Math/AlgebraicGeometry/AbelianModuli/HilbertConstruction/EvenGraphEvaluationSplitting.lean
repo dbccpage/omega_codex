@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GraphFamilyEvaluationMatrix
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GeometricMatrixSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphFamilyEvaluationMatrix
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GeometricMatrixSplitting
 
 /-! # Even Graph Evaluation Splitting -/
 

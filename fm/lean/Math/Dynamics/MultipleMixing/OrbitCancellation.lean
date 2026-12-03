@@ -1,4 +1,4 @@
-import dynamics.multiple_mixing.FibreMeasures
+import Dynamics.MultipleMixing.FibreMeasures
 
 namespace OAI
 

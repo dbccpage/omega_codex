@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedCorrectedDispersion
-import number_theory.cubic_moment.decomposition.StoppedOuterEnergy
-import number_theory.cubic_moment.decomposition.StoppedOverlapScale
+import NumberTheory.CubicMoment.Decomposition.StoppedCorrectedDispersion
+import NumberTheory.CubicMoment.Decomposition.StoppedOuterEnergy
+import NumberTheory.CubicMoment.Decomposition.StoppedOverlapScale
 
 namespace OAI
 

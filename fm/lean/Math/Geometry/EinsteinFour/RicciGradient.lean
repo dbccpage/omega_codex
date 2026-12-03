@@ -1,4 +1,4 @@
-import geometry.einstein_four.GradientMixedPairing
+import Geometry.EinsteinFour.GradientMixedPairing
 
 namespace OAI
 

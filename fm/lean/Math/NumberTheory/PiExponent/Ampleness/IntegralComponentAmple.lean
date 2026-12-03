@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.NilpotentAmpleDescent
-import number_theory.pi_exponent.ampleness.ReducedComponentAmple
+import NumberTheory.PiExponent.Ampleness.NilpotentAmpleDescent
+import NumberTheory.PiExponent.Ampleness.ReducedComponentAmple
 
 namespace OAI
 

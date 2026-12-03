@@ -1,8 +1,8 @@
-import probability.posterior_replicas.regression.GaussianNoise
-import probability.posterior_replicas.regression.HolderSet
-import probability.posterior_replicas.regression.LimitSet
-import probability.posterior_replicas.regression.OuterBound
-import probability.posterior_replicas.regression.SmoothingMoments
+import Probability.PosteriorReplicas.Regression.GaussianNoise
+import Probability.PosteriorReplicas.Regression.HolderSet
+import Probability.PosteriorReplicas.Regression.LimitSet
+import Probability.PosteriorReplicas.Regression.OuterBound
+import Probability.PosteriorReplicas.Regression.SmoothingMoments
 
 namespace OAI
 

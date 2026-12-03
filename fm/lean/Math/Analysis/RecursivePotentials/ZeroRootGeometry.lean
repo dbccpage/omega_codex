@@ -1,4 +1,4 @@
-import analysis.recursive_potentials.TreeGeometry
+import Analysis.RecursivePotentials.TreeGeometry
 
 namespace OAI
 

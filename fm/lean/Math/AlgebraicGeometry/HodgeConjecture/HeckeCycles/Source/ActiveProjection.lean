@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ActiveProjectionSupport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.LocalBlockConjugation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.LocalProductBlocks
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PrimeDetermination
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SingleBlockPhase
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ActiveProjectionSupport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.LocalBlockConjugation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.LocalProductBlocks
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PrimeDetermination
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SingleBlockPhase
 
 /-! # Active Projection -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.SmoothBeltramiDistortion
+import Analysis.CircleDomains.Reflection.SmoothBeltramiDistortion
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

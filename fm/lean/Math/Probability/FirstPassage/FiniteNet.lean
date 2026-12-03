@@ -1,4 +1,4 @@
-import probability.first_passage.LatticeGeometry
+import Probability.FirstPassage.LatticeGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.RandomBody
+import Geometry.TranslativeCovering.RandomBody
 
 namespace OAI
 

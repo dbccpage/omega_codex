@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.BoundaryProfileNormal
-import geometry.surface_immersion.primitive.BoundaryProfileFrame
+import Geometry.SurfaceImmersion.Primitive.BoundaryProfileNormal
+import Geometry.SurfaceImmersion.Primitive.BoundaryProfileFrame
 
 namespace OAI
 

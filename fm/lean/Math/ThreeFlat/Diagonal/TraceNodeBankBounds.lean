@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceArchiveExtent
-import three_flat.diagonal.TraceNodeBankLayout
-import three_flat.diagonal.TraceNodeHeaderMount
-import three_flat.diagonal.TraceNodeJournalSource
+import ThreeFlat.Diagonal.TraceArchiveExtent
+import ThreeFlat.Diagonal.TraceNodeBankLayout
+import ThreeFlat.Diagonal.TraceNodeHeaderMount
+import ThreeFlat.Diagonal.TraceNodeJournalSource
 
 namespace OAI
 /-! # Bounds for the actual chronological trace-node bank -/

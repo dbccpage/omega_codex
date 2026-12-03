@@ -1,5 +1,5 @@
-import analysis.nuclearity.MinimalTensorExtension
-import analysis.weak_infiniteness.CrossUniverseTensorMap
+import Analysis.Nuclearity.MinimalTensorExtension
+import Analysis.WeakInfiniteness.CrossUniverseTensorMap
 
 namespace OAI
 

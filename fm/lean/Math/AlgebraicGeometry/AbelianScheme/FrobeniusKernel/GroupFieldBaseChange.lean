@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.FiniteEtale
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
+import AlgebraicGeometry.GroupSchemes.FiniteEtale
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
 
 /-! # Group Field Base Change -/
 

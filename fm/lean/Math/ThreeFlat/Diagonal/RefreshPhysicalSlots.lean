@@ -1,7 +1,7 @@
-import three_flat.diagonal.RefreshHistory
-import three_flat.diagonal.ParallelSlotRewrite
-import three_flat.diagonal.PaddedSlotNumbering
-import three_flat.diagonal.DoublePorts
+import ThreeFlat.Diagonal.RefreshHistory
+import ThreeFlat.Diagonal.ParallelSlotRewrite
+import ThreeFlat.Diagonal.PaddedSlotNumbering
+import ThreeFlat.Diagonal.DoublePorts
 
 namespace OAI
 /-! # Physical slot numbering of the shared bundles, sparse arcs, and refresh padding -/

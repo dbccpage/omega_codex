@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISATickBudget
-import computability.border_vnp.RoutingISATransmissionTicks
-import computability.border_vnp.TransmissionJointPacket
+import Computability.BorderVNP.RoutingISATickBudget
+import Computability.BorderVNP.RoutingISATransmissionTicks
+import Computability.BorderVNP.TransmissionJointPacket
 
 /-! # Combined physical clock for startup, pins, and actual transmissions
 

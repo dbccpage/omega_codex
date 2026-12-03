@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.WeightedMarkedFactorial
+import Probability.JammingConcavity.WeightedMarkedFactorial
 
 namespace OAI
 

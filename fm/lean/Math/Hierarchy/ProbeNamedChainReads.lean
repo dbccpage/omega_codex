@@ -1,5 +1,5 @@
-import hierarchy.ProbeChainStrip
-import hierarchy.ProbeSiteOrder
+import Hierarchy.ProbeChainStrip
+import Hierarchy.ProbeSiteOrder
 
 namespace OAI
 /-! # One activation cutoff for all actual global orders of named physical sites -/

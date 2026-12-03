@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.SmallFamilyWords
-import group_theory.simple_amenable.central_covers.SmallFamilyGlobal
+import GroupTheory.SimpleAmenable.PolygonGeometry.SmallFamilyWords
+import GroupTheory.SimpleAmenable.CentralCovers.SmallFamilyGlobal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantPrincipalTransportGuard
-import number_theory.ostmann.arithmetic.HistoryGiantPriorExceptionalError
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantPrincipalTransportGuard
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorExceptionalError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.ArrowVertex
-import algebra.finitistic.rectification.RectificationTotal
+import Algebra.Finitistic.Rectification.ArrowVertex
+import Algebra.Finitistic.Rectification.RectificationTotal
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
 
 namespace OAI

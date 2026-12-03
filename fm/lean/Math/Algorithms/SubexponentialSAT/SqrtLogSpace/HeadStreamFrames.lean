@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayMacros
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumAssembly
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayMacros
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumAssembly
 
 /-! The actual head scan neither reads nor writes the retained collector words.
 This syntactic certificate supports replay with exactly the same number of steps. -/

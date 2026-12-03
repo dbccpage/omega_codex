@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardEndoisogenyEpi
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardCommutativeComposition
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardCommutative
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardCharacterSourceSquare
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EpiFromLift
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardEndoisogenyEpi
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardCommutativeComposition
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardCommutative
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardCharacterSourceSquare
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EpiFromLift
 
 /-! # Picard Isogeny Surjectivity -/
 

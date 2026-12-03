@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseMarketPorts
-import hierarchy.ProtocolRAMPreparedFrame
+import Hierarchy.ProtocolRAMPurchaseMarketPorts
+import Hierarchy.ProtocolRAMPreparedFrame
 
 namespace OAI
 /-! # Read the original CT sockets and path tiles after the calendar suffix -/

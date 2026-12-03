@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineFunctorDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FunctorBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.DiagramBaseChangeComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineFunctorDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FunctorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DiagramBaseChangeComposition
 
 /-! # Ambient Functor Model -/
 

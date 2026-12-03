@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.FiberOrbits
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.HomogeneousTransformations
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ChartEvaluationEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.FiberOrbits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.HomogeneousTransformations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ChartEvaluationEquality
 
 /-! # Orbit Invariance -/
 

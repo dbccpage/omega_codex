@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterInitialProduct
-import number_theory.ostmann.construction.FillerTargetScale
+import NumberTheory.Ostmann.Characters.CharacterInitialProduct
+import NumberTheory.Ostmann.Construction.FillerTargetScale
 
 namespace OAI
 

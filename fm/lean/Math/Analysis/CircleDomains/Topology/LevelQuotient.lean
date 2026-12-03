@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.GenericLevelTopology
+import Analysis.CircleDomains.Topology.GenericLevelTopology
 
 namespace OAI
 

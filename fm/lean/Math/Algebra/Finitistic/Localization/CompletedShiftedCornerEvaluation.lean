@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.CompletedCornerEvaluation
-import algebra.finitistic.localization.CompletedShiftEvaluation
+import Algebra.Finitistic.Localization.CompletedCornerEvaluation
+import Algebra.Finitistic.Localization.CompletedShiftEvaluation
 
 namespace OAI
 noncomputable section

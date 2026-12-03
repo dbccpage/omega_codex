@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.ParameterConjugation
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SatakeParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.ParameterConjugation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SatakeParameters
 
 /-! # Parameter Valuations -/
 

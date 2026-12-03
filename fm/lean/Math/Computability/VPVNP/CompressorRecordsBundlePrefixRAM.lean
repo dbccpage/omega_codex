@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedStackRAMCode
-import computability.vpvnp.PrimedScheduleRAM
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.PrimedStackRAMCode
+import Computability.VPVNP.PrimedScheduleRAM
+import Computability.VPVNP.RAMRecords
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.ZMod.Defs
 

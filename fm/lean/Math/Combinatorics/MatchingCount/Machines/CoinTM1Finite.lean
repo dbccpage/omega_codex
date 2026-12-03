@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.CoinTM1
-import combinatorics.matching_count.machines.PhysicalRestriction
+import Combinatorics.MatchingCount.Machines.CoinTM1
+import Combinatorics.MatchingCount.Machines.PhysicalRestriction
 
 namespace OAI
 

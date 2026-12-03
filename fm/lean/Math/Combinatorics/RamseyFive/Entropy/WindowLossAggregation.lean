@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.SurvivorRank
-import combinatorics.ramsey_five.marking.WindowReciprocalScores
-import combinatorics.ramsey_five.entropy.IndependentSampling
+import Combinatorics.RamseyFive.Geometry.SurvivorRank
+import Combinatorics.RamseyFive.Marking.WindowReciprocalScores
+import Combinatorics.RamseyFive.Entropy.IndependentSampling
 
 namespace OAI
 

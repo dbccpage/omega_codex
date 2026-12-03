@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.ExternalTensorCoordinates
-import algebra.auslander_reiten.tensor.ExternalEnvelopingScalar
-import algebra.auslander_reiten.tensor.EnvelopingBalancedMap
+import Algebra.AuslanderReiten.Tensor.ExternalTensorCoordinates
+import Algebra.AuslanderReiten.Tensor.ExternalEnvelopingScalar
+import Algebra.AuslanderReiten.Tensor.EnvelopingBalancedMap
 
 namespace OAI
 

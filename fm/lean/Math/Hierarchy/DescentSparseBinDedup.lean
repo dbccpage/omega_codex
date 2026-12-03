@@ -1,4 +1,4 @@
-import hierarchy.DescentSparseBinOrder
+import Hierarchy.DescentSparseBinOrder
 import Mathlib.Data.List.Find
 
 namespace OAI

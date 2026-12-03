@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
-import algebraic_geometry.resolution.blowups.boundary_model.Smooth
-import algebraic_geometry.resolution.blowups.affine.KernelOrderEquiv
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Smooth
+import AlgebraicGeometry.Resolution.Blowups.Affine.KernelOrderEquiv
 
 /-! # Model Atlas -/
 

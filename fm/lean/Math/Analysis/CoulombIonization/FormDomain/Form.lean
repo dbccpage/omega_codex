@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.InsertionSwap
+import Analysis.CoulombIonization.Variational.InsertionSwap
 
 namespace OAI
 

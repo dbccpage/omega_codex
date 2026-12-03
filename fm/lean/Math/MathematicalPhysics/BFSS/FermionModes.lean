@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.FrequencyComparison
-import mathematical_physics.bfss.FrequencyOperators
+import MathematicalPhysics.BFSS.FrequencyComparison
+import MathematicalPhysics.BFSS.FrequencyOperators
 
 namespace OAI
 

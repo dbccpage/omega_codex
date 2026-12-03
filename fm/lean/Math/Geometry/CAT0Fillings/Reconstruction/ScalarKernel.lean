@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.currents.Negation
-import geometry.cat0_fillings.currents.Addition
-import geometry.cat0_fillings.slices.Approximation
+import Geometry.CAT0Fillings.Currents.Negation
+import Geometry.CAT0Fillings.Currents.Addition
+import Geometry.CAT0Fillings.Slices.Approximation
 
 namespace OAI
 

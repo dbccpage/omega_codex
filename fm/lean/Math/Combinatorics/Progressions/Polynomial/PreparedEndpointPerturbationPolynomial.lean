@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedFixedPathSlicedSourceErrorBudget
+import Combinatorics.Progressions.Dynamics.AllocatedFixedPathSlicedSourceErrorBudget
 
 namespace OAI
 

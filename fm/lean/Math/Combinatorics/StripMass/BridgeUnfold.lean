@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.SidePaths
-import combinatorics.strip_mass.NorthMass
+import Combinatorics.StripMass.SidePaths
+import Combinatorics.StripMass.NorthMass
 
 namespace OAI
 

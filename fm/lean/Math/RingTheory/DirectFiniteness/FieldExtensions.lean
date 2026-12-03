@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.FrameExistence
+import RingTheory.DirectFiniteness.FrameExistence
 
 namespace OAI
 

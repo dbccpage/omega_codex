@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredSeedGeometry
-import hierarchy.DescentRegisteredProfileMenu
-import hierarchy.DescentDateLaneAmount
+import Hierarchy.DescentRegisteredSeedGeometry
+import Hierarchy.DescentRegisteredProfileMenu
+import Hierarchy.DescentDateLaneAmount
 
 namespace OAI
 /-! # Initial register geometry for the numbered ballot shelves -/

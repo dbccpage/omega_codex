@@ -1,4 +1,4 @@
-import measure_theory.self_similar.UpperBound
+import MeasureTheory.SelfSimilar.UpperBound
 
 namespace OAI
 

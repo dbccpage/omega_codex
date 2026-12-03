@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStageOneProjectedFilters
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageOneProjectedFilters
 
 namespace OAI
 

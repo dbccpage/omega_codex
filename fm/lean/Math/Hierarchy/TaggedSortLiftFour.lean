@@ -1,5 +1,5 @@
-import hierarchy.TaggedSortLiftDeal
-import hierarchy.TaggedSortCleanupWidths
+import Hierarchy.TaggedSortLiftDeal
+import Hierarchy.TaggedSortCleanupWidths
 
 namespace OAI
 /-! # Four concrete short-sort passes sort the larger power-of-two array -/

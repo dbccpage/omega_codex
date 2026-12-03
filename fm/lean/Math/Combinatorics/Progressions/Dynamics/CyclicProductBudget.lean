@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.CyclicNiltestApproximation
+import Combinatorics.Progressions.Nilpotent.CyclicNiltestApproximation
 
 namespace OAI
 

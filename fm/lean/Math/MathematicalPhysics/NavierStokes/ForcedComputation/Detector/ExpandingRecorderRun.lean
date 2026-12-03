@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingRecorderTransitions
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteStackUpdates
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderCoordinates
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingRecorderTransitions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteStackUpdates
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderCoordinates
 
 namespace OAI
 

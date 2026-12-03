@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.PreprocessingInternalRows
-import computability.max_cut.machines.MachineDummyRows
+import Computability.MaxCut.PCP.PreprocessingInternalRows
+import Computability.MaxCut.Machines.MachineDummyRows
 
 namespace OAI
 

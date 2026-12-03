@@ -1,8 +1,8 @@
-import computability.perfect_completeness.decoding.CutProjectionAssembly
-import computability.perfect_completeness.decoding.LowerCutPairLemmas
-import computability.perfect_completeness.foundations.CutNativeForms
-import computability.perfect_completeness.repetition.CleanPhysicalReplay
-import computability.perfect_completeness.sampling.SourceChildMarkedLaw
+import Computability.PerfectCompleteness.Decoding.CutProjectionAssembly
+import Computability.PerfectCompleteness.Decoding.LowerCutPairLemmas
+import Computability.PerfectCompleteness.Foundations.CutNativeForms
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalReplay
+import Computability.PerfectCompleteness.Sampling.SourceChildMarkedLaw
 
 namespace OAI
 

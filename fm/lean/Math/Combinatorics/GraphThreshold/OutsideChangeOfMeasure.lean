@@ -1,8 +1,8 @@
-import combinatorics.graph_threshold.BernoulliCoupling
-import combinatorics.graph_threshold.Resampling
-import combinatorics.graph_threshold.ProbabilityTree
-import combinatorics.graph_threshold.SpreadCounting
-import combinatorics.graph_threshold.LocalFailureNumerics
+import Combinatorics.GraphThreshold.BernoulliCoupling
+import Combinatorics.GraphThreshold.Resampling
+import Combinatorics.GraphThreshold.ProbabilityTree
+import Combinatorics.GraphThreshold.SpreadCounting
+import Combinatorics.GraphThreshold.LocalFailureNumerics
 import Mathlib.Tactic
 
 namespace OAI

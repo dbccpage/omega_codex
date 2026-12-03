@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeBounds
-import number_theory.ostmann.arithmetic.HistorySmoothWeightDerivConstants
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeBounds
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightDerivConstants
 
 namespace OAI
 

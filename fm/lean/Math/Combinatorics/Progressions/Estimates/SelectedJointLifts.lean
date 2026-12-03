@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SelectedCenteredJointSupport
-import combinatorics.progressions.lattices.RoundedAffineLifts
+import Combinatorics.Progressions.Geometry.SelectedCenteredJointSupport
+import Combinatorics.Progressions.Lattices.RoundedAffineLifts
 
 namespace OAI
 

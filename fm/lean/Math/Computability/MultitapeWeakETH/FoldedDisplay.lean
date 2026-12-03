@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.FoldedSlices
+import Computability.MultitapeWeakETH.FoldedSlices
 
 /-! # A pinned four-column tensor with two folded copies of its payload -/
 

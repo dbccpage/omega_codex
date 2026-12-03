@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoulombNear
-import analysis.coulomb_ionization.radial_bounds.MomentumBall
+import Analysis.CoulombIonization.Variational.CoulombNear
+import Analysis.CoulombIonization.RadialBounds.MomentumBall
 
 namespace OAI
 

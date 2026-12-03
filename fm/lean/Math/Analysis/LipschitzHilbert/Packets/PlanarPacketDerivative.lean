@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PlanarPacketEnvelope
+import Analysis.LipschitzHilbert.Packets.PlanarPacketEnvelope
 
 namespace OAI
 

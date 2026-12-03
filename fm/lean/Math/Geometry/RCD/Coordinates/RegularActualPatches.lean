@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularFinitePatchCover
-import geometry.rcd.coordinates.RegularPatchCenters
-import geometry.rcd.coordinates.EuclideanGevreyCutoff
+import Geometry.RCD.Coordinates.RegularFinitePatchCover
+import Geometry.RCD.Coordinates.RegularPatchCenters
+import Geometry.RCD.Coordinates.EuclideanGevreyCutoff
 
 namespace OAI
 

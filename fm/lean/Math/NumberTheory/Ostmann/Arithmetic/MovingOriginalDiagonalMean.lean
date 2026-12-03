@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingSampleDiagonalExpansion
-import number_theory.ostmann.arithmetic.MovingOriginalPatternMean
-import number_theory.ostmann.arithmetic.MovingPatternDiagonalProduct
-import number_theory.ostmann.arithmetic.MovingPatternPrimeRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingSampleDiagonalExpansion
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalPatternMean
+import NumberTheory.Ostmann.Arithmetic.MovingPatternDiagonalProduct
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeRelabel
 
 namespace OAI
 

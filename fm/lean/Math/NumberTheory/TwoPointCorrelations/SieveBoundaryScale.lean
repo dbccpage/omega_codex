@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.SieveScale
+import NumberTheory.TwoPointCorrelations.SieveScale
 
 namespace OAI
 

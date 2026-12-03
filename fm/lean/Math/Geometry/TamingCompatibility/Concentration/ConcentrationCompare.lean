@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.ConcentrationChart
-import geometry.taming_compatibility.charts.ChartOverlapControl
+import Geometry.TamingCompatibility.Concentration.ConcentrationChart
+import Geometry.TamingCompatibility.Charts.ChartOverlapControl
 
 namespace OAI
 

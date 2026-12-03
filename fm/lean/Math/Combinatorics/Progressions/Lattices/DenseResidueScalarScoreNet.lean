@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.DenseProductCardDeficit
-import combinatorics.progressions.estimates.RelativeChildSliceGeometry
-import combinatorics.progressions.lattices.DenseResidueMeshExponentialBudget
-import combinatorics.progressions.sampling.RelativeSliceScalarMeshScore
+import Combinatorics.Progressions.Estimates.DenseProductCardDeficit
+import Combinatorics.Progressions.Estimates.RelativeChildSliceGeometry
+import Combinatorics.Progressions.Lattices.DenseResidueMeshExponentialBudget
+import Combinatorics.Progressions.Sampling.RelativeSliceScalarMeshScore
 
 namespace OAI
 

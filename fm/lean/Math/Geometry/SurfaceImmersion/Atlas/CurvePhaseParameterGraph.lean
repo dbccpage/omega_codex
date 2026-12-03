@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LowerDimensionalImage
+import Geometry.SurfaceImmersion.Geometry.LowerDimensionalImage
 
 namespace OAI
 

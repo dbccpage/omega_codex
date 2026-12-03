@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchSpecializationClosure
-import computability.border_vnp.BranchSpecializationBits
-import computability.border_vnp.ParseTable
+import Computability.BorderVNP.BranchSpecializationClosure
+import Computability.BorderVNP.BranchSpecializationBits
+import Computability.BorderVNP.ParseTable
 
 /-!
 # Specialization of the actual universal parse table

@@ -1,4 +1,4 @@
-import number_theory.power_free.PrincipalLifts
+import NumberTheory.PowerFree.PrincipalLifts
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sle_localization.SlabMoments
-import probability.sle.ClippedCoordinates
-import probability.sle.IntegralLimits
-import probability.sle.StochasticIntegrals
+import Probability.SLELocalization.SlabMoments
+import Probability.SLE.ClippedCoordinates
+import Probability.SLE.IntegralLimits
+import Probability.SLE.StochasticIntegrals
 
 namespace OAI
 

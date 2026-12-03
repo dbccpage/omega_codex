@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.sparse.Assembly
-import analysis.fourier.restriction.CoverPowers
+import Analysis.Fourier.Restriction.Sparse.Assembly
+import Analysis.Fourier.Restriction.CoverPowers
 
 open OAI.Analysis.Fourier.Wave
 

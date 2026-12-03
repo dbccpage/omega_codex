@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Grid
+import Combinatorics.ThinTrees.Continuation.Grid
 
 namespace OAI
 

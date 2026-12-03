@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ZeroISmul
+import Analysis.SymmetricDomains.ZeroISmul
 
 namespace OAI
 

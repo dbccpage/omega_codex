@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionDataAddresses
-import computability.border_vnp.TransmissionDataImage
-import computability.border_vnp.TransmissionLastWriteLayout
+import Computability.BorderVNP.TransmissionDataAddresses
+import Computability.BorderVNP.TransmissionDataImage
+import Computability.BorderVNP.TransmissionLastWriteLayout
 
 /-! # Last writers of the actual placed data inputs -/
 

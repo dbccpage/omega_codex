@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SimplexScaling
+import NumberTheory.TotientAsymptotic.SimplexScaling
 
 namespace OAI
 

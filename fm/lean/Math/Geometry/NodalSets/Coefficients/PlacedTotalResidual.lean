@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.FixedChartSeedSupport
-import geometry.nodal_sets.coefficients.PlacedRandomResidual
-import geometry.nodal_sets.coefficients.PlacedSeedResidual
+import Geometry.NodalSets.Charts.FixedChartSeedSupport
+import Geometry.NodalSets.Coefficients.PlacedRandomResidual
+import Geometry.NodalSets.Coefficients.PlacedSeedResidual
 
 namespace OAI
 

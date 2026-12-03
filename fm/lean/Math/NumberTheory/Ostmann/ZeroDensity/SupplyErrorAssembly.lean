@@ -1,8 +1,8 @@
-import number_theory.ostmann.zero_density.ContourPolynomial
-import number_theory.ostmann.zero_density.LiteralSupplyZeros
-import number_theory.ostmann.zero_density.PrimitiveExplicitComparison
-import number_theory.ostmann.zero_density.PrincipalSupplyDecay
-import number_theory.ostmann.zero_density.SupplyTailDecay
+import NumberTheory.Ostmann.ZeroDensity.ContourPolynomial
+import NumberTheory.Ostmann.ZeroDensity.LiteralSupplyZeros
+import NumberTheory.Ostmann.ZeroDensity.PrimitiveExplicitComparison
+import NumberTheory.Ostmann.ZeroDensity.PrincipalSupplyDecay
+import NumberTheory.Ostmann.ZeroDensity.SupplyTailDecay
 
 namespace OAI
 

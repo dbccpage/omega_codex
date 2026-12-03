@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.WeakRadialParameters
-import measure_theory.falconer.radial.WeakRadialCapParameters
+import MeasureTheory.Falconer.Radial.WeakRadialParameters
+import MeasureTheory.Falconer.Radial.WeakRadialCapParameters
 
 namespace OAI
 

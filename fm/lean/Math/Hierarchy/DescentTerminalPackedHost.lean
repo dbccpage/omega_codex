@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPaidRows
-import hierarchy.DescentTerminalHost
+import Hierarchy.DescentTerminalPaidRows
+import Hierarchy.DescentTerminalHost
 
 namespace OAI
 /-! # A single terminal host measured on the total number of purchased rows -/

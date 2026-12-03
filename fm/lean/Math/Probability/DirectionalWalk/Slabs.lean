@@ -1,4 +1,4 @@
-import probability.directional_walk.Words
+import Probability.DirectionalWalk.Words
 
 namespace OAI
 

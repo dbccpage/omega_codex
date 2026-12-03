@@ -1,6 +1,6 @@
-import combinatorics.spherical_ramsey.RealTranscendenceBasis
-import combinatorics.spherical_ramsey.BasisDerivation
-import combinatorics.spherical_ramsey.AlgebraicExtension
+import Combinatorics.SphericalRamsey.RealTranscendenceBasis
+import Combinatorics.SphericalRamsey.BasisDerivation
+import Combinatorics.SphericalRamsey.AlgebraicExtension
 
 namespace OAI
 

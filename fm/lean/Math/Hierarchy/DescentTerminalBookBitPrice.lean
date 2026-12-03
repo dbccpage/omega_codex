@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBookRadices
-import hierarchy.DescentTerminalRouteDimensions
+import Hierarchy.DescentTerminalBookRadices
+import Hierarchy.DescentTerminalRouteDimensions
 import Mathlib.Tactic
 
 namespace OAI

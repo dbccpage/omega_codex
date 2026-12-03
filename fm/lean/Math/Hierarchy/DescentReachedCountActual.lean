@@ -1,7 +1,7 @@
-import hierarchy.DescentReachedCountVenue
-import hierarchy.DescentReachedCountPadding
-import hierarchy.DescentGroupPeerOrder
-import hierarchy.DescentPhysicalRosterPrefix
+import Hierarchy.DescentReachedCountVenue
+import Hierarchy.DescentReachedCountPadding
+import Hierarchy.DescentGroupPeerOrder
+import Hierarchy.DescentPhysicalRosterPrefix
 
 namespace OAI
 /-! The charged donor count at every canonical old vertex and every padding row. -/

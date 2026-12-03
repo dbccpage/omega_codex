@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.OwnPrivateListsDecoding
-import computability.vertex_cover.analysis.OwnFiberTower
+import Computability.VertexCover.Analysis.OwnPrivateListsDecoding
+import Computability.VertexCover.Analysis.OwnFiberTower
 
 namespace OAI
 

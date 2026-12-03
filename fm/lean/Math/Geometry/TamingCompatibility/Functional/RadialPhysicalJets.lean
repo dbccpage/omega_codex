@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialVariableProfiles
-import geometry.taming_compatibility.differential_forms.RadialDilations
+import Geometry.TamingCompatibility.DifferentialForms.RadialVariableProfiles
+import Geometry.TamingCompatibility.DifferentialForms.RadialDilations
 
 namespace OAI
 

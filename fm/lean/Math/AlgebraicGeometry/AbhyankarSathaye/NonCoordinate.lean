@@ -1,4 +1,4 @@
-import algebraic_geometry.abhyankar_sathaye.CriticalPoint
+import AlgebraicGeometry.AbhyankarSathaye.CriticalPoint
 
 namespace OAI
 

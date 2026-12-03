@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.ConstantRepresentation
+import Analysis.AncientFlat.Evolution.ConstantRepresentation
 
 namespace OAI
 noncomputable section

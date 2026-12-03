@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.EtaleRigidity
+import AlgebraicGeometry.FormalGeometry.Completion.EtaleRigidity
 
 /-! # Etale Section Iso -/
 

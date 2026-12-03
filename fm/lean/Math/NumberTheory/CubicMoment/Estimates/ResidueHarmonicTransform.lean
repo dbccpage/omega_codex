@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ResidueHarmonicPoisson
-import number_theory.cubic_moment.angular.AngularConductorPhase
+import NumberTheory.CubicMoment.Estimates.ResidueHarmonicPoisson
+import NumberTheory.CubicMoment.Angular.AngularConductorPhase
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSampleCoordinates
+import NumberTheory.Ostmann.Arithmetic.MovingSampleCoordinates
 
 namespace OAI
 

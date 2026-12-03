@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.UnitaryTraceWitnessSupport
+import Analysis.FreeWords.UnitaryTraceWitnessSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LocalSecondFormNaturality
+import Geometry.SurfaceImmersion.Geometry.LocalSecondFormNaturality
 
 namespace OAI
 

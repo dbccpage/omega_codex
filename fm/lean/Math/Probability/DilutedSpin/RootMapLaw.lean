@@ -1,4 +1,4 @@
-import probability.diluted_spin.UpperDatum
+import Probability.DilutedSpin.UpperDatum
 
 namespace OAI
 

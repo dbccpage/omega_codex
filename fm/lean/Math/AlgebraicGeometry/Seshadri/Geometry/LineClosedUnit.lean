@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.ClosedModuleExact
-import algebraic_geometry.seshadri.sheaves.SectionPullback
-import algebraic_geometry.seshadri.sheaves.OpenPullbackUnit
-import algebraic_geometry.seshadri.sheaves.ModuleLocal
+import AlgebraicGeometry.Seshadri.Sheaves.ClosedModuleExact
+import AlgebraicGeometry.Seshadri.Sheaves.SectionPullback
+import AlgebraicGeometry.Seshadri.Sheaves.OpenPullbackUnit
+import AlgebraicGeometry.Seshadri.Sheaves.ModuleLocal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BaseChange
-import algebraic_geometry.abelian_moduli.reference_family.ClosedSheafification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ClosedSheafification
 
 /-! # Homogeneous Base Change Forgetting -/
 

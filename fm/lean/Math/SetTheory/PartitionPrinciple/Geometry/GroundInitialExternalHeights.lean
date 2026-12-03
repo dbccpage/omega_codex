@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundBoundedExternalBirths
+import SetTheory.PartitionPrinciple.Definability.GroundBoundedExternalBirths
 
 namespace OAI
 

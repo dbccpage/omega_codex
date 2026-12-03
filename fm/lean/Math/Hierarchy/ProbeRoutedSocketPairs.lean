@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedNeighbors
+import Hierarchy.ProbeFixedNeighbors
 
 namespace OAI
 /-! # The ordered input and output sockets occupied by each record of a routed fabric -/

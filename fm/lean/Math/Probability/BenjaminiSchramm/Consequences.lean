@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.OperatorGap
-import probability.benjamini_schramm.PublishedConsequences
+import Probability.BenjaminiSchramm.OperatorGap
+import Probability.BenjaminiSchramm.PublishedConsequences
 
 namespace OAI
 

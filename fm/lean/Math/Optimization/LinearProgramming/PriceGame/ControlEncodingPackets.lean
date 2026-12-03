@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlWireTrial
-import optimization.linear_programming.price_game.ControlEncodingBounds
+import Optimization.LinearProgramming.PriceGame.ControlWireTrial
+import Optimization.LinearProgramming.PriceGame.ControlEncodingBounds
 
 /-! The scratch arrays used in a trial frame. All bounds count the elements actually
 serialized, including the expert-by-good allocation matrix and every earlier baseline. -/

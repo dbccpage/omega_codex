@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.EtaleFieldTracePairing
-import number_theory.padic_hodge.period_invariants.TracePairingBasis
-import number_theory.padic_hodge.period_invariants.FiniteFreeFiberSurjectivity
+import NumberTheory.PadicHodge.PeriodInvariants.EtaleFieldTracePairing
+import NumberTheory.PadicHodge.PeriodInvariants.TracePairingBasis
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteFreeFiberSurjectivity
 
 /-! # Finite Etale Dual Basis -/
 

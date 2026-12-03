@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective_refinement.PointPullback
-import number_theory.padic_hodge.integral_comparison.affine.CoefficientPointEvaluation
-import number_theory.padic_hodge.integral_comparison.projective_refinement.AffineTerms
-import number_theory.padic_hodge.integral_comparison.projective_refinement.IntrinsicSquare
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.PointPullback
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoefficientPointEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.AffineTerms
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.IntrinsicSquare
 
 /-! # Point Evaluation -/
 

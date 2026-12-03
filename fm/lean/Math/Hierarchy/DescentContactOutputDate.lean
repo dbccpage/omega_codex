@@ -1,6 +1,6 @@
-import hierarchy.DescentContactOutputPeriod
-import hierarchy.DescentContactOutputOperands
-import hierarchy.DescentResetCompactedCandidates
+import Hierarchy.DescentContactOutputPeriod
+import Hierarchy.DescentContactOutputOperands
+import Hierarchy.DescentResetCompactedCandidates
 
 namespace OAI
 /-! # Mask and rank inputs of the physical direct-contact sector -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafImageHandler
-import computability.vpvnp.PairSimulationLeafFrame
+import Computability.VPVNP.PairSimulationLeafImageHandler
+import Computability.VPVNP.PairSimulationLeafFrame
 
 /-! # Preserving the other descriptor inputs, histogram and geometry at a leaf -/
 

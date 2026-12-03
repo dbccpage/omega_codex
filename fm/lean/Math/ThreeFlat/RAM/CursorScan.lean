@@ -1,4 +1,4 @@
-import three_flat.ram.Weighted
+import ThreeFlat.RAM.Weighted
 
 namespace OAI
 /-! # Scanning fixed-width records with an instruction subroutine

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.border.WeightedModel
+import LinearAlgebra.MatrixExponent.Rectangle.Border.WeightedModel
 
 /-!
 # A sum of independently weighted products

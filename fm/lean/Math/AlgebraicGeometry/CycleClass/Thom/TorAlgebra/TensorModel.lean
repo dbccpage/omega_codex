@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.TensorOverBase
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.TensorOverBase
 
 /-! # Tensor Model -/
 

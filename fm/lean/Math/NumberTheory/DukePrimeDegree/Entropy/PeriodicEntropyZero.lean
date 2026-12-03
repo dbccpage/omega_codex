@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.DiagonalPeriodicity
-import number_theory.duke_prime_degree.entropy.ConditionalFiberRecoding
+import NumberTheory.DukePrimeDegree.Geometry.DiagonalPeriodicity
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalFiberRecoding
 import Mathlib.Dynamics.PeriodicPts.Defs
 
 namespace OAI

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.SecondLiveSourceDescent
-import number_theory.dirichlet_l.moments.SourceInputReindex
-import number_theory.dirichlet_l.moments.SecondSourceRemainder
-import number_theory.dirichlet_l.moments.SecondNonexceptionalLiveSource
+import NumberTheory.DirichletL.Moments.SecondLiveSourceDescent
+import NumberTheory.DirichletL.Moments.SourceInputReindex
+import NumberTheory.DirichletL.Moments.SecondSourceRemainder
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalLiveSource
 
 namespace OAI
 

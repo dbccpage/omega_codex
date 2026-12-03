@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.HomologicalCauchy
-import analysis.crouzeix.Riemann
+import Analysis.Crouzeix.HomologicalCauchy
+import Analysis.Crouzeix.Riemann
 
 namespace OAI
 

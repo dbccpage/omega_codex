@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.SimpleArcMeasurability
-import analysis.circle_domains.probability.TerminalPathMeasurability
+import Analysis.CircleDomains.Probability.SimpleArcMeasurability
+import Analysis.CircleDomains.Probability.TerminalPathMeasurability
 
 namespace OAI
 

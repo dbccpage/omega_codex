@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparisonPointEquation
-import algebraic_geometry.abelian_scheme.central_action.Interface
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparisonPointEquation
+import AlgebraicGeometry.AbelianScheme.CentralAction.Interface
 
 /-! # Action -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellTeamGeometryCharge
-import computability.border_vnp.DiagonalTallyReportBatchCost
+import Computability.BorderVNP.CellTeamGeometryCharge
+import Computability.BorderVNP.DiagonalTallyReportBatchCost
 
 /-! # Native report-clock charge from original metadata and checked power slots -/
 

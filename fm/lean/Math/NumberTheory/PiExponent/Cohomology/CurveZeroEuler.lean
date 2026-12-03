@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.cohomology.CurveEuler
-import number_theory.pi_exponent.geometry.CurveLocalOrder
+import NumberTheory.PiExponent.Cohomology.CurveEuler
+import NumberTheory.PiExponent.Geometry.CurveLocalOrder
 
 namespace OAI
 

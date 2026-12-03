@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.RelativeDualAbsoluteExtension
-import algebraic_topology.local_homology.NormalProjectionCoclass
+import AlgebraicGeometry.ComplexMultiplication.RelativeDualAbsoluteExtension
+import AlgebraicTopology.LocalHomology.NormalProjectionCoclass
 
 /-! # Relative Neighborhood Pullback -/
 

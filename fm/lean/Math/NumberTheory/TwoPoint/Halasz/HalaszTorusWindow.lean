@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszCircleWindow
-import number_theory.two_point.halasz.HalaszTorusTranslation
+import NumberTheory.TwoPoint.Halasz.HalaszCircleWindow
+import NumberTheory.TwoPoint.Halasz.HalaszTorusTranslation
 
 namespace OAI
 

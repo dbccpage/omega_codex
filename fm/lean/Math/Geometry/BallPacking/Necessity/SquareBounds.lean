@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.PlanarEnergy
+import Geometry.BallPacking.Necessity.PlanarEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBookPeerCounts
-import hierarchy.DescentTerminalPointerArity
-import hierarchy.DescentTerminalExteriorHeaders
+import Hierarchy.DescentTerminalBookPeerCounts
+import Hierarchy.DescentTerminalPointerArity
+import Hierarchy.DescentTerminalExteriorHeaders
 
 namespace OAI
 /-! # Counting public grains at one physical home from its genuine population and arity words -/

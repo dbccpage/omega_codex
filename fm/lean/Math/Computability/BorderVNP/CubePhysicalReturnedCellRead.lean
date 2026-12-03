@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReportBatchFiber
-import computability.border_vnp.CubePhysicalMergedCellRead
-import computability.border_vnp.PackedFinalCellFiniteTagged
+import Computability.BorderVNP.DiagonalReportBatchFiber
+import Computability.BorderVNP.CubePhysicalMergedCellRead
+import Computability.BorderVNP.PackedFinalCellFiniteTagged
 import Mathlib.Data.List.NodupEquivFin
 
 /-! # Scalar operands on the actual returned private count tape -/

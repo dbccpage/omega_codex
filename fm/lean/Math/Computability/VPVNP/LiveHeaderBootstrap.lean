@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderAdviceStages
-import computability.vpvnp.LiveHeaderScalarStages
+import Computability.VPVNP.LiveHeaderAdviceStages
+import Computability.VPVNP.LiveHeaderScalarStages
 
 /-!
 # Native recovery of the distributed index and advice

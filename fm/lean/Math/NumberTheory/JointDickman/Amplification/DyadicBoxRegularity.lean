@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.TensorBoxRegularity
-import number_theory.joint_dickman.probability.AmplificationTensorProfile
+import NumberTheory.JointDickman.Probability.TensorBoxRegularity
+import NumberTheory.JointDickman.Probability.AmplificationTensorProfile
 
 namespace OAI
 

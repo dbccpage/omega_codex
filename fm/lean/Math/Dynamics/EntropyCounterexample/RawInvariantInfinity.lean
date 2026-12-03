@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.SkewProduct
-import dynamics.entropy_counterexample.ClockAtInfinity
+import Dynamics.EntropyCounterexample.SkewProduct
+import Dynamics.EntropyCounterexample.ClockAtInfinity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GenerationOpens
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GradedRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.SingleDegreeGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.OpenConditions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GenerationOpens
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GradedRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.SingleDegreeGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.OpenConditions
 
 /-! # Generation Point Criterion -/
 

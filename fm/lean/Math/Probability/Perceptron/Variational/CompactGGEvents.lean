@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.TripleIndex
-import probability.perceptron.interpolation.ArrayGeometry
+import Probability.Perceptron.Variational.TripleIndex
+import Probability.Perceptron.Interpolation.ArrayGeometry
 
 namespace OAI
 

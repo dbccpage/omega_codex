@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MixedRootLosses
-import combinatorics.progressions.geometry.BinaryWordSupports
+import Combinatorics.Progressions.Estimates.MixedRootLosses
+import Combinatorics.Progressions.Geometry.BinaryWordSupports
 
 namespace OAI
 

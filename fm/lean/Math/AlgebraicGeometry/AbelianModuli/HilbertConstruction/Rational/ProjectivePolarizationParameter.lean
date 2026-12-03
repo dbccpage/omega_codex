@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.ProjectiveDual
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PolarizationParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.ProjectiveDual
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PolarizationParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Projective Polarization Parameter -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenCycle
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenSupportPullback
-import algebraic_geometry.divisors.line_bundles.line_bundle.Intersection
-import algebraic_geometry.divisors.line_bundles.open.SupportPointCycle
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenCycle
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenSupportPullback
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Intersection
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportPointCycle
 
 /-! # Open Support Divisor -/
 

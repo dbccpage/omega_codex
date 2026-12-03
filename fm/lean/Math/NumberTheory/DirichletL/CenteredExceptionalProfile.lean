@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.RowNonprincipal
-import number_theory.dirichlet_l.CenteredExceptionalCount
+import NumberTheory.DirichletL.Hecke.RowNonprincipal
+import NumberTheory.DirichletL.CenteredExceptionalCount
 
 namespace OAI
 

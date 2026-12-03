@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedCorrectedDispersion
-import number_theory.cubic_moment.theta.CubicThetaCentralStoppedMixedLogSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedCorrectedDispersion
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralStoppedMixedLogSaving
 
 namespace OAI
 

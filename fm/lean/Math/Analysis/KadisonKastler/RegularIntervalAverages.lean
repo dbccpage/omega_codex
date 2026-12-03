@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RegularIntervalAverageEstimate
-import analysis.kadison_kastler.RegularLocalizedPackets
-import analysis.kadison_kastler.RegularWeakApproximation
+import Analysis.KadisonKastler.RegularIntervalAverageEstimate
+import Analysis.KadisonKastler.RegularLocalizedPackets
+import Analysis.KadisonKastler.RegularWeakApproximation
 
 namespace OAI
 

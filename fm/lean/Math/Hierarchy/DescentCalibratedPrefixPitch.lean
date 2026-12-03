@@ -1,4 +1,4 @@
-import hierarchy.DescentPaidPitchCalendar
+import Hierarchy.DescentPaidPitchCalendar
 
 namespace OAI
 /-! # The two previous physical source pitches from a single paid calendar and its actual initializer -/

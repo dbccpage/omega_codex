@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.RealSymplecticAction
-import representation_theory.theta.adelic.RationalSymplecticAction
-import representation_theory.weil.adelic_splitting.BaseChange
+import RepresentationTheory.Theta.Adelic.RealSymplecticAction
+import RepresentationTheory.Theta.Adelic.RationalSymplecticAction
+import RepresentationTheory.Weil.AdelicSplitting.BaseChange
 
 /-! # Rational Real Symplectic -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.LooplessTimeCoordinate
+import Analysis.CircleDomains.Topology.LooplessTimeCoordinate
 
 namespace OAI
 

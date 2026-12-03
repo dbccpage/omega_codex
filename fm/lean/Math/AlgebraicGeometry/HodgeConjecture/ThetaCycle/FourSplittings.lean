@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalSplitting
-import algebraic_geometry.hodge_conjecture.theta_cycle.LinePeriods
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalSplitting
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.LinePeriods
 
 /-! # Four Splittings -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityStrictFiniteSpin
-import probability.invariant_ising.cavity.CavityFiniteModelDepth
-import probability.invariant_ising.cavity.CavityOverlapObservable
+import Probability.InvariantIsing.Cavity.CavityStrictFiniteSpin
+import Probability.InvariantIsing.Cavity.CavityFiniteModelDepth
+import Probability.InvariantIsing.Cavity.CavityOverlapObservable
 
 namespace OAI
 

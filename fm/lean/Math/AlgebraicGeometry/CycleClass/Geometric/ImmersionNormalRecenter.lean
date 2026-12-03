@@ -1,8 +1,8 @@
-import algebraic_geometry.complex_points.analytic.NormalPairRecenter
-import algebraic_geometry.cycle_class.geometric.NormalChartPurity
-import algebraic_geometry.cycle_class.geometric.ImmersionNormalFin
-import algebraic_geometry.cycle_class.geometric.ImmersionNormalTransition
-import algebraic_geometry.complex_points.analytic.NormalCoordinatesDifferentiable
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalPairRecenter
+import AlgebraicGeometry.CycleClass.Geometric.NormalChartPurity
+import AlgebraicGeometry.CycleClass.Geometric.ImmersionNormalFin
+import AlgebraicGeometry.CycleClass.Geometric.ImmersionNormalTransition
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalCoordinatesDifferentiable
 
 /-! # Immersion Normal Recenter -/
 

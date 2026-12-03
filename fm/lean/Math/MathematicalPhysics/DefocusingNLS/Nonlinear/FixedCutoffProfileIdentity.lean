@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.FixedCutoffProfileBound
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FixedCutoffProfileBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DenseOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.LocalImmersion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DenseOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.LocalImmersion
 
 /-! # Embedding -/
 

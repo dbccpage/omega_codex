@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.PrincipalArithmeticIndex
-import representation_theory.theta.adelic.IntrinsicAlgebraicPlaces
-import number_theory.arithmetic_groups.lattices.compact.CompactPlaceArithmetic
-import number_theory.arithmetic_groups.lattices.Discrete
+import RepresentationTheory.Theta.Adelic.PrincipalArithmeticIndex
+import RepresentationTheory.Theta.Adelic.IntrinsicAlgebraicPlaces
+import NumberTheory.ArithmeticGroups.Lattices.Compact.CompactPlaceArithmetic
+import NumberTheory.ArithmeticGroups.Lattices.Discrete
 
 /-! # Principal Archimedean Quotient -/
 

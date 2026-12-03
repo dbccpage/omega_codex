@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedDirectoryISA
-import computability.border_vnp.RoutingISAAddressProof
+import Computability.BorderVNP.PackedDirectoryISA
+import Computability.BorderVNP.RoutingISAAddressProof
 
 /-! # Register semantics of the placement directory's candidate calculation -/
 

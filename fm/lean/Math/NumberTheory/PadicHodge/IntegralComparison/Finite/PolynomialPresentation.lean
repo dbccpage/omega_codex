@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated.Witt
-import number_theory.padic_hodge.integral_comparison.polynomial.EnvelopeForms
-import number_theory.padic_hodge.integral_comparison.EnvelopeFunctor
-import number_theory.padic_hodge.integral_comparison.EnvelopeResidue
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.Witt
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.EnvelopeForms
+import NumberTheory.PadicHodge.IntegralComparison.EnvelopeFunctor
+import NumberTheory.PadicHodge.IntegralComparison.EnvelopeResidue
 
 /-! # Polynomial Presentation -/
 

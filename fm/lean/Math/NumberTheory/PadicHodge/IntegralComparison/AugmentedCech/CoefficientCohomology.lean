@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientChange
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientChange
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 
 /-! # Coefficient Cohomology -/

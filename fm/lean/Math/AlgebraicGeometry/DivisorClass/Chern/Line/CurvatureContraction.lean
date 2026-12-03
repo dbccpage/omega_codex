@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.AntiCovectorMetricDual
-import algebraic_geometry.divisor_class.chern.AntiTwoFormCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.AntiCovectorMetricDual
+import AlgebraicGeometry.DivisorClass.Chern.AntiTwoFormCoefficients
 
 /-! # Curvature Contraction -/
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.WeightedShiftCentrality
-import analysis.irrational_rotation.rotation.CircleErgodicity
-import analysis.irrational_rotation.product.ProductBaseDynamics
+import Analysis.IrrationalRotation.Rotation.WeightedShiftCentrality
+import Analysis.IrrationalRotation.Rotation.CircleErgodicity
+import Analysis.IrrationalRotation.Product.ProductBaseDynamics
 
 namespace OAI
 

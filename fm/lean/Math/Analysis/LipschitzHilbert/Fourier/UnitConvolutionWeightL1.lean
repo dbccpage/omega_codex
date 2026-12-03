@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketFrequencyInputL1
-import analysis.lipschitz_hilbert.fourier.SymbolAverageBound
+import Analysis.LipschitzHilbert.Packets.PacketFrequencyInputL1
+import Analysis.LipschitzHilbert.Fourier.SymbolAverageBound
 
 namespace OAI
 

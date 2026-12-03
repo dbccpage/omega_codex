@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarBootedIssuedMarkers
-import computability.border_vnp.DiagonalCalendarIssuedRankInputs
+import Computability.BorderVNP.DiagonalCalendarBootedIssuedMarkers
+import Computability.BorderVNP.DiagonalCalendarIssuedRankInputs
 
 /-! # The original descriptor directory in the selected returning site's geometry -/
 

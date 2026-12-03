@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.OccupiedWord
+import LinearAlgebra.FiniteFourier.OccupiedWord
 
 /-! # Base change for synchronized transform words
 

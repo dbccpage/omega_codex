@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.SubsetCardEntropy
+import NumberTheory.JointDickman.Amplification.SubsetCardEntropy
 import Mathlib.Topology.UniformSpace.HeineCantor
 
 namespace OAI

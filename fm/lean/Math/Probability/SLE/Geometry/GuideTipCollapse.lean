@@ -1,5 +1,5 @@
-import probability.sle.geometry.InteriorVisit
-import probability.sle.geometry.GuideInteriorSeparation
+import Probability.SLE.Geometry.InteriorVisit
+import Probability.SLE.Geometry.GuideInteriorSeparation
 
 namespace OAI
 

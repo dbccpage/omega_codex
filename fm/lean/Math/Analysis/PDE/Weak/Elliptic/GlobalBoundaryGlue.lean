@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.classical.Glue
-import analysis.calculus.smooth_extension.periodic.Extension
+import Analysis.PDE.Weak.Elliptic.Classical.Glue
+import Analysis.Calculus.SmoothExtension.Periodic.Extension
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

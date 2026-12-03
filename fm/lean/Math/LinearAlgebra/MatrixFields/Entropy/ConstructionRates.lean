@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.ConstructionLabels
+import LinearAlgebra.MatrixFields.Extraction.ConstructionLabels
 
 namespace OAI
 

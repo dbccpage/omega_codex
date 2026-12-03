@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataVectorEnvelope
-import analysis.lipschitz_hilbert.packets.PacketDataPartial
+import Analysis.LipschitzHilbert.Packets.PacketDataVectorEnvelope
+import Analysis.LipschitzHilbert.Packets.PacketDataPartial
 
 namespace OAI
 

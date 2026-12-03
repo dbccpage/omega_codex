@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.WeakFieldKernel
-import analysis.factor_generation.SpectralPinching
+import Analysis.KadisonKastler.WeakFieldKernel
+import Analysis.FactorGeneration.SpectralPinching
 
 namespace OAI
 

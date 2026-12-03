@@ -1,5 +1,5 @@
-import analysis.calculus.finite_extension.halfspace.extension.Glue
-import analysis.calculus.finite_extension.halfspace.extension.Map
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Glue
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Map
 
 /-! Finite reflected Taylor series on the negative halfspace. -/
 

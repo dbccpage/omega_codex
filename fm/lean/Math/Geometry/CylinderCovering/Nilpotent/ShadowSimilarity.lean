@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.nilpotent.ShadowSimilarityDefinitions
-import geometry.cylinder_covering.nilpotent.Similarity
-import geometry.ruled_covering.Main
+import Geometry.CylinderCovering.Nilpotent.ShadowSimilarityDefinitions
+import Geometry.CylinderCovering.Nilpotent.Similarity
+import Geometry.RuledCovering.Main
 
 namespace OAI
 

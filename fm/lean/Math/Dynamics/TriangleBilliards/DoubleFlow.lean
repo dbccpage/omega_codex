@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.ReflectedSmoothing
+import Dynamics.TriangleBilliards.ReflectedSmoothing
 
 namespace OAI
 

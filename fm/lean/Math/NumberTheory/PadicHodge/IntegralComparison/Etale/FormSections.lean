@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.integral.FormSectionUnit
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionUnit
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateFormBasis
-import algebraic_geometry.crystalline.cohomology.FormsEquivalenceD
+import NumberTheory.PadicHodge.IntegralComparison.Integral.FormSectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateFormBasis
+import AlgebraicGeometry.Crystalline.Cohomology.FormsEquivalenceD
 
 /-! # Form Sections -/
 

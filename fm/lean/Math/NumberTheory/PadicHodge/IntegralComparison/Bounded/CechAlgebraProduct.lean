@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.CommAlgebraicCechCohomology
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CechCup
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafAugmentationProduct
+import NumberTheory.PadicHodge.IntegralComparison.CommAlgebraicCechCohomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CechCup
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafAugmentationProduct
 
 /-! # Cech Algebra Product -/
 

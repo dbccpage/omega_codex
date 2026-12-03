@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueEntryCircuitRaw
+import Computability.BorderVNP.ResidueEntryCircuitRaw
 
 /-! # Gadget multiplicities in the common residue evaluator
 

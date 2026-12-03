@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.DivisorPullback
-import algebraic_geometry.intersection_theory.projection_formula.divisor.ChowMap
-import algebraic_geometry.intersection_theory.projection_formula.CycleDegreeTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.DivisorPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.ChowMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CycleDegreeTransport
 
 /-! # Graph Chow Value -/
 

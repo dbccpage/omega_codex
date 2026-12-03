@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.gaussian.SmoothedObservable
+import Probability.SKBarriers.Gaussian.SmoothedObservable
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.Realification
-import analysis.matrix_signing.matrices.Space
+import Analysis.MatrixSigning.Machines.Realification
+import Analysis.MatrixSigning.Matrices.Space
 
 namespace OAI
 

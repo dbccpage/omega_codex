@@ -1,7 +1,7 @@
-import three_flat.diagonal.ShrinkHistoryStep
-import three_flat.diagonal.ShrinkIntegerLayout
-import three_flat.diagonal.HistogramPortKernel
-import three_flat.diagonal.FixedMotifTile
+import ThreeFlat.Diagonal.ShrinkHistoryStep
+import ThreeFlat.Diagonal.ShrinkIntegerLayout
+import ThreeFlat.Diagonal.HistogramPortKernel
+import ThreeFlat.Diagonal.FixedMotifTile
 
 namespace OAI
 /-! # A histogram-indexed shrink with numbered balanced target slots

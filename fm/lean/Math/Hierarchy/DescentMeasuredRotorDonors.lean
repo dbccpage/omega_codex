@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorInstalledMatrix
-import hierarchy.DescentStemCoordinateBook
-import hierarchy.DescentResetStemCompactOrder
+import Hierarchy.DescentRotorInstalledMatrix
+import Hierarchy.DescentStemCoordinateBook
+import Hierarchy.DescentResetStemCompactOrder
 
 namespace OAI
 /-! # Group and fine source coordinates of every genuine paid rotor donor -/

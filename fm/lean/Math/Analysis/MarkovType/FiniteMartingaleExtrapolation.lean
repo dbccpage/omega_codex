@@ -1,5 +1,5 @@
-import analysis.markov_type.DyadicWeakMaxFromUpperL2
-import analysis.markov_type.DyadicInterpolation
+import Analysis.MarkovType.DyadicWeakMaxFromUpperL2
+import Analysis.MarkovType.DyadicInterpolation
 
 namespace OAI
 

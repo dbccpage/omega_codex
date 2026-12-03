@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.SingleSpinPlantedLaw
-import probability.sk_gap.localization.QueryColumn
+import Probability.SKGap.Terminal.SingleSpinPlantedLaw
+import Probability.SKGap.Localization.QueryColumn
 
 namespace OAI
 

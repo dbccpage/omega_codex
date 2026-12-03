@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! An exact-cost uniform gather/scatter routine using only unit pointer motion. -/
 namespace OAI

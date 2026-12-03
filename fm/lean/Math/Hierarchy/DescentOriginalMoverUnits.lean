@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalMoverApertures
-import hierarchy.DescentOriginalPrimitiveLimits
+import Hierarchy.DescentOriginalMoverApertures
+import Hierarchy.DescentOriginalPrimitiveLimits
 
 namespace OAI
 /-! # A fixed calendar exponent for the original home-filtered role transfer -/

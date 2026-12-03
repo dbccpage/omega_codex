@@ -1,5 +1,5 @@
-import computability.depth_three.FiniteProbability
-import computability.depth_three.TupleCounting
+import Computability.DepthThree.FiniteProbability
+import Computability.DepthThree.TupleCounting
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

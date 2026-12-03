@@ -1,5 +1,5 @@
 import Mathlib.Data.Int.ModEq
-import number_theory.ostmann.quadratic_center.DistinctQuadraticMoment
+import NumberTheory.Ostmann.QuadraticCenter.DistinctQuadraticMoment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentContactPortfolio
-import hierarchy.DescentReservedProbeInputs
-import hierarchy.DescentPackedIssuedBookRank
+import Hierarchy.DescentContactPortfolio
+import Hierarchy.DescentReservedProbeInputs
+import Hierarchy.DescentPackedIssuedBookRank
 
 namespace OAI
 /-! # Authentic seven input fields of a bounded structural contact marker -/

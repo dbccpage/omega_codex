@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityFactorBound
-import probability.invariant_ising.cavity.CavitySoftCutoff
-import probability.invariant_ising.cavity.CavityCutoffNormalizer
+import Probability.InvariantIsing.Cavity.CavityFactorBound
+import Probability.InvariantIsing.Cavity.CavitySoftCutoff
+import Probability.InvariantIsing.Cavity.CavityCutoffNormalizer
 
 namespace OAI
 

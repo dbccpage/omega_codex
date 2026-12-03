@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.AffineFrobeniusComparison
-import algebraic_geometry.crystalline.cohomology.FrobeniusFactorization
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.AffineFrobeniusComparison
+import AlgebraicGeometry.Crystalline.Cohomology.FrobeniusFactorization
 
 /-! # Affine Frobenius Naturality -/
 

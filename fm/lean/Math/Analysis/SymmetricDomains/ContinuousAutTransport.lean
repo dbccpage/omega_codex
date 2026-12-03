@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.OpenChartLeftTranslate
+import Analysis.SymmetricDomains.OpenChartLeftTranslate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.hamiltonian.AnnularDensityMass
+import Geometry.BallPacking.Hamiltonian.AnnularDensityMass
 
 namespace OAI
 

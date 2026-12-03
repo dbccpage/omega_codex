@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalBochnerDensityProduct
-import geometry.rcd.sobolev.FiniteDimensionalBochnerAE
+import Geometry.RCD.Sobolev.LocalBochnerDensityProduct
+import Geometry.RCD.Sobolev.FiniteDimensionalBochnerAE
 
 namespace OAI
 

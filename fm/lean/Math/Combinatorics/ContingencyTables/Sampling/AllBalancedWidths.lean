@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallBalancedMarginal
-import combinatorics.contingency_tables.transport.EqualityReindex
+import Combinatorics.ContingencyTables.Sampling.SmallBalancedMarginal
+import Combinatorics.ContingencyTables.Transport.EqualityReindex
 
 namespace OAI
 

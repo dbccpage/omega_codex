@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.FiniteEtaleTraceCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.ClosedAtOne
-import number_theory.padic_hodge.integral_comparison.finite_etale.FormSheafDuality
-import number_theory.padic_hodge.integral_comparison.closed.InternalHom
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FiniteEtaleTraceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ClosedAtOne
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FormSheafDuality
+import NumberTheory.PadicHodge.IntegralComparison.Closed.InternalHom
 
 /-! # Finite Etale Form Tensor -/
 

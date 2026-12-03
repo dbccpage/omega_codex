@@ -1,4 +1,4 @@
-import probability.sat_computability.ActiveProcess
+import Probability.SATComputability.ActiveProcess
 
 namespace OAI
 

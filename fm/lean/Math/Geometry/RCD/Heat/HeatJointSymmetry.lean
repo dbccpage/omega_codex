@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatPairMeasure
+import Geometry.RCD.Heat.HeatPairMeasure
 import Mathlib.Probability.Kernel.Composition.WithDensity
 
 namespace OAI

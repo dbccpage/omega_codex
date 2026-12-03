@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialCore
+import Optimization.LinearProgramming.PriceGame.ControlTrialCore
 
 /-! Bounds on every reachable trial stack, valid at intermediate suspensions and on
 arbitrary replies. Fuel decreases on pushes. The remaining count and completed prefix

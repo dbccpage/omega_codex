@@ -1,5 +1,5 @@
-import probability.first_passage.Target
-import probability.first_passage.LocalDifferentiability
+import Probability.FirstPassage.Target
+import Probability.FirstPassage.LocalDifferentiability
 import Mathlib.Tactic.FinCases
 
 namespace OAI

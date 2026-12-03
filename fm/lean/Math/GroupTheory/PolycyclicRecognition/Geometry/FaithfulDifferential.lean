@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.AlgebraExponentialNaturality
-import group_theory.polycyclic_recognition.geometry.ExponentialTangentUniqueness
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponentialNaturality
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialTangentUniqueness
 
 namespace OAI
 

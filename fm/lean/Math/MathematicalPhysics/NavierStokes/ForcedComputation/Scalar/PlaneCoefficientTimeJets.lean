@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCoefficientJets
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetTimeDerivative
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCoefficientJets
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetTimeDerivative
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

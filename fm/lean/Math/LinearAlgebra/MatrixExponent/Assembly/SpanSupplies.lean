@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.assembly.SpanTiles
-import linear_algebra.matrix_exponent.assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
 
 /-!
 # Selector validation before a partial computation

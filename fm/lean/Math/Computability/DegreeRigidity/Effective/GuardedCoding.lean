@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.GuardedExtraction
-import computability.degree_rigidity.computability.NormalizedRecovery
-import computability.degree_rigidity.effective.AntichainParameters
+import Computability.DegreeRigidity.Effective.GuardedExtraction
+import Computability.DegreeRigidity.Computability.NormalizedRecovery
+import Computability.DegreeRigidity.Effective.AntichainParameters
 
 namespace OAI
 

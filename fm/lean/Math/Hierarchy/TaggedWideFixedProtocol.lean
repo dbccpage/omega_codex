@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedFormatCore
-import hierarchy.TaggedWidthProtocol
+import Hierarchy.ProbeFixedFormatCore
+import Hierarchy.TaggedWidthProtocol
 
 namespace OAI
 /-! # Selecting the physical protocol used by the wide induction -/

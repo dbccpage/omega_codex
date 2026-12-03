@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.FlasqueCechD
-import algebraic_geometry.divisor_class.chern.abelian.FlasqueResolution
+import AlgebraicGeometry.DivisorClass.Chern.FlasqueCechD
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.FlasqueResolution
 
 /-! # Gamma Sections Comparison -/
 

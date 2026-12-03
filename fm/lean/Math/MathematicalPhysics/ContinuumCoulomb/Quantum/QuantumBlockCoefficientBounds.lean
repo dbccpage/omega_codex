@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBlockRational
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBlockRational
 
 namespace OAI
 

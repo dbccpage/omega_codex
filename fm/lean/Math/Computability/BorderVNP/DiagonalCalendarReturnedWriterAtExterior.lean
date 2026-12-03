@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarReturnedPublishedWriter
-import computability.border_vnp.DiagonalPositiveHeaderSyntax
+import Computability.BorderVNP.DiagonalCalendarReturnedPublishedWriter
+import Computability.BorderVNP.DiagonalPositiveHeaderSyntax
 
 /-! # The retained writer on the restored exterior and its observed header -/
 

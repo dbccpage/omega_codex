@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.comparison.ParameterTarget
-import analysis.hard_sphere.allocation.CoarsePhysical
-import analysis.hard_sphere.allocation.PhysicalTargets
+import Analysis.HardSphere.Comparison.ParameterTarget
+import Analysis.HardSphere.Allocation.CoarsePhysical
+import Analysis.HardSphere.Allocation.PhysicalTargets
 
 namespace OAI
 

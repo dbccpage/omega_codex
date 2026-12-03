@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.AmbientDeletionTrials
-import combinatorics.ryser.construction.AmbientDeletionNumerics
+import Combinatorics.Ryser.Construction.AmbientDeletionTrials
+import Combinatorics.Ryser.Construction.AmbientDeletionNumerics
 
 namespace OAI
 

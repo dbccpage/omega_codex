@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorParameter
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorParameter
 import Mathlib.Topology.Sequences
 
 namespace OAI

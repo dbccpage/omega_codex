@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.AllocationCost
+import NumberTheory.DirichletL.Moments.AllocationCost
 
 namespace OAI
 

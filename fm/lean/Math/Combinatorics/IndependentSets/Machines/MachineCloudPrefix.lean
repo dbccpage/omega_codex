@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineCloudPadding
-import combinatorics.independent_sets.machines.MachineUnaryAdd
-import combinatorics.independent_sets.expansion.PreprocessingPaddingOffsets
+import Combinatorics.IndependentSets.Machines.MachineCloudPadding
+import Combinatorics.IndependentSets.Machines.MachineUnaryAdd
+import Combinatorics.IndependentSets.Expansion.PreprocessingPaddingOffsets
 
 namespace OAI
 

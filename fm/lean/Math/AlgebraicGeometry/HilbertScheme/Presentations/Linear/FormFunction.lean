@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.linear.FormQuotient
-import algebraic_geometry.hilbert_scheme.presentations.ExactFinrank
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.FormQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.ExactFinrank
 
 /-! # Form Function -/
 

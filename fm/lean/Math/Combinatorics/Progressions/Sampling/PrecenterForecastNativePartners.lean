@@ -1,6 +1,6 @@
-import combinatorics.progressions.linear.KernelProjectionPresentPivotIdeal
-import combinatorics.progressions.sampling.ForecastResidualExponentialBudget
-import combinatorics.progressions.sampling.StagedForecastResidualBudget
+import Combinatorics.Progressions.Linear.KernelProjectionPresentPivotIdeal
+import Combinatorics.Progressions.Sampling.ForecastResidualExponentialBudget
+import Combinatorics.Progressions.Sampling.StagedForecastResidualBudget
 
 namespace OAI
 

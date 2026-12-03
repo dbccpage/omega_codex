@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ReferenceSynthesisL1
+import Analysis.LipschitzHilbert.Estimates.ReferenceSynthesisL1
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.UniversalPolarizedRigidity
-import algebraic_geometry.pel_moduli.integral_model.polarized.AutomorphismStratum
+import AlgebraicGeometry.PELModuli.IntegralModel.UniversalPolarizedRigidity
+import AlgebraicGeometry.PELModuli.IntegralModel.Polarized.AutomorphismStratum
 
 /-! # Stratum Rigidity -/
 

@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ConditionalFit
+import Analysis.LienardCycles.ConditionalFit
 
 namespace OAI
 

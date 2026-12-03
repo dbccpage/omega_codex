@@ -1,6 +1,6 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.stable.PerronStability
-import dynamics.standard_map.entropy.ObservableEntropy
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Stable.PerronStability
+import Dynamics.StandardMap.Entropy.ObservableEntropy
 
 namespace OAI
 

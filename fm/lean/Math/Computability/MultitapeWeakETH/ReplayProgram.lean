@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ChainClock
-import computability.multitape_weak_eth.Replay
+import Computability.MultitapeWeakETH.ChainClock
+import Computability.MultitapeWeakETH.Replay
 
 /-! # Compiling the full deterministic descriptor interpreter on binary inputs -/
 

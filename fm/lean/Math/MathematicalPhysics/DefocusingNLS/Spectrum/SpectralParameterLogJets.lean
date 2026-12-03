@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralParameterSmoothness
-import mathematical_physics.defocusing_nls.spectrum.SpectralParameterApproximation
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingLogJets
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralParameterSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralParameterApproximation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingLogJets
 
 namespace OAI
 

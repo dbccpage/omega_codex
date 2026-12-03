@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.UniformSentenceSupport
-import computability.degree_rigidity.effective.TuplePrefixSyntax
+import Computability.DegreeRigidity.Constructibility.UniformSentenceSupport
+import Computability.DegreeRigidity.Effective.TuplePrefixSyntax
 
 namespace OAI
 

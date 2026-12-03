@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.CrossingWireClass
-import linear_algebra.spectral_books.DiagonalProduct
-import linear_algebra.spectral_books.SpectralFlatRigidity
-import linear_algebra.spectral_books.site_tensor.Diagonal
+import LinearAlgebra.SpectralBooks.CrossingWireClass
+import LinearAlgebra.SpectralBooks.DiagonalProduct
+import LinearAlgebra.SpectralBooks.SpectralFlatRigidity
+import LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
 
 /-!
 # The missing-flat witness for a normalized spectral point

@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Pairing
+import Analysis.SegmentLenses.Pairing
 
 namespace OAI
 

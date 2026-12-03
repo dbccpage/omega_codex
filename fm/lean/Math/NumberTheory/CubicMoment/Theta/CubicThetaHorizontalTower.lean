@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaWirtinger
-import number_theory.cubic_moment.theta.CubicThetaNormalizedSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaWirtinger
+import NumberTheory.CubicMoment.Theta.CubicThetaNormalizedSeries
 
 namespace OAI
 

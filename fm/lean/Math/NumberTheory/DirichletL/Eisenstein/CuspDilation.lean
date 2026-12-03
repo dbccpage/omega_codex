@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.ArbitraryCuspPullback
+import NumberTheory.DirichletL.Eisenstein.ArbitraryCuspPullback
 
 namespace OAI
 

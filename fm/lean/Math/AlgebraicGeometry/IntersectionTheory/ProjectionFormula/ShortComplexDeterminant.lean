@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.SmithDeterminant
-import algebraic_geometry.intersection_theory.projection_formula.ShortComplexColength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SmithDeterminant
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ShortComplexColength
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Short Complex Determinant -/

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ManifoldMetricTensor
+import Geometry.SurfaceImmersion.Geometry.ManifoldMetricTensor
 
 namespace OAI
 

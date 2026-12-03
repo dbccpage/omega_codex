@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageSelectWordUniform
-import computability.near_square_root.InterchangeROMStageStep
+import Computability.NearSquareRoot.InterchangeROMStageSelectWordUniform
+import Computability.NearSquareRoot.InterchangeROMStageStep
 
 /-! # Computable stage costs at ordinary and enlarged record widths -/
 

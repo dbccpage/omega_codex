@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightScaleNumerics
-import number_theory.ostmann.arithmetic.PairedFrequencyTreeSumCount
-import number_theory.ostmann.characters.HistoryFrequencyBudgetAbsorption
-import number_theory.ostmann.conclusion.FinalRateAbsorptionBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightScaleNumerics
+import NumberTheory.Ostmann.Arithmetic.PairedFrequencyTreeSumCount
+import NumberTheory.Ostmann.Characters.HistoryFrequencyBudgetAbsorption
+import NumberTheory.Ostmann.Conclusion.FinalRateAbsorptionBasic
 
 namespace OAI
 

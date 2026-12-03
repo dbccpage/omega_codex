@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.RationalSheafIs
+import AlgebraicGeometry.Quotients.FiniteDescent.RationalSheafIs
 
 /-! # Rational Regularity Local -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.ProjectiveScheme
-import algebraic_geometry.complex_points.analytic.SchemeClosed
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveScheme
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeClosed
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 

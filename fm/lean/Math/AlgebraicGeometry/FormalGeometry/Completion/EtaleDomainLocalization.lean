@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.SmoothIntegralClosure
-import algebraic_geometry.formal_geometry.completion.LocalIntegralClosureDomain
+import AlgebraicGeometry.FormalGeometry.Completion.SmoothIntegralClosure
+import AlgebraicGeometry.FormalGeometry.Completion.LocalIntegralClosureDomain
 import Mathlib.RingTheory.Etale.Field
 import Mathlib.RingTheory.LocalProperties.Reduced
 

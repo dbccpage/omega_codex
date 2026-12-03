@@ -1,6 +1,6 @@
-import three_flat.ram.TickPrefix
-import three_flat.ram.TickMarkerSwitch
-import three_flat.ram.TickIdentity
+import ThreeFlat.RAM.TickPrefix
+import ThreeFlat.RAM.TickMarkerSwitch
+import ThreeFlat.RAM.TickIdentity
 
 namespace OAI
 /-! # Physical tick dispatch and the identity summand in one native text -/

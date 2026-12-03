@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.RealizationInjectivity
-import geometry.nearby_lagrangian.SphereHeights
+import Geometry.NearbyLagrangian.RealizationInjectivity
+import Geometry.NearbyLagrangian.SphereHeights
 
 namespace OAI
 

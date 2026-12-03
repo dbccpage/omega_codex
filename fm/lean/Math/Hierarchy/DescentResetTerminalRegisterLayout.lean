@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedResetOutput
-import hierarchy.DescentRegisterTypes
-import hierarchy.DescentResetRegisterExtent
+import Hierarchy.DescentDatedResetOutput
+import Hierarchy.DescentRegisterTypes
+import Hierarchy.DescentResetRegisterExtent
 
 namespace OAI
 /-! # Reset output banks in the prior operand and role registers -/

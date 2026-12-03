@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.RestrictedField
-import analysis.coulomb_radii.localization.RadialCut
-import analysis.coulomb_radii.screening.ScreenUnits
+import Analysis.CoulombRadii.FieldAnalysis.RestrictedField
+import Analysis.CoulombRadii.Localization.RadialCut
+import Analysis.CoulombRadii.Screening.ScreenUnits
 
 namespace OAI
 

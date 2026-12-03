@@ -1,4 +1,4 @@
-import computability.superstring.SchedulerMachine
+import Computability.Superstring.SchedulerMachine
 
 namespace OAI
 

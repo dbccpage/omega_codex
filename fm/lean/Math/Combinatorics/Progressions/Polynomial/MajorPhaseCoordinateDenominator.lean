@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import combinatorics.progressions.polynomial.PolynomialCoefficientGridDenominator
+import Combinatorics.Progressions.Polynomial.PolynomialCoefficientGridDenominator
 
 namespace OAI
 

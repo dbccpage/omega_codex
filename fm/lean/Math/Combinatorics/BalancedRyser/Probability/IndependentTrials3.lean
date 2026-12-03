@@ -2,7 +2,7 @@ import Mathlib.MeasureTheory.Function.ConditionalExpectation.Real
 import Mathlib.Probability.CondVar
 import Mathlib.Probability.Martingale.Basic
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.probability.IndependentTrials
+import Combinatorics.BalancedRyser.Probability.IndependentTrials
 
 namespace OAI
 

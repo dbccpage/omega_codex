@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.RadialPerturbation
+import Geometry.TamingCompatibility.Functional.RadialPerturbation
 
 namespace OAI
 

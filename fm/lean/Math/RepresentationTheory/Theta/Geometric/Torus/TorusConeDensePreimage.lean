@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import geometry.complex_torus.riemann_projectivity.ConeTangentF
-import representation_theory.theta.geometric.torus.TorusFiniteConeFibers
-import geometry.complex_torus.riemann_projectivity.DenseFiber
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import Geometry.ComplexTorus.RiemannProjectivity.ConeTangentF
+import RepresentationTheory.Theta.Geometric.Torus.TorusFiniteConeFibers
+import Geometry.ComplexTorus.RiemannProjectivity.DenseFiber
 
 /-! # Torus Cone Dense Preimage -/
 

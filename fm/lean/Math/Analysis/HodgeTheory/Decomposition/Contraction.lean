@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.CovectorPair
+import Analysis.HodgeTheory.Decomposition.CovectorPair
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Contraction -/

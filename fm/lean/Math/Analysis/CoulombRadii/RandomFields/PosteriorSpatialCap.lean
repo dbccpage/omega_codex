@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.PhysicalPosteriorInverse
-import analysis.coulomb_radii.screening.AnnularSubmeanCap
-import analysis.coulomb_radii.screening.PhysicalCapMoment
+import Analysis.CoulombRadii.RandomFields.PhysicalPosteriorInverse
+import Analysis.CoulombRadii.Screening.AnnularSubmeanCap
+import Analysis.CoulombRadii.Screening.PhysicalCapMoment
 
 namespace OAI
 

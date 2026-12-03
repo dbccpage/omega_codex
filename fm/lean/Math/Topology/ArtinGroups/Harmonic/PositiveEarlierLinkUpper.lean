@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.InsertOldIso
-import topology.artin_groups.realizations.PositiveCellPoset2
+import Topology.ArtinGroups.Harmonic.InsertOldIso
+import Topology.ArtinGroups.Realizations.PositiveCellPoset2
 
 namespace OAI
 

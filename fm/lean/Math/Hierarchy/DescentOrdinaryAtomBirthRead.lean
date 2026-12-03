@@ -1,9 +1,9 @@
-import hierarchy.DescentPrimitiveProfileField
-import hierarchy.DescentOrdinaryAtomFieldRAM
-import hierarchy.DescentPackedMatchDonorRead
-import hierarchy.DescentPackedOrdinaryBirths
-import hierarchy.DescentFreshRoleFields
-import hierarchy.DescentEpochTagKeys
+import Hierarchy.DescentPrimitiveProfileField
+import Hierarchy.DescentOrdinaryAtomFieldRAM
+import Hierarchy.DescentPackedMatchDonorRead
+import Hierarchy.DescentPackedOrdinaryBirths
+import Hierarchy.DescentFreshRoleFields
+import Hierarchy.DescentEpochTagKeys
 
 namespace OAI
 /-! # Primitive fields at the actual accepted thick donor's normalized occurrence -/

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.TailSubspace
-import analysis.irrational_rotation.rotation.FieldWeightedShiftHalfline
-import analysis.irrational_rotation.product.ProductHilbert
-import analysis.irrational_rotation.rotation.Rotation
+import Analysis.IrrationalRotation.Model.TailSubspace
+import Analysis.IrrationalRotation.Rotation.FieldWeightedShiftHalfline
+import Analysis.IrrationalRotation.Product.ProductHilbert
+import Analysis.IrrationalRotation.Rotation.Rotation
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 namespace OAI

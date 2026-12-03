@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkWords
-import computability.border_vnp.PackedHistoryNamedReceipt
+import Computability.BorderVNP.PackedInheritedWorkWords
+import Computability.BorderVNP.PackedHistoryNamedReceipt
 
 /-! # Work operands from the actual named histogram guess
 

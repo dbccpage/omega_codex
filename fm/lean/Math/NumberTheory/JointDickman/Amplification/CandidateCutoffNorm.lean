@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingCutoffError
-import number_theory.joint_dickman.probability.CutNormTriangle
+import NumberTheory.JointDickman.Counting.CountingCutoffError
+import NumberTheory.JointDickman.Probability.CutNormTriangle
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.KernelSum
-import representation_theory.theta.geometric.active.DoubleCosetFibers
-import representation_theory.theta.geometric.Away
-import representation_theory.theta.geometric.Data
-import representation_theory.theta.geometric.intrinsic.Hecke
+import RepresentationTheory.Theta.Geometric.KernelSum
+import RepresentationTheory.Theta.Geometric.Active.DoubleCosetFibers
+import RepresentationTheory.Theta.Geometric.Away
+import RepresentationTheory.Theta.Geometric.Data
+import RepresentationTheory.Theta.Geometric.Intrinsic.Hecke
 
 /-! # Intrinsic Sum -/
 

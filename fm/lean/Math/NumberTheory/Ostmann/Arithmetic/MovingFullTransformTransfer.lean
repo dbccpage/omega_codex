@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingGuardedRow
-import number_theory.ostmann.construction.SmoothGiantTransfer
-import number_theory.ostmann.arithmetic.MovingRegularOffDiagonal
-import number_theory.ostmann.arithmetic.MovingSumFactors
+import NumberTheory.Ostmann.Arithmetic.MovingGuardedRow
+import NumberTheory.Ostmann.Construction.SmoothGiantTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingRegularOffDiagonal
+import NumberTheory.Ostmann.Arithmetic.MovingSumFactors
 
 namespace OAI
 

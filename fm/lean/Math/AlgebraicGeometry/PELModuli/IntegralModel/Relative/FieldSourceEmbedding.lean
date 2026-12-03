@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.FieldEmbeddings
-import algebraic_geometry.pel_moduli.integral_model.presentations.Coefficient
-import algebraic_geometry.pel_moduli.integral_model.FieldBaseCoefficients
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.FieldEmbeddings
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Coefficient
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldBaseCoefficients
 
 /-! # Field Source Embedding -/
 

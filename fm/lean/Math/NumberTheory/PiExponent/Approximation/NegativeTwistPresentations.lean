@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.ModuleLinePowerLaws
-import number_theory.pi_exponent.approximation.TwistPresentations
-import number_theory.pi_exponent.cohomology.CohomologyIso
-import number_theory.pi_exponent.local_algebra.CoherentExtFiniteness
+import NumberTheory.PiExponent.Approximation.ModuleLinePowerLaws
+import NumberTheory.PiExponent.Approximation.TwistPresentations
+import NumberTheory.PiExponent.Cohomology.CohomologyIso
+import NumberTheory.PiExponent.LocalAlgebra.CoherentExtFiniteness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetEmittedFirstCable
-import hierarchy.DescentResetRegisteredFacePointer
+import Hierarchy.DescentResetEmittedFirstCable
+import Hierarchy.DescentResetRegisteredFacePointer
 
 namespace OAI
 /-! A selected socket's physical header equals the archived pointer at its original flat recipe index. -/

@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarUniformProjection
+import MeasureTheory.Falconer.Geometry.ScalarUniformProjection
 
 namespace OAI
 

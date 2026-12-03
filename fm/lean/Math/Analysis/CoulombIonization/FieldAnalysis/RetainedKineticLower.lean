@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.CoreKinetic
-import analysis.coulomb_ionization.form_domain.CoreSliceMassIntegrable
-import analysis.coulomb_ionization.field_analysis.WeightedAverage
+import Analysis.CoulombIonization.FormDomain.CoreKinetic
+import Analysis.CoulombIonization.FormDomain.CoreSliceMassIntegrable
+import Analysis.CoulombIonization.FieldAnalysis.WeightedAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMiddleText
-import hierarchy.DescentResetSuffixScale
+import Hierarchy.DescentResetMiddleText
+import Hierarchy.DescentResetSuffixScale
 
 namespace OAI
 /-! # Full bit charge from the recorded matrix to the saved original-coordinate channels -/

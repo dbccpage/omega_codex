@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPropagationSampler
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceEdgeTable
-import mathematical_physics.continuum_coulomb.quantum.QuantumDiagonalTableProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPropagationSampler
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceEdgeTable
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDiagonalTableProgram
 
 namespace OAI
 

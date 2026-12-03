@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldAffineChartDimension
-import algebraic_geometry.abelian_moduli.hilbert_construction.StandardSmoothEtaleCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldAffineChartDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StandardSmoothEtaleCoordinates
 
 /-! # Field Etale Coordinates -/
 

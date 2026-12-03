@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FiniteClassFactors
+import MeasureTheory.Falconer.Estimates.FiniteClassFactors
 
 namespace OAI
 

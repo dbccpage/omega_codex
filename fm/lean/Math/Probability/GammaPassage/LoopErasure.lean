@@ -1,5 +1,5 @@
-import probability.first_passage.PassageTime
-import probability.first_passage.PathWitnesses
+import Probability.FirstPassage.PassageTime
+import Probability.FirstPassage.PathWitnesses
 import Mathlib.Combinatorics.SimpleGraph.Paths
 import Mathlib.Combinatorics.SimpleGraph.Walk.Operations
 import Mathlib.Algebra.Order.BigOperators.Group.List

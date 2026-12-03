@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.operators.KilledTransitionAdd
-import analysis.hard_sphere.geometry.KilledAverage
-import analysis.hard_sphere.operators.KilledTransitionContinuousAe
+import Analysis.HardSphere.Operators.KilledTransitionAdd
+import Analysis.HardSphere.Geometry.KilledAverage
+import Analysis.HardSphere.Operators.KilledTransitionContinuousAe
 
 namespace OAI
 

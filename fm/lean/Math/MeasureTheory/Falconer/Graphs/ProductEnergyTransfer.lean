@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.ProductGraphIntegral
-import measure_theory.falconer.graphs.GraphProfileCoefficient
+import MeasureTheory.Falconer.Graphs.ProductGraphIntegral
+import MeasureTheory.Falconer.Graphs.GraphProfileCoefficient
 
 namespace OAI
 

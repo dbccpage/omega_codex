@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcCofactorCutoff
+import NumberTheory.TwoPoint.Fourier.MinorArcCofactorCutoff
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CellProfileCost
+import Computability.BorderVNP.CellProfileCost
 import Mathlib.Tactic.GCongr
 
 /-! # A fixed polynomial private clock for a bounded profile record -/

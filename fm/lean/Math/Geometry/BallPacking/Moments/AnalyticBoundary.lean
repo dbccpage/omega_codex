@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.moser.PlanarCorrection
-import geometry.ball_packing.moments.RadialSwap
+import Geometry.BallPacking.Moser.PlanarCorrection
+import Geometry.BallPacking.Moments.RadialSwap
 
 namespace OAI
 

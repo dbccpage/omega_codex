@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.local_algebra.RegularSequenceDualExactness
-import number_theory.pi_exponent.local_algebra.RegularSequenceExt
-import number_theory.pi_exponent.local_algebra.RegularSequenceHomZero
+import NumberTheory.PiExponent.LocalAlgebra.RegularSequenceDualExactness
+import NumberTheory.PiExponent.LocalAlgebra.RegularSequenceExt
+import NumberTheory.PiExponent.LocalAlgebra.RegularSequenceHomZero
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.DistinctCoefficientError
+import NumberTheory.Ostmann.QuadraticCenter.DistinctCoefficientError
 
 namespace OAI
 

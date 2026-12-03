@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.laurent.ProductOver
-import algebraic_geometry.divisors.line_bundles.punctured.DeformationCharts
+import AlgebraicGeometry.Divisors.LineBundles.Laurent.ProductOver
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.DeformationCharts
 
 /-! # Open Product Chart -/
 

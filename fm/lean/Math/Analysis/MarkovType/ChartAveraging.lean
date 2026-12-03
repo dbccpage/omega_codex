@@ -1,6 +1,6 @@
-import analysis.markov_type.FiniteCharts
-import analysis.markov_type.FiniteRamsey
-import analysis.markov_type.FiniteAveraging
+import Analysis.MarkovType.FiniteCharts
+import Analysis.MarkovType.FiniteRamsey
+import Analysis.MarkovType.FiniteAveraging
 
 namespace OAI
 

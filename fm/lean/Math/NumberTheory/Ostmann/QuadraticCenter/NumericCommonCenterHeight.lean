@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.NumericCommonCenterBasic
-import number_theory.ostmann.quadratic_center.NumericProductLift
+import NumberTheory.Ostmann.QuadraticCenter.NumericCommonCenterBasic
+import NumberTheory.Ostmann.QuadraticCenter.NumericProductLift
 
 namespace OAI
 

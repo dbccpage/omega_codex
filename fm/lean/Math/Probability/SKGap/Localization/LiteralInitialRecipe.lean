@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.PhiRegularity
-import probability.sk_gap.stability.ImplicitNode
+import Probability.SKGap.Localization.PhiRegularity
+import Probability.SKGap.Stability.ImplicitNode
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.OrientedMoments
+import Analysis.FiniteFactor.Sampling.OrientedMoments
 
 namespace OAI
 

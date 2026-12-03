@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.machines.Codec
-import computability.vertex_cover.machines.AlphabetFrame
+import Computability.VertexCover.Machines.Codec
+import Computability.VertexCover.Machines.AlphabetFrame
 
 namespace OAI
 

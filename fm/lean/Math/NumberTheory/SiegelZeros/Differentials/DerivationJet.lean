@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.structure.RectangleThreshold
+import NumberTheory.SiegelZeros.Structure.RectangleThreshold
 
 namespace OAI
 

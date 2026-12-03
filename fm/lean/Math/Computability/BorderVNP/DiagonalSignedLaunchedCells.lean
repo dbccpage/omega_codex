@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalSignedGlobalSparseLaunch
-import computability.border_vnp.DiagonalSignedProducedSafety
-import computability.border_vnp.DiagonalProducedArgumentCells
-import computability.border_vnp.DiagonalProducedRoster
-import computability.border_vnp.FragmentTaskDirectoryFields
-import computability.border_vnp.DiagonalNativeArgumentRoster
+import Computability.BorderVNP.DiagonalSignedGlobalSparseLaunch
+import Computability.BorderVNP.DiagonalSignedProducedSafety
+import Computability.BorderVNP.DiagonalProducedArgumentCells
+import Computability.BorderVNP.DiagonalProducedRoster
+import Computability.BorderVNP.FragmentTaskDirectoryFields
+import Computability.BorderVNP.DiagonalNativeArgumentRoster
 
 /-! # The signed argument source on the attained sparse emission and task return -/
 

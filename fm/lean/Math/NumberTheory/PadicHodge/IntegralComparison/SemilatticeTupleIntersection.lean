@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NonemptyCechNerve
-import number_theory.padic_hodge.geometric_comparison.semilattice.CechAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechNerve
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.CechAugmentation
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-! # Semilattice Tuple Intersection -/

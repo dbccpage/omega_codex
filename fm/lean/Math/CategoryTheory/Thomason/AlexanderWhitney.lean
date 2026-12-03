@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.ModelClasses
+import CategoryTheory.Thomason.ModelClasses
 
 namespace OAI
 

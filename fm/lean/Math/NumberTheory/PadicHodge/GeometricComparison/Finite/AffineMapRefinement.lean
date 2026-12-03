@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.finite.AffineRefinement
+import NumberTheory.PadicHodge.GeometricComparison.Finite.AffineRefinement
 
 /-! # Affine Map Refinement -/
 

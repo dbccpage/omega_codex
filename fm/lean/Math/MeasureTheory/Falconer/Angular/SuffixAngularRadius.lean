@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularWidths
+import MeasureTheory.Falconer.Angular.AngularWidths
 
 namespace OAI
 

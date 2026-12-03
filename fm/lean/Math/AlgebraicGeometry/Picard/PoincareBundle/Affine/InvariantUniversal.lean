@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.cech.InvariantUniversal
-import algebraic_geometry.picard.poincare_bundle.affine.NaturalGluingCompatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.InvariantUniversal
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.NaturalGluingCompatibility
 
 /-! # Invariant Universal -/
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleAssociativeTerms
-import algebra.finitistic.ordinary.OrdinaryBimoduleTensorTotal
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleAssociativeTerms
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTensorTotal
 
 namespace OAI
 noncomputable section

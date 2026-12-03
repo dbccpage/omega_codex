@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.IntrinsicAmbientExtension
-import geometry.nodal_sets.spectral.SphereRadialProjection
+import Geometry.NodalSets.Elliptic.IntrinsicAmbientExtension
+import Geometry.NodalSets.Spectral.SphereRadialProjection
 
 namespace OAI
 

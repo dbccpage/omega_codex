@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTokenTransposition
-import hierarchy.DescentResetStemProjectTariff
+import Hierarchy.DescentSeedTokenTransposition
+import Hierarchy.DescentResetStemProjectTariff
 
 namespace OAI
 /-! # Seed census projection and printed-token publication costs -/

@@ -1,4 +1,4 @@
-import analysis.character_criterion.DropSections
+import Analysis.CharacterCriterion.DropSections
 
 namespace OAI
 

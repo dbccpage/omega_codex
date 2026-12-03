@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.GaussianRealization
-import mathematical_physics.defocusing_nls.nonlinear.BlowupRate
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianRealization
+import MathematicalPhysics.DefocusingNLS.Nonlinear.BlowupRate
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

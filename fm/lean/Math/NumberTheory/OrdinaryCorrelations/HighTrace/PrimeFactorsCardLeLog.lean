@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.SingleEdgeWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.SingleEdgeWeight
 
 namespace OAI
 

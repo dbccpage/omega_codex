@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.rcd_heat.EntropyWassersteinGeodesic
-import analysis.rcd_heat.CompactKantorovich
-import analysis.rcd_heat.SobolevTestPlan
-import analysis.rcd_heat.KantorovichRadius
+import Analysis.RCDHeat.EntropyWassersteinGeodesic
+import Analysis.RCDHeat.CompactKantorovich
+import Analysis.RCDHeat.SobolevTestPlan
+import Analysis.RCDHeat.KantorovichRadius
 
 namespace OAI
 

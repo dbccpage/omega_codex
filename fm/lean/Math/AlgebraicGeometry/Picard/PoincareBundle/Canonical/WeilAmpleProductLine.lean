@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilAmpleLineDescent
-import algebraic_geometry.picard.poincare_bundle.InducingPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilAmpleLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.InducingPullback
 
 /-! # Weil Ample Product Line -/
 

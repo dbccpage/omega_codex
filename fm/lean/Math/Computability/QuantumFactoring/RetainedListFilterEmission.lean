@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RetainedFavorableEmission
-import computability.quantum_factoring.CompletionPredicateEmission
+import Computability.QuantumFactoring.RetainedFavorableEmission
+import Computability.QuantumFactoring.CompletionPredicateEmission
 
 namespace OAI
 

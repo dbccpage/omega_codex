@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalRealizedColumn
+import Computability.BorderVNP.DiagonalRealizedColumn
 
 /-! # Concrete input to the live program at a boundary point
 

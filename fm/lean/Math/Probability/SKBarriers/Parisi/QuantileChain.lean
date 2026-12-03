@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarAtomic
-import probability.sk_barriers.scalar.PartitionChain
+import Probability.SKBarriers.Scalar.ScalarAtomic
+import Probability.SKBarriers.Scalar.PartitionChain
 
 namespace OAI
 

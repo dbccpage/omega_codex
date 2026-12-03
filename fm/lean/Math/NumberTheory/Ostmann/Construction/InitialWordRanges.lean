@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialWordCoordinates
-import number_theory.ostmann.construction.InitialAtomGuards
-import number_theory.ostmann.construction.WordProductWindow
+import NumberTheory.Ostmann.Construction.InitialWordCoordinates
+import NumberTheory.Ostmann.Construction.InitialAtomGuards
+import NumberTheory.Ostmann.Construction.WordProductWindow
 
 namespace OAI
 

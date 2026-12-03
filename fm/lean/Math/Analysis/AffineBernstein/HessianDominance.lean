@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.SimultaneousMinima
-import analysis.affine_bernstein.MatrixDetRigidity
-import analysis.affine_bernstein.HessianCompactness
+import Analysis.AffineBernstein.SimultaneousMinima
+import Analysis.AffineBernstein.MatrixDetRigidity
+import Analysis.AffineBernstein.HessianCompactness
 
 namespace OAI
 

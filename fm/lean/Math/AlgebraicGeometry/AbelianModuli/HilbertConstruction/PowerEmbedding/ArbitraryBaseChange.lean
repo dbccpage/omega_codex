@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.EmbeddingUniversalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.EmbeddingUniversalSections
 
 /-! # Arbitrary Base Change -/
 

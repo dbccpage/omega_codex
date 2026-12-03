@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ParameterOrbitIdentity
-import analysis.irrational_rotation.rotation.CircleRationalGraphFields
+import Analysis.IrrationalRotation.Analysis.ParameterOrbitIdentity
+import Analysis.IrrationalRotation.Rotation.CircleRationalGraphFields
 
 namespace OAI
 

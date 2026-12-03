@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRetainedPages
+import Hierarchy.DescentResetRetainedPages
 
 namespace OAI
 /-! # The retained summand of each reset pointer field, including all three spans -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterLogarithmicSeparation
-import number_theory.ostmann.zero_density.ActualComplexZeroRegion
+import NumberTheory.Ostmann.Characters.CharacterLogarithmicSeparation
+import NumberTheory.Ostmann.ZeroDensity.ActualComplexZeroRegion
 
 namespace OAI
 

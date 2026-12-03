@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.FiniteSymmetryDecomposition
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteSymmetryDecomposition
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

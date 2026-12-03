@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.CornerStabilization
+import Analysis.InterpolatedFactors.CornerStabilization
 
 namespace OAI
 

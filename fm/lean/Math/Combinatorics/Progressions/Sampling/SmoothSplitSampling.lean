@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SelectedCoefficientEvaluation
-import combinatorics.progressions.probability.ScaledInputProbability
+import Combinatorics.Progressions.Estimates.SelectedCoefficientEvaluation
+import Combinatorics.Progressions.Probability.ScaledInputProbability
 
 namespace OAI
 

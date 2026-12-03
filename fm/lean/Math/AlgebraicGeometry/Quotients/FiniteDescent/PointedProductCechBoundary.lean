@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ProductPointCechKunneth
-import algebraic_geometry.quotients.finite_descent.PointedGlobalConstants
-import algebraic_geometry.quotients.finite_descent.ExactRectangleCech
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductPointCechKunneth
+import AlgebraicGeometry.Quotients.FiniteDescent.PointedGlobalConstants
+import AlgebraicGeometry.Quotients.FiniteDescent.ExactRectangleCech
 
 /-! # Pointed Product Cech Boundary -/
 

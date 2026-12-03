@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.packets.RawMasterNewton
-import analysis.coulomb_radii.field_analysis.AtomicNear
+import Analysis.CoulombRadii.Packets.RawMasterNewton
+import Analysis.CoulombRadii.FieldAnalysis.AtomicNear
 
 namespace OAI
 

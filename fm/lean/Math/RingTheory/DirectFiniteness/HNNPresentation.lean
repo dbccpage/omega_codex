@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.direct_finiteness.FinitePresentation
-import ring_theory.direct_finiteness.CharacterTwist
+import RingTheory.DirectFiniteness.FinitePresentation
+import RingTheory.DirectFiniteness.CharacterTwist
 
 namespace OAI
 

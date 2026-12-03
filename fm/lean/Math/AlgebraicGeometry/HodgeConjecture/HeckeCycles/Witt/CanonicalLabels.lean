@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.ExtendedLabels
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.FieldExtension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BranchEnumeration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.ExtendedLabels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.FieldExtension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BranchEnumeration
 
 /-! # Canonical Labels -/
 

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.SmallPrimeClass
-import number_theory.egyptian_fractions.PrimePrefixSize
+import NumberTheory.EgyptianFractions.SmallPrimeClass
+import NumberTheory.EgyptianFractions.PrimePrefixSize
 
 namespace OAI
 noncomputable section

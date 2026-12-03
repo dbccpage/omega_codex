@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.SmoothCech
-import analysis.differential_forms.manifold.GlobalOpen
+import AlgebraicTopology.DeRham.Comparison.SmoothCech
+import Analysis.DifferentialForms.Manifold.GlobalOpen
 
 /-! # Smooth Cech Augmentation -/
 

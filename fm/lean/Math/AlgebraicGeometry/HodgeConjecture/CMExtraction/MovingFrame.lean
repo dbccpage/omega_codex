@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FramePositivity
-import representation_theory.hecke.radial_dilation.SiegelFrame
+import RepresentationTheory.Hecke.RadialDilation.FramePositivity
+import RepresentationTheory.Hecke.RadialDilation.SiegelFrame
 
 /-! # Moving Frame -/
 

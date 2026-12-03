@@ -1,10 +1,10 @@
-import computability.vpvnp.CompressorBlockDataHeads
-import computability.vpvnp.CompressorRefreshBlockPlan
-import computability.vpvnp.CompressorRefreshPlacementRows
-import computability.vpvnp.CompressorShrinkResidentsPlan
-import computability.vpvnp.CompressorBlockMetadata
-import computability.vpvnp.CompressorShrinkLevelSpace
-import computability.vpvnp.CompressorDescriptorTableFits
+import Computability.VPVNP.CompressorBlockDataHeads
+import Computability.VPVNP.CompressorRefreshBlockPlan
+import Computability.VPVNP.CompressorRefreshPlacementRows
+import Computability.VPVNP.CompressorShrinkResidentsPlan
+import Computability.VPVNP.CompressorBlockMetadata
+import Computability.VPVNP.CompressorShrinkLevelSpace
+import Computability.VPVNP.CompressorDescriptorTableFits
 
 /-!
 # The online descriptor program for a fixed compression template

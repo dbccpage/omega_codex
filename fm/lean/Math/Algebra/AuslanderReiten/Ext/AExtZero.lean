@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.AExtPolynomial
-import algebra.auslander_reiten.stable.TensorStableEnd
-import algebra.auslander_reiten.ext.ExtCentralGeneration
+import Algebra.AuslanderReiten.Ext.AExtPolynomial
+import Algebra.AuslanderReiten.Stable.TensorStableEnd
+import Algebra.AuslanderReiten.Ext.ExtCentralGeneration
 
 namespace OAI
 

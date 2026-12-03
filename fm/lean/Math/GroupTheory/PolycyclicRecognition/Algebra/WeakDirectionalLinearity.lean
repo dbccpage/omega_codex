@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CoordinateFlowDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.CoordinateFlowDerivative
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 namespace OAI

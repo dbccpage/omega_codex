@@ -1,6 +1,6 @@
-import three_flat.diagonal.BlockChronology
-import three_flat.diagonal.PhysicalDefect
-import three_flat.diagonal.TickPins
+import ThreeFlat.Diagonal.BlockChronology
+import ThreeFlat.Diagonal.PhysicalDefect
+import ThreeFlat.Diagonal.TickPins
 
 namespace OAI
 /-! # The block approximation inequality for a genuine team tick template -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.OutwardCapLocality
+import Probability.Ballisticity.Estimates.OutwardCapLocality
 
 namespace OAI
 

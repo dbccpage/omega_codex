@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.PrimePoolSelection
-import number_theory.egyptian_fractions.ResidueWideDenominator
-import number_theory.egyptian_fractions.ResidueLevels
+import NumberTheory.EgyptianFractions.PrimePoolSelection
+import NumberTheory.EgyptianFractions.ResidueWideDenominator
+import NumberTheory.EgyptianFractions.ResidueLevels
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.RawInitialDelay
+import NumberTheory.Jacobsthal.Renewal.RawInitialDelay
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.fourier.ShortPositiveConvolution
-import analysis.lipschitz_hilbert.fourier.LongPositiveConvolution
-import analysis.lipschitz_hilbert.estimates.RawBMOMoments
-import analysis.lipschitz_hilbert.fourier.VariationLineBMO
+import Analysis.LipschitzHilbert.Fourier.ShortPositiveConvolution
+import Analysis.LipschitzHilbert.Fourier.LongPositiveConvolution
+import Analysis.LipschitzHilbert.Estimates.RawBMOMoments
+import Analysis.LipschitzHilbert.Fourier.VariationLineBMO
 
 namespace OAI
 

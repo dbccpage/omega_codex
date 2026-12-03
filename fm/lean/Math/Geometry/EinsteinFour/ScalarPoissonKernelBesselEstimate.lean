@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelDerivative
+import Geometry.EinsteinFour.ScalarPoissonKernelDerivative
 
 namespace OAI
 

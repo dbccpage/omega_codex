@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.FiniteTranslateCover
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteTranslateCover
 import Mathlib.Topology.Algebra.Group.Compact
 
 namespace OAI

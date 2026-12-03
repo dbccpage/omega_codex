@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceThresholdWeights
+import Analysis.LipschitzHilbert.Trees.SourceThresholdWeights
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 

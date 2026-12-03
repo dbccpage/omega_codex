@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.BatchProposalProgram
-import combinatorics.k_median.process.CopyNextProgram
+import Combinatorics.KMedian.Process.BatchProposalProgram
+import Combinatorics.KMedian.Process.CopyNextProgram
 
 namespace OAI
 

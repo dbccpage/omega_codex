@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.FamilyLabelSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.FamilyLabelSections
 
 /-! # Family Morphism Labels -/
 

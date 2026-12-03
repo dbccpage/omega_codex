@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.SignedQuadraticFrequency
-import number_theory.ostmann.quadratic_sieve.ComplexJacobiPrimitive
-import number_theory.ostmann.arithmetic.CRTPhaseLift
+import NumberTheory.Ostmann.QuadraticCenter.SignedQuadraticFrequency
+import NumberTheory.Ostmann.QuadraticSieve.ComplexJacobiPrimitive
+import NumberTheory.Ostmann.Arithmetic.CRTPhaseLift
 
 namespace OAI
 

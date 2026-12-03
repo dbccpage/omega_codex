@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.PolynomialQuadratic
-import algebraic_geometry.formal_geometry.completion.QuadraticSpectralStep
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialQuadratic
+import AlgebraicGeometry.FormalGeometry.Completion.QuadraticSpectralStep
 import Mathlib.RingTheory.Noetherian.Basic
 
 /-! # Polynomial Height Spectrum -/

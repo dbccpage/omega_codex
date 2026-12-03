@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkModel
-import probability.perceptron.interpolation.GaussianReplicaFubini
+import Probability.Perceptron.Cavity.BulkModel
+import Probability.Perceptron.Interpolation.GaussianReplicaFubini
 
 namespace OAI
 

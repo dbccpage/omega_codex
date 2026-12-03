@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramSchedule
-import computability.vpvnp.LiveDeterministicPaths
+import Computability.VPVNP.LiveProgramSchedule
+import Computability.VPVNP.LiveDeterministicPaths
 
 /-! # Native first-half stage completions at a common group clock
 

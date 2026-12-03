@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.universal.PELConditions
-import representation_theory.theta.geometric.complex.BaseFiberCharacter
+import RepresentationTheory.Theta.Geometric.Universal.PELConditions
+import RepresentationTheory.Theta.Geometric.Complex.BaseFiberCharacter
 
 /-! # Distinguished Rank -/
 

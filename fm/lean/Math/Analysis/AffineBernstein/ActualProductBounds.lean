@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualFiberArea
-import analysis.affine_bernstein.ActualBaseMinors
+import Analysis.AffineBernstein.ActualFiberArea
+import Analysis.AffineBernstein.ActualBaseMinors
 
 namespace OAI
 

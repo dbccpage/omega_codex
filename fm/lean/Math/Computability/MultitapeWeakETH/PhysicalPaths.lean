@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.NativeScale
-import computability.vpvnp.CompressorWorkspaceCore
-import computability.vpvnp.CompressorBlockClock
+import Computability.MultitapeWeakETH.NativeScale
+import Computability.VPVNP.CompressorWorkspaceCore
+import Computability.VPVNP.CompressorBlockClock
 
 /-! # Length of a complete descriptor history on a binary input tape -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.UnitRestrictions
-import algebraic_geometry.abelian_moduli.reference_family.open.TopSectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.UnitRestrictions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.TopSectionNaturality
 
 /-! # Unit Coordinates -/
 

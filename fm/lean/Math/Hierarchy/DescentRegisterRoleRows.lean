@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentArchivePadInputs
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentArchivePadInputs
 
 namespace OAI
 /-! # Every reached previous primitive bank covers its actual physical row count -/

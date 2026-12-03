@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TorsionZeroStability
+import RingTheory.Multiplicity.TorsionZeroStability
 
 namespace OAI
 

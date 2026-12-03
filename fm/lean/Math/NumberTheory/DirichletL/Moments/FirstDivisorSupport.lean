@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceFixedEnergy
-import number_theory.dirichlet_l.moments.SecondDivisorSupport
-import number_theory.dirichlet_l.moments.MobiusHarmonicMass
-import number_theory.dirichlet_l.moments.AmplificationChildInput
-import number_theory.dirichlet_l.moments.OriginalCommonHarmonic
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceFixedEnergy
+import NumberTheory.DirichletL.Moments.SecondDivisorSupport
+import NumberTheory.DirichletL.Moments.MobiusHarmonicMass
+import NumberTheory.DirichletL.Moments.AmplificationChildInput
+import NumberTheory.DirichletL.Moments.OriginalCommonHarmonic
 
 namespace OAI
 

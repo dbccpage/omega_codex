@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.NormalizedArgumentDifferential
-import analysis.circle_domains.topology.UnorientedCircleGreen
-import analysis.circle_domains.topology.RoundCircleParametrization
+import Analysis.CircleDomains.Sobolev.NormalizedArgumentDifferential
+import Analysis.CircleDomains.Topology.UnorientedCircleGreen
+import Analysis.CircleDomains.Topology.RoundCircleParametrization
 
 namespace OAI
 

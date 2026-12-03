@@ -1,7 +1,7 @@
-import analysis.pureness.states.ScalarTracialUltraproductValue
-import analysis.pureness.states.NormalizedMatrixStateUltraRank
-import analysis.pureness.tensor.CommutingFaithfulProducts
-import analysis.pureness.tensor.CommutingStarTensor
+import Analysis.Pureness.States.ScalarTracialUltraproductValue
+import Analysis.Pureness.States.NormalizedMatrixStateUltraRank
+import Analysis.Pureness.Tensor.CommutingFaithfulProducts
+import Analysis.Pureness.Tensor.CommutingStarTensor
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISACompactFrame
-import computability.border_vnp.RoutingISACompactMachine
-import computability.border_vnp.RoutingISACallPrivate
+import Computability.BorderVNP.RoutingISACompactFrame
+import Computability.BorderVNP.RoutingISACompactMachine
+import Computability.BorderVNP.RoutingISACallPrivate
 
 /-!
 # The private multitape call on compact cell arguments

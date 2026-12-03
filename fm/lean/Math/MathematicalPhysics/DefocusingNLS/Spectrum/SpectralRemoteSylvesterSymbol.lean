@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteGapSymbol
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteHadamardOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteGapSymbol
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteHadamardOperator
 
 namespace OAI
 

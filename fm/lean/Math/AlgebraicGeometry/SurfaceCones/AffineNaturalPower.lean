@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CartierImageFiltration
+import AlgebraicGeometry.SurfaceCones.CartierImageFiltration
 
 namespace OAI
 

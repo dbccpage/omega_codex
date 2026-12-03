@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeSquareRecovery
-import combinatorics.progressions.estimates.RecoveryPrecision
-import combinatorics.progressions.sampling.AnchoredObservationPartition
+import Combinatorics.Progressions.Estimates.NativeSquareRecovery
+import Combinatorics.Progressions.Estimates.RecoveryPrecision
+import Combinatorics.Progressions.Sampling.AnchoredObservationPartition
 
 namespace OAI
 

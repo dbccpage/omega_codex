@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.ChartSectionMap
-import algebraic_geometry.comparison.betti.projective.Intersections
-import algebraic_geometry.comparison.betti.holomorphic.RegularSections
+import AlgebraicGeometry.Comparison.Betti.Projective.ChartSectionMap
+import AlgebraicGeometry.Comparison.Betti.Projective.Intersections
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.RegularSections
 
 /-! # Coordinate Evaluation -/
 

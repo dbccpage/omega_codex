@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FramePathEndpointEnergy
+import Geometry.RCD.Coordinates.FramePathEndpointEnergy
 
 namespace OAI
 

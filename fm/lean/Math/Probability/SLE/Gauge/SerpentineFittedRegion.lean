@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineFittedChart
-import probability.sle.gauge.SerpentineArrayRegion
+import Probability.SLE.Gauge.SerpentineFittedChart
+import Probability.SLE.Gauge.SerpentineArrayRegion
 
 namespace OAI
 

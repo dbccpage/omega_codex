@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.FiniteLevelKernel
-import number_theory.padic_hodge.integral_comparison.crystalline.CohomologyDifference
-import number_theory.padic_hodge.integral_comparison.SequentialKernelLimit
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.FiniteLevelKernel
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.CohomologyDifference
+import NumberTheory.PadicHodge.IntegralComparison.SequentialKernelLimit
 
 /-! # Finite Inverse Limit -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.StarAtomLaw
-import group_theory.simple_amenable.configurations.SymmetricCharts
+import GroupTheory.SimpleAmenable.CentralCovers.StarAtomLaw
+import GroupTheory.SimpleAmenable.Configurations.SymmetricCharts
 
 namespace OAI
 

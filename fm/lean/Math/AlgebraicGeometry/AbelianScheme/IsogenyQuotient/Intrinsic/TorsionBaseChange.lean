@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SupportedIntrinsicSubgroup
-import algebraic_geometry.abelian_scheme.cartier_duality.TorsionBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SupportedIntrinsicSubgroup
+import AlgebraicGeometry.AbelianScheme.CartierDuality.TorsionBaseChange
 
 /-! # Torsion Base Change -/
 

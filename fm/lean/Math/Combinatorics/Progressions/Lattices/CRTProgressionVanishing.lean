@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.InteriorIntervalCutoff
-import combinatorics.progressions.fourier.CRTConfigurationTorus
-import combinatorics.progressions.fourier.TorusCellBudget
+import Combinatorics.Progressions.Estimates.InteriorIntervalCutoff
+import Combinatorics.Progressions.Fourier.CRTConfigurationTorus
+import Combinatorics.Progressions.Fourier.TorusCellBudget
 
 namespace OAI
 

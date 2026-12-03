@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.SieveModel
+import NumberTheory.TwoPointCorrelations.SieveModel
 import Mathlib.Data.Nat.Choose.Bounds
 
 namespace OAI

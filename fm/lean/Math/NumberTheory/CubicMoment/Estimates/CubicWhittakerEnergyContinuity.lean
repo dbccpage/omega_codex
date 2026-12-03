@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicWhittakerEnergy
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerEnergy
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

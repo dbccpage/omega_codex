@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.AllocatedNiltestNativeDetection
+import Combinatorics.Progressions.Nilpotent.AllocatedNiltestNativeDetection
 
 namespace OAI
 

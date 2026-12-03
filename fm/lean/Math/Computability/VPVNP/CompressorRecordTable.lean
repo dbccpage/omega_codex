@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedStackRAMCode
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.PrimedStackRAMCode
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Bounded incidence lists in the descriptor scans

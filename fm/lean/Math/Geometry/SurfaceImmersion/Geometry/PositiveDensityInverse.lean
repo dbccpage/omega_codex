@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PositiveDensityClock
+import Geometry.SurfaceImmersion.Geometry.PositiveDensityClock
 
 namespace OAI
 

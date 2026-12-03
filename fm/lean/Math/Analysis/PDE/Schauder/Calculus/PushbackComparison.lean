@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.PhysicalPushback
-import analysis.pde.dirichlet.ContinuousComparison
+import Analysis.PDE.Schauder.Calculus.PhysicalPushback
+import Analysis.PDE.Dirichlet.ContinuousComparison
 
 open Set Module
 open scoped ContDiff ComplexOrder Matrix.Norms.Elementwise

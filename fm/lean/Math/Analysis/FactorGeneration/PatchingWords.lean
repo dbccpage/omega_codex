@@ -1,4 +1,4 @@
-import analysis.factor_generation.PartialUnitaries
+import Analysis.FactorGeneration.PartialUnitaries
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import information_theory.entanglement.MatrixTraceMeasure
-import information_theory.entanglement.ProbeMatrices
+import InformationTheory.Entanglement.MatrixTraceMeasure
+import InformationTheory.Entanglement.ProbeMatrices
 
 namespace OAI
 

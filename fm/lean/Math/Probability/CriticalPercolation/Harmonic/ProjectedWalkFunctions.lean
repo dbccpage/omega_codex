@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.harmonic.LazyWalkHilbert
-import probability.critical_percolation.harmonic.WalkEnergyLower
+import Probability.CriticalPercolation.Harmonic.LazyWalkHilbert
+import Probability.CriticalPercolation.Harmonic.WalkEnergyLower
 
 namespace OAI
 

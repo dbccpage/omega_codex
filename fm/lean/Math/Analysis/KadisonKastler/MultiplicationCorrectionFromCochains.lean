@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MultiplicationCorrectionSequence
-import analysis.kadison_kastler.CompleteCorrectionProducts
+import Analysis.KadisonKastler.MultiplicationCorrectionSequence
+import Analysis.KadisonKastler.CompleteCorrectionProducts
 
 namespace OAI
 

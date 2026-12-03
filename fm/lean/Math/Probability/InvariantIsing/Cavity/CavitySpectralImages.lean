@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCouplingAlgebra
-import probability.invariant_ising.cavity.CavityWindowGram
+import Probability.InvariantIsing.Cavity.CavityCouplingAlgebra
+import Probability.InvariantIsing.Cavity.CavityWindowGram
 
 namespace OAI
 

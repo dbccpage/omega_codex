@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.OpenEmbeddingExtension
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenEmbeddingExtension
 
 /-! # Open Embedding Pair Excision -/
 

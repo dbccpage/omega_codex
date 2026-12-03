@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ReducedExpectation
+import Analysis.KadisonKastler.ReducedExpectation
 
 namespace OAI
 

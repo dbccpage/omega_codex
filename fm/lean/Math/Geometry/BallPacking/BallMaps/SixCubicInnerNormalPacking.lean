@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.ball_maps.SphereCartesianDescent
+import Geometry.BallPacking.BallMaps.SphereCartesianDescent
 
 namespace OAI
 

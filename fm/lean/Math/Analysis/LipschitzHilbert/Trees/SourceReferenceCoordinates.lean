@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketShear
-import analysis.lipschitz_hilbert.trees.SourceShortTreeGlobal
-import analysis.lipschitz_hilbert.trees.SourceTreeCells
-import analysis.lipschitz_hilbert.trees.SourceTreeSelectorError
+import Analysis.LipschitzHilbert.Packets.SourcePacketShear
+import Analysis.LipschitzHilbert.Trees.SourceShortTreeGlobal
+import Analysis.LipschitzHilbert.Trees.SourceTreeCells
+import Analysis.LipschitzHilbert.Trees.SourceTreeSelectorError
 
 namespace OAI
 

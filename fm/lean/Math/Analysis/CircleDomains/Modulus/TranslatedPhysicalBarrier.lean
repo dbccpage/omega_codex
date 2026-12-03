@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.PhysicalSmallBarrier
+import Analysis.CircleDomains.Modulus.PhysicalSmallBarrier
 
 namespace OAI
 

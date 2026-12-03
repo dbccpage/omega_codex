@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPriced
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.ProtocolRAMCalendarPriced
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # The complete signed priced stock commit only reads its mounted prefix -/

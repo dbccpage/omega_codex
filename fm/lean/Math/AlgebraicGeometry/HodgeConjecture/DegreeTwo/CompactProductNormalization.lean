@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactExteriorCup
-import algebraic_geometry.hodge_conjecture.degree_two.CompactPointNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.LocalProductCoefficient
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactExteriorCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactPointNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalProductCoefficient
 
 /-! # Compact Product Normalization -/
 

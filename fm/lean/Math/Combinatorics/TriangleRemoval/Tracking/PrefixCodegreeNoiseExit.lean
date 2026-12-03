@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixTimeSquare
-import combinatorics.triangle_removal.tracking.CodegreeVertexCount
-import combinatorics.triangle_removal.tracking.CodegreeNoiseRadius
+import Combinatorics.TriangleRemoval.Tracking.PrefixTimeSquare
+import Combinatorics.TriangleRemoval.Tracking.CodegreeVertexCount
+import Combinatorics.TriangleRemoval.Tracking.CodegreeNoiseRadius
 
 namespace OAI
 

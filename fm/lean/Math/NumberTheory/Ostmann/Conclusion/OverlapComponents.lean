@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.PartitionPermutations
+import NumberTheory.Ostmann.Conclusion.PartitionPermutations
 
 namespace OAI
 

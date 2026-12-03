@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.SpatialJets
-import analysis.vlasov_maxwell.regularity.WithinPartial
+import Analysis.VlasovMaxwell.Regularity.SpatialJets
+import Analysis.VlasovMaxwell.Regularity.WithinPartial
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CycleInvariants2
-import analysis.commutator.PairTrace
-import analysis.commutator.PairTrace2
+import Analysis.Commutator.CycleInvariants2
+import Analysis.Commutator.PairTrace
+import Analysis.Commutator.PairTrace2
 
 namespace OAI
 

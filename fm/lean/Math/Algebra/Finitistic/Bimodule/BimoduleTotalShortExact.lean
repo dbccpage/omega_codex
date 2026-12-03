@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleLeftNaturality
-import algebra.finitistic.bimodule.BimoduleExactRows
+import Algebra.Finitistic.Bimodule.BimoduleLeftNaturality
+import Algebra.Finitistic.Bimodule.BimoduleExactRows
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 namespace OAI

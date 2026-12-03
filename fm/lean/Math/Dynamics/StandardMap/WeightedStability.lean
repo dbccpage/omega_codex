@@ -1,4 +1,4 @@
-import dynamics.standard_map.DirichletOrbit
+import Dynamics.StandardMap.DirichletOrbit
 
 namespace OAI
 

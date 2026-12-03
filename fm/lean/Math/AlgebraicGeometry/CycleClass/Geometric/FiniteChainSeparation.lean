@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.RelativeChainSupport
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainSupport
 import Mathlib.Topology.Sets.Opens
 
 /-! # Finite Chain Separation -/

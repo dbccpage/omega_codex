@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryDonorRows
-import hierarchy.DescentHaloParentRoster
+import Hierarchy.DescentOrdinaryDonorRows
+import Hierarchy.DescentHaloParentRoster
 
 namespace OAI
 /-! # The original donor shelf address with its group carried in the SIMD lane -/

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.PrimeDyadicBuffered
-import number_theory.dirichlet_l.hecke.DyadicScale
+import NumberTheory.DirichletL.Hecke.PrimeDyadicBuffered
+import NumberTheory.DirichletL.Hecke.DyadicScale
 
 namespace OAI
 

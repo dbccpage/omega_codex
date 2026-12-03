@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcPacking
+import NumberTheory.TwoPoint.Fourier.MinorArcPacking
 import Mathlib.NumberTheory.Harmonic.Bounds
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TypeIProductWindow
+import NumberTheory.CubicMoment.Estimates.TypeIProductWindow
 
 namespace OAI
 

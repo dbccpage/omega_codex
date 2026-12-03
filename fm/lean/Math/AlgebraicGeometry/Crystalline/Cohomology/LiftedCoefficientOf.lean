@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.LiftedCoefficientLarge
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedCoefficientLarge
 
 /-! # Lifted Coefficient Of -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingMessages
+import Computability.BorderVNP.RoutingMessages
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

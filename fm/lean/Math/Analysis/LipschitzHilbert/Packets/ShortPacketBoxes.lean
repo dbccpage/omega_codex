@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketBoxes
-import analysis.lipschitz_hilbert.packets.HilbertPacketSums
+import Analysis.LipschitzHilbert.Packets.PacketBoxes
+import Analysis.LipschitzHilbert.Packets.HilbertPacketSums
 
 namespace OAI
 

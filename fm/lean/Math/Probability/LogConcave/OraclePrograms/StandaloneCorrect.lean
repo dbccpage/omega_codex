@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.oracle_programs.Shape
-import probability.log_concave.oracle_programs.SampleCorrect
+import Probability.LogConcave.OraclePrograms.Shape
+import Probability.LogConcave.OraclePrograms.SampleCorrect
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.OperatorSystemExtension
-import analysis.bounded_hochschild.StinespringBounds
+import Analysis.BoundedHochschild.OperatorSystemExtension
+import Analysis.BoundedHochschild.StinespringBounds
 
 namespace OAI
 

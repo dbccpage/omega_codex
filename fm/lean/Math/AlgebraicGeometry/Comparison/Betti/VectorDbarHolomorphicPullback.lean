@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.VectorDbar
+import AlgebraicGeometry.Comparison.Betti.VectorDbar
 import Mathlib.Analysis.Calculus.Deriv.Inv
 
 /-! # Vector Dbar Holomorphic Pullback -/

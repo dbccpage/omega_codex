@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeakSubsolution
+import Geometry.RCD.Sobolev.WeakSubsolution
 
 namespace OAI
 

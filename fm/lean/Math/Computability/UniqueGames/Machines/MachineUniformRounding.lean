@@ -1,4 +1,4 @@
-import computability.unique_games.games.RoundingLemmas
+import Computability.UniqueGames.Games.RoundingLemmas
 
 namespace OAI
 

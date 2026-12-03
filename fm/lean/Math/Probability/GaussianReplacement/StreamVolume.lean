@@ -1,5 +1,5 @@
-import probability.gaussian_replacement.StreamDensity
-import probability.gaussian_regression.Support
+import Probability.GaussianReplacement.StreamDensity
+import Probability.GaussianRegression.Support
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralExistence
+import Probability.InvariantIsing.Spectral.SpectralExistence
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Add

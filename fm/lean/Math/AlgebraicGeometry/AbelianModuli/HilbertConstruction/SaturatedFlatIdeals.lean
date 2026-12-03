@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.RankTests
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SaturationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.FinitePersistence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.RankTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SaturationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.FinitePersistence
 
 /-! # Saturated Flat Ideals -/
 

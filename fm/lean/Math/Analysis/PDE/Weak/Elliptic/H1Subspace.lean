@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.H1
+import Analysis.PDE.Weak.Elliptic.H1
 import Mathlib.Analysis.InnerProductSpace.ProdL2
 
 noncomputable section

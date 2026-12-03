@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.ModuleExactSections
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleExactSections
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-! # Module Homology -/

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.InteriorTorsionLaplacian
+import Geometry.RCD.Sobolev.InteriorTorsionLaplacian
 
 namespace OAI
 

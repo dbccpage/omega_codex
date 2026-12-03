@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.finite.TensorUnits
-import representation_theory.theta.geometric.AffineChartSectionCoordinates
+import RepresentationTheory.Theta.Geometric.Finite.TensorUnits
+import RepresentationTheory.Theta.Geometric.AffineChartSectionCoordinates
 
 /-! # Affine Chart Units -/
 

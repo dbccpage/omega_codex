@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.LowTaggedCoordinateProjection
-import combinatorics.progressions.sampling.LowTaggedSamplingRank
+import Combinatorics.Progressions.Linear.LowTaggedCoordinateProjection
+import Combinatorics.Progressions.Sampling.LowTaggedSamplingRank
 
 namespace OAI
 

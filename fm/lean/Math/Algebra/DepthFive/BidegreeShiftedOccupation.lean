@@ -1,5 +1,5 @@
-import algebra.depth_five.OperatorRank
-import algebra.depth_five.ShiftedOccupation
+import Algebra.DepthFive.OperatorRank
+import Algebra.DepthFive.ShiftedOccupation
 
 namespace OAI
 

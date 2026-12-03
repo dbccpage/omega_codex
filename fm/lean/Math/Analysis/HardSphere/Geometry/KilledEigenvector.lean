@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.PositiveTimeSeqTendsto
-import analysis.hard_sphere.operators.SemigroupLaplaceDerivWithin
+import Analysis.HardSphere.Geometry.PositiveTimeSeqTendsto
+import Analysis.HardSphere.Operators.SemigroupLaplaceDerivWithin
 
 namespace OAI
 

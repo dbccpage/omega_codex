@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.amplitude.Kernel
-import analysis.fourier.square_function.amplitude.Input
-import analysis.fourier.square_function.radius.Amplitude
+import Analysis.Fourier.SquareFunction.Amplitude.Kernel
+import Analysis.Fourier.SquareFunction.Amplitude.Input
+import Analysis.Fourier.SquareFunction.Radius.Amplitude
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RetainedImageBoundary
+import Analysis.CircleDomains.Topology.RetainedImageBoundary
 
 namespace OAI
 

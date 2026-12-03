@@ -1,6 +1,6 @@
-import hierarchy.DescentWideSeedFlags
-import hierarchy.DescentEpochVoteHeader
-import hierarchy.DescentExteriorVoteImage
+import Hierarchy.DescentWideSeedFlags
+import Hierarchy.DescentEpochVoteHeader
+import Hierarchy.DescentExteriorVoteImage
 
 namespace OAI
 /-! # Counting the original stamped ballot with both exterior proposals in memory -/

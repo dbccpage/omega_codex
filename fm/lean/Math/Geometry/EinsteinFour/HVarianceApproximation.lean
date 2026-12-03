@@ -1,4 +1,4 @@
-import geometry.einstein_four.Variance
+import Geometry.EinsteinFour.Variance
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

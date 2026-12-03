@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedIdealSiteReconstruction
+import Combinatorics.Progressions.Estimates.AllocatedIdealSiteReconstruction
 
 namespace OAI
 

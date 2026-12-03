@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.UniformizerSupport
-import algebraic_geometry.divisor_class.chern.SupportCodimension
+import AlgebraicGeometry.DivisorClass.Chern.UniformizerSupport
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
 
 /-! # Scheme Uniformizer Support -/
 

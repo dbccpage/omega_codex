@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.ElectronSlotBound
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedOneElectronGap
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.ElectronSlotBound
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedOneElectronGap
 
 namespace OAI
 

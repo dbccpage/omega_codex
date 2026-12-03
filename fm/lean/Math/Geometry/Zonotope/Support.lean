@@ -1,4 +1,4 @@
-import geometry.zonotope.Decomposition
+import Geometry.Zonotope.Decomposition
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset
 

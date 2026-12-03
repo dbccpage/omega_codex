@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.MatrixChartShortcode
+import Computability.MaxCut.Games.MatrixChartShortcode
 
 namespace OAI
 

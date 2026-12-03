@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.TerminalDeterministic
-import probability.sk_gap.matrix.GOEGlobalEvents
+import Probability.SKGap.Terminal.TerminalDeterministic
+import Probability.SKGap.Matrix.GOEGlobalEvents
 
 namespace OAI
 

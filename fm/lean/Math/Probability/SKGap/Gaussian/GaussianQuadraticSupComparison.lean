@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianCoordinates
-import probability.sk_gap.localization.QuadraticCoeff
+import Probability.SKGap.Gaussian.GaussianCoordinates
+import Probability.SKGap.Localization.QuadraticCoeff
 
 namespace OAI
 

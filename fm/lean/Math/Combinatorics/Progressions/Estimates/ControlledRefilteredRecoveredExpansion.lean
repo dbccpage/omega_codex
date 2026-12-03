@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ControlledRefilteredResidueExpansion
-import combinatorics.progressions.lattices.SlowResidueRecovery
+import Combinatorics.Progressions.Lattices.ControlledRefilteredResidueExpansion
+import Combinatorics.Progressions.Lattices.SlowResidueRecovery
 
 namespace OAI
 

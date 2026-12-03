@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.TwistedEuler
-import number_theory.cubic_moment.estimates.SmallEulerDivisors
-import number_theory.cubic_moment.estimates.TwistedPrimitiveFamily
-import number_theory.cubic_moment.estimates.TwistedSmoothBound
+import NumberTheory.CubicMoment.Estimates.TwistedEuler
+import NumberTheory.CubicMoment.Estimates.SmallEulerDivisors
+import NumberTheory.CubicMoment.Estimates.TwistedPrimitiveFamily
+import NumberTheory.CubicMoment.Estimates.TwistedSmoothBound
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.sphere.geometry.Boundary
-import linear_algebra.matrix_exponent.sphere.geometry.Exterior
-import linear_algebra.matrix_exponent.sphere.geometry.Origin
-import linear_algebra.matrix_exponent.sphere.print.Shows
-import linear_algebra.matrix_exponent.sphere.verifier.Caps
-import linear_algebra.matrix_exponent.sphere.ledger.Quota
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Exterior
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Origin
+import LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+import LinearAlgebra.MatrixExponent.Sphere.Verifier.Caps
+import LinearAlgebra.MatrixExponent.Sphere.Ledger.Quota
 
 /-!
 # Reading the geometry from a finite tag and length words

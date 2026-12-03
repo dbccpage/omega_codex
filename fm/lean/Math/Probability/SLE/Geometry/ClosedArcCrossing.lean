@@ -1,4 +1,4 @@
-import probability.sle.geometry.TransverseCurveDifference
+import Probability.SLE.Geometry.TransverseCurveDifference
 
 namespace OAI
 

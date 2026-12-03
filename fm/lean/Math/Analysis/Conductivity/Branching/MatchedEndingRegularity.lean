@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.branching.EndingJoinElliptic
-import analysis.conductivity.variational.SmoothRankRegularity
-import analysis.conductivity.branching.DelayedEndingRegularity
-import analysis.conductivity.fourier.EndingJoinMiddleModel
+import Analysis.Conductivity.Branching.EndingJoinElliptic
+import Analysis.Conductivity.Variational.SmoothRankRegularity
+import Analysis.Conductivity.Branching.DelayedEndingRegularity
+import Analysis.Conductivity.Fourier.EndingJoinMiddleModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.UniformCenteredConvergence
+import Geometry.RCD.Sobolev.UniformCenteredConvergence
 
 namespace OAI
 

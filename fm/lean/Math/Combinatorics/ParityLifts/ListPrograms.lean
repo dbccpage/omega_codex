@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.Words
+import Combinatorics.ParityLifts.Words
 
 namespace OAI
 

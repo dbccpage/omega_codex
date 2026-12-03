@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ChartCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ChartCover
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Products
 
 /-! # Target Properties -/

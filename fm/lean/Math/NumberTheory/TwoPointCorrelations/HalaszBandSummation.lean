@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszBandPartition
+import NumberTheory.TwoPointCorrelations.HalaszBandPartition
 
 namespace OAI
 

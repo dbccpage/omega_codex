@@ -1,4 +1,4 @@
-import algebra.finitistic.encoding.RelationSequence
+import Algebra.Finitistic.Encoding.RelationSequence
 
 namespace OAI
 noncomputable section

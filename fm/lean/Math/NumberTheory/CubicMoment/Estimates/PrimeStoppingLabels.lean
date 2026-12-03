@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeStoppingUnique
-import number_theory.cubic_moment.estimates.SparseStoppingLabels
+import NumberTheory.CubicMoment.Estimates.PrimeStoppingUnique
+import NumberTheory.CubicMoment.Estimates.SparseStoppingLabels
 
 namespace OAI
 

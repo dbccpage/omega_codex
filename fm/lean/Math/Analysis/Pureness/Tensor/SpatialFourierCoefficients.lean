@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialGroupFourier
+import Analysis.Pureness.Tensor.SpatialGroupFourier
 
 namespace OAI
 noncomputable section

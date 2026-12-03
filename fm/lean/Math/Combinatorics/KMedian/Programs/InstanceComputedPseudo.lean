@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalAllParameters
-import combinatorics.k_median.geometry.RationalParameterizedHistory
-import combinatorics.k_median.optimization.ZeroCostBranch
-import combinatorics.k_median.programs.InstanceFractionalRound
+import Combinatorics.KMedian.Geometry.RationalAllParameters
+import Combinatorics.KMedian.Geometry.RationalParameterizedHistory
+import Combinatorics.KMedian.Optimization.ZeroCostBranch
+import Combinatorics.KMedian.Programs.InstanceFractionalRound
 
 namespace OAI
 

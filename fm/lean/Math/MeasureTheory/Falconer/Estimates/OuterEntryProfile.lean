@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ActualRegularizedClasses
-import measure_theory.falconer.estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Estimates.ActualRegularizedClasses
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
 
 namespace OAI
 

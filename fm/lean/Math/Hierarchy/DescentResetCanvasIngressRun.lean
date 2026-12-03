@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCanvasInputBanks
-import hierarchy.DescentResetCanvasIngressRoster
+import Hierarchy.DescentResetCanvasInputBanks
+import Hierarchy.DescentResetCanvasIngressRoster
 
 namespace OAI
 /-! # One entered state with the column, roster, flag and count words of the reset -/

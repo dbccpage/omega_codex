@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.AmplifiedAlgebra
+import Analysis.KadisonKastler.AmplifiedAlgebra
 
 namespace OAI
 

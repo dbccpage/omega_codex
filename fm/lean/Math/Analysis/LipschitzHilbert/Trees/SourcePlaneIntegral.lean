@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceTiledLineIntegral
+import Analysis.LipschitzHilbert.Trees.SourceTiledLineIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingCompactDerivativeLimit
-import mathematical_physics.defocusing_nls.linear.ExpandingMassDerivativeNorm
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCompactDerivativeLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMassDerivativeNorm
 
 namespace OAI
 

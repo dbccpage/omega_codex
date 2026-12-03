@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.CompactFamilyGeneric
-import number_theory.duke_prime_degree.dynamics.SingleBlockShell
+import NumberTheory.DukePrimeDegree.Dynamics.CompactFamilyGeneric
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockShell
 
 namespace OAI
 

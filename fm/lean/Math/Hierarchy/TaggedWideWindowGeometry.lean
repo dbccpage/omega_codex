@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideProgramSyntax
-import hierarchy.TaggedWideNativeFamily
-import hierarchy.ProtocolRAMFrozenWindowROM
-import hierarchy.TaggedWideReadoutPurchases
-import hierarchy.ProbePhysicalTypeMenu
+import Hierarchy.TaggedWideProgramSyntax
+import Hierarchy.TaggedWideNativeFamily
+import Hierarchy.ProtocolRAMFrozenWindowROM
+import Hierarchy.TaggedWideReadoutPurchases
+import Hierarchy.ProbePhysicalTypeMenu
 
 namespace OAI
 /-! # The actual finite width-class windows and their immutable and writable addresses -/

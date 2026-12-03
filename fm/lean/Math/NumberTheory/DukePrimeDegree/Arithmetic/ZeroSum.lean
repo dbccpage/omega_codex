@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.Arithmetic
+import NumberTheory.DukePrimeDegree.Arithmetic.Arithmetic
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 
 namespace OAI

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.TimeRegularity
+import MathematicalPhysics.NavierStokes.BalancedTransport.TimeRegularity
 
 namespace OAI
 

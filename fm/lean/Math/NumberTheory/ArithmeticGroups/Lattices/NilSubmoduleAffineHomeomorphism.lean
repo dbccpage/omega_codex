@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.NilSubmoduleUnipotentGroup
+import NumberTheory.ArithmeticGroups.Lattices.NilSubmoduleUnipotentGroup
 import Mathlib.Analysis.Normed.Algebra.Spectrum
 import Mathlib.Topology.Algebra.Group.Units
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.global.PureSectionNormalization
-import number_theory.padic_hodge.integral_comparison.MixedPureSerreMap
+import NumberTheory.PadicHodge.IntegralComparison.Global.PureSectionNormalization
+import NumberTheory.PadicHodge.IntegralComparison.MixedPureSerreMap
 
 /-! # Mixed Pure Concentration Coordinates -/
 

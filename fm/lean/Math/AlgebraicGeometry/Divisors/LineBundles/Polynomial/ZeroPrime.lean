@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.ZeroSection
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.ZeroSection
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-! # Zero Prime -/

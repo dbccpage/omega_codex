@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RandomizedHaarLift
+import Analysis.KadisonKastler.RandomizedHaarLift
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SchemeIdealModule
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SchemeIdealModule
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 import Mathlib.Algebra.Ring.NonZeroDivisors
 

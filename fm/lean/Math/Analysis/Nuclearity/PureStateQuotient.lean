@@ -1,5 +1,5 @@
-import analysis.nuclearity.PositiveStateQuotient
-import analysis.jiang_su.excision.PureStateCarrier
+import Analysis.Nuclearity.PositiveStateQuotient
+import Analysis.JiangSu.Excision.PureStateCarrier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.BoxShape
-import computability.integer_multiplication.carry.Figure
+import Computability.NearSquareRoot.BoxShape
+import Computability.IntegerMultiplication.Carry.Figure
 
 /-! # Computing padded axis sizes for the routing tables -/
 

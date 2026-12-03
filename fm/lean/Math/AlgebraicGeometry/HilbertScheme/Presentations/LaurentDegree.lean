@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.LaurentRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.LaurentRestriction
 
 /-! # Laurent Degree -/
 

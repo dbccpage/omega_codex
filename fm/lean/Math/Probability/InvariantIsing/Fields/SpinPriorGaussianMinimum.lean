@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorFrozenCGF
-import probability.invariant_ising.spectral.SpectralGG
-import probability.invariant_ising.pressure.PressureCoordinateMinimum
+import Probability.InvariantIsing.Fields.SpinPriorFrozenCGF
+import Probability.InvariantIsing.Spectral.SpectralGG
+import Probability.InvariantIsing.Pressure.PressureCoordinateMinimum
 
 namespace OAI
 

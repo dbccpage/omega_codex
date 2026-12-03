@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AnchoredReferenceDomination
-import combinatorics.progressions.polynomial.PolynomialOneSiteComparison
+import Combinatorics.Progressions.Estimates.AnchoredReferenceDomination
+import Combinatorics.Progressions.Polynomial.PolynomialOneSiteComparison
 
 namespace OAI
 

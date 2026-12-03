@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.MultiplicationPELIsogeny
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.IsoPreimages
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingFiberFamily
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricTargetDetermination
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricSplitFrame
+import AlgebraicGeometry.AbelianScheme.TateComparison.MultiplicationPELIsogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsoPreimages
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingFiberFamily
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricTargetDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricSplitFrame
 
 /-! # Central Geometric Targets -/
 

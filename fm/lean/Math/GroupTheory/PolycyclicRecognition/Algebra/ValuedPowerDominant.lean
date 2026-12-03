@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ValuedEigenlineFreePair
+import GroupTheory.PolycyclicRecognition.Algebra.ValuedEigenlineFreePair
 
 namespace OAI
 

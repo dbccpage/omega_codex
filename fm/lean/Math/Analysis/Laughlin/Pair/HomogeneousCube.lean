@@ -1,4 +1,4 @@
-import analysis.laughlin.pair.Homogenize
+import Analysis.Laughlin.Pair.Homogenize
 
 namespace OAI
 

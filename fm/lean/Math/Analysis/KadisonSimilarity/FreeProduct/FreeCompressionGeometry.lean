@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tensor.MultiplicityClassification
-import analysis.kadison_similarity.free_product.FreeCompression
-import analysis.kadison_similarity.representation.Amplification
+import Analysis.KadisonSimilarity.Tensor.MultiplicityClassification
+import Analysis.KadisonSimilarity.FreeProduct.FreeCompression
+import Analysis.KadisonSimilarity.Representation.Amplification
 
 namespace OAI
 

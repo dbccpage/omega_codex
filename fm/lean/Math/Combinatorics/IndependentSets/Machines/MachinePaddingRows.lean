@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineDummyRows
+import Combinatorics.IndependentSets.Machines.MachineDummyRows
 
 namespace OAI
 

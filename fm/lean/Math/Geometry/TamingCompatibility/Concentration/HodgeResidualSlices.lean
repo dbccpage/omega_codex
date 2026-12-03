@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeParametrixFormWeak
+import Geometry.TamingCompatibility.Hodge.HodgeParametrixFormWeak
 
 namespace OAI
 

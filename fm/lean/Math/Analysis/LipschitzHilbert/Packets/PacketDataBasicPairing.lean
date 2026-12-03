@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataIntrinsicDensityPairing
+import Analysis.LipschitzHilbert.Packets.PacketDataIntrinsicDensityPairing
 
 namespace OAI
 

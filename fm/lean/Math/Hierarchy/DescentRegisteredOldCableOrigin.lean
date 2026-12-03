@@ -1,5 +1,5 @@
-import hierarchy.DescentOldBoundaryCablePort
-import hierarchy.DescentOrdinaryRawOperandOrigin
+import Hierarchy.DescentOldBoundaryCablePort
+import Hierarchy.DescentOrdinaryRawOperandOrigin
 
 namespace OAI
 /-! The true earlier operand, its unclipped p-word and the original matcher's exact cable row. -/

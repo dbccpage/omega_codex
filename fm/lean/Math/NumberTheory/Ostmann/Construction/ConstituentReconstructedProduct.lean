@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentGuardedProduct
-import number_theory.ostmann.construction.ConstituentNextSupport
+import NumberTheory.Ostmann.Construction.ConstituentGuardedProduct
+import NumberTheory.Ostmann.Construction.ConstituentNextSupport
 
 namespace OAI
 

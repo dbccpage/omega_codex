@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseIndexedEntryCost
-import combinatorics.edit_approximation.refinement.PhysicalCoarseInputWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedEntryCost
+import Combinatorics.EditApproximation.Refinement.PhysicalCoarseInputWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

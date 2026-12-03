@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.RelativeSectionCoefficients
+import NumberTheory.PadicHodge.GeometricComparison.RelativeSectionCoefficients
 import Mathlib.AlgebraicGeometry.OpenImmersion
 
 /-! # Principal Affine -/

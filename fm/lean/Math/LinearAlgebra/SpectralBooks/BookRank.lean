@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.ArithmeticExponent
-import linear_algebra.spectral_books.Book
-import linear_algebra.spectral_books.BorderComparison
-import linear_algebra.spectral_books.SpectralPoint
-import linear_algebra.spectral_books.WireProduct
+import LinearAlgebra.SpectralBooks.ArithmeticExponent
+import LinearAlgebra.SpectralBooks.Book
+import LinearAlgebra.SpectralBooks.BorderComparison
+import LinearAlgebra.SpectralBooks.SpectralPoint
+import LinearAlgebra.SpectralBooks.WireProduct
 
 /-! # The finite rank theorem from a spectral book
 

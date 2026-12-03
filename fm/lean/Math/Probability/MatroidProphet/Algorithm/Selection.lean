@@ -1,4 +1,4 @@
-import probability.matroid_prophet.algorithm.Observed
+import Probability.MatroidProphet.Algorithm.Observed
 
 namespace OAI
 

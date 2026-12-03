@@ -1,5 +1,5 @@
-import algebraic_geometry.betti.ProjectivePresentationComparison
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeNaturality
+import AlgebraicGeometry.Betti.ProjectivePresentationComparison
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeNaturality
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Integral Pieces -/

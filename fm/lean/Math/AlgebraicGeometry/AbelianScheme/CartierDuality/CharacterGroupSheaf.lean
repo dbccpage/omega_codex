@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SmallCharacters
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SmallCharacters
 import Mathlib.CategoryTheory.Monoidal.Cartesian.CommGrp_
 import Mathlib.Algebra.Group.TransferInstance
 

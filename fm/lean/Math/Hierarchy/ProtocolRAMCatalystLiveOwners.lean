@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripDirectoryCore
-import hierarchy.ProtocolRAMStoredBoughtLocations
+import Hierarchy.ProbeStripDirectoryCore
+import Hierarchy.ProtocolRAMStoredBoughtLocations
 
 namespace OAI
 /-! # The column ROM and the stock chart use the same affirmative DFS ordinal -/

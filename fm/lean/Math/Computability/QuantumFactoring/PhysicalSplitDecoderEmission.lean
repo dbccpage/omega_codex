@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalSplitEmission
-import computability.quantum_factoring.PhysicalOrderOutputEmission
-import computability.quantum_factoring.SuppliedDivisorEmission
+import Computability.QuantumFactoring.PhysicalSplitEmission
+import Computability.QuantumFactoring.PhysicalOrderOutputEmission
+import Computability.QuantumFactoring.SuppliedDivisorEmission
 
 namespace OAI
 

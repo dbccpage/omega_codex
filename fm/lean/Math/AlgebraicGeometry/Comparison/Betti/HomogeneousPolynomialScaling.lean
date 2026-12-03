@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.MultilinearDiagonalPolynomial
+import AlgebraicGeometry.Comparison.Betti.MultilinearDiagonalPolynomial
 
 /-! # Homogeneous Polynomial Scaling -/
 

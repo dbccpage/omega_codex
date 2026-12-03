@@ -1,9 +1,9 @@
-import three_flat.diagonal.ProgramEdgeCount
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.diagonal.PhysicalShrinkBase
-import three_flat.diagonal.PhysicalCardinalTransport
-import three_flat.diagonal.ProgramDirectory
-import three_flat.diagonal.NavigationDirectory
+import ThreeFlat.Diagonal.ProgramEdgeCount
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.Diagonal.PhysicalShrinkBase
+import ThreeFlat.Diagonal.PhysicalCardinalTransport
+import ThreeFlat.Diagonal.ProgramDirectory
+import ThreeFlat.Diagonal.NavigationDirectory
 
 namespace OAI
 /-! # The publicly indexed edge and width spans of a retained terminal graph -/

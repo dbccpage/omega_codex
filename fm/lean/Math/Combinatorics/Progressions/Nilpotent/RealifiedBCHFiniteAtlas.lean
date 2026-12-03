@@ -1,6 +1,6 @@
 import Mathlib.Topology.Algebra.Group.Quotient
 import Mathlib.Topology.OpenPartialHomeomorph.Basic
-import combinatorics.progressions.estimates.ImageRepresentatives
+import Combinatorics.Progressions.Estimates.ImageRepresentatives
 
 namespace OAI
 

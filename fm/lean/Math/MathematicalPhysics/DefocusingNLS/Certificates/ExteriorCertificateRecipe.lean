@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryCertificateArithmetic
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryCertificateArithmetic
 
 namespace OAI
 

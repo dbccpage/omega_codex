@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.CoerciveData
+import Analysis.PDE.Dirichlet.CoerciveData
 
 open Set
 open scoped ComplexOrder

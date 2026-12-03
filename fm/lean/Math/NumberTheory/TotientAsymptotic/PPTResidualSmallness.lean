@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.PPTResidualFamily
-import number_theory.totient_asymptotic.TailProductBounds
-import number_theory.totient_asymptotic.PPTHeadEdge
+import NumberTheory.TotientAsymptotic.PPTResidualFamily
+import NumberTheory.TotientAsymptotic.TailProductBounds
+import NumberTheory.TotientAsymptotic.PPTHeadEdge
 
 namespace OAI
 

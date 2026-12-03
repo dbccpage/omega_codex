@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.pd.FormsBaseQuotient
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormsBaseQuotient
 
 /-! # Forms Base Extension -/
 

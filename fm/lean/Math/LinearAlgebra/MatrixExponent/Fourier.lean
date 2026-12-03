@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.Coefficients
+import LinearAlgebra.MatrixExponent.Coefficients
 import Mathlib.Algebra.Field.GeomSum
 import Mathlib.RingTheory.RootsOfUnity.AlgebraicallyClosed
 

@@ -1,6 +1,6 @@
-import probability.matroid_prophet.maximum.Probability
-import probability.matroid_prophet.SeedLaw
-import probability.matroid_prophet.Simulation
+import Probability.MatroidProphet.Maximum.Probability
+import Probability.MatroidProphet.SeedLaw
+import Probability.MatroidProphet.Simulation
 
 namespace OAI
 

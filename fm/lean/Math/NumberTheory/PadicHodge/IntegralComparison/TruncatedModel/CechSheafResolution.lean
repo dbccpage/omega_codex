@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechSliceResolution
-import number_theory.padic_hodge.geometric_comparison.bounded.CoveringSheafQuasiIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameCover
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechSliceResolution
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.CoveringSheafQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameCover
 
 /-! # Cech Sheaf Resolution -/
 

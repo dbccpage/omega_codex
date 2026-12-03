@@ -1,4 +1,4 @@
-import analysis.o_infinity.CocycleCentrality
+import Analysis.OInfinity.CocycleCentrality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.TripleReindex
+import GroupTheory.SimpleAmenable.Simplicial.TripleReindex
 
 namespace OAI
 

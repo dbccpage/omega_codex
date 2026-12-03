@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryAllWordProjection
-import computability.border_vnp.PackedHistoryAdapters
+import Computability.BorderVNP.PackedHistoryAllWordProjection
+import Computability.BorderVNP.PackedHistoryAdapters
 
 /-! # Passing an all-word projection through a full prepared and returned epoch -/
 

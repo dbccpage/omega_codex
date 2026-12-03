@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalFreshFields
-import hierarchy.DescentNamedPublicSocketConfig
-import hierarchy.DescentOriginalPublicOperandBoard
-import hierarchy.DescentIssuedSocketNumber
+import Hierarchy.DescentOriginalFreshFields
+import Hierarchy.DescentNamedPublicSocketConfig
+import Hierarchy.DescentOriginalPublicOperandBoard
+import Hierarchy.DescentIssuedSocketNumber
 
 namespace OAI
 /-! # Reading either original source on its immutable measured board -/

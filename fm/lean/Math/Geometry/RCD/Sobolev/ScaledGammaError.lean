@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.ScaledGammaBound
-import geometry.rcd.coordinates.NormalizedProductError
+import Geometry.RCD.Sobolev.ScaledGammaBound
+import Geometry.RCD.Coordinates.NormalizedProductError
 
 namespace OAI
 

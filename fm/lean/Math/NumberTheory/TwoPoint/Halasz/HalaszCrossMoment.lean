@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszCollisionMoment
+import NumberTheory.TwoPoint.Halasz.HalaszCollisionMoment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementCorrectedActual
-import number_theory.ostmann.conclusion.ActualComparisonProviders
-import number_theory.ostmann.conclusion.ActualDiagonalGoodComparisonAssembly
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementCorrectedActual
+import NumberTheory.Ostmann.Conclusion.ActualComparisonProviders
+import NumberTheory.Ostmann.Conclusion.ActualDiagonalGoodComparisonAssembly
 
 namespace OAI
 

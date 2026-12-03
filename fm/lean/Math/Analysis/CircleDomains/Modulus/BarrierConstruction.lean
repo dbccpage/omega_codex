@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.FilledSmoothBarrier
-import analysis.circle_domains.modulus.CompatibleRealBarrier
+import Analysis.CircleDomains.Sobolev.FilledSmoothBarrier
+import Analysis.CircleDomains.Modulus.CompatibleRealBarrier
 
 namespace OAI
 

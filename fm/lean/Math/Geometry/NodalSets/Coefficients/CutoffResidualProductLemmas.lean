@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.ResidualProduct
+import Geometry.NodalSets.Coefficients.ResidualProduct
 
 namespace OAI
 

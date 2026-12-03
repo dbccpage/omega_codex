@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.asymptotics.OneAddLogRpow
-import combinatorics.triangle_removal.process.Parent
-import combinatorics.triangle_removal.process.SuffixProjection
-import combinatorics.triangle_removal.process.BackEdgesCardSplit
+import Combinatorics.TriangleRemoval.Asymptotics.OneAddLogRpow
+import Combinatorics.TriangleRemoval.Process.Parent
+import Combinatorics.TriangleRemoval.Process.SuffixProjection
+import Combinatorics.TriangleRemoval.Process.BackEdgesCardSplit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarSpectralLabels
-import probability.invariant_ising.cavity.CavityMovingGroupMass
-import probability.ising_perceptron.NormalizedRestrictionPi
+import Probability.InvariantIsing.Cavity.CavityHaarSpectralLabels
+import Probability.InvariantIsing.Cavity.CavityMovingGroupMass
+import Probability.IsingPerceptron.NormalizedRestrictionPi
 
 namespace OAI
 

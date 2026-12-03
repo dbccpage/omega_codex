@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.ExteriorChains
+import RingTheory.BassTrace.ExteriorChains
 
 namespace OAI
 

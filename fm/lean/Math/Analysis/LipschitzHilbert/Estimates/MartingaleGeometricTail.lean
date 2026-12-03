@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.MartingaleGoodLambda
+import Analysis.LipschitzHilbert.Estimates.MartingaleGoodLambda
 
 namespace OAI
 

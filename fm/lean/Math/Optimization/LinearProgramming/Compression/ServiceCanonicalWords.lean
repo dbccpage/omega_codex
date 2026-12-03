@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ServiceGeneratorTable
+import Optimization.LinearProgramming.Compression.ServiceGeneratorTable
 
 namespace OAI
 namespace Optimization

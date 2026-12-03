@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.DenominatorSheafEq
-import algebraic_geometry.quotients.finite_descent.SmoothStalk
+import AlgebraicGeometry.Quotients.FiniteDescent.DenominatorSheafEq
+import AlgebraicGeometry.Quotients.FiniteDescent.SmoothStalk
 
 /-! # Denominator Stalk Is -/
 

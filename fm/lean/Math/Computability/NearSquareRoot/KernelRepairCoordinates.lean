@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelGeneratedRepair
-import computability.near_square_root.KernelPencilDescent
+import Computability.NearSquareRoot.KernelGeneratedRepair
+import Computability.NearSquareRoot.KernelPencilDescent
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 
 /-! # Rational component rows of the generated Hermite correction -/

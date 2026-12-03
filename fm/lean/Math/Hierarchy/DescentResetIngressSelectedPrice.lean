@@ -1,5 +1,5 @@
-import hierarchy.DescentResetIngressReachedKeys
-import hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentResetIngressReachedKeys
+import Hierarchy.DescentResetReceiverPitch
 
 namespace OAI
 /-! # Reset ingress at the selected receiver clip and a previously normalized venue -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.UltrafilterSubgroup
-import group_theory.polycyclic_recognition.algebra.UniformCosetBound
+import GroupTheory.PolycyclicRecognition.Algebra.UltrafilterSubgroup
+import GroupTheory.PolycyclicRecognition.Algebra.UniformCosetBound
 
 namespace OAI
 

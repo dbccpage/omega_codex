@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.complete.CompleteFunctorRawEndpoint
-import algebra.auslander_reiten.complete.CompleteCokernelLifts
-import algebra.auslander_reiten.homology.FullPositiveFunctorAction
-import algebra.auslander_reiten.ext.ExtFunctorScalar
+import Algebra.AuslanderReiten.Complete.CompleteFunctorRawEndpoint
+import Algebra.AuslanderReiten.Complete.CompleteCokernelLifts
+import Algebra.AuslanderReiten.Homology.FullPositiveFunctorAction
+import Algebra.AuslanderReiten.Ext.ExtFunctorScalar
 
 namespace OAI
 

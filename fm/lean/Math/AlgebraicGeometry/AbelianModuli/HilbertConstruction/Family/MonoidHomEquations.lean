@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappedMonoidHomEquations
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.Operations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappedMonoidHomEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.Operations
 
 /-! # Monoid Hom Equations -/
 

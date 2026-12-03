@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Windows
+import Combinatorics.HalvingLines.Windows
 
 namespace OAI
 

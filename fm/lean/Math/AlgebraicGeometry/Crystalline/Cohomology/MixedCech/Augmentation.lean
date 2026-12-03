@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.mixed_cech.SheafExactness
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.SheafExactness
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Augmentation -/

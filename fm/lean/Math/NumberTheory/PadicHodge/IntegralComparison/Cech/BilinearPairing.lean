@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cosimplicial.BilinearCup
-import number_theory.padic_hodge.integral_comparison.module.ProductScalarKernel
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.BilinearCup
+import NumberTheory.PadicHodge.IntegralComparison.Module.ProductScalarKernel
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
 
 /-! # Bilinear Pairing -/

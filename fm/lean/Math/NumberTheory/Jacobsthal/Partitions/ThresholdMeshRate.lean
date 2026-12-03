@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.probability.SourceThresholdCoupling
-import number_theory.jacobsthal.sieve.ExponentialMesh
+import NumberTheory.Jacobsthal.Probability.SourceThresholdCoupling
+import NumberTheory.Jacobsthal.Sieve.ExponentialMesh
 
 namespace OAI
 

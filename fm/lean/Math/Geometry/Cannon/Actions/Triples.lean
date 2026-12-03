@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.boundary.WordBall
-import geometry.cannon.actions.Height
+import Geometry.Cannon.Boundary.WordBall
+import Geometry.Cannon.Actions.Height
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentPairRatio
-import number_theory.ostmann.construction.FiniteMatchedWindow
+import NumberTheory.Ostmann.Construction.ConstituentPairRatio
+import NumberTheory.Ostmann.Construction.FiniteMatchedWindow
 
 namespace OAI
 

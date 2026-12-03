@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.ActualHighShellInverse
+import MeasureTheory.Falconer.Shells.ActualHighShellInverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterSlotWidthNative
-import hierarchy.TaggedShorterReportAdvice
+import Hierarchy.TaggedShorterSlotWidthNative
+import Hierarchy.TaggedShorterReportAdvice
 
 namespace OAI
 /-! # Original selected report widths published at the installed data ports -/

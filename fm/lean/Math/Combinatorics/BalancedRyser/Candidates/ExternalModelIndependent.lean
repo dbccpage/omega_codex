@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.ExternalFreshGeneratorBound
+import Combinatorics.BalancedRyser.Candidates.ExternalFreshGeneratorBound
 
 namespace OAI
 

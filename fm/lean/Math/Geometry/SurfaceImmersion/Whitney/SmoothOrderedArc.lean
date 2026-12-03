@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothOrderedPrefix
-import geometry.surface_immersion.correction.FinishSmoothTail
+import Geometry.SurfaceImmersion.Correction.SmoothOrderedPrefix
+import Geometry.SurfaceImmersion.Correction.FinishSmoothTail
 
 namespace OAI
 

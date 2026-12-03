@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.PermutationUnipotentFactors
-import number_theory.arithmetic_groups.lattices.StrictOrderedUnipotentMatrices
-import number_theory.arithmetic_groups.lattices.BasisSpectralOperator
+import NumberTheory.ArithmeticGroups.Lattices.PermutationUnipotentFactors
+import NumberTheory.ArithmeticGroups.Lattices.StrictOrderedUnipotentMatrices
+import NumberTheory.ArithmeticGroups.Lattices.BasisSpectralOperator
 
 /-! # Upper Matrix Permutation Factors -/
 

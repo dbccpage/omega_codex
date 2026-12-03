@@ -1,4 +1,4 @@
-import computability.superstring.FactoryPoly
+import Computability.Superstring.FactoryPoly
 
 namespace OAI
 

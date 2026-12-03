@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalDeclaration
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.CubePhysicalDeclaration
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Counting the selected directions of one physical cube packet
 

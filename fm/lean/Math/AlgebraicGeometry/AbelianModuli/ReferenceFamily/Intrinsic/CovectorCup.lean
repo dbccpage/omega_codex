@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.AmpleChernInvariant
-import algebraic_geometry.abelian_variety.GeometricCup
-import algebraic_geometry.abelian_variety.ExteriorCohomologyComplexCup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AmpleChernInvariant
+import AlgebraicGeometry.AbelianVariety.GeometricCup
+import AlgebraicGeometry.AbelianVariety.ExteriorCohomologyComplexCup
 
 /-! # Covector Cup -/
 

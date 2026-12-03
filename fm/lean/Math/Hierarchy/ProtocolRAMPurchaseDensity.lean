@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseCapacity
-import hierarchy.ProbeMarkCounts
+import Hierarchy.ProtocolRAMPurchaseCapacity
+import Hierarchy.ProbeMarkCounts
 
 namespace OAI
 /-! # Positive density in the decision words actually returned by the processor -/

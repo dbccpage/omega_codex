@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ClosedExponentialGenerator
+import Analysis.KadisonKastler.ClosedExponentialGenerator
 import Mathlib.Analysis.Normed.Operator.Mul
 
 namespace OAI

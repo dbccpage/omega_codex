@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.ChartPairings
+import Algebra.FiniteTensor.ChartPairings
 
 namespace OAI
 

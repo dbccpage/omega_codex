@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RealCoefficients
-import representation_theory.weil.adelic_splitting.ArchimedeanAdeles
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RealCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanAdeles
 
 /-! # Real Place -/
 

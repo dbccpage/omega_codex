@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWordDivision
-import computability.vpvnp.RAMTapeStacks
+import Computability.VPVNP.RAMTapeWordDivision
+import Computability.VPVNP.RAMTapeStacks
 import Mathlib.Tactic.DeriveFintype
 
 /-!

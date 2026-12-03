@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePointProjectors
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePointAlternation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalBlockProjectorPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePointProjectors
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePointAlternation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalBlockProjectorPoints
 
 /-! # Canonical Block Orthogonality -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.concentration.BarrierDeterminant
+import Analysis.PDE.Concentration.BarrierDeterminant
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockHeaderRun
-import computability.vpvnp.CompressorFormulaFootprint
+import Computability.VPVNP.CompressorBlockHeaderRun
+import Computability.VPVNP.CompressorFormulaFootprint
 
 /-!
 # Read and write addresses of the compressor's header visits

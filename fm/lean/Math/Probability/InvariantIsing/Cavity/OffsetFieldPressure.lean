@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.OffsetBlockPrior
-import probability.invariant_ising.cavity.CavityAffineCounts
-import probability.invariant_ising.magnetic.RestrictedPressureMean
+import Probability.InvariantIsing.Cavity.OffsetBlockPrior
+import Probability.InvariantIsing.Cavity.CavityAffineCounts
+import Probability.InvariantIsing.Magnetic.RestrictedPressureMean
 
 namespace OAI
 

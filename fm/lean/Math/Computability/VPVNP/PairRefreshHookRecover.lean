@@ -1,4 +1,4 @@
-import computability.vpvnp.PairRefreshHookSite
+import Computability.VPVNP.PairRefreshHookSite
 
 /-! # Recovering the native job of a specified pair of refresh halves -/
 

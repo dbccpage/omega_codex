@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.PointQuotient
-import algebraic_geometry.hilbert_scheme.presentations.quotient.ClassifyingNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.PointQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.ClassifyingNaturality
 
 /-! # Grassmannian Representation -/
 

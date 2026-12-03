@@ -1,6 +1,6 @@
-import hierarchy.DescentContactProbeSpace
-import hierarchy.DescentResetWindowJobs
-import hierarchy.DescentResetCatalog
+import Hierarchy.DescentContactProbeSpace
+import Hierarchy.DescentResetWindowJobs
+import Hierarchy.DescentResetCatalog
 
 namespace OAI
 /-! # One dated scan of all public contact markers on the expanded host and shape rectangle -/

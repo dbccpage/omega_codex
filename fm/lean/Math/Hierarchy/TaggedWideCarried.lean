@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidePortPartition
-import hierarchy.TaggedWireNamedPlaces
-import hierarchy.TaggedWireRowGraph
+import Hierarchy.TaggedWidePortPartition
+import Hierarchy.TaggedWireNamedPlaces
+import Hierarchy.TaggedWireRowGraph
 
 namespace OAI
 /-! # The native per-chord port partition carried to the public site slots -/

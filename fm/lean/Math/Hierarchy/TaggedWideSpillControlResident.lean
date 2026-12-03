@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControlResident
-import hierarchy.TaggedWideSpillLayout
+import Hierarchy.TaggedWideControlResident
+import Hierarchy.TaggedWideSpillLayout
 
 namespace OAI
 /-! # Finite inputs of the physical spilled-chord controls -/

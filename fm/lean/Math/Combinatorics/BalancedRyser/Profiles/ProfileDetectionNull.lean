@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.profiles.AnalyticDetection
-import combinatorics.balanced_ryser.profiles.ProfileIdentifiability
+import Combinatorics.BalancedRyser.Profiles.AnalyticDetection
+import Combinatorics.BalancedRyser.Profiles.ProfileIdentifiability
 
 namespace OAI
 

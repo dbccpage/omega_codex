@@ -3,10 +3,10 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.sheaf.CohomologySection
-import algebraic_topology.sheaf.FlasqueLowerVanishing
-import algebraic_topology.sheaf.FlasqueCokernel
+import Algebra.Homology.Notation
+import AlgebraicTopology.Sheaf.CohomologySection
+import AlgebraicTopology.Sheaf.FlasqueLowerVanishing
+import AlgebraicTopology.Sheaf.FlasqueCokernel
 
 /-! # Flasque Lowest Cohomology -/
 

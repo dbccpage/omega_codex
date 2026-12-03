@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.phase.HomogeneousFourthMoment
-import analysis.lipschitz_hilbert.estimates.SequenceExponents
-import analysis.lipschitz_hilbert.estimates.SequenceNorms
-import analysis.lipschitz_hilbert.phase.DominantNormalization
+import Analysis.LipschitzHilbert.Phase.HomogeneousFourthMoment
+import Analysis.LipschitzHilbert.Estimates.SequenceExponents
+import Analysis.LipschitzHilbert.Estimates.SequenceNorms
+import Analysis.LipschitzHilbert.Phase.DominantNormalization
 
 namespace OAI
 

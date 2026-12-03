@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothContours
-import analysis.circle_domains.sobolev.ComplexCovectorWedge
+import Analysis.CircleDomains.Sobolev.SmoothContours
+import Analysis.CircleDomains.Sobolev.ComplexCovectorWedge
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 namespace OAI

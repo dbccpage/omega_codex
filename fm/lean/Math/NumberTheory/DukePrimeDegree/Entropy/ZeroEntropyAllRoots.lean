@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.RegularRootEntropyLower
-import number_theory.duke_prime_degree.dynamics.WeylAtomicRoots
-import number_theory.duke_prime_degree.geometry.WeylDiagonalAction
+import NumberTheory.DukePrimeDegree.Entropy.RegularRootEntropyLower
+import NumberTheory.DukePrimeDegree.Dynamics.WeylAtomicRoots
+import NumberTheory.DukePrimeDegree.Geometry.WeylDiagonalAction
 
 namespace OAI
 

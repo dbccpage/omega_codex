@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.UnboundedGraphMachine
+import Computability.MinUncut.Machines.UnboundedGraphMachine
 
 namespace OAI
 

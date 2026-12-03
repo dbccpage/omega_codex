@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.half.wave.CapKernel
-import analysis.fourier.bochner_riesz.FiniteFourier
+import Analysis.Fourier.WavePackets.Half.Wave.CapKernel
+import Analysis.Fourier.BochnerRiesz.FiniteFourier
 
 open OAI.Analysis.Fourier.Wave
 

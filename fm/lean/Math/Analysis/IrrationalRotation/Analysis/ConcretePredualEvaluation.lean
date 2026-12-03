@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.ConcretePredualCore
+import Analysis.IrrationalRotation.Analysis.ConcretePredualCore
 import Mathlib.Analysis.InnerProductSpace.LinearMap
 
 namespace OAI

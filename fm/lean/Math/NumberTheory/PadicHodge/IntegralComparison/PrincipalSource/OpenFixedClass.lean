@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.SingleCechLocalizationTransport
-import number_theory.padic_hodge.integral_comparison.principal.OpenLocalization
-import number_theory.padic_hodge.integral_comparison.principal.ModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.SingleCechLocalizationTransport
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OpenLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ModuleFunctor
 
 /-! # Open Fixed Class -/
 

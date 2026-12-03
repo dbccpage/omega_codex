@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.StandardTransvections
+import RepresentationTheory.Weil.UnitarySplitting.StandardTransvections
 
 /-! # Ultra Surjectivity -/
 

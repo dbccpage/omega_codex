@@ -1,4 +1,4 @@
-import hierarchy.ProbeCoreSlots
+import Hierarchy.ProbeCoreSlots
 
 namespace OAI
 /-! # Linear size of the actual public core catalogue -/

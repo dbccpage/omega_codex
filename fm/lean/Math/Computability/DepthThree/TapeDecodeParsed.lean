@@ -1,5 +1,5 @@
-import computability.depth_three.TapeParse
-import computability.depth_three.TapeDecodeBlocks
+import Computability.DepthThree.TapeParse
+import Computability.DepthThree.TapeDecodeBlocks
 
 namespace OAI
 

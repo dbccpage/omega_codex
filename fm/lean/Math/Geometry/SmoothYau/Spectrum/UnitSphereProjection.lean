@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.LpInverseGramFstContraction
-import geometry.smooth_yau.Model
-import geometry.smooth_yau.smoothness.LinearPowerDirectional
+import Geometry.SmoothYau.Estimates.LpInverseGramFstContraction
+import Geometry.SmoothYau.Model
+import Geometry.SmoothYau.Smoothness.LinearPowerDirectional
 
 namespace OAI
 

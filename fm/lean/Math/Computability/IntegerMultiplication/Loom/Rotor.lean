@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Priority
+import Computability.IntegerMultiplication.Loom.Priority
 
 namespace OAI
 namespace Computability

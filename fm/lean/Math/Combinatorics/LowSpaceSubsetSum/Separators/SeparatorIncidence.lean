@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorEntropy
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorEntropy
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

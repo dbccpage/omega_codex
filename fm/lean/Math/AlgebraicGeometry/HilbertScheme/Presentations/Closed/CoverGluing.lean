@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.closed.CoverIntersections
-import algebraic_geometry.hilbert_scheme.presentations.MonoFamilyGluing
-import algebraic_geometry.hilbert_scheme.presentations.local.MorphismFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.CoverIntersections
+import AlgebraicGeometry.HilbertScheme.Presentations.MonoFamilyGluing
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.MorphismFactorization
 
 /-! # Cover Gluing -/
 

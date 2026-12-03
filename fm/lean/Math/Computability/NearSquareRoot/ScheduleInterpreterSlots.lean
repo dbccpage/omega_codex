@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleInterpreterSlotOrigins
-import computability.near_square_root.ScheduleInterpreterSlotLift
-import computability.near_square_root.ScheduleInterpreterSlotDispatch
+import Computability.NearSquareRoot.ScheduleInterpreterSlotOrigins
+import Computability.NearSquareRoot.ScheduleInterpreterSlotLift
+import Computability.NearSquareRoot.ScheduleInterpreterSlotDispatch
 
 /-!
 # One restarting scheduler executor, from a single indexed candidate machine

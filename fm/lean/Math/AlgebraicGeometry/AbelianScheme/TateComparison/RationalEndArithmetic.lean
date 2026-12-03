@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.EndTorsionFree
+import AlgebraicGeometry.AbelianScheme.TateComparison.EndTorsionFree
 import Mathlib.RingTheory.Localization.BaseChange
 
 /-! # Rational End Arithmetic -/

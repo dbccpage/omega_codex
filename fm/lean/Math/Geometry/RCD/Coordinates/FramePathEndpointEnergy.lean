@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FrameCoefficientExcess
-import geometry.rcd.coordinates.ACCoordinateEndpointEnergy
+import Geometry.RCD.Coordinates.FrameCoefficientExcess
+import Geometry.RCD.Coordinates.ACCoordinateEndpointEnergy
 
 namespace OAI
 

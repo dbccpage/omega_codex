@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.SourceDominantPrediction
+import Analysis.LipschitzHilbert.Phase.SourceDominantPrediction
 
 namespace OAI
 

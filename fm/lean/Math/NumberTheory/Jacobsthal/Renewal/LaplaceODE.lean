@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.ExponentialIntegral
+import NumberTheory.Jacobsthal.Sieve.ExponentialIntegral
 
 namespace OAI
 

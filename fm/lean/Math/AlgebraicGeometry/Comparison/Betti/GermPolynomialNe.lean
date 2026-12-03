@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.GermMaps
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.PolynomialGerms
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ContourRemainderAt
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.GermMaps
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.PolynomialGerms
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ContourRemainderAt
 
 /-! # Germ Polynomial Ne -/
 

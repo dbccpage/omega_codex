@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.ZeroGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ZeroCycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.ZeroGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ZeroCycles
 
 /-! # Model Global Sections -/
 

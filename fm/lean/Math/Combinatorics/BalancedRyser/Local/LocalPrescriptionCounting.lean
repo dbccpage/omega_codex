@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.incidence.LocalOrderedPencils
-import combinatorics.balanced_ryser.local.LocalAsymptotics
-import combinatorics.balanced_ryser.local.LocalKernel
-import combinatorics.balanced_ryser.local.LocalPatternTransport
+import Combinatorics.BalancedRyser.Incidence.LocalOrderedPencils
+import Combinatorics.BalancedRyser.Local.LocalAsymptotics
+import Combinatorics.BalancedRyser.Local.LocalKernel
+import Combinatorics.BalancedRyser.Local.LocalPatternTransport
 
 namespace OAI
 

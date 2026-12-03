@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PointQuotientWitness
-import algebraic_geometry.isogenies.neighbor_counting.kernel.ComparisonFromChosen
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointQuotientWitness
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.ComparisonFromChosen
 
 /-! # PEL Chosen Comparison -/
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.BinCorrelationLimit
-import number_theory.joint_dickman.counting.ArithmeticBlockMeanDischarge
+import NumberTheory.JointDickman.Amplification.BinCorrelationLimit
+import NumberTheory.JointDickman.Counting.ArithmeticBlockMeanDischarge
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.LocalWeightedSifting
-import combinatorics.progressions.fourier.BohrTorusApproximation
-import combinatorics.progressions.fourier.FiniteFourierSmoothing
+import Combinatorics.Progressions.Estimates.LocalWeightedSifting
+import Combinatorics.Progressions.Fourier.BohrTorusApproximation
+import Combinatorics.Progressions.Fourier.FiniteFourierSmoothing
 
 namespace OAI
 

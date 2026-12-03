@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafIncidentMachine
-import computability.vpvnp.PrivateRAMRegisterOperands
+import Computability.VPVNP.PairSimulationLeafIncidentMachine
+import Computability.VPVNP.PrivateRAMRegisterOperands
 
 /-! # Register destinations of the cursor-zero incident loader -/
 

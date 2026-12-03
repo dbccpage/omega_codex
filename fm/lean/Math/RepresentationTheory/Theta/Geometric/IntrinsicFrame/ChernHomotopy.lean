@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.TorusHomotopy
-import representation_theory.theta.geometric.CocycleClassNaturality
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.TorusHomotopy
+import RepresentationTheory.Theta.Geometric.CocycleClassNaturality
 
 /-! # Chern Homotopy -/
 

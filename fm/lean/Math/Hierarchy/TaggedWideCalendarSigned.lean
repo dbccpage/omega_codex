@@ -1,5 +1,5 @@
-import hierarchy.ProbeSignedTerminalFeed
-import hierarchy.ProbeAwayPartyBits
+import Hierarchy.ProbeSignedTerminalFeed
+import Hierarchy.ProbeAwayPartyBits
 
 namespace OAI
 /-! # The signed circuit on a retained party's two packed socket banks -/

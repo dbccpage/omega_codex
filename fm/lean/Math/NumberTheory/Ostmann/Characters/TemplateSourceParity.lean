@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SourceTemplatePrefix
-import number_theory.ostmann.characters.TemplateSourceTerminalNorm
-import number_theory.ostmann.characters.TemplateTerminalGramMean
+import NumberTheory.Ostmann.Characters.SourceTemplatePrefix
+import NumberTheory.Ostmann.Characters.TemplateSourceTerminalNorm
+import NumberTheory.Ostmann.Characters.TemplateTerminalGramMean
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinGroupProjectionMoment
+import Probability.InvariantIsing.Fields.SpinGroupProjectionMoment
 import Mathlib.Probability.Moments.Variance
 
 namespace OAI

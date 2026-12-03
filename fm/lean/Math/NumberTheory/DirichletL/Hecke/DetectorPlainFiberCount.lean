@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorInverseFiberCount
+import NumberTheory.DirichletL.Hecke.DetectorInverseFiberCount
 
 namespace OAI
 

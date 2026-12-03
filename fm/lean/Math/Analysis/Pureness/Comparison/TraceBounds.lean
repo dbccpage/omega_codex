@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.TraceNullIdeal
+import Analysis.Pureness.Comparison.TraceNullIdeal
 
 namespace OAI
 open Filter Topology

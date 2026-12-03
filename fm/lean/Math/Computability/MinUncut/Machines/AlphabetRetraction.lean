@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.PoweringTableSemantics
-import computability.min_uncut.pcp.InitialGraph
+import Computability.MinUncut.PCP.PoweringTableSemantics
+import Computability.MinUncut.PCP.InitialGraph
 
 namespace OAI
 

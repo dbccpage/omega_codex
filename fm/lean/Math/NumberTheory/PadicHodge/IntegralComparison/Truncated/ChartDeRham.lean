@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated.StandardEtaleLift
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameComplex
-import number_theory.padic_hodge.geometric_comparison.SurjectiveBase
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.StandardEtaleLift
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameComplex
+import NumberTheory.PadicHodge.GeometricComparison.SurjectiveBase
 
 /-! # Chart De Rham -/
 

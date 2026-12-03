@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.FactoredMultiplierPackets
-import analysis.lipschitz_hilbert.fourier.LocalizedSymbolOperator
+import Analysis.LipschitzHilbert.Packets.FactoredMultiplierPackets
+import Analysis.LipschitzHilbert.Fourier.LocalizedSymbolOperator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralCanonicalQuotientKernel
-import algebraic_geometry.isogenies.neighbor_counting.IntegralCanonicalNeighbors
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralCanonicalQuotientKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralCanonicalNeighbors
 
 /-! # Integral Special Chosen Kernel -/
 

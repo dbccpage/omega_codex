@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedZip
-import hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentPhysicalOrder
 
 namespace OAI
 /-! # Stable in-word compaction of real scalar-node and operand fields -/

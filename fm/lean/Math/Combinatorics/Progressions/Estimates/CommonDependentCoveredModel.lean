@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.CommonMarkedFrequencyModel
+import Combinatorics.Progressions.Fourier.CommonMarkedFrequencyModel
 
 namespace OAI
 

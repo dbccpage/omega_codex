@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AlgebraFunctorDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.SchemeFunctorRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoordinateDiagramIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineSchemeModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AlgebraFunctorDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.SchemeFunctorRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoordinateDiagramIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineSchemeModels
 
 /-! # Affine Functor Descent -/
 

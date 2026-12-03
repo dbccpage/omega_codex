@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.weak.ChartTest
+import Analysis.PDE.Weak.Boundary.Weak.ChartTest
 import Mathlib.MeasureTheory.Function.Jacobian
 
 /-! The divergence-form weak equation under a genuine local smooth

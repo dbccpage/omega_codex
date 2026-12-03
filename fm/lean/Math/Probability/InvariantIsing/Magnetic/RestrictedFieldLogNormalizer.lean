@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorFieldLogNormalizer
-import probability.invariant_ising.magnetic.RestrictedSpinPrior
-import probability.invariant_ising.magnetic.RestrictedFieldRecursion
+import Probability.InvariantIsing.Fields.PriorFieldLogNormalizer
+import Probability.InvariantIsing.Magnetic.RestrictedSpinPrior
+import Probability.InvariantIsing.Magnetic.RestrictedFieldRecursion
 
 namespace OAI
 

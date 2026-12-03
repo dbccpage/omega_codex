@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.Universal
-import algebraic_geometry.crystalline.cohomology.multivariable.Envelope
-import algebraic_geometry.crystalline.cohomology.pd.EnvelopeDp
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Universal
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Envelope
+import AlgebraicGeometry.Crystalline.Cohomology.PD.EnvelopeDp
 
 /-! # Envelope -/
 

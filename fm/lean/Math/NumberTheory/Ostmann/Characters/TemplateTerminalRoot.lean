@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceAmplitude
-import number_theory.ostmann.characters.TemplateHistoryRootNorm
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceAmplitude
+import NumberTheory.Ostmann.Characters.TemplateHistoryRootNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingInitialDiagonalAll
+import NumberTheory.Ostmann.Arithmetic.MovingInitialDiagonalAll
 
 namespace OAI
 

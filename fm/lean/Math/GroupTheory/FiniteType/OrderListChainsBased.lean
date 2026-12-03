@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.OrderBasedComplex
-import group_theory.finite_type.OrderListChains
+import GroupTheory.FiniteType.OrderBasedComplex
+import GroupTheory.FiniteType.OrderListChains
 
 namespace OAI
 

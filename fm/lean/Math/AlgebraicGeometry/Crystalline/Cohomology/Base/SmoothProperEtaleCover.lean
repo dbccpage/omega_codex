@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.EtaleCoordinates
-import algebraic_geometry.crystalline.cohomology.base.ProperAffineCover
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.EtaleCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.Base.ProperAffineCover
 
 /-! # Smooth Proper Etale Cover -/
 

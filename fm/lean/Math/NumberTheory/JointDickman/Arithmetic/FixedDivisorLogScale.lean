@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughCountTruncation
+import NumberTheory.JointDickman.Arithmetic.RoughCountTruncation
 
 namespace OAI
 

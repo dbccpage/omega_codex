@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAAddressFit
-import computability.border_vnp.RoutingISAPaddingSchedule
+import Computability.BorderVNP.RoutingISAAddressFit
+import Computability.BorderVNP.RoutingISAPaddingSchedule
 
 /-! # Word-space bounds for the physical transmission legs
 

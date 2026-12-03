@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceWhitneyGluing
-import analysis.lipschitz_hilbert.trees.SourceTreeCells
+import Analysis.LipschitzHilbert.Trees.SourceWhitneyGluing
+import Analysis.LipschitzHilbert.Trees.SourceTreeCells
 
 namespace OAI
 

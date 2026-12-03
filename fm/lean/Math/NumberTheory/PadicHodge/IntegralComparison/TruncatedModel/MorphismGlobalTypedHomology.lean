@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalCohomologyData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalCohomologyData
 
 /-! # Morphism Global Typed Homology -/
 

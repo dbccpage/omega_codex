@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.EncodingParameters
-import geometry.periodic_tiling.LastDigit
+import Geometry.PeriodicTiling.EncodingParameters
+import Geometry.PeriodicTiling.LastDigit
 
 namespace OAI
 

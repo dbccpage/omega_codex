@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ConnectedBlockContainment
+import NumberTheory.DukePrimeDegree.Dynamics.ConnectedBlockContainment
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 

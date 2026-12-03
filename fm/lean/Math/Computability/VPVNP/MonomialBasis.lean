@@ -1,4 +1,4 @@
-import computability.vpvnp.GreedyBasis
+import Computability.VPVNP.GreedyBasis
 import Mathlib.Algebra.Algebra.Subalgebra.Lattice
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.LinearAlgebra.Basis.VectorSpace

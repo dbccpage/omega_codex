@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.EffectiveReals
+import Analysis.PeriodicLattice.EffectiveReals
 
 namespace OAI
 

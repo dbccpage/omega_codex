@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CircleAngularBins
-import measure_theory.falconer.angular.AngularTransformSplitting
+import MeasureTheory.Falconer.Angular.CircleAngularBins
+import MeasureTheory.Falconer.Angular.AngularTransformSplitting
 
 namespace OAI
 

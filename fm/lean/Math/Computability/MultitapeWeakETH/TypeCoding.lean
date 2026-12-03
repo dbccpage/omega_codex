@@ -1,7 +1,7 @@
-import computability.multitape_weak_eth.Coloring
+import Computability.MultitapeWeakETH.Coloring
 import Mathlib.Analysis.SpecialFunctions.Log.Base
-import linear_algebra.matrix_multiplication.entropy.ComplexConditionalPrefixWords
-import linear_algebra.matrix_multiplication.entropy.ConditionalRateBridge
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexConditionalPrefixWords
+import LinearAlgebra.MatrixMultiplication.Entropy.ConditionalRateBridge
 
 /-! # Independent colors extracted from prescribed joint types -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeComponents
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeComponents
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

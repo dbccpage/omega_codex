@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.SelectionAuxiliaryConcentration
+import Combinatorics.BalancedRyser.Selection.SelectionAuxiliaryConcentration
 
 namespace OAI
 

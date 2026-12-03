@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameDiagonalCoordinates
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.OpenSectionsIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SubchartResolution
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ChartImage
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameDiagonalCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.OpenSectionsIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SubchartResolution
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ChartImage
 
 /-! # Frame Diagonal Iso -/
 

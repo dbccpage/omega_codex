@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreReference
-import number_theory.ostmann.arithmetic.HistoryBulkSourceDisintegration
-import number_theory.ostmann.arithmetic.HistoryGiantUncorrectedOriginalMeanCovariance
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSourceDisintegration
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantUncorrectedOriginalMeanCovariance
 
 namespace OAI
 

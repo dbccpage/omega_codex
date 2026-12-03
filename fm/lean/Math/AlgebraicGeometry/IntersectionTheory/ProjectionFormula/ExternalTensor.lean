@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.MixedTensor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MixedTensor
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # External Tensor -/

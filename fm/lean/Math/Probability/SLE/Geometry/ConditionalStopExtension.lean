@@ -1,4 +1,4 @@
-import probability.sle.gauge.ExtendedExperimentStop
+import Probability.SLE.Gauge.ExtendedExperimentStop
 
 namespace OAI
 

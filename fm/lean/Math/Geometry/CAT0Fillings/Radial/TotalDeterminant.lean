@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.Model
-import geometry.cat0_fillings.radial.TotalForm
+import Geometry.CAT0Fillings.Model
+import Geometry.CAT0Fillings.Radial.TotalForm
 
 namespace OAI
 

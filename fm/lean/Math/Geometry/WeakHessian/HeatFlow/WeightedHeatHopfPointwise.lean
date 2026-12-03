@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedHeatHamiltonJacobi
+import Geometry.WeakHessian.HeatFlow.WeightedHeatHamiltonJacobi
 
 namespace OAI
 

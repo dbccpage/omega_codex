@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.PointFrameIndependence
+import NumberTheory.PadicHodge.IntegralComparison.Affine.PointFrameIndependence
 
 /-! # Point Frame Dimension -/
 

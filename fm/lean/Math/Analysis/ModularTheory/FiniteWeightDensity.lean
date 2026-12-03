@@ -1,5 +1,5 @@
-import analysis.modular_theory.FiniteWeightSpace
-import analysis.modular_theory.CutoffTotality
+import Analysis.ModularTheory.FiniteWeightSpace
+import Analysis.ModularTheory.CutoffTotality
 
 namespace OAI
 

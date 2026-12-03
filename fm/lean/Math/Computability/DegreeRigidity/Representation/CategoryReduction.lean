@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.CategoryMachine
+import Computability.DegreeRigidity.Representation.CategoryMachine
 
 namespace OAI
 

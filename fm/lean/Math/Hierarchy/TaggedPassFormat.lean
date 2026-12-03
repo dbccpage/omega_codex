@@ -1,7 +1,7 @@
-import hierarchy.TaggedPassFormatCore
-import hierarchy.CorrectionFrame
-import hierarchy.CatalystSubstitutionHost
-import hierarchy.TaggedData
+import Hierarchy.TaggedPassFormatCore
+import Hierarchy.CorrectionFrame
+import Hierarchy.CatalystSubstitutionHost
+import Hierarchy.TaggedData
 
 namespace OAI
 /-! # Three exposed oracle banks in a stable radix pass -/

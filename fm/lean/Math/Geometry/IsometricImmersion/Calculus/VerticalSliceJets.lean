@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.taylor.ActualDarbouxFaa
-import geometry.isometric_immersion.calculus.NormedCoordinateCalculus
+import Geometry.IsometricImmersion.Taylor.ActualDarbouxFaa
+import Geometry.IsometricImmersion.Calculus.NormedCoordinateCalculus
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 

@@ -1,7 +1,7 @@
-import probability.free_ising.energy.DiscrepancyRowEnergy
-import probability.free_ising.estimates.RadialSummability
-import probability.free_ising.trees.CoupledPathDrift
-import probability.free_ising.trees.SubcriticalPathSums
+import Probability.FreeIsing.Energy.DiscrepancyRowEnergy
+import Probability.FreeIsing.Estimates.RadialSummability
+import Probability.FreeIsing.Trees.CoupledPathDrift
+import Probability.FreeIsing.Trees.SubcriticalPathSums
 
 namespace OAI
 

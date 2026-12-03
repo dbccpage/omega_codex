@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PrecenterForecastNativePartners
+import Combinatorics.Progressions.Sampling.PrecenterForecastNativePartners
 
 namespace OAI
 

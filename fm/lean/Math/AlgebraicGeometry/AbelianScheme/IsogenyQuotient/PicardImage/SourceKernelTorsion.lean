@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RigidifiedPullbackKernelTorsion
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.FamilyTorsionDetection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SourceKernelValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageMultiplication
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RigidifiedPullbackKernelTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.FamilyTorsionDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SourceKernelValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageMultiplication
 
 /-! # Source Kernel Torsion -/
 

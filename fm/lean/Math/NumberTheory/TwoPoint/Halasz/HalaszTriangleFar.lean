@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszTriangleTail
+import NumberTheory.TwoPoint.Halasz.HalaszTriangleTail
 
 namespace OAI
 

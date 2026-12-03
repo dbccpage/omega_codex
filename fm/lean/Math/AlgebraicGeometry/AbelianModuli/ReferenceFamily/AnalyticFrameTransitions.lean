@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
 
 /-! # Analytic Frame Transitions -/
 

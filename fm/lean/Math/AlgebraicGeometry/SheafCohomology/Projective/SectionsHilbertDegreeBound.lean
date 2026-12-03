@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.SectionsHilbertPolynomial
-import algebraic_geometry.sheaf_cohomology.projective.ModuleHilbertDegreeBound
+import AlgebraicGeometry.SheafCohomology.Projective.SectionsHilbertPolynomial
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleHilbertDegreeBound
 
 /-! # Sections Hilbert Degree Bound -/
 

@@ -1,4 +1,4 @@
-import algebraic_topology.cubical.Singular
+import AlgebraicTopology.Cubical.Singular
 import Mathlib.GroupTheory.Abelianization.Defs
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.FundamentalGroup
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected

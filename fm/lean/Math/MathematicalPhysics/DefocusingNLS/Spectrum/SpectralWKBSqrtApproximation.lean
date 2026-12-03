@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBSquareRoot
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBSquareRoot
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

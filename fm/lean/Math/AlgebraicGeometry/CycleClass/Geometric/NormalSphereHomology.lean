@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.NormalSphere
-import algebraic_geometry.cycle_class.geometric.ContractibleModel
+import AlgebraicGeometry.CycleClass.Geometric.NormalSphere
+import AlgebraicGeometry.CycleClass.Geometric.ContractibleModel
 
 /-! # Normal Sphere Homology -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.TestComplexVertexDifferential
-import topology.artin_groups.complexes.ScalarSupported
-import topology.artin_groups.complexes.ArrowShift
+import Topology.ArtinGroups.Complexes.TestComplexVertexDifferential
+import Topology.ArtinGroups.Complexes.ScalarSupported
+import Topology.ArtinGroups.Complexes.ArrowShift
 
 namespace OAI
 

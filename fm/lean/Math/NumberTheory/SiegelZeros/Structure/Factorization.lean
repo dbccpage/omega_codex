@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.differentials.SelectedCotangent
-import number_theory.siegel_zeros.local_algebra.RectangularLocalization
+import NumberTheory.SiegelZeros.Differentials.SelectedCotangent
+import NumberTheory.SiegelZeros.LocalAlgebra.RectangularLocalization
 
 namespace OAI
 

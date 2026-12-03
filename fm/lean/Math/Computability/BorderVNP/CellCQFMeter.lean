@@ -1,6 +1,6 @@
-import computability.border_vnp.CellCQFCost
-import computability.quantum_factoring.BitStackWords
-import computability.quantum_factoring.BitStackBasicProcedures
+import Computability.BorderVNP.CellCQFCost
+import Computability.QuantumFactoring.BitStackWords
+import Computability.QuantumFactoring.BitStackBasicProcedures
 
 /-! # Actual input, output, and running costs of a cell compiler subroutine
 

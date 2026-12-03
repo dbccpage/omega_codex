@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.BucketFullAgreement
-import computability.perfect_completeness.decoding.HierarchicalLowerInverseLemmas
-import computability.perfect_completeness.foundations.MultiplicationFormInjectiveLemmas
+import Computability.PerfectCompleteness.Construction.BucketFullAgreement
+import Computability.PerfectCompleteness.Decoding.HierarchicalLowerInverseLemmas
+import Computability.PerfectCompleteness.Foundations.MultiplicationFormInjectiveLemmas
 
 namespace OAI
 

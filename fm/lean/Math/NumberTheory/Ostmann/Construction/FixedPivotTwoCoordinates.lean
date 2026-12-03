@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FixedPivotPrimeChecks
-import number_theory.ostmann.construction.OriginalHarmonicPair
+import NumberTheory.Ostmann.Construction.FixedPivotPrimeChecks
+import NumberTheory.Ostmann.Construction.OriginalHarmonicPair
 
 namespace OAI
 

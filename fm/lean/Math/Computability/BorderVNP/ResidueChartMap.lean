@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueAmbientJet
-import computability.border_vnp.ResidueJetJacobian
+import Computability.BorderVNP.ResidueAmbientJet
+import Computability.BorderVNP.ResidueJetJacobian
 
 /-! # Polynomial and mixed Laurent evaluation in a shifted chart
 

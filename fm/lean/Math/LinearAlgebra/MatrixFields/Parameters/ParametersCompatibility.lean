@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.StageCLaw
+import LinearAlgebra.MatrixFields.Entropy.StageCLaw
 
 namespace OAI
 

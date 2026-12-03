@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalScatterChip
+import Hierarchy.DescentTerminalScatterChip
 
 namespace OAI
 /-! # Fixed footprint of writes to the endpoint chip columns on every selector -/

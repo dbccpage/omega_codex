@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.AtlasFromAffineCover
-import algebraic_geometry.resolution.blowups.global.CanonicalBoundaryAtlas
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
+import AlgebraicGeometry.Resolution.Blowups.Global.AtlasFromAffineCover
+import AlgebraicGeometry.Resolution.Blowups.Global.CanonicalBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
 
 /-! # Mixed Center Model Refinement -/
 

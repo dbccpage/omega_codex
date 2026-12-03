@@ -1,5 +1,5 @@
-import computability.integer_multiplication.atoll.Dye
-import computability.integer_multiplication.thin.Rift
+import Computability.IntegerMultiplication.Atoll.Dye
+import Computability.IntegerMultiplication.Thin.Rift
 
 namespace OAI
 namespace Computability

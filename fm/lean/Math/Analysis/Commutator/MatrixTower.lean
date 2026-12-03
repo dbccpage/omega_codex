@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixStageExtension
+import Analysis.Commutator.MatrixStageExtension
 
 namespace OAI
 

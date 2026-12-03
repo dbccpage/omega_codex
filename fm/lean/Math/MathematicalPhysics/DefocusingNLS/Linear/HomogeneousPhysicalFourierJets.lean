@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalC2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalC2
 import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 namespace OAI

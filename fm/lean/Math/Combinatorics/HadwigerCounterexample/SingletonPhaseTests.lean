@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.OffsetFourierBounds
+import Combinatorics.HadwigerCounterexample.OffsetFourierBounds
 
 namespace OAI
 

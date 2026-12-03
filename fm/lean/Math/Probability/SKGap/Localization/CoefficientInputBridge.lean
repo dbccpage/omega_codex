@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.stability.OrdinaryClosure
-import probability.sk_gap.localization.RecipeCoefficientClosure
+import Probability.SKGap.Stability.OrdinaryClosure
+import Probability.SKGap.Localization.RecipeCoefficientClosure
 
 namespace OAI
 

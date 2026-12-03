@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.GenericProfileChambers
-import group_theory.polycyclic_recognition.analysis.LipschitzProfileFTC
+import GroupTheory.PolycyclicRecognition.Analysis.GenericProfileChambers
+import GroupTheory.PolycyclicRecognition.Analysis.LipschitzProfileFTC
 
 namespace OAI
 

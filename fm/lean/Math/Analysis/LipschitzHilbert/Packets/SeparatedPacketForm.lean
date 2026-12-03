@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.UnitSymbolPairing
-import analysis.lipschitz_hilbert.packets.PlanarFrequencyPackets
+import Analysis.LipschitzHilbert.Fourier.UnitSymbolPairing
+import Analysis.LipschitzHilbert.Packets.PlanarFrequencyPackets
 
 namespace OAI
 

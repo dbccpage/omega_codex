@@ -1,6 +1,6 @@
-import number_theory.catalan.arithmetic.FinitePlaceAssembly
-import number_theory.catalan.arithmetic.PrimeNonvanishing
-import number_theory.catalan.determinants.RealDeterminantUpper
+import NumberTheory.Catalan.Arithmetic.FinitePlaceAssembly
+import NumberTheory.Catalan.Arithmetic.PrimeNonvanishing
+import NumberTheory.Catalan.Determinants.RealDeterminantUpper
 
 namespace OAI
 

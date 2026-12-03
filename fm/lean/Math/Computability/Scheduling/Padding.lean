@@ -1,4 +1,4 @@
-import computability.scheduling.HierarchySoundness
+import Computability.Scheduling.HierarchySoundness
 
 namespace OAI
 

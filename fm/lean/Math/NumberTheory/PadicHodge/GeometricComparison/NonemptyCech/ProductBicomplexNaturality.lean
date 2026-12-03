@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
 
 /-! # Product Bicomplex Naturality -/
 

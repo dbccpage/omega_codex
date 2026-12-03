@@ -1,5 +1,5 @@
-import probability.sle.ChartMeasurability
-import probability.sle.geometry.PublishedBoundaryExtension
+import Probability.SLE.ChartMeasurability
+import Probability.SLE.Geometry.PublishedBoundaryExtension
 import Mathlib.Topology.Compactification.OnePoint.Sphere
 
 namespace OAI

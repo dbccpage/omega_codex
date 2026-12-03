@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.LogEnergy
-import analysis.lipschitz_hilbert.trees.VertexIntegration
+import Analysis.LipschitzHilbert.Estimates.LogEnergy
+import Analysis.LipschitzHilbert.Trees.VertexIntegration
 
 namespace OAI
 

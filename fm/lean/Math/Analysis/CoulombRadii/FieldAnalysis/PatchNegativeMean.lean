@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.CorePointMeasurable
-import analysis.coulomb_radii.variational.WeightedNegative
+import Analysis.CoulombRadii.FieldAnalysis.CorePointMeasurable
+import Analysis.CoulombRadii.Variational.WeightedNegative
 
 namespace OAI
 

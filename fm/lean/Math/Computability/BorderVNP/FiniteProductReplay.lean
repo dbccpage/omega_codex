@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteTeamReplay
-import computability.border_vnp.FiniteOutputProduct
-import computability.border_vnp.TeamLink
+import Computability.BorderVNP.FiniteTeamReplay
+import Computability.BorderVNP.FiniteOutputProduct
+import Computability.BorderVNP.TeamLink
 
 /-! # Bijection on physical choice tapes under field instrumentation
 

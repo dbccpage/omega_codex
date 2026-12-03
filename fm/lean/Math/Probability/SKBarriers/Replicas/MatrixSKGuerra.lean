@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.replicas.MatrixGuerraEndpoints
-import probability.sk_barriers.replicas.MatrixGuerraOffset
-import probability.sk_barriers.replicas.MatrixSKCovariance
+import Probability.SKBarriers.Replicas.MatrixGuerraEndpoints
+import Probability.SKBarriers.Replicas.MatrixGuerraOffset
+import Probability.SKBarriers.Replicas.MatrixSKCovariance
 
 namespace OAI
 

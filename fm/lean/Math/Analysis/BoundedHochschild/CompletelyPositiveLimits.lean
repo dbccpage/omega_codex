@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CompletelyPositiveCompression
-import analysis.factor_generation.OperatorLimits
+import Analysis.BoundedHochschild.CompletelyPositiveCompression
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

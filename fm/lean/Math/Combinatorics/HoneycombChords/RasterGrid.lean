@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.PhysicalTiles
+import Combinatorics.HoneycombChords.PhysicalTiles
 
 namespace OAI
 

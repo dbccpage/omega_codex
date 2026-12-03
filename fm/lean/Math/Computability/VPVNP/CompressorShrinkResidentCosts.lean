@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkResidentLayout
+import Computability.VPVNP.CompressorShrinkResidentLayout
 
 /-! # Linear cost of the shrinking resident-directory phases -/
 

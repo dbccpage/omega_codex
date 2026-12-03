@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Complex.RealDeriv
-import geometry.nodal_sets.Model
+import Geometry.NodalSets.Model
 
 namespace OAI
 

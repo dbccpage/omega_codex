@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.SummandSizeFiniteInequality
-import number_theory.ostmann.preliminaries.SummandSizePrimeBand
-import number_theory.ostmann.preliminaries.FixedShiftInitialSegment
+import NumberTheory.Ostmann.Preliminaries.SummandSizeFiniteInequality
+import NumberTheory.Ostmann.Preliminaries.SummandSizePrimeBand
+import NumberTheory.Ostmann.Preliminaries.FixedShiftInitialSegment
 
 namespace OAI
 

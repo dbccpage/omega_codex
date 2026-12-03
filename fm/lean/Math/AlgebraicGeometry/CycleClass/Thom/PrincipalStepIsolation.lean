@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ResidualEquiv
-import algebraic_geometry.cycle_class.thom.QuotientPrimeModule
+import AlgebraicGeometry.CycleClass.Thom.ResidualEquiv
+import AlgebraicGeometry.CycleClass.Thom.QuotientPrimeModule
 
 /-! # Principal Step Isolation -/
 

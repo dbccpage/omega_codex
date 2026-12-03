@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.direct_finiteness.PrescribedOutputs
+import RingTheory.DirectFiniteness.PrescribedOutputs
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentStaticUnary
-import hierarchy.DescentPackedColumnHardware
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentStaticUnary
+import Hierarchy.DescentPackedColumnHardware
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! Apply one shared unary lookup to indexed source pages, with the option to copy a page. -/

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.rough.moore.Solvability
-import analysis.pde.dirichlet.periodic.DerivativePositive
-import analysis.pde.dirichlet.C2HolderImplicit
+import Analysis.PDE.Dirichlet.Rough.Moore.Solvability
+import Analysis.PDE.Dirichlet.Periodic.DerivativePositive
+import Analysis.PDE.Dirichlet.C2HolderImplicit
 
 open Set Module Filter
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder

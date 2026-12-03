@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedProfiledAdmission
-import hierarchy.DescentRegisteredRetainedTape
-import hierarchy.DescentNamedShelfWidths
+import Hierarchy.DescentNamedProfiledAdmission
+import Hierarchy.DescentRegisteredRetainedTape
+import Hierarchy.DescentNamedShelfWidths
 
 namespace OAI
 /-! # Reading the selected immutable profile at its actual program cut -/

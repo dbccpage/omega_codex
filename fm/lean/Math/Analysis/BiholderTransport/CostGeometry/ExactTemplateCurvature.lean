@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.MiddleExclusion
-import analysis.biholder_transport.cost_geometry.OuterCurvature
+import Analysis.BiholderTransport.Contact.MiddleExclusion
+import Analysis.BiholderTransport.CostGeometry.OuterCurvature
 
 namespace OAI
 

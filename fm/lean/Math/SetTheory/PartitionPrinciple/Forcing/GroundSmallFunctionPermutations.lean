@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundContainmentOrders
+import SetTheory.PartitionPrinciple.Geometry.GroundContainmentOrders
 
 namespace OAI
 

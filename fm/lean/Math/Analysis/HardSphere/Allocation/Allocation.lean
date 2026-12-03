@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.PathLift
-import analysis.hard_sphere.orbitals.CellPartition
-import analysis.hard_sphere.conditioning.Sampling
+import Analysis.HardSphere.Cutoffs.PathLift
+import Analysis.HardSphere.Orbitals.CellPartition
+import Analysis.HardSphere.Conditioning.Sampling
 
 namespace OAI
 

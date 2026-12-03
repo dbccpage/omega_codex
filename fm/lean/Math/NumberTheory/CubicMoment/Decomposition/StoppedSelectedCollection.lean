@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedSelectedReindex
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedReindex
 
 namespace OAI
 

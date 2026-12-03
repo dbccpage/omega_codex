@@ -1,13 +1,13 @@
 import Mathlib.InformationTheory.Hamming
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Finset.Powerset
-import linear_algebra.matrix_exponent.prices.motion.TreePrice
+import LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Algebra.BigOperators.Field
-import linear_algebra.matrix_exponent.spectral.Span
-import linear_algebra.matrix_exponent.rectangle.Rows
+import LinearAlgebra.MatrixExponent.Spectral.Span
+import LinearAlgebra.MatrixExponent.Rectangle.Rows
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 

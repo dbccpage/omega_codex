@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineMorphismHolomorphicCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineMorphismHolomorphicCoefficients
 
 /-! # Line Morphism Coefficients -/
 

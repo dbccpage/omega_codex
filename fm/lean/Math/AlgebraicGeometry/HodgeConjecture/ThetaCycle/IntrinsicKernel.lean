@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.Intrinsic
+import RepresentationTheory.Theta.Kernel.Intrinsic
 
 /-! # Intrinsic Kernel -/
 

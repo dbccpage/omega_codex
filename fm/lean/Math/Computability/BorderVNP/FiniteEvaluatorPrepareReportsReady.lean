@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorCells
-import computability.border_vnp.FiniteEvaluatorPrepareReportsMemory
-import computability.border_vnp.CellPacketSupplementalPrepare
-import computability.border_vnp.RoutingISATypedTaskPackets
+import Computability.BorderVNP.FiniteEvaluatorCells
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsMemory
+import Computability.BorderVNP.CellPacketSupplementalPrepare
+import Computability.BorderVNP.RoutingISATypedTaskPackets
 
 /-! # Constructing the finite-cell evaluator input after the real supplemental splice
 

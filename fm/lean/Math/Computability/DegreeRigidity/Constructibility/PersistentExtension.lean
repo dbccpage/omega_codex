@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.PersistentRestrictionCode
+import Computability.DegreeRigidity.Constructibility.PersistentRestrictionCode
 
 namespace OAI
 

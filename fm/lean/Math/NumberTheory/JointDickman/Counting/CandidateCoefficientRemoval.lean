@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateProductMean
-import number_theory.joint_dickman.amplification.SignedProductGcd
+import NumberTheory.JointDickman.Amplification.CandidateProductMean
+import NumberTheory.JointDickman.Amplification.SignedProductGcd
 
 namespace OAI
 

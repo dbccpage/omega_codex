@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.GridBallOverlap
+import MeasureTheory.Falconer.Geometry.GridBallOverlap
 
 namespace OAI
 

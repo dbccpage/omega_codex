@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.disk_maps.SmoothConvexSelection
-import geometry.ball_packing.disk_maps.FlatIsotopy
+import Geometry.BallPacking.DiskMaps.SmoothConvexSelection
+import Geometry.BallPacking.DiskMaps.FlatIsotopy
 
 namespace OAI
 

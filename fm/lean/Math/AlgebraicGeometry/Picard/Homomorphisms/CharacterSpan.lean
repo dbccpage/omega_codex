@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
-import algebraic_geometry.picard.homomorphisms.Diagonalizable
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.Picard.Homomorphisms.Diagonalizable
 import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-! # Character Span -/

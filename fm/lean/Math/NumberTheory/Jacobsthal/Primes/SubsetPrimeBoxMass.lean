@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.SingletonSubsetMass
-import number_theory.jacobsthal.paths.WrongOwnerBoxMass
+import NumberTheory.Jacobsthal.Estimates.SingletonSubsetMass
+import NumberTheory.Jacobsthal.Paths.WrongOwnerBoxMass
 
 namespace OAI
 

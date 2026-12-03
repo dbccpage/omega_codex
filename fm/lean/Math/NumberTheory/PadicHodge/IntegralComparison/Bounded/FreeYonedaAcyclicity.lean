@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.free.YonedaAcyclicity
-import number_theory.padic_hodge.integral_comparison.bounded.SliceImage
-import number_theory.padic_hodge.integral_comparison.bounded.SliceCohomology
-import number_theory.padic_hodge.integral_comparison.bounded.SheafInjectives
+import NumberTheory.PadicHodge.IntegralComparison.Free.YonedaAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SliceImage
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SliceCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SheafInjectives
 
 /-! # Free Yoneda Acyclicity -/
 

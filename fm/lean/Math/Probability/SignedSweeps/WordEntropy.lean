@@ -1,4 +1,4 @@
-import probability.signed_sweeps.WordUpper
+import Probability.SignedSweeps.WordUpper
 
 namespace OAI
 

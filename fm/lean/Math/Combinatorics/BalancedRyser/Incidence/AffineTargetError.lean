@@ -1,5 +1,5 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.incidence.AffineUniformCoordinates
+import Combinatorics.BalancedRyser.Incidence.AffineUniformCoordinates
 
 namespace OAI
 

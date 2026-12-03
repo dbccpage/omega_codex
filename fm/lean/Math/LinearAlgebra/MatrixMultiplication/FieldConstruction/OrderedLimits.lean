@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_construction.ConstructionFamily
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ConstructionFamily
 
 namespace OAI
 

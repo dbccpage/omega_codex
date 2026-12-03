@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveEvaluatorAdviceBanks
-import computability.vpvnp.LiveEvaluatorAdvicePackStep
-import computability.vpvnp.RAMSuccessor
+import Computability.VPVNP.LiveEvaluatorAdviceBanks
+import Computability.VPVNP.LiveEvaluatorAdvicePackStep
+import Computability.VPVNP.RAMSuccessor
 import Mathlib.SetTheory.Cardinal.Finite
 
 /-!

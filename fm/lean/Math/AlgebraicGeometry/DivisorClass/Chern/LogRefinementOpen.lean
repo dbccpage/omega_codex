@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.open.Logarithms
+import AlgebraicGeometry.DivisorClass.Chern.Open.Logarithms
 import Mathlib.Topology.ShrinkingLemma
 
 /-! # Log Refinement Open -/

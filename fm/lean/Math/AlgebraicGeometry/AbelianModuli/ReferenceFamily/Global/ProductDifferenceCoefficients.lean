@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.global.ProductChartDifferences
-import algebraic_geometry.abelian_moduli.reference_family.dual.CommonOpenDerivationExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.ProductChartDifferences
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CommonOpenDerivationExtension
 
 /-! # Product Difference Coefficients -/
 

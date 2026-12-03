@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CompactOpenHecke
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CompactOpenHecke
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.Topology.Instances.Matrix
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSelection
-import number_theory.ostmann.characters.TypicalEndpoints
-import number_theory.ostmann.quadratic_center.BiasSelectionTransfer
+import NumberTheory.Ostmann.Characters.HigherBiasSelection
+import NumberTheory.Ostmann.Characters.TypicalEndpoints
+import NumberTheory.Ostmann.QuadraticCenter.BiasSelectionTransfer
 
 namespace OAI
 

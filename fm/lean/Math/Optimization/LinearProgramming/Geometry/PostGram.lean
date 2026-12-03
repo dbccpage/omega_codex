@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.ResidualPass
-import optimization.linear_programming.geometry.ResidualFWLayout
-import optimization.linear_programming.geometry.FrankWolfeRAMPreservation
+import Optimization.LinearProgramming.Geometry.ResidualPass
+import Optimization.LinearProgramming.Geometry.ResidualFWLayout
+import Optimization.LinearProgramming.Geometry.FrankWolfeRAMPreservation
 
 /-! A single fixed block from the computed Gram projector to the output label,
 using an explicit scratch placement and the caller's global rational bit bound. -/

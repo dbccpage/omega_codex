@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.Realization
-import combinatorics.chromatic.walls.Grid
+import Combinatorics.Chromatic.Shuffle.Realization
+import Combinatorics.Chromatic.Walls.Grid
 
 namespace OAI
 

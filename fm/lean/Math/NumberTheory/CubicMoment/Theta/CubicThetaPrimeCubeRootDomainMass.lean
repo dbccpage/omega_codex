@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootCoverDomain
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootSections
-import number_theory.cubic_moment.theta.CubicThetaPrimeCoverDegree
-import number_theory.cubic_moment.theta.CubicThetaInversionL2Bounds
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootCoverDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootSections
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCoverDegree
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionL2Bounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.GridUniform
-import algebra.group_ring.ChainActiveStages
+import Algebra.GroupRing.GridUniform
+import Algebra.GroupRing.ChainActiveStages
 
 namespace OAI
 

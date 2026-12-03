@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MixedPairPartitionPrecision
-import combinatorics.progressions.estimates.QuarticPairPartitionPrecision
+import Combinatorics.Progressions.Estimates.MixedPairPartitionPrecision
+import Combinatorics.Progressions.Estimates.QuarticPairPartitionPrecision
 
 namespace OAI
 

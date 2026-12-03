@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzMoves
-import computability.border_vnp.ShortenEpochSegments
+import Computability.BorderVNP.CoverLorentzMoves
+import Computability.BorderVNP.ShortenEpochSegments
 
 /-!
 # Fixed geodesic subdivision of the allowed site moves

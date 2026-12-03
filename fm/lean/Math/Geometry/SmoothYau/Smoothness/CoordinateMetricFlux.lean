@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.MixedPiolaDivergenceAbs
+import Geometry.SmoothYau.Estimates.MixedPiolaDivergenceAbs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedPrivateRoots
-import hierarchy.DescentDatedResetWindows
+import Hierarchy.DescentPreparedPrivateRoots
+import Hierarchy.DescentDatedResetWindows
 
 namespace OAI
 /-! # The scalar and lookup pages physically mounted ahead of the independent root scans -/

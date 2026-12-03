@@ -1,4 +1,4 @@
-import model_theory.categoricity.ArrayIsomorphisms
+import ModelTheory.Categoricity.ArrayIsomorphisms
 
 namespace OAI
 

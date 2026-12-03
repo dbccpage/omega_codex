@@ -1,9 +1,9 @@
-import algebraic_geometry.quotients.finite_descent.AffineComplement
-import algebraic_geometry.quotients.finite_descent.TensorSection
-import algebraic_geometry.quotients.finite_descent.SectionBase
-import algebraic_geometry.quotients.finite_descent.PicardPullbackId
-import algebraic_geometry.quotients.finite_descent.GroupIrreducibleOf
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineComplement
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorSection
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionBase
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPullbackId
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupIrreducibleOf
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 
 /-! # Symmetric Affine -/
 

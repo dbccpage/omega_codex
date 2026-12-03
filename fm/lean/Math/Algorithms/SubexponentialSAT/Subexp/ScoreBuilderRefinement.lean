@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.ScoreBuilderInput
-import algorithms.subexponential_sat.subexp.SequentialStep
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.ScoreBuilderInput
+import Algorithms.SubexponentialSAT.Subexp.SequentialStep
 
 namespace OAI.Algorithms
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentDonorNumericHeads
-import hierarchy.DescentPrimitiveProfileField
-import hierarchy.DescentPackedMatchShape
-import hierarchy.DescentOrdinaryAtomFieldRAM
+import Hierarchy.DescentDonorNumericHeads
+import Hierarchy.DescentPrimitiveProfileField
+import Hierarchy.DescentPackedMatchShape
+import Hierarchy.DescentOrdinaryAtomFieldRAM
 
 namespace OAI
 /-! # The actual numeric queries on the shared previous topology and selector words -/

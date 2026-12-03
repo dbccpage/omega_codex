@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global.OrderSequenceExtension
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderSequenceExtension
 
 /-! # Sequence Step Count Transport -/
 

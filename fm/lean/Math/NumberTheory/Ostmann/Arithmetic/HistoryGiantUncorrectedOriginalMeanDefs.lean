@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanFactorizationDefs
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceSourceMean
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementUncorrectedDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanFactorizationDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceSourceMean
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementUncorrectedDefs
 
 namespace OAI
 

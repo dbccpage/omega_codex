@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.BaseSmallLaw
-import combinatorics.ramsey_five.marking.ScanRecordPresent
-import combinatorics.ramsey_five.entropy.SubsetDeficit
+import Combinatorics.RamseyFive.Geometry.BaseSmallLaw
+import Combinatorics.RamseyFive.Marking.ScanRecordPresent
+import Combinatorics.RamseyFive.Entropy.SubsetDeficit
 
 namespace OAI
 

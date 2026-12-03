@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.RepresentationCenterTransport
-import analysis.kadison_kastler.PublishedKaplansky
+import Analysis.KadisonSimilarity.Representation.RepresentationCenterTransport
+import Analysis.KadisonKastler.PublishedKaplansky
 
 namespace OAI
 

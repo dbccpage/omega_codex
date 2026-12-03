@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ComplexPolarization
-import combinatorics.progressions.estimates.SourceUnitCover
+import Combinatorics.Progressions.Estimates.ComplexPolarization
+import Combinatorics.Progressions.Estimates.SourceUnitCover
 
 namespace OAI
 

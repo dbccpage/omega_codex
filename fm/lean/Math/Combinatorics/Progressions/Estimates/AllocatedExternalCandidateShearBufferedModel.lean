@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.AllocatedExternalCandidateShearBufferedScore
-import combinatorics.progressions.sampling.AllocatedExternalRetainedForecastModel
+import Combinatorics.Progressions.Sampling.AllocatedExternalCandidateShearBufferedScore
+import Combinatorics.Progressions.Sampling.AllocatedExternalRetainedForecastModel
 
 namespace OAI
 

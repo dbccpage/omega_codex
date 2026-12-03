@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceFixedIdeal
-import number_theory.dirichlet_l.hecke.ExceptionalRows
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceFixedIdeal
+import NumberTheory.DirichletL.Hecke.ExceptionalRows
 
 namespace OAI
 

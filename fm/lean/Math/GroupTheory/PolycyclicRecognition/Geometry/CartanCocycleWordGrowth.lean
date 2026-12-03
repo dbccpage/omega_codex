@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanCocycleWords
-import group_theory.polycyclic_recognition.analysis.CocycleCompactWords
-import group_theory.polycyclic_recognition.geometry.CartanAmbientWords
-import group_theory.polycyclic_recognition.geometry.CartanSamplingParameters
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCocycleWords
+import GroupTheory.PolycyclicRecognition.Analysis.CocycleCompactWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanAmbientWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSamplingParameters
 
 namespace OAI
 

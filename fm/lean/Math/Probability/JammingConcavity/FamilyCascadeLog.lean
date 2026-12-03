@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowRankTerminalStability
+import Probability.JammingConcavity.RowRankTerminalStability
 
 namespace OAI
 

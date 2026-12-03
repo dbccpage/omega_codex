@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PMFSupportedMean
-import combinatorics.progressions.lattices.AffineMeshRetention
+import Combinatorics.Progressions.Geometry.PMFSupportedMean
+import Combinatorics.Progressions.Lattices.AffineMeshRetention
 
 namespace OAI
 

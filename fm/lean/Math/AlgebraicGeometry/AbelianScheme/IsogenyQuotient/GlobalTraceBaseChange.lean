@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TraceBaseChangeCharts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TraceBaseChangeCharts
 
 /-! # Global Trace Base Change -/
 

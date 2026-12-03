@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.UniversalExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.FirstCyclesQuotientFree
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.UniversalExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.FirstCyclesQuotientFree
 
 /-! # Cochain Vanishing -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.FieldPointDetection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.GlobalFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.FieldPointDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.GlobalFunctions
 
 /-! # Map Detection -/
 

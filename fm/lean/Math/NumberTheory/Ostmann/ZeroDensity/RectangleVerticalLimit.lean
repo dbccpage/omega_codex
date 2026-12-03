@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.GaussianContourShift
+import NumberTheory.Ostmann.ZeroDensity.GaussianContourShift
 
 namespace OAI
 

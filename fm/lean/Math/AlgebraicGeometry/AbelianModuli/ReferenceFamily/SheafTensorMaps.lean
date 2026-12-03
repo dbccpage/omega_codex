@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.Sheaves
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.Sheaves
 
 /-! # Sheaf Tensor Maps -/
 

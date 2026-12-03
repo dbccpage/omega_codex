@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceDeletedEnergy
-import number_theory.dirichlet_l.dictionary.InverseMarkedPhysicalRows
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceDeletedEnergy
+import NumberTheory.DirichletL.Dictionary.InverseMarkedPhysicalRows
 
 namespace OAI
 

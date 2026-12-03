@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.relative.CechIs
-import algebraic_geometry.divisor_class.chern.relative.Cocycle
+import AlgebraicGeometry.DivisorClass.Chern.Relative.CechIs
+import AlgebraicGeometry.DivisorClass.Chern.Relative.Cocycle
 
 /-! # Global -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentIssuedNodeOrder
+import Hierarchy.DescentIssuedNodeOrder
 
 namespace OAI
 /-! # The two quotients and genuine actor venue of a selected stage -/

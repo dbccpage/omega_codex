@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationMapHandlerImage
-import computability.vpvnp.PairSimulationMapCallExact
-import computability.vpvnp.PairSimulationMapWriterClock
-import computability.vpvnp.PairSimulationMapScratch
+import Computability.VPVNP.PairSimulationMapHandlerImage
+import Computability.VPVNP.PairSimulationMapCallExact
+import Computability.VPVNP.PairSimulationMapWriterClock
+import Computability.VPVNP.PairSimulationMapScratch
 
 /-!
 # Deterministic actions of selected grid and party handlers

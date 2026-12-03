@@ -1,4 +1,4 @@
-import topology.coarse_assembly.KernelProjection
+import Topology.CoarseAssembly.KernelProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveTopFractionData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveTopFractionData
 
 /-! # Supported Bounded Coordinates -/
 

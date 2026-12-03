@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ext.ExtPullbackComparison
-import number_theory.padic_hodge.integral_comparison.constant_section.SectionRestriction
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ExtPullbackComparison
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionRestriction
 
 /-! # Ext Restriction Coordinates -/
 

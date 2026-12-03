@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.WittForms
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChange
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.WittForms
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChange
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-! # Witt Cech -/

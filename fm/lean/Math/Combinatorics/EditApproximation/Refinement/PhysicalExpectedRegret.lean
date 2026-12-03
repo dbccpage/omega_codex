@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalNodeRegret
-import combinatorics.edit_approximation.refinement.PhysicalGroupAccuracy
+import Combinatorics.EditApproximation.Refinement.PhysicalNodeRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalGroupAccuracy
 
 namespace OAI
 

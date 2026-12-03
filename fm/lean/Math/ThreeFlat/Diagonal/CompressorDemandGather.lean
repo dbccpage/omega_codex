@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorDemandROM
-import three_flat.diagonal.CompressorDemandFinite
+import ThreeFlat.Diagonal.CompressorDemandROM
+import ThreeFlat.Diagonal.CompressorDemandFinite
 import Mathlib.Data.ZMod.Defs
 
 namespace OAI

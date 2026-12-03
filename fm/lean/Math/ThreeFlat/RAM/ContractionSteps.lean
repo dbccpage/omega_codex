@@ -1,4 +1,4 @@
-import three_flat.ram.ContractionMachine
+import ThreeFlat.RAM.ContractionMachine
 
 namespace OAI
 /-! # Native instruction counts for a guess and a table lookup -/

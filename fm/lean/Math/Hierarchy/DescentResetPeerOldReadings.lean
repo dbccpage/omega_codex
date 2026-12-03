@@ -1,7 +1,7 @@
-import hierarchy.DescentContactPeerDirectoryReached
-import hierarchy.DescentResetPeerRootOrigins
-import hierarchy.DescentResetNewActorDirectory
-import hierarchy.DescentResetStemKeyColumns
+import Hierarchy.DescentContactPeerDirectoryReached
+import Hierarchy.DescentResetPeerRootOrigins
+import Hierarchy.DescentResetNewActorDirectory
+import Hierarchy.DescentResetStemKeyColumns
 
 namespace OAI
 /-! # Peer input banks after the actual actor-directory and stem-key passes -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.StoppingCoreSeparation
-import analysis.riesz_rectifiability.flatness.AdjacentCellPlaneDirections
+import Analysis.RieszRectifiability.Restart.StoppingCoreSeparation
+import Analysis.RieszRectifiability.Flatness.AdjacentCellPlaneDirections
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.duality.ProgramIndependence
-import linear_algebra.matrix_multiplication.completion.ProgramPrefixes
-import linear_algebra.matrix_multiplication.completion.TerminationLaw
-import linear_algebra.matrix_multiplication.duality.InformationTransport
+import LinearAlgebra.MatrixMultiplication.Duality.ProgramIndependence
+import LinearAlgebra.MatrixMultiplication.Completion.ProgramPrefixes
+import LinearAlgebra.MatrixMultiplication.Completion.TerminationLaw
+import LinearAlgebra.MatrixMultiplication.Duality.InformationTransport
 
 namespace OAI
 

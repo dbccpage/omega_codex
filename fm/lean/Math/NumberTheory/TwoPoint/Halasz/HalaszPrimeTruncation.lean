@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPrimeConvolution
-import number_theory.two_point.halasz.HalaszPrimeMass
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeConvolution
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeMass
 
 namespace OAI
 

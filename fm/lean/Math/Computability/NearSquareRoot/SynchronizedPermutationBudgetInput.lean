@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedLayerClock
-import computability.near_square_root.FixedCandidateFrame
-import computability.near_square_root.SynchronizedPermutationBudgetTotal
+import Computability.NearSquareRoot.FixedLayerClock
+import Computability.NearSquareRoot.FixedCandidateFrame
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetTotal
 
 /-! # Charging actual permutation records and total row profiles to the input width -/
 

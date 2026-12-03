@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorResidentLayout
+import ThreeFlat.Diagonal.CompressorResidentLayout
 
 namespace OAI
 /-! # The three typed source-major files emitted for a selected shrinking graph -/

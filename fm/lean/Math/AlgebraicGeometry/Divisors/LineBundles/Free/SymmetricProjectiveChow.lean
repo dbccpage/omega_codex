@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.IntegralFibers
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Noetherian
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.IntegralFibers
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Noetherian
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceChowPointClass
 
 /-! # Symmetric Projective Chow -/
 

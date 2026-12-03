@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.GaussianCoefficientVariance
+import Geometry.NodalSets.Coefficients.GaussianCoefficientVariance
 
 namespace OAI
 

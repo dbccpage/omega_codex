@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedDigits
-import computability.border_vnp.CubeISAOwnedPackets
+import Computability.BorderVNP.CubeISAOwnedDigits
+import Computability.BorderVNP.CubeISAOwnedPackets
 
 /-! # Stable packet ordinals in the global bank
 

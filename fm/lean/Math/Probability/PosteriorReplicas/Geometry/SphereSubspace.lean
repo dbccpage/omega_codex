@@ -1,5 +1,5 @@
-import probability.posterior_replicas.gaussian.RadialIntegrals
-import probability.posterior_replicas.geometry.BallJacobian
+import Probability.PosteriorReplicas.Gaussian.RadialIntegrals
+import Probability.PosteriorReplicas.Geometry.BallJacobian
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.GlobalLinkAdjacencyHermitian
-import combinatorics.triangle_removal.tracking.PrefixSpectralErrorPower
-import combinatorics.triangle_removal.process.PerturbationPolynomialBound
+import Combinatorics.TriangleRemoval.Spectral.GlobalLinkAdjacencyHermitian
+import Combinatorics.TriangleRemoval.Tracking.PrefixSpectralErrorPower
+import Combinatorics.TriangleRemoval.Process.PerturbationPolynomialBound
 
 namespace OAI
 

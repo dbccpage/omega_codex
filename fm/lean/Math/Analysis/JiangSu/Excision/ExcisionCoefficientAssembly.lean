@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.traces.SmallTracePeakIsometry
-import analysis.jiang_su.excision.ExcisionUpperCut
-import analysis.jiang_su.cuntz_semigroup.CuntzControlledSupport
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Traces.SmallTracePeakIsometry
+import Analysis.JiangSu.Excision.ExcisionUpperCut
+import Analysis.JiangSu.CuntzSemigroup.CuntzControlledSupport
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistAcyclic
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistSheafAugmentation
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameSectionComparison
-import algebraic_geometry.crystalline.cohomology.semilinear.TransportNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistAcyclic
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistSheafAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameSectionComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.TransportNaturality
 
 /-! # Twist Comparison -/
 

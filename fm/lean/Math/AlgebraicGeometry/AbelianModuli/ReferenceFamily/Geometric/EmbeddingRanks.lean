@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddingLieIndices
-import algebraic_geometry.abelian_moduli.reference_family.pel.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddingLieIndices
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.BaseChange
 
 /-! # Embedding Ranks -/
 

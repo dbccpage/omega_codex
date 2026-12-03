@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedObservedFields
-import computability.border_vnp.DiagonalIssuerRouteDomain
+import Computability.BorderVNP.DiagonalIssuedObservedFields
+import Computability.BorderVNP.DiagonalIssuerRouteDomain
 
 /-! # Consequences of assertions on the actual issued headers -/
 

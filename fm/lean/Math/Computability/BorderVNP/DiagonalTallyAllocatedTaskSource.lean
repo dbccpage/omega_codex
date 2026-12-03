@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyPrivateCallSource
-import computability.border_vnp.CellPacketSupplementalProducerRows
-import computability.border_vnp.RoutingISASignedTaskArena
+import Computability.BorderVNP.DiagonalTallyPrivateCallSource
+import Computability.BorderVNP.CellPacketSupplementalProducerRows
+import Computability.BorderVNP.RoutingISASignedTaskArena
 
 /-! # Persistent report operands through the actual signed-task allocation and calls -/
 

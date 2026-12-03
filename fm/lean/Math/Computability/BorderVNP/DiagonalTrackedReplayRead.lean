@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTrackedPowerRead
+import Computability.BorderVNP.DiagonalTrackedPowerRead
 
 /-! # Reading a power slot of the original leaf through a complete normalized epoch
 

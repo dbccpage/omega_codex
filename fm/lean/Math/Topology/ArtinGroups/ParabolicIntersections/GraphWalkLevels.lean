@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.GraphMetric
+import Topology.ArtinGroups.ParabolicIntersections.GraphMetric
 
 namespace OAI
 

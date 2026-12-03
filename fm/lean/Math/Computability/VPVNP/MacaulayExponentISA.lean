@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayIndexISA
-import computability.vpvnp.MacaulayRowIndex
+import Computability.VPVNP.MacaulayIndexISA
+import Computability.VPVNP.MacaulayRowIndex
 
 /-!
 # Fixed binary control for a shifted coefficient row

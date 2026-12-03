@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.rational.FieldDefinitions
-import geometry.ruled_covering.Model
+import Geometry.CylinderCovering.Rational.FieldDefinitions
+import Geometry.RuledCovering.Model
 
 namespace OAI
 

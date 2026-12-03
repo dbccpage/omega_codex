@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.BulkRadialLimit
+import Probability.Perceptron.Cavity.BulkRadialLimit
 
 namespace OAI
 

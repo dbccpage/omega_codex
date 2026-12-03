@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.EuclideanTrace
-import measure_theory.falconer.graphs.FiberTrace
+import MeasureTheory.Falconer.Geometry.EuclideanTrace
+import MeasureTheory.Falconer.Graphs.FiberTrace
 
 namespace OAI
 

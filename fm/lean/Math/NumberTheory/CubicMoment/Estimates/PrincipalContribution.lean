@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubeLatticeBounds
-import number_theory.cubic_moment.estimates.CubePoisson
+import NumberTheory.CubicMoment.Estimates.CubeLatticeBounds
+import NumberTheory.CubicMoment.Estimates.CubePoisson
 
 namespace OAI
 

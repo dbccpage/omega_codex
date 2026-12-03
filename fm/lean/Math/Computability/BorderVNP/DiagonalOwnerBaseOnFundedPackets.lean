@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSuppliedAtRosterRoutes
-import computability.border_vnp.DiagonalOwnerBaseAtRoutes
+import Computability.BorderVNP.DiagonalSuppliedAtRosterRoutes
+import Computability.BorderVNP.DiagonalOwnerBaseAtRoutes
 
 /-! # Owner tables on the native calls of the actual funded packets -/
 

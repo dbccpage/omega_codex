@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.MeasureProductEnergy
+import Geometry.RCD.Sobolev.MeasureProductEnergy
 
 namespace OAI
 

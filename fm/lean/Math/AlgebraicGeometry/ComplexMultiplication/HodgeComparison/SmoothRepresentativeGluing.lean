@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalLp
-import analysis.differential_forms.manifold.FinitePartition
-import analysis.differential_forms.manifold.FunctionMultiplication
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalLp
+import Analysis.DifferentialForms.Manifold.FinitePartition
+import Analysis.DifferentialForms.Manifold.FunctionMultiplication
 
 /-! # Smooth Representative Gluing -/
 

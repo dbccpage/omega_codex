@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularComplexEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularComplexEnergy
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

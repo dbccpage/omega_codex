@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.LinearCharacteristicBalance
-import mathematical_physics.boltzmann.compactness.WeakConservedMarginal
+import MathematicalPhysics.Boltzmann.Branching.LinearCharacteristicBalance
+import MathematicalPhysics.Boltzmann.Compactness.WeakConservedMarginal
 
 namespace OAI
 

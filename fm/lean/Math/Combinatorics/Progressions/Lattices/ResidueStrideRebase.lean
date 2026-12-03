@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AuxiliaryStrideGeometry
-import combinatorics.progressions.nilpotent.NiltestAffineProjection
+import Combinatorics.Progressions.Estimates.AuxiliaryStrideGeometry
+import Combinatorics.Progressions.Nilpotent.NiltestAffineProjection
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedMeterReservation
-import hierarchy.DescentPublicMeterAny
-import hierarchy.DescentNamedDonorCode
-import hierarchy.DescentNamedMeterCode
+import Hierarchy.DescentPackedMeterReservation
+import Hierarchy.DescentPublicMeterAny
+import Hierarchy.DescentNamedDonorCode
+import Hierarchy.DescentNamedMeterCode
 
 namespace OAI
 /-! # The private scalar meter stays in the allocated donor interval -/

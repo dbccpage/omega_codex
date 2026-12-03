@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.ProjectionCommutators
-import analysis.kadison_similarity.Hyperreflexivity
+import Analysis.KadisonSimilarity.Representation.ProjectionCommutators
+import Analysis.KadisonSimilarity.Hyperreflexivity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RootLeibnizBounds
-import measure_theory.falconer.shells.HighShellSubpower
+import MeasureTheory.Falconer.Estimates.RootLeibnizBounds
+import MeasureTheory.Falconer.Shells.HighShellSubpower
 
 namespace OAI
 

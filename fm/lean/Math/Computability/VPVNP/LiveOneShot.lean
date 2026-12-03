@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMUniform
+import Computability.VPVNP.RAMUniform
 
 /-!
 # Closing a single-call stage of the live program

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.FrequencyPrecision
-import number_theory.ostmann.characters.ResidueDivision
-import number_theory.ostmann.construction.HistoryGiantGuard
+import NumberTheory.Ostmann.Arithmetic.FrequencyPrecision
+import NumberTheory.Ostmann.Characters.ResidueDivision
+import NumberTheory.Ostmann.Construction.HistoryGiantGuard
 
 namespace OAI
 

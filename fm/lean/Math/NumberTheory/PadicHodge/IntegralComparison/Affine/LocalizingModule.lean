@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.ModuleScalars
-import number_theory.padic_hodge.integral_comparison.AlgebraSheafificationScalars
-import number_theory.padic_hodge.integral_comparison.independent.LocalizingBasis
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleScalars
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraSheafificationScalars
+import NumberTheory.PadicHodge.IntegralComparison.Independent.LocalizingBasis
 import Mathlib
 
 /-! # Localizing Module -/

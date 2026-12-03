@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBPoissonEnvelope
-import number_theory.cubic_moment.estimates.PoissonTailPower
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonEnvelope
+import NumberTheory.CubicMoment.Estimates.PoissonTailPower
 
 namespace OAI
 

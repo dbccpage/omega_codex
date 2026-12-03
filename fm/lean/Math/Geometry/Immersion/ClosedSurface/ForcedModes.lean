@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.OscillationBounds
+import Geometry.Immersion.ClosedSurface.OscillationBounds
 
 namespace OAI
 

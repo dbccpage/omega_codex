@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.IntrinsicActiveLift
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FactorTheta
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductRepresentationExt
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SmoothExtensionElimination
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.IntrinsicActiveLift
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FactorTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductRepresentationExt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SmoothExtensionElimination
 
 /-! # Factor Smoothness -/
 

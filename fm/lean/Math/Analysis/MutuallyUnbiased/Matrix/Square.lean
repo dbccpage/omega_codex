@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.matrix.Equivalence
+import Analysis.MutuallyUnbiased.Matrix.Equivalence
 
 namespace OAI
 

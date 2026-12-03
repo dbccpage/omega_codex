@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.DyadicPrimeWord
-import linear_algebra.finite_fourier.deformation.DyadicPrimeWordIdentify
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeWord
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeWordIdentify
 
 /-! # Realizing the dyadic prime-axis algebra map on physical registers
 

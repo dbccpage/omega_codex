@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedDivisorEnvelope
-import number_theory.cubic_moment.decomposition.StoppedPoissonTail
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorEnvelope
+import NumberTheory.CubicMoment.Decomposition.StoppedPoissonTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.global.ChowSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Global.ChowSpecialization
 
 /-! # Support Closure -/
 

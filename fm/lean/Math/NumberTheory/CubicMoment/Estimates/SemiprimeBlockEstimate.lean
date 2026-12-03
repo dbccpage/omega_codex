@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimePrimeEstimate
-import number_theory.cubic_moment.estimates.SemiprimeRange
+import NumberTheory.CubicMoment.Estimates.SemiprimePrimeEstimate
+import NumberTheory.CubicMoment.Estimates.SemiprimeRange
 
 namespace OAI
 

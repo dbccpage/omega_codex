@@ -1,4 +1,4 @@
-import analysis.henon_emden.InteractionBounds
+import Analysis.HenonEmden.InteractionBounds
 
 namespace OAI
 

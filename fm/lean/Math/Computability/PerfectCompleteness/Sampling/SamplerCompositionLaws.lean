@@ -1,5 +1,5 @@
-import computability.perfect_completeness.sampling.CutSamplerReplayTransportLemmas
-import computability.perfect_completeness.sampling.SamplerComposition
+import Computability.PerfectCompleteness.Sampling.CutSamplerReplayTransportLemmas
+import Computability.PerfectCompleteness.Sampling.SamplerComposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixSequences
-import analysis.kadison_kastler.VaryingQuotient
+import Analysis.KadisonKastler.MatrixSequences
+import Analysis.KadisonKastler.VaryingQuotient
 
 namespace OAI
 

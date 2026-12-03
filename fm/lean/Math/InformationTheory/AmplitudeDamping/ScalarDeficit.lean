@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.GramMatrices
+import InformationTheory.AmplitudeDamping.GramMatrices
 
 namespace OAI
 

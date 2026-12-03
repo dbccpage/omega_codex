@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.UniformBall
-import analysis.coulomb_radii.thomas_fermi.TFCountTest
+import Analysis.CoulombRadii.FieldAnalysis.UniformBall
+import Analysis.CoulombRadii.ThomasFermi.TFCountTest
 
 namespace OAI
 

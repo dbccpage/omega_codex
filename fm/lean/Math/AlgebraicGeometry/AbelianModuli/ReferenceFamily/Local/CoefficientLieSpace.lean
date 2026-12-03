@@ -1,10 +1,10 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.AlgebraLiftCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.relative.InfinitesimalAction
-import algebraic_geometry.pel_moduli.integral_model.affine.RelativeLifts
-import algebraic_geometry.pel_moduli.integral_model.affine.ConormalRestriction
-import algebraic_geometry.pel_moduli.integral_model.relative.TangentBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.PointCoefficients
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupFunctor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.AlgebraLiftCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.InfinitesimalAction
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.RelativeLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.ConormalRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.TangentBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.PointCoefficients
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupFunctor
 
 /-! # Coefficient Lie Space -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentColoredHost
-import hierarchy.DescentMatchedPublication
+import Hierarchy.DescentColoredHost
+import Hierarchy.DescentMatchedPublication
 
 namespace OAI
 /-! # Scalar accepted-row counts along the complete padded public source roster -/

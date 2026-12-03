@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.dyadic.Sharp
-import analysis.fourier.square_function.dyadic.Differentiation
+import Analysis.Fourier.SquareFunction.Dyadic.Sharp
+import Analysis.Fourier.SquareFunction.Dyadic.Differentiation
 
 /-! The finite sharp-function theorem specialized to actual dyadic boxes. -/
 

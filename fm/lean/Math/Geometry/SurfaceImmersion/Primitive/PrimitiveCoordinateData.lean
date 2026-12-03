@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.PhaseCovectorFamily
-import geometry.surface_immersion.primitive.PrimitiveAmplitudeParameterBounds
-import geometry.surface_immersion.primitive.PrimitiveOperatorMask
+import Geometry.SurfaceImmersion.Atlas.PhaseCovectorFamily
+import Geometry.SurfaceImmersion.Primitive.PrimitiveAmplitudeParameterBounds
+import Geometry.SurfaceImmersion.Primitive.PrimitiveOperatorMask
 
 namespace OAI
 

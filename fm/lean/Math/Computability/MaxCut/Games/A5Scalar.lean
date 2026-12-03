@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.OperatorNorm
-import computability.max_cut.games.LevelInequality
+import Computability.MaxCut.Games.OperatorNorm
+import Computability.MaxCut.Games.LevelInequality
 
 namespace OAI
 

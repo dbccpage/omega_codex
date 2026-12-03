@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.InverseScale
-import measure_theory.falconer.fourier.StationaryWeightCancellation
+import MeasureTheory.Falconer.Estimates.InverseScale
+import MeasureTheory.Falconer.Fourier.StationaryWeightCancellation
 
 namespace OAI
 

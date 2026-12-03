@@ -1,4 +1,4 @@
-import computability.wl_identification.CircuitPresentation
+import Computability.WLIdentification.CircuitPresentation
 
 namespace OAI
 

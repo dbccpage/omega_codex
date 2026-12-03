@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterPerronLogBound
+import NumberTheory.JointDickman.Analysis.CharacterPerronLogBound
 
 namespace OAI
 

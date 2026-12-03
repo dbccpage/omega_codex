@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.recorder_boxes.Placement
+import Geometry.RecorderBoxes.Placement
 
 namespace OAI
 

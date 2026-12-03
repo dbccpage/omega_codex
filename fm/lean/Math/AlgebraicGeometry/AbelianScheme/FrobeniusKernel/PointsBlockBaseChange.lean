@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicBlockBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicBlockBaseChange
 
 /-! # Points Block Base Change -/
 

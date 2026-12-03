@@ -14,11 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.complex_point.AffineSpace
+import AlgebraicGeometry.ComplexPoint.AffineSpace
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
 import Mathlib.LinearAlgebra.Projectivization.Basic
 import Mathlib.Tactic.Bound
-import category_theory.concrete_category.Notation
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.TM0RapidPresentation
-import mathematical_physics.alternating_flow.Model
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TM0RapidPresentation
+import MathematicalPhysics.AlternatingFlow.Model
 
 namespace OAI
 

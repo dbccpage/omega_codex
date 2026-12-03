@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.Fin
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusManifold
+import Geometry.ComplexTorus.RiemannProjectivity.Fin
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusManifold
 
 /-! # Algebraization Root -/
 

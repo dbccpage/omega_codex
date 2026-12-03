@@ -1,4 +1,4 @@
-import geometry.relativity.cks.LocalConstraints
+import Geometry.Relativity.CKS.LocalConstraints
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.OpenSquare
-import algebraic_geometry.isogenies.neighbor_counting.AdjointSquareFactorization
-import algebraic_geometry.isogenies.neighbor_counting.FaithfulPullbackUnit
-import algebraic_geometry.isogenies.neighbor_counting.OpenFactorization
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.OpenSquare
+import AlgebraicGeometry.Isogenies.NeighborCounting.AdjointSquareFactorization
+import AlgebraicGeometry.Isogenies.NeighborCounting.FaithfulPullbackUnit
+import AlgebraicGeometry.Isogenies.NeighborCounting.OpenFactorization
 
 /-! # Local Descent Gluing -/
 

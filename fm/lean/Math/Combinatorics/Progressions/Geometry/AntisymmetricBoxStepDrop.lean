@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuadraticPairStepDrop
+import Combinatorics.Progressions.Estimates.QuadraticPairStepDrop
 
 namespace OAI
 

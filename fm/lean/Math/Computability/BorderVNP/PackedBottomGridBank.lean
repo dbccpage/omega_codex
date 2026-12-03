@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBottomReportSources
-import computability.border_vnp.PackedGridPadding
-import computability.border_vnp.PackedGridExternal
-import computability.border_vnp.PackedInheritedAddresses
+import Computability.BorderVNP.PackedBottomReportSources
+import Computability.BorderVNP.PackedGridPadding
+import Computability.BorderVNP.PackedGridExternal
+import Computability.BorderVNP.PackedInheritedAddresses
 
 /-! # The private one-copy wiring of the padded bottom box
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorCubeTerm
-import number_theory.cubic_moment.decomposition.StoppedCubeRoughness
+import NumberTheory.CubicMoment.Estimates.DivisorCubeTerm
+import NumberTheory.CubicMoment.Decomposition.StoppedCubeRoughness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RegularLevelLeastPeriod
-import analysis.circle_domains.topology.PeriodicCircleDescent
+import Analysis.CircleDomains.Selection.RegularLevelLeastPeriod
+import Analysis.CircleDomains.Topology.PeriodicCircleDescent
 
 namespace OAI
 

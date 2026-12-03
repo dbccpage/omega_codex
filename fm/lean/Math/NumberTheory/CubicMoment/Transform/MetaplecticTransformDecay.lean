@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticTransformContour
+import NumberTheory.CubicMoment.Transform.MetaplecticTransformContour
 
 namespace OAI
 

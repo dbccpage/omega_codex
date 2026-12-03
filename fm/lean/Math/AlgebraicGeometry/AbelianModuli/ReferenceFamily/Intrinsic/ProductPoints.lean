@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.BiextensionChernIdentity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BiextensionChernIdentity
 
 /-! # Product Points -/
 

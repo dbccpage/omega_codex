@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.InjectionWitnesses
+import Combinatorics.HadwigerCounterexample.InjectionWitnesses
 
 namespace OAI
 

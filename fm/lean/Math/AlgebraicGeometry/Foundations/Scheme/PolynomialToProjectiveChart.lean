@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ProjectiveChartToPolynomial
-import algebraic_geometry.foundations.scheme.HomogeneousEvalMap
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChartToPolynomial
+import AlgebraicGeometry.Foundations.Scheme.HomogeneousEvalMap
 
 /-! # Polynomial To Projective Chart -/
 

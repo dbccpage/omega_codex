@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticQuotientEquationsData
-import geometry.complex_ball.Fields
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
+import Geometry.ComplexBall.Fields
 
 /-! # Arithmetic Quotient Boost Ball -/
 

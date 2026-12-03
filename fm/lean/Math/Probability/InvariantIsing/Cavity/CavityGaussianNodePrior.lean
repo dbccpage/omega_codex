@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianForestLaw
+import Probability.InvariantIsing.Cavity.CavityGaussianForestLaw
 
 namespace OAI
 

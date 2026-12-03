@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LatticeCongruenceDepth
-import algebraic_geometry.abelian_moduli.reference_family.global.ReflectionCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeCongruenceDepth
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.ReflectionCongruence
 
 /-! # Lattice Reflection Congruence -/
 

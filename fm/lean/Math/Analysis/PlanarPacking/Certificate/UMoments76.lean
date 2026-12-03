@@ -1,5 +1,5 @@
-import analysis.planar_packing.certificate.KernelValues10
-import analysis.planar_packing.certificate.Columns80
+import Analysis.PlanarPacking.Certificate.KernelValues10
+import Analysis.PlanarPacking.Certificate.Columns80
 
 namespace OAI
 

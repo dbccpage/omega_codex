@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cusp.StaticReflectionPhases
+import NumberTheory.DirichletL.Cusp.StaticReflectionPhases
 
 namespace OAI
 

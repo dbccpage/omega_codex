@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.BandStates
-import number_theory.totient_asymptotic.TupleRecovery
-import number_theory.totient_asymptotic.ResidualFactorCount
+import NumberTheory.TotientAsymptotic.BandStates
+import NumberTheory.TotientAsymptotic.TupleRecovery
+import NumberTheory.TotientAsymptotic.ResidualFactorCount
 
 namespace OAI
 

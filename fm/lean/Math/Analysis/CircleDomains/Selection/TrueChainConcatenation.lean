@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.FiniteJumpSystems
-import analysis.circle_domains.modulus.JoinedDomainCost
-import analysis.circle_domains.topology.ConstantPhysicalPath
+import Analysis.CircleDomains.Selection.FiniteJumpSystems
+import Analysis.CircleDomains.Modulus.JoinedDomainCost
+import Analysis.CircleDomains.Topology.ConstantPhysicalPath
 
 namespace OAI
 

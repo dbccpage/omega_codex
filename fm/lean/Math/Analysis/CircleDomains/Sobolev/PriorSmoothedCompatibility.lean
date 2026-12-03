@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PriorRawCompatibility
+import Analysis.CircleDomains.Selection.PriorRawCompatibility
 
 namespace OAI
 

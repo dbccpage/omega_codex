@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.FinitePointProjection
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.FinitePointProjection
 import Mathlib.AlgebraicGeometry.FunctionField
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed

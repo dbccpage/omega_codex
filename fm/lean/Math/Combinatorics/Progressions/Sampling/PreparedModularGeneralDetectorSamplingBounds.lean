@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.PreparedModularCanonicalDetectorGeometricBoundsGeneral
+import Combinatorics.Progressions.Geometry.PreparedModularCanonicalDetectorGeometricBoundsGeneral
 
 namespace OAI
 

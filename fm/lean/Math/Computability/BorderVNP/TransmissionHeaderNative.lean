@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingWireNative
+import Computability.BorderVNP.RoutingWireNative
 
 /-! # The physical block and native copy of the whole common header -/
 

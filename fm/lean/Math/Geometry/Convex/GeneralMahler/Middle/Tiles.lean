@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.middle.Cells
+import Geometry.Convex.GeneralMahler.Middle.Cells
 
 namespace OAI
 /-! Arithmetic verification of compact region. -/

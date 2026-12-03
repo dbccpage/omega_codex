@@ -1,5 +1,5 @@
-import hierarchy.ProbeInstalledReplayPayment
-import hierarchy.ProtocolRAMCalendarLiveCount
+import Hierarchy.ProbeInstalledReplayPayment
+import Hierarchy.ProtocolRAMCalendarLiveCount
 
 namespace OAI
 /-! # Translating the physical replay payment into the chronological signed account -/

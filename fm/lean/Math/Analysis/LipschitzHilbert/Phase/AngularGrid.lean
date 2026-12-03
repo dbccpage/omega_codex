@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.TopWeight
+import Analysis.LipschitzHilbert.Estimates.TopWeight
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Tactic
 

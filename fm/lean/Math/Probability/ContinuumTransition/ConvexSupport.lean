@@ -1,4 +1,4 @@
-import probability.continuum_transition.PressureGeometry
+import Probability.ContinuumTransition.PressureGeometry
 
 namespace OAI
 

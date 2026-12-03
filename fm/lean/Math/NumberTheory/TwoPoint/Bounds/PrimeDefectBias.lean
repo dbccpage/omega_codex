@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeDefectLimit
-import number_theory.two_point.bounds.RoughShiftBoundary
+import NumberTheory.TwoPoint.Bounds.PrimeDefectLimit
+import NumberTheory.TwoPoint.Bounds.RoughShiftBoundary
 
 namespace OAI
 

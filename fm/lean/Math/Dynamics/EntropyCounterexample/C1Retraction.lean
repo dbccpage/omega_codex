@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.C1Coordinates
+import Dynamics.EntropyCounterexample.C1Coordinates
 
 namespace OAI
 

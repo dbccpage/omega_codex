@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.OnePrimitives
-import algebraic_geometry.hodge_conjecture.degree_two.SingularCoveringLift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OnePrimitives
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SingularCoveringLift
 import Mathlib.Topology.Algebra.Group.Quotient
 import Mathlib.Topology.Covering.Quotient
 

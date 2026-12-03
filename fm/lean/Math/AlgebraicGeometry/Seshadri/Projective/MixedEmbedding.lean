@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.MixedDivisibleExtension
+import AlgebraicGeometry.Seshadri.Cohomology.MixedDivisibleExtension
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularCoreWeakMeasure
-import geometry.rcd.coordinates.HessianCoordinateForm
-import geometry.rcd.sobolev.SymmetricGammaForm
-import geometry.rcd.coordinates.FiniteBilinearAE
+import Geometry.RCD.Coordinates.RegularCoreWeakMeasure
+import Geometry.RCD.Coordinates.HessianCoordinateForm
+import Geometry.RCD.Sobolev.SymmetricGammaForm
+import Geometry.RCD.Coordinates.FiniteBilinearAE
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnipotentIntegrable
-import representation_theory.hecke.Satake
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnipotentIntegrable
+import RepresentationTheory.Hecke.Satake
 
 /-! # Integral Transform -/
 

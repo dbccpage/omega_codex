@@ -1,4 +1,4 @@
-import analysis.nodal_length.Distributional
+import Analysis.NodalLength.Distributional
 
 namespace OAI
 

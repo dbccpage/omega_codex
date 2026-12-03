@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.ClosedCancellation
+import Combinatorics.PolynomialVacuum.Cylinder.ClosedCancellation
 
 namespace OAI
 

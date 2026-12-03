@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LowerTriangularMinor
+import Combinatorics.Progressions.Estimates.LowerTriangularMinor
 
 namespace OAI
 

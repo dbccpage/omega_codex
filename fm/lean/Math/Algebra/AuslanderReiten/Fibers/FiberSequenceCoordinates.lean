@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.fibers.ConcreteFiberTriangle
-import algebra.auslander_reiten.fibers.FiberFullHomCoordinates
-import algebra.auslander_reiten.homology.TriangleConnectingProduct
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberTriangle
+import Algebra.AuslanderReiten.Fibers.FiberFullHomCoordinates
+import Algebra.AuslanderReiten.Homology.TriangleConnectingProduct
 
 namespace OAI
 

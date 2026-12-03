@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.projection.SliceNeighborhood
-import algebraic_geometry.cycle_class.thom.projection.SliceFiberEquiv
-import algebraic_geometry.cycle_class.thom.PairPullback
-import algebraic_geometry.cycle_class.thom.finite.PointCohomology
+import AlgebraicGeometry.CycleClass.Thom.Projection.SliceNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.Projection.SliceFiberEquiv
+import AlgebraicGeometry.CycleClass.Thom.PairPullback
+import AlgebraicGeometry.CycleClass.Thom.Finite.PointCohomology
 
 /-! # Slice Restriction -/
 

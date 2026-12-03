@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.quotient.ParameterResidue
-import number_theory.padic_hodge.integral_comparison.DeterminantBasisNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.ParameterResidue
+import NumberTheory.PadicHodge.IntegralComparison.DeterminantBasisNeighborhood
 
 /-! # Parameter Basis -/
 

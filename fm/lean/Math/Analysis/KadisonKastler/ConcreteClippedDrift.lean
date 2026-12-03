@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ClippedSequenceDrift
-import analysis.kadison_kastler.MatrixVonNeumann
+import Analysis.KadisonKastler.ClippedSequenceDrift
+import Analysis.KadisonKastler.MatrixVonNeumann
 
 namespace OAI
 

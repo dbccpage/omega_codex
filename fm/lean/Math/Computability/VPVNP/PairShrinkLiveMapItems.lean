@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkSiteActions
-import computability.vpvnp.PairShrinkRoleSiteOperands
-import computability.vpvnp.PairShrinkOrdinalSources
-import computability.vpvnp.PairShrinkItemsOfFn
-import computability.vpvnp.PairShrinkInstalledItem
+import Computability.VPVNP.PairShrinkSiteActions
+import Computability.VPVNP.PairShrinkRoleSiteOperands
+import Computability.VPVNP.PairShrinkOrdinalSources
+import Computability.VPVNP.PairShrinkItemsOfFn
+import Computability.VPVNP.PairShrinkInstalledItem
 
 /-!
 # The installed map loop at a selected shrinking site

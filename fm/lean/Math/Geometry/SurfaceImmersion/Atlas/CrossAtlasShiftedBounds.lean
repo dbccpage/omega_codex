@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CrossAtlasBounds
-import geometry.surface_immersion.correction.GlobalShiftedSmoothing
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasBounds
+import Geometry.SurfaceImmersion.Correction.GlobalShiftedSmoothing
 
 namespace OAI
 

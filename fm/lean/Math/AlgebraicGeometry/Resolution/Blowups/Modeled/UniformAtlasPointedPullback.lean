@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.modeled.UniformAtlasFiniteRefinement
-import algebraic_geometry.resolution.blowups.uniform.NormalChartProgramPullback
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorization
+import AlgebraicGeometry.Resolution.Blowups.Modeled.UniformAtlasFiniteRefinement
+import AlgebraicGeometry.Resolution.Blowups.Uniform.NormalChartProgramPullback
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorization
 
 /-! # Uniform Atlas Pointed Pullback -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.AttachedCatalogAvoidance
+import NumberTheory.TwoPoint.Walks.AttachedCatalogAvoidance
 
 namespace OAI
 

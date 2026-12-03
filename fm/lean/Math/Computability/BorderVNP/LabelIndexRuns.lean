@@ -1,4 +1,4 @@
-import computability.border_vnp.LabelIndexRow
+import Computability.BorderVNP.LabelIndexRow
 import Mathlib.Tactic.IntervalCases
 
 /-! # Exact memory image and time of the compressed label-index initialization -/

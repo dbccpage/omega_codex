@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.HomBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.MapRefinement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.HomBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.MapRefinement
 
 /-! # Open Module Maps -/
 

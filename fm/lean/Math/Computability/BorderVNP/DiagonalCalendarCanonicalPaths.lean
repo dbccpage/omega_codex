@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarDeployment
-import computability.border_vnp.PackedLocatedFrozenSemantics
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.PackedHistoryFrozenChosenPaths
+import Computability.BorderVNP.DiagonalCalendarDeployment
+import Computability.BorderVNP.PackedLocatedFrozenSemantics
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.PackedHistoryFrozenChosenPaths
 
 /-! # All canonical original histories return on the selected calendar -/
 

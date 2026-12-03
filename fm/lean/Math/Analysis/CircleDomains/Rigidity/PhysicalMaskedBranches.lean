@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.MaskedTerminalBranches
-import analysis.circle_domains.selection.PhysicalTerminals
-import analysis.circle_domains.transfer.RealGridTransfer
+import Analysis.CircleDomains.Rigidity.MaskedTerminalBranches
+import Analysis.CircleDomains.Selection.PhysicalTerminals
+import Analysis.CircleDomains.Transfer.RealGridTransfer
 
 namespace OAI
 

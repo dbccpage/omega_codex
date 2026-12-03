@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.BorelFamilyHitFusion
-import analysis.circle_domains.probability.CodeLawCandidates
+import Analysis.CircleDomains.Probability.BorelFamilyHitFusion
+import Analysis.CircleDomains.Probability.CodeLawCandidates
 
 namespace OAI
 

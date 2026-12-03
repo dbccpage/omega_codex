@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.CutSampleReturn
+import Analysis.PureInfiniteness.CutSampleReturn
 
 namespace OAI
 

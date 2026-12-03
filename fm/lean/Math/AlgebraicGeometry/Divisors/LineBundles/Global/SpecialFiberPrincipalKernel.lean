@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.principal.KernelAffineImage
-import algebraic_geometry.divisors.line_bundles.affine.SpecialFiberPrincipalKernel
-import algebraic_geometry.divisors.line_bundles.global.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.Principal.KernelAffineImage
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SpecialFiberPrincipalKernel
+import AlgebraicGeometry.Divisors.LineBundles.Global.Specialization
 
 /-! # Special Fiber Principal Kernel -/
 

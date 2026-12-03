@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicFrequencyMassSplit
+import NumberTheory.CubicMoment.Estimates.CubicFrequencyMassSplit
 
 namespace OAI
 

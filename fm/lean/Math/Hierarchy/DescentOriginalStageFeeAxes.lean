@@ -1,5 +1,5 @@
-import hierarchy.DescentEarnedStageInvoice
-import hierarchy.DescentTerminalFormatCalibration
+import Hierarchy.DescentEarnedStageInvoice
+import Hierarchy.DescentTerminalFormatCalibration
 
 namespace OAI
 /-! # The common published dimensions used in the last host invoice -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteReciprocalTenthTail
-import combinatorics.progressions.sampling.BufferedScoreDiscount
+import Combinatorics.Progressions.Estimates.FiniteReciprocalTenthTail
+import Combinatorics.Progressions.Sampling.BufferedScoreDiscount
 
 namespace OAI
 

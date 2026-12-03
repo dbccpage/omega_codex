@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RamareProductIntegral
-import number_theory.joint_dickman.amplification.AuxiliaryLargeSamples
+import NumberTheory.JointDickman.Amplification.RamareProductIntegral
+import NumberTheory.JointDickman.Amplification.AuxiliaryLargeSamples
 
 namespace OAI
 

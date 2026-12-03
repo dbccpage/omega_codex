@@ -1,5 +1,5 @@
-import hierarchy.DescentContactMaskShape
-import hierarchy.DescentResetStemProject
+import Hierarchy.DescentContactMaskShape
+import Hierarchy.DescentResetStemProject
 
 namespace OAI
 /-! # Direct contact fields through old-halo selection and genuine new block/pitch projection -/

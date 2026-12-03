@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.ActualCenteredBudgetSupport
+import NumberTheory.Ostmann.Supply.ActualCenteredBudgetSupport
 
 namespace OAI
 

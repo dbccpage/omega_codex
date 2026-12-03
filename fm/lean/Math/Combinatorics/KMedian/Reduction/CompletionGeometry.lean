@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.Model
-import combinatorics.k_median.Instance
+import Combinatorics.KMedian.Model
+import Combinatorics.KMedian.Instance
 
 namespace OAI
 

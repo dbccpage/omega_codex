@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.EuclideanChartRead
-import geometry.surface_immersion.correction.FiniteCorrectionGerms
+import Geometry.SurfaceImmersion.Atlas.EuclideanChartRead
+import Geometry.SurfaceImmersion.Correction.FiniteCorrectionGerms
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedRangePanelRelay
-import hierarchy.DescentNamedOperandWordRoom
-import hierarchy.DescentRegisteredSevenSpans
-import hierarchy.DescentIssuedResetShape
+import Hierarchy.DescentNamedRangePanelRelay
+import Hierarchy.DescentNamedOperandWordRoom
+import Hierarchy.DescentRegisteredSevenSpans
+import Hierarchy.DescentIssuedResetShape
 
 namespace OAI
 /-! The three relay range digits at their physical register coordinates. -/

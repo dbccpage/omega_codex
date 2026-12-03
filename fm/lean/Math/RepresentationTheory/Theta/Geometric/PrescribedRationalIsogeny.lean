@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.rational.PeriodInverse
-import representation_theory.theta.geometric.rational.PeriodCM
-import representation_theory.theta.geometric.period.Models
-import representation_theory.theta.geometric.torus.Isogeny
+import RepresentationTheory.Theta.Geometric.Rational.PeriodInverse
+import RepresentationTheory.Theta.Geometric.Rational.PeriodCM
+import RepresentationTheory.Theta.Geometric.Period.Models
+import RepresentationTheory.Theta.Geometric.Torus.Isogeny
 
 /-! # Prescribed Rational Isogeny -/
 

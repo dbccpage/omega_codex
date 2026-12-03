@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatDifferential
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatDifferential
 
 namespace OAI
 

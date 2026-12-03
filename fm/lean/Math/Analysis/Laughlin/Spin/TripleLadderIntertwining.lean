@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Matrix.Kronecker
-import analysis.laughlin.pair.LadderIntertwining
+import Analysis.Laughlin.Pair.LadderIntertwining
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.FiniteGroupPresentation
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
+import AlgebraicGeometry.PELModuli.CMPoints.FiniteGroupPresentation
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
 
 /-! # Complex Block Etale -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.CoarseEquivalenceMetric
-import group_theory.polycyclic_recognition.lattices.LatticeMetricChains
-import group_theory.polycyclic_recognition.geometry.LieModelMetric
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseEquivalenceMetric
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeMetricChains
+import GroupTheory.PolycyclicRecognition.Geometry.LieModelMetric
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.daugavet.ExactModuli
+import Analysis.Daugavet.ExactModuli
 
 namespace OAI
 

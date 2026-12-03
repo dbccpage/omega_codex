@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.RenewalLower
-import number_theory.totient_asymptotic.RenewalInput
-import number_theory.totient_asymptotic.RenewalTail
+import NumberTheory.TotientAsymptotic.RenewalLower
+import NumberTheory.TotientAsymptotic.RenewalInput
+import NumberTheory.TotientAsymptotic.RenewalTail
 
 namespace OAI
 

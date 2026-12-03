@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CoarseAmplitude
-import number_theory.dirichlet_l.prime_rows.SliceIntegral
+import NumberTheory.DirichletL.PrimeRows.CoarseAmplitude
+import NumberTheory.DirichletL.PrimeRows.SliceIntegral
 
 namespace OAI
 

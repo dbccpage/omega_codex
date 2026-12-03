@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamBurstProbeGuard
-import computability.vpvnp.AffinePinIndex
+import Computability.BorderVNP.TeamBurstProbeGuard
+import Computability.VPVNP.AffinePinIndex
 
 /-! # Validating a burst and initializing its physical countdown
 

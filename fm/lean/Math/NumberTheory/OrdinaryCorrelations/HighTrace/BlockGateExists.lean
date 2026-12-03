@@ -1,8 +1,8 @@
-import number_theory.ordinary_correlations.high_trace.GapPathCode
-import number_theory.ordinary_correlations.high_trace.GateAncestor
-import number_theory.ordinary_correlations.high_trace.LitEdgesSubsetTree
-import number_theory.ordinary_correlations.high_trace.ExistsTreePathWithSupport
-import number_theory.ordinary_correlations.high_trace.Expression
+import NumberTheory.OrdinaryCorrelations.HighTrace.GapPathCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.GateAncestor
+import NumberTheory.OrdinaryCorrelations.HighTrace.LitEdgesSubsetTree
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExistsTreePathWithSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.Expression
 
 namespace OAI
 

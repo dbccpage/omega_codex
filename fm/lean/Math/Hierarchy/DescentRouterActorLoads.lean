@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMixedCharge
-import hierarchy.DescentSubstitutionDegree
+import Hierarchy.DescentResetMixedCharge
+import Hierarchy.DescentSubstitutionDegree
 
 namespace OAI
 /-! # Site load of each real router actor, including its joined direct and public cables -/

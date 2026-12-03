@@ -1,6 +1,6 @@
-import hierarchy.DescentColonySplitRAM
-import hierarchy.DescentPackedZip
-import hierarchy.DescentSharedCableSerial
+import Hierarchy.DescentColonySplitRAM
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentSharedCableSerial
 
 namespace OAI
 /-! # The resident per-rack chart, finite digit assembly, and its physical bounds -/

@@ -1,4 +1,4 @@
-import computability.perfect_completeness.decoding.UpperScalarCutReconstructionLemmas
+import Computability.PerfectCompleteness.Decoding.UpperScalarCutReconstructionLemmas
 
 namespace OAI
 

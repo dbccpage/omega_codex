@@ -1,8 +1,8 @@
-import computability.vpvnp.LiveEvaluatorAdviceFrameSetup
-import computability.vpvnp.LiveEvaluatorAdviceFrameStore
-import computability.vpvnp.PrimedInputRAMFlowComplete
-import computability.vpvnp.PrimedCounterCallPaths
-import computability.vpvnp.PrimedStackRAMLeafVisit
+import Computability.VPVNP.LiveEvaluatorAdviceFrameSetup
+import Computability.VPVNP.LiveEvaluatorAdviceFrameStore
+import Computability.VPVNP.PrimedInputRAMFlowComplete
+import Computability.VPVNP.PrimedCounterCallPaths
+import Computability.VPVNP.PrimedStackRAMLeafVisit
 
 /-!
 # Publishing the four midpoint operand frames

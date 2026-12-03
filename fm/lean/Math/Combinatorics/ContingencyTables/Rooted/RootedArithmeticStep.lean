@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedPhaseTrajectory
-import combinatorics.contingency_tables.counting.CompanionArithmeticStep
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseTrajectory
+import Combinatorics.ContingencyTables.Counting.CompanionArithmeticStep
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.Commutant
+import Analysis.IrrationalRotation.Model.Commutant
 
 namespace OAI
 

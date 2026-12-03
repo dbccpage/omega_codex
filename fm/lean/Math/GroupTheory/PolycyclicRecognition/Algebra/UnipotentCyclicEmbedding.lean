@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentPolynomialConjugation
-import group_theory.polycyclic_recognition.geometry.UnipotentLieFlow
-import group_theory.polycyclic_recognition.geometry.NilpotentSemidirectGroup
-import group_theory.polycyclic_recognition.lattices.IntegerSemidirectLattice
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPolynomialConjugation
+import GroupTheory.PolycyclicRecognition.Geometry.UnipotentLieFlow
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentSemidirectGroup
+import GroupTheory.PolycyclicRecognition.Lattices.IntegerSemidirectLattice
 
 namespace OAI
 

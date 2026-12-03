@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedBoundedDivisor
-import number_theory.cubic_moment.estimates.NormCoprimeWindow
+import NumberTheory.CubicMoment.Decomposition.StoppedBoundedDivisor
+import NumberTheory.CubicMoment.Estimates.NormCoprimeWindow
 
 namespace OAI
 

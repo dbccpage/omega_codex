@@ -1,5 +1,5 @@
-import mathematical_physics.alternating_flow.DecoderNames
-import mathematical_physics.alternating_flow.RecursiveBounds
+import MathematicalPhysics.AlternatingFlow.DecoderNames
+import MathematicalPhysics.AlternatingFlow.RecursiveBounds
 
 namespace OAI
 

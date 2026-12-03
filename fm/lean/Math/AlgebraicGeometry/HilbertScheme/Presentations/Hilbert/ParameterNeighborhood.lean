@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.ArbitraryLocalClassification
-import algebraic_geometry.hilbert_scheme.presentations.relative.PrimePointSpreading
-import algebraic_geometry.hilbert_scheme.presentations.SpreadParameterFamilyRefinement
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.StructureProperties
+import AlgebraicGeometry.HilbertScheme.Presentations.ArbitraryLocalClassification
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.PrimePointSpreading
+import AlgebraicGeometry.HilbertScheme.Presentations.SpreadParameterFamilyRefinement
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.StructureProperties
 
 /-! # Parameter Neighborhood -/
 

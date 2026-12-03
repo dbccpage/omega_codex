@@ -1,6 +1,6 @@
-import probability.gamma_passage.EndpointProbability
-import probability.gamma_passage.EndpointAsymptotics
-import probability.gamma_passage.GridTail
+import Probability.GammaPassage.EndpointProbability
+import Probability.GammaPassage.EndpointAsymptotics
+import Probability.GammaPassage.GridTail
 
 namespace OAI
 

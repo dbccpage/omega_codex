@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.SectionCoefficientValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.SectionCoefficientTransform
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.ProjectiveFractionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.SectionCoefficientValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.SectionCoefficientTransform
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.ProjectiveFractionCoordinates
 
 /-! # Linear Section Coordinates -/
 

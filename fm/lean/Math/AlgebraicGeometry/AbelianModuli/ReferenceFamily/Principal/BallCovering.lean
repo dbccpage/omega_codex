@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.reference_family.principal.ArchimedeanDiscrete
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallRealization
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallOrbitQuotient
-import algebraic_geometry.abelian_moduli.reference_family.ProperActionTransport
-import number_theory.arithmetic_groups.TorsionFreeLevel
-import geometry.complex_ball.Free
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.ArchimedeanDiscrete
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallRealization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallOrbitQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProperActionTransport
+import NumberTheory.ArithmeticGroups.TorsionFreeLevel
+import Geometry.ComplexBall.Free
 import Mathlib.Topology.Covering.Quotient
 
 /-! # Ball Covering -/

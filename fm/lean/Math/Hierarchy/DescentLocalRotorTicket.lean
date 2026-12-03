@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedTicketChronology
-import hierarchy.DescentPhysicalFallbackPanel
-import hierarchy.DescentSignedRotorPair
-import hierarchy.DescentResetDigits
+import Hierarchy.DescentPackedTicketChronology
+import Hierarchy.DescentPhysicalFallbackPanel
+import Hierarchy.DescentSignedRotorPair
+import Hierarchy.DescentResetDigits
 
 namespace OAI
 /-! # The native directed reservation serial counts the signed rows of its one source cell -/

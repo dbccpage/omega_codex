@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryGeometryPaths
-import computability.border_vnp.FiniteDiagonalUnitTraceProduct
+import Computability.BorderVNP.PackedHistoryGeometryPaths
+import Computability.BorderVNP.FiniteDiagonalUnitTraceProduct
 
 /-! # Ordinary events and field weight of the native history prefix
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightLabels
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportScalarState
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportScalarTreeBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightLabels
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportScalarState
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportScalarTreeBasic
 
 namespace OAI
 

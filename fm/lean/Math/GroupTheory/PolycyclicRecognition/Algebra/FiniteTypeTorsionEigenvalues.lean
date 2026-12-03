@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AlgebraicDegreeOverTranscendentalField
-import group_theory.polycyclic_recognition.algebra.RationalTorsionEigenvalues
+import GroupTheory.PolycyclicRecognition.Algebra.AlgebraicDegreeOverTranscendentalField
+import GroupTheory.PolycyclicRecognition.Algebra.RationalTorsionEigenvalues
 
 namespace OAI
 

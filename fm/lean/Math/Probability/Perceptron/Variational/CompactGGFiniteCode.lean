@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.CompactGGEvents
+import Probability.Perceptron.Variational.CompactGGEvents
 
 namespace OAI
 

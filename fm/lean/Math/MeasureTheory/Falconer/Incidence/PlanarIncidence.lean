@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PlanarSampling
+import MeasureTheory.Falconer.Estimates.PlanarSampling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.TickTerminalHardware
+import ThreeFlat.RAM.TickTerminalHardware
 
 namespace OAI
 /-! # Fixed architecture and terminal width of selected-root replay -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.Assembly
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.Choices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.Assembly
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.Choices
 
 /-! # Choice Kernel -/
 

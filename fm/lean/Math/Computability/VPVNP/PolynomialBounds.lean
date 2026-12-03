@@ -1,4 +1,4 @@
-import computability.vpvnp.Classes
+import Computability.VPVNP.Classes
 
 /-!
 # Closure properties of nonuniform polynomial bounds

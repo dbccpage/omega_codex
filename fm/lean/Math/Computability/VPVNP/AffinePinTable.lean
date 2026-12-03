@@ -1,6 +1,6 @@
-import computability.vpvnp.AffinePinIndex
-import computability.vpvnp.EvaluatorDigitLookup
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.AffinePinIndex
+import Computability.VPVNP.EvaluatorDigitLookup
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-! # Native indexed selection from an immutable packed pin table -/
 

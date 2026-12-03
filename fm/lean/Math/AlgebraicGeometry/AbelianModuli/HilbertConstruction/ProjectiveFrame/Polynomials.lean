@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.Discriminant
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.Discriminant
 import Mathlib.Algebra.MvPolynomial.Eval
 
 /-! # Polynomials -/

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedReferenceUniformError
-import combinatorics.progressions.fourier.NormalizedTwistSingleSiteFourierHaar
-import combinatorics.progressions.sampling.AllocatedGridlessProfileBound
+import Combinatorics.Progressions.Estimates.AllocatedReferenceUniformError
+import Combinatorics.Progressions.Fourier.NormalizedTwistSingleSiteFourierHaar
+import Combinatorics.Progressions.Sampling.AllocatedGridlessProfileBound
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SlotAssignment
-import algorithms.subexponential_sat.Variance
-import algorithms.subexponential_sat.ConditionalExpectation
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SlotAssignment
+import Algorithms.SubexponentialSAT.Variance
+import Algorithms.SubexponentialSAT.ConditionalExpectation
 
 namespace OAI.Algorithms
 

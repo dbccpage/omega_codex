@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.CochainZeroCriterion
-import algebraic_geometry.comparison.betti.module.StalkExactFunctor
-import algebraic_topology.cohomology.singular.StalkExactnessAt
+import AlgebraicGeometry.Comparison.Betti.CochainZeroCriterion
+import AlgebraicGeometry.Comparison.Betti.Module.StalkExactFunctor
+import AlgebraicTopology.Cohomology.Singular.StalkExactnessAt
 
 /-! # Stalk Closed Lift Criterion -/
 

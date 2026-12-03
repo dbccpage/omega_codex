@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.FirstOrderUniformAffineMean
-import geometry.rcd.coordinates.NearbyNormalizedPlan
-import geometry.rcd.coordinates.DiagonalMeanSelection
-import geometry.rcd.transport.CompressedSegmentIntegral
+import Geometry.RCD.Harmonic.FirstOrderUniformAffineMean
+import Geometry.RCD.Coordinates.NearbyNormalizedPlan
+import Geometry.RCD.Coordinates.DiagonalMeanSelection
+import Geometry.RCD.Transport.CompressedSegmentIntegral
 
 namespace OAI
 

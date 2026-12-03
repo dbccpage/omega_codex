@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ProfileRetryProgram
-import combinatorics.contingency_tables.sampling.ProfileTrialSemantics
+import Combinatorics.ContingencyTables.Sampling.ProfileRetryProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileTrialSemantics
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SparseDualEvaluationFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SparseDualEvaluationFrames
 
 /-! # Sparse Coverage -/
 

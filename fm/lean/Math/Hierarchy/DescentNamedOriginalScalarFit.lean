@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalNamedOriginals
-import hierarchy.DescentResetPeerJointAuxRun
+import Hierarchy.DescentPhysicalNamedOriginals
+import Hierarchy.DescentResetPeerJointAuxRun
 
 namespace OAI
 /-! # Address bounds for the original zero, self rank and shape operands -/

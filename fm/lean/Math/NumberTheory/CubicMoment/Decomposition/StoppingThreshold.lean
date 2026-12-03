@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GeometricStoppingKernel
+import NumberTheory.CubicMoment.Estimates.GeometricStoppingKernel
 
 namespace OAI
 

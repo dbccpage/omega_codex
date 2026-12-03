@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMDateSpillSectorFacts
-import hierarchy.TaggedWideCompiledControlRead
-import hierarchy.TaggedWideSpillMass
+import Hierarchy.ProtocolRAMDateSpillSectorFacts
+import Hierarchy.TaggedWideCompiledControlRead
+import Hierarchy.TaggedWideSpillMass
 
 namespace OAI
 /-! # Every native endpoint and sparse low count from the two mounted chronological sector sheets -/

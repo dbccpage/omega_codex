@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateCRTBatchPriceGrouped
-import computability.near_square_root.FixedCandidateCRTBatchPriceTable
+import Computability.NearSquareRoot.FixedCandidateCRTBatchPriceGrouped
+import Computability.NearSquareRoot.FixedCandidateCRTBatchPriceTable
 
 /-! # Width bounds for the serialized bit arrays of a CRT batch -/
 

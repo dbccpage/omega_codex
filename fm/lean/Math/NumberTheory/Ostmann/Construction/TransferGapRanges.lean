@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Order.Filter.AtTopBot.Finite
-import number_theory.ostmann.construction.TransferFrequencyRigidity
+import NumberTheory.Ostmann.Construction.TransferFrequencyRigidity
 
 namespace OAI
 

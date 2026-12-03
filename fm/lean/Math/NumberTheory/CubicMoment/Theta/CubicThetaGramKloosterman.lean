@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGramKloostermanFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaGramKloostermanFourier
 
 namespace OAI
 

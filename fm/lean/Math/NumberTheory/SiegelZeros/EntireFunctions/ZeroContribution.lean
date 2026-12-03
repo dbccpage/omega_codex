@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.LSeries.Nonvanishing
-import number_theory.siegel_zeros.differentials.LogDerivative
+import NumberTheory.SiegelZeros.Differentials.LogDerivative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.MultiplicityOne
-import representation_theory.theta.OneFormsIntrinsicOf
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealCharacterNormalization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.MultiplicityOne
+import RepresentationTheory.Theta.OneFormsIntrinsicOf
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealCharacterNormalization
 
 /-! # One Theta -/
 

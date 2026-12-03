@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.SupportRelativeCap
-import algebraic_geometry.cycle_class.geometric.BinarySmallUnion
-import algebraic_geometry.cycle_class.geometric.RationalSingularChains
+import AlgebraicTopology.Duality.Poincare.SupportRelativeCap
+import AlgebraicGeometry.CycleClass.Geometric.BinarySmallUnion
+import AlgebraicGeometry.CycleClass.Geometric.RationalSingularChains
 
 /-! # Small Supported Cap -/
 

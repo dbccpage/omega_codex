@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryHeightBudgetActual
-import number_theory.ostmann.arithmetic.HistoryNumeratorForms
+import NumberTheory.Ostmann.Arithmetic.HistoryHeightBudgetActual
+import NumberTheory.Ostmann.Arithmetic.HistoryNumeratorForms
 
 namespace OAI
 

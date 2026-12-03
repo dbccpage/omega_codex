@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNormalizedBits
-import computability.border_vnp.PackedHistoryGeometryBranch
+import Computability.BorderVNP.PackedHistoryNormalizedBits
+import Computability.BorderVNP.PackedHistoryGeometryBranch
 
 /-! # Native profile codes for the calibrated enriched pack-history machine
 

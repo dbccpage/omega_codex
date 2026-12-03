@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.HighestSpace
+import Analysis.Laughlin.Spin.HighestSpace
 
 namespace OAI
 

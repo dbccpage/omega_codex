@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.NonlinearAtlasAnsatz
-import geometry.surface_immersion.primitive.PrimitiveNormalCoordinates
+import Geometry.SurfaceImmersion.Atlas.NonlinearAtlasAnsatz
+import Geometry.SurfaceImmersion.Primitive.PrimitiveNormalCoordinates
 
 namespace OAI
 

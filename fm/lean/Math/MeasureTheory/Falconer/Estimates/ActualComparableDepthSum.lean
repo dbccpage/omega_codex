@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.ActualComparableShellNormalized
-import measure_theory.falconer.angular.ActualStationarySpatialIntegrability
-import measure_theory.falconer.estimates.ComparableContributionPartition
+import MeasureTheory.Falconer.Shells.ActualComparableShellNormalized
+import MeasureTheory.Falconer.Angular.ActualStationarySpatialIntegrability
+import MeasureTheory.Falconer.Estimates.ComparableContributionPartition
 
 namespace OAI
 

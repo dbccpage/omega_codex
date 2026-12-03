@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistogramQueries
+import Computability.BorderVNP.PackedHistogramQueries
 
 /-! # Deterministic batched reads from a shared table
 

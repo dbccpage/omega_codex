@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.MildScalarTimeDerivative
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceContinuousProduct
+import MathematicalPhysics.NavierStokes.VelocityDetection.MildScalarTimeDerivative
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceContinuousProduct
 
 namespace OAI
 

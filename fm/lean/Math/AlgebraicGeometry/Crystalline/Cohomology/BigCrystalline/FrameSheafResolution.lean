@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameResolution
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameResolution
 import Mathlib.CategoryTheory.Sites.Abelian
 import Mathlib.Algebra.Homology.SingleHomology
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact

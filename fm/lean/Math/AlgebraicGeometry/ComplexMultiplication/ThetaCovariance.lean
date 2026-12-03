@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.ThetaCompletion
+import AlgebraicGeometry.ComplexMultiplication.ThetaCompletion
 import Mathlib.Analysis.Matrix.Normed
 
 /-! # Theta Covariance -/

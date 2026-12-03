@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeInput
-import computability.border_vnp.TeamTapeInputEmit
+import Computability.BorderVNP.TeamTapeInput
+import Computability.BorderVNP.TeamTapeInputEmit
 import Mathlib.Data.Nat.Log
 
 /-! # Staging a full processor literal and its routing fields

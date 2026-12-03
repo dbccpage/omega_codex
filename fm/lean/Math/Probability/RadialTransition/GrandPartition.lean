@@ -1,4 +1,4 @@
-import probability.radial_transition.PartitionReplication
+import Probability.RadialTransition.PartitionReplication
 
 namespace OAI
 

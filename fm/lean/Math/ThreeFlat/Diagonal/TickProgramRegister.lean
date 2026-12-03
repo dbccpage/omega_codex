@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalProgramRecords
-import three_flat.diagonal.TickGroupRegister
+import ThreeFlat.Diagonal.PhysicalProgramRecords
+import ThreeFlat.Diagonal.TickGroupRegister
 
 namespace OAI
 /-! # The actual executable histogram record and terminal wire allocation in AUX -/

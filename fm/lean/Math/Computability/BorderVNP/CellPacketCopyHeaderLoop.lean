@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketEncodeInner
+import Computability.BorderVNP.CellPacketEncodeInner
 
 /-! # Reading a little-endian length field on the physical team machine
 

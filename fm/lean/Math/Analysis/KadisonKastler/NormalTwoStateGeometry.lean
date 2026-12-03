@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NormalTwoStateSupports
+import Analysis.KadisonKastler.NormalTwoStateSupports
 
 namespace OAI
 

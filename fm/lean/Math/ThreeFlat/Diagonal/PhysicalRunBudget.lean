@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalProgramEffects
-import three_flat.diagonal.PhysicalMoveShrinkEnergy
-import three_flat.diagonal.PhysicalMoveRefreshEnergy
+import ThreeFlat.Diagonal.PhysicalProgramEffects
+import ThreeFlat.Diagonal.PhysicalMoveShrinkEnergy
+import ThreeFlat.Diagonal.PhysicalMoveRefreshEnergy
 
 namespace OAI
 /-! # All chronological physical histories satisfy the program's energy bounds -/

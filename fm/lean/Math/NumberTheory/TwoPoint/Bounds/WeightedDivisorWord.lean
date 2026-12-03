@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.WeightedCenteredWord
-import number_theory.two_point.bounds.ResidueCentering
+import NumberTheory.TwoPoint.Bounds.WeightedCenteredWord
+import NumberTheory.TwoPoint.Bounds.ResidueCentering
 
 namespace OAI
 

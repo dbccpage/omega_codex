@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.BulkLogContinuity
-import number_theory.ostmann.arithmetic.BulkIntegrands
-import number_theory.ostmann.arithmetic.RealNodeSupport
-import number_theory.ostmann.arithmetic.MovingKernelPair
+import NumberTheory.Ostmann.Arithmetic.BulkLogContinuity
+import NumberTheory.Ostmann.Arithmetic.BulkIntegrands
+import NumberTheory.Ostmann.Arithmetic.RealNodeSupport
+import NumberTheory.Ostmann.Arithmetic.MovingKernelPair
 
 namespace OAI
 

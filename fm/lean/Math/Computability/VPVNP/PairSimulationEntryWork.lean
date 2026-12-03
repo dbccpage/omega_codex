@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationKernels
-import computability.vpvnp.PairSimulationPrivateLabels
-import computability.vpvnp.CompressionTemplates
+import Computability.VPVNP.PairSimulationKernels
+import Computability.VPVNP.PairSimulationPrivateLabels
+import Computability.VPVNP.CompressionTemplates
 
 /-!
 # Work of a recorded map occurrence

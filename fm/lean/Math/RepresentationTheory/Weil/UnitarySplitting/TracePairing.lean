@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.DualPair
+import RepresentationTheory.Weil.UnitarySplitting.DualPair
 
 /-! # Trace Pairing -/
 

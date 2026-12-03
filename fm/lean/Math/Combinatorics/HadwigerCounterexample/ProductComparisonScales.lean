@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RecursiveComparisonErrors
+import Combinatorics.HadwigerCounterexample.RecursiveComparisonErrors
 
 namespace OAI
 

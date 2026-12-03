@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.FiniteFreeDefinitions
+import Analysis.FreeWords.FiniteFreeDefinitions
 
 namespace OAI
 

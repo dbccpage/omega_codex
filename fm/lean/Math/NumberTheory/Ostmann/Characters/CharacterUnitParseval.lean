@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
-import number_theory.ostmann.characters.PrimitiveCharacterSieve
+import NumberTheory.Ostmann.Characters.PrimitiveCharacterSieve
 
 namespace OAI
 

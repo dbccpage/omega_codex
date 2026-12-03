@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.AttachedMetadata
-import number_theory.ordinary_correlations.high_trace.TaggedShapeMap
-import number_theory.ordinary_correlations.high_trace.ProductCode
-import number_theory.ordinary_correlations.high_trace.PaddedWeightIdentity
+import NumberTheory.OrdinaryCorrelations.HighTrace.AttachedMetadata
+import NumberTheory.OrdinaryCorrelations.HighTrace.TaggedShapeMap
+import NumberTheory.OrdinaryCorrelations.HighTrace.ProductCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.PaddedWeightIdentity
 
 namespace OAI
 

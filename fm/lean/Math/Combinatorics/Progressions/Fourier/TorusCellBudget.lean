@@ -1,9 +1,9 @@
-import combinatorics.progressions.estimates.FiniteImageCover
-import combinatorics.progressions.fourier.RectangularGridCharacter
-import combinatorics.progressions.lattices.IntegerLiftOffset
-import combinatorics.progressions.linear.PeriodicKernelPartition
-import combinatorics.progressions.linear.WeightedParameterPatchRankPadding
-import combinatorics.progressions.sampling.PositivePartitionScore
+import Combinatorics.Progressions.Estimates.FiniteImageCover
+import Combinatorics.Progressions.Fourier.RectangularGridCharacter
+import Combinatorics.Progressions.Lattices.IntegerLiftOffset
+import Combinatorics.Progressions.Linear.PeriodicKernelPartition
+import Combinatorics.Progressions.Linear.WeightedParameterPatchRankPadding
+import Combinatorics.Progressions.Sampling.PositivePartitionScore
 
 namespace OAI
 

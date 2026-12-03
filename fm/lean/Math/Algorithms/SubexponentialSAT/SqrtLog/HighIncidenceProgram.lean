@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HighIncidence
-import algorithms.subexponential_sat.SubexpIncidenceSlotBounds
-import algorithms.subexponential_sat.subexp.UnaryCompare
-import algorithms.subexponential_sat.UnaryForPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HighIncidence
+import Algorithms.SubexponentialSAT.SubexpIncidenceSlotBounds
+import Algorithms.SubexponentialSAT.Subexp.UnaryCompare
+import Algorithms.SubexponentialSAT.UnaryForPrograms
 
 namespace OAI.Algorithms
 

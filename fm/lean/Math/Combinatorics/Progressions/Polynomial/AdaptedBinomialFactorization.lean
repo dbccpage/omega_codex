@@ -1,11 +1,11 @@
 import Mathlib.Algebra.Algebra.Operations
 import Mathlib.Algebra.Polynomial.AlgebraMap
 import Mathlib.RingTheory.Binomial
-import combinatorics.progressions.linear.FiniteSpanSum
-import combinatorics.progressions.nilpotent.BCHChartCutoffSmooth
-import combinatorics.progressions.polynomial.AdaptedPolynomialSubstitution
-import combinatorics.progressions.polynomial.BinomialPolynomial
-import combinatorics.progressions.polynomial.PolynomialSmooth
+import Combinatorics.Progressions.Linear.FiniteSpanSum
+import Combinatorics.Progressions.Nilpotent.BCHChartCutoffSmooth
+import Combinatorics.Progressions.Polynomial.AdaptedPolynomialSubstitution
+import Combinatorics.Progressions.Polynomial.BinomialPolynomial
+import Combinatorics.Progressions.Polynomial.PolynomialSmooth
 
 namespace OAI
 

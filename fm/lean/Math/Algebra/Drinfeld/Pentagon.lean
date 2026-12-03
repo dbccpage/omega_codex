@@ -1,4 +1,4 @@
-import algebra.drinfeld.Holonomy
+import Algebra.Drinfeld.Holonomy
 
 namespace OAI
 

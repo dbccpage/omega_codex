@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorIncidentGeometry
-import three_flat.diagonal.CompressorDenseRead
-import three_flat.diagonal.CompressorWidthTranslation
+import ThreeFlat.Diagonal.CompressorIncidentGeometry
+import ThreeFlat.Diagonal.CompressorDenseRead
+import ThreeFlat.Diagonal.CompressorWidthTranslation
 
 namespace OAI
 /-! # Physical fields and the election key for each valid local motif -/

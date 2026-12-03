@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryOrderedRun
-import computability.border_vnp.CellPacketSupplementalTyped
-import computability.border_vnp.PackedBankSortedCell
+import Computability.BorderVNP.CellPacketGeometryOrderedRun
+import Computability.BorderVNP.CellPacketSupplementalTyped
+import Computability.BorderVNP.PackedBankSortedCell
 
 /-! # Identifying a sorted sparse cell with its actual network directory -/
 

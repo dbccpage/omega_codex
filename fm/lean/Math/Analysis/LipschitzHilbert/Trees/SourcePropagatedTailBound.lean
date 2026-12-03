@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualPropagation
-import analysis.lipschitz_hilbert.trees.SourceResidualWeightBudget
+import Analysis.LipschitzHilbert.Trees.SourceResidualPropagation
+import Analysis.LipschitzHilbert.Trees.SourceResidualWeightBudget
 
 namespace OAI
 

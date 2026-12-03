@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SymbolicAreas
-import optimization.linear_programming.compression.CallableQueryBound
+import Optimization.LinearProgramming.Compression.SymbolicAreas
+import Optimization.LinearProgramming.Compression.CallableQueryBound
 
 /-! Running-time and scalar bit budgets for staging and executing the mixed query. -/
 namespace OAI

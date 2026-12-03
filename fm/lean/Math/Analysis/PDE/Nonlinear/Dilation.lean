@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.schauder.Affine
-import analysis.pde.schauder.calculus.schauder.AffineHolder
-import analysis.pde.nonlinear.Average
+import Analysis.PDE.Schauder.Calculus.Schauder.Affine
+import Analysis.PDE.Schauder.Calculus.Schauder.AffineHolder
+import Analysis.PDE.Nonlinear.Average
 
 /-! Uniform lower-jet Hölder bounds under a fixed localization dilation. -/
 

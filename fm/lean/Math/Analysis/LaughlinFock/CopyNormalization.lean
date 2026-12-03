@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.NormalOrdering
-import analysis.laughlin_fock.TensorBasis
+import Analysis.LaughlinFock.NormalOrdering
+import Analysis.LaughlinFock.TensorBasis
 
 namespace OAI
 

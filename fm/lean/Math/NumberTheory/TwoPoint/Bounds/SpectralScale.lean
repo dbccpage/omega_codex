@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MatrixSpectralTail
+import NumberTheory.TwoPoint.Bounds.MatrixSpectralTail
 
 namespace OAI
 

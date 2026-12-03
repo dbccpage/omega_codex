@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CoreCutoff
+import Analysis.CircleDomains.Topology.CoreCutoff
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

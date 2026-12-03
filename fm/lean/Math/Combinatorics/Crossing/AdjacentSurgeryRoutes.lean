@@ -1,5 +1,5 @@
-import combinatorics.crossing.ReplaceDrawingEdges
-import combinatorics.crossing.ReconnectedPointRemoval
+import Combinatorics.Crossing.ReplaceDrawingEdges
+import Combinatorics.Crossing.ReconnectedPointRemoval
 
 namespace OAI
 

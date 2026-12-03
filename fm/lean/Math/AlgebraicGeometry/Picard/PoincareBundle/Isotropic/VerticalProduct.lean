@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.EquivariantVerticalProduct
-import algebraic_geometry.picard.poincare_bundle.isotropic.BiextensionLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.EquivariantVerticalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.Isotropic.BiextensionLineDescent
 
 /-! # Vertical Product -/
 

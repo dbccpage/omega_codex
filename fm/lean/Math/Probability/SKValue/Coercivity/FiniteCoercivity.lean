@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.equations.GeneralProfileShape
-import probability.sk_value.coercivity.IntegratedCoercivity
-import probability.sk_value.processes.FiniteProfileLaw
+import Probability.SKValue.Equations.GeneralProfileShape
+import Probability.SKValue.Coercivity.IntegratedCoercivity
+import Probability.SKValue.Processes.FiniteProfileLaw
 
 namespace OAI
 

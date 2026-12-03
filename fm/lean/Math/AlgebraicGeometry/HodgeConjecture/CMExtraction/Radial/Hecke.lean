@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Cyclicity
-import representation_theory.theta.geometric.SphericalGU
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Cyclicity
+import RepresentationTheory.Theta.Geometric.SphericalGU
 
 /-! # Hecke -/
 

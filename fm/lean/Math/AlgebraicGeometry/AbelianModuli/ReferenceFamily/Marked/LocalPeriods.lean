@@ -1,11 +1,11 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.MarkedKernelImages
-import algebraic_geometry.abelian_moduli.reference_family.marked.PELComparison
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.BallChart
-import representation_theory.theta.geometric.finite.DimensionalHolomorphicInverse
-import representation_theory.theta.geometric.relative.FieldEquiv
-import representation_theory.theta.geometric.relative.IntegralPolarization
-import representation_theory.theta.geometric.relative.RationalExponential
-import representation_theory.theta.geometric.KernelLineStability
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.MarkedKernelImages
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Marked.PELComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.BallChart
+import RepresentationTheory.Theta.Geometric.Finite.DimensionalHolomorphicInverse
+import RepresentationTheory.Theta.Geometric.Relative.FieldEquiv
+import RepresentationTheory.Theta.Geometric.Relative.IntegralPolarization
+import RepresentationTheory.Theta.Geometric.Relative.RationalExponential
+import RepresentationTheory.Theta.Geometric.KernelLineStability
 
 /-! # Local Periods -/
 

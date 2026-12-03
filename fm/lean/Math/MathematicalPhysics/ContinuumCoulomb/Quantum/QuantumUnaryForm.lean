@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumClockSector
-import mathematical_physics.continuum_coulomb.quantum.QuantumCountedHistory
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumClockSector
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCountedHistory
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.ChronologicalCapDomination
-import combinatorics.ramsey_five.entropy.TargetLoss
+import Combinatorics.RamseyFive.Entropy.ChronologicalCapDomination
+import Combinatorics.RamseyFive.Entropy.TargetLoss
 
 namespace OAI
 

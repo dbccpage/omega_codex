@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.comparison.ActualComparisonEnergy
+import Geometry.IsometricImmersion.Comparison.ActualComparisonEnergy
 
 namespace OAI
 

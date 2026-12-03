@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.CompensatedSquareLimit
+import Probability.FreeIsing.Estimates.CompensatedSquareLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import combinatorics.progressions.linear.RankIntervalFactorization
+import Combinatorics.Progressions.Linear.RankIntervalFactorization
 
 namespace OAI
 

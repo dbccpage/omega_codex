@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BilateralCocycle
-import analysis.kadison_kastler.FiniteCoordinateL2
+import Analysis.KadisonKastler.BilateralCocycle
+import Analysis.KadisonKastler.FiniteCoordinateL2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.PlanarSlopeBalls
+import MeasureTheory.Falconer.Geometry.PlanarSlopeBalls
 
 namespace OAI
 

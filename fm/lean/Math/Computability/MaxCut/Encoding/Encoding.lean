@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.Target
-import computability.max_cut.encoding.BinaryCoordinates
+import Computability.MaxCut.Games.Target
+import Computability.MaxCut.Encoding.BinaryCoordinates
 
 namespace OAI
 

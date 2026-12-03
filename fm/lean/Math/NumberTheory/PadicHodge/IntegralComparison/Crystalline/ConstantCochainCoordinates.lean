@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.constant.CochainMap
-import number_theory.padic_hodge.integral_comparison.crystalline.RelativeResolution
+import NumberTheory.PadicHodge.IntegralComparison.Constant.CochainMap
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RelativeResolution
 
 /-! # Constant Cochain Coordinates -/
 

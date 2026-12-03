@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ConnectingResolutionCocycle
-import algebraic_geometry.divisor_class.chern.cech.DegreeOneBoundary
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingResolutionCocycle
+import AlgebraicGeometry.DivisorClass.Chern.Cech.DegreeOneBoundary
 
 /-! # Connecting Log Lift -/
 

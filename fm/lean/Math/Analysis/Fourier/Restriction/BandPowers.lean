@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.Geometric
+import Analysis.Fourier.BochnerRiesz.Geometric
 
 open _root_.MeasureTheory
 open scoped ENNReal BigOperators

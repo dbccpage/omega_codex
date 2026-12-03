@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFieldPopulationLower
-import probability.invariant_ising.magnetic.MagneticSpectralContinuity
+import Probability.InvariantIsing.Magnetic.MagneticFieldPopulationLower
+import Probability.InvariantIsing.Magnetic.MagneticSpectralContinuity
 
 namespace OAI
 

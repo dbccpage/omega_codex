@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackDiagram
-import number_theory.padic_hodge.geometric_comparison.frame.ProductPullbackNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Change
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackDiagram
+import NumberTheory.PadicHodge.GeometricComparison.Frame.ProductPullbackNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Change
 
 /-! # Pullback Diagram Naturality -/
 

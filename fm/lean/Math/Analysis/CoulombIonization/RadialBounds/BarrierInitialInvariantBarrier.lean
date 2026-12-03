@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.BarrierInitialCapsBarrier
-import analysis.coulomb_ionization.radial_bounds.BarrierInitializationBarrier
-import analysis.coulomb_ionization.radial_bounds.BarrierNuclearScaleBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierInitialCapsBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierInitializationBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierNuclearScaleBarrier
 
 namespace OAI
 

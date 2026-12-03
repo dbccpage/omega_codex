@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.NegativeLine
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLinearGroup
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.IsometryEmbedding
-import algebraic_geometry.abelian_moduli.reference_family.complex.FiberBallPoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NegativeLine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLinearGroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.IsometryEmbedding
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.FiberBallPoint
 
 /-! # Ball Action -/
 

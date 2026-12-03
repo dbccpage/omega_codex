@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.Target
-import combinatorics.independent_sets.pcp.CloneGap
+import Combinatorics.IndependentSets.Encoding.Target
+import Combinatorics.IndependentSets.PCP.CloneGap
 
 namespace OAI
 

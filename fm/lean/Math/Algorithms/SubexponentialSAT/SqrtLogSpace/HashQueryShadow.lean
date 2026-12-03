@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashQueryInputBounds
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyRound
-import algorithms.subexponential_sat.sqrt_log_space.AcceptedQueryStage
-import algorithms.subexponential_sat.sqrt_log_space.CommandStackTransport
-import algorithms.subexponential_sat.sqrt_log.LeafScopeInputBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashQueryInputBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyRound
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AcceptedQueryStage
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CommandStackTransport
+import Algorithms.SubexponentialSAT.SqrtLog.LeafScopeInputBounds
 
 /-! The literal staged collector entry has a uniformly bounded proof shadow.
 Only the five caller words left unrestricted by the query-time binder are

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedGenuineSpatialReindex
-import combinatorics.progressions.probability.AllocatedNormalizedConstructedMixture
+import Combinatorics.Progressions.Geometry.AllocatedGenuineSpatialReindex
+import Combinatorics.Progressions.Probability.AllocatedNormalizedConstructedMixture
 
 namespace OAI
 

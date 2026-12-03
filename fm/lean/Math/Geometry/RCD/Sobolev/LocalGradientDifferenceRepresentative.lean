@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeightedGammaLocality
+import Geometry.RCD.Sobolev.WeightedGammaLocality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.Rounding
+import Computability.MaxCut.PCP.Rounding
 
 namespace OAI
 

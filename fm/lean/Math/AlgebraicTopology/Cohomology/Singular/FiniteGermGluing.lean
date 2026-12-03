@@ -1,7 +1,7 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.de_rham.comparison.SingularPresheaf
-import algebraic_topology.cohomology.singular.ContinuousFormulas
-import algebraic_topology.cohomology.singular.StalkExactnessAt
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
+import AlgebraicTopology.Cohomology.Singular.ContinuousFormulas
+import AlgebraicTopology.Cohomology.Singular.StalkExactnessAt
 
 /-! # Finite Germ Gluing -/
 

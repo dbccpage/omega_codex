@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.VerticalGraphLocalization
+import Analysis.BernoulliCone.VerticalGraphLocalization
 
 namespace OAI
 

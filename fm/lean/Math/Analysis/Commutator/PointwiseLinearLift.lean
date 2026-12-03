@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.RationalDense
+import Analysis.Commutator.RationalDense
 
 namespace OAI
 

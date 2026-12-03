@@ -1,4 +1,4 @@
-import mathematical_physics.alternating_flow.Scales
+import MathematicalPhysics.AlternatingFlow.Scales
 
 namespace OAI
 

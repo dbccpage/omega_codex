@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseWeightedPartial
-import combinatorics.k_median.rounding.RationalSignedStep
-import combinatorics.k_median.sparse.SparseListTrim
-import combinatorics.k_median.binary.BinaryIntegerHeight
+import Combinatorics.KMedian.Sparse.SparseWeightedPartial
+import Combinatorics.KMedian.Rounding.RationalSignedStep
+import Combinatorics.KMedian.Sparse.SparseListTrim
+import Combinatorics.KMedian.Binary.BinaryIntegerHeight
 
 namespace OAI
 

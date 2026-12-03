@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalBlockLength
-import three_flat.diagonal.PhysicalChargeFactor
-import three_flat.diagonal.ProgramDirectory
+import ThreeFlat.Diagonal.PhysicalBlockLength
+import ThreeFlat.Diagonal.PhysicalChargeFactor
+import ThreeFlat.Diagonal.ProgramDirectory
 import Mathlib.Algebra.Order.BigOperators.Group.List
 
 namespace OAI

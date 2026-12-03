@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.parabolic.BurgersConstruction
+import Probability.SKSupport.Parabolic.BurgersConstruction
 
 namespace OAI
 

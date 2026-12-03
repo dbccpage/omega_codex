@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicRelative
+import Computability.BorderVNP.ShortenPublicRelative
 
 /-!
 # Successor rows for inserted terminals and bank sites

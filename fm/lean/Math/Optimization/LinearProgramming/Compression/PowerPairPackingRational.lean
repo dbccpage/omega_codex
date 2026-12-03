@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.PowerPairPackingRun
-import optimization.linear_programming.compression.ScalarPowerToken
-import optimization.linear_programming.compression.ProxyRegisterBits
+import Optimization.LinearProgramming.Compression.PowerPairPackingRun
+import Optimization.LinearProgramming.Compression.ScalarPowerToken
+import Optimization.LinearProgramming.Compression.ProxyRegisterBits
 
 /-! Instantiation of the total pair preparation algorithm with the native
 rational-scalar-to-binary compiler and an explicit register bit bound. -/

@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.MachineRegularOwnerProgram
+import Computability.BinPacking.Computation.MachineRegularOwnerProgram
 
 namespace OAI
 

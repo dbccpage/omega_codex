@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SurjectiveTrivialInduction
+import GroupTheory.FiniteType.SurjectiveTrivialInduction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexSelectedPaths
-import computability.vpvnp.PairSimulationVertexReportBudget
+import Computability.VPVNP.PairVertexSelectedPaths
+import Computability.VPVNP.PairSimulationVertexReportBudget
 
 /-! # Time and probes of the actual selected vertex worker -/
 

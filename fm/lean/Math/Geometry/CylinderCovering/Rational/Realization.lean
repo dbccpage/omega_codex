@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.RealizationDefinitions
-import geometry.ruled_covering.Main
-import geometry.cylinder_covering.rational.Field
+import Geometry.CylinderCovering.Rational.RealizationDefinitions
+import Geometry.RuledCovering.Main
+import Geometry.CylinderCovering.Rational.Field
 
 namespace OAI
 

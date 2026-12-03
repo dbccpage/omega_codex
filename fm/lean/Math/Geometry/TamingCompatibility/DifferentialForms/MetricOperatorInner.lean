@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.Dpos
-import geometry.taming_compatibility.charts.MetricCalculus
+import Geometry.TamingCompatibility.DifferentialForms.Dpos
+import Geometry.TamingCompatibility.Charts.MetricCalculus
 
 namespace OAI
 

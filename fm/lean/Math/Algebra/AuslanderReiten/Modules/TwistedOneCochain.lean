@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.TwistedBar
+import Algebra.AuslanderReiten.Bar.TwistedBar
 
 namespace OAI
 

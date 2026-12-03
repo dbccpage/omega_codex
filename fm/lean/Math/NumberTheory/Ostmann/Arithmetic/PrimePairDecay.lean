@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeOriginalPair
-import number_theory.ostmann.characters.DyadicCharacterBudget
+import NumberTheory.Ostmann.Construction.PrimeOriginalPair
+import NumberTheory.Ostmann.Characters.DyadicCharacterBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafIncidentCore
-import computability.vpvnp.PairSimulationLeafIncidentGeometry
-import computability.vpvnp.RAMApplications
+import Computability.VPVNP.PairSimulationLeafIncidentCore
+import Computability.VPVNP.PairSimulationLeafIncidentGeometry
+import Computability.VPVNP.RAMApplications
 
 /-!
 # Fixed native table for preparing the virtual validator's incident stack

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaAveragedHeat
-import number_theory.cubic_moment.theta.CubicThetaPositiveRadialNormalization
+import NumberTheory.CubicMoment.Theta.CubicThetaAveragedHeat
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveRadialNormalization
 
 namespace OAI
 

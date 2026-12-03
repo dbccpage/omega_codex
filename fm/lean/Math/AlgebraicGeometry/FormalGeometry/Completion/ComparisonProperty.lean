@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.NormalizedLocalSetup
-import algebraic_geometry.formal_geometry.completion.projective.Functions
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedLocalSetup
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.Functions
 
 /-! # Comparison Property -/
 

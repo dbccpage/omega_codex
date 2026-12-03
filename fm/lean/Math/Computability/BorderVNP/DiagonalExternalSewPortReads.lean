@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchPrewire
+import Computability.BorderVNP.ParseBatchPrewire
 
 /-! # Reading the three public fields of a processor
 

@@ -1,4 +1,4 @@
-import geometry.nikodym.DistanceHoles
+import Geometry.Nikodym.DistanceHoles
 
 noncomputable section
 open Set Metric Filter

@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalSiteCursorFacts
-import hierarchy.DescentTerminalSiteControlBanks
-import hierarchy.DescentTerminalSuffixFits
-import hierarchy.DescentTerminalRowFrames
-import hierarchy.DescentTerminalReachedPanels
+import Hierarchy.DescentTerminalSiteCursorFacts
+import Hierarchy.DescentTerminalSiteControlBanks
+import Hierarchy.DescentTerminalSuffixFits
+import Hierarchy.DescentTerminalRowFrames
+import Hierarchy.DescentTerminalReachedPanels
 
 namespace OAI
 /-! # Physical primitive decoding controls on the same memory as the terminal emitter -/

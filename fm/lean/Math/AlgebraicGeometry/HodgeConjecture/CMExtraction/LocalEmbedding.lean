@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Primes
-import algebraic_geometry.pel_moduli.cm_points.LocalPadic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Primes
+import AlgebraicGeometry.PELModuli.CMPoints.LocalPadic
 
 /-! # Local Embedding -/
 

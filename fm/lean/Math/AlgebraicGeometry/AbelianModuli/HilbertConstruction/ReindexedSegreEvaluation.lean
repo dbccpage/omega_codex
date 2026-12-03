@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.TensorCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceReindex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.TensorCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceReindex
 
 /-! # Reindexed Segre Evaluation -/
 

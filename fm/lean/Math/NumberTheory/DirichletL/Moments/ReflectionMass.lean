@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.ReflectionDeletion
+import NumberTheory.DirichletL.Moments.ReflectionDeletion
 
 namespace OAI
 

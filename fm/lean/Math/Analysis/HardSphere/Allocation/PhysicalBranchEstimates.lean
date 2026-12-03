@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.RouteMatches
-import analysis.hard_sphere.collisions.PhysicalCollisionReference
-import analysis.hard_sphere.allocation.PhysicalLabelLaw
+import Analysis.HardSphere.Conditioning.RouteMatches
+import Analysis.HardSphere.Collisions.PhysicalCollisionReference
+import Analysis.HardSphere.Allocation.PhysicalLabelLaw
 
 namespace OAI
 

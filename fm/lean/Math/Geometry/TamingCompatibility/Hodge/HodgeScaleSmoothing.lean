@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeGraphSmoothing
+import Geometry.TamingCompatibility.Hodge.HodgeGraphSmoothing
 
 namespace OAI
 

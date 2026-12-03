@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.DifferentiableCauchyTransform
+import Analysis.SymmetricDomains.DifferentiableCauchyTransform
 
 namespace OAI
 

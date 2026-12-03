@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWordSimple
-import computability.vpvnp.RAMTapeStackLift
+import Computability.VPVNP.RAMTapeWordSimple
+import Computability.VPVNP.RAMTapeStackLift
 
 /-!
 # Conditional jumps on staged RAM words

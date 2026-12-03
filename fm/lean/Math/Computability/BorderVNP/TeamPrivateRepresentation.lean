@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamPrivateTape
+import Computability.BorderVNP.TeamPrivateTape
 import Mathlib.Algebra.BigOperators.Group.Finset.Pi
 import Mathlib.Logic.Equiv.Fin.Basic
 

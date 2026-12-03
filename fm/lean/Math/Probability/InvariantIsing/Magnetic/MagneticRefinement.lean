@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFieldLevels
-import probability.invariant_ising.fields.FieldCommonRefinement
+import Probability.InvariantIsing.Magnetic.MagneticFieldLevels
+import Probability.InvariantIsing.Fields.FieldCommonRefinement
 
 namespace OAI
 

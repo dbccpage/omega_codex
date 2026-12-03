@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.LogRecovery
-import analysis.pde.elliptic.boundary.Normal
+import Analysis.PDE.Elliptic.Boundary.LogRecovery
+import Analysis.PDE.Elliptic.Boundary.Normal
 
 /-! Normal-normal recovery is stable under a bounded inverse chart and an
 explicit lower-order change-of-coordinate error. -/

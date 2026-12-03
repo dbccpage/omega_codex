@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarBicomplex
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarBicomplex
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Scalar Total -/
 

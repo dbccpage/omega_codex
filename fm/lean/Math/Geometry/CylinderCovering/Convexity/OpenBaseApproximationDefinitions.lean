@@ -1,4 +1,4 @@
-import geometry.ruled_covering.Model
+import Geometry.RuledCovering.Model
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphTorusArcLength
-import measure_theory.falconer.radial.GraphRadialNormalization
+import MeasureTheory.Falconer.Graphs.GraphTorusArcLength
+import MeasureTheory.Falconer.Radial.GraphRadialNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.nodal_length.NodalGraphs
+import Analysis.NodalLength.NodalGraphs
 
 namespace OAI
 

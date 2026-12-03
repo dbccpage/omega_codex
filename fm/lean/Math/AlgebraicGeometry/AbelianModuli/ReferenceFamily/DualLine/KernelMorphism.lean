@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassKernel
-import representation_theory.theta.geometric.pullback.SquareFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassKernel
+import RepresentationTheory.Theta.Geometric.Pullback.SquareFrames
 
 /-! # Kernel Morphism -/
 

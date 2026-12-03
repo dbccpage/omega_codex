@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CompactWeightedWeakEquation
-import geometry.nodal_sets.elliptic.IntrinsicRealCoordinates
+import Geometry.NodalSets.Elliptic.CompactWeightedWeakEquation
+import Geometry.NodalSets.Elliptic.IntrinsicRealCoordinates
 
 namespace OAI
 

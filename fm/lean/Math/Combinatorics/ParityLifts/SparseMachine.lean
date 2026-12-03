@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.SparseBounds
+import Combinatorics.ParityLifts.SparseBounds
 
 namespace OAI
 

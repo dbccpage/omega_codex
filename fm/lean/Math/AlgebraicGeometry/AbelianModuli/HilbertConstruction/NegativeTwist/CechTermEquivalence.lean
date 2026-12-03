@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.ChartSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CechIntersectionCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Terms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.ChartSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CechIntersectionCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Terms
 
 /-! # Cech Term Equivalence -/
 

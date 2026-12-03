@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.SectionsPullbackNormalization
-import algebraic_geometry.comparison.betti.HomologyExtNaturality
-import algebraic_geometry.comparison.betti.derived.DerivedSheafBetti
+import AlgebraicGeometry.Comparison.Betti.SectionsPullbackNormalization
+import AlgebraicGeometry.Comparison.Betti.HomologyExtNaturality
+import AlgebraicGeometry.Comparison.Betti.Derived.DerivedSheafBetti
 
 /-! # Injective Hom Pullback -/
 

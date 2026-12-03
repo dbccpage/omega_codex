@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedLayerEffectiveDiagonal
-import computability.near_square_root.FixedLayerEffectiveSweep
-import computability.near_square_root.FixedLayerPhysical
-import computability.near_square_root.FixedCandidateEffective
+import Computability.NearSquareRoot.FixedLayerEffectiveDiagonal
+import Computability.NearSquareRoot.FixedLayerEffectiveSweep
+import Computability.NearSquareRoot.FixedLayerPhysical
+import Computability.NearSquareRoot.FixedCandidateEffective
 
 /-! # Effective full Fourier and adjoint words
 

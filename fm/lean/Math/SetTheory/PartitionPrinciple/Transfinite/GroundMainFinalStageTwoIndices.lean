@@ -1,6 +1,6 @@
-import set_theory.partition_principle.forcing.GroundMainFinalStageOneGroundAction
-import set_theory.partition_principle.forcing.GroundStageOneDataBoundSmallFixation
-import set_theory.partition_principle.transfinite.StageTwoSupportData
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalStageOneGroundAction
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneDataBoundSmallFixation
+import SetTheory.PartitionPrinciple.Transfinite.StageTwoSupportData
 
 namespace OAI
 

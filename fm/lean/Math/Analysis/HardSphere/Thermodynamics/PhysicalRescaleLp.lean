@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.ScalarNormSqIntegral
-import analysis.hard_sphere.rescaling.PhysicalRescaling
+import Analysis.HardSphere.Geometry.ScalarNormSqIntegral
+import Analysis.HardSphere.Rescaling.PhysicalRescaling
 
 namespace OAI
 

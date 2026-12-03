@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyNumericCache
-import optimization.linear_programming.compression.MinorProxyCacheComplexity
-import optimization.linear_programming.compression.AdaptiveRequests
+import Optimization.LinearProgramming.Compression.ProxyNumericCache
+import Optimization.LinearProgramming.Compression.MinorProxyCacheComplexity
+import Optimization.LinearProgramming.Compression.AdaptiveRequests
 
 /-! The normal numerical cache has a dimension-only polynomial clock and a
 separate polynomial operand-length bound for its entire native trace. -/

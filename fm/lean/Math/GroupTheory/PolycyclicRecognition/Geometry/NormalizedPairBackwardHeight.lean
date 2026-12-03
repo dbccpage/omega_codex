@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NormalizedPairInverseLabels
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedPairInverseLabels
 
 namespace OAI
 

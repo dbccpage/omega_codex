@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.InfiniteAmplification
+import Analysis.Commutator.InfiniteAmplification
 
 namespace OAI
 

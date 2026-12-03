@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRhamTraceRestriction
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRhamTraceRestriction
 
 /-! # De Rham Trace Overlap -/
 

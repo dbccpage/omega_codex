@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.SusceptibilityDerivative
-import probability.unimodular_percolation.deformation.ClusterProducts
+import Probability.BenjaminiSchramm.SusceptibilityDerivative
+import Probability.UnimodularPercolation.Deformation.ClusterProducts
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.TaskTransportFormulas
-import set_theory.partition_principle.forcing.CodedRecursiveTaskActions
-import set_theory.partition_principle.geometry.GroundEligibleCaps
-import set_theory.partition_principle.geometry.GroundHeightPushforward
+import SetTheory.PartitionPrinciple.Definability.TaskTransportFormulas
+import SetTheory.PartitionPrinciple.Forcing.CodedRecursiveTaskActions
+import SetTheory.PartitionPrinciple.Geometry.GroundEligibleCaps
+import SetTheory.PartitionPrinciple.Geometry.GroundHeightPushforward
 
 namespace OAI
 

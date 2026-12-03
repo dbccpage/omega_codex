@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.FormalEvaluation
+import Algebra.FiniteTensor.FormalEvaluation
 
 namespace OAI
 

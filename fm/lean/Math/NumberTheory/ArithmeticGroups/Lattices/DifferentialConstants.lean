@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.SmoothDerivationExtension
-import number_theory.arithmetic_groups.lattices.CharZeroFieldSmooth
+import NumberTheory.ArithmeticGroups.Lattices.SmoothDerivationExtension
+import NumberTheory.ArithmeticGroups.Lattices.CharZeroFieldSmooth
 
 /-! # Differential Constants -/
 

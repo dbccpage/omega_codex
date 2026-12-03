@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.SinglePencilObstruction
-import combinatorics.balanced_ryser.probability.ForcedNonsplitLabels
+import Combinatorics.BalancedRyser.Incidence.SinglePencilObstruction
+import Combinatorics.BalancedRyser.Probability.ForcedNonsplitLabels
 
 namespace OAI
 

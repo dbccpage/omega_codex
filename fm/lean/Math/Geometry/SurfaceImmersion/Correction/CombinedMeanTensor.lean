@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.CombinedMeanGeometry
-import geometry.surface_immersion.correction.CombinedRootMean
-import geometry.immersion.closed_surface.PhaseMean
+import Geometry.SurfaceImmersion.Correction.CombinedMeanGeometry
+import Geometry.SurfaceImmersion.Correction.CombinedRootMean
+import Geometry.Immersion.ClosedSurface.PhaseMean
 
 namespace OAI
 

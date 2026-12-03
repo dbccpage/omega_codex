@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.GradeComponentC
+import RepresentationTheory.VertexAlgebra.GradeComponentC
 
 namespace OAI
 

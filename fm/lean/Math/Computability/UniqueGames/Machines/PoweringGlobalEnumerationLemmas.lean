@@ -1,10 +1,10 @@
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.machines.MachineUnaryEqualityBit
-import computability.unique_games.machines.PoweringMachineEqualityField
-import computability.unique_games.machines.PoweringMachineInitialize
-import computability.unique_games.machines.PoweringMachineRelationLemmas
-import computability.unique_games.pcp.PoweringLabelsLemmas
-import computability.unique_games.pcp.PoweringTablesLemmas
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Machines.MachineUnaryEqualityBit
+import Computability.UniqueGames.Machines.PoweringMachineEqualityField
+import Computability.UniqueGames.Machines.PoweringMachineInitialize
+import Computability.UniqueGames.Machines.PoweringMachineRelationLemmas
+import Computability.UniqueGames.PCP.PoweringLabelsLemmas
+import Computability.UniqueGames.PCP.PoweringTablesLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.Model
+import Combinatorics.BinaryEdit.Model
 import Mathlib.Topology.Algebra.InfiniteSum.Order
 import Mathlib.Tactic
 

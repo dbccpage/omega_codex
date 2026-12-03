@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SmallProxyPackLane
-import optimization.linear_programming.compression.SmallProxyPackHeader
-import optimization.linear_programming.compression.SmallProxyTapeLayout
+import Optimization.LinearProgramming.Compression.SmallProxyPackLane
+import Optimization.LinearProgramming.Compression.SmallProxyPackHeader
+import Optimization.LinearProgramming.Compression.SmallProxyTapeLayout
 
 /-! # Staging a materialized affine query for the small-logarithm branch
 

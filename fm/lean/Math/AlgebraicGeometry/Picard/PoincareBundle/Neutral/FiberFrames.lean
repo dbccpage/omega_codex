@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.neutral.ParameterScheme
-import algebraic_geometry.picard.poincare_bundle.GlobalFrameNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Neutral.ParameterScheme
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalFrameNaturality
 
 /-! # Fiber Frames -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.LevelIndependence
-import computability.quantum_factoring.PrimePowerLevels
+import Computability.QuantumFactoring.LevelIndependence
+import Computability.QuantumFactoring.PrimePowerLevels
 
 namespace OAI
 

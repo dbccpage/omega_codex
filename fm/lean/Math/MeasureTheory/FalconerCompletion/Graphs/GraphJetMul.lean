@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.CoordNormBound
-import measure_theory.falconer_completion.graphs.GraphSourceFourSpatialDecay
-import measure_theory.falconer_completion.sphere.SphereMeasureAeNorm
+import MeasureTheory.FalconerCompletion.Angular.CoordNormBound
+import MeasureTheory.FalconerCompletion.Graphs.GraphSourceFourSpatialDecay
+import MeasureTheory.FalconerCompletion.Sphere.SphereMeasureAeNorm
 
 namespace OAI
 

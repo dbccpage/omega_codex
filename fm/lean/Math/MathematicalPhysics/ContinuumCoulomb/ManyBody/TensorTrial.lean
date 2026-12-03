@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FockEnergyError
-import analysis.laughlin.tensor.Antisymmetry
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockEnergyError
+import Analysis.Laughlin.Tensor.Antisymmetry
 
 namespace OAI
 

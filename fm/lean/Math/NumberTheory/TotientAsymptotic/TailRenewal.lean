@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.TailVolume
-import number_theory.totient_asymptotic.RenewalConvolution
-import number_theory.totient_asymptotic.BandComparison
+import NumberTheory.TotientAsymptotic.TailVolume
+import NumberTheory.TotientAsymptotic.RenewalConvolution
+import NumberTheory.TotientAsymptotic.BandComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedPDDetection
-import algebra.finitistic.dimension.PDResidueProjection
+import Algebra.Finitistic.Selected.SelectedPDDetection
+import Algebra.Finitistic.Dimension.PDResidueProjection
 
 namespace OAI
 noncomputable section

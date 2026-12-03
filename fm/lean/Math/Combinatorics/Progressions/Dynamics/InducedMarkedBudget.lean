@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CommonInducedCorrelation
+import Combinatorics.Progressions.Estimates.CommonInducedCorrelation
 
 namespace OAI
 

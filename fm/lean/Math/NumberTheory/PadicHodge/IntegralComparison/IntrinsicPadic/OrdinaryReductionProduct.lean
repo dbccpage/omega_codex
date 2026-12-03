@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.OrdinaryReduction
-import number_theory.padic_hodge.integral_comparison.presheaf.IdealQuotientProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.OrdinaryReduction
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.IdealQuotientProduct
 
 /-! # Ordinary Reduction Product -/
 

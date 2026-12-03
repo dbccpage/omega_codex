@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorPublishedHeadsRun
-import computability.vpvnp.CompressorBlockProgram
+import Computability.VPVNP.CompressorPublishedHeadsRun
+import Computability.VPVNP.CompressorBlockProgram
 
 /-! # Source packets for the term and DFS address publications
 

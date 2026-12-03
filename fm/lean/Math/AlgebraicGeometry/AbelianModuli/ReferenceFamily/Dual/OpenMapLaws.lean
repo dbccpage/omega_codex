@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.OpenChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.OpenChart
 
 /-! # Open Map Laws -/
 

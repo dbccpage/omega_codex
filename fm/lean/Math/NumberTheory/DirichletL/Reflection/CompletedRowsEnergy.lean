@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.CompletedCanonicalEnergy
-import number_theory.dirichlet_l.reflection.CompletedAggregation
-import number_theory.dirichlet_l.reflection.CanonicalCaps
+import NumberTheory.DirichletL.Reflection.CompletedCanonicalEnergy
+import NumberTheory.DirichletL.Reflection.CompletedAggregation
+import NumberTheory.DirichletL.Reflection.CanonicalCaps
 
 namespace OAI
 

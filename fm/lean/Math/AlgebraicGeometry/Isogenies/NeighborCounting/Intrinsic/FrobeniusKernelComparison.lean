@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.OneStepCompactKernel
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsSplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.OneStepCompactKernel
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsSplitting
 
 /-! # Frobenius Kernel Comparison -/
 

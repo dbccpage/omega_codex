@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SiegelOscillatorGraph
-import algebraic_geometry.hodge_conjecture.theta_cycle.SiegelGaussian
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SiegelOscillatorGraph
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SiegelGaussian
 
 /-! # Real Gaussian Coefficient -/
 

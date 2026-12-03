@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.PartialWordReindex
-import analysis.commutator.TracialL2Continuity
+import Analysis.Commutator.PartialWordReindex
+import Analysis.Commutator.TracialL2Continuity
 
 namespace OAI
 

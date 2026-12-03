@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.Price
-import computability.vpvnp.IteratedCompression
-import computability.vpvnp.WireCATZero
+import Computability.MultitapeWeakETH.Price
+import Computability.VPVNP.IteratedCompression
+import Computability.VPVNP.WireCATZero
 
 /-! # Port supplies the fixed wire-compression templates in characteristic zero -/
 

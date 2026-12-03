@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.GradedPositiveMultilinear
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechScalarCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.GradedPositiveMultilinear
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechScalarCoordinates
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Scalar Positive Product -/

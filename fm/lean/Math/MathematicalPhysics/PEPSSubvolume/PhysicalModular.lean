@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.Crossing
-import mathematical_physics.peps_subvolume.BipartiteEnergy
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.Crossing
+import MathematicalPhysics.PEPSSubvolume.BipartiteEnergy
 
 namespace OAI
 

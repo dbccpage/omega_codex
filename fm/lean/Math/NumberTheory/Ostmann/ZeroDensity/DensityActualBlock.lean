@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityDyadicBlockCost
-import number_theory.ostmann.zero_density.DensityDetectorPolynomial
+import NumberTheory.Ostmann.ZeroDensity.DensityDyadicBlockCost
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorPolynomial
 
 namespace OAI
 

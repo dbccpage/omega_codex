@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledSpectralGoodTail
-import analysis.lipschitz_hilbert.trees.SourceLabeledUniformErrorTail
+import Analysis.LipschitzHilbert.Trees.SourceLabeledSpectralGoodTail
+import Analysis.LipschitzHilbert.Trees.SourceLabeledUniformErrorTail
 
 namespace OAI
 

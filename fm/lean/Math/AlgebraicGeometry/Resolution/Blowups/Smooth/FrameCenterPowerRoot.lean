@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.ClosedPointPowerRoot
-import algebraic_geometry.resolution.blowups.coordinate.CenterPermissibility
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ClosedPointPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.CenterPermissibility
 
 /-! # Frame Center Power Root -/
 

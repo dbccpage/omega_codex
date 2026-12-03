@@ -2,7 +2,7 @@ import Mathlib.Algebra.Category.ModuleCat.Products
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.Limits
 import Mathlib.CategoryTheory.Limits.FullSubcategory
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
-import algebraic_geometry.sheaf_cohomology.AffineExact
+import AlgebraicGeometry.SheafCohomology.AffineExact
 
 /-! # Affine Cover -/
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.MellinGuarded
-import number_theory.dirichlet_l.detector.RowAnalytic
-import number_theory.dirichlet_l.detector.MellinBoundary
+import NumberTheory.DirichletL.Detector.MellinGuarded
+import NumberTheory.DirichletL.Detector.RowAnalytic
+import NumberTheory.DirichletL.Detector.MellinBoundary
 
 namespace OAI
 

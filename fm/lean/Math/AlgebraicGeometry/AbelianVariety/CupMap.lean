@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.KnownExteriorCohomology
-import algebraic_topology.products.CupGradedCommutativity
-import algebraic_topology.de_rham.comparison.ProjectiveDegreeBounds
+import AlgebraicGeometry.ComplexMultiplication.KnownExteriorCohomology
+import AlgebraicTopology.Products.CupGradedCommutativity
+import AlgebraicTopology.DeRham.Comparison.ProjectiveDegreeBounds
 import Mathlib.LinearAlgebra.Multilinear.Curry
 
 /-! # Cup Map -/

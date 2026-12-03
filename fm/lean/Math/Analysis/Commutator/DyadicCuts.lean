@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DiffuseHalving
-import analysis.commutator.FiniteNoReplicas
-import analysis.commutator.ProjectionEquivalence
+import Analysis.Commutator.DiffuseHalving
+import Analysis.Commutator.FiniteNoReplicas
+import Analysis.Commutator.ProjectionEquivalence
 
 namespace OAI
 

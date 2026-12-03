@@ -1,5 +1,5 @@
-import three_flat.routing.CallTag
-import three_flat.routing.LocalChecksSize
+import ThreeFlat.Routing.CallTag
+import ThreeFlat.Routing.LocalChecksSize
 import Init.Data.BitVec.Bitblast
 
 namespace OAI

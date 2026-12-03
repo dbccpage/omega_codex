@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.descent.PriorityMovingRadiusWindowOrder
-import number_theory.dirichlet_l.descent.PriorityCellEnergyWindowOrderUniform
-import number_theory.dirichlet_l.descent.PriorityCellEnergyWindowOrder
-import number_theory.dirichlet_l.descent.PriorityCellEnergy
-import number_theory.dirichlet_l.descent.SecondCellParameters
+import NumberTheory.DirichletL.Descent.PriorityMovingRadiusWindowOrder
+import NumberTheory.DirichletL.Descent.PriorityCellEnergyWindowOrderUniform
+import NumberTheory.DirichletL.Descent.PriorityCellEnergyWindowOrder
+import NumberTheory.DirichletL.Descent.PriorityCellEnergy
+import NumberTheory.DirichletL.Descent.SecondCellParameters
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.fourier.cone.ProductNorm
-import analysis.fourier.cone.IntegralFormula
-import analysis.fourier.cone.InterpolationRange
+import Analysis.Fourier.Cone.ProductNorm
+import Analysis.Fourier.Cone.IntegralFormula
+import Analysis.Fourier.Cone.InterpolationRange
 
 open OAI.Analysis.Fourier.Wave
 

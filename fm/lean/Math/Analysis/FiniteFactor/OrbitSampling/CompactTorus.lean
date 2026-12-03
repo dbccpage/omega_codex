@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.WeakLimit
+import Analysis.FiniteFactor.OrbitSampling.WeakLimit
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.Topology.Instances.AddCircle.Real
 

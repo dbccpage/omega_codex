@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledMainSlots
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceLabeledMainSlots
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
 
 namespace OAI
 

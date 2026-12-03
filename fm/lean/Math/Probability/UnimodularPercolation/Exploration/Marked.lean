@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.criticality.Sharpness
+import Probability.UnimodularPercolation.Criticality.Sharpness
 
 namespace OAI
 

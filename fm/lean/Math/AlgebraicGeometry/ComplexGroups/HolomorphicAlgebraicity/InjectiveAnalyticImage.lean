@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AnalyticSetOperations
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.LinearRankCoordinates
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AnalyticSetOperations
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.LinearRankCoordinates
 
 /-! # Injective Analytic Image -/
 

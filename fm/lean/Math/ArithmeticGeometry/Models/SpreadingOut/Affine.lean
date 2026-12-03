@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.Base
+import ArithmeticGeometry.Models.SpreadingOut.Base
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Affine -/

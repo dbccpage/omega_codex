@@ -1,4 +1,4 @@
-import algebraic_geometry.albanese.construction.ReducedFactor
+import AlgebraicGeometry.Albanese.Construction.ReducedFactor
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! # Immersion Factorization -/

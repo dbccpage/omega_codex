@@ -1,4 +1,4 @@
-import probability.radial_transition.KacComparison
+import Probability.RadialTransition.KacComparison
 
 namespace OAI
 

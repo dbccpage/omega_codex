@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.FrameSubopensCoherence
-import number_theory.pi_exponent.approximation.InverseFrames
+import NumberTheory.PiExponent.Approximation.FrameSubopensCoherence
+import NumberTheory.PiExponent.Approximation.InverseFrames
 
 namespace OAI
 

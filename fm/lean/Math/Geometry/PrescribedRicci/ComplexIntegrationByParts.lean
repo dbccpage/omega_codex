@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalSobolev
-import geometry.prescribed_ricci.KahlerCofactorDivergence
+import Geometry.PrescribedPotential.GlobalSobolev
+import Geometry.PrescribedRicci.KahlerCofactorDivergence
 
 namespace OAI
 

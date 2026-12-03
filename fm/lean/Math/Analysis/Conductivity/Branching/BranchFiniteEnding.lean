@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.WeakPairOverlap
-import analysis.conductivity.branching.BranchOutputNormalization
+import Analysis.Conductivity.Variational.WeakPairOverlap
+import Analysis.Conductivity.Branching.BranchOutputNormalization
 
 namespace OAI
 

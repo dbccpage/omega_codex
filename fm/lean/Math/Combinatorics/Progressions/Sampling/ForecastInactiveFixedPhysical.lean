@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ForecastInactiveAffineIntervalFixedResidueSite
+import Combinatorics.Progressions.Lattices.ForecastInactiveAffineIntervalFixedResidueSite
 
 namespace OAI
 

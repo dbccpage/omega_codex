@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.AffineRAM
-import optimization.linear_programming.compression.ProjectionAffineHeight
+import Optimization.LinearProgramming.Compression.AffineRAM
+import Optimization.LinearProgramming.Compression.ProjectionAffineHeight
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Matrix.Mul
 import Mathlib.Tactic

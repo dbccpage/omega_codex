@@ -1,8 +1,8 @@
-import algebraic_geometry.complex_multiplication.SupportedSingularBridge
-import algebraic_geometry.complex_multiplication.IntrinsicReferenceGlobalCohomology
-import algebraic_topology.cohomology.singular.SupportedRelativeComparison
-import algebraic_topology.support.SingularSectionCohomology
-import algebra.homology.DerivedCategoryConeNaturality
+import AlgebraicGeometry.ComplexMultiplication.SupportedSingularBridge
+import AlgebraicGeometry.ComplexMultiplication.IntrinsicReferenceGlobalCohomology
+import AlgebraicTopology.Cohomology.Singular.SupportedRelativeComparison
+import AlgebraicTopology.Support.SingularSectionCohomology
+import Algebra.Homology.DerivedCategoryConeNaturality
 
 /-! # Supported Open Unit -/
 

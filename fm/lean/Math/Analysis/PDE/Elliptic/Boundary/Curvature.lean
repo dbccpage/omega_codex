@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.Correction
+import Analysis.PDE.Elliptic.Boundary.Correction
 
 /-! The curvature term in the Hessian chain rule is Lipschitz using only
 two derivatives of the solution and three derivatives of the fixed chart. -/

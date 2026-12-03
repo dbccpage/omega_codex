@@ -1,5 +1,5 @@
 import Mathlib.Basic.Real.Basic
-import combinatorics.progressions.sampling.RationalSpanGrid
+import Combinatorics.Progressions.Sampling.RationalSpanGrid
 
 namespace OAI
 

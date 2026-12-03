@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularFarDepth
+import MeasureTheory.Falconer.Angular.AngularFarDepth
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

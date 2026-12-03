@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CoefficientDigitEvents
-import number_theory.joint_dickman.amplification.TrimmedCandidateRoots
+import NumberTheory.JointDickman.Counting.CoefficientDigitEvents
+import NumberTheory.JointDickman.Amplification.TrimmedCandidateRoots
 
 namespace OAI
 

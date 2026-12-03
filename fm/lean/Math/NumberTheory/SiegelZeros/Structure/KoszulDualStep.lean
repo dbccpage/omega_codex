@@ -2,7 +2,7 @@ import Mathlib.Algebra.Homology.HomologicalComplex
 import Mathlib.LinearAlgebra.Basis.Prod
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Finiteness.Prod
-import number_theory.siegel_zeros.local_algebra.ConeQuotientAugmentation
+import NumberTheory.SiegelZeros.LocalAlgebra.ConeQuotientAugmentation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Data.Nat.Choose.Bounds
-import combinatorics.progressions.dynamics.PhysicalBoundaryBudget
-import combinatorics.progressions.lattices.BoundedPrimeGridCorrelation
-import combinatorics.progressions.probability.CylinderUniformMass
+import Combinatorics.Progressions.Dynamics.PhysicalBoundaryBudget
+import Combinatorics.Progressions.Lattices.BoundedPrimeGridCorrelation
+import Combinatorics.Progressions.Probability.CylinderUniformMass
 
 namespace OAI
 

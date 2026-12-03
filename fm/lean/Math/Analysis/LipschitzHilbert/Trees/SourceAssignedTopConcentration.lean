@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedTopSelector
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentration
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTopSelector
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentration
 
 namespace OAI
 

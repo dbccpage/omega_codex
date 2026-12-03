@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupTransferIff
-import algebraic_geometry.abelian_scheme.torsion_quotient.Group
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupTransferIff
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Group
 
 /-! # Subgroups -/
 

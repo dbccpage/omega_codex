@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.WeightedDyadicRegularity
-import measure_theory.falconer.graphs.GraphBallCover
+import MeasureTheory.Falconer.Estimates.WeightedDyadicRegularity
+import MeasureTheory.Falconer.Graphs.GraphBallCover
 
 namespace OAI
 

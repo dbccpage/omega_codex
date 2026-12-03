@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.foundation.BandCutTopology
-import algebraic_geometry.character_varieties.foundation.GeneratorGauge
+import AlgebraicGeometry.CharacterVarieties.Foundation.BandCutTopology
+import AlgebraicGeometry.CharacterVarieties.Foundation.GeneratorGauge
 
 namespace OAI
 

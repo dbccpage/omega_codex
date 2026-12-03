@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundNaturalRecursion
+import SetTheory.PartitionPrinciple.Transfinite.GroundNaturalRecursion
 
 namespace OAI
 

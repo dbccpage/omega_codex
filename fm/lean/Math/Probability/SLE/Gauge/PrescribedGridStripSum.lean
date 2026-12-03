@@ -1,4 +1,4 @@
-import probability.sle.gauge.PrescribedGridHeightSum
+import Probability.SLE.Gauge.PrescribedGridHeightSum
 
 namespace OAI
 

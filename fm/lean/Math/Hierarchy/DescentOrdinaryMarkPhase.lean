@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryMarkProject
+import Hierarchy.DescentOrdinaryMarkProject
 
 namespace OAI
 /-! # One shared paid mark scan and regrouping for all ordinary parent candidates -/

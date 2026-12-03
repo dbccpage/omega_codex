@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LowerStepSquare
+import Combinatorics.Progressions.Estimates.LowerStepSquare
 
 namespace OAI
 

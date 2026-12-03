@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.RadialLength
+import Geometry.WeakMTW.Coordinates.RadialLength
 
 namespace OAI
 

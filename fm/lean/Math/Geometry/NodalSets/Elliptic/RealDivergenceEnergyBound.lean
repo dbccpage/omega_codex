@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealDifferenceEnergyBound
+import Geometry.NodalSets.Elliptic.RealDifferenceEnergyBound
 
 namespace OAI
 

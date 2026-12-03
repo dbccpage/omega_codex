@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.RenyiSlack
+import MathematicalPhysics.PEPSMove.RenyiSlack
 
 namespace OAI
 

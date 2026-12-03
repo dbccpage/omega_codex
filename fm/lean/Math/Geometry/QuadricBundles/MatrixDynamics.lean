@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Gluing
+import Geometry.QuadricBundles.Gluing
 
 namespace OAI
 

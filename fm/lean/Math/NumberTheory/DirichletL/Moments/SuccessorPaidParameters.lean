@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstSecondLossParameters
-import number_theory.dirichlet_l.moments.FirstMixedMainError
+import NumberTheory.DirichletL.Moments.FirstSecondLossParameters
+import NumberTheory.DirichletL.Moments.FirstMixedMainError
 
 namespace OAI
 

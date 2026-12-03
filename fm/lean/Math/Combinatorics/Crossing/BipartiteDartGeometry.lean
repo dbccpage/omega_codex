@@ -1,5 +1,5 @@
-import combinatorics.crossing.FourCycles
-import combinatorics.crossing.DrawnEdgeChains
+import Combinatorics.Crossing.FourCycles
+import Combinatorics.Crossing.DrawnEdgeChains
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayReadArms
-import computability.vpvnp.JointScalarLeaf
+import Computability.VPVNP.MacaulayReadArms
+import Computability.VPVNP.JointScalarLeaf
 
 /-! # Installing the signed coefficient routine on the Macaulay reader bus -/
 

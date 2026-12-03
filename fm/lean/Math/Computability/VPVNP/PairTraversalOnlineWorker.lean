@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorFlowRebase
-import computability.vpvnp.PairTraversalLeafWorker
-import computability.vpvnp.PairTraversalSiteWorker
-import computability.vpvnp.PairTraversalRoleNative
+import Computability.VPVNP.CompressorFlowRebase
+import Computability.VPVNP.PairTraversalLeafWorker
+import Computability.VPVNP.PairTraversalSiteWorker
+import Computability.VPVNP.PairTraversalRoleNative
 
 /-!
 # Running traversal workers with the selected layer's directory words

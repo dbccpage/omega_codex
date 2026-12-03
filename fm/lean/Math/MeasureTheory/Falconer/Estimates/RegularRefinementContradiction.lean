@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RegularRefinementBound
-import measure_theory.falconer.estimates.RegularRefinementData
-import measure_theory.falconer.estimates.GeneralRegularSetAlternative
+import MeasureTheory.Falconer.Estimates.RegularRefinementBound
+import MeasureTheory.Falconer.Estimates.RegularRefinementData
+import MeasureTheory.Falconer.Estimates.GeneralRegularSetAlternative
 
 namespace OAI
 

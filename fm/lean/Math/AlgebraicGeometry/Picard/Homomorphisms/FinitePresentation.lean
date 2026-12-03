@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.Smooth
+import AlgebraicGeometry.Picard.Homomorphisms.Smooth
 
 /-! # Finite Presentation -/
 

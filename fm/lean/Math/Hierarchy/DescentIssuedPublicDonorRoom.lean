@@ -1,6 +1,6 @@
-import hierarchy.DescentPublicDonorAny
-import hierarchy.DescentIssuedDonorReadRoom
-import hierarchy.DescentIssuedPublicDonor
+import Hierarchy.DescentPublicDonorAny
+import Hierarchy.DescentIssuedDonorReadRoom
+import Hierarchy.DescentIssuedPublicDonor
 
 namespace OAI
 /-! # The authenticated static predecessor layout supplies every arbitrary-input donor bound -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdelicCoordinateSplit
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdelicCoordinateSplit
 
 /-! # Lattice Coordinate Split -/
 

@@ -9,7 +9,7 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fintype.Card
-import linear_algebra.matrix_exponent.diagram.Replacement
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
 
 section
 /-! # Dyadic intervals indexed by binary prefixes -/

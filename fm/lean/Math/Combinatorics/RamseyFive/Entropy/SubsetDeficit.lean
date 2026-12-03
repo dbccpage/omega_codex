@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.UnionMarking
+import Combinatorics.RamseyFive.Entropy.UnionMarking
 
 namespace OAI
 

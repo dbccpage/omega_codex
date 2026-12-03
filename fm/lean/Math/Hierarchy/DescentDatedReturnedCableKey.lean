@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedReturnedJobKey
-import hierarchy.DescentDatedNativeOccurrenceTicket
+import Hierarchy.DescentDatedReturnedJobKey
+import Hierarchy.DescentDatedNativeOccurrenceTicket
 
 namespace OAI
 /-! # Complete source-key classification from a physically selected cable occurrence -/

@@ -1,4 +1,4 @@
-import probability.sle.geometry.HarmonicUniformTails
+import Probability.SLE.Geometry.HarmonicUniformTails
 
 namespace OAI
 

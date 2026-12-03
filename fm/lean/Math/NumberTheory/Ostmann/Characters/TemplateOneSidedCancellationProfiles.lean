@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationGuards
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationGuards
 
 namespace OAI
 

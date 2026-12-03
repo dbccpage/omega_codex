@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ModuleSections
-import algebraic_geometry.quotients.finite_descent.StructurePullback
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleSections
+import AlgebraicGeometry.Quotients.FiniteDescent.StructurePullback
 
 /-! # Structure Sections -/
 

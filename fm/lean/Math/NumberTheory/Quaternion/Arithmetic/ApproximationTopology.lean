@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.LocalAdeles
+import NumberTheory.Quaternion.Arithmetic.LocalAdeles
 
 /-! # Approximation Topology -/
 

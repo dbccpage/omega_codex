@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondPunctureBudget
+import NumberTheory.DirichletL.Descent.SecondPunctureBudget
 
 namespace OAI
 

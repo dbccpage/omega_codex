@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianFiniteIBPError
-import probability.sk_gap.matrix.MatrixCoordinates
+import Probability.SKGap.Gaussian.GaussianFiniteIBPError
+import Probability.SKGap.Matrix.MatrixCoordinates
 
 namespace OAI
 

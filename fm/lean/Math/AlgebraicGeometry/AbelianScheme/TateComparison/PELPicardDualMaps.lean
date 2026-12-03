@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardAdjoints
-import algebraic_geometry.picard.homomorphisms.UnbundledDualPullback
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardAdjoints
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualPullback
 
 /-! # PEL Picard Dual Maps -/
 

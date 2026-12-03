@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelSumPeriod
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicFrameDeterminant
-import algebraic_geometry.hodge_conjecture.theta_cycle.IndexedCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelSumPeriod
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicFrameDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IndexedCovariance
 
 /-! # Intrinsic Kernel Sum Determinant -/
 

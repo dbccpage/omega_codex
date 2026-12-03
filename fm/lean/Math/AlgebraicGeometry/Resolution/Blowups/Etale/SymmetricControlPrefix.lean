@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.uniform.ProgramHeadInvariance
-import algebraic_geometry.resolution.blowups.affine.IdealChartDescent
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ProgramHeadInvariance
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealChartDescent
 
 /-! # Symmetric Control Prefix -/
 

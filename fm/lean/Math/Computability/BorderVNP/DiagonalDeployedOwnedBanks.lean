@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalDeployedReaderHeader
-import computability.border_vnp.DiagonalBootedOriginalOwnedBanks
+import Computability.BorderVNP.DiagonalDeployedReaderHeader
+import Computability.BorderVNP.DiagonalBootedOriginalOwnedBanks
 
 /-! # The protected words at any reached owned scanner of the deployed site -/
 

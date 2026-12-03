@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.TailBase
+import NumberTheory.Ostmann.Dirichlet.TailBase
 
 namespace OAI
 

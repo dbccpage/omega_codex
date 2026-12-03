@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PullbackSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PullbackSectionValues
 
 /-! # Pullback Section To Open -/
 

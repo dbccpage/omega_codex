@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.PreparedCertificateCodes
-import set_theory.partition_principle.forcing.GroundMainFinalSupportedCertificateFamilies
-import set_theory.partition_principle.transfinite.GroundCountableFunctionEnumerations
+import SetTheory.PartitionPrinciple.Definability.PreparedCertificateCodes
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalSupportedCertificateFamilies
+import SetTheory.PartitionPrinciple.Transfinite.GroundCountableFunctionEnumerations
 
 namespace OAI
 

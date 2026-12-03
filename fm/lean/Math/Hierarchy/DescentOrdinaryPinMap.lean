@@ -1,8 +1,8 @@
-import hierarchy.DescentColonyLayout
-import hierarchy.DescentScannedHost
-import hierarchy.DescentScaledOccupiedGain
-import hierarchy.DescentNextCoordinates
-import hierarchy.DescentCoalescedRecords
+import Hierarchy.DescentColonyLayout
+import Hierarchy.DescentScannedHost
+import Hierarchy.DescentScaledOccupiedGain
+import Hierarchy.DescentNextCoordinates
+import Hierarchy.DescentCoalescedRecords
 
 namespace OAI
 /-! # Cumulative linear exterior prefix at a real physical successor -/

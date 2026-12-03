@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.Magnitudes
-import combinatorics.low_space_subset_sum.compression.CompressionSurvival
+import Combinatorics.LowSpaceSubsetSum.Counting.Magnitudes
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionSurvival
 
 namespace OAI
 

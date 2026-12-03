@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.InfiniteBoundTransfer
-import analysis.commutator.SeparableUniverseTransfer
-import analysis.commutator.StableCentralSpectral
-import analysis.commutator.StableModelBound
+import Analysis.Commutator.InfiniteBoundTransfer
+import Analysis.Commutator.SeparableUniverseTransfer
+import Analysis.Commutator.StableCentralSpectral
+import Analysis.Commutator.StableModelBound
 
 namespace OAI
 

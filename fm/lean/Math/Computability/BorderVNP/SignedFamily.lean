@@ -1,5 +1,5 @@
-import computability.border_vnp.SignedPaths
-import computability.vpvnp.PairedFamily
+import Computability.BorderVNP.SignedPaths
+import Computability.VPVNP.PairedFamily
 
 /-!
 # The signed polynomial of equation (2.1)

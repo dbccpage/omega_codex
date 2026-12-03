@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.ClosedInternalHom
-import number_theory.padic_hodge.integral_comparison.finite_etale.PresheafTrace
-import number_theory.padic_hodge.integral_comparison.finite.FlatCoefficientSections
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ClosedInternalHom
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.PresheafTrace
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FlatCoefficientSections
 
 /-! # Finite Etale Trace Coordinates -/
 

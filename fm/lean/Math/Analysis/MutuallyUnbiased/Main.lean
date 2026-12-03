@@ -1,19 +1,19 @@
-import analysis.mutually_unbiased.certificate.Comparison
-import analysis.mutually_unbiased.mixed_data.Main
-import analysis.mutually_unbiased.mixed_semantics.Canonical296
-import analysis.mutually_unbiased.mixed_semantics.Canonical299
-import analysis.mutually_unbiased.mixed_semantics.Canonical300
-import analysis.mutually_unbiased.mixed_semantics.Canonical301
-import analysis.mutually_unbiased.mixed_semantics.Canonical302
-import analysis.mutually_unbiased.mixed_semantics.Canonical303
-import analysis.mutually_unbiased.mixed_semantics.Canonical304
-import analysis.mutually_unbiased.mixed_semantics.Canonical305
-import analysis.mutually_unbiased.mixed_semantics.Canonical306
-import analysis.mutually_unbiased.mixed_semantics.Canonical307
-import analysis.mutually_unbiased.mixed_semantics.GroupedColumns4
-import analysis.mutually_unbiased.pair_data.Main
-import analysis.mutually_unbiased.pair_semantics.Boundaries
-import analysis.mutually_unbiased.results.Bounds
+import Analysis.MutuallyUnbiased.Certificate.Comparison
+import Analysis.MutuallyUnbiased.MixedData.Main
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical296
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical299
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical300
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical301
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical302
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical303
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical304
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical305
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical306
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical307
+import Analysis.MutuallyUnbiased.MixedSemantics.GroupedColumns4
+import Analysis.MutuallyUnbiased.PairData.Main
+import Analysis.MutuallyUnbiased.PairSemantics.Boundaries
+import Analysis.MutuallyUnbiased.Results.Bounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.ConsecutiveWindowMinimumConsistency
-import probability.invariant_ising.cavity.CavityRationalLabelIdentities
-import probability.invariant_ising.cavity.CavityRationalAuxiliary
+import Probability.InvariantIsing.Cavity.ConsecutiveWindowMinimumConsistency
+import Probability.InvariantIsing.Cavity.CavityRationalLabelIdentities
+import Probability.InvariantIsing.Cavity.CavityRationalAuxiliary
 
 namespace OAI
 

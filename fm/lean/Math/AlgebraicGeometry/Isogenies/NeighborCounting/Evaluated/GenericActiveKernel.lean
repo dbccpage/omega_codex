@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.KernelMembership
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PrimeBlockComparison
-import algebraic_geometry.isogenies.neighbor_counting.TransportedGenericKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.KernelMembership
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PrimeBlockComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.TransportedGenericKernel
 
 /-! # Generic Active Kernel -/
 

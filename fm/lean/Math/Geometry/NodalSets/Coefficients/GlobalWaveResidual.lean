@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.UniformWaveResidual
+import Geometry.NodalSets.Coefficients.UniformWaveResidual
 
 namespace OAI
 

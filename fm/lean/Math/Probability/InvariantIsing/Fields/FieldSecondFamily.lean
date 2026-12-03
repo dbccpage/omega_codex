@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldAffineRecursion
-import probability.invariant_ising.fields.FieldTiltedFamilyDerivative
+import Probability.InvariantIsing.Fields.FieldAffineRecursion
+import Probability.InvariantIsing.Fields.FieldTiltedFamilyDerivative
 
 namespace OAI
 

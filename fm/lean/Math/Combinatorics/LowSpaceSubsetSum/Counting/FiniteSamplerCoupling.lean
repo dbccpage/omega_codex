@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.FiniteKernels
-import combinatorics.low_space_subset_sum.counting.BoundedSampling
+import Combinatorics.LowSpaceSubsetSum.Counting.FiniteKernels
+import Combinatorics.LowSpaceSubsetSum.Counting.BoundedSampling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.FredholmAlternative
+import NumberTheory.DirichletL.Eisenstein.FredholmAlternative
 
 namespace OAI
 

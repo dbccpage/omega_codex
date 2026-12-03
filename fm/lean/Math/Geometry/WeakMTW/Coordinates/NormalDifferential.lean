@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.NormalFlowLength
+import Geometry.WeakMTW.Coordinates.NormalFlowLength
 
 namespace OAI
 

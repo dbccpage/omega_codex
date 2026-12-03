@@ -1,4 +1,4 @@
-import analysis.littlewood.ModeSampling
+import Analysis.Littlewood.ModeSampling
 
 namespace OAI
 

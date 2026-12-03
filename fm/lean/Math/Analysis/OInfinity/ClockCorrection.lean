@@ -1,4 +1,4 @@
-import analysis.o_infinity.ClockedBands
+import Analysis.OInfinity.ClockedBands
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.SteinMetric
+import Analysis.Crouzeix.SteinMetric
 
 namespace OAI
 

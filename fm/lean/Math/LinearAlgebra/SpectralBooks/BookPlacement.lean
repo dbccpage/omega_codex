@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.DoublingTheorem
-import linear_algebra.spectral_books.PlacementPullback
+import LinearAlgebra.SpectralBooks.DoublingTheorem
+import LinearAlgebra.SpectralBooks.PlacementPullback
 
 /-! # Doubling three lists of placements in a spectral space -/
 

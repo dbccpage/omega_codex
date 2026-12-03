@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Compare
-import geometry.convex.general_mahler.Packet
+import Geometry.Convex.GeneralMahler.Compare
+import Geometry.Convex.GeneralMahler.Packet
 
 namespace OAI
 /-! Layer functional ℒ and polynomial-growth calculus. -/

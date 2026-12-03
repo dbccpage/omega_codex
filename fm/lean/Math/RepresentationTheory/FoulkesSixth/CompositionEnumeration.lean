@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.FastLookup
+import RepresentationTheory.FoulkesSixth.FastLookup
 
 namespace OAI
 

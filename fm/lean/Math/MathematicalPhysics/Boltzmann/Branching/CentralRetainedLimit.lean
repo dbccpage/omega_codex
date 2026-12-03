@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.branching.MainCoreScaleWindow
-import mathematical_physics.boltzmann.branching.RestrictedCone
-import mathematical_physics.boltzmann.branching.RetainedAxialDecay
-import mathematical_physics.boltzmann.branching.TranslatedTwoCoreLimit
-import mathematical_physics.boltzmann.jets.PeriodicJetFamilies
-import mathematical_physics.boltzmann.jets.OriginMeshLimit
-import mathematical_physics.boltzmann.jets.OriginMeshStep
+import MathematicalPhysics.Boltzmann.Branching.MainCoreScaleWindow
+import MathematicalPhysics.Boltzmann.Branching.RestrictedCone
+import MathematicalPhysics.Boltzmann.Branching.RetainedAxialDecay
+import MathematicalPhysics.Boltzmann.Branching.TranslatedTwoCoreLimit
+import MathematicalPhysics.Boltzmann.Jets.PeriodicJetFamilies
+import MathematicalPhysics.Boltzmann.Jets.OriginMeshLimit
+import MathematicalPhysics.Boltzmann.Jets.OriginMeshStep
 
 namespace OAI
 

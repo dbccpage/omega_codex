@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonSpectralMeasurable
-import analysis.kadison_kastler.FixedFiberFieldAgreement
+import Analysis.KadisonKastler.CommonSpectralMeasurable
+import Analysis.KadisonKastler.FixedFiberFieldAgreement
 
 namespace OAI
 

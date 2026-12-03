@@ -1,4 +1,4 @@
-import geometry.rcd.metric.TranslatedDensityLaw
+import Geometry.RCD.Metric.TranslatedDensityLaw
 
 namespace OAI
 

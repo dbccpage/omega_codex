@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.EmptyLayerDetectionGeometry
-import combinatorics.progressions.geometry.NormalizedChartLift
-import combinatorics.progressions.geometry.SmallBoxCutoff
+import Combinatorics.Progressions.Estimates.EmptyLayerDetectionGeometry
+import Combinatorics.Progressions.Geometry.NormalizedChartLift
+import Combinatorics.Progressions.Geometry.SmallBoxCutoff
 
 namespace OAI
 

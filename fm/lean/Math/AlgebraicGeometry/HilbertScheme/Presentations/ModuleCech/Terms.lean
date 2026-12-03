@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.Square
-import algebraic_geometry.hilbert_scheme.presentations.flat.BoundedComplex
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.Square
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.BoundedComplex
 
 /-! # Terms -/
 

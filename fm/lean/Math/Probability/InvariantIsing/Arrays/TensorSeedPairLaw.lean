@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorLabeledSeedTransport
-import probability.invariant_ising.arrays.TensorLabeledAncestry
-import probability.invariant_ising.fields.NoiseReplicaPairData
+import Probability.InvariantIsing.Arrays.TensorLabeledSeedTransport
+import Probability.InvariantIsing.Arrays.TensorLabeledAncestry
+import Probability.InvariantIsing.Fields.NoiseReplicaPairData
 
 namespace OAI
 

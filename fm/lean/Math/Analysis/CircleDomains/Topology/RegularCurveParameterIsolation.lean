@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RegularJordanParametrization
+import Analysis.CircleDomains.Topology.RegularJordanParametrization
 import Mathlib.Topology.MetricSpace.Basic
 
 namespace OAI

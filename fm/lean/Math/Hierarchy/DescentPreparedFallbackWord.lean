@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedRootInputs
-import hierarchy.DescentIssuedFallbackRoot
+import Hierarchy.DescentPreparedRootInputs
+import Hierarchy.DescentIssuedFallbackRoot
 
 namespace OAI
 /-! # The actual intermediate operand of each mounted exceptional root -/

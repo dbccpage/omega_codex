@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateMaskArena
-import hierarchy.DescentPrivateMaskPrice
+import Hierarchy.DescentPrivateMaskArena
+import Hierarchy.DescentPrivateMaskPrice
 
 namespace OAI
 /-! # The full masked scalar gate, at the chosen physical split and a single memory width -/

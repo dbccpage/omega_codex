@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Polynomial.Roots
-import number_theory.pi_exponent.local_algebra.HilbertGrowthComparison
-import number_theory.pi_exponent.local_algebra.PrimeDegreeExistence
-import number_theory.pi_exponent.polynomials.ColonHilbertPolynomial
-import number_theory.pi_exponent.polynomials.HomogeneousHilbertPolynomial
-import number_theory.pi_exponent.polynomials.HomogeneousPrimeFactor
+import NumberTheory.PiExponent.LocalAlgebra.HilbertGrowthComparison
+import NumberTheory.PiExponent.LocalAlgebra.PrimeDegreeExistence
+import NumberTheory.PiExponent.Polynomials.ColonHilbertPolynomial
+import NumberTheory.PiExponent.Polynomials.HomogeneousHilbertPolynomial
+import NumberTheory.PiExponent.Polynomials.HomogeneousPrimeFactor
 
 namespace OAI
 

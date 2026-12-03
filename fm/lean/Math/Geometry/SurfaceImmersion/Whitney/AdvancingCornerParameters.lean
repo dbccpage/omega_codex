@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.ReturningCornerParameters
+import Geometry.SurfaceImmersion.Whitney.ReturningCornerParameters
 
 namespace OAI
 

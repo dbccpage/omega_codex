@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.duality.CompletionLaws
-import linear_algebra.matrix_multiplication.duality.UniformInstances
-import linear_algebra.matrix_multiplication.completion.TerminationLaw
-import linear_algebra.matrix_multiplication.duality.WitnessProgram
+import LinearAlgebra.MatrixMultiplication.Duality.CompletionLaws
+import LinearAlgebra.MatrixMultiplication.Duality.UniformInstances
+import LinearAlgebra.MatrixMultiplication.Completion.TerminationLaw
+import LinearAlgebra.MatrixMultiplication.Duality.WitnessProgram
 
 namespace OAI
 

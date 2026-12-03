@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.IntersectGlobalComparison
-import algebraic_geometry.divisor_class.chern.SupportedThomFunctorModel
-import algebraic_geometry.hodge_conjecture.degree_two.GlobalSupportedSourceThom
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.IntersectGlobalComparison
+import AlgebraicGeometry.DivisorClass.Chern.SupportedThomFunctorModel
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GlobalSupportedSourceThom
 
 /-! # Thom Global Comparison -/
 

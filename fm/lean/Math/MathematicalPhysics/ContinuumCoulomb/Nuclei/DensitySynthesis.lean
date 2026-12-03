@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombPoisson
-import analysis.coulomb_radii.localization.TruncatedCoulomb
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombPoisson
+import Analysis.CoulombRadii.Localization.TruncatedCoulomb
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedGram
-import analysis.lipschitz_hilbert.geometry.SourceFarLinear
+import Analysis.LipschitzHilbert.Trees.SourceSelectedGram
+import Analysis.LipschitzHilbert.Geometry.SourceFarLinear
 
 namespace OAI
 

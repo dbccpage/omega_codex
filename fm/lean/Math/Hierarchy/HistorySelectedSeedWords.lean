@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryInitialSeed
+import ThreeFlat.RAM.HistoryInitialSeed
 
 namespace OAI
 /-! # Receiver leaf commands for contiguous scheduled factor inputs -/

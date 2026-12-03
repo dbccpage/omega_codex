@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CompactTranslationImmersion
+import Geometry.SurfaceImmersion.Geometry.CompactTranslationImmersion
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

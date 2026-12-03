@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.FourEdgeFamilies
-import combinatorics.hadwiger_counterexample.PredictionExactification
+import Combinatorics.HadwigerCounterexample.FourEdgeFamilies
+import Combinatorics.HadwigerCounterexample.PredictionExactification
 
 namespace OAI
 

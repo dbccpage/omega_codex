@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.HorizontalAmbientQuotient
-import combinatorics.progressions.estimates.RealProjectedCoefficientLift
-import combinatorics.progressions.nilpotent.AmbientBracketCorrectionPolynomials
+import Combinatorics.Progressions.Estimates.HorizontalAmbientQuotient
+import Combinatorics.Progressions.Estimates.RealProjectedCoefficientLift
+import Combinatorics.Progressions.Nilpotent.AmbientBracketCorrectionPolynomials
 
 namespace OAI
 

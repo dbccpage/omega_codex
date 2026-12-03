@@ -1,4 +1,4 @@
-import probability.directional_walk.TwoTapes
+import Probability.DirectionalWalk.TwoTapes
 
 namespace OAI
 

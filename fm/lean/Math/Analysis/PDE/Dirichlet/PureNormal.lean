@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.NormalBounded
-import analysis.pde.dirichlet.HessianMapNorm
-import analysis.pde.dirichlet.boundary.Hessian
+import Analysis.PDE.Dirichlet.NormalBounded
+import Analysis.PDE.Dirichlet.HessianMapNorm
+import Analysis.PDE.Dirichlet.Boundary.Hessian
 
 open scoped Matrix Matrix.Norms.Elementwise InnerProductSpace
 

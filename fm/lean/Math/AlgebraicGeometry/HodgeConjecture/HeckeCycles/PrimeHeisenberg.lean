@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LocalTestCommutant
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PlaceAt
-import representation_theory.hecke.radial_dilation.PrimeMatrixAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LocalTestCommutant
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PlaceAt
+import RepresentationTheory.Hecke.RadialDilation.PrimeMatrixAction
 
 /-! # Prime Heisenberg -/
 

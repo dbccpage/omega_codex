@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.IntegerHilbertPolynomial
-import algebraic_geometry.sheaf_cohomology.projective.GradedCyclicFinrank
+import AlgebraicGeometry.SheafCohomology.Projective.IntegerHilbertPolynomial
+import AlgebraicGeometry.SheafCohomology.Projective.GradedCyclicFinrank
 
 /-! # Graded Module Hilbert Polynomial -/
 

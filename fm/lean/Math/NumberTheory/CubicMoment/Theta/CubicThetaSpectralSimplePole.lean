@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaEnergySimplePole
-import number_theory.cubic_moment.theta.CubicThetaGlobalMeromorphic
+import NumberTheory.CubicMoment.Theta.CubicThetaEnergySimplePole
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalMeromorphic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.TensorInjectivityExtensions
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorInjectivityExtensions
 
 /-! # Tensor Cokernel Injectivity -/
 

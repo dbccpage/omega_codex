@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicStageTrace
-import computability.border_vnp.ShortenDenseCatalog
-import computability.border_vnp.ShortenEpochRoundDenseRecords
+import Computability.BorderVNP.ShortenPublicStageTrace
+import Computability.BorderVNP.ShortenDenseCatalog
+import Computability.BorderVNP.ShortenEpochRoundDenseRecords
 
 /-!
 # Joint receipt for the actual public sorting and motion selection

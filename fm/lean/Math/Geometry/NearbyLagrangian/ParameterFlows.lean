@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nearby_lagrangian.CompleteFlow
-import geometry.nearby_lagrangian.FlowLevels
-import geometry.nearby_lagrangian.Stabilization
+import Geometry.NearbyLagrangian.CompleteFlow
+import Geometry.NearbyLagrangian.FlowLevels
+import Geometry.NearbyLagrangian.Stabilization
 
 namespace OAI
 

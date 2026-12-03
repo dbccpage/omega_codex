@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramCompressedPair
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.LiveProgramCompressedPair
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-!
 # Replaying calls of the nested compressed pair table

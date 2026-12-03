@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserUniformVelocity
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserUniformVelocity
 
 namespace OAI
 

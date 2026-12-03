@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HessianCommutatorEnergy
+import Geometry.RCD.Sobolev.HessianCommutatorEnergy
 
 namespace OAI
 

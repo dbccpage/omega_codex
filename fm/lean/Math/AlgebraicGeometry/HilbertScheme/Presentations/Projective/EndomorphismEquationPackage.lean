@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.EndomorphismClosedLocus
-import algebraic_geometry.hilbert_scheme.presentations.RepresentedProjectiveEquationLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.EndomorphismClosedLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.RepresentedProjectiveEquationLocus
 
 /-! # Endomorphism Equation Package -/
 

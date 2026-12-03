@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.CompactHolomorphicFamilies
-import algebraic_geometry.comparison.betti.CauchyPolynomialNaturality
+import AlgebraicGeometry.Comparison.Betti.CompactHolomorphicFamilies
+import AlgebraicGeometry.Comparison.Betti.CauchyPolynomialNaturality
 
 /-! # Uniform Family Polynomial Approximation -/
 

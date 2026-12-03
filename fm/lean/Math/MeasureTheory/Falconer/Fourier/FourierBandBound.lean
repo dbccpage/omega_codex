@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.FourierBandDecomposition
+import MeasureTheory.Falconer.Fourier.FourierBandDecomposition
 
 namespace OAI
 

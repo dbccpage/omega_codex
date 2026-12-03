@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTensorSucc
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTensorSucc
 
 namespace OAI
 

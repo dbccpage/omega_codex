@@ -1,4 +1,4 @@
-import number_theory.ostmann.hybrid_sieve.FourierPacket
+import NumberTheory.Ostmann.HybridSieve.FourierPacket
 
 namespace OAI
 

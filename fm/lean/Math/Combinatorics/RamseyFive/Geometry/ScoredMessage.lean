@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.MetadataCodec
-import combinatorics.ramsey_five.entropy.UniformCutoff
-import combinatorics.ramsey_five.geometry.BasePublicFamily
+import Combinatorics.RamseyFive.Decoding.MetadataCodec
+import Combinatorics.RamseyFive.Entropy.UniformCutoff
+import Combinatorics.RamseyFive.Geometry.BasePublicFamily
 
 namespace OAI
 

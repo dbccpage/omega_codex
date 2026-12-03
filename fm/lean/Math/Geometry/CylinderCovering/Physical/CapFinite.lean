@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.physical.CapFiniteDefinitions
-import geometry.cylinder_covering.physical.Finite
-import geometry.cylinder_covering.radial.FinitePair
-import geometry.cylinder_covering.physical.CostVariants
-import geometry.cylinder_covering.physical.SweepTransport
+import Geometry.CylinderCovering.Physical.CapFiniteDefinitions
+import Geometry.CylinderCovering.Physical.Finite
+import Geometry.CylinderCovering.Radial.FinitePair
+import Geometry.CylinderCovering.Physical.CostVariants
+import Geometry.CylinderCovering.Physical.SweepTransport
 
 namespace OAI
 

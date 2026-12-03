@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedHistoryNormalizedProjection
-import computability.border_vnp.PackedHistoryAdapters
-import computability.border_vnp.PackedHistoryDenseCodec
-import computability.border_vnp.ShortenDenseExecution
+import Computability.BorderVNP.PackedHistoryNormalizedProjection
+import Computability.BorderVNP.PackedHistoryAdapters
+import Computability.BorderVNP.PackedHistoryDenseCodec
+import Computability.BorderVNP.ShortenDenseExecution
 
 /-! # Compiled count words of the normalized site execution
 

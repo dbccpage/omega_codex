@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryHistoryKeys
+import Computability.BorderVNP.CellPacketGeometryHistoryKeys
 
 /-! # Shared sparse lookup of every active history piece's final site and two relocation offsets -/
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.SeparatedFamilyBoundary
+import Topology.CoarseAssembly.SeparatedFamilyBoundary
 
 namespace OAI
 

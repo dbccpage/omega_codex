@@ -1,6 +1,6 @@
-import hierarchy.ProbeFabricAddress
-import hierarchy.ProbeRoutedSocketPairs
-import hierarchy.ProbeAdvisedPurchase
+import Hierarchy.ProbeFabricAddress
+import Hierarchy.ProbeRoutedSocketPairs
+import Hierarchy.ProbeAdvisedPurchase
 
 namespace OAI
 /-! # The chronological route rows and the advised stage arrays name identical sockets -/

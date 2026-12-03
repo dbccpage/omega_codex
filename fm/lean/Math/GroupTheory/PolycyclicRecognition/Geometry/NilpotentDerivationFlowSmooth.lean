@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentDerivationFlow
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentDerivationFlow
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 

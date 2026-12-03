@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.RoundComputation
-import combinatorics.independent_sets.encoding.BinaryNormalize
-import combinatorics.independent_sets.reduction.IndexedBlocks
-import combinatorics.independent_sets.machines.MachineLazyTableRuntime
+import Combinatorics.IndependentSets.Expansion.RoundComputation
+import Combinatorics.IndependentSets.Encoding.BinaryNormalize
+import Combinatorics.IndependentSets.Reduction.IndexedBlocks
+import Combinatorics.IndependentSets.Machines.MachineLazyTableRuntime
 
 namespace OAI
 

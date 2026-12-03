@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalPeerRegions
-import hierarchy.DescentDatedResetVenue
+import Hierarchy.DescentOriginalPeerRegions
+import Hierarchy.DescentDatedResetVenue
 
 namespace OAI
 /-! # Workspace bounds for recorded reset venues over varying schedules -/

@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiTreeChord
+import Geometry.RCD.Transport.RenyiTreeChord
 
 namespace OAI
 

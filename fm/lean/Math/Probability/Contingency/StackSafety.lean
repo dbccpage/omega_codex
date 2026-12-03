@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.IntegerDrawTail
+import Probability.Contingency.IntegerDrawTail
 
 namespace OAI
 

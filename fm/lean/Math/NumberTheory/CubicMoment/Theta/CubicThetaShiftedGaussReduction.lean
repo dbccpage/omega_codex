@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspCharacter
-import number_theory.cubic_moment.theta.CubicThetaShiftedWeightFactor
-import number_theory.cubic_moment.theta.CubicThetaShiftedFourierSupport
-import number_theory.cubic_moment.theta.CubicThetaInvertedGaussian
-import number_theory.cubic_moment.theta.CubicThetaFiniteInflation
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspCharacter
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedWeightFactor
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedFourierSupport
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedGaussian
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteInflation
 
 namespace OAI
 

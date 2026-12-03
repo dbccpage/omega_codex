@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.ChildPackets
+import Computability.MultitapeWeakETH.ChildPackets
 
 /-! # The joint old half-wire argument at a selected output site -/
 

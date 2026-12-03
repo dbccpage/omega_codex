@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.RecursiveTestBudget
+import Analysis.CircleDomains.Modulus.RecursiveTestBudget
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 
 namespace OAI

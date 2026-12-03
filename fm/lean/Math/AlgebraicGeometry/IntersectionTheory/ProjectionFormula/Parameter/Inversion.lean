@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.CurveParameter
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.Place
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveParameter
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.Place
 
 /-! # Inversion -/
 

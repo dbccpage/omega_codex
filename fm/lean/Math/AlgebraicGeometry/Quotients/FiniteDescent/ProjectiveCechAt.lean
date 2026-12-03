@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ProjectivePresentation
-import algebraic_geometry.sheaf_cohomology.projective.StandardCech
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectivePresentation
+import AlgebraicGeometry.SheafCohomology.Projective.StandardCech
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Projective Cech At -/

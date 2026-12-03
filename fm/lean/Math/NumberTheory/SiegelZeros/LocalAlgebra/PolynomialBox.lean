@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.differentials.InvariantDerivationLemmas
+import NumberTheory.SiegelZeros.Differentials.InvariantDerivationLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalSplit
+import Computability.VPVNP.PairSimulationTerminalSplit
 
 /-!
 # The five terminal segments in every accepting pair traversal

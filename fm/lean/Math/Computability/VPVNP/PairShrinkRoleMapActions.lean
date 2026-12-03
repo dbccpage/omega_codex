@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkRoleMapLabels
-import computability.vpvnp.PairShrinkMapJobInput
-import computability.vpvnp.PairShrinkVertexImage
-import computability.vpvnp.PairSimulationShrinkRowAction
-import computability.vpvnp.PairSimulationResidentMapLoopExact
+import Computability.VPVNP.PairShrinkRoleMapLabels
+import Computability.VPVNP.PairShrinkMapJobInput
+import Computability.VPVNP.PairShrinkVertexImage
+import Computability.VPVNP.PairSimulationShrinkRowAction
+import Computability.VPVNP.PairSimulationResidentMapLoopExact
 
 /-!
 # Native map actions of the selected shrinking site

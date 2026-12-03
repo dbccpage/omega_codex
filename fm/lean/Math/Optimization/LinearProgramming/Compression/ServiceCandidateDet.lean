@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ServiceDetHeader
-import optimization.linear_programming.compression.ServiceDetPointers
-import optimization.linear_programming.compression.MinorDetFrame
+import Optimization.LinearProgramming.Compression.ServiceDetHeader
+import Optimization.LinearProgramming.Compression.ServiceDetPointers
+import Optimization.LinearProgramming.Compression.MinorDetFrame
 
 namespace OAI
 namespace Optimization

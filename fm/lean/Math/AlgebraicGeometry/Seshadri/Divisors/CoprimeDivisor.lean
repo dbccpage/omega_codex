@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.QuarticIdealBertini
-import algebraic_geometry.seshadri.projective.CoprimeEmbedding
-import algebraic_geometry.seshadri.intersection.IntegralSectionDimension
-import algebraic_geometry.seshadri.projective.BertiniSection
+import AlgebraicGeometry.Seshadri.Projective.QuarticIdealBertini
+import AlgebraicGeometry.Seshadri.Projective.CoprimeEmbedding
+import AlgebraicGeometry.Seshadri.Intersection.IntegralSectionDimension
+import AlgebraicGeometry.Seshadri.Projective.BertiniSection
 
 namespace OAI
 

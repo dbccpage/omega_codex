@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSewnRecordCompile
-import computability.border_vnp.PackedSewnFragmentOwnerBounds
-import computability.border_vnp.FiniteSewnFieldDirectory
+import Computability.BorderVNP.PackedSewnRecordCompile
+import Computability.BorderVNP.PackedSewnFragmentOwnerBounds
+import Computability.BorderVNP.FiniteSewnFieldDirectory
 
 /-! # Exterior-sewn site directories from physically compiled unordered fragments
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PrimaryCharacter
-import number_theory.dirichlet_l.moments.FirstColumns
+import NumberTheory.DirichletL.Moments.PrimaryCharacter
+import NumberTheory.DirichletL.Moments.FirstColumns
 
 namespace OAI
 

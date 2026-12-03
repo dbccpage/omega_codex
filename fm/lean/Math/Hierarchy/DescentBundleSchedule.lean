@@ -1,6 +1,6 @@
-import hierarchy.DescentBundleWorld
-import hierarchy.DescentScheduledBitHistory
-import hierarchy.DescentScheduleGrains
+import Hierarchy.DescentBundleWorld
+import Hierarchy.DescentScheduledBitHistory
+import Hierarchy.DescentScheduleGrains
 
 namespace OAI
 /-! # Whole physical operands throughout the chosen measured ordinary subround tree -/

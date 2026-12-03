@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Pi
-import combinatorics.progressions.estimates.ScalarCubeFaceSlab
+import Combinatorics.Progressions.Estimates.ScalarCubeFaceSlab
 
 namespace OAI
 

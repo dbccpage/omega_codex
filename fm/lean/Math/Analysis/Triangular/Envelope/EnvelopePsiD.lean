@@ -1,6 +1,6 @@
-import analysis.triangular.construction.PeriodicJets
-import analysis.triangular.envelope.EnvelopeBoxes
-import analysis.triangular.envelope.EnvelopeWaves
+import Analysis.Triangular.Construction.PeriodicJets
+import Analysis.Triangular.Envelope.EnvelopeBoxes
+import Analysis.Triangular.Envelope.EnvelopeWaves
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.BorderField
+import Analysis.Quantum.DimensionTen.BorderField
 
 namespace OAI
 

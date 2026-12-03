@@ -1,7 +1,7 @@
-import combinatorics.ryser.line_cover.HighIncidence
-import combinatorics.ryser.line_cover.HighDegeneracy
-import combinatorics.ryser.line_cover.HighOccupancy
-import combinatorics.ryser.line_cover.TwoPopulationMoments
+import Combinatorics.Ryser.LineCover.HighIncidence
+import Combinatorics.Ryser.LineCover.HighDegeneracy
+import Combinatorics.Ryser.LineCover.HighOccupancy
+import Combinatorics.Ryser.LineCover.TwoPopulationMoments
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum
 

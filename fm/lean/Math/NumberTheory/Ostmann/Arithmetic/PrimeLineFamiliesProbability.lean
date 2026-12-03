@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeLineFamiliesBasic
+import NumberTheory.Ostmann.Arithmetic.PrimeLineFamiliesBasic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.MatrixTraceCorrespondence
-import analysis.pureness.quasitrace.QuasitraceFamily
+import Analysis.Pureness.Cuntz.MatrixTraceCorrespondence
+import Analysis.Pureness.Quasitrace.QuasitraceFamily
 
 namespace OAI
 noncomputable section

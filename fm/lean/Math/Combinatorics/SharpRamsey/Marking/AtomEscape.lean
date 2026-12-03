@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.RawLowerTail
+import Combinatorics.SharpRamsey.Marking.RawLowerTail
 
 namespace OAI
 

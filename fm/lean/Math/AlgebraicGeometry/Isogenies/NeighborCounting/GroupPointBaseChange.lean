@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.GroupProductCoordinates
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.ParameterBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.GroupProductCoordinates
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.ParameterBaseChange
 
 /-! # Group Point Base Change -/
 

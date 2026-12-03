@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.VelocitySpatialBounds
+import Geometry.SurfaceImmersion.Primitive.VelocitySpatialBounds
 
 namespace OAI
 

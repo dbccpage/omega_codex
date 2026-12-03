@@ -1,5 +1,5 @@
-import probability.sle.gauge.SequencePassage
-import probability.sle.gauge.PassageSuccessRegions
+import Probability.SLE.Gauge.SequencePassage
+import Probability.SLE.Gauge.PassageSuccessRegions
 
 namespace OAI
 

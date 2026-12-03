@@ -1,16 +1,16 @@
-import number_theory.pi_exponent.ampleness.AdmissibleBlowupGeometry
-import number_theory.pi_exponent.ampleness.BlowupCurveMargin
-import number_theory.pi_exponent.geometry.CurveContactFamily
-import number_theory.pi_exponent.geometry.CurvePlaceSectionDivisor
-import number_theory.pi_exponent.geometry.CurvePlaceSectionOrder
-import number_theory.pi_exponent.geometry.PlaceCenteredBranch
-import number_theory.pi_exponent.geometry.ProjectivePullbackFrames
-import number_theory.pi_exponent.jets.CompactLogJetIdeal
-import number_theory.pi_exponent.jets.JetCenterIdentification
-import number_theory.pi_exponent.jets.JetProductLocalization
-import number_theory.pi_exponent.local_algebra.IdealTensorPowers
-import number_theory.pi_exponent.local_algebra.PresentedIdealIso
-import number_theory.pi_exponent.local_algebra.SectionZeroIdeal
+import NumberTheory.PiExponent.Ampleness.AdmissibleBlowupGeometry
+import NumberTheory.PiExponent.Ampleness.BlowupCurveMargin
+import NumberTheory.PiExponent.Geometry.CurveContactFamily
+import NumberTheory.PiExponent.Geometry.CurvePlaceSectionDivisor
+import NumberTheory.PiExponent.Geometry.CurvePlaceSectionOrder
+import NumberTheory.PiExponent.Geometry.PlaceCenteredBranch
+import NumberTheory.PiExponent.Geometry.ProjectivePullbackFrames
+import NumberTheory.PiExponent.Jets.CompactLogJetIdeal
+import NumberTheory.PiExponent.Jets.JetCenterIdentification
+import NumberTheory.PiExponent.Jets.JetProductLocalization
+import NumberTheory.PiExponent.LocalAlgebra.IdealTensorPowers
+import NumberTheory.PiExponent.LocalAlgebra.PresentedIdealIso
+import NumberTheory.PiExponent.LocalAlgebra.SectionZeroIdeal
 
 namespace OAI
 

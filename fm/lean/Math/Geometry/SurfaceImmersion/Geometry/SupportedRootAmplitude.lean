@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.NormalizedPerturbedDifference
-import geometry.immersion.closed_surface.RootMean
+import Geometry.SurfaceImmersion.Geometry.NormalizedPerturbedDifference
+import Geometry.Immersion.ClosedSurface.RootMean
 
 namespace OAI
 

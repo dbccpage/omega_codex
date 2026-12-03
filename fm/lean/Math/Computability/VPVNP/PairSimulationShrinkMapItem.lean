@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationShrinkMapImage
-import computability.vpvnp.PairSimulationMapResidentRows
-import computability.vpvnp.RAMProcessorReportPrefix
+import Computability.VPVNP.PairSimulationShrinkMapImage
+import Computability.VPVNP.PairSimulationMapResidentRows
+import Computability.VPVNP.RAMProcessorReportPrefix
 
 /-!
 # Dispatching one map of the actual shrinking directory

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.ShiftedRho
-import analysis.vlasov_maxwell.geometry.CrossCLM
+import Analysis.VlasovMaxwell.Geometry.ShiftedRho
+import Analysis.VlasovMaxwell.Geometry.CrossCLM
 
 namespace OAI
 

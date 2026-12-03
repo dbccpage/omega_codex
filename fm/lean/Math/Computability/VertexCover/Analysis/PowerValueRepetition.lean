@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.BaseReductionCoherent
+import Computability.VertexCover.Analysis.BaseReductionCoherent
 
 namespace OAI
 

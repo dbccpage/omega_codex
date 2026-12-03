@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACallModel
-import computability.border_vnp.RoutingISACompactWrite
+import Computability.BorderVNP.RoutingISACallModel
+import Computability.BorderVNP.RoutingISACompactWrite
 
 /-! # Fetching the packed descriptor written by the outer RAM
 

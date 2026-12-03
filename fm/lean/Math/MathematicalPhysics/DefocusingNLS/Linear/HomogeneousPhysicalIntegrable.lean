@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalMeasurable
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalMeasurable
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

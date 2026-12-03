@@ -1,4 +1,4 @@
-import probability.radial_transition.MeasurableEnergy
+import Probability.RadialTransition.MeasurableEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.ruled_covering.SingularField
+import Geometry.RuledCovering.SingularField
 
 namespace OAI
 

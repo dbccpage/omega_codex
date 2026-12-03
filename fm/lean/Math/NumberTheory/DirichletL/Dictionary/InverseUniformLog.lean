@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DetectorDictionaryUniformHeight
-import number_theory.dirichlet_l.hecke.InverseAmplificationRowwise
+import NumberTheory.DirichletL.Moments.DetectorDictionaryUniformHeight
+import NumberTheory.DirichletL.Hecke.InverseAmplificationRowwise
 
 namespace OAI
 

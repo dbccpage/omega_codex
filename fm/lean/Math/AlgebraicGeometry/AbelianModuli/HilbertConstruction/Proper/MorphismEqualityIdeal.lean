@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.DiagonalFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FactorizationIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.DiagonalFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FactorizationIdeal
 
 /-! # Morphism Equality Ideal -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.prime.PolynomialTransferInversion
-import number_theory.padic_hodge.period_invariants.AdicCompletionLinear
-import algebraic_geometry.crystalline.cohomology.witt.DividedPowers
-import algebraic_geometry.crystalline.cohomology.IntrinsicScalarExtension
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.PolynomialTransferInversion
+import NumberTheory.PadicHodge.PeriodInvariants.AdicCompletionLinear
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.DividedPowers
+import AlgebraicGeometry.Crystalline.Cohomology.IntrinsicScalarExtension
 
 /-! # Frobenius -/
 

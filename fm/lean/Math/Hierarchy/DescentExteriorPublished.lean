@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorReelPrograms
+import Hierarchy.DescentExteriorReelPrograms
 
-import hierarchy.DescentExteriorBroadcast
+import Hierarchy.DescentExteriorBroadcast
 
 namespace OAI
 /-! # The native dated matrix accumulator and the final slab broadcast -/

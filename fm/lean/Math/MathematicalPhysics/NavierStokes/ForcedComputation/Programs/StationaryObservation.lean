@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NormalizedSuspensionRouting
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarDormantZero
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarStepBranch
-import mathematical_physics.navier_stokes.forced_computation.flow.SuspensionObservation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NormalizedSuspensionRouting
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarDormantZero
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarStepBranch
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SuspensionObservation
 
 namespace OAI
 

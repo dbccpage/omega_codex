@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ProductInvariantL2
-import analysis.kadison_kastler.ShiftBoundarySpace
-import analysis.kadison_kastler.ScalarInvariantProjection
+import Analysis.KadisonKastler.ProductInvariantL2
+import Analysis.KadisonKastler.ShiftBoundarySpace
+import Analysis.KadisonKastler.ScalarInvariantProjection
 
 namespace OAI
 

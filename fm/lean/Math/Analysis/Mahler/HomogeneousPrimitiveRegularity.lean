@@ -1,5 +1,5 @@
-import analysis.mahler.PrimitiveRegularity
-import analysis.mahler.SphereFlux
+import Analysis.Mahler.PrimitiveRegularity
+import Analysis.Mahler.SphereFlux
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.TickIntervalRows
+import ThreeFlat.RAM.TickIntervalRows
 
 namespace OAI
 /-! # The endpoint relation at one physical chunk -/

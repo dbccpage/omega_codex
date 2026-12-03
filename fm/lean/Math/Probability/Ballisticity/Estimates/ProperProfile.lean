@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayMarkedEntropy
-import probability.ballisticity.walk.ProfileGrowth2
+import Probability.Ballisticity.Stationary.ArrayMarkedEntropy
+import Probability.Ballisticity.Walk.ProfileGrowth2
 
 namespace OAI
 

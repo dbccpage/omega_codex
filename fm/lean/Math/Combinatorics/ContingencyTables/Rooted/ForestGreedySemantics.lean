@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.ForestGreedyProgram
-import combinatorics.contingency_tables.rooted.MaximumForestExchange
+import Combinatorics.ContingencyTables.Rooted.ForestGreedyProgram
+import Combinatorics.ContingencyTables.Rooted.MaximumForestExchange
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundAssignmentIndexLevels
+import SetTheory.PartitionPrinciple.Geometry.GroundAssignmentIndexLevels
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryCoefficientDenominators
-import number_theory.ostmann.arithmetic.HistoryCoefficientIndependence
-import number_theory.ostmann.arithmetic.HistoryHeightBudgetNumerator
+import NumberTheory.Ostmann.Arithmetic.HistoryCoefficientDenominators
+import NumberTheory.Ostmann.Arithmetic.HistoryCoefficientIndependence
+import NumberTheory.Ostmann.Arithmetic.HistoryHeightBudgetNumerator
 
 namespace OAI
 

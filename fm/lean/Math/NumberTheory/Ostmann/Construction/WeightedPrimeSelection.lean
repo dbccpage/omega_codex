@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OppositeBiasTransfer
+import NumberTheory.Ostmann.Construction.OppositeBiasTransfer
 
 namespace OAI
 

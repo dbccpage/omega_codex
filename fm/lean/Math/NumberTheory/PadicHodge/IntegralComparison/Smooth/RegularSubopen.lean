@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedImmersionRegularity
-import number_theory.padic_hodge.integral_comparison.affine.ChartRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedImmersionRegularity
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ChartRefinement
 
 /-! # Regular Subopen -/
 

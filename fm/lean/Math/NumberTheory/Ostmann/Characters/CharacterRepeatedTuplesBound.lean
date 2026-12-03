@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterRepeatedTuplesDefs
+import NumberTheory.Ostmann.Characters.CharacterRepeatedTuplesDefs
 
 namespace OAI
 

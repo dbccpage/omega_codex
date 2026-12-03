@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DihedralFejer
-import analysis.commutator.FreeDihedralEntries
-import analysis.commutator.FreeSymmetry14
+import Analysis.Commutator.DihedralFejer
+import Analysis.Commutator.FreeDihedralEntries
+import Analysis.Commutator.FreeSymmetry14
 
 namespace OAI
 

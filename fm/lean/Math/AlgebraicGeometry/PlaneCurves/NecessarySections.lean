@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.CoefficientTransforms
+import AlgebraicGeometry.PlaneCurves.CoefficientTransforms
 
 namespace OAI
 

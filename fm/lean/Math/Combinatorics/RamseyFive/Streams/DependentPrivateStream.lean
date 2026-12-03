@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.StageState
+import Combinatorics.RamseyFive.Iteration.StageState
 
 namespace OAI
 

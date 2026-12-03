@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PerfectBlocks
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SourcePairingFormula
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PerfectBlocks
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SourcePairingFormula
 
 /-! # Perfect Split Pairing -/
 

@@ -1,4 +1,4 @@
-import geometry.polar_products.SmoothFlow
+import Geometry.PolarProducts.SmoothFlow
 
 namespace OAI
 

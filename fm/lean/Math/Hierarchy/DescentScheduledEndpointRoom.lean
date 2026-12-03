@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduledResetChart
-import hierarchy.DescentResetStencilCalendar
+import Hierarchy.DescentScheduledResetChart
+import Hierarchy.DescentResetStencilCalendar
 
 namespace OAI
 /-! The selected receiver's first per-group width pays the native reset stencil. -/

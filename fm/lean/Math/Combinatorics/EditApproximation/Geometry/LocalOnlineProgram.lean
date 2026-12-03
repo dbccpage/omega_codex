@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalLocalRefinement
-import combinatorics.edit_approximation.refinement.PhysicalOnlineLocality
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalRefinement
+import Combinatorics.EditApproximation.Refinement.PhysicalOnlineLocality
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

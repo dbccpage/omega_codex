@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.AffineCurves
+import AlgebraicGeometry.NumericalDimension.AffineCurves
 
 namespace OAI
 

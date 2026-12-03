@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.AlphabetTableTable
-import computability.vertex_cover.pcp.AlphabetGraphBounds
+import Computability.VertexCover.PCP.AlphabetTableTable
+import Computability.VertexCover.PCP.AlphabetGraphBounds
 
 namespace OAI
 

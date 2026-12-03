@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.SemidiskModulusExtension
-import analysis.circle_domains.reflection.CircleSchwarzReflection
+import Analysis.CircleDomains.Reflection.SemidiskModulusExtension
+import Analysis.CircleDomains.Reflection.CircleSchwarzReflection
 
 namespace OAI
 

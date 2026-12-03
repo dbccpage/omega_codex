@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.FlatDensityPower
-import analysis.coulomb_radii.form_domain.Pullback
+import Analysis.CoulombRadii.FieldAnalysis.FlatDensityPower
+import Analysis.CoulombRadii.FormDomain.Pullback
 
 namespace OAI
 

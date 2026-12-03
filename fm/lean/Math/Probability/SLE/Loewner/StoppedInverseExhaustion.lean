@@ -1,4 +1,4 @@
-import probability.sle.loewner.StoppedInversePaths
+import Probability.SLE.Loewner.StoppedInversePaths
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.AntiForms
-import analysis.differential_forms.manifold.RelativeExtension
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.AntiForms
+import Analysis.DifferentialForms.Manifold.RelativeExtension
 
 /-! # Supported Forms -/
 

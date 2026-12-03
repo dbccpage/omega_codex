@@ -1,5 +1,5 @@
-import hierarchy.PaperBoundsFromPurchasedHosts
-import hierarchy.DescentPurchasedOriginalHosts
+import Hierarchy.PaperBoundsFromPurchasedHosts
+import Hierarchy.DescentPurchasedOriginalHosts
 
 namespace OAI
 /-! # Arithmetic class separations and square matrix multiplication over every field -/

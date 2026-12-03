@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import number_theory.ostmann.characters.CharacterFullPrimeCells
-import number_theory.ostmann.characters.CharacterTargetCellData
+import NumberTheory.Ostmann.Characters.CharacterFullPrimeCells
+import NumberTheory.Ostmann.Characters.CharacterTargetCellData
 
 namespace OAI
 

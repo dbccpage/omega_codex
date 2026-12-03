@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PublishedMeasureDuality
+import Analysis.CircleDomains.Probability.PublishedMeasureDuality
 import Mathlib.Topology.Order.Compact
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.MeasureTheory.Integral.BoundedContinuousFunction

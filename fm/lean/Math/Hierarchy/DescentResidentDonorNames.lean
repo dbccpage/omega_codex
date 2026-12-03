@@ -1,5 +1,5 @@
-import hierarchy.DescentSiteNameRead
-import hierarchy.DescentReached
+import Hierarchy.DescentSiteNameRead
+import Hierarchy.DescentReached
 
 namespace OAI
 /-! # Read the physical names of the actual source of a selected ordinary date -/

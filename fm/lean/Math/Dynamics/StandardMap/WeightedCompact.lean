@@ -1,4 +1,4 @@
-import dynamics.standard_map.WeightTruncation
+import Dynamics.StandardMap.WeightTruncation
 
 namespace OAI
 

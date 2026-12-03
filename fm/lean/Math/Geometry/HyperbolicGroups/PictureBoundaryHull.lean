@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMap
-import geometry.hyperbolic_groups.TreeHull
-import geometry.hyperbolic_groups.SubpairingDarts
-import geometry.hyperbolic_groups.SubpairingTree
-import geometry.hyperbolic_groups.PictureBoundaryParity
+import Geometry.HyperbolicGroups.PictureMap
+import Geometry.HyperbolicGroups.TreeHull
+import Geometry.HyperbolicGroups.SubpairingDarts
+import Geometry.HyperbolicGroups.SubpairingTree
+import Geometry.HyperbolicGroups.PictureBoundaryParity
 
 namespace OAI
 

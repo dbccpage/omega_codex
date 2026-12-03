@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedSelectedEconomy
+import Hierarchy.ProbeFixedSelectedEconomy
 
 namespace OAI
 /-! # The actual payload and purchased mode-two repair receipts -/

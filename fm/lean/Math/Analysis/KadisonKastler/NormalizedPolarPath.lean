@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PolarNormalizerPath
-import analysis.kadison_kastler.ApproximateNormalizerComposition
+import Analysis.KadisonKastler.PolarNormalizerPath
+import Analysis.KadisonKastler.ApproximateNormalizerComposition
 
 namespace OAI
 

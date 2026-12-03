@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.PathPacking
+import Combinatorics.ListHadwiger.PathPacking
 
 namespace OAI
 

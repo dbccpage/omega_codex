@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.OneFirst
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.OneFirst
 
 /-! # Acyclic Shift -/
 

@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralL2ComplexMultiplier
-import mathematical_physics.defocusing_nls.spectrum.SpectralL2WeightDifference
-import mathematical_physics.defocusing_nls.spectrum.SpectralContinuousWeight
-import mathematical_physics.defocusing_nls.spectrum.SpectralUniformError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralL2ComplexMultiplier
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralL2WeightDifference
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralContinuousWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralUniformError
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 
 namespace OAI

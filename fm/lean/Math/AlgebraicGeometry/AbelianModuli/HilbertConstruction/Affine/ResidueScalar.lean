@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.ResidueScalar
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberScalar
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.ResidueScalar
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberScalar
 
 /-! # Residue Scalar -/
 

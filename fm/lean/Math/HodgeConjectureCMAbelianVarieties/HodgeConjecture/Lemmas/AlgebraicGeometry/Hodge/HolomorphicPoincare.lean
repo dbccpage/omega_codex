@@ -16,9 +16,9 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.hodge.AnalyticDifferentialForms
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.analysis.calculus.differential_form.HolomorphicPoincare
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.mathlib.analysis.normed_space.WedgeCovectors
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicGeometry.Hodge.AnalyticDifferentialForms
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.Analysis.Calculus.DifferentialForm.HolomorphicPoincare
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Mathlib.Analysis.NormedSpace.WedgeCovectors
 
 import Mathlib.LinearAlgebra.ExteriorAlgebra.OfAlternating
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus

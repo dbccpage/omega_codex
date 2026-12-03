@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.DirectionH1
+import Geometry.TamingCompatibility.Elliptic.DirectionH1
 
 namespace OAI
 

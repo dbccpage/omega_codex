@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SectionRowRestriction
-import number_theory.padic_hodge.integral_comparison.truncated_model.SubchartResolution
-import number_theory.padic_hodge.integral_comparison.bounded_open.ImageRestriction
-import number_theory.padic_hodge.integral_comparison.bounded_frame.SheafAugmentation
-import number_theory.padic_hodge.integral_comparison.bounded_open.RestrictionCongr
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SectionRowRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SubchartResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.ImageRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.SheafAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.RestrictionCongr
 
 /-! # Incoming Restriction -/
 

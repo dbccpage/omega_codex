@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.IidListProcess
+import Probability.Ballisticity.Estimates.IidListProcess
 
 namespace OAI
 

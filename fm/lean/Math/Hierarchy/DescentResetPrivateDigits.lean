@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivatePeerSupport
+import Hierarchy.DescentPrivatePeerSupport
 
 namespace OAI
 /-! # Exact machine value of a private peer ticket -/

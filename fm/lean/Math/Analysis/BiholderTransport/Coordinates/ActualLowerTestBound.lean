@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.ContactRelationChart
-import analysis.biholder_transport.contact.LowerTestContact
+import Analysis.BiholderTransport.Contact.ContactRelationChart
+import Analysis.BiholderTransport.Contact.LowerTestContact
 
 namespace OAI
 

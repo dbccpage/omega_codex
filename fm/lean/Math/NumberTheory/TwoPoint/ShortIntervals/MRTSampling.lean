@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTPrimeMoments
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrimeMoments
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.DistLEIntegral
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv

@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.NegativeTwistMapCoefficients
-import arithmetic_geometry.ordinary_locus.openness.CoproductSectionImages
-import algebraic_geometry.sheaf_cohomology.projective.TensorFunctorSectionEvaluation
+import ArithmeticGeometry.OrdinaryLocus.Openness.NegativeTwistMapCoefficients
+import ArithmeticGeometry.OrdinaryLocus.Openness.CoproductSectionImages
+import AlgebraicGeometry.SheafCohomology.Projective.TensorFunctorSectionEvaluation
 
 /-! # Negative Twist Presentation Range -/
 

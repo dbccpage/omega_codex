@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.EmitRows
+import Computability.MaxCut.Machines.EmitRows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.OrthogonalSpectrumBounds
+import Combinatorics.HadwigerCounterexample.OrthogonalSpectrumBounds
 
 namespace OAI
 

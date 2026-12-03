@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.ModuleIsomorphism
-import algebraic_geometry.hilbert_scheme.presentations.graded.CechVanishing
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.ModuleIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.CechVanishing
 import Mathlib.LinearAlgebra.Finsupp.Pi
 
 /-! # Module Cech -/

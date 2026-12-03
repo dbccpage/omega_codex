@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PoissonDyadicSum
-import number_theory.cubic_gram.DyadicRecurrence
+import NumberTheory.CubicMoment.Estimates.PoissonDyadicSum
+import NumberTheory.CubicGram.DyadicRecurrence
 
 namespace OAI
 

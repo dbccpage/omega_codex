@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.Relations
+import Computability.MinUncut.Machines.Relations
 
 namespace OAI
 

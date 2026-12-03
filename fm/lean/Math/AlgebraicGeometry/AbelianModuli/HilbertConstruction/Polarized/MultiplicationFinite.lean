@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication.GeometricFibers
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.GeometricFiberFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Multiplication.GeometricFibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.GeometricFiberFiniteness
 
 /-! # Multiplication Finite -/
 

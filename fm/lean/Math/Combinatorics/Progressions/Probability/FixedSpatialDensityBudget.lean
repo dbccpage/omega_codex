@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedKernelSlowBudget
+import Combinatorics.Progressions.Linear.AllocatedKernelSlowBudget
 
 namespace OAI
 

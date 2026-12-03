@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionFlatWalshBits
+import Computability.NearSquareRoot.PrecisionFlatWalshBits
 
 /-! # The Walsh matrix on a contiguous address window
 

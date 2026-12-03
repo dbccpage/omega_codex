@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExterior
-import computability.border_vnp.CellPacketBinaryCount
-import computability.border_vnp.CellPrivateProcedure
+import Computability.BorderVNP.CellSparseExterior
+import Computability.BorderVNP.CellPacketBinaryCount
+import Computability.BorderVNP.CellPrivateProcedure
 
 /-! # Fixed private stack instructions for restoring omitted external zeros -/
 

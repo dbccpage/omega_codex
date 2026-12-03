@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelCharacterBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.LocalIsomorphismsIs
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelCharacterBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LocalIsomorphismsIs
 
 /-! # Character Line Base Change -/
 

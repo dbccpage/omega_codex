@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicTorusAction
-import algebraic_geometry.pel_moduli.cm_points.BlocksProjectors
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicTorusAction
+import AlgebraicGeometry.PELModuli.CMPoints.BlocksProjectors
 
 /-! # Complex Block Card -/
 

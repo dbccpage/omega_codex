@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.IntegralSubschemes
-import algebraic_geometry.seshadri.blowup.HartogsScheme
+import AlgebraicGeometry.Seshadri.Bertini.IntegralSubschemes
+import AlgebraicGeometry.Seshadri.Blowup.HartogsScheme
 
 namespace OAI
 

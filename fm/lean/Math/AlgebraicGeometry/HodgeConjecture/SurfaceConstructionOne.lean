@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.Coefficients
-import algebraic_geometry.divisor_class.chern.First
+import AlgebraicGeometry.HodgeConjecture.Coefficients
+import AlgebraicGeometry.DivisorClass.Chern.First
 
 /-! # Surface Construction One -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceBoxIntegralComparison
-import analysis.lipschitz_hilbert.trees.SourceReciprocalWeightEnergy
+import Analysis.LipschitzHilbert.Trees.SourceBoxIntegralComparison
+import Analysis.LipschitzHilbert.Trees.SourceReciprocalWeightEnergy
 
 namespace OAI
 

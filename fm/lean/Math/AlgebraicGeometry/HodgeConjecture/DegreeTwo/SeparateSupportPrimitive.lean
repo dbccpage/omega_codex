@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CochainPrescribedLift
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupLift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CochainPrescribedLift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupLift
 
 /-! # Separate Support Primitive -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteTimedScalar
-import computability.border_vnp.TeamSiteTimedRowLaw
-import computability.border_vnp.TeamSiteTimedGeometry
+import Computability.BorderVNP.TeamSiteTimedScalar
+import Computability.BorderVNP.TeamSiteTimedRowLaw
+import Computability.BorderVNP.TeamSiteTimedGeometry
 
 /-! # The sewn physical signed contraction on trusted-clock RAM teams
 

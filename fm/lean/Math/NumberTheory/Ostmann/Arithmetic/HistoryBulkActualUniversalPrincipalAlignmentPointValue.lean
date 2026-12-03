@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalAlignmentPoint
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalAlignmentPointValueDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalAlignmentPoint
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalAlignmentPointValueDefs
 
 namespace OAI
 

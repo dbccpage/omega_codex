@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ShrinkDemandAddress
-import computability.vpvnp.PairShrinkCanonicalJob
-import computability.vpvnp.PairShrinkSurvivingSelected
+import Computability.MultitapeWeakETH.ShrinkDemandAddress
+import Computability.VPVNP.PairShrinkCanonicalJob
+import Computability.VPVNP.PairShrinkSurvivingSelected
 
 /-! # Subdivision records for the surviving supply at a selected map -/
 

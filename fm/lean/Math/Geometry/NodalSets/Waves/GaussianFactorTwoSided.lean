@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.GaussianFactorBound
+import Geometry.NodalSets.Waves.GaussianFactorBound
 
 namespace OAI
 

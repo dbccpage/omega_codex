@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianCloseMass
-import measure_theory.falconer.slicing.GaussianTripleBand
+import MeasureTheory.Falconer.Slicing.GaussianCloseMass
+import MeasureTheory.Falconer.Slicing.GaussianTripleBand
 
 namespace OAI
 

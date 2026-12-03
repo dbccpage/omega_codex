@@ -1,6 +1,6 @@
-import analysis.calculus.current.Coordinates
-import analysis.calculus.current.fiber.Normal
-import analysis.calculus.quaternion.Cutoff
+import Analysis.Calculus.Current.Coordinates
+import Analysis.Calculus.Current.Fiber.Normal
+import Analysis.Calculus.Quaternion.Cutoff
 
 /-! The exact cutoff factor in the regularized wave current. -/
 

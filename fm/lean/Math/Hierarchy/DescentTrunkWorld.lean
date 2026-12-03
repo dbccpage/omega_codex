@@ -1,5 +1,5 @@
-import hierarchy.DescentTrunkDegree
-import hierarchy.DescentNetworkWorld
+import Hierarchy.DescentTrunkDegree
+import Hierarchy.DescentNetworkWorld
 
 namespace OAI
 /-! # Reset re-entry retains all exterior bits while charging one additional original width -/

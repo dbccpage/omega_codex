@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.StandardCharacter
-import representation_theory.theta.adelic.Construction
-import representation_theory.theta.adelic.SiegelBranchFromOscillator
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicOscillatorIdentification
+import RepresentationTheory.Theta.Adelic.StandardCharacter
+import RepresentationTheory.Theta.Adelic.Construction
+import RepresentationTheory.Theta.Adelic.SiegelBranchFromOscillator
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicOscillatorIdentification
 
 /-! # Oscillator Comparison -/
 

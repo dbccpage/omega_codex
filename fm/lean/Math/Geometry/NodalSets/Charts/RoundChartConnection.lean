@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.CenteredSphereMetricLemmas
-import geometry.nodal_sets.charts.MetricConnectionFamilyLemmas
-import geometry.nodal_sets.elliptic.SmoothBilinearPullback
+import Geometry.NodalSets.Charts.CenteredSphereMetricLemmas
+import Geometry.NodalSets.Charts.MetricConnectionFamilyLemmas
+import Geometry.NodalSets.Elliptic.SmoothBilinearPullback
 
 namespace OAI
 

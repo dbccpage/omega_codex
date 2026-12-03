@@ -1,9 +1,9 @@
-import computability.border_vnp.PackedHistoryPreparedInput
-import computability.border_vnp.FiniteWideBoot
-import computability.border_vnp.GeometryAdviceAllocation
-import computability.border_vnp.TransmissionJointReads
-import computability.border_vnp.TransmissionStartupArena
-import computability.border_vnp.GeometryAdviceRate
+import Computability.BorderVNP.PackedHistoryPreparedInput
+import Computability.BorderVNP.FiniteWideBoot
+import Computability.BorderVNP.GeometryAdviceAllocation
+import Computability.BorderVNP.TransmissionJointReads
+import Computability.BorderVNP.TransmissionStartupArena
+import Computability.BorderVNP.GeometryAdviceRate
 
 /-! # Contiguous wide startup allocation for the finite-field history reader
 

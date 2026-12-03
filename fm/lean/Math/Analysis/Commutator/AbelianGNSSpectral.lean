@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CentralCorner
-import analysis.commutator.CyclicGelfandModel
-import analysis.commutator.FaithfulNormalStateProducer
-import analysis.commutator.NormalGNSSeparable
+import Analysis.Commutator.CentralCorner
+import Analysis.Commutator.CyclicGelfandModel
+import Analysis.Commutator.FaithfulNormalStateProducer
+import Analysis.Commutator.NormalGNSSeparable
 
 namespace OAI
 

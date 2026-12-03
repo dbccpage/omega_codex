@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ContinuousLengthDistortion
-import geometry.rcd.sobolev.WeakEndpointWeights
+import Geometry.RCD.Transport.ContinuousLengthDistortion
+import Geometry.RCD.Sobolev.WeakEndpointWeights
 
 namespace OAI
 

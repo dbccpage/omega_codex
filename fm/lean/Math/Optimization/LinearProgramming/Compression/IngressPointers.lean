@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.IngressIndex
+import Optimization.LinearProgramming.Compression.IngressIndex
 
 /-! Finish the low-register bootstrap and expose the buffered request through registers
 40 through 43. All header sizes are computed by address instructions. -/

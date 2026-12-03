@@ -1,4 +1,4 @@
-import probability.ising_perceptron.NormalizedRestrictionPi
+import Probability.IsingPerceptron.NormalizedRestrictionPi
 
 namespace OAI
 

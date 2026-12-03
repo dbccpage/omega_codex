@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.WireIdentity
-import linear_algebra.spectral_books.Alternative
-import linear_algebra.spectral_books.CutSpectrum
+import LinearAlgebra.SpectralBooks.WireIdentity
+import LinearAlgebra.SpectralBooks.Alternative
+import LinearAlgebra.SpectralBooks.CutSpectrum
 
 namespace OAI
 /-! # Local wire replacement for multidirectional adaptive probing

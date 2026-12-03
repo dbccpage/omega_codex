@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Units
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorCRTResidue
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorCRTResidue
 
 namespace OAI
 

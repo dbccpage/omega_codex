@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRetainedPriorBanks
+import Hierarchy.DescentResetRetainedPriorBanks
 
 namespace OAI
 /-! # Address room for all original seven operand fields and two node fields -/

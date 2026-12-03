@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.PolynomialIncomingPerturbation
-import combinatorics.chromatic.quantum_torus.NearCutPolynomialSeeds
+import Combinatorics.Chromatic.Walls.PolynomialIncomingPerturbation
+import Combinatorics.Chromatic.QuantumTorus.NearCutPolynomialSeeds
 
 namespace OAI
 

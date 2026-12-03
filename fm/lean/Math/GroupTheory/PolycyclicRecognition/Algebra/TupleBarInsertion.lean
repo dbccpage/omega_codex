@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.TupleBarProduct
+import GroupTheory.PolycyclicRecognition.Algebra.TupleBarProduct
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

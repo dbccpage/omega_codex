@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.CoordinateLaplacian
+import NumberTheory.DirichletL.Eisenstein.CoordinateLaplacian
 
 namespace OAI
 

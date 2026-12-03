@@ -1,6 +1,6 @@
-import probability.signed_sweeps.PairExtension
-import probability.signed_sweeps.ProjectionTrace
-import probability.signed_sweeps.DimensionUpperEntropy
+import Probability.SignedSweeps.PairExtension
+import Probability.SignedSweeps.ProjectionTrace
+import Probability.SignedSweeps.DimensionUpperEntropy
 
 namespace OAI
 

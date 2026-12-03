@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionGrid
+import Computability.NearSquareRoot.PrecisionGrid
 
 /-! # Exact digit records and the phase-stream seed -/
 

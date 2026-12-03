@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.Plan
-import combinatorics.matching_count.sampling.TreeDPRepresentation
+import Combinatorics.MatchingCount.Sampling.Plan
+import Combinatorics.MatchingCount.Sampling.TreeDPRepresentation
 
 namespace OAI
 

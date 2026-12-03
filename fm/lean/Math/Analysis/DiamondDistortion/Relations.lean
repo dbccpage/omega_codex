@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.PathModels
+import Analysis.DiamondDistortion.PathModels
 
 namespace OAI
 

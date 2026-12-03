@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideFundedRankedSteps
-import hierarchy.TaggedWideCalendarEndpointFields
-import hierarchy.TaggedWireActualRoutedSchedule
+import Hierarchy.TaggedWideFundedRankedSteps
+import Hierarchy.TaggedWideCalendarEndpointFields
+import Hierarchy.TaggedWireActualRoutedSchedule
 
 namespace OAI
 /-! # Individual dated observations of the actual funded signed calendar -/

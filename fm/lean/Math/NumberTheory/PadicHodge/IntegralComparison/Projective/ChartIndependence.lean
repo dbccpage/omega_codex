@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.AdjunctionCharts
-import number_theory.padic_hodge.integral_comparison.projective.AdjunctionIndependence
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AdjunctionCharts
+import NumberTheory.PadicHodge.IntegralComparison.Projective.AdjunctionIndependence
 
 /-! # Chart Independence -/
 

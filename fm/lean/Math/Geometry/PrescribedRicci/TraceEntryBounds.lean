@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.KaehlerTrace
-import geometry.prescribed_ricci.TraceCauchySchwarz
+import Geometry.PrescribedRicci.KaehlerTrace
+import Geometry.PrescribedRicci.TraceCauchySchwarz
 
 namespace OAI
 

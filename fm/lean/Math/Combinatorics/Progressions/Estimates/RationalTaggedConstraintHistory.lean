@@ -1,5 +1,5 @@
 import Mathlib.Algebra.MvPolynomial.Rename
-import combinatorics.progressions.estimates.RestrictedGradeMajorMatching
+import Combinatorics.Progressions.Estimates.RestrictedGradeMajorMatching
 
 namespace OAI
 

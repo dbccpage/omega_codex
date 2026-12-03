@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SourceGysinProjection
-import algebraic_geometry.hodge_conjecture.degree_two.CompactCupEvaluation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceGysinProjection
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactCupEvaluation
 
 /-! # Source Gysin Trace -/
 

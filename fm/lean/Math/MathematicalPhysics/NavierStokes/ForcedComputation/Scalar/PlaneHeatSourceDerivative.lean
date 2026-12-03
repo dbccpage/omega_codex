@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatTimeLipschitz
-import mathematical_physics.navier_stokes.forced_computation.scalar.VolterraDifferentiation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatTimeLipschitz
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.VolterraDifferentiation
 
 namespace OAI
 

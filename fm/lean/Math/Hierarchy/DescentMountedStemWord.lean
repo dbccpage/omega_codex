@@ -1,5 +1,5 @@
-import hierarchy.DescentMountedContactKey
-import hierarchy.DescentInstalledRotorStem
+import Hierarchy.DescentMountedContactKey
+import Hierarchy.DescentInstalledRotorStem
 
 namespace OAI
 namespace Hierarchy.DescentChosenRouter

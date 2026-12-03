@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.HeckeHeight
+import NumberTheory.DirichletL.Moments.HeckeHeight
 import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 
 namespace OAI

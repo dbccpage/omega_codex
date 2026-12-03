@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AbelianDifferenceBundle
-import representation_theory.theta.geometric.AlgebraicTranslation
+import RepresentationTheory.Theta.Geometric.AbelianDifferenceBundle
+import RepresentationTheory.Theta.Geometric.AlgebraicTranslation
 
 /-! # Difference Bundle Translation -/
 

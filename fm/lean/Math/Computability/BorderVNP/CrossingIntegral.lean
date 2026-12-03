@@ -1,4 +1,4 @@
-import computability.vpvnp.ShiftedCrossing
+import Computability.VPVNP.ShiftedCrossing
 import Lemmata.FockCircuits.Families
 
 /-!

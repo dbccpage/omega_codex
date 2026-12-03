@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AssociativeParameterFactors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AssociativeParameterFactors
 
 /-! # Associativity Coordinate Swap -/
 

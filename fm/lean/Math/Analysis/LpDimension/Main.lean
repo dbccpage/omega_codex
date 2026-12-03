@@ -1,4 +1,4 @@
-import analysis.lp_dimension.LogLimits
+import Analysis.LpDimension.LogLimits
 
 namespace OAI
 

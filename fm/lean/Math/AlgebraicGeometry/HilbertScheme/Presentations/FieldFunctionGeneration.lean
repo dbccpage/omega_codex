@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.DegreeGeneratedIdeal
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeGeneratedIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 
 /-! # Field Function Generation -/
 

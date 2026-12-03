@@ -1,11 +1,11 @@
-import optimization.linear_programming.price_game.LearningRawMachine
-import optimization.linear_programming.price_game.LearningPackedNormalize
-import optimization.linear_programming.price_game.LearningGeneratorWire
-import optimization.linear_programming.price_game.LearningGroupingRows
-import optimization.linear_programming.price_game.LearningGroupingSupport
-import optimization.linear_programming.price_game.LearningGenerationCostSource
-import optimization.linear_programming.price_game.ChargingColdSkeletons
-import optimization.linear_programming.price_game.ControlCampaignData
+import Optimization.LinearProgramming.PriceGame.LearningRawMachine
+import Optimization.LinearProgramming.PriceGame.LearningPackedNormalize
+import Optimization.LinearProgramming.PriceGame.LearningGeneratorWire
+import Optimization.LinearProgramming.PriceGame.LearningGroupingRows
+import Optimization.LinearProgramming.PriceGame.LearningGroupingSupport
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCostSource
+import Optimization.LinearProgramming.PriceGame.ChargingColdSkeletons
+import Optimization.LinearProgramming.PriceGame.ControlCampaignData
 
 /-! # Compiling the complete historical expert batch of the public price-game campaign
 

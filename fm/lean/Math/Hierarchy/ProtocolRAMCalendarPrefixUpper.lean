@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPaidWidthReplay
-import hierarchy.ProtocolRAMPaidWidthUpper
-import hierarchy.ProtocolRAMReservePrefixReplay
+import Hierarchy.ProtocolRAMPaidWidthReplay
+import Hierarchy.ProtocolRAMPaidWidthUpper
+import Hierarchy.ProtocolRAMReservePrefixReplay
 
 namespace OAI
 /-! # The upper memory frame of the dated width and reserve reporters -/

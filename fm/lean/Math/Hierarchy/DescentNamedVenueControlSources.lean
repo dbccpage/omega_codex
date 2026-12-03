@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedVenueActorDirectory
-import hierarchy.DescentNamedOperandActorGeometry
-import hierarchy.DescentCalendarControlSources
-import hierarchy.DescentPhysicalResetActorOutput
+import Hierarchy.DescentNamedVenueActorDirectory
+import Hierarchy.DescentNamedOperandActorGeometry
+import Hierarchy.DescentCalendarControlSources
+import Hierarchy.DescentPhysicalResetActorOutput
 
 namespace OAI
 /-! # The published reset operand registers on the named trajectory -/

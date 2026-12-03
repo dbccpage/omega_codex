@@ -1,10 +1,10 @@
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.unique_games.pcp.AlphabetGraphLemmas
-import computability.unique_games.pcp.PoweringOpinionsLemmas
-import computability.unique_games.pcp.PoweringTableSemanticsLemmas
-import computability.unique_games.pcp.Preprocessing
+import Computability.UniqueGames.PCP.AlphabetGraphLemmas
+import Computability.UniqueGames.PCP.PoweringOpinionsLemmas
+import Computability.UniqueGames.PCP.PoweringTableSemanticsLemmas
+import Computability.UniqueGames.PCP.Preprocessing
 
 namespace OAI
 

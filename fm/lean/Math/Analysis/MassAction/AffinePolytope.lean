@@ -1,5 +1,5 @@
-import analysis.mass_action.FixedMinimum
-import analysis.mass_action.PolyhedronGeometry
+import Analysis.MassAction.FixedMinimum
+import Analysis.MassAction.PolyhedronGeometry
 
 namespace OAI
 

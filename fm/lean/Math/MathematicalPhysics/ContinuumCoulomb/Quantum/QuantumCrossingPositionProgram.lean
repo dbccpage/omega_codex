@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellPathProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumFiniteMembership
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPlacement
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortChainProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellPathProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFiniteMembership
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPlacement
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortChainProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoxScaling
-import group_theory.polycyclic_recognition.analysis.BoxWordExpansion
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxScaling
+import GroupTheory.PolycyclicRecognition.Analysis.BoxWordExpansion
 
 namespace OAI
 

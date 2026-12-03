@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.RootedTemplates
-import combinatorics.triangle_removal.process.CommonNeighbors
+import Combinatorics.TriangleRemoval.Embeddings.RootedTemplates
+import Combinatorics.TriangleRemoval.Process.CommonNeighbors
 
 namespace OAI
 

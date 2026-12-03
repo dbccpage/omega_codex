@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.TranslationMajorTwistedCorrelationStepDrop
-import combinatorics.progressions.polynomial.ProductPolynomialMaps
+import Combinatorics.Progressions.Estimates.TranslationMajorTwistedCorrelationStepDrop
+import Combinatorics.Progressions.Polynomial.ProductPolynomialMaps
 
 namespace OAI
 

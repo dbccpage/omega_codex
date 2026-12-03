@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CartierFactorization
+import AlgebraicGeometry.SurfaceCones.CartierFactorization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityResidualSpinMarginal
+import Probability.InvariantIsing.Cavity.CavityResidualSpinMarginal
 
 namespace OAI
 

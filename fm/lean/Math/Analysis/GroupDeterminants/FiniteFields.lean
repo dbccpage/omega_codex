@@ -1,4 +1,4 @@
-import analysis.group_determinants.ClosedAlgebra
+import Analysis.GroupDeterminants.ClosedAlgebra
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SqrtCountingCutoff
+import NumberTheory.TotientAsymptotic.SqrtCountingCutoff
 
 namespace OAI
 

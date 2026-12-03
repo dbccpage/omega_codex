@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryAssemblyRelabel
-import three_flat.diagonal.HistoryWordLayout
+import ThreeFlat.Diagonal.HistoryAssemblyRelabel
+import ThreeFlat.Diagonal.HistoryWordLayout
 
 namespace OAI
 /-! # Source bit locations across successive slot charts -/

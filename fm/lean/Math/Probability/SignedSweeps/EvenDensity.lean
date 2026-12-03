@@ -1,5 +1,5 @@
-import probability.signed_sweeps.PairDensityUpper
-import probability.signed_sweeps.PairEntropyDensity
+import Probability.SignedSweeps.PairDensityUpper
+import Probability.SignedSweeps.PairEntropyDensity
 
 namespace OAI
 

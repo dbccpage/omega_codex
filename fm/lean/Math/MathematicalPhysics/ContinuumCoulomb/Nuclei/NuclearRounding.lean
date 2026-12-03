@@ -1,4 +1,4 @@
-import analysis.coulomb_radii.form_domain.Add
+import Analysis.CoulombRadii.FormDomain.Add
 
 namespace OAI
 

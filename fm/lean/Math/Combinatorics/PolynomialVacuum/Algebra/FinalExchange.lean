@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.DiscrepancyRoots
-import combinatorics.polynomial_vacuum.algebra.ZeroSpectatorPair
+import Combinatorics.PolynomialVacuum.Algebra.DiscrepancyRoots
+import Combinatorics.PolynomialVacuum.Algebra.ZeroSpectatorPair
 
 namespace OAI
 

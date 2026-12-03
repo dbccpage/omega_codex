@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceTestsFrequency
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationUnitsPair
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceTestsFrequency
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationUnitsPair
 
 namespace OAI
 

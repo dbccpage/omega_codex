@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.calculus.ClosedSquareJetBounds
-import geometry.isometric_immersion.immersions.HeightPFirstBounds
+import Geometry.IsometricImmersion.Calculus.ClosedSquareJetBounds
+import Geometry.IsometricImmersion.Immersions.HeightPFirstBounds
 
 namespace OAI
 

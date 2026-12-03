@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.DiscreteMaximal
-import number_theory.duke_prime_degree.dynamics.OrbitCoboundary
+import NumberTheory.DukePrimeDegree.Geometry.DiscreteMaximal
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitCoboundary
 
 namespace OAI
 

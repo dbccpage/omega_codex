@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.CyclicTestCircuit
+import Computability.QuantumFactoring.CyclicTestCircuit
 
 namespace OAI
 

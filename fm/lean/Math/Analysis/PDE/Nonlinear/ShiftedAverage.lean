@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.AverageSmall
-import analysis.pde.schauder.calculus.schauder.HolderPullback
+import Analysis.PDE.Nonlinear.AverageSmall
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderPullback
 
 /-! Uniform actual averaged coefficients for finite differences of a Hölder field. -/
 

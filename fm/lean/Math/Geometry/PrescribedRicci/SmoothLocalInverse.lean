@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.SobolevExponential
-import geometry.prescribed_potential.AugmentedVolume
-import geometry.prescribed_potential.ClosedRangeSmooth
+import Geometry.PrescribedPotential.SobolevExponential
+import Geometry.PrescribedPotential.AugmentedVolume
+import Geometry.PrescribedPotential.ClosedRangeSmooth
 
 namespace OAI
 

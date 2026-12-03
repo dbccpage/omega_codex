@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.FastCoupling
+import Analysis.LaughlinFock.FastCoupling
 
 namespace OAI
 

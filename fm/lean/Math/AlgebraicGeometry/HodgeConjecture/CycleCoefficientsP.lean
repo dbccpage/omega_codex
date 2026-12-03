@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.CycleCoefficientsCM
-import algebraic_geometry.hodge_conjecture.SurfaceConstructionCycle
+import AlgebraicGeometry.HodgeConjecture.CycleCoefficientsCM
+import AlgebraicGeometry.HodgeConjecture.SurfaceConstructionCycle
 
 /-! # Cycle Coefficients P -/
 

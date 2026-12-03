@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.ActualRelativeFrame
-import geometry.surface_immersion.whitney.CrosscapFramedRectangle
-import geometry.surface_immersion.whitney.NormalizedPairFilling
+import Geometry.SurfaceImmersion.Whitney.ActualRelativeFrame
+import Geometry.SurfaceImmersion.Whitney.CrosscapFramedRectangle
+import Geometry.SurfaceImmersion.Whitney.NormalizedPairFilling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.fourier.MinorArcShiftedFiber
-import number_theory.two_point.fourier.MinorArcKernelSymmetry
-import number_theory.two_point.fourier.MinorArcPrimeFourth
+import NumberTheory.TwoPoint.Fourier.MinorArcShiftedFiber
+import NumberTheory.TwoPoint.Fourier.MinorArcKernelSymmetry
+import NumberTheory.TwoPoint.Fourier.MinorArcPrimeFourth
 
 namespace OAI
 

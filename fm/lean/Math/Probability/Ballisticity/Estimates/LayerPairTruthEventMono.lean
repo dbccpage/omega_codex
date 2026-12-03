@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.SharedEndpointOverlapRight
-import probability.ballisticity.crossings.FirstLayerHitConcat
+import Probability.Ballisticity.Estimates.SharedEndpointOverlapRight
+import Probability.Ballisticity.Crossings.FirstLayerHitConcat
 
 namespace OAI
 

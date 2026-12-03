@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Nonzero
-import algebraic_geometry.complex_points.analytic.ProjectiveCharts
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Nonzero
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveCharts
 
 /-! # Projective -/
 

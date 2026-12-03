@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Book
-import linear_algebra.spectral_books.SpinePageWidth
+import LinearAlgebra.SpectralBooks.Book
+import LinearAlgebra.SpectralBooks.SpinePageWidth
 
 /-!
 # The spine-ball inequality for the three-page book

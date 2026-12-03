@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.SeedLogNonvanishing
-import geometry.nodal_sets.elliptic.SeedLogSecondDerivative
+import Geometry.NodalSets.Elliptic.SeedLogNonvanishing
+import Geometry.NodalSets.Elliptic.SeedLogSecondDerivative
 
 namespace OAI
 

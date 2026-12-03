@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolyZExtension
-import group_theory.polycyclic_recognition.algebra.PolycyclicTorsionFree
+import GroupTheory.PolycyclicRecognition.Algebra.PolyZExtension
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicTorsionFree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticPrimaryCompletion
-import number_theory.cubic_moment.transform.MetaplecticPrimalFinite
+import NumberTheory.CubicMoment.Transform.MetaplecticPrimaryCompletion
+import NumberTheory.CubicMoment.Transform.MetaplecticPrimalFinite
 
 namespace OAI
 

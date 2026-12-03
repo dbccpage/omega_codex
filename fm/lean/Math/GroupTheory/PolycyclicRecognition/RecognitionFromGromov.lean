@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConditionalGroupRecognition
-import group_theory.polycyclic_recognition.algebra.RecognitionWithoutKMN
+import GroupTheory.PolycyclicRecognition.Algebra.ConditionalGroupRecognition
+import GroupTheory.PolycyclicRecognition.Algebra.RecognitionWithoutKMN
 
 namespace OAI
 

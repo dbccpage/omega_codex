@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.point.CyclePartition
-import algebraic_geometry.divisors.line_bundles.finite.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Point.CyclePartition
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPointClass
 
 /-! # Cycle Dimension Decomposition -/
 

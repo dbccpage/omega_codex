@@ -1,5 +1,5 @@
-import hierarchy.DescentNetworkWorld
-import hierarchy.DescentBaseVariance
+import Hierarchy.DescentNetworkWorld
+import Hierarchy.DescentBaseVariance
 
 namespace OAI
 /-! # The total occurrence load of an actual marked network -/

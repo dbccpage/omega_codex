@@ -1,9 +1,9 @@
-import algebra.finitistic.ordinary.OrdinaryBimoduleCoefficientEquiv
-import algebra.finitistic.ordinary.OrdinaryBimoduleTensorTotal
-import algebra.finitistic.ordinary.OrdinaryRetainedRestriction
-import algebra.finitistic.ordinary.OrdinaryFinitePiSupport
-import algebra.finitistic.ordinary.OrdinaryMiddleTensorFunctors
-import algebra.finitistic.ordinary.OrdinaryShiftSign
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleCoefficientEquiv
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTensorTotal
+import Algebra.Finitistic.Ordinary.OrdinaryRetainedRestriction
+import Algebra.Finitistic.Ordinary.OrdinaryFinitePiSupport
+import Algebra.Finitistic.Ordinary.OrdinaryMiddleTensorFunctors
+import Algebra.Finitistic.Ordinary.OrdinaryShiftSign
 
 namespace OAI
 noncomputable section

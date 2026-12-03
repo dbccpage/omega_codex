@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.processes.IndependentHistory
-import probability.binary_sweep.representations.IrrepSupport
-import probability.binary_sweep.finite_laws.SumDite
+import Probability.BinarySweep.Processes.IndependentHistory
+import Probability.BinarySweep.Representations.IrrepSupport
+import Probability.BinarySweep.FiniteLaws.SumDite
 
 namespace OAI
 

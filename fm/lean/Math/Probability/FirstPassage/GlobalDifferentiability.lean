@@ -1,4 +1,4 @@
-import probability.first_passage.LatticeSwap
+import Probability.FirstPassage.LatticeSwap
 
 namespace OAI
 

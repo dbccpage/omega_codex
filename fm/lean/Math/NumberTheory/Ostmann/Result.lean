@@ -1,6 +1,6 @@
-import number_theory.ostmann.Assembly
-import number_theory.ostmann.conclusion.ActualNoDecomposition
-import number_theory.ostmann.Statement
+import NumberTheory.Ostmann.Assembly
+import NumberTheory.Ostmann.Conclusion.ActualNoDecomposition
+import NumberTheory.Ostmann.Statement
 
 namespace OAI
 

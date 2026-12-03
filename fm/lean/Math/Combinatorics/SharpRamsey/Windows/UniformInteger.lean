@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.IntegerRealization
-import combinatorics.sharp_ramsey.parameters.IntegerScales
-import combinatorics.sharp_ramsey.trees.TreeHeight
+import Combinatorics.SharpRamsey.Windows.IntegerRealization
+import Combinatorics.SharpRamsey.Parameters.IntegerScales
+import Combinatorics.SharpRamsey.Trees.TreeHeight
 
 namespace OAI
 

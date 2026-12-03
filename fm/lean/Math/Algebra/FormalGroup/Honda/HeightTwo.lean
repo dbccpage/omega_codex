@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.Coordinates
+import Algebra.FormalGroup.Honda.Coordinates
 
 namespace OAI
 

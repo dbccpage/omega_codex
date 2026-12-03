@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalOriginalMask
+import NumberTheory.DirichletL.Moments.FirstPhysicalOriginalMask
 
 namespace OAI
 

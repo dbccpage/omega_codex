@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarBinaryGeometric
+import MeasureTheory.Falconer.Estimates.ScalarBinaryGeometric
 
 namespace OAI
 

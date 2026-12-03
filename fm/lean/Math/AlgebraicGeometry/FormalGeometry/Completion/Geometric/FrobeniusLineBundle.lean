@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.FrobeniusLineBundle
-import algebraic_geometry.formal_geometry.completion.geometric.Frobenius
-import algebraic_geometry.quotients.finite_descent.TensorPullback
+import AlgebraicGeometry.FormalGeometry.Completion.FrobeniusLineBundle
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.Frobenius
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullback
 
 /-! # Frobenius Line Bundle -/
 

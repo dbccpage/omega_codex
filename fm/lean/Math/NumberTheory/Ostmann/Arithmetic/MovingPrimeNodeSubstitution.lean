@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeNodeTransfer
-import number_theory.ostmann.construction.SmoothGiantIntervalBridge
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeNodeTransfer
+import NumberTheory.Ostmann.Construction.SmoothGiantIntervalBridge
 
 namespace OAI
 

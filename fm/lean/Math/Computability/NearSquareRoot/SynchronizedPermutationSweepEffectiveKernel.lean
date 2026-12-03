@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationSweepKernel
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveHeader
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveFFT
+import Computability.NearSquareRoot.SynchronizedPermutationSweepKernel
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveHeader
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveFFT
 
 /-! # Complete effective compilation of a permutation opcode from its batch kernels -/
 

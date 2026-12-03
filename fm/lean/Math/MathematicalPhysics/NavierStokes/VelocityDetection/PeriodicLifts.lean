@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicSpace
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicSpace
 
 namespace OAI
 

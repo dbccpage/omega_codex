@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ProgressionEdgeGate
+import NumberTheory.TwoPoint.Bounds.ProgressionEdgeGate
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.L2SlopeGraph
-import geometry.weak_hessian.local_bounds.SlopeApproxProduct
+import Geometry.WeakHessian.LocalBounds.L2SlopeGraph
+import Geometry.WeakHessian.LocalBounds.SlopeApproxProduct
 
 namespace OAI
 

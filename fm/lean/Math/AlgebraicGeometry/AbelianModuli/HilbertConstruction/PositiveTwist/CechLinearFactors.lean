@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive_twist.CechTermValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive_twist.CechCofaces
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PositiveTwist.CechTermValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PositiveTwist.CechCofaces
 
 /-! # Cech Linear Factors -/
 

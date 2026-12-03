@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideScatter
-import hierarchy.ProtocolRAMTurnText
-import hierarchy.ProtocolRAMGeneratedWriteCheap
-import three_flat.ram.ProcedureBank
+import Hierarchy.TaggedWideScatter
+import Hierarchy.ProtocolRAMTurnText
+import Hierarchy.ProtocolRAMGeneratedWriteCheap
+import ThreeFlat.RAM.ProcedureBank
 
 namespace OAI
 /-! # Native instruction and execution counts for a finite bank of scatter procedures -/

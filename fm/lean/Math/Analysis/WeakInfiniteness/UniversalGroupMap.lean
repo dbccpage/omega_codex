@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.PairUnitary
-import analysis.weak_infiniteness.UniversalFreeEmbedding
+import Analysis.WeakInfiniteness.PairUnitary
+import Analysis.WeakInfiniteness.UniversalFreeEmbedding
 
 namespace OAI
 

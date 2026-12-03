@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalWarmupStepQuery
-import combinatorics.edit_approximation.probability.FiniteQueryWork
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmupStepQuery
+import Combinatorics.EditApproximation.Probability.FiniteQueryWork
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.Fields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Fields
 import Mathlib.RingTheory.RamificationInertia.Basic
 import Mathlib.RingTheory.Etale.Field
 

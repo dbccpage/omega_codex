@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.TypicalSets
+import InformationTheory.AmplitudeDamping.TypicalSets
 
 namespace OAI
 

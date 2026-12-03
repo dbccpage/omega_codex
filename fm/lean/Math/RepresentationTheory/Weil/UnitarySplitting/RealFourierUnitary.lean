@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.RealFourier
-import representation_theory.weil.unitary_splitting.FourierPairing
+import RepresentationTheory.Weil.UnitarySplitting.RealFourier
+import RepresentationTheory.Weil.UnitarySplitting.FourierPairing
 
 /-! # Real Fourier Unitary -/
 

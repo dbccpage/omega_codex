@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.SignedExtension
+import Geometry.Borsuk.MatrixGeometry.SignedExtension
 
 namespace OAI
 

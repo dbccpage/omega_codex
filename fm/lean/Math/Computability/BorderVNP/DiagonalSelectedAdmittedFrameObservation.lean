@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalRoutedCoreReadback
-import computability.border_vnp.DiagonalOriginalRegisteredSourceCut
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalRoutedCoreReadback
+import Computability.BorderVNP.DiagonalOriginalRegisteredSourceCut
 
 /-! # The original scanner and argument cut on the admitted supported route -/
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FiniteGroupEmbedding
-import analysis.bounded_hochschild.SignedMatrixUnitaries
-import analysis.factor_generation.MatrixAlgebras
+import Analysis.KadisonKastler.FiniteGroupEmbedding
+import Analysis.BoundedHochschild.SignedMatrixUnitaries
+import Analysis.FactorGeneration.MatrixAlgebras
 
 namespace OAI
 

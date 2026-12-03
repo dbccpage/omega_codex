@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyScan
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyTarget
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyBranch
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyEntry
-import algorithms.subexponential_sat.sqrt_log.PerturbationBetaProgramRun
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyScan
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyTarget
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyBranch
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyEntry
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationBetaProgramRun
 
 namespace OAI.Algorithms
 

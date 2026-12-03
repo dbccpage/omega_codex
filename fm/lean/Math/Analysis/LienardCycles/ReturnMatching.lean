@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.LocalExcursion
+import Analysis.LienardCycles.LocalExcursion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedWholeProfileEnvelope
-import combinatorics.progressions.geometry.SupportedFiberFiniteMeanError
+import Combinatorics.Progressions.Estimates.AllocatedWholeProfileEnvelope
+import Combinatorics.Progressions.Geometry.SupportedFiberFiniteMeanError
 
 namespace OAI
 

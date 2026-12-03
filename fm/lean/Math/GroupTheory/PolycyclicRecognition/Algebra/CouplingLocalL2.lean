@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CouplingTransfer
+import GroupTheory.PolycyclicRecognition.Algebra.CouplingTransfer
 import Mathlib.MeasureTheory.Function.LpSeminorm.Prod
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 

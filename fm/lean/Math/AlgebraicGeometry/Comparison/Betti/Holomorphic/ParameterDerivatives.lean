@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.AntiholomorphicDerivativeCommutation
-import algebraic_geometry.comparison.betti.CauchyHolomorphicLocus
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicDerivativeCommutation
+import AlgebraicGeometry.Comparison.Betti.CauchyHolomorphicLocus
 
 /-! # Parameter Derivatives -/
 

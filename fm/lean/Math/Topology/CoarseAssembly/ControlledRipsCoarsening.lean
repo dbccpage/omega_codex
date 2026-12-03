@@ -1,5 +1,5 @@
-import topology.coarse_assembly.ControlledRipsCoordinates
-import topology.coarse_assembly.RipsScaleCompatibility
+import Topology.CoarseAssembly.ControlledRipsCoordinates
+import Topology.CoarseAssembly.RipsScaleCompatibility
 
 namespace OAI
 

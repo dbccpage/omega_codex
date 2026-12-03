@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.RAMTapeWord
-import computability.vpvnp.StructuredStackTotal
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.RAMTapeWord
+import Computability.VPVNP.StructuredStackTotal
 
 /-! # Checking a burst probe against its cap and address space
 

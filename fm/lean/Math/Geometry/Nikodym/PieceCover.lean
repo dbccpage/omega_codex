@@ -1,7 +1,7 @@
-import geometry.nikodym.RotatedStrip
-import geometry.nikodym.BallAverage
-import geometry.nikodym.FiniteCover
-import geometry.nikodym.DyadicDecomposition
+import Geometry.Nikodym.RotatedStrip
+import Geometry.Nikodym.BallAverage
+import Geometry.Nikodym.FiniteCover
+import Geometry.Nikodym.DyadicDecomposition
 
 open OAI.Analysis.Fourier.Wave
 

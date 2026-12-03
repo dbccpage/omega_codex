@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.RecursiveTotalDifferential
+import Algebra.Finitistic.Bar.RecursiveTotalDifferential
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits

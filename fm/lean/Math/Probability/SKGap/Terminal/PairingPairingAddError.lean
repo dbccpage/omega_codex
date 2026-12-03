@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.SumPoissonMass
-import probability.sk_gap.gaussian.GaussianPDFMoment
-import probability.sk_gap.localization.IntegrableMulBounded
+import Probability.SKGap.Localization.SumPoissonMass
+import Probability.SKGap.Gaussian.GaussianPDFMoment
+import Probability.SKGap.Localization.IntegrableMulBounded
 
 namespace OAI
 

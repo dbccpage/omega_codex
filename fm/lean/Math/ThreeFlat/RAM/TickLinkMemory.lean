@@ -1,4 +1,4 @@
-import three_flat.ram.TickLinkAddresses
+import ThreeFlat.RAM.TickLinkAddresses
 
 namespace OAI
 /-! # The three link arrays after each prefix of the actual native loops -/

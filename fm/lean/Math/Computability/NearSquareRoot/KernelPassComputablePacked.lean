@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelPassComputableShape
-import computability.near_square_root.KernelComputableSelector
-import computability.near_square_root.KernelComputableDyadicCoefficient
-import computability.near_square_root.KernelComputableMatrix
+import Computability.NearSquareRoot.KernelPassComputableShape
+import Computability.NearSquareRoot.KernelComputableSelector
+import Computability.NearSquareRoot.KernelComputableDyadicCoefficient
+import Computability.NearSquareRoot.KernelComputableMatrix
 
 /-! # Interpreting raw prefix instructions as typed programs -/
 

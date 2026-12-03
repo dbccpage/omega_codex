@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.ManifoldEquationCoordinates
+import AlgebraicGeometry.CycleClass.Thom.ManifoldEquationCoordinates
 
 /-! # Equation -/
 

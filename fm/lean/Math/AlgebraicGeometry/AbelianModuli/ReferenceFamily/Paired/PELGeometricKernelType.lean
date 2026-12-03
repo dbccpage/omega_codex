@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.geometric.PairedKernelType
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELKernelAnnihilator
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.PairedKernelType
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELKernelAnnihilator
 
 /-! # PEL Geometric Kernel Type -/
 

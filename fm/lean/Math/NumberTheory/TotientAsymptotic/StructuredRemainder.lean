@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordFactorization
-import number_theory.totient_asymptotic.TupleTotients
+import NumberTheory.TotientAsymptotic.FordFactorization
+import NumberTheory.TotientAsymptotic.TupleTotients
 
 namespace OAI
 

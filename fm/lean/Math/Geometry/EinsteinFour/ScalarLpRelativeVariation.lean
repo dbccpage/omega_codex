@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarLpNormVariation
+import Geometry.EinsteinFour.ScalarLpNormVariation
 
 namespace OAI
 

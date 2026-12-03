@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.GraphInheritedNonedgePower
-import measure_theory.falconer.graphs.GraphFourTransformPointIntegral
-import measure_theory.falconer.graphs.GraphFourMassBound
+import MeasureTheory.Falconer.Graphs.GraphInheritedNonedgePower
+import MeasureTheory.Falconer.Graphs.GraphFourTransformPointIntegral
+import MeasureTheory.Falconer.Graphs.GraphFourMassBound
 
 namespace OAI
 

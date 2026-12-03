@@ -1,6 +1,6 @@
-import computability.integer_multiplication.axon.Tuple
-import computability.integer_multiplication.staff.Tabs
-import computability.integer_multiplication.curtain.Reduce
+import Computability.IntegerMultiplication.Axon.Tuple
+import Computability.IntegerMultiplication.Staff.Tabs
+import Computability.IntegerMultiplication.Curtain.Reduce
 
 namespace OAI
 namespace Computability

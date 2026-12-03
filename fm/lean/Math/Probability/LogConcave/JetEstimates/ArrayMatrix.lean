@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.sampling.TransportMajorant
-import probability.log_concave.jet_estimates.ArrayRelabel
-import probability.log_concave.sampling.TerminalJacobianInverse
+import Probability.LogConcave.Sampling.TransportMajorant
+import Probability.LogConcave.JetEstimates.ArrayRelabel
+import Probability.LogConcave.Sampling.TerminalJacobianInverse
 
 namespace OAI
 

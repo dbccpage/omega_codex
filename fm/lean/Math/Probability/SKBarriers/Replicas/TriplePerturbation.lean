@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.MatrixGuerraKernel
+import Probability.SKBarriers.Replicas.MatrixGuerraKernel
 
 namespace OAI
 

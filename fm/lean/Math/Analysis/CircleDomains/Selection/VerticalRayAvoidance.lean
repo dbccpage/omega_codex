@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.HalfPlaneRay
+import Analysis.CircleDomains.Topology.HalfPlaneRay
 
 namespace OAI
 

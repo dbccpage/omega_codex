@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.CompactRadialWeight
+import Geometry.RCD.Harmonic.CompactRadialWeight
 
 namespace OAI
 

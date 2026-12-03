@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparisonPointEvaluation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FieldPointDescent
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.BranchEnumeration
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.TestEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparisonPointEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FieldPointDescent
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.BranchEnumeration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.TestEquation
 
 /-! # Comparison Canonical Test Equation -/
 

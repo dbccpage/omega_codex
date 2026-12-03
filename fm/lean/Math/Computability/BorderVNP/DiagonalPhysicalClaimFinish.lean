@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyReturningOperands
-import computability.border_vnp.DiagonalReturnedClaimClock
+import Computability.BorderVNP.DiagonalTallyReturningOperands
+import Computability.BorderVNP.DiagonalReturnedClaimClock
 
 /-! # The genuine local finish receipt on an arbitrary returning team -/
 

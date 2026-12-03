@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakForcedEquation
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFluxSmoothness
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainFluxSystem
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakForcedEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFluxSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainFluxSystem
 
 namespace OAI
 

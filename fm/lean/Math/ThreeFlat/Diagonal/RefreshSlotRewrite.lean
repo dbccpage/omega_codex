@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshPhysicalSlots
+import ThreeFlat.Diagonal.RefreshPhysicalSlots
 
 namespace OAI
 /-! # The complete degree-refresh rewrite on the actual regular slot graph -/

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryBitProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumGateScalarReduction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryBitProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGateScalarReduction
 
 namespace OAI
 

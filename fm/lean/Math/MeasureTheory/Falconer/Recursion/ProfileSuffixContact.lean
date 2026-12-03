@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileSuffixMinimum
+import MeasureTheory.Falconer.Recursion.ProfileSuffixMinimum
 import Mathlib.Analysis.Calculus.Deriv.Basic
 
 namespace OAI

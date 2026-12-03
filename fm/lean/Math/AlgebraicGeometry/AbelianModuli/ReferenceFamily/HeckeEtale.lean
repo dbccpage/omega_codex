@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.HeckePairClassSurjectivity
-import algebraic_geometry.abelian_moduli.reference_family.HeckeFixedSourceClassification
-import algebraic_geometry.abelian_moduli.reference_family.FinePELPointClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HeckePairClassSurjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HeckeFixedSourceClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FinePELPointClassification
 
 /-! # Hecke Etale -/
 

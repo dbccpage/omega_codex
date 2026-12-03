@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineFormsSheaf
-import number_theory.padic_hodge.geometric_comparison.LocalizingPresheafUnit
-import number_theory.padic_hodge.geometric_comparison.SheafificationUnit
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineFormsSheaf
+import NumberTheory.PadicHodge.GeometricComparison.LocalizingPresheafUnit
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationUnit
 
 /-! # Affine Forms Unit -/
 

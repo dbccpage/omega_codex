@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.rational.ComplexSheafMap
-import algebraic_geometry.divisor_class.chern.rational.ComplexEvaluation
-import algebraic_geometry.divisor_class.chern.rational.ComplexPeriod
-import algebraic_geometry.divisor_class.chern.abelian.SingularAugmentation
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ComplexSheafMap
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ComplexEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ComplexPeriod
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.SingularAugmentation
 
 /-! # Complex Augmentation -/
 

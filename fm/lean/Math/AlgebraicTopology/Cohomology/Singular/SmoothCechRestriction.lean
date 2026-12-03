@@ -1,9 +1,9 @@
-import algebraic_topology.cohomology.singular.SmoothStalkComparison
-import algebraic_topology.cohomology.singular.ManifoldSmoothSections
-import algebraic_topology.cohomology.singular.SmoothCechDoubleComplex
-import algebraic_topology.cohomology.singular.CechDoubleComplex
-import algebraic_topology.de_rham.comparison.CechComplexAugmentation
-import algebraic_topology.de_rham.comparison.CechColumns
+import AlgebraicTopology.Cohomology.Singular.SmoothStalkComparison
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSections
+import AlgebraicTopology.Cohomology.Singular.SmoothCechDoubleComplex
+import AlgebraicTopology.Cohomology.Singular.CechDoubleComplex
+import AlgebraicTopology.DeRham.Comparison.CechComplexAugmentation
+import AlgebraicTopology.DeRham.Comparison.CechColumns
 
 /-! # Smooth Cech Restriction -/
 

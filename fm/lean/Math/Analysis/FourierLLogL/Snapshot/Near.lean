@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.snapshot.Representative
+import Analysis.FourierLLogL.Snapshot.Representative
 
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleProgramReindexRun
+import Computability.NearSquareRoot.ScheduleProgramReindexRun
 
 /-! # Additive physical-space overhead of a numbered ROM
 

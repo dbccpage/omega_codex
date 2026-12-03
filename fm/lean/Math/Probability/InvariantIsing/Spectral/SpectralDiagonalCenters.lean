@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralGG
+import Probability.InvariantIsing.Spectral.SpectralGG
 
 namespace OAI
 

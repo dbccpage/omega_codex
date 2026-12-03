@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.AlgebraExponential
-import group_theory.polycyclic_recognition.geometry.LieWordDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponential
+import GroupTheory.PolycyclicRecognition.Geometry.LieWordDerivative
 import Mathlib.Algebra.Lie.Derivation.Basic
 
 namespace OAI

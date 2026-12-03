@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryWordTariff
-import hierarchy.DescentOrdinaryFinalTariff
+import Hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentOrdinaryFinalTariff
 
 namespace OAI
 /-! # Fully charged final seven-field normalization -/

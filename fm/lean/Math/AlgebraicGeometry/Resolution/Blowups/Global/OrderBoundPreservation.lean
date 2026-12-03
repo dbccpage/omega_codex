@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.DifferentialTransform
-import algebraic_geometry.resolution.blowups.global_controlled.Identities
-import algebraic_geometry.resolution.blowups.global_blowup.Nonzero
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Identities
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Nonzero
 
 /-! # Order Bound Preservation -/
 

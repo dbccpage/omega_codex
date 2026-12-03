@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.NodeTimeTotal
-import algorithms.subexponential_sat.sqrt_log.NodeTimePadding
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopePadding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.NodeTimeTotal
+import Algorithms.SubexponentialSAT.SqrtLog.NodeTimePadding
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopePadding
 
 namespace OAI.Algorithms
 

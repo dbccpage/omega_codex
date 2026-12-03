@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.ConcreteCornerFactor
-import analysis.free_words.ConcreteCornerTrace
-import analysis.free_words.LocalCompression
+import Analysis.FreeWords.ConcreteCornerFactor
+import Analysis.FreeWords.ConcreteCornerTrace
+import Analysis.FreeWords.LocalCompression
 
 namespace OAI
 

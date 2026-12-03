@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularIdentity
-import analysis.lipschitz_hilbert.estimates.TopLogAbsorption
+import Analysis.LipschitzHilbert.Phase.SourceAngularIdentity
+import Analysis.LipschitzHilbert.Estimates.TopLogAbsorption
 
 namespace OAI
 

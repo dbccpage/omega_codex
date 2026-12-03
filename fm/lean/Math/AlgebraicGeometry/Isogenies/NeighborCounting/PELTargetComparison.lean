@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.DualIdentification
-import algebraic_geometry.isogenies.neighbor_counting.PolarizedComparison
-import algebraic_geometry.abelian_scheme.tate_comparison.PELModuli
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.DualIdentification
+import AlgebraicGeometry.Isogenies.NeighborCounting.PolarizedComparison
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELModuli
 
 /-! # PEL Target Comparison -/
 

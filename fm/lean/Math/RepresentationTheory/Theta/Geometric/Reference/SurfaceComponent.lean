@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ComponentDimensionLower
-import representation_theory.theta.geometric.ComponentDimensionBound
+import RepresentationTheory.Theta.Geometric.ComponentDimensionLower
+import RepresentationTheory.Theta.Geometric.ComponentDimensionBound
 
 /-! # Surface Component -/
 

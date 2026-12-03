@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.PartialLift
+import Algebra.GroupRing.PartialLift
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.FinitePadicOtherPrime
+import RepresentationTheory.Hecke.RadialDilation.FinitePadicOtherPrime
 
 /-! # Rational Prime Support -/
 

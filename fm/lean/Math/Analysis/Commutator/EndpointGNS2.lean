@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.EndpointGNS
-import analysis.commutator.EndpointModule2
+import Analysis.Commutator.EndpointGNS
+import Analysis.Commutator.EndpointModule2
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.RieszCanonicalResidueMain
-import number_theory.ostmann.zero_density.IntegratedThetaMain
-import number_theory.ostmann.zero_density.PrincipalRieszFinite
+import NumberTheory.Ostmann.ZeroDensity.RieszCanonicalResidueMain
+import NumberTheory.Ostmann.ZeroDensity.IntegratedThetaMain
+import NumberTheory.Ostmann.ZeroDensity.PrincipalRieszFinite
 
 namespace OAI
 

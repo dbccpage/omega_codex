@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundDefinableRelationProducts
-import set_theory.partition_principle.definability.GroundRecursiveActionFormulas
-import set_theory.partition_principle.geometry.GroundTaskRepresentativeRecognition
+import SetTheory.PartitionPrinciple.Definability.GroundDefinableRelationProducts
+import SetTheory.PartitionPrinciple.Definability.GroundRecursiveActionFormulas
+import SetTheory.PartitionPrinciple.Geometry.GroundTaskRepresentativeRecognition
 
 namespace OAI
 

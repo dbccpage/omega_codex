@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.TotalVariation
+import Combinatorics.IndependentSets.Repetition.TotalVariation
 
 namespace OAI
 

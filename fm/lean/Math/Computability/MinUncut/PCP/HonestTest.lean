@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.Folding
-import computability.min_uncut.games.FiniteNoise
+import Computability.MinUncut.PCP.Folding
+import Computability.MinUncut.Games.FiniteNoise
 
 namespace OAI
 

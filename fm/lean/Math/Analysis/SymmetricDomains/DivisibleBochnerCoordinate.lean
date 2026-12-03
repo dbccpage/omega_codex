@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.IsotropyRepresentationUnitsCompact
+import Analysis.SymmetricDomains.IsotropyRepresentationUnitsCompact
 
 namespace OAI
 

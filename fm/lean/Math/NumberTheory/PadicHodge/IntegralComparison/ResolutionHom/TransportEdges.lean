@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.resolution_hom.Transport
-import number_theory.padic_hodge.integral_comparison.resolution_hom.CoefficientEdge
-import number_theory.padic_hodge.integral_comparison.BicomplexCoefficientEdge
-import number_theory.padic_hodge.integral_comparison.BicomplexHorizontalEdge
-import algebraic_geometry.crystalline.cohomology.acyclic.TransportNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.Transport
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.CoefficientEdge
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexCoefficientEdge
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexHorizontalEdge
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.TransportNaturality
 
 /-! # Transport Edges -/
 

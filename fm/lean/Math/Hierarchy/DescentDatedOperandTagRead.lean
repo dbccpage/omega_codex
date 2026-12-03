@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPointerTagFields
-import hierarchy.DescentRegisteredOperandSource
+import Hierarchy.DescentDatedPointerTagFields
+import Hierarchy.DescentRegisteredOperandSource
 
 namespace OAI
 /-! # Decoding the observed prior pointer while allowing unused reset columns -/

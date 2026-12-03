@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedFiniteScheduleUniversalMaskProductiveGood
+import Combinatorics.Progressions.Estimates.PreparedFiniteScheduleUniversalMaskProductiveGood
 
 namespace OAI
 

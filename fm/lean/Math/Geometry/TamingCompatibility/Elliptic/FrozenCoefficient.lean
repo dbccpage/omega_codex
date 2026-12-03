@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.PerturbationNeg
+import Geometry.TamingCompatibility.DifferentialForms.PerturbationNeg
 
 namespace OAI
 

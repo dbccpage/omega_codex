@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.CochainClasses
-import algebraic_topology.cohomology.singular.Representatives
+import AlgebraicGeometry.Comparison.Betti.CochainClasses
+import AlgebraicTopology.Cohomology.Singular.Representatives
 
 /-! # Cochain Class Normalization -/
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.ResidualTaylor
-import geometry.nodal_sets.coefficients.SmoothFiniteResidual
+import Geometry.NodalSets.Coefficients.ResidualTaylor
+import Geometry.NodalSets.Coefficients.SmoothFiniteResidual
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactScalarModel
+import Analysis.CircleDomains.Topology.CompactScalarModel
 
 namespace OAI
 

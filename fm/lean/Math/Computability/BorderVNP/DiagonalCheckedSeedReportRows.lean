@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPassingSeedSource
-import computability.border_vnp.DiagonalReportBatchFiber
+import Computability.BorderVNP.DiagonalPassingSeedSource
+import Computability.BorderVNP.DiagonalReportBatchFiber
 
 /-! # Read one original seed's report directly from the passing cell directory -/
 

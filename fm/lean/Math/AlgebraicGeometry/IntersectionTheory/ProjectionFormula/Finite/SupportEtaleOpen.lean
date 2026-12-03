@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.EtaleMorphism
-import algebraic_geometry.intersection_theory.projection_formula.proper.EtaleRestriction
-import algebraic_geometry.intersection_theory.projection_formula.finite.ClosedComponents
-import algebraic_geometry.intersection_theory.projection_formula.support.Fields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.EtaleMorphism
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.EtaleRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ClosedComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Fields
 
 /-! # Support Etale Open -/
 

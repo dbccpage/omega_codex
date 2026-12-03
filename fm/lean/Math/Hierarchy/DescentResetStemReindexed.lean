@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemKeyColumns
-import hierarchy.DescentResetStemKeyReindex
-import hierarchy.DescentResetStemPackedIssue
+import Hierarchy.DescentResetStemKeyColumns
+import Hierarchy.DescentResetStemKeyReindex
+import Hierarchy.DescentResetStemPackedIssue
 
 namespace OAI
 /-! # Physical stem issue between independently sized predecessor and receiver populations -/

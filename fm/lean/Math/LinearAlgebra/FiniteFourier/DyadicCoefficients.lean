@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.ConvolutionJetCyclotomic
-import linear_algebra.finite_fourier.ProtectedCyclotomic
-import linear_algebra.finite_fourier.deformation.ConvolutionCyclotomicNodes
+import LinearAlgebra.FiniteFourier.ConvolutionJetCyclotomic
+import LinearAlgebra.FiniteFourier.ProtectedCyclotomic
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionCyclotomicNodes
 import Mathlib.NumberTheory.Zsqrtd.GaussianInt
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 import Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots

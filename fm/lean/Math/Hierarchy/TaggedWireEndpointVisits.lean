@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireCoreVisits
-import hierarchy.TaggedWireCoreLayout
-import hierarchy.TaggedWireSpineVisits
+import Hierarchy.TaggedWireCoreVisits
+import Hierarchy.TaggedWireCoreLayout
+import Hierarchy.TaggedWireSpineVisits
 
 namespace OAI
 /-! # Per-site visit ordinals of the real settled-matrix word spines -/

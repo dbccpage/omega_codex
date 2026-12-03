@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Blocks
+import Analysis.FourierLLogL.Compress.Blocks
 /-! # Cost of a coupling of contextual rows -/
 
 open Set Function Filter

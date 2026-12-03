@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedNormalizedChart
-import hierarchy.DescentRankedSeatList
+import Hierarchy.DescentNamedNormalizedChart
+import Hierarchy.DescentRankedSeatList
 
 namespace OAI
 /-! # The actual occupied profile seats at a cut of the named chronology -/

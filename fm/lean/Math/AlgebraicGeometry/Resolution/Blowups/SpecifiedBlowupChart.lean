@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.blowup.ChartSpecifiedMap
-import algebraic_geometry.resolution.blowups.blowup.FlatBaseChange
-import algebraic_geometry.resolution.blowups.blowup.Functor
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartSpecifiedMap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.FlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Functor
 
 /-! # Specified Blowup Chart -/
 

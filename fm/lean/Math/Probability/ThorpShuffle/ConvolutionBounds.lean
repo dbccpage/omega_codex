@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.PermutationCharacters
+import Probability.ThorpShuffle.PermutationCharacters
 
 namespace OAI
 

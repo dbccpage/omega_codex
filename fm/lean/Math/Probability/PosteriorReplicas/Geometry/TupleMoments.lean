@@ -1,5 +1,5 @@
-import probability.posterior_replicas.geometry.AffineMoments
-import probability.posterior_replicas.measures.PiTools
+import Probability.PosteriorReplicas.Geometry.AffineMoments
+import Probability.PosteriorReplicas.Measures.PiTools
 
 namespace OAI
 

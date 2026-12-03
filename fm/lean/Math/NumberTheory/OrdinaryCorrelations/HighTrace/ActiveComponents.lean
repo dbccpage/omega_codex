@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.ModifiedWeightSameBand
+import NumberTheory.OrdinaryCorrelations.HighTrace.ModifiedWeightSameBand
 
 namespace OAI
 

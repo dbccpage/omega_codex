@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.FiniteReduction
+import Analysis.LipschitzEquivalence.FiniteReduction
 
 namespace OAI
 

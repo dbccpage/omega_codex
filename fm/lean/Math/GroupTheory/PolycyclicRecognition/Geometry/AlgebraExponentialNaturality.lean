@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AlgebraOneParameter
-import group_theory.polycyclic_recognition.geometry.LieExponential
+import GroupTheory.PolycyclicRecognition.Algebra.AlgebraOneParameter
+import GroupTheory.PolycyclicRecognition.Geometry.LieExponential
 import Mathlib.Geometry.Manifold.MFDeriv.FDeriv
 
 namespace OAI

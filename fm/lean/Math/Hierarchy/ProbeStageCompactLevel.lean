@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageCompactLevelCode
-import hierarchy.ProbeStageCompactVisit
-import hierarchy.ProbeStageCompactZeros
+import Hierarchy.ProbeStageCompactLevelCode
+import Hierarchy.ProbeStageCompactVisit
+import Hierarchy.ProbeStageCompactZeros
 
 namespace OAI
 /-! # The counted three-column allocator level realizes the original memory image -/

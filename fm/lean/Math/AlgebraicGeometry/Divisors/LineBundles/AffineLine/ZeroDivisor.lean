@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.ZeroMultiplicity
-import algebraic_geometry.divisors.line_bundles.affine_line.ZeroLocus
-import algebraic_geometry.divisors.line_bundles.DivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.ZeroMultiplicity
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ZeroLocus
+import AlgebraicGeometry.Divisors.LineBundles.DivisorRestriction
 
 /-! # Zero Divisor -/
 

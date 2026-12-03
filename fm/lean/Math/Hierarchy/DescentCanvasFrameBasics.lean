@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshPasses
-import hierarchy.DescentBaseDepthLayout
+import Hierarchy.DescentPackedWalshPasses
+import Hierarchy.DescentBaseDepthLayout
 
 namespace OAI
 /-! # Addresses written by the packed transform and by the depth recurrence -/

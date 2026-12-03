@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideControlGate
-import hierarchy.TaggedWideHost
-import hierarchy.TaggedWideDualControlWires
+import Hierarchy.TaggedWideControlGate
+import Hierarchy.TaggedWideHost
+import Hierarchy.TaggedWideDualControlWires
 
 namespace OAI
 /-! # Two native CPU checks and a site on a single physical pin board -/

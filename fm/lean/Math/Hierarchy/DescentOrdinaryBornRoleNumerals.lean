@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryBornInventory
+import Hierarchy.DescentOrdinaryBornInventory
 
 namespace OAI
 /-! # Numerical anchor, signed side, and raw role of a live newborn mouth -/

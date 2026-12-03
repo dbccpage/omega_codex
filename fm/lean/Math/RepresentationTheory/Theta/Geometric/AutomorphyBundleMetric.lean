@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.period.ChartDifferences
+import RepresentationTheory.Theta.Geometric.Period.ChartDifferences
 import Mathlib.Topology.VectorBundle.Basic
 import Mathlib.Topology.CompactOpen
 

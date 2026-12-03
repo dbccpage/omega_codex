@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RelativeCentralStandardSpace
-import analysis.kadison_kastler.PositiveConeReference
+import Analysis.KadisonKastler.RelativeCentralStandardSpace
+import Analysis.KadisonKastler.PositiveConeReference
 
 namespace OAI
 

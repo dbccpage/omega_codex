@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeISALocalRowCleared
-import computability.border_vnp.CubeISALocalRowFrame
-import computability.border_vnp.CubeISALocalRowSpace
-import computability.border_vnp.CubeISALengthImage
+import Computability.BorderVNP.CubeISALocalRowCleared
+import Computability.BorderVNP.CubeISALocalRowFrame
+import Computability.BorderVNP.CubeISALocalRowSpace
+import Computability.BorderVNP.CubeISALengthImage
 
 /-! # Combining the genuine local initialization with the guarded role traversal -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneTheta
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.IntrinsicOne
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.IntrinsicOne
 
 /-! # One Theta -/
 

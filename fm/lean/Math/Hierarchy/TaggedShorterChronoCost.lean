@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterChronoArray
-import hierarchy.TaggedShorterPullCost
+import Hierarchy.TaggedShorterChronoArray
+import Hierarchy.TaggedShorterPullCost
 
 namespace OAI
 /-! # Cell count of the chronological memory record array -/

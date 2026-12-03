@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.BoundaryFibers
+import Analysis.Crouzeix.BoundaryFibers
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.FreshExternalCountBound
+import Combinatorics.BalancedRyser.Candidates.FreshExternalCountBound
 
 namespace OAI
 

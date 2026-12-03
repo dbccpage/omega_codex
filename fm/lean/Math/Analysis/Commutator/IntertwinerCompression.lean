@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.HilbertFiniteMaps
-import analysis.commutator.MainMatrix
+import Analysis.Commutator.HilbertFiniteMaps
+import Analysis.Commutator.MainMatrix
 
 namespace OAI
 

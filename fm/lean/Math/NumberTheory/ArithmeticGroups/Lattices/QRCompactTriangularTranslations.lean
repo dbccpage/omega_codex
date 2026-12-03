@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OperatorQRLogTranslation
-import number_theory.arithmetic_groups.lattices.OperatorQRVal
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRLogTranslation
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRVal
 
 /-! # QR Compact Triangular Translations -/
 

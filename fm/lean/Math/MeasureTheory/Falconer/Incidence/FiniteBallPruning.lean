@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.BallTruncation
+import MeasureTheory.Falconer.Geometry.BallTruncation
 
 namespace OAI
 

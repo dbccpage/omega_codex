@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.SupportedCoordinates
-import number_theory.padic_hodge.integral_comparison.presheaf.OrderedCechEdge
-import number_theory.padic_hodge.integral_comparison.BicomplexHorizontalEdge
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.SupportedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrderedCechEdge
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexHorizontalEdge
 
 /-! # Supported Recovery -/
 

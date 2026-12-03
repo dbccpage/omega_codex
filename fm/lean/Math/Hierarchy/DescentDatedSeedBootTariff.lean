@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSeedInputText
-import hierarchy.DescentDatedSeedTariff
+import Hierarchy.DescentDatedSeedInputText
+import Hierarchy.DescentDatedSeedTariff
 
 namespace OAI
 /-! # Total original input and charged initialization before the first date -/

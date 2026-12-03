@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.WeightFactor
+import Combinatorics.PolynomialVacuum.Cylinder.WeightFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorCurveEuler
+import AlgebraicGeometry.Seshadri.Sheaves.TensorCurveEuler
 
 namespace OAI
 

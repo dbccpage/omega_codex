@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplication
-import algebraic_geometry.picard.poincare_bundle.pulled.LineSection
-import algebraic_geometry.picard.poincare_bundle.bilinear.AlgebraTransport
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.LineSection
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.AlgebraTransport
 
 /-! # Fiberwise Multiplication Pullback -/
 

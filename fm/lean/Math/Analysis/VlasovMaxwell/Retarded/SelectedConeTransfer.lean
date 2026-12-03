@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.PhysicalBinPhaseSet
-import analysis.vlasov_maxwell.regularity.SpatialJets
+import Analysis.VlasovMaxwell.Population.PhysicalBinPhaseSet
+import Analysis.VlasovMaxwell.Regularity.SpatialJets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralReplicaLaw
-import probability.invariant_ising.fields.SpinPriorReplicaAverage
+import Probability.InvariantIsing.Spectral.SpectralReplicaLaw
+import Probability.InvariantIsing.Fields.SpinPriorReplicaAverage
 
 namespace OAI
 

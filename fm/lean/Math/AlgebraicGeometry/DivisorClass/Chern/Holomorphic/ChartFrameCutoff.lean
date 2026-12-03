@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.InsertionCoordinates
-import analysis.hodge_theory.decomposition.ChartCoefficientFaithful
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.InsertionCoordinates
+import Analysis.HodgeTheory.Decomposition.ChartCoefficientFaithful
 
 /-! # Chart Frame Cutoff -/
 

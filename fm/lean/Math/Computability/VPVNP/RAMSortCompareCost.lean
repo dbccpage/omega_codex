@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMRecordOrder
-import computability.vpvnp.RAMSerialization
+import Computability.VPVNP.RAMRecordOrder
+import Computability.VPVNP.RAMSerialization
 import Mathlib.Tactic.FinCases
 
 /-!

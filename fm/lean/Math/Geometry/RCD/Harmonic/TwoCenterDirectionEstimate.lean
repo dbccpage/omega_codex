@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.TwoCenterCommutatorFit
-import geometry.rcd.harmonic.TwoCenterAffineRecovery
-import geometry.rcd.harmonic.ConstantDirectionError
+import Geometry.RCD.Coordinates.TwoCenterCommutatorFit
+import Geometry.RCD.Harmonic.TwoCenterAffineRecovery
+import Geometry.RCD.Harmonic.ConstantDirectionError
 
 namespace OAI
 

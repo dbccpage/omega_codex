@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.Foundation
-import number_theory.dirichlet_l.descent.IdealMasks
-import number_theory.dirichlet_l.descent.SieveComposition
+import NumberTheory.DirichletL.Foundation
+import NumberTheory.DirichletL.Descent.IdealMasks
+import NumberTheory.DirichletL.Descent.SieveComposition
 
 namespace OAI
 

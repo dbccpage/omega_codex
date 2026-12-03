@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeAlphabet
-import number_theory.ostmann.construction.InitialAlphabetCutoff
-import number_theory.ostmann.construction.PrimeAlphabet
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeAlphabet
+import NumberTheory.Ostmann.Construction.InitialAlphabetCutoff
+import NumberTheory.Ostmann.Construction.PrimeAlphabet
 
 namespace OAI
 

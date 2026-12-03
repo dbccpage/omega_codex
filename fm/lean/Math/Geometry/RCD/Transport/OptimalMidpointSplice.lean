@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CanonicalRenyiConstruction
+import Geometry.RCD.Transport.CanonicalRenyiConstruction
 
 namespace OAI
 

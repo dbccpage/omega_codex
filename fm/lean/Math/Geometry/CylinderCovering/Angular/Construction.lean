@@ -1,5 +1,5 @@
-import geometry.triangular_covering.Main
-import geometry.cylinder_covering.angular.InterceptDefinitions
+import Geometry.TriangularCovering.Main
+import Geometry.CylinderCovering.Angular.InterceptDefinitions
 
 namespace OAI
 

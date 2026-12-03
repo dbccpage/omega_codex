@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFailureFunds
-import hierarchy.ProbeCatalystCashEntry
-import hierarchy.ProtocolRAMCalendarCommitLayout
+import Hierarchy.ProbeFixedFailureFunds
+import Hierarchy.ProbeCatalystCashEntry
+import Hierarchy.ProtocolRAMCalendarCommitLayout
 
 namespace OAI
 /-! # Funding the actual two padded strip formats at their ordinary addresses -/

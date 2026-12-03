@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.TransferConjugation
+import Analysis.Laughlin.FourBody.TransferConjugation
 
 namespace OAI
 

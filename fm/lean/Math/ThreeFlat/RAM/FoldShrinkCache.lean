@@ -1,5 +1,5 @@
-import three_flat.ram.FoldRefreshCache
-import three_flat.ram.HistoryMotifTariff
+import ThreeFlat.RAM.FoldRefreshCache
+import ThreeFlat.RAM.HistoryMotifTariff
 
 namespace OAI
 /-! # Publishing the selected shrink into its chronological cache row -/

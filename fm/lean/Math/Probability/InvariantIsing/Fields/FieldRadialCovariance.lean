@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldRadialOverlap
-import probability.invariant_ising.fields.FieldScalarScaling
-import probability.invariant_ising.fields.FieldMagnetization
+import Probability.InvariantIsing.Fields.FieldRadialOverlap
+import Probability.InvariantIsing.Fields.FieldScalarScaling
+import Probability.InvariantIsing.Fields.FieldMagnetization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarGreen
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarGreen
 import Mathlib.Analysis.Calculus.Deriv.Comp
 
 namespace OAI

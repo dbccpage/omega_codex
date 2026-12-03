@@ -1,6 +1,6 @@
-import hierarchy.DescentMatcherRateNumbers
-import hierarchy.DescentPackedCensusFromSigned
-import hierarchy.DescentPackedColumnSum
+import Hierarchy.DescentMatcherRateNumbers
+import Hierarchy.DescentPackedCensusFromSigned
+import Hierarchy.DescentPackedColumnSum
 
 namespace OAI
 /-! # Assemble the physical census once for every host and group chunk -/

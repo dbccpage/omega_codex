@@ -1,9 +1,9 @@
 import Mathlib
-import probability.ballisticity.estimates.LocalStoppedSplice
-import probability.ballisticity.entropy.WindowProjectionEntropy
-import probability.ballisticity.entropy.AnchorEntropy
-import probability.ballisticity.estimates.SamplingRearrangement
-import probability.ballisticity.entropy.StoppedEntropySum
+import Probability.Ballisticity.Estimates.LocalStoppedSplice
+import Probability.Ballisticity.Entropy.WindowProjectionEntropy
+import Probability.Ballisticity.Entropy.AnchorEntropy
+import Probability.Ballisticity.Estimates.SamplingRearrangement
+import Probability.Ballisticity.Entropy.StoppedEntropySum
 
 namespace OAI
 

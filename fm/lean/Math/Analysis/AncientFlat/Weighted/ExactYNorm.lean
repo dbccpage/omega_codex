@@ -1,5 +1,5 @@
-import analysis.ancient_flat.weighted.WeightedLocalCore
-import analysis.ancient_flat.regularity.HolderAlgebra
+import Analysis.AncientFlat.Weighted.WeightedLocalCore
+import Analysis.AncientFlat.Regularity.HolderAlgebra
 
 namespace OAI
 noncomputable section

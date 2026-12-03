@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.CurveOrders
+import AlgebraicGeometry.NumericalDimension.CurveOrders
 
 namespace OAI
 

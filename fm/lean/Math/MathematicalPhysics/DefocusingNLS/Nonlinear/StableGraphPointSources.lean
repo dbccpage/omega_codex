@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphSourceIdentity
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphFrameBounds
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphSourceIdentity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphFrameBounds
 
 namespace OAI
 

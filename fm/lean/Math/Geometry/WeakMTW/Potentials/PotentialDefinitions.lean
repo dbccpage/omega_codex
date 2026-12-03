@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.domains.Definitions
+import Geometry.WeakMTW.Domains.Definitions
 
 namespace OAI
 

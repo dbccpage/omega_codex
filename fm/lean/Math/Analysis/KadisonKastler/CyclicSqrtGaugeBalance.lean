@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarGaugeWindowBalance
-import analysis.kadison_kastler.CoreTraceTomitaCoordinates
+import Analysis.KadisonKastler.ScalarGaugeWindowBalance
+import Analysis.KadisonKastler.CoreTraceTomitaCoordinates
 
 namespace OAI
 

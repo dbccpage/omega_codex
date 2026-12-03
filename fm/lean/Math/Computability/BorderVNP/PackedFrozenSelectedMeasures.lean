@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSelectedSchemas
-import computability.border_vnp.PackedFrozenSchemaMeasures
-import computability.border_vnp.PackedFrozenCarryCost
+import Computability.BorderVNP.PackedFrozenSelectedSchemas
+import Computability.BorderVNP.PackedFrozenSchemaMeasures
+import Computability.BorderVNP.PackedFrozenCarryCost
 
 /-! # Exact measures at every saved boundary and every attained selected subround
 

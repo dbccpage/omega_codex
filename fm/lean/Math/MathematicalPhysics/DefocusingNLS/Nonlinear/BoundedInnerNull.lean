@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingOddCompactness
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOddCompactness
 
 namespace OAI
 

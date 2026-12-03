@@ -1,9 +1,9 @@
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
-import geometry.nodal_sets.elliptic.CorrugationAnnulusFraction
-import geometry.nodal_sets.elliptic.CorrugationCubeMeasure
-import geometry.nodal_sets.elliptic.CorrugationOldSpeed
-import geometry.nodal_sets.elliptic.CorrugationSpeed
-import geometry.nodal_sets.elliptic.IntegratedSpeedGain
+import Geometry.NodalSets.Elliptic.CorrugationAnnulusFraction
+import Geometry.NodalSets.Elliptic.CorrugationCubeMeasure
+import Geometry.NodalSets.Elliptic.CorrugationOldSpeed
+import Geometry.NodalSets.Elliptic.CorrugationSpeed
+import Geometry.NodalSets.Elliptic.IntegratedSpeedGain
 
 namespace OAI
 

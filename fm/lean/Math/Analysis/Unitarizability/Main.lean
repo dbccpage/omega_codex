@@ -1,7 +1,7 @@
-import analysis.unitarizability.Contracting
-import analysis.unitarizability.Frames
-import analysis.unitarizability.LocalBounds
-import analysis.unitarizability.SumObstruction
+import Analysis.Unitarizability.Contracting
+import Analysis.Unitarizability.Frames
+import Analysis.Unitarizability.LocalBounds
+import Analysis.Unitarizability.SumObstruction
 
 namespace OAI
 

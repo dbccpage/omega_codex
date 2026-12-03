@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.RepeatedCenterUnlitCount
-import number_theory.ordinary_correlations.high_trace.LineList
+import NumberTheory.OrdinaryCorrelations.HighTrace.RepeatedCenterUnlitCount
+import NumberTheory.OrdinaryCorrelations.HighTrace.LineList
 
 namespace OAI
 

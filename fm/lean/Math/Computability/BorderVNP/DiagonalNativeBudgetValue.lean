@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeEvalStartup
+import Computability.BorderVNP.DiagonalNativeEvalStartup
 
 /-! # The charged signed value of an evaluator continuation
 

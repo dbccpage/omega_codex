@@ -1,11 +1,11 @@
-import hierarchy.DescentRegisterVenueFormat
-import hierarchy.DescentNamedWidePrimitiveSources
-import hierarchy.DescentIssuedLastReset
-import hierarchy.DescentRegisteredPrefixRooms
-import hierarchy.DescentFinalResetActorRegister
-import hierarchy.DescentLowCountBook
-import hierarchy.DescentResetTerminalCenters
-import hierarchy.DescentResetVenueSourceLower
+import Hierarchy.DescentRegisterVenueFormat
+import Hierarchy.DescentNamedWidePrimitiveSources
+import Hierarchy.DescentIssuedLastReset
+import Hierarchy.DescentRegisteredPrefixRooms
+import Hierarchy.DescentFinalResetActorRegister
+import Hierarchy.DescentLowCountBook
+import Hierarchy.DescentResetTerminalCenters
+import Hierarchy.DescentResetVenueSourceLower
 
 namespace OAI
 /-! # Primitive raster registers on the last issued finite-cut instruction -/

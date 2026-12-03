@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.PolynomialProduct
-import combinatorics.k_median_recovery.encoding.WordTake
-import combinatorics.k_median_recovery.algorithms.LocalIntegral
+import Combinatorics.KMedianRecovery.Recovery.PolynomialProduct
+import Combinatorics.KMedianRecovery.Encoding.WordTake
+import Combinatorics.KMedianRecovery.Algorithms.LocalIntegral
 
 namespace OAI
 

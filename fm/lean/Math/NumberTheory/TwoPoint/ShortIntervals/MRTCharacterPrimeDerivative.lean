@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCharacterLogDerivative
-import number_theory.two_point.halasz.HalaszPrimePowers
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterLogDerivative
+import NumberTheory.TwoPoint.Halasz.HalaszPrimePowers
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.PrincipalCoverDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.PrincipalCoverDescent
 
 /-! # Principal Cover Extension -/
 

@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanFourier
-import representation_theory.weil.adelic_splitting.ComplexNormalization
-import representation_theory.weil.adelic_splitting.RealNormalization
-import representation_theory.weil.adelic_splitting.RealDilationScale
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanFourier
+import RepresentationTheory.Weil.AdelicSplitting.ComplexNormalization
+import RepresentationTheory.Weil.AdelicSplitting.RealNormalization
+import RepresentationTheory.Weil.AdelicSplitting.RealDilationScale
 
 /-! # Character Scaling Sq -/
 

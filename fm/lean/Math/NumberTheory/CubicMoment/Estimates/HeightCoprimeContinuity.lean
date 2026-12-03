@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.MellinEnvelopeBound
-import number_theory.cubic_moment.estimates.HeightAveraging
+import NumberTheory.CubicMoment.Estimates.MellinEnvelopeBound
+import NumberTheory.CubicMoment.Estimates.HeightAveraging
 
 namespace OAI
 

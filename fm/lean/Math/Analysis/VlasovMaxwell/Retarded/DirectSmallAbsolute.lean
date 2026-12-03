@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SpatialEstimates
-import analysis.vlasov_maxwell.population.GoodSharedEstimates
-import analysis.vlasov_maxwell.population.MagneticEstimates
+import Analysis.VlasovMaxwell.Population.SpatialEstimates
+import Analysis.VlasovMaxwell.Population.GoodSharedEstimates
+import Analysis.VlasovMaxwell.Population.MagneticEstimates
 
 namespace OAI
 

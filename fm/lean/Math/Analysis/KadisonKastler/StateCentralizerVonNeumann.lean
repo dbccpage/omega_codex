@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.TomitaCentralizerGraph
-import analysis.kadison_kastler.ProductStateCentralizer
-import analysis.kadison_kastler.ProductMatrixStages
-import analysis.factor_generation.Bicommutant
-import analysis.factor_generation.GroupTrace
+import Analysis.KadisonKastler.TomitaCentralizerGraph
+import Analysis.KadisonKastler.ProductStateCentralizer
+import Analysis.KadisonKastler.ProductMatrixStages
+import Analysis.FactorGeneration.Bicommutant
+import Analysis.FactorGeneration.GroupTrace
 
 namespace OAI
 

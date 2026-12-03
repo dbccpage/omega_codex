@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingWeightedMatchedRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedMatchedRelabel
 
 namespace OAI
 

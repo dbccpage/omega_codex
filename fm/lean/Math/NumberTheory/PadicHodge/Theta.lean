@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.ThetaRadial
-import representation_theory.hecke.Geometric
-import representation_theory.hecke.Theta
+import NumberTheory.PadicHodge.ThetaRadial
+import RepresentationTheory.Hecke.Geometric
+import RepresentationTheory.Hecke.Theta
 
 /-! # Theta -/
 

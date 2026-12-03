@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BoundedResolution
-import algebraic_geometry.intersection_theory.projection_formula.tor.Flat
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BoundedResolution
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Flat
 import Mathlib.RingTheory.Regular.Category
 import Mathlib.RingTheory.Regular.IsSMulRegular
 import Mathlib.LinearAlgebra.TensorProduct.Quotient

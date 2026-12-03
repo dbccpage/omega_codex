@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.AnalyticFiniteMeasurability
+import Analysis.CircleDomains.Probability.AnalyticFiniteMeasurability
 import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 
 namespace OAI

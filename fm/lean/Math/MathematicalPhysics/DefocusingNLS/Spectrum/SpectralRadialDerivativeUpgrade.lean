@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialPrimitiveIntegral
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeakFluxPrimitive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialPrimitiveIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeakFluxPrimitive
 
 namespace OAI
 

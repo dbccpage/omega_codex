@@ -1,4 +1,4 @@
-import analysis.o_infinity.ClockFragmentation
+import Analysis.OInfinity.ClockFragmentation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBookBoard
-import hierarchy.DescentTerminalPeerDirectory
-import hierarchy.DescentTerminalPeerCounterRead
+import Hierarchy.DescentTerminalBookBoard
+import Hierarchy.DescentTerminalPeerDirectory
+import Hierarchy.DescentTerminalPeerCounterRead
 
 namespace OAI
 /-! # Reading the size and order of an entire peer group from bounded physical wings -/

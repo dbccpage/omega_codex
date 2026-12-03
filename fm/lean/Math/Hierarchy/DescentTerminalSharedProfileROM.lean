@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEpochHeader
-import hierarchy.DescentTerminalEpochOrders
+import Hierarchy.DescentTerminalEpochHeader
+import Hierarchy.DescentTerminalEpochOrders
 
 namespace OAI
 /-! # A single immutable profile lookup table serves every reached level -/

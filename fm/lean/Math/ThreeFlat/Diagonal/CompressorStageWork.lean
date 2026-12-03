@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorStageBlocks
+import ThreeFlat.Diagonal.CompressorStageBlocks
 
 namespace OAI
 /-! # A single width-independent row-work coefficient for the shrink navigator -/

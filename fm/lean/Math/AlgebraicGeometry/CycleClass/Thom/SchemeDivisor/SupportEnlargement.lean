@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Gysin
-import algebraic_geometry.cycle_class.thom.scheme.SupportedPrincipalDivisor
-import algebraic_geometry.cycle_class.thom.supported.GysinEnlargement
-import algebraic_geometry.cycle_class.thom.normal.Product
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Gysin
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SupportedPrincipalDivisor
+import AlgebraicGeometry.CycleClass.Thom.Supported.GysinEnlargement
+import AlgebraicGeometry.CycleClass.Thom.Normal.Product
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
 
 /-! # Support Enlargement -/
 

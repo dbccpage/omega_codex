@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.Recurrence
+import Computability.DegreeRigidity.OrdinalCodes.Recurrence
 import Mathlib.Topology.Baire.BaireMeasurable
 import Mathlib.Topology.Baire.Lemmas
 import Mathlib.Topology.Algebra.Group.Basic

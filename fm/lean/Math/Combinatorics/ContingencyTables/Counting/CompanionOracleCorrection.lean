@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionOracleMixing
-import combinatorics.contingency_tables.counting.CompanionBinPopulation
-import combinatorics.contingency_tables.rooted.ForestScaledIdentification
+import Combinatorics.ContingencyTables.Counting.CompanionOracleMixing
+import Combinatorics.ContingencyTables.Counting.CompanionBinPopulation
+import Combinatorics.ContingencyTables.Rooted.ForestScaledIdentification
 
 namespace OAI
 

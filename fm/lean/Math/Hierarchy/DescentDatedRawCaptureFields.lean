@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateDepotPhase
-import hierarchy.DescentDatedOriginalDonorRead
-import hierarchy.DescentOrdinaryRawObserved
+import Hierarchy.DescentPrivateDepotPhase
+import Hierarchy.DescentDatedOriginalDonorRead
+import Hierarchy.DescentOrdinaryRawObserved
 
 namespace OAI
 /-! # True capture flags and the signed anchor in each original material seat -/

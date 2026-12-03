@@ -1,5 +1,5 @@
-import probability.gamma_passage.GlobalCenteredConcentration
-import probability.gamma_passage.LocalMeanGap
+import Probability.GammaPassage.GlobalCenteredConcentration
+import Probability.GammaPassage.LocalMeanGap
 
 namespace OAI
 

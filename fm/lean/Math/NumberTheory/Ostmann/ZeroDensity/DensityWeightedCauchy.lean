@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityFiniteContourShift
+import NumberTheory.Ostmann.ZeroDensity.DensityFiniteContourShift
 
 namespace OAI
 

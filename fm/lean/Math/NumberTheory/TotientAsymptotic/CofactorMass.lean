@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TailBounds
+import NumberTheory.TotientAsymptotic.TailBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.circulant_hadamard.LocalDVR
+import LinearAlgebra.CirculantHadamard.LocalDVR
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 import Mathlib.RingTheory.Localization.Submodule
 import Mathlib.RingTheory.Int.Basic

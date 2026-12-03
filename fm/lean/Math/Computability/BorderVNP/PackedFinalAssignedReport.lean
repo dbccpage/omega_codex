@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalNativeReportFiber
-import computability.border_vnp.PackedFinalCellSupplement
-import computability.border_vnp.CellReportObservationFacts
-import computability.border_vnp.PackedFinalCellFixedUse
-import computability.border_vnp.PackedOuterSignFree
+import Computability.BorderVNP.DiagonalNativeReportFiber
+import Computability.BorderVNP.PackedFinalCellSupplement
+import Computability.BorderVNP.CellReportObservationFacts
+import Computability.BorderVNP.PackedFinalCellFixedUse
+import Computability.BorderVNP.PackedOuterSignFree
 
 /-! # Passing report fibers on the genuine owner-sorted terminal program -/
 

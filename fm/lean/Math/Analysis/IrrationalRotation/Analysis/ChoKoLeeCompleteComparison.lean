@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ChoKoLeeComparison
-import analysis.irrational_rotation.operators.HilbertConjugationExistence
+import Analysis.IrrationalRotation.Analysis.ChoKoLeeComparison
+import Analysis.IrrationalRotation.Operators.HilbertConjugationExistence
 
 namespace OAI
 

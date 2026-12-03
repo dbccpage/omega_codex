@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.QuotientComplexPoints
-import algebraic_geometry.complex_points.analytic.AffinePointMaps
-import algebraic_geometry.complex_points.analytic.PolynomialZeroLocus
+import AlgebraicGeometry.Foundations.Scheme.QuotientComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialZeroLocus
 
 /-! # Quotient Point Topology -/
 

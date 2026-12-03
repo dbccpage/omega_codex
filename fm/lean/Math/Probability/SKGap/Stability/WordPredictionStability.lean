@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.WordLoop
+import Probability.SKGap.Matrix.WordLoop
 
 namespace OAI
 

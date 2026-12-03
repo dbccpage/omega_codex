@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.StoppingScaleIntervals
-import analysis.lipschitz_hilbert.estimates.SegmentAmplitudes
-import analysis.lipschitz_hilbert.phase.AngularSourceWeight
+import Analysis.LipschitzHilbert.Estimates.StoppingScaleIntervals
+import Analysis.LipschitzHilbert.Estimates.SegmentAmplitudes
+import Analysis.LipschitzHilbert.Phase.AngularSourceWeight
 
 namespace OAI
 

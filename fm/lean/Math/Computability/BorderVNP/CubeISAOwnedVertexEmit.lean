@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedVertexPrepare
-import computability.border_vnp.CubeISASelectorRead
+import Computability.BorderVNP.CubeISAOwnedVertexPrepare
+import Computability.BorderVNP.CubeISASelectorRead
 
 /-! # Validating and emitting one team-owned packet's vertex references
 

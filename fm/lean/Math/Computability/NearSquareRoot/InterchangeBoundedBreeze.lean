@@ -1,7 +1,7 @@
-import computability.integer_multiplication.strip.Breeze
-import computability.near_square_root.InterchangeBQuestLocal
-import computability.near_square_root.BoundedProductRight
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.IntegerMultiplication.Strip.Breeze
+import Computability.NearSquareRoot.InterchangeBQuestLocal
+import Computability.NearSquareRoot.BoundedProductRight
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-!
 # Time and space for an interchange on packed records

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometrySignedFields
-import computability.border_vnp.FragmentRowsSparsePatch
-import computability.border_vnp.PackedGridSeedWordsFit
+import Computability.BorderVNP.CellPacketGeometrySignedFields
+import Computability.BorderVNP.FragmentRowsSparsePatch
+import Computability.BorderVNP.PackedGridSeedWordsFit
 
 /-! # The stored original-description pointer and its two protected native source regions -/
 

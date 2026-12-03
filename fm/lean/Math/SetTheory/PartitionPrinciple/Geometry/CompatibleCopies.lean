@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.AmalgamationCoinitiality
+import SetTheory.PartitionPrinciple.Transfinite.AmalgamationCoinitiality
 
 namespace OAI
 

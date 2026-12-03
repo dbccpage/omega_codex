@@ -1,9 +1,9 @@
-import hierarchy.DescentOriginalPeerRegions
-import hierarchy.DescentDatedRetainedPitches
-import hierarchy.DescentRetainedCalendarAperture
-import hierarchy.DescentInitialArgumentCapacity
+import Hierarchy.DescentOriginalPeerRegions
+import Hierarchy.DescentDatedRetainedPitches
+import Hierarchy.DescentRetainedCalendarAperture
+import Hierarchy.DescentInitialArgumentCapacity
 
-import hierarchy.DescentUniformRetainedSpace
+import Hierarchy.DescentUniformRetainedSpace
 
 namespace OAI
 /-! # The two actual predecessor archives on the public reset schedule -/

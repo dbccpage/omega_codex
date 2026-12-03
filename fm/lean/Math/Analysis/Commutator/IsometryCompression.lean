@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FiniteHankel
+import Analysis.Commutator.FiniteHankel
 
 namespace OAI
 

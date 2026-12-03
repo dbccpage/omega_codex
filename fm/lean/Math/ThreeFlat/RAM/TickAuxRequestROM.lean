@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import three_flat.ram.TickGuardRule
+import ThreeFlat.RAM.TickGuardRule
 
 namespace OAI
 /-! # Generating and executing auxiliary comparison records from the runtime header -/

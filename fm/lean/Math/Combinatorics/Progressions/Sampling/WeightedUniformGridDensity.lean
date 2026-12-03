@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.WeightedModerateProductFourierTail
-import combinatorics.progressions.fourier.WeightedUniformSpectrumTail
-import combinatorics.progressions.lattices.WeightedModerateIntegerSupport
+import Combinatorics.Progressions.Fourier.WeightedModerateProductFourierTail
+import Combinatorics.Progressions.Fourier.WeightedUniformSpectrumTail
+import Combinatorics.Progressions.Lattices.WeightedModerateIntegerSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MixedExternalGram
-import number_theory.ostmann.characters.TreeArrangementFraction
+import NumberTheory.Ostmann.Characters.MixedExternalGram
+import NumberTheory.Ostmann.Characters.TreeArrangementFraction
 
 namespace OAI
 

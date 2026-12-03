@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticHybridPoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticHybridPoisson
 
 namespace OAI
 

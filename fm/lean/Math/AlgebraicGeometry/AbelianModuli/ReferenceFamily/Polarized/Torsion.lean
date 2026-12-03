@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.Projectivity
-import algebraic_geometry.abelian_moduli.reference_family.complex.ComplexLevel
-import algebraic_geometry.abelian_moduli.reference_family.pel.LevelCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.Projectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.ComplexLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.LevelCover
 
 /-! # Torsion -/
 

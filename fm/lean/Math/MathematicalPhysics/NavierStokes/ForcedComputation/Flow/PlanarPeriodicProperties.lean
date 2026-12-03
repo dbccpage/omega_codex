@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarCompactBridge
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarCompactBridge
 
 namespace OAI
 

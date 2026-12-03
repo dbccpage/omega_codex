@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryLists
-import combinatorics.k_median.binary.BinaryListFold
-import combinatorics.k_median.binary.BinaryAddition
-import combinatorics.k_median.binary.BinaryNatural
+import Combinatorics.KMedian.Binary.BinaryLists
+import Combinatorics.KMedian.Binary.BinaryListFold
+import Combinatorics.KMedian.Binary.BinaryAddition
+import Combinatorics.KMedian.Binary.BinaryNatural
 
 namespace OAI
 

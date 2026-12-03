@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.bfss.FermionModes
-import mathematical_physics.bfss.FrequencySpectrum
-import mathematical_physics.bfss.Vacuum
+import MathematicalPhysics.BFSS.FermionModes
+import MathematicalPhysics.BFSS.FrequencySpectrum
+import MathematicalPhysics.BFSS.Vacuum
 
 namespace OAI
 

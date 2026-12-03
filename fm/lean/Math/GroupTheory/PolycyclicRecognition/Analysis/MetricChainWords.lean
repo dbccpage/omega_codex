@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.LinearMetricChains
-import group_theory.polycyclic_recognition.algebra.GeodesicWords
+import GroupTheory.PolycyclicRecognition.Analysis.LinearMetricChains
+import GroupTheory.PolycyclicRecognition.Algebra.GeodesicWords
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteScalarRoundCell
+import Computability.BorderVNP.FiniteScalarRoundCell
 
 /-! # A common native library for the signed cell and its field output
 

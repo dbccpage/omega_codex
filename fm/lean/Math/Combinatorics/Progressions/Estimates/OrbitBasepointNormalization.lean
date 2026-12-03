@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.ScaledPolynomialDualBounds
+import Combinatorics.Progressions.Polynomial.ScaledPolynomialDualBounds
 
 namespace OAI
 

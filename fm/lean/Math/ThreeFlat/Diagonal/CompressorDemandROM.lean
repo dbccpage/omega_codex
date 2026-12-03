@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorDemandEval
-import three_flat.diagonal.CompressorDemandOrdinal
-import three_flat.diagonal.CompressorArcBridge
+import ThreeFlat.Diagonal.CompressorDemandEval
+import ThreeFlat.Diagonal.CompressorDemandOrdinal
+import ThreeFlat.Diagonal.CompressorArcBridge
 
 namespace OAI
 /-! # The address and geometric tests read by the bounded demand loops -/

@@ -1,7 +1,7 @@
-import probability.gamma_passage.EndpointEvents
-import probability.gamma_passage.CrossingEvents
-import probability.gamma_passage.BKPrimitives
-import probability.first_passage.Translation
+import Probability.GammaPassage.EndpointEvents
+import Probability.GammaPassage.CrossingEvents
+import Probability.GammaPassage.BKPrimitives
+import Probability.FirstPassage.Translation
 
 namespace OAI
 

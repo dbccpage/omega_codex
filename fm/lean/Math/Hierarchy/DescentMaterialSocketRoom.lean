@@ -1,4 +1,4 @@
-import hierarchy.DescentMaterialReceptionROM
+import Hierarchy.DescentMaterialReceptionROM
 
 namespace OAI
 /-! The receiving sockets only read earlier numeric ranges, including at the last partial group. -/

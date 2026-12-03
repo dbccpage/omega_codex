@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMOuterRulersPrice
-import computability.near_square_root.InterchangeROMBankWires
+import Computability.NearSquareRoot.InterchangeROMOuterRulersPrice
+import Computability.NearSquareRoot.InterchangeROMBankWires
 
 /-! # Named entry and return commands for the native grouped center -/
 

@@ -1,4 +1,4 @@
-import representation_theory.weil.local.DiagonalAlgebra
+import RepresentationTheory.Weil.Local.DiagonalAlgebra
 
 /-! # Quadratic Norm Reflection -/
 

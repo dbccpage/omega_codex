@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.Normal
-import analysis.pde.dirichlet.AffineField
+import Analysis.PDE.Dirichlet.Boundary.Normal
+import Analysis.PDE.Dirichlet.AffineField
 
 open Filter Set
 open scoped Topology

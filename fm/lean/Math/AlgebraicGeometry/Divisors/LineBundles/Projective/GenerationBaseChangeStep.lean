@@ -1,10 +1,10 @@
-import algebraic_geometry.divisors.line_bundles.projective_chow.GenerationStep
-import algebraic_geometry.divisors.line_bundles.projective_chow.GeneratorsIso
-import algebraic_geometry.divisors.line_bundles.relative.CartierBaseChangeIdeal
-import algebraic_geometry.divisors.line_bundles.cartier.IdealRestrictionBaseChange
-import algebraic_geometry.divisors.line_bundles.conormal.CompactificationNoetherian
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceBase
-import algebraic_geometry.divisors.line_bundles.CartesianComplementRange
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.GenerationStep
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.GeneratorsIso
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierBaseChangeIdeal
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealRestrictionBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.CompactificationNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceBase
+import AlgebraicGeometry.Divisors.LineBundles.CartesianComplementRange
 
 /-! # Generation Base Change Step -/
 

@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.reduction.ComputableResolvent
-import mathematical_physics.continuum_coulomb.programs.RationalRectangleProgram
-import mathematical_physics.continuum_coulomb.one_particle.PlanarResolventModulus
-import mathematical_physics.continuum_coulomb.one_particle.NumericalSquare
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ComputableResolvent
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalRectangleProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarResolventModulus
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.NumericalSquare
 
 namespace OAI
 

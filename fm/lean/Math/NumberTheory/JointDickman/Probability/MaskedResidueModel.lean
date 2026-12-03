@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.ConditionedPrimeResidues
-import number_theory.joint_dickman.probability.SiteConditionedRootProduct
-import number_theory.joint_dickman.arithmetic.PrimeSiteTranspose
+import NumberTheory.JointDickman.Arithmetic.ConditionedPrimeResidues
+import NumberTheory.JointDickman.Probability.SiteConditionedRootProduct
+import NumberTheory.JointDickman.Arithmetic.PrimeSiteTranspose
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluatedTargetBaseChange
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluationDVRMap
-import algebraic_geometry.isogenies.neighbor_counting.ConstructedEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluatedTargetBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluationDVRMap
+import AlgebraicGeometry.Isogenies.NeighborCounting.ConstructedEvaluation
 
 /-! # Evaluation DVR Target -/
 

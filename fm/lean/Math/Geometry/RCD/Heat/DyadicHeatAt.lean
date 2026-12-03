@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatPoleIncrements
-import geometry.rcd.heat.SupportedHeatEnvelope
+import Geometry.RCD.Heat.HeatPoleIncrements
+import Geometry.RCD.Heat.SupportedHeatEnvelope
 
 namespace OAI
 

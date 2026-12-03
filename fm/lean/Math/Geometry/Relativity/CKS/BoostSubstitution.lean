@@ -1,4 +1,4 @@
-import geometry.relativity.cks.BoostIntegral
+import Geometry.Relativity.CKS.BoostIntegral
 
 namespace OAI
 

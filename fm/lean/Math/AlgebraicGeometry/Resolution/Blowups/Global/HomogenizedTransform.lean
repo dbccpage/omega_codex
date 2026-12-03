@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.HomogenizationRestriction
-import algebraic_geometry.resolution.blowups.global.DifferentialTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.HomogenizationRestriction
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialTransform
 
 /-! # Homogenized Transform -/
 

@@ -1,6 +1,6 @@
-import hierarchy.FlatPrices
-import linear_algebra.spectral_books.WireMetricBaseChange
-import linear_algebra.spectral_books.NormPatch
+import Hierarchy.FlatPrices
+import LinearAlgebra.SpectralBooks.WireMetricBaseChange
+import LinearAlgebra.SpectralBooks.NormPatch
 
 namespace OAI
 /-! # Finite wire configurations and scalar extension for spectral flats -/

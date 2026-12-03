@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.CandidateFreshIncidence
-import combinatorics.balanced_ryser.probability.UnexposedTupleLaw
+import Combinatorics.BalancedRyser.Incidence.CandidateFreshIncidence
+import Combinatorics.BalancedRyser.Probability.UnexposedTupleLaw
 
 namespace OAI
 

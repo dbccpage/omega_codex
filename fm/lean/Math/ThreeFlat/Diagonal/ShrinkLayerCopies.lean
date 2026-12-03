@@ -1,7 +1,7 @@
-import three_flat.diagonal.ShrinkArchiveStep
-import three_flat.diagonal.ShrinkLayerData
-import three_flat.diagonal.PhysicalShrinkCharges
-import three_flat.diagonal.PhysicalShrinkPublished
+import ThreeFlat.Diagonal.ShrinkArchiveStep
+import ThreeFlat.Diagonal.ShrinkLayerData
+import ThreeFlat.Diagonal.PhysicalShrinkCharges
+import ThreeFlat.Diagonal.PhysicalShrinkPublished
 
 namespace OAI
 /-! # Copy totals in the published occupied-motif rows -/

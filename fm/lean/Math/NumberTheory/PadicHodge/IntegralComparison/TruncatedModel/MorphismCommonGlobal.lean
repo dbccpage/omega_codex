@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGlobalCone
-import number_theory.padic_hodge.geometric_comparison.bounded.CechConeGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCover
-import algebraic_geometry.crystalline.cohomology.affine.MorphismPairProducts
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ConeNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGlobalCone
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.CechConeGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCover
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.MorphismPairProducts
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ConeNaturality
 
 /-! # Morphism Common Global -/
 

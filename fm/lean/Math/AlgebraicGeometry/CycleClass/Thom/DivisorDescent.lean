@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.PrincipalDivisor
-import algebraic_geometry.cycle_class.thom.RationalOrderTransport
-import algebraic_geometry.cycle_class.thom.CodimensionZeroSupport
+import AlgebraicGeometry.CycleClass.Thom.PrincipalDivisor
+import AlgebraicGeometry.CycleClass.Thom.RationalOrderTransport
+import AlgebraicGeometry.CycleClass.Thom.CodimensionZeroSupport
 
 /-! # Divisor Descent -/
 

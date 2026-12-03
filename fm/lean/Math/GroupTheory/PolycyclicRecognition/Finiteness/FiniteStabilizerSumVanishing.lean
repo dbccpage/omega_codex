@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RepresentationSumExact
-import group_theory.polycyclic_recognition.finiteness.InducedFiniteRationalVanishing
-import group_theory.polycyclic_recognition.finiteness.CompleteCohomologyFiniteResolution
+import GroupTheory.PolycyclicRecognition.Algebra.RepresentationSumExact
+import GroupTheory.PolycyclicRecognition.Finiteness.InducedFiniteRationalVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.CompleteCohomologyFiniteResolution
 
 namespace OAI
 

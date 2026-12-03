@@ -1,12 +1,12 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryNodeEvaluation
-import algorithms.subexponential_sat.sqrt_log_space.QueryNodeLoopSpace
-import algorithms.subexponential_sat.sqrt_log_space.NativeQuerySourceBank
-import algorithms.subexponential_sat.sqrt_log_space.RingNodeMetadata
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryDecode
-import algorithms.subexponential_sat.sqrt_log_space.QueryCountReconstruction
-import algorithms.subexponential_sat.sqrt_log_space.StreamedQueryMeasuredCost
-import algorithms.subexponential_sat.sqrt_log_space.QueryNodeSourceBounds
-import algorithms.subexponential_sat.sqrt_log_space.QueryKeptFrame
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryNodeEvaluation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryNodeLoopSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQuerySourceBank
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingNodeMetadata
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryDecode
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryCountReconstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamedQueryMeasuredCost
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryNodeSourceBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryKeptFrame
 
 /-! Physical boundaries of the fixed conditioned query. The node invariant
 retains the actual prepared words and the exact length of the emitted stream;

@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingFusion
-import computability.border_vnp.CrossingFusionRate
-import computability.border_vnp.CrossingIntegral
+import Computability.BorderVNP.CrossingFusion
+import Computability.BorderVNP.CrossingFusionRate
+import Computability.BorderVNP.CrossingIntegral
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!

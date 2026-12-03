@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.SmallCochainCech
-import algebraic_topology.de_rham.comparison.SingularPresheaf
-import algebraic_topology.de_rham.comparison.SmoothCech
+import AlgebraicTopology.Cohomology.Singular.SmallCochainCech
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
+import AlgebraicTopology.DeRham.Comparison.SmoothCech
 import Mathlib.CategoryTheory.Limits.Types.Limits
 
 /-! # Small Cochain Cech Comparison -/

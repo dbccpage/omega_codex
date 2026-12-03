@@ -1,4 +1,4 @@
-import computability.fourier_circuit.SumFramed
+import Computability.FourierCircuit.SumFramed
 
 namespace OAI
 

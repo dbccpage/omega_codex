@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.koszul.Tensor
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.Tensor
 import Mathlib.LinearAlgebra.TensorProduct.Associator
 
 /-! # Tensor Degree -/

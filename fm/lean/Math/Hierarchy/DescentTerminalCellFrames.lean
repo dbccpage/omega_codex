@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCellCoordinates
-import hierarchy.DescentTerminalRolePairProgram
+import Hierarchy.DescentTerminalCellCoordinates
+import Hierarchy.DescentTerminalRolePairProgram
 
 namespace OAI
 /-! # Terminal field reads after the two native role and arity writes -/

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.BlockSquareHits
-import number_theory.joint_dickman.counting.RealPeriodicMoments
+import NumberTheory.JointDickman.Counting.BlockSquareHits
+import NumberTheory.JointDickman.Counting.RealPeriodicMoments
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.packets.PacketDataScaleGeometry
-import analysis.lipschitz_hilbert.phase.PacketDataSignedAngularGeometry
-import analysis.lipschitz_hilbert.estimates.StoppingScaleIntervals
-import analysis.lipschitz_hilbert.geometry.SourceScalePacking
-import analysis.lipschitz_hilbert.packets.PacketDataPacketScaleCount
+import Analysis.LipschitzHilbert.Packets.PacketDataScaleGeometry
+import Analysis.LipschitzHilbert.Phase.PacketDataSignedAngularGeometry
+import Analysis.LipschitzHilbert.Estimates.StoppingScaleIntervals
+import Analysis.LipschitzHilbert.Geometry.SourceScalePacking
+import Analysis.LipschitzHilbert.Packets.PacketDataPacketScaleCount
 
 namespace OAI
 

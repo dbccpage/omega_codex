@@ -1,4 +1,4 @@
-import group_theory.kervaire.CurrentPullback
+import GroupTheory.Kervaire.CurrentPullback
 
 namespace OAI
 

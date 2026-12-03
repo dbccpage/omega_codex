@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanCharacters
-import representation_theory.weil.adelic_splitting.FourierIntertwiner
-import representation_theory.weil.unitary_splitting.WeylMatrixCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCharacters
+import RepresentationTheory.Weil.AdelicSplitting.FourierIntertwiner
+import RepresentationTheory.Weil.UnitarySplitting.WeylMatrixCoefficients
 
 /-! # Weyl Fourier -/
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.OriginalHiddenChild
-import computability.perfect_completeness.foundations.OriginalWholeCutBridge
+import Computability.PerfectCompleteness.Construction.OriginalHiddenChild
+import Computability.PerfectCompleteness.Foundations.OriginalWholeCutBridge
 
 namespace OAI
 

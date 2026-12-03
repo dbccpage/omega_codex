@@ -1,7 +1,7 @@
-import hierarchy.DescentNativeSocketScale
-import hierarchy.DescentSeedEpochRoom
-import hierarchy.DescentTerminalScheduleScale
-import hierarchy.DescentTerminalBinFormat
+import Hierarchy.DescentNativeSocketScale
+import Hierarchy.DescentSeedEpochRoom
+import Hierarchy.DescentTerminalScheduleScale
+import Hierarchy.DescentTerminalBinFormat
 
 namespace OAI
 /-! # Paid widths of the dense decoder and the transposed socket route -/

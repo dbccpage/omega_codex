@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.projective.WeightedSchwartzTests
+import AlgebraicGeometry.DivisorClass.Chern.Projective.WeightedSchwartzTests
 
 /-! # Weighted Schwartz Pair -/
 

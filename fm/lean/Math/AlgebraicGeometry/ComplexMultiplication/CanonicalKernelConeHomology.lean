@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CanonicalKernelConeFunctor
-import algebraic_geometry.complex_multiplication.HomologyShiftFunctor
+import AlgebraicGeometry.ComplexMultiplication.CanonicalKernelConeFunctor
+import AlgebraicGeometry.ComplexMultiplication.HomologyShiftFunctor
 
 /-! # Canonical Kernel Cone Homology -/
 

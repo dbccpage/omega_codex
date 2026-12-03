@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckePrimeScales
+import NumberTheory.CubicMoment.Estimates.HeckePrimeScales
 
 namespace OAI
 

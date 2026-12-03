@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.LogDetGradientEnergy
+import Analysis.AffineBernstein.LogDetGradientEnergy
 
 namespace OAI
 

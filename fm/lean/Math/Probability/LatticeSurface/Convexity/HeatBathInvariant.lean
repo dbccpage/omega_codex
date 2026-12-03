@@ -1,7 +1,7 @@
 import Mathlib
-import probability.lattice_surface.convexity.HeatBathGeometry
-import probability.lattice_surface.convexity.TransportResampling
-import probability.lattice_surface.convexity.SupportUnit
+import Probability.LatticeSurface.Convexity.HeatBathGeometry
+import Probability.LatticeSurface.Convexity.TransportResampling
+import Probability.LatticeSurface.Convexity.SupportUnit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.CircularFamilyGeometry
-import geometry.surface_immersion.correction.SmoothPrimitiveFamily
-import geometry.surface_immersion.primitive.CurvedAtlasPrimitives
+import Geometry.SurfaceImmersion.Primitive.CircularFamilyGeometry
+import Geometry.SurfaceImmersion.Correction.SmoothPrimitiveFamily
+import Geometry.SurfaceImmersion.Primitive.CurvedAtlasPrimitives
 
 namespace OAI
 

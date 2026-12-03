@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.NormedSpace
-import analysis.differential_forms.manifold.PullbackLaws
-import analysis.differential_forms.manifold.Vectors
+import Analysis.DifferentialForms.Manifold.NormedSpace
+import Analysis.DifferentialForms.Manifold.PullbackLaws
+import Analysis.DifferentialForms.Manifold.Vectors
 
 /-! # Normed Manifold Pullback -/
 

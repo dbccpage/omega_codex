@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.SelectedScale
+import Analysis.TriangularHilbert.SelectedScale
 
 namespace OAI
 

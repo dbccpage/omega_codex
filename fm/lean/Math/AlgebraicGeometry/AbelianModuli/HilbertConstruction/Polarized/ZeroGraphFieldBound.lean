@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphTwistingSquare
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.PolynomialPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphTwistingSquare
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.PolynomialPowers
 
 /-! # Zero Graph Field Bound -/
 

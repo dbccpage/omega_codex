@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedScaledFee
-import hierarchy.DescentOrdinarySharedLedger
+import Hierarchy.DescentRetainedScaledFee
+import Hierarchy.DescentOrdinarySharedLedger
 
 namespace OAI
 /-! # The two packed host layouts pay for one reset on the shared calendar -/

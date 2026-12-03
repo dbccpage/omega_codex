@@ -1,4 +1,4 @@
-import probability.classical_on.ComplexWard
+import Probability.ClassicalON.ComplexWard
 
 namespace OAI
 

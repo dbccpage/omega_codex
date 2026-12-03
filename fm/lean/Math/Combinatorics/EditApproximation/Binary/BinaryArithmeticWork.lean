@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Size
 import Mathlib.Tactic
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

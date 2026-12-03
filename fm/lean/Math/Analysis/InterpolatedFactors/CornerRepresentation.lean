@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Basic
+import Analysis.InterpolatedFactors.Basic
 
 namespace OAI
 

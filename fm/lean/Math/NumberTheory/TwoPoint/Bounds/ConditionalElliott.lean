@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ConditionalComplexCore
-import number_theory.two_point.bounds.PositiveNormalization
-import number_theory.two_point.bounds.ProgressionDeduction
+import NumberTheory.TwoPoint.Bounds.ConditionalComplexCore
+import NumberTheory.TwoPoint.Bounds.PositiveNormalization
+import NumberTheory.TwoPoint.Bounds.ProgressionDeduction
 
 namespace OAI
 

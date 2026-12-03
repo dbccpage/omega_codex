@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialCommutantSpatialSplit
-import analysis.kadison_kastler.CompactHilbertFixedPoint
+import Analysis.KadisonKastler.TracialCommutantSpatialSplit
+import Analysis.KadisonKastler.CompactHilbertFixedPoint
 
 namespace OAI
 

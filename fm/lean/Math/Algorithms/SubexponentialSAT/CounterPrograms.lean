@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ProgramLinking
-import algorithms.subexponential_sat.BinaryArithmetic
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ProgramLinking
+import Algorithms.SubexponentialSAT.BinaryArithmetic
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSignedBundleOutput
-import computability.border_vnp.PackedBundleHeaderBankCost
-import computability.border_vnp.PackedTerminalSignedHeaderDepth
+import Computability.BorderVNP.PackedSignedBundleOutput
+import Computability.BorderVNP.PackedBundleHeaderBankCost
+import Computability.BorderVNP.PackedTerminalSignedHeaderDepth
 
 /-! # Total gate charge when the two resident bundle banks follow the signed packet -/
 

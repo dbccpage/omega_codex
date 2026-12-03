@@ -1,4 +1,4 @@
-import number_theory.power_free.ProjectionDegrees
+import NumberTheory.PowerFree.ProjectionDegrees
 
 namespace OAI
 

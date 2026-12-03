@@ -1,8 +1,8 @@
-import optimization.linear_programming.price_game.ControlPhaseMachine
-import optimization.linear_programming.price_game.ControlTrialStepMachine
-import optimization.linear_programming.price_game.ControlCampaignTransition
-import optimization.linear_programming.price_game.ControlCampaignInnerType
-import optimization.linear_programming.price_game.ControlCampaignGuarded
+import Optimization.LinearProgramming.PriceGame.ControlPhaseMachine
+import Optimization.LinearProgramming.PriceGame.ControlTrialStepMachine
+import Optimization.LinearProgramming.PriceGame.ControlCampaignTransition
+import Optimization.LinearProgramming.PriceGame.ControlCampaignInnerType
+import Optimization.LinearProgramming.PriceGame.ControlCampaignGuarded
 
 /-! Attach the physical recursive trial scheduler to the physical weight/learner
 campaign step. Each source predicate used for clipping is local to the instruction. -/

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.EntropyHolder
+import MathematicalPhysics.PEPSMove.EntropyHolder
 
 namespace OAI
 

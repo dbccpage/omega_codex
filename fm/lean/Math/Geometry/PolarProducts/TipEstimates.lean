@@ -1,4 +1,4 @@
-import geometry.polar_products.HorizontalIntegrals
+import Geometry.PolarProducts.HorizontalIntegrals
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.brown_measure.ConcreteTrace
-import analysis.brown_measure.UnitDeterminant
+import Analysis.BrownMeasure.ConcreteTrace
+import Analysis.BrownMeasure.UnitDeterminant
 
 namespace OAI
 

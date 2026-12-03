@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.UniversalLeftTensorQuotient
-import analysis.pureness.group_algebra.CauchyFreeGroupTensorQuotient
+import Analysis.Pureness.Tensor.UniversalLeftTensorQuotient
+import Analysis.Pureness.GroupAlgebra.CauchyFreeGroupTensorQuotient
 
 namespace OAI
 namespace CuntzPureness.PositiveQuasitrace

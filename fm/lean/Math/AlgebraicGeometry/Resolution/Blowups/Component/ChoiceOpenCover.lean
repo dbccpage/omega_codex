@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.component.CenterChoice
-import algebraic_geometry.resolution.blowups.NeighborhoodCoefficientOrder
-import algebraic_geometry.resolution.blowups.curve.IntrinsicStep
+import AlgebraicGeometry.Resolution.Blowups.Component.CenterChoice
+import AlgebraicGeometry.Resolution.Blowups.NeighborhoodCoefficientOrder
+import AlgebraicGeometry.Resolution.Blowups.Curve.IntrinsicStep
 
 /-! # Choice Open Cover -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularInitialFlux
-import mathematical_physics.defocusing_nls.certificates.HomotopyCone
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularInitialFlux
+import MathematicalPhysics.DefocusingNLS.Certificates.HomotopyCone
 
 namespace OAI
 

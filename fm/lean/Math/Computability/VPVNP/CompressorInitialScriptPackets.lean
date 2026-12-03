@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockInitialPackets
-import computability.vpvnp.CompressorBlockProgram
+import Computability.VPVNP.CompressorBlockInitialPackets
+import Computability.VPVNP.CompressorBlockProgram
 
 /-! # Catalog indices and checked packets for the actual initial script -/
 

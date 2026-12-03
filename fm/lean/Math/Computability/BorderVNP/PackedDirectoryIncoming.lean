@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRoutingPrefix
-import computability.border_vnp.PackedCellCapacity
+import Computability.BorderVNP.PackedRoutingPrefix
+import Computability.BorderVNP.PackedCellCapacity
 
 /-! # Incoming data bits at each actual packed cell
 

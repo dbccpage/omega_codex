@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.Model
+import Combinatorics.ContingencyTables.Model
 import Mathlib.Tactic.SplitIfs
 
 namespace OAI

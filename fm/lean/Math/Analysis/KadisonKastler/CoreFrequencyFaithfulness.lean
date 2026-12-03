@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CoreWindowPackets
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
-import analysis.factor_generation.HilbertLimits
+import Analysis.KadisonKastler.CoreWindowPackets
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.LabelIndexVolumes
-import computability.border_vnp.CubeMeanRows
+import Computability.BorderVNP.LabelIndexVolumes
+import Computability.BorderVNP.CubeMeanRows
 
 /-! # Traffic rows and initial cache decoded from public memory
 

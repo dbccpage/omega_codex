@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.FixedCurveSections
-import algebraic_geometry.plane_curves.FullTarget
+import AlgebraicGeometry.PlaneCurves.FixedCurveSections
+import AlgebraicGeometry.PlaneCurves.FullTarget
 
 namespace OAI
 

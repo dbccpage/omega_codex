@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.PrimeFields
-import linear_algebra.matrix_exponent.rectangle.sparse.Degree
-import linear_algebra.matrix_exponent.rectangle.folding.Swap
+import LinearAlgebra.MatrixExponent.PrimeFields
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Degree
+import LinearAlgebra.MatrixExponent.Rectangle.Folding.Swap
 
 /-!
 # The upper bound over every field

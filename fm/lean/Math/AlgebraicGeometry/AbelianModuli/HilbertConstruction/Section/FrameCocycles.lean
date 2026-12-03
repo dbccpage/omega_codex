@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.LocalLinearFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.FrameRecognition
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.FromOpenFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.LocalLinearFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.FrameRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.FromOpenFrames
 
 /-! # Frame Cocycles -/
 

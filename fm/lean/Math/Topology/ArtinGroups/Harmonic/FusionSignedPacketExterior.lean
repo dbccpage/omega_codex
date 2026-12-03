@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionOrbitMultiplicity
-import topology.artin_groups.harmonic.FinsuppMapDomainFiber
-import topology.artin_groups.complexes.PacketPermExterior
+import Topology.ArtinGroups.Harmonic.FusionOrbitMultiplicity
+import Topology.ArtinGroups.Harmonic.FinsuppMapDomainFiber
+import Topology.ArtinGroups.Complexes.PacketPermExterior
 
 namespace OAI
 

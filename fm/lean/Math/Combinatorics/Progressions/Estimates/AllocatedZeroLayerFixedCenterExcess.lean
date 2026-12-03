@@ -1,6 +1,6 @@
-import combinatorics.progressions.geometry.PreparedFullChartNativeDetection
-import combinatorics.progressions.probability.AllocatedExternalCandidateAllSiteLaw
-import combinatorics.progressions.sampling.PreparedCenteredForecastEarlyWidth
+import Combinatorics.Progressions.Geometry.PreparedFullChartNativeDetection
+import Combinatorics.Progressions.Probability.AllocatedExternalCandidateAllSiteLaw
+import Combinatorics.Progressions.Sampling.PreparedCenteredForecastEarlyWidth
 
 namespace OAI
 

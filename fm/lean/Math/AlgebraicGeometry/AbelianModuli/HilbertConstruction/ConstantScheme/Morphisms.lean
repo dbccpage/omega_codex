@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Iff
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Iff
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Morphisms -/

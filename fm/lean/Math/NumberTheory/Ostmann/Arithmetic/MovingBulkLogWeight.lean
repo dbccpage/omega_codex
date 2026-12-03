@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialHalfListWeights
-import number_theory.ostmann.arithmetic.MovingScalarWindows
-import number_theory.ostmann.arithmetic.MovingRegularSlots
+import NumberTheory.Ostmann.Construction.InitialHalfListWeights
+import NumberTheory.Ostmann.Arithmetic.MovingScalarWindows
+import NumberTheory.Ostmann.Arithmetic.MovingRegularSlots
 
 namespace OAI
 

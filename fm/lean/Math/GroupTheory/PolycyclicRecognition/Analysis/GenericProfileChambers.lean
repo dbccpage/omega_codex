@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.GenericProfileSigns
-import group_theory.polycyclic_recognition.geometry.WeightChamberAction
+import GroupTheory.PolycyclicRecognition.Analysis.GenericProfileSigns
+import GroupTheory.PolycyclicRecognition.Geometry.WeightChamberAction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.BranchObservationRegression
-import probability.free_ising.posterior.ComponentPosteriorStationarity
+import Probability.FreeIsing.Posterior.BranchObservationRegression
+import Probability.FreeIsing.Posterior.ComponentPosteriorStationarity
 
 namespace OAI
 

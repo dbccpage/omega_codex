@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.quaternion.HermitianAdeles
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneUnitary
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Quaternion.HermitianAdeles
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneUnitary
 
 /-! # Quaternion Adelic Data -/
 

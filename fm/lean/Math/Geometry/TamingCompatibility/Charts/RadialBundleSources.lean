@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RadialShiftedSources
+import Geometry.TamingCompatibility.DifferentialForms.RadialShiftedSources
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CenteredPoissonPinching
-import geometry.rcd.coordinates.RegularPairBochner
+import Geometry.RCD.Sobolev.CenteredPoissonPinching
+import Geometry.RCD.Coordinates.RegularPairBochner
 
 namespace OAI
 

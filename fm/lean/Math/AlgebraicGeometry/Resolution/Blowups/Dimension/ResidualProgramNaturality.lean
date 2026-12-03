@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.dimension.ResidualFinite
-import algebraic_geometry.resolution.blowups.ResidualNeighborhoodEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.Dimension.ResidualFinite
+import AlgebraicGeometry.Resolution.Blowups.ResidualNeighborhoodEtalePullback
 
 /-! # Residual Program Naturality -/
 

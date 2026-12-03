@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.RealFlowWindows
-import number_theory.duke_prime_degree.dynamics.ShearingMeasureLimits
+import NumberTheory.DukePrimeDegree.Dynamics.RealFlowWindows
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingMeasureLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CompletelyBounded
-import analysis.kadison_kastler.StarCorrection
+import Analysis.KadisonKastler.CompletelyBounded
+import Analysis.KadisonKastler.StarCorrection
 import Mathlib.Algebra.Algebra.Bilinear
 
 namespace OAI

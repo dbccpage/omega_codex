@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.FormOnDomain
-import representation_theory.theta.geometric.period.BranchFirstOrder
+import RepresentationTheory.Theta.Geometric.Projective.FormOnDomain
+import RepresentationTheory.Theta.Geometric.Period.BranchFirstOrder
 
 /-! # Algebraic Trace -/
 

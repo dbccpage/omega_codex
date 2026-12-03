@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ScalarOneFormDerivative
-import algebraic_geometry.divisor_class.chern.SmoothScalarExterior
+import AlgebraicGeometry.DivisorClass.Chern.ScalarOneFormDerivative
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarExterior
 
 /-! # One Form Product -/
 

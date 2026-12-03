@@ -1,4 +1,4 @@
-import analysis.laughlin.finite_flux.Gram072
+import Analysis.Laughlin.FiniteFlux.Gram072
 
 namespace OAI
 

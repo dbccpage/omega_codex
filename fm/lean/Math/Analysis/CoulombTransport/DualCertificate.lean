@@ -1,4 +1,4 @@
-import analysis.coulomb_transport.Model
+import Analysis.CoulombTransport.Model
 
 namespace OAI
 

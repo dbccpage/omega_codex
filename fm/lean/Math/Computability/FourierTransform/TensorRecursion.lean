@@ -1,4 +1,4 @@
-import computability.fourier_transform.RecursiveContract
+import Computability.FourierTransform.RecursiveContract
 
 namespace OAI
 namespace PowerSaving.RAM

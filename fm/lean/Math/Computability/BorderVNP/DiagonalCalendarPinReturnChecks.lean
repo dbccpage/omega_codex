@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarWriterScanAt
-import computability.border_vnp.DiagonalReturnedWriterGuardTerm
+import Computability.BorderVNP.DiagonalCalendarWriterScanAt
+import Computability.BorderVNP.DiagonalReturnedWriterGuardTerm
 
 /-! # Signed reader range and capacity tests at a returned pin -/
 

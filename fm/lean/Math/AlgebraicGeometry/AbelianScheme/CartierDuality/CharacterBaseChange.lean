@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SliceCharacters
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterFunctor
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SliceCharacters
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterFunctor
 
 /-! # Character Base Change -/
 

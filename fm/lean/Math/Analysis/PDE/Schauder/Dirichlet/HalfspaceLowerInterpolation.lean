@@ -1,4 +1,4 @@
-import analysis.pde.schauder.dirichlet.HalfspaceLowerJets
+import Analysis.PDE.Schauder.Dirichlet.HalfspaceLowerJets
 
 open Set Metric
 open scoped Topology

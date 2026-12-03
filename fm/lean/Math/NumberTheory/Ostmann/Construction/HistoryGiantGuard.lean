@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.HistorySupportSplit
+import NumberTheory.Ostmann.Construction.HistorySupportSplit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.End
-import algebraic_geometry.pel_moduli.integral_model.Components
+import AlgebraicGeometry.AbelianScheme.TateComparison.End
+import AlgebraicGeometry.PELModuli.IntegralModel.Components
 import Mathlib.CategoryTheory.Monoidal.Cartesian.GrpLimits
 
 /-! # Products -/

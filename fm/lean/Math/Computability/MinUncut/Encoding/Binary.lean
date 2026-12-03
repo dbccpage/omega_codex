@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.Bridge
-import computability.min_uncut.machines.MachineBinaryRenameMachine
+import Computability.MinUncut.Estimates.Bridge
+import Computability.MinUncut.Machines.MachineBinaryRenameMachine
 
 namespace OAI
 

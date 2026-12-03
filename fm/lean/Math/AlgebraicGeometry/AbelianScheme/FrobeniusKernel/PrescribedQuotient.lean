@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotientPELDatum
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientOrdinaryPoint
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotientUniqueness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotientPELDatum
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientOrdinaryPoint
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotientUniqueness
 
 /-! # Prescribed Quotient -/
 

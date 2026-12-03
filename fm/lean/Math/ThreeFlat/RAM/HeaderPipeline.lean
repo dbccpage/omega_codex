@@ -1,5 +1,5 @@
-import three_flat.ram.HeaderScanProcedure
-import three_flat.ram.HeaderScanState
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.RAM.HeaderScanState
 
 namespace OAI
 /-! # Pointwise memory and running-time semantics for linked header scans -/

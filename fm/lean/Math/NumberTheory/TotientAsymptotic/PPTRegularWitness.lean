@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTWitnessCount
+import NumberTheory.TotientAsymptotic.PPTWitnessCount
 
 namespace OAI
 

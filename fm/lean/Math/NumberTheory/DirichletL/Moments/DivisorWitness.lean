@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DivisorRawEnergy
-import number_theory.dirichlet_l.moments.SlotRatios
+import NumberTheory.DirichletL.Moments.DivisorRawEnergy
+import NumberTheory.DirichletL.Moments.SlotRatios
 
 namespace OAI
 

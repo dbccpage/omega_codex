@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.ExistsLocalVariationExtension
+import Geometry.Perimeter.Regularity.ExistsLocalVariationExtension
 
 namespace OAI
 

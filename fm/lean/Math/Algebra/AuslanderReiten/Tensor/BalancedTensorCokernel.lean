@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.BalancedTensorCategory
-import algebra.auslander_reiten.cones.CochainCokernel
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCategory
+import Algebra.AuslanderReiten.Cones.CochainCokernel
 
 namespace OAI
 

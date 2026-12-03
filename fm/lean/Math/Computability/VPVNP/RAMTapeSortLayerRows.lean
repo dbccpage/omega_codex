@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSortLayerRowsProgram
-import computability.vpvnp.RAMTapeSortRowCross
-import computability.vpvnp.RAMTapeSortRowLocal
+import Computability.VPVNP.RAMTapeSortLayerRowsProgram
+import Computability.VPVNP.RAMTapeSortRowCross
+import Computability.VPVNP.RAMTapeSortRowLocal
 
 /-!
 # Physical execution of a complete sorting layer

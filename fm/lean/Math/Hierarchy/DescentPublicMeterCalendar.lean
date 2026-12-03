@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicDateMachine
-import hierarchy.DescentPrivateCalendarAny
+import Hierarchy.DescentPublicDateMachine
+import Hierarchy.DescentPrivateCalendarAny
 
 namespace OAI
 /-! # One fixed program for all selected native histories, with the original meter -/

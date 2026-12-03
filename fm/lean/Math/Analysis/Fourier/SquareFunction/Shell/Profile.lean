@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.shell.Dyadic
-import analysis.fourier.square_function.FourierDilation
+import Analysis.Fourier.SquareFunction.Shell.Dyadic
+import Analysis.Fourier.SquareFunction.FourierDilation
 
 open OAI.Analysis.Fourier.Wave
 

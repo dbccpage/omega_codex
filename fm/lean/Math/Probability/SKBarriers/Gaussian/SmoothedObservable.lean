@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.gaussian.BoundedPrimitive
-import probability.sk_barriers.scalar.ScalarHierarchyAverageAlgebra
+import Probability.SKBarriers.Gaussian.BoundedPrimitive
+import Probability.SKBarriers.Scalar.ScalarHierarchyAverageAlgebra
 
 namespace OAI
 

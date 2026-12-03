@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.biextension.AxisData
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.AxisData
 
 /-! # Kernel Rectangle -/
 

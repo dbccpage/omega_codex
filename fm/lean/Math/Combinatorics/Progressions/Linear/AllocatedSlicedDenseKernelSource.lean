@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedSlicedRowsProjectedSource
+import Combinatorics.Progressions.Estimates.AllocatedSlicedRowsProjectedSource
 
 namespace OAI
 

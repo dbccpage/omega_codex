@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import number_theory.ostmann.preliminaries.DivisorPowerBound
+import NumberTheory.Ostmann.Preliminaries.DivisorPowerBound
 
 namespace OAI
 

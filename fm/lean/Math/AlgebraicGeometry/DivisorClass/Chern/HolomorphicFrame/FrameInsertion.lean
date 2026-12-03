@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.InsertionBound
-import algebraic_geometry.divisor_class.chern.holomorphic.IntegralPairZero
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Localization
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.InsertionBound
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.IntegralPairZero
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Localization
 
 /-! # Frame Insertion -/
 

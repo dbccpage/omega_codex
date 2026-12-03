@@ -1,6 +1,6 @@
-import geometry.nikodym.riemannian.Norm
-import geometry.nikodym.OpenMFDeriv
-import geometry.riemannian.EDistMap
+import Geometry.Nikodym.Riemannian.Norm
+import Geometry.Nikodym.OpenMFDeriv
+import Geometry.Riemannian.EDistMap
 
 noncomputable section
 open Set Bundle Manifold

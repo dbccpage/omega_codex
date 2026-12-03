@@ -1,5 +1,5 @@
-import analysis.pde.concentration.NullCurrent
-import analysis.calculus.current.SourceProperties
+import Analysis.PDE.Concentration.NullCurrent
+import Analysis.Calculus.Current.SourceProperties
 
 noncomputable section
 open scoped ContDiff

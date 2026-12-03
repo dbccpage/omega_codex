@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.StageState
-import combinatorics.ramsey_five.marking.TwoScanContext
-import combinatorics.ramsey_five.entropy.ConditionPullback
+import Combinatorics.RamseyFive.Iteration.StageState
+import Combinatorics.RamseyFive.Marking.TwoScanContext
+import Combinatorics.RamseyFive.Entropy.ConditionPullback
 
 namespace OAI
 

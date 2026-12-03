@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RealizationChargingAssignment
-import combinatorics.k_median_recovery.branching.CompletionFillMath
+import Combinatorics.KMedianRecovery.Recovery.RealizationChargingAssignment
+import Combinatorics.KMedianRecovery.Branching.CompletionFillMath
 
 namespace OAI
 

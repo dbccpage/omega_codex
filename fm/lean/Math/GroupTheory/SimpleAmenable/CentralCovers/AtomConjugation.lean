@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ConjugationTransport
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConjugationTransport
 
 namespace OAI
 

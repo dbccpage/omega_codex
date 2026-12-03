@@ -1,12 +1,12 @@
-import hierarchy.DescentNamedOriginalEarnedSites
-import hierarchy.DescentChosenExteriorHeadWidths
-import hierarchy.DescentOriginalInitialParameters
-import hierarchy.DescentOriginalFundedStageHost
-import hierarchy.DescentOriginalFundedSeed
-import hierarchy.DescentFixedHostPlacement
-import hierarchy.DescentOriginalFinalEventPlacement
-import hierarchy.DescentFixedStageReturns
-import hierarchy.DescentTerminalHostISARoom
+import Hierarchy.DescentNamedOriginalEarnedSites
+import Hierarchy.DescentChosenExteriorHeadWidths
+import Hierarchy.DescentOriginalInitialParameters
+import Hierarchy.DescentOriginalFundedStageHost
+import Hierarchy.DescentOriginalFundedSeed
+import Hierarchy.DescentFixedHostPlacement
+import Hierarchy.DescentOriginalFinalEventPlacement
+import Hierarchy.DescentFixedStageReturns
+import Hierarchy.DescentTerminalHostISARoom
 
 namespace OAI
 /-! # A host on the single purchased, dyadic original memory -/

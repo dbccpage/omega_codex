@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.InternalHomCechTotal
-import number_theory.padic_hodge.integral_comparison.InternalHomTotalTransport
-import number_theory.padic_hodge.integral_comparison.projective.InternalHomVanishing
-import number_theory.padic_hodge.integral_comparison.projective.SerreComplex
-import number_theory.padic_hodge.integral_comparison.trace.DualityHomology
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomTotalTransport
+import NumberTheory.PadicHodge.IntegralComparison.Projective.InternalHomVanishing
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SerreComplex
+import NumberTheory.PadicHodge.IntegralComparison.Trace.DualityHomology
 
 /-! # Internal Hom Total -/
 

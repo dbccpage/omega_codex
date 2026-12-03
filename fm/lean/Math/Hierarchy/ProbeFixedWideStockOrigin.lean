@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSettlement
-import hierarchy.ProbeFixedStockOriginal
-import hierarchy.ProtocolRAMCalendarStockSliceOrigin
+import Hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProbeFixedStockOriginal
+import Hierarchy.ProtocolRAMCalendarStockSliceOrigin
 
 namespace OAI
 /-! # Reserve slices and occurrence/half tables on the signed boot's actual output -/

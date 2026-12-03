@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicSeparation
-import mathematical_physics.defocusing_nls.linear.HomogeneousPolynomialMoment
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicSeparation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPolynomialMoment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketReadMany
+import Computability.BorderVNP.CellPacketReadMany
 import Mathlib.Tactic.FinCases
 
 /-! # Literal binary constructor-tag dispatch for the sparse packet reader -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.ScaledRieszOscillation
-import analysis.riesz_rectifiability.nets.ScaledSourceMeasure
+import Analysis.RieszRectifiability.Nets.ScaledRieszOscillation
+import Analysis.RieszRectifiability.Nets.ScaledSourceMeasure
 
 namespace OAI
 

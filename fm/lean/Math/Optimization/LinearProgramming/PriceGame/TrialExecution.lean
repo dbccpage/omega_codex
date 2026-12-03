@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialExecutionStep
-import optimization.linear_programming.price_game.TrialExecutionAssemble
-import optimization.linear_programming.price_game.TrialExecutionMarketBounds
+import Optimization.LinearProgramming.PriceGame.TrialExecutionStep
+import Optimization.LinearProgramming.PriceGame.TrialExecutionAssemble
+import Optimization.LinearProgramming.PriceGame.TrialExecutionMarketBounds
 
 /-! The recursive price trial uses only public baselines, expert data, and individual
 designated root queries. The certificate stored beside every output erases on compilation. -/

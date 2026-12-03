@@ -1,4 +1,4 @@
-import hierarchy.GridPassageRAMState
+import Hierarchy.GridPassageRAMState
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.Linarith
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorLowLogSaving
-import number_theory.cubic_moment.estimates.DivisorLowCube
+import NumberTheory.CubicMoment.Estimates.DivisorLowLogSaving
+import NumberTheory.CubicMoment.Estimates.DivisorLowCube
 
 namespace OAI
 

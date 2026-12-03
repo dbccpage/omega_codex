@@ -1,4 +1,4 @@
-import probability.sat_computability.RelaxedPressure
+import Probability.SATComputability.RelaxedPressure
 
 namespace OAI
 

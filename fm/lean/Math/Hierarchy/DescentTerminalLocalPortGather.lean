@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.DescentTerminalBookROM
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentTerminalBookROM
 
 namespace OAI
 /-! # One cheap shared-table read per allocated row to issue its actual local name list -/

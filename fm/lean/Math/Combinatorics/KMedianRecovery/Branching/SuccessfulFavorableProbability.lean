@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.CompletionBits
-import combinatorics.k_median_recovery.recovery.BestFallback
+import Combinatorics.KMedianRecovery.Branching.CompletionBits
+import Combinatorics.KMedianRecovery.Recovery.BestFallback
 
 namespace OAI
 

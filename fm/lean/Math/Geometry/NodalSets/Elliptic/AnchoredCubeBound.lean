@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.Deriv.Pi
-import geometry.nodal_sets.elliptic.AnchoredIntervalBound
+import Geometry.NodalSets.Elliptic.AnchoredIntervalBound
 
 namespace OAI
 

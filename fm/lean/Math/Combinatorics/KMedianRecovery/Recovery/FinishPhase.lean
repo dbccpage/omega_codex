@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Entry
-import combinatorics.k_median_recovery.strictness.BidBound
+import Combinatorics.KMedianRecovery.Recovery.Entry
+import Combinatorics.KMedianRecovery.Strictness.BidBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.prime_rows.MarkedEuler
-import number_theory.dirichlet_l.detector.HighExcludedLocal
-import number_theory.dirichlet_l.detector.HighEulerRational
+import NumberTheory.DirichletL.PrimeRows.MarkedEuler
+import NumberTheory.DirichletL.Detector.HighExcludedLocal
+import NumberTheory.DirichletL.Detector.HighEulerRational
 
 namespace OAI
 

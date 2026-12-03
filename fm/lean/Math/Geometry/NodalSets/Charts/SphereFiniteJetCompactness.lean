@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.RealFiniteAtlasBallSubsequence
-import geometry.nodal_sets.charts.SphereFiniteOrderLimitGluing
+import Geometry.NodalSets.Charts.RealFiniteAtlasBallSubsequence
+import Geometry.NodalSets.Charts.SphereFiniteOrderLimitGluing
 
 namespace OAI
 

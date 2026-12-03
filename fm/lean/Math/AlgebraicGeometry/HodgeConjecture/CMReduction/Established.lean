@@ -1,21 +1,21 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.FourFactorSwitches
-import algebra.field_theory.ScalarDescentTrace
-import algebraic_geometry.hodge_conjecture.PairSwitches
-import algebraic_geometry.hodge_conjecture.CycleCoefficientsP
-import algebraic_geometry.hodge_conjecture.degree_two.Algebraicity
-import algebraic_geometry.hodge_conjecture.cm_variety.RationalHodge
-import algebraic_geometry.hodge_conjecture.cm_variety.RiemannRealization
-import algebraic_geometry.hodge_conjecture.cm_variety.CycleClasses
-import algebraic_geometry.abelian_variety.ExteriorCohomology
-import algebraic_geometry.cycles.functoriality.DimensionPreserving
-import algebraic_geometry.cycles.functoriality.Resolution
-import algebraic_geometry.divisors.line_bundles.graph.ChowNaturality
-import algebraic_geometry.divisors.line_bundles.geometric.GraphPullback
-import algebraic_geometry.cycle_class.thom.Exterior
-import analysis.hodge_theory.PolarizedPairing
-import algebraic_geometry.resolution.blowups.Strong
-import analysis.hodge_theory.decomposition.Constructions
-import algebraic_geometry.hodge_conjecture.cm_reduction.Definitions
+import AlgebraicGeometry.HodgeConjecture.CMReduction.FourFactorSwitches
+import Algebra.FieldTheory.ScalarDescentTrace
+import AlgebraicGeometry.HodgeConjecture.PairSwitches
+import AlgebraicGeometry.HodgeConjecture.CycleCoefficientsP
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Algebraicity
+import AlgebraicGeometry.HodgeConjecture.CMVariety.RationalHodge
+import AlgebraicGeometry.HodgeConjecture.CMVariety.RiemannRealization
+import AlgebraicGeometry.HodgeConjecture.CMVariety.CycleClasses
+import AlgebraicGeometry.AbelianVariety.ExteriorCohomology
+import AlgebraicGeometry.Cycles.Functoriality.DimensionPreserving
+import AlgebraicGeometry.Cycles.Functoriality.Resolution
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ChowNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.GraphPullback
+import AlgebraicGeometry.CycleClass.Thom.Exterior
+import Analysis.HodgeTheory.PolarizedPairing
+import AlgebraicGeometry.Resolution.Blowups.Strong
+import Analysis.HodgeTheory.Decomposition.Constructions
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Definitions
 
 /-! # Established -/
 

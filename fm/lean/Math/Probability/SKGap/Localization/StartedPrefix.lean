@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ResidualAdmissibility
-import probability.sk_gap.localization.StartedRecipe
+import Probability.SKGap.Localization.ResidualAdmissibility
+import Probability.SKGap.Localization.StartedRecipe
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.Kernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.Target
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.Kernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.Target
 
 /-! # Canonical Correspondence -/
 

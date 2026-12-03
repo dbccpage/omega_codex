@@ -1,4 +1,4 @@
-import probability.sat_computability.SignLaw
+import Probability.SATComputability.SignLaw
 
 namespace OAI
 

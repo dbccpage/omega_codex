@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.WeightedTranslationLattice
-import combinatorics.progressions.linear.WeightedTranslationOrderedBasis
+import Combinatorics.Progressions.Lattices.WeightedTranslationLattice
+import Combinatorics.Progressions.Linear.WeightedTranslationOrderedBasis
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.DifferenceHomomorphism
-import algebraic_geometry.picard.theta_construction.DifferenceBaseChangeValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Classes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.DifferenceHomomorphism
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceBaseChangeValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Classes
 
 /-! # Difference Power Values -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpPostfixGlobal
-import algorithms.subexponential_sat.StackRoutines
-import algorithms.subexponential_sat.StructuredProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpPostfixGlobal
+import Algorithms.SubexponentialSAT.StackRoutines
+import Algorithms.SubexponentialSAT.StructuredProgram
 
 namespace OAI.Algorithms
 

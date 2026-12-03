@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.Solenoidal
+import Analysis.PeriodicLattice.Solenoidal
 
 namespace OAI
 

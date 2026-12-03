@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRegisteredPrograms
-import hierarchy.DescentRegisteredReturnPorts
+import Hierarchy.DescentNamedRegisteredPrograms
+import Hierarchy.DescentRegisteredReturnPorts
 
 namespace OAI
 /-! # The outgoing public date registers of the actual ordinary cut -/

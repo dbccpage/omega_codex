@@ -1,6 +1,6 @@
-import hierarchy.Flat
-import hierarchy.CubeExclusion
-import three_flat.PortExtension
+import Hierarchy.Flat
+import Hierarchy.CubeExclusion
+import ThreeFlat.PortExtension
 
 namespace OAI
 /-! # The nonlinear expander input in unbounded flat dimension

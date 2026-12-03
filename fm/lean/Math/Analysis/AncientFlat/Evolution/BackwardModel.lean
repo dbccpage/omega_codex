@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.InitialJetModel
-import analysis.ancient_flat.evolution.TimePaste
+import Analysis.AncientFlat.Regularity.InitialJetModel
+import Analysis.AncientFlat.Evolution.TimePaste
 
 namespace OAI
 noncomputable section

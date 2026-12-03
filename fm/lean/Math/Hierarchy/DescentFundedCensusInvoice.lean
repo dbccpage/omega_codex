@@ -1,4 +1,4 @@
-import hierarchy.DescentFundedCensus
+import Hierarchy.DescentFundedCensus
 
 namespace OAI
 /-! # Time, code size and final bank of the charged reset computation -/

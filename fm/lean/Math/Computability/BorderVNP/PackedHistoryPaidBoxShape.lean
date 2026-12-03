@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryBoxErasure
+import Computability.BorderVNP.PackedHistoryBoxErasure
 
 /-! # At most one known paid template per static history row
 

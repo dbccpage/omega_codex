@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Convolution
+import Analysis.PDE.Schauder.Calculus.Schauder.Convolution
 
 /-! Cancellation in the derivative of the smooth far-field convolution. -/
 

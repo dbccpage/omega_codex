@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianBand
+import MeasureTheory.Falconer.Slicing.GaussianBand
 import Mathlib.Probability.Distributions.Gaussian.HasGaussianLaw.Independence
 
 namespace OAI

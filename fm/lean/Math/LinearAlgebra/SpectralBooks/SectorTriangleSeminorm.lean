@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SectorChord
-import linear_algebra.spectral_books.SectorBoundary
+import LinearAlgebra.SpectralBooks.SectorChord
+import LinearAlgebra.SpectralBooks.SectorBoundary
 
 /-!
 # A seminorm from parallel chords of a convex domain

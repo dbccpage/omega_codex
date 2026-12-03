@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarInitialBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarInitialBound
 
 namespace OAI
 

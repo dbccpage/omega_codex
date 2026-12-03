@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.TestAsSmooth
+import Geometry.SmoothYau.Smoothness.TestAsSmooth
 
 namespace OAI
 

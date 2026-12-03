@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowClosedSquare
-import algebraic_geometry.divisors.line_bundles.proper.ChowClosedSquare
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowOverProjection
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowClosedSquare
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ChowClosedSquare
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowOverProjection
 
 /-! # Degree Closed Square -/
 

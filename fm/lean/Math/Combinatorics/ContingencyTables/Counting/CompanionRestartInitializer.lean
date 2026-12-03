@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionPhaseContextProgram
-import combinatorics.contingency_tables.machines.InitialDrawReindex
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseContextProgram
+import Combinatorics.ContingencyTables.Machines.InitialDrawReindex
 
 namespace OAI
 

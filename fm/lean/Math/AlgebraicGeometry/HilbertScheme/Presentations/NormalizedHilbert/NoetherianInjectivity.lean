@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.ResiduePolynomial
-import algebraic_geometry.hilbert_scheme.presentations.normalized.NoetherianIdealRecovery
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialKernelRecovery
-import algebraic_geometry.hilbert_scheme.presentations.affine.ChartMatrixSections
-import algebraic_geometry.hilbert_scheme.presentations.quotient.ChartClassifyingMap
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.ResiduePolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.NoetherianIdealRecovery
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialKernelRecovery
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ChartMatrixSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Quotient.ChartClassifyingMap
 
 /-! # Noetherian Injectivity -/
 

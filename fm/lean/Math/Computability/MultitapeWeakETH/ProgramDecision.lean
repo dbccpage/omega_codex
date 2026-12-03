@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.StackDecision
-import computability.integer_multiplication.prog.Compile
+import Computability.MultitapeWeakETH.StackDecision
+import Computability.IntegerMultiplication.Prog.Compile
 
 /-! # A fixed recursive register program decides on the Weak ETH tapes -/
 

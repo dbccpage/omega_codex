@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.finite.AlgebraCharacter
+import AlgebraicGeometry.Picard.PoincareBundle.Finite.AlgebraCharacter
 import Mathlib.LinearAlgebra.Contraction
 import Mathlib.RingTheory.Coalgebra.Convolution
 import Mathlib.RingTheory.Coalgebra.GroupLike

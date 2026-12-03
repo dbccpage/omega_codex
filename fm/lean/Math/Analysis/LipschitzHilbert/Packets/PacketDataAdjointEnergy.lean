@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAdjoint
-import analysis.lipschitz_hilbert.trees.SourceBoundedInputEnergy
+import Analysis.LipschitzHilbert.Packets.PacketDataAdjoint
+import Analysis.LipschitzHilbert.Trees.SourceBoundedInputEnergy
 
 namespace OAI
 

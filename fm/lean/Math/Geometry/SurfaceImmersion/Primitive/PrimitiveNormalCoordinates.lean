@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.UniformPrimitiveNormal
-import geometry.immersion.closed_surface.ImmersionJets
+import Geometry.SurfaceImmersion.Primitive.UniformPrimitiveNormal
+import Geometry.Immersion.ClosedSurface.ImmersionJets
 
 namespace OAI
 

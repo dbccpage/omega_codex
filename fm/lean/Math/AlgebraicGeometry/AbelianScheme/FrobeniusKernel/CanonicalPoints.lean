@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Canonical
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalOppositePoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalBlockComponents
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ProductFactorization
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Canonical
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalOppositePoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalBlockComponents
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ProductFactorization
 
 /-! # Canonical Points -/
 

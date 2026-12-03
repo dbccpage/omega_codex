@@ -1,4 +1,4 @@
-import computability.integer_multiplication.param.Costs
+import Computability.IntegerMultiplication.Param.Costs
 import Mathlib.Analysis.SpecialFunctions.Complex.Arctan
 import Mathlib.Analysis.Real.Pi.Bounds
 

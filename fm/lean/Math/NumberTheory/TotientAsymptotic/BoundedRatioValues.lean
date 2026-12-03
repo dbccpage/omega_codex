@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PublishedFiber
-import number_theory.totient_asymptotic.TupleTotients
+import NumberTheory.TotientAsymptotic.PublishedFiber
+import NumberTheory.TotientAsymptotic.TupleTotients
 
 namespace OAI
 

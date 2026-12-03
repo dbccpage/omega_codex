@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.FramesFromGlobal
-import algebraic_geometry.picard.poincare_bundle.SecondTransverseFrameUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.FramesFromGlobal
+import AlgebraicGeometry.Picard.PoincareBundle.SecondTransverseFrameUnits
 
 /-! # Global -/
 

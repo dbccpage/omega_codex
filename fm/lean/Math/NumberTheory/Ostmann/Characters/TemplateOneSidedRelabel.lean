@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhasePrefix
-import number_theory.ostmann.characters.TemplateOneSidedRelabelSampled
-import number_theory.ostmann.characters.TemplateOneSidedRelabelSlice
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePrefix
+import NumberTheory.Ostmann.Characters.TemplateOneSidedRelabelSampled
+import NumberTheory.Ostmann.Characters.TemplateOneSidedRelabelSlice
 
 namespace OAI
 

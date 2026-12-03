@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularFirstScaledStructuredMoment
-import number_theory.cubic_moment.angular.AngularStructuredSupportBounds
+import NumberTheory.CubicMoment.Angular.AngularFirstScaledStructuredMoment
+import NumberTheory.CubicMoment.Angular.AngularStructuredSupportBounds
 
 namespace OAI
 

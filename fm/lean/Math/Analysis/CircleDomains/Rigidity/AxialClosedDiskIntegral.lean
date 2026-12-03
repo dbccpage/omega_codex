@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.EnclosedCircleChords
-import analysis.circle_domains.rigidity.AxialLineDifferentiation
+import Analysis.CircleDomains.Rigidity.EnclosedCircleChords
+import Analysis.CircleDomains.Rigidity.AxialLineDifferentiation
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

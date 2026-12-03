@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.ScalarModels
+import Algebra.FiniteTensor.ScalarModels
 
 namespace OAI
 

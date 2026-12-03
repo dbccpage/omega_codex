@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenAdaptiveTree
+import Computability.BorderVNP.ShortenAdaptiveTree
 
 /-!
 # Flat port and leaf numbers of a complete shortening tree

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneSobolevContinuity
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneStrongDerivative
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneSobolevContinuity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneStrongDerivative
 
 namespace OAI
 

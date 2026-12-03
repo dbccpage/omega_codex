@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProperFiberPolynomial
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.CoefficientExtension
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProperFiberPolynomial
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.CoefficientExtension
 
 /-! # Global Fiber Polynomial -/
 

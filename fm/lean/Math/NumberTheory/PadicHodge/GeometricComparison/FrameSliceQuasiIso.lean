@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.PresheafRestriction
-import number_theory.padic_hodge.integral_comparison.bounded_frame.OpenAugmentation
-import number_theory.padic_hodge.integral_comparison.bounded.PostcomposeLifts
+import NumberTheory.PadicHodge.GeometricComparison.PresheafRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.OpenAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PostcomposeLifts
 
 /-! # Frame Slice Quasi Iso -/
 

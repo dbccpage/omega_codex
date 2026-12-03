@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryHeight
-import group_theory.polycyclic_recognition.geometry.PositiveWeightCones
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryHeight
+import GroupTheory.PolycyclicRecognition.Geometry.PositiveWeightCones
 
 namespace OAI
 

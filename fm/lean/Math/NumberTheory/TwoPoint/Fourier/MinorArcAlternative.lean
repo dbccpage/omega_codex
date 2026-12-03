@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcApproximation
-import number_theory.two_point.fourier.MinorArcTheorem
+import NumberTheory.TwoPoint.Fourier.MinorArcApproximation
+import NumberTheory.TwoPoint.Fourier.MinorArcTheorem
 
 namespace OAI
 

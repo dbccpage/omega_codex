@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.affine.BlowupClosedKernel
-import algebraic_geometry.resolution.blowups.affine.BlowupComplement
-import algebraic_geometry.resolution.blowups.locally.ClosedImageRestriction
-import algebraic_geometry.resolution.blowups.global_controlled.Identities
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupClosedKernel
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupComplement
+import AlgebraicGeometry.Resolution.Blowups.Locally.ClosedImageRestriction
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Identities
 
 /-! # Center Closed Blowup Kernel -/
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.physical.CostDefinitions
-import geometry.cylinder_covering.convexity.SimilarityDefinitions
+import Geometry.CylinderCovering.Physical.CostDefinitions
+import Geometry.CylinderCovering.Convexity.SimilarityDefinitions
 
 namespace OAI
 

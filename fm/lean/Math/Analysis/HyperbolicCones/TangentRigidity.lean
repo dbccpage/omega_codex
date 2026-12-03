@@ -1,6 +1,6 @@
-import analysis.hyperbolic_cones.TangentBasic
-import analysis.hyperbolic_cones.OperatorEntries
-import analysis.hyperbolic_cones.FormRigidity
+import Analysis.HyperbolicCones.TangentBasic
+import Analysis.HyperbolicCones.OperatorEntries
+import Analysis.HyperbolicCones.FormRigidity
 
 namespace OAI
 

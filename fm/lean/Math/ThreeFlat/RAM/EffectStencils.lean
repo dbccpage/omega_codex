@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Defs
-import three_flat.ram.DescriptorExpr
-import three_flat.ram.EffectImage
+import ThreeFlat.RAM.DescriptorExpr
+import ThreeFlat.RAM.EffectImage
 
 namespace OAI
 /-! # Pairing native address and value stencils for a chronological update stream -/

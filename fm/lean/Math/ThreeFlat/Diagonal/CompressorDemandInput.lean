@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorShrinkWidthWriter
+import ThreeFlat.Diagonal.CompressorShrinkWidthWriter
 
 namespace OAI
 /-! # Inverting a dense CD row to generate the two old-demand words before admission -/

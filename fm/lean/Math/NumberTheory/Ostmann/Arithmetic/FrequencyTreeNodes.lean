@@ -1,6 +1,6 @@
 import Mathlib.Data.List.GetD
-import number_theory.ostmann.arithmetic.ArithmeticFrequencyTree
-import number_theory.ostmann.arithmetic.ArithmeticSplitTreeSupport
+import NumberTheory.Ostmann.Arithmetic.ArithmeticFrequencyTree
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSplitTreeSupport
 
 namespace OAI
 

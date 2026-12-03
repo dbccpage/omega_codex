@@ -1,5 +1,5 @@
-import probability.matroid_prophet.algorithm.LayerRank
-import probability.matroid_prophet.PathStatistics
+import Probability.MatroidProphet.Algorithm.LayerRank
+import Probability.MatroidProphet.PathStatistics
 
 namespace OAI
 

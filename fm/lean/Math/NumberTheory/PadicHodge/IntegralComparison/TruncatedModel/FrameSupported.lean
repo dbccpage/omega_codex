@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Supported
-import number_theory.padic_hodge.integral_comparison.truncated_model.LocalPDNaturality
-import number_theory.padic_hodge.integral_comparison.truncated_model.IncomingSectionReindex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Supported
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.LocalPDNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IncomingSectionReindex
 
 /-! # Frame Supported -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalArgumentPointer
-import hierarchy.DescentOccurrenceAllowance
-import hierarchy.DescentOperandWidth
+import Hierarchy.DescentOriginalArgumentPointer
+import Hierarchy.DescentOccurrenceAllowance
+import Hierarchy.DescentOperandWidth
 
 namespace OAI
 /-! Bounds on the four fields of a reached reset operand before its next encoding. -/

@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceArchiveSource
+import ThreeFlat.Diagonal.TraceArchiveSource
 
 namespace OAI
 /-! # Bounding every node offset by the actual chronological heap usage -/

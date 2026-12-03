@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SpectralLogValue
-import group_theory.polycyclic_recognition.algebra.SemisimpleSpectralOperator
+import GroupTheory.PolycyclicRecognition.Algebra.SpectralLogValue
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleSpectralOperator
 import Mathlib.Algebra.Lie.Derivation.Basic
 import Mathlib.Algebra.Lie.OfAssociative
 

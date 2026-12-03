@@ -1,5 +1,5 @@
-import geometry.plane_coloring.CircleTransport
-import geometry.plane_coloring.Palettes
+import Geometry.PlaneColoring.CircleTransport
+import Geometry.PlaneColoring.Palettes
 
 namespace OAI
 

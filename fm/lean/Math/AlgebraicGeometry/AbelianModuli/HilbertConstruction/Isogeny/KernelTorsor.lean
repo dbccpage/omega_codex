@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.Difference
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.Difference
 
 /-! # Kernel Torsor -/
 

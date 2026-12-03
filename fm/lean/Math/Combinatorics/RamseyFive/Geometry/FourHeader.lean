@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.DimensionFourHighProtocol
+import Combinatorics.RamseyFive.Geometry.DimensionFourHighProtocol
 
 namespace OAI
 

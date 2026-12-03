@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.angular.Family
-import geometry.cylinder_covering.angular.SamplingArea
-import geometry.cylinder_covering.convexity.GeneralCapCoverage
+import Geometry.CylinderCovering.Angular.Family
+import Geometry.CylinderCovering.Angular.SamplingArea
+import Geometry.CylinderCovering.Convexity.GeneralCapCoverage
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.CosetVectorNullPatch
-import topology.artin_groups.harmonic.CosetExteriorCap
+import Topology.ArtinGroups.Harmonic.CosetVectorNullPatch
+import Topology.ArtinGroups.Harmonic.CosetExteriorCap
 
 namespace OAI
 

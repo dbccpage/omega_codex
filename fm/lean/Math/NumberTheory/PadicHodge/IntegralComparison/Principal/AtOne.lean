@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.ModuleFunctor
-import number_theory.padic_hodge.integral_comparison.affine.ModuleExactSections
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleExactSections
 
 /-! # At One -/
 

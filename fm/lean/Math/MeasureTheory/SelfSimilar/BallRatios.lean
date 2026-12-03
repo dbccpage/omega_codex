@@ -1,4 +1,4 @@
-import measure_theory.self_similar.InvariantLaw
+import MeasureTheory.SelfSimilar.InvariantLaw
 
 namespace OAI
 

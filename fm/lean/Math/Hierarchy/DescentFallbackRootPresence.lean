@@ -1,6 +1,6 @@
-import hierarchy.DescentMixedPrivateRoots
-import hierarchy.DescentResetActorTable
-import hierarchy.DescentResetLocalRows
+import Hierarchy.DescentMixedPrivateRoots
+import Hierarchy.DescentResetActorTable
+import Hierarchy.DescentResetLocalRows
 
 namespace OAI
 /-! # Which fallback root occupies a normalized host ticket -/

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimeBilinear
-import number_theory.cubic_moment.estimates.CompactParameterWeights
-import number_theory.cubic_moment.estimates.SmoothPartitionCount
+import NumberTheory.CubicMoment.Estimates.SemiprimeBilinear
+import NumberTheory.CubicMoment.Estimates.CompactParameterWeights
+import NumberTheory.CubicMoment.Estimates.SmoothPartitionCount
 
 namespace OAI
 

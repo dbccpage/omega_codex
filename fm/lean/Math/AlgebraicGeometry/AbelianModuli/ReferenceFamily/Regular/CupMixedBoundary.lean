@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.CupClassAddition
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.CupClassAddition
 
 /-! # Cup Mixed Boundary -/
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.specification.RawBandOuter
-import combinatorics.edit_approximation.specification.RawBandBridges
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Specification.RawBandOuter
+import Combinatorics.EditApproximation.Specification.RawBandBridges
+import Combinatorics.EditApproximation.Definitions
 
 namespace OAI.EditApproximation.BinaryFraction
 

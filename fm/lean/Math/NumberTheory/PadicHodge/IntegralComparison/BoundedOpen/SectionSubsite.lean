@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.incoming.SectionSubsite
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.SectionSubsite
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionComplex
 
 /-! # Section Subsite -/
 

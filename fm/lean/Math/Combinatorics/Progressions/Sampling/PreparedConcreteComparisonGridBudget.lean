@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PreparedComparisonGridPolynomialBudget
-import combinatorics.progressions.sampling.PreparedConcreteSlicedForecastModelLogs
+import Combinatorics.Progressions.Polynomial.PreparedComparisonGridPolynomialBudget
+import Combinatorics.Progressions.Sampling.PreparedConcreteSlicedForecastModelLogs
 
 namespace OAI
 

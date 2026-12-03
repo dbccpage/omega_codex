@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.Period
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.Period
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
 
 /-! # Representatives -/
 

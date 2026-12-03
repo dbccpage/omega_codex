@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorSequenceRows
-import computability.near_square_root.CommonAlphabetIOPipelineROM
-import computability.near_square_root.KernelComputableAddress
+import Computability.NearSquareRoot.ScheduleGeneratorSequenceRows
+import Computability.NearSquareRoot.CommonAlphabetIOPipelineROM
+import Computability.NearSquareRoot.KernelComputableAddress
 
 /-! # A single computably generated ROM for consecutive public input, execution and output -/
 

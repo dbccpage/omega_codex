@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.optimization.ApproximateFractional
+import Combinatorics.KMedian.Optimization.ApproximateFractional
 
 namespace OAI
 

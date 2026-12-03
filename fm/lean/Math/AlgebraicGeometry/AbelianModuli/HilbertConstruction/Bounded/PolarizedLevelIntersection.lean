@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.PolarizationPointCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.LevelIsomorphismParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ParameterIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.PolarizationPointCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.LevelIsomorphismParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ParameterIntersections
 
 /-! # Polarized Level Intersection -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizedFamilyCupTensor
-import algebraic_geometry.abelian_moduli.reference_family.BilinearTensorSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizedFamilyCupTensor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BilinearTensorSymmetry
 
 /-! # Polarized Tangent Frame Symmetry -/
 

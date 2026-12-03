@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralEventualNoJordan
-import mathematical_physics.defocusing_nls.spectrum.SpectralEventualKernelLine
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEventualNoJordan
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEventualKernelLine
 
 namespace OAI
 

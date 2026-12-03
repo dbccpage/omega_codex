@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHomotopyContinuity
-import mathematical_physics.defocusing_nls.certificates.RectangleHomotopyCount
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHomotopyContinuity
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleHomotopyCount
 
 namespace OAI
 

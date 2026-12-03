@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticDensityCorrelation
-import number_theory.ostmann.quadratic_center.WeightedCorrelationEnergy
-import number_theory.ostmann.quadratic_center.LowWeightEulerBound
+import NumberTheory.Ostmann.Quadratic.QuadraticDensityCorrelation
+import NumberTheory.Ostmann.QuadraticCenter.WeightedCorrelationEnergy
+import NumberTheory.Ostmann.QuadraticCenter.LowWeightEulerBound
 
 namespace OAI
 

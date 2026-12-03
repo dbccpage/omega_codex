@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryArgumentsAfter
-import hierarchy.DescentOrdinaryFirstAliasRead
-import hierarchy.DescentPackedSourceAccess
+import Hierarchy.DescentOrdinaryArgumentsAfter
+import Hierarchy.DescentOrdinaryFirstAliasRead
+import Hierarchy.DescentPackedSourceAccess
 
 namespace OAI
 /-! Read the four successor pointer fields at the address written by the ordinary date. -/

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.descent.PriorityCellEnergyWindowOrder
-import number_theory.dirichlet_l.descent.SecondBlockEnergyWindowOrderUniform
-import number_theory.dirichlet_l.descent.SecondBlockEnergyWindowOrder
-import number_theory.dirichlet_l.descent.SecondCellPhysical
+import NumberTheory.DirichletL.Descent.PriorityCellEnergyWindowOrder
+import NumberTheory.DirichletL.Descent.SecondBlockEnergyWindowOrderUniform
+import NumberTheory.DirichletL.Descent.SecondBlockEnergyWindowOrder
+import NumberTheory.DirichletL.Descent.SecondCellPhysical
 
 namespace OAI
 

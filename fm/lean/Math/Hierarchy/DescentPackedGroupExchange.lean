@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedExchange
-import hierarchy.DescentGroupStage
+import Hierarchy.DescentPackedExchange
+import Hierarchy.DescentGroupStage
 
 namespace OAI
 /-! # The packed common-neighbor pass on both actual endpoints of a descent stage -/

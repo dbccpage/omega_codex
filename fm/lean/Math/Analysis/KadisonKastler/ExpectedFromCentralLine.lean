@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.SupportCompressedStages
-import analysis.kadison_kastler.SupportTransferredState
-import analysis.kadison_kastler.SymmetricSupportTransfer
-import analysis.kadison_kastler.MatrixCentralizerTests
+import Analysis.KadisonKastler.SupportCompressedStages
+import Analysis.KadisonKastler.SupportTransferredState
+import Analysis.KadisonKastler.SymmetricSupportTransfer
+import Analysis.KadisonKastler.MatrixCentralizerTests
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.models.GroundOrdinalPartitionInjectionAssembly
+import SetTheory.PartitionPrinciple.Models.GroundOrdinalPartitionInjectionAssembly
 
 namespace OAI
 

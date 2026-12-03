@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.AnalyticFiniteUniformization
-import analysis.circle_domains.reflection.AnalyticCircularization
+import Analysis.CircleDomains.Uniformization.AnalyticFiniteUniformization
+import Analysis.CircleDomains.Reflection.AnalyticCircularization
 
 namespace OAI
 

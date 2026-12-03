@@ -1,7 +1,7 @@
-import optimization.linear_programming.lattice.BitRoundState
-import optimization.linear_programming.lattice.BitProjector
-import optimization.linear_programming.lattice.BitSelectorNative
-import optimization.linear_programming.lattice.BitRadix
+import Optimization.LinearProgramming.Lattice.BitRoundState
+import Optimization.LinearProgramming.Lattice.BitProjector
+import Optimization.LinearProgramming.Lattice.BitSelectorNative
+import Optimization.LinearProgramming.Lattice.BitRadix
 
 /-! Exact agreement of the three actual word-level kernels with the three
 mathematical transformations in the rounding loop. -/

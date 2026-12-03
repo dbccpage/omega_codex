@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.ActualSurfaceCollarFamily
-import geometry.surface_immersion.primitive.SurfaceCircularThreshold
-import geometry.surface_immersion.primitive.ClosedIntervalTurns
+import Geometry.SurfaceImmersion.Whitney.ActualSurfaceCollarFamily
+import Geometry.SurfaceImmersion.Primitive.SurfaceCircularThreshold
+import Geometry.SurfaceImmersion.Primitive.ClosedIntervalTurns
 
 namespace OAI
 

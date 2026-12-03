@@ -1,6 +1,6 @@
-import hierarchy.DescentContactReachedJoints
-import hierarchy.DescentContactCastInputs
-import hierarchy.DescentContactDonorReached
+import Hierarchy.DescentContactReachedJoints
+import Hierarchy.DescentContactCastInputs
+import Hierarchy.DescentContactDonorReached
 
 namespace OAI
 /-! # The three numerical contact coordinates on the true original socket -/

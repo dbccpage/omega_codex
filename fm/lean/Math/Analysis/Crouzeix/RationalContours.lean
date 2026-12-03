@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.ContourPolynomials
+import Analysis.Crouzeix.ContourPolynomials
 
 namespace OAI
 

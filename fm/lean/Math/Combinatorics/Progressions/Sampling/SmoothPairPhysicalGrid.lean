@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.CanonicalPairPointLaw
+import Combinatorics.Progressions.Probability.CanonicalPairPointLaw
 
 namespace OAI
 

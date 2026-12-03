@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.FockSiteOneBody
-import mathematical_physics.continuum_coulomb.one_particle.PlanarMultiwellMatrix
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHoppingBounds
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockSiteOneBody
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarMultiwellMatrix
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHoppingBounds
 
 namespace OAI
 

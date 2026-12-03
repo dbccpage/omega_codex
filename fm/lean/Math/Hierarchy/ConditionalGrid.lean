@@ -1,5 +1,5 @@
-import hierarchy.Conditional
-import hierarchy.GridSeparation
+import Hierarchy.Conditional
+import Hierarchy.GridSeparation
 
 namespace OAI
 /-! # The path, binary tree and grid give all three separations -/

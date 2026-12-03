@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCRTProjection
-import number_theory.ostmann.arithmetic.HistoryDiagonalSmallGiantTransportResidues
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTProjection
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalSmallGiantTransportResidues
 
 namespace OAI
 

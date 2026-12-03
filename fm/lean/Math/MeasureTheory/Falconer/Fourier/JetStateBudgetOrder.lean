@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.JetStateEnvelope
+import MeasureTheory.Falconer.Fourier.JetStateEnvelope
 
 namespace OAI
 

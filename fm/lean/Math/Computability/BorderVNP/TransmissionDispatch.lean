@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionScan
-import computability.border_vnp.TransmissionDirectory
+import Computability.BorderVNP.TransmissionScan
+import Computability.BorderVNP.TransmissionDirectory
 
 /-! # Sparse role selection on a physical team -/
 

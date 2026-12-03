@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.SourceCoupling
+import Combinatorics.SharpRamsey.Exposure.SourceCoupling
 
 namespace OAI
 

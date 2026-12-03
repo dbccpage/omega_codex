@@ -1,5 +1,5 @@
-import analysis.finite_factor.fiber.StrongContinuity
-import analysis.finite_factor.crossed_product.FieldRepresentation
+import Analysis.FiniteFactor.Fiber.StrongContinuity
+import Analysis.FiniteFactor.CrossedProduct.FieldRepresentation
 
 namespace OAI
 

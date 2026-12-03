@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.cech.DegreeOneBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Cech.DegreeOneBoundary
 
 /-! # Degree Two Sheaf -/
 

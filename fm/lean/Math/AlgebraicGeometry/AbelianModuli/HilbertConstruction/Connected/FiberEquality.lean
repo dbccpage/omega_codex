@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EqualizerFiberLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EqualizerFiberLocus
 
 /-! # Fiber Equality -/
 

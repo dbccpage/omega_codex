@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.AbelianGlobalFilteredComparisons
-import number_theory.padic_hodge.geometric_comparison.finite.FiniteScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.AbelianGlobalFilteredComparisons
+import NumberTheory.PadicHodge.GeometricComparison.Finite.FiniteScalarExtension
 
 /-! # Abelian De Rham Finite -/
 

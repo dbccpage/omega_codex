@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeCoefficientSupport
-import number_theory.ostmann.arithmetic.MovingDiagonalLiveSupport
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeCoefficientSupport
+import NumberTheory.Ostmann.Arithmetic.MovingDiagonalLiveSupport
 
 namespace OAI
 

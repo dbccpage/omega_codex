@@ -1,6 +1,6 @@
-import optimization.linear_programming.farkas.Subspace
-import optimization.linear_programming.geometry.MinimalSupport
-import optimization.linear_programming.recovery.Restart
+import Optimization.LinearProgramming.Farkas.Subspace
+import Optimization.LinearProgramming.Geometry.MinimalSupport
+import Optimization.LinearProgramming.Recovery.Restart
 
 /-! Section 2.3. Decision-to-witness reduction over any ordered field. The inputs to the
 subspace oracle are representations `R`. The caller implements complement and coordinate

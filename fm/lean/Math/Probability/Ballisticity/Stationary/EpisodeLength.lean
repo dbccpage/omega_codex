@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.StageClassification
+import Probability.Ballisticity.Estimates.StageClassification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.GraphPrediction
+import Probability.SKGap.Localization.GraphPrediction
 
 namespace OAI
 

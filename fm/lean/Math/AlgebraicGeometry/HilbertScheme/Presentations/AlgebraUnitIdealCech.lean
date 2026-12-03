@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.EvaluatedCoefficientModule
-import algebraic_geometry.hilbert_scheme.presentations.CoefficientModuleCech
-import algebraic_geometry.hilbert_scheme.presentations.cech.UnitIdealExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.EvaluatedCoefficientModule
+import AlgebraicGeometry.HilbertScheme.Presentations.CoefficientModuleCech
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.UnitIdealExactness
 
 /-! # Algebra Unit Ideal Cech -/
 

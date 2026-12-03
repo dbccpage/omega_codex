@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.graded.ChartMap
+import AlgebraicGeometry.Divisors.LineBundles.Graded.ChartMap
 
 /-! # Chart Map -/
 

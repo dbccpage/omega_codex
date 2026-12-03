@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramHeaderFlags
-import computability.vpvnp.LiveProgramHeader
-import computability.vpvnp.LiveProgramPairStages
+import Computability.VPVNP.LiveProgramHeaderFlags
+import Computability.VPVNP.LiveProgramHeader
+import Computability.VPVNP.LiveProgramPairStages
 
 /-!
 # Physical header path equivalences for pair and evaluator groups

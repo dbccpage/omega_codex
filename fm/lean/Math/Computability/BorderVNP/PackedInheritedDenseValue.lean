@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedDenseOrder
+import Computability.BorderVNP.PackedInheritedDenseOrder
 
 /-! # The same private program models a densely saved site
 

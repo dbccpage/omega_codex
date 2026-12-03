@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredResetLaneNumbers
-import hierarchy.DescentResetActorWordCalibration
-import hierarchy.DescentSnapshotEstimatorLimits
+import Hierarchy.DescentMeasuredResetLaneNumbers
+import Hierarchy.DescentResetActorWordCalibration
+import Hierarchy.DescentSnapshotEstimatorLimits
 
 namespace OAI
 /-! # Simultaneous scalar room for every selected reset in the original schedule -/

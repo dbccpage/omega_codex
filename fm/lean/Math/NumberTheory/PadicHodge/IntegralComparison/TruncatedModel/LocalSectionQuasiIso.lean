@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FrameProduct
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechLocalAcyclic
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechLocal
-import number_theory.padic_hodge.integral_comparison.truncated_model.SubchartResolution
-import number_theory.padic_hodge.integral_comparison.acyclic.ToInjectiveQuasiIso
-import number_theory.padic_hodge.integral_comparison.QuasiIsoFunctorIso
-import number_theory.padic_hodge.geometric_comparison.QuasiIsoRight
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechLocalAcyclic
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechLocal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SubchartResolution
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ToInjectiveQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.QuasiIsoFunctorIso
+import NumberTheory.PadicHodge.GeometricComparison.QuasiIsoRight
 
 /-! # Local Section Quasi Iso -/
 

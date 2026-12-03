@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_blowup.SpecifiedMap
-import algebraic_geometry.resolution.blowups.global_blowup.FunctorialMap
-import algebraic_geometry.resolution.blowups.SpecifiedBlowupChart
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.SpecifiedMap
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.FunctorialMap
+import AlgebraicGeometry.Resolution.Blowups.SpecifiedBlowupChart
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Comparison Chart Point -/

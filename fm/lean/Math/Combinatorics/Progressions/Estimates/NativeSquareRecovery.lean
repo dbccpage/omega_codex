@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SquareRecoveryCoordinates
-import combinatorics.progressions.lattices.RefilteredResidueExpansionSpec
+import Combinatorics.Progressions.Geometry.SquareRecoveryCoordinates
+import Combinatorics.Progressions.Lattices.RefilteredResidueExpansionSpec
 
 namespace OAI
 

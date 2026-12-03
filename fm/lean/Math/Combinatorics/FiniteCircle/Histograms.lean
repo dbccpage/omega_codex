@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.Partitions
+import Combinatorics.FiniteCircle.Partitions
 
 namespace OAI
 

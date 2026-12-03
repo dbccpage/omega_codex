@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePoolPrice
-import hierarchy.ProtocolRAMPruneFlag
+import Hierarchy.TaggedWidePoolPrice
+import Hierarchy.ProtocolRAMPruneFlag
 
 namespace OAI
 /-! # No wraparound in the selected native integer-pruning calculation -/

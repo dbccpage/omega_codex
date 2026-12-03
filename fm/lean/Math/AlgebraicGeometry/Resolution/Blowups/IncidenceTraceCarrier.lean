@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.IncidenceTraceReindex
-import algebraic_geometry.resolution.blowups.uniform.AuxiliaryPrefixBoundary
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceReindex
+import AlgebraicGeometry.Resolution.Blowups.Uniform.AuxiliaryPrefixBoundary
 
 /-! # Incidence Trace Carrier -/
 

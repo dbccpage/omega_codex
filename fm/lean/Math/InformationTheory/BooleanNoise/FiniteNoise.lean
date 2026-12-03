@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.Basic
+import InformationTheory.BooleanNoise.Basic
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Linarith

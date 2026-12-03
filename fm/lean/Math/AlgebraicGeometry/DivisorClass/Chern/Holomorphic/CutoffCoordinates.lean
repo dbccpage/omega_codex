@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.line.Cutoff
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.Bochner
-import algebraic_geometry.divisor_class.chern.projective.GlobalPairSmooth
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Line.Cutoff
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.Bochner
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GlobalPairSmooth
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricIntegral
 
 /-! # Cutoff Coordinates -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.rational.PeriodCM
-import representation_theory.theta.geometric.period.Derivative
+import RepresentationTheory.Theta.Geometric.Rational.PeriodCM
+import RepresentationTheory.Theta.Geometric.Period.Derivative
 
 /-! # Domain Smooth -/
 

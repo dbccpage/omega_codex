@@ -1,6 +1,6 @@
-import three_flat.ram.TickControlHeader
-import three_flat.ram.TickClockWriter
-import three_flat.ram.TickPhysicalABI
+import ThreeFlat.RAM.TickControlHeader
+import ThreeFlat.RAM.TickClockWriter
+import ThreeFlat.RAM.TickPhysicalABI
 
 namespace OAI
 /-! # Deterministic physical controls at the entry of the compressor replay -/

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CompactIntegralDerivative
+import Geometry.RCD.Sobolev.CompactIntegralDerivative
 import Mathlib.Analysis.Calculus.Deriv.Pow
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderFieldState
+import Computability.VPVNP.LiveHeaderFieldState
 
 /-!
 # Padding in the unit branch of the field program

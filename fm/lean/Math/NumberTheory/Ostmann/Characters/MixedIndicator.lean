@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.Gauss
+import NumberTheory.Ostmann.Characters.Gauss
 
 namespace OAI
 

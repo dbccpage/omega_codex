@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.phase.SourceSelectorPathPredictor
-import analysis.lipschitz_hilbert.phase.SourcePathPrediction
-import analysis.lipschitz_hilbert.trees.SourceReverseSnapshot
-import analysis.lipschitz_hilbert.trees.SourceReverseDropComparison
-import analysis.lipschitz_hilbert.trees.SourceSnapshotChoice
+import Analysis.LipschitzHilbert.Phase.SourceSelectorPathPredictor
+import Analysis.LipschitzHilbert.Phase.SourcePathPrediction
+import Analysis.LipschitzHilbert.Trees.SourceReverseSnapshot
+import Analysis.LipschitzHilbert.Trees.SourceReverseDropComparison
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotChoice
 
 namespace OAI
 

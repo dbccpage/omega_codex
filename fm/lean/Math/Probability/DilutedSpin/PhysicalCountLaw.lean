@@ -1,5 +1,5 @@
-import probability.diluted_spin.CountArrayBridge
-import probability.diluted_spin.FullRootCounts
+import Probability.DilutedSpin.CountArrayBridge
+import Probability.DilutedSpin.FullRootCounts
 
 namespace OAI
 

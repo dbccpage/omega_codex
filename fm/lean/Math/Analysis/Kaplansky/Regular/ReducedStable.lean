@@ -1,6 +1,6 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.regular.ReducedTrace
-import analysis.kaplansky.stable_finiteness.TracialStable
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Regular.ReducedTrace
+import Analysis.Kaplansky.StableFiniteness.TracialStable
 
 namespace OAI
 

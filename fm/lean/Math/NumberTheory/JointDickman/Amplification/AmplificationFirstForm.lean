@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AmplificationReindex
-import number_theory.joint_dickman.amplification.WeightedCauchy
+import NumberTheory.JointDickman.Amplification.AmplificationReindex
+import NumberTheory.JointDickman.Amplification.WeightedCauchy
 
 namespace OAI
 

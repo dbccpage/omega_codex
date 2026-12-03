@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeBirthInputs
+import Computability.BorderVNP.DiagonalNativeBirthInputs
 
 /-! # Exact physical birth input under the final flat port numbering -/
 

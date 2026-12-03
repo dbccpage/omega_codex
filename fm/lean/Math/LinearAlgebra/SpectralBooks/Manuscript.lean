@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.RankFromBook
-import linear_algebra.spectral_books.FinitePlaneCriterion
-import linear_algebra.spectral_books.Theorem
-import linear_algebra.spectral_books.SpectralBookTheorem
-import linear_algebra.spectral_books.StudentTestFromFlat
-import linear_algebra.spectral_books.VNPCharacteristicAlternative
+import LinearAlgebra.SpectralBooks.RankFromBook
+import LinearAlgebra.SpectralBooks.FinitePlaneCriterion
+import LinearAlgebra.SpectralBooks.Theorem
+import LinearAlgebra.SpectralBooks.SpectralBookTheorem
+import LinearAlgebra.SpectralBooks.StudentTestFromFlat
+import LinearAlgebra.SpectralBooks.VNPCharacteristicAlternative
 
 /-! # The rectangular theorem from the spectral geometry input
 

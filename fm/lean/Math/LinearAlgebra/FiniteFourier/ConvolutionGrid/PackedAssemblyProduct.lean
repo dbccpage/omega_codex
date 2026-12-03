@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.DyadicPackedAssemblyCircuit
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridProduct
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPackedAssemblyCircuit
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridProduct
 
 /-! # Recovering the packed cyclic product from its split points
 

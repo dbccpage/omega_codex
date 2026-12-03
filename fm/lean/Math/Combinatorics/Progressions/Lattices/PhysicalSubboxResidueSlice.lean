@@ -1,9 +1,9 @@
-import combinatorics.progressions.estimates.CubeTranslation
-import combinatorics.progressions.estimates.CyclicCutNeighborhood
-import combinatorics.progressions.estimates.PhysicalSliceCost
-import combinatorics.progressions.estimates.WeightedOverlapCorrelation
-import combinatorics.progressions.lattices.BoxResiduePartition
-import combinatorics.progressions.lattices.ResidueSliceNormalizedCell
+import Combinatorics.Progressions.Estimates.CubeTranslation
+import Combinatorics.Progressions.Estimates.CyclicCutNeighborhood
+import Combinatorics.Progressions.Estimates.PhysicalSliceCost
+import Combinatorics.Progressions.Estimates.WeightedOverlapCorrelation
+import Combinatorics.Progressions.Lattices.BoxResiduePartition
+import Combinatorics.Progressions.Lattices.ResidueSliceNormalizedCell
 
 namespace OAI
 

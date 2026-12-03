@@ -1,4 +1,4 @@
-import information_theory.secret_key.MatrixMeasure
+import InformationTheory.SecretKey.MatrixMeasure
 
 namespace OAI
 

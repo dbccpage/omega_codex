@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.OrdinaryCechUnit
-import number_theory.padic_hodge.geometric_comparison.module.TotalRegularity
-import number_theory.padic_hodge.integral_comparison.principal.CohomologyDetection
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralReductionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.OrdinaryCechUnit
+import NumberTheory.PadicHodge.GeometricComparison.Module.TotalRegularity
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CohomologyDetection
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralReductionCoordinates
 
 /-! # Ordinary Cech Regularity -/
 

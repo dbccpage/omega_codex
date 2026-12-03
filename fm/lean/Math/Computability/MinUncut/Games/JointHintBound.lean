@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.games.JointHintSampling
-import computability.min_uncut.estimates.PatchDensity
+import Computability.MinUncut.Games.JointHintSampling
+import Computability.MinUncut.Estimates.PatchDensity
 
 namespace OAI
 

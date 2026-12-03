@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.streams.MeasuredSumReader
-import combinatorics.low_space_subset_sum.counting.MixerParameterCount
-import combinatorics.low_space_subset_sum.compression.CompressionWeights
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredSumReader
+import Combinatorics.LowSpaceSubsetSum.Counting.MixerParameterCount
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionWeights
 
 namespace OAI
 

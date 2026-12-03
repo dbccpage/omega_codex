@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationPatternBudgetSources
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsBlocks
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationPatternBudgetSources
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsBlocks
 
 namespace OAI
 

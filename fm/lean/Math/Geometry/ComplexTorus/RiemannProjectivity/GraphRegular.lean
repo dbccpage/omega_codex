@@ -1,7 +1,7 @@
-import geometry.complex_torus.riemann_projectivity.LocalizedGraph
+import Geometry.ComplexTorus.RiemannProjectivity.LocalizedGraph
 import Mathlib.RingTheory.Nullstellensatz
 import Mathlib.RingTheory.Localization.Submodule
-import geometry.complex_torus.riemann_projectivity.JacobianLocalizationAt
+import Geometry.ComplexTorus.RiemannProjectivity.JacobianLocalizationAt
 
 /-! # Graph Regular -/
 

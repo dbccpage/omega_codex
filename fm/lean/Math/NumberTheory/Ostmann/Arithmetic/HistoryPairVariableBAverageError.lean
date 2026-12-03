@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairVariableBAverageCRT
-import number_theory.ostmann.arithmetic.HistoryPairVariableBAverageLoss
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBAverageCRT
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBAverageLoss
 
 namespace OAI
 

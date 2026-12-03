@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorProfileVariance
-import probability.invariant_ising.arrays.FullPerturbationVariance
+import Probability.InvariantIsing.Fields.SpinPriorProfileVariance
+import Probability.InvariantIsing.Arrays.FullPerturbationVariance
 
 namespace OAI
 

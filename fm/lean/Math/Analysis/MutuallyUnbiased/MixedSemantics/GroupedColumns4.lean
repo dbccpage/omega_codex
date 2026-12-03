@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.mixed_semantics.GroupedColumns
+import Analysis.MutuallyUnbiased.MixedSemantics.GroupedColumns
 
 namespace OAI
 

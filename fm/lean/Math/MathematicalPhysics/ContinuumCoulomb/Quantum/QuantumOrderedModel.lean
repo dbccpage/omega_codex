@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedHistory
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalModel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedHistory
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalModel
 
 namespace OAI
 

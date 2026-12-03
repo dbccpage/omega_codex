@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.protocol.Frame
-import linear_algebra.matrix_exponent.install.SumOut
-import linear_algebra.matrix_exponent.routing.Round
+import LinearAlgebra.MatrixExponent.Protocol.Frame
+import LinearAlgebra.MatrixExponent.Install.SumOut
+import LinearAlgebra.MatrixExponent.Routing.Round
 
 /-!
 # Named tensor requests

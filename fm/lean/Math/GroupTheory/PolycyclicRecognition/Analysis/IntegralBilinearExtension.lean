@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.BilinearCentralLattice
+import GroupTheory.PolycyclicRecognition.Lattices.BilinearCentralLattice
 import Mathlib.Tactic.Ring
 
 namespace OAI

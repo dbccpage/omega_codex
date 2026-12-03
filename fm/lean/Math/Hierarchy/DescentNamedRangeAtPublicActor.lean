@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedFreshPanelsAt
-import hierarchy.DescentIssuedRangeRequests
+import Hierarchy.DescentNamedFreshPanelsAt
+import Hierarchy.DescentIssuedRangeRequests
 
 namespace OAI
 /-! # One chronological saved basis, measured packet, posted actor memory and original range requests -/

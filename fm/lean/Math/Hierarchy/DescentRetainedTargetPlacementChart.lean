@@ -1,4 +1,4 @@
-import hierarchy.DescentResetRetainedPlacementChart
+import Hierarchy.DescentResetRetainedPlacementChart
 
 namespace OAI
 /-! # Address diagram for shape-specific retained reset quantities -/

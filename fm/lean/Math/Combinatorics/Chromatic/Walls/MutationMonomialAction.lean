@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutationRegradeCompatibility
-import combinatorics.chromatic.graded_algebra.RootCoefficients
-import combinatorics.chromatic.quantum_torus.NormalizedMonomialAction
-import combinatorics.chromatic.walls.MutatedLineCompletion
+import Combinatorics.Chromatic.Walls.MutationRegradeCompatibility
+import Combinatorics.Chromatic.GradedAlgebra.RootCoefficients
+import Combinatorics.Chromatic.QuantumTorus.NormalizedMonomialAction
+import Combinatorics.Chromatic.Walls.MutatedLineCompletion
 
 namespace OAI
 

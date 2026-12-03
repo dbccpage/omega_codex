@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.AbnormalIntervalMass
-import number_theory.totient_asymptotic.SmallFactorTail
+import NumberTheory.TotientAsymptotic.AbnormalIntervalMass
+import NumberTheory.TotientAsymptotic.SmallFactorTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticCubeEnergy
+import NumberTheory.CubicMoment.Transform.MetaplecticCubeEnergy
 
 namespace OAI
 

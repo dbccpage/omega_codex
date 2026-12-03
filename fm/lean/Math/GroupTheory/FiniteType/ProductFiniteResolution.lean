@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SingularChains
+import GroupTheory.FiniteType.SingularChains
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeISAPorts
+import Computability.VPVNP.RAMTapeISAPorts
 
 /-!
 # Staging registers on the private-log ports

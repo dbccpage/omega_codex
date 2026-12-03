@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.BoundaryParametricDimensionLt
-import analysis.symmetric_domains.EntireSupports
-import analysis.symmetric_domains.LocallyGoodNashBoundary
+import Analysis.SymmetricDomains.BoundaryParametricDimensionLt
+import Analysis.SymmetricDomains.EntireSupports
+import Analysis.SymmetricDomains.LocallyGoodNashBoundary
 
 namespace OAI
 

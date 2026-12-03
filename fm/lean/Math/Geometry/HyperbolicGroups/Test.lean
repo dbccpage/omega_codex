@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.StarRate
-import geometry.hyperbolic_groups.CouplingError
+import Geometry.HyperbolicGroups.StarRate
+import Geometry.HyperbolicGroups.CouplingError
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.sphere.Coupled
-import linear_algebra.matrix_exponent.spectral.Span
+import LinearAlgebra.MatrixExponent.Sphere.Coupled
+import LinearAlgebra.MatrixExponent.Spectral.Span
 import Mathlib.Data.Fin.Tuple.Basic
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.prices.WireRecovery
-import linear_algebra.matrix_exponent.sphere.Seam
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Prices.WireRecovery
+import LinearAlgebra.MatrixExponent.Sphere.Seam
 
 /-!
 # Products with one shared rational parameter

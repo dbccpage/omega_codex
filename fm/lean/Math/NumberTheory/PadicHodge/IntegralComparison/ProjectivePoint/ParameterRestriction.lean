@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ParameterFrame
-import number_theory.padic_hodge.integral_comparison.affine_open.DifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ParameterFrame
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DifferentialBasis
 
 /-! # Parameter Restriction -/
 

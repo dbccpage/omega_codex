@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.QuotientGeneric
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.TotalSpace
-import algebraic_geometry.pel_moduli.integral_model.relative.ScalarIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.QuotientGeneric
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.TotalSpace
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ScalarIntrinsicComparison
 
 /-! # Generic Dual Comparison -/
 

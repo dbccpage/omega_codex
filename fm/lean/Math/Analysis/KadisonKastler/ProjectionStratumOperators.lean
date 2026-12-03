@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProjectionDimensionStrata
-import analysis.kadison_kastler.PolishConjugacyRelation
+import Analysis.KadisonKastler.ProjectionDimensionStrata
+import Analysis.KadisonKastler.PolishConjugacyRelation
 
 namespace OAI
 

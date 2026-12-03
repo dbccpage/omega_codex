@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideCalendarShelf
-import hierarchy.TaggedWireTurnCost
-import hierarchy.TaggedWireRoleSemantics
-import hierarchy.ProbeFixedWideTerminal
-import hierarchy.TaggedWideControl
+import Hierarchy.TaggedWideCalendarShelf
+import Hierarchy.TaggedWireTurnCost
+import Hierarchy.TaggedWireRoleSemantics
+import Hierarchy.ProbeFixedWideTerminal
+import Hierarchy.TaggedWideControl
 
 namespace OAI
 /-! # The native terminal comparator on every actual paid site -/

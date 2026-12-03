@@ -1,7 +1,7 @@
 import Mathlib
-import probability.lattice_surface.convexity.KernelRestriction
-import probability.lattice_surface.dynamics.ProjectionTail
-import probability.lattice_surface.dynamics.TwoStageDynamics
+import Probability.LatticeSurface.Convexity.KernelRestriction
+import Probability.LatticeSurface.Dynamics.ProjectionTail
+import Probability.LatticeSurface.Dynamics.TwoStageDynamics
 
 namespace OAI
 

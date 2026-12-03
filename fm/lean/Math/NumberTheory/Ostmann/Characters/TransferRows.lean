@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TransferAlgebra
+import NumberTheory.Ostmann.Characters.TransferAlgebra
 
 namespace OAI
 

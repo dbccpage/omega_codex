@@ -1,7 +1,7 @@
-import analysis.quantum.dimension_ten.AlphaMinors
-import analysis.quantum.dimension_ten.Cofactors
-import analysis.quantum.dimension_ten.EigenAdjoin
-import analysis.quantum.dimension_ten.EigenData
+import Analysis.Quantum.DimensionTen.AlphaMinors
+import Analysis.Quantum.DimensionTen.Cofactors
+import Analysis.Quantum.DimensionTen.EigenAdjoin
+import Analysis.Quantum.DimensionTen.EigenData
 
 namespace OAI
 

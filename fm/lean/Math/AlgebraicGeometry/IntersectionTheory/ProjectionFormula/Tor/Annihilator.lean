@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.Linear
-import algebraic_geometry.intersection_theory.projection_formula.tor.Symmetry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Linear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Symmetry
 import Mathlib.RingTheory.Regular.Category
 
 /-! # Annihilator -/

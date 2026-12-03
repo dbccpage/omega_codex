@@ -1,4 +1,4 @@
-import analysis.strict_means.AreaTransport
+import Analysis.StrictMeans.AreaTransport
 
 namespace OAI
 

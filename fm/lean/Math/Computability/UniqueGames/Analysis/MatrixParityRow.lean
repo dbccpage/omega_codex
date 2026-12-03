@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.Basic.Complex.BigOperators
 import Mathlib.Tactic.Linarith
-import computability.unique_games.analysis.MatrixCharactersLemmas
-import computability.unique_games.analysis.MatrixRestrictions
+import Computability.UniqueGames.Analysis.MatrixCharactersLemmas
+import Computability.UniqueGames.Analysis.MatrixRestrictions
 
 namespace OAI
 

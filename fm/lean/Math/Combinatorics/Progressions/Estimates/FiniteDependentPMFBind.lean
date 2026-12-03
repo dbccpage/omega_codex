@@ -1,5 +1,5 @@
 import Mathlib.Probability.ProbabilityMassFunction.Constructions
-import combinatorics.progressions.linear.FiniteIndependentKernels
+import Combinatorics.Progressions.Linear.FiniteIndependentKernels
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutationMonomialAction
+import Combinatorics.Chromatic.Walls.MutationMonomialAction
 
 namespace OAI
 

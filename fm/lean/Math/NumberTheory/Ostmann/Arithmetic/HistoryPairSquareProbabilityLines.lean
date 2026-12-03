@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairSquareProbabilityLaws
-import number_theory.ostmann.arithmetic.PrimeLineFamilies
-import number_theory.ostmann.arithmetic.PrimeMixedLineFamiliesRepeated
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSquareProbabilityLaws
+import NumberTheory.Ostmann.Arithmetic.PrimeLineFamilies
+import NumberTheory.Ostmann.Arithmetic.PrimeMixedLineFamiliesRepeated
 
 namespace OAI
 

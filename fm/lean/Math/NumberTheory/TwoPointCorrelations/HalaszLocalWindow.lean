@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszLocalMean
-import number_theory.two_point_correlations.MRTTypicalWindow
+import NumberTheory.TwoPointCorrelations.HalaszLocalMean
+import NumberTheory.TwoPointCorrelations.MRTTypicalWindow
 
 namespace OAI
 

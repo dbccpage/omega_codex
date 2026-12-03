@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Moduli
-import algebraic_geometry.pel_moduli.integral_model.Definitions
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Moduli
+import AlgebraicGeometry.PELModuli.IntegralModel.Definitions
 
 /-! # Arithmetic Models -/
 

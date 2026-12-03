@@ -1,4 +1,4 @@
-import analysis.markov_type.CoefficientSequenceOps
+import Analysis.MarkovType.CoefficientSequenceOps
 import Mathlib.Algebra.Module.BigOperators
 
 namespace OAI

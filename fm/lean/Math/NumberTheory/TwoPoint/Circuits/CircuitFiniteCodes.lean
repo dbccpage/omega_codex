@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitBlockCode
+import NumberTheory.TwoPoint.Circuits.CircuitBlockCode
 import Mathlib.Data.List.OfFn
 
 namespace OAI

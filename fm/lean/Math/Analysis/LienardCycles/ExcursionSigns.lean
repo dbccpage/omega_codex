@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ExcursionGraph
+import Analysis.LienardCycles.ExcursionGraph
 
 namespace OAI
 

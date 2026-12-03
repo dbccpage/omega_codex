@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.prescribed_potential.CompletedRealification
-import geometry.prescribed_potential.GlobalConjugation
-import geometry.prescribed_potential.GlobalHessian
-import geometry.prescribed_potential.GlobalMetricEntries
-import geometry.prescribed_ricci.MatrixDifferentialNew
-import geometry.prescribed_potential.NonlinearHessianCommutator
-import geometry.prescribed_potential.SobolevDetDifferential
+import Geometry.PrescribedPotential.CompletedRealification
+import Geometry.PrescribedPotential.GlobalConjugation
+import Geometry.PrescribedPotential.GlobalHessian
+import Geometry.PrescribedPotential.GlobalMetricEntries
+import Geometry.PrescribedRicci.MatrixDifferentialNew
+import Geometry.PrescribedPotential.NonlinearHessianCommutator
+import Geometry.PrescribedPotential.SobolevDetDifferential
 
 namespace OAI
 

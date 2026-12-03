@@ -1,4 +1,4 @@
-import geometry.translative_covering.BinSelection
+import Geometry.TranslativeCovering.BinSelection
 
 namespace OAI
 

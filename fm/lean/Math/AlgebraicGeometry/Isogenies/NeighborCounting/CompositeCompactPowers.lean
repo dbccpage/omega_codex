@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Containment
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Containment
 
 /-! # Composite Compact Powers -/
 

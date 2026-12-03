@@ -1,7 +1,7 @@
-import number_theory.ostmann.zero_density.ResiduePsiEstimate
-import number_theory.ostmann.zero_density.ResiduePrimePowerRemoval
-import number_theory.ostmann.zero_density.PrimitiveRieszErrorDecay
-import number_theory.ostmann.zero_density.ActualProgressionInput
+import NumberTheory.Ostmann.ZeroDensity.ResiduePsiEstimate
+import NumberTheory.Ostmann.ZeroDensity.ResiduePrimePowerRemoval
+import NumberTheory.Ostmann.ZeroDensity.PrimitiveRieszErrorDecay
+import NumberTheory.Ostmann.ZeroDensity.ActualProgressionInput
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.StableCompactROMNative
-import three_flat.ram.HistoryUniversalArchive
+import ThreeFlat.RAM.StableCompactROMNative
+import ThreeFlat.RAM.HistoryUniversalArchive
 
 namespace OAI
 /-! # Exact compacted leaf sizes from one constant-size header per exponent -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.FiniteZeroQuotientGrowth
-import number_theory.ostmann.zero_density.LogDerivativeVanishing
-import number_theory.ostmann.zero_density.LogarithmicDiskRate
+import NumberTheory.Ostmann.ZeroDensity.FiniteZeroQuotientGrowth
+import NumberTheory.Ostmann.ZeroDensity.LogDerivativeVanishing
+import NumberTheory.Ostmann.ZeroDensity.LogarithmicDiskRate
 
 namespace OAI
 

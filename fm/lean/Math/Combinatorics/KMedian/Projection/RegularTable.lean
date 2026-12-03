@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.projection.CodingLaws
-import combinatorics.k_median.projection.RepairProgram
-import combinatorics.k_median.projection.RowsBuild
+import Combinatorics.KMedian.Projection.CodingLaws
+import Combinatorics.KMedian.Projection.RepairProgram
+import Combinatorics.KMedian.Projection.RowsBuild
 
 namespace OAI
 

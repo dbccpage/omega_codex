@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamTapeInputEntry
-import computability.border_vnp.TeamTapeSorting
-import computability.vpvnp.RAMTapeInputFields
+import Computability.BorderVNP.TeamTapeInputEntry
+import Computability.BorderVNP.TeamTapeSorting
+import Computability.VPVNP.RAMTapeInputFields
 
 /-! # Routing a processor's interior bits to its physical sort registers
 

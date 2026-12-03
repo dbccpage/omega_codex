@@ -1,5 +1,5 @@
-import three_flat.ram.ContinuationLink
-import three_flat.ram.DeterministicBlock
+import ThreeFlat.RAM.ContinuationLink
+import ThreeFlat.RAM.DeterministicBlock
 
 namespace OAI
 /-! # Return and rejection contracts for the two native compressor procedures -/

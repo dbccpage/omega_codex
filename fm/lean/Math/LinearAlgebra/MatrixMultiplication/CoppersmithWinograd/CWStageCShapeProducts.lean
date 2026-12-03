@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStageCChildProducts
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStageCChildProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanCellTransport
-import group_theory.polycyclic_recognition.analysis.AffineSheetAgreement
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellTransport
+import GroupTheory.PolycyclicRecognition.Analysis.AffineSheetAgreement
 
 namespace OAI
 

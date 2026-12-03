@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalCounterpartReindexSupport
-import number_theory.ostmann.construction.DiagonalTransformFiber
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexSupport
+import NumberTheory.Ostmann.Construction.DiagonalTransformFiber
 
 namespace OAI
 

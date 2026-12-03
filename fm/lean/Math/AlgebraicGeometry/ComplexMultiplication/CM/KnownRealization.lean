@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.CMKnownResults
-import algebraic_geometry.complex_multiplication.Comparison
-import algebraic_geometry.complex_multiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.CMKnownResults
+import AlgebraicGeometry.ComplexMultiplication.Comparison
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
 
 /-! # Known Realization -/
 

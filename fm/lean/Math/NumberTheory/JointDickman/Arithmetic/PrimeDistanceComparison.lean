@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterDistanceInput
-import number_theory.joint_dickman.arithmetic.PrimeIntervalSums
+import NumberTheory.JointDickman.Analysis.CharacterDistanceInput
+import NumberTheory.JointDickman.Arithmetic.PrimeIntervalSums
 
 namespace OAI
 

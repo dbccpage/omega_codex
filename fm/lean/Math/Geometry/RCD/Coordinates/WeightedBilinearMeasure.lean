@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.PositiveBilinearMeasure
+import Geometry.RCD.Coordinates.PositiveBilinearMeasure
 import Mathlib.MeasureTheory.VectorMeasure.Integral
 import Mathlib.MeasureTheory.VectorMeasure.Variation.SignedMeasure
 import Mathlib.Topology.ContinuousMap.Bounded.Normed

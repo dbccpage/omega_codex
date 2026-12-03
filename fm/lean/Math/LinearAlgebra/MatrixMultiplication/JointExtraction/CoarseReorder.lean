@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CoarseHashing
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CoarseHashing
 import Mathlib.Tactic.FinCases
 
 namespace OAI

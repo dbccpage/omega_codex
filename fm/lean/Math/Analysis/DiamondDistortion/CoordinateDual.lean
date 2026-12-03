@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.StartModels
+import Analysis.DiamondDistortion.StartModels
 
 namespace OAI
 

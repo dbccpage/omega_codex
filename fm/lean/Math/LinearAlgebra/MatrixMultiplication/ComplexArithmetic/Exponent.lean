@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.complex_arithmetic.NaiveAlgorithm
-import linear_algebra.matrix_multiplication.complex_arithmetic.LowerBound
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.NaiveAlgorithm
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.LowerBound
 
 namespace OAI
 

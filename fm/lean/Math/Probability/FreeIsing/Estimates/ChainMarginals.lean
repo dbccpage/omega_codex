@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.InhomogeneousSpinChain
+import Probability.FreeIsing.Estimates.InhomogeneousSpinChain
 
 namespace OAI
 

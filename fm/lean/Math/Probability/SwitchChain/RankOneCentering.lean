@@ -1,4 +1,4 @@
-import probability.switch_chain.RankOneInteraction
+import Probability.SwitchChain.RankOneInteraction
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import optimization.linear_programming.geometry.OracleAssembly
-import optimization.linear_programming.geometry.LabelProcedureCode
-import optimization.linear_programming.geometry.BorderBatchRAM
-import optimization.linear_programming.geometry.LabelBatchInputs
-import optimization.linear_programming.geometry.RawLabelInput
+import Optimization.LinearProgramming.Geometry.OracleAssembly
+import Optimization.LinearProgramming.Geometry.LabelProcedureCode
+import Optimization.LinearProgramming.Geometry.BorderBatchRAM
+import Optimization.LinearProgramming.Geometry.LabelBatchInputs
+import Optimization.LinearProgramming.Geometry.RawLabelInput
 
 /-! One uniform scalar-oracle RAM for a designated geometric label, both as a callable
 subroutine and from the bare dimensions, matrix entries, prices and designated coordinate. -/

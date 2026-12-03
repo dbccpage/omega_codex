@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.StageCoordinateMaps
+import GroupTheory.SimpleAmenable.Simplicial.StageCoordinateMaps
 
 namespace OAI
 

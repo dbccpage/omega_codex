@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ScalarCalibration
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.Principal
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverFactor
-import algebraic_geometry.hodge_conjecture.hecke_cycles.OppositeCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ScalarCalibration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.Principal
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverFactor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.OppositeCoordinates
 
 /-! # Reference Scalar Calibration -/
 

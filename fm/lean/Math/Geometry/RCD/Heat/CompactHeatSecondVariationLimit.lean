@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatFirstDerivativeLimit
-import geometry.rcd.heat.CompactHeatSecondDerivativeLimit
-import geometry.rcd.sobolev.LipschitzDerivativeLimit
+import Geometry.RCD.Heat.CompactHeatFirstDerivativeLimit
+import Geometry.RCD.Heat.CompactHeatSecondDerivativeLimit
+import Geometry.RCD.Sobolev.LipschitzDerivativeLimit
 
 namespace OAI
 

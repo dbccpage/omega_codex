@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.CovectorPair
-import algebraic_geometry.divisor_class.chern.holomorphic_line.AntiForms
-import algebraic_geometry.divisor_class.chern.holomorphic_line.HermitianPair
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CovectorPair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.AntiForms
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.HermitianPair
 
 /-! # Form Pair -/
 

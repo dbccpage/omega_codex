@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.incoming.InjectiveSections
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.InjectiveSections
 import Mathlib.Algebra.Category.ModuleCat.Sheaf
 import Mathlib.CategoryTheory.Sites.Abelian
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves

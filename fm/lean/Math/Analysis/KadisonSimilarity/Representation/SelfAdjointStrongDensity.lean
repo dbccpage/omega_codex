@@ -1,4 +1,4 @@
-import analysis.factor_generation.Bicommutant
+import Analysis.FactorGeneration.Bicommutant
 import Mathlib.Analysis.InnerProductSpace.Projection.Submodule
 
 namespace OAI

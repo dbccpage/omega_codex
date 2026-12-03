@@ -1,10 +1,10 @@
-import category_theory.thomason.simplicial.ConstructedPosetCosieves
-import category_theory.thomason.simplicial.SieveFiberPresentation
-import category_theory.thomason.strict.StrictPosetWeakEquivalences
-import category_theory.thomason.strict.StrictTerminalConeFunctor
-import category_theory.thomason.transfer.FiniteEmptyAttachmentFibers
-import category_theory.thomason.transfer.SimplicialRangeGluing
-import category_theory.thomason.transfer.ThomasonQuillenBridge
+import CategoryTheory.Thomason.Simplicial.ConstructedPosetCosieves
+import CategoryTheory.Thomason.Simplicial.SieveFiberPresentation
+import CategoryTheory.Thomason.Strict.StrictPosetWeakEquivalences
+import CategoryTheory.Thomason.Strict.StrictTerminalConeFunctor
+import CategoryTheory.Thomason.Transfer.FiniteEmptyAttachmentFibers
+import CategoryTheory.Thomason.Transfer.SimplicialRangeGluing
+import CategoryTheory.Thomason.Transfer.ThomasonQuillenBridge
 import Mathlib.CategoryTheory.Limits.Types.Pushouts
 
 namespace OAI

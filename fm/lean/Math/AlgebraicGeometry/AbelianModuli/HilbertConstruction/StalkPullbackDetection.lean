@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReducedFieldPullbackDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.PullbackMapEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReducedFieldPullbackDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.PullbackMapEquality
 import Mathlib.AlgebraicGeometry.SpreadingOut
 import Mathlib.AlgebraicGeometry.Noetherian
 

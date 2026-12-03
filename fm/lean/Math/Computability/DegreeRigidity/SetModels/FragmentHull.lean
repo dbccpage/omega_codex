@@ -1,7 +1,7 @@
-import computability.degree_rigidity.syntax.FiniteFragment
-import computability.degree_rigidity.set_models.FiniteSkolem
-import computability.degree_rigidity.set_models.SkolemHull
-import computability.degree_rigidity.set_models.InternalStructureCollapse
+import Computability.DegreeRigidity.Syntax.FiniteFragment
+import Computability.DegreeRigidity.SetModels.FiniteSkolem
+import Computability.DegreeRigidity.SetModels.SkolemHull
+import Computability.DegreeRigidity.SetModels.InternalStructureCollapse
 
 namespace OAI
 

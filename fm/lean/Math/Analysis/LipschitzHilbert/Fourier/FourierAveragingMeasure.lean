@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FourierAveragingKernel
+import Analysis.LipschitzHilbert.Fourier.FourierAveragingKernel
 import Mathlib.MeasureTheory.Measure.WithDensityFinite
 
 namespace OAI

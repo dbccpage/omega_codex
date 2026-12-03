@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.boundary.VisualScale
+import Geometry.Cannon.Boundary.VisualScale
 
 namespace OAI
 

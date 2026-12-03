@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.NormLower
-import analysis.biholder_transport.volume.IntrinsicJacobian
-import analysis.biholder_transport.regularity.MixedIntrinsic
+import Analysis.BiholderTransport.Regularity.NormLower
+import Analysis.BiholderTransport.Volume.IntrinsicJacobian
+import Analysis.BiholderTransport.Regularity.MixedIntrinsic
 
 namespace OAI
 

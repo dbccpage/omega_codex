@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrimeBandProducts
+import NumberTheory.TotientAsymptotic.PrimeBandProducts
 
 namespace OAI
 

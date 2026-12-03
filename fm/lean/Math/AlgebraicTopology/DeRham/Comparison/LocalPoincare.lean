@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.PoincareLocality
-import algebraic_topology.de_rham.comparison.SmoothLocalExtension
-import algebraic_topology.de_rham.comparison.RadialSmoothPoincare
-import analysis.differential_forms.manifold.OpenD
+import AlgebraicTopology.DeRham.Comparison.PoincareLocality
+import AlgebraicTopology.DeRham.Comparison.SmoothLocalExtension
+import AlgebraicTopology.DeRham.Comparison.RadialSmoothPoincare
+import Analysis.DifferentialForms.Manifold.OpenD
 
 /-! # Local Poincare -/
 

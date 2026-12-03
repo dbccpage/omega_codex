@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.PhysicalRepairGraph
-import combinatorics.contingency_tables.transport.FiniteExchangeDegree
-import combinatorics.contingency_tables.transport.FiniteRepairDegree
+import Combinatorics.ContingencyTables.Sampling.PhysicalRepairGraph
+import Combinatorics.ContingencyTables.Transport.FiniteExchangeDegree
+import Combinatorics.ContingencyTables.Transport.FiniteRepairDegree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkFanIncoming
+import Geometry.HyperbolicGroups.WalkFanIncoming
 
 namespace OAI
 

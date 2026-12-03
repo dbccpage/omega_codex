@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalSewFieldRows
+import Computability.BorderVNP.DiagonalExternalSewFieldRows
 
 /-! # Physical field representation after exterior sewing and free-port grouping -/
 

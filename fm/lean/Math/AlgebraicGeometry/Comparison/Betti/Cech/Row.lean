@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.cech.RowSectionsProduct
-import algebraic_geometry.comparison.betti.AdditiveTotalColumn
+import AlgebraicGeometry.Comparison.Betti.Cech.RowSectionsProduct
+import AlgebraicGeometry.Comparison.Betti.AdditiveTotalColumn
 
 /-! # Row -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.PreorderNodePaths
+import NumberTheory.Ostmann.Tree.PreorderNodePaths
 
 namespace OAI
 

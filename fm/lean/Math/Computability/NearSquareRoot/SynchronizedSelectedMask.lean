@@ -1,7 +1,7 @@
-import computability.near_square_root.SynchronizedPhysicalBits
-import computability.near_square_root.SynchronizedBoxPlanProgram
-import computability.near_square_root.SynchronizedRoutingProgram
-import computability.near_square_root.PrecisionSlotSchedule
+import Computability.NearSquareRoot.SynchronizedPhysicalBits
+import Computability.NearSquareRoot.SynchronizedBoxPlanProgram
+import Computability.NearSquareRoot.SynchronizedRoutingProgram
+import Computability.NearSquareRoot.PrecisionSlotSchedule
 
 /-! # Computing all physical Walsh mask bits of an indexed row -/
 

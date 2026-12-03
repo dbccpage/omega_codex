@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.NetworkModularEmission
+import Computability.QuantumFactoring.NetworkModularEmission
 
 namespace OAI
 

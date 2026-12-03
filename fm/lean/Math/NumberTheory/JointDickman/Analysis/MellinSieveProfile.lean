@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTMeanSquareKernel
+import NumberTheory.TwoPointCorrelations.MRTMeanSquareKernel
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

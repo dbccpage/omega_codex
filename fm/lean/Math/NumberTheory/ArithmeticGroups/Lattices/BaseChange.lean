@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.CoordinateIdeal
+import NumberTheory.ArithmeticGroups.Lattices.CoordinateIdeal
 
 /-! # Base Change -/
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CriticalPeakComparison
+import Probability.BenjaminiSchramm.CriticalPeakComparison
 
 namespace OAI
 

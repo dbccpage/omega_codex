@@ -1,4 +1,4 @@
-import hierarchy.ProbeStagePublicGroups
+import Hierarchy.ProbeStagePublicGroups
 
 namespace OAI
 /-! # The three native stage banks and their allocation record -/

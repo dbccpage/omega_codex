@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.FlatFiniteness
+import AlgebraicGeometry.Quotients.FiniteDescent.FlatFiniteness
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.AlgebraicGeometry.Morphisms.Flat

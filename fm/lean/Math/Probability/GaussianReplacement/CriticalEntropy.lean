@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.CriticalGeometry
+import Probability.GaussianReplacement.CriticalGeometry
 
 namespace OAI
 

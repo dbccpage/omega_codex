@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.NormalizedRescaling
-import geometry.nodal_sets.waves.LatticeValueVariance
+import Geometry.NodalSets.Elliptic.NormalizedRescaling
+import Geometry.NodalSets.Waves.LatticeValueVariance
 
 namespace OAI
 

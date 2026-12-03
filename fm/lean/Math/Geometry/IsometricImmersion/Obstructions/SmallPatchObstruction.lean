@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.obstructions.PatchResidualTheorem
-import geometry.isometric_immersion.metrics.AffineTensorNeighborhood
+import Geometry.IsometricImmersion.Obstructions.PatchResidualTheorem
+import Geometry.IsometricImmersion.Metrics.AffineTensorNeighborhood
 
 namespace OAI
 

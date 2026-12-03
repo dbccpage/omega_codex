@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ZeroDimensionalCoefficientCenter
-import algebraic_geometry.resolution.blowups.WeightedGeneratorFamily
+import AlgebraicGeometry.Resolution.Blowups.ZeroDimensionalCoefficientCenter
+import AlgebraicGeometry.Resolution.Blowups.WeightedGeneratorFamily
 
 /-! # Zero Dimensional Coefficient Permissibility -/
 

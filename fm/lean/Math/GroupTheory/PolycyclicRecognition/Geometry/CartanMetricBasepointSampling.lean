@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanMetricBasepointGeometry
-import group_theory.polycyclic_recognition.geometry.CartanBasepointCellDomination
-import group_theory.polycyclic_recognition.geometry.CartanMixedScaleBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMetricBasepointGeometry
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBasepointCellDomination
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMixedScaleBoxes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CurveEdgePaths
-import geometry.surface_immersion.geometry.CurveIncidenceGraph
+import Geometry.SurfaceImmersion.Geometry.CurveEdgePaths
+import Geometry.SurfaceImmersion.Geometry.CurveIncidenceGraph
 
 namespace OAI
 

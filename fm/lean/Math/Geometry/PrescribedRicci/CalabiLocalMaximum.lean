@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.CalabiCutoffDifferential
-import geometry.prescribed_ricci.CalabiGradient
-import geometry.prescribed_ricci.CalabiLower
-import geometry.prescribed_ricci.CalabiTraceBound
+import Geometry.PrescribedRicci.CalabiCutoffDifferential
+import Geometry.PrescribedRicci.CalabiGradient
+import Geometry.PrescribedRicci.CalabiLower
+import Geometry.PrescribedRicci.CalabiTraceBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.ResidueCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShortComplexFirstCycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.ResidueCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShortComplexFirstCycles
 
 /-! # Residue Sections -/
 

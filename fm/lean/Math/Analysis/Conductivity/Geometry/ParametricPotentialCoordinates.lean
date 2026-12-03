@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.RegularPotentialCoordinates
-import analysis.conductivity.variational.ParametricDiffeomorph
+import Analysis.Conductivity.Geometry.RegularPotentialCoordinates
+import Analysis.Conductivity.Variational.ParametricDiffeomorph
 
 namespace OAI
 

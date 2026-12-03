@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SupportedWeightedSeminorm
+import Geometry.SurfaceImmersion.Atlas.SupportedWeightedSeminorm
 
 namespace OAI
 

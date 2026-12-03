@@ -1,4 +1,4 @@
-import computability.perfect_completeness.machines.BinaryDualCoordinates
+import Computability.PerfectCompleteness.Machines.BinaryDualCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.UnitFractions
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.UnitFractions
 
 /-! # Principal Primes -/
 

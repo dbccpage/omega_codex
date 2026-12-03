@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.DifferentialBlowupTransform
-import algebraic_geometry.resolution.blowups.DifferentialCoefficientOrder
-import algebraic_geometry.resolution.blowups.PolynomialTransformIdeals
+import AlgebraicGeometry.Resolution.Blowups.DifferentialBlowupTransform
+import AlgebraicGeometry.Resolution.Blowups.DifferentialCoefficientOrder
+import AlgebraicGeometry.Resolution.Blowups.PolynomialTransformIdeals
 
 /-! # Blowup Transform -/
 

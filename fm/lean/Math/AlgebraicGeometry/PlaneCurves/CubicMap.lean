@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.FDeriv.Prod
-import algebraic_geometry.plane_curves.SectionDimensions
-import algebraic_geometry.plane_curves.ThetaEvaluation
+import AlgebraicGeometry.PlaneCurves.SectionDimensions
+import AlgebraicGeometry.PlaneCurves.ThetaEvaluation
 
 namespace OAI
 

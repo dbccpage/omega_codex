@@ -1,8 +1,8 @@
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import number_theory.catalan.first_barrier.BarrierCaseOneBracketHeight
-import number_theory.catalan.second_barrier.BarrierCaseTwoMaxReduction
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOneBracketHeight
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoMaxReduction
 
 namespace OAI
 

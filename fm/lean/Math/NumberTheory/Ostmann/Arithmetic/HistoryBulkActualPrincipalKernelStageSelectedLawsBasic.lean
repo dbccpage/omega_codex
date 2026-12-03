@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageDefs
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationReferenceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationReferenceBasic
 
 namespace OAI
 

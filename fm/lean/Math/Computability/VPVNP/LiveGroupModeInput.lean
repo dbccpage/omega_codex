@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveHeaderCutInput
-import computability.vpvnp.LiveHeaderMode
-import computability.vpvnp.LivePhysicalContraction
+import Computability.VPVNP.LiveHeaderCutInput
+import Computability.VPVNP.LiveHeaderMode
+import Computability.VPVNP.LivePhysicalContraction
 
 /-!
 # Physical mode selection and the unit group count

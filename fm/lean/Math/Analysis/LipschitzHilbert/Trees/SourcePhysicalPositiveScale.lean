@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceCenteredCoefficient
-import analysis.lipschitz_hilbert.trees.SourceReferenceMoments
+import Analysis.LipschitzHilbert.Trees.SourceCenteredCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceReferenceMoments
 
 namespace OAI
 

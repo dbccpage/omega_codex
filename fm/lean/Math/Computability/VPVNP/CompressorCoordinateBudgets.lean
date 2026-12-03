@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorReaderBudgets
-import computability.vpvnp.RankQueryPrepareResources
-import computability.vpvnp.RankQueryReaderFits
+import Computability.VPVNP.CompressorReaderBudgets
+import Computability.VPVNP.RankQueryPrepareResources
+import Computability.VPVNP.RankQueryReaderFits
 
 /-!
 # Uniform coordinate-reader resources for the compressor evaluator

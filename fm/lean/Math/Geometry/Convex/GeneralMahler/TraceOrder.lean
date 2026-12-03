@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Update
+import Geometry.Convex.GeneralMahler.Update
 
 namespace OAI
 /-! Matrix trace order calculus for layer inequalities. -/

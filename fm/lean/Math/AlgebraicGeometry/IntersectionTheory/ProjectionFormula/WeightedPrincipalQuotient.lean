@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.QuotientEuler
-import algebraic_geometry.intersection_theory.projection_formula.parameter.WeightedSpecialization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.QuotientEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.WeightedSpecialization
 
 /-! # Weighted Principal Quotient -/
 

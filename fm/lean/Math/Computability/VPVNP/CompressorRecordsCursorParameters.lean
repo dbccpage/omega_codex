@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRecordsCursorInit
-import computability.vpvnp.CompressorRecordsCursorCapacity
-import computability.vpvnp.CompressorRecordFrame
-import computability.vpvnp.RAMVirtualParametersCode
-import computability.vpvnp.PrimedInputRAMFlowComplete
+import Computability.VPVNP.CompressorRecordsCursorInit
+import Computability.VPVNP.CompressorRecordsCursorCapacity
+import Computability.VPVNP.CompressorRecordFrame
+import Computability.VPVNP.RAMVirtualParametersCode
+import Computability.VPVNP.PrimedInputRAMFlowComplete
 
 /-!
 # Producing the cursor initializer's parameter frame

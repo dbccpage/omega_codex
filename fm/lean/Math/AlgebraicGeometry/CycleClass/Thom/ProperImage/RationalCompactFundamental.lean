@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.CoveringFundamental
-import algebraic_topology.duality.poincare.LocallyFiniteRestrictionCoefficients
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.CoveringFundamental
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteRestrictionCoefficients
 
 /-! # Rational Compact Fundamental -/
 

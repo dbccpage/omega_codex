@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.WeakPositive
-import geometry.prescribed_potential.SobolevOpenness
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.WeakPositive
+import Geometry.PrescribedPotential.SobolevOpenness
 
 namespace OAI
 

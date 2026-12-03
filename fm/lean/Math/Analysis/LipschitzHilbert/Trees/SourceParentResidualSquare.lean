@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceParentResidualReference
-import analysis.lipschitz_hilbert.trees.SourceSelectedResidualSquare
+import Analysis.LipschitzHilbert.Trees.SourceParentResidualReference
+import Analysis.LipschitzHilbert.Trees.SourceSelectedResidualSquare
 
 namespace OAI
 

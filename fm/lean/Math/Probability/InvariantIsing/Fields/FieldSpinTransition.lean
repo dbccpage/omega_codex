@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSpinKernelOrder
+import Probability.InvariantIsing.Fields.FieldSpinKernelOrder
 import Mathlib.Probability.Moments.Variance
 
 namespace OAI

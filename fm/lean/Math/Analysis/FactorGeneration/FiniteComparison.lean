@@ -1,4 +1,4 @@
-import analysis.factor_generation.ProjectionComparison
+import Analysis.FactorGeneration.ProjectionComparison
 
 namespace OAI
 

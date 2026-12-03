@@ -3,7 +3,7 @@ import Mathlib.Data.Fintype.Card
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.NormNum
-import computability.bin_packing.packing.PackingCoordinates
+import Computability.BinPacking.Packing.PackingCoordinates
 
 namespace OAI
 

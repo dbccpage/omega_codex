@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailConvolution
-import mathematical_physics.navier_stokes.velocity_detection.HeatKernels
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailConvolution
+import MathematicalPhysics.NavierStokes.VelocityDetection.HeatKernels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.Scalars
+import Combinatorics.PolynomialVacuum.Algebra.Scalars
 
 namespace OAI
 

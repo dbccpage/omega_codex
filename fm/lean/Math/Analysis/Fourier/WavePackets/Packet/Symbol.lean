@@ -1,7 +1,7 @@
-import analysis.fourier.wave_packets.TransportInverseGerm
-import analysis.fourier.wave_packets.packet.SmoothCoefficients
-import analysis.fourier.wave_packets.rough.packet.Family
-import analysis.pde.dirichlet.rough.boundary.MooreResidual
+import Analysis.Fourier.WavePackets.TransportInverseGerm
+import Analysis.Fourier.WavePackets.Packet.SmoothCoefficients
+import Analysis.Fourier.WavePackets.Rough.Packet.Family
+import Analysis.PDE.Dirichlet.Rough.Boundary.MooreResidual
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

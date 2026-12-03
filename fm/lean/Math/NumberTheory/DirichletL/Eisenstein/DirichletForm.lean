@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.ReflectedBranches
+import NumberTheory.DirichletL.GaussSum.ReflectedBranches
 
 namespace OAI
 

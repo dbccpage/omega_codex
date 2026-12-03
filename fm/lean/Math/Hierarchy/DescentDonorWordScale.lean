@@ -1,4 +1,4 @@
-import hierarchy.DescentDonorScale
+import Hierarchy.DescentDonorScale
 
 namespace OAI
 /-! # Coefficient-independent size limits for every real donor and matching field -/

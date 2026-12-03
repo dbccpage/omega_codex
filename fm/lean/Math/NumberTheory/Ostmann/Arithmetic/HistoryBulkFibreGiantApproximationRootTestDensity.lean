@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkCounterpartTransportExtracted
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationRootTestMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkCounterpartTransportExtracted
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationRootTestMixed
 
 namespace OAI
 

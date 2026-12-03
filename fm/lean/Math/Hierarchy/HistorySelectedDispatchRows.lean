@@ -1,4 +1,4 @@
-import hierarchy.HistorySelectedDispatch
+import Hierarchy.HistorySelectedDispatch
 
 namespace OAI
 /-! # Reconstructing all stage-dispatch operands from the published branch -/

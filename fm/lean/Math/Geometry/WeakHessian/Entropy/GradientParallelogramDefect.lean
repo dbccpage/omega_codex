@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.WeightedParallelogramIntegral
-import geometry.weak_hessian.sobolev.LocalSobolevLipschitz
+import Geometry.WeakHessian.Entropy.WeightedParallelogramIntegral
+import Geometry.WeakHessian.Sobolev.LocalSobolevLipschitz
 
 namespace OAI
 

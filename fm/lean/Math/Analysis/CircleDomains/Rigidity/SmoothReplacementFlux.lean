@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CompactWeakDerivativeIntegral
-import analysis.circle_domains.sobolev.SmoothExteriorReplacement
+import Analysis.CircleDomains.Sobolev.CompactWeakDerivativeIntegral
+import Analysis.CircleDomains.Sobolev.SmoothExteriorReplacement
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.MixedRadix
+import Analysis.IrrationalRotation.Model.MixedRadix
 import Mathlib.MeasureTheory.Group.AddCircle
 
 namespace OAI

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_construction.InitialOrbit
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialOrbit
 import Mathlib.Data.Rat.BigOperators
 
 namespace OAI

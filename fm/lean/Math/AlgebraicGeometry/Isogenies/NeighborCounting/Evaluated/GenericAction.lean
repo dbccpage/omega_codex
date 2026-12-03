@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PointDataSpecialization
-import algebraic_geometry.isogenies.neighbor_counting.ActionFamilyComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointDataSpecialization
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionFamilyComparison
 
 /-! # Generic Action -/
 

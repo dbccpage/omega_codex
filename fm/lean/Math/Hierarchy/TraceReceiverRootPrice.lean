@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverFullRate
-import hierarchy.TraceReceiverRootArithmetic
-import three_flat.ram.TickTerminalRootPrice
+import Hierarchy.TraceReceiverFullRate
+import Hierarchy.TraceReceiverRootArithmetic
+import ThreeFlat.RAM.TickTerminalRootPrice
 
 namespace OAI
 /-! # One original S43 resource word covers all native phases of a selected terminal -/

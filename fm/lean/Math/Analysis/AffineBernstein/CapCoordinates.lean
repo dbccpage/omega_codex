@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.MatrixConcavity
+import Analysis.AffineBernstein.MatrixConcavity
 
 namespace OAI
 

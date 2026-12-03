@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledMatchedEdges
+import NumberTheory.Ostmann.Construction.ScheduledMatchedEdges
 
 namespace OAI
 

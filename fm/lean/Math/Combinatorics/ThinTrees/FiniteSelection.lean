@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.RealRoots
+import Combinatorics.ThinTrees.RealRoots
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.convolution.Rank
-import linear_algebra.matrix_multiplication.auxiliary_separation.arithmetic.RankExponent
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convolution.Rank
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Arithmetic.RankExponent
 
 namespace OAI
 

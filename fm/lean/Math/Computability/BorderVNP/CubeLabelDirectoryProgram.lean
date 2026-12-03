@@ -1,6 +1,6 @@
-import computability.border_vnp.LabelIndexAllocation
-import computability.border_vnp.LabelIndexTrialRoom
-import computability.border_vnp.CubeLabelISARealization
+import Computability.BorderVNP.LabelIndexAllocation
+import Computability.BorderVNP.LabelIndexTrialRoom
+import Computability.BorderVNP.CubeLabelISARealization
 
 /-! # One fixed RAM program constructing the sparse directory and choosing all labels -/
 

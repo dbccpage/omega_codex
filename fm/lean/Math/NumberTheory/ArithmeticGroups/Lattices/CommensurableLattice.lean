@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.finite.IndexLattice
-import number_theory.arithmetic_groups.lattices.LatticeSupergroup
-import number_theory.arithmetic_groups.lattices.Discrete
+import NumberTheory.ArithmeticGroups.Lattices.Finite.IndexLattice
+import NumberTheory.ArithmeticGroups.Lattices.LatticeSupergroup
+import NumberTheory.ArithmeticGroups.Lattices.Discrete
 
 /-! # Commensurable Lattice -/
 

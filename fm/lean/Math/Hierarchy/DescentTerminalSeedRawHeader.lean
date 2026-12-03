@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalSeedSelectors
+import Hierarchy.DescentTerminalSeedSelectors
 
 namespace OAI
 /-! # Physical seed input words for every bit string, including rejected count codes -/

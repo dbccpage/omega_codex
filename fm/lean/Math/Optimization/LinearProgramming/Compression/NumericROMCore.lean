@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.NumericROMSetup
-import optimization.linear_programming.compression.SignWireImplements
-import optimization.linear_programming.compression.NumericROMLogic
-import optimization.linear_programming.compression.BinaryWireLinked
+import Optimization.LinearProgramming.Compression.NumericROMSetup
+import Optimization.LinearProgramming.Compression.SignWireImplements
+import Optimization.LinearProgramming.Compression.NumericROMLogic
+import Optimization.LinearProgramming.Compression.BinaryWireLinked
 
 /-! Compose the physically prepared initial bit-machine and numerical cache with the
 actual mixed-sign callback and public restart/rational-word exit. -/

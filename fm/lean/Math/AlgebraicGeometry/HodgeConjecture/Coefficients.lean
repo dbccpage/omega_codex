@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.cm.KnownRealization
-import algebraic_geometry.complex_multiplication.EmbeddingCoefficientField
+import AlgebraicGeometry.ComplexMultiplication.CM.KnownRealization
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingCoefficientField
 
 /-! # Coefficients -/
 

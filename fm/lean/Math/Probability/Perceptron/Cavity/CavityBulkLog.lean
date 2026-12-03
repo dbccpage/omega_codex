@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityBulkCoefficients
+import Probability.Perceptron.Cavity.CavityBulkCoefficients
 
 namespace OAI
 

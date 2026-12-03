@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.BadLogCellCount
-import number_theory.ostmann.construction.LogCellEvent
+import NumberTheory.Ostmann.Construction.BadLogCellCount
+import NumberTheory.Ostmann.Construction.LogCellEvent
 
 namespace OAI
 

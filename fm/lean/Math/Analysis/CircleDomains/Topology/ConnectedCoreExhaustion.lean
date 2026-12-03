@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmallEnergyCore
-import analysis.circle_domains.transfer.FiniteChartConnectivity
+import Analysis.CircleDomains.Sobolev.SmallEnergyCore
+import Analysis.CircleDomains.Transfer.FiniteChartConnectivity
 import Mathlib.Topology.Connected.LocallyPathConnected
 
 namespace OAI

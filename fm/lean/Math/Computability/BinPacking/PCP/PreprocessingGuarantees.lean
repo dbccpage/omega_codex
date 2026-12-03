@@ -1,4 +1,4 @@
-import computability.bin_packing.pcp.FinalConstants
+import Computability.BinPacking.PCP.FinalConstants
 
 namespace OAI
 

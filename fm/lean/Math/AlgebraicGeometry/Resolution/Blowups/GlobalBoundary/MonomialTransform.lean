@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.MixedBoundary
-import algebraic_geometry.resolution.blowups.ChosenGlobalReesCover
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedBoundary
+import AlgebraicGeometry.Resolution.Blowups.ChosenGlobalReesCover
 
 /-! # Monomial Transform -/
 

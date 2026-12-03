@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CanonicalEnumeration
-import number_theory.ostmann.construction.HistorySupportSplit
+import NumberTheory.Ostmann.Construction.CanonicalEnumeration
+import NumberTheory.Ostmann.Construction.HistorySupportSplit
 
 namespace OAI
 

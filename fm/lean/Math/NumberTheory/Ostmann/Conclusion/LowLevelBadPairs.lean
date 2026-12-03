@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.BadFraction
+import NumberTheory.Ostmann.Conclusion.BadFraction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATableSetup
-import computability.vpvnp.RAMTapeWord
+import Computability.BorderVNP.RoutingISATableSetup
+import Computability.VPVNP.RAMTapeWord
 import Mathlib.Data.Nat.Size
 
 /-! # Installing a fixed finite table through ordinary word instructions

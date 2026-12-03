@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NormalizedSampledHistogram
+import Combinatorics.Progressions.Estimates.NormalizedSampledHistogram
 
 namespace OAI
 

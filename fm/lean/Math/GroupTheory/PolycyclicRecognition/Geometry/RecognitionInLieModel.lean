@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.TriangularRealizationInput
-import group_theory.polycyclic_recognition.geometry.RecognitionFromHeight
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularRealizationInput
+import GroupTheory.PolycyclicRecognition.Geometry.RecognitionFromHeight
 
 namespace OAI
 

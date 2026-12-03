@@ -1,8 +1,8 @@
-import analysis.circle_domains.uniformization.MarkedJointPhaseLimit
-import analysis.circle_domains.topology.NondegeneratePhaseCircle
-import analysis.circle_domains.topology.SymmetricAnnulusConnected
-import analysis.circle_domains.selection.AnnularOuterNonconstant
-import analysis.circle_domains.uniformization.HurwitzUnivalentProof
+import Analysis.CircleDomains.Uniformization.MarkedJointPhaseLimit
+import Analysis.CircleDomains.Topology.NondegeneratePhaseCircle
+import Analysis.CircleDomains.Topology.SymmetricAnnulusConnected
+import Analysis.CircleDomains.Selection.AnnularOuterNonconstant
+import Analysis.CircleDomains.Uniformization.HurwitzUnivalentProof
 
 namespace OAI
 

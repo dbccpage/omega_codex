@@ -4,9 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
-import algebraic_geometry.sheaf_cohomology.projective.HyperplanePole
-import algebraic_geometry.sheaf_cohomology.projective.CanonicalIdealFrame
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplanePole
+import AlgebraicGeometry.SheafCohomology.Projective.CanonicalIdealFrame
 
 /-! # Hyperplane Frames -/
 

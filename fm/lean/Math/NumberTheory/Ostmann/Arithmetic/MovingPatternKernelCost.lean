@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkKernelPairComparison
-import number_theory.ostmann.arithmetic.MovingFourierBudget
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Arithmetic.BulkKernelPairComparison
+import NumberTheory.Ostmann.Arithmetic.MovingFourierBudget
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

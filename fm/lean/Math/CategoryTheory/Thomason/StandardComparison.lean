@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.CylinderWeights
-import category_theory.thomason.IntervalExtension
+import CategoryTheory.Thomason.CylinderWeights
+import CategoryTheory.Thomason.IntervalExtension
 
 namespace OAI
 

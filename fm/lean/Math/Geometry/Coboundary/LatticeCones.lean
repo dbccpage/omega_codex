@@ -1,6 +1,6 @@
-import geometry.coboundary.ChamberCones
-import group_theory.congruence.ProStability
-import combinatorics.coboundary.Skeleton
+import Geometry.Coboundary.ChamberCones
+import GroupTheory.Congruence.ProStability
+import Combinatorics.Coboundary.Skeleton
 
 namespace OAI
 

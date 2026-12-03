@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCompactSelf
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentResetCompactSelf
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # One measured raster for the public compact self-halo and shape -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.complexity.VelocityNormalizedBudgetCalibrated
+import Probability.LogConcave.Complexity.VelocityNormalizedBudgetCalibrated
 
 namespace OAI
 

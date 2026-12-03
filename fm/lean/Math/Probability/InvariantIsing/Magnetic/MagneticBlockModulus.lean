@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticLevelModulus
-import probability.invariant_ising.magnetic.MagneticBlockPath
+import Probability.InvariantIsing.Magnetic.MagneticLevelModulus
+import Probability.InvariantIsing.Magnetic.MagneticBlockPath
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import probability.ballisticity.walk.ArrayGrowthEvent
-import probability.ballisticity.stationary.ArrayClassProbability
-import probability.ballisticity.stationary.ArrayMassSurvival
-import probability.ballisticity.estimates.EventRate
-import probability.ballisticity.estimates.FiniteClasses
+import Probability.Ballisticity.Walk.ArrayGrowthEvent
+import Probability.Ballisticity.Stationary.ArrayClassProbability
+import Probability.Ballisticity.Stationary.ArrayMassSurvival
+import Probability.Ballisticity.Estimates.EventRate
+import Probability.Ballisticity.Estimates.FiniteClasses
 
 namespace OAI
 

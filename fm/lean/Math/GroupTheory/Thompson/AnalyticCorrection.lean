@@ -1,5 +1,5 @@
-import group_theory.thompson.CorrectionLocal
-import group_theory.thompson.CorrectionNonzero
+import GroupTheory.Thompson.CorrectionLocal
+import GroupTheory.Thompson.CorrectionNonzero
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseIIUniformShell
-import mathematical_physics.defocusing_nls.spectrum.SpectralCaseIIUniformWeights
-import mathematical_physics.defocusing_nls.spectrum.SpectralCaseIIRobinCoercivity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseIIUniformShell
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCaseIIUniformWeights
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCaseIIRobinCoercivity
 
 namespace OAI
 

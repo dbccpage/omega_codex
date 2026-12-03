@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.GridAlignment
-import analysis.hard_sphere.path_bounds.VisitCounts
-import analysis.hard_sphere.thermodynamics.ShiftCloseTail
+import Analysis.HardSphere.Geometry.GridAlignment
+import Analysis.HardSphere.PathBounds.VisitCounts
+import Analysis.HardSphere.Thermodynamics.ShiftCloseTail
 
 namespace OAI
 

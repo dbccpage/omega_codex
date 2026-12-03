@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.SlabEvolutionRegularity
+import Analysis.VlasovMaxwell.Regularity.SlabEvolutionRegularity
 
 namespace OAI
 

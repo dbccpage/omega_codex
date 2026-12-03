@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.line.SymmetryFibers
-import algebraic_geometry.picard.poincare_bundle.kernel.IntersectionFrames
-import algebraic_geometry.picard.poincare_bundle.symmetric.KernelTrivialization
-import algebraic_geometry.picard.poincare_bundle.SquareRecoveryFormula
+import AlgebraicGeometry.Picard.PoincareBundle.Line.SymmetryFibers
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.IntersectionFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Symmetric.KernelTrivialization
+import AlgebraicGeometry.Picard.PoincareBundle.SquareRecoveryFormula
 
 /-! # Intersection Symmetry -/
 

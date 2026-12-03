@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionScheduled
-import computability.border_vnp.TransmissionReadPreservation
+import Computability.BorderVNP.TransmissionScheduled
+import Computability.BorderVNP.TransmissionReadPreservation
 
 /-! # Reading the scheduler's physical directory throughout transmission -/
 

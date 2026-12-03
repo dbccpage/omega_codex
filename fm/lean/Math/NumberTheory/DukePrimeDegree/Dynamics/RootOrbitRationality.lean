@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootMatrixDensity
-import number_theory.duke_prime_degree.dynamics.BlockRootGroup
+import NumberTheory.DukePrimeDegree.Geometry.RootMatrixDensity
+import NumberTheory.DukePrimeDegree.Dynamics.BlockRootGroup
 
 namespace OAI
 

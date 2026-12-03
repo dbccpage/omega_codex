@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainRefinement
-import number_theory.padic_hodge.integral_comparison.cech.FamilyRefinement
-import number_theory.padic_hodge.integral_comparison.presentation.FamilyRefinementCoordinates
-import number_theory.padic_hodge.integral_comparison.frame_cech.ExtCoordinates
-import number_theory.padic_hodge.integral_comparison.module.ProductScalarKernel
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Cech.FamilyRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.FamilyRefinementCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.ExtCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Module.ProductScalarKernel
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Refinement Ext -/
 

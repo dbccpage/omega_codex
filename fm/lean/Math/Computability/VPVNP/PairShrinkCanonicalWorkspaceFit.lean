@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkCallABI
-import computability.vpvnp.PairShrinkSelectedCapacity
+import Computability.VPVNP.PairShrinkCallABI
+import Computability.VPVNP.PairShrinkSelectedCapacity
 
 /-!
 # Workspace capacity at a scheduled shrinking motif

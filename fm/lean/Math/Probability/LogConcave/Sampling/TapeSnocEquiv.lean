@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.UnitUniform
-import probability.log_concave.sampling.StateLaw
+import Probability.LogConcave.Sampling.UnitUniform
+import Probability.LogConcave.Sampling.StateLaw
 
 namespace OAI
 

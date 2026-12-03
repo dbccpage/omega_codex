@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.Cocycle
+import Analysis.FiniteFactor.CrossedProduct.Cocycle
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import three_flat.diagonal.TickAuxiliary
+import ThreeFlat.Diagonal.TickAuxiliary
 
 namespace OAI
 /-! # Exact physical auxiliary coordinates for the switched chronological scan -/

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.ProperlyInfiniteCorners
+import Analysis.BoundedHochschild.ProperlyInfiniteCorners
 
 namespace OAI
 

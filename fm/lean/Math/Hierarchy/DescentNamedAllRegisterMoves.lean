@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedRegisterTimeline
-import hierarchy.DescentNamedOrdinaryMachine
-import hierarchy.DescentNamedOrdinaryPorts
+import Hierarchy.DescentNamedRegisterTimeline
+import Hierarchy.DescentNamedOrdinaryMachine
+import Hierarchy.DescentNamedOrdinaryPorts
 
 namespace OAI
 /-! # One actual native instruction stream and successor register bank on every ballot -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ListBarShuffle
+import GroupTheory.PolycyclicRecognition.Algebra.ListBarShuffle
 
 namespace OAI
 

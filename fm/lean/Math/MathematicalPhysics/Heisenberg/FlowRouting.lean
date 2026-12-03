@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.LatticeFlows
+import MathematicalPhysics.Heisenberg.LatticeFlows
 
 namespace OAI
 

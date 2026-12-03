@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeFlatMatrixGrassmannian
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.ConfigurationPolynomialRankLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeFlatMatrixGrassmannian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.ConfigurationPolynomialRankLocus
 
 /-! # Rank Kernel Classifier -/
 

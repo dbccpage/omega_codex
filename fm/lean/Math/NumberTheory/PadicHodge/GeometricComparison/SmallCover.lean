@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.LargeFlasque
-import number_theory.padic_hodge.geometric_comparison.cech.IndexEquivalence
+import NumberTheory.PadicHodge.GeometricComparison.LargeFlasque
+import NumberTheory.PadicHodge.GeometricComparison.Cech.IndexEquivalence
 
 /-! # Small Cover -/
 

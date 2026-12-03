@@ -1,6 +1,6 @@
-import probability.diluted_spin.DepthChildMoment
-import probability.diluted_spin.ScheduledCovariance
-import probability.diluted_spin.ScheduledMultileafMatrix
+import Probability.DilutedSpin.DepthChildMoment
+import Probability.DilutedSpin.ScheduledCovariance
+import Probability.DilutedSpin.ScheduledMultileafMatrix
 
 namespace OAI
 

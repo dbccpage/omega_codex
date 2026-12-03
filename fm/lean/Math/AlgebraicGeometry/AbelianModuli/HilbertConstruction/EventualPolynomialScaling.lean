@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.DilationMonomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.DilationMonomial
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Algebra.Order.Field.Rat
 import Mathlib.Algebra.Order.GroupWithZero.Basic

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.geometry.ParabolicWindows
+import Analysis.AncientFlat.Geometry.ParabolicWindows
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticDerivativeLimit
-import probability.invariant_ising.magnetic.MagneticRelativeThird
+import Probability.InvariantIsing.Magnetic.MagneticDerivativeLimit
+import Probability.InvariantIsing.Magnetic.MagneticRelativeThird
 
 namespace OAI
 

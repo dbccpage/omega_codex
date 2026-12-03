@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarCompression
-import probability.invariant_ising.cavity.CavityMeasurableComplement
-import probability.invariant_ising.cavity.CavitySpecialBlocks
+import Probability.InvariantIsing.Cavity.CavityHaarCompression
+import Probability.InvariantIsing.Cavity.CavityMeasurableComplement
+import Probability.InvariantIsing.Cavity.CavitySpecialBlocks
 
 namespace OAI
 

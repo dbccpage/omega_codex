@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankTerminalScalarBound
-import computability.border_vnp.PackedBankPaidScalarBound
-import computability.border_vnp.PackedBankRoundSites
+import Computability.BorderVNP.PackedBankTerminalScalarBound
+import Computability.BorderVNP.PackedBankPaidScalarBound
+import Computability.BorderVNP.PackedBankRoundSites
 
 /-! # A common numerical word bound at every actual birth in a crossing round -/
 

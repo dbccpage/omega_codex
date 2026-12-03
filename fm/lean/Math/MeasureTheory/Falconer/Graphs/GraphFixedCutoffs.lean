@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.GraphFourSymbolDerivatives
-import measure_theory.falconer.angular.GraphRotatedWeights
+import MeasureTheory.Falconer.Fourier.GraphFourSymbolDerivatives
+import MeasureTheory.Falconer.Angular.GraphRotatedWeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyRAMClear
-import computability.border_vnp.DiagonalTallyCellOperands
+import Computability.BorderVNP.DiagonalTallyRAMClear
+import Computability.BorderVNP.DiagonalTallyCellOperands
 
 /-!
 # Physical allocation for the generated sparse pairs and the subtotal buffers

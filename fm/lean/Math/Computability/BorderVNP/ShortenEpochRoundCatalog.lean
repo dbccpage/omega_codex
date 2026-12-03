@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochRoundPlacedFinish
+import Computability.BorderVNP.ShortenEpochRoundPlacedFinish
 
 /-!
 # A fixed terminal segment catalog determines a uniform return to sites

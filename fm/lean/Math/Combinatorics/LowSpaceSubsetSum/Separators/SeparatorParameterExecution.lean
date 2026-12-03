@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorParameters
-import combinatorics.low_space_subset_sum.counting.CountedBinomial
-import combinatorics.low_space_subset_sum.streams.MeasuredLog2
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorParameters
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedBinomial
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredLog2
 
 namespace OAI
 

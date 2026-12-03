@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.CentralCubeNorm
-import number_theory.dirichlet_l.detector.CentralExponent
+import NumberTheory.DirichletL.Detector.CentralCubeNorm
+import NumberTheory.DirichletL.Detector.CentralExponent
 
 namespace OAI
 

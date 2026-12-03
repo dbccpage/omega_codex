@@ -1,7 +1,7 @@
-import combinatorics.complete_crossing.Ports
-import combinatorics.crossing.RoundCircleChords
-import combinatorics.crossing.SegmentIntersectionUnique
-import combinatorics.crossing.VertexDiskSpokes
+import Combinatorics.CompleteCrossing.Ports
+import Combinatorics.Crossing.RoundCircleChords
+import Combinatorics.Crossing.SegmentIntersectionUnique
+import Combinatorics.Crossing.VertexDiskSpokes
 
 namespace OAI
 

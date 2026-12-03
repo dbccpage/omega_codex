@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_compatibility.PermutationProbability
+import Probability.ThorpCompatibility.PermutationProbability
 
 namespace OAI
 

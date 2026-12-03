@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryBoundaryBudget
-import computability.border_vnp.PackedSelectedScheduleRanges
+import Computability.BorderVNP.PackedHistoryBoundaryBudget
+import Computability.BorderVNP.PackedSelectedScheduleRanges
 
 /-! # Sparse arrays throughout the calibrated history of the actual bottom grid -/
 

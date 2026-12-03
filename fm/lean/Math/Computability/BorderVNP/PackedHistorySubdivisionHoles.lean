@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistorySubdivisionLive
+import Computability.BorderVNP.PackedHistorySubdivisionLive
 
 /-! # Vacant stripe rows of the geometric subdivision -/
 

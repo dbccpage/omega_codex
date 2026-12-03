@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.FourierCoefficients
-import number_theory.dirichlet_l.cubic_sieve.FrequencyBlocks
+import NumberTheory.DirichletL.Eisenstein.FourierCoefficients
+import NumberTheory.DirichletL.CubicSieve.FrequencyBlocks
 
 namespace OAI
 

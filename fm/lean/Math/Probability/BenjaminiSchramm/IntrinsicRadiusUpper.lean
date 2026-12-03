@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.ThinSphereRecurrence
-import probability.benjamini_schramm.OperatorSusceptibility
-import probability.benjamini_schramm.GeneralCriticalFiniteness
+import Probability.BenjaminiSchramm.ThinSphereRecurrence
+import Probability.BenjaminiSchramm.OperatorSusceptibility
+import Probability.BenjaminiSchramm.GeneralCriticalFiniteness
 
 namespace OAI
 

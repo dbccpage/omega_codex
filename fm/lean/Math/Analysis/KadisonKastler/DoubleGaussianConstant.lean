@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.DoubleGaussianAnalytic
-import analysis.kadison_kastler.PeriodicStripExtension
+import Analysis.KadisonKastler.DoubleGaussianAnalytic
+import Analysis.KadisonKastler.PeriodicStripExtension
 
 namespace OAI
 

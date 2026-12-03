@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalRellich
-import geometry.prescribed_ricci.GlobalKahlerIntegral
+import Geometry.PrescribedPotential.GlobalRellich
+import Geometry.PrescribedRicci.GlobalKahlerIntegral
 
 namespace OAI
 

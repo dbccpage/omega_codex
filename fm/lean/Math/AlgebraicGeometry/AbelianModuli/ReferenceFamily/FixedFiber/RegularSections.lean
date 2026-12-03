@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationRegularSections
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.CoordinateProjection
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.DerivationPresheaf
-import algebraic_geometry.abelian_moduli.reference_family.regular.SectionTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationRegularSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.CoordinateProjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.DerivationPresheaf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.SectionTransport
 
 /-! # Regular Sections -/
 

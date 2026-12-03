@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.FramedHomComplex
-import number_theory.padic_hodge.integral_comparison.koszul.HomCoefficientComplex
-import number_theory.padic_hodge.integral_comparison.affine.OrientedPurity
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FramedHomComplex
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.HomCoefficientComplex
+import NumberTheory.PadicHodge.IntegralComparison.Affine.OrientedPurity
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Resolution
 
 /-! # Koszul -/
 

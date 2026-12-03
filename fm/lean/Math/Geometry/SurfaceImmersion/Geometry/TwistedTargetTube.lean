@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.TwistedRuledCoordinates
+import Geometry.SurfaceImmersion.Whitney.TwistedRuledCoordinates
 
 namespace OAI
 

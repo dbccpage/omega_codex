@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeCellIdealization
+import NumberTheory.Ostmann.Construction.PrimeCellIdealization
 
 namespace OAI
 

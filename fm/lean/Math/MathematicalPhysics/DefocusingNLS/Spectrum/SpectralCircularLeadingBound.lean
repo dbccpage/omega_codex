@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularUniqueness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMOuterNative
+import Computability.NearSquareRoot.InterchangeROMOuterNative
 
 /-! # Additive growth of the grouped center header -/
 

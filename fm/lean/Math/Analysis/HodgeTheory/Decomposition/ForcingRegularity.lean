@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.LocalFlux
-import analysis.hodge_theory.decomposition.VectorStrongGradient
+import Analysis.HodgeTheory.Decomposition.LocalFlux
+import Analysis.HodgeTheory.Decomposition.VectorStrongGradient
 
 /-! # Forcing Regularity -/
 

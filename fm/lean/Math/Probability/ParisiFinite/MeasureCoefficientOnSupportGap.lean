@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.CanonicalSpatialTest
+import Probability.ParisiFinite.CanonicalSpatialTest
 
 namespace OAI
 

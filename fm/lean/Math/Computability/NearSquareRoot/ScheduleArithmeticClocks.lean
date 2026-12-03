@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateArenaRelease
-import computability.near_square_root.Asymptotic
+import Computability.NearSquareRoot.FixedCandidateArenaRelease
+import Computability.NearSquareRoot.Asymptotic
 
 /-! # Calibration of arithmetic files before choosing a physical digit split -/
 

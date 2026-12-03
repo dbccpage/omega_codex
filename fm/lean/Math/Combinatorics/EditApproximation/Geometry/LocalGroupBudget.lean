@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalGroupCones
-import combinatorics.edit_approximation.refinement.PhysicalQueryBudget
+import Combinatorics.EditApproximation.Geometry.LocalGroupCones
+import Combinatorics.EditApproximation.Refinement.PhysicalQueryBudget
 
 namespace OAI
 

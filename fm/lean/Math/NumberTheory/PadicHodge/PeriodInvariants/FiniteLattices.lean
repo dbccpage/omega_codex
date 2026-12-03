@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.Quotient
-import number_theory.padic_hodge.period_invariants.PrincipalEnvelope
+import NumberTheory.PadicHodge.PeriodInvariants.Quotient
+import NumberTheory.PadicHodge.PeriodInvariants.PrincipalEnvelope
 
 /-! # Finite Lattices -/
 

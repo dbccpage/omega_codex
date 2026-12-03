@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandWidth
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentOperandWidth
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # Identical recorded operand widths in the registered venue and terminal decoder -/

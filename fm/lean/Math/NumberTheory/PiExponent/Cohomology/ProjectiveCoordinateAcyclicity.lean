@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.approximation.SerreAssembly
-import number_theory.pi_exponent.cohomology.ProjectiveTwistAcyclicity
-import number_theory.pi_exponent.geometry.LineBundleCoherent
-import number_theory.pi_exponent.geometry.ProjectiveCoordinateOverlapNaturality
-import number_theory.pi_exponent.geometry.ProjectiveTupleCharts
+import NumberTheory.PiExponent.Approximation.SerreAssembly
+import NumberTheory.PiExponent.Cohomology.ProjectiveTwistAcyclicity
+import NumberTheory.PiExponent.Geometry.LineBundleCoherent
+import NumberTheory.PiExponent.Geometry.ProjectiveCoordinateOverlapNaturality
+import NumberTheory.PiExponent.Geometry.ProjectiveTupleCharts
 
 namespace OAI
 

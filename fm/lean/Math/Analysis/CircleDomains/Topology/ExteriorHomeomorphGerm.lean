@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.HolomorphicHomeomorph
-import analysis.circle_domains.topology.PrincipalSphereCharts
-import analysis.circle_domains.topology.SphereLocalMapInjective
+import Analysis.CircleDomains.Topology.HolomorphicHomeomorph
+import Analysis.CircleDomains.Topology.PrincipalSphereCharts
+import Analysis.CircleDomains.Topology.SphereLocalMapInjective
 
 namespace OAI
 

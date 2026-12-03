@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.SamplerExecution
-import combinatorics.low_space_subset_sum.representation.RepresentationSamplerWork
+import Combinatorics.LowSpaceSubsetSum.Counting.SamplerExecution
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSamplerWork
 
 namespace OAI
 

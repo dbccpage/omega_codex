@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateSourceFactorialBudget
-import number_theory.ostmann.characters.TemplateSourceParityUpperExponent
+import NumberTheory.Ostmann.Characters.TemplateSourceFactorialBudget
+import NumberTheory.Ostmann.Characters.TemplateSourceParityUpperExponent
 
 namespace OAI
 

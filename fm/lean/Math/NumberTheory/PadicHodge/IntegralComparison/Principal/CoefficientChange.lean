@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.PrincipalCoefficient
+import AlgebraicGeometry.Crystalline.Cohomology.PrincipalCoefficient
 
 /-! # Coefficient Change -/
 

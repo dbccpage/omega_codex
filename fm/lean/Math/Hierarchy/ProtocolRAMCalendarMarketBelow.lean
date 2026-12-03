@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseMarketBelow
-import hierarchy.ProtocolRAMCalendarFrozen
+import Hierarchy.ProtocolRAMPurchaseMarketBelow
+import Hierarchy.ProtocolRAMCalendarFrozen
 
 namespace OAI
 /-! # Full low-memory agreement for a calendar's compiled market prefix -/

@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxMultiplication
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxMultiplication
 
 /-! # Multiplication bodies with a width-dependent space allowance -/
 

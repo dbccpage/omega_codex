@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionJointLiteral
+import Computability.BorderVNP.TransmissionJointLiteral
 
 /-! # Reads from the jointly installed physical processor input -/
 

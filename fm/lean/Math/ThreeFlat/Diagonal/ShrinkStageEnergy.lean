@@ -1,7 +1,7 @@
-import three_flat.diagonal.ShrinkDemandEnergy
-import three_flat.diagonal.ShrinkIntegerLayout
-import three_flat.diagonal.ShrinkSubdivision
-import computability.vpvnp.MotifGrid
+import ThreeFlat.Diagonal.ShrinkDemandEnergy
+import ThreeFlat.Diagonal.ShrinkIntegerLayout
+import ThreeFlat.Diagonal.ShrinkSubdivision
+import Computability.VPVNP.MotifGrid
 
 namespace OAI
 /-! # Energy of the numbered six-party shrinking stage -/

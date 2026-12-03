@@ -1,5 +1,5 @@
-import number_theory.ostmann.hybrid_sieve.PolynomialBridge
-import number_theory.ostmann.hybrid_sieve.Sampling
+import NumberTheory.Ostmann.HybridSieve.PolynomialBridge
+import NumberTheory.Ostmann.HybridSieve.Sampling
 
 namespace OAI
 

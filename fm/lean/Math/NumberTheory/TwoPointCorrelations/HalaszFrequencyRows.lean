@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszWeightedMeanSquare
+import NumberTheory.TwoPointCorrelations.HalaszWeightedMeanSquare
 
 namespace OAI
 

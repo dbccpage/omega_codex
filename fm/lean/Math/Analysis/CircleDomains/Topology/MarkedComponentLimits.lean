@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleComponentCoordinates
-import analysis.circle_domains.modulus.NormalizedLimits
+import Analysis.CircleDomains.Topology.CircleComponentCoordinates
+import Analysis.CircleDomains.Modulus.NormalizedLimits
 
 namespace OAI
 

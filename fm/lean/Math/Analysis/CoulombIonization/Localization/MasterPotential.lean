@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.LocalWidthKernel
+import Analysis.CoulombIonization.Variational.LocalWidthKernel
 
 namespace OAI
 

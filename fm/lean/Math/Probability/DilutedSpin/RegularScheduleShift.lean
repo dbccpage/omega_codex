@@ -1,5 +1,5 @@
-import probability.diluted_spin.CoordinateFiber
-import probability.diluted_spin.ScheduledGeometry
+import Probability.DilutedSpin.CoordinateFiber
+import Probability.DilutedSpin.ScheduledGeometry
 
 namespace OAI
 

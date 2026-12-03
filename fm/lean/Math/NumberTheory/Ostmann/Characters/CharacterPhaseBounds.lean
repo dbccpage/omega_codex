@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterInitialPhase
+import NumberTheory.Ostmann.Characters.CharacterInitialPhase
 
 namespace OAI
 

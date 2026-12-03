@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.LipschitzNormedConvolution
+import Probability.SKRatio.Matrices.LipschitzNormedConvolution
 
 namespace OAI
 

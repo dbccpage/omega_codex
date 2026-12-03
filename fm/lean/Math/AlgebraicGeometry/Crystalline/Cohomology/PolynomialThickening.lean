@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.free_relative.Augmentation
-import algebraic_geometry.crystalline.cohomology.free_relative.Poincare
-import algebraic_geometry.crystalline.cohomology.pd.Thickening
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Augmentation
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Poincare
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Thickening
 
 /-! # Polynomial Thickening -/
 

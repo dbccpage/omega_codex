@@ -1,5 +1,5 @@
-import geometry.nikodym.Hausdorff
-import geometry.nikodym.chart.Geometry
+import Geometry.Nikodym.Hausdorff
+import Geometry.Nikodym.Chart.Geometry
 
 open OAI.Analysis.Fourier.Wave
 

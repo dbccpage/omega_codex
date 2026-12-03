@@ -1,4 +1,4 @@
-import analysis.cotype.TaggedFrames
+import Analysis.Cotype.TaggedFrames
 
 namespace OAI
 

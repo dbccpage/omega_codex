@@ -1,4 +1,4 @@
-import computability.witnessed_choice.SupportGrid
+import Computability.WitnessedChoice.SupportGrid
 
 namespace OAI
 

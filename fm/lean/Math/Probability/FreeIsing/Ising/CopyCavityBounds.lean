@@ -1,6 +1,6 @@
-import probability.free_ising.cavity.ArraySmallLogLoss
-import probability.free_ising.estimates.ThresholdArithmetic
-import probability.free_ising.ising.CopyStationarity
+import Probability.FreeIsing.Cavity.ArraySmallLogLoss
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
+import Probability.FreeIsing.Ising.CopyStationarity
 
 namespace OAI
 

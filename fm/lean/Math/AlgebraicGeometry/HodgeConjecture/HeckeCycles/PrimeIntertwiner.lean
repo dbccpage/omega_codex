@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Schrodinger
-import representation_theory.hecke.radial_dilation.PrimePhaseAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Schrodinger
+import RepresentationTheory.Hecke.RadialDilation.PrimePhaseAction
 
 /-! # Prime Intertwiner -/
 

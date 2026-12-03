@@ -1,4 +1,4 @@
-import probability.switch_chain.DisjointEncoding
+import Probability.SwitchChain.DisjointEncoding
 
 namespace OAI
 

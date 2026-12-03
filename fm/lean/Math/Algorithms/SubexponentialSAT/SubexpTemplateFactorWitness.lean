@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpTemplateSourceProvenance
-import algorithms.subexponential_sat.SubexpFactorPacketProvenance
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpTemplateSourceProvenance
+import Algorithms.SubexponentialSAT.SubexpFactorPacketProvenance
 
 namespace OAI.Algorithms
 

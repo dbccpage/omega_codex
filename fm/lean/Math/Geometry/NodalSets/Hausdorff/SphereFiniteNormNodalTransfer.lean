@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereEnergyCompletion
-import geometry.nodal_sets.coefficients.SphereCoefficientFormComparison
-import geometry.nodal_sets.hausdorff.PerturbedNodalTransfer
+import Geometry.NodalSets.Charts.SphereEnergyCompletion
+import Geometry.NodalSets.Coefficients.SphereCoefficientFormComparison
+import Geometry.NodalSets.Hausdorff.PerturbedNodalTransfer
 
 namespace OAI
 

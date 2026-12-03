@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.compact.QuadraticLower
-import algebraic_geometry.divisor_class.chern.TensorMetricUniformLower
-import algebraic_geometry.divisor_class.chern.line.ConnectionOperator
+import AlgebraicGeometry.DivisorClass.Chern.Compact.QuadraticLower
+import AlgebraicGeometry.DivisorClass.Chern.TensorMetricUniformLower
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionOperator
 
 /-! # Covector Metric Cutoff Bound -/
 

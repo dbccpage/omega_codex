@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.ExponentialBounds
-import number_theory.ostmann.construction.PrimeCellWordPriors
-import number_theory.ostmann.arithmetic.WeightedIntervalMass
+import NumberTheory.Ostmann.Construction.PrimeCellWordPriors
+import NumberTheory.Ostmann.Arithmetic.WeightedIntervalMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.ObservableScalars
+import RepresentationTheory.VertexAlgebra.ObservableScalars
 
 namespace OAI
 

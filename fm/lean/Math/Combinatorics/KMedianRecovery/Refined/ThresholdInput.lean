@@ -1,5 +1,5 @@
-import combinatorics.k_median_recovery.refined.Model
-import combinatorics.k_median.geometry.RationalInstanceCost
+import Combinatorics.KMedianRecovery.Refined.Model
+import Combinatorics.KMedian.Geometry.RationalInstanceCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.CommonAffineOrderApproximation
-import algebraic_geometry.divisors.line_bundles.line_bundle.AffineMoving
+import AlgebraicGeometry.Divisors.LineBundles.CommonAffineOrderApproximation
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.AffineMoving
 
 /-! # Projective Moving -/
 

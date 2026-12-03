@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.word.WordMeasuredBounds
-import combinatorics.low_space_subset_sum.word.WordInputDescriptor
-import combinatorics.low_space_subset_sum.storage.FallbackCells
-import combinatorics.low_space_subset_sum.word.WordAddressBounds
+import Combinatorics.LowSpaceSubsetSum.Word.WordMeasuredBounds
+import Combinatorics.LowSpaceSubsetSum.Word.WordInputDescriptor
+import Combinatorics.LowSpaceSubsetSum.Storage.FallbackCells
+import Combinatorics.LowSpaceSubsetSum.Word.WordAddressBounds
 
 namespace OAI
 

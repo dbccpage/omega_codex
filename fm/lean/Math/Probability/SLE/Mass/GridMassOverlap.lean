@@ -1,4 +1,4 @@
-import probability.sle.mass.MassGridOverlap
+import Probability.SLE.Mass.MassGridOverlap
 
 namespace OAI
 

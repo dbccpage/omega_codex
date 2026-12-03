@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityVerticalPolynomial
+import NumberTheory.Ostmann.ZeroDensity.DensityVerticalPolynomial
 
 namespace OAI
 

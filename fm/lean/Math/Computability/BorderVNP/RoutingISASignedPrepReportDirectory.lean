@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepReportAllocation
-import computability.border_vnp.DiagonalTallyReportDirectoryAllocation
+import Computability.BorderVNP.RoutingISASignedPrepReportAllocation
+import Computability.BorderVNP.DiagonalTallyReportDirectoryAllocation
 
 /-! # Seeding the native report tape from the two physical owner directories -/
 

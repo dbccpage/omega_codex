@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ArrayFiltrationIntegral
-import probability.free_ising.stochastic.IntegralAssociativityLimit
+import Probability.FreeIsing.Brownian.ArrayFiltrationIntegral
+import Probability.FreeIsing.Stochastic.IntegralAssociativityLimit
 
 namespace OAI
 

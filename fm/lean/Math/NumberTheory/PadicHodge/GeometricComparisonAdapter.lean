@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
-import number_theory.padic_hodge.FrobeniusSlopeComparisonNewton
-import number_theory.padic_hodge.Filtration
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
+import NumberTheory.PadicHodge.FrobeniusSlopeComparisonNewton
+import NumberTheory.PadicHodge.Filtration
 import Mathlib.RingTheory.Finiteness.Descent
 
 /-! # Geometric Comparison Adapter -/

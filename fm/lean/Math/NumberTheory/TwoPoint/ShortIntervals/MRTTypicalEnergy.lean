@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTTypicalCoarse
-import number_theory.two_point.short_intervals.MRTCofactorMean
-import number_theory.two_point.short_intervals.MRTRestrictedEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalCoarse
+import NumberTheory.TwoPoint.ShortIntervals.MRTCofactorMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTRestrictedEnergy
 
 namespace OAI
 

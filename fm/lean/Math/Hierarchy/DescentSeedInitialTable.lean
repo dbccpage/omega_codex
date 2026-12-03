@@ -1,5 +1,5 @@
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Fixed native banks for the first matching stage

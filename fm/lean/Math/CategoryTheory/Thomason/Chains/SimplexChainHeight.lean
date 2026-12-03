@@ -1,6 +1,6 @@
-import category_theory.thomason.gray.CylinderAssembly
-import category_theory.thomason.simplicial.RealizedSimplexWeakEquivalences
-import category_theory.thomason.simplicial.SimplicialSpanFactorization
+import CategoryTheory.Thomason.Gray.CylinderAssembly
+import CategoryTheory.Thomason.Simplicial.RealizedSimplexWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.SimplicialSpanFactorization
 
 namespace OAI
 

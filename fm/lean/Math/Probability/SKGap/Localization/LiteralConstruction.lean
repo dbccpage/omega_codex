@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.stability.LiteralStableControl
+import Probability.SKGap.Stability.LiteralStableControl
 
 namespace OAI
 

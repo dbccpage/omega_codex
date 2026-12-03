@@ -1,4 +1,4 @@
-import measure_theory.self_similar.RandomGrid
+import MeasureTheory.SelfSimilar.RandomGrid
 
 namespace OAI
 

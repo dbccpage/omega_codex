@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.control_prefix.Boundary
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.Boundary
 
 /-! # Canonical Labels -/
 

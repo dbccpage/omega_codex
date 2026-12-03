@@ -1,5 +1,5 @@
-import number_theory.catalan.estimates.FixedCompactReversedT24To31
-import number_theory.catalan.estimates.FixedCompactReversedU16To23
+import NumberTheory.Catalan.Estimates.FixedCompactReversedT24To31
+import NumberTheory.Catalan.Estimates.FixedCompactReversedU16To23
 
 namespace OAI
 

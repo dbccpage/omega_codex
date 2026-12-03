@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary_model.ModelRestriction
-import algebraic_geometry.resolution.blowups.boundary_model.LogarithmicCoordinates
-import algebraic_geometry.resolution.blowups.relative.LogarithmicPower
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.ModelRestriction
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.LogarithmicCoordinates
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicPower
 
 /-! # Old Boundary Auxiliary -/
 

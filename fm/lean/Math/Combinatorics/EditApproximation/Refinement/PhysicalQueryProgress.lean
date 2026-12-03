@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalRefinementReadWork
-import combinatorics.edit_approximation.geometry.WarmupQueryKeys
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinementReadWork
+import Combinatorics.EditApproximation.Geometry.WarmupQueryKeys
 
 namespace OAI
 

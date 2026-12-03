@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.ExpectedTruncatedControl
+import Analysis.CoulombIonization.Variational.ExpectedTruncatedControl
 
 namespace OAI
 

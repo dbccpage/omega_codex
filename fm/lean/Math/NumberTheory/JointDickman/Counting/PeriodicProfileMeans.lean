@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.RealPeriodicMoments
+import NumberTheory.JointDickman.Counting.RealPeriodicMoments
 
 namespace OAI
 

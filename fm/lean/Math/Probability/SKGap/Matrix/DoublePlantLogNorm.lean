@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.SingleSpinPlantedLaw
-import probability.sk_gap.gaussian.ReplicaTailWeight
+import Probability.SKGap.Terminal.SingleSpinPlantedLaw
+import Probability.SKGap.Gaussian.ReplicaTailWeight
 
 namespace OAI
 

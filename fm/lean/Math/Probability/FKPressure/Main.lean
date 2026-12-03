@@ -1,6 +1,6 @@
-import probability.fk_pressure.Basic
-import probability.fk_pressure.Polydisk
-import probability.fk_pressure.Positive
-import probability.fk_pressure.Coefficients
-import probability.fk_pressure.ComplexSeries
-import probability.fk_pressure.Taylor
+import Probability.FKPressure.Basic
+import Probability.FKPressure.Polydisk
+import Probability.FKPressure.Positive
+import Probability.FKPressure.Coefficients
+import Probability.FKPressure.ComplexSeries
+import Probability.FKPressure.Taylor

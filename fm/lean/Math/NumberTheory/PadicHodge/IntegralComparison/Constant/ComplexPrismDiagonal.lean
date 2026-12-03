@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.constant.ComplexPrismCone
+import NumberTheory.PadicHodge.IntegralComparison.Constant.ComplexPrismCone
 
 /-! # Complex Prism Diagonal -/
 

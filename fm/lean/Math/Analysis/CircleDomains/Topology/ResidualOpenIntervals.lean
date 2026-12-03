@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RationalTimeIntervals
+import Analysis.CircleDomains.Topology.RationalTimeIntervals
 
 namespace OAI
 

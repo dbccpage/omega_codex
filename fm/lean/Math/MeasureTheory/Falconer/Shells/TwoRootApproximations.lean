@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.TwoRootShellDecay
-import measure_theory.falconer.shells.TwoRootRestoration
-import measure_theory.falconer.shells.RestorationPowerRate
+import MeasureTheory.Falconer.Shells.TwoRootShellDecay
+import MeasureTheory.Falconer.Shells.TwoRootRestoration
+import MeasureTheory.Falconer.Shells.RestorationPowerRate
 
 namespace OAI
 

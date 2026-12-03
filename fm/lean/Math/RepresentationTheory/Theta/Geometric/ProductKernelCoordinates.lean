@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.KernelTransportComposition
-import algebraic_geometry.picard.poincare_bundle.geometric.KernelLinearization
+import RepresentationTheory.Theta.Geometric.KernelTransportComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.KernelLinearization
 
 /-! # Product Kernel Coordinates -/
 

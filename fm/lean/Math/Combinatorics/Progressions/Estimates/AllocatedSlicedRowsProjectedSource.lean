@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.SupportedComplexSelection
-import combinatorics.progressions.linear.AllocatedAveragedCoarseKernelComparison
-import combinatorics.progressions.linear.AllocatedOriginalDensityProjectionLaw
-import combinatorics.progressions.probability.PhysicalRowsDensityTransport
+import Combinatorics.Progressions.Geometry.SupportedComplexSelection
+import Combinatorics.Progressions.Linear.AllocatedAveragedCoarseKernelComparison
+import Combinatorics.Progressions.Linear.AllocatedOriginalDensityProjectionLaw
+import Combinatorics.Progressions.Probability.PhysicalRowsDensityTransport
 
 namespace OAI
 

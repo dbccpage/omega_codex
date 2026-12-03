@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.decomposition.StoppedSquarefreeModel
-import number_theory.cubic_moment.decomposition.StoppedMixedModel
-import number_theory.cubic_moment.decomposition.StoppedMixedLogSaving
-import number_theory.cubic_moment.estimates.CorrectedDispersionTheorem
+import NumberTheory.CubicMoment.Decomposition.StoppedSquarefreeModel
+import NumberTheory.CubicMoment.Decomposition.StoppedMixedModel
+import NumberTheory.CubicMoment.Decomposition.StoppedMixedLogSaving
+import NumberTheory.CubicMoment.Estimates.CorrectedDispersionTheorem
 
 namespace OAI
 

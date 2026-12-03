@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticLimitingPressure
-import probability.invariant_ising.spectral.SpectralExtremeLimits
+import Probability.InvariantIsing.Magnetic.MagneticLimitingPressure
+import Probability.InvariantIsing.Spectral.SpectralExtremeLimits
 
 namespace OAI
 

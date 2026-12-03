@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMeasurableDuhamel
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeDuality
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMeasurableDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeDuality
 
 namespace OAI
 

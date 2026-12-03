@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalSignedHeaderDepth
-import computability.border_vnp.DiagonalFrozenCandidateReportsOnReplay
-import computability.border_vnp.PackedFrozenEnrichedPacketGeometry
+import Computability.BorderVNP.PackedTerminalSignedHeaderDepth
+import Computability.BorderVNP.DiagonalFrozenCandidateReportsOnReplay
+import Computability.BorderVNP.PackedFrozenEnrichedPacketGeometry
 
 /-! # The selected source report predicate on its native field and input -/
 

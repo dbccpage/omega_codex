@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.SchurCellMachine
+import Analysis.MatrixSigning.Machines.SchurCellMachine
 
 namespace OAI
 

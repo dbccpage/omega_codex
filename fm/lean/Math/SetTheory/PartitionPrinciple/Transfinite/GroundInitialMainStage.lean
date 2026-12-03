@@ -1,7 +1,7 @@
-import set_theory.partition_principle.geometry.GroundFiniteSeedBounds
-import set_theory.partition_principle.geometry.GroundInitialMainAlgebra
-import set_theory.partition_principle.geometry.GroundTwoPointHeights
-import set_theory.partition_principle.transfinite.GroundTwoStageMainDiagram
+import SetTheory.PartitionPrinciple.Geometry.GroundFiniteSeedBounds
+import SetTheory.PartitionPrinciple.Geometry.GroundInitialMainAlgebra
+import SetTheory.PartitionPrinciple.Geometry.GroundTwoPointHeights
+import SetTheory.PartitionPrinciple.Transfinite.GroundTwoStageMainDiagram
 
 namespace OAI
 

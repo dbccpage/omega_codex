@@ -1,4 +1,4 @@
-import computability.bin_packing.trees.TreeColorCounts
+import Computability.BinPacking.Trees.TreeColorCounts
 
 namespace OAI
 

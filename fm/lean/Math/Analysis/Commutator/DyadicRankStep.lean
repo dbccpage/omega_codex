@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DyadicPartition
-import analysis.commutator.EqualPartitionSums
-import analysis.commutator.PartitionRank
+import Analysis.Commutator.DyadicPartition
+import Analysis.Commutator.EqualPartitionSums
+import Analysis.Commutator.PartitionRank
 
 namespace OAI
 

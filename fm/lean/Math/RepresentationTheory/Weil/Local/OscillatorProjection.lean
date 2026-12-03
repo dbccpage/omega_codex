@@ -1,6 +1,6 @@
-import representation_theory.weil.local.GenerationSymplectic
-import representation_theory.weil.local.FourierEquivalence
-import representation_theory.weil.local.QuadraticIntertwiner
+import RepresentationTheory.Weil.Local.GenerationSymplectic
+import RepresentationTheory.Weil.Local.FourierEquivalence
+import RepresentationTheory.Weil.Local.QuadraticIntertwiner
 
 /-! # Oscillator Projection -/
 

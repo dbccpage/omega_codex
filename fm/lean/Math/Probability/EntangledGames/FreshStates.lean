@@ -1,4 +1,4 @@
-import probability.entangled_games.BlockStates
+import Probability.EntangledGames.BlockStates
 
 namespace OAI
 

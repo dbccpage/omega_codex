@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundFlatCarrierSequences
-import set_theory.partition_principle.forcing.GroundPreparedWitnessSelections
-import set_theory.partition_principle.forcing.GroundRecordedPreparationSupportInclusions
+import SetTheory.PartitionPrinciple.Definability.GroundFlatCarrierSequences
+import SetTheory.PartitionPrinciple.Forcing.GroundPreparedWitnessSelections
+import SetTheory.PartitionPrinciple.Forcing.GroundRecordedPreparationSupportInclusions
 
 namespace OAI
 

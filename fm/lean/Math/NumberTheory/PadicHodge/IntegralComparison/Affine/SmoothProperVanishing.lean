@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.SchemeIso
-import number_theory.padic_hodge.integral_comparison.affine.GlobalFunctionScheme
-import number_theory.padic_hodge.integral_comparison.geometric.FiberSchemeIso
-import number_theory.padic_hodge.integral_comparison.finite_etale.HigherCrystalline
-import number_theory.padic_hodge.integral_comparison.finite_etale.Higher
-import number_theory.padic_hodge.integral_comparison.EmptyCrystallineCohomology
-import number_theory.padic_hodge.integral_comparison.EmptyEtaleCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SchemeIso
+import NumberTheory.PadicHodge.IntegralComparison.Affine.GlobalFunctionScheme
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.FiberSchemeIso
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.HigherCrystalline
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.Higher
+import NumberTheory.PadicHodge.IntegralComparison.EmptyCrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.EmptyEtaleCohomology
 
 /-! # Smooth Proper Vanishing -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.optimization.ApproximateLPSelection
-import combinatorics.k_median.optimization.ApproximationListProgram
-import combinatorics.k_median.binary.BinaryListExtras
+import Combinatorics.KMedian.Optimization.ApproximateLPSelection
+import Combinatorics.KMedian.Optimization.ApproximationListProgram
+import Combinatorics.KMedian.Binary.BinaryListExtras
 
 namespace OAI
 

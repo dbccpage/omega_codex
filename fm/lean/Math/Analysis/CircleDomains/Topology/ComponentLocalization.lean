@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ClopenNeighborhood
+import Analysis.CircleDomains.Topology.ClopenNeighborhood
 
 namespace OAI
 

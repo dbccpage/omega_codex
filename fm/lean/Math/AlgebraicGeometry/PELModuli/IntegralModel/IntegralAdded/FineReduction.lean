@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_added.Classification
-import algebraic_geometry.pel_moduli.integral_model.Reduction
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.Classification
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduction
 
 /-! # Fine Reduction -/
 

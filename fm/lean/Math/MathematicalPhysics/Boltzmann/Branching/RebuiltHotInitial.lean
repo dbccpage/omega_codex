@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.MildInitialAE
-import mathematical_physics.boltzmann.branching.ClippedColdFiniteLimit
-import mathematical_physics.boltzmann.branching.PhaseDecompositionNorm
-import mathematical_physics.boltzmann.jets.ColdMildRepresentative
+import MathematicalPhysics.Boltzmann.Approximation.MildInitialAE
+import MathematicalPhysics.Boltzmann.Branching.ClippedColdFiniteLimit
+import MathematicalPhysics.Boltzmann.Branching.PhaseDecompositionNorm
+import MathematicalPhysics.Boltzmann.Jets.ColdMildRepresentative
 
 namespace OAI
 

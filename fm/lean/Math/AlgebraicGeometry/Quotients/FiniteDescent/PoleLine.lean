@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.DenominatorLine
-import algebraic_geometry.quotients.finite_descent.FractionalIdealFrame
-import algebraic_geometry.quotients.finite_descent.InverseIdealEq
+import AlgebraicGeometry.Quotients.FiniteDescent.DenominatorLine
+import AlgebraicGeometry.Quotients.FiniteDescent.FractionalIdealFrame
+import AlgebraicGeometry.Quotients.FiniteDescent.InverseIdealEq
 
 /-! # Pole Line -/
 

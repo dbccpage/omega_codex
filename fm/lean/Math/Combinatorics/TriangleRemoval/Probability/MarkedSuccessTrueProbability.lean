@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.FinsetCandidateOrder
+import Combinatorics.TriangleRemoval.Queries.FinsetCandidateOrder
 
 namespace OAI
 

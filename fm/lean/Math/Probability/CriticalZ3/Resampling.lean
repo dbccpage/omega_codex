@@ -1,4 +1,4 @@
-import probability.critical_z3.QuarterFaces
+import Probability.CriticalZ3.QuarterFaces
 
 namespace OAI
 

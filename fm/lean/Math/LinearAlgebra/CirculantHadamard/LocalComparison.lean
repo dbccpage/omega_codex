@@ -1,7 +1,7 @@
-import linear_algebra.circulant_hadamard.LocalComparisonInduction
-import linear_algebra.circulant_hadamard.CyclotomicFactorDivision
-import linear_algebra.circulant_hadamard.CyclicEvaluationProjection
-import linear_algebra.circulant_hadamard.RamifiedLocal
+import LinearAlgebra.CirculantHadamard.LocalComparisonInduction
+import LinearAlgebra.CirculantHadamard.CyclotomicFactorDivision
+import LinearAlgebra.CirculantHadamard.CyclicEvaluationProjection
+import LinearAlgebra.CirculantHadamard.RamifiedLocal
 
 namespace OAI
 

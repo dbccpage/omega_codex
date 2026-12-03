@@ -1,5 +1,5 @@
-import computability.vpvnp.HardnessWeights
-import computability.vpvnp.HardnessAlternatives
+import Computability.VPVNP.HardnessWeights
+import Computability.VPVNP.HardnessAlternatives
 
 /-!
 # Boolean formulas with scalar and variable labels

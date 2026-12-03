@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.QuadraticContactRemainders
-import probability.perceptron.variational.IntegrableGibbs
+import Probability.Perceptron.Variational.QuadraticContactRemainders
+import Probability.Perceptron.Variational.IntegrableGibbs
 
 namespace OAI
 

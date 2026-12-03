@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.ExtensionAnodyne
+import CategoryTheory.Thomason.ExtensionAnodyne
 
 namespace OAI
 

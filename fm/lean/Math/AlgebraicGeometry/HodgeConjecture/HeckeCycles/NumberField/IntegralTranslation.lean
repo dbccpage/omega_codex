@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.LocalIntegral
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.HeisenbergFamily
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PureFunctionExt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.LocalIntegral
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.HeisenbergFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PureFunctionExt
 
 /-! # Integral Translation -/
 

@@ -1,6 +1,6 @@
-import probability.sle.multipoint.MultipointDiscountProcess
-import probability.sle.multipoint.MultipointStagedRate
-import probability.sle.multipoint.MultipointLocalizedStages
+import Probability.SLE.Multipoint.MultipointDiscountProcess
+import Probability.SLE.Multipoint.MultipointStagedRate
+import Probability.SLE.Multipoint.MultipointLocalizedStages
 
 namespace OAI
 

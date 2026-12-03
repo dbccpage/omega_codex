@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Retraction
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Retraction
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Exact -/

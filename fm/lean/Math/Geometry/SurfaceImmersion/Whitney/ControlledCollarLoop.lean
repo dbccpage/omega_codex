@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.ShiftedCollarDensity
-import geometry.surface_immersion.primitive.ControlledInteriorLoop
+import Geometry.SurfaceImmersion.Whitney.ShiftedCollarDensity
+import Geometry.SurfaceImmersion.Primitive.ControlledInteriorLoop
 
 namespace OAI
 

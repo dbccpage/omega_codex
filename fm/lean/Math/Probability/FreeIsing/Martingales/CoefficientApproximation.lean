@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.ContinuousCoefficientModulus
-import probability.free_ising.martingales.BracketIsometry
+import Probability.FreeIsing.Estimates.ContinuousCoefficientModulus
+import Probability.FreeIsing.Martingales.BracketIsometry
 
 namespace OAI
 

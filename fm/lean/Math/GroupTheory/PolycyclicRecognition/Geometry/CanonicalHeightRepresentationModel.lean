@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CanonicalHeightFromRepresentation
-import group_theory.polycyclic_recognition.analysis.TriangulableMetricChoice
-import group_theory.polycyclic_recognition.geometry.TriangularLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalHeightFromRepresentation
+import GroupTheory.PolycyclicRecognition.Analysis.TriangulableMetricChoice
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularLieDifferential
 
 namespace OAI
 

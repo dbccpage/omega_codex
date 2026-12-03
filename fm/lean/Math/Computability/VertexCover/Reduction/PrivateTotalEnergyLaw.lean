@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.analysis.OwnTotalVarianceNo
-import computability.vertex_cover.reduction.PrivateProjectionCoordinateVariance
+import Computability.VertexCover.Analysis.OwnTotalVarianceNo
+import Computability.VertexCover.Reduction.PrivateProjectionCoordinateVariance
 
 namespace OAI
 

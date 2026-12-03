@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.BicomplexPairing
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexPairing
 
 /-! # Bicomplex Pairing Naturality -/
 

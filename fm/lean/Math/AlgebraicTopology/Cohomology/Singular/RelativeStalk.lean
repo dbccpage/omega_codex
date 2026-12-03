@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.RelativeOpenSupport
-import algebraic_topology.cohomology.singular.SheafQuasiIso
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenSupport
+import AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
 
 /-! # Relative Stalk -/
 

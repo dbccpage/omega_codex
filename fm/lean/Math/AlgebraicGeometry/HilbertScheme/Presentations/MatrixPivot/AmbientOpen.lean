@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Charts
-import algebraic_geometry.hilbert_scheme.presentations.ZeroLocusRecognition
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Charts
+import AlgebraicGeometry.HilbertScheme.Presentations.ZeroLocusRecognition
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Ambient Open -/

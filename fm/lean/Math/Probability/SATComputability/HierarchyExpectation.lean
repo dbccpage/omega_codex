@@ -1,5 +1,5 @@
-import probability.sat_computability.HierarchyProgram
-import probability.diluted_spin.FiniteProducts
+import Probability.SATComputability.HierarchyProgram
+import Probability.DilutedSpin.FiniteProducts
 
 namespace OAI
 

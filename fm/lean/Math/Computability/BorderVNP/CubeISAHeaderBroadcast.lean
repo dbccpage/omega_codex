@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAHeaderSpellingCard
-import computability.border_vnp.CubeISAHeaderDecodeReadout
-import computability.border_vnp.CubeISALengthVerified
+import Computability.BorderVNP.CubeISAHeaderSpellingCard
+import Computability.BorderVNP.CubeISAHeaderDecodeReadout
+import Computability.BorderVNP.CubeISALengthVerified
 
 /-! # The native common-header decoder computes the physical cube broadcast
 

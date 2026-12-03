@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Module.LinearMap.Rat
-import combinatorics.progressions.linear.DualIdealSteps
+import Combinatorics.Progressions.Linear.DualIdealSteps
 
 namespace OAI
 

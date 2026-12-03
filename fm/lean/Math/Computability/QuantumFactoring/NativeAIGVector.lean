@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGModel
+import Computability.QuantumFactoring.NativeAIGModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.CurvatureActionOperators
+import AlgebraicGeometry.DivisorClass.Chern.CurvatureActionOperators
 
 /-! # Curvature Complex -/
 

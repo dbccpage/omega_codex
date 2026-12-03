@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NormCoprimeWindow
-import number_theory.cubic_moment.estimates.PrimeDivisorSubsets
+import NumberTheory.CubicMoment.Estimates.NormCoprimeWindow
+import NumberTheory.CubicMoment.Estimates.PrimeDivisorSubsets
 
 namespace OAI
 

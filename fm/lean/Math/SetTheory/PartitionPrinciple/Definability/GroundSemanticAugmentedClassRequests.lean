@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundSemanticRepresentedDomainAbsentLift
-import set_theory.partition_principle.forcing.GroundFixedIndexAssignmentSlices
-import set_theory.partition_principle.geometry.GroundStoredVisitCertificates
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticRepresentedDomainAbsentLift
+import SetTheory.PartitionPrinciple.Forcing.GroundFixedIndexAssignmentSlices
+import SetTheory.PartitionPrinciple.Geometry.GroundStoredVisitCertificates
 
 namespace OAI
 

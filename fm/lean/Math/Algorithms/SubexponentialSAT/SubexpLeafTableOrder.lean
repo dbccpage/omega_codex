@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpClauseTableCorrectness
-import algorithms.subexponential_sat.SubexpUnaryOrderedTable
-import algorithms.subexponential_sat.SubexpClauseFamilyProgram
-import algorithms.subexponential_sat.SubexpUnaryFamily
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpClauseTableCorrectness
+import Algorithms.SubexponentialSAT.SubexpUnaryOrderedTable
+import Algorithms.SubexponentialSAT.SubexpClauseFamilyProgram
+import Algorithms.SubexponentialSAT.SubexpUnaryFamily
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import analysis.pde.concentration.cylinder.LocalCalculus
-import analysis.pde.concentration.cylinder.Coordinates
+import Analysis.PDE.Concentration.Cylinder.LocalCalculus
+import Analysis.PDE.Concentration.Cylinder.Coordinates
 
 namespace OAI.Analysis.PDE.Concentration
 

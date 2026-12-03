@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedHostFrame
-import computability.border_vnp.DiagonalSelectedLookupProjections
-import computability.border_vnp.DiagonalReplayCandidateBanks
-import computability.border_vnp.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalSelectedHostFrame
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalReplayCandidateBanks
+import Computability.BorderVNP.DiagonalIssuedEnumerations
 
 /-! # Reading the host frame types and returns at the issued inventory -/
 

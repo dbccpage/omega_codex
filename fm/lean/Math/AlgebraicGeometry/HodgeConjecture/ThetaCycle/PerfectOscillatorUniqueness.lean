@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallPerfect
-import representation_theory.theta.adelic.ArchComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallPerfect
+import RepresentationTheory.Theta.Adelic.ArchComparison
 
 /-! # Perfect Oscillator Uniqueness -/
 

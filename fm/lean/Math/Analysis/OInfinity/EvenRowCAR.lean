@@ -1,4 +1,4 @@
-import analysis.o_infinity.CARShiftModes
+import Analysis.OInfinity.CARShiftModes
 
 namespace OAI
 

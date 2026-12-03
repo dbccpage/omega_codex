@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.VisualTree
-import topology.artin_groups.parabolic_intersections.NormalParabolic
-import topology.artin_groups.parabolic_intersections.TreeFixedPaths
+import Topology.ArtinGroups.ParabolicIntersections.VisualTree
+import Topology.ArtinGroups.ParabolicIntersections.NormalParabolic
+import Topology.ArtinGroups.ParabolicIntersections.TreeFixedPaths
 
 namespace OAI
 

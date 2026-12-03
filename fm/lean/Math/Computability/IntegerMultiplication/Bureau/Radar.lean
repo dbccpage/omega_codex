@@ -1,5 +1,5 @@
-import computability.integer_multiplication.bureau.Alcove
-import computability.integer_multiplication.halo.Diagram
+import Computability.IntegerMultiplication.Bureau.Alcove
+import Computability.IntegerMultiplication.Halo.Diagram
 
 namespace OAI
 namespace Computability

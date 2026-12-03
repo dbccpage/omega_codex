@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Links
+import GroupTheory.Hyperbolic.Links
 
 namespace OAI
 

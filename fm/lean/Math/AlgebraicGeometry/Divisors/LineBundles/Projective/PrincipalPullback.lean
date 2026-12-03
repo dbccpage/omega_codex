@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.IdealComapAffineChart
-import algebraic_geometry.divisors.line_bundles.projective.CoordinateSectionMap
-import algebraic_geometry.divisors.line_bundles.projective.PrincipalSectionKernel
-import algebraic_geometry.divisors.line_bundles.projective.MapCongr
+import AlgebraicGeometry.Divisors.LineBundles.IdealComapAffineChart
+import AlgebraicGeometry.Divisors.LineBundles.Projective.CoordinateSectionMap
+import AlgebraicGeometry.Divisors.LineBundles.Projective.PrincipalSectionKernel
+import AlgebraicGeometry.Divisors.LineBundles.Projective.MapCongr
 
 /-! # Principal Pullback -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.convexity.ElementaryKernels
+import Probability.LatticeSurface.Convexity.ElementaryKernels
 
 namespace OAI
 

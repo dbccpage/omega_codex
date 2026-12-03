@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.FiniteAlgebra
-import algebraic_geometry.group_schemes.ConnectedStep
+import AlgebraicGeometry.GroupSchemes.FiniteAlgebra
+import AlgebraicGeometry.GroupSchemes.ConnectedStep
 
 /-! # Connected Tower -/
 

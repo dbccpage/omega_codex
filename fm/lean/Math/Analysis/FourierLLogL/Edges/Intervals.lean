@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.edges.Window
+import Analysis.FourierLLogL.Edges.Window
 
 /-! # Charging marked intervals on the path -/
 open Function Set Filter

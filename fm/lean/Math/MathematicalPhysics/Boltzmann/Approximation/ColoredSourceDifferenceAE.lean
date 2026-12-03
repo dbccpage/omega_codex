@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.ColoredDifferenceAlgebra
-import mathematical_physics.boltzmann.branching.WeightedJetSolutions
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Approximation.ColoredDifferenceAlgebra
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetSolutions
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
 
 namespace OAI
 

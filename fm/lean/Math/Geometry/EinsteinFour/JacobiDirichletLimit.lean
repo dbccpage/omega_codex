@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiSchemeMatrix
-import geometry.einstein_four.JacobiApproximation
+import Geometry.EinsteinFour.JacobiSchemeMatrix
+import Geometry.EinsteinFour.JacobiApproximation
 import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.Topology.Instances.Matrix
 

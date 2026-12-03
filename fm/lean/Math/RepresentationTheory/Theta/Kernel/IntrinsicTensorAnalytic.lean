@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicMatrixAnalytic
+import RepresentationTheory.Theta.Kernel.IntrinsicMatrixAnalytic
 
 /-! # Intrinsic Tensor Analytic -/
 

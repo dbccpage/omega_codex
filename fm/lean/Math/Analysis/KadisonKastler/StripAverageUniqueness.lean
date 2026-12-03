@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RealLaplaceUniqueness
-import analysis.kadison_kastler.StripAverageKernel
+import Analysis.KadisonKastler.RealLaplaceUniqueness
+import Analysis.KadisonKastler.StripAverageKernel
 
 namespace OAI
 

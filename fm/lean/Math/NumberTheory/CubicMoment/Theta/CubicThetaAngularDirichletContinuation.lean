@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaLevelAngularCompleted
+import NumberTheory.CubicMoment.Theta.CubicThetaLevelAngularCompleted
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.vpvnp.SliceArithmeticAddCall
+import Computability.VPVNP.SliceArithmeticAddCall
 
 /-!
 # Destructive negation of a packed field scalar

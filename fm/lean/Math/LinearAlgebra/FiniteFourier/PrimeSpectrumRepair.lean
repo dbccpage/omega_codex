@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeSpectrumQueries
-import linear_algebra.finite_fourier.PrimeHermiteLabel
-import linear_algebra.finite_fourier.PrimeWindowRepair
+import LinearAlgebra.FiniteFourier.PrimeSpectrumQueries
+import LinearAlgebra.FiniteFourier.PrimeHermiteLabel
+import LinearAlgebra.FiniteFourier.PrimeWindowRepair
 
 /-! # Ordinary readout of the paired Fourier product after repair -/
 

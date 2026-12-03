@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CRTResidueAverage
-import number_theory.ostmann.characters.CRTFourier
+import NumberTheory.Ostmann.Arithmetic.CRTResidueAverage
+import NumberTheory.Ostmann.Characters.CRTFourier
 
 namespace OAI
 

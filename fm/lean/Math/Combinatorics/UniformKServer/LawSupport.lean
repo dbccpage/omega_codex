@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.Disintegration
+import Combinatorics.UniformKServer.Disintegration
 
 namespace OAI
 

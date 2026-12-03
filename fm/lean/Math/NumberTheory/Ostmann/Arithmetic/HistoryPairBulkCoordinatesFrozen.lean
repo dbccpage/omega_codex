@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesPermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesPermutation
 
 namespace OAI
 

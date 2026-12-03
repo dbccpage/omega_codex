@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPlacedStep
-import computability.border_vnp.CrossingDescent
+import Computability.BorderVNP.ShortenPlacedStep
+import Computability.BorderVNP.CrossingDescent
 
 /-! # Replaying a public geometric step after specialization
 

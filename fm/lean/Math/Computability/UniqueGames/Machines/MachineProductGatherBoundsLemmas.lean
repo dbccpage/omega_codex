@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineLookupLemmas
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineLookupLemmas
 
 namespace OAI
 

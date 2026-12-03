@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondCanonicalSplit
-import number_theory.dirichlet_l.descent.SecondSupportedEnergy
+import NumberTheory.DirichletL.Descent.SecondCanonicalSplit
+import NumberTheory.DirichletL.Descent.SecondSupportedEnergy
 
 namespace OAI
 

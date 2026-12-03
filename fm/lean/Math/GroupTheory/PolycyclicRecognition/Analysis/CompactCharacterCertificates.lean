@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PositiveCharacterIdeal
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveCharacterIdeal
 import Mathlib.Topology.Compactness.Compact
 import Mathlib.Topology.Instances.Real.Lemmas
 

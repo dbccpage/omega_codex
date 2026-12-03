@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.TwoChartIntersection
-import algebraic_geometry.seshadri.geometry.PencilCharts
-import algebraic_geometry.seshadri.geometry.PencilOverlap
-import algebraic_geometry.seshadri.geometry.ChartCoherence
+import AlgebraicGeometry.Seshadri.Intersection.TwoChartIntersection
+import AlgebraicGeometry.Seshadri.Geometry.PencilCharts
+import AlgebraicGeometry.Seshadri.Geometry.PencilOverlap
+import AlgebraicGeometry.Seshadri.Geometry.ChartCoherence
 
 namespace OAI
 

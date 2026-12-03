@@ -1,5 +1,5 @@
-import probability.sle.geometry.MarkedRouteClearance
-import probability.sle.geometry.MarkedCornerBounds
+import Probability.SLE.Geometry.MarkedRouteClearance
+import Probability.SLE.Geometry.MarkedCornerBounds
 
 namespace OAI
 

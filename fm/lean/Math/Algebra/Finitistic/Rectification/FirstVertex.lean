@@ -1,4 +1,4 @@
-import algebra.finitistic.rectification.VertexZeroTotal
+import Algebra.Finitistic.Rectification.VertexZeroTotal
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.UnitaryFrame
+import Geometry.TamingCompatibility.DifferentialForms.UnitaryFrame
 
 namespace OAI
 

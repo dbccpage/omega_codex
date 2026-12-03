@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianGramQuadraticError
-import probability.invariant_ising.gaussian.MarchenkoPasturTransform
+import Probability.InvariantIsing.Gaussian.GaussianGramQuadraticError
+import Probability.InvariantIsing.Gaussian.MarchenkoPasturTransform
 
 namespace OAI
 

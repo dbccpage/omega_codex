@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.LocalDomainComponents
-import algebraic_geometry.foundations.scheme.ClosedProjective
-import algebraic_geometry.foundations.scheme.IntegralProjective
+import AlgebraicGeometry.Foundations.Scheme.LocalDomainComponents
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
+import AlgebraicGeometry.Foundations.Scheme.IntegralProjective
 import Mathlib.AlgebraicGeometry.Limits
 
 /-! # Smooth Projective Components -/

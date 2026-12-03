@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ScalarRangeCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ScalarRangeCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralCoordinates
 
 /-! # Standard Padic Lattice -/
 

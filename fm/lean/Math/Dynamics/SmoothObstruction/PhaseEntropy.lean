@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.PartitionEntropy
+import Dynamics.SmoothObstruction.PartitionEntropy
 
 namespace OAI
 

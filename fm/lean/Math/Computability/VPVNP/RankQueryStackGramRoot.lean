@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackGramSpace
-import computability.vpvnp.RankQueryDescribeSpace
+import Computability.VPVNP.RankQueryStackGramSpace
+import Computability.VPVNP.RankQueryDescribeSpace
 
 /-!
 # End-to-end determinant coefficient query on a streamed relation matrix

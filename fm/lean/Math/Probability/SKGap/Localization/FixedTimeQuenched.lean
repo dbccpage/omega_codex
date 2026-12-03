@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.PartitionChangeMeasure
-import probability.sk_gap.stability.FixedTimeAnnealed
+import Probability.SKGap.Localization.PartitionChangeMeasure
+import Probability.SKGap.Stability.FixedTimeAnnealed
 
 namespace OAI
 

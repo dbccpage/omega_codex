@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPaletteBirth
-import hierarchy.DescentOrdinaryPaletteBirthSweep
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentOrdinaryPaletteBirth
+import Hierarchy.DescentOrdinaryPaletteBirthSweep
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # Running the native birth-column publisher with the original global coefficient dictionary -/

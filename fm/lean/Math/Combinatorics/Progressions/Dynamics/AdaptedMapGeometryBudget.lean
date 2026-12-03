@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AdaptedMarkedMapHeight
-import combinatorics.progressions.polynomial.PolynomialShearParameterBudget
+import Combinatorics.Progressions.Estimates.AdaptedMarkedMapHeight
+import Combinatorics.Progressions.Polynomial.PolynomialShearParameterBudget
 
 namespace OAI
 

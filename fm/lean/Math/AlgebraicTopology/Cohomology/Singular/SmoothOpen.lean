@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.Smooth
-import algebraic_topology.cohomology.singular.Functor
+import AlgebraicTopology.Cohomology.Singular.Smooth
+import AlgebraicTopology.Cohomology.Singular.Functor
 
 /-! # Smooth Open -/
 

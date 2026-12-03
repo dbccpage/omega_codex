@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedRetainedWork
-import computability.border_vnp.PackedBankInheritedDenseReplay
-import computability.border_vnp.DiagonalExternalSewNormalized
-import computability.border_vnp.DiagonalOriginalRowTree
+import Computability.BorderVNP.PackedRetainedWork
+import Computability.BorderVNP.PackedBankInheritedDenseReplay
+import Computability.BorderVNP.DiagonalExternalSewNormalized
+import Computability.BorderVNP.DiagonalOriginalRowTree
 
 /-! # Private site tapes on the selected normalized history
 

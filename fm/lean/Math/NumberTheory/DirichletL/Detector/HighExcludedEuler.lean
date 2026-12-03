@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighEulerGeneral
-import number_theory.dirichlet_l.detector.HighDeletion
+import NumberTheory.DirichletL.Detector.HighEulerGeneral
+import NumberTheory.DirichletL.Detector.HighDeletion
 
 namespace OAI
 

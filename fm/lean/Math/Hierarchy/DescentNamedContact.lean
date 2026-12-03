@@ -1,6 +1,6 @@
-import hierarchy.DescentContactDegree
-import hierarchy.DescentContactCodes
-import hierarchy.DescentLocalAdapters
+import Hierarchy.DescentContactDegree
+import Hierarchy.DescentContactCodes
+import Hierarchy.DescentLocalAdapters
 
 namespace OAI
 /-! # Real packed contact pins at the leaves of each binary router -/

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.Cyclic
-import linear_algebra.finite_fourier.DiagonalShear
-import linear_algebra.finite_fourier.ToeplitzCirculant
+import LinearAlgebra.FiniteFourier.Cyclic
+import LinearAlgebra.FiniteFourier.DiagonalShear
+import LinearAlgebra.FiniteFourier.ToeplitzCirculant
 
 /-! # Circulant additions with occupied workspace
 

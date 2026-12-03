@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSortReplayLayer
-import computability.vpvnp.RAMTapeSortReplayFields
-import computability.vpvnp.RAMSortScanMessages
+import Computability.VPVNP.RAMTapeSortReplayLayer
+import Computability.VPVNP.RAMTapeSortReplayFields
+import Computability.VPVNP.RAMSortScanMessages
 
 /-! # Acceptance and output of the chronological physical sorting replay
 

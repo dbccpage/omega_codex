@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.SphereCoefficientDivergenceJets
-import geometry.nodal_sets.elliptic.RealFinitePositiveBounds
+import Geometry.NodalSets.Coefficients.SphereCoefficientDivergenceJets
+import Geometry.NodalSets.Elliptic.RealFinitePositiveBounds
 
 namespace OAI
 

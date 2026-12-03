@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.SupportCellRoot
-import analysis.riesz_rectifiability.nets.CellBadCountBounds
+import Analysis.RieszRectifiability.Nets.SupportCellRoot
+import Analysis.RieszRectifiability.Nets.CellBadCountBounds
 
 namespace OAI
 

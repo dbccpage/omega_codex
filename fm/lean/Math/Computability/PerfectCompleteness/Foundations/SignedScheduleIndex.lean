@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import computability.perfect_completeness.reduction.SignedCompletionSchedule
+import Computability.PerfectCompleteness.Reduction.SignedCompletionSchedule
 
 namespace OAI
 

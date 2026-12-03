@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.CrossPhaseExteriorControl
-import geometry.surface_immersion.primitive.IntrinsicExteriorCrossings
-import geometry.surface_immersion.geometry.BoundaryJetAvoidance
+import Geometry.SurfaceImmersion.Atlas.CrossPhaseExteriorControl
+import Geometry.SurfaceImmersion.Primitive.IntrinsicExteriorCrossings
+import Geometry.SurfaceImmersion.Geometry.BoundaryJetAvoidance
 
 namespace OAI
 

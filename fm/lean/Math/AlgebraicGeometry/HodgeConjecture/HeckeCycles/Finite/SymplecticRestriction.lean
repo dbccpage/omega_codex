@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RingSymplecticPairing
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.RationalLinearity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RingSymplecticPairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.RationalLinearity
 
 /-! # Symplectic Restriction -/
 

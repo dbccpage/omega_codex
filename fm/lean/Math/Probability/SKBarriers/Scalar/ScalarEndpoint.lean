@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.interpolation.SKFiniteEndpoint
-import probability.sk_barriers.scalar.ScalarCompression
-import probability.sk_barriers.scalar.ScalarSpinRecursion
-import probability.sk_barriers.interpolation.QuenchedEndpoint
+import Probability.SKBarriers.Interpolation.SKFiniteEndpoint
+import Probability.SKBarriers.Scalar.ScalarCompression
+import Probability.SKBarriers.Scalar.ScalarSpinRecursion
+import Probability.SKBarriers.Interpolation.QuenchedEndpoint
 
 namespace OAI
 

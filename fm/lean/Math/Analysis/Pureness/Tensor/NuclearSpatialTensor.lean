@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.NuclearTensorNorm
-import analysis.pureness.tensor.SpatialCompletionIndependence
+import Analysis.Pureness.Tensor.NuclearTensorNorm
+import Analysis.Pureness.Tensor.SpatialCompletionIndependence
 
 namespace OAI
 noncomputable section

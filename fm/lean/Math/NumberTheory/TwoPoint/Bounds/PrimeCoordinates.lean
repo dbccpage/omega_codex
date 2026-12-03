@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PrimeLiteralEncoding
-import number_theory.two_point.bounds.ResidueRestriction
-import number_theory.two_point.bounds.ResidueLawUniform
+import NumberTheory.TwoPoint.Bounds.PrimeLiteralEncoding
+import NumberTheory.TwoPoint.Bounds.ResidueRestriction
+import NumberTheory.TwoPoint.Bounds.ResidueLawUniform
 
 namespace OAI
 

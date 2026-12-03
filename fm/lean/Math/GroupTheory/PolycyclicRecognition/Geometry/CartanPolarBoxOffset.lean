@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarOriginalOffset
-import group_theory.polycyclic_recognition.geometry.CartanPolarSourceFramesCanonical
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarOriginalOffset
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarSourceFramesCanonical
 
 namespace OAI
 

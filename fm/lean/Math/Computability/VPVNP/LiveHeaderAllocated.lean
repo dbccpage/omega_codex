@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveHeaderFields
-import computability.vpvnp.LiveHeaderRuns
-import computability.vpvnp.PrimedCounterAdminExec
-import computability.vpvnp.PrimedCounterRenameRun
+import Computability.VPVNP.LiveHeaderFields
+import Computability.VPVNP.LiveHeaderRuns
+import Computability.VPVNP.PrimedCounterAdminExec
+import Computability.VPVNP.PrimedCounterRenameRun
 
 /-!
 # Fixed-capacity scans with a runtime field count

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.NonlinearScale
-import geometry.prescribed_ricci.CofactorCore
-import geometry.prescribed_ricci.CofactorCoreEquation
-import geometry.prescribed_ricci.RoughCutoff
-import geometry.prescribed_ricci.TameApproximation
+import Geometry.PrescribedPotential.NonlinearScale
+import Geometry.PrescribedRicci.CofactorCore
+import Geometry.PrescribedRicci.CofactorCoreEquation
+import Geometry.PrescribedRicci.RoughCutoff
+import Geometry.PrescribedRicci.TameApproximation
 
 namespace OAI
 

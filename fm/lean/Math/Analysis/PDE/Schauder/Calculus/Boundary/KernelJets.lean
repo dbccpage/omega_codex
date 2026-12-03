@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.KernelIntegral
+import Analysis.PDE.Schauder.Calculus.Boundary.KernelIntegral
 
 /-! Three actual derivatives of a weighted smooth kernel integral. -/
 

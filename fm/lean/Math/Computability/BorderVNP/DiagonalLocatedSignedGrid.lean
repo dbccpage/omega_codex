@@ -1,13 +1,13 @@
-import computability.border_vnp.DiagonalChosenSignedCalendar
-import computability.border_vnp.DiagonalGridReportRoom
-import computability.border_vnp.DiagonalFixedSignedWitness
-import computability.border_vnp.DiagonalSignedPacketAdmission
-import computability.border_vnp.DiagonalSeedLiteralRange
-import computability.border_vnp.DiagonalFrozenPacketNumerals
-import computability.border_vnp.DiagonalFrozenSuppliedRoom
-import computability.border_vnp.DiagonalFrozenGridProcessors
-import computability.border_vnp.PackedFrozenHistoryCapacity
-import computability.border_vnp.PackedFrozenNativePort
+import Computability.BorderVNP.DiagonalChosenSignedCalendar
+import Computability.BorderVNP.DiagonalGridReportRoom
+import Computability.BorderVNP.DiagonalFixedSignedWitness
+import Computability.BorderVNP.DiagonalSignedPacketAdmission
+import Computability.BorderVNP.DiagonalSeedLiteralRange
+import Computability.BorderVNP.DiagonalFrozenPacketNumerals
+import Computability.BorderVNP.DiagonalFrozenSuppliedRoom
+import Computability.BorderVNP.DiagonalFrozenGridProcessors
+import Computability.BorderVNP.PackedFrozenHistoryCapacity
+import Computability.BorderVNP.PackedFrozenNativePort
 
 /-! # The selected signed seed grid and the physical directory used by its frozen table -/
 

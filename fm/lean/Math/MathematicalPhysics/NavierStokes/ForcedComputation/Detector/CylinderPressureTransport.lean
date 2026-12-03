@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderWeightedIntegration
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderWeightedIntegration
 
 namespace OAI
 

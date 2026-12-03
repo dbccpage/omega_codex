@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ExtraFactorObstruction
+import Geometry.RCD.Metric.ExtraFactorObstruction
 
 namespace OAI
 

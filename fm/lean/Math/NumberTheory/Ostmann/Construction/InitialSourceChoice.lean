@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.BinScale
-import number_theory.ostmann.construction.HalfListStatistic
-import number_theory.ostmann.construction.SelectedCellSources
+import NumberTheory.Ostmann.Construction.BinScale
+import NumberTheory.Ostmann.Construction.HalfListStatistic
+import NumberTheory.Ostmann.Construction.SelectedCellSources
 
 namespace OAI
 

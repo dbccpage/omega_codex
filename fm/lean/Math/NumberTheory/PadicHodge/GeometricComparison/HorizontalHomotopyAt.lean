@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.CochainAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.CochainAugmentation
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.ShortComplex.Abelian
 import Mathlib.Algebra.Homology.SingleHomology

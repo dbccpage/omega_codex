@@ -1,6 +1,6 @@
-import number_theory.two_point.circuits.CircuitCertifiedGate
-import number_theory.two_point.circuits.CircuitSampleNorm
-import number_theory.two_point.circuits.CircuitApproximationDegree
+import NumberTheory.TwoPoint.Circuits.CircuitCertifiedGate
+import NumberTheory.TwoPoint.Circuits.CircuitSampleNorm
+import NumberTheory.TwoPoint.Circuits.CircuitApproximationDegree
 
 namespace OAI
 

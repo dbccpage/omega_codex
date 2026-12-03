@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.ImagePhaseUnion
-import combinatorics.k_median_recovery.recovery.ActiveInsert
+import Combinatorics.KMedianRecovery.Recovery.ImagePhaseUnion
+import Combinatorics.KMedianRecovery.Recovery.ActiveInsert
 
 namespace OAI
 

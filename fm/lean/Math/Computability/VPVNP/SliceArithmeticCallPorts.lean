@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticHornerMachine
-import computability.vpvnp.SliceArithmeticCallClear
+import Computability.VPVNP.SliceArithmeticHornerMachine
+import Computability.VPVNP.SliceArithmeticCallClear
 
 /-!
 # Ports of the reusable slice-field multiplication call

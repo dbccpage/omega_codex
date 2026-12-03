@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.RationalGraphTrimming
+import Analysis.IrrationalRotation.Analysis.RationalGraphTrimming
 
 namespace OAI
 

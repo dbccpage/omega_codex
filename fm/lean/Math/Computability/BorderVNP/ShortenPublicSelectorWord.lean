@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicPaddedWords
-import computability.border_vnp.CoverDeckPackWidth
+import Computability.BorderVNP.ShortenPublicPaddedWords
+import Computability.BorderVNP.CoverDeckPackWidth
 
 /-!
 # One public word for geometric counts and the conditional-choice scores

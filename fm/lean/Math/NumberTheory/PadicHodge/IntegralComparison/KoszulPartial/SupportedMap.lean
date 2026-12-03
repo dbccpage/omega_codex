@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.CanonicalMap
-import number_theory.padic_hodge.integral_comparison.koszul_partial.PartialClass
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.CanonicalMap
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.PartialClass
 
 /-! # Supported Map -/
 

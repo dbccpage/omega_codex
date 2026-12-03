@@ -1,5 +1,5 @@
-import analysis.pde.concentration.TorusL2
-import analysis.pde.concentration.FourierPeriodicity
+import Analysis.PDE.Concentration.TorusL2
+import Analysis.PDE.Concentration.FourierPeriodicity
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

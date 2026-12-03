@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.EncodedPaddingWitness
-import number_theory.two_point.bounds.EncodedPrimeSupport
+import NumberTheory.TwoPoint.Bounds.EncodedPaddingWitness
+import NumberTheory.TwoPoint.Bounds.EncodedPrimeSupport
 
 namespace OAI
 

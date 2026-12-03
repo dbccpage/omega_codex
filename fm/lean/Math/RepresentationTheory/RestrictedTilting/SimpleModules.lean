@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.restricted_tilting.FrobeniusTensor
+import RepresentationTheory.RestrictedTilting.FrobeniusTensor
 
 namespace OAI
 

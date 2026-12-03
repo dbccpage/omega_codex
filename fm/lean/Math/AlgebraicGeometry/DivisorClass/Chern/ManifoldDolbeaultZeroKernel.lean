@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.PureManifoldDolbeaultSheaf
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultZeroKernel
-import algebraic_geometry.divisor_class.chern.DolbeaultSheafZeroExact
+import AlgebraicGeometry.DivisorClass.Chern.PureManifoldDolbeaultSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultZeroKernel
+import AlgebraicGeometry.DivisorClass.Chern.DolbeaultSheafZeroExact
 
 /-! # Manifold Dolbeault Zero Kernel -/
 

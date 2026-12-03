@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPlannerSourceSlots
-import computability.border_vnp.DiagonalCalendarOriginalSavedTransport
-import computability.border_vnp.DiagonalCalendarOriginalGeometryHosts
+import Computability.BorderVNP.DiagonalCalendarPlannerSourceSlots
+import Computability.BorderVNP.DiagonalCalendarOriginalSavedTransport
+import Computability.BorderVNP.DiagonalCalendarOriginalGeometryHosts
 
 /-! # Published original descriptions at the installed report's actual offset -/
 

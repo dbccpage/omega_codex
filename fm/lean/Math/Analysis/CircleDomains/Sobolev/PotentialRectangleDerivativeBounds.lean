@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PotentialRectangleACL
-import analysis.circle_domains.sobolev.PotentialLineDerivativeBound
+import Analysis.CircleDomains.Sobolev.PotentialRectangleACL
+import Analysis.CircleDomains.Sobolev.PotentialLineDerivativeBound
 
 namespace OAI
 

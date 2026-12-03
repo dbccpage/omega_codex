@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineSectionComplex
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineSectionComplex
 import Mathlib.CategoryTheory.Sites.GlobalSections
 import Mathlib.CategoryTheory.Adjunction.Additive
 import Mathlib.CategoryTheory.Linear.Yoneda

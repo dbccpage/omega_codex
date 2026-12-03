@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.ComplexRationalTypes
-import linear_algebra.matrix_fields.parameters.NativeCapacity
+import LinearAlgebra.MatrixFields.Extraction.ComplexRationalTypes
+import LinearAlgebra.MatrixFields.Parameters.NativeCapacity
 
 namespace OAI
 

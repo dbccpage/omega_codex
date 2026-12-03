@@ -1,5 +1,5 @@
-import representation_theory.weil.local.FieldCoordinates
-import representation_theory.weil.local.ArchimedeanTestSpace
+import RepresentationTheory.Weil.Local.FieldCoordinates
+import RepresentationTheory.Weil.Local.ArchimedeanTestSpace
 
 /-! # Complex Field Haar -/
 

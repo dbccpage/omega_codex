@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.integral.CartierGenericPoint
-import algebraic_geometry.divisors.line_bundles.line_bundle.GenericClass
-import algebraic_geometry.divisors.line_bundles.point.SupportDimension
+import AlgebraicGeometry.Divisors.LineBundles.Integral.CartierGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.GenericClass
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportDimension
 
 /-! # Immersion Codimension -/
 

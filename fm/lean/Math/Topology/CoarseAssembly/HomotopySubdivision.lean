@@ -1,5 +1,5 @@
-import topology.coarse_assembly.UniformSubdivision
-import topology.coarse_assembly.RipsLocalization
+import Topology.CoarseAssembly.UniformSubdivision
+import Topology.CoarseAssembly.RipsLocalization
 
 namespace OAI
 

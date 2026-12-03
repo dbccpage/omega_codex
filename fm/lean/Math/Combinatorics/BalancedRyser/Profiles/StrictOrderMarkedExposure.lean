@@ -1,5 +1,5 @@
 import Mathlib.Order.RelClasses
-import combinatorics.balanced_ryser.profiles.MarkedExposure
+import Combinatorics.BalancedRyser.Profiles.MarkedExposure
 
 namespace OAI
 

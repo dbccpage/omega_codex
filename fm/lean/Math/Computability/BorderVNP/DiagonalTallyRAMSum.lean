@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMCompare
+import Computability.BorderVNP.DiagonalTallyRAMCompare
 
 /-! # Summing a column of team subtotals
 

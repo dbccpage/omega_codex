@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.FiniteDispatch
+import Analysis.MatrixSigning.Machines.FiniteDispatch
 
 namespace OAI
 

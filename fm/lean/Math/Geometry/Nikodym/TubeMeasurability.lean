@@ -1,4 +1,4 @@
-import geometry.nikodym.MetricMaximal
+import Geometry.Nikodym.MetricMaximal
 
 open _root_.MeasureTheory Set Filter
 open scoped ENNReal Topology

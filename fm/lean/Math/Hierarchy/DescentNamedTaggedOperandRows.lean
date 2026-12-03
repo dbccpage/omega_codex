@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedIssuedOrdinal
-import hierarchy.DescentDatedTaggedOrdinalRows
-import hierarchy.DescentNamedTicketGeometry
-import hierarchy.DescentNamedRetainedFeeVolume
+import Hierarchy.DescentNamedIssuedOrdinal
+import Hierarchy.DescentDatedTaggedOrdinalRows
+import Hierarchy.DescentNamedTicketGeometry
+import Hierarchy.DescentNamedRetainedFeeVolume
 
 namespace OAI
 /-! The signed reset output from a single physical argument date, using the actual cap and original ballot formats. -/

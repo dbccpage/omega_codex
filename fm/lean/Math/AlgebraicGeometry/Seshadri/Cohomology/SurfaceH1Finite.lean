@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.SurfaceDenseProjection
-import algebraic_geometry.seshadri.cohomology.PlaneH1Finite
-import algebraic_geometry.seshadri.geometry.PlaneBoundaries
-import algebraic_geometry.seshadri.cohomology.TripleTopExt
+import AlgebraicGeometry.Seshadri.Geometry.SurfaceDenseProjection
+import AlgebraicGeometry.Seshadri.Cohomology.PlaneH1Finite
+import AlgebraicGeometry.Seshadri.Geometry.PlaneBoundaries
+import AlgebraicGeometry.Seshadri.Cohomology.TripleTopExt
 
 namespace OAI
 

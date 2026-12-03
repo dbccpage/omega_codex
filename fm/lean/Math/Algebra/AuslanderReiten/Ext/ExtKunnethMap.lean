@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.ExtKunneth
-import algebra.auslander_reiten.hom_complex.HomCochainNaturality
-import algebra.auslander_reiten.homology.VectorCochainKunnethMap
+import Algebra.AuslanderReiten.Ext.ExtKunneth
+import Algebra.AuslanderReiten.HomComplex.HomCochainNaturality
+import Algebra.AuslanderReiten.Homology.VectorCochainKunnethMap
 
 namespace OAI
 

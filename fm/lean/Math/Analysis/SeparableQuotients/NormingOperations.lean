@@ -1,4 +1,4 @@
-import analysis.separable_quotients.NormingFamilies
+import Analysis.SeparableQuotients.NormingFamilies
 
 namespace OAI
 

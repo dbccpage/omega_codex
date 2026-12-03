@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.projectors.Tangent
-import geometry.borsuk.Counterexample
+import Geometry.Borsuk.Projectors.Tangent
+import Geometry.Borsuk.Counterexample
 
 namespace OAI
 

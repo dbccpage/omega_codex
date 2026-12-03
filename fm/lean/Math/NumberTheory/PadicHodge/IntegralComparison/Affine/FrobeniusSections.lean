@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_section.Coordinates
-import number_theory.padic_hodge.integral_comparison.frobenius.DeRhamGlobal
-import number_theory.padic_hodge.integral_comparison.AlgebraSheafScalars
+import NumberTheory.PadicHodge.IntegralComparison.AffineSection.Coordinates
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.DeRhamGlobal
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraSheafScalars
 
 /-! # Frobenius Sections -/
 

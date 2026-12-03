@@ -1,4 +1,4 @@
-import probability.continuum_transition.GrandLinearity
+import Probability.ContinuumTransition.GrandLinearity
 
 namespace OAI
 

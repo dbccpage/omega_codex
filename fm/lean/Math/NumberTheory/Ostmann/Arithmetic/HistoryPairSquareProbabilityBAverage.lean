@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairSquareProbabilityBAverageCRT
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSquareProbabilityBAverageCRT
 
 namespace OAI
 

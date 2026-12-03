@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATableIntervalKernel
-import computability.border_vnp.RoutingISATableClear
+import Computability.BorderVNP.RoutingISATableIntervalKernel
+import Computability.BorderVNP.RoutingISATableClear
 
 /-! # Linear-time native compilation of every transmission interval -/
 

@@ -1,7 +1,7 @@
-import probability.free_ising.cavity.Pair
-import probability.free_ising.energy.AttenuationMoments
-import probability.free_ising.energy.AttenuationProduct
-import probability.free_ising.estimates.MessageFunction
+import Probability.FreeIsing.Cavity.Pair
+import Probability.FreeIsing.Energy.AttenuationMoments
+import Probability.FreeIsing.Energy.AttenuationProduct
+import Probability.FreeIsing.Estimates.MessageFunction
 
 namespace OAI
 

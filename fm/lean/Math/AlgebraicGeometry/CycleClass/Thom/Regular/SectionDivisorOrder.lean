@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.RegularOrder
-import algebraic_geometry.cycle_class.thom.GlobalSectionUnitRepresentative
+import AlgebraicGeometry.CycleClass.Thom.Scheme.RegularOrder
+import AlgebraicGeometry.CycleClass.Thom.GlobalSectionUnitRepresentative
 
 /-! # Section Divisor Order -/
 

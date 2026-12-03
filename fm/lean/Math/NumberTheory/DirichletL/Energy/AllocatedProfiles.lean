@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.Profiles
+import NumberTheory.DirichletL.Energy.Profiles
 
 namespace OAI
 

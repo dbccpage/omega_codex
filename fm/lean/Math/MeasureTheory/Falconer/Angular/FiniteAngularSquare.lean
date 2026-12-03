@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphOriginalFubini
-import measure_theory.falconer.radial.RadialDistanceError
+import MeasureTheory.Falconer.Graphs.GraphOriginalFubini
+import MeasureTheory.Falconer.Radial.RadialDistanceError
 
 namespace OAI
 

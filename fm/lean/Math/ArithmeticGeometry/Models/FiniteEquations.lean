@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.BaseChange
+import ArithmeticGeometry.Models.BaseChange
 
 /-! # Finite Equations -/
 

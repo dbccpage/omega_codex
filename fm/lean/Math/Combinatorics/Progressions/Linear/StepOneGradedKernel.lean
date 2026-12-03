@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.StepOneSymbolLinearPart
+import Combinatorics.Progressions.Estimates.StepOneSymbolLinearPart
 
 namespace OAI
 

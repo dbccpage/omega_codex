@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.resolution_hom.Total
-import algebraic_geometry.sheaf_cohomology.cech.UpNatVerticalEdge
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.Total
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatVerticalEdge
 
 /-! # Coefficient Edge -/
 

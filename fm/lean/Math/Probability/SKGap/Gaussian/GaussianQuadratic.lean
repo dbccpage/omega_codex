@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.FiniteSpinCalculus
-import probability.sk_gap.gaussian.StandardGaussianProduct
+import Probability.SKGap.Terminal.FiniteSpinCalculus
+import Probability.SKGap.Gaussian.StandardGaussianProduct
 
 namespace OAI
 

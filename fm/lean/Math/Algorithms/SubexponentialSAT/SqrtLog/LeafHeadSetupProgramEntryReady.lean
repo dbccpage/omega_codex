@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramMatrixRun
-import algorithms.subexponential_sat.sqrt_log.LayoutFiberSumProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramMatrixRun
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutFiberSumProgram
 
 namespace OAI.Algorithms
 

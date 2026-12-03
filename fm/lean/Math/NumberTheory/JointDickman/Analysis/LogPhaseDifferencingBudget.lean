@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.IteratedDifferencing
+import NumberTheory.JointDickman.Amplification.IteratedDifferencing
 
 namespace OAI
 noncomputable section

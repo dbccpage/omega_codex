@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.AmpleHilbert
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveCoordinateBundleIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.AmpleHilbert
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveCoordinateBundleIso
 
 /-! # Embedded Ample Section Dimension -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.module.RingedStalkPushforward
+import AlgebraicGeometry.Comparison.Betti.Module.RingedStalkPushforward
 
 /-! # Point Module Pushforward -/
 

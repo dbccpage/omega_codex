@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.ParacompactComparison
+import AlgebraicTopology.Cohomology.Singular.ParacompactComparison
 
 /-! # Injective Singular Sheaf Sections -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianPatternOrbit
-import probability.invariant_ising.pressure.GroundStateFinite
-import probability.invariant_ising.pressure.RandomSpectralMeasurability
+import Probability.InvariantIsing.Gaussian.GaussianPatternOrbit
+import Probability.InvariantIsing.Pressure.GroundStateFinite
+import Probability.InvariantIsing.Pressure.RandomSpectralMeasurability
 
 namespace OAI
 

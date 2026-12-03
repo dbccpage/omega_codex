@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.BooleanExpressionAssembly
+import Computability.DegreeRigidity.Syntax.BooleanExpressionAssembly
 
 namespace OAI
 

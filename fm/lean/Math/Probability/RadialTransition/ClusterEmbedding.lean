@@ -1,4 +1,4 @@
-import probability.radial_transition.MultiConvolution
+import Probability.RadialTransition.MultiConvolution
 
 namespace OAI
 

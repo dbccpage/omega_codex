@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.CellBounds
+import Probability.GaussianPropeller.CellBounds
 
 namespace OAI
 

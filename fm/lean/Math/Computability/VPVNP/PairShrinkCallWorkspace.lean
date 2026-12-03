@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkCallFields
-import computability.vpvnp.PairSimulationMapWorkspaceLayout
-import computability.vpvnp.PairSimulationMapArgumentInput
+import Computability.VPVNP.PairShrinkCallFields
+import Computability.VPVNP.PairSimulationMapWorkspaceLayout
+import Computability.VPVNP.PairSimulationMapArgumentInput
 
 /-!
 # Workspace and argument separation of the six-party map

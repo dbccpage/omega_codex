@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.NontrivialLocalCharacter
-import representation_theory.weil.adelic_splitting.FourierTools
-import representation_theory.weil.adelic_splitting.RationalLevi
+import RepresentationTheory.Weil.AdelicSplitting.NontrivialLocalCharacter
+import RepresentationTheory.Weil.AdelicSplitting.FourierTools
+import RepresentationTheory.Weil.AdelicSplitting.RationalLevi
 
 /-! # Normalization Nonvanishing -/
 

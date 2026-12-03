@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.derived.ComplexSums
+import Algebra.FinitisticAsymmetry.Derived.ComplexSums
 
 namespace OAI
 

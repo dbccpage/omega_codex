@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedRoutingPrivateViews
+import Computability.BorderVNP.PackedRoutingPrivateViews
 
 /-! # Sparse public cost of all routing, placement, and owned-cell output wires
 

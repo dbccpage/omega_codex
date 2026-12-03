@@ -1,6 +1,6 @@
-import computability.unique_games.reduction.ActualGame
-import computability.unique_games.reduction.GapSemanticsLemmas
-import computability.unique_games.reduction.NoiseEnumerationLemmas
+import Computability.UniqueGames.Reduction.ActualGame
+import Computability.UniqueGames.Reduction.GapSemanticsLemmas
+import Computability.UniqueGames.Reduction.NoiseEnumerationLemmas
 
 namespace OAI
 

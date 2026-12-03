@@ -14,11 +14,11 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.local_homology.FundamentalClassBoundary
-import algebraic_topology.singular.SheafChainStalk
+import AlgebraicTopology.LocalHomology.FundamentalClassBoundary
+import AlgebraicTopology.Singular.SheafChainStalk
 import Mathlib.Analysis.Normed.Module.Convex
-import algebraic_topology.local_homology.ComplexClass
-import algebraic_topology.local_homology.ChartFundamentalClassInvariance
+import AlgebraicTopology.LocalHomology.ComplexClass
+import AlgebraicTopology.LocalHomology.ChartFundamentalClassInvariance
 
 /-! # Centered Complex Orientation -/
 

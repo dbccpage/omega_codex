@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.QuantitativeSeparation
-import analysis.weak_infiniteness.ScalingAssembly
-import analysis.weak_infiniteness.UniverseIndividualInfiniteness
+import Analysis.WeakInfiniteness.QuantitativeSeparation
+import Analysis.WeakInfiniteness.ScalingAssembly
+import Analysis.WeakInfiniteness.UniverseIndividualInfiniteness
 
 namespace OAI
 

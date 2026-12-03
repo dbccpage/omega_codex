@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternFinite
-import number_theory.ostmann.arithmetic.BulkSlotNodup
-import number_theory.ostmann.arithmetic.FrozenMovingSamples
+import NumberTheory.Ostmann.Arithmetic.MovingPatternFinite
+import NumberTheory.Ostmann.Arithmetic.BulkSlotNodup
+import NumberTheory.Ostmann.Arithmetic.FrozenMovingSamples
 
 namespace OAI
 

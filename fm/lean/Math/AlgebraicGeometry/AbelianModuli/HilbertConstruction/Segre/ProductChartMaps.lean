@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Algebra
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.NormalizedCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Algebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.NormalizedCoordinates
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Product Chart Maps -/

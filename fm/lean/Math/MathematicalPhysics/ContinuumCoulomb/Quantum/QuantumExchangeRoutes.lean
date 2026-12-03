@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialExchange
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteCongestion
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialExchange
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteCongestion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookCubePrices
-import geometry.hyperbolic_groups.CATZero
+import LinearAlgebra.SpectralBooks.BookCubePrices
+import Geometry.HyperbolicGroups.CATZero
 
 /-! # Diagonal price increments in the doubled cubes
 

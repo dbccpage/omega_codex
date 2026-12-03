@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousNonlinearity
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Calculus.MeanValue
 

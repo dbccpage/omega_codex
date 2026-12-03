@@ -1,6 +1,6 @@
-import probability.sle.loewner.InitialHeightCapacityIncrement
-import probability.sle.loewner.MovingForwardBoundaryHeight
-import probability.sle.geometry.ApproachIntervalEndpoint
+import Probability.SLE.Loewner.InitialHeightCapacityIncrement
+import Probability.SLE.Loewner.MovingForwardBoundaryHeight
+import Probability.SLE.Geometry.ApproachIntervalEndpoint
 
 namespace OAI
 

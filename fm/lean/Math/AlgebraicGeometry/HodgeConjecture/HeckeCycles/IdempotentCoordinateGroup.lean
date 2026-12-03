@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimePowerProjectors
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionCoordinateMaps
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimePowerProjectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionCoordinateMaps
 import Mathlib.Algebra.Module.ZMod
 import Mathlib.LinearAlgebra.Dimension.Free
 

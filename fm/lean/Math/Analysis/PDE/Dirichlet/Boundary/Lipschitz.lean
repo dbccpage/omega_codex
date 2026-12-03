@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.chart.Coverage
-import analysis.pde.elliptic.boundary.SlopeFromGradient
+import Analysis.PDE.Elliptic.Boundary.Chart.Coverage
+import Analysis.PDE.Elliptic.Boundary.SlopeFromGradient
 
 open Set Metric
 noncomputable section

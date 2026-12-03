@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedScheduledProduct
-import number_theory.ostmann.arithmetic.MovingProductInitialCutoff
+import NumberTheory.Ostmann.Construction.SelectedScheduledProduct
+import NumberTheory.Ostmann.Arithmetic.MovingProductInitialCutoff
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedWalshPassAny
-import hierarchy.DescentEstimatorAnyDepth
-import hierarchy.DescentEstimatorLiteralIssue
-import hierarchy.DescentPackedWalshPhysicalBasis
+import Hierarchy.DescentPackedWalshPassAny
+import Hierarchy.DescentEstimatorAnyDepth
+import Hierarchy.DescentEstimatorLiteralIssue
+import Hierarchy.DescentPackedWalshPhysicalBasis
 
 namespace OAI
 /-! # Total execution of the reset estimator at its physical calendar price -/

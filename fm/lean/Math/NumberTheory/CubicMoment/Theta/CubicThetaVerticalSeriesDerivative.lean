@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaVerticalTermDerivative
+import NumberTheory.CubicMoment.Theta.CubicThetaVerticalTermDerivative
 import Mathlib.Analysis.Calculus.SmoothSeries
 
 namespace OAI

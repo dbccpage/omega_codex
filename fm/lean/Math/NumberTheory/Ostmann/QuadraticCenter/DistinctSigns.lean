@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.DistinctGenerating
+import NumberTheory.Ostmann.QuadraticCenter.DistinctGenerating
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.HorizontalGraphComplexification
+import Analysis.SymmetricDomains.HorizontalGraphComplexification
 
 namespace OAI
 

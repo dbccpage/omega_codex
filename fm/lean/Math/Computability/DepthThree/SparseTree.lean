@@ -1,5 +1,5 @@
-import computability.depth_three.SparsePrefix
-import computability.depth_three.SparseStreams
+import Computability.DepthThree.SparsePrefix
+import Computability.DepthThree.SparseStreams
 import Mathlib.Data.Nat.Find
 
 namespace OAI

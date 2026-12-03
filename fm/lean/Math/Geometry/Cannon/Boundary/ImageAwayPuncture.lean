@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryDist
-import geometry.cannon.conformal.SphereTwo
+import Geometry.Cannon.Boundary.BoundaryDist
+import Geometry.Cannon.Conformal.SphereTwo
 
 namespace OAI
 

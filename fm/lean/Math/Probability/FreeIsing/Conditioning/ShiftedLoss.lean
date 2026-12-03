@@ -1,4 +1,4 @@
-import probability.free_ising.energy.ShiftedFieldVariance
+import Probability.FreeIsing.Energy.ShiftedFieldVariance
 
 namespace OAI
 

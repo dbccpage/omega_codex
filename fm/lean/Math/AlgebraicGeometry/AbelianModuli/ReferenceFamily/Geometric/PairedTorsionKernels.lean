@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELKernelAnnihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELKernelAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
 
 /-! # Paired Torsion Kernels -/
 

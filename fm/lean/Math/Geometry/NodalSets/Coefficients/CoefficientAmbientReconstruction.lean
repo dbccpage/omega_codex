@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.CenteredSphereChart
-import geometry.nodal_sets.charts.ChartFrameSmooth
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientMap
+import Geometry.NodalSets.Charts.CenteredSphereChart
+import Geometry.NodalSets.Charts.ChartFrameSmooth
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientMap
 
 namespace OAI
 

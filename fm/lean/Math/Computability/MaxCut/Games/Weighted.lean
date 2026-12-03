@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.games.WeightRounding
-import computability.max_cut.games.CanonicalAddress
-import computability.max_cut.games.Probability
+import Computability.MaxCut.Games.WeightRounding
+import Computability.MaxCut.Games.CanonicalAddress
+import Computability.MaxCut.Games.Probability
 
 namespace OAI
 

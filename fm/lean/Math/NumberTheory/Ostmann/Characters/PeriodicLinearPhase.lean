@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.UniformPhaseGrid
-import number_theory.ostmann.characters.AdditiveFourier
-import number_theory.ostmann.characters.WeightedPhaseExtraction
+import NumberTheory.Ostmann.QuadraticCenter.UniformPhaseGrid
+import NumberTheory.Ostmann.Characters.AdditiveFourier
+import NumberTheory.Ostmann.Characters.WeightedPhaseExtraction
 
 namespace OAI
 

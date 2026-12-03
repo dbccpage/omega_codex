@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarMovementBudget
-import combinatorics.uniform_k_server.TreeAllocator
+import Combinatorics.UniformKServer.StarMovementBudget
+import Combinatorics.UniformKServer.TreeAllocator
 
 namespace OAI
 

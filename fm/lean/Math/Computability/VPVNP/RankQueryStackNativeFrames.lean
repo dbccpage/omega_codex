@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryStackEngine
-import computability.vpvnp.SliceArithmeticRound
+import Computability.VPVNP.RankQueryStackEngine
+import Computability.VPVNP.SliceArithmeticRound
 
 /-! # Physical Schur frame fields with native extension-field scalars
 

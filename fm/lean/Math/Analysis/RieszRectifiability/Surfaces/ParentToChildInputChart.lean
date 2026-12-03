@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.RecenteredDiskCharts
-import analysis.riesz_rectifiability.projections.ProjectionTubeLocation
-import analysis.riesz_rectifiability.surfaces.ParentChartPlaneHeight
-import analysis.riesz_rectifiability.surfaces.PlaneChangeCharts
+import Analysis.RieszRectifiability.Surfaces.RecenteredDiskCharts
+import Analysis.RieszRectifiability.Projections.ProjectionTubeLocation
+import Analysis.RieszRectifiability.Surfaces.ParentChartPlaneHeight
+import Analysis.RieszRectifiability.Surfaces.PlaneChangeCharts
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import probability.free_ising.estimates.LawUniqueness
-import probability.free_ising.gaussian.FreeLawNoise
-import probability.free_ising.spins.Moments
-import probability.free_ising.trees.ConnectedHull
-import probability.free_ising.trees.RootedBroadcast
+import Probability.FreeIsing.Estimates.LawUniqueness
+import Probability.FreeIsing.Gaussian.FreeLawNoise
+import Probability.FreeIsing.Spins.Moments
+import Probability.FreeIsing.Trees.ConnectedHull
+import Probability.FreeIsing.Trees.RootedBroadcast
 
 namespace OAI
 

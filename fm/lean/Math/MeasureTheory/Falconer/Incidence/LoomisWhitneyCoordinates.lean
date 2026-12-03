@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FiniteHolder
+import MeasureTheory.Falconer.Estimates.FiniteHolder
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Algebra.BigOperators.Fin
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.PredecessorWholeFutureEntropy
-import number_theory.duke_prime_degree.entropy.PredecessorEntropyLimit
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorWholeFutureEntropy
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorEntropyLimit
 
 namespace OAI
 

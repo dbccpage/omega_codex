@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.FiniteOperators
-import representation_theory.theta.AdelicTopology
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.FiniteOperators
+import RepresentationTheory.Theta.AdelicTopology
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Integrability -/
 

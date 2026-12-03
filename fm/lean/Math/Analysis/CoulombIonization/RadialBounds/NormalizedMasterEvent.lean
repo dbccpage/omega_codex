@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.MasterPotentialEvent
-import analysis.coulomb_ionization.radial_bounds.RadialCenterRawComparison
+import Analysis.CoulombIonization.Ionization.MasterPotentialEvent
+import Analysis.CoulombIonization.RadialBounds.RadialCenterRawComparison
 
 namespace OAI
 

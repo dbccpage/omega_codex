@@ -1,7 +1,7 @@
-import representation_theory.restricted_tilting.NormMaps
-import representation_theory.restricted_tilting.PGroupInvariants
-import representation_theory.restricted_tilting.ProjectiveRegular
-import representation_theory.restricted_tilting.SplitRepresentation
+import RepresentationTheory.RestrictedTilting.NormMaps
+import RepresentationTheory.RestrictedTilting.PGroupInvariants
+import RepresentationTheory.RestrictedTilting.ProjectiveRegular
+import RepresentationTheory.RestrictedTilting.SplitRepresentation
 
 namespace OAI
 

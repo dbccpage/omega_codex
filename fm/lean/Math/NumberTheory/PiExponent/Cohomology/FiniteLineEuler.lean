@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.cohomology.CohomologyIso
-import number_theory.pi_exponent.cohomology.FiniteSupportCohomology
+import NumberTheory.PiExponent.Cohomology.CohomologyIso
+import NumberTheory.PiExponent.Cohomology.FiniteSupportCohomology
 
 namespace OAI
 

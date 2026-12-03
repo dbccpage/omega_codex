@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.fourier.FourierResponse
+import Computability.VertexCover.Fourier.FourierResponse
 
 namespace OAI
 

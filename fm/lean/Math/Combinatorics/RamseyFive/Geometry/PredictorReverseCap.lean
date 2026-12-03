@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.UniformCutoff
-import combinatorics.ramsey_five.geometry.DimensionTwoPublic
-import combinatorics.ramsey_five.probability.CapNumerics
-import combinatorics.ramsey_five.entropy.CapDecoder
+import Combinatorics.RamseyFive.Entropy.UniformCutoff
+import Combinatorics.RamseyFive.Geometry.DimensionTwoPublic
+import Combinatorics.RamseyFive.Probability.CapNumerics
+import Combinatorics.RamseyFive.Entropy.CapDecoder
 
 namespace OAI
 

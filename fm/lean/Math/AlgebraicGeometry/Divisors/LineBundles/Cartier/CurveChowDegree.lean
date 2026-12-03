@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.cartier.DegreeOnSupport
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.DegreeOnSupport
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceChowPointClass
 
 /-! # Curve Chow Degree -/
 

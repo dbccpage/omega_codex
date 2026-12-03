@@ -1,5 +1,5 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.de_rham.comparison.SmallSingularSet
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.DeRham.Comparison.SmallSingularSet
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 

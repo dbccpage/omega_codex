@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.linear.CoefficientBounds
+import Analysis.PDE.Dirichlet.Linear.CoefficientBounds
 
 open Set Filter InnerProductSpace
 open scoped ContDiff Topology Matrix.Norms.Elementwise

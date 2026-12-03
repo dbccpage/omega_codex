@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.BalanceCoarsening
+import RingTheory.DirectFiniteness.BalanceCoarsening
 
 namespace OAI
 

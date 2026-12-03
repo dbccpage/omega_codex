@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.RadicalCancellation
-import analysis.laughlin.three_body.PolynomialCoefficient
+import Analysis.Laughlin.FourBody.RadicalCancellation
+import Analysis.Laughlin.ThreeBody.PolynomialCoefficient
 
 namespace OAI
 

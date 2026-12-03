@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalCommonSource
-import combinatorics.edit_approximation.probability.RejectionArrayLaw
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalCommonSource
+import Combinatorics.EditApproximation.Probability.RejectionArrayLaw
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

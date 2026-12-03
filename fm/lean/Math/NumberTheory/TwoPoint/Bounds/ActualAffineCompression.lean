@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ActualAffineSpectralTail
-import number_theory.two_point.bounds.PrimePhysicalMatrix
-import number_theory.two_point.bounds.SpectralScale
+import NumberTheory.TwoPoint.Bounds.ActualAffineSpectralTail
+import NumberTheory.TwoPoint.Bounds.PrimePhysicalMatrix
+import NumberTheory.TwoPoint.Bounds.SpectralScale
 
 namespace OAI
 

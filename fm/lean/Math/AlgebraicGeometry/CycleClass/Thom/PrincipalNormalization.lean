@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.Pushforward
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.Pushforward
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
 
 /-! # Principal Normalization -/
 

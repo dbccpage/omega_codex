@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewGroupedBudget
-import computability.border_vnp.PackedResources
+import Computability.BorderVNP.DiagonalExternalSewGroupedBudget
+import Computability.BorderVNP.PackedResources
 
 /-! # Absorbing the post-sew local records in the physical §7.3 budgets -/
 

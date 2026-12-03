@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.FiniteSpatialShell
-import measure_theory.falconer.shells.NormalizedShellCoefficients
-import measure_theory.falconer.estimates.SpatialEndpointFamily
+import MeasureTheory.Falconer.Shells.FiniteSpatialShell
+import MeasureTheory.Falconer.Shells.NormalizedShellCoefficients
+import MeasureTheory.Falconer.Estimates.SpatialEndpointFamily
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.projection_moments.CapDomination
+import Probability.ProjectionMoments.CapDomination
 
 namespace OAI
 

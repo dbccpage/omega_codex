@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshCompileInteriorEnds
-import computability.near_square_root.PhysicalWalshCompileInteriorNativeFamily
-import computability.near_square_root.PhysicalWalshXorDuskTotal
-import computability.near_square_root.PhysicalWalshXorCanonicalTotal
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorEnds
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorNativeFamily
+import Computability.NearSquareRoot.PhysicalWalshXorDuskTotal
+import Computability.NearSquareRoot.PhysicalWalshXorCanonicalTotal
 
 /-! # Total execution of the native Walsh core on every reached shape -/
 

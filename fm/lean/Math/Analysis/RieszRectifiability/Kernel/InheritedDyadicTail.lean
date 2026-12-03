@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.DyadicSourceMoments
+import Analysis.RieszRectifiability.Kernel.DyadicSourceMoments
 
 namespace OAI
 

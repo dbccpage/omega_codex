@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.ConcentrationCutoff
-import geometry.taming_compatibility.differential_forms.WedgeTransform
-import geometry.taming_compatibility.differential_forms.PlaneTransverseGraph
+import Geometry.TamingCompatibility.Concentration.ConcentrationCutoff
+import Geometry.TamingCompatibility.DifferentialForms.WedgeTransform
+import Geometry.TamingCompatibility.DifferentialForms.PlaneTransverseGraph
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.duality.GeometricEnvelope
-import analysis.biholder_transport.coordinates.FiberLog
+import Analysis.BiholderTransport.Duality.GeometricEnvelope
+import Analysis.BiholderTransport.Coordinates.FiberLog
 
 namespace OAI
 

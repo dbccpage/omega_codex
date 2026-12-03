@@ -1,5 +1,5 @@
-import computability.vpvnp.ShiftedCrossing
-import computability.vpvnp.WireTensor
+import Computability.VPVNP.ShiftedCrossing
+import Computability.VPVNP.WireTensor
 
 /-!
 # Placing the two crossing wires at tensor parties

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.SpherePlaneContinuity
-import analysis.circle_domains.uniformization.PrincipalCoefficientLimit
-import analysis.circle_domains.sobolev.QuasiconformalSobolev
+import Analysis.CircleDomains.Topology.SpherePlaneContinuity
+import Analysis.CircleDomains.Uniformization.PrincipalCoefficientLimit
+import Analysis.CircleDomains.Sobolev.QuasiconformalSobolev
 
 namespace OAI
 

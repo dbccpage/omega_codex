@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.deletion.Deletion
-import combinatorics.balanced_ryser.deletion.DeletionCoordinates
-import combinatorics.balanced_ryser.deletion.DeletionLawNormalization
+import Combinatorics.BalancedRyser.Deletion.Deletion
+import Combinatorics.BalancedRyser.Deletion.DeletionCoordinates
+import Combinatorics.BalancedRyser.Deletion.DeletionLawNormalization
 
 namespace OAI
 

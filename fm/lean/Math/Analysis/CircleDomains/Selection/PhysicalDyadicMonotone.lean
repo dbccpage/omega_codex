@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.PhysicalDyadicLength
-import analysis.circle_domains.probability.PhysicalOccupationAdd
+import Analysis.CircleDomains.Modulus.PhysicalDyadicLength
+import Analysis.CircleDomains.Probability.PhysicalOccupationAdd
 
 namespace OAI
 

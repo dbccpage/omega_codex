@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.PicardLocalEquations
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductZeroChart
+import RepresentationTheory.Theta.Geometric.Projective.PicardLocalEquations
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductZeroChart
 
 /-! # Zero Chart Equations -/
 

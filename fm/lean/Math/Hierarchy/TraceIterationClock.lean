@@ -1,6 +1,6 @@
-import hierarchy.TraceRetainedScale
-import three_flat.diagonal.PhysicalBlockCharge
-import three_flat.diagonal.PhysicalNativeTicks
+import Hierarchy.TraceRetainedScale
+import ThreeFlat.Diagonal.PhysicalBlockCharge
+import ThreeFlat.Diagonal.PhysicalNativeTicks
 
 namespace OAI
 /-! # Native clock of the actual repeated shrinking and refresh program -/

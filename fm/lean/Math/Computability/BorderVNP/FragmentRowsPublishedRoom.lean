@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentRowsArenaBounds
+import Computability.BorderVNP.FragmentRowsArenaBounds
 
 /-! # Native fragment allocation from the genuine routing and cell publications
 

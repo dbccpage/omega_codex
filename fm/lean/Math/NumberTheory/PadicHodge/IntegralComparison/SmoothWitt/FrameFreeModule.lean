@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameFormBasis
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittFormPresheaf
-import number_theory.padic_hodge.integral_comparison.relative_frame.FormMap
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittFormPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.FormMap
 
 /-! # Frame Free Module -/
 

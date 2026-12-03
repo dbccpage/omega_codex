@@ -1,9 +1,9 @@
-import hierarchy.DescentRegisteredAcceptedArguments
-import hierarchy.DescentReturnedArgumentTags
-import hierarchy.DescentNamedOrdinaryArchiveTags
-import hierarchy.DescentReturnedAcceptedVenueRooms
-import hierarchy.DescentNamedAllRegisterMoves
-import hierarchy.DescentOrdinaryTagBounds
+import Hierarchy.DescentRegisteredAcceptedArguments
+import Hierarchy.DescentReturnedArgumentTags
+import Hierarchy.DescentNamedOrdinaryArchiveTags
+import Hierarchy.DescentReturnedAcceptedVenueRooms
+import Hierarchy.DescentNamedAllRegisterMoves
+import Hierarchy.DescentOrdinaryTagBounds
 
 namespace OAI
 /-! Reached archive tag sources on the original selected ordinary trajectory. -/

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVSharpUpperBound
+import Geometry.CubicTorus.Estimates.BVSharpUpperBound
 
 namespace OAI
 

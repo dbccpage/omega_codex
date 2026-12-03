@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.DensePairing
+import NumberTheory.EgyptianFractions.DensePairing
 
 namespace OAI
 namespace Problem337

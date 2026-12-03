@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.CutoffInterpolation
-import analysis.pde.schauder.calculus.interior.Cutoff
+import Analysis.PDE.Schauder.Calculus.Interior.CutoffInterpolation
+import Analysis.PDE.Schauder.Calculus.Interior.Cutoff
 
 open Set Metric
 open scoped Topology Matrix.Norms.Elementwise

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.PrimeHilbertDegree
-import number_theory.pi_exponent.polynomials.HomogeneousHilbertPolynomial
+import NumberTheory.PiExponent.LocalAlgebra.PrimeHilbertDegree
+import NumberTheory.PiExponent.Polynomials.HomogeneousHilbertPolynomial
 
 namespace OAI
 

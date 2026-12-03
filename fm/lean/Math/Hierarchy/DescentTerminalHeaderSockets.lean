@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCanonicalHeaderPrefix
-import hierarchy.DescentMountedSortedRoster
+import Hierarchy.DescentTerminalCanonicalHeaderPrefix
+import Hierarchy.DescentMountedSortedRoster
 
 namespace OAI
 /-! # Computing the same canonical header address from the two physical endpoint views -/

@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.SelectedLevelPresentation
-import analysis.circle_domains.modulus.RealBarrierTests
-import analysis.circle_domains.topology.SphereNeighborhoods
+import Analysis.CircleDomains.Selection.SelectedLevelPresentation
+import Analysis.CircleDomains.Modulus.RealBarrierTests
+import Analysis.CircleDomains.Topology.SphereNeighborhoods
 
 namespace OAI
 

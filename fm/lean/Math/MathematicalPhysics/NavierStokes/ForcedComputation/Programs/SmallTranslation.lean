@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RationalLoader
-import mathematical_physics.navier_stokes.forced_computation.programs.Subprogram
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RationalLoader
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.Subprogram
 
 namespace OAI
 

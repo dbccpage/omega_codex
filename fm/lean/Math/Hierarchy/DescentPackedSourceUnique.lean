@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedReadUnique
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentPackedReadUnique
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! A packed native source expression determines the cells of each physical row. -/

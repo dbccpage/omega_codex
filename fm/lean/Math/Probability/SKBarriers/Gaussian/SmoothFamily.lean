@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.GaugeSymmetry
+import Probability.SKBarriers.SpinGlass.GaugeSymmetry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.BaseChange
-import algebraic_geometry.abelian_moduli.reference_family.AddedPEL
-import algebraic_geometry.abelian_moduli.reference_family.level.CoverIs
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AddedPEL
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.CoverIs
 
 /-! # Level Cover -/
 

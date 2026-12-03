@@ -1,8 +1,8 @@
-import algebraic_topology.de_rham.comparison.SmoothCech
-import analysis.differential_forms.manifold.ManifoldSheaf
-import analysis.differential_forms.manifold.RelativeExtension
-import analysis.differential_forms.manifold.CechContractionAlgebra
-import analysis.differential_forms.manifold.FinitePartition
+import AlgebraicTopology.DeRham.Comparison.SmoothCech
+import Analysis.DifferentialForms.Manifold.ManifoldSheaf
+import Analysis.DifferentialForms.Manifold.RelativeExtension
+import Analysis.DifferentialForms.Manifold.CechContractionAlgebra
+import Analysis.DifferentialForms.Manifold.FinitePartition
 
 /-! # Cech Contraction -/
 

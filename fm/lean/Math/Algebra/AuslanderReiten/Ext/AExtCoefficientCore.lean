@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.AExtActions
-import algebra.auslander_reiten.ext.TTensorActions
+import Algebra.AuslanderReiten.Ext.AExtActions
+import Algebra.AuslanderReiten.Ext.TTensorActions
 
 namespace OAI
 

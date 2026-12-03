@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.RealOccupation
+import Analysis.LaughlinGap.RealOccupation
 
 namespace OAI
 

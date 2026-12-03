@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.OrientalCounit
-import category_theory.thomason.SubdivisionNerves
+import CategoryTheory.Thomason.OrientalCounit
+import CategoryTheory.Thomason.SubdivisionNerves
 
 namespace OAI
 

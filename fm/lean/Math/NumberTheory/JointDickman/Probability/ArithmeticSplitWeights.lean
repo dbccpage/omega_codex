@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AmplificationPointBounds
-import number_theory.joint_dickman.arithmetic.PrimeHarmonicWeights
+import NumberTheory.JointDickman.Amplification.AmplificationPointBounds
+import NumberTheory.JointDickman.Arithmetic.PrimeHarmonicWeights
 
 namespace OAI
 

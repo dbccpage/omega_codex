@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.BulkGoodParameters
-import probability.perceptron.variational.CompactScalarGG
+import Probability.Perceptron.Cavity.BulkGoodParameters
+import Probability.Perceptron.Variational.CompactScalarGG
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.FieldDiagonal
-import analysis.irrational_rotation.model.FieldUnboundedMultiplier
+import Analysis.IrrationalRotation.Model.FieldDiagonal
+import Analysis.IrrationalRotation.Model.FieldUnboundedMultiplier
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 namespace OAI

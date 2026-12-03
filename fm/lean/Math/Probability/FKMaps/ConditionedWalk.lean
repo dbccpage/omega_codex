@@ -1,4 +1,4 @@
-import probability.fk_maps.HeightCoding
+import Probability.FKMaps.HeightCoding
 
 namespace OAI
 

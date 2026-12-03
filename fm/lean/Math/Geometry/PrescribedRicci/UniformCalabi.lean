@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.CalabiLocalMaximum
-import geometry.prescribed_ricci.CalabiTensorMetric
-import geometry.prescribed_ricci.CompactPathBounds
-import geometry.prescribed_ricci.CompactPathRicci
+import Geometry.PrescribedRicci.CalabiLocalMaximum
+import Geometry.PrescribedRicci.CalabiTensorMetric
+import Geometry.PrescribedRicci.CompactPathBounds
+import Geometry.PrescribedRicci.CompactPathRicci
 
 namespace OAI
 

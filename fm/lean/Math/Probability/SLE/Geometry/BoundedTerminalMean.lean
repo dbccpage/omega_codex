@@ -1,5 +1,5 @@
-import probability.sle.mass.RationalCanonicalMass
-import probability.sle.SimpleTails
+import Probability.SLE.Mass.RationalCanonicalMass
+import Probability.SLE.SimpleTails
 
 namespace OAI
 

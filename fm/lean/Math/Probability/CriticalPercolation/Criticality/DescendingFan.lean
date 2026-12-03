@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.product_measure.MeasurableSetRestrict
-import probability.critical_percolation.graph_geometry.FiniteInduced
-import probability.critical_percolation.modular.ModularClusterMass
-import probability.critical_percolation.gluing.RelayMoves
-import probability.critical_percolation.modular.HeavyHarris
+import Probability.CriticalPercolation.ProductMeasure.MeasurableSetRestrict
+import Probability.CriticalPercolation.GraphGeometry.FiniteInduced
+import Probability.CriticalPercolation.Modular.ModularClusterMass
+import Probability.CriticalPercolation.Gluing.RelayMoves
+import Probability.CriticalPercolation.Modular.HeavyHarris
 
 namespace OAI
 

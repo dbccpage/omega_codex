@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.geometry.ExtendedCollar
-import analysis.conductivity.geometry.TorusFaceIntegration
-import analysis.conductivity.fourier.TorusPoissonContinuous
+import Analysis.Conductivity.Geometry.ExtendedCollar
+import Analysis.Conductivity.Geometry.TorusFaceIntegration
+import Analysis.Conductivity.Fourier.TorusPoissonContinuous
 
 namespace OAI
 

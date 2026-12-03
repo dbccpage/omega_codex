@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.infinitesimal.Degree
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Degree
 
 /-! # Bounded Nilpotent Action -/
 

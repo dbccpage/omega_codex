@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPatternGiantBounds
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantBounds
 
 namespace OAI
 

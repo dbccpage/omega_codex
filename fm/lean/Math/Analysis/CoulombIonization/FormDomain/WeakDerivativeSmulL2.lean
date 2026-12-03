@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.HalfScaleNormSq
+import Analysis.CoulombIonization.Fermionic.HalfScaleNormSq
 
 namespace OAI
 

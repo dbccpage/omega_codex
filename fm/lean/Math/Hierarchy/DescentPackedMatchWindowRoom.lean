@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchPhysicalOrder
-import hierarchy.DescentPackedMatchProfilePass
+import Hierarchy.DescentPackedMatchPhysicalOrder
+import Hierarchy.DescentPackedMatchProfilePass
 import Mathlib.Data.Nat.Log
 
 namespace OAI

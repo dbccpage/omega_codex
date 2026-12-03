@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ContinuousComponentLift
-import representation_theory.theta.geometric.holomorphic.EtaleLifts
+import RepresentationTheory.Theta.Geometric.ContinuousComponentLift
+import RepresentationTheory.Theta.Geometric.Holomorphic.EtaleLifts
 
 /-! # Component Lift -/
 

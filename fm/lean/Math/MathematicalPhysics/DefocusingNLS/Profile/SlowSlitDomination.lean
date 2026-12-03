@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowSlitKernel
+import MathematicalPhysics.DefocusingNLS.Profile.SlowSlitKernel
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramSearchCode
-import algorithms.subexponential_sat.sqrt_log.LeafProgramDispatch
-import algorithms.subexponential_sat.sqrt_log.LeafProgramClauseCount
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramPrepareCode
-import algorithms.subexponential_sat.sqrt_log.LeafProgramDecision
-import algorithms.subexponential_sat.sqrt_log.CodeRowsProgramCode
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramSearchCode
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramDispatch
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramClauseCount
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramPrepareCode
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramDecision
+import Algorithms.SubexponentialSAT.SqrtLog.CodeRowsProgramCode
 
 namespace OAI.Algorithms
 

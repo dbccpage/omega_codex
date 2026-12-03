@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.FinPivot
-import analysis.matrix_signing.matrices.PSDSeparation
+import Analysis.MatrixSigning.Matrices.FinPivot
+import Analysis.MatrixSigning.Matrices.PSDSeparation
 
 namespace OAI
 

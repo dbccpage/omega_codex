@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DiffuseProjection
-import analysis.commutator.ProjectionCommutant
+import Analysis.Commutator.DiffuseProjection
+import Analysis.Commutator.ProjectionCommutant
 
 namespace OAI
 

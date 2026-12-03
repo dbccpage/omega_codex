@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.ProgressionPrimeUpper
+import NumberTheory.Jacobsthal.Primes.ProgressionPrimeUpper
 
 namespace OAI
 

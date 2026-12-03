@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPreviousPagesBeforeWrite
-import hierarchy.DescentDatedOperandNativePreparation
-import hierarchy.DescentOrdinaryMountedInlet
+import Hierarchy.DescentDatedPreviousPagesBeforeWrite
+import Hierarchy.DescentDatedOperandNativePreparation
+import Hierarchy.DescentOrdinaryMountedInlet
 
 namespace OAI
 /-! The normalized ordinary resolver words survive the paid raster, venue return and metadata writer. -/

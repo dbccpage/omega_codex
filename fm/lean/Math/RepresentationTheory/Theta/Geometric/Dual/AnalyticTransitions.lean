@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.dual.CoefficientTransitions
-import representation_theory.theta.geometric.dual.SourceTransitions
-import representation_theory.theta.geometric.dual.TargetTransitions
-import representation_theory.theta.geometric.dual.IsoCoordinates
+import RepresentationTheory.Theta.Geometric.Dual.CoefficientTransitions
+import RepresentationTheory.Theta.Geometric.Dual.SourceTransitions
+import RepresentationTheory.Theta.Geometric.Dual.TargetTransitions
+import RepresentationTheory.Theta.Geometric.Dual.IsoCoordinates
 
 /-! # Analytic Transitions -/
 

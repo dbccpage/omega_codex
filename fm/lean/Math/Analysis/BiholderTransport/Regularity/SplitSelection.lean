@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.BranchCost2
-import analysis.biholder_transport.regularity.Reversal
-import analysis.biholder_transport.coordinates.NormalEikonal
+import Analysis.BiholderTransport.CostGeometry.BranchCost2
+import Analysis.BiholderTransport.Regularity.Reversal
+import Analysis.BiholderTransport.Coordinates.NormalEikonal
 
 namespace OAI
 

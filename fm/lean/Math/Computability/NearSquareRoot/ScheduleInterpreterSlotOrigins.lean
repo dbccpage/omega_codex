@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterSlotPreparation
-import computability.near_square_root.ScheduleInterpreterSlotCost
+import Computability.NearSquareRoot.ScheduleInterpreterSlotPreparation
+import Computability.NearSquareRoot.ScheduleInterpreterSlotCost
 
 /-! # Common fences for the physical tally passes and the prepared trial -/
 

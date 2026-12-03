@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSourceReportVisitWords
-import computability.border_vnp.DiagonalPositiveReportMap
-import computability.border_vnp.DiagonalPositiveReportClaimFiber
+import Computability.BorderVNP.DiagonalSourceReportVisitWords
+import Computability.BorderVNP.DiagonalPositiveReportMap
+import Computability.BorderVNP.DiagonalPositiveReportClaimFiber
 
 /-! # Individual native returns from the supported core's canonical report family -/
 

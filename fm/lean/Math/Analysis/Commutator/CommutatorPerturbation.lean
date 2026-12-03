@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MainCommutantDistance
+import Analysis.Commutator.MainCommutantDistance
 
 namespace OAI
 

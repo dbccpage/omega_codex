@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.PrescribedDirections
+import RingTheory.DirectFiniteness.PrescribedDirections
 
 namespace OAI
 

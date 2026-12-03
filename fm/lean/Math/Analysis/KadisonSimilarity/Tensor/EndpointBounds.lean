@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tensor.TensorWords
+import Analysis.KadisonSimilarity.Tensor.TensorWords
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic

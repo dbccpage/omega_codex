@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.cm.KnownRealization
-import algebraic_geometry.complex_multiplication.ClassDescent
-import algebraic_topology.products.CupCohomology
+import AlgebraicGeometry.ComplexMultiplication.CM.KnownRealization
+import AlgebraicGeometry.ComplexMultiplication.ClassDescent
+import AlgebraicTopology.Products.CupCohomology
 import Mathlib.CategoryTheory.Limits.Shapes.Products
 
 /-! # Cycle Coefficients CM -/

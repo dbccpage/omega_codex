@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteSymbolBilinear
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteSymbolBilinear
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightBins
-import number_theory.ostmann.arithmetic.HistorySmoothWeightPivot
-import number_theory.ostmann.arithmetic.HistorySymbolicEncoding
-import number_theory.ostmann.construction.SmoothHistoryFactor
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightBins
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightPivot
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicEncoding
+import NumberTheory.Ostmann.Construction.SmoothHistoryFactor
 
 namespace OAI
 

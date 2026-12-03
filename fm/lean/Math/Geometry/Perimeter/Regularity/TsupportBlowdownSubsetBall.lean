@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.ExistsMinimizingBoundaryAreaGrowth
-import geometry.perimeter.regularity.SmoothFlatOrder
+import Geometry.Perimeter.Regularity.ExistsMinimizingBoundaryAreaGrowth
+import Geometry.Perimeter.Regularity.SmoothFlatOrder
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLayoutSpec
-import algorithms.subexponential_sat.subexp.BlockCoefficientContext
-import algorithms.subexponential_sat.SubexpRawTemplateBounds
-import algorithms.subexponential_sat.subexp.MatrixImageBounds
-import algorithms.subexponential_sat.SubexpNodeBankMap
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLayoutSpec
+import Algorithms.SubexponentialSAT.Subexp.BlockCoefficientContext
+import Algorithms.SubexponentialSAT.SubexpRawTemplateBounds
+import Algorithms.SubexponentialSAT.Subexp.MatrixImageBounds
+import Algorithms.SubexponentialSAT.SubexpNodeBankMap
 
 namespace OAI.Algorithms
 

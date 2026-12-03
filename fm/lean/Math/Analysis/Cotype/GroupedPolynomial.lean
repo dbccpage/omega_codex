@@ -1,4 +1,4 @@
-import analysis.cotype.DampedPolynomial
+import Analysis.Cotype.DampedPolynomial
 
 namespace OAI
 

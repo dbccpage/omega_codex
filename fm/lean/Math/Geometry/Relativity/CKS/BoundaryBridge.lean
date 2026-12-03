@@ -1,12 +1,12 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.ConstraintCanonical
-import geometry.relativity.cks.SchwarzschildRoundMetric
-import geometry.relativity.cks.SchwarzschildBoundary
-import geometry.relativity.cks.SchwarzschildHorizon
-import geometry.relativity.cks.SurfaceBarrier
-import geometry.relativity.cks.SurfaceParameter
-import geometry.relativity.cks.TransferDefinitions
-import geometry.relativity.cks.SchwarzschildRadialDecay
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.ConstraintCanonical
+import Geometry.Relativity.CKS.SchwarzschildRoundMetric
+import Geometry.Relativity.CKS.SchwarzschildBoundary
+import Geometry.Relativity.CKS.SchwarzschildHorizon
+import Geometry.Relativity.CKS.SurfaceBarrier
+import Geometry.Relativity.CKS.SurfaceParameter
+import Geometry.Relativity.CKS.TransferDefinitions
+import Geometry.Relativity.CKS.SchwarzschildRadialDecay
 
 namespace OAI
 

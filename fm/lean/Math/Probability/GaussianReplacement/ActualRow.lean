@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Entropy
+import Probability.GaussianReplacement.Entropy
 
 namespace OAI
 

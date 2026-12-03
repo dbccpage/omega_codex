@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.KernelAlgebraNaturality
-import algebraic_geometry.quotients.finite_descent.CochainZero
-import algebraic_geometry.quotients.finite_descent.ModuleTensor
+import AlgebraicGeometry.FormalGeometry.Completion.KernelAlgebraNaturality
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainZero
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleTensor
 
 /-! # Cochain Kernel Algebra -/
 

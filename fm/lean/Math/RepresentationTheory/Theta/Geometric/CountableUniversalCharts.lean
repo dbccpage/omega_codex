@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.universal.HolomorphicTransport
-import representation_theory.theta.geometric.family.ChartOpenImage
+import RepresentationTheory.Theta.Geometric.Universal.HolomorphicTransport
+import RepresentationTheory.Theta.Geometric.Family.ChartOpenImage
 import Mathlib.Topology.Compactness.Lindelof
 
 /-! # Countable Universal Charts -/

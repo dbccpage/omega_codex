@@ -1,4 +1,4 @@
-import hierarchy.DescentStageHistory
+import Hierarchy.DescentStageHistory
 
 namespace OAI
 /-! # Retaining the exterior hub equality while conditioning the inside atoms -/

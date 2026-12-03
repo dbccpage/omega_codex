@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteFinsuppHom
-import group_theory.polycyclic_recognition.analysis.IntegralFinsuppFunctor
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteFinsuppHom
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralFinsuppFunctor
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
 
 namespace OAI

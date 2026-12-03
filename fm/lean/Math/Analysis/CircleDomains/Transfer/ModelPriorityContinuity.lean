@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ModelPointTrace
-import analysis.circle_domains.transfer.ChartFiberConcentration
+import Analysis.CircleDomains.Rigidity.ModelPointTrace
+import Analysis.CircleDomains.Transfer.ChartFiberConcentration
 
 namespace OAI
 

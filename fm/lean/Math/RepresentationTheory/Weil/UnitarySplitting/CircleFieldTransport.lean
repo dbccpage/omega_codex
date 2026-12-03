@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ArchimedeanFourier
-import representation_theory.weil.unitary_splitting.GroupTopology
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanFourier
+import RepresentationTheory.Weil.UnitarySplitting.GroupTopology
 
 /-! # Circle Field Transport -/
 

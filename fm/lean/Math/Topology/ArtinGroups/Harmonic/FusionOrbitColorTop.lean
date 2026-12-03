@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionProfilePositiveEvery
-import topology.artin_groups.harmonic.FusionColorRegion
-import topology.artin_groups.complexes.ColorRestrictionTopZero
+import Topology.ArtinGroups.Harmonic.FusionProfilePositiveEvery
+import Topology.ArtinGroups.Harmonic.FusionColorRegion
+import Topology.ArtinGroups.Complexes.ColorRestrictionTopZero
 
 namespace OAI
 

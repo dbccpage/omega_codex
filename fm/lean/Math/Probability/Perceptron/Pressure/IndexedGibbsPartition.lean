@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.IndexedDiagonalField
-import probability.perceptron.variational.IndexedLeafTotal
+import Probability.Perceptron.Variational.IndexedDiagonalField
+import Probability.Perceptron.Variational.IndexedLeafTotal
 
 namespace OAI
 

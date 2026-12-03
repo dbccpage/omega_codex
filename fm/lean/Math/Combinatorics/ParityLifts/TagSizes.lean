@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.BagTrees
+import Combinatorics.ParityLifts.BagTrees
 
 namespace OAI
 

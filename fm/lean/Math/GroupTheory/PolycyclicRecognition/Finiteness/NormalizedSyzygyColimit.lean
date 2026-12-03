@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalizedFreeColimit
-import group_theory.polycyclic_recognition.algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedFreeColimit
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATableState
-import computability.border_vnp.RoutingISATableSetup
+import Computability.BorderVNP.RoutingISATableState
+import Computability.BorderVNP.RoutingISATableSetup
 
 /-! # Assigning physical receiving banks to the chosen cell owners
 

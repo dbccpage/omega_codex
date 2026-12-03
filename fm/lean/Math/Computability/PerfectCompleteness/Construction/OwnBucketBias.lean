@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.HiddenBucketBias
-import computability.perfect_completeness.construction.TreeSourceSpaces
-import computability.perfect_completeness.sampling.UniformLatentSupportLemmas
+import Computability.PerfectCompleteness.Construction.HiddenBucketBias
+import Computability.PerfectCompleteness.Construction.TreeSourceSpaces
+import Computability.PerfectCompleteness.Sampling.UniformLatentSupportLemmas
 
 namespace OAI
 

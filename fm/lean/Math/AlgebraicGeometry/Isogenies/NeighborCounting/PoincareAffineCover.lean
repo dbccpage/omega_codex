@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.PoincareCocycle
-import algebraic_geometry.isogenies.neighbor_counting.ProductOpenCover
-import algebraic_geometry.isogenies.neighbor_counting.OverFiniteFppfCover
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareCocycle
+import AlgebraicGeometry.Isogenies.NeighborCounting.ProductOpenCover
+import AlgebraicGeometry.Isogenies.NeighborCounting.OverFiniteFppfCover
 
 /-! # Poincare Affine Cover -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.functional.RawCriticalNorm
-import geometry.taming_compatibility.differential_forms.LinearCenterEnergy
-import geometry.taming_compatibility.functional.GeometricLocalPDE
+import Geometry.TamingCompatibility.Functional.RawCriticalNorm
+import Geometry.TamingCompatibility.DifferentialForms.LinearCenterEnergy
+import Geometry.TamingCompatibility.Functional.GeometricLocalPDE
 
 namespace OAI
 

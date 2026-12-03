@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundRefinementValidityForcing
-import set_theory.partition_principle.models.GroundRefinementQuotientNames
+import SetTheory.PartitionPrinciple.Forcing.GroundRefinementValidityForcing
+import SetTheory.PartitionPrinciple.Models.GroundRefinementQuotientNames
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.approximation.PositiveVolterraOffAxisAE
-import mathematical_physics.boltzmann.branching.OffAxisBoxExhaustion
-import mathematical_physics.boltzmann.collision.SheetKernelLimits
-import mathematical_physics.boltzmann.jets.FreeCoreGainKernel
-import mathematical_physics.boltzmann.jets.JetSupersolutions
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterraOffAxisAE
+import MathematicalPhysics.Boltzmann.Branching.OffAxisBoxExhaustion
+import MathematicalPhysics.Boltzmann.Collision.SheetKernelLimits
+import MathematicalPhysics.Boltzmann.Jets.FreeCoreGainKernel
+import MathematicalPhysics.Boltzmann.Jets.JetSupersolutions
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.WeierstrassPreparation
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ZeroLocus
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.WeierstrassPreparation
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ZeroLocus
 import Mathlib.Analysis.Analytic.IsolatedZeros
 
 /-! # Local Preparation -/

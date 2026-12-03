@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.LowZeroDecayRate
+import NumberTheory.Ostmann.ZeroDensity.LowZeroDecayRate
 
 namespace OAI
 

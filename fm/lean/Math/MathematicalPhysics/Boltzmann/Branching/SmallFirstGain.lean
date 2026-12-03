@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.branching.AxisInput
-import mathematical_physics.boltzmann.branching.SlopedChart
-import mathematical_physics.boltzmann.branching.WidthTails
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Branching.AxisInput
+import MathematicalPhysics.Boltzmann.Branching.SlopedChart
+import MathematicalPhysics.Boltzmann.Branching.WidthTails
 
 namespace OAI
 

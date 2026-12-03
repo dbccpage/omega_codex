@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.unitarizability.MeanBounds
+import Analysis.Unitarizability.MeanBounds
 
 namespace OAI
 

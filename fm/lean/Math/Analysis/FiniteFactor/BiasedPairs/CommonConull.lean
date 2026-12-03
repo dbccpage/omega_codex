@@ -1,4 +1,4 @@
-import analysis.finite_factor.biased_pairs.PairIdentity
+import Analysis.FiniteFactor.BiasedPairs.PairIdentity
 
 namespace OAI
 

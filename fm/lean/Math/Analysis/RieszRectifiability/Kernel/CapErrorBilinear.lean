@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.CapErrorRows
-import analysis.riesz_rectifiability.packing.SchurBilinear
+import Analysis.RieszRectifiability.Foundations.CapErrorRows
+import Analysis.RieszRectifiability.Packing.SchurBilinear
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Quotients
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointData
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Quotients
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointData
 
 /-! # Point Data Specialization -/
 

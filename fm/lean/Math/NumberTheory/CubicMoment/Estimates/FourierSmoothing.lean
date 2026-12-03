@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SharpCutoff
+import NumberTheory.CubicMoment.Estimates.SharpCutoff
 import Mathlib.Analysis.Fourier.Convolution
 
 namespace OAI

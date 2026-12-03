@@ -1,4 +1,4 @@
-import geometry.relativity.cks.ScalarThreeJets
+import Geometry.Relativity.CKS.ScalarThreeJets
 
 namespace OAI
 

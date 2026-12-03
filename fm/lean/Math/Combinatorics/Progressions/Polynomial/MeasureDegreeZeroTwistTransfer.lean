@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.ConstantCenterUniformLifts
-import combinatorics.progressions.geometry.PhysicalFactorCoordinates
-import combinatorics.progressions.probability.FiniteProbabilityMeanConjugate
-import combinatorics.progressions.sampling.FiniteLawForecastModelTransfer
+import Combinatorics.Progressions.Estimates.ConstantCenterUniformLifts
+import Combinatorics.Progressions.Geometry.PhysicalFactorCoordinates
+import Combinatorics.Progressions.Probability.FiniteProbabilityMeanConjugate
+import Combinatorics.Progressions.Sampling.FiniteLawForecastModelTransfer
 
 namespace OAI
 

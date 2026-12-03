@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ConstantProductCoordinates
-import algebraic_geometry.quotients.finite_descent.AffineSectionOf
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantProductCoordinates
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineSectionOf
 
 /-! # Constant Section Cover Point -/
 

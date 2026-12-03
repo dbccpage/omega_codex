@@ -1,5 +1,5 @@
-import three_flat.ram.TraceMountedParameters
-import three_flat.ram.EffectSeedProcedure
+import ThreeFlat.RAM.TraceMountedParameters
+import ThreeFlat.RAM.EffectSeedProcedure
 
 namespace OAI
 /-! # Packing the trace seed directly from the native navigation parameter vector -/

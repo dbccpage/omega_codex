@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.numerical.AllFieldCertificatesReplaySemantics
-import linear_algebra.matrix_multiplication.numerical.AllFieldCertificatesReplayStatic
+import LinearAlgebra.MatrixMultiplication.Numerical.AllFieldCertificatesReplaySemantics
+import LinearAlgebra.MatrixMultiplication.Numerical.AllFieldCertificatesReplayStatic
 
 namespace OAI
 

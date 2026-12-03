@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.closed.SupportImageIso
-import algebraic_geometry.cycle_class.thom.scheme.OpenSupportClosure
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.CycleClass.Thom.Closed.SupportImageIso
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenSupportClosure
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
 
 /-! # Support Analytic Image -/
 

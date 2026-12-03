@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.finite.Independent
+import Analysis.FourierLLogL.Finite.Independent
 /-! # Complex moments -/
 open Function Set Filter
 open scoped BigOperators ComplexConjugate

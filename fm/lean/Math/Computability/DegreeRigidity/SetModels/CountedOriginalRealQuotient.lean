@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.OriginalRealQuotientModel
-import computability.degree_rigidity.cohen_forcing.CountedCohenConditions
-import computability.degree_rigidity.set_models.InternalQuotientCountability
+import Computability.DegreeRigidity.Representation.OriginalRealQuotientModel
+import Computability.DegreeRigidity.CohenForcing.CountedCohenConditions
+import Computability.DegreeRigidity.SetModels.InternalQuotientCountability
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pureness.group_algebra.ReducedFreeGroupUltraEmbedding
-import analysis.pureness.states.FiniteFamilyScalarValue
-import analysis.pureness.tensor.CommutingTensorInjective
+import Analysis.Pureness.GroupAlgebra.ReducedFreeGroupUltraEmbedding
+import Analysis.Pureness.States.FiniteFamilyScalarValue
+import Analysis.Pureness.Tensor.CommutingTensorInjective
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import combinatorics.ryser.construction.GadgetProcess
-import combinatorics.ryser.construction.GadgetConsequences
-import combinatorics.ryser.construction.DeletionLines
+import Combinatorics.Ryser.Construction.GadgetProcess
+import Combinatorics.Ryser.Construction.GadgetConsequences
+import Combinatorics.Ryser.Construction.DeletionLines
 
 namespace OAI
 

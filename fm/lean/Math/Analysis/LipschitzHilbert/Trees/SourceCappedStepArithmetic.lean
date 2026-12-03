@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReverseWeights
-import analysis.lipschitz_hilbert.trees.SourceModelThresholdScale
+import Analysis.LipschitzHilbert.Trees.SourceReverseWeights
+import Analysis.LipschitzHilbert.Trees.SourceModelThresholdScale
 
 namespace OAI
 

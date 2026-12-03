@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.ModerateSliceGeometricApproximation
+import Combinatorics.Progressions.Geometry.ModerateSliceGeometricApproximation
 
 namespace OAI
 

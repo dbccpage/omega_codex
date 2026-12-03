@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RampDensityIntegral
-import number_theory.joint_dickman.arithmetic.RoughDensityRegularity
+import NumberTheory.JointDickman.Amplification.RampDensityIntegral
+import NumberTheory.JointDickman.Arithmetic.RoughDensityRegularity
 
 namespace OAI
 

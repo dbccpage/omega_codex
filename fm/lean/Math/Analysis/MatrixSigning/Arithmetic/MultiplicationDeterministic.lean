@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.MultiplicationMachine
-import analysis.matrix_signing.machines.DeterministicCombinators
+import Analysis.MatrixSigning.Arithmetic.MultiplicationMachine
+import Analysis.MatrixSigning.Machines.DeterministicCombinators
 
 namespace OAI
 

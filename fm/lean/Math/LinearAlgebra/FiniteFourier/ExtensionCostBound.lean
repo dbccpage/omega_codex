@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ExtensionCost
-import linear_algebra.finite_fourier.ConvolutionBound
+import LinearAlgebra.FiniteFourier.ExtensionCost
+import LinearAlgebra.FiniteFourier.ConvolutionBound
 
 /-! # Uniform cost bound for power-basis multiplication
 

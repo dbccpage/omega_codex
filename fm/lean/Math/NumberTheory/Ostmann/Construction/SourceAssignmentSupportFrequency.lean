@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.OffDiagonalReindex
-import number_theory.ostmann.construction.SourceAssignmentSupportCells
-import number_theory.ostmann.construction.SourceAssignmentSupportCenters
+import NumberTheory.Ostmann.Construction.OffDiagonalReindex
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupportCells
+import NumberTheory.Ostmann.Construction.SourceAssignmentSupportCenters
 
 namespace OAI
 

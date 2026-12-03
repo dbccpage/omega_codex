@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SourceSystem
-import number_theory.ordinary_correlations.high_trace.ChargeKappaPos
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceSystem
+import NumberTheory.OrdinaryCorrelations.HighTrace.ChargeKappaPos
 
 namespace OAI
 

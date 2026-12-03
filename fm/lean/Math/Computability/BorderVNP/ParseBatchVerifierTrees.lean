@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchChildren
-import computability.border_vnp.ParseBatchVerifierTreesPadding
+import Computability.BorderVNP.ParseBatchChildren
+import Computability.BorderVNP.ParseBatchVerifierTreesPadding
 
 /-!
 # The Boolean verifier for all guessed preorder trees in Lemma 2.3

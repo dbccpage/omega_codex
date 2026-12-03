@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GaussianCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GaussianCokernel
 
 /-! # Gaussian Contraction -/
 

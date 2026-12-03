@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.walk.SharedPairPathLimit
-import probability.ballisticity.coupling.QuenchedConcentration
+import Probability.Ballisticity.Walk.SharedPairPathLimit
+import Probability.Ballisticity.Coupling.QuenchedConcentration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.LocalMatrixOperator
+import Geometry.TamingCompatibility.Charts.LocalMatrixOperator
 
 namespace OAI
 

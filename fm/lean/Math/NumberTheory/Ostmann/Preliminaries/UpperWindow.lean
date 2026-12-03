@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.CollisionBound
-import number_theory.ostmann.preliminaries.SquareRootTransfer
+import NumberTheory.Ostmann.Preliminaries.CollisionBound
+import NumberTheory.Ostmann.Preliminaries.SquareRootTransfer
 
 namespace OAI
 

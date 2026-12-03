@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.TwistedBrinPatternFactor
+import GroupTheory.FiniteType.TwistedBrinPatternFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.lattice_passage.WeakCalibration
-import probability.lattice_passage.LocalCovariance
+import Probability.LatticePassage.WeakCalibration
+import Probability.LatticePassage.LocalCovariance
 
 namespace OAI
 

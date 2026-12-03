@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavityShellPolar
-import probability.perceptron.cavity.CavityShellRestriction
-import probability.perceptron.cavity.CavityExpectedQDrop
+import Probability.Perceptron.Cavity.CavityShellPolar
+import Probability.Perceptron.Cavity.CavityShellRestriction
+import Probability.Perceptron.Cavity.CavityExpectedQDrop
 
 namespace OAI
 

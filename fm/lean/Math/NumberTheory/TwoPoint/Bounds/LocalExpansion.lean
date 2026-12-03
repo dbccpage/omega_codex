@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.LocalFactors
-import number_theory.two_point.PretentiousDistance
+import NumberTheory.TwoPoint.Bounds.LocalFactors
+import NumberTheory.TwoPoint.PretentiousDistance
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

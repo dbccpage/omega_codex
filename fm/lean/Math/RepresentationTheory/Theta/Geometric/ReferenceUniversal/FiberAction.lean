@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.reference_universal.FiberIso
-import representation_theory.theta.geometric.family.FieldActions
-import representation_theory.theta.geometric.ConjugatedIntertwining
-import representation_theory.theta.geometric.PELActionPullback
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.FiberIso
+import RepresentationTheory.Theta.Geometric.Family.FieldActions
+import RepresentationTheory.Theta.Geometric.ConjugatedIntertwining
+import RepresentationTheory.Theta.Geometric.PELActionPullback
 
 /-! # Fiber Action -/
 

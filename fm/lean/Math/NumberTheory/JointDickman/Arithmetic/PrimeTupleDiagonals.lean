@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeProductBoundary
+import NumberTheory.JointDickman.Arithmetic.PrimeProductBoundary
 
 namespace OAI
 

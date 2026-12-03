@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.BesselComparison
-import analysis.laughlin_fock.ThreeSpectrum
+import Analysis.LaughlinFock.BesselComparison
+import Analysis.LaughlinFock.ThreeSpectrum
 
 namespace OAI
 

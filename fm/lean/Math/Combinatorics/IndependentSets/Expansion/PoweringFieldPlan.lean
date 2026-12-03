@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringRowData
+import Combinatorics.IndependentSets.Expansion.PoweringRowData
 
 namespace OAI
 

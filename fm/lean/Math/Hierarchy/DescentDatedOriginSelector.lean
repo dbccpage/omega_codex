@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOriginCodes
-import hierarchy.DescentOperandPriorIncidence
-import hierarchy.DescentDatedOperandDigits
+import Hierarchy.DescentDatedOriginCodes
+import Hierarchy.DescentOperandPriorIncidence
+import Hierarchy.DescentDatedOperandDigits
 
 namespace OAI
 /-! # Recover the old outgoing ticket from a previous operand's stored cable name -/

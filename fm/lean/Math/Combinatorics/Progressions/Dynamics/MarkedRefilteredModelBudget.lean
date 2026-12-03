@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AdaptedMarkedMapHeight
+import Combinatorics.Progressions.Estimates.AdaptedMarkedMapHeight
 
 namespace OAI
 

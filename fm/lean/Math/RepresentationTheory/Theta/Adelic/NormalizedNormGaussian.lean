@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.LocalNormGaussian
-import representation_theory.theta.adelic.LocalNormCharacter
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
+import RepresentationTheory.Theta.Adelic.LocalNormGaussian
+import RepresentationTheory.Theta.Adelic.LocalNormCharacter
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
 
 /-! # Normalized Norm Gaussian -/
 

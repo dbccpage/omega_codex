@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MarginalTailModeling
-import combinatorics.progressions.probability.JointProductiveMeasure
+import Combinatorics.Progressions.Estimates.MarginalTailModeling
+import Combinatorics.Progressions.Probability.JointProductiveMeasure
 
 namespace OAI
 

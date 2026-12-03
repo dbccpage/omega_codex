@@ -1,4 +1,4 @@
-import geometry.polar_products.CanonicalCoordinates
+import Geometry.PolarProducts.CanonicalCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.gauss_sum.CubicTrace
-import number_theory.dirichlet_l.fourier.PositiveLogProfiles
+import NumberTheory.DirichletL.GaussSum.CubicTrace
+import NumberTheory.DirichletL.Fourier.PositiveLogProfiles
 
 namespace OAI
 

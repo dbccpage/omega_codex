@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.RestrictedSections
+import AlgebraicGeometry.Seshadri.Sheaves.RestrictedSections
 
 namespace OAI
 

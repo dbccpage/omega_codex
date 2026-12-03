@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.Occurrences
+import Computability.DirectedFeedback.Encoding.Occurrences
 
 namespace OAI
 

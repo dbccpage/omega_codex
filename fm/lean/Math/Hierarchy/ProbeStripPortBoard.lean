@@ -1,10 +1,10 @@
-import hierarchy.ProtocolRAMCalendarStripHeader
-import hierarchy.ProtocolRAMPortPadding
-import hierarchy.ProbeStripPortDestination
-import hierarchy.ProtocolRAMCalendarOccurrenceFormat
-import hierarchy.ProtocolRAMCalendarGlobalTests
+import Hierarchy.ProtocolRAMCalendarStripHeader
+import Hierarchy.ProtocolRAMPortPadding
+import Hierarchy.ProbeStripPortDestination
+import Hierarchy.ProtocolRAMCalendarOccurrenceFormat
+import Hierarchy.ProtocolRAMCalendarGlobalTests
 
-import hierarchy.ProbeStripPlacedBoard
+import Hierarchy.ProbeStripPlacedBoard
 
 namespace OAI
 /-! Physical port padding and the original calendar format. -/

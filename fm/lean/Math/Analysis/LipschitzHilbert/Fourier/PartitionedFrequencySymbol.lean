@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.FiniteMultiplierRecombination
-import analysis.lipschitz_hilbert.fourier.PartitionedBandForm
+import Analysis.LipschitzHilbert.Estimates.FiniteMultiplierRecombination
+import Analysis.LipschitzHilbert.Fourier.PartitionedBandForm
 
 namespace OAI
 

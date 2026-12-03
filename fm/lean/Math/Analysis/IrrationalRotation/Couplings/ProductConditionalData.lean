@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.product.ProductConvolutionIdentity
-import analysis.irrational_rotation.product.SourceProductTailRealization
-import analysis.irrational_rotation.product.ProductObstructionConstant
+import Analysis.IrrationalRotation.Product.ProductConvolutionIdentity
+import Analysis.IrrationalRotation.Product.SourceProductTailRealization
+import Analysis.IrrationalRotation.Product.ProductObstructionConstant
 
 namespace OAI
 

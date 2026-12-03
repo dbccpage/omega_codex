@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.AnnularCauchyFormula
-import algebraic_geometry.comparison.betti.ParametricCauchyIntegral
+import AlgebraicGeometry.Comparison.Betti.AnnularCauchyFormula
+import AlgebraicGeometry.Comparison.Betti.ParametricCauchyIntegral
 
 /-! # Parametric Positive Laurent -/
 

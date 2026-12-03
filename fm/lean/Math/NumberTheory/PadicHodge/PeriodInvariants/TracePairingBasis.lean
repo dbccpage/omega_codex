@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.AlgebraTraceBaseChange
+import NumberTheory.PadicHodge.PeriodInvariants.AlgebraTraceBaseChange
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 

@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.harmonic.SphericalFoldedMatrix
-import topology.artin_groups.harmonic.RowReflect
-import topology.artin_groups.geometry.RestrictionLength
-import topology.artin_groups.geometry.RootPair
+import Topology.ArtinGroups.Harmonic.SphericalFoldedMatrix
+import Topology.ArtinGroups.Harmonic.RowReflect
+import Topology.ArtinGroups.Geometry.RestrictionLength
+import Topology.ArtinGroups.Geometry.RootPair
 
 namespace OAI
 

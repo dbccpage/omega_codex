@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.PrimeBin
-import number_theory.dirichlet_l.hecke.RayQuotient
-import number_theory.dirichlet_l.hecke.IdealOperations
+import NumberTheory.DirichletL.Hecke.PrimeBin
+import NumberTheory.DirichletL.Hecke.RayQuotient
+import NumberTheory.DirichletL.Hecke.IdealOperations
 
 namespace OAI
 

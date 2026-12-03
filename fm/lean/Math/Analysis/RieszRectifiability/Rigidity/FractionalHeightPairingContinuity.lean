@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalWeightedDecay
+import Analysis.RieszRectifiability.Rigidity.FractionalWeightedDecay
 
 namespace OAI
 

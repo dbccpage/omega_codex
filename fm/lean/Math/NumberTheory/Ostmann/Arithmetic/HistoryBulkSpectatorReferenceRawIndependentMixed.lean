@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorReferenceRawIndependentUnit
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorReferenceRawMixedBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorReferenceRawIndependentUnit
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorReferenceRawMixedBasic
 
 namespace OAI
 

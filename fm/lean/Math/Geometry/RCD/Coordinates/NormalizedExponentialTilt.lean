@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactExponentialMultiplier
+import Geometry.RCD.Heat.CompactExponentialMultiplier
 
 namespace OAI
 

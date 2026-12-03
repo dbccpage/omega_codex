@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.signed_program.SignedFrameStep
-import linear_algebra.spectral_books.signed_program.SignedProgramLookupSpec
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedFrameStep
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramLookupSpec
 
 /-! # Signed path counts from bounded computation rows
 

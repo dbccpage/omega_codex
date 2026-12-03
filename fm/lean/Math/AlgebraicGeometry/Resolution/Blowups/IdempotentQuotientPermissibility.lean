@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.IdempotentQuotientCenter
-import algebraic_geometry.resolution.blowups.relative.EulerOrderCriterion
-import algebraic_geometry.resolution.blowups.LocalizedIdealContainment
+import AlgebraicGeometry.Resolution.Blowups.IdempotentQuotientCenter
+import AlgebraicGeometry.Resolution.Blowups.Relative.EulerOrderCriterion
+import AlgebraicGeometry.Resolution.Blowups.LocalizedIdealContainment
 
 /-! # Idempotent Quotient Permissibility -/
 

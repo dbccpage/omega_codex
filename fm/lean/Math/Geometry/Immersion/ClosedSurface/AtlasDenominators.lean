@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.AtlasDecomposition
-import geometry.immersion.closed_surface.DenominatorBounds
+import Geometry.Immersion.ClosedSurface.AtlasDecomposition
+import Geometry.Immersion.ClosedSurface.DenominatorBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkSlotFootprint
+import Computability.VPVNP.CompressorShrinkSlotFootprint
 
 /-!
 # Packed copy geometry for a selected degree refresh

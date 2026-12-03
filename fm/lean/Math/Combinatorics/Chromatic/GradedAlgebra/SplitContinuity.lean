@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.TorusContinuity
+import Combinatorics.Chromatic.QuantumTorus.TorusContinuity
 
 namespace OAI
 

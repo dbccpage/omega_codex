@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCatalystSinkUpper
-import hierarchy.ProtocolRAMCatalystTerminalLayout
-import hierarchy.ProtocolRAMCoreRouteDirectory
-import hierarchy.ProtocolRAMCatalystOwnerLedger
-import hierarchy.ProtocolRAMPaidWidthUpper
+import Hierarchy.ProtocolRAMCatalystSinkUpper
+import Hierarchy.ProtocolRAMCatalystTerminalLayout
+import Hierarchy.ProtocolRAMCoreRouteDirectory
+import Hierarchy.ProtocolRAMCatalystOwnerLedger
+import Hierarchy.ProtocolRAMPaidWidthUpper
 
 namespace OAI
 /-! # Exact original terminal write extent on the dyadic physical banks -/

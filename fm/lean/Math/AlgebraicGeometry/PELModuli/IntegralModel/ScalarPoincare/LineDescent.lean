@@ -1,9 +1,9 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.LineLinearization
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.ScalarIso
-import algebraic_geometry.pel_moduli.integral_model.scalar.Line
-import algebraic_geometry.pel_moduli.integral_model.CocycleMappedRelationDescent
-import algebraic_geometry.pel_moduli.integral_model.OrdinaryLineBundleDescent
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.LineLinearization
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.ScalarIso
+import AlgebraicGeometry.PELModuli.IntegralModel.Scalar.Line
+import AlgebraicGeometry.PELModuli.IntegralModel.CocycleMappedRelationDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.OrdinaryLineBundleDescent
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescent
 
 /-! # Line Descent -/
 

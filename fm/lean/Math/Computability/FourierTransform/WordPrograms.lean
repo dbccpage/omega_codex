@@ -1,5 +1,5 @@
-import computability.fourier_transform.FourierCompilation
-import computability.fourier_transform.FourierIdentities
+import Computability.FourierTransform.FourierCompilation
+import Computability.FourierTransform.FourierIdentities
 
 namespace OAI
 

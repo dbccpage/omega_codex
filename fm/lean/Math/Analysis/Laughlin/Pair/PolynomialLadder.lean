@@ -1,4 +1,4 @@
-import analysis.laughlin.pair.PolynomialBridge
+import Analysis.Laughlin.Pair.PolynomialBridge
 
 namespace OAI
 

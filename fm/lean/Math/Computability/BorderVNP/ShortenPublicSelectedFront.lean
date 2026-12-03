@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicPackFrontRead
-import computability.border_vnp.ShortenCalibratedPhysicalWidth
+import Computability.BorderVNP.ShortenPublicPackFrontRead
+import Computability.BorderVNP.ShortenCalibratedPhysicalWidth
 
 /-!
 # Selecting one complete geometric pack motion from the predecessor records

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AllocatedNormalizedProductResidueCover
-import combinatorics.progressions.probability.SampledWeightedMixtureError
+import Combinatorics.Progressions.Lattices.AllocatedNormalizedProductResidueCover
+import Combinatorics.Progressions.Probability.SampledWeightedMixtureError
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import number_theory.ostmann.characters.CycleAction
-import number_theory.ostmann.characters.MellinParseval
+import NumberTheory.Ostmann.Characters.CycleAction
+import NumberTheory.Ostmann.Characters.MellinParseval
 
 namespace OAI
 

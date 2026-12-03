@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.scheme.OpenSupportClosure
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenSupportClosure
 
 /-! # Smooth Support Open Range -/
 

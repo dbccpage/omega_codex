@@ -1,9 +1,9 @@
-import number_theory.pi_exponent.geometry.FiniteNormalizationGrowth
-import number_theory.pi_exponent.local_algebra.CumulativeHilbertSections
-import number_theory.pi_exponent.local_algebra.HilbertGrowthComparison
-import number_theory.pi_exponent.polynomials.HomogeneousHilbertPolynomial
-import number_theory.pi_exponent.polynomials.PolynomialCumulative
-import number_theory.pi_exponent.polynomials.PolynomialGrowthRanks
+import NumberTheory.PiExponent.Geometry.FiniteNormalizationGrowth
+import NumberTheory.PiExponent.LocalAlgebra.CumulativeHilbertSections
+import NumberTheory.PiExponent.LocalAlgebra.HilbertGrowthComparison
+import NumberTheory.PiExponent.Polynomials.HomogeneousHilbertPolynomial
+import NumberTheory.PiExponent.Polynomials.PolynomialCumulative
+import NumberTheory.PiExponent.Polynomials.PolynomialGrowthRanks
 
 namespace OAI
 

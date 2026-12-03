@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.MatrixSourceFreeness
-import analysis.kadison_similarity.tracial.FiniteFactorPresentation
+import Analysis.KadisonSimilarity.FreeProduct.MatrixSourceFreeness
+import Analysis.KadisonSimilarity.Tracial.FiniteFactorPresentation
 
 namespace OAI
 

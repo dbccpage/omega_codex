@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinarySignedMeta
-import hierarchy.DescentParentFilterFused
-import hierarchy.DescentPackedChildPeerQuery
+import Hierarchy.DescentOrdinarySignedMeta
+import Hierarchy.DescentParentFilterFused
+import Hierarchy.DescentPackedChildPeerQuery
 
 namespace OAI
 /-! # A measured resident parent reads its normalized opposite-host rank -/

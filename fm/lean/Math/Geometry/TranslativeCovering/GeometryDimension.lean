@@ -1,4 +1,4 @@
-import geometry.translative_covering.RadiusLens
+import Geometry.TranslativeCovering.RadiusLens
 
 namespace OAI
 

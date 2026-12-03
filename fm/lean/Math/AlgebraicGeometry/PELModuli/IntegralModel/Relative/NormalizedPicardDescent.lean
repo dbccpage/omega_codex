@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.NormalizedPicardOverlap
-import algebraic_geometry.pel_moduli.integral_model.picard.LineHomDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.NormalizedPicardOverlap
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.LineHomDescent
 
 /-! # Normalized Picard Descent -/
 

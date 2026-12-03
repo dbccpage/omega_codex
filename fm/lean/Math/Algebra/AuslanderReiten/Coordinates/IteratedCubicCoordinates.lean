@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.IteratedShiftAddition
+import Algebra.AuslanderReiten.Coordinates.IteratedShiftAddition
 
 namespace OAI
 

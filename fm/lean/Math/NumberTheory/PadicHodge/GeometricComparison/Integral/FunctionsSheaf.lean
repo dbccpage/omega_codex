@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral.LowDegreeSheaves
+import NumberTheory.PadicHodge.GeometricComparison.Integral.LowDegreeSheaves
 
 /-! # Functions Sheaf -/
 

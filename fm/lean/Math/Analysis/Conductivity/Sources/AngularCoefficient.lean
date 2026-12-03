@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CentralSmoothTrace
-import analysis.conductivity.variational.SmoothCompactParameter
+import Analysis.Conductivity.Variational.CentralSmoothTrace
+import Analysis.Conductivity.Variational.SmoothCompactParameter
 
 namespace OAI
 

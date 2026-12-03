@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
-import algorithms.subexponential_sat.StackRoutines
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
+import Algorithms.SubexponentialSAT.StackRoutines
 
 /-! Every-prefix storage of the actual preserving copy table. Empty destination
 and temporary stacks permit the original per-stack envelope to be reused. -/

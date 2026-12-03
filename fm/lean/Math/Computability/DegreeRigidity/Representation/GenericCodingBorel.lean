@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.GenericCoding
+import Computability.DegreeRigidity.Representation.GenericCoding
 
 namespace OAI
 

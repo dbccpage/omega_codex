@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HistoryHidden
-import computability.multitape_weak_eth.HistoryShrinkBounds
-import computability.multitape_weak_eth.ShrinkSiteProgram
+import Computability.MultitapeWeakETH.HistoryHidden
+import Computability.MultitapeWeakETH.HistoryShrinkBounds
+import Computability.MultitapeWeakETH.ShrinkSiteProgram
 
 /-! # Running selected shrinking sites against chronological descriptor memory -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.SectionDetection
-import algebraic_geometry.divisors.line_bundles.scheme.SectionPrincipalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.SectionDetection
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SectionPrincipalRestriction
 
 /-! # Global Section Formula -/
 

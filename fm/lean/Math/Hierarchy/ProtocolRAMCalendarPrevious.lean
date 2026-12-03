@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarArena
+import Hierarchy.ProtocolRAMCalendarArena
 
 namespace OAI
 /-! # The previous stock address on the chronological event schedule -/

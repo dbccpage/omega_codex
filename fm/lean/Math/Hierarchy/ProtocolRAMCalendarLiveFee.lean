@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarLiveCount
-import hierarchy.ProtocolRAMPurchaseFlagBinary
-import hierarchy.ProbeParameters
+import Hierarchy.ProtocolRAMCalendarLiveCount
+import Hierarchy.ProtocolRAMPurchaseFlagBinary
+import Hierarchy.ProbeParameters
 
 namespace OAI
 /-! # Purchase fees from the archived flag and length words -/

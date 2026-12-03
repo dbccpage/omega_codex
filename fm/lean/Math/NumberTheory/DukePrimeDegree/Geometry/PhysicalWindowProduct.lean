@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.PhysicalWindowAtlas
-import number_theory.duke_prime_degree.entropy.PhysicalWindowConditionals
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalWindowAtlas
+import NumberTheory.DukePrimeDegree.Entropy.PhysicalWindowConditionals
 
 namespace OAI
 

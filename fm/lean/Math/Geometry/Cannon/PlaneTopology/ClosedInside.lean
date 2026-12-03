@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.plane_topology.InteriorBallCover
-import geometry.cannon.plane_topology.BoundaryBallCover
-import geometry.cannon.plane_topology.CompactifiedFace
-import geometry.cannon.conformal.Sphere
+import Geometry.Cannon.PlaneTopology.InteriorBallCover
+import Geometry.Cannon.PlaneTopology.BoundaryBallCover
+import Geometry.Cannon.PlaneTopology.CompactifiedFace
+import Geometry.Cannon.Conformal.Sphere
 
 namespace OAI
 

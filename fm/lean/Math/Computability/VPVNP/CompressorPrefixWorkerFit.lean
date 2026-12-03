@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorPrefixLevelScale
-import computability.vpvnp.CompressorBlockShrinkPrefixFits
-import computability.vpvnp.CompressorRecordRefreshAdmitted
-import computability.vpvnp.CompressorSelectedTermWorker
+import Computability.VPVNP.CompressorPrefixLevelScale
+import Computability.VPVNP.CompressorBlockShrinkPrefixFits
+import Computability.VPVNP.CompressorRecordRefreshAdmitted
+import Computability.VPVNP.CompressorSelectedTermWorker
 
 /-!
 # Motif selector word and clock bounds at reachable boundaries

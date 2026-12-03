@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkWords
+import Computability.BorderVNP.PackedInheritedWorkWords
 
 /-! # Exact staged site extent from the live endpoints
 

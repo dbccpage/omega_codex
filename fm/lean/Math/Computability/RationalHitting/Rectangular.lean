@@ -1,4 +1,4 @@
-import computability.rational_hitting.SmallExpansion
+import Computability.RationalHitting.SmallExpansion
 
 namespace OAI
 

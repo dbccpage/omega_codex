@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ResolvePathBranch
+import Geometry.RCD.Transport.ResolvePathBranch
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicFunctional
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalLowDegreeMoments
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicFunctional
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalLowDegreeMoments
 
 namespace OAI
 

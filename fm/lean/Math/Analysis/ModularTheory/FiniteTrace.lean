@@ -1,7 +1,7 @@
-import analysis.modular_theory.ProjectionExhaustion
-import analysis.o_infinity.ProjectionCorner
-import analysis.jiang_su.Model
-import analysis.tracial_splitting.ChallengeDefinitions
+import Analysis.ModularTheory.ProjectionExhaustion
+import Analysis.OInfinity.ProjectionCorner
+import Analysis.JiangSu.Model
+import Analysis.TracialSplitting.ChallengeDefinitions
 
 namespace OAI
 

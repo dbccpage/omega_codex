@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.finite.DegreePlans18
-import representation_theory.universal_square.finite.DegreeRegionData18
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Finite.DegreePlans18
+import RepresentationTheory.UniversalSquare.Finite.DegreeRegionData18
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialExcludedForcing
+import NumberTheory.DirichletL.Inversion.InitialExcludedForcing
 
 namespace OAI
 

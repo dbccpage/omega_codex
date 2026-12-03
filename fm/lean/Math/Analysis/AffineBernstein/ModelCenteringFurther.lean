@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.UniformSphericalCap
-import analysis.affine_bernstein.ModelCentering
+import Analysis.AffineBernstein.UniformSphericalCap
+import Analysis.AffineBernstein.ModelCentering
 
 namespace OAI
 

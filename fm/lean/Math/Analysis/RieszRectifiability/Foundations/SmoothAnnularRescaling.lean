@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactSmoothAnnularKernel
-import analysis.riesz_rectifiability.nets.SmoothAnnularCellComparison
-import analysis.riesz_rectifiability.kernel.BlowupScalarPairing
+import Analysis.RieszRectifiability.Limits.CompactSmoothAnnularKernel
+import Analysis.RieszRectifiability.Nets.SmoothAnnularCellComparison
+import Analysis.RieszRectifiability.Kernel.BlowupScalarPairing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Abel
-import algebraic_geometry.abelian_moduli.hilbert_construction.VectorKernelFiniteGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.VectorKernelFiniteGeneration
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 /-! # Exponent Finite Generation -/

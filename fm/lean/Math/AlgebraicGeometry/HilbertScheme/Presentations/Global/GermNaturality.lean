@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.StalkEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.StalkEquations
 
 /-! # Germ Naturality -/
 

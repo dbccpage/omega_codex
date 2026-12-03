@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.CompletedPotential
-import analysis.conductivity.variational.SynchronizedChartWaves
-import analysis.conductivity.variational.RepairPushedGraphStability
+import Analysis.Conductivity.Variational.CompletedPotential
+import Analysis.Conductivity.Variational.SynchronizedChartWaves
+import Analysis.Conductivity.Variational.RepairPushedGraphStability
 
 namespace OAI
 

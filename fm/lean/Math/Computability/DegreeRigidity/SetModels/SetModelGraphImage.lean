@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SetModelColumns
+import Computability.DegreeRigidity.SetModels.SetModelColumns
 
 namespace OAI
 

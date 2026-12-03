@@ -1,4 +1,4 @@
-import probability.gamma_passage.RealDirectionGeometry
+import Probability.GammaPassage.RealDirectionGeometry
 
 namespace OAI
 

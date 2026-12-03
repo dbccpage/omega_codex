@@ -1,4 +1,4 @@
-import geometry.riemannian.harmonic_core.WarpProfiles
+import Geometry.Riemannian.HarmonicCore.WarpProfiles
 
 namespace OAI
 

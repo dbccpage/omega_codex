@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.matrix_bounds.MatrixProjection
-import probability.binary_sweep.sparse_bounds.CenteredMoment
+import Probability.BinarySweep.MatrixBounds.MatrixProjection
+import Probability.BinarySweep.SparseBounds.CenteredMoment
 
 namespace OAI
 

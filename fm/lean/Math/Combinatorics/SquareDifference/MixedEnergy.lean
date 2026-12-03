@@ -1,4 +1,4 @@
-import combinatorics.square_difference.GaussSum
+import Combinatorics.SquareDifference.GaussSum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PinSymmetrization
+import MathematicalPhysics.Heisenberg.PinSymmetrization
 
 namespace OAI
 

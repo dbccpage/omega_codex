@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedTerminalCash
-import hierarchy.ProbeFixedPhase
-import hierarchy.ProtocolRAMCalendarStockActual
-import hierarchy.ProtocolRAMCalendarStockTrials
+import Hierarchy.ProbeFixedTerminalCash
+import Hierarchy.ProbeFixedPhase
+import Hierarchy.ProtocolRAMCalendarStockActual
+import Hierarchy.ProtocolRAMCalendarStockTrials
 
 namespace OAI
 /-! # Uniform inventory ceiling at all public outer and reserve dates -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldScalarOverlap
-import probability.invariant_ising.fields.FieldLevelPath
+import Probability.InvariantIsing.Fields.FieldScalarOverlap
+import Probability.InvariantIsing.Fields.FieldLevelPath
 
 namespace OAI
 

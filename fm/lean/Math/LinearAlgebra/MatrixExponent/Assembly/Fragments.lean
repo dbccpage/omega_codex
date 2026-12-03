@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.Hold
-import linear_algebra.matrix_exponent.assembly.RetagStore
-import linear_algebra.matrix_exponent.assembly.ChannelPlan
-import linear_algebra.matrix_exponent.assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.Hold
+import LinearAlgebra.MatrixExponent.Assembly.RetagStore
+import LinearAlgebra.MatrixExponent.Assembly.ChannelPlan
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
 
 section
 /-! Truncate or zero-extend little-endian addresses. -/

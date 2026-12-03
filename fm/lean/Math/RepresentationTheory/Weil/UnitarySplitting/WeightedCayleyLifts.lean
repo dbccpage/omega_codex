@@ -1,7 +1,7 @@
-import representation_theory.weil.unitary_splitting.WeightedTensorGaussian
-import representation_theory.weil.unitary_splitting.MatrixFrameAction
-import representation_theory.weil.unitary_splitting.TensorModelTopology
-import representation_theory.weil.unitary_splitting.CayleyLiftContinuity
+import RepresentationTheory.Weil.UnitarySplitting.WeightedTensorGaussian
+import RepresentationTheory.Weil.UnitarySplitting.MatrixFrameAction
+import RepresentationTheory.Weil.UnitarySplitting.TensorModelTopology
+import RepresentationTheory.Weil.UnitarySplitting.CayleyLiftContinuity
 
 /-! # Weighted Cayley Lifts -/
 

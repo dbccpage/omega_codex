@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTerminalSelectedPrefix
+import Computability.VPVNP.PairTerminalSelectedPrefix
 
 /-! # The first three terminal source charges on every accepted physical trace -/
 

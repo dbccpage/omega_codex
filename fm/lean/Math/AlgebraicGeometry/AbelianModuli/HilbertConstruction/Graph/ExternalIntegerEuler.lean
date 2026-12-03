@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ExternalPositiveEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.SeparatePolynomialMonomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.LineBundleEulerPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ExternalSquareEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ExternalPositiveEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SeparatePolynomialMonomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundleEulerPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ExternalSquareEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 
 /-! # External Integer Euler -/
 

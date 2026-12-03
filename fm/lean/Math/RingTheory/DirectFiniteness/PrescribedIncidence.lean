@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.SimplexBound
+import RingTheory.DirectFiniteness.SimplexBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.planar_packing.BarrierEndpoints
+import Analysis.PlanarPacking.BarrierEndpoints
 
 namespace OAI
 

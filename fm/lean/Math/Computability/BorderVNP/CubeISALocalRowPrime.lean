@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALocalRowCode
+import Computability.BorderVNP.CubeISALocalRowCode
 
 /-! # Installing both scalar and packet trial parameters for a local declaration row -/
 

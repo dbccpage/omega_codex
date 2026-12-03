@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.AncestorPivotPrecision
-import number_theory.ostmann.characters.TreeSplitResidues
-import number_theory.ostmann.arithmetic.IntegerResidueSplit
+import NumberTheory.Ostmann.Construction.AncestorPivotPrecision
+import NumberTheory.Ostmann.Characters.TreeSplitResidues
+import NumberTheory.Ostmann.Arithmetic.IntegerResidueSplit
 
 namespace OAI
 

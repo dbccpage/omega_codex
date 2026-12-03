@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.LeftInvariantRiemannianDistance
-import group_theory.polycyclic_recognition.algebra.ApproximateMidpointProper
+import GroupTheory.PolycyclicRecognition.Algebra.LeftInvariantRiemannianDistance
+import GroupTheory.PolycyclicRecognition.Algebra.ApproximateMidpointProper
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

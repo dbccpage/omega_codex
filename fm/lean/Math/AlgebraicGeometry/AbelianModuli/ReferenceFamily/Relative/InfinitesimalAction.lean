@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
-import algebraic_geometry.abelian_scheme.torsion_quotient.GroupTangentsEq
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.GroupTangentsEq
 
 /-! # Infinitesimal Action -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.IntegralDualLe
-import algebraic_geometry.picard.theta_construction.PeriodModel
-import representation_theory.theta.geometric.AbelianScheme
-import representation_theory.theta.geometric.torus.Isogeny
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualLe
+import AlgebraicGeometry.Picard.ThetaConstruction.PeriodModel
+import RepresentationTheory.Theta.Geometric.AbelianScheme
+import RepresentationTheory.Theta.Geometric.Torus.Isogeny
 
 /-! # Integral Dual Model -/
 

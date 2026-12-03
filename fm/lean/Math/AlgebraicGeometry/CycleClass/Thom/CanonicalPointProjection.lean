@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.product.PointCanonical
-import algebraic_geometry.cycle_class.thom.supported.ProjectionDegree
+import AlgebraicGeometry.CycleClass.Thom.Product.PointCanonical
+import AlgebraicGeometry.CycleClass.Thom.Supported.ProjectionDegree
 
 /-! # Canonical Point Projection -/
 

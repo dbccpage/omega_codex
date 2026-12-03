@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.Block
-import combinatorics.independent_sets.machines.GraphCounterStart
-import combinatorics.independent_sets.machines.GraphCounterFinish
+import Combinatorics.IndependentSets.Machines.Block
+import Combinatorics.IndependentSets.Machines.GraphCounterStart
+import Combinatorics.IndependentSets.Machines.GraphCounterFinish
 
 namespace OAI
 

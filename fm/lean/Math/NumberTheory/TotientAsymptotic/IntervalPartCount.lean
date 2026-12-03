@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.IntervalPartQuotient
+import NumberTheory.TotientAsymptotic.IntervalPartQuotient
 
 namespace OAI
 

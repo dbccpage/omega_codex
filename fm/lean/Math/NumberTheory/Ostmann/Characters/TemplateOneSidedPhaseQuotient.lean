@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePhase
-import number_theory.ostmann.characters.TemplateHistoryUnaryReindex
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePhase
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnaryReindex
 
 namespace OAI
 

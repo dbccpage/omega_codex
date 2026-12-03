@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.AdelicPolynomialInvariants
-import number_theory.quaternion.arithmetic.MatrixGroup
+import NumberTheory.Quaternion.Arithmetic.AdelicPolynomialInvariants
+import NumberTheory.Quaternion.Arithmetic.MatrixGroup
 
 /-! # Adelic Norm Values -/
 

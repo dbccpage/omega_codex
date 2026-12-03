@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ConeFacetTemplate
-import group_theory.polycyclic_recognition.geometry.WeightSamplingPolytope
-import group_theory.polycyclic_recognition.algebra.WordExponents
+import GroupTheory.PolycyclicRecognition.Algebra.ConeFacetTemplate
+import GroupTheory.PolycyclicRecognition.Geometry.WeightSamplingPolytope
+import GroupTheory.PolycyclicRecognition.Algebra.WordExponents
 
 namespace OAI
 

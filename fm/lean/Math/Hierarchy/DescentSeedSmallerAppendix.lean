@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedHeaderAddressOrder
-import hierarchy.DescentSeedVoteEnd
-import hierarchy.DescentSeedSmallerHeader
+import Hierarchy.DescentSeedHeaderAddressOrder
+import Hierarchy.DescentSeedVoteEnd
+import Hierarchy.DescentSeedSmallerHeader
 
 namespace OAI
 /-! # Original seed-header placement when the paid shell reserves a spare complete chip bin -/

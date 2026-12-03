@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.module.SheafForgetAdditive
-import algebraic_geometry.comparison.betti.analytification.ModuleExact
-import algebraic_geometry.comparison.betti.cech.AcyclicFiniteSums
-import algebraic_geometry.comparison.betti.projective_twist.AcyclicCover
+import AlgebraicGeometry.Comparison.Betti.Module.SheafForgetAdditive
+import AlgebraicGeometry.Comparison.Betti.Analytification.ModuleExact
+import AlgebraicGeometry.Comparison.Betti.Cech.AcyclicFiniteSums
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.AcyclicCover
 
 /-! # Module Cech Acyclicity -/
 

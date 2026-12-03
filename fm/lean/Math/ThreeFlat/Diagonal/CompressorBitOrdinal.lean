@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorDemandFinite
-import three_flat.diagonal.CompressorDemandOrdinal
+import ThreeFlat.Diagonal.CompressorDemandFinite
+import ThreeFlat.Diagonal.CompressorDemandOrdinal
 
 namespace OAI
 /-! # Physical TT prefix lengths for the AB endpoint reader -/

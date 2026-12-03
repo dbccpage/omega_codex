@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.TerminalRates
-import linear_algebra.matrix_multiplication.field_history.Geometry
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.TerminalRates
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Geometry
 
 namespace OAI
 

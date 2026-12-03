@@ -1,6 +1,6 @@
-import hierarchy.DescentOrderedContactRelay
-import hierarchy.DescentFixedNamedContact
-import hierarchy.DescentWireRelabel
+import Hierarchy.DescentOrderedContactRelay
+import Hierarchy.DescentFixedNamedContact
+import Hierarchy.DescentWireRelabel
 
 namespace OAI
 /-! # Sparse direct bit tests at the actual fixed-directory fallback router -/

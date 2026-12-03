@@ -1,4 +1,4 @@
-import analysis.modular_recovery.CanonicalPolar
+import Analysis.ModularRecovery.CanonicalPolar
 
 namespace OAI
 

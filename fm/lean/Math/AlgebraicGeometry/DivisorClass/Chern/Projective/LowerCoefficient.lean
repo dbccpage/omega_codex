@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.CurvatureCoefficientComplex
-import algebraic_geometry.divisor_class.chern.compact.Adjoint
-import analysis.hodge_theory.decomposition.LocalFieldCutoff
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CurvatureCoefficientComplex
+import AlgebraicGeometry.DivisorClass.Chern.Compact.Adjoint
+import Analysis.HodgeTheory.Decomposition.LocalFieldCutoff
 
 /-! # Lower Coefficient -/
 

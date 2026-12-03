@@ -1,5 +1,5 @@
-import number_theory.ostmann.Endpoint
-import number_theory.ostmann.FiniteCRT
+import NumberTheory.Ostmann.Endpoint
+import NumberTheory.Ostmann.FiniteCRT
 
 namespace OAI
 

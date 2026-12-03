@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SingletonDetourNeighborhood
+import Analysis.CircleDomains.Topology.SingletonDetourNeighborhood
 
 namespace OAI
 

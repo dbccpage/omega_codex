@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomologyNaturality
-import algebraic_geometry.abelian_scheme.tate_comparison.PolarizedComposites
-import algebraic_geometry.abelian_moduli.reference_family.product.ClassPairingNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomologyNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.PolarizedComposites
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ClassPairingNaturality
 
 /-! # Intrinsic Homology Power -/
 

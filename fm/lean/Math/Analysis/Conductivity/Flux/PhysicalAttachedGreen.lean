@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalOuterTrace
-import analysis.conductivity.fourier.SpectralTerminalL2
-import analysis.conductivity.variational.PhysicalEnergyContinuous
+import Analysis.Conductivity.Variational.PhysicalOuterTrace
+import Analysis.Conductivity.Fourier.SpectralTerminalL2
+import Analysis.Conductivity.Variational.PhysicalEnergyContinuous
 
 namespace OAI
 

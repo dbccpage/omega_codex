@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalProgramWidthCost
-import three_flat.diagonal.PhysicalReadHistory
+import ThreeFlat.Diagonal.PhysicalProgramWidthCost
+import ThreeFlat.Diagonal.PhysicalReadHistory
 
 namespace OAI
 /-! # A uniform width bound along the actual branches of each physical program -/

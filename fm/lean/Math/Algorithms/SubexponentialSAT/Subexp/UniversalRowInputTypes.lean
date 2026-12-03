@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.UniversalRowInputSetup
-import algorithms.subexponential_sat.subexp.CorrectionVectorExecution
-import algorithms.subexponential_sat.subexp.MatrixInputTypes
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowInputSetup
+import Algorithms.SubexponentialSAT.Subexp.CorrectionVectorExecution
+import Algorithms.SubexponentialSAT.Subexp.MatrixInputTypes
 
 namespace OAI.Algorithms
 

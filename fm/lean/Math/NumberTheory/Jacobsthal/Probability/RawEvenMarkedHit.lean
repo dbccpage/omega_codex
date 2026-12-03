@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RawInitialPacking
+import NumberTheory.Jacobsthal.Estimates.RawInitialPacking
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPositiveCoreReceived
+import Computability.BorderVNP.DiagonalPositiveCoreReceived
 
 namespace OAI
 namespace Computability

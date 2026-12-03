@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedFrequencyContext
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulus
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencyContext
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulus
 
 namespace OAI
 

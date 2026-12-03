@@ -1,4 +1,4 @@
-import geometry.translative_covering.LensDeployment
+import Geometry.TranslativeCovering.LensDeployment
 
 namespace OAI
 

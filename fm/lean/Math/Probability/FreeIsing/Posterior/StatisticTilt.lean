@@ -1,4 +1,4 @@
-import probability.free_ising.spins.ObservationLaw
+import Probability.FreeIsing.Spins.ObservationLaw
 
 namespace OAI
 

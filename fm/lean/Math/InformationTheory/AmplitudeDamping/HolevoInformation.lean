@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.Naimark
+import InformationTheory.AmplitudeDamping.Naimark
 
 namespace OAI
 

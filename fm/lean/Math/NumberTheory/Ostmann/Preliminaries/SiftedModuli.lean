@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.SiftedMertens
+import NumberTheory.Ostmann.Preliminaries.SiftedMertens
 
 namespace OAI
 

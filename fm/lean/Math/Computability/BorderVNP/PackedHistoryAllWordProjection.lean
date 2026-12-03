@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryEpoch
-import computability.border_vnp.PackedHistoryOuter
+import Computability.BorderVNP.PackedHistoryEpoch
+import Computability.BorderVNP.PackedHistoryOuter
 
 /-! # Projections of compiled history frames on all input and guess words
 

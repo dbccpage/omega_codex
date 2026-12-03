@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PointwiseFiberRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.GroupRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PointwiseFiberRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.GroupRigidity
 import Mathlib.AlgebraicGeometry.ResidueField
 
 /-! # Point Group Detection -/

@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.modeled.NormalChartEtaleTransport
-import algebraic_geometry.resolution.blowups.global.NormalChartIntrinsicData
-import algebraic_geometry.resolution.blowups.integral.AmbientCarrierRefinement
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CarrierBaseChange
-import algebraic_geometry.resolution.blowups.etale.PullbackCenter
+import AlgebraicGeometry.Resolution.Blowups.Modeled.NormalChartEtaleTransport
+import AlgebraicGeometry.Resolution.Blowups.Global.NormalChartIntrinsicData
+import AlgebraicGeometry.Resolution.Blowups.Integral.AmbientCarrierRefinement
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CarrierBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Etale.PullbackCenter
 
 /-! # Modeled Normal Chart Pullback -/
 

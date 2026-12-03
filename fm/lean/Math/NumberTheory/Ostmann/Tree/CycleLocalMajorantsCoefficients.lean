@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CycleLocalMajorantsBasic
-import number_theory.ostmann.tree.TensorActionProjection
+import NumberTheory.Ostmann.Tree.CycleLocalMajorantsBasic
+import NumberTheory.Ostmann.Tree.TensorActionProjection
 
 namespace OAI
 

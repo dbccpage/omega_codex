@@ -1,6 +1,6 @@
-import algebra.affine_cancellation.InvariantRestriction
-import algebra.affine_cancellation.BezoutFrame
-import algebra.affine_cancellation.TorsorClearing
+import Algebra.AffineCancellation.InvariantRestriction
+import Algebra.AffineCancellation.BezoutFrame
+import Algebra.AffineCancellation.TorsorClearing
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.RawTemplateRefinement
-import algorithms.subexponential_sat.subexp.ComputedLayoutChoices
-import algorithms.subexponential_sat.SubexpEnumerationCode
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.RawTemplateRefinement
+import Algorithms.SubexponentialSAT.Subexp.ComputedLayoutChoices
+import Algorithms.SubexponentialSAT.SubexpEnumerationCode
 
 namespace OAI.Algorithms
 

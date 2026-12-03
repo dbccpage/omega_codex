@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.TriangularEndpointKernel
+import Analysis.IrrationalRotation.Analysis.TriangularEndpointKernel
 
 namespace OAI
 

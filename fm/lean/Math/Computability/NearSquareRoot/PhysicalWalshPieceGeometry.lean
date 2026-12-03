@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshNode
-import computability.near_square_root.WalshPadding
-import computability.near_square_root.WalshPieces
+import Computability.NearSquareRoot.PhysicalWalshNode
+import Computability.NearSquareRoot.WalshPadding
+import Computability.NearSquareRoot.WalshPieces
 
 /-! # Ordered headers for the even Walsh pieces
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.complete.CompleteResolution
+import Algebra.AuslanderReiten.Complete.CompleteResolution
 import Mathlib.Algebra.Category.ModuleCat.Basic
 import Mathlib.Algebra.Homology.HomologicalComplex
 import Mathlib.Algebra.Homology.Additive

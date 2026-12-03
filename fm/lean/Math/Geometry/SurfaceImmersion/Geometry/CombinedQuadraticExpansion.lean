@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.CoordinateQuadraticExpansion
+import Geometry.SurfaceImmersion.Atlas.CoordinateQuadraticExpansion
 
 namespace OAI
 

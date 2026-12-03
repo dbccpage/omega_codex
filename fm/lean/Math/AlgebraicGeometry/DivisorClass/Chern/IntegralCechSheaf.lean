@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.abelian.CechClasses
-import algebraic_geometry.divisor_class.chern.IntegralCechRepresentative
-import algebraic_geometry.divisor_class.chern.rational.HolomorphicPeriod
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.CechClasses
+import AlgebraicGeometry.DivisorClass.Chern.IntegralCechRepresentative
+import AlgebraicGeometry.DivisorClass.Chern.Rational.HolomorphicPeriod
 
 /-! # Integral Cech Sheaf -/
 

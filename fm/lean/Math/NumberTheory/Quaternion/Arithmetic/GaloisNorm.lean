@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.GaloisPoints
-import number_theory.quaternion.arithmetic.CommutingOrbitNorm
+import NumberTheory.Quaternion.Arithmetic.GaloisPoints
+import NumberTheory.Quaternion.Arithmetic.CommutingOrbitNorm
 
 /-! # Galois Norm -/
 

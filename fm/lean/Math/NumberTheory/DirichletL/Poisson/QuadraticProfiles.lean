@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reciprocity.RamifiedSymbol
-import number_theory.dirichlet_l.cubic_sieve.KernelEnergy
+import NumberTheory.DirichletL.Reciprocity.RamifiedSymbol
+import NumberTheory.DirichletL.CubicSieve.KernelEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NormalizedDeterminantCutoff
+import Combinatorics.Progressions.Estimates.NormalizedDeterminantCutoff
 
 namespace OAI
 

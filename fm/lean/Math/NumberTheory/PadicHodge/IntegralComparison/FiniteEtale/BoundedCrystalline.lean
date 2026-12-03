@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.EmptyPolynomialAlgebra
-import number_theory.padic_hodge.period_invariants.FiniteEtaleWittLift
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittVanishing
+import NumberTheory.PadicHodge.IntegralComparison.EmptyPolynomialAlgebra
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteEtaleWittLift
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittVanishing
 
 /-! # Bounded Crystalline -/
 

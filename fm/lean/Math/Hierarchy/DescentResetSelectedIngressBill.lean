@@ -1,5 +1,5 @@
-import hierarchy.DescentResetIngressSelectedPrice
-import hierarchy.DescentResetIngressScale
+import Hierarchy.DescentResetIngressSelectedPrice
+import Hierarchy.DescentResetIngressScale
 
 namespace OAI
 /-! Charging the original funded and signed planes in the selected incoming

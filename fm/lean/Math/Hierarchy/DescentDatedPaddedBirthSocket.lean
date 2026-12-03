@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedReachedOriginSocket
-import hierarchy.DescentDatedSortedPathPadding
+import Hierarchy.DescentDatedReachedOriginSocket
+import Hierarchy.DescentDatedSortedPathPadding
 
 namespace OAI
 /-! # Registered newborn stamp and genuine path at the upper operand receiver -/

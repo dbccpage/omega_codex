@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.IdempotentBlowupCharts
-import algebraic_geometry.resolution.blowups.component.ChoiceBoundIdeal
+import AlgebraicGeometry.Resolution.Blowups.IdempotentBlowupCharts
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBoundIdeal
 
 /-! # Unit Center Terminal Charts -/
 

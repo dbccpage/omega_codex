@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FiniteWeightedSquare
+import NumberTheory.JointDickman.Amplification.FiniteWeightedSquare
 
 namespace OAI
 

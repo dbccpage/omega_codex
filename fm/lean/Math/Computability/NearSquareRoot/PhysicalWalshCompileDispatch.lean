@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshCompileParameters
-import computability.near_square_root.PhysicalWalshCompileChildRun
-import computability.near_square_root.KernelEffectiveMixBankOpcode
-import computability.near_square_root.ScheduleRegisterSelectRoute
-import computability.near_square_root.PhysicalWalshNodeRouteIO
+import Computability.NearSquareRoot.PhysicalWalshCompileParameters
+import Computability.NearSquareRoot.PhysicalWalshCompileChildRun
+import Computability.NearSquareRoot.KernelEffectiveMixBankOpcode
+import Computability.NearSquareRoot.ScheduleRegisterSelectRoute
+import Computability.NearSquareRoot.PhysicalWalshNodeRouteIO
 
 /-! # Effective dispatch of physical Walsh instructions
 

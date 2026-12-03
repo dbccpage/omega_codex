@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeSpec
-import computability.near_square_root.PhysicalWalshPadding
+import Computability.NearSquareRoot.PhysicalWalshNodeSpec
+import Computability.NearSquareRoot.PhysicalWalshPadding
 
 /-! # Dispatching a compact Walsh request
 

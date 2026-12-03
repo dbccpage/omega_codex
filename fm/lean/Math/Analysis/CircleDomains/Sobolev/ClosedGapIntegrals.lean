@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FiniteLineGaps
+import Analysis.CircleDomains.Selection.FiniteLineGaps
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 

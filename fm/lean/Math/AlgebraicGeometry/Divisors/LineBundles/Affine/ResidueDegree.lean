@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.NormalizationResidue
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationResidue
 import Mathlib.RingTheory.RamificationInertia.Inertia
 
 /-! # Residue Degree -/

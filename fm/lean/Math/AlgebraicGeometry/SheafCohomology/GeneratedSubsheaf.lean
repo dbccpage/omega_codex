@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.ZeroOutside
+import AlgebraicGeometry.SheafCohomology.ZeroOutside
 
 /-! # Generated Subsheaf -/
 

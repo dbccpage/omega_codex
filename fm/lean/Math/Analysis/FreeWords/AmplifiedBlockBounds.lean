@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.AmplifiedBlockBoundsDefinitions
-import analysis.free_words.MatrixUnitaryBounds
+import Analysis.FreeWords.AmplifiedBlockBoundsDefinitions
+import Analysis.FreeWords.MatrixUnitaryBounds
 
 namespace OAI
 

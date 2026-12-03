@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakFrontierTruncation
-import probability.benjamini_schramm.LayerFrontierExpectation
+import Probability.BenjaminiSchramm.PeakFrontierTruncation
+import Probability.BenjaminiSchramm.LayerFrontierExpectation
 
 namespace OAI
 

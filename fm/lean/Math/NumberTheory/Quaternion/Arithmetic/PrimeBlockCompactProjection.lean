@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.IntegralBlockComplement
-import number_theory.quaternion.arithmetic.CompactBlockPowers
-import number_theory.quaternion.arithmetic.PrimeBlockPowerOpenness
+import NumberTheory.Quaternion.Arithmetic.IntegralBlockComplement
+import NumberTheory.Quaternion.Arithmetic.CompactBlockPowers
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockPowerOpenness
 
 /-! # Prime Block Compact Projection -/
 

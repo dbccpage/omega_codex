@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkDemandGatherCall
-import computability.vpvnp.RAMChain
-import computability.vpvnp.CompressorRecordGreedy
+import Computability.VPVNP.CompressorShrinkDemandGatherCall
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.CompressorRecordGreedy
 
 /-!
 # Gathering the two rectangular shrink demands in motif order

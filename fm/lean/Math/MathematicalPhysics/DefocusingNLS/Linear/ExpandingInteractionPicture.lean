@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingInversePath
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingInversePath
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

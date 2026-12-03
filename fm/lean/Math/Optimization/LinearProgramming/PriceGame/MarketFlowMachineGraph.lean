@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketFlowMachineModel
-import optimization.linear_programming.price_game.MarketBitStackBridge
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineModel
+import Optimization.LinearProgramming.PriceGame.MarketBitStackBridge
 
 /-! The generated adjacency rows agree in order, cost, target and arc identifier with
 the graph that the verified Bellman implementation serializes. -/

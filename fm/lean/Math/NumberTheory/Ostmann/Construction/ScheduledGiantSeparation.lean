@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedSchedulePrimeData
-import number_theory.ostmann.construction.SmoothGiantActiveSupport
+import NumberTheory.Ostmann.Construction.SelectedSchedulePrimeData
+import NumberTheory.Ostmann.Construction.SmoothGiantActiveSupport
 
 namespace OAI
 

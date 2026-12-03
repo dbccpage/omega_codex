@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.FiniteModuleFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.FiniteModuleFieldDetection
 import Mathlib.RingTheory.Kaehler.TensorProduct
 import Mathlib.RingTheory.Unramified.Basic
 

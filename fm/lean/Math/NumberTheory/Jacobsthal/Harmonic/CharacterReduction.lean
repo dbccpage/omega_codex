@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Units
-import number_theory.jacobsthal.partitions.StationaryFibres
+import NumberTheory.Jacobsthal.Partitions.StationaryFibres
 
 namespace OAI
 

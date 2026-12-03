@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.DiagonalCone
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalCoefficient
-import number_theory.padic_hodge.integral_comparison.cech_prism.EvaluationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.DiagonalCone
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.EvaluationNaturality
 
 /-! # Diagonal Complex -/
 

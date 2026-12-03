@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.constant_section.GlobalConeQuasiIso
-import number_theory.padic_hodge.integral_comparison.constant_section.ResolutionQuasiIso
-import number_theory.padic_hodge.integral_comparison.cech.PresheafMapQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.GlobalConeQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ResolutionQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafMapQuasiIso
 
 /-! # Global Resolution Quasi Iso -/
 

@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.BottSamelson
+import RepresentationTheory.KazhdanLusztig.BottSamelson
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.switch_chain.PairAssignmentMoves
-import probability.switch_chain.ProposalUniqueness
-import probability.switch_chain.ProposalLaplacian
+import Probability.SwitchChain.PairAssignmentMoves
+import Probability.SwitchChain.ProposalUniqueness
+import Probability.SwitchChain.ProposalLaplacian
 
 namespace OAI
 

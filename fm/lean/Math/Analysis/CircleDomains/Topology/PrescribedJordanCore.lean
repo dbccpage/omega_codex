@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ClosedJordanCore
-import analysis.circle_domains.sobolev.SmoothJordanNeighborhoods
+import Analysis.CircleDomains.Topology.ClosedJordanCore
+import Analysis.CircleDomains.Sobolev.SmoothJordanNeighborhoods
 
 namespace OAI
 

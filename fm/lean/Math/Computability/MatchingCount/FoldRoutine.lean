@@ -1,4 +1,4 @@
-import computability.matching_count.UnaryArithmetic
+import Computability.MatchingCount.UnaryArithmetic
 
 namespace OAI
 

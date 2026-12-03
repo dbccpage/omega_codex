@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SquarefreePermutationFiltration
+import Combinatorics.Progressions.Estimates.SquarefreePermutationFiltration
 
 namespace OAI
 

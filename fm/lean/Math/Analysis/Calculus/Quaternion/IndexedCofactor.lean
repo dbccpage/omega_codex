@@ -1,8 +1,8 @@
-import analysis.calculus.quaternion.CofactorDivergence
-import linear_algebra.moore.Adjugate
-import linear_algebra.moore.Kernel
-import linear_algebra.moore.Corank
-import linear_algebra.moore.PositiveInverse
+import Analysis.Calculus.Quaternion.CofactorDivergence
+import LinearAlgebra.Moore.Adjugate
+import LinearAlgebra.Moore.Kernel
+import LinearAlgebra.Moore.Corank
+import LinearAlgebra.Moore.PositiveInverse
 
 /-! The actual Moore cofactor on an arbitrary finite coordinate index set. -/
 

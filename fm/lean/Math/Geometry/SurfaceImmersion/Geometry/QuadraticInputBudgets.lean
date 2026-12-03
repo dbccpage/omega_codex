@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.MetricForcedFactorBudgets
-import geometry.surface_immersion.correction.PolynomialQuadraticTargetBudget
+import Geometry.SurfaceImmersion.Geometry.MetricForcedFactorBudgets
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadraticTargetBudget
 
 namespace OAI
 

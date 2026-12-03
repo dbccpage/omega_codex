@@ -1,4 +1,4 @@
-import analysis.coulomb_transport.CertificateNeighborhoods
+import Analysis.CoulombTransport.CertificateNeighborhoods
 
 namespace OAI
 

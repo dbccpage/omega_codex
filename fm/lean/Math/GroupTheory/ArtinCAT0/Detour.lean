@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.Cap
+import GroupTheory.ArtinCAT0.Cap
 
 namespace OAI
 

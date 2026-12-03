@@ -1,5 +1,5 @@
-import geometry.rcd.metric.LogInverseDensity
-import geometry.rcd.transport.BoundedPlanEntropyBounds
+import Geometry.RCD.Metric.LogInverseDensity
+import Geometry.RCD.Transport.BoundedPlanEntropyBounds
 
 namespace OAI
 

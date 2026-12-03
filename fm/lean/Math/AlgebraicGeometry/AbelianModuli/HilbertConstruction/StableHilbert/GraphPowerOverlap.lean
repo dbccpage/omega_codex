@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerChartMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerChartMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementRestriction
 
 /-! # Graph Power Overlap -/
 

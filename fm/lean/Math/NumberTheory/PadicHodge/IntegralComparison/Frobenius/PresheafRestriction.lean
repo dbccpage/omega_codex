@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.FormIso
-import number_theory.padic_hodge.integral_comparison.frobenius.DeRhamPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.FormIso
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.DeRhamPresheaf
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.Pushforward
 
 /-! # Presheaf Restriction -/

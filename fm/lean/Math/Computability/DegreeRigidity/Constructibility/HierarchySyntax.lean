@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.HierarchyGraph
-import computability.degree_rigidity.syntax.SigmaParameterizedClosure
-import computability.degree_rigidity.set_models.InternalHull
+import Computability.DegreeRigidity.Constructibility.HierarchyGraph
+import Computability.DegreeRigidity.Syntax.SigmaParameterizedClosure
+import Computability.DegreeRigidity.SetModels.InternalHull
 
 namespace OAI
 

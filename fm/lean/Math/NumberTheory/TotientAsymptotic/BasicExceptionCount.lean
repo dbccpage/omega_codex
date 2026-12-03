@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.AllPreimageCoverage
-import number_theory.totient_asymptotic.PPTStructureInput
+import NumberTheory.TotientAsymptotic.AllPreimageCoverage
+import NumberTheory.TotientAsymptotic.PPTStructureInput
 
 namespace OAI
 

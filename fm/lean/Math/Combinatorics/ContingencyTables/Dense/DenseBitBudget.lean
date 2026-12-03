@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseBooleanStep
-import combinatorics.contingency_tables.transport.BoundedOffsetLaw
+import Combinatorics.ContingencyTables.Dense.DenseBooleanStep
+import Combinatorics.ContingencyTables.Transport.BoundedOffsetLaw
 
 namespace OAI
 

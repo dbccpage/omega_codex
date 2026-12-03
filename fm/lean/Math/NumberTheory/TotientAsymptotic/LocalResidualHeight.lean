@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalPrimeSupport
-import number_theory.totient_asymptotic.PPTLocalValueEnvelope
+import NumberTheory.TotientAsymptotic.LocalPrimeSupport
+import NumberTheory.TotientAsymptotic.PPTLocalValueEnvelope
 
 namespace OAI
 

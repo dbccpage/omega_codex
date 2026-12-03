@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.RefinementOperations
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.RefinedPullback
-import algebraic_geometry.abelian_moduli.reference_family.RectangleCupShuffle
-import algebraic_geometry.abelian_moduli.reference_family.RectangleClassDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.RefinementOperations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.RefinedPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RectangleCupShuffle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RectangleClassDetection
 
 /-! # Cup Common Cover -/
 

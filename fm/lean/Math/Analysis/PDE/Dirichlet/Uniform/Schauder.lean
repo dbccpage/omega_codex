@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.SchauderData
-import analysis.pde.dirichlet.periodic.SchauderFamily
+import Analysis.PDE.Dirichlet.SchauderData
+import Analysis.PDE.Dirichlet.Periodic.SchauderFamily
 
 open Set Module InnerProductSpace
 noncomputable section

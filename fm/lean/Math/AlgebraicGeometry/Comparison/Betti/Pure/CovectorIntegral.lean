@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.pure.CovectorComplexEquiv
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorComplexEquiv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 /-! # Covector Integral -/

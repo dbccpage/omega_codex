@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.NuclearFiniteness
-import analysis.nuclear_ultrapower.FiniteInduction
+import Analysis.NuclearUltrapower.NuclearFiniteness
+import Analysis.NuclearUltrapower.FiniteInduction
 
 namespace OAI
 

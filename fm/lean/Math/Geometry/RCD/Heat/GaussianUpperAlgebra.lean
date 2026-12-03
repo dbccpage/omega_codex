@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatGaussianRadius
+import Geometry.RCD.Heat.HeatGaussianRadius
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBranchLibrary
+import Hierarchy.DescentTerminalBranchLibrary
 
 namespace OAI
 /-! # Dynamic data of one genuinely reached terminal branch -/

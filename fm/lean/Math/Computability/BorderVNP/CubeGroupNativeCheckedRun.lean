@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeGroupNativeEventually
+import Computability.BorderVNP.CubeGroupNativeEventually
 
 /-! # Clocked accepting execution of the native group allocation and capacity check -/
 

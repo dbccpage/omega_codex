@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELGeometricKernelType
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELQuotientBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CharZeroFieldParameters
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELGeometricKernelType
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELQuotientBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CharZeroFieldParameters
 
 /-! # PEL Kernel Module Type -/
 

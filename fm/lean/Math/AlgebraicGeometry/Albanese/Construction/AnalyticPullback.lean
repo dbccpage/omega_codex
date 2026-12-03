@@ -1,6 +1,6 @@
-import algebraic_geometry.albanese.construction.InvariantOneForms
-import algebraic_geometry.abelian_variety.AnalyticGroup
-import algebraic_geometry.albanese.construction.Smooth
+import AlgebraicGeometry.Albanese.Construction.InvariantOneForms
+import AlgebraicGeometry.AbelianVariety.AnalyticGroup
+import AlgebraicGeometry.Albanese.Construction.Smooth
 
 /-! # Analytic Pullback -/
 

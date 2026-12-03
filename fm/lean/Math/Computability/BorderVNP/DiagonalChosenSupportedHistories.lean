@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryFrozenPositiveSites
-import computability.border_vnp.DiagonalParsedProfileReturn
-import computability.border_vnp.DiagonalBootedRouteDecoding
+import Computability.BorderVNP.PackedHistoryFrozenPositiveSites
+import Computability.BorderVNP.DiagonalParsedProfileReturn
+import Computability.BorderVNP.DiagonalBootedRouteDecoding
 
 /-! # The actual reserved profile and pins of every clocked joint preparation -/
 

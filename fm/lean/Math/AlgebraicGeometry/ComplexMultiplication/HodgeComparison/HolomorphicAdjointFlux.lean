@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HermitianCoefficientSmooth
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicTestDifferential
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicIntegrationByParts
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HermitianCoefficientSmooth
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicTestDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicIntegrationByParts
 
 /-! # Holomorphic Adjoint Flux -/
 

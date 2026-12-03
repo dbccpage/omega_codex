@@ -1,4 +1,4 @@
-import probability.sat_computability.CertificateSearch
+import Probability.SATComputability.CertificateSearch
 
 namespace OAI
 

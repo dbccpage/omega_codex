@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Algebra.Equiv
 import Mathlib.Algebra.MvPolynomial.CommRing
-import combinatorics.progressions.polynomial.MixedWeightedPolynomialRename
+import Combinatorics.Progressions.Polynomial.MixedWeightedPolynomialRename
 
 namespace OAI
 

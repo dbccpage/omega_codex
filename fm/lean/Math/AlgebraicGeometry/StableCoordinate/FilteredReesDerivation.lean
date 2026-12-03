@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.FilteredRees
+import AlgebraicGeometry.StableCoordinate.FilteredRees
 import Mathlib.RingTheory.Derivation.Basic
 import Mathlib.Algebra.MonoidAlgebra.Module
 import Mathlib.Tactic.Abel

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RemoteScalingConjugations
-import analysis.kadison_kastler.StateScalingConjugation
+import Analysis.KadisonKastler.RemoteScalingConjugations
+import Analysis.KadisonKastler.StateScalingConjugation
 
 namespace OAI
 

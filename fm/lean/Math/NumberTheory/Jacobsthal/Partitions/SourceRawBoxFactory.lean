@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.WeightedTwoExceptions
-import number_theory.jacobsthal.paths.OutsideExceptionsWitness
+import NumberTheory.Jacobsthal.Estimates.WeightedTwoExceptions
+import NumberTheory.Jacobsthal.Paths.OutsideExceptionsWitness
 
 namespace OAI
 

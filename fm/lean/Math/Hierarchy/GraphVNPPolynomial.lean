@@ -1,4 +1,4 @@
-import hierarchy.GraphContractions
+import Hierarchy.GraphContractions
 
 namespace OAI
 /-! # A Boolean-witness polynomial for vertex-table contraction

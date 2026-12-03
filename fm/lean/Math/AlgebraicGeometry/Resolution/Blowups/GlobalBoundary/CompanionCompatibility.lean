@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.Companion
-import algebraic_geometry.resolution.blowups.global_boundary.SequenceCompatibility
+import AlgebraicGeometry.Resolution.Blowups.Global.Companion
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.SequenceCompatibility
 
 /-! # Companion Compatibility -/
 

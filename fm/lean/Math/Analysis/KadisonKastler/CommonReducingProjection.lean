@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.FiniteFactorCommutantNear
-import analysis.kadison_kastler.NearbyProjectionRounding
-import analysis.kadison_kastler.CloseProjectionConjugacy
-import analysis.kadison_kastler.SelfAdjointApproximation
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.FiniteFactorCommutantNear
+import Analysis.KadisonKastler.NearbyProjectionRounding
+import Analysis.KadisonKastler.CloseProjectionConjugacy
+import Analysis.KadisonKastler.SelfAdjointApproximation
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
 
 namespace OAI
 

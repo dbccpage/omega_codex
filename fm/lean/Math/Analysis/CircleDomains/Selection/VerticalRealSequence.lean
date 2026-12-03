@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RealSequencePayment
-import analysis.circle_domains.modulus.VerticalLimitPayment
+import Analysis.CircleDomains.Modulus.RealSequencePayment
+import Analysis.CircleDomains.Modulus.VerticalLimitPayment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.TransversePhysicalCount
+import MeasureTheory.Falconer.Estimates.TransversePhysicalCount
 
 namespace OAI
 

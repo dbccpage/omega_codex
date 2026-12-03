@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredHaloChart
-import hierarchy.DescentHaloRankRAM
-import hierarchy.DescentOrdinaryDonorHalo
+import Hierarchy.DescentMeasuredHaloChart
+import Hierarchy.DescentHaloRankRAM
+import Hierarchy.DescentOrdinaryDonorHalo
 
 namespace OAI
 

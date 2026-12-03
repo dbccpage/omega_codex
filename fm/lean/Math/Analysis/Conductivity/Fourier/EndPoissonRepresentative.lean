@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.fourier.TorusFlatMode
-import analysis.conductivity.sobolev.CollarLpPullback
-import analysis.conductivity.fourier.EndPoissonJets
+import Analysis.Conductivity.Fourier.TorusFlatMode
+import Analysis.Conductivity.Sobolev.CollarLpPullback
+import Analysis.Conductivity.Fourier.EndPoissonJets
 
 namespace OAI
 

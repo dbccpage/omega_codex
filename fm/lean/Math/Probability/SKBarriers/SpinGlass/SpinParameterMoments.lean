@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinParameterRegular
-import probability.sk_barriers.calculus.ParameterHierarchyMoment
-import probability.sk_barriers.gaussian.BlockStein
+import Probability.SKBarriers.SpinGlass.SpinParameterRegular
+import Probability.SKBarriers.Calculus.ParameterHierarchyMoment
+import Probability.SKBarriers.Gaussian.BlockStein
 
 namespace OAI
 

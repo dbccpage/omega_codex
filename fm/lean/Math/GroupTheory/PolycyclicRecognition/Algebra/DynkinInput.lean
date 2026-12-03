@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.DynkinWords
-import group_theory.polycyclic_recognition.geometry.LieExponential
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinWords
+import GroupTheory.PolycyclicRecognition.Geometry.LieExponential
 import Mathlib.Algebra.Lie.Nilpotent
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteAdaptiveObservable
+import Combinatorics.ContingencyTables.Transport.FiniteAdaptiveObservable
 
 namespace OAI
 

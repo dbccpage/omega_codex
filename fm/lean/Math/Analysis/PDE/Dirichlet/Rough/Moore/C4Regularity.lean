@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.rough.GeometricIFT
-import analysis.pde.dirichlet.rough.GeometricGlobal
-import analysis.pde.dirichlet.rough.moore.C2Representative
+import Analysis.PDE.Dirichlet.Rough.GeometricIFT
+import Analysis.PDE.Dirichlet.Rough.GeometricGlobal
+import Analysis.PDE.Dirichlet.Rough.Moore.C2Representative
 
 noncomputable section
 open Set Module

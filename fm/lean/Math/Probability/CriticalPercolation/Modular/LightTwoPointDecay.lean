@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.criticality.TwoPoint
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.modular.ModularSuperlevels
-import probability.critical_percolation.modular.CriticalHeavyNull
+import Probability.CriticalPercolation.Criticality.TwoPoint
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.Modular.ModularSuperlevels
+import Probability.CriticalPercolation.Modular.CriticalHeavyNull
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.FreeGroupInitialSubgroups
+import Analysis.Pureness.GroupAlgebra.FreeGroupInitialSubgroups
 import Mathlib.GroupTheory.FreeGroup.Reduce
 import Mathlib.Data.Set.Finite.List
 

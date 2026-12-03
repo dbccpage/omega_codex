@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ProperDescent
-import algebraic_geometry.intersection_theory.projection_formula.general.SimultaneousMoving
-import algebraic_geometry.intersection_theory.projection_formula.ProperCycleLinearity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ProperDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.SimultaneousMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProperCycleLinearity
 
 /-! # General Chow Intersection -/
 

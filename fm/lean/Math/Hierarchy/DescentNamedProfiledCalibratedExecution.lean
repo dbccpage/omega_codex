@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedProfiledCalendarRate
-import hierarchy.DescentNamedProfiledExecution
-import hierarchy.DescentNamedSelectedExecution
-import hierarchy.DescentNamedProfileRoom
-import hierarchy.DescentRegisteredReceiverPurchase
+import Hierarchy.DescentNamedProfiledCalendarRate
+import Hierarchy.DescentNamedProfiledExecution
+import Hierarchy.DescentNamedSelectedExecution
+import Hierarchy.DescentNamedProfileRoom
+import Hierarchy.DescentRegisteredReceiverPurchase
 
 namespace OAI
 /-! # The profiled calendar executes every issued ordinary step on arbitrary memory -/

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.TransverseStabilizerLimit
+import NumberTheory.DukePrimeDegree.Dynamics.TransverseStabilizerLimit
 
 namespace OAI
 

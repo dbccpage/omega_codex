@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.divisor.GenericUnit
-import algebraic_geometry.intersection_theory.projection_formula.support.LocalFraction
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicDivisorRatio
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.GenericUnit
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.LocalFraction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicDivisorRatio
 
 /-! # Restricted Divisor Order -/
 

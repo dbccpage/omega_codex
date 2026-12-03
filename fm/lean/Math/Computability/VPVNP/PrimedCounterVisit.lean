@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterStackBounds
+import Computability.VPVNP.PrimedCounterStackBounds
 
 /-!
 # Online traversal with a shared histogram

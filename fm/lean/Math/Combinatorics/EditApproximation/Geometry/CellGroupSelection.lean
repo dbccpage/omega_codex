@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.GroupCells
-import combinatorics.edit_approximation.geometry.BandGroupSampling
-import combinatorics.edit_approximation.numerics.RationalWideStep
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.GroupCells
+import Combinatorics.EditApproximation.Geometry.BandGroupSampling
+import Combinatorics.EditApproximation.Numerics.RationalWideStep
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

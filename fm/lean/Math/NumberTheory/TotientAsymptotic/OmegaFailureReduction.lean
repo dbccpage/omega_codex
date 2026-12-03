@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ResidualFactorCount
-import number_theory.totient_asymptotic.NormalDiscardDecay
-import number_theory.totient_asymptotic.ExtractTail
+import NumberTheory.TotientAsymptotic.ResidualFactorCount
+import NumberTheory.TotientAsymptotic.NormalDiscardDecay
+import NumberTheory.TotientAsymptotic.ExtractTail
 
 namespace OAI
 

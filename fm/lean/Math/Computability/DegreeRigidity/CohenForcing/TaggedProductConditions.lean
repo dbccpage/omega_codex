@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CountedCohenConditions
+import Computability.DegreeRigidity.CohenForcing.CountedCohenConditions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CayleyNaturality
+import Topology.CoarseAssembly.CayleyNaturality
 import Mathlib.Analysis.CStarAlgebra.Unitization
 
 namespace OAI

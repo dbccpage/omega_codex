@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.FunctionsGluing
-import algebraic_geometry.crystalline.cohomology.module.LargeLimitReflection
+import AlgebraicGeometry.Crystalline.Cohomology.FunctionsGluing
+import AlgebraicGeometry.Crystalline.Cohomology.Module.LargeLimitReflection
 
 /-! # Functions Sheaf -/
 

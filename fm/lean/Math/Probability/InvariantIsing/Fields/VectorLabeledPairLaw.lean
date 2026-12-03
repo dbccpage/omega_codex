@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.VectorLabeledSeedTransport
-import probability.invariant_ising.arrays.CoordinateReplicaAncestry
-import probability.invariant_ising.fields.NoiseReplicaPairData
-import probability.invariant_ising.arrays.CoordinatePairData
+import Probability.InvariantIsing.Fields.VectorLabeledSeedTransport
+import Probability.InvariantIsing.Arrays.CoordinateReplicaAncestry
+import Probability.InvariantIsing.Fields.NoiseReplicaPairData
+import Probability.InvariantIsing.Arrays.CoordinatePairData
 
 namespace OAI
 

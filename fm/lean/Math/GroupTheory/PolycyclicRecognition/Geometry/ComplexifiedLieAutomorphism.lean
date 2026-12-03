@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SemisimpleLieLogarithm
-import group_theory.polycyclic_recognition.geometry.ComplexifiedCartan
+import GroupTheory.PolycyclicRecognition.Geometry.SemisimpleLieLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexifiedCartan
 
 namespace OAI
 

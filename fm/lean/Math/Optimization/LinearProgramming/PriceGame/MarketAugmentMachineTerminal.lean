@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketFlowMachine
-import optimization.linear_programming.price_game.MarketBitStackBridge
-import optimization.linear_programming.price_game.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachine
+import Optimization.LinearProgramming.PriceGame.MarketBitStackBridge
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
 
 /-! Computing the terminal integer banks and endpoint address for a serialized unit augmentation. -/
 

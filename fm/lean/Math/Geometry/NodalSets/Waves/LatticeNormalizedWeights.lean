@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.LatticeDerivativeTail
-import geometry.nodal_sets.waves.LatticeVarianceComparison
+import Geometry.NodalSets.Waves.LatticeDerivativeTail
+import Geometry.NodalSets.Waves.LatticeVarianceComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedRefinedCoverError
+import Combinatorics.Progressions.Estimates.AllocatedRefinedCoverError
 
 namespace OAI
 

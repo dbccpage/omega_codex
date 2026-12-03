@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSpectatorCongruence
-import number_theory.ostmann.arithmetic.MovingSupportedCells
-import number_theory.ostmann.arithmetic.MovingArithmeticPrimeComparison
+import NumberTheory.Ostmann.Arithmetic.MovingSpectatorCongruence
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedCells
+import NumberTheory.Ostmann.Arithmetic.MovingArithmeticPrimeComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmoothSurfaceDoubleChart
+import Geometry.SurfaceImmersion.Whitney.SmoothSurfaceDoubleChart
 
 namespace OAI
 

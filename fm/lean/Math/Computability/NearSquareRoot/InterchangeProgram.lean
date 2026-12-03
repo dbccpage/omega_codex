@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Rails
-import computability.integer_multiplication.code.Recurse
+import Computability.IntegerMultiplication.Strip.Rails
+import Computability.IntegerMultiplication.Code.Recurse
 
 /-!
 # Closing fixed-stage interchange programs on the P192 stack machine

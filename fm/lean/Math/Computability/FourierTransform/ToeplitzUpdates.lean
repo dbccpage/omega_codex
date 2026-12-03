@@ -1,5 +1,5 @@
-import computability.fourier_transform.CirculantUpdates
-import computability.fourier_transform.ToeplitzIdentities
+import Computability.FourierTransform.CirculantUpdates
+import Computability.FourierTransform.ToeplitzIdentities
 
 namespace OAI
 

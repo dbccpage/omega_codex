@@ -1,7 +1,7 @@
-import probability.sle.mass.CompactSpatialMass
-import probability.sle.geometry.CountablePastBound
-import probability.sle.gauge.ExpectedBadGrid
-import probability.sle.gauge.ExactMomentGauge
+import Probability.SLE.Mass.CompactSpatialMass
+import Probability.SLE.Geometry.CountablePastBound
+import Probability.SLE.Gauge.ExpectedBadGrid
+import Probability.SLE.Gauge.ExactMomentGauge
 
 namespace OAI
 

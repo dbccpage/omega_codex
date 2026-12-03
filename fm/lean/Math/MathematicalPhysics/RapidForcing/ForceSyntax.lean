@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.VelocitySyntax
+import MathematicalPhysics.RapidForcing.VelocitySyntax
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelComputableWidthCheck
-import computability.near_square_root.KernelPassComputableEncode
-import computability.near_square_root.KernelBinaryTemplate
-import computability.near_square_root.ScheduleGeneratorCode
+import Computability.NearSquareRoot.KernelComputableWidthCheck
+import Computability.NearSquareRoot.KernelPassComputableEncode
+import Computability.NearSquareRoot.KernelBinaryTemplate
+import Computability.NearSquareRoot.ScheduleGeneratorCode
 
 /-! # Certified search for the finite normalized template in a uniform program
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentGLFiber
-import hierarchy.DescentBaseVariance
+import Hierarchy.DescentGLFiber
+import Hierarchy.DescentBaseVariance
 
 namespace OAI
 /-! # Uniform invertible layouts for dyadic base reservation -/

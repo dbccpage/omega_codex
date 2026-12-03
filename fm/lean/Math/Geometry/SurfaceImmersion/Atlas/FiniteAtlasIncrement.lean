@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.FiniteAtlasFreeRestore
-import geometry.surface_immersion.correction.PolynomialCubicRemainder
-import geometry.surface_immersion.atlas.AtlasIncrementBound
+import Geometry.SurfaceImmersion.Correction.FiniteAtlasFreeRestore
+import Geometry.SurfaceImmersion.Correction.PolynomialCubicRemainder
+import Geometry.SurfaceImmersion.Atlas.AtlasIncrementBound
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.OpenFactor
-import number_theory.padic_hodge.geometric_comparison.bounded.AmbientMono
-import number_theory.padic_hodge.geometric_comparison.crystalline.BaseImage
-import number_theory.padic_hodge.geometric_comparison.ProductMap
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProducts
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Products
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.OpenFactor
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.AmbientMono
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.BaseImage
+import NumberTheory.PadicHodge.GeometricComparison.ProductMap
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProducts
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Products
 
 /-! # Local Product -/
 

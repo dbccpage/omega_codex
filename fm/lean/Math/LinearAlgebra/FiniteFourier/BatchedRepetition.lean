@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.BatchedDelay
-import linear_algebra.finite_fourier.BatchedBorderQuotient
-import linear_algebra.spectral_books.KroneckerRank
+import LinearAlgebra.FiniteFourier.BatchedDelay
+import LinearAlgebra.FiniteFourier.BatchedBorderQuotient
+import LinearAlgebra.SpectralBooks.KroneckerRank
 
 /-! # Repetition of a joint geometric border point -/
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CircularProfileThreshold
+import Geometry.SurfaceImmersion.Primitive.CircularProfileThreshold
 
 namespace OAI
 

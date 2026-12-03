@@ -1,9 +1,9 @@
-import optimization.linear_programming.price_game.ControlTrialResultWire
-import optimization.linear_programming.price_game.ControlEncodingState
-import optimization.linear_programming.price_game.ControlTrialSourceWeight
-import optimization.linear_programming.price_game.ControlTrialSourceMarks
-import optimization.linear_programming.price_game.TrialExecutionWeightSize
-import optimization.linear_programming.price_game.TrialCachedGrid
+import Optimization.LinearProgramming.PriceGame.ControlTrialResultWire
+import Optimization.LinearProgramming.PriceGame.ControlEncodingState
+import Optimization.LinearProgramming.PriceGame.ControlTrialSourceWeight
+import Optimization.LinearProgramming.PriceGame.ControlTrialSourceMarks
+import Optimization.LinearProgramming.PriceGame.TrialExecutionWeightSize
+import Optimization.LinearProgramming.PriceGame.TrialCachedGrid
 
 /-! Close the native stack's record invariants on the actual nested source execution. -/
 namespace OAI

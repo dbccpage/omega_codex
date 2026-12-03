@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SmallCoefficientConstants
+import GroupTheory.PolycyclicRecognition.Algebra.SmallCoefficientConstants
 
 namespace OAI
 

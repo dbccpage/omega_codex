@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ParameterHalfDet
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ParameterHalfDet
 
 /-! # Transported Graph Frame -/
 

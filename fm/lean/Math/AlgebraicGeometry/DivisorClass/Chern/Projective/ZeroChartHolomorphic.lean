@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultZeroKernel
-import algebraic_geometry.divisor_class.chern.projective.BasePartition
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultZeroKernel
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BasePartition
 
 /-! # Zero Chart Holomorphic -/
 

@@ -1,5 +1,5 @@
-import computability.fourier_transform.ScalarPreparation
-import computability.fourier_transform.ToeplitzUpdates
+import Computability.FourierTransform.ScalarPreparation
+import Computability.FourierTransform.ToeplitzUpdates
 
 namespace OAI
 

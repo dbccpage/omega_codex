@@ -1,5 +1,5 @@
 import Mathlib.Algebra.MvPolynomial.Monad
-import combinatorics.progressions.estimates.StrideProductBounds
+import Combinatorics.Progressions.Estimates.StrideProductBounds
 
 namespace OAI
 

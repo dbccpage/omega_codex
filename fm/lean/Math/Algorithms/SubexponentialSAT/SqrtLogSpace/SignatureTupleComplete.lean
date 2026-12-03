@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleCommand
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleSource
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleBranchSpace
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorProgram
-import algorithms.subexponential_sat.sqrt_log_space.QueryVisitorCorrect
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleState
-import algorithms.subexponential_sat.sqrt_log_space.SignatureKeySource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleCommand
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleSource
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleBranchSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryVisitorCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleState
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureKeySource
 
 /-! Concrete cursor invariants for the fixed attained-signature controller.
 The integer head matrices come from native source words.  Each boundary uses

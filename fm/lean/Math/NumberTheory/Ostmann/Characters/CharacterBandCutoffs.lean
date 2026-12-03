@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
-import number_theory.ostmann.characters.CharacterFourierBudgets
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.Characters.CharacterFourierBudgets
 
 namespace OAI
 

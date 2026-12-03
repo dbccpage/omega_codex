@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.relative.CrossRepresentatives
-import algebraic_geometry.divisor_class.chern.DiskTensorCycle
+import AlgebraicGeometry.DivisorClass.Chern.Relative.CrossRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.DiskTensorCycle
 
 /-! # Cross Filling -/
 

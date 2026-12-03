@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.FixedSumFinite
+import NumberTheory.EgyptianFractions.FixedSumFinite
 
 namespace OAI
 noncomputable section

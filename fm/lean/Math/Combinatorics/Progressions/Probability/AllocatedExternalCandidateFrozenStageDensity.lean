@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateAxisFreezingConclusion
-import combinatorics.progressions.geometry.AllocatedExternalLocalChartKeepBounds
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateAxisFreezingConclusion
+import Combinatorics.Progressions.Geometry.AllocatedExternalLocalChartKeepBounds
 
 namespace OAI
 

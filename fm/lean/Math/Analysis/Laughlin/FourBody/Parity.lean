@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.CoefficientLimit
+import Analysis.Laughlin.FourBody.CoefficientLimit
 
 namespace OAI
 

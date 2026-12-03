@@ -1,6 +1,6 @@
 import Mathlib.SetTheory.Cardinal.Finite
-import number_theory.ostmann.construction.RepeatedPrior
-import number_theory.ostmann.tree.PartitionProducts
+import NumberTheory.Ostmann.Construction.RepeatedPrior
+import NumberTheory.Ostmann.Tree.PartitionProducts
 
 namespace OAI
 

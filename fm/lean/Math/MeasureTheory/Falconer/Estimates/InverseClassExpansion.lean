@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DescriptorSeededInverse
+import MeasureTheory.Falconer.Estimates.DescriptorSeededInverse
 
 namespace OAI
 

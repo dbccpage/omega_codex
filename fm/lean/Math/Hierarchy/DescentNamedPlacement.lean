@@ -1,5 +1,5 @@
-import hierarchy.DescentReindexedMass
-import hierarchy.DescentGroupStageData
+import Hierarchy.DescentReindexedMass
+import Hierarchy.DescentGroupStageData
 
 namespace OAI
 /-! # Physical relabeling of a grouped stage and its occupied coordinates -/

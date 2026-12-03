@@ -1,6 +1,6 @@
-import analysis.pureness.projections.ProjectionDimensionUniqueness
-import analysis.pureness.quasitrace.CentralQuasitraceCompression
-import analysis.pureness.traces.TracialStates
+import Analysis.Pureness.Projections.ProjectionDimensionUniqueness
+import Analysis.Pureness.Quasitrace.CentralQuasitraceCompression
+import Analysis.Pureness.Traces.TracialStates
 
 namespace OAI
 noncomputable section

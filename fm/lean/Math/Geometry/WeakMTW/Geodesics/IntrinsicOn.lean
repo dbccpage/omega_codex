@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.IntrinsicUniqueness
+import Geometry.WeakMTW.Geodesics.IntrinsicUniqueness
 
 namespace OAI
 

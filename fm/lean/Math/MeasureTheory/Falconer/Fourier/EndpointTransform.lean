@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SphericalEnergy
+import MeasureTheory.Falconer.Estimates.SphericalEnergy
 
 namespace OAI
 

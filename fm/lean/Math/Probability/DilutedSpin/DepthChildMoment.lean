@@ -1,4 +1,4 @@
-import probability.diluted_spin.SpatialScheduledContinuity
+import Probability.DilutedSpin.SpatialScheduledContinuity
 
 namespace OAI
 

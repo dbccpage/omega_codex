@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTableSpecialization
-import computability.border_vnp.DiagonalCellEntries
-import computability.vpvnp.RAMSerialization
+import Computability.BorderVNP.CubeTableSpecialization
+import Computability.BorderVNP.DiagonalCellEntries
+import Computability.VPVNP.RAMSerialization
 
 /-!
 # Realizing the cube identity as tagged physical bit networks

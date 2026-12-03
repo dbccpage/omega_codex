@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.dictionary.InverseUniformSource
-import number_theory.dirichlet_l.descent.ClippedEnergy
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerClipping
-import number_theory.dirichlet_l.inversion.InitialEnergyCallerUniform
+import NumberTheory.DirichletL.Dictionary.InverseUniformSource
+import NumberTheory.DirichletL.Descent.ClippedEnergy
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerClipping
+import NumberTheory.DirichletL.Inversion.InitialEnergyCallerUniform
 
 namespace OAI
 

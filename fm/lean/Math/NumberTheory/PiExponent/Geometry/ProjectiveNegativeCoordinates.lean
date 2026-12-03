@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.cohomology.ProjectiveFramedCech
-import number_theory.pi_exponent.geometry.LineBundleInverse
-import number_theory.pi_exponent.geometry.ProjectiveNegativeFrames
-import number_theory.pi_exponent.geometry.ProjectiveNegativeTransitions
+import NumberTheory.PiExponent.Cohomology.ProjectiveFramedCech
+import NumberTheory.PiExponent.Geometry.LineBundleInverse
+import NumberTheory.PiExponent.Geometry.ProjectiveNegativeFrames
+import NumberTheory.PiExponent.Geometry.ProjectiveNegativeTransitions
 
 namespace OAI
 

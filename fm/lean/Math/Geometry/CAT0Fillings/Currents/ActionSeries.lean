@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.ComponentMass
-import geometry.cat0_fillings.currents.ActionLimits
+import Geometry.CAT0Fillings.Currents.ComponentMass
+import Geometry.CAT0Fillings.Currents.ActionLimits
 
 namespace OAI
 

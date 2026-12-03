@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionOuterPhaseLaw
-import combinatorics.contingency_tables.counting.CompanionOuterWidths
-import combinatorics.contingency_tables.counting.CompanionHistoryReadback
+import Combinatorics.ContingencyTables.Counting.CompanionOuterPhaseLaw
+import Combinatorics.ContingencyTables.Counting.CompanionOuterWidths
+import Combinatorics.ContingencyTables.Counting.CompanionHistoryReadback
 
 namespace OAI
 

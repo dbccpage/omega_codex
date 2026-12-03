@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.BlockPrefixRetention
-import measure_theory.falconer.estimates.PlanarTreeUniformization
+import MeasureTheory.Falconer.Incidence.BlockPrefixRetention
+import MeasureTheory.Falconer.Estimates.PlanarTreeUniformization
 
 namespace OAI
 

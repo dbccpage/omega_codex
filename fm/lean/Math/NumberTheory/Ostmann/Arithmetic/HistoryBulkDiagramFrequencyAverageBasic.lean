@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkResidueJointAverage
-import number_theory.ostmann.arithmetic.HistoryBulkResidueNormSumTests
-import number_theory.ostmann.arithmetic.HistoryPairedFrequencyAverageRingUnit
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueJointAverage
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueNormSumTests
+import NumberTheory.Ostmann.Arithmetic.HistoryPairedFrequencyAverageRingUnit
 
 namespace OAI
 

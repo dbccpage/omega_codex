@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.SmoothRadiusKernel
-import analysis.fourier.square_function.ClassicalPlancherel
-import analysis.fourier.square_function.shell.OperatorBounds
+import Analysis.Fourier.SquareFunction.SmoothRadiusKernel
+import Analysis.Fourier.SquareFunction.ClassicalPlancherel
+import Analysis.Fourier.SquareFunction.Shell.OperatorBounds
 
 open OAI.Analysis.Fourier.Wave
 

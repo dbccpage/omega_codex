@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowPeriodFilter
-import number_theory.dirichlet_l.reflection.PunctureAbsorption
+import NumberTheory.DirichletL.Detector.LowPeriodFilter
+import NumberTheory.DirichletL.Reflection.PunctureAbsorption
 
 namespace OAI
 

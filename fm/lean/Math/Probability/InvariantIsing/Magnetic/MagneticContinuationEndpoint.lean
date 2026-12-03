@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticScalarContinuation
-import probability.invariant_ising.magnetic.MagneticBiasEndpoint
+import Probability.InvariantIsing.Magnetic.MagneticScalarContinuation
+import Probability.InvariantIsing.Magnetic.MagneticBiasEndpoint
 
 namespace OAI
 

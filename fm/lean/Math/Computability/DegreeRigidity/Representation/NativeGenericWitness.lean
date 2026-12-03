@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.NativeModelCompatibility
-import computability.degree_rigidity.representation.GroundGenericRequirements
+import Computability.DegreeRigidity.Representation.NativeModelCompatibility
+import Computability.DegreeRigidity.Representation.GroundGenericRequirements
 
 namespace OAI
 

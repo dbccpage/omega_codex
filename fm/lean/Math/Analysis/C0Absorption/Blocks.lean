@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Angles
+import Analysis.C0Absorption.Angles
 
 namespace OAI
 

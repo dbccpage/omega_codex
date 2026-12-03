@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.ConnectedFieldCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.GlobalFunctionsMatrix
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.KernelAffineFieldTests
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.ConnectednessFieldTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.ConnectedFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.GlobalFunctionsMatrix
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.KernelAffineFieldTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.ConnectednessFieldTests
 
 /-! # Connected Open -/
 

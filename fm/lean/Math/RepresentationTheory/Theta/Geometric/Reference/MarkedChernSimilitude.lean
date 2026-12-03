@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.DualMorphism
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.MultiplicationPeriods
+import RepresentationTheory.Theta.Geometric.Reference.DualMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.MultiplicationPeriods
 
 /-! # Marked Chern Similitude -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalGatePadding
-import hierarchy.DescentTerminalDenseWindowRAM
-import hierarchy.DescentTerminalScalarTransposes
+import Hierarchy.DescentTerminalGatePadding
+import Hierarchy.DescentTerminalDenseWindowRAM
+import Hierarchy.DescentTerminalScalarTransposes
 
 namespace OAI
 /-! # A single paid host for every branch's two terminal transposes -/

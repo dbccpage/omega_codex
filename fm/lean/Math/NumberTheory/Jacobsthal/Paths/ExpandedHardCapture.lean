@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.RegularStoppedEvent
+import NumberTheory.Jacobsthal.Probability.RegularStoppedEvent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.NestedJordanLimits
-import analysis.circle_domains.topology.HorizontalFrontierCrossings
+import Analysis.CircleDomains.Topology.NestedJordanLimits
+import Analysis.CircleDomains.Topology.HorizontalFrontierCrossings
 
 namespace OAI
 

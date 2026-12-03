@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.ConormalBilinear
-import algebraic_geometry.abelian_moduli.reference_family.abelian.TangentIntegralAction
-import algebraic_geometry.abelian_moduli.reference_family.RosatiBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.ConormalBilinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.TangentIntegralAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RosatiBaseChange
 
 /-! # Tangent Bilinear -/
 

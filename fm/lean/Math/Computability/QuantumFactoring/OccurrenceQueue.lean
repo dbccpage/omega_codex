@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TraceBounds
+import Computability.QuantumFactoring.TraceBounds
 
 namespace OAI
 

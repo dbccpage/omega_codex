@@ -1,7 +1,7 @@
-import combinatorics.ryser.geometry.ProjectionPair
-import combinatorics.ryser.geometry.SliceEnergy
-import combinatorics.ryser.probability.Product
-import combinatorics.ryser.probability.Variance
+import Combinatorics.Ryser.Geometry.ProjectionPair
+import Combinatorics.Ryser.Geometry.SliceEnergy
+import Combinatorics.Ryser.Probability.Product
+import Combinatorics.Ryser.Probability.Variance
 import Mathlib.Algebra.Group.Units.Equiv
 
 namespace OAI

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.OrthogonalVertices
-import topology.artin_groups.cancellation.ReducedDifferential2
-import topology.artin_groups.complexes.Identity
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
+import Topology.ArtinGroups.Cancellation.ReducedDifferential2
+import Topology.ArtinGroups.Complexes.Identity
 
 namespace OAI
 

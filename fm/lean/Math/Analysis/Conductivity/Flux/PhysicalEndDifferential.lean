@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.CollarLocalInverse
-import analysis.conductivity.fourier.EndPoissonDifferential
+import Analysis.Conductivity.Geometry.CollarLocalInverse
+import Analysis.Conductivity.Fourier.EndPoissonDifferential
 
 namespace OAI
 

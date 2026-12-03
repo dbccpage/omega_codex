@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.FunctionFields
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.Cycles.Functoriality.FunctionFields
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Generic Fiber -/

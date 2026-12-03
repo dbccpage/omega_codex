@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverElectedRoot
-import hierarchy.TraceReceiverTerminalHalves
-import hierarchy.GridReceiverDirectoryRestore
-import hierarchy.TraceReceiverWarmSources
+import Hierarchy.TraceReceiverElectedRoot
+import Hierarchy.TraceReceiverTerminalHalves
+import Hierarchy.GridReceiverDirectoryRestore
+import Hierarchy.TraceReceiverWarmSources
 
 namespace OAI
 /-! # The physical archive and descriptor through both receiver elections -/

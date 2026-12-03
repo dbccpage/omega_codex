@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrozenFrequencyAverage
-import number_theory.ostmann.arithmetic.FrozenRegularSupport
+import NumberTheory.Ostmann.Arithmetic.FrozenFrequencyAverage
+import NumberTheory.Ostmann.Arithmetic.FrozenRegularSupport
 
 namespace OAI
 

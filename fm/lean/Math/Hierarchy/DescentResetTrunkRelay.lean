@@ -1,5 +1,5 @@
-import hierarchy.DescentResetCandidateMeta
-import hierarchy.DescentResetWindowStemOrder
+import Hierarchy.DescentResetCandidateMeta
+import Hierarchy.DescentResetWindowStemOrder
 
 namespace OAI
 /-! # The one public reset trunk counts actual incoming original stem slots at its relay -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ControlledGeneratorFamily
-import algebraic_geometry.resolution.blowups.WeightedHypersurfaceTransform
+import AlgebraicGeometry.Resolution.Blowups.ControlledGeneratorFamily
+import AlgebraicGeometry.Resolution.Blowups.WeightedHypersurfaceTransform
 
 /-! # Weighted Generator Family -/
 

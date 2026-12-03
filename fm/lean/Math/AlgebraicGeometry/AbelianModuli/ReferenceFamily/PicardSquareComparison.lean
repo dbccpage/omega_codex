@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.SchemePullback
+import AlgebraicGeometry.Picard.Homomorphisms.SchemePullback
 
 /-! # Picard Square Comparison -/
 

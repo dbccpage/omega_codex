@@ -1,6 +1,6 @@
-import geometry.nikodym.riemannian.Space
-import geometry.nikodym.riemannian.Lower
-import geometry.nikodym.riemannian.Convex
+import Geometry.Nikodym.Riemannian.Space
+import Geometry.Nikodym.Riemannian.Lower
+import Geometry.Nikodym.Riemannian.Convex
 
 noncomputable section
 open Set Bundle Manifold

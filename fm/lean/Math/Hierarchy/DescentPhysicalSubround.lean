@@ -1,7 +1,7 @@
-import hierarchy.DescentNetworkWorld
-import hierarchy.DescentGadgetEvaluation
-import hierarchy.DescentMergedCableCost
-import hierarchy.DescentNetworkStep
+import Hierarchy.DescentNetworkWorld
+import Hierarchy.DescentGadgetEvaluation
+import Hierarchy.DescentMergedCableCost
+import Hierarchy.DescentNetworkStep
 
 namespace OAI
 /-! # A complete selected wire-saving subround as a sum of actual physical graphs -/

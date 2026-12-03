@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceHamiltonian
-import mathematical_physics.continuum_coulomb.many_body.Singlet
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceHamiltonian
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.Singlet
 
 namespace OAI
 

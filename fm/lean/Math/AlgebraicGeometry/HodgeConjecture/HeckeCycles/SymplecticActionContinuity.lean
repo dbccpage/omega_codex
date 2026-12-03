@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.PositionReindex
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
 
 /-! # Symplectic Action Continuity -/
 

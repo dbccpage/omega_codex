@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AdditionProgressionGeometry
-import number_theory.joint_dickman.arithmetic.LargeDivisorReciprocals
+import NumberTheory.JointDickman.Amplification.AdditionProgressionGeometry
+import NumberTheory.JointDickman.Arithmetic.LargeDivisorReciprocals
 
 namespace OAI
 

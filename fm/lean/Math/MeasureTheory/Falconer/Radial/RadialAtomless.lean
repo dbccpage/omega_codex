@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.EuclideanWeakApproximation
-import measure_theory.falconer.geometry.SurfaceTestNorm
+import MeasureTheory.Falconer.Geometry.EuclideanWeakApproximation
+import MeasureTheory.Falconer.Geometry.SurfaceTestNorm
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

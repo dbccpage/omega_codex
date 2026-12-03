@@ -1,2 +1,2 @@
-import probability.diluted_spin.MarkInsertion
+import Probability.DilutedSpin.MarkInsertion
 

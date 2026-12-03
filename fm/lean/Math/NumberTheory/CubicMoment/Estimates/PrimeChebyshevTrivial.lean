@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeChebyshevDeweight
+import NumberTheory.CubicMoment.Estimates.PrimeChebyshevDeweight
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 namespace OAI

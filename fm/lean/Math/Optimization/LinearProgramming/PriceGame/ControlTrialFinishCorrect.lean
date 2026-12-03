@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialFinishMachine
-import optimization.linear_programming.price_game.ControlFeedbackRefines
+import Optimization.LinearProgramming.PriceGame.ControlTrialFinishMachine
+import Optimization.LinearProgramming.PriceGame.ControlFeedbackRefines
 
 namespace OAI
 namespace Optimization

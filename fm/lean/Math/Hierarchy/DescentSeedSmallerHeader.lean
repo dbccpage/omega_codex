@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedHeaderLayout
-import hierarchy.DescentTerminalAppendixBinMonotone
+import Hierarchy.DescentSeedHeaderLayout
+import Hierarchy.DescentTerminalAppendixBinMonotone
 
 namespace OAI
 /-! # Address of the voted header when the actual terminal input uses fewer chip bins -/

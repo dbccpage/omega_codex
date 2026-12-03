@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GradeBInternal
-import combinatorics.chromatic.graded_algebra.DHomogeneous
+import Combinatorics.Chromatic.Shuffle.GradeBInternal
+import Combinatorics.Chromatic.GradedAlgebra.DHomogeneous
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorInitialize
-import computability.vpvnp.LiveHeaderAdvice
+import Computability.VPVNP.LiveEvaluatorInitialize
+import Computability.VPVNP.LiveHeaderAdvice
 
 /-!
 # Little-endian rows of the evaluator's distributed advice

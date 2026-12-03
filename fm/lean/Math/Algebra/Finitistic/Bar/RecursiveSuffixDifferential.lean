@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.RecursiveSuffixFaces
-import algebra.finitistic.bar.RecursiveSuffixSums
+import Algebra.Finitistic.Bar.RecursiveSuffixFaces
+import Algebra.Finitistic.Bar.RecursiveSuffixSums
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits CategoryTheory.Preadditive TensorProduct TrivSqZeroExt

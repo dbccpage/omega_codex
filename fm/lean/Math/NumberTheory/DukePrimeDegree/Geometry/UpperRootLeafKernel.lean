@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.UpperRootNormalizedLeaves
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootNormalizedLeaves
 
 namespace OAI
 

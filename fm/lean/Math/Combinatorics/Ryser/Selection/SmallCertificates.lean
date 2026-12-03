@@ -1,6 +1,6 @@
-import combinatorics.ryser.selection.PoolLaw
-import combinatorics.ryser.selection.Forbidden
-import combinatorics.ryser.selection.IndependentTail
+import Combinatorics.Ryser.Selection.PoolLaw
+import Combinatorics.Ryser.Selection.Forbidden
+import Combinatorics.Ryser.Selection.IndependentTail
 
 namespace OAI
 

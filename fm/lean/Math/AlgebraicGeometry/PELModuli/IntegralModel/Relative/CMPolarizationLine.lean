@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PoincareSimilitude
-import algebraic_geometry.pel_moduli.integral_model.PolarizationLineBaseChange
-import algebraic_geometry.pel_moduli.integral_model.cm.ActionGeneratorFaithfulness
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PoincareSimilitude
+import AlgebraicGeometry.PELModuli.IntegralModel.PolarizationLineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.ActionGeneratorFaithfulness
 
 /-! # CM Polarization Line -/
 

@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.BallCover
+import Analysis.Fourier.Restriction.BallCover
 import Mathlib
 
 open _root_.MeasureTheory

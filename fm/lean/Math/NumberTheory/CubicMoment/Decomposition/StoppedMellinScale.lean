@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedDivisorGeometry
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.SeparationFulfillmentCodes
+import SetTheory.PartitionPrinciple.Definability.SeparationFulfillmentCodes
 
 namespace OAI
 

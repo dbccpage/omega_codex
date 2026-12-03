@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabCoordinates
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabCoordinates
 
 namespace OAI
 

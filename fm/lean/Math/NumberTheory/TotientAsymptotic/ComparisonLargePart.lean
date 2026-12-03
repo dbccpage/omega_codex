@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ComparisonSizes
-import number_theory.totient_asymptotic.BandComparison
+import NumberTheory.TotientAsymptotic.ComparisonSizes
+import NumberTheory.TotientAsymptotic.BandComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.posterior_replicas.information.FiniteKL
+import Probability.PosteriorReplicas.Information.FiniteKL
 
 namespace OAI
 

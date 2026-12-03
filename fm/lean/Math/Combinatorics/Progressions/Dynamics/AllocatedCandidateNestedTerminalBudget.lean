@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedCandidateTerminalNextWork
+import Combinatorics.Progressions.Estimates.AllocatedCandidateTerminalNextWork
 
 namespace OAI
 

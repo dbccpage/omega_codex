@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalRows
+import Computability.VPVNP.PairTraversalRows
 
 /-!
 # The order of placement fibers throughout a selected compressor branch

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RecurrentSourceBundles
-import group_theory.polycyclic_recognition.algebra.GroupedGoodWords
+import GroupTheory.PolycyclicRecognition.Algebra.RecurrentSourceBundles
+import GroupTheory.PolycyclicRecognition.Algebra.GroupedGoodWords
 
 namespace OAI
 

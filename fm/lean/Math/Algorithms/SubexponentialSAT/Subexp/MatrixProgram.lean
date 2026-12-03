@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixScalarProgram
-import algorithms.subexponential_sat.subexp.MatrixCosts
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixScalarProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixCosts
 
 namespace OAI.Algorithms
 

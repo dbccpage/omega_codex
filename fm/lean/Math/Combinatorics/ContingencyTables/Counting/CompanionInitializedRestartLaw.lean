@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CompanionInitializedRestartSemantics
-import combinatorics.contingency_tables.counting.CompanionRestartNativeLaw
-import combinatorics.contingency_tables.machines.FiniteEncodedBind
-import combinatorics.contingency_tables.counting.CompanionRestartPadding
+import Combinatorics.ContingencyTables.Counting.CompanionInitializedRestartSemantics
+import Combinatorics.ContingencyTables.Counting.CompanionRestartNativeLaw
+import Combinatorics.ContingencyTables.Machines.FiniteEncodedBind
+import Combinatorics.ContingencyTables.Counting.CompanionRestartPadding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.RescalingEstimates
+import Analysis.Mahler.RescalingEstimates
 
 namespace OAI
 

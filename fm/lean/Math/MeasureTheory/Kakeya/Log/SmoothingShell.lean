@@ -1,7 +1,7 @@
-import measure_theory.kakeya.log.Smoothing
-import analysis.fourier.bochner_riesz.ProjectedShell
-import analysis.fourier.bochner_riesz.shell.Operator
-import analysis.fourier.bochner_riesz.PacketNorm
+import MeasureTheory.Kakeya.Log.Smoothing
+import Analysis.Fourier.BochnerRiesz.ProjectedShell
+import Analysis.Fourier.BochnerRiesz.Shell.Operator
+import Analysis.Fourier.BochnerRiesz.PacketNorm
 
 open OAI.Analysis.Fourier.Wave
 

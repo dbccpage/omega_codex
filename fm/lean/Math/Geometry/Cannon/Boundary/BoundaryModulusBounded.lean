@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.flows.BoundaryRecordFlow
-import geometry.cannon.flows.CenterNeighborhood
+import Geometry.Cannon.Flows.BoundaryRecordFlow
+import Geometry.Cannon.Flows.CenterNeighborhood
 
 namespace OAI
 

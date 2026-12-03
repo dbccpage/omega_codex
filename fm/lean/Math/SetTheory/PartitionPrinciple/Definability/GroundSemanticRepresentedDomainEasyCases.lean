@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundOrdinaryEqualityDecisionFusion
-import set_theory.partition_principle.transfinite.GroundCountableRowSequenceReflection
+import SetTheory.PartitionPrinciple.Forcing.GroundOrdinaryEqualityDecisionFusion
+import SetTheory.PartitionPrinciple.Transfinite.GroundCountableRowSequenceReflection
 
 namespace OAI
 

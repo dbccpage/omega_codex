@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryBimodule
-import algebra.finitistic.ordinary.OrdinaryVertexCompression
-import algebra.finitistic.ordinary.OrdinaryTensorIdealActions
+import Algebra.Finitistic.Ordinary.OrdinaryBimodule
+import Algebra.Finitistic.Ordinary.OrdinaryVertexCompression
+import Algebra.Finitistic.Ordinary.OrdinaryTensorIdealActions
 
 namespace OAI
 noncomputable section

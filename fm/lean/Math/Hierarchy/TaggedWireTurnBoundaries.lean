@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireWordTurns
-import hierarchy.TaggedWireWalkVisits
+import Hierarchy.TaggedWireWordTurns
+import Hierarchy.TaggedWireWalkVisits
 
 namespace OAI
 /-! # Exact signed sides of the two links at each native itinerary boundary -/

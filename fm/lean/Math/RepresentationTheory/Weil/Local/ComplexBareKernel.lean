@@ -1,5 +1,5 @@
-import representation_theory.weil.local.GeneralSchur
-import representation_theory.weil.local.BareGeneration
+import RepresentationTheory.Weil.Local.GeneralSchur
+import RepresentationTheory.Weil.Local.BareGeneration
 
 /-! # Complex Bare Kernel -/
 

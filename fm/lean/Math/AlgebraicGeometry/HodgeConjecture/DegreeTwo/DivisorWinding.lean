@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.DivisorEquations
-import algebraic_geometry.divisor_class.chern.rational.SectionWinding
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.DivisorEquations
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SectionWinding
 
 /-! # Divisor Winding -/
 

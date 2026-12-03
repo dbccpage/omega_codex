@@ -1,4 +1,4 @@
-import computability.type_system.Wrappers
+import Computability.TypeSystem.Wrappers
 
 namespace OAI
 

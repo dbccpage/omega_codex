@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.PolynomialTermLagVariation
+import NumberTheory.JointDickman.Counting.PolynomialTermLagVariation
 
 namespace OAI
 

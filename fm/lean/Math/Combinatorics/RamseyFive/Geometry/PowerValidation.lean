@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.entropy.LowMomentBudget
-import combinatorics.ramsey_five.geometry.DyadCount
-import combinatorics.ramsey_five.geometry.RadialAlternatives
-import combinatorics.ramsey_five.entropy.DimensionThreePairs
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Entropy.LowMomentBudget
+import Combinatorics.RamseyFive.Geometry.DyadCount
+import Combinatorics.RamseyFive.Geometry.RadialAlternatives
+import Combinatorics.RamseyFive.Entropy.DimensionThreePairs
 
 namespace OAI
 

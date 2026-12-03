@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fix.Expense
+import Computability.IntegerMultiplication.Fix.Expense
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISA
+import Computability.BorderVNP.RoutingISA
 
 /-!
 # Execution of structured team assembly

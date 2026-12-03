@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitGateSwitching
-import number_theory.two_point.circuits.CircuitRestrictionComposition
+import NumberTheory.TwoPoint.Circuits.CircuitGateSwitching
+import NumberTheory.TwoPoint.Circuits.CircuitRestrictionComposition
 
 namespace OAI
 

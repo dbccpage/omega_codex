@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.SourceQuestionRawSwap
-import computability.perfect_completeness.construction.SourceQuestionUnmarkedRange
-import computability.perfect_completeness.decoding.FixedSourceLowerCollision
-import computability.perfect_completeness.decoding.LowerCutFormCollision
+import Computability.PerfectCompleteness.Construction.SourceQuestionRawSwap
+import Computability.PerfectCompleteness.Construction.SourceQuestionUnmarkedRange
+import Computability.PerfectCompleteness.Decoding.FixedSourceLowerCollision
+import Computability.PerfectCompleteness.Decoding.LowerCutFormCollision
 
 namespace OAI
 

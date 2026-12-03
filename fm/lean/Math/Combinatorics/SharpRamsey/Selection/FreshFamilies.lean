@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.TableCompositions
+import Combinatorics.SharpRamsey.Selection.TableCompositions
 
 namespace OAI
 

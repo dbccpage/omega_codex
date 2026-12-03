@@ -1,4 +1,4 @@
-import analysis.strict_means.JacobianMoments
+import Analysis.StrictMeans.JacobianMoments
 
 namespace OAI
 

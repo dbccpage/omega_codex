@@ -2,7 +2,7 @@ import Mathlib.Analysis.Complex.RealDeriv
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.zero_density.BetaVariation
+import NumberTheory.Ostmann.ZeroDensity.BetaVariation
 
 namespace OAI
 

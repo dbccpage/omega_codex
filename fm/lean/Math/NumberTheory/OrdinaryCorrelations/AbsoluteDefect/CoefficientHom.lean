@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.GeometricProduct
-import number_theory.ordinary_correlations.absolute_defect.OneOrZero
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.GeometricProduct
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OneOrZero
 
 namespace OAI
 

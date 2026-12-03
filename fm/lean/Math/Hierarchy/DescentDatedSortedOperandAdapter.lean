@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandPipelineTotal
-import hierarchy.DescentDatedOperandPipelineObserved
+import Hierarchy.DescentDatedOperandPipelineTotal
+import Hierarchy.DescentDatedOperandPipelineObserved
 
 namespace OAI
 /-! # Convert the W donor ordinal into a physical walk before the five ordinary operand selections -/

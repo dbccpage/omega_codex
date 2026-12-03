@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ActualPathScore
+import Probability.SKFluctuations.ActualPathScore
 
 namespace OAI
 

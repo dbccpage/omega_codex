@@ -1,9 +1,9 @@
-import hierarchy.CircuitBalancedFactors
-import hierarchy.CircuitSlotFactors
-import hierarchy.ABPFirstCutRegroup
-import hierarchy.GraphWireCoefficients
-import hierarchy.GraphWireClass
-import hierarchy.SlotCoefficientClosure
+import Hierarchy.CircuitBalancedFactors
+import Hierarchy.CircuitSlotFactors
+import Hierarchy.ABPFirstCutRegroup
+import Hierarchy.GraphWireCoefficients
+import Hierarchy.GraphWireClass
+import Hierarchy.SlotCoefficientClosure
 
 namespace OAI
 /-! # Balanced slot cuts for the degree-component border circuit model

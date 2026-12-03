@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.ThinCellPowerScale
+import NumberTheory.CubicMoment.Estimates.ThinCellPowerScale
 
 namespace OAI
 

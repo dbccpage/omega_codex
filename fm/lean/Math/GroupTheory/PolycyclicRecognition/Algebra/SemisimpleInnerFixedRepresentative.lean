@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialInnerLogarithm
-import group_theory.polycyclic_recognition.algebra.SemisimpleKernelProjection
-import group_theory.polycyclic_recognition.algebra.PolynomialDerivationAction
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialInnerLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleKernelProjection
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialDerivationAction
 
 namespace OAI
 

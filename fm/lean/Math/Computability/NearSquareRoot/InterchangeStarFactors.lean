@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeStar
+import Computability.NearSquareRoot.InterchangeStar
 
 /-! # Gaussian elimination by batches of transvections
 

@@ -1,7 +1,7 @@
 import Mathlib.Probability.Distributions.Uniform
 import Mathlib.Probability.Moments.Variance
 import Mathlib.Probability.ProbabilityMassFunction.Integrals
-import combinatorics.balanced_ryser.probability.WithoutReplacementCoupling
+import Combinatorics.BalancedRyser.Probability.WithoutReplacementCoupling
 
 namespace OAI
 

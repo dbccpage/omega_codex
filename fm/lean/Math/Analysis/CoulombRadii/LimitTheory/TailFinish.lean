@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.PacketBridge
-import analysis.coulomb_radii.random_fields.QuantumRetainedFamily
-import analysis.coulomb_radii.thomas_fermi.QuantumProfileDatum
+import Analysis.CoulombRadii.Packets.PacketBridge
+import Analysis.CoulombRadii.RandomFields.QuantumRetainedFamily
+import Analysis.CoulombRadii.ThomasFermi.QuantumProfileDatum
 
 namespace OAI
 

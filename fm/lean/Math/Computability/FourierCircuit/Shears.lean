@@ -1,4 +1,4 @@
-import computability.fourier_circuit.Words
+import Computability.FourierCircuit.Words
 
 namespace OAI
 

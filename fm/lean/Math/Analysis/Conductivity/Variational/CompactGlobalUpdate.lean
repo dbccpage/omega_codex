@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.flux.AssembleCompatibleTensors
-import analysis.conductivity.flux.OpenRegularTensorTarget
-import analysis.conductivity.geometry.RegularRegionFiniteGluing
+import Analysis.Conductivity.Flux.AssembleCompatibleTensors
+import Analysis.Conductivity.Flux.OpenRegularTensorTarget
+import Analysis.Conductivity.Geometry.RegularRegionFiniteGluing
 
 namespace OAI
 

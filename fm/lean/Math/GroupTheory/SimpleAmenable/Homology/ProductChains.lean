@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.CoefficientUCT
+import GroupTheory.SimpleAmenable.Homology.CoefficientUCT
 
 namespace OAI
 

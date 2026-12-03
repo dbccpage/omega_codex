@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.Transport
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HodgeFullness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.Transport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HodgeFullness
 
 /-! # Algebraic Transport -/
 

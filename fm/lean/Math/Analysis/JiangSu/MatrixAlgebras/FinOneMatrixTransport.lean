@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.CornerRanks
-import analysis.jiang_su.matrix_algebras.CornerCompression
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.CornerRanks
+import Analysis.JiangSu.MatrixAlgebras.CornerCompression
 
 namespace OAI
 

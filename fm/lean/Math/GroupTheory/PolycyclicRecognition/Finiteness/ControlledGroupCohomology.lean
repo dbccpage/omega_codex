@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.HomogeneousRepresentationCochains
-import group_theory.polycyclic_recognition.finiteness.ControlledCochainComplex
+import GroupTheory.PolycyclicRecognition.Finiteness.HomogeneousRepresentationCochains
+import GroupTheory.PolycyclicRecognition.Finiteness.ControlledCochainComplex
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.Basic
 
 namespace OAI

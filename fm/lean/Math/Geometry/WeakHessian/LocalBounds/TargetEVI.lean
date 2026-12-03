@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.RadialCost
-import geometry.weak_hessian.heat_flow.HeatEntropyContinuity
-import geometry.weak_hessian.local_bounds.WeightedEVI
+import Geometry.WeakHessian.LocalBounds.RadialCost
+import Geometry.WeakHessian.HeatFlow.HeatEntropyContinuity
+import Geometry.WeakHessian.LocalBounds.WeightedEVI
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.PositiveHermitianCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.complex.HermitianMatrixForm
-import representation_theory.theta.adelic.UnitaryCoordinateTopology
-import representation_theory.theta.adelic.CompactStandardUnitary
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PositiveHermitianCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.HermitianMatrixForm
+import RepresentationTheory.Theta.Adelic.UnitaryCoordinateTopology
+import RepresentationTheory.Theta.Adelic.CompactStandardUnitary
 
 /-! # Definite Unitary Compactness -/
 

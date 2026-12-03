@@ -1,7 +1,7 @@
-import geometry.rcd.transport.ActualRadialTransportDefect
-import geometry.rcd.sobolev.PoissonDefectBudget
-import geometry.rcd.harmonic.RadialVolumeUnits
-import geometry.rcd.metric.VolumeRigidityInput
+import Geometry.RCD.Transport.ActualRadialTransportDefect
+import Geometry.RCD.Sobolev.PoissonDefectBudget
+import Geometry.RCD.Harmonic.RadialVolumeUnits
+import Geometry.RCD.Metric.VolumeRigidityInput
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.ComplexNormalization
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.unitary_splitting.RealCharacter
-import representation_theory.weil.unitary_splitting.BilinearFourierCoordinates
+import RepresentationTheory.Weil.AdelicSplitting.ComplexNormalization
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.UnitarySplitting.RealCharacter
+import RepresentationTheory.Weil.UnitarySplitting.BilinearFourierCoordinates
 
 /-! # Complex Temperate -/
 

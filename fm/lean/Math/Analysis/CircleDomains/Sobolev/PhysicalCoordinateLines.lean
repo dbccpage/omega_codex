@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RealGradientTransport
-import analysis.circle_domains.rigidity.SelectedTraceBound
+import Analysis.CircleDomains.Sobolev.RealGradientTransport
+import Analysis.CircleDomains.Rigidity.SelectedTraceBound
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

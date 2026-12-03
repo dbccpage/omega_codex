@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.SigmaCapHelpers
-import analysis.affine_bernstein.AffineFamily
+import Analysis.AffineBernstein.SigmaCapHelpers
+import Analysis.AffineBernstein.AffineFamily
 
 namespace OAI
 

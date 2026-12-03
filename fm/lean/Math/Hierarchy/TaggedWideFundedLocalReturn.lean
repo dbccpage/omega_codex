@@ -1,11 +1,11 @@
-import hierarchy.ProbeFixedWideSpillAccessSource
-import hierarchy.TaggedWideFundedProcessing
-import hierarchy.TaggedWideReturnSpillRoom
-import hierarchy.TaggedWideFundedTurnArchive
-import hierarchy.ProbeFixedWideCorrectedSpillRun
-import hierarchy.TaggedWideFundedCountedReads
-import hierarchy.TaggedWideFundedPortWords
-import hierarchy.TaggedWideFundedROM
+import Hierarchy.ProbeFixedWideSpillAccessSource
+import Hierarchy.TaggedWideFundedProcessing
+import Hierarchy.TaggedWideReturnSpillRoom
+import Hierarchy.TaggedWideFundedTurnArchive
+import Hierarchy.ProbeFixedWideCorrectedSpillRun
+import Hierarchy.TaggedWideFundedCountedReads
+import Hierarchy.TaggedWideFundedPortWords
+import Hierarchy.TaggedWideFundedROM
 
 namespace OAI
 /-! # Funded cut readouts on the actual dated and terminal machine -/

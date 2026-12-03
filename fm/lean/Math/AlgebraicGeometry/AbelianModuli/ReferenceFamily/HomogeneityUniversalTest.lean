@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.HomogeneousParameterDescent
+import RepresentationTheory.Theta.Geometric.HomogeneousParameterDescent
 
 /-! # Homogeneity Universal Test -/
 

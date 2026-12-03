@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.SmoothAnti
-import algebraic_geometry.divisor_class.chern.holomorphic.LaplacianSymmetry
-import algebraic_geometry.divisor_class.chern.InnerLinearSeparation
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.SmoothAnti
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LaplacianSymmetry
+import AlgebraicGeometry.DivisorClass.Chern.InnerLinearSeparation
 
 /-! # Strong Laplacian -/
 

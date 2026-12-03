@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.AllOrderCapEstimate
-import geometry.isometric_immersion.caps.PhysicalCapTransport
-import geometry.isometric_immersion.estimates.ActualRemainderRegularity
+import Geometry.IsometricImmersion.Caps.AllOrderCapEstimate
+import Geometry.IsometricImmersion.Caps.PhysicalCapTransport
+import Geometry.IsometricImmersion.Estimates.ActualRemainderRegularity
 
 namespace OAI
 

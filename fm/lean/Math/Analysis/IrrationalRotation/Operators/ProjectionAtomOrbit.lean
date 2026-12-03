@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.OperatorProperties
+import Analysis.IrrationalRotation.Model.OperatorProperties
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 import Mathlib.Algebra.Star.StarProjection
 import Mathlib.Analysis.InnerProductSpace.Positive

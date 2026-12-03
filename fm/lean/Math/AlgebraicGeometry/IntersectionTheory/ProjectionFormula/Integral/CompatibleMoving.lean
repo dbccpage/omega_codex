@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.CompatibleResidualCoordinates
-import algebraic_geometry.intersection_theory.projection_formula.cone.CompatibleMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CompatibleResidualCoordinates
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.CompatibleMoving
 
 /-! # Compatible Moving -/
 

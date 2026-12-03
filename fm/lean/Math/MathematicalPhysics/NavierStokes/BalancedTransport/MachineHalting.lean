@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.RecorderSimulation
+import MathematicalPhysics.NavierStokes.BalancedTransport.RecorderSimulation
 
 namespace OAI
 

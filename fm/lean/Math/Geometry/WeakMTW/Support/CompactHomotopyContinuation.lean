@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.support.CompactLimitInjectivity
+import Geometry.WeakMTW.Support.CompactLimitInjectivity
 
 namespace OAI
 

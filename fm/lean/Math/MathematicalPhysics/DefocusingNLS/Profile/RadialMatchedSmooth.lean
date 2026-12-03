@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialODEJoin
-import mathematical_physics.defocusing_nls.profile.RadialShootingPhysicalJet
-import mathematical_physics.defocusing_nls.profile.RadialProfileSplice
+import MathematicalPhysics.DefocusingNLS.Profile.RadialODEJoin
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingPhysicalJet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialProfileSplice
 
 namespace OAI
 

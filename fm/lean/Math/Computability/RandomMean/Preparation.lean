@@ -1,4 +1,4 @@
-import computability.random_mean.Allocation
+import Computability.RandomMean.Allocation
 
 namespace OAI
 

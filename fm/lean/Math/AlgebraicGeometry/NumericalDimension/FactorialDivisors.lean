@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.PrimeSpecialization
+import AlgebraicGeometry.NumericalDimension.PrimeSpecialization
 
 namespace OAI
 

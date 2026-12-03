@@ -1,5 +1,5 @@
-import analysis.brenier.CutVariation
-import analysis.brenier.MovingTrace
+import Analysis.Brenier.CutVariation
+import Analysis.Brenier.MovingTrace
 
 namespace OAI
 

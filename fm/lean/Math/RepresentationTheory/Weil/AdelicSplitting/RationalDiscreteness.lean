@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.IntegralAdeles
-import representation_theory.weil.adelic_splitting.ArchimedeanAdeles
+import RepresentationTheory.Weil.AdelicSplitting.IntegralAdeles
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanAdeles
 
 /-! # Rational Discreteness -/
 

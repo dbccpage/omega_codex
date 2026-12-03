@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CocycleGrowth
+import GroupTheory.PolycyclicRecognition.Algebra.CocycleGrowth
 import Mathlib.MeasureTheory.Group.Action
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Function.L2Space

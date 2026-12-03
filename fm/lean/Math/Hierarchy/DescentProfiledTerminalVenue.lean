@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedPrimitiveDateRows
-import hierarchy.DescentProfiledTerminalActorRows
+import Hierarchy.DescentIssuedPrimitiveDateRows
+import Hierarchy.DescentProfiledTerminalActorRows
 
 namespace OAI
 /-! # The original final date and its paid, actor and signed raster rows -/

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.PositiveRescaling
-import group_theory.polycyclic_recognition.algebra.WordExponentBounds
-import group_theory.polycyclic_recognition.algebra.NormalizedGroupLaws
-import group_theory.polycyclic_recognition.algebra.PolynomialTranslationLimits
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveRescaling
+import GroupTheory.PolycyclicRecognition.Algebra.WordExponentBounds
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedGroupLaws
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialTranslationLimits
 
 namespace OAI
 

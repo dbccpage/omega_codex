@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.ProbabilityTreeFacts
+import Combinatorics.GraphThreshold.ProbabilityTreeFacts
 
 namespace OAI
 

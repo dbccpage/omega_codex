@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SelfAdjointApproximation
-import analysis.kadison_kastler.UnitaryExponentialBounds
-import analysis.kadison_kastler.Normalizer
+import Analysis.KadisonKastler.SelfAdjointApproximation
+import Analysis.KadisonKastler.UnitaryExponentialBounds
+import Analysis.KadisonKastler.Normalizer
 
 namespace OAI
 

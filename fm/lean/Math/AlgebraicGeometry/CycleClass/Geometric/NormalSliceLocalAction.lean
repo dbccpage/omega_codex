@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.NormalProductPair
-import algebraic_geometry.cycle_class.geometric.LocalDerivativeHomology
-import algebraic_geometry.cycle_class.geometric.ComplexNormalBlock
+import AlgebraicGeometry.CycleClass.Geometric.NormalProductPair
+import AlgebraicGeometry.CycleClass.Geometric.LocalDerivativeHomology
+import AlgebraicGeometry.CycleClass.Geometric.ComplexNormalBlock
 
 /-! # Normal Slice Local Action -/
 

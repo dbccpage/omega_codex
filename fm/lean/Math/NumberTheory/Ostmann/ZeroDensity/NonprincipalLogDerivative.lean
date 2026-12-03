@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterHadamardBounds
-import number_theory.ostmann.zero_density.ImprimitiveEulerBound
+import NumberTheory.Ostmann.ZeroDensity.CharacterHadamardBounds
+import NumberTheory.Ostmann.ZeroDensity.ImprimitiveEulerBound
 
 namespace OAI
 

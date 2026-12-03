@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeightLimit
-import mathematical_physics.defocusing_nls.profile.RadialMatchedMultiplierLimit
-import mathematical_physics.defocusing_nls.profile.RadialVelocityBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeightLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedMultiplierLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVelocityBounds
 
 namespace OAI
 

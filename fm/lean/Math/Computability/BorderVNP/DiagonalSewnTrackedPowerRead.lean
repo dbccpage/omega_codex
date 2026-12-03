@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalTrackedPowerRead
-import computability.border_vnp.DiagonalOuterPowerHosts
-import computability.border_vnp.DiagonalExternalSewEnrichedSum
-import computability.border_vnp.DiagonalExternalFreeCanonical
-import computability.border_vnp.CubePhysicalRoutedTallies
+import Computability.BorderVNP.DiagonalTrackedPowerRead
+import Computability.BorderVNP.DiagonalOuterPowerHosts
+import Computability.BorderVNP.DiagonalExternalSewEnrichedSum
+import Computability.BorderVNP.DiagonalExternalFreeCanonical
+import Computability.BorderVNP.CubePhysicalRoutedTallies
 
 /-! # Reading the original terminal power word from its actual sewn cube path
 

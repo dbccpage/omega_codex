@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialZoomBounds
-import measure_theory.falconer.measures.StartingMeasures
+import MeasureTheory.Falconer.Radial.RadialZoomBounds
+import MeasureTheory.Falconer.Measures.StartingMeasures
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.ElementaryDefinableSets
-import computability.degree_rigidity.representation.AmbientDegreeSyntax
-import computability.degree_rigidity.set_models.InternalCollapseConditions
+import Computability.DegreeRigidity.SetModels.ElementaryDefinableSets
+import Computability.DegreeRigidity.Representation.AmbientDegreeSyntax
+import Computability.DegreeRigidity.SetModels.InternalCollapseConditions
 
 namespace OAI
 

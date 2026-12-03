@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceContactCorrectness
-import mathematical_physics.continuum_coulomb.many_body.MediatorSimple
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceContactCorrectness
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorSimple
 
 namespace OAI
 

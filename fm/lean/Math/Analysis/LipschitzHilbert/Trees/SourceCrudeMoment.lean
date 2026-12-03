@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceCentralHolder
-import analysis.lipschitz_hilbert.trees.SourceStoppedMassPower
+import Analysis.LipschitzHilbert.Trees.SourceCentralHolder
+import Analysis.LipschitzHilbert.Trees.SourceStoppedMassPower
 
 namespace OAI
 

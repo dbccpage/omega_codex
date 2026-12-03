@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CommonDependentIntegralModel
+import Combinatorics.Progressions.Estimates.CommonDependentIntegralModel
 
 namespace OAI
 

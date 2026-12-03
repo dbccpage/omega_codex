@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SharpKernelSymmetrization
-import analysis.lipschitz_hilbert.estimates.ShortSlopeCommutation
+import Analysis.LipschitzHilbert.Fourier.SharpKernelSymmetrization
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeCommutation
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

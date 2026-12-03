@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentBucketProgram
+import Computability.BorderVNP.FragmentBucketProgram
 
 /-! # Every memory word after the stable fragment bucket
 

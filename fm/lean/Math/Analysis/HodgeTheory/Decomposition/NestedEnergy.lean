@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.LocalEnergy
-import analysis.hodge_theory.decomposition.VectorNestedCutoffs
-import analysis.hodge_theory.decomposition.PairLocality
-import analysis.hodge_theory.decomposition.SchwartzGradientSupport
+import Analysis.HodgeTheory.Decomposition.LocalEnergy
+import Analysis.HodgeTheory.Decomposition.VectorNestedCutoffs
+import Analysis.HodgeTheory.Decomposition.PairLocality
+import Analysis.HodgeTheory.Decomposition.SchwartzGradientSupport
 
 /-! # Nested Energy -/
 

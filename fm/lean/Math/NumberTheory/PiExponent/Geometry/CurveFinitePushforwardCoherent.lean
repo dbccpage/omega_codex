@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.ClosedPushforwardAffine
-import number_theory.pi_exponent.approximation.OpenBaseChange
+import NumberTheory.PiExponent.Approximation.ClosedPushforwardAffine
+import NumberTheory.PiExponent.Approximation.OpenBaseChange
 
 namespace OAI
 

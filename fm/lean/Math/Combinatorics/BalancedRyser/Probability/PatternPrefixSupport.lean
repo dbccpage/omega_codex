@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.PatternMomentsLemmas
-import combinatorics.balanced_ryser.probability.PatternOrderingAdapter
+import Combinatorics.BalancedRyser.Probability.PatternMomentsLemmas
+import Combinatorics.BalancedRyser.Probability.PatternOrderingAdapter
 
 namespace OAI
 

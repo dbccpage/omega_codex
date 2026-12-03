@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.HomFunctorShift
+import AlgebraicGeometry.ComplexMultiplication.HomFunctorShift
 import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 
 /-! # Hom Functor Derived -/

@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpHeadColorProgram
-import algorithms.subexponential_sat.CounterConversions
-import algorithms.subexponential_sat.SubexpNormalizeProgram
-import algorithms.subexponential_sat.subexp.TupleProgram
-import algorithms.subexponential_sat.ExecClauseCost
-import algorithms.subexponential_sat.RegisterResetProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpHeadColorProgram
+import Algorithms.SubexponentialSAT.CounterConversions
+import Algorithms.SubexponentialSAT.SubexpNormalizeProgram
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
+import Algorithms.SubexponentialSAT.ExecClauseCost
+import Algorithms.SubexponentialSAT.RegisterResetProgram
 
 namespace OAI.Algorithms
 

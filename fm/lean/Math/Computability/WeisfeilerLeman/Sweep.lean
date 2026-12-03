@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Stacks
+import Computability.WeisfeilerLeman.Stacks
 
 namespace OAI
 

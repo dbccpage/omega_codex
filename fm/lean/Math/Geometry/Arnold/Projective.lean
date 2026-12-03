@@ -1,4 +1,4 @@
-import geometry.arnold.Involution
+import Geometry.Arnold.Involution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.StripSupport
+import RepresentationTheory.FoulkesSixth.StripSupport
 
 namespace OAI
 

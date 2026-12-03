@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
-import number_theory.jacobsthal.probability.FirstHitKernels
+import NumberTheory.Jacobsthal.Probability.FirstHitKernels
 
 namespace OAI
 

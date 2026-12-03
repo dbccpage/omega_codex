@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.SeparableOrderNormalizedLength
+import RingTheory.Multiplicity.SeparableOrderNormalizedLength
 
 namespace OAI
 

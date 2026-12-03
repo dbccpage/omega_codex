@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketCopy
-import computability.border_vnp.CellPacketEncode
+import Computability.BorderVNP.CellPacketCopy
+import Computability.BorderVNP.CellPacketEncode
 
 /-! # Terminating the sparse descriptor and appending the external input bank -/
 

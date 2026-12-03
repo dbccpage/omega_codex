@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorRAM
-import computability.vpvnp.LiveEvaluatorCellEquivalence
+import Computability.VPVNP.LiveEvaluatorRAM
+import Computability.VPVNP.LiveEvaluatorCellEquivalence
 
 /-!
 # Word-level correctness of the finite evaluator tape scan

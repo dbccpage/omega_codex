@@ -1,6 +1,6 @@
-import hierarchy.DescentColonyScanLeaves
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.DescentColonyScanLeaves
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Emitting the winning colony's masked outgoing slabs in original block order -/

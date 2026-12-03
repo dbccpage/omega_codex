@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCanonicalSliceConstructedModelSource
-import combinatorics.progressions.estimates.AllocatedSlicedNormalizedNativeModel
+import Combinatorics.Progressions.Estimates.AllocatedCanonicalSliceConstructedModelSource
+import Combinatorics.Progressions.Estimates.AllocatedSlicedNormalizedNativeModel
 
 namespace OAI
 

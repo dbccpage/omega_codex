@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.search.BudgetedParentCollector
-import combinatorics.low_space_subset_sum.search.BudgetedPrefixCompletion
-import combinatorics.low_space_subset_sum.search.BudgetedPrefixLedger
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedParentCollector
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedPrefixCompletion
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedPrefixLedger
 
 namespace OAI
 

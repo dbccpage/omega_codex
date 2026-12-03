@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ConjugationFlow
+import GroupTheory.PolycyclicRecognition.Geometry.ConjugationFlow
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algebraic_geometry.formal_geometry.completion.affine.TensorSectionMono
-import algebraic_geometry.formal_geometry.completion.ModuleMonoCover
-import algebraic_geometry.formal_geometry.completion.RegularSectionCoefficients
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorCoherent
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.TensorSectionMono
+import AlgebraicGeometry.FormalGeometry.Completion.ModuleMonoCover
+import AlgebraicGeometry.FormalGeometry.Completion.RegularSectionCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorCoherent
 
 /-! # Regular Tensor Section -/
 

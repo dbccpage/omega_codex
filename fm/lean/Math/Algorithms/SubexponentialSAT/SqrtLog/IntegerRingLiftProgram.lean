@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgramCall
-import algorithms.subexponential_sat.BinaryArithmetic
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgramCall
+import Algorithms.SubexponentialSAT.BinaryArithmetic
 
 namespace OAI.Algorithms
 

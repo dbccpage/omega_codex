@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanGoodWordPaths
-import group_theory.polycyclic_recognition.algebra.SuccessfulSourceWord
-import group_theory.polycyclic_recognition.algebra.CoupledBundleStates
-import group_theory.polycyclic_recognition.geometry.SheetEndpointHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGoodWordPaths
+import GroupTheory.PolycyclicRecognition.Algebra.SuccessfulSourceWord
+import GroupTheory.PolycyclicRecognition.Algebra.CoupledBundleStates
+import GroupTheory.PolycyclicRecognition.Geometry.SheetEndpointHeight
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitComparison
-import number_theory.two_point.circuits.BitEncoding
+import NumberTheory.TwoPoint.Circuits.CircuitComparison
+import NumberTheory.TwoPoint.Circuits.BitEncoding
 
 namespace OAI
 

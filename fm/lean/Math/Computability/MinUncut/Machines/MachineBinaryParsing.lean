@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.MachineBinaryOccurrenceRename
-import computability.min_uncut.machines.MachineBinaryNameMachine
+import Computability.MinUncut.Machines.MachineBinaryOccurrenceRename
+import Computability.MinUncut.Machines.MachineBinaryNameMachine
 
 namespace OAI
 

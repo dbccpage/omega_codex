@@ -1,6 +1,6 @@
-import three_flat.ram.TickHistoryCore
-import three_flat.ram.TickChunkPreserve
-import three_flat.ram.TickFuel
+import ThreeFlat.RAM.TickHistoryCore
+import ThreeFlat.RAM.TickChunkPreserve
+import ThreeFlat.RAM.TickFuel
 
 namespace OAI
 /-! # Weighted semantics after the common physical auxiliary guard -/

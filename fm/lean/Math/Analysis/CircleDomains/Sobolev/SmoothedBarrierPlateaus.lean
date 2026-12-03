@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.LocalizedContinuousCoordinate
-import analysis.circle_domains.modulus.BarrierPlateauGeometry
+import Analysis.CircleDomains.Selection.LocalizedContinuousCoordinate
+import Analysis.CircleDomains.Modulus.BarrierPlateauGeometry
 
 namespace OAI
 

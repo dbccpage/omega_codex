@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.SeparableContractionTests
-import analysis.kadison_similarity.representation.KaplanskyDischarge
+import Analysis.KadisonSimilarity.Representation.SeparableContractionTests
+import Analysis.KadisonSimilarity.Representation.KaplanskyDischarge
 
 namespace OAI
 

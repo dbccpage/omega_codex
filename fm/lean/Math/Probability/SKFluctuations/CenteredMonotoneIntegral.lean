@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.InvariantPropagation
+import Probability.SKFluctuations.InvariantPropagation
 
 namespace OAI
 

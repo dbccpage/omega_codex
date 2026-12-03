@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.GaussianScalar
-import mathematical_physics.continuum_coulomb.one_particle.ScalarMollification
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.GaussianScalar
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ScalarMollification
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.BitPaths
-import combinatorics.uniform_k_server.EpochShadow
+import Combinatorics.UniformKServer.BitPaths
+import Combinatorics.UniformKServer.EpochShadow
 
 namespace OAI
 

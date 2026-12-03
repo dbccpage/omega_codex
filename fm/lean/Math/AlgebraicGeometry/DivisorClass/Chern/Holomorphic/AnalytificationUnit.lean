@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ModuleAnalytification
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ModuleAnalytification
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackFree
 import Mathlib.CategoryTheory.Limits.IsConnected
 

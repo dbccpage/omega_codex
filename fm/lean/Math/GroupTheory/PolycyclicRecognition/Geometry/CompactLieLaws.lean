@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ParametricLieWords
+import GroupTheory.PolycyclicRecognition.Geometry.ParametricLieWords
 import Mathlib.Algebra.Lie.Subalgebra
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 

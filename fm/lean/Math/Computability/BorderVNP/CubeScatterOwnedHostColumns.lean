@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterOwnedStaticWords
-import computability.border_vnp.CubeHostScatterPreparedColumns
-import computability.border_vnp.CubeRouteWriterReadback
+import Computability.BorderVNP.CubeScatterOwnedStaticWords
+import Computability.BorderVNP.CubeHostScatterPreparedColumns
+import Computability.BorderVNP.CubeRouteWriterReadback
 
 /-! # Source rows at the physical host program after a genuine distributed return -/
 

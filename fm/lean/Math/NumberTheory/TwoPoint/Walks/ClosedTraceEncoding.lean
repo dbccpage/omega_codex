@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ColumnClosedEncoding
+import NumberTheory.TwoPoint.Walks.ColumnClosedEncoding
 
 namespace OAI
 

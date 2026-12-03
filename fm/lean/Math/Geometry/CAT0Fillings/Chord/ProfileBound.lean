@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.chord.Combined
-import geometry.cat0_fillings.chord.Identity
+import Geometry.CAT0Fillings.Chord.Combined
+import Geometry.CAT0Fillings.Chord.Identity
 
 namespace OAI
 

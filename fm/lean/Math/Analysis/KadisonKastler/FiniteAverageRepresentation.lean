@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteInnerTransport
+import Analysis.KadisonKastler.FiniteInnerTransport
 
 namespace OAI
 

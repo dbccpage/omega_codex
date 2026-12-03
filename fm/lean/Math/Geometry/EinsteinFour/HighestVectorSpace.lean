@@ -1,4 +1,4 @@
-import geometry.einstein_four.HighestHessian
+import Geometry.EinsteinFour.HighestHessian
 
 namespace OAI
 

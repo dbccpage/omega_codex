@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledMatchedCodeSplit
-import number_theory.ostmann.construction.ScheduledFinalPrimeRanges
+import NumberTheory.Ostmann.Construction.ScheduledMatchedCodeSplit
+import NumberTheory.Ostmann.Construction.ScheduledFinalPrimeRanges
 
 namespace OAI
 

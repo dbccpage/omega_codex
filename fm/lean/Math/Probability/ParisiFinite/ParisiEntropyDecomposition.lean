@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ParisiCoshEntropy
+import Probability.ParisiFinite.ParisiCoshEntropy
 
 namespace OAI
 

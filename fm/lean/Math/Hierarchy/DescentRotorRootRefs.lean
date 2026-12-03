@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRotorGates
-import hierarchy.DescentRecipeFootprint
-import hierarchy.DescentBoundedBitHistory
+import Hierarchy.DescentResetRotorGates
+import Hierarchy.DescentRecipeFootprint
+import Hierarchy.DescentBoundedBitHistory
 
 namespace OAI
 /-! # Per-digit physical bit references for a unary rotor ROM request -/

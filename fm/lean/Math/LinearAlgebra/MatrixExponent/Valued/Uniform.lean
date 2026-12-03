@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.valued.StarWeights
-import linear_algebra.matrix_exponent.prices.Tensor
-import linear_algebra.matrix_exponent.spectral.Place
-import linear_algebra.matrix_exponent.prices.Sync
+import LinearAlgebra.MatrixExponent.Valued.StarWeights
+import LinearAlgebra.MatrixExponent.Prices.Tensor
+import LinearAlgebra.MatrixExponent.Spectral.Place
+import LinearAlgebra.MatrixExponent.Prices.Sync
 import Mathlib.Order.Filter.Cocardinal
-import linear_algebra.matrix_exponent.prices.motion.Rigidity
+import LinearAlgebra.MatrixExponent.Prices.Motion.Rigidity
 
 /-!
 # A discounted state

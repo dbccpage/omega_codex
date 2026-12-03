@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticCyclicDiagonalComparison
+import Combinatorics.Progressions.Estimates.QuarticCyclicDiagonalComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CanonicalTypicalDensity
-import number_theory.two_point_correlations.MRTTypicalSieveScale
+import NumberTheory.JointDickman.Amplification.CanonicalTypicalDensity
+import NumberTheory.TwoPointCorrelations.MRTTypicalSieveScale
 
 namespace OAI
 

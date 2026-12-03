@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.section.Step
-import algebraic_geometry.cycle_class.thom.ImageIntersectionCup
+import AlgebraicGeometry.CycleClass.Thom.Section.Step
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionCup
 
 /-! # Admissible Lift -/
 

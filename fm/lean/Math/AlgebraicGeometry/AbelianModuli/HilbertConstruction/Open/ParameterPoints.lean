@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RangeCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RangeCriterion
 import Mathlib.AlgebraicGeometry.Restrict
 
 /-! # Parameter Points -/

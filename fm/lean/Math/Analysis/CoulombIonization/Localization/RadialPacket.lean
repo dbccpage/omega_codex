@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.CoherentPackets
-import analysis.coulomb_ionization.variational.SmearingPotential
+import Analysis.CoulombIonization.Localization.CoherentPackets
+import Analysis.CoulombIonization.Variational.SmearingPotential
 
 namespace OAI
 

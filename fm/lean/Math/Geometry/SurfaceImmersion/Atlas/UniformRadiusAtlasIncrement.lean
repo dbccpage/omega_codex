@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.FixedBallProfiledAtlasMean
-import geometry.surface_immersion.atlas.WeightedAtlasPhases
-import geometry.surface_immersion.atlas.InputAtlasSmallIncrement
-import geometry.surface_immersion.correction.UniformAtlasPhaseMeanData
+import Geometry.SurfaceImmersion.Correction.FixedBallProfiledAtlasMean
+import Geometry.SurfaceImmersion.Atlas.WeightedAtlasPhases
+import Geometry.SurfaceImmersion.Atlas.InputAtlasSmallIncrement
+import Geometry.SurfaceImmersion.Correction.UniformAtlasPhaseMeanData
 
 namespace OAI
 

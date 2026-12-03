@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.PolynomialBlowupChart
+import AlgebraicGeometry.Resolution.Blowups.PolynomialBlowupChart
 
 /-! # Polynomial Transform Ideals -/
 

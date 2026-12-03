@@ -1,4 +1,4 @@
-import computability.border_vnp.GeometryGateCeiling
+import Computability.BorderVNP.GeometryGateCeiling
 
 /-! # The reserved sparse geometry at the chosen joint batch -/
 

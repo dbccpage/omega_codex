@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeGaugeCoefficient
-import mathematical_physics.defocusing_nls.profile.RadialMatchedTransportSmoothness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeGaugeCoefficient
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedTransportSmoothness
 
 namespace OAI
 

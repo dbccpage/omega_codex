@@ -1,6 +1,6 @@
-import computability.border_vnp.CellTypedRecordSize
-import computability.border_vnp.CellPacketInputSize
-import computability.border_vnp.CellLocalFactorLength
+import Computability.BorderVNP.CellTypedRecordSize
+import Computability.BorderVNP.CellPacketInputSize
+import Computability.BorderVNP.CellLocalFactorLength
 
 /-! # Physical size of the private compiler's typed directory
 

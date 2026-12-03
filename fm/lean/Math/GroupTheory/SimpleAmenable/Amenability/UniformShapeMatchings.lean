@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.amenability.FinitePartitionArrows
+import GroupTheory.SimpleAmenable.Amenability.FinitePartitionArrows
 
 namespace OAI
 

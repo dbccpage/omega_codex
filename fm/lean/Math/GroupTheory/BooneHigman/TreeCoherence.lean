@@ -1,5 +1,5 @@
-import group_theory.boone_higman.BinaryCoherence
-import group_theory.boone_higman.EndpointCoherence
+import GroupTheory.BooneHigman.BinaryCoherence
+import GroupTheory.BooneHigman.EndpointCoherence
 
 namespace OAI
 

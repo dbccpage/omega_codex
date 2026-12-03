@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalShuffleSets
+import Computability.DegreeRigidity.SetModels.InternalShuffleSets
 
 namespace OAI
 

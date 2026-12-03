@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.StratumClosure
+import AlgebraicGeometry.CycleClass.Geometric.StratumClosure
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Reduced Closed Factor -/

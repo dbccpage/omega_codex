@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.FarRadialKernel
-import measure_theory.falconer.fourier.FourStationaryPhases
-import measure_theory.falconer.fourier.JetStateAntipodal
+import MeasureTheory.Falconer.Radial.FarRadialKernel
+import MeasureTheory.Falconer.Fourier.FourStationaryPhases
+import MeasureTheory.Falconer.Fourier.JetStateAntipodal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.perfect_completeness.sampling.SourceChildQuestionLaw
+import Computability.PerfectCompleteness.Sampling.SourceChildQuestionLaw
 
 namespace OAI
 

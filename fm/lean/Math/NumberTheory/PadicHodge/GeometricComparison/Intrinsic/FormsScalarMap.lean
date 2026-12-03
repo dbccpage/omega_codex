@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.OpenSectionBase
-import number_theory.padic_hodge.geometric_comparison.forms.ScalarNaturality
-import number_theory.padic_hodge.geometric_comparison.rational.AffineFormVanishing
+import NumberTheory.PadicHodge.GeometricComparison.OpenSectionBase
+import NumberTheory.PadicHodge.GeometricComparison.Forms.ScalarNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Rational.AffineFormVanishing
 
 /-! # Forms Scalar Map -/
 

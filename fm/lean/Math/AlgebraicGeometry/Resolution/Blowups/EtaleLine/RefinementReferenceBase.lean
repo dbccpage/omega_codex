@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale_line.CoefficientRefinement
-import algebraic_geometry.resolution.blowups.retracted.CoefficientRefinementTransport
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.CoefficientRefinement
+import AlgebraicGeometry.Resolution.Blowups.Retracted.CoefficientRefinementTransport
 
 /-! # Refinement Reference Base -/
 

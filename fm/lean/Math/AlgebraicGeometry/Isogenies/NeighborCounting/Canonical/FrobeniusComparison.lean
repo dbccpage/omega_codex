@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.FrobeniusPEL
-import algebraic_geometry.isogenies.neighbor_counting.PrescribedPointIsogeny
-import algebraic_geometry.isogenies.neighbor_counting.PointQuotientWitness
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.FrobeniusPEL
+import AlgebraicGeometry.Isogenies.NeighborCounting.PrescribedPointIsogeny
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointQuotientWitness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
 
 /-! # Frobenius Comparison -/
 

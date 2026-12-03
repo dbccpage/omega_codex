@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.doubling_hilbert.CompactModel
-import geometry.doubling_hilbert.FiniteWitness
-import geometry.doubling_hilbert.Auerbach
-import geometry.doubling_hilbert.ClusterPlacement
-import geometry.doubling_hilbert.ClusterCover
-import geometry.doubling_hilbert.FiniteTargets
-import geometry.doubling_hilbert.Main
+import Geometry.DoublingHilbert.CompactModel
+import Geometry.DoublingHilbert.FiniteWitness
+import Geometry.DoublingHilbert.Auerbach
+import Geometry.DoublingHilbert.ClusterPlacement
+import Geometry.DoublingHilbert.ClusterCover
+import Geometry.DoublingHilbert.FiniteTargets
+import Geometry.DoublingHilbert.Main
 
 namespace OAI
 

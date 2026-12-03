@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAScheduleClockPublishedFields
-import computability.border_vnp.CellTeamPreparedPaths
-import computability.border_vnp.CellPacketSupplementalProducerRows
+import Computability.BorderVNP.RoutingISAScheduleClockPublishedFields
+import Computability.BorderVNP.CellTeamPreparedPaths
+import Computability.BorderVNP.CellPacketSupplementalProducerRows
 
 /-! # Reading the original and supplemental packets on a real signed builder return -/
 

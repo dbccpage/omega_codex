@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeRectangleTransfer
-import linear_algebra.finite_fourier.PrimeCommonQuery
+import LinearAlgebra.FiniteFourier.PrimeRectangleTransfer
+import LinearAlgebra.FiniteFourier.PrimeCommonQuery
 
 /-! # The ordinary query on the diagonal label blocks -/
 

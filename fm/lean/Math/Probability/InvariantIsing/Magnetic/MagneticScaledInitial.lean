@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticScaledSlab
-import probability.invariant_ising.magnetic.MagneticWeightedInitial
+import Probability.InvariantIsing.Magnetic.MagneticScaledSlab
+import Probability.InvariantIsing.Magnetic.MagneticWeightedInitial
 
 namespace OAI
 

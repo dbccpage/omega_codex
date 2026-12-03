@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.CellListPigeonhole
+import NumberTheory.Ostmann.Tree.CellListPigeonhole
 
 namespace OAI
 

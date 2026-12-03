@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.GeometryContinuation
+import RepresentationTheory.VertexAlgebra.GeometryContinuation
 
 namespace OAI
 

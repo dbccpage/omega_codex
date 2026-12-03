@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.ActualAmplitudeNorm
-import number_theory.ostmann.conclusion.SymmetrizedNorm
+import NumberTheory.Ostmann.Conclusion.ActualAmplitudeNorm
+import NumberTheory.Ostmann.Conclusion.SymmetrizedNorm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.ParseTable
-import linear_algebra.spectral_books.ParseSpan
-import linear_algebra.spectral_books.GateTrim
-import linear_algebra.spectral_books.SignedWitnessBorder
+import LinearAlgebra.SpectralBooks.ParseTable
+import LinearAlgebra.SpectralBooks.ParseSpan
+import LinearAlgebra.SpectralBooks.GateTrim
+import LinearAlgebra.SpectralBooks.SignedWitnessBorder
 
 /-! # Realizing degree components of all bounded circuits by a single parse table -/
 

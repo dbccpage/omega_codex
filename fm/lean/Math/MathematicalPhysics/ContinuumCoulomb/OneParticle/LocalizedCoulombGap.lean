@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedGramSpacing
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedGramSpacing
 
 namespace OAI
 

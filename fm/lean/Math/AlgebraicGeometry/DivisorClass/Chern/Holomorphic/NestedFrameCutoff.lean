@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ChartFrameCutoff
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.ChartField
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChartFrameCutoff
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.ChartField
 
 /-! # Nested Frame Cutoff -/
 

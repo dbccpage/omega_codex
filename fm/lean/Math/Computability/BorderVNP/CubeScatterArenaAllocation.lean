@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeScatterArenaWordBounds
-import computability.border_vnp.RoutingISACubeArena
-import computability.border_vnp.CubeISALocalRowGeometrySpace
-import computability.border_vnp.CubeISALocalRowRole
+import Computability.BorderVNP.CubeScatterArenaWordBounds
+import Computability.BorderVNP.RoutingISACubeArena
+import Computability.BorderVNP.CubeISALocalRowGeometrySpace
+import Computability.BorderVNP.CubeISALocalRowRole
 
 /-! # Concrete packet, singleton, team-row source, and checker allocations -/
 

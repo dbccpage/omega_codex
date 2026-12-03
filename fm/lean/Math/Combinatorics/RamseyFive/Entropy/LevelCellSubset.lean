@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.BlockReveal
+import Combinatorics.RamseyFive.Entropy.BlockReveal
 
 namespace OAI
 

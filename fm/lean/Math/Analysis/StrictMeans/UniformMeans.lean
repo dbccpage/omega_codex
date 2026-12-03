@@ -1,4 +1,4 @@
-import analysis.strict_means.CircleBounds
+import Analysis.StrictMeans.CircleBounds
 
 namespace OAI
 

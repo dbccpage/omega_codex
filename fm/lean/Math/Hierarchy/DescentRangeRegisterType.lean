@@ -1,5 +1,5 @@
-import hierarchy.DescentRecipeNodeTypes
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentRecipeNodeTypes
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 namespace Hierarchy.DescentRetainedRangeDigits

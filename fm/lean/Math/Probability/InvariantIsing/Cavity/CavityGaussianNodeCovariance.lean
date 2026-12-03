@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianNodeLaw
+import Probability.InvariantIsing.Cavity.CavityGaussianNodeLaw
 
 namespace OAI
 

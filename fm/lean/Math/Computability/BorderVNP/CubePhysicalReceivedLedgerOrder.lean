@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPositiveCoreReceived
-import computability.border_vnp.CubePhysicalSignedVisitOrder
-import computability.border_vnp.CubePhysicalReportLedger
+import Computability.BorderVNP.DiagonalPositiveCoreReceived
+import Computability.BorderVNP.CubePhysicalSignedVisitOrder
+import Computability.BorderVNP.CubePhysicalReportLedger
 
 /-! # The signed operand order on the actual compact native report table -/
 

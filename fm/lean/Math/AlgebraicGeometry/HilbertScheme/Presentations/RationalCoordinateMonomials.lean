@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.RationalTransitionExponentComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.RationalTransitionExponentComparison
 
 /-! # Rational Coordinate Monomials -/
 

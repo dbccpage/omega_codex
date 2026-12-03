@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.IsogenyKernelTorsion
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleSubgroupDescent
-import algebraic_geometry.pel_moduli.integral_model.IsogenyComplementGeometry
-import arithmetic_geometry.models.FoundationsPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyKernelTorsion
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleSubgroupDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyComplementGeometry
+import ArithmeticGeometry.Models.FoundationsPullback
 
 /-! # Isogeny Kernel -/
 

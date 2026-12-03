@@ -1,4 +1,4 @@
-import computability.bin_packing.games.LocalSimulation
+import Computability.BinPacking.Games.LocalSimulation
 
 namespace OAI
 

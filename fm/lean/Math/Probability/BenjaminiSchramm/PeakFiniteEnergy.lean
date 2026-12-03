@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakSurgeryGeometry
-import probability.benjamini_schramm.BlockExposure
+import Probability.BenjaminiSchramm.PeakSurgeryGeometry
+import Probability.BenjaminiSchramm.BlockExposure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProjectiveI
-import algebraic_geometry.foundations.scheme.DehomogenizationC
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProjectiveI
+import AlgebraicGeometry.Foundations.Scheme.DehomogenizationC
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Projective Chart -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.MapRefinement
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.MapRefinement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndRecovery
 
 /-! # Map Gluing -/
 

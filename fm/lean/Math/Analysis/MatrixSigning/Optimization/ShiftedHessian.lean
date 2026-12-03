@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.NegativeDirection
-import analysis.matrix_signing.potential.QuadraticDifferenceBound
+import Analysis.MatrixSigning.Optimization.NegativeDirection
+import Analysis.MatrixSigning.Potential.QuadraticDifferenceBound
 
 namespace OAI
 

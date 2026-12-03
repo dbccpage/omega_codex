@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedSlicedProductPrefactorCap
-import combinatorics.progressions.estimates.AllocatedWholeProfileRowReindex
+import Combinatorics.Progressions.Estimates.AllocatedSlicedProductPrefactorCap
+import Combinatorics.Progressions.Estimates.AllocatedWholeProfileRowReindex
 
 namespace OAI
 

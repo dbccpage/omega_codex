@@ -1,6 +1,6 @@
-import geometry.relativity.cks.SchwarzschildEnd
-import geometry.relativity.cks.SchwarzschildRoundMetric
-import geometry.relativity.cks.RiemannianContraction
+import Geometry.Relativity.CKS.SchwarzschildEnd
+import Geometry.Relativity.CKS.SchwarzschildRoundMetric
+import Geometry.Relativity.CKS.RiemannianContraction
 
 namespace OAI
 

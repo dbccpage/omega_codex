@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeSquareRows
-import number_theory.cubic_moment.theta.CubicThetaPrimeDeterminant
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeSquareRows
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDeterminant
 
 namespace OAI
 

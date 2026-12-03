@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
-import algebraic_geometry.abelian_moduli.reference_family.relative.SubgroupFromParameter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TotalParameters
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.SubgroupFromParameter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TotalParameters
 
 /-! # Parameter Pullback Comparison -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeRiccati
-import mathematical_physics.defocusing_nls.profile.RadialRiccatiSign
-import mathematical_physics.defocusing_nls.profile.RadialBoundaryGeometry
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeRiccati
+import MathematicalPhysics.DefocusingNLS.Profile.RadialRiccatiSign
+import MathematicalPhysics.DefocusingNLS.Profile.RadialBoundaryGeometry
 
 namespace OAI
 

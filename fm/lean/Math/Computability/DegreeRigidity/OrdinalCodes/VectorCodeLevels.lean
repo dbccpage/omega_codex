@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.CodeBranchLevels
-import computability.degree_rigidity.ordinal_codes.VectorCodeCertificates
+import Computability.DegreeRigidity.OrdinalCodes.CodeBranchLevels
+import Computability.DegreeRigidity.OrdinalCodes.VectorCodeCertificates
 
 namespace OAI
 

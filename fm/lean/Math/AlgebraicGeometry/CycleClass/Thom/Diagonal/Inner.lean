@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.diagonal.AnalyticImage
-import algebraic_geometry.cycle_class.thom.cycle.RegularOpenImmersion
-import algebraic_geometry.cycle_class.thom.diagonal.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.ComposedDegree
-import algebraic_geometry.cycle_class.thom.ImageInvariant
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.AnalyticImage
+import AlgebraicGeometry.CycleClass.Thom.Cycle.RegularOpenImmersion
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.ComposedDegree
+import AlgebraicGeometry.CycleClass.Thom.ImageInvariant
 
 /-! # Inner -/
 

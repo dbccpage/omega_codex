@@ -1,4 +1,4 @@
-import probability.sle.mass.NormalizedDiskCompensator
+import Probability.SLE.Mass.NormalizedDiskCompensator
 
 namespace OAI
 

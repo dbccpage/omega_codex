@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.SingularCoefficientLift
-import algebraic_geometry.abelian_moduli.reference_family.SingularCoefficientInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularCoefficientLift
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularCoefficientInjection
 
 /-! # Torus Integral Injection -/
 

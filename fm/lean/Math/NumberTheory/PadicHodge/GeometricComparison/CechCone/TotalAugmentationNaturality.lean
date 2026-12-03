@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalCoefficientAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalCoefficientAugmentation
 
 /-! # Total Augmentation Naturality -/
 

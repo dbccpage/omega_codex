@@ -1,5 +1,5 @@
-import geometry.rcd.heat.UniformHeatActionCenter
-import geometry.rcd.sobolev.UniformVanishingGauge
+import Geometry.RCD.Heat.UniformHeatActionCenter
+import Geometry.RCD.Sobolev.UniformVanishingGauge
 
 namespace OAI
 

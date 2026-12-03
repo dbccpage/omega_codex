@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedNativeDemandImage
-import computability.border_vnp.FiniteProfileCommonLabels
+import Computability.BorderVNP.PackedNativeDemandImage
+import Computability.BorderVNP.FiniteProfileCommonLabels
 
 /-! # The public traffic rows of the signed network after actual directory publication -/
 

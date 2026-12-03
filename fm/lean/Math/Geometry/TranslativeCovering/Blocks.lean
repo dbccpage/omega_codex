@@ -1,4 +1,4 @@
-import geometry.translative_covering.BlockWeightMeasure
+import Geometry.TranslativeCovering.BlockWeightMeasure
 
 namespace OAI
 

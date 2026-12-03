@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.ScaledOffData
-import geometry.taming_compatibility.charts.RadialCutoffGeometry
+import Geometry.TamingCompatibility.DifferentialForms.ScaledOffData
+import Geometry.TamingCompatibility.Charts.RadialCutoffGeometry
 
 namespace OAI
 

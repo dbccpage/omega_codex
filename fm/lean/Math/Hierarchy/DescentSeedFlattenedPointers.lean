@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedSeedLegs
-import hierarchy.DescentBundleTerminal
-import hierarchy.DescentLivePrivateWords
-import hierarchy.DescentSeedRectangleOrder
+import Hierarchy.DescentPackedSeedLegs
+import Hierarchy.DescentBundleTerminal
+import Hierarchy.DescentLivePrivateWords
+import Hierarchy.DescentSeedRectangleOrder
 
 namespace OAI
 /-! # Physical order of all aligned seed chunks in the flattened initial recipe -/

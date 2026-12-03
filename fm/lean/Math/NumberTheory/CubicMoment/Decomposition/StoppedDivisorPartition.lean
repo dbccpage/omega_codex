@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedRoughRows
-import number_theory.cubic_moment.decomposition.StoppedDivisorRows
+import NumberTheory.CubicMoment.Decomposition.StoppedRoughRows
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorRows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeSharedFrozenCorrelations
+import Combinatorics.Progressions.Estimates.NativeSharedFrozenCorrelations
 
 namespace OAI
 

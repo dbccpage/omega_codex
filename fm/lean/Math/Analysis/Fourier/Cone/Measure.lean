@@ -1,5 +1,5 @@
-import analysis.fourier.cone.Geometry
-import analysis.fourier.restriction.Basic
+import Analysis.Fourier.Cone.Geometry
+import Analysis.Fourier.Restriction.Basic
 
 open OAI.Analysis.Fourier.Wave
 

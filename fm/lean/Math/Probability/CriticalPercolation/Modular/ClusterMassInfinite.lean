@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.LevelContactMeasurability
-import probability.critical_percolation.modular.CappedDiscrepancy
+import Probability.CriticalPercolation.ProductMeasure.LevelContactMeasurability
+import Probability.CriticalPercolation.Modular.CappedDiscrepancy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.SheafMorphismOnCover
-import algebraic_geometry.abelian_moduli.reference_family.MorphismCompatibleAffineCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.SheafMorphismOnCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.MorphismCompatibleAffineCover
 
 /-! # Sheaf Morphism -/
 

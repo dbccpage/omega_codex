@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.TensorChartBounds
+import Geometry.SurfaceImmersion.Atlas.TensorChartBounds
 
 namespace OAI
 

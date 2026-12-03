@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.PositiveCore
-import analysis.hyperbolic_cones.InverseOrder
+import Analysis.HyperbolicCones.PositiveCore
+import Analysis.HyperbolicCones.InverseOrder
 
 namespace OAI
 

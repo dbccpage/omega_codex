@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.InverseImageMap
-import algebraic_topology.singular.SheafCochainRestriction
+import AlgebraicGeometry.ComplexMultiplication.Reference.InverseImageMap
+import AlgebraicTopology.Singular.SheafCochainRestriction
 
 /-! # Singular Inverse Image -/
 

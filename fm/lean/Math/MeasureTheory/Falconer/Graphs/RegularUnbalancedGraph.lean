@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.CommonUnbalancedReference
-import measure_theory.falconer.estimates.ScalarWeakReference
+import MeasureTheory.Falconer.Estimates.CommonUnbalancedReference
+import MeasureTheory.Falconer.Estimates.ScalarWeakReference
 
 namespace OAI
 

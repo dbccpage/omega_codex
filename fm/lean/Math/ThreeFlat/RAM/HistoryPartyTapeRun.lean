@@ -1,9 +1,9 @@
-import three_flat.ram.HistoryReadyTape
-import three_flat.ram.HistorySelectedRead
-import three_flat.ram.HistoryLeafOutputs
-import three_flat.ram.HistoryMotifMapCorrect
-import three_flat.ram.HistoryPartySpecialization
-import three_flat.ram.WordQuotients
+import ThreeFlat.RAM.HistoryReadyTape
+import ThreeFlat.RAM.HistorySelectedRead
+import ThreeFlat.RAM.HistoryLeafOutputs
+import ThreeFlat.RAM.HistoryMotifMapCorrect
+import ThreeFlat.RAM.HistoryPartySpecialization
+import ThreeFlat.RAM.WordQuotients
 
 namespace OAI
 /-! # The three selected operations for each child of a physical motif batch -/

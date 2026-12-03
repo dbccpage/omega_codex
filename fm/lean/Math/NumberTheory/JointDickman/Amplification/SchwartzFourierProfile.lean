@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientProfileFreeze
+import NumberTheory.JointDickman.Counting.CoefficientProfileFreeze
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 namespace OAI

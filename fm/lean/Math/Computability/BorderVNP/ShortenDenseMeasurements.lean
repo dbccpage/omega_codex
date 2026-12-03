@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryDenseStep
-import computability.border_vnp.ShortenPlacedMeasurements
+import Computability.BorderVNP.PackedHistoryDenseStep
+import Computability.BorderVNP.ShortenPlacedMeasurements
 
 /-!
 # The measured shortening rows for the publicly sorted input

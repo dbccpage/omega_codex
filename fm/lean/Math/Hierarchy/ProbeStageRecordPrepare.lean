@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageRecord
+import Hierarchy.ProbeStageRecord
 
 namespace OAI
 /-! # The six physical directory lookups preceding the packed-word search -/

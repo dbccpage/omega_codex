@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeGlobalGamma
+import Geometry.TamingCompatibility.Hodge.HodgeGlobalGamma
 
 namespace OAI
 

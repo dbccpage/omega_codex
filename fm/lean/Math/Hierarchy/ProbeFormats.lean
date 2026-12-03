@@ -1,4 +1,4 @@
-import hierarchy.ProbeLocalFlattening
+import Hierarchy.ProbeLocalFlattening
 
 namespace OAI
 /-! # One common radius and positive tolerance for every bounded wired local format -/

@@ -1,4 +1,4 @@
-import analysis.separable_quotients.PartitionBlocks
+import Analysis.SeparableQuotients.PartitionBlocks
 
 namespace OAI
 

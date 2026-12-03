@@ -1,4 +1,4 @@
-import probability.free_ising.conditioning.SideSignalLoss
+import Probability.FreeIsing.Conditioning.SideSignalLoss
 
 namespace OAI
 

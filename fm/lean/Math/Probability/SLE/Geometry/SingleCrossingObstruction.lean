@@ -1,5 +1,5 @@
-import probability.sle.geometry.LocalLogObstruction
-import probability.sle.geometry.RectangleLogBoundary
+import Probability.SLE.Geometry.LocalLogObstruction
+import Probability.SLE.Geometry.RectangleLogBoundary
 import Mathlib.Topology.Order.ProjIcc
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.DefinableSubsetCertificates
+import Computability.DegreeRigidity.Syntax.DefinableSubsetCertificates
 
 namespace OAI
 

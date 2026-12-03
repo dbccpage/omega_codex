@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.line.IsoRatios
+import AlgebraicGeometry.Picard.PoincareBundle.Line.IsoRatios
 
 /-! # Transport Defect Comparison -/
 

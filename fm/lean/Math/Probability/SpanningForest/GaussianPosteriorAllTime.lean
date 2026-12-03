@@ -1,4 +1,4 @@
-import probability.spanning_forest.FinitePosteriorTilt
+import Probability.SpanningForest.FinitePosteriorTilt
 
 namespace OAI
 

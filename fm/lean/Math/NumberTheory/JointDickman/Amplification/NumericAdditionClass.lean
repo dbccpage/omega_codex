@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.AdditionWindowSieve
-import number_theory.joint_dickman.amplification.NumericAdditionWeights
-import number_theory.joint_dickman.amplification.PrefixOmissions
+import NumberTheory.JointDickman.Arithmetic.AdditionWindowSieve
+import NumberTheory.JointDickman.Amplification.NumericAdditionWeights
+import NumberTheory.JointDickman.Amplification.PrefixOmissions
 
 namespace OAI
 

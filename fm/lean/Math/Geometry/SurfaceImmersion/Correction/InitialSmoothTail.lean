@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.EndpointRegularArcs
-import geometry.surface_immersion.geometry.OriginalRegularSegment
-import geometry.surface_immersion.whitney.SmoothArcTail
+import Geometry.SurfaceImmersion.Whitney.EndpointRegularArcs
+import Geometry.SurfaceImmersion.Geometry.OriginalRegularSegment
+import Geometry.SurfaceImmersion.Whitney.SmoothArcTail
 
 namespace OAI
 

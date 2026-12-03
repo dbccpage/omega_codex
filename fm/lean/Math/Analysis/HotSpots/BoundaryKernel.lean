@@ -1,4 +1,4 @@
-import analysis.hot_spots.GreenOperator
+import Analysis.HotSpots.GreenOperator
 
 namespace OAI
 

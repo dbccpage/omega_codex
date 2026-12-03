@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.SliceCoefficient
-import analysis.laughlin.four_body.WeightedReadout
+import Analysis.Laughlin.FourBody.SliceCoefficient
+import Analysis.Laughlin.FourBody.WeightedReadout
 
 namespace OAI
 

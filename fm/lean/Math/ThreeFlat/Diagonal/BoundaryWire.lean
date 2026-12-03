@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceCircuitArray
+import ThreeFlat.Diagonal.TraceCircuitArray
 
 namespace OAI
 /-! # Dense bit addresses for fixed endpoints and internal block states

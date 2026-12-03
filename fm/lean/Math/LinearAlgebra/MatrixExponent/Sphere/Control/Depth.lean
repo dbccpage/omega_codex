@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.sphere.surface.Accounting
-import linear_algebra.matrix_exponent.sphere.footprint.Load
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+import LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
 
 /-!
 # Bounding the depth of local table descriptions

@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.FormBaseChange
+import Algebra.FiniteTensor.FormBaseChange
 
 namespace OAI
 

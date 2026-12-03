@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.CyclePushforward
-import algebraic_geometry.divisors.line_bundles.finite_support.Divisor
-import algebraic_geometry.divisors.line_bundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.Finite.CyclePushforward
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.Divisor
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
 
 /-! # Chow Pushforward -/
 

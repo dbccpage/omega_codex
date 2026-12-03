@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.LineBundleTensor
+import NumberTheory.PiExponent.Geometry.LineBundleTensor
 
 namespace OAI
 

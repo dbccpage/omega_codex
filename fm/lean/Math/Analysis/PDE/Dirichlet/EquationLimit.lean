@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.DerivativeLimit
-import analysis.pde.dirichlet.HessianMapNorm
-import analysis.pde.dirichlet.FixedData
-import analysis.pde.dirichlet.PositiveDeterminant
+import Analysis.PDE.Dirichlet.DerivativeLimit
+import Analysis.PDE.Dirichlet.HessianMapNorm
+import Analysis.PDE.Dirichlet.FixedData
+import Analysis.PDE.Dirichlet.PositiveDeterminant
 
 open Set Filter
 open scoped Topology Matrix ComplexOrder

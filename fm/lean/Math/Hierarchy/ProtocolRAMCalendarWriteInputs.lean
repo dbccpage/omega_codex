@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBatchInputEnd
-import hierarchy.ProtocolRAMCalendarPostLayout
+import Hierarchy.ProtocolRAMBatchInputEnd
+import Hierarchy.ProtocolRAMCalendarPostLayout
 
 namespace OAI
 /-! # Input sources for the entire post-purchase native column program -/

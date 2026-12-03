@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.graphs.NormIteratedFDerivSmoothStar
-import measure_theory.falconer_completion.graphs.SphereAxisIntegralNormBoundGeneral
-import measure_theory.falconer_completion.graphs.SpherePlaneWaveSub2
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Graphs.NormIteratedFDerivSmoothStar
+import MeasureTheory.FalconerCompletion.Graphs.SphereAxisIntegralNormBoundGeneral
+import MeasureTheory.FalconerCompletion.Graphs.SpherePlaneWaveSub2
 
 namespace OAI
 

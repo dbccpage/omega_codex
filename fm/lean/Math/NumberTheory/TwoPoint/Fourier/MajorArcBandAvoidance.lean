@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTBandSeparation
-import number_theory.two_point.fourier.MajorArcGlobalMean
-import number_theory.two_point.halasz.HalaszGeneralMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandSeparation
+import NumberTheory.TwoPoint.Fourier.MajorArcGlobalMean
+import NumberTheory.TwoPoint.Halasz.HalaszGeneralMean
 
 namespace OAI
 

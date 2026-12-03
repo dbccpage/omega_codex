@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshFrontSquareElementaryJoint
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareElementaryJoint
 
 /-! # Emitting the complete square-log front gate with its elementary sweep -/
 

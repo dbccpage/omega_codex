@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.EvaluatorMatrixStep
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.EvaluatorMatrixStep
 import Mathlib.Tactic.DeriveFintype
 
 /-!

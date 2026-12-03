@@ -1,5 +1,5 @@
-import lie_theory.semisimple.Algebra
-import lie_theory.semisimple.Differential
+import LieTheory.Semisimple.Algebra
+import LieTheory.Semisimple.Differential
 import Mathlib.Geometry.Manifold.Algebra.Structures
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Tactic.Ring

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechFunctor
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechFunctor
 
 /-! # Cech Dimension Comparison -/
 

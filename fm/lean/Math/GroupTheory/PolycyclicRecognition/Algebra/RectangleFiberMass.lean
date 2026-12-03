@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FiniteFiberMass
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteFiberMass
 
 namespace OAI
 

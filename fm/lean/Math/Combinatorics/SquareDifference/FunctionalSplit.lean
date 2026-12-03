@@ -1,4 +1,4 @@
-import combinatorics.square_difference.SmallGood
+import Combinatorics.SquareDifference.SmallGood
 
 namespace OAI
 

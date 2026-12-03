@@ -1,8 +1,8 @@
-import algebra.depth_five.RunWeights
-import algebra.depth_five.RunSum
-import algebra.depth_five.RunLayerWeights
-import algebra.depth_five.IsolatedFlip
-import algebra.depth_five.IsolatedWeight
+import Algebra.DepthFive.RunWeights
+import Algebra.DepthFive.RunSum
+import Algebra.DepthFive.RunLayerWeights
+import Algebra.DepthFive.IsolatedFlip
+import Algebra.DepthFive.IsolatedWeight
 
 namespace OAI
 

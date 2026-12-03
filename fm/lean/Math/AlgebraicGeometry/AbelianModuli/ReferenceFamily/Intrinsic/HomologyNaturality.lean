@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Naturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Naturality
 
 /-! # Homology Naturality -/
 

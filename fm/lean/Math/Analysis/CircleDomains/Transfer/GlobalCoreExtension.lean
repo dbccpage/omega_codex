@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.LabelledCoreIteration
+import Analysis.CircleDomains.Uniformization.LabelledCoreIteration
 
 namespace OAI
 

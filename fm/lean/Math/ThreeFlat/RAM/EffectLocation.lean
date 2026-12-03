@@ -1,4 +1,4 @@
-import three_flat.ram.EffectStream
+import ThreeFlat.RAM.EffectStream
 import Mathlib.Data.List.OfFn
 
 namespace OAI

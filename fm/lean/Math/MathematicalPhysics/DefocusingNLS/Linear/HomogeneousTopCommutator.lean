@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousL2Product
-import mathematical_physics.defocusing_nls.linear.HomogeneousCommutatorFourier
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousL2Product
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCommutatorFourier
 
 namespace OAI
 

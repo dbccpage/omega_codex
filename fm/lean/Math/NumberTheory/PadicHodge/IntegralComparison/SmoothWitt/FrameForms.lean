@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameComplex
-import number_theory.padic_hodge.integral_comparison.principal.BaseFormCoordinates
-import number_theory.padic_hodge.integral_comparison.quotient.FormFiniteness
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameComplex
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BaseFormCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.FormFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateFormBasis
 
 /-! # Frame Forms -/
 

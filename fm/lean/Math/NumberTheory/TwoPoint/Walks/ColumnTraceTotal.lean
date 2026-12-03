@@ -1,8 +1,8 @@
-import number_theory.two_point.walks.ColumnSingletonDecay
-import number_theory.two_point.walks.ColumnManyUnlitDecay
-import number_theory.two_point.walks.ColumnHighRankTraceTotal
-import number_theory.two_point.bounds.GoodTraceTotal
-import number_theory.two_point.bounds.TraceFourBounds
+import NumberTheory.TwoPoint.Walks.ColumnSingletonDecay
+import NumberTheory.TwoPoint.Walks.ColumnManyUnlitDecay
+import NumberTheory.TwoPoint.Walks.ColumnHighRankTraceTotal
+import NumberTheory.TwoPoint.Bounds.GoodTraceTotal
+import NumberTheory.TwoPoint.Bounds.TraceFourBounds
 
 namespace OAI
 

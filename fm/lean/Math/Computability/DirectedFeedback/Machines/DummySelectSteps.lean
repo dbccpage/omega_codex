@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineRegularInternalRow
+import Computability.DirectedFeedback.Machines.MachineRegularInternalRow
 
 namespace OAI
 

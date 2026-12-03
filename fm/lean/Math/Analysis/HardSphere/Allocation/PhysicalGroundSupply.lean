@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalSupply
-import analysis.hard_sphere.allocation.CertificateWindow
+import Analysis.HardSphere.Allocation.PhysicalSupply
+import Analysis.HardSphere.Allocation.CertificateWindow
 
 namespace OAI
 

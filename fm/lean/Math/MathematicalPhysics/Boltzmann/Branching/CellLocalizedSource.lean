@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.TimeSourceCumulative
-import mathematical_physics.boltzmann.compactness.LocalizedGainSmoothingAE
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
-import mathematical_physics.boltzmann.jets.TorusCharacteristic
+import MathematicalPhysics.Boltzmann.Branching.TimeSourceCumulative
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedGainSmoothingAE
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Jets.TorusCharacteristic
 
 namespace OAI
 

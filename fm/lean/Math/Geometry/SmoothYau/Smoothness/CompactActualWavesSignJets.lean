@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.limits.CompactActualMetricPackets
-import geometry.smooth_yau.limits.CompactActualMetricPacketsSupported
-import geometry.smooth_yau.limits.CompactMetricPacketSignGain
+import Geometry.SmoothYau.Limits.CompactActualMetricPackets
+import Geometry.SmoothYau.Limits.CompactActualMetricPacketsSupported
+import Geometry.SmoothYau.Limits.CompactMetricPacketSignGain
 
 namespace OAI
 

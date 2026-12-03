@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenSignedTask
+import Computability.BorderVNP.DiagonalFrozenSignedTask
 
 /-! # Identifying the issued signed report arena with the frozen task's cube -/
 

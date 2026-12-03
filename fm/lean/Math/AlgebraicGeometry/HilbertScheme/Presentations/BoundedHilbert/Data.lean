@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.Intersections
-import algebraic_geometry.hilbert_scheme.presentations.relative.MonoFamilyGluing
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.Intersections
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.MonoFamilyGluing
 
 /-! # Data -/
 

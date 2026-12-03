@@ -1,5 +1,5 @@
-import probability.sle.geometry.RandomSpatialTestingAE
-import probability.sle.mass.RadonTestFamily
+import Probability.SLE.Geometry.RandomSpatialTestingAE
+import Probability.SLE.Mass.RadonTestFamily
 
 namespace OAI
 

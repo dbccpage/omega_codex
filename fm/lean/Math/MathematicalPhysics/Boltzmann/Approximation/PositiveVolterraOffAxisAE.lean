@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.branching.OffAxisBoxExhaustion
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Branching.OffAxisBoxExhaustion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityFilteredStep
-import number_theory.dirichlet_l.descent.ClippedChild
+import NumberTheory.DirichletL.Descent.GlobalPriorityFilteredStep
+import NumberTheory.DirichletL.Descent.ClippedChild
 
 namespace OAI
 

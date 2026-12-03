@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.SeparatorPolynomials
+import MathematicalPhysics.DefocusingNLS.Certificates.SeparatorPolynomials
 
 namespace OAI
 

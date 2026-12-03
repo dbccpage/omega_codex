@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionProgramGather
-import computability.near_square_root.CRTPositionProgramPasses
-import computability.near_square_root.CRTPositionProgramLift
-import computability.near_square_root.CRTPositionCompiledAction
+import Computability.NearSquareRoot.CRTPositionProgramGather
+import Computability.NearSquareRoot.CRTPositionProgramPasses
+import Computability.NearSquareRoot.CRTPositionProgramLift
+import Computability.NearSquareRoot.CRTPositionCompiledAction
 
 /-! # Polynomial tape assembly of the position-permutation stream -/
 

@@ -1,7 +1,7 @@
-import analysis.sphere_isometry.DefectAttainment
-import analysis.sphere_isometry.Alignment
-import analysis.sphere_isometry.ChordContradiction
-import analysis.sphere_isometry.RadialExtension
+import Analysis.SphereIsometry.DefectAttainment
+import Analysis.SphereIsometry.Alignment
+import Analysis.SphereIsometry.ChordContradiction
+import Analysis.SphereIsometry.RadialExtension
 
 namespace OAI
 

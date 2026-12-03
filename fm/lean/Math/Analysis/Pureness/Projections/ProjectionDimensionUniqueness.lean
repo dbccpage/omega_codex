@@ -1,4 +1,4 @@
-import analysis.pureness.projections.ProjectionDimension
+import Analysis.Pureness.Projections.ProjectionDimension
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 namespace OAI

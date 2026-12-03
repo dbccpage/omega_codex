@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedCatalystHeaders
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProtocolRAMCatalystPurchasedOrigin
-import hierarchy.ProtocolRAMCatalystArchiveMaster
+import Hierarchy.ProbeFixedCatalystHeaders
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProtocolRAMCatalystPurchasedOrigin
+import Hierarchy.ProtocolRAMCatalystArchiveMaster
 
 namespace OAI
 /-! # The original bought shelf in the fixed native event arena -/

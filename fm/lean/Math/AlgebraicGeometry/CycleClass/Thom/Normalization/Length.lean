@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.CokernelLength
+import AlgebraicGeometry.CycleClass.Thom.CokernelLength
 import Mathlib.RingTheory.OrderOfVanishing.Basic
 import Mathlib.RingTheory.LocalRing.Length
 

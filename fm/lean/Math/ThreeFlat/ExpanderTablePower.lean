@@ -1,4 +1,4 @@
-import computability.bin_packing.expanders.ExpanderTableEnumeration
+import Computability.BinPacking.Expanders.ExpanderTableEnumeration
 
 namespace OAI
 /-! # Squaring a tabulated regular graph

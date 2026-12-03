@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AdjointFrameCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.ImageGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConstructedCompatibleFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AdjointFrameCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.ImageGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstructedCompatibleFrames
 
 /-! # Adjoint Lift -/
 

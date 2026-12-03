@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
 import Mathlib.NumberTheory.NumberField.FractionalIdeal
 import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 import Mathlib.NumberTheory.Padics.RingHoms
-import algebraic_geometry.abelian_scheme.central_action.Marking
+import AlgebraicGeometry.AbelianScheme.CentralAction.Marking
 
 /-! # Side Residues -/
 

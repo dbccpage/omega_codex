@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.TreeExteriorMass
-import combinatorics.contingency_tables.counting.CompanionFarMass
-import combinatorics.contingency_tables.transport.WeightedCellFibres
+import Combinatorics.ContingencyTables.Rooted.TreeExteriorMass
+import Combinatorics.ContingencyTables.Counting.CompanionFarMass
+import Combinatorics.ContingencyTables.Transport.WeightedCellFibres
 
 namespace OAI
 

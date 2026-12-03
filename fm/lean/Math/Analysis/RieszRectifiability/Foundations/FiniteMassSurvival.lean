@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.CellRegionMass
+import Analysis.RieszRectifiability.Nets.CellRegionMass
 
 namespace OAI
 

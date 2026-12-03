@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.RationalFunctionBoundary
+import AlgebraicGeometry.CycleClass.Thom.RationalFunctionBoundary
 
 /-! # Global Section Unit Representative -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.SummableNormSobolev
+import RepresentationTheory.VertexAlgebra.SummableNormSobolev
 
 namespace OAI
 

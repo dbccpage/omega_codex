@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PairCurveParameter
+import Geometry.SurfaceImmersion.Geometry.PairCurveParameter
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LongPrimeMoebius
-import number_theory.cubic_moment.estimates.LongPrimePowers
+import NumberTheory.CubicMoment.Estimates.LongPrimeMoebius
+import NumberTheory.CubicMoment.Estimates.LongPrimePowers
 
 namespace OAI
 

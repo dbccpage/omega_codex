@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedLayerEffectiveWalsh
+import Computability.NearSquareRoot.FixedLayerEffectiveWalsh
 
 /-! # Physical selected Walsh rows at a tuple-dependent arena and clock -/
 

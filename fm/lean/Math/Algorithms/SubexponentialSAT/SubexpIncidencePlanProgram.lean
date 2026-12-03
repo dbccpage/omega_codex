@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpIncidencePlanScan
-import algorithms.subexponential_sat.SubexpIncidencePlanFinish
-import algorithms.subexponential_sat.SubexpUnaryRangeProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpIncidencePlanScan
+import Algorithms.SubexponentialSAT.SubexpIncidencePlanFinish
+import Algorithms.SubexponentialSAT.SubexpUnaryRangeProgram
 
 namespace OAI.Algorithms
 

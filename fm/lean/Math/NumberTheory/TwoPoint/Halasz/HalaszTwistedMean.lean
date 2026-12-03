@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszMeanValue
+import NumberTheory.TwoPoint.Halasz.HalaszMeanValue
 
 namespace OAI
 

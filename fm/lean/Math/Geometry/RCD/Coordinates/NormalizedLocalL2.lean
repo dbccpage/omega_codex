@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.LocalAffineMoments
+import Geometry.RCD.Harmonic.LocalAffineMoments
 
 namespace OAI
 

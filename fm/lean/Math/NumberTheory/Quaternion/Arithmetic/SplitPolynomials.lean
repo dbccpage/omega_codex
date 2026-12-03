@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.SplitInverse
-import number_theory.quaternion.arithmetic.MatrixGroup
+import NumberTheory.Quaternion.Arithmetic.SplitInverse
+import NumberTheory.Quaternion.Arithmetic.MatrixGroup
 
 /-! # Split Polynomials -/
 

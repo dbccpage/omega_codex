@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingSchedule
+import Computability.BorderVNP.RoutingSchedule
 
 /-!
 # Constant-cost queries of the public routing schedule

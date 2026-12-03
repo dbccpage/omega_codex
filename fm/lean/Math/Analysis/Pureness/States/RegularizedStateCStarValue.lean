@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteQuasitraceCStarValue
-import analysis.pureness.states.RegularizedStateCauchyEmbedding
+import Analysis.Pureness.States.FiniteQuasitraceCStarValue
+import Analysis.Pureness.States.RegularizedStateCauchyEmbedding
 
 namespace OAI
 noncomputable section

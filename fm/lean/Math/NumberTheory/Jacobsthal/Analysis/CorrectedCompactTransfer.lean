@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Normed.Group.Bounded
 import Mathlib.Topology.UniformSpace.HeineCantor
-import number_theory.jacobsthal.paths.FlaggedHarmonicTransform
-import number_theory.jacobsthal.probability.SourceCompactCoupling
+import NumberTheory.Jacobsthal.Paths.FlaggedHarmonicTransform
+import NumberTheory.Jacobsthal.Probability.SourceCompactCoupling
 
 namespace OAI
 

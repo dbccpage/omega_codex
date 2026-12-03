@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.TM0TableSimulation
-import mathematical_physics.rapid_forcing.Model
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.TM0TableSimulation
+import MathematicalPhysics.RapidForcing.Model
 
 namespace OAI
 

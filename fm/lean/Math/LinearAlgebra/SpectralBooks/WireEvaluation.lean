@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.DimensionLaw
-import linear_algebra.spectral_books.SpectralPoint
-import linear_algebra.spectral_books.WireProduct
+import LinearAlgebra.SpectralBooks.DimensionLaw
+import LinearAlgebra.SpectralBooks.SpectralPoint
+import LinearAlgebra.SpectralBooks.WireProduct
 
 /-! # The price of each matrix multiplication wire
 

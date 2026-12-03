@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.PhaseChartNormalField
+import Geometry.SurfaceImmersion.Atlas.PhaseChartNormalField
 
 namespace OAI
 

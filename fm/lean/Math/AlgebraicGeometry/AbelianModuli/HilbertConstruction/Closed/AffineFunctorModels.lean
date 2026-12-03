@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AlgebraDiagramModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorCoordinateIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoordinateFiniteType
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineSchemeModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AlgebraDiagramModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorCoordinateIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoordinateFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineSchemeModels
 
 /-! # Affine Functor Models -/
 

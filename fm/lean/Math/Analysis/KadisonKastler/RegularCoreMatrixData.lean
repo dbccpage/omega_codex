@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.InfiniteCornerInflation
-import analysis.factor_generation.PartialIsometries
+import Analysis.KadisonKastler.InfiniteCornerInflation
+import Analysis.FactorGeneration.PartialIsometries
 
 namespace OAI
 

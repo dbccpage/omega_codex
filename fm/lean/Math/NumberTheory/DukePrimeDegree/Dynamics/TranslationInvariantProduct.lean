@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.TranslationInvariantSlices
+import NumberTheory.DukePrimeDegree.Dynamics.TranslationInvariantSlices
 import Mathlib.Topology.Compactness.SigmaCompact
 
 namespace OAI

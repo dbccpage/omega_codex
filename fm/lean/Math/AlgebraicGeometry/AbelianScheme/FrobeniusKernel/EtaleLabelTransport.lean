@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleGroupFunctor
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleGroupFunctor
 import Mathlib.Algebra.Module.ZMod
 
 /-! # Etale Label Transport -/

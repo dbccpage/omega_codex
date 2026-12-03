@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.DeterminantOrder
+import Analysis.BiholderTransport.LinearAlgebra.DeterminantOrder
 
 namespace OAI
 

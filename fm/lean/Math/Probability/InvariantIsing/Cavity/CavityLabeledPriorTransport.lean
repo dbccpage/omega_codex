@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityLabeledDisorderLaw
+import Probability.InvariantIsing.Cavity.CavityLabeledDisorderLaw
 
 namespace OAI
 

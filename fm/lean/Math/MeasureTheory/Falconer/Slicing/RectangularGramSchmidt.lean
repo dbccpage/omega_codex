@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GramSchmidtMeasurable
+import MeasureTheory.Falconer.Slicing.GramSchmidtMeasurable
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import Mathlib.Analysis.InnerProductSpace.GramSchmidtOrtho
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Inner

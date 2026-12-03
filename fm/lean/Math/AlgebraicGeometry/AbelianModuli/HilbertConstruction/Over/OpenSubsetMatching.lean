@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.SubsetGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.SubsetGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyOpenCover
 
 /-! # Open Subset Matching -/
 

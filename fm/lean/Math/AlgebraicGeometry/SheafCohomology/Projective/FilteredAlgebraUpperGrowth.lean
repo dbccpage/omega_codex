@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.FilteredModuleFg
-import algebraic_geometry.sheaf_cohomology.projective.NoetherNormalizationDimension
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredModuleFg
+import AlgebraicGeometry.SheafCohomology.Projective.NoetherNormalizationDimension
 import Mathlib.RingTheory.Finiteness.Subalgebra
 
 /-! # Filtered Algebra Upper Growth -/

@@ -1,7 +1,7 @@
-import measure_theory.falconer.fourier.JetStateChildren
-import measure_theory.falconer.fourier.JetStateBudget
-import measure_theory.falconer.estimates.DescriptorEnvelope
-import measure_theory.falconer.recursion.ProfileExcess
+import MeasureTheory.Falconer.Fourier.JetStateChildren
+import MeasureTheory.Falconer.Fourier.JetStateBudget
+import MeasureTheory.Falconer.Estimates.DescriptorEnvelope
+import MeasureTheory.Falconer.Recursion.ProfileExcess
 
 namespace OAI
 

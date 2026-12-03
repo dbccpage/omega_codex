@@ -1,7 +1,7 @@
-import geometry.einstein_four.Boundary
-import geometry.einstein_four.Matrix
-import geometry.einstein_four.Potential
-import geometry.einstein_four.QuarticClosed
+import Geometry.EinsteinFour.Boundary
+import Geometry.EinsteinFour.Matrix
+import Geometry.EinsteinFour.Potential
+import Geometry.EinsteinFour.QuarticClosed
 import Mathlib.Analysis.Calculus.Deriv.Polynomial
 import Mathlib.Analysis.InnerProductSpace.Basic
 

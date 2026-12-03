@@ -1,4 +1,4 @@
-import probability.radial_transition.BoundedCore
+import Probability.RadialTransition.BoundedCore
 
 namespace OAI
 

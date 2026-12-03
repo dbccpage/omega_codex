@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexFiniteEntropy
-import linear_algebra.matrix_multiplication.separation.ComplexSeparationCounting
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexFiniteEntropy
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexSeparationCounting
 import Mathlib.Tactic.Linarith
 
 namespace OAI

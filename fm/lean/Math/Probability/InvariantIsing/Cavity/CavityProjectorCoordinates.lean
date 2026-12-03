@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLabeledProjectors
-import probability.invariant_ising.cavity.CavityGroupOverlapInvariant
+import Probability.InvariantIsing.Cavity.CavityLabeledProjectors
+import Probability.InvariantIsing.Cavity.CavityGroupOverlapInvariant
 
 namespace OAI
 

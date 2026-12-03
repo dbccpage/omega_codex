@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.TruncatedModel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.TruncatedModel
 import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 
 /-! # Nilpotence -/

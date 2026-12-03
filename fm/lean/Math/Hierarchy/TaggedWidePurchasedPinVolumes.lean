@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideMenuFractions
-import hierarchy.TaggedWidePortBill
+import Hierarchy.TaggedWideMenuFractions
+import Hierarchy.TaggedWidePortBill
 
 namespace OAI
 /-! # Exposed sockets of the two actual tagged modules at every dyadic type -/

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimitiveDualConjugation
-import number_theory.cubic_moment.estimates.TwistedDualMoments
-import number_theory.cubic_moment.estimates.PrimaryDualMoment
+import NumberTheory.CubicMoment.Estimates.PrimitiveDualConjugation
+import NumberTheory.CubicMoment.Estimates.TwistedDualMoments
+import NumberTheory.CubicMoment.Estimates.PrimaryDualMoment
 
 namespace OAI
 

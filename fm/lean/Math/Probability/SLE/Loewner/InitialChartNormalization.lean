@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialChartIdentities
-import probability.sle.loewner.RadiusHullInverse
+import Probability.SLE.Loewner.InitialChartIdentities
+import Probability.SLE.Loewner.RadiusHullInverse
 
 namespace OAI
 

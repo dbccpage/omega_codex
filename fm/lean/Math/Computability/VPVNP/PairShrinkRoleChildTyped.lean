@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkRoleChild
+import Computability.VPVNP.PairShrinkRoleChild
 
 /-!
 # Recovering the old half-wire assignment from the native child tape

@@ -1,4 +1,4 @@
-import analysis.triangular.certificate.Inverse
+import Analysis.Triangular.Certificate.Inverse
 
 namespace OAI
 

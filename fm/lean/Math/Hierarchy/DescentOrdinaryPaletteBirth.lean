@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryPaletteProfile
-import hierarchy.DescentOrdinaryPaletteBirthLayout
-import hierarchy.DescentOrdinaryBornChip
-import hierarchy.DescentPrimitivePaletteToken
+import Hierarchy.DescentOrdinaryPaletteProfile
+import Hierarchy.DescentOrdinaryPaletteBirthLayout
+import Hierarchy.DescentOrdinaryBornChip
+import Hierarchy.DescentPrimitivePaletteToken
 
 namespace OAI
 /-! # The original coefficient word of an ordinary six-party birth -/

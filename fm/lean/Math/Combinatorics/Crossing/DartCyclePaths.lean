@@ -1,5 +1,5 @@
-import combinatorics.crossing.CyclicWalkDarts
-import combinatorics.crossing.DartPathRealizations
+import Combinatorics.Crossing.CyclicWalkDarts
+import Combinatorics.Crossing.DartPathRealizations
 
 namespace OAI
 

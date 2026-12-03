@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.PlaneIntegral
+import Analysis.TriangularHilbert.PlaneIntegral
 
 namespace OAI
 

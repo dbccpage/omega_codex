@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingDirectProgram
-import combinatorics.contingency_tables.machines.RepeatedFractionProgram
+import Combinatorics.ContingencyTables.Counting.CountingDirectProgram
+import Combinatorics.ContingencyTables.Machines.RepeatedFractionProgram
 
 namespace OAI
 

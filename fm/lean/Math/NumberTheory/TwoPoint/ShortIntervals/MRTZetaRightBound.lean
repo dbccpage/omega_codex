@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.ModFiveRightBound
-import number_theory.two_point.short_intervals.MRTPrincipalCorrection
+import NumberTheory.TwoPoint.Fourier.ModFiveRightBound
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrincipalCorrection
 
 namespace OAI
 

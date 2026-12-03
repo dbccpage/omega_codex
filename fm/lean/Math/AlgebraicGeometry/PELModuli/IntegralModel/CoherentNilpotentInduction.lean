@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.GlobalKernelNilpotence
+import AlgebraicGeometry.PELModuli.IntegralModel.GlobalKernelNilpotence
 import Mathlib.CategoryTheory.ObjectProperty.Extensions
 
 /-! # Coherent Nilpotent Induction -/

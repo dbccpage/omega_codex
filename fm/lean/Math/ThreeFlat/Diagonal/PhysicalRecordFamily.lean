@@ -1,7 +1,7 @@
-import three_flat.diagonal.HistogramRegister
-import three_flat.diagonal.PhysicalReadHistory
-import three_flat.diagonal.BlockEnergyPotential
-import three_flat.diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.HistogramRegister
+import ThreeFlat.Diagonal.PhysicalReadHistory
+import ThreeFlat.Diagonal.BlockEnergyPotential
+import ThreeFlat.Diagonal.CompressorWordEncoding
 
 namespace OAI
 /-! # The physical motif table determining one chronological binary record -/

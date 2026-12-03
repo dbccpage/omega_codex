@@ -1,6 +1,6 @@
-import hierarchy.DescentFirstOccurrence
-import hierarchy.ProtocolRAMEndpointPrefix
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentFirstOccurrence
+import Hierarchy.ProtocolRAMEndpointPrefix
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Materializing each old site's compact occupied-colony ordinal -/

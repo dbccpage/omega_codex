@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.dynamics.Median
-import probability.sk_ratio.dynamics.LogQuadratic
+import Probability.SKRatio.Dynamics.Median
+import Probability.SKRatio.Dynamics.LogQuadratic
 
 namespace OAI
 

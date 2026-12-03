@@ -1,4 +1,4 @@
-import computability.logspace.EstimatorBounds
+import Computability.Logspace.EstimatorBounds
 
 namespace OAI
 

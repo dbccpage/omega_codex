@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.FiniteDifferencePolynomial
-import geometry.periodic_tiling.PolynomialWeyl
-import geometry.periodic_tiling.RationalPolynomialPeriod
+import Geometry.PeriodicTiling.FiniteDifferencePolynomial
+import Geometry.PeriodicTiling.PolynomialWeyl
+import Geometry.PeriodicTiling.RationalPolynomialPeriod
 
 namespace OAI
 

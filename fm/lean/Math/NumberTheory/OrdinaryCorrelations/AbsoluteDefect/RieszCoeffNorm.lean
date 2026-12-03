@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.CutoffSeriesEqSum
-import number_theory.ordinary_correlations.absolute_defect.LogweightError
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CutoffSeriesEqSum
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LogweightError
 
 namespace OAI
 

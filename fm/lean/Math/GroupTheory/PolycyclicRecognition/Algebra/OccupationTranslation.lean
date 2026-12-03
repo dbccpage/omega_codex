@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.OccupationSampling
-import group_theory.polycyclic_recognition.algebra.DensityOccupationError
-import group_theory.polycyclic_recognition.algebra.UniformOccupationAverage
+import GroupTheory.PolycyclicRecognition.Analysis.OccupationSampling
+import GroupTheory.PolycyclicRecognition.Algebra.DensityOccupationError
+import GroupTheory.PolycyclicRecognition.Algebra.UniformOccupationAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LieEigenspaces
-import algebraic_geometry.pel_moduli.integral_model.finite.Actions
+import AlgebraicGeometry.PELModuli.IntegralModel.LieEigenspaces
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.Actions
 
 /-! # Lie Equations -/
 

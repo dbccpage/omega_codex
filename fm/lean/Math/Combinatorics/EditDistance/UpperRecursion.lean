@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.UpperBase
+import Combinatorics.EditDistance.UpperBase
 
 namespace OAI
 

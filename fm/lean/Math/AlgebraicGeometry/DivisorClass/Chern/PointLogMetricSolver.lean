@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PointLogCutoff
-import algebraic_geometry.divisor_class.chern.positive.LogPointCoercivity
+import AlgebraicGeometry.DivisorClass.Chern.PointLogCutoff
+import AlgebraicGeometry.DivisorClass.Chern.Positive.LogPointCoercivity
 
 /-! # Point Log Metric Solver -/
 

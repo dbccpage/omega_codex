@@ -1,6 +1,6 @@
-import probability.diluted_spin.CavityRateLimits
-import probability.diluted_spin.FullRegularSelection
-import probability.diluted_spin.ScoreIncrement
+import Probability.DilutedSpin.CavityRateLimits
+import Probability.DilutedSpin.FullRegularSelection
+import Probability.DilutedSpin.ScoreIncrement
 
 namespace OAI
 

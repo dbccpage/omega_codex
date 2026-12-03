@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshReduction
+import Hierarchy.DescentPackedWalshReduction
 
 namespace OAI
 /-! # Public pointer columns, shift entries and addition ROM for one packed host reduction -/

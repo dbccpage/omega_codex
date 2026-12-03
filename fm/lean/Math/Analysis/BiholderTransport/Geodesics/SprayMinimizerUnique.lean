@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.MinimizingSubinterval
+import Analysis.BiholderTransport.Geodesics.MinimizingSubinterval
 
 namespace OAI
 

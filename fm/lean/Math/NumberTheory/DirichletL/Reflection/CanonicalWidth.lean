@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.CanonicalPool
+import NumberTheory.DirichletL.Reflection.CanonicalPool
 
 namespace OAI
 

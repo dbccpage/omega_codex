@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.PowerTapeEncoder
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.PowerTapeEncoder
+import Optimization.LinearProgramming.RAM.Array
 import Mathlib.Tactic
 
 /-! Install the canonical signed-binary address header directly before a token stream.

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatJointDensity
+import Geometry.RCD.Heat.HeatJointDensity
 
 namespace OAI
 

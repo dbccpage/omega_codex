@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinSampleDuality
-import number_theory.joint_dickman.analysis.SeparatedMellinKernel
+import NumberTheory.JointDickman.Analysis.MellinSampleDuality
+import NumberTheory.JointDickman.Analysis.SeparatedMellinKernel
 
 namespace OAI
 

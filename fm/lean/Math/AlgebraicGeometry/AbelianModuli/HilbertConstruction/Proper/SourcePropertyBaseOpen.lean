@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SourcePropertyOpenLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SourcePropertyOpenLocus
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Source Property Base Open -/

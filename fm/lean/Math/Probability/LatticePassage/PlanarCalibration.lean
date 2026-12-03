@@ -1,6 +1,6 @@
-import probability.lattice_passage.RectangleCalibration
-import probability.lattice_passage.OffsetCalibration
-import probability.lattice_passage.MeanPositivity
+import Probability.LatticePassage.RectangleCalibration
+import Probability.LatticePassage.OffsetCalibration
+import Probability.LatticePassage.MeanPositivity
 
 namespace OAI
 

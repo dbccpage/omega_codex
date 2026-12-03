@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.LatticeWordExtension
-import group_theory.polycyclic_recognition.lattices.NilpotentCyclicLatticeExtension
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeWordExtension
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentCyclicLatticeExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.toric.RestrictedMassIndependence
+import Geometry.BallPacking.Toric.RestrictedMassIndependence
 
 namespace OAI
 

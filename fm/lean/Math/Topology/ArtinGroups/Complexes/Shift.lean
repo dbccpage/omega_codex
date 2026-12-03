@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.TermwiseSplitInjection
-import topology.artin_groups.complexes.HomMono
+import Topology.ArtinGroups.Complexes.TermwiseSplitInjection
+import Topology.ArtinGroups.Complexes.HomMono
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.FutureFiberProbability
-import number_theory.duke_prime_degree.entropy.ConditionalInformation
+import NumberTheory.DukePrimeDegree.Entropy.FutureFiberProbability
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalInformation
 
 namespace OAI
 

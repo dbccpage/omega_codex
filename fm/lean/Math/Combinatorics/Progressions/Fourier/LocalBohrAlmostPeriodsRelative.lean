@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CyclicCutNeighborhood
-import combinatorics.progressions.estimates.CyclicRelativeChang
-import combinatorics.progressions.estimates.LocalBoostedAlmostPeriods
+import Combinatorics.Progressions.Estimates.CyclicCutNeighborhood
+import Combinatorics.Progressions.Estimates.CyclicRelativeChang
+import Combinatorics.Progressions.Estimates.LocalBoostedAlmostPeriods
 
 namespace OAI
 

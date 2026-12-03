@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireCursorReplay
-import hierarchy.TaggedWirePhysicalTerm
+import Hierarchy.TaggedWireCursorReplay
+import Hierarchy.TaggedWirePhysicalTerm
 
 namespace OAI
 /-! # A complete physical trace for each original prefix-dependent branch -/

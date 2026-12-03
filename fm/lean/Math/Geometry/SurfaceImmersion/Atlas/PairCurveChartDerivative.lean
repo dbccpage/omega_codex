@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SurfacePairDerivative
-import geometry.surface_immersion.correction.SmoothingAtlas
+import Geometry.SurfaceImmersion.Whitney.SurfacePairDerivative
+import Geometry.SurfaceImmersion.Correction.SmoothingAtlas
 
 namespace OAI
 

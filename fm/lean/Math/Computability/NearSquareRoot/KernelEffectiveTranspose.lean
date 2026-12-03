@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterSelectBank
-import computability.near_square_root.KernelEffectiveFamilyIterate
+import Computability.NearSquareRoot.ScheduleRegisterSelectBank
+import Computability.NearSquareRoot.KernelEffectiveFamilyIterate
 
 /-! # Repeated fixed commands for gathering and scattering a row bank
 

@@ -1,6 +1,6 @@
-import geometry.nikodym.beltrami.Distance
-import geometry.nikodym.beltrami.Volume
-import geometry.nikodym.chart.Geometry
+import Geometry.Nikodym.Beltrami.Distance
+import Geometry.Nikodym.Beltrami.Volume
+import Geometry.Nikodym.Chart.Geometry
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

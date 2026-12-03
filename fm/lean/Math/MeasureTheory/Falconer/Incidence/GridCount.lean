@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.AllDimensionalGraphGeometry
+import MeasureTheory.Falconer.Graphs.AllDimensionalGraphGeometry
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Int.Interval
 

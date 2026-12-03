@@ -1,4 +1,4 @@
-import analysis.modular_theory.TomitaTime
+import Analysis.ModularTheory.TomitaTime
 
 namespace OAI
 

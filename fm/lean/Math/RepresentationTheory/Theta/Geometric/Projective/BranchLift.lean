@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.holomorphic.ComponentLift
-import representation_theory.theta.geometric.OpenPullbackPoints
-import representation_theory.theta.geometric.finite.ProjectivePresentation
-import representation_theory.theta.geometric.Geometry
+import RepresentationTheory.Theta.Geometric.Holomorphic.ComponentLift
+import RepresentationTheory.Theta.Geometric.OpenPullbackPoints
+import RepresentationTheory.Theta.Geometric.Finite.ProjectivePresentation
+import RepresentationTheory.Theta.Geometric.Geometry
 
 /-! # Branch Lift -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TransitionDerivationLaws
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualProductComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TransitionDerivationLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualProductComparison
 
 /-! # Dual Chart Differences -/
 

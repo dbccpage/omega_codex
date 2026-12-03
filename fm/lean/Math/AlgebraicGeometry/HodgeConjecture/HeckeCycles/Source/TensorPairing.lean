@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QuadraticForms
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QuadraticForms
 
 /-! # Tensor Pairing -/
 

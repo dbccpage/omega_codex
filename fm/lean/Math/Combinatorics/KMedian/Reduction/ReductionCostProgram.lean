@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.programs.InstanceDataProgram
+import Combinatorics.KMedian.Programs.InstanceDataProgram
 
 namespace OAI
 

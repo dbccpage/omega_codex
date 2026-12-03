@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.SquareCompletion
+import Analysis.CoulombIonization.RadialBounds.SquareCompletion
 
 namespace OAI
 

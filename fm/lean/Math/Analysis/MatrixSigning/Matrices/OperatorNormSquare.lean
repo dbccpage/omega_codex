@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.TraceCLM
-import analysis.matrix_signing.matrices.Sandwich
-import analysis.matrix_signing.matrices.OperatorNorm
+import Analysis.MatrixSigning.Matrices.TraceCLM
+import Analysis.MatrixSigning.Matrices.Sandwich
+import Analysis.MatrixSigning.Matrices.OperatorNorm
 
 namespace OAI
 

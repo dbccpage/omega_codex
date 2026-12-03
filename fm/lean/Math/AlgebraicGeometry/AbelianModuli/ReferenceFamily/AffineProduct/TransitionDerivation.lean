@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.ReductionIdentity
-import algebraic_geometry.abelian_moduli.reference_family.dual.TransitionDerivationLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.ReductionIdentity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TransitionDerivationLaws
 
 /-! # Transition Derivation -/
 

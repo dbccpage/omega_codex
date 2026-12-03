@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.GradientLayer
+import Geometry.Convex.GeneralMahler.GradientLayer
 
 namespace OAI
 /-! Eq13 coefficient-pair (weighted K multiplier via coefficients). -/

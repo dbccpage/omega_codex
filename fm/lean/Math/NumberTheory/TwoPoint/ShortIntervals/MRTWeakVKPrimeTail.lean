@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTWeakVKDerivative
-import number_theory.two_point.short_intervals.MRTCharacterLogDerivative
+import NumberTheory.TwoPoint.ShortIntervals.MRTWeakVKDerivative
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterLogDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Buses
+import Computability.IntegerMultiplication.Strip.Buses
 
 namespace OAI
 namespace Computability

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.MappedPicture
-import geometry.hyperbolic_groups.PairingForest
-import geometry.hyperbolic_groups.PictureDual
+import Geometry.HyperbolicGroups.MappedPicture
+import Geometry.HyperbolicGroups.PairingForest
+import Geometry.HyperbolicGroups.PictureDual
 
 namespace OAI
 

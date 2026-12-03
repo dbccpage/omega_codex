@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedEpochRoom
-import hierarchy.DescentResetWalshScaleNumbers
-import hierarchy.DescentOperandWidth
+import Hierarchy.DescentSeedEpochRoom
+import Hierarchy.DescentResetWalshScaleNumbers
+import Hierarchy.DescentOperandWidth
 
 namespace OAI
 /-! # Cofinal widths of the original selector, original operand and first Walsh row -/

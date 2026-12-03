@@ -1,6 +1,6 @@
-import number_theory.two_point.fourier.MinorArcWindowProduct
-import number_theory.two_point.fourier.MinorArcOriginCount
-import number_theory.two_point.fourier.MinorArcKernelSymmetry
+import NumberTheory.TwoPoint.Fourier.MinorArcWindowProduct
+import NumberTheory.TwoPoint.Fourier.MinorArcOriginCount
+import NumberTheory.TwoPoint.Fourier.MinorArcKernelSymmetry
 
 namespace OAI
 

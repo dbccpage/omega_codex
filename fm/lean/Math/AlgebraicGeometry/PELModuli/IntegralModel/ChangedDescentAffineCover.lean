@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.BaseChangedKernelPair
-import algebraic_geometry.pel_moduli.integral_model.affine.OrbitEffectiveDescent
-import algebraic_geometry.pel_moduli.integral_model.finite.QuotientAffineCover
+import AlgebraicGeometry.PELModuli.IntegralModel.BaseChangedKernelPair
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.OrbitEffectiveDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.QuotientAffineCover
 
 /-! # Changed Descent Affine Cover -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalCandidate
-import computability.border_vnp.ShortenEpochRoundFlatSites
+import Computability.BorderVNP.PackedTerminalCandidate
+import Computability.BorderVNP.ShortenEpochRoundFlatSites
 
 /-!
 # Terminal score and selected routes on the physical pack

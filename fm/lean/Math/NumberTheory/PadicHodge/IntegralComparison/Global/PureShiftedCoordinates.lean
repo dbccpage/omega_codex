@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.global.PureAdjunctionCoordinates
-import number_theory.padic_hodge.integral_comparison.ordered_cech.SingleNaturality
-import number_theory.padic_hodge.integral_comparison.MixedPureSerreMap
+import NumberTheory.PadicHodge.IntegralComparison.Global.PureAdjunctionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.SingleNaturality
+import NumberTheory.PadicHodge.IntegralComparison.MixedPureSerreMap
 
 /-! # Pure Shifted Coordinates -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.TupleReference
+import Analysis.CircleDomains.Selection.TupleReference
 
 namespace OAI
 

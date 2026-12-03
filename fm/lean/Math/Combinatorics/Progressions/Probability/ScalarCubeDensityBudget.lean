@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ResidualErrorAllocation
-import combinatorics.progressions.lattices.ScalarCubeLatticeGeometry
+import Combinatorics.Progressions.Estimates.ResidualErrorAllocation
+import Combinatorics.Progressions.Lattices.ScalarCubeLatticeGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.PositiveHead
+import Topology.ArtinGroups.Harmonic.PositiveHead
 
 namespace OAI
 

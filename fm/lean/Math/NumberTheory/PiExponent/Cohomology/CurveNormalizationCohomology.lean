@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.cohomology.SerreVanishing
-import number_theory.pi_exponent.geometry.CurveNormalizationDimension
-import number_theory.pi_exponent.geometry.CurveNormalizationProper
-import number_theory.pi_exponent.geometry.LineBundleCoherent
+import NumberTheory.PiExponent.Cohomology.SerreVanishing
+import NumberTheory.PiExponent.Geometry.CurveNormalizationDimension
+import NumberTheory.PiExponent.Geometry.CurveNormalizationProper
+import NumberTheory.PiExponent.Geometry.LineBundleCoherent
 
 namespace OAI
 

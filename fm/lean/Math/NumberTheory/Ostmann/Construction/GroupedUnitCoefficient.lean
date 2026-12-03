@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.TotalAtomUnits
-import number_theory.ostmann.arithmetic.UnitRangedOriginalPair
+import NumberTheory.Ostmann.Arithmetic.TotalAtomUnits
+import NumberTheory.Ostmann.Arithmetic.UnitRangedOriginalPair
 
 namespace OAI
 

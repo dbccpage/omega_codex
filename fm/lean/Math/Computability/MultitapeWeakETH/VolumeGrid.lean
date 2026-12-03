@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.DyadicBudget
+import Computability.MultitapeWeakETH.DyadicBudget
 
 /-! # Turning the grid-index saving into a fixed power saving in the volume -/
 

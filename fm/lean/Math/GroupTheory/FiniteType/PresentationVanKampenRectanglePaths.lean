@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.CoreDeck
+import GroupTheory.FiniteType.CoreDeck
 
 namespace OAI
 

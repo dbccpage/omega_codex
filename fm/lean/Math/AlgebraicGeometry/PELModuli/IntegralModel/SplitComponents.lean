@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.Coproduct
-import algebraic_geometry.pel_moduli.integral_model.ModelsHas
-import arithmetic_geometry.models.spreading_out.OpenPartitionIso
+import AlgebraicGeometry.PELModuli.IntegralModel.Coproduct
+import AlgebraicGeometry.PELModuli.IntegralModel.ModelsHas
+import ArithmeticGeometry.Models.SpreadingOut.OpenPartitionIso
 
 /-! # Split Components -/
 

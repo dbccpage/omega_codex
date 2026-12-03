@@ -1,4 +1,4 @@
-import topology.coarse_assembly.BoundaryGeometry
+import Topology.CoarseAssembly.BoundaryGeometry
 import Mathlib.Combinatorics.SimpleGraph.Walk.Maps
 
 namespace OAI

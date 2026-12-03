@@ -1,4 +1,4 @@
-import computability.vpvnp.DeterminantQueryBounds
+import Computability.VPVNP.DeterminantQueryBounds
 
 /-!
 # Continuation stack for scalar coefficient queries

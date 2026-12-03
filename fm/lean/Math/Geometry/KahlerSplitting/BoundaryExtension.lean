@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.SmallAnnuli
+import Geometry.KahlerSplitting.SmallAnnuli
 
 namespace OAI
 

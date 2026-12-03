@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.split.ExponentialHaar
-import number_theory.arithmetic_groups.lattices.split.ChamberFiniteMeasure
-import number_theory.arithmetic_groups.lattices.HaarFiniteMeasureTransfer
+import NumberTheory.ArithmeticGroups.Lattices.Split.ExponentialHaar
+import NumberTheory.ArithmeticGroups.Lattices.Split.ChamberFiniteMeasure
+import NumberTheory.ArithmeticGroups.Lattices.HaarFiniteMeasureTransfer
 
 /-! # Siegel Finite Volume -/
 

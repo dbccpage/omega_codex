@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TransitionAffineLift
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualChartDifferences
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TransitionAffineLift
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualChartDifferences
 
 /-! # Product Retraction Differences -/
 

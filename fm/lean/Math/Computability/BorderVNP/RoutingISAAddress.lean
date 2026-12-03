@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISALink
-import computability.border_vnp.RoutingOffsets
+import Computability.BorderVNP.RoutingISALink
+import Computability.BorderVNP.RoutingOffsets
 
 /-!
 # Physical address fragments of the fixed team evaluator

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialCoordinatesTemplateState
-import number_theory.ostmann.construction.InitialEtaPrior
-import number_theory.ostmann.construction.InitialSourceFamily
+import NumberTheory.Ostmann.Construction.InitialCoordinatesTemplateState
+import NumberTheory.Ostmann.Construction.InitialEtaPrior
+import NumberTheory.Ostmann.Construction.InitialSourceFamily
 
 namespace OAI
 

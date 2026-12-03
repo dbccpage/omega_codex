@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SubarcTopology
+import Geometry.SurfaceImmersion.Geometry.SubarcTopology
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.CoefficientNorm
-import analysis.laughlin.operators.LocalFourIndexEquiv
+import Analysis.Laughlin.FourBody.CoefficientNorm
+import Analysis.Laughlin.Operators.LocalFourIndexEquiv
 
 namespace OAI
 

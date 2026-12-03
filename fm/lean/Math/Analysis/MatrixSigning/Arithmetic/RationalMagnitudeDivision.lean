@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedCanonicalize
-import analysis.matrix_signing.arithmetic.RationalMagnitudeSetup
+import Analysis.MatrixSigning.Machines.FixedCanonicalize
+import Analysis.MatrixSigning.Arithmetic.RationalMagnitudeSetup
 
 namespace OAI
 

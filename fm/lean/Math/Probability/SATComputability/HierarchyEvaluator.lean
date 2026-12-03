@@ -1,4 +1,4 @@
-import probability.sat_computability.HierarchySemantics
+import Probability.SATComputability.HierarchySemantics
 
 namespace OAI
 

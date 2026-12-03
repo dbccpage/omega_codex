@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.SchwartzKernel
-import analysis.fourier.bochner_riesz.LittlewoodPaleyNorm
+import Analysis.Fourier.BochnerRiesz.SchwartzKernel
+import Analysis.Fourier.BochnerRiesz.LittlewoodPaleyNorm
 
 open OAI.Analysis.Fourier.Wave
 

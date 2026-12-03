@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.FiniteMoment
+import Analysis.TriangularHilbert.FiniteMoment
 
 namespace OAI
 

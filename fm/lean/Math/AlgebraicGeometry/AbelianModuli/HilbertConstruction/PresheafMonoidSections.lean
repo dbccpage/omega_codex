@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SheafificationMonoids
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SheafificationMonoids
 
 /-! # Presheaf Monoid Sections -/
 

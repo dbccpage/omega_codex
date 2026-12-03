@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.resolutions.ConcreteNativeResolution
-import algebra.auslander_reiten.ext.SimpleCoverExt
-import algebra.auslander_reiten.bar.ModuleBarCubicConjugate
-import algebra.auslander_reiten.bar.ModuleBarScalarClass
-import algebra.auslander_reiten.coordinates.ConcreteCubicClasses
+import Algebra.AuslanderReiten.Resolutions.ConcreteNativeResolution
+import Algebra.AuslanderReiten.Ext.SimpleCoverExt
+import Algebra.AuslanderReiten.Bar.ModuleBarCubicConjugate
+import Algebra.AuslanderReiten.Bar.ModuleBarScalarClass
+import Algebra.AuslanderReiten.Coordinates.ConcreteCubicClasses
 
 namespace OAI
 

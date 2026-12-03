@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Base
-import number_theory.ostmann.quadratic_center.ParameterAuxiliaryScale
-import number_theory.ostmann.quadratic_center.ParameterPrimeBand
+import NumberTheory.Ostmann.QuadraticCenter.ParameterAuxiliaryScale
+import NumberTheory.Ostmann.QuadraticCenter.ParameterPrimeBand
 
 namespace OAI
 

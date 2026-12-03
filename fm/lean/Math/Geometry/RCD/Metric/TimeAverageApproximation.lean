@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.TimeIntervalAverage
+import Geometry.RCD.Coordinates.TimeIntervalAverage
 
 namespace OAI
 

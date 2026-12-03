@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.CircleCoordinates
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.unitary_splitting.TensorFrameCoordinates
+import RepresentationTheory.Theta.Adelic.CircleCoordinates
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.UnitarySplitting.TensorFrameCoordinates
 
 /-! # Circle Coordinate Centralizer -/
 

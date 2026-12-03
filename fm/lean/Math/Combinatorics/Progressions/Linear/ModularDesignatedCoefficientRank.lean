@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialDifferencePermanentBlocks
+import Combinatorics.Progressions.Polynomial.PolynomialDifferencePermanentBlocks
 
 namespace OAI
 

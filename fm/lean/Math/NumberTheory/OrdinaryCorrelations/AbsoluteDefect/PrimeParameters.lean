@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.OneOrZero
-import number_theory.ordinary_correlations.absolute_defect.UniformPowerQuotientBound
-import number_theory.ordinary_correlations.absolute_defect.SmoothDamped
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OneOrZero
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.UniformPowerQuotientBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SmoothDamped
 
 namespace OAI
 

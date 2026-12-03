@@ -1,7 +1,7 @@
-import hierarchy.DescentFundedPreviousBank
-import hierarchy.DescentDatedRegisterState
-import hierarchy.DescentStageVenueWireRoom
-import hierarchy.DescentResetVenueEnd
+import Hierarchy.DescentFundedPreviousBank
+import Hierarchy.DescentDatedRegisterState
+import Hierarchy.DescentStageVenueWireRoom
+import Hierarchy.DescentResetVenueEnd
 
 namespace OAI
 /-! # The original funded banks available at each calendar cut -/

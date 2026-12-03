@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.programs.EncodingPrograms
-import mathematical_physics.continuum_coulomb.reduction.BinaryWellCharges
-import computability.quantum_factoring.BitStackRationalDivision
-import computability.quantum_factoring.BitStackRationalFloor
+import MathematicalPhysics.ContinuumCoulomb.Programs.EncodingPrograms
+import MathematicalPhysics.ContinuumCoulomb.Reduction.BinaryWellCharges
+import Computability.QuantumFactoring.BitStackRationalDivision
+import Computability.QuantumFactoring.BitStackRationalFloor
 
 namespace OAI
 

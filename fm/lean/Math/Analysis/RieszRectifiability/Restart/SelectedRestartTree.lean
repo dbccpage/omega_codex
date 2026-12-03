@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.RestartCoverageInduction
-import analysis.riesz_rectifiability.restart.ActiveCellChildImageMass
-import analysis.riesz_rectifiability.foundations.ImmediateChildPartition
+import Analysis.RieszRectifiability.Restart.RestartCoverageInduction
+import Analysis.RieszRectifiability.Restart.ActiveCellChildImageMass
+import Analysis.RieszRectifiability.Foundations.ImmediateChildPartition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedInitialWorldCodes
-import hierarchy.DescentSeedWorldNames
-import hierarchy.DescentSeedLinkFields
+import Hierarchy.DescentSeedInitialWorldCodes
+import Hierarchy.DescentSeedWorldNames
+import Hierarchy.DescentSeedLinkFields
 
 namespace OAI
 /-! # One initial named history before all nonlinear choices and all realized placements -/

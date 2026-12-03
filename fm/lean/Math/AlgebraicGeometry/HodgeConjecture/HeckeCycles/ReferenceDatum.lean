@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GeometricSource
-import number_theory.arithmetic_groups.CongruenceLevelDatum
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LatticeLevels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GeometricSource
+import NumberTheory.ArithmeticGroups.CongruenceLevelDatum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LatticeLevels
 
 /-! # Reference Datum -/
 

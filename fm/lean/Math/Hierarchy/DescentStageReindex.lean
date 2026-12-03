@@ -1,6 +1,6 @@
-import hierarchy.DescentReindexedMass
-import hierarchy.DescentNetworkReindex
-import hierarchy.DescentMeasuredHistory
+import Hierarchy.DescentReindexedMass
+import Hierarchy.DescentNetworkReindex
+import Hierarchy.DescentMeasuredHistory
 
 namespace OAI
 /-! # Transport of the measured stage through physical old-graph numbering -/

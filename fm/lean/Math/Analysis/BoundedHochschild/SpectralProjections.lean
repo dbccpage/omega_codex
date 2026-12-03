@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.MonotoneLimits
+import Analysis.BoundedHochschild.MonotoneLimits
 
 namespace OAI
 

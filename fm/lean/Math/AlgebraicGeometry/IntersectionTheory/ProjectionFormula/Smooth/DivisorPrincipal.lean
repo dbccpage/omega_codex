@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.DivisorCycle
-import algebraic_geometry.intersection_theory.projection_formula.integral.Fundamental
-import algebraic_geometry.intersection_theory.projection_formula.principal.Integral
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.DivisorCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.Fundamental
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.Integral
 
 /-! # Divisor Principal -/
 

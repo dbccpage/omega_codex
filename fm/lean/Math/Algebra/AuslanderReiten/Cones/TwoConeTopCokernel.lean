@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cones.TwoConeCells
-import algebra.auslander_reiten.cones.TwoConeProjective
+import Algebra.AuslanderReiten.Cones.TwoConeCells
+import Algebra.AuslanderReiten.Cones.TwoConeProjective
 
 namespace OAI
 

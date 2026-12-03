@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.MPTrigonometricDenominator
+import Probability.InvariantIsing.Gaussian.MPTrigonometricDenominator
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

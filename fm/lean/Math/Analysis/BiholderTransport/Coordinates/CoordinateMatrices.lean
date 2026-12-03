@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.CoordinatePole
-import analysis.biholder_transport.coordinates.GraphCoordinates
+import Analysis.BiholderTransport.Coordinates.CoordinatePole
+import Analysis.BiholderTransport.Coordinates.GraphCoordinates
 
 namespace OAI
 

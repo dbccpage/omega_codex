@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ScalarSamplingEstimates
-import analysis.irrational_rotation.sampling.SyndeticSampling
+import Analysis.IrrationalRotation.Model.ScalarSamplingEstimates
+import Analysis.IrrationalRotation.Sampling.SyndeticSampling
 
 namespace OAI
 

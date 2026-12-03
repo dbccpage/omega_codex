@@ -1,4 +1,4 @@
-import hierarchy.DescentColonyAllSeedsRAM
+import Hierarchy.DescentColonyAllSeedsRAM
 
 namespace OAI
 /-! # The full seed sweep preserves every actual permuted load and split flag -/

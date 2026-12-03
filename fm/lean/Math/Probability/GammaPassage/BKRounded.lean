@@ -1,6 +1,6 @@
-import probability.gamma_passage.BKDyadic
-import probability.gamma_passage.BKBitLaw
-import probability.gamma_passage.PathIntegrability
+import Probability.GammaPassage.BKDyadic
+import Probability.GammaPassage.BKBitLaw
+import Probability.GammaPassage.PathIntegrability
 
 namespace OAI
 

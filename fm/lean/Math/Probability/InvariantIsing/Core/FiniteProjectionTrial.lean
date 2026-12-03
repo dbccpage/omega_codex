@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinProjectionEntropy
+import Probability.InvariantIsing.Fields.SpinProjectionEntropy
 
 namespace OAI
 

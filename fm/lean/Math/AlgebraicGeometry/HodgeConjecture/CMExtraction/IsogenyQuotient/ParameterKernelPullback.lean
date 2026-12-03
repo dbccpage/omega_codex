@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.ParameterPointCoherence
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ParameterKernels
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.ParameterPointCoherence
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ParameterKernels
 
 /-! # Parameter Kernel Pullback -/
 

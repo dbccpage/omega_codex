@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.NormOneGenerator
-import arithmetic_geometry.models.Algebra
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.NormOneGenerator
+import ArithmeticGeometry.Models.Algebra
 
 /-! # Generator -/
 

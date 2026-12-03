@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentCodimensionOneCriterion
-import group_theory.polycyclic_recognition.geometry.NilpotentSemidirectTangent
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentCodimensionOneCriterion
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentSemidirectTangent
 
 namespace OAI
 

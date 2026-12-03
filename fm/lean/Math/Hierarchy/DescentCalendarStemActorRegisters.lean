@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPrivatePages
-import hierarchy.DescentResetNewActorDirectory
+import Hierarchy.DescentCalendarPrivatePages
+import Hierarchy.DescentResetNewActorDirectory
 
 namespace OAI
 /-! # Original compact actor count, inverse, and occupied flags for the calendar stem -/

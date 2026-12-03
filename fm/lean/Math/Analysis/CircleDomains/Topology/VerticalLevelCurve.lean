@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.WeightedCurveLength
-import analysis.circle_domains.transfer.ComplexC1LevelChart
+import Analysis.CircleDomains.Modulus.WeightedCurveLength
+import Analysis.CircleDomains.Transfer.ComplexC1LevelChart
 
 namespace OAI
 

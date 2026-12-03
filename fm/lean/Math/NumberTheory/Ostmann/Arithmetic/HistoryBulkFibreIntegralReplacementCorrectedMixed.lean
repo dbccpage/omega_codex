@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreSourceMean
-import number_theory.ostmann.arithmetic.HistoryBulkSelectedIntegralReplacementCorrectedMixedReferenceError
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreSourceMean
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSelectedIntegralReplacementCorrectedMixedReferenceError
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.near_square_root.InterchangeROMTableCorrectionEffective
-import computability.near_square_root.ScheduleRegisterLoomROM
-import computability.near_square_root.InterchangeROMRepairPhysical
-import computability.near_square_root.InterchangePayloadTemplate
-import computability.near_square_root.InterchangeROMProgramEffective
+import Computability.NearSquareRoot.InterchangeROMTableCorrectionEffective
+import Computability.NearSquareRoot.ScheduleRegisterLoomROM
+import Computability.NearSquareRoot.InterchangeROMRepairPhysical
+import Computability.NearSquareRoot.InterchangePayloadTemplate
+import Computability.NearSquareRoot.InterchangeROMProgramEffective
 
 /-! # The sign-conditioned correction on packed check banks
 

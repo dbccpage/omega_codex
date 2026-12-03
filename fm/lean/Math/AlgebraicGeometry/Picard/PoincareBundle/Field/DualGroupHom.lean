@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.field.GroupRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SharedDualMapComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Field.GroupRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SharedDualMapComparison
 
 /-! # Dual Group Hom -/
 

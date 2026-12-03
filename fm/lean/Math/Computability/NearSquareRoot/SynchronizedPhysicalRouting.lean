@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedNumberedBits
-import computability.near_square_root.SynchronizedBatchRouteRead
+import Computability.NearSquareRoot.SynchronizedNumberedBits
+import Computability.NearSquareRoot.SynchronizedBatchRouteRead
 
 /-! # Translating a completed borrowing route to original block address order
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularSquareLaplacian
-import geometry.rcd.coordinates.CoordinateBilinear
+import Geometry.RCD.Coordinates.RegularSquareLaplacian
+import Geometry.RCD.Coordinates.CoordinateBilinear
 
 namespace OAI
 

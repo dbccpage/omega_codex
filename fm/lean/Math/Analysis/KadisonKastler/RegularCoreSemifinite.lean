@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCoreFiniteProjection
-import analysis.kadison_kastler.SemifiniteFactor
+import Analysis.KadisonKastler.RegularCoreFiniteProjection
+import Analysis.KadisonKastler.SemifiniteFactor
 
 namespace OAI
 

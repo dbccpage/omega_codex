@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialInverseEnergyIntegral
-import probability.sle.loewner.VerticalIntervalEnergy
+import Probability.SLE.Loewner.InitialInverseEnergyIntegral
+import Probability.SLE.Loewner.VerticalIntervalEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.DirectedBFSProgram
+import Combinatorics.ContingencyTables.Machines.DirectedBFSProgram
 
 namespace OAI
 

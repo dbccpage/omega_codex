@@ -1,4 +1,4 @@
-import analysis.markov_type.OrderedNorm
+import Analysis.MarkovType.OrderedNorm
 import Mathlib.Tactic.Linarith
 
 namespace OAI

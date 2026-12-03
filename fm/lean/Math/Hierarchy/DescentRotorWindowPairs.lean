@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalRotorEntries
+import Hierarchy.DescentPhysicalRotorEntries
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.GroupStage

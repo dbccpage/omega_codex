@@ -1,5 +1,5 @@
-import computability.fourier_transform.ToeplitzLayers
-import computability.fourier_transform.MeasuredPrograms
+import Computability.FourierTransform.ToeplitzLayers
+import Computability.FourierTransform.MeasuredPrograms
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.Circuits
+import Computability.VPVNP.Circuits
 import Mathlib.Algebra.MvPolynomial.Degrees
 
 /-! # Total degree under variable-or-scalar projections -/

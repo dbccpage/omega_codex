@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.TranslationDolbeaultLinear
-import algebraic_geometry.picard.theta_construction.DualHolomorphicInjection
-import algebraic_geometry.abelian_moduli.reference_family.DiscreteComplexKernel
+import AlgebraicGeometry.Picard.ThetaConstruction.TranslationDolbeaultLinear
+import AlgebraicGeometry.Picard.ThetaConstruction.DualHolomorphicInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DiscreteComplexKernel
 
 /-! # Dolbeault Injection -/
 

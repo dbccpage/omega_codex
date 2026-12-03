@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.ExtremeSlopesNewtonSummands
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Crystalline
+import NumberTheory.PadicHodge.ExtremeSlopesNewtonSummands
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Crystalline
 
 /-! # Coherent Crystalline Comparison -/
 

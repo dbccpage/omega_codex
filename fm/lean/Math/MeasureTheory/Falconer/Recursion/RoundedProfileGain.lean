@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.RoundedProfilePieces
-import measure_theory.falconer.recursion.RoundedHighProfile
+import MeasureTheory.Falconer.Recursion.RoundedProfilePieces
+import MeasureTheory.Falconer.Recursion.RoundedHighProfile
 
 namespace OAI
 

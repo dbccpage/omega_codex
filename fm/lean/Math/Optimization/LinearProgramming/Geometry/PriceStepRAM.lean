@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.PriceStep
-import optimization.linear_programming.geometry.LabelResult
+import Optimization.LinearProgramming.Geometry.PriceStep
+import Optimization.LinearProgramming.Geometry.LabelResult
 
 /-! The legal physical price trace is the deterministic price step, for every
 initial caller scratch layout compatible with the geometric RAM interface. -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.RetainedGraphRatioPair
-import number_theory.ostmann.construction.GroupedFullPair
-import number_theory.ostmann.construction.FixedPivotTopConditions
+import NumberTheory.Ostmann.Construction.RetainedGraphRatioPair
+import NumberTheory.Ostmann.Construction.GroupedFullPair
+import NumberTheory.Ostmann.Construction.FixedPivotTopConditions
 
 namespace OAI
 

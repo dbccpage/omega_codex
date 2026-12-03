@@ -1,6 +1,6 @@
-import analysis.Calculus
-import analysis.Fourier
-import analysis.Normed
-import analysis.ODE
-import analysis.PDE
-import analysis.SpecialFunctions
+import Analysis.Calculus
+import Analysis.Fourier
+import Analysis.Normed
+import Analysis.ODE
+import Analysis.PDE
+import Analysis.SpecialFunctions

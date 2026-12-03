@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.RestrictedName
-import computability.degree_rigidity.syntax.AtomicDefinability
+import Computability.DegreeRigidity.SetModels.RestrictedName
+import Computability.DegreeRigidity.Syntax.AtomicDefinability
 
 namespace OAI
 

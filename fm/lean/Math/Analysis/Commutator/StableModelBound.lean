@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CentralSpectralGeometry
-import analysis.commutator.CentralSpectralModel
-import analysis.commutator.InfiniteSeparable
-import analysis.commutator.UnitaryBoundTransfer
+import Analysis.Commutator.CentralSpectralGeometry
+import Analysis.Commutator.CentralSpectralModel
+import Analysis.Commutator.InfiniteSeparable
+import Analysis.Commutator.UnitaryBoundTransfer
 
 namespace OAI
 

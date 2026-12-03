@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SignWireResidentLow
-import optimization.linear_programming.compression.SignWireCallerBound
-import optimization.linear_programming.compression.SignWireReturnedShell
+import Optimization.LinearProgramming.Compression.SignWireResidentLow
+import Optimization.LinearProgramming.Compression.SignWireCallerBound
+import Optimization.LinearProgramming.Compression.SignWireReturnedShell
 
 /-! Reuse the exact post-comparison cache and bounded native memory at the next
 outer BitRAM request. The saved caller's address bound increases additively. -/

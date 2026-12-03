@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.probability.AdaptiveSeedLaw
+import Combinatorics.EditApproximation.Probability.AdaptiveSeedLaw
 
 namespace OAI
 

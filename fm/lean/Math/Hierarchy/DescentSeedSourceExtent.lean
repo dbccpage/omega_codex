@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedHeaderCharge
-import hierarchy.DescentSeedTokenSourceLayout
-import hierarchy.DescentPackedRegroup
+import Hierarchy.DescentSeedHeaderCharge
+import Hierarchy.DescentSeedTokenSourceLayout
+import Hierarchy.DescentPackedRegroup
 
 namespace OAI
 /-! # Address range of the role source on the original ballot tape -/

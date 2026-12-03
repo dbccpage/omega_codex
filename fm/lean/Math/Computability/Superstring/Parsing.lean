@@ -1,4 +1,4 @@
-import computability.superstring.PolynomialTime
+import Computability.Superstring.PolynomialTime
 
 namespace OAI
 

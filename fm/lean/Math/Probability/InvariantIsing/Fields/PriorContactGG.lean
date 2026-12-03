@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorContactMinimum
-import probability.invariant_ising.fields.PriorFixedGeometricLimit
+import Probability.InvariantIsing.Fields.PriorContactMinimum
+import Probability.InvariantIsing.Fields.PriorFixedGeometricLimit
 
 namespace OAI
 

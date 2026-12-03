@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSelectedSite
-import hierarchy.TaggedWidePassiveGate
+import Hierarchy.TaggedWideSelectedSite
+import Hierarchy.TaggedWidePassiveGate
 
 namespace OAI
 /-! # Evaluating a retained spatial pass at the physically observed unique ballot -/

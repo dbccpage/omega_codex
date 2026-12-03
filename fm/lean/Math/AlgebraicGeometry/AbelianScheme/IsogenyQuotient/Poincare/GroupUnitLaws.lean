@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ProductParameterOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineEndRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberBilinearRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.VerticalUnits
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedProductLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ProductParameterOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineEndRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberBilinearRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.VerticalUnits
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedProductLaws
 
 /-! # Group Unit Laws -/
 

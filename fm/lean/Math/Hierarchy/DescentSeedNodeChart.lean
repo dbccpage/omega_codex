@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedSiteGeometry
-import hierarchy.DescentDatedSeedLayout
-import hierarchy.DescentDatedNodeMetadataChart
+import Hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentDatedSeedLayout
+import Hierarchy.DescentDatedNodeMetadataChart
 
 namespace OAI
 /-! The two original packed metadata pages and the true arity at a physical host. -/

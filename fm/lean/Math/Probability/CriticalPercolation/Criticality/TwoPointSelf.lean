@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.HitEventUpperSet
-import probability.critical_percolation.criticality.GrowthAlternatives
-import probability.critical_percolation.criticality.TwoPoint
+import Probability.CriticalPercolation.GraphGeometry.HitEventUpperSet
+import Probability.CriticalPercolation.Criticality.GrowthAlternatives
+import Probability.CriticalPercolation.Criticality.TwoPoint
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryConeCoordinates
-import algebra.finitistic.ordinary.OrdinaryFiniteTotalMaps
+import Algebra.Finitistic.Ordinary.OrdinaryConeCoordinates
+import Algebra.Finitistic.Ordinary.OrdinaryFiniteTotalMaps
 
 namespace OAI
 noncomputable section

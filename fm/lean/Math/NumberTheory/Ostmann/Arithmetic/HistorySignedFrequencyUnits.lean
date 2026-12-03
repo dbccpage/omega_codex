@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedFrequencySplit
-import number_theory.ostmann.arithmetic.HistorySignedSupportReductionArithmetic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedFrequencySplit
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSupportReductionArithmetic
 
 namespace OAI
 

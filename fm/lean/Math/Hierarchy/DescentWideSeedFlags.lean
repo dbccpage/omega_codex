@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedWideFlagProgram
-import hierarchy.DescentSeedPackedHeaderNumbers
-import hierarchy.DescentWideSeedHeader
-import hierarchy.DescentSeedRejectTable
-import hierarchy.DescentPackedRejectionImage
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentSeedWideFlagProgram
+import Hierarchy.DescentSeedPackedHeaderNumbers
+import Hierarchy.DescentWideSeedHeader
+import Hierarchy.DescentSeedRejectTable
+import Hierarchy.DescentPackedRejectionImage
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! Seed count checks with payload-sized table keys in an independently addressed physical RAM. -/

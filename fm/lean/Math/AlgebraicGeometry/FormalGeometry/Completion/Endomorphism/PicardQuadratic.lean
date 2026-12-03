@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.CubeIdentity
-import algebraic_geometry.formal_geometry.completion.Endomorphisms
-import algebraic_geometry.formal_geometry.completion.AmplePullbackDetection
+import AlgebraicGeometry.FormalGeometry.Completion.CubeIdentity
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphisms
+import AlgebraicGeometry.FormalGeometry.Completion.AmplePullbackDetection
 
 /-! # Picard Quadratic -/
 

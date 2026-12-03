@@ -1,4 +1,4 @@
-import computability.vpvnp.ExactOneWeights
+import Computability.VPVNP.ExactOneWeights
 
 /-!
 # A dummy variable for exact-one instances

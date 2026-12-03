@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedPhysicalRunRequest
-import computability.border_vnp.DiagonalCalendarOriginalHeader
+import Computability.BorderVNP.DiagonalSelectedPhysicalRunRequest
+import Computability.BorderVNP.DiagonalCalendarOriginalHeader
 
 /-! # Original signed-prefix runs at the deployed calendar parameters -/
 

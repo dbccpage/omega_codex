@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridPublic
+import Computability.BorderVNP.PackedGridPublic
 
 /-! # Expanded private items per initial grid cell
 

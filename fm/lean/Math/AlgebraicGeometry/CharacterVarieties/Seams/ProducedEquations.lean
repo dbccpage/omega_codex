@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.seams.ProducedDiagram
+import AlgebraicGeometry.CharacterVarieties.Seams.ProducedDiagram
 
 namespace OAI
 

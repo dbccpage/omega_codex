@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ModularPower
-import computability.quantum_factoring.CyclicConstants
+import Computability.QuantumFactoring.ModularPower
+import Computability.QuantumFactoring.CyclicConstants
 
 namespace OAI
 

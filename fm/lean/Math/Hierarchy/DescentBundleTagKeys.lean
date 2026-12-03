@@ -1,5 +1,5 @@
-import hierarchy.DescentEpochTagKeys
-import hierarchy.DescentBundleScalar
+import Hierarchy.DescentEpochTagKeys
+import Hierarchy.DescentBundleScalar
 
 namespace OAI
 /-! # Terminal codes for grouped affine slices of a bundled physical cable

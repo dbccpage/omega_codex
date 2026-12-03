@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.CoordinateHitExact
-import probability.ballisticity.estimates.CurvePrefix
+import Probability.Ballisticity.Crossings.CoordinateHitExact
+import Probability.Ballisticity.Estimates.CurvePrefix
 
 namespace OAI
 

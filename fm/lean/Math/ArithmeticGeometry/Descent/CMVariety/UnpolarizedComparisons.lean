@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.ModuliObjects
+import ArithmeticGeometry.Descent.CMVariety.ModuliObjects
 
 /-! # Unpolarized Comparisons -/
 

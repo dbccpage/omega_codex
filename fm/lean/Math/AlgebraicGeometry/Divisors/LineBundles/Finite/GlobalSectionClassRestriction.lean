@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.finite.GlobalSectionSupportRestriction
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphSection
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
-import algebraic_geometry.cycle_class.thom.ImageIntersectionTo
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GlobalSectionSupportRestriction
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphSection
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.ImageIntersectionTo
 
 /-! # Global Section Class Restriction -/
 

@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.nonlinear.ContinuousTorusSequence
-import mathematical_physics.defocusing_nls.nonlinear.CutoffContinuousLinearization
-import mathematical_physics.defocusing_nls.nonlinear.CutoffEndpointContinuity
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphStepDecay
+import MathematicalPhysics.DefocusingNLS.Nonlinear.ContinuousTorusSequence
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffContinuousLinearization
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffEndpointContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphStepDecay
 
 namespace OAI
 

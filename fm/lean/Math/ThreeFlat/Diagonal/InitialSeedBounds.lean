@@ -1,7 +1,7 @@
-import three_flat.diagonal.SeedDirectoryWords
-import three_flat.diagonal.InitialSeedProcedure
-import three_flat.diagonal.InitialMetadataSpace
-import three_flat.diagonal.PhysicalRegisterSpace
+import ThreeFlat.Diagonal.SeedDirectoryWords
+import ThreeFlat.Diagonal.InitialSeedProcedure
+import ThreeFlat.Diagonal.InitialMetadataSpace
+import ThreeFlat.Diagonal.PhysicalRegisterSpace
 
 namespace OAI
 /-! # Actual protected seed archives and degree-only running time -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExternalTensorSquare
-import algebraic_geometry.cycle_class.thom.tor_algebra.TensorQuotientCoefficient
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExternalTensorSquare
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.TensorQuotientCoefficient
 
 /-! # External Quotient -/
 

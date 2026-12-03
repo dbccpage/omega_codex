@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.chart.SchauderReturnAnalytic
-import analysis.pde.dirichlet.periodic.chart.LocalizationJets
+import Analysis.PDE.Dirichlet.Periodic.Chart.SchauderReturnAnalytic
+import Analysis.PDE.Dirichlet.Periodic.Chart.LocalizationJets
 
 open Set Metric
 open scoped Topology ContDiff

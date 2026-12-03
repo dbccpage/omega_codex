@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgram
-import computability.vpvnp.LiveEvaluatorAdvicePrepared
+import Computability.VPVNP.LiveProgram
+import Computability.VPVNP.LiveEvaluatorAdvicePrepared
 
 /-!
 # The live program's concrete advice allocations

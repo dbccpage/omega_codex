@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ShiftedStaircase
-import analysis.circle_domains.modulus.GridIncidence
+import Analysis.CircleDomains.Selection.ShiftedStaircase
+import Analysis.CircleDomains.Modulus.GridIncidence
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Topology.Order.Compact

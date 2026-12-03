@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSeparatedRegularFactor
-import number_theory.ostmann.arithmetic.MovingOuterCoprimeComparison
-import number_theory.ostmann.arithmetic.MovingReducedPageAverage
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedRegularFactor
+import NumberTheory.Ostmann.Arithmetic.MovingOuterCoprimeComparison
+import NumberTheory.Ostmann.Arithmetic.MovingReducedPageAverage
 
 namespace OAI
 

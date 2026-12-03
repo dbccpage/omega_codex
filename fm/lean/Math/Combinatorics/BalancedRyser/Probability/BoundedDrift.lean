@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.probability.BoundedDriftCore
-import combinatorics.balanced_ryser.probability.CenteredIncrements
-import combinatorics.balanced_ryser.probability.Concentration
-import combinatorics.balanced_ryser.probability.SubGaussianTail
+import Combinatorics.BalancedRyser.Probability.BoundedDriftCore
+import Combinatorics.BalancedRyser.Probability.CenteredIncrements
+import Combinatorics.BalancedRyser.Probability.Concentration
+import Combinatorics.BalancedRyser.Probability.SubGaussianTail
 
 namespace OAI
 

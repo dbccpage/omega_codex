@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.ConditioningFiniteLabels
-import number_theory.prime_packets.DisintegrationEntropy
+import NumberTheory.DukePrimeDegree.Entropy.ConditioningFiniteLabels
+import NumberTheory.PrimePackets.DisintegrationEntropy
 
 namespace OAI
 

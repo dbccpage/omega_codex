@@ -1,8 +1,8 @@
-import number_theory.ostmann.characters.CharacterWordGeometry
-import number_theory.ostmann.arithmetic.FiniteAtomIntervalIteration
-import number_theory.ostmann.zero_density.InitialIntervalZero
-import number_theory.ostmann.construction.InitialGapRate
-import number_theory.ostmann.characters.PivotLossBudget
+import NumberTheory.Ostmann.Characters.CharacterWordGeometry
+import NumberTheory.Ostmann.Arithmetic.FiniteAtomIntervalIteration
+import NumberTheory.Ostmann.ZeroDensity.InitialIntervalZero
+import NumberTheory.Ostmann.Construction.InitialGapRate
+import NumberTheory.Ostmann.Characters.PivotLossBudget
 
 namespace OAI
 

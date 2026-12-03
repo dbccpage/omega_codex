@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCoefficientCech
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryCechCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCoefficientCech
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryCechCoordinates
 
 /-! # Morphism Ordinary Refinement -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.LocalLifts
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.LocalLifts
 
 /-! # Stalk Lifts -/
 

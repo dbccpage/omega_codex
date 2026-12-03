@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitChartExteriorComparison
+import Probability.SLE.Loewner.SlitChartExteriorComparison
 
 namespace OAI
 

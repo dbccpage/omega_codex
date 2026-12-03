@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.quotient.QuotientPullback
-import number_theory.padic_hodge.integral_comparison.BigCrystallineSite
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.QuotientPullback
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineSite
 
 /-! # Cartesian Morphism -/
 

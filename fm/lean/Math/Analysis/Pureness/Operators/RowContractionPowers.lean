@@ -1,4 +1,4 @@
-import analysis.pureness.traces.TracelessRowContraction
+import Analysis.Pureness.Traces.TracelessRowContraction
 
 namespace OAI
 noncomputable section

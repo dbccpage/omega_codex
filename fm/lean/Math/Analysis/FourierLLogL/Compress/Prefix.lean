@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.compress.Blocks
+import Analysis.FourierLLogL.Compress.Blocks
 /-! # Entropy increments along a prefix -/
 
 open Function Set Filter

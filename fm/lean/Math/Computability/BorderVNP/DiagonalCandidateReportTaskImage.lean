@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalIssuedGeometryOnPrefix
-import computability.border_vnp.DiagonalReplayReportStages
+import Computability.BorderVNP.DiagonalIssuedGeometryOnPrefix
+import Computability.BorderVNP.DiagonalReplayReportStages
 
 /-! # The marked source packet consumed by the issued report -/
 

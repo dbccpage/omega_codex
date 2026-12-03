@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.third.ComposeTensor
-import analysis.normed.function.holder.boundary.LowerJetHolder
+import Analysis.PDE.Elliptic.Boundary.Third.ComposeTensor
+import Analysis.Normed.Function.Holder.Boundary.LowerJetHolder
 
 /-! Returning a third-order boundary estimate to physical coordinates,
 with constants independent of the solution. -/

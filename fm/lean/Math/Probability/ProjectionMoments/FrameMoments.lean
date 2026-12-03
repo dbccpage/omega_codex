@@ -1,4 +1,4 @@
-import probability.projection_moments.SphereDensity
+import Probability.ProjectionMoments.SphereDensity
 
 namespace OAI
 

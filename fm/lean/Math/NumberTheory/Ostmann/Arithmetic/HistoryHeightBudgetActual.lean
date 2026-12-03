@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryHeightBudgetFixed
+import NumberTheory.Ostmann.Arithmetic.HistoryHeightBudgetFixed
 
 namespace OAI
 

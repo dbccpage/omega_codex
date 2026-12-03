@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATableState
-import computability.border_vnp.RoutingISATableBounds
+import Computability.BorderVNP.RoutingISATableState
+import Computability.BorderVNP.RoutingISATableBounds
 
 /-! # Native placement of private descriptions after supplied cell inputs -/
 

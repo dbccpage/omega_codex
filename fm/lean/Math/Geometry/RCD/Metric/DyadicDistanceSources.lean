@@ -1,4 +1,4 @@
-import geometry.rcd.metric.DistanceSourceMeasure
+import Geometry.RCD.Metric.DistanceSourceMeasure
 
 namespace OAI
 

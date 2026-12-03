@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticCriticalKernel
-import number_theory.cubic_moment.transform.MetaplecticTwistedTransform
-import number_theory.cubic_moment.estimates.HeckeFunctionalEquation
+import NumberTheory.CubicMoment.Transform.MetaplecticCriticalKernel
+import NumberTheory.CubicMoment.Transform.MetaplecticTwistedTransform
+import NumberTheory.CubicMoment.Estimates.HeckeFunctionalEquation
 
 namespace OAI
 

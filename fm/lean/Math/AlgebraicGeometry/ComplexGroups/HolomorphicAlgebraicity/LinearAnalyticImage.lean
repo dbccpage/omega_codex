@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProperAnalyticImage
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SegreProjection
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProperAnalyticImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SegreProjection
 
 /-! # Linear Analytic Image -/
 

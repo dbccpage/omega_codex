@@ -1,4 +1,4 @@
-import group_theory.thompson.CorrectionData
+import GroupTheory.Thompson.CorrectionData
 
 namespace OAI
 

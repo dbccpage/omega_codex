@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.local.DegreeRankSpecialization
-import algebraic_geometry.hilbert_scheme.presentations.GeneratedPolynomialTest
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.DegreeRankSpecialization
+import AlgebraicGeometry.HilbertScheme.Presentations.GeneratedPolynomialTest
 
 /-! # Rank Test -/
 

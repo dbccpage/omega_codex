@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.QuadraticPeriods
+import LinearAlgebra.FiniteFourier.QuadraticPeriods
 
 /-! # The positive-power basis of a prime cyclotomic quotient
 

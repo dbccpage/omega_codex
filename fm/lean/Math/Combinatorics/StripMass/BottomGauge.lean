@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.SplitGluing
+import Combinatorics.StripMass.SplitGluing
 
 namespace OAI
 

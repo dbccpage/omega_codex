@@ -1,5 +1,5 @@
-import probability.free_ising.martingales.DominatedMartingaleRightContinuation
-import probability.free_ising.martingales.StrongMaximal
+import Probability.FreeIsing.Martingales.DominatedMartingaleRightContinuation
+import Probability.FreeIsing.Martingales.StrongMaximal
 
 namespace OAI
 

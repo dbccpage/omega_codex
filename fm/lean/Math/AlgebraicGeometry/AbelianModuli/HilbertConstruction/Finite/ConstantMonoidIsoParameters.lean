@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantMonoidHomRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsomorphismOpenParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantMonoidHomRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsomorphismOpenParameters
 
 /-! # Constant Monoid Iso Parameters -/
 

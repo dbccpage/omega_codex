@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.ScalarPositiveBlocks
-import analysis.bounded_hochschild.OperatorSystemMatrices
+import Analysis.BoundedHochschild.ScalarPositiveBlocks
+import Analysis.BoundedHochschild.OperatorSystemMatrices
 
 namespace OAI
 

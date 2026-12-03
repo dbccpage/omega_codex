@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassFactors
+import Computability.NearSquareRoot.KernelPassFactors
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Partial normalized Walsh transforms in fixed linear coordinates

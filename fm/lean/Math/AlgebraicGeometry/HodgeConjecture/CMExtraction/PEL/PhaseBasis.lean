@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.PhaseCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.LatticeGenerators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.PhaseCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LatticeGenerators
 
 /-! # Phase Basis -/
 

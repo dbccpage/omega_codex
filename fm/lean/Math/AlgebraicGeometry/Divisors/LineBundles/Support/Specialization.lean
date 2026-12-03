@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.support.Integrality
-import algebraic_geometry.divisors.line_bundles.global.Specialization
-import algebraic_geometry.divisors.line_bundles.deformation.Closure
+import AlgebraicGeometry.Divisors.LineBundles.Support.Integrality
+import AlgebraicGeometry.Divisors.LineBundles.Global.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Closure
 
 /-! # Specialization -/
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelLocalRepresentative
+import Geometry.EinsteinFour.ScalarPoissonKernelLocalRepresentative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryPrivateSites
-import computability.border_vnp.PackedInheritedFlatValue
-import computability.border_vnp.DiagonalExternalSewEnriched
+import Computability.BorderVNP.PackedHistoryPrivateSites
+import Computability.BorderVNP.PackedInheritedFlatValue
+import Computability.BorderVNP.DiagonalExternalSewEnriched
 
 /-! # Full private programs on the actual flat ports of an enriched epoch -/
 

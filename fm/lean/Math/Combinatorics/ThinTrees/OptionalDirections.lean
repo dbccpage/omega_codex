@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.RootBound
+import Combinatorics.ThinTrees.RootBound
 
 namespace OAI
 

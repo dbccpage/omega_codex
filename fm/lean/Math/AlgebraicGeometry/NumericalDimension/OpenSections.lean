@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.CompleteIntersections
+import AlgebraicGeometry.NumericalDimension.CompleteIntersections
 
 namespace OAI
 

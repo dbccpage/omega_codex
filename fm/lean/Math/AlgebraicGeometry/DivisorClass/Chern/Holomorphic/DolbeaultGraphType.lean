@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiOneHilbert
-import algebraic_geometry.divisor_class.chern.holomorphic.DolbeaultGraph
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiOneHilbert
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DolbeaultGraph
 
 /-! # Dolbeault Graph Type -/
 

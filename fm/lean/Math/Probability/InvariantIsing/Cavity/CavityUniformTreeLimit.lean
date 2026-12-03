@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityCutoffLimit
+import Probability.InvariantIsing.Cavity.CavityCutoffLimit
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeSecondTest
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialGaugeEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeSecondTest
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialGaugeEnergy
 
 namespace OAI
 

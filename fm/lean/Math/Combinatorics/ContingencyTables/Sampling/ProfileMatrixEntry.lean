@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.TransitionCacheRuntime
-import combinatorics.contingency_tables.sampling.ProfileBoxEnumeration
+import Combinatorics.ContingencyTables.Machines.TransitionCacheRuntime
+import Combinatorics.ContingencyTables.Sampling.ProfileBoxEnumeration
 
 namespace OAI
 

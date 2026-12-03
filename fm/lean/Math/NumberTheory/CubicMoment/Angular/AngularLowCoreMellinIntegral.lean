@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularFullPrimeConvolution
-import number_theory.cubic_moment.estimates.LowCoreMellinIntegral
-import number_theory.cubic_moment.estimates.ArithmeticMellinMoments
-import number_theory.cubic_moment.estimates.MellinMassIntegration
-import number_theory.cubic_moment.angular.AngularLowNoncubeMass
+import NumberTheory.CubicMoment.Angular.AngularFullPrimeConvolution
+import NumberTheory.CubicMoment.Estimates.LowCoreMellinIntegral
+import NumberTheory.CubicMoment.Estimates.ArithmeticMellinMoments
+import NumberTheory.CubicMoment.Estimates.MellinMassIntegration
+import NumberTheory.CubicMoment.Angular.AngularLowNoncubeMass
 
 namespace OAI
 

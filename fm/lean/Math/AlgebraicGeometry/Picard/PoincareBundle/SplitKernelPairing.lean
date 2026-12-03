@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.SplitInclusions
-import algebraic_geometry.picard.poincare_bundle.PairingIsoTransport
-import algebraic_geometry.picard.poincare_bundle.canonical.PairingValues
-import algebraic_geometry.picard.poincare_bundle.product.PairingValues
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.SplitInclusions
+import AlgebraicGeometry.Picard.PoincareBundle.PairingIsoTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.PairingValues
+import AlgebraicGeometry.Picard.PoincareBundle.Product.PairingValues
 
 /-! # Split Kernel Pairing -/
 

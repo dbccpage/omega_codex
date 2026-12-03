@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.RationalRows
+import Analysis.LaughlinGap.RationalRows
 
 namespace OAI
 

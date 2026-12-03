@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.PlaneCoordinates
-import analysis.lipschitz_hilbert.geometry.FrozenDirection
+import Analysis.LipschitzHilbert.Estimates.PlaneCoordinates
+import Analysis.LipschitzHilbert.Geometry.FrozenDirection
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 

@@ -1,4 +1,4 @@
-import analysis.product_spaces.FiniteHeads
+import Analysis.ProductSpaces.FiniteHeads
 
 namespace OAI
 

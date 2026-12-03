@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorGreedyRelocated
-import computability.vpvnp.CompressorLogAccess
-import computability.vpvnp.CompressorFlowFootprint
+import Computability.VPVNP.CompressorGreedyRelocated
+import Computability.VPVNP.CompressorLogAccess
+import Computability.VPVNP.CompressorFlowFootprint
 
 /-! # Addresses touched by the relocated greedy initializer
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketPotentials
-import optimization.linear_programming.price_game.MarketNumberBounds
+import Optimization.LinearProgramming.PriceGame.MarketPotentials
+import Optimization.LinearProgramming.PriceGame.MarketNumberBounds
 import Mathlib.Data.Nat.Size
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset

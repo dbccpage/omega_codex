@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.open.AffineBoundaryRestriction
+import AlgebraicGeometry.Resolution.Blowups.Open.AffineBoundaryRestriction
 
 /-! # Named Affine Section Map -/
 

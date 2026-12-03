@@ -1,6 +1,6 @@
-import geometry.rcd.metric.MetricLimitIsodiametric
-import geometry.rcd.coordinates.HausdorffLowerNormalization
-import geometry.rcd.coordinates.HausdorffUpperNormalization
+import Geometry.RCD.Metric.MetricLimitIsodiametric
+import Geometry.RCD.Coordinates.HausdorffLowerNormalization
+import Geometry.RCD.Coordinates.HausdorffUpperNormalization
 
 namespace OAI
 

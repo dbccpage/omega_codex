@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetVenueRun
-import hierarchy.DescentVenueQuantityPrice
+import Hierarchy.DescentDatedResetVenueRun
+import Hierarchy.DescentVenueQuantityPrice
 
 namespace OAI
 /-! # Full CPU and installed instruction charge for both reset rasters and the next dated venue -/

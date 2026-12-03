@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ClosedTailBounds
-import analysis.riesz_rectifiability.kernel.PolynomialHomogeneousScaling
-import analysis.riesz_rectifiability.kernel.SchwartzPairingSeparation
+import Analysis.RieszRectifiability.Kernel.ClosedTailBounds
+import Analysis.RieszRectifiability.Kernel.PolynomialHomogeneousScaling
+import Analysis.RieszRectifiability.Kernel.SchwartzPairingSeparation
 
 namespace OAI
 

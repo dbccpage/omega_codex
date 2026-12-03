@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.BoundaryMaximum
-import geometry.rcd.sobolev.TorsionBound
-import geometry.rcd.sobolev.PoissonComparison
+import Geometry.RCD.Sobolev.BoundaryMaximum
+import Geometry.RCD.Sobolev.TorsionBound
+import Geometry.RCD.Sobolev.PoissonComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pureness.operators.FiniteCoordinateReconstruction
-import analysis.pureness.tensor.SpatialFourierCoefficients
-import analysis.pureness.tensor.SpatialTensorContinuousLegs
+import Analysis.Pureness.Operators.FiniteCoordinateReconstruction
+import Analysis.Pureness.Tensor.SpatialFourierCoefficients
+import Analysis.Pureness.Tensor.SpatialTensorContinuousLegs
 
 namespace OAI
 noncomputable section

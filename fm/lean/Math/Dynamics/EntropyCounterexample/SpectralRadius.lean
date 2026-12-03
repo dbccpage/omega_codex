@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.Definitions
-import dynamics.entropy_counterexample.FiniteSpectrumBound
+import Dynamics.EntropyCounterexample.Definitions
+import Dynamics.EntropyCounterexample.FiniteSpectrumBound
 
 namespace OAI
 

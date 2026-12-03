@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.ConstantInverseImageNaturality
-import algebraic_geometry.cohomology.GlobalSections
+import AlgebraicGeometry.ComplexMultiplication.Reference.ConstantInverseImageNaturality
+import AlgebraicGeometry.Cohomology.GlobalSections
 
 /-! # Global Sheaf Pullback -/
 

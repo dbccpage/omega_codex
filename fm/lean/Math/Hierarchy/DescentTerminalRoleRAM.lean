@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalRoleShelfData
-import hierarchy.DescentTerminalRoleWords
-import hierarchy.DescentTerminalVertexPanelRAM
+import Hierarchy.DescentTerminalRoleShelfData
+import Hierarchy.DescentTerminalRoleWords
+import Hierarchy.DescentTerminalVertexPanelRAM
 
-import hierarchy.DescentTerminalRoleLookup
+import Hierarchy.DescentTerminalRoleLookup
 
 namespace OAI
 

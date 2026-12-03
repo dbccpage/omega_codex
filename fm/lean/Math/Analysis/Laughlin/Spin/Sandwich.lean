@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.RectangularAverage
+import Analysis.Laughlin.Spin.RectangularAverage
 
 namespace OAI
 

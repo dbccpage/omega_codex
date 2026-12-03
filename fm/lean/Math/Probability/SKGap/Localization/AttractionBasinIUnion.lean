@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.TapPotential
+import Probability.SKGap.Localization.TapPotential
 
 namespace OAI
 

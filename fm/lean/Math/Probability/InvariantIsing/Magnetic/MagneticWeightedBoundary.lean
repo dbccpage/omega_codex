@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticScalarWeightedPDE
-import probability.invariant_ising.magnetic.MagneticHeatJetContinuity
+import Probability.InvariantIsing.Magnetic.MagneticScalarWeightedPDE
+import Probability.InvariantIsing.Magnetic.MagneticHeatJetContinuity
 
 namespace OAI
 

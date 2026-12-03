@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCatalystArchiveRank
-import hierarchy.ProbeCoreReserve
-import hierarchy.ProtocolRAMReserveUse
+import Hierarchy.ProtocolRAMCatalystArchiveRank
+import Hierarchy.ProbeCoreReserve
+import Hierarchy.ProtocolRAMReserveUse
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.FiberScalar
-import algebraic_geometry.quotients.finite_descent.PureTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.FiberScalar
+import AlgebraicGeometry.Quotients.FiniteDescent.PureTensor
 
 /-! # Fiber Tensor -/
 

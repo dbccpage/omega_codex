@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointCappedKernel
+import Probability.SLE.Multipoint.MultipointCappedKernel
 
 namespace OAI
 

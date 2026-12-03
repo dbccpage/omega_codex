@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallineInverseLimit
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallineTowerCoordinates
-import number_theory.padic_hodge.geometric_comparison.crystalline.InverseLimitProjection
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallineInverseLimit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallineTowerCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.InverseLimitProjection
 
 /-! # Crystalline Inverse Limit Projection -/
 

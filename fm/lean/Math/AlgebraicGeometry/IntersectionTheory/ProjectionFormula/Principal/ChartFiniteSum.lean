@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.ChartContributing
-import algebraic_geometry.intersection_theory.projection_formula.finite.MultiplicitySum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ChartContributing
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.MultiplicitySum
 
 /-! # Chart Finite Sum -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.CommonFrameRadialFits
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Coordinates.CommonFrameRadialFits
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
 
 namespace OAI
 

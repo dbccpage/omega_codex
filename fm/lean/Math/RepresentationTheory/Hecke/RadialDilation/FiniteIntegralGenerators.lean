@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteIntegralQuadratic
-import representation_theory.hecke.radial_dilation.EighthPhaseSubgroup
+import RepresentationTheory.Hecke.RadialDilation.FiniteIntegralQuadratic
+import RepresentationTheory.Hecke.RadialDilation.EighthPhaseSubgroup
 
 /-! # Finite Integral Generators -/
 

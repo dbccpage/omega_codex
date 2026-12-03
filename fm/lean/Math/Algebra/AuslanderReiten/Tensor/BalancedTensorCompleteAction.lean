@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.tensor.BalancedTensorResolution
-import algebra.auslander_reiten.tensor.BalancedTensorCanonicalEndpoint
-import algebra.auslander_reiten.complete.CompleteFunctorCokernelAction
-import algebra.auslander_reiten.tensor.BalancedTensorNative
+import Algebra.AuslanderReiten.Tensor.BalancedTensorResolution
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCanonicalEndpoint
+import Algebra.AuslanderReiten.Complete.CompleteFunctorCokernelAction
+import Algebra.AuslanderReiten.Tensor.BalancedTensorNative
 
 namespace OAI
 

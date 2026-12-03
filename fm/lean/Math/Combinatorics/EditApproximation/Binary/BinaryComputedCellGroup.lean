@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryCellGroupKernel
+import Combinatorics.EditApproximation.Binary.BinaryCellGroupKernel
 
 namespace OAI
 

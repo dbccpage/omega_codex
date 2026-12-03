@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.tail.RotationMeeting
+import Probability.ThorpRouting.Tail.RotationMeeting
 
 namespace OAI
 

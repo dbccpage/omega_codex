@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothMeanCollarApplication
-import analysis.circle_domains.topology.PhysicalBoundaryGate
+import Analysis.CircleDomains.Sobolev.SmoothMeanCollarApplication
+import Analysis.CircleDomains.Topology.PhysicalBoundaryGate
 
 namespace OAI
 

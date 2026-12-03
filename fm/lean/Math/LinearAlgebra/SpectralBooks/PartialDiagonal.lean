@@ -1,10 +1,10 @@
-import linear_algebra.spectral_books.DiagonalProduct
-import linear_algebra.spectral_books.TensorSemiring
-import linear_algebra.spectral_books.site_tensor.DiagonalRaw
-import linear_algebra.spectral_books.site_tensor.DiagonalEmbedding
-import linear_algebra.spectral_books.TrivialSlots
-import linear_algebra.spectral_books.Spectrum
-import linear_algebra.spectral_books.NatSpectralExponent
+import LinearAlgebra.SpectralBooks.DiagonalProduct
+import LinearAlgebra.SpectralBooks.TensorSemiring
+import LinearAlgebra.SpectralBooks.SiteTensor.DiagonalRaw
+import LinearAlgebra.SpectralBooks.SiteTensor.DiagonalEmbedding
+import LinearAlgebra.SpectralBooks.TrivialSlots
+import LinearAlgebra.SpectralBooks.Spectrum
+import LinearAlgebra.SpectralBooks.NatSpectralExponent
 
 /-! # The value of a diagonal supported on a subset of sites
 

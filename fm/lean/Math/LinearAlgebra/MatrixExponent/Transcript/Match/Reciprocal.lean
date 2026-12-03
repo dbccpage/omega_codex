@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.transcript.match.Runs
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.coloring.Add
-import linear_algebra.matrix_exponent.packing.Suffix
+import LinearAlgebra.MatrixExponent.Transcript.Match.Runs
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Coloring.Add
+import LinearAlgebra.MatrixExponent.Packing.Suffix
 
 section
 /-! # Sorting the two sides of a matching by source, then item or bin -/

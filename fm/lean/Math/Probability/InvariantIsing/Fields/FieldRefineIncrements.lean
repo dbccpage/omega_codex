@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldRefineCut
+import Probability.InvariantIsing.Fields.FieldRefineCut
 
 namespace OAI
 

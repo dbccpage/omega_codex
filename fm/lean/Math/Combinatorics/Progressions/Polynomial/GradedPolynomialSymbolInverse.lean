@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.GradedUnitEvaluation
-import combinatorics.progressions.estimates.RealGradedDerivativeBounds
+import Combinatorics.Progressions.Estimates.GradedUnitEvaluation
+import Combinatorics.Progressions.Estimates.RealGradedDerivativeBounds
 
 namespace OAI
 

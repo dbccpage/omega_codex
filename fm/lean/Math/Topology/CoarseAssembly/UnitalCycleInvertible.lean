@@ -1,4 +1,4 @@
-import topology.coarse_assembly.FredholmInvertible
+import Topology.CoarseAssembly.FredholmInvertible
 
 namespace OAI
 

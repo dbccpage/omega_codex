@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.RelativeFrozenPatchChildBudget
-import combinatorics.progressions.geometry.AllocatedParameterBoxEarlyFreeze
-import combinatorics.progressions.sampling.AllocatedSamplerRelativeInduction
+import Combinatorics.Progressions.Dynamics.RelativeFrozenPatchChildBudget
+import Combinatorics.Progressions.Geometry.AllocatedParameterBoxEarlyFreeze
+import Combinatorics.Progressions.Sampling.AllocatedSamplerRelativeInduction
 
 namespace OAI
 

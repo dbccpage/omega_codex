@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTMovingGrowthWindow
-import number_theory.two_point.short_intervals.MRTMovingStripNorm
+import NumberTheory.TwoPoint.ShortIntervals.MRTMovingGrowthWindow
+import NumberTheory.TwoPoint.ShortIntervals.MRTMovingStripNorm
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

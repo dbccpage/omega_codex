@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_open.KanFibre
-import algebraic_geometry.crystalline.cohomology.ResidualCocontinuity
-import algebraic_geometry.crystalline.cohomology.crystalline_open.Sheaves
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.KanFibre
+import AlgebraicGeometry.Crystalline.Cohomology.ResidualCocontinuity
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.Sheaves
 import Mathlib.CategoryTheory.Sites.GlobalSections
 
 /-! # Image -/

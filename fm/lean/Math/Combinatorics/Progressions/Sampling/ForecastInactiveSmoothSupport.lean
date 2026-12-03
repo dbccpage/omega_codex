@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ForecastContinuousRetainedExpansion
+import Combinatorics.Progressions.Sampling.ForecastContinuousRetainedExpansion
 
 namespace OAI
 

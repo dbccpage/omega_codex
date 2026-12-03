@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanConeGroup
-import group_theory.polycyclic_recognition.geometry.CartanGroupBoxes
-import group_theory.polycyclic_recognition.algebra.ConeIdealBasisExchange
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeGroup
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGroupBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.ConeIdealBasisExchange
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MajorArcRationalSharp
-import number_theory.two_point.fourier.MajorArcReduction
+import NumberTheory.TwoPoint.Fourier.MajorArcRationalSharp
+import NumberTheory.TwoPoint.Fourier.MajorArcReduction
 
 namespace OAI
 

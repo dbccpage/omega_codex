@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.SingleSieveRemainder
+import NumberTheory.JointDickman.Arithmetic.SingleSieveRemainder
 
 namespace OAI
 

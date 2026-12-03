@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.metrics.UniversalMetricQ
-import geometry.isometric_immersion.metrics.LocalMetricPCoefficients
+import Geometry.IsometricImmersion.Metrics.UniversalMetricQ
+import Geometry.IsometricImmersion.Metrics.LocalMetricPCoefficients
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Analysis.MellinInversion
-import number_theory.jacobsthal.analysis.RieszIntegralRepresentation
-import number_theory.ostmann.dirichlet.LogDerivativeRight
-import number_theory.ostmann.dirichlet.SmoothedExplicitMellin
+import NumberTheory.Jacobsthal.Analysis.RieszIntegralRepresentation
+import NumberTheory.Ostmann.Dirichlet.LogDerivativeRight
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitMellin
 
 namespace OAI
 

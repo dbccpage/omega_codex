@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.NativeGroupedEntropy
+import LinearAlgebra.MatrixMultiplication.JointExtraction.NativeGroupedEntropy
 
 namespace OAI
 

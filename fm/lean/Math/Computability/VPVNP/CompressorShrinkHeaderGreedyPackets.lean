@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorShrinkHeaderVisitWalk
-import computability.vpvnp.CompressorShrinkGreedyPlannerSupport
-import computability.vpvnp.CompressorGreedyPacketWalk
-import computability.vpvnp.CompressorGreedyPacketFootprints
-import computability.vpvnp.CompressorShrinkGreedyHeaderValues
-import computability.vpvnp.CompressorRecordsShrinkInput
+import Computability.VPVNP.CompressorShrinkHeaderVisitWalk
+import Computability.VPVNP.CompressorShrinkGreedyPlannerSupport
+import Computability.VPVNP.CompressorGreedyPacketWalk
+import Computability.VPVNP.CompressorGreedyPacketFootprints
+import Computability.VPVNP.CompressorShrinkGreedyHeaderValues
+import Computability.VPVNP.CompressorRecordsShrinkInput
 
 /-! # Online source packets for the shrinking header and greedy assignment
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.IntrinsicIntegralIsogeny
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.Isotropy
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.IntrinsicIntegralIsogeny
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.Isotropy
 
 /-! # Intrinsic Kernel -/
 

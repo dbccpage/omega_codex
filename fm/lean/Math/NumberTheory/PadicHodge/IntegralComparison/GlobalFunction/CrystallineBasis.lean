@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.global_function.CrystallineEquivalence
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.CrystallineEquivalence
 
 /-! # Crystalline Basis -/
 

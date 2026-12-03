@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CoveredMixedArrayImage
+import Combinatorics.Progressions.Estimates.CoveredMixedArrayImage
 
 namespace OAI
 

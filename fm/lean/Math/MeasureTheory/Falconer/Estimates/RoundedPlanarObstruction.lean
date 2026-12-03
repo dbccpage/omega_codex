@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.RoundedGraphData
-import measure_theory.falconer.graphs.CoordinateGraphObstruction
-import measure_theory.falconer.geometry.ProjectionRatioBounds
+import MeasureTheory.Falconer.Graphs.RoundedGraphData
+import MeasureTheory.Falconer.Graphs.CoordinateGraphObstruction
+import MeasureTheory.Falconer.Geometry.ProjectionRatioBounds
 
 namespace OAI
 

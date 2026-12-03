@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CenteredBinIdentity
-import number_theory.two_point.walks.CanonicalCenteringBins
+import NumberTheory.TwoPoint.Bounds.CenteredBinIdentity
+import NumberTheory.TwoPoint.Walks.CanonicalCenteringBins
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GaussianDecomposition
-import number_theory.dirichlet_l.detector.LowCompletion
+import NumberTheory.DirichletL.Detector.GaussianDecomposition
+import NumberTheory.DirichletL.Detector.LowCompletion
 
 namespace OAI
 

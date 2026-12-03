@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FiniteHitSplit
-import analysis.circle_domains.probability.FusionKernel
+import Analysis.CircleDomains.Selection.FiniteHitSplit
+import Analysis.CircleDomains.Probability.FusionKernel
 import Mathlib.Topology.MetricSpace.Pseudo.Pi
 
 namespace OAI

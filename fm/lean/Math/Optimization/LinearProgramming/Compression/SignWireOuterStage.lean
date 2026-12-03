@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.StrideCopy
-import optimization.linear_programming.compression.SignWireOuterNormalize
+import Optimization.LinearProgramming.RAM.StrideCopy
+import Optimization.LinearProgramming.Compression.SignWireOuterNormalize
 
 /-! Stage an integer query row issued by the outer BitRAM into logical caller memory
 of the nested numerical comparison. The numerical caller's cell j is the physical

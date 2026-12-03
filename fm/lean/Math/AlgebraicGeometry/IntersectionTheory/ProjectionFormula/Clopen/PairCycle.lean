@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.clopen.CycleMaps
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Iff
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.CycleMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Iff
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Pair Cycle -/
 

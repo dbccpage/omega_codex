@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.estimates.GridPoint
+import Geometry.SmoothYau.Estimates.GridPoint
 
 namespace OAI
 

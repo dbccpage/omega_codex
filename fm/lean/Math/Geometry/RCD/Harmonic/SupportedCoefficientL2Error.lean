@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ContainingMassCutoffErrors
+import Geometry.RCD.Sobolev.ContainingMassCutoffErrors
 
 namespace OAI
 

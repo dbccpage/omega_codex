@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianPreservesIndependence
-import measure_theory.falconer.radial.AffineNullTuples
+import MeasureTheory.Falconer.Slicing.GaussianPreservesIndependence
+import MeasureTheory.Falconer.Radial.AffineNullTuples
 
 namespace OAI
 

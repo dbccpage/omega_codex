@@ -1,6 +1,6 @@
-import analysis.nonexpansive.WeightedTree
-import analysis.nonexpansive.PredictionCompact
-import analysis.nonexpansive.FinitePrefixEmbedding
+import Analysis.Nonexpansive.WeightedTree
+import Analysis.Nonexpansive.PredictionCompact
+import Analysis.Nonexpansive.FinitePrefixEmbedding
 
 namespace OAI
 

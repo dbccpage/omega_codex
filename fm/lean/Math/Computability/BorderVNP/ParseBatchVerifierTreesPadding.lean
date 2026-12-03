@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchVerifierTreesCost
+import Computability.BorderVNP.ParseBatchVerifierTreesCost
 
 /-!
 # Word and lane bounds for the two child reads per production

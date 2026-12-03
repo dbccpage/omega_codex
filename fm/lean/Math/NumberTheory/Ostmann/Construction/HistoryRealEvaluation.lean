@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingRealResidues
+import NumberTheory.Ostmann.Arithmetic.MovingRealResidues
 
 namespace OAI
 

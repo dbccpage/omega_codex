@@ -1,4 +1,4 @@
-import computability.vpvnp.CertificateReduction
+import Computability.VPVNP.CertificateReduction
 
 /-!
 # Preserving a rational row relation in small prime characteristic

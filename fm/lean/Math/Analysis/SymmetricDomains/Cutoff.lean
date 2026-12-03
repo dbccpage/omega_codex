@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.WeightedChartTwoSided
-import analysis.symmetric_domains.OffsetDerivative
+import Analysis.SymmetricDomains.WeightedChartTwoSided
+import Analysis.SymmetricDomains.OffsetDerivative
 
 namespace OAI
 

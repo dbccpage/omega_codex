@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.geometric.PointTopology
-import algebraic_geometry.formal_geometry.completion.SheafAcyclicity
-import algebraic_geometry.formal_geometry.completion.CohomologyFunctoriality
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.PointTopology
+import AlgebraicGeometry.FormalGeometry.Completion.SheafAcyclicity
+import AlgebraicGeometry.FormalGeometry.Completion.CohomologyFunctoriality
 
 /-! # Point Cohomology -/
 

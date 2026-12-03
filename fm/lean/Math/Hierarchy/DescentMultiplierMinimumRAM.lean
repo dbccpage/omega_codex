@@ -1,5 +1,5 @@
-import hierarchy.DescentFirstMinimumRAM
-import hierarchy.DescentMultiplierSeeds
+import Hierarchy.DescentFirstMinimumRAM
+import Hierarchy.DescentMultiplierSeeds
 
 namespace OAI
 /-! # The actual first minimizing field multiplier, in public coefficient order -/

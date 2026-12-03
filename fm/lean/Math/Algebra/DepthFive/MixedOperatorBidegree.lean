@@ -1,5 +1,5 @@
-import algebra.depth_five.OperatorHomogeneity
-import algebra.depth_five.OperatorRank
+import Algebra.DepthFive.OperatorHomogeneity
+import Algebra.DepthFive.OperatorRank
 
 namespace OAI
 

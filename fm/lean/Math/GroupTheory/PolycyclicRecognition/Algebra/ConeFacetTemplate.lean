@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ConePolarTemplate
+import GroupTheory.PolycyclicRecognition.Algebra.ConePolarTemplate
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Tactic

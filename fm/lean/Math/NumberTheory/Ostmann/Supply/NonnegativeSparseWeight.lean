@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparseTruncatedWeight
+import NumberTheory.Ostmann.Characters.SparseTruncatedWeight
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.AffinePencilForcing
-import combinatorics.balanced_ryser.probability.ConfigurationStructure
+import Combinatorics.BalancedRyser.Incidence.AffinePencilForcing
+import Combinatorics.BalancedRyser.Probability.ConfigurationStructure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.LowerJet
+import Analysis.AncientFlat.Regularity.LowerJet
 
 namespace OAI
 noncomputable section

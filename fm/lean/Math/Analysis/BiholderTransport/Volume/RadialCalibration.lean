@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.LocalNormalChart
+import Analysis.BiholderTransport.LinearAlgebra.LocalNormalChart
 
 namespace OAI
 

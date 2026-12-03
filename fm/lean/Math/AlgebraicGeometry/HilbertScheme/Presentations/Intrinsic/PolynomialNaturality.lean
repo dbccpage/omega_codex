@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.relative.PolynomialBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.PolynomialFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.PolynomialBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.PolynomialFamily
 
 /-! # Polynomial Naturality -/
 

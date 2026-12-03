@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.TensorProduct.Pi
-import combinatorics.progressions.estimates.CommonCoefficientFourAnnihilators
+import Combinatorics.Progressions.Estimates.CommonCoefficientFourAnnihilators
 
 namespace OAI
 

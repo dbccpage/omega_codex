@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStripColumnPrograms
-import hierarchy.ProtocolRAMStripNativeIDs
+import Hierarchy.ProtocolRAMStripColumnPrograms
+import Hierarchy.ProtocolRAMStripNativeIDs
 
 namespace OAI
 /-! # Actual CT and original chronological operands of each strip port -/

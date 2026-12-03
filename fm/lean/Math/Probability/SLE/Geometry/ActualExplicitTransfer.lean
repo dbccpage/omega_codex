@@ -1,4 +1,4 @@
-import probability.sle.geometry.ActualExplicitMain
+import Probability.SLE.Geometry.ActualExplicitMain
 
 namespace OAI
 

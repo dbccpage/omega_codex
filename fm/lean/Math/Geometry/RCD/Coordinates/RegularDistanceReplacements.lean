@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularDistanceSources
-import geometry.rcd.harmonic.DyadicDistanceReplacements
-import geometry.rcd.metric.AnnularVolume
+import Geometry.RCD.Coordinates.RegularDistanceSources
+import Geometry.RCD.Harmonic.DyadicDistanceReplacements
+import Geometry.RCD.Metric.AnnularVolume
 
 namespace OAI
 

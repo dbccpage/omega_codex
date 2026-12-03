@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ScalarArcs
+import Analysis.LienardCycles.ScalarArcs
 
 namespace OAI
 

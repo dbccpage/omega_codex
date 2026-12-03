@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.NormalizedJetDensitySupport
+import Combinatorics.Progressions.Probability.NormalizedJetDensitySupport
 
 namespace OAI
 

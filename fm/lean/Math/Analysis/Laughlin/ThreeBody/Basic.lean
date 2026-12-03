@@ -1,4 +1,4 @@
-import analysis.laughlin.operators.Certificate
+import Analysis.Laughlin.Operators.Certificate
 
 namespace OAI
 

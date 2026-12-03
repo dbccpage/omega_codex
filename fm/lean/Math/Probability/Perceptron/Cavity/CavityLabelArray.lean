@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityLabelPartition
+import Probability.Perceptron.Cavity.CavityLabelPartition
 
 namespace OAI
 

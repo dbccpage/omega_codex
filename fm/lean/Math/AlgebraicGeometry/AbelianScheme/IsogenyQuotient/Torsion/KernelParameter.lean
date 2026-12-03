@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.AnnihilatorComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingIsoAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.AnnihilatorComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingIsoAnnihilator
 
 /-! # Kernel Parameter -/
 

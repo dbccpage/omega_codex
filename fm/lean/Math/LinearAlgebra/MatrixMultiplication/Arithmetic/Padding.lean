@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.arithmetic.ProgramComposition
+import LinearAlgebra.MatrixMultiplication.Arithmetic.ProgramComposition
 
 namespace OAI
 

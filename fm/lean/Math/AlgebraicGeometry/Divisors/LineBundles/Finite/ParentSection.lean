@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.PrincipalCoefficients
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
-import algebraic_geometry.divisors.line_bundles.finite.GradedOverPushforward
-import algebraic_geometry.divisors.line_bundles.graded.RationalPointDivisor
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.PrincipalCoefficients
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GradedOverPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Graded.RationalPointDivisor
 
 /-! # Parent Section -/
 

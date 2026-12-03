@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.IntrinsicScalarExtension
-import algebraic_geometry.crystalline.cohomology.semilinear.TensorMap
+import AlgebraicGeometry.Crystalline.Cohomology.IntrinsicScalarExtension
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.TensorMap
 
 /-! # Scalar Extension Base -/
 

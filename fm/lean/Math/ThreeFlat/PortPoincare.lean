@@ -1,6 +1,6 @@
-import three_flat.PortCenter
-import three_flat.PortCoarea
-import three_flat.PortClip
+import ThreeFlat.PortCenter
+import ThreeFlat.PortCoarea
+import ThreeFlat.PortClip
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith

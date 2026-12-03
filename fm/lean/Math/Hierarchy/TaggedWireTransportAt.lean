@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireNamedAperture
+import Hierarchy.TaggedWireNamedAperture
 
 namespace OAI
 /-! # Transport of the original role bits into an equal physical width family -/

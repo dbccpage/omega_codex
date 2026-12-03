@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCrystallineLimit
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Coefficient
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCechCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCrystallineLimit
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Coefficient
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCechCoordinates
 
 /-! # Integral Crystalline Equiv -/
 

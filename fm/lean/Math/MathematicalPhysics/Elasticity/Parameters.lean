@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.Planar
+import MathematicalPhysics.Elasticity.Planar
 
 namespace OAI
 

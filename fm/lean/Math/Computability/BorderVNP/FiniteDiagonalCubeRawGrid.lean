@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteDiagonalCubeRawTapes
-import computability.border_vnp.FiniteDiagonalCubeGrid
-import computability.border_vnp.CubePhysicalGreedyTally
+import Computability.BorderVNP.FiniteDiagonalCubeRawTapes
+import Computability.BorderVNP.FiniteDiagonalCubeGrid
+import Computability.BorderVNP.CubePhysicalGreedyTally
 
 /-! # The field diagonal sum on the physical evaluator's complete raw choices
 

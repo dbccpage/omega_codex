@@ -1,4 +1,4 @@
-import analysis.calculus.finite_extension.halfspace.extension.Taylor
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Taylor
 
 /-! Classical finite-order extension from a closed halfspace. -/
 

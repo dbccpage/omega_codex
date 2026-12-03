@@ -1,4 +1,4 @@
-import analysis.laughlin.tensor.ExteriorAdjoint
+import Analysis.Laughlin.Tensor.ExteriorAdjoint
 
 namespace OAI
 

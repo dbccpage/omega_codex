@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundProductActions
+import SetTheory.PartitionPrinciple.Forcing.GroundProductActions
 
 namespace OAI
 

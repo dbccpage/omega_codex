@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularCompactCutoff
+import Geometry.RCD.Coordinates.RegularCompactCutoff
 
 namespace OAI
 

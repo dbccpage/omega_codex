@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.LocalizationMapCartesian
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.OpenImmersionCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocalizationMapCartesian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.OpenImmersionCriterion
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Open Immersion Isomorphism -/

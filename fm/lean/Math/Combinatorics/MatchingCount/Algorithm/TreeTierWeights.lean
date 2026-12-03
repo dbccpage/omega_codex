@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeDPCount
-import combinatorics.matching_count.machines.TreeSlotWeight
-import combinatorics.matching_count.machines.TreePostRealization
-import combinatorics.matching_count.machines.TreeSlotIndex
+import Combinatorics.MatchingCount.Sampling.TreeDPCount
+import Combinatorics.MatchingCount.Machines.TreeSlotWeight
+import Combinatorics.MatchingCount.Machines.TreePostRealization
+import Combinatorics.MatchingCount.Machines.TreeSlotIndex
 
 namespace OAI
 

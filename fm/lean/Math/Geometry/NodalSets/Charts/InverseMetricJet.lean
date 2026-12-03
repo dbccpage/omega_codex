@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.AdaptedChartFamilyLemmas
-import geometry.nodal_sets.elliptic.EnvelopeContactJet
+import Geometry.NodalSets.Charts.AdaptedChartFamilyLemmas
+import Geometry.NodalSets.Elliptic.EnvelopeContactJet
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.trees.ChronologicalExecution
-import combinatorics.sharp_ramsey.execution.ExecutedFailureBudget
+import Combinatorics.SharpRamsey.Trees.ChronologicalExecution
+import Combinatorics.SharpRamsey.Execution.ExecutedFailureBudget
 
 namespace OAI
 

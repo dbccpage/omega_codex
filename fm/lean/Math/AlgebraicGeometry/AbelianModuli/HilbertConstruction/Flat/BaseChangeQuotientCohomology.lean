@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.BaseChangeHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.BaseChangeHomology
 import Mathlib.RingTheory.TensorProduct.Quotient
 
 /-! # Base Change Quotient Cohomology -/

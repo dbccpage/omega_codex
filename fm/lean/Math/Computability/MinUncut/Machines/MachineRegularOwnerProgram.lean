@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.encoding.FormulaEncoding
-import computability.min_uncut.machines.MachineRegularOriginalBody
-import computability.min_uncut.pcp.PreprocessingRegularLoopWords
+import Computability.MinUncut.Encoding.FormulaEncoding
+import Computability.MinUncut.Machines.MachineRegularOriginalBody
+import Computability.MinUncut.PCP.PreprocessingRegularLoopWords
 
 namespace OAI
 

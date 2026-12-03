@@ -1,4 +1,4 @@
-import hierarchy.ProbeChainPlacement
+import Hierarchy.ProbeChainPlacement
 
 namespace OAI
 /-! # The purchased strips of one activation use disjoint physical columns -/

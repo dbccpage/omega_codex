@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.GraphOpen
+import Analysis.BiholderTransport.CostGeometry.GraphOpen
 
 namespace OAI
 

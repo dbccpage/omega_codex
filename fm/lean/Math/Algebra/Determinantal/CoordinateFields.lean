@@ -1,4 +1,4 @@
-import algebra.determinantal.Centralizers
+import Algebra.Determinantal.Centralizers
 
 namespace OAI
 

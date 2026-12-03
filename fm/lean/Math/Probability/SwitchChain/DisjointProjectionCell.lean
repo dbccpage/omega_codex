@@ -1,5 +1,5 @@
-import probability.switch_chain.DisjointEncoding
-import probability.switch_chain.PairProjectionCell
+import Probability.SwitchChain.DisjointEncoding
+import Probability.SwitchChain.PairProjectionCell
 
 namespace OAI
 

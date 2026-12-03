@@ -1,5 +1,5 @@
-import hierarchy.ProbeBatchSavings
-import hierarchy.ProbeCappedBalance
+import Hierarchy.ProbeBatchSavings
+import Hierarchy.ProbeCappedBalance
 
 namespace OAI
 /-! # Signed account for a selected family of physical failed-ball histograms -/

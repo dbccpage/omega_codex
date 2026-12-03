@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateFixedCenterExcess
-import combinatorics.progressions.polynomial.PreparedUniformDegreeDirectMasterBudget
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateFixedCenterExcess
+import Combinatorics.Progressions.Polynomial.PreparedUniformDegreeDirectMasterBudget
 
 namespace OAI
 

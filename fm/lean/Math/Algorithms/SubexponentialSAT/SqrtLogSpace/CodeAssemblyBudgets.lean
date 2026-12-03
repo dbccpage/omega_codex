@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeCodeAssembly
-import algorithms.subexponential_sat.sqrt_log_space.CodeSearchNativeBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeCodeAssembly
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CodeSearchNativeBudgets
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.CodeAssemblyBudgets
 open SqrtLog NativeCodeAssembly CodeSearchNativeBudgets

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkKernelPairComparison
-import number_theory.ostmann.arithmetic.BulkPrimeIntegrands
+import NumberTheory.Ostmann.Arithmetic.BulkKernelPairComparison
+import NumberTheory.Ostmann.Arithmetic.BulkPrimeIntegrands
 
 namespace OAI
 

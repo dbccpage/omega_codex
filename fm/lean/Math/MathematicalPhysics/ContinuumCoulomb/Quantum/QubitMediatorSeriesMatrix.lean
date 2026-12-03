@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumThirdCounterterm
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumThirdCounterterm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorMatrix
 
 namespace OAI
 

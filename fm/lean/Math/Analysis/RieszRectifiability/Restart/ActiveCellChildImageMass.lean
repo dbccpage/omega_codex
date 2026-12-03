@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.SelectedStopChildGluing
-import analysis.riesz_rectifiability.restart.ActiveCellPieceSelection
+import Analysis.RieszRectifiability.Restart.SelectedStopChildGluing
+import Analysis.RieszRectifiability.Restart.ActiveCellPieceSelection
 
 namespace OAI
 

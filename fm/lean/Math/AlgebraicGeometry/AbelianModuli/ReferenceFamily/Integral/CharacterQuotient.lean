@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.CharacterQuotient
-import algebraic_geometry.abelian_moduli.reference_family.integral.ActionExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.CharacterQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.ActionExtension
 import Mathlib.RingTheory.Etale.Field
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 

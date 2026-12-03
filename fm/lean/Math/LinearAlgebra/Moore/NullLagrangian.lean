@@ -1,5 +1,5 @@
-import linear_algebra.moore.Outer
-import linear_algebra.moore.Smooth
+import LinearAlgebra.Moore.Outer
+import LinearAlgebra.Moore.Smooth
 
 /-! The rank-one differential identity of the Moore cofactor, the algebraic
 null-Lagrangian input to cofactor divergence. -/

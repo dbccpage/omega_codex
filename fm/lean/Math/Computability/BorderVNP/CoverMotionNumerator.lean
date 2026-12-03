@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckFrames
-import computability.border_vnp.CoverDeckBitArithmetic
+import Computability.BorderVNP.CoverDeckFrames
+import Computability.BorderVNP.CoverDeckBitArithmetic
 
 /-!
 # Exact integral numerator of a deck correction

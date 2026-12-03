@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ReindexedFastCoefficientSection
+import Combinatorics.Progressions.Estimates.ReindexedFastCoefficientSection
 
 namespace OAI
 

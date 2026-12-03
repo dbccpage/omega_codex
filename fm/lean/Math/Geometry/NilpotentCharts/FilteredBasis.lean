@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.nilpotent_charts.CentralSubspaces
-import geometry.nilpotent_charts.Filtrations
-import geometry.nilpotent_charts.SubspaceQuotients
+import Geometry.NilpotentCharts.CentralSubspaces
+import Geometry.NilpotentCharts.Filtrations
+import Geometry.NilpotentCharts.SubspaceQuotients
 
 namespace OAI
 

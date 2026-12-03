@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityNormalizedEquation
-import number_theory.ostmann.characters.CharacterCompletedDivergence
+import NumberTheory.Ostmann.ZeroDensity.DensityNormalizedEquation
+import NumberTheory.Ostmann.Characters.CharacterCompletedDivergence
 
 namespace OAI
 

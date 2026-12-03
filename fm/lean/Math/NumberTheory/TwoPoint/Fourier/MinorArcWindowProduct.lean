@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MinorArcWindowInterval
-import number_theory.two_point.fourier.MinorArcPrimeFourth
+import NumberTheory.TwoPoint.Fourier.MinorArcWindowInterval
+import NumberTheory.TwoPoint.Fourier.MinorArcPrimeFourth
 
 namespace OAI
 

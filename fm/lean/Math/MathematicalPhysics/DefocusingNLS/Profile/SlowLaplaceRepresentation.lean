@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowKernelIntegrability
+import MathematicalPhysics.DefocusingNLS.Profile.SlowKernelIntegrability
 import Mathlib.Analysis.SpecialFunctions.Gamma.Beta
 
 namespace OAI

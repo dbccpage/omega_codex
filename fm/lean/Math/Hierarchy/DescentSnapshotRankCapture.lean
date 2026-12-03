@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedSnapshotRoster
-import hierarchy.DescentPhysicalSnapshotRanks
-import hierarchy.DescentLowCountBook
+import Hierarchy.DescentNamedSnapshotRoster
+import Hierarchy.DescentPhysicalSnapshotRanks
+import Hierarchy.DescentLowCountBook
 
 namespace OAI
 /-! # Preserving archived snapshot ranks during the final count capture -/

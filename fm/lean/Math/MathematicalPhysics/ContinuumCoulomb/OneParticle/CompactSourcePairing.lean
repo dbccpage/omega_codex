@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombSourceCubature
-import mathematical_physics.continuum_coulomb.nuclei.NuclearGridPotential
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombSourceCubature
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearGridPotential
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.etale.LocalOrder
-import algebraic_geometry.resolution.blowups.etale.MonomialStep
-import algebraic_geometry.resolution.blowups.NoetherianCoordinateTransform
+import AlgebraicGeometry.Resolution.Blowups.Etale.LocalOrder
+import AlgebraicGeometry.Resolution.Blowups.Etale.MonomialStep
+import AlgebraicGeometry.Resolution.Blowups.NoetherianCoordinateTransform
 
 /-! # Coefficient Step -/
 

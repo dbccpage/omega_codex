@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.MatrixFlatExtension
-import number_theory.arithmetic_groups.lattices.GeneralVanishingBaseChange
-import number_theory.arithmetic_groups.lattices.PolynomialStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.MatrixFlatExtension
+import NumberTheory.ArithmeticGroups.Lattices.GeneralVanishingBaseChange
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialStabilizer
 
 /-! # Polynomial Basis Extension -/
 

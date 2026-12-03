@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideTagHeader
-import hierarchy.ProtocolRAMCalendarBootPins
-import hierarchy.ProbeFixedCatalystMarkets
+import Hierarchy.ProbeFixedWideTagHeader
+import Hierarchy.ProtocolRAMCalendarBootPins
+import Hierarchy.ProbeFixedCatalystMarkets
 
 namespace OAI
 /-! # Projection of the complete native input tape from tags, private counters and constants -/

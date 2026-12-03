@@ -1,4 +1,4 @@
-import analysis.character_criterion.PrimeSquare
+import Analysis.CharacterCriterion.PrimeSquare
 
 namespace OAI
 

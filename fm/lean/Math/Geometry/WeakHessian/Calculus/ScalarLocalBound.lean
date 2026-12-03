@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.calculus.ScalarSecondDifference
+import Geometry.WeakHessian.Calculus.ScalarSecondDifference
 
 namespace OAI
 

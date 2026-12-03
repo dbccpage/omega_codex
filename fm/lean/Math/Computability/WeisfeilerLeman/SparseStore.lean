@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.SparseSearch
+import Computability.WeisfeilerLeman.SparseSearch
 
 namespace OAI
 

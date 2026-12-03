@@ -1,7 +1,7 @@
-import number_theory.two_point.halasz.HalaszOriginalKernel
-import number_theory.two_point.halasz.HalaszShortMean
-import number_theory.two_point.halasz.HalaszBandDensity
-import number_theory.two_point.short_intervals.MRTLogShortQuarter
+import NumberTheory.TwoPoint.Halasz.HalaszOriginalKernel
+import NumberTheory.TwoPoint.Halasz.HalaszShortMean
+import NumberTheory.TwoPoint.Halasz.HalaszBandDensity
+import NumberTheory.TwoPoint.ShortIntervals.MRTLogShortQuarter
 
 namespace OAI
 

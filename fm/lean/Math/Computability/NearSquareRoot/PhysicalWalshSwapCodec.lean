@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshPadding
-import computability.integer_multiplication.carry.Shrink
-import computability.integer_multiplication.loom.Skein
+import Computability.NearSquareRoot.PhysicalWalshPadding
+import Computability.IntegerMultiplication.Carry.Shrink
+import Computability.IntegerMultiplication.Loom.Skein
 
 /-! # Fixed-width Walsh records on a binary interchange tape
 

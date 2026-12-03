@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.Polarization
+import AlgebraicGeometry.ComplexMultiplication.CM.Polarization
 
 /-! # Rational Bilinear Conjugation -/
 

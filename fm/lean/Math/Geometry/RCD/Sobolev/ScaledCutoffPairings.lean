@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.ScaledSeparatedSources
-import geometry.rcd.sobolev.AveragedCutoffError
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.ScaledSeparatedSources
+import Geometry.RCD.Sobolev.AveragedCutoffError
 
 namespace OAI
 

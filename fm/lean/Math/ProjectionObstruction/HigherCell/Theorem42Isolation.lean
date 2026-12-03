@@ -1,5 +1,5 @@
-import projection_obstruction.higher_cell.Core
-import projection_obstruction.higher_cell.Theorem41Idempotence
+import ProjectionObstruction.HigherCell.Core
+import ProjectionObstruction.HigherCell.Theorem41Idempotence
 
 /-!
   # HigherCell.Theorem42_Isolation — Conditional One-Site and Tangent Isolation

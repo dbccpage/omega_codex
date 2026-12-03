@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.PolynomialBridge
-import analysis.laughlin.three_body.Gram
+import Analysis.Laughlin.Pair.PolynomialBridge
+import Analysis.Laughlin.ThreeBody.Gram
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.selection.SmallAnchoredCoordinateFamily
-import analysis.circle_domains.uniformization.SelectedRealLimit
-import analysis.circle_domains.selection.ExteriorZeroAnchor
-import analysis.circle_domains.topology.AnchoredCollarFamily
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Selection.SmallAnchoredCoordinateFamily
+import Analysis.CircleDomains.Uniformization.SelectedRealLimit
+import Analysis.CircleDomains.Selection.ExteriorZeroAnchor
+import Analysis.CircleDomains.Topology.AnchoredCollarFamily
 
 namespace OAI
 

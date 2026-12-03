@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.SequentialCohomologyKernel
+import GroupTheory.PolycyclicRecognition.Finiteness.SequentialCohomologyKernel
 
 namespace OAI
 

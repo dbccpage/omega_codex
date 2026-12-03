@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalLastReadback
-import hierarchy.ProtocolRAMMachine
+import Hierarchy.DescentTerminalLastReadback
+import Hierarchy.ProtocolRAMMachine
 
 namespace OAI
 /-! # Closing a reached terminal program and exposing the same fixed observation wires -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryBornChart
-import hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentOrdinaryBornChart
+import Hierarchy.DescentOperandFamilyBook
 
 namespace OAI
 /-! # Physical extent of one column for each donor and party -/

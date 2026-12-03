@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.Resolution
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Resolution
 
 /-! # Functor -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryCircuit
+import Computability.BorderVNP.PackedHistoryCircuit
 
 /-! # Every accepted circuit transcript is one and only one adaptive tensor history -/
 

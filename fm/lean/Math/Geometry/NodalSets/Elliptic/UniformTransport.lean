@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.UniformRecursiveJet
-import geometry.nodal_sets.waves.FiniteWaveJet
+import Geometry.NodalSets.Elliptic.UniformRecursiveJet
+import Geometry.NodalSets.Waves.FiniteWaveJet
 
 namespace OAI
 

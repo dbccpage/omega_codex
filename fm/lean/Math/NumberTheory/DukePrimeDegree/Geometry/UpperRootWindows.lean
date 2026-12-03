@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.UpperRootLongBoxes
-import number_theory.duke_prime_degree.geometry.UpperRootRestrictions
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootLongBoxes
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootRestrictions
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.LeastSquaredExcess
-import analysis.riesz_rectifiability.kernel.BallLocalization
-import analysis.riesz_rectifiability.kernel.NormalCoordinateTests
+import Analysis.RieszRectifiability.Kernel.LeastSquaredExcess
+import Analysis.RieszRectifiability.Kernel.BallLocalization
+import Analysis.RieszRectifiability.Kernel.NormalCoordinateTests
 
 namespace OAI
 

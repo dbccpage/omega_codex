@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeDPCounts
-import combinatorics.matching_count.machines.TreeCanonical
+import Combinatorics.MatchingCount.Sampling.TreeDPCounts
+import Combinatorics.MatchingCount.Machines.TreeCanonical
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.HaarAveraging
-import group_theory.polycyclic_recognition.geometry.BoundaryHeight
+import GroupTheory.PolycyclicRecognition.Analysis.HaarAveraging
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryHeight
 
 namespace OAI
 

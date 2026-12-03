@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.UpperTailStopping
-import number_theory.cubic_moment.angular.AngularHeightNoStopBound
+import NumberTheory.CubicMoment.Estimates.UpperTailStopping
+import NumberTheory.CubicMoment.Angular.AngularHeightNoStopBound
 
 namespace OAI
 

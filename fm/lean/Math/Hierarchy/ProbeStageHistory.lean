@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageRendered
+import Hierarchy.ProbeStageRendered
 
 namespace OAI
 /-! # The matching retained after each complete allocation pass -/

@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SmoothSphereEquivalence
-import analysis.circle_domains.sobolev.NormalizedCircleEnergy
-import analysis.circle_domains.transfer.CompletedChart
+import Analysis.CircleDomains.Sobolev.SmoothSphereEquivalence
+import Analysis.CircleDomains.Sobolev.NormalizedCircleEnergy
+import Analysis.CircleDomains.Transfer.CompletedChart
 
 namespace OAI
 

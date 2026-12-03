@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.ProductProperties
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.ProductProperties
 
 /-! # Reduction Cup Coordinates -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.ResidualFourierExpansion
+import NumberTheory.DirichletL.Eisenstein.ResidualFourierExpansion
 
 namespace OAI
 

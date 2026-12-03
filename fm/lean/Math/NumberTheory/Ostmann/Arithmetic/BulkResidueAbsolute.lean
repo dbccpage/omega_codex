@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrozenSpectatorAbsolute
-import number_theory.ostmann.arithmetic.BulkResiduePageBound
+import NumberTheory.Ostmann.Arithmetic.FrozenSpectatorAbsolute
+import NumberTheory.Ostmann.Arithmetic.BulkResiduePageBound
 
 namespace OAI
 

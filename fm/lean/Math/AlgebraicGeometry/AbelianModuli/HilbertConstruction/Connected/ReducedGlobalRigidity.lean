@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.ReducedFamilyLocalRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.FiberEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.ReducedFamilyLocalRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.FiberEquality
 
 /-! # Reduced Global Rigidity -/
 

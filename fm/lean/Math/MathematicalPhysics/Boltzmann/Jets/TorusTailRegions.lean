@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.CommonMomentEnvelope
+import MathematicalPhysics.Boltzmann.Branching.CommonMomentEnvelope
 
 namespace OAI
 

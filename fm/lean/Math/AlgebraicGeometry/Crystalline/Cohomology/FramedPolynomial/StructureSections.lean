@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.StructureSections
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.TowerSections
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.TowerDiagram
+import AlgebraicGeometry.Crystalline.Cohomology.StructureSections
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.TowerSections
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.TowerDiagram
 
 /-! # Structure Sections -/
 

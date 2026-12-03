@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IndependentIntegerSiteDirections
+import Combinatorics.Progressions.Lattices.IndependentIntegerSiteDirections
 
 namespace OAI
 

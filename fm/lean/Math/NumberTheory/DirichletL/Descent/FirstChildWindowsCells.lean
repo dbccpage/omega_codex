@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstChildWindowsActual
-import number_theory.dirichlet_l.inversion.SecondSourceBlocks
+import NumberTheory.DirichletL.Descent.FirstChildWindowsActual
+import NumberTheory.DirichletL.Inversion.SecondSourceBlocks
 
 namespace OAI
 

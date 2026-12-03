@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveLinkedEvaluatorFrame
-import computability.vpvnp.LiveEvaluatorReindexSkeleton
+import Computability.VPVNP.LiveLinkedEvaluatorFrame
+import Computability.VPVNP.LiveEvaluatorReindexSkeleton
 
 /-!
 # The linked runtime-skeleton sweep

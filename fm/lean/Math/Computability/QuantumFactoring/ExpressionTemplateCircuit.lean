@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.WordResize
-import computability.quantum_factoring.NaturalExpressionCircuit
+import Computability.QuantumFactoring.WordResize
+import Computability.QuantumFactoring.NaturalExpressionCircuit
 
 namespace OAI
 

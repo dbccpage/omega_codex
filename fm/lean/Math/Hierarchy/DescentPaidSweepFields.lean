@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidSweepLayout
-import hierarchy.DescentPaidActorPresence
+import Hierarchy.DescentPaidSweepLayout
+import Hierarchy.DescentPaidActorPresence
 
 namespace OAI
 /-! # One field directory for all resolved successor labels and one shared funded-count directory -/

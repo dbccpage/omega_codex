@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.CurveCalculus
+import Geometry.WeakMTW.Variations.CurveCalculus
 
 namespace OAI
 

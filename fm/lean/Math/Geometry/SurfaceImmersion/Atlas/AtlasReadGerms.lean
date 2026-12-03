@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.VectorReadDifferential
-import geometry.surface_immersion.correction.NormalizedJetCorrection
+import Geometry.SurfaceImmersion.Geometry.VectorReadDifferential
+import Geometry.SurfaceImmersion.Correction.NormalizedJetCorrection
 
 namespace OAI
 

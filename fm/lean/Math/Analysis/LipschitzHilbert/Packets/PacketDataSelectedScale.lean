@@ -1,9 +1,9 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedPrefix
-import analysis.lipschitz_hilbert.packets.PacketDataLabelScaleEnergy
-import analysis.lipschitz_hilbert.trees.SourceComparablePlanarGram
-import analysis.lipschitz_hilbert.trees.SourceFiberGram
-import analysis.lipschitz_hilbert.trees.SourceL2Sums
-import analysis.lipschitz_hilbert.geometry.PacketDataFarGram
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedPrefix
+import Analysis.LipschitzHilbert.Packets.PacketDataLabelScaleEnergy
+import Analysis.LipschitzHilbert.Trees.SourceComparablePlanarGram
+import Analysis.LipschitzHilbert.Trees.SourceFiberGram
+import Analysis.LipschitzHilbert.Trees.SourceL2Sums
+import Analysis.LipschitzHilbert.Geometry.PacketDataFarGram
 
 namespace OAI
 

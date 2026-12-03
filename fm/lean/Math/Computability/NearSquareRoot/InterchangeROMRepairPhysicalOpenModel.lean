@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalRealize
-import computability.near_square_root.InterchangeROMWordLedger
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalRealize
+import Computability.NearSquareRoot.InterchangeROMWordLedger
 
 /-! # A deterministic bank model carrying the exact native request list -/
 

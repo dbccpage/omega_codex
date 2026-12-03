@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientCech
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.LiftedIndices
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CommonCoordinateOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.RestrictionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.LiftedIndices
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CommonCoordinateOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.RestrictionCoordinates
 
 /-! # Cech Intersection Coordinates -/
 

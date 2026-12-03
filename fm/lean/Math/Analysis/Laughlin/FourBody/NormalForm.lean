@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.HighestFock
-import analysis.laughlin.four_body.PhysicalTrace
+import Analysis.Laughlin.FourBody.HighestFock
+import Analysis.Laughlin.FourBody.PhysicalTrace
 
 namespace OAI
 

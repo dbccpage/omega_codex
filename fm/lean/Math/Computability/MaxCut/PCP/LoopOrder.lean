@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.DescriptorEmission
-import computability.max_cut.machines.MachineTupleOdometer
+import Computability.MaxCut.PCP.DescriptorEmission
+import Computability.MaxCut.Machines.MachineTupleOdometer
 
 namespace OAI
 

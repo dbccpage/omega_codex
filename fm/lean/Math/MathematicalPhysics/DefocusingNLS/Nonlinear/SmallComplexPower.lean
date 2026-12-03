@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowParameterKernel
+import MathematicalPhysics.DefocusingNLS.Profile.SlowParameterKernel
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 
 namespace OAI

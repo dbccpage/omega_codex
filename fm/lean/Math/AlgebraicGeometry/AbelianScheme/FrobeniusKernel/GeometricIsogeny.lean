@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryIsogeny
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryIsogeny
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 

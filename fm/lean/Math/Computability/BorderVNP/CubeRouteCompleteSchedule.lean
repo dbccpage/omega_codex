@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeRouteEmitterInputs
+import Computability.BorderVNP.CubeRouteEmitterInputs
 
 /-! # Complete success and inverse readback of the physical public group schedule -/
 

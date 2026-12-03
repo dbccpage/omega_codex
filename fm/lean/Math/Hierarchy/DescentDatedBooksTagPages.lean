@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandTagRead
-import hierarchy.DescentCompactedOperandHeaders
+import Hierarchy.DescentDatedOperandTagRead
+import Hierarchy.DescentCompactedOperandHeaders
 
 namespace OAI
 namespace Hierarchy.DescentDatedPriorOperand

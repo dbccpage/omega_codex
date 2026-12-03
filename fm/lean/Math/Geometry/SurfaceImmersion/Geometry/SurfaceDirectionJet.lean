@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.ProjectionCrosscapJet
+import Geometry.SurfaceImmersion.Whitney.ProjectionCrosscapJet
 
 namespace OAI
 

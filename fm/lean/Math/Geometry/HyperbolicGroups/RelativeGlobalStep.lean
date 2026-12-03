@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.NormalDiskArea
-import geometry.hyperbolic_groups.RelativeInteriorCount
+import Geometry.HyperbolicGroups.NormalDiskArea
+import Geometry.HyperbolicGroups.RelativeInteriorCount
 
 namespace OAI
 

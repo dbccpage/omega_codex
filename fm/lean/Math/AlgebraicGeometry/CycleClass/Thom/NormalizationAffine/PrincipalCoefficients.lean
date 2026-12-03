@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.OpenPrincipal
-import algebraic_geometry.cycle_class.thom.normalization_affine.OpenRange
-import algebraic_geometry.cycle_class.thom.cycle.MeetingOpen
+import AlgebraicGeometry.CycleClass.Thom.Normalization.OpenPrincipal
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.OpenRange
+import AlgebraicGeometry.CycleClass.Thom.Cycle.MeetingOpen
 
 /-! # Principal Coefficients -/
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphericalGridPreparation
-import analysis.circle_domains.uniformization.FiniteCompletion
+import Analysis.CircleDomains.Topology.SphericalGridPreparation
+import Analysis.CircleDomains.Uniformization.FiniteCompletion
 
 namespace OAI
 

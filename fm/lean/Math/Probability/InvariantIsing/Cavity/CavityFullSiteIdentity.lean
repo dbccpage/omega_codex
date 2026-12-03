@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityReplicaLinearity
-import probability.invariant_ising.cavity.CavitySiteSymmetry
+import Probability.InvariantIsing.Cavity.CavityReplicaLinearity
+import Probability.InvariantIsing.Cavity.CavitySiteSymmetry
 
 namespace OAI
 

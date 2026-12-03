@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPolynomialCalculus
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialPowerCalculus
-import mathematical_physics.defocusing_nls.linear.HomogeneousSphereHarmonicSpan
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPolynomialCalculus
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialPowerCalculus
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSphereHarmonicSpan
 
 namespace OAI
 

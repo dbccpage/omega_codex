@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.linear.Approximation
+import Analysis.PDE.Dirichlet.Linear.Approximation
 
 open Set Module Filter
 open scoped Topology ContDiff BoundedContinuousFunction

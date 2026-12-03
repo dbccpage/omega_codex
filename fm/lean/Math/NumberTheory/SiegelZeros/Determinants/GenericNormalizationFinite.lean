@@ -6,7 +6,7 @@ import Mathlib.RingTheory.Algebraic.Integral
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 import Mathlib.RingTheory.NoetherNormalization
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
-import number_theory.siegel_zeros.intersection.TorusProjectiveClosure
+import NumberTheory.SiegelZeros.Intersection.TorusProjectiveClosure
 
 namespace OAI
 

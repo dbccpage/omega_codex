@@ -1,5 +1,5 @@
-import hierarchy.DescentRouterSlots
-import hierarchy.DescentSubstitutionDegree
+import Hierarchy.DescentRouterSlots
+import Hierarchy.DescentSubstitutionDegree
 
 namespace OAI
 /-! # End-to-end exceptional routing with two physical banks of binary relay trees -/

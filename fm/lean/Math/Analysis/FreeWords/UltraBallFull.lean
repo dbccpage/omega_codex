@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.UltraDiagonal
-import analysis.free_words.UnitaryLift
+import Analysis.FreeWords.UltraDiagonal
+import Analysis.FreeWords.UnitaryLift
 
 namespace OAI
 

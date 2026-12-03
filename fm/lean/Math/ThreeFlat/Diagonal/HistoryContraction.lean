@@ -1,5 +1,5 @@
-import three_flat.diagonal.WireRewrite
-import linear_algebra.spectral_books.PortWiring
+import ThreeFlat.Diagonal.WireRewrite
+import LinearAlgebra.SpectralBooks.PortWiring
 
 namespace OAI
 /-! # Iterating term-dependent local wire rewrites

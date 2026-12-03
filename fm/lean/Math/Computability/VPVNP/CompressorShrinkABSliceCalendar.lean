@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkABSliceVisits
+import Computability.VPVNP.CompressorShrinkABSliceVisits
 
 /-!
 # Chronological realization of the fixed AB slice calendar

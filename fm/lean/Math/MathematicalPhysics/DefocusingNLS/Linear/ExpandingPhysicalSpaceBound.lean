@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalCharacterLipschitz
-import mathematical_physics.defocusing_nls.linear.ExpandingFourierJetBound
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalCharacterLipschitz
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFourierJetBound
 
 namespace OAI
 

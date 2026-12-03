@@ -1,6 +1,6 @@
-import geometry.projection_body.ProductFacets
-import geometry.projection_body.SimplexFacetCharts
-import geometry.zonotope.Product
+import Geometry.ProjectionBody.ProductFacets
+import Geometry.ProjectionBody.SimplexFacetCharts
+import Geometry.Zonotope.Product
 
 namespace OAI
 

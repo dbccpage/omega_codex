@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationScanTrace
-import computability.vpvnp.PairSimulationEndpointBits
-import computability.vpvnp.CompressorSlicePreparation
-import computability.vpvnp.CompressorRecordIncidenceLayout
+import Computability.VPVNP.PairSimulationScanTrace
+import Computability.VPVNP.PairSimulationEndpointBits
+import Computability.VPVNP.CompressorSlicePreparation
+import Computability.VPVNP.CompressorRecordIncidenceLayout
 
 /-!
 # Publishing final arc offsets and total bit width

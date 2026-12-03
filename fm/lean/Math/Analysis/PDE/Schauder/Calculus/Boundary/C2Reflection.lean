@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.boundary.Jets
-import analysis.pde.schauder.calculus.boundary.Glue
-import analysis.pde.dirichlet.CoordinateTransport
+import Analysis.PDE.Schauder.Calculus.Boundary.Jets
+import Analysis.PDE.Schauder.Calculus.Boundary.Glue
+import Analysis.PDE.Dirichlet.CoordinateTransport
 
 /-! Odd reflection is genuinely C² when the zero trace and normal second jet match. -/
 

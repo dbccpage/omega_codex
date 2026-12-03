@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedRadial
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicCompleteness
-import mathematical_physics.defocusing_nls.linear.HomogeneousContourEigenfunction
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedRadial
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicCompleteness
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousContourEigenfunction
 
 namespace OAI
 

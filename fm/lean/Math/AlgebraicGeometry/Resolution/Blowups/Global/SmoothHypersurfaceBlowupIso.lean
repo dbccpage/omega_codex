@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.HypersurfaceNormalCover
-import algebraic_geometry.resolution.blowups.global.FramedHypersurfaceKernel
-import algebraic_geometry.resolution.blowups.CenterClosedBlowupKernel
-import algebraic_geometry.resolution.blowups.ClosedTransformMap
+import AlgebraicGeometry.Resolution.Blowups.Global.HypersurfaceNormalCover
+import AlgebraicGeometry.Resolution.Blowups.Global.FramedHypersurfaceKernel
+import AlgebraicGeometry.Resolution.Blowups.CenterClosedBlowupKernel
+import AlgebraicGeometry.Resolution.Blowups.ClosedTransformMap
 
 /-! # Smooth Hypersurface Blowup Iso -/
 

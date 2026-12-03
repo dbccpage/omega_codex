@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Rational
+import AlgebraicGeometry.AbelianScheme.TateComparison.Rational
 
 /-! # Functor -/
 

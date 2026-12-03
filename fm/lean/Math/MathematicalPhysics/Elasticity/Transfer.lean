@@ -1,5 +1,5 @@
-import mathematical_physics.elasticity.WeakSolutions
-import mathematical_physics.elasticity.CGO
+import MathematicalPhysics.Elasticity.WeakSolutions
+import MathematicalPhysics.Elasticity.CGO
 
 namespace OAI
 

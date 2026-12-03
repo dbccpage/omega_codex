@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.FrameCoefficients
-import algebraic_geometry.comparison.betti.projective_twist.LaurentEvaluation
+import AlgebraicGeometry.Comparison.Betti.Projective.FrameCoefficients
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.LaurentEvaluation
 
 /-! # Cech Frame Transport -/
 

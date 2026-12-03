@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.ZGrowth
-import number_theory.dirichlet_l.prime_rows.ReciprocalGrowth
+import NumberTheory.DirichletL.PrimeRows.ZGrowth
+import NumberTheory.DirichletL.PrimeRows.ReciprocalGrowth
 
 namespace OAI
 

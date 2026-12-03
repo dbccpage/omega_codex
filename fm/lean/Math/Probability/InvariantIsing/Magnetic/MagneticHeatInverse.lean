@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticHeatMean
-import probability.invariant_ising.magnetic.MagneticInverseVariation
+import Probability.InvariantIsing.Magnetic.MagneticHeatMean
+import Probability.InvariantIsing.Magnetic.MagneticInverseVariation
 
 namespace OAI
 

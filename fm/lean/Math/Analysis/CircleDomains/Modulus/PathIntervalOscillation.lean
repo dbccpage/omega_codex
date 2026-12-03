@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PathLoopErasure
+import Analysis.CircleDomains.Topology.PathLoopErasure
 import Mathlib.Topology.MetricSpace.Lipschitz
 
 namespace OAI

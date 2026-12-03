@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CompatibilityIncidence
-import linear_algebra.matrix_multiplication.entropy.ComplexEntropyContinuity
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CompatibilityIncidence
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexEntropyContinuity
 import Mathlib.Tactic.Linarith
 
 namespace OAI

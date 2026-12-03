@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalPacketCost
-import computability.border_vnp.CellPacketGeometryTerminalRate
+import Computability.BorderVNP.PackedTerminalPacketCost
+import Computability.BorderVNP.CellPacketGeometryTerminalRate
 
 /-! # Gate and output cost of the physically retained chronological packet -/
 

@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.ComputedReadChargedWork
-import combinatorics.edit_approximation.binary.IntegerCoarseSymbolBits
-import combinatorics.edit_approximation.refinement.ComputedPreevaluation
-import combinatorics.edit_approximation.binary.IntegerAlgorithm
+import Combinatorics.EditApproximation.Refinement.ComputedReadChargedWork
+import Combinatorics.EditApproximation.Binary.IntegerCoarseSymbolBits
+import Combinatorics.EditApproximation.Refinement.ComputedPreevaluation
+import Combinatorics.EditApproximation.Binary.IntegerAlgorithm
 
 namespace OAI
 

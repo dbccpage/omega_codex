@@ -1,12 +1,12 @@
 import Mathlib
-import probability.lattice_surface.convexity.RadialExposure
-import probability.lattice_surface.geometry.BlockEdgeGeometry
-import probability.lattice_surface.geometry.BlockFacetGeometry
-import probability.lattice_surface.geometry.BlockVolume
-import probability.lattice_surface.geometry.EdgeCoordinates
-import probability.lattice_surface.geometry.FacetExposure
-import probability.lattice_surface.geometry.TriangularCover
-import probability.lattice_surface.geometry.TriangularGeometry
+import Probability.LatticeSurface.Convexity.RadialExposure
+import Probability.LatticeSurface.Geometry.BlockEdgeGeometry
+import Probability.LatticeSurface.Geometry.BlockFacetGeometry
+import Probability.LatticeSurface.Geometry.BlockVolume
+import Probability.LatticeSurface.Geometry.EdgeCoordinates
+import Probability.LatticeSurface.Geometry.FacetExposure
+import Probability.LatticeSurface.Geometry.TriangularCover
+import Probability.LatticeSurface.Geometry.TriangularGeometry
 
 namespace OAI
 

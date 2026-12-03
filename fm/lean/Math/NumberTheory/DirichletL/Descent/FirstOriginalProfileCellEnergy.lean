@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.FirstOriginalProfilePhysical
-import number_theory.dirichlet_l.descent.FirstOriginalProfileAssembly
-import number_theory.dirichlet_l.descent.FirstOriginalProfileWindows
+import NumberTheory.DirichletL.Descent.FirstOriginalProfilePhysical
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileAssembly
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileWindows
 
 namespace OAI
 

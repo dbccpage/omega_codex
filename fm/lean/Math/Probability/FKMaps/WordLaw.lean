@@ -1,5 +1,5 @@
-import probability.fk_maps.Inventory
-import probability.fk_maps.TreeCode
+import Probability.FKMaps.Inventory
+import Probability.FKMaps.TreeCode
 
 namespace OAI
 

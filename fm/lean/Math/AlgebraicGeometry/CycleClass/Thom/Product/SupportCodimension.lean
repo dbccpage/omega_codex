@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.product.SupportTo
-import algebraic_geometry.cycle_class.thom.open.ComponentDimension
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportTo
+import AlgebraicGeometry.CycleClass.Thom.Open.ComponentDimension
 
 /-! # Support Codimension -/
 

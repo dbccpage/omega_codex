@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.OrbitScalar
-import number_theory.quaternion.arithmetic.ArchimedeanVectorOrbit
+import NumberTheory.Quaternion.Arithmetic.OrbitScalar
+import NumberTheory.Quaternion.Arithmetic.ArchimedeanVectorOrbit
 
 /-! # Archimedean Orbit Compact -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.convexity.MetropolisSupport
+import Probability.LatticeSurface.Convexity.MetropolisSupport
 
 namespace OAI
 

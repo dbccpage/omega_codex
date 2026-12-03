@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianBlockTail
+import Analysis.FreeEntropy.GaussianBlockTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.SelectionAuxiliaryTracks
+import Combinatorics.BalancedRyser.Selection.SelectionAuxiliaryTracks
 
 namespace OAI
 

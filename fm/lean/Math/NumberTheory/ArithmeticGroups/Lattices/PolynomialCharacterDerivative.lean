@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.infinitesimal.PolynomialConstants
-import number_theory.arithmetic_groups.lattices.infinitesimal.Perfect
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.PolynomialConstants
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Perfect
 
 /-! # Polynomial Character Derivative -/
 

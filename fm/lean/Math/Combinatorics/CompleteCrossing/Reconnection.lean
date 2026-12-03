@@ -1,5 +1,5 @@
-import combinatorics.complete_crossing.Polygonalization
-import combinatorics.crossing.CrossingReconnection
+import Combinatorics.CompleteCrossing.Polygonalization
+import Combinatorics.Crossing.CrossingReconnection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.perceptron.Variance
-import probability.spherical_field.gibbs.RootVariance
+import Probability.SphericalField.Perceptron.Variance
+import Probability.SphericalField.Gibbs.RootVariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.discrete_convexity.CoveringBasic
-import combinatorics.discrete_convexity.CoveringBinomialBounds
+import Combinatorics.DiscreteConvexity.CoveringBasic
+import Combinatorics.DiscreteConvexity.CoveringBinomialBounds
 import Mathlib.Combinatorics.Enumerative.DoubleCounting
 
 namespace OAI

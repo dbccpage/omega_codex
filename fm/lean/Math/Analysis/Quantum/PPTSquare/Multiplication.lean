@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.Commutators
+import Analysis.Quantum.PPTSquare.Commutators
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.geometry.CircleRadialFlux
-import probability.sle.geometry.ConformalLaplacian
+import Probability.SLE.Geometry.CircleRadialFlux
+import Probability.SLE.Geometry.ConformalLaplacian
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticHeightLipschitz
-import probability.invariant_ising.magnetic.MagneticBoundaryContinuity
+import Probability.InvariantIsing.Magnetic.MagneticHeightLipschitz
+import Probability.InvariantIsing.Magnetic.MagneticBoundaryContinuity
 
 namespace OAI
 

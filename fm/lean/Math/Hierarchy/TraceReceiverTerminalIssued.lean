@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverCommandHeader
-import hierarchy.TraceReceiverDecodedTask
-import hierarchy.TraceReceiverGatherRoom
-import hierarchy.TraceReceiverGatherPrepared
+import Hierarchy.TraceReceiverCommandHeader
+import Hierarchy.TraceReceiverDecodedTask
+import Hierarchy.TraceReceiverGatherRoom
+import Hierarchy.TraceReceiverGatherPrepared
 
 namespace OAI
 /-! # The real terminal task and saved wires issue an executable S9 command -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TwoVariableAllTests
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TorsionTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TwoVariableAllTests
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TorsionTransport
 
 /-! # Torsion Symmetry Ratio -/
 

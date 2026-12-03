@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.mixed_cech.Functor
-import algebraic_geometry.crystalline.cohomology.ResolutionSheafQuasiIso
-import algebraic_geometry.crystalline.cohomology.ZariskiColimitsCore
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.ResolutionSheafQuasiIso
+import AlgebraicGeometry.Crystalline.Cohomology.ZariskiColimitsCore
 import Mathlib.Algebra.Homology.Embedding.TruncGEHomology
 import Mathlib.Algebra.Homology.CochainComplexPlus
 

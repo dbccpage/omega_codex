@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.ActualReverse
-import analysis.hard_sphere.comparison.ActualCommon
+import Analysis.HardSphere.Bridges.ActualReverse
+import Analysis.HardSphere.Comparison.ActualCommon
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.PositiveFunctions
-import geometry.taming_compatibility.functional.QuadraticShell
+import Geometry.TamingCompatibility.DifferentialForms.PositiveFunctions
+import Geometry.TamingCompatibility.Functional.QuadraticShell
 
 namespace OAI
 

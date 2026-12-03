@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.UnaryRunVariation
+import Analysis.LipschitzHilbert.Trees.UnaryRunVariation
 import Mathlib.Analysis.MeanInequalities
 
 namespace OAI

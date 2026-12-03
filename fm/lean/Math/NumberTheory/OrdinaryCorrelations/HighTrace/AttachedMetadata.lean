@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.LabelPrimeSet
+import NumberTheory.OrdinaryCorrelations.HighTrace.LabelPrimeSet
 
 namespace OAI
 

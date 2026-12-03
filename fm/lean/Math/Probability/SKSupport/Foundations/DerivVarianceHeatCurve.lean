@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.foundations.Cascade
+import Probability.SKSupport.Foundations.Cascade
 
 namespace OAI
 

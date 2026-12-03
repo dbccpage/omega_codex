@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.Actions
-import algebraic_geometry.hilbert_scheme.presentations.EquationLoci
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.Actions
+import AlgebraicGeometry.HilbertScheme.Presentations.EquationLoci
 import Mathlib.Algebra.Category.Ring.Basic
 
 /-! # Action Loci -/

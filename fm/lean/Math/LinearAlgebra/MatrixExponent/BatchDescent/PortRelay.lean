@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.coloring.Add
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.batch_descent.Transform
-import linear_algebra.matrix_exponent.batch_descent.Header
-import linear_algebra.matrix_exponent.install.SumOut
-import linear_algebra.matrix_exponent.batch_descent.Pieces
+import LinearAlgebra.MatrixExponent.Coloring.Add
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.BatchDescent.Transform
+import LinearAlgebra.MatrixExponent.BatchDescent.Header
+import LinearAlgebra.MatrixExponent.Install.SumOut
+import LinearAlgebra.MatrixExponent.BatchDescent.Pieces
 
 section
 /-! # Exclusive prefix sums of modular addresses -/

@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceDiagonalBudget
-import three_flat.diagonal.TracePortCardinality
-import three_flat.ram.FixedTraceImage
+import ThreeFlat.Diagonal.TraceDiagonalBudget
+import ThreeFlat.Diagonal.TracePortCardinality
+import ThreeFlat.RAM.FixedTraceImage
 
 namespace OAI
 /-! # Bit length of the fixed trace parameter image -/

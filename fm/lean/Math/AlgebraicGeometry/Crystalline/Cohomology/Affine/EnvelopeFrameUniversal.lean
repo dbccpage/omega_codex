@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.affine.EnvelopeFrames
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.EnvelopeFrames
 
 /-! # Envelope Frame Universal -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.PolynomialCharts
-import algebraic_geometry.seshadri.sheaves.SectionOpens
+import AlgebraicGeometry.Seshadri.Projective.PolynomialCharts
+import AlgebraicGeometry.Seshadri.Sheaves.SectionOpens
 
 namespace OAI
 

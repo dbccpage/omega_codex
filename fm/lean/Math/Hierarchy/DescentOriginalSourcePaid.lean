@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalSourceCharge
-import hierarchy.DescentDatedOperandHeadRows
+import Hierarchy.DescentOriginalSourceCharge
+import Hierarchy.DescentDatedOperandHeadRows
 
 namespace OAI
 /-! # Complete native charge for the authentic ordinary raw source access -/

@@ -1,5 +1,5 @@
-import analysis.fourier.radial.BRWeight
-import analysis.fourier.radial.BallKernel
+import Analysis.Fourier.Radial.BRWeight
+import Analysis.Fourier.Radial.BallKernel
 
 open OAI.Analysis.Fourier.Wave
 

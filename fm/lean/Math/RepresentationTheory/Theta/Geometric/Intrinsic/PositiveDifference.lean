@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ProductFiberNaturality
-import representation_theory.theta.geometric.QuotientDifferenceFibers
-import algebraic_geometry.abelian_moduli.hilbert_construction.PolarizationData
+import RepresentationTheory.Theta.Geometric.ProductFiberNaturality
+import RepresentationTheory.Theta.Geometric.QuotientDifferenceFibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PolarizationData
 
 /-! # Positive Difference -/
 

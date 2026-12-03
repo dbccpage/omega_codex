@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedInitialPriorBounds
-import number_theory.ostmann.construction.SmoothGiantActiveSupport
+import NumberTheory.Ostmann.Construction.SelectedInitialPriorBounds
+import NumberTheory.Ostmann.Construction.SmoothGiantActiveSupport
 
 namespace OAI
 

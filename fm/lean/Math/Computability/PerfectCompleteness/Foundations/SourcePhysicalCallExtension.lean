@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourcePhysicalTaggedChildren
-import computability.perfect_completeness.sampling.CutCallOriginalLaw
+import Computability.PerfectCompleteness.Construction.SourcePhysicalTaggedChildren
+import Computability.PerfectCompleteness.Sampling.CutCallOriginalLaw
 
 namespace OAI
 

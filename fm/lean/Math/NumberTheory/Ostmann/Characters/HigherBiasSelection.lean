@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterMaximum
+import NumberTheory.Ostmann.Characters.CharacterMaximum
 
 namespace OAI
 

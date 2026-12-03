@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticJumpBound
+import Computability.DegreeRigidity.Computability.ArithmeticJumpBound
 
 namespace OAI
 

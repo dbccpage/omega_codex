@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.AxisProposalTest
-import combinatorics.contingency_tables.machines.BinaryPowerProgram
-import combinatorics.contingency_tables.dense.DenseMetropolisProgram
+import Combinatorics.ContingencyTables.Transport.AxisProposalTest
+import Combinatorics.ContingencyTables.Machines.BinaryPowerProgram
+import Combinatorics.ContingencyTables.Dense.DenseMetropolisProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.QuotientMultivariableMk
-import algebraic_geometry.crystalline.cohomology.koszul.ConstantsRetraction
+import AlgebraicGeometry.Crystalline.Cohomology.QuotientMultivariableMk
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.ConstantsRetraction
 
 /-! # Quotient Multivariable Zero -/
 

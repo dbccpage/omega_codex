@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveConfigGatherImage
+import Computability.VPVNP.LiveConfigGatherImage
 
 /-!
 # The complete native configuration-gather scan

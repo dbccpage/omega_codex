@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireEarnedPlacementCore
-import hierarchy.TaggedWireEarnedPhysical
-import hierarchy.TaggedWireStripPacketReads
+import Hierarchy.TaggedWireEarnedPlacementCore
+import Hierarchy.TaggedWireEarnedPhysical
+import Hierarchy.TaggedWireStripPacketReads
 
 namespace OAI
 /-! Every native strip operand reads its entry in the physical paid/retained matrix. -/

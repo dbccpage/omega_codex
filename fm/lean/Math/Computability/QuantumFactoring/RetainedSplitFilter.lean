@@ -1,10 +1,10 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalDataLog
-import computability.quantum_factoring.RetrospectiveSlots
-import computability.quantum_factoring.HardFilterCircuit
-import computability.quantum_factoring.RetainedListFilter
-import computability.quantum_factoring.RetainedListDummy
-import computability.quantum_factoring.RetainedOrderTest
+import Computability.QuantumFactoring.PhysicalDataLog
+import Computability.QuantumFactoring.RetrospectiveSlots
+import Computability.QuantumFactoring.HardFilterCircuit
+import Computability.QuantumFactoring.RetainedListFilter
+import Computability.QuantumFactoring.RetainedListDummy
+import Computability.QuantumFactoring.RetainedOrderTest
 
 namespace OAI
 

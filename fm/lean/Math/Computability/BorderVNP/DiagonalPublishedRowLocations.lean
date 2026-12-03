@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteCandidateOriginalBitDelivery
-import computability.border_vnp.PackedNativeDemandDestination
+import Computability.BorderVNP.FiniteCandidateOriginalBitDelivery
+import Computability.BorderVNP.PackedNativeDemandDestination
 
 /-! # The original demand ordinals in the installed private-placement output -/
 

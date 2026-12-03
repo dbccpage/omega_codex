@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.LitEdgesEmptyOfNo
+import NumberTheory.OrdinaryCorrelations.HighTrace.LitEdgesEmptyOfNo
 
 namespace OAI
 

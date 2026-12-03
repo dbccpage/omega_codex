@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.IndexedLinearShear
+import NumberTheory.DukePrimeDegree.Geometry.IndexedLinearShear
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.MixedRow
+import NumberTheory.DirichletL.Descent.MixedRow
 
 namespace OAI
 

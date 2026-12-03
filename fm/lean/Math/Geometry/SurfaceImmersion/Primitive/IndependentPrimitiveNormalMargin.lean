@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.CrossAtlasBounds
-import geometry.surface_immersion.atlas.AtlasSecondFormMargin
-import geometry.surface_immersion.atlas.ChartSecondFormBounds
-import geometry.surface_immersion.primitive.SupportedPrimitiveGeometry
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasSecondFormMargin
+import Geometry.SurfaceImmersion.Atlas.ChartSecondFormBounds
+import Geometry.SurfaceImmersion.Primitive.SupportedPrimitiveGeometry
 
 namespace OAI
 

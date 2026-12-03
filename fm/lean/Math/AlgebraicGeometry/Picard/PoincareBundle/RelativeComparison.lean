@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
-import algebraic_geometry.picard.poincare_bundle.Functor
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PicardSheaf
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
+import AlgebraicGeometry.Picard.PoincareBundle.Functor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PicardSheaf
 
 /-! # Relative Comparison -/
 

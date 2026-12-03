@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CalibratedMatrixError
-import mathematical_physics.continuum_coulomb.many_body.MediatorSimple
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibratedMatrixError
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorSimple
 
 namespace OAI
 

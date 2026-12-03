@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialMatrixVariance
-import analysis.kadison_kastler.MatrixCommutant
+import Analysis.KadisonKastler.TracialMatrixVariance
+import Analysis.KadisonKastler.MatrixCommutant
 
 namespace OAI
 

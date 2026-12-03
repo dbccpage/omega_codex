@@ -1,5 +1,5 @@
-import number_theory.catalan.estimates.OddLowerPairPool
-import number_theory.catalan.estimates.OddPhysicalCombination
+import NumberTheory.Catalan.Estimates.OddLowerPairPool
+import NumberTheory.Catalan.Estimates.OddPhysicalCombination
 
 namespace OAI
 

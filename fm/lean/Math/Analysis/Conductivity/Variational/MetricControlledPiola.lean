@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.LocalTensorBounds
-import analysis.conductivity.sources.PhysicalC1Pullback
+import Analysis.Conductivity.Flux.LocalTensorBounds
+import Analysis.Conductivity.Sources.PhysicalC1Pullback
 
 namespace OAI
 

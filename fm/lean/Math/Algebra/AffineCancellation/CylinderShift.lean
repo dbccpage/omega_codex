@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.Model
+import Algebra.AffineCancellation.Model
 
 namespace OAI
 

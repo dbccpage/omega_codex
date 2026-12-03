@@ -1,4 +1,4 @@
-import analysis.laughlin.polynomial.SymmetricTensorRange
+import Analysis.Laughlin.Polynomial.SymmetricTensorRange
 
 namespace OAI
 

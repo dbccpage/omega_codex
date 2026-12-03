@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideLeafBanks
+import Hierarchy.TaggedWideLeafBanks
 
 namespace OAI
 /-! # Native printed rows at the single retained supergroup stage -/

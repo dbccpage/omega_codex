@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.modeled.MixedBoundaryComparison
-import algebraic_geometry.resolution.blowups.mixed.CoordinateBoundaryCharts
-import algebraic_geometry.resolution.blowups.LocalBoundaryPartialLabels
+import AlgebraicGeometry.Resolution.Blowups.Modeled.MixedBoundaryComparison
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CoordinateBoundaryCharts
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryPartialLabels
 
 /-! # Mixed Boundary Preservation -/
 

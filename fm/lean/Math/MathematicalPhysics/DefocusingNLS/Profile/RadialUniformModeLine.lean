@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialModeLine
-import mathematical_physics.defocusing_nls.profile.RadialSpectralClassification
+import MathematicalPhysics.DefocusingNLS.Profile.RadialModeLine
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralClassification
 
 namespace OAI
 

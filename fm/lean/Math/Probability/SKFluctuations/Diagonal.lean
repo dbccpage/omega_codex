@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.MarkedAttachPreserves
-import probability.sk_fluctuations.ScalarWeightedJet
+import Probability.SKFluctuations.MarkedAttachPreserves
+import Probability.SKFluctuations.ScalarWeightedJet
 
 namespace OAI
 

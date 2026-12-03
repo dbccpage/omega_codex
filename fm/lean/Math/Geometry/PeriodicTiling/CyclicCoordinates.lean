@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.CyclicTypes
-import geometry.periodic_tiling.CyclicShear
+import Geometry.PeriodicTiling.CyclicTypes
+import Geometry.PeriodicTiling.CyclicShear
 
 namespace OAI
 

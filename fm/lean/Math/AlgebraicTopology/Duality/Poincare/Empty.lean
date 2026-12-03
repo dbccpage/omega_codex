@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.Property
-import algebraic_geometry.cycle_class.geometric.RationalSingularChains
-import algebraic_geometry.cycle_class.geometric.Point
+import AlgebraicTopology.Duality.Poincare.Property
+import AlgebraicGeometry.CycleClass.Geometric.RationalSingularChains
+import AlgebraicGeometry.CycleClass.Geometric.Point
 
 /-! # Empty -/
 

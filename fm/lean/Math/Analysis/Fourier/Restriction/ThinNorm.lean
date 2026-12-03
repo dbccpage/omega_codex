@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Thickening
-import analysis.fourier.bochner_riesz.Product
+import Analysis.Fourier.Restriction.Thickening
+import Analysis.Fourier.BochnerRiesz.Product
 
 open OAI.Analysis.Fourier.Wave
 

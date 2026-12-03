@@ -1,6 +1,6 @@
-import computability.vpvnp.AffinePinTable
-import computability.vpvnp.AffinePinBlocks
-import computability.vpvnp.SliceArithmeticCallClear
+import Computability.VPVNP.AffinePinTable
+import Computability.VPVNP.AffinePinBlocks
+import Computability.VPVNP.SliceArithmeticCallClear
 
 /-! # Reading the pinned coordinate and classifying its exponent -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.CanonicalSlots
-import number_theory.dirichlet_l.prime_rows.PhysicalDyad
+import NumberTheory.DirichletL.Detector.CanonicalSlots
+import NumberTheory.DirichletL.PrimeRows.PhysicalDyad
 
 namespace OAI
 

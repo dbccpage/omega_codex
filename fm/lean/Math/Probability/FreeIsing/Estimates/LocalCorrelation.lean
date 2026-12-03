@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.RelabelMeasure
-import probability.free_ising.spectral.KoopmanInvolutions
-import probability.free_ising.spectral.LocalOrthogonality
-import probability.free_ising.trees.Escape
+import Probability.FreeIsing.Estimates.RelabelMeasure
+import Probability.FreeIsing.Spectral.KoopmanInvolutions
+import Probability.FreeIsing.Spectral.LocalOrthogonality
+import Probability.FreeIsing.Trees.Escape
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeDigitDecomposition
-import number_theory.joint_dickman.amplification.CRTMean
+import NumberTheory.JointDickman.Arithmetic.PrimeDigitDecomposition
+import NumberTheory.JointDickman.Amplification.CRTMean
 
 namespace OAI
 

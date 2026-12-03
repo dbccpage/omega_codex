@@ -1,4 +1,4 @@
-import probability.signed_sweeps.FiniteSampling
+import Probability.SignedSweeps.FiniteSampling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.exterior.BarrierPolynomial
+import MathematicalPhysics.Transonic.Exterior.BarrierPolynomial
 
 namespace OAI
 

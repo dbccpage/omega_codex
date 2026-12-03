@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSewnSeedPowerRead
-import computability.border_vnp.DiagonalPassingSeedCopy
+import Computability.BorderVNP.DiagonalSewnSeedPowerRead
+import Computability.BorderVNP.DiagonalPassingSeedCopy
 
 /-! # The power slot read by a chronological operand of the native cube evaluator
 

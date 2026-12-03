@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.BoundaryGapReplacement
+import Probability.Ballisticity.Estimates.BoundaryGapReplacement
 
 namespace OAI
 

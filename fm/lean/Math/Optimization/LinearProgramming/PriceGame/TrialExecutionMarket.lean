@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialExecutionTypes
-import optimization.linear_programming.price_game.VertexEncoding
-import optimization.linear_programming.price_game.MarketCompute
+import Optimization.LinearProgramming.PriceGame.TrialExecutionTypes
+import Optimization.LinearProgramming.PriceGame.VertexEncoding
+import Optimization.LinearProgramming.PriceGame.MarketCompute
 
 namespace OAI
 namespace Optimization

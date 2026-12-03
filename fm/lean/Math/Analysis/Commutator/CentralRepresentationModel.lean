@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CentralGeometryModel
-import analysis.commutator.RepresentationFieldTests
+import Analysis.Commutator.CentralGeometryModel
+import Analysis.Commutator.RepresentationFieldTests
 
 namespace OAI
 

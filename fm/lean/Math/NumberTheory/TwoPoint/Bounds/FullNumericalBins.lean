@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FullDivisibilityFamily
-import number_theory.two_point.bounds.NumericalBins
+import NumberTheory.TwoPoint.Bounds.FullDivisibilityFamily
+import NumberTheory.TwoPoint.Bounds.NumericalBins
 
 namespace OAI
 

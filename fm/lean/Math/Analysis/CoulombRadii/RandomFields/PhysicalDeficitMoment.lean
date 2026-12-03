@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservedUnordered
-import analysis.coulomb_radii.random_fields.PhysicalDeficitTail
-import analysis.coulomb_radii.screening.DeficitMoment
+import Analysis.CoulombRadii.RandomFields.ObservedUnordered
+import Analysis.CoulombRadii.RandomFields.PhysicalDeficitTail
+import Analysis.CoulombRadii.Screening.DeficitMoment
 
 namespace OAI
 

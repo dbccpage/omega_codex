@@ -1,4 +1,4 @@
-import geometry.hirsch.CutPaths
+import Geometry.Hirsch.CutPaths
 
 noncomputable section
 

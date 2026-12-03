@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.harmonic.RotationMeeting
+import Probability.ThorpRouting.Harmonic.RotationMeeting
 
 namespace OAI
 

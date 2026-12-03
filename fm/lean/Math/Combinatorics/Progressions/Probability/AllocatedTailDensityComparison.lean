@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProxyL1Averaging
+import Combinatorics.Progressions.Estimates.AllocatedProxyL1Averaging
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.metric_entropy.FormDimension
+import Analysis.MetricEntropy.FormDimension
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum

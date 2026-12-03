@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCompactBorelRestriction
-import number_theory.cubic_moment.theta.CubicThetaIntegralQuotient
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactBorelRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaIntegralQuotient
 
 namespace OAI
 

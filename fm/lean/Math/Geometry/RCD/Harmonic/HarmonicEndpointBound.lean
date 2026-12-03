@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.LongBoundedSource
-import geometry.rcd.sobolev.CutoffEnergyBound
-import geometry.rcd.harmonic.AveragedLpPairing
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.LongBoundedSource
+import Geometry.RCD.Sobolev.CutoffEnergyBound
+import Geometry.RCD.Harmonic.AveragedLpPairing
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.RealParameterPolarRemoval
-import analysis.symmetric_domains.PolynomialRamifiedAnalyticRoot
-import analysis.symmetric_domains.MeromorphicPolynomialRoot
+import Analysis.SymmetricDomains.RealParameterPolarRemoval
+import Analysis.SymmetricDomains.PolynomialRamifiedAnalyticRoot
+import Analysis.SymmetricDomains.MeromorphicPolynomialRoot
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MixedRealPoint
+import Combinatorics.Progressions.Estimates.MixedRealPoint
 
 namespace OAI
 

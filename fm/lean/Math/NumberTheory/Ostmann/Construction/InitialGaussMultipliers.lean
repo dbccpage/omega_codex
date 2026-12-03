@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentInitialAmplitude
-import number_theory.ostmann.arithmetic.SampledTupleAmplitude
+import NumberTheory.Ostmann.Construction.ConstituentInitialAmplitude
+import NumberTheory.Ostmann.Arithmetic.SampledTupleAmplitude
 
 namespace OAI
 

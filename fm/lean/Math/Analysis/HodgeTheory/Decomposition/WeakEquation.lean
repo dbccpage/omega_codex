@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.WeakHarmonics
-import analysis.hodge_theory.decomposition.WeakGraphInversion
-import analysis.hodge_theory.decomposition.PoissonOperators
+import Analysis.HodgeTheory.Decomposition.WeakHarmonics
+import Analysis.HodgeTheory.Decomposition.WeakGraphInversion
+import Analysis.HodgeTheory.Decomposition.PoissonOperators
 
 /-! # Weak Equation -/
 

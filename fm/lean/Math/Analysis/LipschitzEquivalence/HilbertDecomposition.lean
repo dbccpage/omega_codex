@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.GraphEquivalence
+import Analysis.LipschitzEquivalence.GraphEquivalence
 
 namespace OAI
 

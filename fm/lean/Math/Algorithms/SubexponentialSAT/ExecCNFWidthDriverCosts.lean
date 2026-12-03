@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFWidthDriver
-import algorithms.subexponential_sat.DyadicMaskedSearchBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFWidthDriver
+import Algorithms.SubexponentialSAT.DyadicMaskedSearchBounds
 
 namespace OAI.Algorithms
 

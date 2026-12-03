@@ -1,5 +1,5 @@
-import geometry.projection_body.ConvexGeometry
-import geometry.projection_body.FacetCover
+import Geometry.ProjectionBody.ConvexGeometry
+import Geometry.ProjectionBody.FacetCover
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 
 namespace OAI

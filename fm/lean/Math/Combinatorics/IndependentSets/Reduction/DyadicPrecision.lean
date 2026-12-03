@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.RowBitsEquiv
+import Combinatorics.IndependentSets.Reduction.RowBitsEquiv
 
 namespace OAI
 

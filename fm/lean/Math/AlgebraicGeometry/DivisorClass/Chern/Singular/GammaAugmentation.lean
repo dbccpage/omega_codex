@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.cech.GlobalCoordinates
-import algebraic_geometry.divisor_class.chern.singular.CechSheafification
+import AlgebraicGeometry.DivisorClass.Chern.Cech.GlobalCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Singular.CechSheafification
 
 /-! # Gamma Augmentation -/
 

@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.deletion.Deletion
-import combinatorics.balanced_ryser.probability.AtypicalLines
-import combinatorics.balanced_ryser.probability.PermutationHistoryLaw
+import Combinatorics.BalancedRyser.Deletion.Deletion
+import Combinatorics.BalancedRyser.Probability.AtypicalLines
+import Combinatorics.BalancedRyser.Probability.PermutationHistoryLaw
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.FiniteEvaluatorCubeReadLocation
-import computability.border_vnp.CubeScatterPadding
-import computability.border_vnp.CubeHostScatterProgram
-import computability.border_vnp.PackedBundleDirectoryRun
-import computability.border_vnp.RoutingISACellControlProgram
+import Computability.BorderVNP.FiniteEvaluatorCubeReadLocation
+import Computability.BorderVNP.CubeScatterPadding
+import Computability.BorderVNP.CubeHostScatterProgram
+import Computability.BorderVNP.PackedBundleDirectoryRun
+import Computability.BorderVNP.RoutingISACellControlProgram
 
 /-! # Physical cube operands across the four instructions following ownership
 

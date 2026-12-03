@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpActualSparsifyRuntime
-import algorithms.subexponential_sat.SubexpOverhead
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpActualSparsifyRuntime
+import Algorithms.SubexponentialSAT.SubexpOverhead
 
 namespace OAI.Algorithms
 

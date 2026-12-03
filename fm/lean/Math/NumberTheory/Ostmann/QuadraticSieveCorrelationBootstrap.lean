@@ -1,7 +1,7 @@
-import number_theory.ostmann.QuadraticSieveComplementAggregateAmbient
-import number_theory.ostmann.QuadraticSieveCorrelationComparison
-import number_theory.ostmann.QuadraticSieveDualAggregateFourierAmbient
-import number_theory.ostmann.QuadraticSieveDualAggregateZeroLarge
+import NumberTheory.Ostmann.QuadraticSieveComplementAggregateAmbient
+import NumberTheory.Ostmann.QuadraticSieveCorrelationComparison
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateFourierAmbient
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateZeroLarge
 
 namespace OAI
 

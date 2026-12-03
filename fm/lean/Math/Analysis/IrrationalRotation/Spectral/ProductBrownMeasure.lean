@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductTracialInputs
-import analysis.irrational_rotation.spectral.QuasinilpotentBrown
+import Analysis.IrrationalRotation.Product.ProductTracialInputs
+import Analysis.IrrationalRotation.Spectral.QuasinilpotentBrown
 
 namespace OAI
 

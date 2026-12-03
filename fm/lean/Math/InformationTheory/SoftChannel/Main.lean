@@ -1,4 +1,4 @@
-import information_theory.soft_channel.SoftInformation
+import InformationTheory.SoftChannel.SoftInformation
 
 namespace OAI
 

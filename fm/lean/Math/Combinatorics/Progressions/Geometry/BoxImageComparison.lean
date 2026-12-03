@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.SmoothedImageTest
+import Combinatorics.Progressions.Estimates.SmoothedImageTest
 
 namespace OAI
 

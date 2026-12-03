@@ -1,5 +1,5 @@
-import algebra.depth_five.FourPathLocal
-import algebra.depth_five.ShiftedOccupation
+import Algebra.DepthFive.FourPathLocal
+import Algebra.DepthFive.ShiftedOccupation
 
 namespace OAI
 

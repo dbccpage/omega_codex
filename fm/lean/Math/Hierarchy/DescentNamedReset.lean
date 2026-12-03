@@ -1,7 +1,7 @@
-import hierarchy.DescentNativeResetEdgeTape
-import hierarchy.DescentSiteNameRead
-import hierarchy.DescentCollectedPhase
-import hierarchy.DescentResetLocalOrder
+import Hierarchy.DescentNativeResetEdgeTape
+import Hierarchy.DescentSiteNameRead
+import Hierarchy.DescentCollectedPhase
+import Hierarchy.DescentResetLocalOrder
 
 namespace OAI
 /-! # Installing the actual site and cable ordinals on both sides of a reset -/

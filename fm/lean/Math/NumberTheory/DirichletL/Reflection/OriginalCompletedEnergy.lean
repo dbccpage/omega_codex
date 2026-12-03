@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.CompletedRowsEnergy
-import number_theory.dirichlet_l.reflection.PunctureLists
+import NumberTheory.DirichletL.Reflection.CompletedRowsEnergy
+import NumberTheory.DirichletL.Reflection.PunctureLists
 
 namespace OAI
 

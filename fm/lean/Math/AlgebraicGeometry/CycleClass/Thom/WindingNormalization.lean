@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.PrincipalBoundary
-import algebraic_geometry.divisor_class.chern.WindingLoop
-import algebraic_geometry.divisor_class.chern.supported.Winding
+import AlgebraicGeometry.CycleClass.Thom.PrincipalBoundary
+import AlgebraicGeometry.DivisorClass.Chern.WindingLoop
+import AlgebraicGeometry.DivisorClass.Chern.Supported.Winding
 
 /-! # Winding Normalization -/
 

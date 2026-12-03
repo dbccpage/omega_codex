@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkPayment
-import geometry.hyperbolic_groups.RelativeRadialBoundary
-import geometry.hyperbolic_groups.RelativeExceptional
+import Geometry.HyperbolicGroups.WalkPayment
+import Geometry.HyperbolicGroups.RelativeRadialBoundary
+import Geometry.HyperbolicGroups.RelativeExceptional
 
 namespace OAI
 

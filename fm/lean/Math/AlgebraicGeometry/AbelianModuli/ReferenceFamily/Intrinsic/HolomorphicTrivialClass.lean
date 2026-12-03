@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicIsoClass
-import algebraic_geometry.divisor_class.chern.GlobalFrame
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicIsoClass
+import AlgebraicGeometry.DivisorClass.Chern.GlobalFrame
 
 /-! # Holomorphic Trivial Class -/
 

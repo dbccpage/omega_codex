@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.CompactSupportCohomology
-import topology.euclidean.FilteredCohomology
+import AlgebraicTopology.Duality.Poincare.CompactSupportCohomology
+import Topology.Euclidean.FilteredCohomology
 import Mathlib.Algebra.Category.ModuleCat.FilteredColimits
 import Mathlib.CategoryTheory.Limits.Types.Filtered
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HigherBiasSourceRoleBoundsNormalization
+import NumberTheory.Ostmann.Characters.HigherBiasSourceRoleBoundsNormalization
 
 namespace OAI
 

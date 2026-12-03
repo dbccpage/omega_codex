@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CohomologyTransitions
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CohomologyTransitions
 
 /-! # Representative Addition -/
 

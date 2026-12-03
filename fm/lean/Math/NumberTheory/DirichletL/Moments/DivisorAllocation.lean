@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.HeckeExpansion
-import number_theory.dirichlet_l.moments.MobiusRegroup
+import NumberTheory.DirichletL.Moments.HeckeExpansion
+import NumberTheory.DirichletL.Moments.MobiusRegroup
 
 namespace OAI
 

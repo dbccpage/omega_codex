@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarIMS
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarIMS
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 namespace OAI

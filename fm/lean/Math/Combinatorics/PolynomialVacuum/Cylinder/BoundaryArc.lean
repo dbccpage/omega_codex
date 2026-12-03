@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.BoundaryDecomposition
-import combinatorics.polynomial_vacuum.cylinder.IceCurrent
+import Combinatorics.PolynomialVacuum.Cylinder.BoundaryDecomposition
+import Combinatorics.PolynomialVacuum.Cylinder.IceCurrent
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.diluted_spin.CenteredTrialLocal
-import probability.diluted_spin.SymmetricTrialLower
-import probability.diluted_spin.UpperTrial
+import Probability.DilutedSpin.CenteredTrialLocal
+import Probability.DilutedSpin.SymmetricTrialLower
+import Probability.DilutedSpin.UpperTrial
 
 namespace OAI
 

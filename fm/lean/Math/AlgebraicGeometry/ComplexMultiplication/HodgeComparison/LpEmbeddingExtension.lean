@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpLocalization
 
 /-! # Lp Embedding Extension -/
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FiniteEvenMomentTransfer
-import combinatorics.progressions.estimates.ProductFamilyMomentComparison
-import combinatorics.progressions.estimates.ProductTensorGroupedBound
+import Combinatorics.Progressions.Estimates.FiniteEvenMomentTransfer
+import Combinatorics.Progressions.Estimates.ProductFamilyMomentComparison
+import Combinatorics.Progressions.Estimates.ProductTensorGroupedBound
 
 namespace OAI
 

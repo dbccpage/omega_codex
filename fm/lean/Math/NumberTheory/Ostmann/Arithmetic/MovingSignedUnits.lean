@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSignedSpectator
-import number_theory.ostmann.arithmetic.MovingPairwiseSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSignedSpectator
+import NumberTheory.Ostmann.Arithmetic.MovingPairwiseSupport
 
 namespace OAI
 

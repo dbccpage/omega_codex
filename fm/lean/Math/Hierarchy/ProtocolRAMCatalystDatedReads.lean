@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystArchiveDirectory
-import hierarchy.ProtocolRAMCalendarRemainders
+import Hierarchy.ProtocolRAMCatalystArchiveDirectory
+import Hierarchy.ProtocolRAMCalendarRemainders
 
 namespace OAI
 /-! # Reading the physical debit and expression at an event before checkout -/

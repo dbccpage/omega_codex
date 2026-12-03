@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.machines.CutLaws
+import Combinatorics.KMedian.Machines.CutLaws
 
 namespace OAI
 

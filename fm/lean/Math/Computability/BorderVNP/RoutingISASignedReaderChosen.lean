@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedReaderFinish
-import computability.border_vnp.DiagonalTypedTallyReader
+import Computability.BorderVNP.RoutingISASignedReaderFinish
+import Computability.BorderVNP.DiagonalTypedTallyReader
 
 /-! # The chosen lead team's typed chart entry on a genuine signed prefix -/
 

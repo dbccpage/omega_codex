@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.PositiveObstruction
-import algebra.finite_tensor.ScalarModels
+import Algebra.FiniteTensor.PositiveObstruction
+import Algebra.FiniteTensor.ScalarModels
 
 namespace OAI
 

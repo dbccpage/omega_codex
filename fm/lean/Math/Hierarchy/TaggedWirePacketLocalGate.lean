@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePacketInstall
-import hierarchy.TaggedWirePacketPost
-import hierarchy.TaggedWirePacketSiteFields
+import Hierarchy.TaggedWirePacketInstall
+import Hierarchy.TaggedWirePacketPost
+import Hierarchy.TaggedWirePacketSiteFields
 
 namespace OAI
 /-! # The literal hidden-state factor using the local public header and both private packet banks -/

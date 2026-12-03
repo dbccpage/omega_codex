@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.rooted.RootedReturnIteration
-import combinatorics.contingency_tables.counting.CompanionReturnWords
-import combinatorics.contingency_tables.machines.FiniteWordDependent
-import combinatorics.contingency_tables.dense.DenseBooleanWalk
+import Combinatorics.ContingencyTables.Rooted.RootedReturnIteration
+import Combinatorics.ContingencyTables.Counting.CompanionReturnWords
+import Combinatorics.ContingencyTables.Machines.FiniteWordDependent
+import Combinatorics.ContingencyTables.Dense.DenseBooleanWalk
 
 namespace OAI
 

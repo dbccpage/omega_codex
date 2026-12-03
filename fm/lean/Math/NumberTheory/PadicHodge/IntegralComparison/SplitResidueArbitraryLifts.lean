@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.SplitExteriorAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.SplitExteriorAdjunction
 
 /-! # Split Residue Arbitrary Lifts -/
 

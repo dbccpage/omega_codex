@@ -1,6 +1,6 @@
-import analysis.cotype.WalshFrameOrbit
-import analysis.cotype.FrameFeasibility
-import analysis.cotype.GrowthTuplePairing
+import Analysis.Cotype.WalshFrameOrbit
+import Analysis.Cotype.FrameFeasibility
+import Analysis.Cotype.GrowthTuplePairing
 
 namespace OAI
 

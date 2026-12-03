@@ -1,4 +1,4 @@
-import analysis.fourier.dispersion.LinearFourier
+import Analysis.Fourier.Dispersion.LinearFourier
 
 open OAI.Analysis.Fourier.Wave
 

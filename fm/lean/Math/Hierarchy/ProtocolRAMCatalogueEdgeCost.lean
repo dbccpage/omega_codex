@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalogueEdgeID
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.ProtocolRAMCatalogueEdgeID
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Native work and operand bounds of the true original-edge lookup -/

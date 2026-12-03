@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.GluedCharts
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.GluedCharts
 import Mathlib.CategoryTheory.Sites.LocalProperties
 
 /-! # Global Scheme -/

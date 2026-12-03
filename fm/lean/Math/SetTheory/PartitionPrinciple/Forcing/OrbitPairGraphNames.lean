@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.CountableSetFormulas
-import set_theory.partition_principle.forcing.InitialRowForcing
+import SetTheory.PartitionPrinciple.Definability.CountableSetFormulas
+import SetTheory.PartitionPrinciple.Forcing.InitialRowForcing
 
 namespace OAI
 

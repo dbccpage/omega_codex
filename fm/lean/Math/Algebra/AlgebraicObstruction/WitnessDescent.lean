@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.QuadraticData
-import algebra.algebraic_obstruction.FiniteCoefficients
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.QuadraticData
+import Algebra.AlgebraicObstruction.FiniteCoefficients
 
 namespace OAI
 

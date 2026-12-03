@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_rank.StalkCriterion
-import algebraic_geometry.hilbert_scheme.presentations.local.FixedRankCokernel
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixRank.StalkCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.FixedRankCokernel
 
 /-! # Flat Rank Locus -/
 

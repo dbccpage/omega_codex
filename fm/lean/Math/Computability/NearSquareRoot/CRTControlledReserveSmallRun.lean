@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledReserveSmall
-import computability.near_square_root.CRTControlledReserveRun
+import Computability.NearSquareRoot.CRTControlledReserveSmall
+import Computability.NearSquareRoot.CRTControlledReserveRun
 
 /-! # Uniform elementary routing at bounded address width -/
 

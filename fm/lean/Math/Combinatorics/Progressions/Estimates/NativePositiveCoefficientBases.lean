@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PositivePolynomialLayerBases
+import Combinatorics.Progressions.Polynomial.PositivePolynomialLayerBases
 
 namespace OAI
 

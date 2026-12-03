@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.IntegralProjective
-import algebraic_geometry.foundations.scheme.SupportDimension
-import algebraic_geometry.cycle_class.geometric.FiniteSupport
+import AlgebraicGeometry.Foundations.Scheme.IntegralProjective
+import AlgebraicGeometry.Foundations.Scheme.SupportDimension
+import AlgebraicGeometry.CycleClass.Geometric.FiniteSupport
 import Mathlib.LinearAlgebra.Finsupp.Supported
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Lie.Prod
-import combinatorics.progressions.polynomial.ExtendedPolynomialValues
+import Combinatorics.Progressions.Polynomial.ExtendedPolynomialValues
 
 namespace OAI
 

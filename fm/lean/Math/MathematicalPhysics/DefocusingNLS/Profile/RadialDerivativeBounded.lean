@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialProfileDerivativeBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialProfileDerivativeBounds
 
 namespace OAI
 

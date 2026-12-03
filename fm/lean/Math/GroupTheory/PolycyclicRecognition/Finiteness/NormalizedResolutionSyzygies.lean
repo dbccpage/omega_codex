@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.NormalizedProjectiveResolution
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalizedProjectiveResolution
 
 namespace OAI
 

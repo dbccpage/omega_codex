@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformationSplit
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformationSplit
 
 /-! # Common-parameter deformation of binomial blocks
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedAlignmentData
-import hierarchy.TaggedAlignShell
-import hierarchy.TaggedAlignTransition
-import hierarchy.TaggedPinGuard
+import Hierarchy.TaggedAlignmentData
+import Hierarchy.TaggedAlignShell
+import Hierarchy.TaggedAlignTransition
+import Hierarchy.TaggedPinGuard
 
 namespace OAI
 /-! # The physical row checks used in a block alignment -/

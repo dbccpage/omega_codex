@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingRecursiveCompensation
+import NumberTheory.Ostmann.Arithmetic.MovingRecursiveCompensation
 
 namespace OAI
 

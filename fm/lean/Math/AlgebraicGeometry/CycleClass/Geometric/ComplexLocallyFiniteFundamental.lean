@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.CompactManifoldFundamental
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteExhaustion
+import AlgebraicGeometry.CycleClass.Geometric.CompactManifoldFundamental
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteExhaustion
 
 /-! # Complex Locally Finite Fundamental -/
 

@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.Augmentation
+import Algebra.OddKaplansky.Augmentation
 
 namespace OAI
 

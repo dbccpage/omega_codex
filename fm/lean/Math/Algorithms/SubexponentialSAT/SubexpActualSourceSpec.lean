@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpSourceReady
-import algorithms.subexponential_sat.SubexpMomentSourceSize
-import algorithms.subexponential_sat.SubexpOuterJobSetup
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpSourceReady
+import Algorithms.SubexponentialSAT.SubexpMomentSourceSize
+import Algorithms.SubexponentialSAT.SubexpOuterJobSetup
 
 namespace OAI.Algorithms
 

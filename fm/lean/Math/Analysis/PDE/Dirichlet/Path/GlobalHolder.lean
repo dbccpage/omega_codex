@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.path.ClosedHolder
-import analysis.pde.dirichlet.LatticeHolder
+import Analysis.PDE.Dirichlet.Path.ClosedHolder
+import Analysis.PDE.Dirichlet.LatticeHolder
 
 open Set Module Metric
 open scoped Matrix ComplexOrder

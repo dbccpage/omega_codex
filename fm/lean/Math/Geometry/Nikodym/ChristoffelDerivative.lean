@@ -1,4 +1,4 @@
-import geometry.nikodym.MetricCurvature
+import Geometry.Nikodym.MetricCurvature
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.SmoothCoordinateMetric

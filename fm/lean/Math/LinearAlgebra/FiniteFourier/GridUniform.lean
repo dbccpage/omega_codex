@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.GridUpperStatement
+import LinearAlgebra.FiniteFourier.GridUpperStatement
 
 /-! # Extending the eventual grid upper bound to every size -/
 

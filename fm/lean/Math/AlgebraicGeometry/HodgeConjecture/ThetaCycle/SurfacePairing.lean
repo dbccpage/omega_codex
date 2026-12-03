@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.TopPairing
-import algebraic_geometry.hodge_conjecture.theta_cycle.SmoothConvergence
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TopPairing
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SmoothConvergence
 
 /-! # Surface Pairing -/
 

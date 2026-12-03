@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinPriorKernelDiagonal
+import Probability.InvariantIsing.Fields.SpinPriorKernelDiagonal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.GaussianSquareMatrix
+import Probability.SKRatio.Matrices.GaussianSquareMatrix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.encoding.ThreeBitTest
+import Computability.MinUncut.Encoding.ThreeBitTest
 
 namespace OAI
 

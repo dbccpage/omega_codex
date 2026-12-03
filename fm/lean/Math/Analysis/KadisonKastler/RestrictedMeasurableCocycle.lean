@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RestrictedOperatorMean
-import analysis.kadison_kastler.MeasurableOperatorCocycle
+import Analysis.KadisonKastler.RestrictedOperatorMean
+import Analysis.KadisonKastler.MeasurableOperatorCocycle
 
 namespace OAI
 

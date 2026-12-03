@@ -1,4 +1,4 @@
-import probability.free_ising.ising.RootAttenuation
+import Probability.FreeIsing.Ising.RootAttenuation
 
 namespace OAI
 

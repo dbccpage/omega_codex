@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.SieveWeightTruncation
+import NumberTheory.Ostmann.Preliminaries.SieveWeightTruncation
 
 namespace OAI
 

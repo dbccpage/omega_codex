@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.scheme.GlobalSectionFormula
-import algebraic_geometry.divisors.line_bundles.scheme.PrincipalImmersionPair
-import algebraic_geometry.divisors.line_bundles.ImageIntersectionRightSupport
-import algebraic_geometry.divisors.line_bundles.ImageIntersectionCupSwap
-import algebraic_geometry.divisors.line_bundles.closed.SupportedClassTransport
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GlobalSectionFormula
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.PrincipalImmersionPair
+import AlgebraicGeometry.Divisors.LineBundles.ImageIntersectionRightSupport
+import AlgebraicGeometry.Divisors.LineBundles.ImageIntersectionCupSwap
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportedClassTransport
 
 /-! # Intersection Cup -/
 

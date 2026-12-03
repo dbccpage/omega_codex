@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.FactorizedCompression
-import computability.vpvnp.PairSimulationAssemblyBounds
-import computability.vpvnp.PairSimulationSelectorBounds
+import Computability.MultitapeWeakETH.FactorizedCompression
+import Computability.VPVNP.PairSimulationAssemblyBounds
+import Computability.VPVNP.PairSimulationSelectorBounds
 
 /-! # Numbers of outer terms and summands at an individual final site -/
 

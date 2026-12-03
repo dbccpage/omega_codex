@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Floor.Ring
-import combinatorics.progressions.geometry.PhysicalBoxPartition
+import Combinatorics.Progressions.Geometry.PhysicalBoxPartition
 
 namespace OAI
 

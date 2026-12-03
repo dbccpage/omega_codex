@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.ResolvedNormalization
-import number_theory.padic_hodge.geometric_comparison.intrinsic.SectionComplexPullback
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.ResolvedNormalization
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.SectionComplexPullback
 
 /-! # Resolved Pullback -/
 

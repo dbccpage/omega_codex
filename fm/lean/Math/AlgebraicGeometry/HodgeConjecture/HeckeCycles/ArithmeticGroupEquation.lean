@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticEquationPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.EquationImages
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionTargetIdentification
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticEquationPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.EquationImages
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionTargetIdentification
 
 /-! # Arithmetic Group Equation -/
 

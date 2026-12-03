@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.ExactDual
+import Combinatorics.Hamiltonian.ExactDual
 
 namespace OAI
 

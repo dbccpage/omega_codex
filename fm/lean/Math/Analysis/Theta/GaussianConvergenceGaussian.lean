@@ -1,5 +1,5 @@
-import representation_theory.theta.Analytic
-import algebraic_geometry.complex_multiplication.SparseLatticeSums
+import RepresentationTheory.Theta.Analytic
+import AlgebraicGeometry.ComplexMultiplication.SparseLatticeSums
 
 /-! # Gaussian Convergence Gaussian -/
 

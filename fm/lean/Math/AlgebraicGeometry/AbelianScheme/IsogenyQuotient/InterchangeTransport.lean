@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.InterchangeTransport
-import algebraic_geometry.picard.poincare_bundle.bilinear.TransportComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.InterchangeTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.TransportComposition
 
 /-! # Interchange Transport -/
 

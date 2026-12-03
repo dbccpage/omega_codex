@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.LocalEnergyTwoEndedSplicing
-import analysis.circle_domains.sobolev.LocalEnergyOneEndedSplicing
-import analysis.circle_domains.selection.ExclusionTolls
+import Analysis.CircleDomains.Sobolev.LocalEnergyTwoEndedSplicing
+import Analysis.CircleDomains.Sobolev.LocalEnergyOneEndedSplicing
+import Analysis.CircleDomains.Selection.ExclusionTolls
 
 namespace OAI
 

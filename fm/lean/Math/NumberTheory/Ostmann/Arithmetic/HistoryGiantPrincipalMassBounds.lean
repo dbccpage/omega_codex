@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPrincipalMassBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPrincipalMassBoundsBasic
 
 namespace OAI
 

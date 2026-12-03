@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.integral.Lie
+import NumberTheory.ArithmeticGroups.Lattices.Integral.Lie
 import Mathlib.RingTheory.Algebraic.Integral
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RingTheory.Localization.Integral

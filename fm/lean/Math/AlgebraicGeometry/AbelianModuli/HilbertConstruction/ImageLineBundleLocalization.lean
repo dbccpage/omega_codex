@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.RestrictionLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.ModuleSquares
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.RestrictionLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.ModuleSquares
 
 /-! # Image Line Bundle Localization -/
 

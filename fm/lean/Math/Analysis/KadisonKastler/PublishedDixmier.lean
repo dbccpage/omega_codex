@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CenterAlgebra
-import analysis.kadison_kastler.UnitaryApproximation
+import Analysis.KadisonKastler.CenterAlgebra
+import Analysis.KadisonKastler.UnitaryApproximation
 
 namespace OAI
 

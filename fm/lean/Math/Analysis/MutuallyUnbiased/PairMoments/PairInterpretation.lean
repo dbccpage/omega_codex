@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.pair_polynomial.Main
+import Analysis.MutuallyUnbiased.PairPolynomial.Main
 
 namespace OAI
 

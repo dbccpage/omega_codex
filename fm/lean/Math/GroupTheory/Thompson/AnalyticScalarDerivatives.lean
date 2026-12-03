@@ -1,4 +1,4 @@
-import group_theory.thompson.AnalyticScalarProfiles
+import GroupTheory.Thompson.AnalyticScalarProfiles
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Pow

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.DualLiftReduction
-import algebraic_geometry.abelian_moduli.reference_family.dual.AlgebraLiftCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.DualLiftReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.AlgebraLiftCoordinates
 
 /-! # Dual Lift Conormal -/
 

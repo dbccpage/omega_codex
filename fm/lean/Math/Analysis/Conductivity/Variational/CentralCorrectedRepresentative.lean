@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalFiniteEndingData
-import analysis.conductivity.variational.CentralHarmonicOpen
-import analysis.conductivity.flux.VariableBlockTensor
-import analysis.conductivity.fourier.SpectralAffineCovector
-import analysis.conductivity.sobolev.WeylPairGluing
+import Analysis.Conductivity.Branching.PhysicalFiniteEndingData
+import Analysis.Conductivity.Variational.CentralHarmonicOpen
+import Analysis.Conductivity.Flux.VariableBlockTensor
+import Analysis.Conductivity.Fourier.SpectralAffineCovector
+import Analysis.Conductivity.Sobolev.WeylPairGluing
 
 namespace OAI
 

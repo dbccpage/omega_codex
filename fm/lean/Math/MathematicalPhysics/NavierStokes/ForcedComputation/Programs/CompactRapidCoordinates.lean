@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.CompactPeriodizationNS
-import mathematical_physics.navier_stokes.shear_flows.PeriodicCalculus
-import mathematical_physics.rapid_forcing.JointSmoothness
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.CompactPeriodizationNS
+import MathematicalPhysics.NavierStokes.ShearFlows.PeriodicCalculus
+import MathematicalPhysics.RapidForcing.JointSmoothness
 
 namespace OAI
 

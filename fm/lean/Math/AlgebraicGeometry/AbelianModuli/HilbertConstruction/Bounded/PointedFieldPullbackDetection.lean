@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.PointedMapUnramified
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedFieldPointDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.PointedMapUnramified
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedFieldPointDetection
 
 /-! # Pointed Field Pullback Detection -/
 

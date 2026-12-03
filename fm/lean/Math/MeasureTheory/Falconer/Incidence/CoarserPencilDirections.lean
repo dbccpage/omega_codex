@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.GoodPencilDirections
+import MeasureTheory.Falconer.Incidence.GoodPencilDirections
 
 namespace OAI
 

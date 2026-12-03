@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSymbol
-import mathematical_physics.defocusing_nls.profile.RadialMatchedEvenProfile
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSymbol
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedEvenProfile
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.EulerChoices
+import NumberTheory.PrimeGaps.EulerChoices
 
 namespace OAI
 

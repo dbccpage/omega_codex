@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFineRoute
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridColor
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFineRoute
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridColor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.CommonSliceGeometry
-import number_theory.jacobsthal.paths.TagPairBinding
+import NumberTheory.Jacobsthal.Partitions.CommonSliceGeometry
+import NumberTheory.Jacobsthal.Paths.TagPairBinding
 
 namespace OAI
 

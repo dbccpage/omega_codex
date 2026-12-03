@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.Circle
+import Geometry.Convex.GeneralMahler.Scalar.Circle
 
 namespace OAI
 /-! §07 layer rectangles. Evaluate only 4 vertices in H and V2. -/

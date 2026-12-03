@@ -1,6 +1,6 @@
-import three_flat.ram.ChunkRequestContinue
-import three_flat.ram.ChunkRequestReplay
-import three_flat.ram.TickBitAddress
+import ThreeFlat.RAM.ChunkRequestContinue
+import ThreeFlat.RAM.ChunkRequestReplay
+import ThreeFlat.RAM.TickBitAddress
 
 namespace OAI
 /-! # Continuing from a verified auxiliary bit range -/

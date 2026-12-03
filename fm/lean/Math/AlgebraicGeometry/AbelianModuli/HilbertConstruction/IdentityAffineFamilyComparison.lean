@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.Pullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.PullbackRecoveryIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.Pullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.PullbackRecoveryIso
 
 /-! # Identity Affine Family Comparison -/
 

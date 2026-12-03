@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireEntryCheck
-import hierarchy.TaggedWireNamedAperture
-import hierarchy.TaggedWireHistoryRoles
+import Hierarchy.TaggedWireEntryCheck
+import Hierarchy.TaggedWireNamedAperture
+import Hierarchy.TaggedWireHistoryRoles
 
 namespace OAI
 /-! # Original mixed-radix source and reserve bits of the exposed matching -/

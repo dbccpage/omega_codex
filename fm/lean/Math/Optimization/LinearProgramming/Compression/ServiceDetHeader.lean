@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ServiceDetHeaderTransfer
+import Optimization.LinearProgramming.Compression.ServiceDetHeaderTransfer
 
 namespace OAI
 namespace Optimization

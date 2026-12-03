@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.compression.CompressionBucket
-import combinatorics.low_space_subset_sum.streams.FilteredStream
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionBucket
+import Combinatorics.LowSpaceSubsetSum.Streams.FilteredStream
 
 namespace OAI
 

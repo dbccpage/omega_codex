@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RestrictionOpenCoefficient
-import algebraic_geometry.divisors.line_bundles.line_bundle.SectionCycleTransport
-import algebraic_geometry.divisors.line_bundles.point.SupportOpenCycle
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RestrictionOpenCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SectionCycleTransport
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportOpenCycle
 
 /-! # Restriction Open Cycle -/
 

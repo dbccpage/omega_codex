@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.BlockRetraction
-import algebraic_geometry.pel_moduli.cm_points.FiniteGroupPresentation
-import algebraic_geometry.pel_moduli.cm_points.FiniteFlatRetract
+import AlgebraicGeometry.PELModuli.CMPoints.BlockRetraction
+import AlgebraicGeometry.PELModuli.CMPoints.FiniteGroupPresentation
+import AlgebraicGeometry.PELModuli.CMPoints.FiniteFlatRetract
 
 /-! # Relative Block Flatness -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentFundedCensusRoles
+import Hierarchy.DescentFundedCensusRoles
 
 namespace OAI
 /-! # Actual input expressions consumed by the reset's funded atlas -/

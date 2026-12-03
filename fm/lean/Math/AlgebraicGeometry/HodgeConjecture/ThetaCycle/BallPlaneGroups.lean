@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.UnitaryPlaneBlocks
-import algebraic_geometry.hodge_conjecture.theta_cycle.CompactPlanePerfect
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.UnitaryPlaneBlocks
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CompactPlanePerfect
 
 /-! # Ball Plane Groups -/
 

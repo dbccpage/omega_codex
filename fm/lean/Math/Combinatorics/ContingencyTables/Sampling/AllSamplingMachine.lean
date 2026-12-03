@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.AllSamplingAccuracy
-import combinatorics.contingency_tables.sampling.ProfileRuntimeBound
-import combinatorics.contingency_tables.machines.FiniteWordTableLaw
+import Combinatorics.ContingencyTables.Sampling.AllSamplingAccuracy
+import Combinatorics.ContingencyTables.Sampling.ProfileRuntimeBound
+import Combinatorics.ContingencyTables.Machines.FiniteWordTableLaw
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.representation.ConcretePredualDuality
-import analysis.kadison_similarity.representation.ProperlyInfiniteEstimate
-import analysis.bounded_hochschild.TypeIICharacterization
-import analysis.bounded_hochschild.TypeICentralDecomposition
+import Analysis.KadisonSimilarity.Representation.ConcretePredualDuality
+import Analysis.KadisonSimilarity.Representation.ProperlyInfiniteEstimate
+import Analysis.BoundedHochschild.TypeIICharacterization
+import Analysis.BoundedHochschild.TypeICentralDecomposition
 
 namespace OAI
 

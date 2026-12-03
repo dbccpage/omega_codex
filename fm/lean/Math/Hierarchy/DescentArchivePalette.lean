@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedPrimitiveEncoding
-import hierarchy.DescentPrimitivePaletteAllFit
-import hierarchy.DescentPrimitivePaletteCounts
-import hierarchy.DescentPrimitivePalette
-import hierarchy.DescentNormalizedEpochs
+import Hierarchy.DescentSeedPrimitiveEncoding
+import Hierarchy.DescentPrimitivePaletteAllFit
+import Hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentPrimitivePalette
+import Hierarchy.DescentNormalizedEpochs
 
 namespace OAI
 /-! # The same finite scalar labels read the actual archive at every surviving leaf -/

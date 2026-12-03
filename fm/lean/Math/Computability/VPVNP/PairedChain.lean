@@ -1,6 +1,6 @@
-import computability.vpvnp.ExponentTrace
-import computability.vpvnp.GrammarDiagonal
-import computability.vpvnp.PrimedInputRAMRows
+import Computability.VPVNP.ExponentTrace
+import Computability.VPVNP.GrammarDiagonal
+import Computability.VPVNP.PrimedInputRAMRows
 
 /-!
 # The two contractions of the primed chain

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.SourcePredictableDecay
+import Analysis.LipschitzHilbert.Phase.SourcePredictableDecay
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchTriangulation
-import linear_algebra.spectral_books.planar_patch.PlanarPatchTriangleTable
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTriangulation
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTriangleTable
 import Mathlib.Order.Interval.Finset.Nat
 
 /-! # Contracting tables across the dual tree of a triangulated patch

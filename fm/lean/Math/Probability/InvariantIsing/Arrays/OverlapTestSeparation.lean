@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.ReplicaProductContinuity
+import Probability.InvariantIsing.Arrays.ReplicaProductContinuity
 
 namespace OAI
 

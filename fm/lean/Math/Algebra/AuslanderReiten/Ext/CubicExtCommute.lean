@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.ext.CubicExtAction
+import Algebra.AuslanderReiten.Ext.CubicExtAction
 
 namespace OAI
 

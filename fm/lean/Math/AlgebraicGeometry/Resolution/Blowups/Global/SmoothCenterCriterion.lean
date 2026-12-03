@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.smooth.CenterDifferentialCriterion
-import algebraic_geometry.resolution.blowups.global.SmoothCenterBlowup
-import algebraic_geometry.resolution.blowups.smooth.AlgebraReduced
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterDifferentialCriterion
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AlgebraReduced
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Smooth Center Criterion -/

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.log_kodaira.RelativeCanonical
+import AlgebraicGeometry.LogKodaira.RelativeCanonical
 
 namespace OAI
 

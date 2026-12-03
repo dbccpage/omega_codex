@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WeightedWordCircuit
+import NumberTheory.TwoPoint.Walks.WeightedWordCircuit
 
 namespace OAI
 

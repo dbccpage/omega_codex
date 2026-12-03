@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.etale_zero.FrameProduct
-import number_theory.padic_hodge.integral_comparison.zero_level.OpenFrame
-import number_theory.padic_hodge.integral_comparison.crystalline.MonomorphismProducts
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.OpenFrame
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.MonomorphismProducts
 
 /-! # Etale Zero Frame Product -/
 

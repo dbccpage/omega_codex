@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapePublicExprArithmetic
-import computability.vpvnp.RAMTapeUnaryWord
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.RAMTapePublicExprArithmetic
+import Computability.VPVNP.RAMTapeUnaryWord
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-!
 # Converting the physical geometry tallies into public RAM words

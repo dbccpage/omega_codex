@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.AntiholomorphicCartan
-import algebraic_geometry.comparison.betti.AntiholomorphicContractionPurity
-import algebraic_geometry.comparison.betti.AntiholomorphicContractionAnticommutation
-import algebraic_geometry.divisor_class.chern.open.DolbeaultPrime
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicCartan
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicContractionPurity
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicContractionAnticommutation
+import AlgebraicGeometry.DivisorClass.Chern.Open.DolbeaultPrime
 
 /-! # Antiholomorphic Contraction -/
 

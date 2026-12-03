@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.SparseCohenRealName
-import computability.degree_rigidity.cohen_forcing.CohenNiceNameConstruction
-import computability.degree_rigidity.cohen_forcing.CohenGenericUnion
+import Computability.DegreeRigidity.CohenForcing.SparseCohenRealName
+import Computability.DegreeRigidity.CohenForcing.CohenNiceNameConstruction
+import Computability.DegreeRigidity.CohenForcing.CohenGenericUnion
 
 namespace OAI
 

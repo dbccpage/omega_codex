@@ -1,5 +1,5 @@
-import probability.spanning_forest.CanonicalDrift
-import probability.spanning_forest.PicardSolution
+import Probability.SpanningForest.CanonicalDrift
+import Probability.SpanningForest.PicardSolution
 
 namespace OAI
 

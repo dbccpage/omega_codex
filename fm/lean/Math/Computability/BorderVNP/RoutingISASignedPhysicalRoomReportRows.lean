@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPhysicalRoomParameters
-import computability.border_vnp.PackedRetainedReportUse
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomParameters
+import Computability.BorderVNP.PackedRetainedReportUse
 
 /-! # Source rows and unary uses in the selected signed report allocation
 

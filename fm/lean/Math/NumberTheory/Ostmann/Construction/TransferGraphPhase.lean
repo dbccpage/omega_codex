@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.TransferGraphRows
+import NumberTheory.Ostmann.Construction.TransferGraphRows
 
 namespace OAI
 

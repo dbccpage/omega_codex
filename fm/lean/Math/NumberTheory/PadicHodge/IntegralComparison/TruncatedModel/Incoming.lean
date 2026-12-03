@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.IncomingRestriction
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechSheafAugmentationCoordinates
-import number_theory.padic_hodge.geometric_comparison.semilattice.MappedInjective
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IncomingRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechSheafAugmentationCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.MappedInjective
 
 /-! # Incoming -/
 

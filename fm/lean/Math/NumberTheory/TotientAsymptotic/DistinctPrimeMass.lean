@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SquarefreeIntervalMass
-import number_theory.totient_asymptotic.DistinctPrimeTail
+import NumberTheory.TotientAsymptotic.SquarefreeIntervalMass
+import NumberTheory.TotientAsymptotic.DistinctPrimeTail
 
 namespace OAI
 

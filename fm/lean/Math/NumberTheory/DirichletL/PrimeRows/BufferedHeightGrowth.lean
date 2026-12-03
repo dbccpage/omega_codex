@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.prime_rows.FirstJoint
-import number_theory.dirichlet_l.prime_rows.DiskControl
-import number_theory.dirichlet_l.prime_rows.BufferedBin
-import number_theory.dirichlet_l.hecke.StripActual
+import NumberTheory.DirichletL.PrimeRows.FirstJoint
+import NumberTheory.DirichletL.PrimeRows.DiskControl
+import NumberTheory.DirichletL.PrimeRows.BufferedBin
+import NumberTheory.DirichletL.Hecke.StripActual
 
 namespace OAI
 

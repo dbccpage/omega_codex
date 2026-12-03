@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.DiagonalComparison
-import algebraic_geometry.cycle_class.thom.tor_algebra.AlgebraDiagonalQuotient
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExternalQuotient
-import algebraic_geometry.cycle_class.thom.tor_algebra.Symmetry
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.DiagonalComparison
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.AlgebraDiagonalQuotient
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExternalQuotient
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Symmetry
 
 /-! # Diagonal Quotient -/
 

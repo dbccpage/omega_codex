@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntrinsicTorsionPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Isotropy
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterUnitValues
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntrinsicTorsionPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Isotropy
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterUnitValues
 
 /-! # Bicharacter Torsion Values -/
 

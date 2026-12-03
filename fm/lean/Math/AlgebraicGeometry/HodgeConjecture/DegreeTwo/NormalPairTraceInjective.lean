@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PairIntrinsicTraceDimension
-import algebraic_topology.duality.poincare.EuclideanChart
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PairIntrinsicTraceDimension
+import AlgebraicTopology.Duality.Poincare.EuclideanChart
 
 /-! # Normal Pair Trace Injective -/
 

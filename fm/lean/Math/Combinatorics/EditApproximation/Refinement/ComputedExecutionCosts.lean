@@ -1,8 +1,8 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import combinatorics.edit_approximation.refinement.ComputedExecutionWork
-import combinatorics.edit_approximation.refinement.ComputedJointCoarseWork
-import combinatorics.edit_approximation.refinement.ComputedAddressWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedExecutionWork
+import Combinatorics.EditApproximation.Refinement.ComputedJointCoarseWork
+import Combinatorics.EditApproximation.Refinement.ComputedAddressWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

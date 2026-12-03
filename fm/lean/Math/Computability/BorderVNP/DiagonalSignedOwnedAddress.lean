@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedOwnedOpaque
-import computability.border_vnp.DiagonalSignedPointerReportRead
+import Computability.BorderVNP.DiagonalSignedOwnedOpaque
+import Computability.BorderVNP.DiagonalSignedPointerReportRead
 
 /-! # The original signed descriptor on the actual owned and report returns -/
 

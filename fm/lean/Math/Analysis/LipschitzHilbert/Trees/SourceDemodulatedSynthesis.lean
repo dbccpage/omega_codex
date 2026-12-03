@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceDemodulatedFourier
-import analysis.lipschitz_hilbert.trees.SourceTreeSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceDemodulatedFourier
+import Analysis.LipschitzHilbert.Trees.SourceTreeSpectrum
 
 namespace OAI
 

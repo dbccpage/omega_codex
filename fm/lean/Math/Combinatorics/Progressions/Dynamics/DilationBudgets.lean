@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ControlledComparisonModel
+import Combinatorics.Progressions.Estimates.ControlledComparisonModel
 
 namespace OAI
 

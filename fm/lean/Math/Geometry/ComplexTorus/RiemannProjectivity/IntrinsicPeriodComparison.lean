@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.PeriodManifold
-import geometry.complex_torus.riemann_projectivity.ManifoldProjective
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveCoordinatesM
+import Geometry.ComplexTorus.RiemannProjectivity.PeriodManifold
+import Geometry.ComplexTorus.RiemannProjectivity.ManifoldProjective
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveCoordinatesM
 
 /-! # Intrinsic Period Comparison -/
 

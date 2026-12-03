@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverMotionNumerator
+import Computability.BorderVNP.CoverMotionNumerator
 
 /-!
 # Executable residue-table correction for a quaternion frame motion

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeDeformation
-import mathematical_physics.defocusing_nls.profile.RadialFreeSlowLogarithm
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeDeformation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSlowLogarithm
 
 namespace OAI
 

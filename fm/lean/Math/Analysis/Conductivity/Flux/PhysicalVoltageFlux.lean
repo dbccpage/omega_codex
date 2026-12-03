@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.FieldVectorCLM
-import analysis.conductivity.flux.PhysicalTensorPatch
+import Analysis.Conductivity.Variational.FieldVectorCLM
+import Analysis.Conductivity.Flux.PhysicalTensorPatch
 
 namespace OAI
 

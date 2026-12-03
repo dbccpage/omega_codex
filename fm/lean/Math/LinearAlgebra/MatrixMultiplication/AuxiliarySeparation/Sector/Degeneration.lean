@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.convolution.Basic
-import linear_algebra.matrix_multiplication.auxiliary_separation.sector.Weights
-import linear_algebra.matrix_multiplication.auxiliary_separation.polynomial.Interpolation
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convolution.Basic
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Sector.Weights
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Polynomial.Interpolation
 
 namespace OAI
 

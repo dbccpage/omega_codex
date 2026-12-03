@@ -1,5 +1,5 @@
-import analysis.cotype.CoefficientTarget
-import analysis.cotype.GroupedPolynomial
+import Analysis.Cotype.CoefficientTarget
+import Analysis.Cotype.GroupedPolynomial
 
 namespace OAI
 

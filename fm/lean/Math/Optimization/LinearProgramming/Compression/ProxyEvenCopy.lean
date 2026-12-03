@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.StrideCopy
+import Optimization.LinearProgramming.RAM.StrideCopy
 
 /-! Copy the numerical magnitudes from the saved odd bank to their even virtual inputs. -/
 

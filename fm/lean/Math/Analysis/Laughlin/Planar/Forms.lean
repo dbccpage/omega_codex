@@ -1,5 +1,5 @@
-import analysis.laughlin.planar.Restriction
-import analysis.laughlin.fock.Bidegree
+import Analysis.Laughlin.Planar.Restriction
+import Analysis.Laughlin.Fock.Bidegree
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 namespace OAI

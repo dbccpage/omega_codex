@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.SourceMassDifferenceEnergy
-import geometry.rcd.sobolev.WeightedWeakCauchyEnergy
-import geometry.rcd.sobolev.WeightedGammaLocality
+import Geometry.RCD.Sobolev.SourceMassDifferenceEnergy
+import Geometry.RCD.Sobolev.WeightedWeakCauchyEnergy
+import Geometry.RCD.Sobolev.WeightedGammaLocality
 
 namespace OAI
 

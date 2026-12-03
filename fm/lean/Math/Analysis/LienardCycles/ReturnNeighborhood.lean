@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.StableExcursion
+import Analysis.LienardCycles.StableExcursion
 
 namespace OAI
 

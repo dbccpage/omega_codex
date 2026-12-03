@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOperandReadPipeline
+import Hierarchy.DescentDatedOperandReadPipeline
 
 namespace OAI
 /-! # The local width shared by the five published selections and the final ticket table -/

@@ -1,7 +1,7 @@
-import hierarchy.GridNativeDispatch
-import hierarchy.GridPhysicalSelector
-import hierarchy.GridInstalledSmall
-import hierarchy.GridRegisteredIssuedRoom
+import Hierarchy.GridNativeDispatch
+import Hierarchy.GridPhysicalSelector
+import Hierarchy.GridInstalledSmall
+import Hierarchy.GridRegisteredIssuedRoom
 
 namespace OAI
 /-! # Native dispatch bounds for the single padded grid evaluator -/

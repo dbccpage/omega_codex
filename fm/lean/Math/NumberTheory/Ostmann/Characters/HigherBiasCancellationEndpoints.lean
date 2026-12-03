@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateAssembly
-import number_theory.ostmann.characters.TemplateSourceIterationActual
-import number_theory.ostmann.characters.TemplateSourceParity
+import NumberTheory.Ostmann.Characters.DiagonalEstimateAssembly
+import NumberTheory.Ostmann.Characters.TemplateSourceIterationActual
+import NumberTheory.Ostmann.Characters.TemplateSourceParity
 
 namespace OAI
 

@@ -1,14 +1,14 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.GraphReduction
-import combinatorics.independent_sets.reduction.ClampCube
-import combinatorics.independent_sets.pcp.FinalCNF
-import combinatorics.independent_sets.reduction.MapEquiv
-import combinatorics.independent_sets.machines.ProfileMachine
-import combinatorics.independent_sets.encoding.PortTableEncoding
-import combinatorics.independent_sets.machines.MachineLazyTableRuntime
-import combinatorics.independent_sets.machines.PCPGapMachine
-import combinatorics.independent_sets.machines.TargetLCMachine
-import combinatorics.independent_sets.geometry.GeometryOutput
+import Combinatorics.IndependentSets.Reduction.GraphReduction
+import Combinatorics.IndependentSets.Reduction.ClampCube
+import Combinatorics.IndependentSets.PCP.FinalCNF
+import Combinatorics.IndependentSets.Reduction.MapEquiv
+import Combinatorics.IndependentSets.Machines.ProfileMachine
+import Combinatorics.IndependentSets.Encoding.PortTableEncoding
+import Combinatorics.IndependentSets.Machines.MachineLazyTableRuntime
+import Combinatorics.IndependentSets.Machines.PCPGapMachine
+import Combinatorics.IndependentSets.Machines.TargetLCMachine
+import Combinatorics.IndependentSets.Geometry.GeometryOutput
 
 namespace OAI
 

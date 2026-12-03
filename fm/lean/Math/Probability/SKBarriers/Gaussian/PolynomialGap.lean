@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.MatrixMassUnion
-import probability.sk_barriers.gaussian.PolynomialTail
+import Probability.SKBarriers.Replicas.MatrixMassUnion
+import Probability.SKBarriers.Gaussian.PolynomialTail
 
 namespace OAI
 

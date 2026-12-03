@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SourceLowerSupport
-import number_theory.dirichlet_l.moments.SecondActiveDyadic
+import NumberTheory.DirichletL.Moments.SourceLowerSupport
+import NumberTheory.DirichletL.Moments.SecondActiveDyadic
 
 namespace OAI
 

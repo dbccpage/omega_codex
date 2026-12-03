@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.FilteredSectionSingleDenominatorBudget
-import combinatorics.progressions.lattices.RefilteredResidueExpansionSpec
-import combinatorics.progressions.linear.ActualMarkedSlowKernelCells
-import combinatorics.progressions.sampling.BoundedKernelGridEnumerationBudget
-import combinatorics.progressions.sampling.MarkedKernelRationalGrid
+import Combinatorics.Progressions.Dynamics.FilteredSectionSingleDenominatorBudget
+import Combinatorics.Progressions.Lattices.RefilteredResidueExpansionSpec
+import Combinatorics.Progressions.Linear.ActualMarkedSlowKernelCells
+import Combinatorics.Progressions.Sampling.BoundedKernelGridEnumerationBudget
+import Combinatorics.Progressions.Sampling.MarkedKernelRationalGrid
 
 namespace OAI
 

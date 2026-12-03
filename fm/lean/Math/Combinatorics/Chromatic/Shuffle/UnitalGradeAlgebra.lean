@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.Grade
+import Combinatorics.Chromatic.Walls.Grade
 
 namespace OAI
 

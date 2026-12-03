@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.IntegerFour
+import Analysis.LaughlinFock.IntegerFour
 
 namespace OAI
 

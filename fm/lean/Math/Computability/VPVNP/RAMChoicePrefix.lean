@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMExecution
+import Computability.VPVNP.RAMExecution
 
 /-!
 # Exact choice streams of a burst RAM call

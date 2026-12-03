@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedBankCompiledScalars
-import computability.border_vnp.PackedBankWiredSeedState
-import computability.border_vnp.DiagonalEnrichedSewnTagModels
-import computability.border_vnp.FiniteSewnFieldScalarBounds
-import computability.border_vnp.PackedSelectedPrivateFieldRows
+import Computability.BorderVNP.PackedBankCompiledScalars
+import Computability.BorderVNP.PackedBankWiredSeedState
+import Computability.BorderVNP.DiagonalEnrichedSewnTagModels
+import Computability.BorderVNP.FiniteSewnFieldScalarBounds
+import Computability.BorderVNP.PackedSelectedPrivateFieldRows
 
 /-! # Marked numeric operands in the signed private program arriving at each cell -/
 

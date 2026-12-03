@@ -1,5 +1,5 @@
-import analysis.mahler.SineBound
-import analysis.mahler.RadialBridge
+import Analysis.Mahler.SineBound
+import Analysis.Mahler.RadialBridge
 
 namespace OAI
 

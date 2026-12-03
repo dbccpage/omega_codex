@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.spectral.SpectralNaturality
+import Analysis.IrrationalRotation.Spectral.SpectralNaturality
 
 namespace OAI
 

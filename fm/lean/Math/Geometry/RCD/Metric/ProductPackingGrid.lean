@@ -1,4 +1,4 @@
-import geometry.rcd.metric.EuclideanPackingGrid
+import Geometry.RCD.Metric.EuclideanPackingGrid
 import Mathlib.Analysis.Normed.Lp.ProdLp
 
 namespace OAI

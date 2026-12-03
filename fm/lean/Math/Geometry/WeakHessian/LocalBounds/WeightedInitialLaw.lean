@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.Smul
-import geometry.weak_hessian.entropy.CompressedDensity
+import Geometry.WeakHessian.LocalBounds.Smul
+import Geometry.WeakHessian.Entropy.CompressedDensity
 
 namespace OAI
 

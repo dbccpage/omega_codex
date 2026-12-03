@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.ScaledTest
-import analysis.coulomb_radii.field_analysis.PoissonInterior
+import Analysis.CoulombRadii.Screening.ScaledTest
+import Analysis.CoulombRadii.FieldAnalysis.PoissonInterior
 
 namespace OAI
 

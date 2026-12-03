@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.CircuitBitBound
-import combinatorics.k_median.compression.RationalScaling
+import Combinatorics.KMedian.Compression.CircuitBitBound
+import Combinatorics.KMedian.Compression.RationalScaling
 
 namespace OAI
 

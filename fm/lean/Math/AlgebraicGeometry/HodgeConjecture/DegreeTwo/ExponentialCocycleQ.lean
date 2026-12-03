@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PeriodSurjectivityOne
-import algebraic_geometry.divisor_class.chern.Logarithms
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PeriodSurjectivityOne
+import AlgebraicGeometry.DivisorClass.Chern.Logarithms
 import Mathlib.Analysis.Complex.CoveringMap
 
 /-! # Exponential Cocycle Q -/

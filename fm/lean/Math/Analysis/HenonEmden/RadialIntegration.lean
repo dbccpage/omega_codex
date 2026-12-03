@@ -1,4 +1,4 @@
-import analysis.henon_emden.VirialCalculus
+import Analysis.HenonEmden.VirialCalculus
 
 namespace OAI
 

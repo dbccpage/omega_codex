@@ -1,4 +1,4 @@
-import group_theory.thompson.AnalyticModel
+import GroupTheory.Thompson.AnalyticModel
 import Mathlib.Analysis.Calculus.Deriv.Basic
 
 namespace OAI

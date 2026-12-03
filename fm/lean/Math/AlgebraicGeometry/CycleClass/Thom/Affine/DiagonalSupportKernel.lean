@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.affine.SupportCoordinates
-import algebraic_geometry.cycle_class.thom.affine.SupportKernel
-import algebraic_geometry.cycle_class.thom.affine.DiagonalEquations
+import AlgebraicGeometry.CycleClass.Thom.Affine.SupportCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Affine.SupportKernel
+import AlgebraicGeometry.CycleClass.Thom.Affine.DiagonalEquations
 
 /-! # Diagonal Support Kernel -/
 

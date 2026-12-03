@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.jets.FreeCoreMismatch
+import MathematicalPhysics.Boltzmann.Jets.FreeCoreMismatch
 
 namespace OAI
 

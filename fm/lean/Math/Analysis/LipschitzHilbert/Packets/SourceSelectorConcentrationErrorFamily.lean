@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationErrorPhysical
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationErrorBudget
-import analysis.lipschitz_hilbert.trees.SourceLabeledErrorBudget
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationErrorPhysical
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationErrorBudget
+import Analysis.LipschitzHilbert.Trees.SourceLabeledErrorBudget
 
 namespace OAI
 

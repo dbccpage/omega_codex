@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.WeightedEntropyCoupling
-import geometry.weak_hessian.transport.PlanEntropyCoupling
-import geometry.weak_hessian.transport.SmoothedPlanSupport
+import Geometry.WeakHessian.Transport.WeightedEntropyCoupling
+import Geometry.WeakHessian.Transport.PlanEntropyCoupling
+import Geometry.WeakHessian.Transport.SmoothedPlanSupport
 
 namespace OAI
 

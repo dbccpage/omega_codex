@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.BoundaryLifting
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.HomologySurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.BoundaryLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.HomologySurjectivity
 
 /-! # Homology Comparison -/
 

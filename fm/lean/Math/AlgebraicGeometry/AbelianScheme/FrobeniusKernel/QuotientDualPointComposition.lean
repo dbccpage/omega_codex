@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDualPointNaturality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDualPointNaturality
 
 /-! # Quotient Dual Point Composition -/
 

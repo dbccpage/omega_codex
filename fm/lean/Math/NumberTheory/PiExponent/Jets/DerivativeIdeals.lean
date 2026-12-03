@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Derivation.Basic
 import Mathlib.RingTheory.Ideal.Span
 import Mathlib.Tactic
-import number_theory.pi_exponent.approximation.PersistentComponents
+import NumberTheory.PiExponent.Approximation.PersistentComponents
 
 namespace OAI
 

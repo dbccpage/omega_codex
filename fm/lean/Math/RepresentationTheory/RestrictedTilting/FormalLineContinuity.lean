@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.FormalLine
-import representation_theory.restricted_tilting.ClearedPolynomial
+import RepresentationTheory.RestrictedTilting.FormalLine
+import RepresentationTheory.RestrictedTilting.ClearedPolynomial
 
 namespace OAI
 

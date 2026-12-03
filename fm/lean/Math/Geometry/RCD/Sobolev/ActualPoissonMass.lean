@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonSourceLocalization
-import geometry.rcd.sobolev.PoissonCommonRegion
+import Geometry.RCD.Sobolev.PoissonSourceLocalization
+import Geometry.RCD.Sobolev.PoissonCommonRegion
 
 namespace OAI
 

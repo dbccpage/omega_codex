@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AlternatingBarEvaluation
-import group_theory.polycyclic_recognition.algebra.ScalarExtendedH2CrossProduct
+import GroupTheory.PolycyclicRecognition.Algebra.AlternatingBarEvaluation
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarExtendedH2CrossProduct
 
 namespace OAI
 

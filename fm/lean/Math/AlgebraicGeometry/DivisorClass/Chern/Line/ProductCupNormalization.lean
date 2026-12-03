@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.ProductDualEvaluation
-import algebraic_geometry.hodge_conjecture.degree_two.LocalProductCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.Line.ProductDualEvaluation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalProductCoefficient
 
 /-! # Product Cup Normalization -/
 

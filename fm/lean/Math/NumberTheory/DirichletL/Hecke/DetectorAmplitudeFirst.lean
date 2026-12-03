@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorAdaptiveCutoff
-import number_theory.dirichlet_l.hecke.DetectorFiberPartition
+import NumberTheory.DirichletL.Hecke.DetectorAdaptiveCutoff
+import NumberTheory.DirichletL.Hecke.DetectorFiberPartition
 
 namespace OAI
 

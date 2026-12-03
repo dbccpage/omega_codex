@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.AmplificationChildSourceCaps
-import number_theory.dirichlet_l.moments.CommonRadialPointwise
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPhysicalBudget
+import NumberTheory.DirichletL.Moments.AmplificationChildSourceCaps
+import NumberTheory.DirichletL.Moments.CommonRadialPointwise
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPhysicalBudget
 
 namespace OAI
 

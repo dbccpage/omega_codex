@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActiveStateExpansion
-import number_theory.two_point.bounds.ActualPaddingResidues
+import NumberTheory.TwoPoint.Bounds.ActiveStateExpansion
+import NumberTheory.TwoPoint.Bounds.ActualPaddingResidues
 
 namespace OAI
 

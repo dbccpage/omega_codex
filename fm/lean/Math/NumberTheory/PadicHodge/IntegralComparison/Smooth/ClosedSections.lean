@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.smooth.RegularSubopen
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.RegularSubopen
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 

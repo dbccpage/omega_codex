@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.NonbacktrackingLiftBound
-import probability.free_ising.estimates.NonbacktrackingOperator
-import probability.free_ising.spectral.RealChebyshevBound
+import Probability.FreeIsing.Estimates.NonbacktrackingLiftBound
+import Probability.FreeIsing.Estimates.NonbacktrackingOperator
+import Probability.FreeIsing.Spectral.RealChebyshevBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CrossingCoordinateMap
+import Geometry.SurfaceImmersion.Primitive.CrossingCoordinateMap
 
 namespace OAI
 

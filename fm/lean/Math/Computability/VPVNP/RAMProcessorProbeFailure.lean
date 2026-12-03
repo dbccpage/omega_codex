@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorProbeReturn
+import Computability.VPVNP.RAMProcessorProbeReturn
 
 /-!
 # Rejection before or during an external read

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ShortSlopeCommutation
-import analysis.lipschitz_hilbert.fourier.VerticalBinReconstruction
+import Analysis.LipschitzHilbert.Estimates.ShortSlopeCommutation
+import Analysis.LipschitzHilbert.Fourier.VerticalBinReconstruction
 
 namespace OAI
 

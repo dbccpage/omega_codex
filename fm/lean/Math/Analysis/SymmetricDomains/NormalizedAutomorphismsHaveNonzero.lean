@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.NormalizedAutomorphismLocalLimit
-import analysis.symmetric_domains.NormalizedDisplacementZeroUniform
+import Analysis.SymmetricDomains.NormalizedAutomorphismLocalLimit
+import Analysis.SymmetricDomains.NormalizedDisplacementZeroUniform
 
 namespace OAI
 

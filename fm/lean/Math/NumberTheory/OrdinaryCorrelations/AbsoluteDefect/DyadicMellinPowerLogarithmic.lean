@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicMellinExplicitParameters
-import number_theory.ordinary_correlations.absolute_defect.QuadraticGeometricLimit
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicMellinExplicitParameters
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.QuadraticGeometricLimit
 
 namespace OAI
 

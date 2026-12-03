@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.WordFockSeries
+import Probability.SKGap.Matrix.WordFockSeries
 
 namespace OAI
 

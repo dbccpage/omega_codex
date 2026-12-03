@@ -1,6 +1,6 @@
-import three_flat.diagonal.NavigationNodeArchive
-import three_flat.ram.HistoryRootsCorrect
-import three_flat.ram.CountedProcedure
+import ThreeFlat.Diagonal.NavigationNodeArchive
+import ThreeFlat.RAM.HistoryRootsCorrect
+import ThreeFlat.RAM.CountedProcedure
 
 namespace OAI
 /-! # Native group, slot and terminal-ancestor publication in navigation -/

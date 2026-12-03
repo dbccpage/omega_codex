@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.ComplexHessian
-import geometry.prescribed_potential.CutoffHigher
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.ComplexHessian
+import Geometry.PrescribedPotential.CutoffHigher
 
 namespace OAI
 

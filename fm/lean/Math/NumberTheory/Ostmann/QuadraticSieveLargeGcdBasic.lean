@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveGcdSeparationBound
+import NumberTheory.Ostmann.QuadraticSieveGcdSeparationBound
 
 namespace OAI
 

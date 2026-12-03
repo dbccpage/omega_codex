@@ -1,6 +1,6 @@
-import probability.sle.loewner.RawScaledGreenKernel
-import probability.sle.loewner.RawTerminalExhaustion
-import probability.sle.loewner.StoppedInversePaths
+import Probability.SLE.Loewner.RawScaledGreenKernel
+import Probability.SLE.Loewner.RawTerminalExhaustion
+import Probability.SLE.Loewner.StoppedInversePaths
 
 namespace OAI
 

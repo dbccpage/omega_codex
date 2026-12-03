@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.GenericHolomorphicPolynomial
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.GenericHolomorphicPolynomial
 import Mathlib.Data.Finset.Max
 
 /-! # Generic Degree -/

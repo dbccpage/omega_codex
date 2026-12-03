@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MajorArcPublishedRate
-import number_theory.two_point.halasz.HalaszShortBoundedLength
+import NumberTheory.TwoPoint.Fourier.MajorArcPublishedRate
+import NumberTheory.TwoPoint.Halasz.HalaszShortBoundedLength
 
 namespace OAI
 

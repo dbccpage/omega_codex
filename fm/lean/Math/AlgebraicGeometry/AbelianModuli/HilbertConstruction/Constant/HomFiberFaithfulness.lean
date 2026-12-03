@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.HomFiberDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.GroupObjects
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.HomFiberDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.GroupObjects
 
 /-! # Hom Fiber Faithfulness -/
 

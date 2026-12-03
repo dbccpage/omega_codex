@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineTrace
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceFrameComponents
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineTrace
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceFrameComponents
 
 /-! # Single Line Components -/
 

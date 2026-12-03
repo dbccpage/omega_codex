@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.Points
-import algebraic_geometry.picard.theta_construction.IntegralDualDifferenceDescent
-import algebraic_geometry.abelian_moduli.reference_family.IntrinsicPointLine
+import AlgebraicGeometry.Picard.ThetaConstruction.Points
+import AlgebraicGeometry.Picard.ThetaConstruction.IntegralDualDifferenceDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicPointLine
 
 /-! # Zero Chern Homogeneity -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.gaussian.GaussianResponse
-import probability.sk_barriers.spin_glass.SpinCurvature
-import probability.sk_barriers.calculus.CoordinateStein
-import probability.sk_barriers.hierarchy.CascadeProbability
+import Probability.SKBarriers.Gaussian.GaussianResponse
+import Probability.SKBarriers.SpinGlass.SpinCurvature
+import Probability.SKBarriers.Calculus.CoordinateStein
+import Probability.SKBarriers.Hierarchy.CascadeProbability
 
 namespace OAI
 

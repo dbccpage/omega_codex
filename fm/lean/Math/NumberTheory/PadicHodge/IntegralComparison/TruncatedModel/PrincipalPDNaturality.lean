@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalCoefficientComponent
-import number_theory.padic_hodge.integral_comparison.truncated_model.PDFrameNaturality
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTransport
-import number_theory.padic_hodge.integral_comparison.truncated_model.BoundedFamilyIso
-import number_theory.padic_hodge.integral_comparison.supported.PDFrameIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalCoefficientComponent
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PDFrameNaturality
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTransport
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.BoundedFamilyIso
+import NumberTheory.PadicHodge.IntegralComparison.Supported.PDFrameIso
 
 /-! # Principal PD Naturality -/
 

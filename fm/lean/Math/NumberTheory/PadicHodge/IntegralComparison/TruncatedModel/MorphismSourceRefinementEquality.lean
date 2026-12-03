@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicSourceEndpointsCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.SourceExactOldCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicSourceCommonCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicSourceEndpointsCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SourceExactOldCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicSourceCommonCoordinates
 
 /-! # Morphism Source Refinement Equality -/
 

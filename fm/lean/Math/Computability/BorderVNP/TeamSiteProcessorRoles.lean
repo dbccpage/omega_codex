@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteProcessor
+import Computability.BorderVNP.TeamSiteProcessor
 
 /-! # Role and frame parsing at the common signed processor
 

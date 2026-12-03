@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.PaddedResidualProgram
-import combinatorics.contingency_tables.sampling.SmallProfileValidator
+import Combinatorics.ContingencyTables.Sampling.PaddedResidualProgram
+import Combinatorics.ContingencyTables.Sampling.SmallProfileValidator
 import Mathlib.Data.List.NodupEquivFin
 
 namespace OAI

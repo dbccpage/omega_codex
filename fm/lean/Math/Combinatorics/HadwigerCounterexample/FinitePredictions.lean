@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.UniqueStatusCoefficients
+import Combinatorics.HadwigerCounterexample.UniqueStatusCoefficients
 
 namespace OAI
 

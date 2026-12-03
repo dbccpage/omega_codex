@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.GrowthVolumeDomination
+import Analysis.RieszRectifiability.Foundations.GrowthVolumeDomination
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineCommonReferenceBudget
+import Combinatorics.Progressions.Lattices.AffineCommonReferenceBudget
 
 namespace OAI
 

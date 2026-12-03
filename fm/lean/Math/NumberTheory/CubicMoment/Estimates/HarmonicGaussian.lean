@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GaussianSchwartz
+import NumberTheory.CubicMoment.Estimates.GaussianSchwartz
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 namespace OAI

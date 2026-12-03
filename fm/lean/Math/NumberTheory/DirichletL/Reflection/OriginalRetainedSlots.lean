@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.PuncturedMarks
-import number_theory.dirichlet_l.reflection.MarkedLevel
+import NumberTheory.DirichletL.Reflection.PuncturedMarks
+import NumberTheory.DirichletL.Reflection.MarkedLevel
 
 namespace OAI
 

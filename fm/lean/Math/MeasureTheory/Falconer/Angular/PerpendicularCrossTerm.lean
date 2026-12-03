@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CapSymbolBounds
-import measure_theory.falconer.angular.DiscardedCapTerm
+import MeasureTheory.Falconer.Angular.CapSymbolBounds
+import MeasureTheory.Falconer.Angular.DiscardedCapTerm
 
 namespace OAI
 

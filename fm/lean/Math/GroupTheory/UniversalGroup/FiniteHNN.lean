@@ -1,4 +1,4 @@
-import group_theory.universal_group.Benign
+import GroupTheory.UniversalGroup.Benign
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.IntegerIntervalOverlap
-import combinatorics.progressions.linear.NativeRankPairs
+import Combinatorics.Progressions.Lattices.IntegerIntervalOverlap
+import Combinatorics.Progressions.Linear.NativeRankPairs
 
 namespace OAI
 

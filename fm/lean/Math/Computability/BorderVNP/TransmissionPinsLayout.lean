@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPins
-import computability.border_vnp.RoutingISAAddressProof
+import Computability.BorderVNP.TransmissionPins
+import Computability.BorderVNP.RoutingISAAddressProof
 
 /-! # The public layout and register invariant for §11's secondary pins -/
 

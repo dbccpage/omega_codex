@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsotropicPicardSheaf
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.SecondUnitFrame
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductLine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsotropicPicardSheaf
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.SecondUnitFrame
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductLine
 
 /-! # Isotropic Rigidification -/
 

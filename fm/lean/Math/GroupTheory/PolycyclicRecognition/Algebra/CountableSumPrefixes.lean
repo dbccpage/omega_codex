@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.FiniteSumCompleteVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteSumCompleteVanishing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenNetworkSew
-import computability.border_vnp.PackedGridLanes
+import Computability.BorderVNP.ShortenNetworkSew
+import Computability.BorderVNP.PackedGridLanes
 
 /-! # Sewing two trivalent one-bit networks at their matching ports -/
 

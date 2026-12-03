@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorFields
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorFields
 
 namespace OAI
 

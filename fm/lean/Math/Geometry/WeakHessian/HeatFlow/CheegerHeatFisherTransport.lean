@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatHopfAction
-import geometry.weak_hessian.transport.HopfLaxScaleTime
+import Geometry.WeakHessian.HeatFlow.CheegerHeatHopfAction
+import Geometry.WeakHessian.Transport.HopfLaxScaleTime
 
 namespace OAI
 

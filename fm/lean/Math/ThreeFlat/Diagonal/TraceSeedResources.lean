@@ -1,9 +1,9 @@
-import three_flat.diagonal.PhysicalLocalTariff
-import three_flat.diagonal.PhysicalRegisterSpace
-import three_flat.diagonal.TraceSeedWordForm
-import three_flat.diagonal.HistoryInitialCharge
-import three_flat.diagonal.TraceEndpointInterval
-import three_flat.diagonal.TraceSeedWork
+import ThreeFlat.Diagonal.PhysicalLocalTariff
+import ThreeFlat.Diagonal.PhysicalRegisterSpace
+import ThreeFlat.Diagonal.TraceSeedWordForm
+import ThreeFlat.Diagonal.HistoryInitialCharge
+import ThreeFlat.Diagonal.TraceEndpointInterval
+import ThreeFlat.Diagonal.TraceSeedWork
 
 namespace OAI
 /-! # Charges of the original physically emitted trace leaves -/

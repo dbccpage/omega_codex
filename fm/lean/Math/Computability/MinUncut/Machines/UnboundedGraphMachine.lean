@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.GraphRenderMachine
-import computability.min_uncut.estimates.CountedWordParser
+import Computability.MinUncut.Machines.GraphRenderMachine
+import Computability.MinUncut.Estimates.CountedWordParser
 
 namespace OAI
 

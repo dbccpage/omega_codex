@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.PresentationCanonicalGenerator
-import algebraic_geometry.divisors.line_bundles.PresentationGradedCycle
-import algebraic_geometry.divisors.line_bundles.scheme.PrincipalCycleClassZero
+import AlgebraicGeometry.Divisors.LineBundles.PresentationCanonicalGenerator
+import AlgebraicGeometry.Divisors.LineBundles.PresentationGradedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.PrincipalCycleClassZero
 
 /-! # Presentation Graded Class -/
 

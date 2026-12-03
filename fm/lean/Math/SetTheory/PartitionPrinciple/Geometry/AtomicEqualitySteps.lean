@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.EvaluatedDomains
+import SetTheory.PartitionPrinciple.Forcing.EvaluatedDomains
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasSupportedWeights
-import geometry.surface_immersion.geometry.SupportJetEquality
+import Geometry.SurfaceImmersion.Atlas.AtlasSupportedWeights
+import Geometry.SurfaceImmersion.Geometry.SupportJetEquality
 
 namespace OAI
 

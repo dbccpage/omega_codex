@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.UniformChartWaveTransfer
+import Geometry.NodalSets.Waves.UniformChartWaveTransfer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TwoStateModularIdentification
-import analysis.kadison_kastler.TwoStateCocycleContinuity
-import analysis.kadison_kastler.CocycleCoreTransport
+import Analysis.KadisonKastler.TwoStateModularIdentification
+import Analysis.KadisonKastler.TwoStateCocycleContinuity
+import Analysis.KadisonKastler.CocycleCoreTransport
 
 namespace OAI
 

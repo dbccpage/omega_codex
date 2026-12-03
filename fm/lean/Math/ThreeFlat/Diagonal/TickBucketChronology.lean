@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickHistoryChronology
-import three_flat.diagonal.ClippedPairBuckets
+import ThreeFlat.Diagonal.TickHistoryChronology
+import ThreeFlat.Diagonal.ClippedPairBuckets
 
 namespace OAI
 /-! # The chronological transfer for the clipped original cursor buckets -/

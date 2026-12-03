@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SmoothCompactArc
-import geometry.surface_immersion.geometry.PathLastIntersection
+import Geometry.SurfaceImmersion.Whitney.SmoothCompactArc
+import Geometry.SurfaceImmersion.Geometry.PathLastIntersection
 
 namespace OAI
 

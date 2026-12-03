@@ -1,5 +1,5 @@
-import number_theory.ostmann.hybrid_sieve.OrdinateDefs
-import number_theory.ostmann.zero_density.BetaDerivative
+import NumberTheory.Ostmann.HybridSieve.OrdinateDefs
+import NumberTheory.Ostmann.ZeroDensity.BetaDerivative
 
 namespace OAI
 

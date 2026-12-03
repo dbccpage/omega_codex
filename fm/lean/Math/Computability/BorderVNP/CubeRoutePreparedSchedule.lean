@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteWriterReadback
-import computability.border_vnp.CubeScatterTransmissionRealization
+import Computability.BorderVNP.CubeRouteWriterReadback
+import Computability.BorderVNP.CubeScatterTransmissionRealization
 
 /-! # Joint transmission preparation at the return of the signed native schedule -/
 

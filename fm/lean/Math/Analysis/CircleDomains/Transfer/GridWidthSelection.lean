@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.FatouSelection
-import analysis.circle_domains.transfer.ReciprocalGridSelection
+import Analysis.CircleDomains.Probability.FatouSelection
+import Analysis.CircleDomains.Transfer.ReciprocalGridSelection
 
 namespace OAI
 

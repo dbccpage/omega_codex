@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ProetalePullback
-import number_theory.padic_hodge.integral_comparison.ProEtale
+import AlgebraicGeometry.FormalGeometry.Completion.ProetalePullback
+import NumberTheory.PadicHodge.IntegralComparison.ProEtale
 
 /-! # Pro Etale Structure -/
 

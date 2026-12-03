@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.CMComparisonTo
-import algebraic_geometry.cohomology.GlobalSections
-import algebraic_topology.support.CohomologyFlasqueModel
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.CMComparisonTo
+import AlgebraicGeometry.Cohomology.GlobalSections
+import AlgebraicTopology.Support.CohomologyFlasqueModel
+import Algebra.Homology.Notation
 
 /-! # Global Sections -/
 

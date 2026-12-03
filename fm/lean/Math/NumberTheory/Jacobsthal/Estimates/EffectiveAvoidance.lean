@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.EffectiveCoordinateUnits
+import NumberTheory.Jacobsthal.Partitions.EffectiveCoordinateUnits
 
 namespace OAI
 

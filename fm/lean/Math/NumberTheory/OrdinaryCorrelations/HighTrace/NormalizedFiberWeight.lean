@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.TokenSlot
-import number_theory.ordinary_correlations.high_trace.BoundedMultiplicity
+import NumberTheory.OrdinaryCorrelations.HighTrace.TokenSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.BoundedMultiplicity
 
 namespace OAI
 

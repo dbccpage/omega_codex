@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.SupportDetection
-import algebraic_geometry.cycle_class.thom.intersection.Supports
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SupportDetection
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Supports
 
 /-! # Minimal Support -/
 

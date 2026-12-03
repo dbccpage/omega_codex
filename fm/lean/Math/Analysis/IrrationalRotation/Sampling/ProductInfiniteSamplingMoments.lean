@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.ProductSamplingMoments
-import analysis.irrational_rotation.sampling.SamplingAlmostSure
+import Analysis.IrrationalRotation.Sampling.ProductSamplingMoments
+import Analysis.IrrationalRotation.Sampling.SamplingAlmostSure
 import Mathlib.Probability.ProductMeasure
 
 namespace OAI

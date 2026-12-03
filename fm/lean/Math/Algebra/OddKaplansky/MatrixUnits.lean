@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.FreeBlocks
+import Algebra.OddKaplansky.FreeBlocks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineConvolutionPairing
+import Analysis.LipschitzHilbert.Fourier.LineConvolutionPairing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.CoordinateTransport
-import analysis.pde.schauder.calculus.schauder.HolderPullback
-import analysis.normed.function.holder.banach.Linear
+import Analysis.PDE.Dirichlet.CoordinateTransport
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderPullback
+import Analysis.Normed.Function.Holder.Banach.Linear
 import Mathlib.Analysis.Matrix.Normed
 
 open Set Metric

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.CoordinateMonomials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.CoordinateMonomials
 
 /-! # Chart Denominators -/
 

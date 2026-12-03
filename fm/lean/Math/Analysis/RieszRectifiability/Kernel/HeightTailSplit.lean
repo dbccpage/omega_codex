@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.FiniteShellTail
-import analysis.riesz_rectifiability.kernel.FarHeightTail
+import Analysis.RieszRectifiability.Kernel.FiniteShellTail
+import Analysis.RieszRectifiability.Kernel.FarHeightTail
 
 namespace OAI
 

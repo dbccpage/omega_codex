@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.PrimePrincipal
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalOrder
-import algebraic_geometry.intersection_theory.projection_formula.SurfacePrimeEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.PrimePrincipal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SurfacePrimeEuler
 
 /-! # Localized Principal Order -/
 

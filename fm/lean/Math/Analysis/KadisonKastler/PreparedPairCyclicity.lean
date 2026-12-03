@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CommonRightProjection
+import Analysis.KadisonKastler.CommonRightProjection
 
 namespace OAI
 

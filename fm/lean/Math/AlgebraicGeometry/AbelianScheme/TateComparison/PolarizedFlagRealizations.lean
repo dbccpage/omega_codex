@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricOppositeLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricWeilIntegralFrame
-import algebraic_geometry.abelian_scheme.tate_comparison.RecursiveFlagLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricBlockDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricOppositeLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricWeilIntegralFrame
+import AlgebraicGeometry.AbelianScheme.TateComparison.RecursiveFlagLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricBlockDetermination
 
 /-! # Polarized Flag Realizations -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.NormDivisor
-import algebraic_geometry.divisors.line_bundles.affine.FractionField
+import AlgebraicGeometry.Divisors.LineBundles.Affine.NormDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Affine.FractionField
 
 /-! # Fraction Norm Transport -/
 

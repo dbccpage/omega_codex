@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkResidueCRT
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueCRT
 
 namespace OAI
 

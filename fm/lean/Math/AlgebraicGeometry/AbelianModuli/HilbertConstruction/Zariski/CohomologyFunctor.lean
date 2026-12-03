@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyScalars
 
 /-! # Cohomology Functor -/
 

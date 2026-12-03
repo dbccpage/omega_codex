@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMWordLedger
-import computability.near_square_root.CRTControlledFlatSwaps
-import computability.near_square_root.InterchangeCalls
-import computability.near_square_root.InterchangeOpcodeTypes
+import Computability.NearSquareRoot.InterchangeROMWordLedger
+import Computability.NearSquareRoot.CRTControlledFlatSwaps
+import Computability.NearSquareRoot.InterchangeCalls
+import Computability.NearSquareRoot.InterchangeOpcodeTypes
 
 /-! # Native interpretation and pivot price of a literal address word -/
 

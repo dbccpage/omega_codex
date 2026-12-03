@@ -1,8 +1,8 @@
-import hierarchy.TaggedWidePacketWantedFields
-import hierarchy.ProbeFixedWidePacketShape
-import hierarchy.TaggedWirePacketCatalogueControls
-import hierarchy.TaggedWireEarnedStock
-import hierarchy.TaggedWireEarnedQuantities
+import Hierarchy.TaggedWidePacketWantedFields
+import Hierarchy.ProbeFixedWidePacketShape
+import Hierarchy.TaggedWirePacketCatalogueControls
+import Hierarchy.TaggedWireEarnedStock
+import Hierarchy.TaggedWireEarnedQuantities
 
 namespace OAI
 /-! # Both actual strip ballots publish native install and low-carry columns -/

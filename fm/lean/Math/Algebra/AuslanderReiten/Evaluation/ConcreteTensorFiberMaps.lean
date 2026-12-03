@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.evaluation.ConcreteTensorFiber
-import algebra.auslander_reiten.hom_complex.FullHomZeroRepresentative
-import algebra.auslander_reiten.coordinates.TensorComparisonZeroTransport
-import algebra.auslander_reiten.hom_complex.FullHomCompositionSquare
+import Algebra.AuslanderReiten.Evaluation.ConcreteTensorFiber
+import Algebra.AuslanderReiten.HomComplex.FullHomZeroRepresentative
+import Algebra.AuslanderReiten.Coordinates.TensorComparisonZeroTransport
+import Algebra.AuslanderReiten.HomComplex.FullHomCompositionSquare
 
 namespace OAI
 

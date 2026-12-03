@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductZeroChart
-import algebraic_geometry.formal_geometry.completion.FamilyLiftFactorization
-import algebraic_geometry.formal_geometry.completion.MonomorphismSheafLifts
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductZeroChart
+import AlgebraicGeometry.FormalGeometry.Completion.FamilyLiftFactorization
+import AlgebraicGeometry.FormalGeometry.Completion.MonomorphismSheafLifts
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Zero Chart Sheaf -/

@@ -1,6 +1,6 @@
-import probability.posterior_replicas.information.RandomCorrelation
-import probability.posterior_replicas.kernels.LiftedReplica
-import probability.posterior_replicas.kernels.ReplicaTupleMarginals
+import Probability.PosteriorReplicas.Information.RandomCorrelation
+import Probability.PosteriorReplicas.Kernels.LiftedReplica
+import Probability.PosteriorReplicas.Kernels.ReplicaTupleMarginals
 
 namespace OAI
 

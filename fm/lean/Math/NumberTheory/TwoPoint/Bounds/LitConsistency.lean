@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PartialCentering
-import number_theory.two_point.bounds.OccurrenceCounts
+import NumberTheory.TwoPoint.Bounds.PartialCentering
+import NumberTheory.TwoPoint.Bounds.OccurrenceCounts
 
 namespace OAI
 

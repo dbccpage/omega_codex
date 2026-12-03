@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularGrid
-import measure_theory.falconer.graphs.GraphBallCover
-import measure_theory.falconer.geometry.TubeFiberCoordinates
+import MeasureTheory.Falconer.Angular.AngularGrid
+import MeasureTheory.Falconer.Graphs.GraphBallCover
+import MeasureTheory.Falconer.Geometry.TubeFiberCoordinates
 
 namespace OAI
 

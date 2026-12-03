@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_general.FrameSheafSections
-import number_theory.padic_hodge.integral_comparison.constant_section.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.FrameSheafSections
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.SectionRestriction
 
 /-! # Frame Constants -/
 

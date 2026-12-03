@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.ContinuousPosteriorInterior
-import probability.free_ising.posterior.StoppingTimes
+import Probability.FreeIsing.Posterior.ContinuousPosteriorInterior
+import Probability.FreeIsing.Posterior.StoppingTimes
 
 namespace OAI
 

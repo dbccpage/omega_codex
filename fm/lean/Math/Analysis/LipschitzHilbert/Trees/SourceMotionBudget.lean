@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularLossMotion
-import analysis.lipschitz_hilbert.phase.SourcePhaseParameters
+import Analysis.LipschitzHilbert.Phase.AngularLossMotion
+import Analysis.LipschitzHilbert.Phase.SourcePhaseParameters
 
 namespace OAI
 

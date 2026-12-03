@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.CallableBootAddress
-import optimization.linear_programming.ram.CallableBootScalar
-import optimization.linear_programming.ram.CallableBootSave
-import optimization.linear_programming.ram.CallableFiniteInput
+import Optimization.LinearProgramming.RAM.CallableBootAddress
+import Optimization.LinearProgramming.RAM.CallableBootScalar
+import Optimization.LinearProgramming.RAM.CallableBootSave
+import Optimization.LinearProgramming.RAM.CallableFiniteInput
 
 /-! Ordinary contiguous input entry for callable arithmetic-RAM fragments. The
 whole physical memory equals the finite two-bank encoding at the return point. -/

@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedAddress
+import Computability.NearSquareRoot.SynchronizedAddress
 import Mathlib.Data.List.Sort
 
 /-! # Occupied tape addresses are traversed in mixed-radix order

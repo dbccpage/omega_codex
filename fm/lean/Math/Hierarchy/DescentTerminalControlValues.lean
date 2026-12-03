@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalBookRows
-import hierarchy.DescentTerminalBookPublish
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentTerminalBookRows
+import Hierarchy.DescentTerminalBookPublish
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # Primitive-port row and vertex counts from the six physical local book fields -/

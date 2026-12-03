@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.integral.ProductSupport
-import algebraic_geometry.cycle_class.thom.finite.ProductCoordinates
-import algebraic_geometry.complex_points.analytic.CycleStratumRealization
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductSupport
+import AlgebraicGeometry.CycleClass.Thom.Finite.ProductCoordinates
+import AlgebraicGeometry.ComplexPoints.Analytic.CycleStratumRealization
 
 /-! # Product Models -/
 

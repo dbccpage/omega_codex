@@ -1,7 +1,7 @@
-import hierarchy.ProbeSegments
-import hierarchy.ProbeFrame
-import hierarchy.ProbePerpendicular
-import linear_algebra.spectral_books.SpectralMetricLimit
+import Hierarchy.ProbeSegments
+import Hierarchy.ProbeFrame
+import Hierarchy.ProbePerpendicular
+import LinearAlgebra.SpectralBooks.SpectralMetricLimit
 
 namespace OAI
 /-! # Common signed axes for a finite pattern of increasingly long column segments -/

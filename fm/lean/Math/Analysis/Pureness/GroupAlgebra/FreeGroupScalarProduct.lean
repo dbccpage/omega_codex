@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.FreeGroupMatrixDimensions
-import analysis.pureness.states.ScalarTracialUltraproductTrace
+import Analysis.Pureness.GroupAlgebra.FreeGroupMatrixDimensions
+import Analysis.Pureness.States.ScalarTracialUltraproductTrace
 import Mathlib.Order.Filter.Ultrafilter.Basic
 
 namespace OAI

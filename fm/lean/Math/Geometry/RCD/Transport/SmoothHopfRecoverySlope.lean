@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PointedHopfErrorLimit
-import geometry.rcd.sobolev.SmoothLocalLipschitz
+import Geometry.RCD.Transport.PointedHopfErrorLimit
+import Geometry.RCD.Sobolev.SmoothLocalLipschitz
 
 namespace OAI
 

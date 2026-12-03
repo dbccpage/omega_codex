@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FreeHilbertEntries
-import analysis.commutator.GNSVectorEmbedding
-import analysis.commutator.IsometryCompression
+import Analysis.Commutator.FreeHilbertEntries
+import Analysis.Commutator.GNSVectorEmbedding
+import Analysis.Commutator.IsometryCompression
 
 namespace OAI
 

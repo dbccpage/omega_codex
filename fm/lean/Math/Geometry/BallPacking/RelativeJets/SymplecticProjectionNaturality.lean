@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.forms.ManifoldMapDifferential
+import Geometry.BallPacking.Forms.ManifoldMapDifferential
 
 namespace OAI
 

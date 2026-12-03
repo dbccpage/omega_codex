@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-!
 # Staging the persistent streams of a Horner round

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.HighRowsTermBounds
-import number_theory.dirichlet_l.detector.EulerRegion
+import NumberTheory.DirichletL.Detector.HighRowsTermBounds
+import NumberTheory.DirichletL.Detector.EulerRegion
 
 namespace OAI
 

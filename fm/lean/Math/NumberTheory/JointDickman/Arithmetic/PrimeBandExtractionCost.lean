@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CanonicalMellinBands
+import NumberTheory.JointDickman.Analysis.CanonicalMellinBands
 
 namespace OAI
 

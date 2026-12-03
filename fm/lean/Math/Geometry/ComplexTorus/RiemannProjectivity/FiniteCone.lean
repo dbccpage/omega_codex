@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.CompactAnalyticAt
-import geometry.complex_torus.riemann_projectivity.ConeImage
-import geometry.complex_torus.riemann_projectivity.ConeProjectionOf
+import Geometry.ComplexTorus.RiemannProjectivity.CompactAnalyticAt
+import Geometry.ComplexTorus.RiemannProjectivity.ConeImage
+import Geometry.ComplexTorus.RiemannProjectivity.ConeProjectionOf
 
 /-! # Finite Cone -/
 

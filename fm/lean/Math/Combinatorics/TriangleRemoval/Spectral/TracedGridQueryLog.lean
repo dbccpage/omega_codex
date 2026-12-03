@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.asymptotics.FreshLogExposeLabeled
+import Combinatorics.TriangleRemoval.Asymptotics.FreshLogExposeLabeled
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.SetSatisfactionBounded
-import computability.degree_rigidity.constructibility.ConstructibleTupleSpace
+import Computability.DegreeRigidity.Syntax.SetSatisfactionBounded
+import Computability.DegreeRigidity.Constructibility.ConstructibleTupleSpace
 
 namespace OAI
 

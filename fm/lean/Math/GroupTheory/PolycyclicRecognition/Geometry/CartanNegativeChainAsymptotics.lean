@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanRayFactorContraction
-import group_theory.polycyclic_recognition.analysis.CoarseNegativeQuotient
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayFactorContraction
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseNegativeQuotient
 
 namespace OAI
 

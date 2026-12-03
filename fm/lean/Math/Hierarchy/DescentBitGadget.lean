@@ -1,5 +1,5 @@
-import hierarchy.DescentBitQuotient
-import hierarchy.DescentRecordedHistory
+import Hierarchy.DescentBitQuotient
+import Hierarchy.DescentRecordedHistory
 
 namespace OAI
 /-! # Original atoms and six genuinely new scalar calls under one selected substitution -/

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.RealQuadraticField
-import representation_theory.theta.adelic.QuadraticFieldAction
+import RepresentationTheory.Theta.Adelic.RealQuadraticField
+import RepresentationTheory.Theta.Adelic.QuadraticFieldAction
 
 /-! # Real Field Coordinates -/
 

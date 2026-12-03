@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.DualDataEquality
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.DualDataEquality
 
 /-! # Given Dual Group Compatibility -/
 

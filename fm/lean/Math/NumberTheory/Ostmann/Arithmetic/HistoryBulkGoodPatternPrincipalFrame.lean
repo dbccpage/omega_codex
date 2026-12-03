@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGoodPatternPrincipalFrameDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGoodPatternPrincipalFrameDefs
 
 namespace OAI
 

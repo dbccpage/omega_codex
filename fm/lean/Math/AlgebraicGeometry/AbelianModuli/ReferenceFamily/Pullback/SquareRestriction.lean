@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorCechCoefficients
-import representation_theory.theta.geometric.pullback.SquareFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorCechCoefficients
+import RepresentationTheory.Theta.Geometric.Pullback.SquareFrames
 
 /-! # Square Restriction -/
 

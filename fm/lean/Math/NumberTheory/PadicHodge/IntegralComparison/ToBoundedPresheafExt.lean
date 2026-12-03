@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallineCohomology
-import number_theory.padic_hodge.integral_comparison.sheaf.ExtRestrictionCoordinates
-import number_theory.padic_hodge.integral_comparison.sheaf.SectionCohomologyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.ExtRestrictionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.SectionCohomologyCoordinates
 
 /-! # To Bounded Presheaf Ext -/
 

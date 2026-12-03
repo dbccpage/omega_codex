@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryInitialReadSpace
-import combinatorics.edit_approximation.queries.QueryGatherSpace
-import combinatorics.edit_approximation.queries.QueryInitialConeProgram
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryInitialReadSpace
+import Combinatorics.EditApproximation.Queries.QueryGatherSpace
+import Combinatorics.EditApproximation.Queries.QueryInitialConeProgram
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

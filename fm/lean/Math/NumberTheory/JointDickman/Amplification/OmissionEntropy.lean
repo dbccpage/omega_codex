@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SubsetCountBounds
-import number_theory.joint_dickman.amplification.PrefixOmissions
+import NumberTheory.JointDickman.Amplification.SubsetCountBounds
+import NumberTheory.JointDickman.Amplification.PrefixOmissions
 
 namespace OAI
 

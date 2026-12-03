@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CompactDualCost
+import Geometry.RCD.Transport.CompactDualCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LinearDescent
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HodgeLinearMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LinearDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HodgeLinearMap
 
 /-! # Hodge Fullness -/
 

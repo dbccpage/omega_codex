@@ -1,4 +1,4 @@
-import analysis.calculus.current.fiber.TimeBounds
+import Analysis.Calculus.Current.Fiber.TimeBounds
 
 /-! The pushforward of the radial field in the defining holomorphic coordinates. -/
 

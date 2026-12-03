@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ResidueWordDependence
+import NumberTheory.TwoPoint.Bounds.ResidueWordDependence
 
 namespace OAI
 

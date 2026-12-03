@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LogCoefficientEnergy
-import number_theory.cubic_moment.estimates.DilatedNoncubeSieve
-import number_theory.cubic_moment.estimates.StructuredFrequencyPolynomial
+import NumberTheory.CubicMoment.Estimates.LogCoefficientEnergy
+import NumberTheory.CubicMoment.Estimates.DilatedNoncubeSieve
+import NumberTheory.CubicMoment.Estimates.StructuredFrequencyPolynomial
 
 namespace OAI
 

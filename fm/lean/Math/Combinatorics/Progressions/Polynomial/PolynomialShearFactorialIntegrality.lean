@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.WeightedLoweringAction
-import combinatorics.progressions.lattices.FactorialIntegerScalars
-import combinatorics.progressions.lattices.IntegerWeightedLoweringGroup
-import combinatorics.progressions.polynomial.PolynomialSymbolicShearWeightedDegree
+import Combinatorics.Progressions.Estimates.WeightedLoweringAction
+import Combinatorics.Progressions.Lattices.FactorialIntegerScalars
+import Combinatorics.Progressions.Lattices.IntegerWeightedLoweringGroup
+import Combinatorics.Progressions.Polynomial.PolynomialSymbolicShearWeightedDegree
 
 namespace OAI
 

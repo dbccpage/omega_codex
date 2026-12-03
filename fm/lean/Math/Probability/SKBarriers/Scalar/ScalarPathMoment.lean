@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarCDFLimit
-import probability.sk_barriers.scalar.ScalarTiltedExpectation
-import probability.sk_barriers.hierarchy.HierarchyExponentialMoment
+import Probability.SKBarriers.Scalar.ScalarCDFLimit
+import Probability.SKBarriers.Scalar.ScalarTiltedExpectation
+import Probability.SKBarriers.Hierarchy.HierarchyExponentialMoment
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.ProperFunctionsEq
-import algebraic_geometry.quotients.finite_descent.ReducedSectionsEq
-import algebraic_geometry.quotients.finite_descent.TensorSection
-import algebraic_geometry.quotients.finite_descent.PicardPullbackId
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperFunctionsEq
+import AlgebraicGeometry.Quotients.FiniteDescent.ReducedSectionsEq
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorSection
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPullbackId
 
 /-! # Section Pair -/
 

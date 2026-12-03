@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleProgram
-import computability.near_square_root.ScheduleGeneratorCode
+import Computability.NearSquareRoot.ScheduleProgram
+import Computability.NearSquareRoot.ScheduleGeneratorCode
 
 /-!
 # Effective serialization of interpreter transition tables

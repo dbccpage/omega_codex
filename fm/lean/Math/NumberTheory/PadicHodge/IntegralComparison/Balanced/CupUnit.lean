@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.balanced.CupAlgebra
-import number_theory.padic_hodge.integral_comparison.balanced.WittCupUnit
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.CupAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.WittCupUnit
 
 /-! # Cup Unit -/
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ConcreteSpectral
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
-import analysis.irrational_rotation.operators.CommutantProper
+import Analysis.IrrationalRotation.Model.ConcreteSpectral
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Operators.CommutantProper
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationTensorTwists
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoherentGlobalGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.ModuleZeroCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationTensorTwists
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoherentGlobalGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.ModuleZeroCriterion
 
 /-! # Projective Global Generation -/
 

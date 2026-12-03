@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.encoding.Serialization
-import computability.vertex_cover.reduction.CloneGap
+import Computability.VertexCover.Encoding.Serialization
+import Computability.VertexCover.Reduction.CloneGap
 
 namespace OAI
 

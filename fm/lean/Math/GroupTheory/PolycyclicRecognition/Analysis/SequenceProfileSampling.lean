@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponential
-import group_theory.polycyclic_recognition.analysis.GoodProfileSampling
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponential
+import GroupTheory.PolycyclicRecognition.Analysis.GoodProfileSampling
 
 namespace OAI
 

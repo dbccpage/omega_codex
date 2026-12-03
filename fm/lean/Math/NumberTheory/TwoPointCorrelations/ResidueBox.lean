@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.CRTComparison
-import number_theory.two_point_correlations.FiniteProbability
+import NumberTheory.TwoPointCorrelations.CRTComparison
+import NumberTheory.TwoPointCorrelations.FiniteProbability
 
 namespace OAI
 

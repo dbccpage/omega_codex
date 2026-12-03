@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.WeightedShiftParameters
+import NumberTheory.TwoPoint.Bounds.WeightedShiftParameters
 
 namespace OAI
 

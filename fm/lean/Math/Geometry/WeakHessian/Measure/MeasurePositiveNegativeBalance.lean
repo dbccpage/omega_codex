@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.CappedExcess
+import Geometry.WeakHessian.LocalBounds.CappedExcess
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationHistoryBounds
-import computability.vpvnp.CompressedRAMMonomials
-import computability.vpvnp.CompressorShrinkMotifOrder
+import Computability.VPVNP.PairSimulationHistoryBounds
+import Computability.VPVNP.CompressedRAMMonomials
+import Computability.VPVNP.CompressorShrinkMotifOrder
 
 /-!
 # Binary readers for the repeated RAM compressor

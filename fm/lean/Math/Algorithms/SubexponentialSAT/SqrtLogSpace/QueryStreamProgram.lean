@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleCommand
-import algorithms.subexponential_sat.sqrt_log_space.DifferencePairsSpace
-import algorithms.subexponential_sat.sqrt_log_space.NativeLayoutLoad
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadLoader
-import algorithms.subexponential_sat.sqrt_log_space.QueryNodeFinish
-import algorithms.subexponential_sat.sqrt_log_space.QueryReconstruction
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleCommand
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DifferencePairsSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLayoutLoad
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadLoader
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryNodeFinish
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryReconstruction
 
 /-! The fixed streaming query runs the actual pair DFS, attained-signature
 DFS, two-pass visitor, node readout and canonical count reconstruction. Its

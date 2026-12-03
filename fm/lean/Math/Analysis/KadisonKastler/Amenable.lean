@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Basic
+import Analysis.KadisonKastler.Basic
 import Mathlib.Tactic.Linarith
 
 namespace OAI

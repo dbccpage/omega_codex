@@ -1,5 +1,5 @@
-import computability.vpvnp.RankQueryGramRead
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.RankQueryGramRead
+import Computability.VPVNP.RoutineSpace
 
 /-! # Live storage for two nested Macaulay reads
 

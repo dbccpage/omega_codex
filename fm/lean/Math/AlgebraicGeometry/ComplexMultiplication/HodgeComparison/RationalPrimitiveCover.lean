@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LocalCochainNormalization
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalIntegrationDefect
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LocalCochainNormalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalIntegrationDefect
 
 /-! # Rational Primitive Cover -/
 

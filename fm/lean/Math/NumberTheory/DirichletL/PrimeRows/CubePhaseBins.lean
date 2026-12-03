@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RayPhaseBins
-import number_theory.dirichlet_l.prime_rows.CubeScale
+import NumberTheory.DirichletL.Detector.RayPhaseBins
+import NumberTheory.DirichletL.PrimeRows.CubeScale
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMOpcodeExecutionLayout
+import Computability.VPVNP.PrimedInputRAMOpcodeExecutionLayout
 
 /-!
 # Transferring the physical input prefix to the grammar phase

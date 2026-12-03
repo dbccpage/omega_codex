@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.DataTheta
-import representation_theory.theta.adelic.SiegelBranchData
-import representation_theory.theta.adelic.ConstructSplitPolarization
-import representation_theory.theta.adelic.IdeleClassInjection
+import RepresentationTheory.Theta.Adelic.DataTheta
+import RepresentationTheory.Theta.Adelic.SiegelBranchData
+import RepresentationTheory.Theta.Adelic.ConstructSplitPolarization
+import RepresentationTheory.Theta.Adelic.IdeleClassInjection
 
 /-! # Data -/
 

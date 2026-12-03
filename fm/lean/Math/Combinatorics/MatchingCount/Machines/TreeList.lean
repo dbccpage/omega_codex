@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeFold
-import combinatorics.matching_count.machines.TreeChoice
+import Combinatorics.MatchingCount.Machines.TreeFold
+import Combinatorics.MatchingCount.Machines.TreeChoice
 
 namespace OAI
 

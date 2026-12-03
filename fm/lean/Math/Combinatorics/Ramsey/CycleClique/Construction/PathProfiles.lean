@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.AssignedAmounts
-import combinatorics.ramsey.cycle_clique.construction.Patterns
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedAmounts
+import Combinatorics.Ramsey.CycleClique.Construction.Patterns
 
 namespace OAI
 

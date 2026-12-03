@@ -1,4 +1,4 @@
-import probability.classical_on.ExpMoments
+import Probability.ClassicalON.ExpMoments
 
 namespace OAI
 

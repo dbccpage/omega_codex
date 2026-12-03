@@ -8,8 +8,8 @@ import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 import Mathlib.CategoryTheory.Abelian.Injective.Ext
 import Mathlib.CategoryTheory.Abelian.RightDerived
 import Mathlib.CategoryTheory.Sites.GlobalSections
-import algebraic_geometry.sheaf_cohomology.cech.Compat
-import algebraic_geometry.sheaf_cohomology.cech.GlobalSectionsFunctor
+import AlgebraicGeometry.SheafCohomology.Cech.Compat
+import AlgebraicGeometry.SheafCohomology.Cech.GlobalSectionsFunctor
 
 /-! # Derived Global Sections -/
 

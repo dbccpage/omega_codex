@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowJacobianVariation
-import mathematical_physics.continuum_coulomb.nuclei.FlowMatrix
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowJacobianVariation
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowMatrix
 
 namespace OAI
 

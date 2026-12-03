@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReferenceIntersectionColimit
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.DiagramGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReferenceIntersectionColimit
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.DiagramGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
 
 /-! # Reference Intersection Projectivity -/
 

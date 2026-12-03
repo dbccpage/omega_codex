@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.DerivativeIndex
-import geometry.taming_compatibility.elliptic.ChartGarding
+import Geometry.TamingCompatibility.Elliptic.DerivativeIndex
+import Geometry.TamingCompatibility.Elliptic.ChartGarding
 
 namespace OAI
 

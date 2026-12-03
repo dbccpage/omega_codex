@@ -1,4 +1,4 @@
-import probability.radial_transition.CorePressureUpper
+import Probability.RadialTransition.CorePressureUpper
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonMiddleMass
+import Probability.SLE.Gauge.RibbonMiddleMass
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 namespace OAI

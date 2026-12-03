@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ProjectedGrid
-import number_theory.totient_asymptotic.FirstCollision
+import NumberTheory.TotientAsymptotic.ProjectedGrid
+import NumberTheory.TotientAsymptotic.FirstCollision
 
 namespace OAI
 

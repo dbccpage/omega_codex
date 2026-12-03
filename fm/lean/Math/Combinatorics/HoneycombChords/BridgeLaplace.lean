@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.BridgeMass
-import combinatorics.honeycomb_chords.LaplaceProfile
+import Combinatorics.HoneycombChords.BridgeMass
+import Combinatorics.HoneycombChords.LaplaceProfile
 
 namespace OAI
 

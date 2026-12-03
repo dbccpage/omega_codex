@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.SheafificationTensorAssociator
-import algebraic_geometry.sheaf_cohomology.projective.TensorTripleNaturality
+import AlgebraicGeometry.SheafCohomology.Projective.SheafificationTensorAssociator
+import AlgebraicGeometry.SheafCohomology.Projective.TensorTripleNaturality
 
 /-! # Local Tensor Section Coherence -/
 

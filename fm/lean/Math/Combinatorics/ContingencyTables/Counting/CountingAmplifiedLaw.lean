@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CountingAmplifiedProgram
-import combinatorics.contingency_tables.transport.FiniteObservableTransport
-import combinatorics.contingency_tables.counting.CountingDirectSemantics
-import combinatorics.contingency_tables.counting.CountingPublicInputBounds
+import Combinatorics.ContingencyTables.Counting.CountingAmplifiedProgram
+import Combinatorics.ContingencyTables.Transport.FiniteObservableTransport
+import Combinatorics.ContingencyTables.Counting.CountingDirectSemantics
+import Combinatorics.ContingencyTables.Counting.CountingPublicInputBounds
 
 namespace OAI
 

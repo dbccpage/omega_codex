@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.ExceptionalFibers
+import AlgebraicGeometry.NumericalDimension.ExceptionalFibers
 
 namespace OAI
 

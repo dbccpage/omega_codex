@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketOpcode
-import hierarchy.TaggedWireAggregatePrefix
+import Hierarchy.TaggedWirePacketOpcode
+import Hierarchy.TaggedWireAggregatePrefix
 
 namespace OAI
 /-! # The actual finite comparisons for the location of a paid subword in its gathered chord -/

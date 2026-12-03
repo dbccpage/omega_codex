@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.affine.ChartFormEvaluation
-import algebraic_geometry.comparison.betti.pure.CovectorExteriorBasis
+import AlgebraicGeometry.Comparison.Betti.Affine.ChartFormEvaluation
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorExteriorBasis
 
 /-! # Chart Symbol Coefficients -/
 

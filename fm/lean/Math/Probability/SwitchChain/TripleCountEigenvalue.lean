@@ -1,5 +1,5 @@
-import probability.switch_chain.TripleCountLaw
-import probability.switch_chain.CountEigenEquation
+import Probability.SwitchChain.TripleCountLaw
+import Probability.SwitchChain.CountEigenEquation
 
 namespace OAI
 

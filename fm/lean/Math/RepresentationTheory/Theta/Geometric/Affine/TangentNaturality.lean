@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.affine.Tangents
+import RepresentationTheory.Theta.Geometric.Affine.Tangents
 
 /-! # Tangent Naturality -/
 

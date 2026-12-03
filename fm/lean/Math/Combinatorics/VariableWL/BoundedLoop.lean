@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.BinaryMachine
+import Combinatorics.VariableWL.BinaryMachine
 
 namespace OAI
 

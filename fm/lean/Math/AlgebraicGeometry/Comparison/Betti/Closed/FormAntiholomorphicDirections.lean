@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.AntiholomorphicContraction
-import algebraic_geometry.comparison.betti.VectorAntiholomorphicDerivative
+import AlgebraicGeometry.Comparison.Betti.Open.AntiholomorphicContraction
+import AlgebraicGeometry.Comparison.Betti.VectorAntiholomorphicDerivative
 
 /-! # Form Antiholomorphic Directions -/
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LeafNormalizationInjectivity
+import NumberTheory.DukePrimeDegree.Geometry.LeafNormalizationInjectivity
 
 namespace OAI
 

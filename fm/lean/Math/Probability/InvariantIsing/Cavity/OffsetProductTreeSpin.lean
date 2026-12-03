@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.OffsetProductSpin
+import Probability.InvariantIsing.Cavity.OffsetProductSpin
 
 namespace OAI
 

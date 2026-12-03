@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.SmoothModel
-import algebraic_geometry.hodge_conjecture.cm_variety.IntrinsicPeriodComparison
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusOperations
-import geometry.complex_torus.riemann_projectivity.GroupFrom
-import geometry.complex_torus.riemann_projectivity.HolomorphicManifold
+import AlgebraicGeometry.HodgeConjecture.CMVariety.SmoothModel
+import AlgebraicGeometry.HodgeConjecture.CMVariety.IntrinsicPeriodComparison
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusOperations
+import Geometry.ComplexTorus.RiemannProjectivity.GroupFrom
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicManifold
 
 /-! # Algebraic Abelian Torus Model -/
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.JetNetExtension
-import geometry.nodal_sets.waves.LatticeNeighborhoodJets
-import geometry.nodal_sets.waves.LatticeProbabilityRates
+import Geometry.NodalSets.Elliptic.JetNetExtension
+import Geometry.NodalSets.Waves.LatticeNeighborhoodJets
+import Geometry.NodalSets.Waves.LatticeProbabilityRates
 
 namespace OAI
 

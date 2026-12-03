@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalSelectedReportRows
 
 /-! # The original report chart on each deployed calendar team -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.TangentComparisonNeighborhood
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruenceSupport
+import AlgebraicGeometry.Resolution.Blowups.Global.TangentComparisonNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruenceSupport
 
 /-! # Tangent Blowup Congruence -/
 

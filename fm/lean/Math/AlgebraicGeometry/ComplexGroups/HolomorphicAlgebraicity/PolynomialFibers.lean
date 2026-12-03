@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.LocalPreparation
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ContourRemainderAt
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.LocalPreparation
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ContourRemainderAt
 
 /-! # Polynomial Fibers -/
 

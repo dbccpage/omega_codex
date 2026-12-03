@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicDateMachine
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPublicDateMachine
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! Attach the actual native predecessor-register publisher to its public date. -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.GCDReduction
+import NumberTheory.Ostmann.Characters.GCDReduction
 
 namespace OAI
 

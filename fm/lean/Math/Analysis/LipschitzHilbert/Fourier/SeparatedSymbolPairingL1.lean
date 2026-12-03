@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ModulatedInverseL1
+import Analysis.LipschitzHilbert.Fourier.ModulatedInverseL1
 
 namespace OAI
 

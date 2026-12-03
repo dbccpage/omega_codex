@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.ReciprocalDifferencingBudget
-import number_theory.egyptian_fractions.CorrelationPhase
-import number_theory.egyptian_fractions.ReciprocalPhasePreparation
+import NumberTheory.EgyptianFractions.ReciprocalDifferencingBudget
+import NumberTheory.EgyptianFractions.CorrelationPhase
+import NumberTheory.EgyptianFractions.ReciprocalPhasePreparation
 
 namespace OAI
 noncomputable section

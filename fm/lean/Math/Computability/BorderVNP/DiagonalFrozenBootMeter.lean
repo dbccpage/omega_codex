@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenSignedDeployment
+import Computability.BorderVNP.DiagonalFrozenSignedDeployment
 
 /-! # The signed processor's actual startup cost before selecting any site -/
 

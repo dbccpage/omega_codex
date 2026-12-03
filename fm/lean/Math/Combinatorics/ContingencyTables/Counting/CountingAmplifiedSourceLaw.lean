@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CountingBranchSuccess
-import combinatorics.contingency_tables.counting.CountingExecutedMachine
-import combinatorics.contingency_tables.counting.CountingPositiveWordLaw
-import combinatorics.contingency_tables.counting.ComputedCountingWords
+import Combinatorics.ContingencyTables.Counting.CountingBranchSuccess
+import Combinatorics.ContingencyTables.Counting.CountingExecutedMachine
+import Combinatorics.ContingencyTables.Counting.CountingPositiveWordLaw
+import Combinatorics.ContingencyTables.Counting.ComputedCountingWords
 
 namespace OAI
 

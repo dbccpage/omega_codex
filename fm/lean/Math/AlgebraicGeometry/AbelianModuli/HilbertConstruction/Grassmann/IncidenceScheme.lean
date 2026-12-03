@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ParameterLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ParameterLoci
 
 /-! # Incidence Scheme -/
 

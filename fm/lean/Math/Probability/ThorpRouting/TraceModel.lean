@@ -1,4 +1,4 @@
-import probability.thorp_routing.harmonic.Main
+import Probability.ThorpRouting.Harmonic.Main
 
 namespace OAI
 

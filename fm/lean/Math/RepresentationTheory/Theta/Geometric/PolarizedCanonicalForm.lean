@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.PresentedDiagonalForm
-import algebraic_geometry.abelian_moduli.reference_family.polarization.HomologyForm
-import representation_theory.theta.geometric.complex.FamilyPresentation
+import RepresentationTheory.Theta.Geometric.PresentedDiagonalForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarization.HomologyForm
+import RepresentationTheory.Theta.Geometric.Complex.FamilyPresentation
 
 /-! # Polarized Canonical Form -/
 

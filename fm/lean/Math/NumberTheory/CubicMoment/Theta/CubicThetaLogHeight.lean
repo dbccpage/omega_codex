@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaHyperbolicOperator
+import NumberTheory.CubicMoment.Theta.CubicThetaHyperbolicOperator
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 
 namespace OAI

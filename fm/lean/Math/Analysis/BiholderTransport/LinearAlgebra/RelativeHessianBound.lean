@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ContactStationarity
-import analysis.biholder_transport.contact.LocalUniformTestPDE
-import analysis.biholder_transport.linear_algebra.NormDetCoercivity
+import Analysis.BiholderTransport.LinearAlgebra.ContactStationarity
+import Analysis.BiholderTransport.Contact.LocalUniformTestPDE
+import Analysis.BiholderTransport.LinearAlgebra.NormDetCoercivity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanGeneratorSchemes
-import group_theory.polycyclic_recognition.algebra.RescaledUniformGeneration
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledUniformGeneration
 
 namespace OAI
 

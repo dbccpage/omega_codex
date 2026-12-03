@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspRemainderBound
-import number_theory.cubic_moment.theta.CubicThetaHorizontalCompact
-import number_theory.cubic_moment.theta.CubicThetaArithmeticSection
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspRemainderBound
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalCompact
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticSection
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

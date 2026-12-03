@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.TransferProjection
+import Combinatorics.HoneycombChords.TransferProjection
 
 namespace OAI
 

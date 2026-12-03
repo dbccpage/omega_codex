@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.BilateralBoundaryPair
-import analysis.kadison_kastler.BoundaryPairInvariance
-import analysis.kadison_kastler.RandomWalkPrefix
+import Analysis.KadisonKastler.BilateralBoundaryPair
+import Analysis.KadisonKastler.BoundaryPairInvariance
+import Analysis.KadisonKastler.RandomWalkPrefix
 
 namespace OAI
 

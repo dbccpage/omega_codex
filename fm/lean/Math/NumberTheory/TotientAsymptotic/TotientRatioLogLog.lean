@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.MertensProduct
-import number_theory.totient_asymptotic.CanceledPrimeMass
+import NumberTheory.TotientAsymptotic.MertensProduct
+import NumberTheory.TotientAsymptotic.CanceledPrimeMass
 
 namespace OAI
 

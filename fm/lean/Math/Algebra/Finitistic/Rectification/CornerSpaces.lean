@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Prod
 import Mathlib.Tactic.FinCases
-import algebra.finitistic.encoding.QuadraticEncoding
+import Algebra.Finitistic.Encoding.QuadraticEncoding
 
 namespace OAI
 

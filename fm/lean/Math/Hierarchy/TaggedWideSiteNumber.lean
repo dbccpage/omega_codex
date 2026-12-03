@@ -1,5 +1,5 @@
-import hierarchy.ProbeSiteAddress
-import hierarchy.TaggedWireRolePageCore
+import Hierarchy.ProbeSiteAddress
+import Hierarchy.TaggedWireRolePageCore
 
 namespace OAI
 /-! # Public inverse of the actual blown-up site to column projection -/

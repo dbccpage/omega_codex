@@ -1,8 +1,8 @@
-import analysis.fourier.square_function.CubeKernels
-import analysis.fourier.square_function.ScaleVectors
-import analysis.fourier.square_function.ScaleDecomposition
-import analysis.fourier.square_function.SharpEnvelope
-import analysis.fourier.square_function.MiddleAverage
+import Analysis.Fourier.SquareFunction.CubeKernels
+import Analysis.Fourier.SquareFunction.ScaleVectors
+import Analysis.Fourier.SquareFunction.ScaleDecomposition
+import Analysis.Fourier.SquareFunction.SharpEnvelope
+import Analysis.Fourier.SquareFunction.MiddleAverage
 
 open OAI.Analysis.Fourier.Wave
 

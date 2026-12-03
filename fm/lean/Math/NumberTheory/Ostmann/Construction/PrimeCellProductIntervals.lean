@@ -1,6 +1,6 @@
 import Mathlib.Data.List.OfFn
-import number_theory.ostmann.arithmetic.PrimeWordCellGeometry
-import number_theory.ostmann.characters.CharacterWordIntervals
+import NumberTheory.Ostmann.Arithmetic.PrimeWordCellGeometry
+import NumberTheory.Ostmann.Characters.CharacterWordIntervals
 
 namespace OAI
 

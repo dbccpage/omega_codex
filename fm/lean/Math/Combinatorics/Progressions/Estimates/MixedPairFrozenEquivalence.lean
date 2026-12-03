@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.MixedOriginalPairFrequency
+import Combinatorics.Progressions.Fourier.MixedOriginalPairFrequency
 
 namespace OAI
 

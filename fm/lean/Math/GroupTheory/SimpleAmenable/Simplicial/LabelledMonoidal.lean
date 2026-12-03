@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.BooleanStages
+import GroupTheory.SimpleAmenable.Configurations.BooleanStages
 
 namespace OAI
 

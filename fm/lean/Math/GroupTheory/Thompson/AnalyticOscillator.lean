@@ -1,6 +1,6 @@
-import group_theory.thompson.AnalyticPlaneOscillator
-import group_theory.thompson.AnalyticLpCalculus
-import group_theory.thompson.AnalyticSinc
+import GroupTheory.Thompson.AnalyticPlaneOscillator
+import GroupTheory.Thompson.AnalyticLpCalculus
+import GroupTheory.Thompson.AnalyticSinc
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

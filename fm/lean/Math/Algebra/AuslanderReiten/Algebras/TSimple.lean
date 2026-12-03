@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.algebras.SimpleModule
-import algebra.auslander_reiten.algebras.TrivialExtension
+import Algebra.AuslanderReiten.Algebras.SimpleModule
+import Algebra.AuslanderReiten.Algebras.TrivialExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.WholeArrayPositiveSplit
-import computability.perfect_completeness.machines.WholeArrayOwnInputLaw
+import Computability.PerfectCompleteness.Foundations.WholeArrayPositiveSplit
+import Computability.PerfectCompleteness.Machines.WholeArrayOwnInputLaw
 
 namespace OAI
 

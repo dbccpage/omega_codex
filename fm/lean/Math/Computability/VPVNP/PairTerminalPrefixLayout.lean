@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTerminalPrefixSegment
-import computability.vpvnp.PairTraversalTerminalBootstrap
+import Computability.VPVNP.PairTerminalPrefixSegment
+import Computability.VPVNP.PairTraversalTerminalBootstrap
 
 /-!
 # Terminal width scan in the actual descriptor workspace

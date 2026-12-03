@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalBootedProfilePublication
+import Computability.BorderVNP.DiagonalBootedProfilePublication
 
 /-! # Reusing one returned packet at the deployed operand addresses -/
 

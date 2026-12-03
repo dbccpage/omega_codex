@@ -1,4 +1,4 @@
-import hierarchy.DescentReachedOrdinaryBook
+import Hierarchy.DescentReachedOrdinaryBook
 
 namespace OAI
 /-! # The group, block and dense native rack number of every reached scalar row -/

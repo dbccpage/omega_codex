@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverJournalMemory
-import hierarchy.TraceReceiverJournalWires
-import hierarchy.TraceReceiverFramedRoot
-import hierarchy.TraceReceiverGridWindow
+import Hierarchy.TraceReceiverJournalMemory
+import Hierarchy.TraceReceiverJournalWires
+import Hierarchy.TraceReceiverFramedRoot
+import Hierarchy.TraceReceiverGridWindow
 
 namespace OAI
 /-! # The authentic static root receipt at the elected receiver image -/

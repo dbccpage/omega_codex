@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ConditionalDensity
-import analysis.coulomb_radii.form_domain.ExplicitMultiplyGradient
-import analysis.coulomb_radii.packets.PatchKernelDuality
+import Analysis.CoulombRadii.RandomFields.ConditionalDensity
+import Analysis.CoulombRadii.FormDomain.ExplicitMultiplyGradient
+import Analysis.CoulombRadii.Packets.PatchKernelDuality
 
 namespace OAI
 

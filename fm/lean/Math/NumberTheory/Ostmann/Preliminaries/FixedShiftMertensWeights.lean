@@ -1,7 +1,7 @@
-import number_theory.ostmann.preliminaries.FixedShiftEulerLower
-import number_theory.ostmann.preliminaries.BoundedSieveSubsets
-import number_theory.ostmann.MainWithoutProgression
-import number_theory.ostmann.zero_density.MertensFromProgression
+import NumberTheory.Ostmann.Preliminaries.FixedShiftEulerLower
+import NumberTheory.Ostmann.Preliminaries.BoundedSieveSubsets
+import NumberTheory.Ostmann.MainWithoutProgression
+import NumberTheory.Ostmann.ZeroDensity.MertensFromProgression
 
 namespace OAI
 

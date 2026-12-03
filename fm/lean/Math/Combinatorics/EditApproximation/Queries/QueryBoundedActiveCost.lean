@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryActiveCost
+import Combinatorics.EditApproximation.Queries.QueryActiveCost
 
 namespace OAI
 

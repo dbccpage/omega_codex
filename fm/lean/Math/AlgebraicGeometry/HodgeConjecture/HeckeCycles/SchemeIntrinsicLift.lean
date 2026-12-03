@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.LiftRecovery
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.LiftRecovery
 
 /-! # Scheme Intrinsic Lift -/
 

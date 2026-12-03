@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticFirstTotalGrowth
-import number_theory.ostmann.quadratic.QuadraticSmallTotalGrowth
-import number_theory.ostmann.quadratic.QuadraticGcdCorrectionAssembly
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstTotalGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallTotalGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdCorrectionAssembly
 
 namespace OAI
 

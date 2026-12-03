@@ -1,6 +1,6 @@
-import analysis.brenier.AffineOptimality
-import analysis.brenier.Cube
-import analysis.brenier.SharpMaps
+import Analysis.Brenier.AffineOptimality
+import Analysis.Brenier.Cube
+import Analysis.Brenier.SharpMaps
 
 namespace OAI
 

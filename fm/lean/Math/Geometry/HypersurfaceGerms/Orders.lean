@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hypersurface_germs.Jets
-import geometry.hypersurface_germs.Preparation
+import Geometry.HypersurfaceGerms.Jets
+import Geometry.HypersurfaceGerms.Preparation
 
 namespace OAI
 

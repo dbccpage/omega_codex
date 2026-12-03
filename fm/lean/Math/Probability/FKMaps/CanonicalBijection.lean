@@ -1,6 +1,6 @@
-import probability.fk_maps.InventoryDrift
-import probability.fk_maps.Matching
-import probability.fk_maps.TourActivity
+import Probability.FKMaps.InventoryDrift
+import Probability.FKMaps.Matching
+import Probability.FKMaps.TourActivity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedMatrixUltraproduct
-import analysis.kadison_kastler.FreeHaar
+import Analysis.KadisonKastler.PublishedMatrixUltraproduct
+import Analysis.KadisonKastler.FreeHaar
 
 namespace OAI
 

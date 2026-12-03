@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddress
-import computability.near_square_root.InterchangeRequestHeader
+import Computability.NearSquareRoot.InterchangeROMAddress
+import Computability.NearSquareRoot.InterchangeRequestHeader
 
 /-! # A single finite-control kernel for splitting a recursive request header -/
 

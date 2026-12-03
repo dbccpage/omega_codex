@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityCompressionFactors
+import Probability.InvariantIsing.Cavity.CavityCompressionFactors
 
 namespace OAI
 

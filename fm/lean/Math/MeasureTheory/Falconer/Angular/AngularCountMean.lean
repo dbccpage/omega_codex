@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularStripMeasure
+import MeasureTheory.Falconer.Angular.AngularStripMeasure
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

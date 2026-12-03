@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitState
-import optimization.linear_programming.lattice.BitList
-import computability.quantum_factoring.BitStackIntegers
+import Optimization.LinearProgramming.Lattice.BitState
+import Optimization.LinearProgramming.Lattice.BitList
+import Computability.QuantumFactoring.BitStackIntegers
 
 /-! Row primitives for the packed integral LLL state. Every read, update and signed
 integer operation is a finite Boolean-stack procedure with a verified polynomial clock. -/

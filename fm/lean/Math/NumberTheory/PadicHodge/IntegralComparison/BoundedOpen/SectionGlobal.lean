@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionComplex
-import number_theory.padic_hodge.integral_comparison.bounded_open.Support
-import number_theory.padic_hodge.integral_comparison.PropertySections
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Support
+import NumberTheory.PadicHodge.IntegralComparison.PropertySections
 
 /-! # Section Global -/
 

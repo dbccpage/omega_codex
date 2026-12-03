@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.BranchCount
-import number_theory.dirichlet_l.reflection.TruncatedSource
+import NumberTheory.DirichletL.Reflection.BranchCount
+import NumberTheory.DirichletL.Reflection.TruncatedSource
 
 namespace OAI
 

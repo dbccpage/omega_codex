@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.WeightedDivergenceBounds
+import Geometry.NodalSets.Elliptic.WeightedDivergenceBounds
 
 namespace OAI
 

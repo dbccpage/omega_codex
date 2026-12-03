@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.RealPeriodHomology
-import representation_theory.theta.geometric.ContinuousGroupPairing
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPairing
+import RepresentationTheory.Theta.Geometric.RealPeriodHomology
+import RepresentationTheory.Theta.Geometric.ContinuousGroupPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPairing
 
 /-! # Real Chern Pairing -/
 

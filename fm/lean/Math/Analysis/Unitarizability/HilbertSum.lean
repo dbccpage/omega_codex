@@ -1,4 +1,4 @@
-import analysis.unitarizability.Cocycle
+import Analysis.Unitarizability.Cocycle
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Analysis.Normed.Lp.lpHolder
 

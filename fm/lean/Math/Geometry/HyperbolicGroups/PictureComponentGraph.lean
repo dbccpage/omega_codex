@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureEuler
-import geometry.hyperbolic_groups.ColoredApex
-import geometry.hyperbolic_groups.PictureUnderlyingGraph
-import geometry.hyperbolic_groups.PicturePlanarSeparator
+import Geometry.HyperbolicGroups.PictureEuler
+import Geometry.HyperbolicGroups.ColoredApex
+import Geometry.HyperbolicGroups.PictureUnderlyingGraph
+import Geometry.HyperbolicGroups.PicturePlanarSeparator
 
 namespace OAI
 

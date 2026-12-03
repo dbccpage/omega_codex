@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.SchemeImageGroupOperations
-import algebraic_geometry.formal_geometry.completion.GroupSubobject
+import AlgebraicGeometry.FormalGeometry.Completion.SchemeImageGroupOperations
+import AlgebraicGeometry.FormalGeometry.Completion.GroupSubobject
 
 /-! # Scheme Image Group -/
 

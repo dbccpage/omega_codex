@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.ZeroOpenCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.RestrictionLimits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.ZeroOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.RestrictionLimits
 
 /-! # Vanishing Open -/
 

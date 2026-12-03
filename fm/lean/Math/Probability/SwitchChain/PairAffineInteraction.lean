@@ -1,6 +1,6 @@
-import probability.switch_chain.PairRangeInteraction
-import probability.switch_chain.PairEqualityProjection
-import probability.switch_chain.SwitchFlip
+import Probability.SwitchChain.PairRangeInteraction
+import Probability.SwitchChain.PairEqualityProjection
+import Probability.SwitchChain.SwitchFlip
 
 namespace OAI
 

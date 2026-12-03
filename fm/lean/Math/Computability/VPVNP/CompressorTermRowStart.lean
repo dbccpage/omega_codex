@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorTermWorkerDispatch
-import computability.vpvnp.CompressorSourceLaunch
-import computability.vpvnp.CompressorOnlineRowInverse
+import Computability.VPVNP.CompressorTermWorkerDispatch
+import Computability.VPVNP.CompressorSourceLaunch
+import Computability.VPVNP.CompressorOnlineRowInverse
 
 /-! # The physical row invariant at a compressor term selector
 

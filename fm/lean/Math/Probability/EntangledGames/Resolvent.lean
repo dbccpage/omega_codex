@@ -1,4 +1,4 @@
-import probability.entangled_games.Basic
+import Probability.EntangledGames.Basic
 
 namespace OAI
 

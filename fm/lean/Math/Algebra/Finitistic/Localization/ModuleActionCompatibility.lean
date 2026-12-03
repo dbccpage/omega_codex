@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.PresentedActionCompatibility
+import Algebra.Finitistic.Localization.PresentedActionCompatibility
 
 namespace OAI
 noncomputable section

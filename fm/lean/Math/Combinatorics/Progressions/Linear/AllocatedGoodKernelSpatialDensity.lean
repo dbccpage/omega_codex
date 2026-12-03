@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedPrescribedSpatialData
-import combinatorics.progressions.probability.AllocatedSpatialLawDensity
+import Combinatorics.Progressions.Geometry.AllocatedPrescribedSpatialData
+import Combinatorics.Progressions.Probability.AllocatedSpatialLawDensity
 
 namespace OAI
 

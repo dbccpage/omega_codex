@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.NestedBallCutoff
-import geometry.rcd.harmonic.HarmonicRecoveryStrong
+import Geometry.RCD.Sobolev.NestedBallCutoff
+import Geometry.RCD.Harmonic.HarmonicRecoveryStrong
 
 namespace OAI
 

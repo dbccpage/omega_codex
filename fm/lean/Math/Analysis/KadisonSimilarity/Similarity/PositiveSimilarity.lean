@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.similarity.SimilarityMetric
-import analysis.kadison_similarity.similarity.SimilarityCompleteBound
-import analysis.kadison_similarity.similarity.PaulsenDischarge
-import analysis.kadison_similarity.similarity.CompleteNorm
+import Analysis.KadisonSimilarity.Similarity.SimilarityMetric
+import Analysis.KadisonSimilarity.Similarity.SimilarityCompleteBound
+import Analysis.KadisonSimilarity.Similarity.PaulsenDischarge
+import Analysis.KadisonSimilarity.Similarity.CompleteNorm
 
 namespace OAI
 

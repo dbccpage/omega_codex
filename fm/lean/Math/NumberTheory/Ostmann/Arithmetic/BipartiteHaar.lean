@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.IncidenceComponents
+import NumberTheory.Ostmann.Arithmetic.IncidenceComponents
 
 namespace OAI
 

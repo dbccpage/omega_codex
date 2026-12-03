@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Models
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseMapCompatibility
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TotalAlbaneseMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Models
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseMapCompatibility
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TotalAlbaneseMap
 
 /-! # Albanese Map -/
 

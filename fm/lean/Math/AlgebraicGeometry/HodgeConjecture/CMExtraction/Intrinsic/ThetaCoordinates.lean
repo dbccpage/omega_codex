@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodDomain
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FamilyTheta
-import algebraic_geometry.hodge_conjecture.cm_extraction.FrameProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodDomain
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FamilyTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FrameProjection
 
 /-! # Theta Coordinates -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.GraphKernelBounds
+import MeasureTheory.Falconer.Fourier.GraphKernelBounds
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

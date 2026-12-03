@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import combinatorics.progressions.estimates.AveragedModeledPatchTransfer
-import combinatorics.progressions.sampling.ForecastGoodPathMeanNorm
+import Combinatorics.Progressions.Estimates.AveragedModeledPatchTransfer
+import Combinatorics.Progressions.Sampling.ForecastGoodPathMeanNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialMovingData
+import NumberTheory.Ostmann.Construction.InitialMovingData
 
 namespace OAI
 

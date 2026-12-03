@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ShiftedCech
-import algebraic_geometry.hilbert_scheme.presentations.graded.CechVanishing
+import AlgebraicGeometry.HilbertScheme.Presentations.ShiftedCech
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.CechVanishing
 
 /-! # Regular Quotient Cech -/
 

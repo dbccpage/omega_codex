@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamProbeStage
-import computability.border_vnp.TeamProbeWordCast
-import computability.border_vnp.TeamProbeWordLift
+import Computability.BorderVNP.TeamProbeStage
+import Computability.BorderVNP.TeamProbeWordCast
+import Computability.BorderVNP.TeamProbeWordLift
 
 /-! # Appending an arbitrary ordinary or burst probe to the physical sorter
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.MeanSubgroup
-import group_theory.polycyclic_recognition.analysis.FolnerInvariantMean
+import GroupTheory.PolycyclicRecognition.Analysis.MeanSubgroup
+import GroupTheory.PolycyclicRecognition.Analysis.FolnerInvariantMean
 import Mathlib.GroupTheory.QuotientGroup.Basic
 import Mathlib.GroupTheory.Index
 

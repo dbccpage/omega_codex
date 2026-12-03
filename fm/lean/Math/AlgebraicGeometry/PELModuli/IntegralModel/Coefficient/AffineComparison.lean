@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Isomorphisms
-import algebraic_geometry.pel_moduli.integral_model.coefficient.AffineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Isomorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.AffineBaseChange
 
 /-! # Affine Comparison -/
 

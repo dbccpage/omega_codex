@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.HomogenizedTransform
-import algebraic_geometry.resolution.blowups.global.MonomialSequence
+import AlgebraicGeometry.Resolution.Blowups.Global.HomogenizedTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialSequence
 
 /-! # Homogenized Sequence -/
 

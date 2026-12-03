@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedFieldBounds
-import mathematical_physics.continuum_coulomb.nuclei.MoserUniformVelocity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedFieldBounds
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserUniformVelocity
 
 namespace OAI
 

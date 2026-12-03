@@ -1,4 +1,4 @@
-import analysis.mahler.SourceCoordinateForms
+import Analysis.Mahler.SourceCoordinateForms
 
 namespace OAI
 

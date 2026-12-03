@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.FactorialContradictionHilbert
+import NumberTheory.Ostmann.Characters.FactorialContradictionHilbert
 
 namespace OAI
 

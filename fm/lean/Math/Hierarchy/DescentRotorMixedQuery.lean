@@ -1,8 +1,8 @@
-import hierarchy.DescentRotorOperandQueryROM
-import hierarchy.DescentResetTrunkPalette
-import hierarchy.DescentBatchedNodeOrder
-import hierarchy.DescentDenseHostOrder
-import hierarchy.DescentResetPublicShapeSelf
+import Hierarchy.DescentRotorOperandQueryROM
+import Hierarchy.DescentResetTrunkPalette
+import Hierarchy.DescentBatchedNodeOrder
+import Hierarchy.DescentDenseHostOrder
+import Hierarchy.DescentResetPublicShapeSelf
 
 namespace OAI
 /-! # Selecting a private rotor socket independently in each packed receiver -/

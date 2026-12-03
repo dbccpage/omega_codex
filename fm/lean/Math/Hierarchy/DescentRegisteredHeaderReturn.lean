@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisteredHeaderTables
+import Hierarchy.DescentRegisteredHeaderTables
 
 namespace OAI
 /-! Read back all four native pointer digits after the registered instruction. -/

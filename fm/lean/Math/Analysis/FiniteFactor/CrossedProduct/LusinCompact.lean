@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.TorusOperatorField
-import analysis.finite_factor.crossed_product.FiberSeparable
-import analysis.finite_factor.CompactGraphLusin
+import Analysis.FiniteFactor.CrossedProduct.TorusOperatorField
+import Analysis.FiniteFactor.CrossedProduct.FiberSeparable
+import Analysis.FiniteFactor.CompactGraphLusin
 
 namespace OAI
 

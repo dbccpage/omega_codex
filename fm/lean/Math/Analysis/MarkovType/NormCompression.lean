@@ -1,4 +1,4 @@
-import analysis.markov_type.OrderedNorm
+import Analysis.MarkovType.OrderedNorm
 import Mathlib.Order.Fin.Basic
 import Mathlib.Tactic.Push
 import Mathlib.Tactic.SplitIfs

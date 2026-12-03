@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.PlaneRotation
-import probability.invariant_ising.core.Ward
+import Probability.InvariantIsing.Haar.PlaneRotation
+import Probability.InvariantIsing.Core.Ward
 
 namespace OAI
 

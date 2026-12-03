@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.BinaryExposureTree
+import NumberTheory.Ostmann.Characters.BinaryExposureTree
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallPlaneGroups
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallPlaneGroups
 
 /-! # Compact Three Planes -/
 

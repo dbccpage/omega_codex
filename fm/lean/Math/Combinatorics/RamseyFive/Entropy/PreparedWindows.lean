@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.streams.PreparedStream
-import combinatorics.ramsey_five.marking.ReciprocalDomainCaps
+import Combinatorics.RamseyFive.Streams.PreparedStream
+import Combinatorics.RamseyFive.Marking.ReciprocalDomainCaps
 
 namespace OAI
 

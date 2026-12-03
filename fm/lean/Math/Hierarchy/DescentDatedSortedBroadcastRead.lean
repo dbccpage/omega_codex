@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedSortedBroadcast
+import Hierarchy.DescentDatedSortedBroadcast
 
 namespace OAI
 /-! # Read the translated donor path from the original two rosters on the resolver's own lane pitch -/

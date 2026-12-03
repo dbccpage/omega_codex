@@ -1,12 +1,12 @@
-import hierarchy.TaggedWideScatter
-import hierarchy.TaggedWideInputInverse
-import hierarchy.ProbeFixedWideCountedCode
-import hierarchy.TaggedWireOldBoardNative
-import hierarchy.ProtocolRAMTurnRankProgram
-import hierarchy.ProtocolRAMTurnShelfProgram
-import hierarchy.ProtocolRAMFrozenFormat
-import hierarchy.TaggedWideNativeSeries
-import hierarchy.ProtocolRAMPruneFlag
+import Hierarchy.TaggedWideScatter
+import Hierarchy.TaggedWideInputInverse
+import Hierarchy.ProbeFixedWideCountedCode
+import Hierarchy.TaggedWireOldBoardNative
+import Hierarchy.ProtocolRAMTurnRankProgram
+import Hierarchy.ProtocolRAMTurnShelfProgram
+import Hierarchy.ProtocolRAMFrozenFormat
+import Hierarchy.TaggedWideNativeSeries
+import Hierarchy.ProtocolRAMPruneFlag
 
 namespace OAI
 /-! # Two literal native programs for the same finite calendar and purchased catalogue -/

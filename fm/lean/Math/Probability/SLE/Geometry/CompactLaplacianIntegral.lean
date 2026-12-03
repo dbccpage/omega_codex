@@ -1,4 +1,4 @@
-import probability.sle.geometry.CompactDerivativeIntegral
+import Probability.SLE.Geometry.CompactDerivativeIntegral
 import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 namespace OAI

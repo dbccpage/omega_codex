@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSpectatorCells
-import number_theory.ostmann.arithmetic.MovingPeriodScale
+import NumberTheory.Ostmann.Arithmetic.MovingSpectatorCells
+import NumberTheory.Ostmann.Arithmetic.MovingPeriodScale
 
 namespace OAI
 

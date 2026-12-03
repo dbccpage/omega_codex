@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnWindow
-import hierarchy.ProtocolRAMTurnCursor
-import hierarchy.ProtocolRAMTurnShelf
+import Hierarchy.ProtocolRAMTurnWindow
+import Hierarchy.ProtocolRAMTurnCursor
+import Hierarchy.ProtocolRAMTurnShelf
 
 namespace OAI
 /-! # Native lookup bounds for the chronological report's physical allocation -/

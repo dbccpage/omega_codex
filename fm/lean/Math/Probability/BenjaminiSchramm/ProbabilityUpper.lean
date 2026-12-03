@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.GhostEntropy
+import Probability.BenjaminiSchramm.GhostEntropy
 
 namespace OAI
 

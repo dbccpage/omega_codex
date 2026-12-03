@@ -1,5 +1,5 @@
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Defs
-import number_theory.pi_exponent.polynomials.PolynomialPrimeDimension
+import NumberTheory.PiExponent.Polynomials.PolynomialPrimeDimension
 
 namespace OAI
 

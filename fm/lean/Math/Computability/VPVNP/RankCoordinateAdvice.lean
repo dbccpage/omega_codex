@@ -1,4 +1,4 @@
-import computability.vpvnp.RankCoordinatePreparePorts
+import Computability.VPVNP.RankCoordinatePreparePorts
 
 /-!
 # Static advice for the Cramer coordinate reader

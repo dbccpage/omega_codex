@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedKernelWork
-import combinatorics.edit_approximation.geometry.PreparedLocalGroupPolynomial
-import combinatorics.edit_approximation.geometry.PreparedShellPolynomial
+import Combinatorics.EditApproximation.Binary.BinaryPreparedKernelWork
+import Combinatorics.EditApproximation.Geometry.PreparedLocalGroupPolynomial
+import Combinatorics.EditApproximation.Geometry.PreparedShellPolynomial
 
 namespace OAI
 

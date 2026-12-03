@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PeriodTotal
-import analysis.hodge_theory.PairingContinuity
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PeriodTotal
+import Analysis.HodgeTheory.PairingContinuity
 
 /-! # Approximation Sequence -/
 

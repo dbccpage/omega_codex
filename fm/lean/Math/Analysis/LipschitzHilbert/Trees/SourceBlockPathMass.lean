@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceBlockChildren
-import analysis.lipschitz_hilbert.phase.AngularSnapshot
-import analysis.lipschitz_hilbert.trees.SourceShiftedDrop
-import analysis.lipschitz_hilbert.phase.SourcePredictionValues
+import Analysis.LipschitzHilbert.Trees.SourceBlockChildren
+import Analysis.LipschitzHilbert.Phase.AngularSnapshot
+import Analysis.LipschitzHilbert.Trees.SourceShiftedDrop
+import Analysis.LipschitzHilbert.Phase.SourcePredictionValues
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRegisteredStaticCore
-import hierarchy.DescentRegisteredArgumentCost
+import Hierarchy.DescentNamedRegisteredStaticCore
+import Hierarchy.DescentRegisteredArgumentCost
 
 namespace OAI
 /-! The working pitch of a registered ordinary argument program is fixed at its calendar date. -/

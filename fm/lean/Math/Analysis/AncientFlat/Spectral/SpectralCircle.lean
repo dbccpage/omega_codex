@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.CompactDifference
-import analysis.ancient_flat.evolution.ConstantPowers
-import analysis.ancient_flat.spectral.QuasiSpectrum
+import Analysis.AncientFlat.Evolution.CompactDifference
+import Analysis.AncientFlat.Evolution.ConstantPowers
+import Analysis.AncientFlat.Spectral.QuasiSpectrum
 
 namespace OAI
 noncomputable section

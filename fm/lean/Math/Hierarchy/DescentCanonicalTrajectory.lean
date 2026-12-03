@@ -1,4 +1,4 @@
-import hierarchy.DescentGLPhysicalTrajectory
+import Hierarchy.DescentGLPhysicalTrajectory
 
 namespace OAI
 /-! # The first-index trajectory shared by issued resets and their native mixer -/

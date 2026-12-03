@@ -1,6 +1,6 @@
 import Mathlib.Data.List.GetD
-import number_theory.ostmann.arithmetic.SplitSampleLists
-import number_theory.ostmann.characters.TreeTupleProfiles
+import NumberTheory.Ostmann.Arithmetic.SplitSampleLists
+import NumberTheory.Ostmann.Characters.TreeTupleProfiles
 
 namespace OAI
 

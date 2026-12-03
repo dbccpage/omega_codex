@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OnlineGuardLaw
-import combinatorics.matching_count.algorithm.OnlineMedian
+import Combinatorics.MatchingCount.Algorithm.OnlineGuardLaw
+import Combinatorics.MatchingCount.Algorithm.OnlineMedian
 
 namespace OAI
 

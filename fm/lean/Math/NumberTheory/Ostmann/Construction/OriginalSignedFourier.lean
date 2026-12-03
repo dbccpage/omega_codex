@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.SignedQuadraticFrequency
-import number_theory.ostmann.construction.OriginalFourierCoefficients
+import NumberTheory.Ostmann.QuadraticCenter.SignedQuadraticFrequency
+import NumberTheory.Ostmann.Construction.OriginalFourierCoefficients
 
 namespace OAI
 

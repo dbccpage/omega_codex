@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityGaussianEnvelope
+import NumberTheory.Ostmann.ZeroDensity.DensityGaussianEnvelope
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalFactorialBudget
-import number_theory.ostmann.construction.DiagonalPermutationCountTotal
+import NumberTheory.Ostmann.Construction.DiagonalFactorialBudget
+import NumberTheory.Ostmann.Construction.DiagonalPermutationCountTotal
 
 namespace OAI
 

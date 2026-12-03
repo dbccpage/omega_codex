@@ -1,8 +1,8 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Data.Set.Card
-import combinatorics.progressions.geometry.ProductSectionSupport
-import combinatorics.progressions.probability.FiniteExcessMassCap
-import combinatorics.progressions.probability.IntervalDivisorProbability
+import Combinatorics.Progressions.Geometry.ProductSectionSupport
+import Combinatorics.Progressions.Probability.FiniteExcessMassCap
+import Combinatorics.Progressions.Probability.IntervalDivisorProbability
 
 namespace OAI
 

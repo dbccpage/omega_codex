@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleClock
-import computability.near_square_root.VisitedCells
+import Computability.NearSquareRoot.ScheduleClock
+import Computability.NearSquareRoot.VisitedCells
 
 /-!
 # Ticks issued by the binary budget clock

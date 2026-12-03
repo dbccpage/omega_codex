@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedContact
+import Hierarchy.DescentNamedContact
 
 namespace OAI
 /-! # A physical contact tree indexed by a common external directory -/

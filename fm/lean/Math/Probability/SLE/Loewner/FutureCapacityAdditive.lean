@@ -1,6 +1,6 @@
-import probability.sle.loewner.FutureComposedCharts
-import probability.sle.loewner.ShiftedHydrodynamicComposition
-import probability.sle.loewner.SlitChartUniqueness
+import Probability.SLE.Loewner.FutureComposedCharts
+import Probability.SLE.Loewner.ShiftedHydrodynamicComposition
+import Probability.SLE.Loewner.SlitChartUniqueness
 
 namespace OAI
 

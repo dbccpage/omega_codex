@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteSymbol
-import mathematical_physics.defocusing_nls.linear.HomogeneousLogJetOperations
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLogJetOperations
 
 namespace OAI
 

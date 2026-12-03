@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMRankGather
-import hierarchy.TaggedShorterCommonScan
+import Hierarchy.ProtocolRAMRankGather
+import Hierarchy.TaggedShorterCommonScan
 
 namespace OAI
 /-! # Native weighted common-port ranks in the new supergroup numbering -/

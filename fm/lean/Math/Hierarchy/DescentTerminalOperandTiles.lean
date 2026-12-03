@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalOperandScan
-import hierarchy.DescentTerminalDenseHeader
+import Hierarchy.DescentTerminalOperandScan
+import Hierarchy.DescentTerminalDenseHeader
 
 namespace OAI
 /-! # Packed live/private masks for the true chronological public operands -/

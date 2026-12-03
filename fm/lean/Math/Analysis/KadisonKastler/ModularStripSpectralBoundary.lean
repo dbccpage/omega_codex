@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ModularSpectralStrip
-import analysis.kadison_kastler.ModularStripBoundary
-import analysis.kadison_kastler.ModularCyclicGroup
-import analysis.kadison_kastler.ResolventCoordinateMultiplier
+import Analysis.KadisonKastler.ModularSpectralStrip
+import Analysis.KadisonKastler.ModularStripBoundary
+import Analysis.KadisonKastler.ModularCyclicGroup
+import Analysis.KadisonKastler.ResolventCoordinateMultiplier
 
 namespace OAI
 

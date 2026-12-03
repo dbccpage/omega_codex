@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressionMonomialHistory
-import computability.vpvnp.CompressionBlockHistory
-import computability.vpvnp.CompressionPowerHistory
+import Computability.VPVNP.CompressionMonomialHistory
+import Computability.VPVNP.CompressionBlockHistory
+import Computability.VPVNP.CompressionPowerHistory
 
 /-!
 # Degrees of map witnesses throughout a compressor execution

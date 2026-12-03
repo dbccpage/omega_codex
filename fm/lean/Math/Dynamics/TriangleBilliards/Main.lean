@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.SpatialConstancy
+import Dynamics.TriangleBilliards.SpatialConstancy
 
 namespace OAI
 

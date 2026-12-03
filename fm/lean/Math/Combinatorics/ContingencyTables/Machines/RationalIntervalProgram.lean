@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.FractionAcceptanceProgram
-import combinatorics.contingency_tables.rooted.ForestScaledPenalty
+import Combinatorics.ContingencyTables.Machines.FractionAcceptanceProgram
+import Combinatorics.ContingencyTables.Rooted.ForestScaledPenalty
 
 namespace OAI
 

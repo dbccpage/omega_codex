@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.ParametersHighDataFine
-import number_theory.dirichlet_l.moments.DetectorPlainMomentParameters
-import number_theory.dirichlet_l.moments.DetectorPlainRelativeClass
-import number_theory.dirichlet_l.moments.DetectorPlainProfileControl
-import number_theory.dirichlet_l.hecke.DetectorDyadicGeometry
+import NumberTheory.DirichletL.ParametersHighDataFine
+import NumberTheory.DirichletL.Moments.DetectorPlainMomentParameters
+import NumberTheory.DirichletL.Moments.DetectorPlainRelativeClass
+import NumberTheory.DirichletL.Moments.DetectorPlainProfileControl
+import NumberTheory.DirichletL.Hecke.DetectorDyadicGeometry
 
 namespace OAI
 

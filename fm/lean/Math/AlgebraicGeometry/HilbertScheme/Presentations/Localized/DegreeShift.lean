@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.ShiftEquiv
-import algebraic_geometry.hilbert_scheme.presentations.module.ModuleRestriction
-import algebraic_geometry.hilbert_scheme.presentations.localized.Grading
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.ShiftEquiv
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.ModuleRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.Grading
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Degree Shift -/

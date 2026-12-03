@@ -3,9 +3,9 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_topology.support.RelativeCohomologyEq
-import algebraic_topology.support.NeighborhoodPairImage
-import algebraic_topology.sheaf.OpenSheafification
+import AlgebraicTopology.Support.RelativeCohomologyEq
+import AlgebraicTopology.Support.NeighborhoodPairImage
+import AlgebraicTopology.Sheaf.OpenSheafification
 
 /-! # Relative Cohomology Open Transport -/
 

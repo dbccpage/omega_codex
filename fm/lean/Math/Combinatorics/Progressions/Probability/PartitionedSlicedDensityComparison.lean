@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedTailProfileIdentity
-import combinatorics.progressions.estimates.PartitionedSlicedProfileComparison
+import Combinatorics.Progressions.Estimates.AllocatedTailProfileIdentity
+import Combinatorics.Progressions.Estimates.PartitionedSlicedProfileComparison
 
 namespace OAI
 

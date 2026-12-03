@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.HalflineComparison
-import probability.sk_value.equations.LineComparison
+import Probability.SKValue.Equations.HalflineComparison
+import Probability.SKValue.Equations.LineComparison
 
 namespace OAI
 

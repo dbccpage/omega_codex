@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.KernelTransportNaturality
-import representation_theory.theta.geometric.LocallyTranslatedIsoComposition
+import RepresentationTheory.Theta.Geometric.KernelTransportNaturality
+import RepresentationTheory.Theta.Geometric.LocallyTranslatedIsoComposition
 
 /-! # Kernel Transport Composition -/
 

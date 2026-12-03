@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenFrames
-import algebraic_geometry.divisors.line_bundles.line_bundle.CoordinateRestriction
-import algebraic_geometry.divisors.line_bundles.open.FunctionFieldUnits
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenFrames
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.CoordinateRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.FunctionFieldUnits
 
 /-! # Open Coefficient -/
 

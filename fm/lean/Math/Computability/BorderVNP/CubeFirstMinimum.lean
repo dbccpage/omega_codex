@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeGreedy
+import Computability.BorderVNP.CubeGreedy
 
 /-! # The exact public tie rule for finite coordinate and team scans
 

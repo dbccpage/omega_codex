@@ -1,5 +1,5 @@
-import topology.artin_groups.coxeter.OrdinaryCoxeterMatrix
-import topology.artin_groups.coxeter.PositiveBraidRelations
+import Topology.ArtinGroups.Coxeter.OrdinaryCoxeterMatrix
+import Topology.ArtinGroups.Coxeter.PositiveBraidRelations
 
 namespace OAI
 

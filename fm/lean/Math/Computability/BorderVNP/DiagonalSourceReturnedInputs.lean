@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSameReportVisits
-import computability.border_vnp.RoutingISASignedPrepOwnedReports
+import Computability.BorderVNP.DiagonalSameReportVisits
+import Computability.BorderVNP.RoutingISASignedPrepOwnedReports
 
 /-! # Fitted inputs on the observed control and report returns -/
 

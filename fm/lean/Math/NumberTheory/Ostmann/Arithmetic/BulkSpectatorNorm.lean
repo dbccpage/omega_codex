@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SpectatorBulkComparison
-import number_theory.ostmann.tree.UniformGroupReduction
+import NumberTheory.Ostmann.Construction.SpectatorBulkComparison
+import NumberTheory.Ostmann.Tree.UniformGroupReduction
 
 namespace OAI
 

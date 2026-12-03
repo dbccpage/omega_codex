@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.DimensionalH1
+import Analysis.RCDHeat.DimensionalH1
 
 namespace OAI
 

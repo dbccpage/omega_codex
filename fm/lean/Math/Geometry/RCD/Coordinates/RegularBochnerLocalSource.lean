@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularBochnerForm
-import geometry.rcd.sobolev.LocalMixedSourceIdentity
+import Geometry.RCD.Coordinates.RegularBochnerForm
+import Geometry.RCD.Sobolev.LocalMixedSourceIdentity
 
 namespace OAI
 

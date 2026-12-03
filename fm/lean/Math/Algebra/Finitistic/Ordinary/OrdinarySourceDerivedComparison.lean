@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinarySourceResolutionModels
-import algebra.finitistic.ordinary.OrdinaryDerivedSquareComparison
+import Algebra.Finitistic.Ordinary.OrdinarySourceResolutionModels
+import Algebra.Finitistic.Ordinary.OrdinaryDerivedSquareComparison
 
 namespace OAI
 noncomputable section

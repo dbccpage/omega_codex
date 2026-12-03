@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedSpinBias
-import probability.invariant_ising.fields.VectorTransitionShift
-import probability.invariant_ising.magnetic.RestrictedPairSpinKernel
+import Probability.InvariantIsing.Magnetic.RestrictedSpinBias
+import Probability.InvariantIsing.Fields.VectorTransitionShift
+import Probability.InvariantIsing.Magnetic.RestrictedPairSpinKernel
 
 namespace OAI
 

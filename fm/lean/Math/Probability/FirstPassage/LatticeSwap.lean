@@ -1,4 +1,4 @@
-import probability.first_passage.ActualNoCorner
+import Probability.FirstPassage.ActualNoCorner
 
 namespace OAI
 

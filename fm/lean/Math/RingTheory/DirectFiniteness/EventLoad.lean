@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.SlabAvoidance
+import RingTheory.DirectFiniteness.SlabAvoidance
 
 namespace OAI
 

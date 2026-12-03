@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.hecke.IdealBridge
-import number_theory.dirichlet_l.hecke.MellinIdentity
-import number_theory.dirichlet_l.GaussianTheta
-import number_theory.dirichlet_l.PeriodicThetaRegularity
+import NumberTheory.DirichletL.Hecke.IdealBridge
+import NumberTheory.DirichletL.Hecke.MellinIdentity
+import NumberTheory.DirichletL.GaussianTheta
+import NumberTheory.DirichletL.PeriodicThetaRegularity
 
 namespace OAI
 

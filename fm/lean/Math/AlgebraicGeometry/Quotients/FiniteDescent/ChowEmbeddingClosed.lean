@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.DenseOpen
-import algebraic_geometry.quotients.finite_descent.ProperLocal
+import AlgebraicGeometry.Quotients.FiniteDescent.DenseOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperLocal
 
 /-! # Chow Embedding Closed -/
 

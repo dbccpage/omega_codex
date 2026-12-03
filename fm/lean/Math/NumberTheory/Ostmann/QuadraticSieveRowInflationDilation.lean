@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveNormSupport
-import number_theory.ostmann.QuadraticSieveWeightedSmoothingDyadic
+import NumberTheory.Ostmann.QuadraticSieveNormSupport
+import NumberTheory.Ostmann.QuadraticSieveWeightedSmoothingDyadic
 
 namespace OAI
 

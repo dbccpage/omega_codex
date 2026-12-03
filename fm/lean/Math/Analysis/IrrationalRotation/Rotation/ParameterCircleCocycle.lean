@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ParameterCircleWeights
-import analysis.irrational_rotation.rotation.CircleCocycle
-import analysis.irrational_rotation.sampling.CirclePhaseSummability
+import Analysis.IrrationalRotation.Model.ParameterCircleWeights
+import Analysis.IrrationalRotation.Rotation.CircleCocycle
+import Analysis.IrrationalRotation.Sampling.CirclePhaseSummability
 
 namespace OAI
 

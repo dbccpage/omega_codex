@@ -1,6 +1,6 @@
-import analysis.planar_packing.MatrixIntervals
-import analysis.planar_packing.HighMomentsBase
-import analysis.planar_packing.BernsteinSign
+import Analysis.PlanarPacking.MatrixIntervals
+import Analysis.PlanarPacking.HighMomentsBase
+import Analysis.PlanarPacking.BernsteinSign
 
 namespace OAI
 

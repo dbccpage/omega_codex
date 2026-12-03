@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.BinMarginalInput
+import NumberTheory.JointDickman.Amplification.BinMarginalInput
 
 namespace OAI
 

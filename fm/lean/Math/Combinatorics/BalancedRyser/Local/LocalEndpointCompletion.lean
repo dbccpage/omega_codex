@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalEndpointReduction
-import combinatorics.balanced_ryser.local.LocalSmallReuseAssembly
+import Combinatorics.BalancedRyser.Local.LocalEndpointReduction
+import Combinatorics.BalancedRyser.Local.LocalSmallReuseAssembly
 
 namespace OAI
 

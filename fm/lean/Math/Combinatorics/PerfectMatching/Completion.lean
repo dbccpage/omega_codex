@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.AlgorithmPartition
+import Combinatorics.PerfectMatching.AlgorithmPartition
 
 namespace OAI
 

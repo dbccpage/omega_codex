@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Reduction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LiftedReduction
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Reduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LiftedReduction
 
 /-! # Counting Target Reduction -/
 

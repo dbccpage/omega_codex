@@ -1,5 +1,5 @@
-import hierarchy.DescentPriorNodePresenceShape
-import hierarchy.DescentOrdinaryRoleRetileRate
+import Hierarchy.DescentPriorNodePresenceShape
+import Hierarchy.DescentOrdinaryRoleRetileRate
 
 namespace OAI
 /-! Native text and word costs for the all-node reset input. -/

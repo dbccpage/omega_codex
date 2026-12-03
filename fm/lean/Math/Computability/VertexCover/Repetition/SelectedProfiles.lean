@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.repetition.RightProfileBounds
+import Computability.VertexCover.Repetition.RightProfileBounds
 
 namespace OAI
 

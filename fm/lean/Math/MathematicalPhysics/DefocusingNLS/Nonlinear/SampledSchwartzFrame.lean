@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzLocalizationLimit
-import mathematical_physics.defocusing_nls.linear.HomogeneousSchwartzFrame
-import mathematical_physics.defocusing_nls.nonlinear.FiniteOperatorConvergence
-import mathematical_physics.defocusing_nls.linear.ExpandingCoordinateMap
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzLocalizationLimit
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSchwartzFrame
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteOperatorConvergence
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCoordinateMap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.WideProductIncidence
-import measure_theory.falconer.measures.WideProductParameters
+import MeasureTheory.Falconer.Incidence.WideProductIncidence
+import MeasureTheory.Falconer.Measures.WideProductParameters
 
 namespace OAI
 

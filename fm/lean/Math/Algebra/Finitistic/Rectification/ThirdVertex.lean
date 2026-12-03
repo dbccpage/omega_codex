@@ -1,6 +1,6 @@
-import algebra.finitistic.rectification.ThirdVertexFiltration
-import algebra.finitistic.rectification.InducedRectification
-import algebra.finitistic.rectification.FinalGradedAcyclic
+import Algebra.Finitistic.Rectification.ThirdVertexFiltration
+import Algebra.Finitistic.Rectification.InducedRectification
+import Algebra.Finitistic.Rectification.FinalGradedAcyclic
 
 namespace OAI
 noncomputable section

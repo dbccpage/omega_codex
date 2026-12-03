@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.ResiduePullback
-import number_theory.padic_hodge.integral_comparison.principal.HomEvaluation
-import number_theory.padic_hodge.integral_comparison.principal.PushforwardSectionCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.SectionTransformationAtOne
-import number_theory.padic_hodge.integral_comparison.affine.LocalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.ResiduePullback
+import NumberTheory.PadicHodge.IntegralComparison.Principal.HomEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PushforwardSectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SectionTransformationAtOne
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LocalQuasiIso
 
 /-! # Residue Adjunction -/
 

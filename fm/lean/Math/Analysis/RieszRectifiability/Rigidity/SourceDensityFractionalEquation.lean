@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SourceDensityRieszEquation
-import analysis.riesz_rectifiability.foundations.DensityGradientEquation
+import Analysis.RieszRectifiability.Kernel.SourceDensityRieszEquation
+import Analysis.RieszRectifiability.Foundations.DensityGradientEquation
 
 namespace OAI
 

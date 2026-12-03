@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary.FactorExtraction
-import algebraic_geometry.resolution.blowups.LocalContainmentNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Boundary.FactorExtraction
+import AlgebraicGeometry.Resolution.Blowups.LocalContainmentNeighborhood
 
 /-! # Extraction Order -/
 

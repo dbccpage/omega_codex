@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRegisteredOperandRows
-import hierarchy.DescentDatedOperandOrdinalFields
+import Hierarchy.DescentResetRegisteredOperandRows
+import Hierarchy.DescentDatedOperandOrdinalFields
 
 namespace OAI
 /-! # Bind numerical ordinal inputs to the original reset request and candidate RAM -/

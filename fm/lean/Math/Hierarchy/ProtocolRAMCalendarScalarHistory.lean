@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCalendarScalarROM
-import hierarchy.ProtocolRAMCalendarDeadlineROM
-import hierarchy.ProtocolRAMCalendarHalfBoot
+import Hierarchy.ProtocolRAMCalendarScalarROM
+import Hierarchy.ProtocolRAMCalendarDeadlineROM
+import Hierarchy.ProtocolRAMCalendarHalfBoot
 
 namespace OAI
 /-! # Chronological true scalar prices at both native purchase and reserve score checks -/

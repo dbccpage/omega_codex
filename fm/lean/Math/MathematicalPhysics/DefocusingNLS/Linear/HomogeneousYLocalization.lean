@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousYNorm
-import mathematical_physics.defocusing_nls.linear.ExpandingLocalizationBound
-import mathematical_physics.defocusing_nls.linear.ExpandingEvaluation
-import mathematical_physics.defocusing_nls.profile.RadianFourierContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousYNorm
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLocalizationBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingEvaluation
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierContinuity
 
 namespace OAI
 

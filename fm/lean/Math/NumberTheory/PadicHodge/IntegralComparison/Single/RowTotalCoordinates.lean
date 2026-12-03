@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.AbelianSingleRowTotal
+import NumberTheory.PadicHodge.IntegralComparison.AbelianSingleRowTotal
 
 /-! # Row Total Coordinates -/
 

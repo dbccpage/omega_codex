@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.BoxDifferenceHom
+import Combinatorics.Progressions.Geometry.BoxDifferenceHom
 
 namespace OAI
 

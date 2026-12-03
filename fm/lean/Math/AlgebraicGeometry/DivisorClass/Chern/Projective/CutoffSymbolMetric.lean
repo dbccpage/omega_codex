@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.CutoffSymbolNorm
-import algebraic_geometry.divisor_class.chern.CovectorMetricOperatorBound
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CutoffSymbolNorm
+import AlgebraicGeometry.DivisorClass.Chern.CovectorMetricOperatorBound
 
 /-! # Cutoff Symbol Metric -/
 

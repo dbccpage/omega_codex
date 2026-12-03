@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ControlledHeight
-import analysis.circle_domains.sobolev.CountableValueFlattening
+import Analysis.CircleDomains.Selection.ControlledHeight
+import Analysis.CircleDomains.Sobolev.CountableValueFlattening
 
 namespace OAI
 

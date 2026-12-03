@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPropagationOrder
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPropagationOrder
 
 namespace OAI
 

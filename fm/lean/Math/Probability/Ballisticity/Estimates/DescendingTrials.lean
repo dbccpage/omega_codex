@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.SignedHeight
-import probability.ballisticity.crossings.HittingIteration
+import Probability.Ballisticity.Geometry.SignedHeight
+import Probability.Ballisticity.Crossings.HittingIteration
 
 namespace OAI
 

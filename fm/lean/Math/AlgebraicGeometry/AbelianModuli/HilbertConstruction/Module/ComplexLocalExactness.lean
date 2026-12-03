@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappingConeContractions
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.RestrictionLimits
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapCoverEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappingConeContractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.RestrictionLimits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapCoverEquality
 
 /-! # Complex Local Exactness -/
 

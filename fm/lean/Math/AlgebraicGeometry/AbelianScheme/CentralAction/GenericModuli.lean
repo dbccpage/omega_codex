@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.BaseChange
-import algebraic_geometry.abelian_scheme.central_action.Interface
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.AbelianScheme.CentralAction.BaseChange
+import AlgebraicGeometry.AbelianScheme.CentralAction.Interface
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 
 /-! # Generic Moduli -/
 

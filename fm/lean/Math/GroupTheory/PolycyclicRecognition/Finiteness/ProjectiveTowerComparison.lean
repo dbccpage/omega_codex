@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ProjectiveTowerCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectiveTowerCohomology
 
 namespace OAI
 

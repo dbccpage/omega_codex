@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryDescriptors
-import computability.border_vnp.PackedLookup
+import Computability.BorderVNP.CellPacketGeometryDescriptors
+import Computability.BorderVNP.PackedLookup
 
 /-! # Physical row numbering and wiring of both geometry sort inputs
 

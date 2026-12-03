@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleCanonicalInvariant
-import computability.vpvnp.PairShrinkSiteInitialPackets
+import Computability.VPVNP.PairShrinkRoleCanonicalInvariant
+import Computability.VPVNP.PairShrinkSiteInitialPackets
 
 /-!
 # Resident packet readback at a canonical shrinking map origin

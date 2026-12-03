@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.RetainedTerminalGeometry
+import Analysis.CircleDomains.Transfer.RetainedTerminalGeometry
 
 namespace OAI
 

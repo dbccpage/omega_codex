@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteSewnFieldDirectory
-import computability.border_vnp.PackedBankInheritedScalarBounds
+import Computability.BorderVNP.FiniteSewnFieldDirectory
+import Computability.BorderVNP.PackedBankInheritedScalarBounds
 
 /-! # Relative scalar bounds after restoring the old field site's supplied intervals -/
 

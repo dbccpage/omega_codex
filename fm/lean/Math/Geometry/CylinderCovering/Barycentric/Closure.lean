@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.barycentric.SweepsDefinitions
-import geometry.cylinder_covering.angular.Caps
-import geometry.cylinder_covering.barycentric.SweepCompact
+import Geometry.CylinderCovering.Barycentric.SweepsDefinitions
+import Geometry.CylinderCovering.Angular.Caps
+import Geometry.CylinderCovering.Barycentric.SweepCompact
 
 namespace OAI
 

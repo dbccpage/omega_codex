@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.RecursiveLimitBarriers
-import analysis.circle_domains.modulus.ComponentBarriers
+import Analysis.CircleDomains.Modulus.RecursiveLimitBarriers
+import Analysis.CircleDomains.Modulus.ComponentBarriers
 
 namespace OAI
 

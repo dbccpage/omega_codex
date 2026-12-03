@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonValueLimit
-import geometry.rcd.sobolev.PoissonDefectBudget
+import Geometry.RCD.Sobolev.PoissonValueLimit
+import Geometry.RCD.Sobolev.PoissonDefectBudget
 
 namespace OAI
 

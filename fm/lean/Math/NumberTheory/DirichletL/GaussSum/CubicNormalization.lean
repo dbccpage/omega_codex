@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.arithmetic.EisensteinEmbedding
+import NumberTheory.DirichletL.Arithmetic.EisensteinEmbedding
 
 namespace OAI
 

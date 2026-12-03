@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.split_tangent.FiniteOpenMaps
-import geometry.split_tangent.GenericFiniteCovering
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.GlobalTopologicalProduct
+import Geometry.SplitTangent.FiniteOpenMaps
+import Geometry.SplitTangent.GenericFiniteCovering
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.GlobalTopologicalProduct
 
 namespace OAI
 

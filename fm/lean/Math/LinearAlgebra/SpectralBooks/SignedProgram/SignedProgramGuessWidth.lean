@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramOrder
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramOrder
 
 /-! # A cubic bound for the packed decoder witness -/
 

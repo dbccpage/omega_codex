@@ -1,11 +1,11 @@
-import computability.border_vnp.DiagonalDeployedFrozenPrefixWriter
-import computability.border_vnp.DiagonalCalendarEarlyParameters
-import computability.border_vnp.DiagonalCalendarEarlyHistoryWidth
-import computability.border_vnp.DiagonalCalendarIssuedFrontWindow
-import computability.border_vnp.DiagonalCalendarIssuedSource
-import computability.border_vnp.DiagonalCalendarIssuedHistory
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalCalendarPublicationRoom
+import Computability.BorderVNP.DiagonalDeployedFrozenPrefixWriter
+import Computability.BorderVNP.DiagonalCalendarEarlyParameters
+import Computability.BorderVNP.DiagonalCalendarEarlyHistoryWidth
+import Computability.BorderVNP.DiagonalCalendarIssuedFrontWindow
+import Computability.BorderVNP.DiagonalCalendarIssuedSource
+import Computability.BorderVNP.DiagonalCalendarIssuedHistory
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalCalendarPublicationRoom
 
 /-! # The early clock on a decoded history of the actual signed calendar -/
 

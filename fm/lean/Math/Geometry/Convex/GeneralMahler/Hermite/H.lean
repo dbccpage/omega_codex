@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.TestFun
+import Geometry.Convex.GeneralMahler.TestFun
 
 namespace OAI
 /-! Hermite modes and Gaussian averages via TestF. Probabilists'

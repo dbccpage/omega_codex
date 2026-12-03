@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialCellPriors
-import number_theory.ostmann.construction.InitialMixedNormalizer
-import number_theory.ostmann.construction.SmoothGiantAmbientPrior
+import NumberTheory.Ostmann.Construction.InitialCellPriors
+import NumberTheory.Ostmann.Construction.InitialMixedNormalizer
+import NumberTheory.Ostmann.Construction.SmoothGiantAmbientPrior
 
 namespace OAI
 

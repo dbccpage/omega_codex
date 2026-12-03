@@ -1,6 +1,6 @@
-import hierarchy.GridReceiverDirectoryElection
-import hierarchy.TraceReceiverWireBits
-import hierarchy.GridReceiverPrefixClock
+import Hierarchy.GridReceiverDirectoryElection
+import Hierarchy.TraceReceiverWireBits
+import Hierarchy.GridReceiverPrefixClock
 
 namespace OAI
 /-! # Independent navigation, registration and election in the actual receiving program -/

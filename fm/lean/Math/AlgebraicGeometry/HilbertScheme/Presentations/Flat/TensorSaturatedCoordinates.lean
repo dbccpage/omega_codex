@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.SaturatedCechAugmentation
-import algebraic_geometry.hilbert_scheme.presentations.TensorFractionTorsion
+import AlgebraicGeometry.HilbertScheme.Presentations.SaturatedCechAugmentation
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorFractionTorsion
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Tensor Saturated Coordinates -/

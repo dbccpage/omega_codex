@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveCompressedPairTerminalCharge
-import computability.vpvnp.LiveCompressedPairReportCaps
-import computability.vpvnp.CompressorDirectoryBudget
-import computability.vpvnp.PairLinkSlack
+import Computability.VPVNP.LiveCompressedPairTerminalCharge
+import Computability.VPVNP.LiveCompressedPairReportCaps
+import Computability.VPVNP.CompressorDirectoryBudget
+import Computability.VPVNP.PairLinkSlack
 
 /-! # A uniform share of the live budget for the entire terminal traversal -/
 

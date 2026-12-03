@@ -1,4 +1,4 @@
-import hierarchy.ProbeSortedActivation
+import Hierarchy.ProbeSortedActivation
 
 namespace OAI
 /-! # Strict reserve activation from real named post-purchase discrepancy readings -/

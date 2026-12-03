@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ElementaryDischargedMains
-import number_theory.cubic_moment.estimates.MontgomeryVaughanProof
+import NumberTheory.CubicMoment.Estimates.ElementaryDischargedMains
+import NumberTheory.CubicMoment.Estimates.MontgomeryVaughanProof
 
 namespace OAI
 

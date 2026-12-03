@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicWeightDifference
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicWeightDifference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ReducedNativeFactorization
+import Combinatorics.Progressions.Estimates.ReducedNativeFactorization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.RotatedParallelCandidates
-import measure_theory.falconer.estimates.ProductCandidateWidth
+import MeasureTheory.Falconer.Angular.RotatedParallelCandidates
+import MeasureTheory.Falconer.Estimates.ProductCandidateWidth
 
 namespace OAI
 

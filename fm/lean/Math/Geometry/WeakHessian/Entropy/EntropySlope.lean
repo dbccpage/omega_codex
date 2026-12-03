@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.Subdifferential
+import Geometry.WeakHessian.LocalBounds.Subdifferential
 
 namespace OAI
 

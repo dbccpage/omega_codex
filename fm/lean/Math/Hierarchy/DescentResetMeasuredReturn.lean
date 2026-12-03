@@ -1,4 +1,4 @@
-import hierarchy.DescentResetMeasuredStencil
+import Hierarchy.DescentResetMeasuredStencil
 
 namespace OAI
 /-! # From the actual selected GL bank to every real terminal stencil digit -/

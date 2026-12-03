@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.CentralDiagonal
-import analysis.finite_factor.fiber.Shift
+import Analysis.FiniteFactor.CrossedProduct.CentralDiagonal
+import Analysis.FiniteFactor.Fiber.Shift
 import Mathlib.Algebra.Ring.Periodic
 
 namespace OAI

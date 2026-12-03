@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialKernel
-import algebraic_geometry.hilbert_scheme.presentations.GeneratedIdealReconstruction
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.GeneratorsBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.GeneratedIdealReconstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.GeneratorsBaseChange
 
 /-! # Polynomial Transitions -/
 

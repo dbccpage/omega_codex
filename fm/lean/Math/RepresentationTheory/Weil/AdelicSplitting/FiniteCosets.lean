@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.FiniteLattices
-import representation_theory.weil.adelic_splitting.StrongApproximation
+import RepresentationTheory.Weil.AdelicSplitting.FiniteLattices
+import RepresentationTheory.Weil.AdelicSplitting.StrongApproximation
 
 /-! # Finite Cosets -/
 

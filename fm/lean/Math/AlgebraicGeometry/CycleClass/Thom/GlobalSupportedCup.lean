@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.supported.SourceCup
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeTopPullback
-import algebraic_geometry.cycle_class.thom.GlobalSupportedSource
+import AlgebraicGeometry.CycleClass.Thom.Supported.SourceCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeTopPullback
+import AlgebraicGeometry.CycleClass.Thom.GlobalSupportedSource
 
 /-! # Global Supported Cup -/
 

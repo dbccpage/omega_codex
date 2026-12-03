@@ -1,4 +1,4 @@
-import combinatorics.tree_edit.CircleFourier
+import Combinatorics.TreeEdit.CircleFourier
 
 namespace OAI
 

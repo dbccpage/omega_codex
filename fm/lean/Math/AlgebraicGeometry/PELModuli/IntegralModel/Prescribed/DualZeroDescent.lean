@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.ZeroRelation
-import algebraic_geometry.pel_moduli.integral_model.family.QuotientOf
-import algebraic_geometry.pel_moduli.integral_model.BaseChangedKernelPair
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.ZeroRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.QuotientOf
+import AlgebraicGeometry.PELModuli.IntegralModel.BaseChangedKernelPair
 
 /-! # Dual Zero Descent -/
 

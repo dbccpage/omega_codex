@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.SourceCanonicalKeyGeometry
+import NumberTheory.Jacobsthal.Partitions.SourceCanonicalKeyGeometry
 
 namespace OAI
 

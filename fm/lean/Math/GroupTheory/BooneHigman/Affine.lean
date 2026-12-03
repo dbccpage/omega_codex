@@ -1,4 +1,4 @@
-import group_theory.boone_higman.Steinberg
+import GroupTheory.BooneHigman.Steinberg
 
 namespace OAI
 

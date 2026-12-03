@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphEtaNonstationary
+import MeasureTheory.Falconer.Graphs.GraphEtaNonstationary
 
 namespace OAI
 

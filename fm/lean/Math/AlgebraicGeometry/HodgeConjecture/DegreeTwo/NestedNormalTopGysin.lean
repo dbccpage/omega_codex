@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairTraceInjective
-import algebraic_geometry.hodge_conjecture.degree_two.NestedOpenTrace
-import algebraic_geometry.hodge_conjecture.degree_two.RegularLocalGysinTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairTraceInjective
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NestedOpenTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularLocalGysinTrace
 
 /-! # Nested Normal Top Gysin -/
 

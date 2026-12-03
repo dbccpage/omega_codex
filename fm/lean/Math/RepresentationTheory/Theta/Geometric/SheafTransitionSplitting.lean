@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.sheaf.TransitionCocycle
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.TransitionCocycle
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Sheaf Transition Splitting -/

@@ -1,5 +1,5 @@
-import hierarchy.DegreeBorder
-import computability.border_vnp.ModelExtension
+import Hierarchy.DegreeBorder
+import Computability.BorderVNP.ModelExtension
 import Mathlib.Algebra.MvPolynomial.Funext
 
 namespace OAI

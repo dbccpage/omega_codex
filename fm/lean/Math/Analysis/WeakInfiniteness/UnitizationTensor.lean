@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.FaithfulRepresentation
-import analysis.weak_infiniteness.TensorCut
-import analysis.weak_infiniteness.TensorInjectivity
+import Analysis.WeakInfiniteness.FaithfulRepresentation
+import Analysis.WeakInfiniteness.TensorCut
+import Analysis.WeakInfiniteness.TensorInjectivity
 
 namespace OAI
 

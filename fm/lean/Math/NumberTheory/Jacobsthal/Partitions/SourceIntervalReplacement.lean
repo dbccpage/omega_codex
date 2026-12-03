@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.SmallModelSourceScales
-import number_theory.jacobsthal.sieve.ResidueTailUpper
+import NumberTheory.Jacobsthal.Estimates.SmallModelSourceScales
+import NumberTheory.Jacobsthal.Sieve.ResidueTailUpper
 
 namespace OAI
 

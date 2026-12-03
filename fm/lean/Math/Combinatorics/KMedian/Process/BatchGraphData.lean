@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.BatchActionArrays
+import Combinatorics.KMedian.Process.BatchActionArrays
 
 namespace OAI
 

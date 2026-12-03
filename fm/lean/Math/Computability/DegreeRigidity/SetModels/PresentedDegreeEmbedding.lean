@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.PresentationGraphSet
-import computability.degree_rigidity.constructibility.PersistentPresentation
+import Computability.DegreeRigidity.SetModels.PresentationGraphSet
+import Computability.DegreeRigidity.Constructibility.PersistentPresentation
 
 namespace OAI
 

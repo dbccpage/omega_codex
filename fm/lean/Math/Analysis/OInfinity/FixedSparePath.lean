@@ -1,4 +1,4 @@
-import analysis.o_infinity.IncompleteBinaryPath
+import Analysis.OInfinity.IncompleteBinaryPath
 
 namespace OAI
 

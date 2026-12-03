@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FrobeniusPointAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FiberGeneration
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FrobeniusPointAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FiberGeneration
 
 /-! # End Points -/
 

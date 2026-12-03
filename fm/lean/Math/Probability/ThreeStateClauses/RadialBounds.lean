@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state_clauses.RadialAlgebra
+import Probability.ThreeStateClauses.RadialAlgebra
 
 namespace OAI
 

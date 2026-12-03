@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationFlat
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationFlat
 
 /-! # Group Hom Flat -/
 

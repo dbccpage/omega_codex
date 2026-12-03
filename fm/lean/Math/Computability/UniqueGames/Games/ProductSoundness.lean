@@ -1,6 +1,6 @@
-import computability.unique_games.games.ProductLemmas
-import computability.unique_games.repetition.AnalyticCheegerLemmas
-import computability.unique_games.repetition.TensorAlgebraLemmas
+import Computability.UniqueGames.Games.ProductLemmas
+import Computability.UniqueGames.Repetition.AnalyticCheegerLemmas
+import Computability.UniqueGames.Repetition.TensorAlgebraLemmas
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.SolvableWeightEigenvectors
-import group_theory.polycyclic_recognition.algebra.WordLengthFiltration
-import group_theory.polycyclic_recognition.algebra.FilteredPolynomialPerturbation
-import group_theory.polycyclic_recognition.algebra.SplitAnnihilator
+import GroupTheory.PolycyclicRecognition.Geometry.SolvableWeightEigenvectors
+import GroupTheory.PolycyclicRecognition.Algebra.WordLengthFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.FilteredPolynomialPerturbation
+import GroupTheory.PolycyclicRecognition.Algebra.SplitAnnihilator
 
 namespace OAI
 

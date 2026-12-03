@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.decomposition.NoStopParameters
-import number_theory.cubic_moment.decomposition.DistinguishedProductPairs
-import number_theory.cubic_moment.decomposition.PrimeProductEnvelope
-import number_theory.cubic_moment.estimates.PrimeDetectorCutoff
+import NumberTheory.CubicMoment.Decomposition.NoStopParameters
+import NumberTheory.CubicMoment.Decomposition.DistinguishedProductPairs
+import NumberTheory.CubicMoment.Decomposition.PrimeProductEnvelope
+import NumberTheory.CubicMoment.Estimates.PrimeDetectorCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.Conditional3
+import Analysis.CoulombIonization.FieldAnalysis.Conditional3
 
 namespace OAI
 

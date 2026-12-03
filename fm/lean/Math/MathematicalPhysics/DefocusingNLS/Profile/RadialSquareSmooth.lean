@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialSquareKernel
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSquareKernel
 
 namespace OAI
 

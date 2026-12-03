@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionNormDecomposition
+import Analysis.KadisonKastler.ProjectionNormDecomposition
 
 namespace OAI
 

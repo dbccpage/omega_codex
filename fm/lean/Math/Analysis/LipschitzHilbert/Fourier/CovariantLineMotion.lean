@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.DemodulatedVertical
+import Analysis.LipschitzHilbert.Fourier.DemodulatedVertical
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

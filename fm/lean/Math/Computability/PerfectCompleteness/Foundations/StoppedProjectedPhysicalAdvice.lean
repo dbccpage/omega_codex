@@ -1,4 +1,4 @@
-import computability.perfect_completeness.sampling.StoppedProjectedGlobalLawLemmas
+import Computability.PerfectCompleteness.Sampling.StoppedProjectedGlobalLawLemmas
 
 namespace OAI
 

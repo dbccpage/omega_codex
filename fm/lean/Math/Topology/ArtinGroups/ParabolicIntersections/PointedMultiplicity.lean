@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.PointedFamily
-import topology.artin_groups.harmonic.MultiplicitySum
+import Topology.ArtinGroups.ParabolicIntersections.PointedFamily
+import Topology.ArtinGroups.Harmonic.MultiplicitySum
 
 namespace OAI
 

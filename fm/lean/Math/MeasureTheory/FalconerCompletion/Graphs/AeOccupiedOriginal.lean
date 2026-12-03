@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.graphs.LawProbability
-import measure_theory.falconer_completion.measures.AssemblyClassLaw
-import measure_theory.falconer_completion.recursion.DescriptorValid
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Graphs.LawProbability
+import MeasureTheory.FalconerCompletion.Measures.AssemblyClassLaw
+import MeasureTheory.FalconerCompletion.Recursion.DescriptorValid
 
 namespace OAI
 

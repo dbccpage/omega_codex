@@ -1,4 +1,4 @@
-import computability.vpvnp.Circuits
+import Computability.VPVNP.Circuits
 import Mathlib.GroupTheory.Perm.Fin
 import Mathlib.LinearAlgebra.Matrix.Permanent
 

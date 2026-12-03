@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.IntQuasiIso
-import algebraic_geometry.comparison.betti.analytic.De
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.IntQuasiIso
+import AlgebraicGeometry.Comparison.Betti.Analytic.De
 
 /-! # Hypercohomology -/
 

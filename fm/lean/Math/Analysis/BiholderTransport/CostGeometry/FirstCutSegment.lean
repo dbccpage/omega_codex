@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.CurvedBlowup
-import analysis.biholder_transport.cost_geometry.FirstCutLower
-import analysis.biholder_transport.coordinates.KernelRadial
+import Analysis.BiholderTransport.LinearAlgebra.CurvedBlowup
+import Analysis.BiholderTransport.CostGeometry.FirstCutLower
+import Analysis.BiholderTransport.Coordinates.KernelRadial
 
 namespace OAI
 

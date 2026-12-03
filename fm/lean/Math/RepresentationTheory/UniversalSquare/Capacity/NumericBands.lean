@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.band.OutputBands
-import representation_theory.universal_square.capacity.RefinedExhaustion
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Band.OutputBands
+import RepresentationTheory.UniversalSquare.Capacity.RefinedExhaustion
 
 namespace OAI
 

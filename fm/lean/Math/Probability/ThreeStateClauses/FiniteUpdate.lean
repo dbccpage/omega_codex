@@ -1,8 +1,8 @@
 import Mathlib
-import probability.three_state_clauses.Basic
-import probability.three_state_clauses.DiscreteLaw
-import probability.three_state_clauses.Products
-import probability.three_state_clauses.BranchMoments
+import Probability.ThreeStateClauses.Basic
+import Probability.ThreeStateClauses.DiscreteLaw
+import Probability.ThreeStateClauses.Products
+import Probability.ThreeStateClauses.BranchMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.diffusion.AffineComparison
+import Probability.SKSupport.Diffusion.AffineComparison
 
 namespace OAI
 

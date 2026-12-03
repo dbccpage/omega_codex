@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.PositiveCauchySchwarz
-import analysis.commutator.PositiveWOT
-import analysis.commutator.SpectralCutoff
+import Analysis.Commutator.PositiveCauchySchwarz
+import Analysis.Commutator.PositiveWOT
+import Analysis.Commutator.SpectralCutoff
 
 namespace OAI
 

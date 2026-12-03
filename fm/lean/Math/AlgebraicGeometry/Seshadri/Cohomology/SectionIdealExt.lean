@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.SectionTransport
-import algebraic_geometry.seshadri.divisors.SectionIdeal
+import AlgebraicGeometry.Seshadri.Divisors.SectionTransport
+import AlgebraicGeometry.Seshadri.Divisors.SectionIdeal
 
 namespace OAI
 

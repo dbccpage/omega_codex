@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.MahlerFrameOf
+import NumberTheory.ArithmeticGroups.Lattices.MahlerFrameOf
 
 /-! # Mahler Frame Normed -/
 

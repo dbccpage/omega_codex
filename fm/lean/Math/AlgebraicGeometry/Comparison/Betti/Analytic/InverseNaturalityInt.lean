@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.analytic.NaturalityInt
-import algebraic_geometry.comparison.betti.AdjunctionComplexUniqueness
-import algebraic_geometry.comparison.betti.AdjunctionExtension
+import AlgebraicGeometry.Comparison.Betti.Analytic.NaturalityInt
+import AlgebraicGeometry.Comparison.Betti.AdjunctionComplexUniqueness
+import AlgebraicGeometry.Comparison.Betti.AdjunctionExtension
 
 /-! # Inverse Naturality Int -/
 

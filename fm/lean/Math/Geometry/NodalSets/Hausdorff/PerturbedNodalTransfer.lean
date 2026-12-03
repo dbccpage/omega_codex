@@ -1,10 +1,10 @@
-import geometry.nodal_sets.charts.SeedChartScalarExtension
-import geometry.nodal_sets.charts.SpherePositiveMargins
-import geometry.nodal_sets.charts.TargetShortCircleArc
-import geometry.nodal_sets.elliptic.IntrinsicPairUniformBounds
-import geometry.nodal_sets.elliptic.IntrinsicRoundPerturbation
-import geometry.nodal_sets.hausdorff.HausdorffDistortion
-import geometry.nodal_sets.hausdorff.IntrinsicUniformNodal
+import Geometry.NodalSets.Charts.SeedChartScalarExtension
+import Geometry.NodalSets.Charts.SpherePositiveMargins
+import Geometry.NodalSets.Charts.TargetShortCircleArc
+import Geometry.NodalSets.Elliptic.IntrinsicPairUniformBounds
+import Geometry.NodalSets.Elliptic.IntrinsicRoundPerturbation
+import Geometry.NodalSets.Hausdorff.HausdorffDistortion
+import Geometry.NodalSets.Hausdorff.IntrinsicUniformNodal
 
 namespace OAI
 

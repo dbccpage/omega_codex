@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchCurveArithmeticDescent
-import computability.border_vnp.BranchAffineDescent
+import Computability.BorderVNP.BranchCurveArithmeticDescent
+import Computability.BorderVNP.BranchAffineDescent
 import Mathlib.FieldTheory.Finite.Valuation
 
 /-!

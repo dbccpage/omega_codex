@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ComponentRelationSelection
-import analysis.circle_domains.topology.ComponentTopology
-import analysis.circle_domains.topology.BoundedRoundDisks
+import Analysis.CircleDomains.Topology.ComponentRelationSelection
+import Analysis.CircleDomains.Topology.ComponentTopology
+import Analysis.CircleDomains.Topology.BoundedRoundDisks
 
 namespace OAI
 

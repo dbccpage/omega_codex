@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.SectionChartValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.FractionBasicOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.SectionChartValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.FractionBasicOpen
 
 /-! # Section Homogeneous Fractions -/
 

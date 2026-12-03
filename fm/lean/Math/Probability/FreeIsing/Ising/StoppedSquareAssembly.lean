@@ -1,9 +1,9 @@
-import probability.free_ising.energy.NNRealBoundedDriftEnergy
-import probability.free_ising.ising.CanonicalLocalSquare
-import probability.free_ising.ising.CommonStopBounds
-import probability.free_ising.ising.ContinuousCopyCoefficients
-import probability.free_ising.ising.StoppedDifferenceBounds
-import probability.free_ising.spectral.L2CompensatedDensityStopping
+import Probability.FreeIsing.Energy.NNRealBoundedDriftEnergy
+import Probability.FreeIsing.Ising.CanonicalLocalSquare
+import Probability.FreeIsing.Ising.CommonStopBounds
+import Probability.FreeIsing.Ising.ContinuousCopyCoefficients
+import Probability.FreeIsing.Ising.StoppedDifferenceBounds
+import Probability.FreeIsing.Spectral.L2CompensatedDensityStopping
 
 namespace OAI
 

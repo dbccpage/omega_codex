@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.WalshMoments
+import NumberTheory.Ostmann.QuadraticCenter.WalshMoments
 
 namespace OAI
 

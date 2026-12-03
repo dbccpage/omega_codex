@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ActualCodeAssignments
+import NumberTheory.TwoPoint.Bounds.ActualCodeAssignments
 
 namespace OAI
 

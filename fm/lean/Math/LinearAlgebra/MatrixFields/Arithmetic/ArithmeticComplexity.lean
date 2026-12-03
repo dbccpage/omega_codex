@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.Model
+import LinearAlgebra.MatrixFields.Model
 
 namespace OAI
 

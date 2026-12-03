@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.LieIntegrationInput
+import GroupTheory.PolycyclicRecognition.Geometry.LieIntegrationInput
 import Mathlib.Topology.ContinuousMap.Basic
 
 namespace OAI

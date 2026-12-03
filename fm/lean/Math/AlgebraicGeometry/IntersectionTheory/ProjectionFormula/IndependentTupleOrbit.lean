@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.LinearTupleMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearTupleMap
 
 /-! # Independent Tuple Orbit -/
 

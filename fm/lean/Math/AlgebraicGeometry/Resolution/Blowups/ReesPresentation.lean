@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ProjectiveClosedImmersion
+import AlgebraicGeometry.Resolution.Blowups.ProjectiveClosedImmersion
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-! # Rees Presentation -/

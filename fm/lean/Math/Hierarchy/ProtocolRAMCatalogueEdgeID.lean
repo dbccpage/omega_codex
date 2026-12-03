@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProtocolRAMCatalogueRowFields
 
 namespace OAI
 /-! # Resolving recorded physical link IDs at their original purchase -/

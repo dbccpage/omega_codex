@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.operators.FreeResolventDenseRange
-import analysis.hard_sphere.geometry.GeneratorScalar
+import Analysis.HardSphere.Operators.FreeResolventDenseRange
+import Analysis.HardSphere.Geometry.GeneratorScalar
 
 namespace OAI
 

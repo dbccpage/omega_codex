@@ -1,5 +1,5 @@
-import probability.free_ising.martingales.ContinuousSubsequence
-import probability.free_ising.martingales.PredictableVersion
+import Probability.FreeIsing.Martingales.ContinuousSubsequence
+import Probability.FreeIsing.Martingales.PredictableVersion
 
 namespace OAI
 

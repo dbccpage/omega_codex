@@ -1,5 +1,5 @@
-import optimization.linear_programming.elimination.Mask
-import optimization.linear_programming.elimination.Solve
+import Optimization.LinearProgramming.Elimination.Mask
+import Optimization.LinearProgramming.Elimination.Solve
 
 /-! Fixed-width normal equations after masking dependent columns. This version uses the
 same determinant order for all candidates and all final coordinates. -/

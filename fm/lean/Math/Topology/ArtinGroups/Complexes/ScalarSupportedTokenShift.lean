@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.TokenShift
-import topology.artin_groups.complexes.ScalarSupported
+import Topology.ArtinGroups.Complexes.TokenShift
+import Topology.ArtinGroups.Complexes.ScalarSupported
 
 namespace OAI
 

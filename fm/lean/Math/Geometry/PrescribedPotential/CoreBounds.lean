@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.LocalRegularity
+import Geometry.PrescribedPotential.LocalRegularity
 
 namespace OAI
 

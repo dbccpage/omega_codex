@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceTuples
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceTuples
 
 namespace OAI
 

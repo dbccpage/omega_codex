@@ -1,4 +1,4 @@
-import probability.classical_on.SmoothProfiles
+import Probability.ClassicalON.SmoothProfiles
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.SmallBalancedEncoding
+import Combinatorics.ContingencyTables.Sampling.SmallBalancedEncoding
 
 namespace OAI
 

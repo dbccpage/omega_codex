@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticClosedSupport
-import probability.invariant_ising.magnetic.MagneticRefinement
-import probability.invariant_ising.fields.FieldPartitionSupport
+import Probability.InvariantIsing.Magnetic.MagneticClosedSupport
+import Probability.InvariantIsing.Magnetic.MagneticRefinement
+import Probability.InvariantIsing.Fields.FieldPartitionSupport
 
 namespace OAI
 

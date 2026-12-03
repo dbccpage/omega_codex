@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.FiniteUnion
+import Analysis.SymmetricDomains.FiniteUnion
 
 namespace OAI
 

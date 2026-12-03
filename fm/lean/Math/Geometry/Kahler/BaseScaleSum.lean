@@ -1,4 +1,4 @@
-import geometry.kahler.BaseChartSeries
+import Geometry.Kahler.BaseChartSeries
 
 namespace OAI
 

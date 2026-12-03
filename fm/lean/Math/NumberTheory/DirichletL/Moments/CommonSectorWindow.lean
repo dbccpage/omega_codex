@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.CommonSectorColumn
-import number_theory.dirichlet_l.moments.CommonWindowColumn
-import number_theory.dirichlet_l.moments.ReflectedSource
-import number_theory.dirichlet_l.moments.SecondWindowSource
+import NumberTheory.DirichletL.Moments.CommonSectorColumn
+import NumberTheory.DirichletL.Moments.CommonWindowColumn
+import NumberTheory.DirichletL.Moments.ReflectedSource
+import NumberTheory.DirichletL.Moments.SecondWindowSource
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import combinatorics.progressions.lattices.CRTProgressionVanishing
-import combinatorics.progressions.polynomial.PolynomialShearParameterBudget
-import combinatorics.progressions.polynomial.VectorPolynomialAffineDegree
-import combinatorics.progressions.probability.LowDensityAmplification
-import combinatorics.progressions.probability.RecursiveDensityDiscount
+import Combinatorics.Progressions.Lattices.CRTProgressionVanishing
+import Combinatorics.Progressions.Polynomial.PolynomialShearParameterBudget
+import Combinatorics.Progressions.Polynomial.VectorPolynomialAffineDegree
+import Combinatorics.Progressions.Probability.LowDensityAmplification
+import Combinatorics.Progressions.Probability.RecursiveDensityDiscount
 
 namespace OAI
 

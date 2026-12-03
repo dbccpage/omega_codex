@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedLabelSubdivision
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedRawPackingProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedLabelSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedRawPackingProgram
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.geometry.BinBands
-import measure_theory.falconer.geometry.BinEstimates
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.recursion.ClassConditional
+import MeasureTheory.Falconer.Geometry.BinBands
+import MeasureTheory.Falconer.Geometry.BinEstimates
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Recursion.ClassConditional
 
 namespace OAI
 

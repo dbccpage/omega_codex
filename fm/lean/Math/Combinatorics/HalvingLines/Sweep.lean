@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.RankMeasures
+import Combinatorics.HalvingLines.RankMeasures
 
 namespace OAI
 

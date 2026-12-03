@@ -1,4 +1,4 @@
-import hierarchy.DescentMeasuredRowProducer
+import Hierarchy.DescentMeasuredRowProducer
 
 namespace OAI
 /-! # One fixed sparse-mixer workspace and clock expression for the native reset -/

@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.RemoteSiteDoubling
-import analysis.kadison_kastler.SpatialStateScaling
-import analysis.kadison_kastler.PointedCyclicEquivalence
-import analysis.kadison_kastler.PointedMatrixSum
-import analysis.kadison_kastler.TwoRatioFiniteMatrix
+import Analysis.KadisonKastler.RemoteSiteDoubling
+import Analysis.KadisonKastler.SpatialStateScaling
+import Analysis.KadisonKastler.PointedCyclicEquivalence
+import Analysis.KadisonKastler.PointedMatrixSum
+import Analysis.KadisonKastler.TwoRatioFiniteMatrix
 
 namespace OAI
 

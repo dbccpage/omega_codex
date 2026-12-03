@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselSlopeLower
+import NumberTheory.CubicMoment.Estimates.CubicBesselSlopeLower
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 namespace OAI

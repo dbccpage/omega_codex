@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryDenseProgram
-import computability.border_vnp.ShortenDenseMeasurements
-import computability.border_vnp.ShortenAdaptiveInputs
+import Computability.BorderVNP.PackedHistoryDenseProgram
+import Computability.BorderVNP.ShortenDenseMeasurements
+import Computability.BorderVNP.ShortenAdaptiveInputs
 
 /-!
 # The quantitative epoch for stable-order input sorting and physical storage

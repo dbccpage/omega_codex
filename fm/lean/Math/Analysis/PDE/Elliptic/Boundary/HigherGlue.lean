@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.Glue
+import Analysis.PDE.Schauder.Calculus.Boundary.Glue
 
 /-! Higher classical jet gluing for the boundary compactness step.
 The piecewise function itself, not an assumed extension, is shown C³/C⁴. -/

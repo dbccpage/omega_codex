@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ReferenceProductTests
+import Combinatorics.HadwigerCounterexample.ReferenceProductTests
 
 namespace OAI
 

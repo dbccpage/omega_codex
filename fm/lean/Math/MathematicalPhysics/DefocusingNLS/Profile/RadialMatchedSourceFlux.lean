@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSourceGauge
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeClassicalSourceFlux
-import mathematical_physics.defocusing_nls.profile.RadialMatchedGaugeFlux
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSourceGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeClassicalSourceFlux
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedGaugeFlux
 
 namespace OAI
 

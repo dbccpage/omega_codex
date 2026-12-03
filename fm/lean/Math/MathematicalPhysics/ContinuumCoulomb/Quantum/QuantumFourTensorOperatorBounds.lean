@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorScale
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorCoefficientBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorScale
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorCoefficientBounds
 
 namespace OAI
 

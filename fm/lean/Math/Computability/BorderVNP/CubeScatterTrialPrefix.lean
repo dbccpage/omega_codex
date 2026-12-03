@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterPacketStreams
+import Computability.BorderVNP.CubeScatterPacketStreams
 
 /-! # Resident slices before and at a physical row trial -/
 

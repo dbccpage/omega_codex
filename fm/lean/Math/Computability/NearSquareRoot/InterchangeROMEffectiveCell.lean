@@ -1,6 +1,6 @@
-import computability.integer_multiplication.Interface
-import computability.near_square_root.InterchangeROMRoute
-import computability.near_square_root.ScheduleGeneratorSyntax
+import Computability.IntegerMultiplication.Interface
+import Computability.NearSquareRoot.InterchangeROMRoute
+import Computability.NearSquareRoot.ScheduleGeneratorSyntax
 
 /-! # Computable source-row selection and compilation of a literal movement bank -/
 

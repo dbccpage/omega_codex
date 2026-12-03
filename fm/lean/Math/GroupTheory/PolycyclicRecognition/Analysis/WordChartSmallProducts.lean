@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.NilpotentBoxes
-import group_theory.polycyclic_recognition.algebra.DynkinSummableProducts
-import group_theory.polycyclic_recognition.algebra.RescaledBasisChange
-import group_theory.polycyclic_recognition.algebra.PolynomialChartCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinSummableProducts
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledBasisChange
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialChartCoordinates
 
 namespace OAI
 

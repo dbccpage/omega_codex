@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.FlatClosedProjectivePolynomials
-import algebraic_geometry.pel_moduli.integral_model.relative.FieldSourceEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.FlatClosedProjectivePolynomials
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FieldSourceEmbedding
 
 /-! # Source Polynomial -/
 

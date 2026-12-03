@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.FixedManifolds
+import Geometry.KahlerSplitting.FixedManifolds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.FreshWhiteExposure
-import probability.benjamini_schramm.AvoidanceProduct
+import Probability.BenjaminiSchramm.FreshWhiteExposure
+import Probability.BenjaminiSchramm.AvoidanceProduct
 
 namespace OAI
 

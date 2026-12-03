@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.PairingSmooth
-import geometry.taming_compatibility.charts.ChartUnitaryData
+import Geometry.TamingCompatibility.DifferentialForms.PairingSmooth
+import Geometry.TamingCompatibility.Charts.ChartUnitaryData
 
 namespace OAI
 

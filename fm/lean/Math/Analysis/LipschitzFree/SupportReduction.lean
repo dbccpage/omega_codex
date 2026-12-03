@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.CompactApproximation
+import Analysis.LipschitzFree.CompactApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FormalCoproductForget
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnderlyingAdditiveSheafExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FormalCoproductForget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnderlyingAdditiveSheafExactness
 
 /-! # Cosimplicial Forget -/
 

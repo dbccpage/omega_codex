@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningInwardSystem
-import mathematical_physics.defocusing_nls.spectrum.SpectralBoundaryBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningInwardSystem
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBoundaryBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPaidReplacement
-import computability.border_vnp.DiagonalEvaluator
+import Computability.BorderVNP.DiagonalPaidReplacement
+import Computability.BorderVNP.DiagonalEvaluator
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 /-! # Reading the unique unary power positions of an expanded pack -/

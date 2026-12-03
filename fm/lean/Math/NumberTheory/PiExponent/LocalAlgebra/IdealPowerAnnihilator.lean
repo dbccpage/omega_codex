@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.CurveEuler
-import number_theory.pi_exponent.local_algebra.IdealPowerFiltration
+import NumberTheory.PiExponent.Cohomology.CurveEuler
+import NumberTheory.PiExponent.LocalAlgebra.IdealPowerFiltration
 
 namespace OAI
 

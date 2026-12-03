@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.assembly.history.Dense
-import linear_algebra.matrix_exponent.transcript.match.Reciprocal
-import linear_algebra.matrix_exponent.packing.Projection
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.packing.Suffix
-import linear_algebra.matrix_exponent.packing.FieldLift
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.History.Dense
+import LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
+import LinearAlgebra.MatrixExponent.Packing.Projection
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Packing.Suffix
+import LinearAlgebra.MatrixExponent.Packing.FieldLift
 
 /-!
 # Local movement of thin occurrences

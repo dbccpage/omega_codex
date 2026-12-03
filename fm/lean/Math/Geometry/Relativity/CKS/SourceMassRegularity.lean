@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CKSSourceMass
+import Geometry.Relativity.CKS.CKSSourceMass
 
 namespace OAI
 

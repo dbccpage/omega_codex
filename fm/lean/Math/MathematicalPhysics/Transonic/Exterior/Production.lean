@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.exterior.WindowSound
+import MathematicalPhysics.Transonic.Exterior.WindowSound
 
 namespace OAI
 

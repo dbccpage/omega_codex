@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.ExteriorSemilinearBaseChange
+import NumberTheory.PadicHodge.PeriodInvariants.ExteriorSemilinearBaseChange
 
 /-! # Exterior Base -/
 

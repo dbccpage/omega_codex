@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.LocalFixedRealExclusion
-import analysis.circle_domains.modulus.LevelBarrierLocalizedNorm
+import Analysis.CircleDomains.Selection.LocalFixedRealExclusion
+import Analysis.CircleDomains.Modulus.LevelBarrierLocalizedNorm
 
 namespace OAI
 

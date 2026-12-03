@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.relative.ExteriorPairPullback
-import algebraic_geometry.cycle_class.thom.relative.CrossAssociateForward
+import AlgebraicGeometry.CycleClass.Thom.Relative.ExteriorPairPullback
+import AlgebraicGeometry.CycleClass.Thom.Relative.CrossAssociateForward
 
 /-! # Triple Diagonal Cup -/
 

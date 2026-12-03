@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.RealOperator
-import analysis.pde.dirichlet.LogSupport
-import analysis.pde.elliptic.UniformFrame
+import Analysis.PDE.Dirichlet.RealOperator
+import Analysis.PDE.Dirichlet.LogSupport
+import Analysis.PDE.Elliptic.UniformFrame
 
 open Set InnerProductSpace
 open scoped Matrix ComplexOrder

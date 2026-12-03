@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.Pascal
-import linear_algebra.spectral_books.fermion.Fermion
+import LinearAlgebra.SpectralBooks.Fermion.Pascal
+import LinearAlgebra.SpectralBooks.Fermion.Fermion
 import Mathlib.LinearAlgebra.Matrix.Block
 
 /-! # The energy filtration of the exterior Pascal matrix -/

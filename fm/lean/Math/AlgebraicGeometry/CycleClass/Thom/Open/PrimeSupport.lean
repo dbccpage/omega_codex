@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.RationalOrderTransport
-import algebraic_geometry.cycle_class.thom.scheme.OpenSupportClosure
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Purity
+import AlgebraicGeometry.CycleClass.Thom.RationalOrderTransport
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenSupportClosure
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Purity
 
 /-! # Prime Support -/
 

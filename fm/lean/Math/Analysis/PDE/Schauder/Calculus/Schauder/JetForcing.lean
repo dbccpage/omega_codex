@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.CutoffOperators
+import Analysis.PDE.Schauder.Calculus.Schauder.CutoffOperators
 
 /-! The localized right-hand side is bounded by the lower-order Hölder jets. -/
 

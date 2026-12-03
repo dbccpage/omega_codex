@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeMeanReindex
-import computability.border_vnp.CubeLabelTraffic
-import computability.border_vnp.CubeMeanPacked
+import Computability.BorderVNP.CubeMeanReindex
+import Computability.BorderVNP.CubeLabelTraffic
+import Computability.BorderVNP.CubeMeanPacked
 
 /-! # The sparse public cable and delivery tables return the physical packing labels
 

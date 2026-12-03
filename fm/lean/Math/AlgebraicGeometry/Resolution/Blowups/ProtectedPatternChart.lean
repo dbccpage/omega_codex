@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.coordinate.ProgramCenterPattern
-import algebraic_geometry.resolution.blowups.control_prefix.InitialComparison
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.ProgramCenterPattern
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.InitialComparison
 
 /-! # Protected Pattern Chart -/
 

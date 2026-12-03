@@ -1,6 +1,6 @@
-import computability.border_vnp.CellRecordEmitCost
-import computability.border_vnp.CellCQFMeter
-import computability.border_vnp.CellTypedDirectorySize
+import Computability.BorderVNP.CellRecordEmitCost
+import Computability.BorderVNP.CellCQFMeter
+import Computability.BorderVNP.CellTypedDirectorySize
 
 /-! # Public-record construction on the physical private clock
 

@@ -1,4 +1,4 @@
-import probability.signed_sweeps.YoungRecurrence
+import Probability.SignedSweeps.YoungRecurrence
 
 namespace OAI
 

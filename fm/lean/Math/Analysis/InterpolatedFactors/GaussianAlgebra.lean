@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.ScalarSystem
+import Analysis.InterpolatedFactors.ScalarSystem
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.HalfspaceConcatenation
-import probability.critical_percolation.product_measure.FiniteOpenWitness
+import Probability.BenjaminiSchramm.HalfspaceConcatenation
+import Probability.CriticalPercolation.ProductMeasure.FiniteOpenWitness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.ProductCover
+import AlgebraicTopology.IntegralHomology.ProductCover
 
 namespace OAI
 

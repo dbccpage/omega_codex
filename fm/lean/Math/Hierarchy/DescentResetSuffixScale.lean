@@ -1,5 +1,5 @@
-import hierarchy.DescentResetWalshScale
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentResetWalshScale
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Public clock exponents for the re-packing and endpoint computation at every reset -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.SectionsTotal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.GlobalSectionFunctor
-import number_theory.padic_hodge.geometric_comparison.TotalFinite
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.SectionsTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.GlobalSectionFunctor
+import NumberTheory.PadicHodge.GeometricComparison.TotalFinite
 
 /-! # Section Total Naturality -/
 

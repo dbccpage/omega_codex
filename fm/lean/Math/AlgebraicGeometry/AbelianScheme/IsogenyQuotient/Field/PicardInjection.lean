@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.PicardFaithfullyFlat
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointLineBundleTriviality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.PicardFaithfullyFlat
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointLineBundleTriviality
 
 /-! # Picard Injection -/
 

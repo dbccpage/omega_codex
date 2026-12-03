@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.ArithmeticModel
-import representation_theory.theta.adelic.UnitaryAlgebraicModel
-import representation_theory.theta.adelic.UnitaryCoordinateTopology
-import geometry.complex_ball.ArithmeticPresentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.ArithmeticModel
+import RepresentationTheory.Theta.Adelic.UnitaryAlgebraicModel
+import RepresentationTheory.Theta.Adelic.UnitaryCoordinateTopology
+import Geometry.ComplexBall.ArithmeticPresentation
 
 /-! # Archimedean Model -/
 

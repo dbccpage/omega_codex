@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.SupportPrincipalIntersection
-import algebraic_geometry.intersection_theory.projection_formula.general.DivisorLeftDescent
-import algebraic_geometry.intersection_theory.projection_formula.support.UnitAvoidance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.SupportPrincipalIntersection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.DivisorLeftDescent
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.UnitAvoidance
 
 /-! # Principal Cycle Descent -/
 

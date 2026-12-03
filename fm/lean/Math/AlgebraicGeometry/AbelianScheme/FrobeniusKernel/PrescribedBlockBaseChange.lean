@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescription
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicBlockBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescription
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicBlockBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Prescribed Block Base Change -/
 

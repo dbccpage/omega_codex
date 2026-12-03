@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.Polynomial
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.OperatorSpecialization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EquationValues
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Specialization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.DetectedPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.Polynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.OperatorSpecialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EquationValues
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Specialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.DetectedPolynomial
 
 /-! # Reference Polynomial Transport -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.Reflection
-import algebraic_geometry.abelian_moduli.reference_family.ReflectionMatrix
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.Reflection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReflectionMatrix
 import Mathlib.LinearAlgebra.Determinant
 
 /-! # Reflection Determinant -/

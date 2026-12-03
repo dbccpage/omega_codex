@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSerialization
+import Computability.VPVNP.RAMSerialization
 import Mathlib.Data.List.OfFn
 
 /-!

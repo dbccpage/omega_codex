@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.cech.BaseChange
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.BaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
 
 /-! # Base Change Coefficients -/
 

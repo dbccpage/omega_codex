@@ -1,4 +1,4 @@
-import probability.continuum_transition.SupportGenerators
+import Probability.ContinuumTransition.SupportGenerators
 
 namespace OAI
 

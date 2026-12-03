@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPair
-import linear_algebra.finite_fourier.PrimeTransformPhase
-import linear_algebra.finite_fourier.PrimeCommonKernel
+import Computability.NearSquareRoot.SynchronizedPair
+import LinearAlgebra.FiniteFourier.PrimeTransformPhase
+import LinearAlgebra.FiniteFourier.PrimeCommonKernel
 
 /-! # Normalizing the binary query kernel
 

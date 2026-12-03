@@ -1,5 +1,5 @@
-import hierarchy.TaggedLocalDestinationData
-import hierarchy.TaggedLocalSortBuckets
+import Hierarchy.TaggedLocalDestinationData
+import Hierarchy.TaggedLocalSortBuckets
 
 namespace OAI
 /-! # Occupied slots and stable real-word observations of the canonical block alignment -/

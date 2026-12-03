@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEnrichedOuterReplay
-import computability.border_vnp.DiagonalFactoryReplay
-import computability.border_vnp.PackedHistoryNormalizedMachine
+import Computability.BorderVNP.DiagonalEnrichedOuterReplay
+import Computability.BorderVNP.DiagonalFactoryReplay
+import Computability.BorderVNP.PackedHistoryNormalizedMachine
 
 /-! # The complete cross-field tagged sum on the actual enriched geometry machine -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CubicBoxFactorizationTransport
+import Combinatorics.Progressions.Geometry.CubicBoxFactorizationTransport
 
 namespace OAI
 

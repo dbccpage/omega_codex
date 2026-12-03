@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleChartFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AffineFamilyComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.FamilyCocycle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleChartFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AffineFamilyComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.FamilyCocycle
 
 /-! # Chart Transport -/
 

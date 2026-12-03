@@ -1,4 +1,4 @@
-import computability.star_height.OriginSplicing
+import Computability.StarHeight.OriginSplicing
 
 namespace OAI
 

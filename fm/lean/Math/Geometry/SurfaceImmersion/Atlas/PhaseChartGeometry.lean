@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ExtendedPhaseChart
-import geometry.immersion.closed_surface.JacobianBounds
+import Geometry.SurfaceImmersion.Atlas.ExtendedPhaseChart
+import Geometry.Immersion.ClosedSurface.JacobianBounds
 
 namespace OAI
 

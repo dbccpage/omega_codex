@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.sector.Degeneration
-import linear_algebra.matrix_multiplication.auxiliary_separation.tensor.SupportExtension
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Sector.Degeneration
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Tensor.SupportExtension
 import Mathlib.Data.Fin.Rev
 
 namespace OAI

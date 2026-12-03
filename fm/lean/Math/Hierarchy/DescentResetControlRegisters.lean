@@ -1,5 +1,5 @@
-import hierarchy.DescentVenueQuantityState
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentVenueQuantityState
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! The receiver's occurrence bit controls every register in its private and public

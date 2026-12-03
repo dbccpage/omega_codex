@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.PathJoining
+import Combinatorics.Ramsey.CycleClique.Construction.PathJoining
 
 namespace OAI
 

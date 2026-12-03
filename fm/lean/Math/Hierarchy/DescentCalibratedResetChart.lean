@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalReceiverWidth
+import Hierarchy.DescentOriginalReceiverWidth
 
 namespace OAI
 /-! # The actual dated receiver attains its uniform local-width bound -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramJointFixed
+import NumberTheory.DirichletL.Detector.GramJointFixed
 
 namespace OAI
 

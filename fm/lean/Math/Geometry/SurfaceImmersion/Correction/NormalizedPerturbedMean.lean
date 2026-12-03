@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SupportedNormalSeed
+import Geometry.SurfaceImmersion.Geometry.SupportedNormalSeed
 
 namespace OAI
 

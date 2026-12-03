@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringOpinions
-import combinatorics.independent_sets.machines.PoweringGlobalEnumeration
+import Combinatorics.IndependentSets.Expansion.PoweringOpinions
+import Combinatorics.IndependentSets.Machines.PoweringGlobalEnumeration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.Koopman
+import Dynamics.TriangleBilliards.Koopman
 
 namespace OAI
 

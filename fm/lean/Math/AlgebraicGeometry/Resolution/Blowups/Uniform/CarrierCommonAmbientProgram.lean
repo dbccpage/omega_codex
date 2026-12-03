@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.uniform.ControlProgramSystem
-import algebraic_geometry.resolution.blowups.CarrierPullbackStep
-import algebraic_geometry.resolution.blowups.CarrierPrefixEtale
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ControlProgramSystem
+import AlgebraicGeometry.Resolution.Blowups.CarrierPullbackStep
+import AlgebraicGeometry.Resolution.Blowups.CarrierPrefixEtale
 
 /-! # Carrier Common Ambient Program -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFundedSelectedReturn
-import hierarchy.TaggedWideFundedPathKeep
+import Hierarchy.TaggedWideFundedSelectedReturn
+import Hierarchy.TaggedWideFundedPathKeep
 
 namespace OAI
 /-! # The actual selected return and its original row geometry -/

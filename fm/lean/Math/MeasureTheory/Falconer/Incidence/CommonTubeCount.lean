@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.TwoPointTubeGeometry
-import measure_theory.falconer.incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Geometry.TwoPointTubeGeometry
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
 
 namespace OAI
 

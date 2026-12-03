@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialPhysicalSlots
-import number_theory.dirichlet_l.hecke.DetectorRawFiber
+import NumberTheory.DirichletL.Inversion.InitialPhysicalSlots
+import NumberTheory.DirichletL.Hecke.DetectorRawFiber
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CollisionLogBudget
-import number_theory.totient_asymptotic.NormalPrimeBands
+import NumberTheory.TotientAsymptotic.CollisionLogBudget
+import NumberTheory.TotientAsymptotic.NormalPrimeBands
 
 namespace OAI
 

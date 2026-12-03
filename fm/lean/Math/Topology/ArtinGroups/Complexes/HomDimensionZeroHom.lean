@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.InitialProjective
+import Topology.ArtinGroups.Complexes.InitialProjective
 
 namespace OAI
 

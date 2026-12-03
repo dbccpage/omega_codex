@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialPerturbationBounds
-import geometry.surface_immersion.correction.PolynomialVariationDerivatives
-import geometry.surface_immersion.geometry.JetVariationLinearity
+import Geometry.SurfaceImmersion.Correction.PolynomialPerturbationBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialVariationDerivatives
+import Geometry.SurfaceImmersion.Geometry.JetVariationLinearity
 
 namespace OAI
 

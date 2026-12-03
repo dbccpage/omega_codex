@@ -1,4 +1,4 @@
-import probability.sat_computability.RestoredCandidates
+import Probability.SATComputability.RestoredCandidates
 
 namespace OAI
 

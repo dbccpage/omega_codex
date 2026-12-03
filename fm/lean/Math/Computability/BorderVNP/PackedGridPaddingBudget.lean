@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedGridPadding
+import Computability.BorderVNP.PackedGridPadding
 
 /-! # Static charge and sparse packet fields for private neighbor padding -/
 

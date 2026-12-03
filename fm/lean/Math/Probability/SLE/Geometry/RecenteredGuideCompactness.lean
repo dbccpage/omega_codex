@@ -1,5 +1,5 @@
-import probability.sle.geometry.ActualGuideCompactness
-import probability.sle.geometry.PublishedFiniteBoundaryExtension
+import Probability.SLE.Geometry.ActualGuideCompactness
+import Probability.SLE.Geometry.PublishedFiniteBoundaryExtension
 
 namespace OAI
 

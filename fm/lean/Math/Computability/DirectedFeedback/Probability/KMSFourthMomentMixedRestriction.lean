@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.KMSAnalyticHybridEnergyFiber
+import Computability.DirectedFeedback.Games.KMSAnalyticHybridEnergyFiber
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Refinement
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBaseChange
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Refinement Product Coordinates -/

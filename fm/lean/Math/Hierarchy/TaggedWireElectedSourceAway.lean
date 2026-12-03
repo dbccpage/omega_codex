@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireElectedSource
-import hierarchy.TaggedWireEarnedOffsite
-import hierarchy.TaggedWideSelectedSite
-import hierarchy.TaggedWidePacketAway
+import Hierarchy.TaggedWireElectedSource
+import Hierarchy.TaggedWireEarnedOffsite
+import Hierarchy.TaggedWideSelectedSite
+import Hierarchy.TaggedWidePacketAway
 
 namespace OAI
 /-! # Physical absence of every unvisited party of a selected strip -/

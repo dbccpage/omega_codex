@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.module.RestrictionTorsion
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.RestrictionTorsion
 
 /-! # Iterated Module Fractions -/
 

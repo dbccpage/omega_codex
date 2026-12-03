@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.Frobenius
-import number_theory.padic_hodge.integral_comparison.BigCrystallineFrobenius
-import number_theory.padic_hodge.geometric_comparison.crystalline.CoefficientAdapter
+import AlgebraicGeometry.FormalGeometry.Completion.Frobenius
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.CoefficientAdapter
 
 /-! # Frobenius Adapter -/
 

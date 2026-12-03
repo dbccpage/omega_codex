@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MarginalStateMultiplication
+import Analysis.KadisonKastler.MarginalStateMultiplication
 
 namespace OAI
 

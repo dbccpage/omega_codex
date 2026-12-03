@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.Trigonometry
+import Analysis.PeriodicLattice.Trigonometry
 
 namespace OAI
 

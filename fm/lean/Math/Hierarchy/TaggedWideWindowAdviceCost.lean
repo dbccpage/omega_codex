@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideWindowProgramLayout
-import hierarchy.TaggedWideWidthRoom
+import Hierarchy.TaggedWideWindowProgramLayout
+import Hierarchy.TaggedWideWidthRoom
 
 namespace OAI
 /-! # Linear advice space for the genuine thirty-way reads of every purchased format -/

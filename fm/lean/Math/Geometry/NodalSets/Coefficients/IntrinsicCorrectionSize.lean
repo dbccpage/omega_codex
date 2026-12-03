@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.OperatorNorm
-import geometry.nodal_sets.coefficients.IntrinsicRealCorrection
-import geometry.nodal_sets.coefficients.RoundCorrectionSize
+import Geometry.NodalSets.Coefficients.IntrinsicRealCorrection
+import Geometry.NodalSets.Coefficients.RoundCorrectionSize
 
 namespace OAI
 

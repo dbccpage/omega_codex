@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ClassicalAffineDistance
+import MeasureTheory.Falconer.Radial.ClassicalAffineDistance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedProfileWide
-import hierarchy.DescentTerminalEpochChart
-import hierarchy.ProtocolRAMScan
+import Hierarchy.DescentPackedProfileWide
+import Hierarchy.DescentTerminalEpochChart
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Simultaneous immutable packed matching windows at their real per-stage addresses -/

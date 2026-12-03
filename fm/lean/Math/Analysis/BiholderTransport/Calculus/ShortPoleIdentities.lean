@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ShortForward
+import Analysis.BiholderTransport.Regularity.ShortForward
 
 namespace OAI
 

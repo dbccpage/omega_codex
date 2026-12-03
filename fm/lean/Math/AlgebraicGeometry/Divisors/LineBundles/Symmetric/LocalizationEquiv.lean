@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.LocalizationLift
-import algebraic_geometry.divisors.line_bundles.symmetric.LocalizationMap
-import algebraic_geometry.divisors.line_bundles.LocalizedSymmetricExt
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.LocalizationLift
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.LocalizationMap
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedSymmetricExt
 
 /-! # Localization Equiv -/
 

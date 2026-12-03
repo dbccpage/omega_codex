@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ModelConjugation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ModelConjugation
 
 /-! # Recovery Composition -/
 

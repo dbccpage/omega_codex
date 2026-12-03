@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.FiniteHistory
+import Combinatorics.BalancedRyser.Probability.FiniteHistory
 
 namespace OAI
 

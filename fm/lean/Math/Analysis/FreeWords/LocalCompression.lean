@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.CompressionMoment
-import analysis.free_words.MatrixQuantizationLarge
+import Analysis.FreeWords.CompressionMoment
+import Analysis.FreeWords.MatrixQuantizationLarge
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.OneSidedTor
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.OneSidedTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportTor
 import Mathlib.RingTheory.TensorProduct.Quotient
 import Mathlib.RingTheory.Unramified.LocalRing
 

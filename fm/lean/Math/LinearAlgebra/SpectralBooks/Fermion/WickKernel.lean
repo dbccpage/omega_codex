@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickModes
+import LinearAlgebra.SpectralBooks.Fermion.WickModes
 import Mathlib.RingTheory.PowerSeries.WellKnown
 
 /-! # Integral expansions of the fermionic contraction kernel

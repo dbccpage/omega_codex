@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityMatrixResolventBound
+import Probability.InvariantIsing.Cavity.CavityMatrixResolventBound
 
 namespace OAI
 

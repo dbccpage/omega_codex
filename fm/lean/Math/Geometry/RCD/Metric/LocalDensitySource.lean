@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.MeasureLaplacianAlgebra
-import geometry.rcd.sobolev.BochnerGramSource
+import Geometry.RCD.Sobolev.MeasureLaplacianAlgebra
+import Geometry.RCD.Sobolev.BochnerGramSource
 
 namespace OAI
 

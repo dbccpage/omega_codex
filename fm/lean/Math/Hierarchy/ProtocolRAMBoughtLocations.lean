@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStoredBoughtLocations
-import hierarchy.ProtocolRAMBoughtOrdinal
-import hierarchy.ProtocolRAMPurchaseLiveCount
+import Hierarchy.ProtocolRAMStoredBoughtLocations
+import Hierarchy.ProtocolRAMBoughtOrdinal
+import Hierarchy.ProtocolRAMPurchaseLiveCount
 import Mathlib.Data.Fintype.Fin
 
 namespace OAI

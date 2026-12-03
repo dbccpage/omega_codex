@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.GlobalTransferRecovery
-import number_theory.padic_hodge.integral_comparison.principal_point.RelativeGeometry
-import number_theory.padic_hodge.integral_comparison.koszul_point.Ideal
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.GlobalTransferRecovery
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.RelativeGeometry
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.Ideal
 
 /-! # Canonical Transfer -/
 

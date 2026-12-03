@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedAngleMain
-import probability.sle.geometry.ActualExplicitTransfer
+import Probability.SLE.Gauge.PrescribedAngleMain
+import Probability.SLE.Geometry.ActualExplicitTransfer
 
 namespace OAI
 

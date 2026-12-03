@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeGroupWeightPhysicalSchedule
-import computability.border_vnp.CubeMeanPacked
-import computability.border_vnp.CubePhysicalTally
+import Computability.BorderVNP.CubeGroupWeightPhysicalSchedule
+import Computability.BorderVNP.CubeMeanPacked
+import Computability.BorderVNP.CubePhysicalTally
 
 /-! # Native greedy ownership in the tagged path expansion
 

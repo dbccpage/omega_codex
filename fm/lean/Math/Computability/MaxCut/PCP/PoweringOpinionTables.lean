@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.PoweringDecoding
+import Computability.MaxCut.PCP.PoweringDecoding
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalCommonAsymmetric
-import number_theory.dirichlet_l.moments.CommonExceptionalGates
-import number_theory.dirichlet_l.moments.CommonLinearSource
-import number_theory.dirichlet_l.moments.FixedRowMask
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalCommonAsymmetric
+import NumberTheory.DirichletL.Moments.CommonExceptionalGates
+import NumberTheory.DirichletL.Moments.CommonLinearSource
+import NumberTheory.DirichletL.Moments.FixedRowMask
 
 namespace OAI
 

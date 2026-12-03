@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EmbeddedPresentation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EmbeddedPresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryComparison
 
 /-! # Point Presentation -/
 

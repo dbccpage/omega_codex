@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCatalystArchiveDates
-import hierarchy.ProtocolRAMCatalystArchiveMaster
-import hierarchy.ProtocolRAMCatalystStripGrowth
-import hierarchy.ProtocolRAMCoreCatalogueSpace
+import Hierarchy.ProtocolRAMCatalystArchiveDates
+import Hierarchy.ProtocolRAMCatalystArchiveMaster
+import Hierarchy.ProtocolRAMCatalystStripGrowth
+import Hierarchy.ProtocolRAMCoreCatalogueSpace
 
 namespace OAI
 /-! # The terminal archive on the chosen strip has a linear physical footprint -/

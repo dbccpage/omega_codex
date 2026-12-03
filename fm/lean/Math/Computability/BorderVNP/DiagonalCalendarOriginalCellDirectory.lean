@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarIssuedCellDirectory
-import computability.border_vnp.DiagonalCalendarNormalizedIssuedDirectory
+import Computability.BorderVNP.DiagonalCalendarIssuedCellDirectory
+import Computability.BorderVNP.DiagonalCalendarNormalizedIssuedDirectory
 
 /-! # The emitted cell records on the original-input directory -/
 

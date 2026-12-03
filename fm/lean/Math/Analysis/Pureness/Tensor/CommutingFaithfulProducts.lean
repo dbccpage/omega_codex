@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.MatrixSimplicity
+import Analysis.Pureness.Cuntz.MatrixSimplicity
 
 namespace OAI
 noncomputable section

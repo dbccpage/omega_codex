@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorCreditPorts
+import Computability.VPVNP.RAMProcessorCreditPorts
 
 /-!
 # Incrementing a probe ordinal after recording it

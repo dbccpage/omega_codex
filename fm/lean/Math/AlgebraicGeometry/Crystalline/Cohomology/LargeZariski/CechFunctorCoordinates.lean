@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.CechSectionCoordinates
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
-import algebraic_geometry.crystalline.cohomology.large_zariski.CechUnitNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.CechSectionCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.CechUnitNaturality
 
 /-! # Cech Functor Coordinates -/
 

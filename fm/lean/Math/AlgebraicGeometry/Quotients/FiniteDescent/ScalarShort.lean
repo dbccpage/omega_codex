@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.NormalizedScalar
+import AlgebraicGeometry.Quotients.FiniteDescent.NormalizedScalar
 import Mathlib.Algebra.Homology.ShortComplex.FunctorEquivalence
 
 /-! # Scalar Short -/

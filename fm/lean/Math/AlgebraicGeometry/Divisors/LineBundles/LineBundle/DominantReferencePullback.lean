@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ReferenceSection
-import algebraic_geometry.divisors.line_bundles.line_bundle.LocalGeneratorPullback
-import algebraic_geometry.divisors.line_bundles.GenericFieldComposition
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ReferenceSection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.LocalGeneratorPullback
+import AlgebraicGeometry.Divisors.LineBundles.GenericFieldComposition
 
 /-! # Dominant Reference Pullback -/
 

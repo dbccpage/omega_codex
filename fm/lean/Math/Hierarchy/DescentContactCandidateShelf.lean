@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateCandidateShelf
-import hierarchy.DescentContactReceiver
+import Hierarchy.DescentPrivateCandidateShelf
+import Hierarchy.DescentContactReceiver
 
 namespace OAI
 /-! # Compact fields of the public contact at its true receiving socket -/

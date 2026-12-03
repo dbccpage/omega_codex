@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.component.CenterChoice
-import algebraic_geometry.resolution.blowups.coordinate.Regularity
+import AlgebraicGeometry.Resolution.Blowups.Component.CenterChoice
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.Regularity
 
 /-! # Choice -/
 

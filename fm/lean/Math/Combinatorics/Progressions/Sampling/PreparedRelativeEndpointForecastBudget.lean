@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedExternalCandidateActualShearForecastScore
+import Combinatorics.Progressions.Sampling.AllocatedExternalCandidateActualShearForecastScore
 
 namespace OAI
 

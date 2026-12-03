@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SmallProxy
-import optimization.linear_programming.compression.AffineRAMInput
+import Optimization.LinearProgramming.Compression.SmallProxy
+import Optimization.LinearProgramming.Compression.AffineRAMInput
 
 /-! Cell-by-cell description of the numerical input to the proxy sign program. -/
 

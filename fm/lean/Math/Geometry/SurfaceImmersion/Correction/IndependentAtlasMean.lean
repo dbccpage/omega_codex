@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.PolynomialMeanApproximation
-import geometry.surface_immersion.correction.CrossAtlasPolynomialTransfer
-import geometry.surface_immersion.atlas.CrossAtlasTensorBounds
-import geometry.surface_immersion.atlas.CrossAtlasShiftedBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanApproximation
+import Geometry.SurfaceImmersion.Correction.CrossAtlasPolynomialTransfer
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasTensorBounds
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasShiftedBounds
 
 namespace OAI
 

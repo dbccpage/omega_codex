@@ -1,7 +1,7 @@
-import analysis.brenier.ConvexQuantiles
-import analysis.brenier.NormalizedSections
-import analysis.brenier.PrefixSections
-import analysis.brenier.TriangularDomination
+import Analysis.Brenier.ConvexQuantiles
+import Analysis.Brenier.NormalizedSections
+import Analysis.Brenier.PrefixSections
+import Analysis.Brenier.TriangularDomination
 
 namespace OAI
 

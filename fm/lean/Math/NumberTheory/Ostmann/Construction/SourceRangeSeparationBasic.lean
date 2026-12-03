@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.NominalCenterSelectionRanges
+import NumberTheory.Ostmann.Construction.NominalCenterSelectionRanges
 
 namespace OAI
 

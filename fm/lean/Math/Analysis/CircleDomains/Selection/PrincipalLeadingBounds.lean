@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PrincipalCircleArea
+import Analysis.CircleDomains.Sobolev.PrincipalCircleArea
 
 namespace OAI
 

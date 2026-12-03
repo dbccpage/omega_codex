@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.Map
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.Product
-import algebraic_geometry.picard.poincare_bundle.product.Homomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.Map
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.Product
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Homomorphism
 
 /-! # Homomorphism -/
 

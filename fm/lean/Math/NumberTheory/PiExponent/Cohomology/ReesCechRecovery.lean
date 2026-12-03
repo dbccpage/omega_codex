@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.GradedSerreVanishing
-import number_theory.pi_exponent.cohomology.ReesCechInjectivity
+import NumberTheory.PiExponent.Cohomology.GradedSerreVanishing
+import NumberTheory.PiExponent.Cohomology.ReesCechInjectivity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.FiniteSchur
-import representation_theory.hecke.radial_dilation.SplitLinearTopology
-import representation_theory.hecke.radial_dilation.Mem
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
+import RepresentationTheory.Hecke.RadialDilation.SplitLinearTopology
+import RepresentationTheory.Hecke.RadialDilation.Mem
 
 /-! # Finite Block Chart -/
 

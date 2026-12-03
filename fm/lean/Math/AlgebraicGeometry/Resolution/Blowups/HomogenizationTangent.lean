@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.DifferentialEquiv
-import algebraic_geometry.resolution.blowups.relative.DifferentialProducts
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialEquiv
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialProducts
 
 /-! # Homogenization Tangent -/
 

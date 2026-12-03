@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryInitialGridWork
-import combinatorics.edit_approximation.binary.BinaryLocalWarmupWork
-import combinatorics.edit_approximation.binary.BinaryCachedContinuation
-import combinatorics.edit_approximation.refinement.PhysicalDenominator
+import Combinatorics.EditApproximation.Binary.BinaryInitialGridWork
+import Combinatorics.EditApproximation.Binary.BinaryLocalWarmupWork
+import Combinatorics.EditApproximation.Binary.BinaryCachedContinuation
+import Combinatorics.EditApproximation.Refinement.PhysicalDenominator
 
 namespace OAI
 

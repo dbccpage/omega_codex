@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AxisWidthGerm
+import Analysis.LienardCycles.AxisWidthGerm
 
 namespace OAI
 

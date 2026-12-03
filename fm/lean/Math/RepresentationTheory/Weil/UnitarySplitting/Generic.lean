@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.TracePairing
-import representation_theory.weil.unitary_splitting.NormOneParameters
-import representation_theory.weil.unitary_splitting.GenericCharacterCorrection
+import RepresentationTheory.Weil.UnitarySplitting.TracePairing
+import RepresentationTheory.Weil.UnitarySplitting.NormOneParameters
+import RepresentationTheory.Weil.UnitarySplitting.GenericCharacterCorrection
 
 /-! # Generic -/
 

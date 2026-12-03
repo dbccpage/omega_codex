@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterDualPoints
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterUnitValues
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterDualPoints
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterUnitValues
 
 /-! # Parameterized Character Lines -/
 

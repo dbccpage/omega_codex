@@ -1,4 +1,4 @@
-import computability.vpvnp.WireGeodesic
+import Computability.VPVNP.WireGeodesic
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Module

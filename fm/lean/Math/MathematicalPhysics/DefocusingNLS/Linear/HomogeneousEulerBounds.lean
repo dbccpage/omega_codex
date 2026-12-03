@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousEulerRecurrence
-import mathematical_physics.defocusing_nls.linear.HomogeneousLogJetBound
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEulerRecurrence
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLogJetBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsSelectedError
+import NumberTheory.DirichletL.Detector.HighRowsSelectedError
 
 namespace OAI
 

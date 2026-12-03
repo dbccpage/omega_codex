@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionMultiplierUpdate
-import combinatorics.contingency_tables.transport.ObservableTrajectory
+import Combinatorics.ContingencyTables.Counting.CompanionMultiplierUpdate
+import Combinatorics.ContingencyTables.Transport.ObservableTrajectory
 
 namespace OAI
 

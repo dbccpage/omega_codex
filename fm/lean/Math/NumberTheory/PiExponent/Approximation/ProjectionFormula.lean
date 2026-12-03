@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.CoherentTwistPresentation
-import number_theory.pi_exponent.approximation.LinePullback
-import number_theory.pi_exponent.approximation.SectionOpens
-import number_theory.pi_exponent.approximation.TensorOpenBaseChange
+import NumberTheory.PiExponent.Approximation.CoherentTwistPresentation
+import NumberTheory.PiExponent.Approximation.LinePullback
+import NumberTheory.PiExponent.Approximation.SectionOpens
+import NumberTheory.PiExponent.Approximation.TensorOpenBaseChange
 
 namespace OAI
 

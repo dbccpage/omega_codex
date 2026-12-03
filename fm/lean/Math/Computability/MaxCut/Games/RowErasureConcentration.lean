@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.AffineWitness
+import Computability.MaxCut.Games.AffineWitness
 
 namespace OAI
 

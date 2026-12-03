@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SubsolutionLevelStep
-import geometry.rcd.sobolev.ShiftedDyadicSubsolutionLevels
+import Geometry.RCD.Sobolev.SubsolutionLevelStep
+import Geometry.RCD.Sobolev.ShiftedDyadicSubsolutionLevels
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.cech.RefinementTotalCup
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CoverRefinement
-import number_theory.padic_hodge.integral_comparison.module_cech.CoverRefinementQuasiIso
-import algebraic_geometry.crystalline.cohomology.base.SmallDeRhamCechUnit
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineOpenFormsUnit
-import algebraic_topology.de_rham.comparison.DoubleComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.Cech.RefinementTotalCup
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CoverRefinementQuasiIso
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmallDeRhamCechUnit
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineOpenFormsUnit
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMap
 
 /-! # Cover Refinement -/
 

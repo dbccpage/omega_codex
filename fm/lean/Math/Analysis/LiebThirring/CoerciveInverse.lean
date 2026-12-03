@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.Multiplication
+import Analysis.LiebThirring.Multiplication
 
 namespace OAI
 

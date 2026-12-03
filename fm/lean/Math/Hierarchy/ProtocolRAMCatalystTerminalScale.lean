@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystTerminalLayout
-import hierarchy.ProtocolRAMCatalystStripSpace
+import Hierarchy.ProtocolRAMCatalystTerminalLayout
+import Hierarchy.ProtocolRAMCatalystStripSpace
 
 namespace OAI
 /-! # Height bound for every native terminal bank, including the bought catalogue -/

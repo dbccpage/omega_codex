@@ -1,5 +1,5 @@
-import hierarchy.DescentStackScale
-import hierarchy.CollapseOracle
+import Hierarchy.DescentStackScale
+import Hierarchy.CollapseOracle
 
 namespace OAI
 /-! # From the integral terminal host tariff to the power saving for an open network -/

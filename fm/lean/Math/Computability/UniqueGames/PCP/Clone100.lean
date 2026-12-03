@@ -1,8 +1,8 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import computability.unique_games.pcp.Clone100Triples
-import computability.unique_games.pcp.FoldedEquationLemmas
-import computability.unique_games.reduction.ActualSourceLemmas
-import computability.unique_games.reduction.CanonicalBodyTemplateLemmas
+import Computability.UniqueGames.PCP.Clone100Triples
+import Computability.UniqueGames.PCP.FoldedEquationLemmas
+import Computability.UniqueGames.Reduction.ActualSourceLemmas
+import Computability.UniqueGames.Reduction.CanonicalBodyTemplateLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Padding
+import Geometry.Hirsch.Padding
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 noncomputable section

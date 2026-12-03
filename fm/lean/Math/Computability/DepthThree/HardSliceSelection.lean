@@ -1,6 +1,6 @@
-import computability.depth_three.FiniteProbabilityBounds
-import computability.depth_three.RestrictionTails
-import computability.depth_three.RestrictionCorrelation
+import Computability.DepthThree.FiniteProbabilityBounds
+import Computability.DepthThree.RestrictionTails
+import Computability.DepthThree.RestrictionCorrelation
 import Mathlib.Tactic.Linarith
 
 namespace OAI

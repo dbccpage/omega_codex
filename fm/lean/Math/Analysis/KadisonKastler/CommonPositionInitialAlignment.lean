@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.DiagonalGap
-import analysis.kadison_kastler.CommonReducingProjection
-import analysis.kadison_kastler.FaithfulCyclicDiagonalCorner
-import analysis.kadison_kastler.PreparedPairCorrection
+import Analysis.KadisonKastler.DiagonalGap
+import Analysis.KadisonKastler.CommonReducingProjection
+import Analysis.KadisonKastler.FaithfulCyclicDiagonalCorner
+import Analysis.KadisonKastler.PreparedPairCorrection
 
 namespace OAI
 

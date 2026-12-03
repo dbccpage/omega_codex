@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.bar.ModuleBarNativeTransport
-import algebra.auslander_reiten.tensor.ExternalTensorTransport
-import algebra.auslander_reiten.tensor.ExternalTensorAugmentation
-import algebra.auslander_reiten.bar.ModuleBarTensorTwist
+import Algebra.AuslanderReiten.Bar.ModuleBarNativeTransport
+import Algebra.AuslanderReiten.Tensor.ExternalTensorTransport
+import Algebra.AuslanderReiten.Tensor.ExternalTensorAugmentation
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorTwist
 
 namespace OAI
 

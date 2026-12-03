@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.CoordinateLine
-import analysis.hard_sphere.conditioning.PhaseMeasure
+import Analysis.HardSphere.Geometry.CoordinateLine
+import Analysis.HardSphere.Conditioning.PhaseMeasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.SegmentMeasurable
+import Analysis.HardSphere.Bridges.SegmentMeasurable
 
 namespace OAI
 

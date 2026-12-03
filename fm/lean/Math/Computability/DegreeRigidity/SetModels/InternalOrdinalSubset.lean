@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.OrdinalOrderType
-import computability.degree_rigidity.representation.SourceTheory
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalOrderType
+import Computability.DegreeRigidity.Representation.SourceTheory
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicFrameRestriction
-import number_theory.padic_hodge.geometric_comparison.crystalline.CartesianMorphism
-import number_theory.padic_hodge.geometric_comparison.smooth.WittFrameIdeal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicFrameRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.CartesianMorphism
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.WittFrameIdeal
 
 /-! # Frame Base Ideal -/
 

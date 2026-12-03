@@ -1,4 +1,4 @@
-import probability.sle.geometry.CoefficientAngularBound
+import Probability.SLE.Geometry.CoefficientAngularBound
 
 namespace OAI
 

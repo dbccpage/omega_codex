@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonomorphicOpenChartsExistential
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerOverlap
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiFiniteQuasiProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonomorphicOpenChartsExistential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerOverlap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiFiniteQuasiProjectivity
 
 /-! # Graph Power Gluing -/
 

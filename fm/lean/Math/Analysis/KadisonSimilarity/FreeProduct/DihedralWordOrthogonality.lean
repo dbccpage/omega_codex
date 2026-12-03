@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.FreeDihedral
+import Analysis.KadisonSimilarity.FreeProduct.FreeDihedral
 
 namespace OAI
 

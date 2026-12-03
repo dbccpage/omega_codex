@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpSourceRowContext
-import algorithms.subexponential_sat.SubexpRowPostfixFrames
-import algorithms.subexponential_sat.SubexpRowArithmeticRelocation
-import algorithms.subexponential_sat.SubexpPolynomialAddService
-import algorithms.subexponential_sat.SubexpConvolutionPairSpec
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpSourceRowContext
+import Algorithms.SubexponentialSAT.SubexpRowPostfixFrames
+import Algorithms.SubexponentialSAT.SubexpRowArithmeticRelocation
+import Algorithms.SubexponentialSAT.SubexpPolynomialAddService
+import Algorithms.SubexponentialSAT.SubexpConvolutionPairSpec
 
 namespace OAI.Algorithms
 

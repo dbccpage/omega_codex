@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
-import three_flat.ram.OrdinalOpLoop
+import ThreeFlat.RAM.OrdinalOpLoop
 
 namespace OAI
 /-! # A native addition-only address generator for accepted descriptor fields -/

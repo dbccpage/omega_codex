@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedHomeMask
-import hierarchy.DescentRotorWindowArchive
-import hierarchy.DescentResetPackedStencil
+import Hierarchy.DescentRetainedHomeMask
+import Hierarchy.DescentRotorWindowArchive
+import Hierarchy.DescentResetPackedStencil
 
 namespace OAI
 /-! # A short retained routing register from the real earlier matrix window -/

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarStockOrigin
+import Hierarchy.ProtocolRAMCalendarStockOrigin
 
 namespace OAI
 /-! # Pointwise origin of the actual joint reserve-feed table -/

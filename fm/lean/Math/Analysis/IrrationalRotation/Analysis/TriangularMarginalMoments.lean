@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.TriangularLawProperties
-import analysis.irrational_rotation.couplings.ProductDensity
+import Analysis.IrrationalRotation.Analysis.TriangularLawProperties
+import Analysis.IrrationalRotation.Couplings.ProductDensity
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.GoldbachSieveLocal
-import number_theory.egyptian_fractions.PeriodicResidueCount
+import NumberTheory.EgyptianFractions.GoldbachSieveLocal
+import NumberTheory.EgyptianFractions.PeriodicResidueCount
 
 namespace OAI
 /-!

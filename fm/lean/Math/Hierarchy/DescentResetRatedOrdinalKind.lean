@@ -1,5 +1,5 @@
-import hierarchy.DescentResetIssuedKind
-import hierarchy.DescentDatedIssuedOrdinalRead
+import Hierarchy.DescentResetIssuedKind
+import Hierarchy.DescentDatedIssuedOrdinalRead
 
 namespace OAI
 /-! # A physically read reset tag from the actual ordinal and ranked candidate -/

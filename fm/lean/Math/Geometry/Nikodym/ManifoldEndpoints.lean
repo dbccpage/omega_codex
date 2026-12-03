@@ -1,6 +1,6 @@
-import geometry.nikodym.ManifoldTubePatch
-import geometry.nikodym.EndpointLength
-import geometry.nikodym.chart.GeodesicSegment
+import Geometry.Nikodym.ManifoldTubePatch
+import Geometry.Nikodym.EndpointLength
+import Geometry.Nikodym.Chart.GeodesicSegment
 
 open OAI.Analysis.Fourier.Wave
 

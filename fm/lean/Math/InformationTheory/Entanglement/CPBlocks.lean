@@ -1,4 +1,4 @@
-import information_theory.entanglement.PositiveBlock
+import InformationTheory.Entanglement.PositiveBlock
 
 namespace OAI
 

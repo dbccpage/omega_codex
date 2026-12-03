@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRefreshPayloadCapture
-import computability.vpvnp.CompressorCompiledResident
-import computability.vpvnp.CompressorSelectedPayloadFrames
+import Computability.VPVNP.CompressorRefreshPayloadCapture
+import Computability.VPVNP.CompressorCompiledResident
+import Computability.VPVNP.CompressorSelectedPayloadFrames
 
 /-!
 # Advancing the resident history through a selected refresh

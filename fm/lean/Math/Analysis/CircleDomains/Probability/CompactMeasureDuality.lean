@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CompactMeasureDensity
-import analysis.circle_domains.probability.CompactFiniteMeasureBorel
+import Analysis.CircleDomains.Probability.CompactMeasureDensity
+import Analysis.CircleDomains.Probability.CompactFiniteMeasureBorel
 
 namespace OAI
 

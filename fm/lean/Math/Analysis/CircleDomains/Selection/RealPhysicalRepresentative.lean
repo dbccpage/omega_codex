@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.OpenDomainRepresentative
-import analysis.circle_domains.sobolev.RealGradientNorm
-import analysis.circle_domains.topology.PlaneQuotientRepresentative
-import analysis.circle_domains.topology.CutoffCore
+import Analysis.CircleDomains.Topology.OpenDomainRepresentative
+import Analysis.CircleDomains.Sobolev.RealGradientNorm
+import Analysis.CircleDomains.Topology.PlaneQuotientRepresentative
+import Analysis.CircleDomains.Topology.CutoffCore
 
 namespace OAI
 

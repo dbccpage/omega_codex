@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.IndependentSupportedSampling
+import GroupTheory.PolycyclicRecognition.Analysis.IndependentSupportedSampling
 
 namespace OAI
 

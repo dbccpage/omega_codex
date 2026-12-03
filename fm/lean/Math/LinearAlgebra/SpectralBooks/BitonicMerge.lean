@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BitonicNetwork
-import linear_algebra.spectral_books.BitonicRuns
+import LinearAlgebra.SpectralBooks.BitonicNetwork
+import LinearAlgebra.SpectralBooks.BitonicRuns
 
 namespace OAI
 /-! # Correctness of the bitonic merge

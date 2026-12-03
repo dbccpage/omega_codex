@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.SmoothGradient
+import Analysis.PDE.Weak.Elliptic.SmoothGradient
 
 noncomputable section
 open Set

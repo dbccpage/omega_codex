@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.Curvature
+import Analysis.PDE.Elliptic.Boundary.Curvature
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

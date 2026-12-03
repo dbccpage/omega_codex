@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.UniformInverse
-import optimization.linear_programming.geometry.UniformGramTranspose
-import optimization.linear_programming.geometry.GramAlgorithm
+import Optimization.LinearProgramming.Geometry.UniformInverse
+import Optimization.LinearProgramming.Geometry.UniformGramTranspose
+import Optimization.LinearProgramming.Geometry.GramAlgorithm
 
 /-! A single fixed RAM block computing the rational projector of independent
 rows. The same code and rational constants serve all dimensions. -/

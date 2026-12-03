@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.SingleBlockShearingLimit
-import number_theory.duke_prime_degree.dynamics.CompactStabilizerSeparation
+import NumberTheory.DukePrimeDegree.Dynamics.SingleBlockShearingLimit
+import NumberTheory.DukePrimeDegree.Dynamics.CompactStabilizerSeparation
 
 namespace OAI
 

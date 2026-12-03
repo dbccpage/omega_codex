@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.KernelCardinality
-import algebraic_geometry.abelian_scheme.central_action.GeometricKernels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GeometricIsogeny
+import AlgebraicGeometry.AbelianScheme.CentralAction.KernelCardinality
+import AlgebraicGeometry.AbelianScheme.CentralAction.GeometricKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GeometricIsogeny
 
 /-! # Polarized Kernels -/
 

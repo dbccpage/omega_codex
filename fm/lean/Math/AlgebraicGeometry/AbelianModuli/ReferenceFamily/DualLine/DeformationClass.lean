@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.Cech
-import algebraic_geometry.abelian_moduli.reference_family.regular.DualUnitClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.Cech
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.DualUnitClass
 
 /-! # Deformation Class -/
 

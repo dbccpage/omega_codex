@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SquareAverage
-import number_theory.ostmann.characters.BottomPairMellin
-import number_theory.ostmann.characters.AffineAction
+import NumberTheory.Ostmann.Characters.SquareAverage
+import NumberTheory.Ostmann.Characters.BottomPairMellin
+import NumberTheory.Ostmann.Characters.AffineAction
 
 namespace OAI
 

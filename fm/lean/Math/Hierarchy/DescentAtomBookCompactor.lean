@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentPackedActorMask
-import hierarchy.DescentPackedLocalAtoms
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentPackedActorMask
+import Hierarchy.DescentPackedLocalAtoms
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Native compaction of packed actor fields and scalar count masks -/

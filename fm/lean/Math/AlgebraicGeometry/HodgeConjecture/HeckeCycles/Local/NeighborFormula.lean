@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ExtendingPointAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ExtendingPointAction
 
 /-! # Neighbor Formula -/
 

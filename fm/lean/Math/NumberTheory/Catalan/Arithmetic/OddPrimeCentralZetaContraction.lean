@@ -1,9 +1,9 @@
-import number_theory.catalan.arithmetic.OddPrimeBlockGathering
-import number_theory.catalan.arithmetic.OddPrimeCentralZeta
-import number_theory.catalan.arithmetic.OddPrimeGeneralExtraction
-import number_theory.catalan.arithmetic.OddPrimeLowerMomentDigits
-import number_theory.catalan.arithmetic.OddPrimeResidueGathering
-import number_theory.catalan.estimates.PalindromicExtractedEntries
+import NumberTheory.Catalan.Arithmetic.OddPrimeBlockGathering
+import NumberTheory.Catalan.Arithmetic.OddPrimeCentralZeta
+import NumberTheory.Catalan.Arithmetic.OddPrimeGeneralExtraction
+import NumberTheory.Catalan.Arithmetic.OddPrimeLowerMomentDigits
+import NumberTheory.Catalan.Arithmetic.OddPrimeResidueGathering
+import NumberTheory.Catalan.Estimates.PalindromicExtractedEntries
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GordonSlopeSign
+import Probability.InvariantIsing.Gaussian.GordonSlopeSign
 
 namespace OAI
 

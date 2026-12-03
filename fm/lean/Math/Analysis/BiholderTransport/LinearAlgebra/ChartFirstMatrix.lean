@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.FirstMatrixLimit
-import analysis.biholder_transport.coordinates.CoordinateMatrices
-import analysis.biholder_transport.coordinates.ChartActiveLimit
+import Analysis.BiholderTransport.LinearAlgebra.FirstMatrixLimit
+import Analysis.BiholderTransport.Coordinates.CoordinateMatrices
+import Analysis.BiholderTransport.Coordinates.ChartActiveLimit
 
 namespace OAI
 

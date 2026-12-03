@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.IntegralLimits
+import Probability.SLE.IntegralLimits
 
 namespace OAI
 

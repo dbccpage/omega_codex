@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNodeChildStage
-import computability.vpvnp.PairShrinkRoleStages
+import Computability.VPVNP.PairNodeChildStage
+import Computability.VPVNP.PairShrinkRoleStages
 
 /-!
 # Decoding the child arguments of a shrinking visit

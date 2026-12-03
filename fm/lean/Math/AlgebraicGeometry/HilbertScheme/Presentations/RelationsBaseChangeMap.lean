@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.CoefficientBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.CoefficientBaseChange
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 
 /-! # Relations Base Change Map -/

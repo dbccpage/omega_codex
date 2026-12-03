@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RenewalMagnitude
-import number_theory.totient_asymptotic.BandComparison
+import NumberTheory.TotientAsymptotic.RenewalMagnitude
+import NumberTheory.TotientAsymptotic.BandComparison
 
 namespace OAI
 

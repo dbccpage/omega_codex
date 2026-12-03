@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.WeilPointBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PulledPolarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.WeilPointBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PulledPolarization
 
 /-! # Pairing Base Change -/
 

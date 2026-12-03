@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.reduction.BudgetReduction
+import Combinatorics.KMedian.Reduction.BudgetReduction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.RadialPartition
+import Analysis.Fourier.BochnerRiesz.RadialPartition
 
 open OAI.Analysis.Fourier.Wave
 

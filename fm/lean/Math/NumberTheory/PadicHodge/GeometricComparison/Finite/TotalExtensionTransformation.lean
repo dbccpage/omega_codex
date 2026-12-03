@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.finite.TotalTransformation
-import number_theory.padic_hodge.geometric_comparison.ComplexExtensionNaturality
-import number_theory.padic_hodge.geometric_comparison.section.Hypercohomology
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalTransformation
+import NumberTheory.PadicHodge.GeometricComparison.ComplexExtensionNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Section.Hypercohomology
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
 
 /-! # Total Extension Transformation -/
 

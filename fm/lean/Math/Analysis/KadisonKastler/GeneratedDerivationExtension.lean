@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.DerivationExtensionFactor
-import analysis.kadison_kastler.CyclicSpatialDerivation
+import Analysis.KadisonKastler.DerivationExtensionFactor
+import Analysis.KadisonKastler.CyclicSpatialDerivation
 
 namespace OAI
 

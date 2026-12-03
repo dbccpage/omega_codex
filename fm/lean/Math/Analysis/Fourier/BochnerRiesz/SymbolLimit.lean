@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.InteriorSymbol
+import Analysis.Fourier.BochnerRiesz.InteriorSymbol
 
 open OAI.Analysis.Fourier.Wave
 

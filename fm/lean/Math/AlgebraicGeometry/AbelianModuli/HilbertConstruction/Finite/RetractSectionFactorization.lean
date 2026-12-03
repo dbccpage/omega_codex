@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.RetractCopies
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionValueAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.RetractCopies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionValueAdditive
 
 /-! # Retract Section Factorization -/
 

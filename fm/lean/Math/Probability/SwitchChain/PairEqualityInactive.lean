@@ -1,4 +1,4 @@
-import probability.switch_chain.PairEqualityProjection
+import Probability.SwitchChain.PairEqualityProjection
 
 namespace OAI
 

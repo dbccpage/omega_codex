@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ThreeIntervalShift
+import MeasureTheory.Falconer.Recursion.ThreeIntervalShift
 import Mathlib.Basic.ENNReal.Inv
 
 namespace OAI

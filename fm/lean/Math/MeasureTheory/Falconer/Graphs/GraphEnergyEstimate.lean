@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DyadicEnergyStep
-import measure_theory.falconer.estimates.DyadicLocalization
+import MeasureTheory.Falconer.Estimates.DyadicEnergyStep
+import MeasureTheory.Falconer.Estimates.DyadicLocalization
 
 namespace OAI
 

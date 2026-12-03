@@ -1,4 +1,4 @@
-import computability.type_system.Logic
+import Computability.TypeSystem.Logic
 
 namespace OAI
 

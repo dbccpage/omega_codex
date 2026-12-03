@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.SmoothEnergyPower
+import RepresentationTheory.VertexAlgebra.SmoothEnergyPower
 
 namespace OAI
 

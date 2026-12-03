@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.young_theory.YoungClassification
-import probability.binary_sweep.representations.MatrixIsotypicWhitening
-import probability.binary_sweep.representations.IsotypicOrthogonal
+import Probability.BinarySweep.YoungTheory.YoungClassification
+import Probability.BinarySweep.Representations.MatrixIsotypicWhitening
+import Probability.BinarySweep.Representations.IsotypicOrthogonal
 
 namespace OAI
 

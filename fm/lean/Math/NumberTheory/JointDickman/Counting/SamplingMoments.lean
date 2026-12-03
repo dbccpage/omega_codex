@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SamplingConcentration
+import NumberTheory.JointDickman.Counting.SamplingConcentration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.NoetherianAffineProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.RigidityProjectiveBase
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.HomOpenCoverDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.NoetherianAffineProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.RigidityProjectiveBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.HomOpenCoverDetection
 
 /-! # Rigidity Locally Noetherian -/
 

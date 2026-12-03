@@ -1,4 +1,4 @@
-import computability.depth_three.TapePowerSearch
+import Computability.DepthThree.TapePowerSearch
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.GenericPoint
+import AlgebraicGeometry.CycleClass.Geometric.GenericPoint
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Singular Locus -/

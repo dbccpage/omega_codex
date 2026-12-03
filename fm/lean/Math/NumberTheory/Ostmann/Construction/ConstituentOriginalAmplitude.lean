@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledSamplePhase
-import number_theory.ostmann.construction.ScheduledRolePrior
+import NumberTheory.Ostmann.Construction.ScheduledSamplePhase
+import NumberTheory.Ostmann.Construction.ScheduledRolePrior
 
 namespace OAI
 

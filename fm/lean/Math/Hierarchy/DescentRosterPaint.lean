@@ -1,7 +1,7 @@
-import hierarchy.DescentWinningRows
-import hierarchy.DescentRosterSearch
-import hierarchy.DescentColonySlabHardware
-import hierarchy.DescentAffineColorRAM
+import Hierarchy.DescentWinningRows
+import Hierarchy.DescentRosterSearch
+import Hierarchy.DescentColonySlabHardware
+import Hierarchy.DescentAffineColorRAM
 
 namespace OAI
 /-! # One physical program for all stored host rosters and both ordinary-stage choices -/

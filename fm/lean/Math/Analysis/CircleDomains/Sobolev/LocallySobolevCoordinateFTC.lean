@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocallySobolevACL
+import Analysis.CircleDomains.Sobolev.LocallySobolevACL
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
 
 namespace OAI

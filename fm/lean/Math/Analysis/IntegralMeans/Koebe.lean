@@ -1,4 +1,4 @@
-import analysis.integral_means.CircleBounds
+import Analysis.IntegralMeans.CircleBounds
 
 namespace OAI
 

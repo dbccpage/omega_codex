@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProxyAccuracy
+import Combinatorics.Progressions.Estimates.AllocatedProxyAccuracy
 
 namespace OAI
 

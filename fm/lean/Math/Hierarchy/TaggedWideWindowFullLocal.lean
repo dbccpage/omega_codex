@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideFundedLocal
-import hierarchy.TaggedWideFundedGateRoom
-import hierarchy.TaggedWideWindowProgramLayout
-import hierarchy.TaggedWideCalendarAssemblyCore
+import Hierarchy.TaggedWideFundedLocal
+import Hierarchy.TaggedWideFundedGateRoom
+import Hierarchy.TaggedWideWindowProgramLayout
+import Hierarchy.TaggedWideCalendarAssemblyCore
 
 namespace OAI
 /-! # Observations of the purchased windows inside a larger paid memory -/

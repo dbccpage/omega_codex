@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneCoordinates
-import representation_theory.hecke.radial_dilation.FramePositivity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneCoordinates
+import RepresentationTheory.Hecke.RadialDilation.FramePositivity
 
 /-! # One Index -/
 

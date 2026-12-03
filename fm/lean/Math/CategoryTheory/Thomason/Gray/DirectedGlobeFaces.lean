@@ -1,9 +1,9 @@
-import category_theory.thomason.chains.SimplexBasisHeight
-import category_theory.thomason.gray.CylinderAssembly
-import category_theory.thomason.gray.DirectedGlobeUniversal
-import category_theory.thomason.gray.SimplexCylinderGeneration
-import category_theory.thomason.gray.StrictAbelianization
-import category_theory.thomason.simplicial.NonsingularFaceCarriers
+import CategoryTheory.Thomason.Chains.SimplexBasisHeight
+import CategoryTheory.Thomason.Gray.CylinderAssembly
+import CategoryTheory.Thomason.Gray.DirectedGlobeUniversal
+import CategoryTheory.Thomason.Gray.SimplexCylinderGeneration
+import CategoryTheory.Thomason.Gray.StrictAbelianization
+import CategoryTheory.Thomason.Simplicial.NonsingularFaceCarriers
 import Mathlib.CategoryTheory.Adjunction.Limits
 import Mathlib.CategoryTheory.Whiskering
 

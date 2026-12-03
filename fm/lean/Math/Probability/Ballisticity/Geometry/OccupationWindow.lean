@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.RestrictedWindow
-import probability.ballisticity.stationary.ArrayClosed
+import Probability.Ballisticity.Geometry.RestrictedWindow
+import Probability.Ballisticity.Stationary.ArrayClosed
 
 namespace OAI
 

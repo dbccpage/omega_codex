@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.LocalMinimalShort
-import algebraic_geometry.quotients.finite_descent.ModuleBaseChangeComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalMinimalShort
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleBaseChangeComplex
 
 /-! # Minimal Residue Cohomology -/
 

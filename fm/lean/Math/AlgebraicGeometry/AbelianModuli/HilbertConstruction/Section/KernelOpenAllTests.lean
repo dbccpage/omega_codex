@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveSectionKernelOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveSectionKernelOpen
 import Mathlib.AlgebraicGeometry.ResidueField
 
 /-! # Kernel Open All Tests -/

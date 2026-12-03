@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystArchiveGrowth
-import hierarchy.ProtocolRAMCatalystStripOwnerCost
+import Hierarchy.ProtocolRAMCatalystArchiveGrowth
+import Hierarchy.ProtocolRAMCatalystStripOwnerCost
 
 namespace OAI
 /-! # Explicit height-independent overhead of the actual terminal strip ledger -/

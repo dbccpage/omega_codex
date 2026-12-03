@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.SmoothLocalDomain
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
+import AlgebraicGeometry.Foundations.Scheme.SmoothLocalDomain
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 

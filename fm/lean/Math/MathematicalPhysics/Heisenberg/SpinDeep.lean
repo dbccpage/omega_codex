@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinExhaustion
+import MathematicalPhysics.Heisenberg.SpinExhaustion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDistinctRAM
-import hierarchy.DescentLivePrivateWords
+import Hierarchy.DescentDistinctRAM
+import Hierarchy.DescentLivePrivateWords
 
 namespace OAI
 /-! # The observed terminal counter counts precisely the occupied local hidden variables -/

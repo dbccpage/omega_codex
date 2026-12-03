@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRestoredLogProduct
-import number_theory.ostmann.arithmetic.MovingHarmonicCounterpart
+import NumberTheory.Ostmann.Arithmetic.MovingRestoredLogProduct
+import NumberTheory.Ostmann.Arithmetic.MovingHarmonicCounterpart
 
 namespace OAI
 

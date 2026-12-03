@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeScan
-import computability.near_square_root.ShortWordStack
+import Computability.NearSquareRoot.InterchangeScan
+import Computability.NearSquareRoot.ShortWordStack
 import Mathlib.Data.ZMod.Basic
 
 /-!

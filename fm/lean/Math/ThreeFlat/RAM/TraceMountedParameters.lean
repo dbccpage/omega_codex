@@ -1,5 +1,5 @@
-import three_flat.ram.TraceSuffixParameterMount
-import three_flat.ram.TickParameterWords
+import ThreeFlat.RAM.TraceSuffixParameterMount
+import ThreeFlat.RAM.TickParameterWords
 
 namespace OAI
 /-! # The native navigation directory and H suffix table share the same tick parameters -/

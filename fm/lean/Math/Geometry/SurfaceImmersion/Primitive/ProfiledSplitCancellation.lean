@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialProfileTransfer
-import geometry.surface_immersion.geometry.FiniteSplitCancellation
+import Geometry.SurfaceImmersion.Correction.PolynomialProfileTransfer
+import Geometry.SurfaceImmersion.Geometry.FiniteSplitCancellation
 
 namespace OAI
 

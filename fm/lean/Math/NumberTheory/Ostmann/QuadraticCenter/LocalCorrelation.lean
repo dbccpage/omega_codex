@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic_center.LocalCorrelationAllScalars
-import number_theory.ostmann.quadratic_center.LocalCorrelationBound
-import number_theory.ostmann.quadratic_center.LocalCorrelationCutoffLiteral
-import number_theory.ostmann.quadratic_center.LocalCorrelationIntervalLog
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationAllScalars
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationBound
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationCutoffLiteral
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationIntervalLog
 
 namespace OAI
 

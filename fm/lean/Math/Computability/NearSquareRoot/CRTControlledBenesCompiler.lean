@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledWord
-import computability.near_square_root.CRTControlledBenesInput
+import Computability.NearSquareRoot.CRTControlledWord
+import Computability.NearSquareRoot.CRTControlledBenesInput
 
 /-! # Uniformly charged preparation of the Beneš switch tables
 

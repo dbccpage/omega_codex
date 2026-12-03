@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortRaySupport
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingPlacement
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortCellPositive
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortRaySupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingPlacement
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortCellPositive
 
 namespace OAI
 

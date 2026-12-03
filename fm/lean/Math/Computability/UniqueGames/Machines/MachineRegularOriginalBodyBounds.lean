@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Ring
-import computability.unique_games.machines.MachinePaddedOverlayRuntimeLemmas
-import computability.unique_games.machines.MachineRegularOriginalBody
+import Computability.UniqueGames.Machines.MachinePaddedOverlayRuntimeLemmas
+import Computability.UniqueGames.Machines.MachineRegularOriginalBody
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.ScalarPhase
-import probability.parisi_finite.SumLeCode
+import Probability.ParisiFinite.ScalarPhase
+import Probability.ParisiFinite.SumLeCode
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.games.FinalCNFHeader
+import Computability.MinUncut.Games.FinalCNFHeader
 
 namespace OAI
 

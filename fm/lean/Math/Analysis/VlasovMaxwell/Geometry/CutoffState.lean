@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.MomentumDirection
-import analysis.vlasov_maxwell.retarded.RetardedRadiusSeparatedClosed
+import Analysis.VlasovMaxwell.Population.MomentumDirection
+import Analysis.VlasovMaxwell.Retarded.RetardedRadiusSeparatedClosed
 
 namespace OAI
 

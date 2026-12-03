@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.coxeter.CanonicalReducedWordLow
-import topology.artin_groups.harmonic.UnfoldedInclusion
-import topology.artin_groups.harmonic.CanonicalFusionLowExpansion
+import Topology.ArtinGroups.Coxeter.CanonicalReducedWordLow
+import Topology.ArtinGroups.Harmonic.UnfoldedInclusion
+import Topology.ArtinGroups.Harmonic.CanonicalFusionLowExpansion
 
 namespace OAI
 

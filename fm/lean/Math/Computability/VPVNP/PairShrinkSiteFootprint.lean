@@ -1,9 +1,9 @@
-import computability.vpvnp.PairShrinkSiteFieldsFootprint
-import computability.vpvnp.PairShrinkSiteRouteBounds
-import computability.vpvnp.PairShrinkGatherTraceReads
-import computability.vpvnp.PairShrinkRoleCanonicalReader
-import computability.vpvnp.PairShrinkAbstractFootprint
-import computability.vpvnp.PairShrinkOrdinalSources
+import Computability.VPVNP.PairShrinkSiteFieldsFootprint
+import Computability.VPVNP.PairShrinkSiteRouteBounds
+import Computability.VPVNP.PairShrinkGatherTraceReads
+import Computability.VPVNP.PairShrinkRoleCanonicalReader
+import Computability.VPVNP.PairShrinkAbstractFootprint
+import Computability.VPVNP.PairShrinkOrdinalSources
 
 /-!
 # Public memory reads of the canonical shrinking map scan

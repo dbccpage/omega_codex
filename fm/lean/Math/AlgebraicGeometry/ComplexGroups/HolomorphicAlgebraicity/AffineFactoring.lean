@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.SchemePointSeparation
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.SchemePointSeparation
 
 /-! # Affine Factoring -/
 

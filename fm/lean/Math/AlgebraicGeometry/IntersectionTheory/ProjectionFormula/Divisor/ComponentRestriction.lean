@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.divisor.PullbackComponentSum
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Chow
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.PullbackComponentSum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Chow
 
 /-! # Component Restriction -/
 

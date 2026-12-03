@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorPerturbationCost
+import Probability.InvariantIsing.Arrays.TensorPerturbationCost
 
 namespace OAI
 

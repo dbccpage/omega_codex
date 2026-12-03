@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSitePrivate
-import computability.border_vnp.TeamBurstProbeReplay
+import Computability.BorderVNP.TeamSitePrivate
+import Computability.BorderVNP.TeamBurstProbeReplay
 
 /-! # Exact choice streams for the signed processor's instruction events
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedLayerDispatch
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.FixedLayerDispatch
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Emitting the two-bit physical Fourier-row dispatcher -/
 

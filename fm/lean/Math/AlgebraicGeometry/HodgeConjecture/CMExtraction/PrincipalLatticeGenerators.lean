@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.Groups
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Groups
 
 /-! # Principal Lattice Generators -/
 

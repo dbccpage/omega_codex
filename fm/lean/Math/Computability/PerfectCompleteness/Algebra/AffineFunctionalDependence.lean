@@ -2,9 +2,9 @@ import Mathlib.Algebra.Field.ZMod
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.LinearAlgebra.LinearIndependent.Defs
 import Mathlib.Tactic.Positivity
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.sampling.UniformLatent
-import computability.unique_games.reduction.BinaryLinear
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Sampling.UniformLatent
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

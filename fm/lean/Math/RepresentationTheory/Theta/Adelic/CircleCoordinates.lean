@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.FrameTransport
-import representation_theory.weil.adelic_splitting.SchrodingerPairing
+import RepresentationTheory.Weil.UnitarySplitting.FrameTransport
+import RepresentationTheory.Weil.AdelicSplitting.SchrodingerPairing
 
 /-! # Circle Coordinates -/
 

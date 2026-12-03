@@ -1,4 +1,4 @@
-import geometry.rcd.heat.RiccatiFiniteInterval
+import Geometry.RCD.Heat.RiccatiFiniteInterval
 
 namespace OAI
 

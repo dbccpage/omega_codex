@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.FixedSizeCodeExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.FixedSizeCodeExecution
 
 namespace OAI
 

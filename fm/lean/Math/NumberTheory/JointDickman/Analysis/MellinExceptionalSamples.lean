@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MultiscaleMellinEnergy
-import number_theory.two_point_correlations.MRTLargeValues
+import NumberTheory.JointDickman.Analysis.MultiscaleMellinEnergy
+import NumberTheory.TwoPointCorrelations.MRTLargeValues
 
 namespace OAI
 

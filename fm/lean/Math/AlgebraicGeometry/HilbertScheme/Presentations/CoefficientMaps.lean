@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.InfiniteFieldBound
+import AlgebraicGeometry.HilbertScheme.Presentations.InfiniteFieldBound
 import Mathlib.LinearAlgebra.Finsupp.Defs
 
 /-! # Coefficient Maps -/

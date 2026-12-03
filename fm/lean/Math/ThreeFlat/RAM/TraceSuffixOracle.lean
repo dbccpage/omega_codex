@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # A fixed native scalar reader for the prepared H trace's public header -/

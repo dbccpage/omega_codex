@@ -1,7 +1,7 @@
-import computability.degree_rigidity.set_models.InternalUncountableComplement
-import computability.degree_rigidity.set_models.InternalProductBijection
-import computability.degree_rigidity.cohen_forcing.InternalCohenReindex
-import computability.degree_rigidity.cohen_forcing.InternalCohenColumnReading
+import Computability.DegreeRigidity.SetModels.InternalUncountableComplement
+import Computability.DegreeRigidity.SetModels.InternalProductBijection
+import Computability.DegreeRigidity.CohenForcing.InternalCohenReindex
+import Computability.DegreeRigidity.CohenForcing.InternalCohenColumnReading
 
 namespace OAI
 

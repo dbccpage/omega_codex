@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SparseCodeMatrix
-import algorithms.subexponential_sat.sqrt_log.SparseCodeShorten
-import algorithms.subexponential_sat.sqrt_log.SparseCodeBounds
-import algorithms.subexponential_sat.sqrt_log.CayleyGraph
-import algorithms.subexponential_sat.sqrt_log.WalshExistenceEnumeration
-import algorithms.subexponential_sat.sqrt_log.LocalCodeSearch
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SparseCodeMatrix
+import Algorithms.SubexponentialSAT.SqrtLog.SparseCodeShorten
+import Algorithms.SubexponentialSAT.SqrtLog.SparseCodeBounds
+import Algorithms.SubexponentialSAT.SqrtLog.CayleyGraph
+import Algorithms.SubexponentialSAT.SqrtLog.WalshExistenceEnumeration
+import Algorithms.SubexponentialSAT.SqrtLog.LocalCodeSearch
 
 namespace OAI.Algorithms
 

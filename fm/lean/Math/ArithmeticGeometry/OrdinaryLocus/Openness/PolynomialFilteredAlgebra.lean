@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.PolynomialSubstitutionDegree
-import arithmetic_geometry.ordinary_locus.openness.PolynomialBoxDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.PolynomialSubstitutionDegree
+import ArithmeticGeometry.OrdinaryLocus.Openness.PolynomialBoxDimension
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! # Polynomial Filtered Algebra -/

@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.GroundBelowRelationSpaces
-import set_theory.partition_principle.forcing.GroundTestedMeetFilters
-import set_theory.partition_principle.geometry.EligibleTaskCovariance
-import set_theory.partition_principle.geometry.GroundBatchAttachment
+import SetTheory.PartitionPrinciple.Definability.GroundBelowRelationSpaces
+import SetTheory.PartitionPrinciple.Forcing.GroundTestedMeetFilters
+import SetTheory.PartitionPrinciple.Geometry.EligibleTaskCovariance
+import SetTheory.PartitionPrinciple.Geometry.GroundBatchAttachment
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.PointData
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed.GroupUniversalRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.GroupPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.PointData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Fixed.GroupUniversalRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GroupPullbackComposition
 
 /-! # Universal Recovery -/
 

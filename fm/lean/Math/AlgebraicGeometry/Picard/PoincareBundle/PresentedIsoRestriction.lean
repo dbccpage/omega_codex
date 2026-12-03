@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.line.SymmetryFibers
+import AlgebraicGeometry.Picard.PoincareBundle.Line.SymmetryFibers
 
 /-! # Presented Iso Restriction -/
 

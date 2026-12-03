@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.certificate.Gram
+import Analysis.MutuallyUnbiased.Certificate.Gram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateOperations
-import group_theory.polycyclic_recognition.algebra.PolynomialGroupLaws
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateOperations
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGroupLaws
 
 namespace OAI
 

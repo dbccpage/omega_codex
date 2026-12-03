@@ -1,7 +1,7 @@
-import computability.perfect_completeness.algebra.HierarchicalMatrixTable
-import computability.perfect_completeness.foundations.QuarterBalanceLemmas
-import computability.perfect_completeness.sampling.BucketUniformLemmas
-import computability.perfect_completeness.sampling.WholeArraySampler
+import Computability.PerfectCompleteness.Algebra.HierarchicalMatrixTable
+import Computability.PerfectCompleteness.Foundations.QuarterBalanceLemmas
+import Computability.PerfectCompleteness.Sampling.BucketUniformLemmas
+import Computability.PerfectCompleteness.Sampling.WholeArraySampler
 
 namespace OAI
 

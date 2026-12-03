@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.TableGeometry
-import geometry.cylinder_covering.angular.GeneralFamilyCosts
+import Geometry.CylinderCovering.Angular.TableGeometry
+import Geometry.CylinderCovering.Angular.GeneralFamilyCosts
 
 namespace OAI
 

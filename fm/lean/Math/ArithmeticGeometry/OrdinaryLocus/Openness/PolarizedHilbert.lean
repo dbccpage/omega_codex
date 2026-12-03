@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ClosedProjectiveHilbert
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveTwistComparison
+import ArithmeticGeometry.OrdinaryLocus.Openness.ClosedProjectiveHilbert
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveTwistComparison
 
 /-! # Polarized Hilbert -/
 

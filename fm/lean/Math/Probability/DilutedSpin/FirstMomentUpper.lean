@@ -1,4 +1,4 @@
-import probability.diluted_spin.UpperRealEndpoint
+import Probability.DilutedSpin.UpperRealEndpoint
 
 namespace OAI
 

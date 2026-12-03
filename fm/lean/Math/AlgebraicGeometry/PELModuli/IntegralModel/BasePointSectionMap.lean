@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.GlobalSectionPullbackValues
-import algebraic_geometry.pel_moduli.integral_model.BaseTopSectionEquiv
-import algebraic_geometry.pel_moduli.integral_model.section.ResidueNonvanishing
+import AlgebraicGeometry.PELModuli.IntegralModel.GlobalSectionPullbackValues
+import AlgebraicGeometry.PELModuli.IntegralModel.BaseTopSectionEquiv
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ResidueNonvanishing
 
 /-! # Base Point Section Map -/
 

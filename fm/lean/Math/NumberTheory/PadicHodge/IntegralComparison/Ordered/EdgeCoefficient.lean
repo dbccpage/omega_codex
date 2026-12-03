@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientTotal
-import number_theory.padic_hodge.integral_comparison.presheaf.OrderedCechEdge
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientTotal
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrderedCechEdge
 
 /-! # Edge Coefficient -/
 

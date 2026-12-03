@@ -1,5 +1,5 @@
-import probability.diluted_spin.AveragedEnergyRoot
-import probability.diluted_spin.PhysicalInsertionEnergy
+import Probability.DilutedSpin.AveragedEnergyRoot
+import Probability.DilutedSpin.PhysicalInsertionEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicSheafResolution
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SheafCech
-import algebraic_geometry.crystalline.cohomology.SheafificationMap
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicSheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SheafCech
+import AlgebraicGeometry.Crystalline.Cohomology.SheafificationMap
 
 /-! # Intrinsic Generator Coordinates -/
 

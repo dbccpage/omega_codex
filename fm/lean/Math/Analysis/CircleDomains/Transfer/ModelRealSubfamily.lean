@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MaskedModelData
-import analysis.circle_domains.uniformization.RealFiniteModel
+import Analysis.CircleDomains.Rigidity.MaskedModelData
+import Analysis.CircleDomains.Uniformization.RealFiniteModel
 
 namespace OAI
 

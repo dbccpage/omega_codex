@@ -1,4 +1,4 @@
-import group_theory.artin_cat0.TriangleMesh
+import GroupTheory.ArtinCAT0.TriangleMesh
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.weak.PeriodicDirichletClassicalExistence
+import Analysis.PDE.Weak.PeriodicDirichletClassicalExistence
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.pointed.ComparisonGluing
-import algebraic_geometry.resolution.blowups.SupportedBlowupSmoothGluing
+import AlgebraicGeometry.Resolution.Blowups.Pointed.ComparisonGluing
+import AlgebraicGeometry.Resolution.Blowups.SupportedBlowupSmoothGluing
 
 /-! # Center Smooth -/
 

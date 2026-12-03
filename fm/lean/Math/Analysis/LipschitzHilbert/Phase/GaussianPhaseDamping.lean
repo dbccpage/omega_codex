@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.SimplexTubeInterpolation
+import Analysis.LipschitzHilbert.Phase.SimplexTubeInterpolation
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

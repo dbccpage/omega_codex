@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.RationalHistoryDegree
-import number_theory.ostmann.characters.RationalHistoryHeight
+import NumberTheory.Ostmann.Characters.RationalHistoryDegree
+import NumberTheory.Ostmann.Characters.RationalHistoryHeight
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianProductUpperTailLipschitz
-import probability.sk_gap.terminal.SpinGaussianBound
-import probability.sk_gap.gaussian.GaussianPartition
+import Probability.SKGap.Gaussian.GaussianProductUpperTailLipschitz
+import Probability.SKGap.Terminal.SpinGaussianBound
+import Probability.SKGap.Gaussian.GaussianPartition
 
 namespace OAI
 

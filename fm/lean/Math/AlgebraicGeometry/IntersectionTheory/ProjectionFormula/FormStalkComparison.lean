@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.PointJets
-import algebraic_geometry.intersection_theory.projection_formula.AugmentedRegularJet
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.PointJets
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AugmentedRegularJet
 
 /-! # Form Stalk Comparison -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlPrefix
-import optimization.linear_programming.price_game.Campaign
+import Optimization.LinearProgramming.PriceGame.ControlPrefix
+import Optimization.LinearProgramming.PriceGame.Campaign
 
 /-! An exact replay of every public campaign branch by the first-order dispatcher. -/
 

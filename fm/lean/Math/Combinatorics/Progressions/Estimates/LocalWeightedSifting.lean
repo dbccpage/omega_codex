@@ -1,6 +1,6 @@
-import combinatorics.progressions.probability.FinitePairProbability
-import combinatorics.progressions.probability.RectangleDensity
-import combinatorics.progressions.sampling.LocalWeightedSampling
+import Combinatorics.Progressions.Probability.FinitePairProbability
+import Combinatorics.Progressions.Probability.RectangleDensity
+import Combinatorics.Progressions.Sampling.LocalWeightedSampling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.SharedSeedRegions
-import geometry.periodic_tiling.TilingBasic
+import Geometry.PeriodicTiling.SharedSeedRegions
+import Geometry.PeriodicTiling.TilingBasic
 
 namespace OAI
 

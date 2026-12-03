@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.Shape
-import number_theory.dirichlet_l.reflection.Denominator
+import NumberTheory.DirichletL.Reflection.Shape
+import NumberTheory.DirichletL.Reflection.Denominator
 
 namespace OAI
 

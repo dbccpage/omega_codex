@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalTaper
-import combinatorics.k_median.rounding.RationalTaperZero
+import Combinatorics.KMedian.Rounding.RationalTaper
+import Combinatorics.KMedian.Rounding.RationalTaperZero
 
 namespace OAI
 

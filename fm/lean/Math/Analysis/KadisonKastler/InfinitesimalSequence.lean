@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIIIUltraproduct
-import analysis.kadison_kastler.MatrixCommutantDistance
+import Analysis.KadisonKastler.TypeIIIUltraproduct
+import Analysis.KadisonKastler.MatrixCommutantDistance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.TailGiantBlockSelection
-import number_theory.ostmann.construction.GiantBlockScales
-import number_theory.ostmann.construction.GiantNormalizerSharp
+import NumberTheory.Ostmann.Construction.TailGiantBlockSelection
+import NumberTheory.Ostmann.Construction.GiantBlockScales
+import NumberTheory.Ostmann.Construction.GiantNormalizerSharp
 
 namespace OAI
 

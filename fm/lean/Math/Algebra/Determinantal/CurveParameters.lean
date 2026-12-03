@@ -1,4 +1,4 @@
-import algebra.determinantal.PunctualCharts
+import Algebra.Determinantal.PunctualCharts
 
 namespace OAI
 namespace PermanentBorder.CurveParameters

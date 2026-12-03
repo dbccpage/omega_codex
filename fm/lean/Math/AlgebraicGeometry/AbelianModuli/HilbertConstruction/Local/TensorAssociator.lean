@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TripleTensorComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TripleTensorComposition
 
 /-! # Tensor Associator -/
 

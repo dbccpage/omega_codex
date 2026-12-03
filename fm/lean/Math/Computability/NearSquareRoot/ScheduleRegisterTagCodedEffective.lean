@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterTagCoded
-import computability.near_square_root.ScheduleRegisterTagCodedSpell
+import Computability.NearSquareRoot.ScheduleRegisterTagCoded
+import Computability.NearSquareRoot.ScheduleRegisterTagCodedSpell
 
 /-! # Emitting literal parity-register transition and finalization tables -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.charts.Jacobian
+import Geometry.IntegralFillings.Charts.Jacobian
 
 namespace OAI
 

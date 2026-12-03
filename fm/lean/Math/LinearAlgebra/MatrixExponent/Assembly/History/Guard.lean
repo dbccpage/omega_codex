@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.assembly.history.State
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.assembly.history.Checks
-import linear_algebra.matrix_exponent.assembly.history.Radius
-import linear_algebra.matrix_exponent.assembly.history.Prefix
+import LinearAlgebra.MatrixExponent.Assembly.History.State
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Assembly.History.Checks
+import LinearAlgebra.MatrixExponent.Assembly.History.Radius
+import LinearAlgebra.MatrixExponent.Assembly.History.Prefix
 
 /-!
 # One selector per selected thin row

@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.AdditiveEpiCover
-import arithmetic_geometry.ordinary_locus.openness.AbelianSheafInjectives
+import ArithmeticGeometry.OrdinaryLocus.Openness.AdditiveEpiCover
+import ArithmeticGeometry.OrdinaryLocus.Openness.AbelianSheafInjectives
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 
 /-! # Additive Global Exact -/

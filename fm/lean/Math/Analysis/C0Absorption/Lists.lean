@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Signs
+import Analysis.C0Absorption.Signs
 
 namespace OAI
 

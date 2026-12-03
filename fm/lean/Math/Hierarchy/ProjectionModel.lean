@@ -1,4 +1,4 @@
-import hierarchy.FormulaProjection
+import Hierarchy.FormulaProjection
 
 namespace OAI
 /-! # Variable-or-constant projections of affine branching programs

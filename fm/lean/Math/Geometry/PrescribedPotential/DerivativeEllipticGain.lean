@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.NonlinearScale
-import geometry.prescribed_potential.WeakNonlinearCommutator
-import geometry.prescribed_potential.TwoScaleRegularity
+import Geometry.PrescribedPotential.NonlinearScale
+import Geometry.PrescribedPotential.WeakNonlinearCommutator
+import Geometry.PrescribedPotential.TwoScaleRegularity
 
 namespace OAI
 

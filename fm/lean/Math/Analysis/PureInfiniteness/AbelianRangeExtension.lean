@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.CountableAbelianization
-import analysis.nuclearity.PositiveSpanningSequence
-import analysis.pure_infiniteness.InnerHomCompression
+import Analysis.PureInfiniteness.CountableAbelianization
+import Analysis.Nuclearity.PositiveSpanningSequence
+import Analysis.PureInfiniteness.InnerHomCompression
 
 namespace OAI
 

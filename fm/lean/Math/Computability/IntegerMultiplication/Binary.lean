@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Halo
+import Computability.IntegerMultiplication.Strip.Halo
 
 namespace OAI
 namespace Computability

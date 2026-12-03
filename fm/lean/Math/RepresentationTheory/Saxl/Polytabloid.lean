@@ -1,4 +1,4 @@
-import representation_theory.saxl.Basic
+import RepresentationTheory.Saxl.Basic
 
 namespace OAI
 

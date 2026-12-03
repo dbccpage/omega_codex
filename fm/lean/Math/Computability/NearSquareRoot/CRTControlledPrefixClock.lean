@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledPrefixStage
-import computability.near_square_root.ScheduleRegisterAlignEffectiveTask
+import Computability.NearSquareRoot.CRTControlledPrefixStage
+import Computability.NearSquareRoot.ScheduleRegisterAlignEffectiveTask
 
 /-! # Recharging named prefix traversal clocks at a common descriptor degree -/
 

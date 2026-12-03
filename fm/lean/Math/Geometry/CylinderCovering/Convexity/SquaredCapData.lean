@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.convexity.SquaredCapDataDefinitions
-import geometry.cylinder_covering.angular.Caps
+import Geometry.CylinderCovering.Convexity.SquaredCapDataDefinitions
+import Geometry.CylinderCovering.Angular.Caps
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.AmplificationWindows
+import NumberTheory.JointDickman.Counting.AmplificationWindows
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.MetricPairingCLM
-import geometry.taming_compatibility.elliptic.NormalSystem
-import geometry.taming_compatibility.hodge.HodgeFrozenEnergy
+import Geometry.TamingCompatibility.DifferentialForms.MetricPairingCLM
+import Geometry.TamingCompatibility.Elliptic.NormalSystem
+import Geometry.TamingCompatibility.Hodge.HodgeFrozenEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.separable_quotients.MarkedEstimates
+import Analysis.SeparableQuotients.MarkedEstimates
 
 namespace OAI
 

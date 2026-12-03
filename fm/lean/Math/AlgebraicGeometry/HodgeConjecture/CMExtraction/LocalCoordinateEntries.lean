@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.SplitScalarSymplectic
+import RepresentationTheory.Hecke.RadialDilation.SplitScalarSymplectic
 
 /-! # Local Coordinate Entries -/
 

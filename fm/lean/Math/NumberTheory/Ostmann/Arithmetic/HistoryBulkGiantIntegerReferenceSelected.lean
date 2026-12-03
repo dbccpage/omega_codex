@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantIntegerReferenceBasic
-import number_theory.ostmann.arithmetic.HistoryBulkGiantIntegerReferenceSource
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceSourceBounds
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantIntegerReferenceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantIntegerReferenceSource
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceSourceBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualMetadata
 
 namespace OAI
 

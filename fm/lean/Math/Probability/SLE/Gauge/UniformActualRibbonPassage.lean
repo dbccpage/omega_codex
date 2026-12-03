@@ -1,6 +1,6 @@
-import probability.sle.gauge.UniformRecenteredPassage
-import probability.sle.geometry.ActualWaypointAngle
-import probability.sle.gauge.RibbonStepPatch
+import Probability.SLE.Gauge.UniformRecenteredPassage
+import Probability.SLE.Geometry.ActualWaypointAngle
+import Probability.SLE.Gauge.RibbonStepPatch
 
 namespace OAI
 

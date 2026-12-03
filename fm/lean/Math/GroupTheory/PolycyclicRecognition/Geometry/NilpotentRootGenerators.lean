@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CentralRootGenerators
+import GroupTheory.PolycyclicRecognition.Geometry.CentralRootGenerators
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicFiberLieGroup
-import algebraic_geometry.hodge_conjecture.degree_two.AbelianUniformizationEq
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveGraph
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFiberLieGroup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AbelianUniformizationEq
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveGraph
 
 /-! # Intrinsic Fiber Compactness -/
 

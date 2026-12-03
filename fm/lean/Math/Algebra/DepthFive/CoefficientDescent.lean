@@ -1,4 +1,4 @@
-import algebra.depth_five.CoefficientSupport
+import Algebra.DepthFive.CoefficientSupport
 
 namespace OAI
 

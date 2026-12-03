@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.GlobalFrame
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.MovingFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.GlobalFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.MovingFrame
 
 /-! # Unitary Period -/
 

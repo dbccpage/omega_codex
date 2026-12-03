@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.RelativeDescendantProductsLemmas
-import computability.perfect_completeness.foundations.StoppedSharedEvents
-import computability.perfect_completeness.machines.WholeArrayInteriorOwnInputLaw
+import Computability.PerfectCompleteness.Construction.RelativeDescendantProductsLemmas
+import Computability.PerfectCompleteness.Foundations.StoppedSharedEvents
+import Computability.PerfectCompleteness.Machines.WholeArrayInteriorOwnInputLaw
 
 namespace OAI
 

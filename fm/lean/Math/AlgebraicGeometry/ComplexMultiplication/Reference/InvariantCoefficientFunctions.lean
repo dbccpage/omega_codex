@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.CoordinateOneForms
-import algebraic_geometry.complex_multiplication.AnalyticInvariantCovectors
+import AlgebraicGeometry.ComplexMultiplication.Reference.CoordinateOneForms
+import AlgebraicGeometry.ComplexMultiplication.AnalyticInvariantCovectors
 
 /-! # Invariant Coefficient Functions -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalSobolev
-import geometry.prescribed_potential.ParametrixAtlas
+import Geometry.PrescribedPotential.GlobalSobolev
+import Geometry.PrescribedPotential.ParametrixAtlas
 
 namespace OAI
 

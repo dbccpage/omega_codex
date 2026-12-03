@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.ZeroCycleTransitions
-import algebraic_geometry.formal_geometry.completion.infinitesimal.ClopenSections
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.ZeroCycleTransitions
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.ClopenSections
 
 /-! # Compatible Cycles -/
 

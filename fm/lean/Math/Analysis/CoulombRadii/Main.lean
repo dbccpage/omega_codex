@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.screening.AtomicMasterFresh
-import analysis.coulomb_radii.random_fields.ObservationFieldTransfer
-import analysis.coulomb_radii.random_fields.PhysicalBandRegularity
-import analysis.coulomb_radii.limit_theory.AdmissibleStage
+import Analysis.CoulombRadii.Screening.AtomicMasterFresh
+import Analysis.CoulombRadii.RandomFields.ObservationFieldTransfer
+import Analysis.CoulombRadii.RandomFields.PhysicalBandRegularity
+import Analysis.CoulombRadii.LimitTheory.AdmissibleStage
 
 namespace OAI
 

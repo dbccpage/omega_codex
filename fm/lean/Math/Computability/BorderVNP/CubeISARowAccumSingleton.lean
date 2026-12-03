@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISARowAccum
+import Computability.BorderVNP.CubeISARowAccum
 
 /-! # Counting singleton cut bits from the two packed endpoint labels
 

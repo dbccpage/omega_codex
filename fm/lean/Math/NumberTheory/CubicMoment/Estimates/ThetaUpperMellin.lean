@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.IdealThetaCompletion
+import NumberTheory.CubicMoment.Estimates.IdealThetaCompletion
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

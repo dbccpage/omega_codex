@@ -1,6 +1,6 @@
-import analysis.lipschitz_free.GraphGirth
-import analysis.lipschitz_free.GraphWalks
-import analysis.lipschitz_free.ColorCounting
+import Analysis.LipschitzFree.GraphGirth
+import Analysis.LipschitzFree.GraphWalks
+import Analysis.LipschitzFree.ColorCounting
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.RefreshMonomialWitness
-import computability.vpvnp.RefreshProcedure
-import computability.vpvnp.CompressionMonomialHistory
+import Computability.VPVNP.RefreshMonomialWitness
+import Computability.VPVNP.RefreshProcedure
+import Computability.VPVNP.CompressionMonomialHistory
 
 /-!
 # Refresh witnesses in the common template alphabet

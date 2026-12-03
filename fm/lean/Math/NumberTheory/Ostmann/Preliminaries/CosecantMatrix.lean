@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SkewKernelSquare
-import number_theory.ostmann.preliminaries.HermitianEigenvector
+import NumberTheory.Ostmann.Characters.SkewKernelSquare
+import NumberTheory.Ostmann.Preliminaries.HermitianEigenvector
 
 namespace OAI
 

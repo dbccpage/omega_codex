@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.DensityTransform
-import analysis.affine_bernstein.WeightTransform
-import analysis.affine_bernstein.HomogeneousSphere
+import Analysis.AffineBernstein.DensityTransform
+import Analysis.AffineBernstein.WeightTransform
+import Analysis.AffineBernstein.HomogeneousSphere
 
 namespace OAI
 

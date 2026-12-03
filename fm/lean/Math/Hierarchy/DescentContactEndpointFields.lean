@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedZip
-import hierarchy.DescentOverlapCount
-import hierarchy.DescentCandidateMaskRAM
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentOverlapCount
+import Hierarchy.DescentCandidateMaskRAM
 
 namespace OAI
 /-! # Direct-contact incidence in a original host neighborhood -/

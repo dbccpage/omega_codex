@@ -1,5 +1,5 @@
-import three_flat.ram.TickBitRelation
-import three_flat.diagonal.TickGroupIntervals
+import ThreeFlat.RAM.TickBitRelation
+import ThreeFlat.Diagonal.TickGroupIntervals
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

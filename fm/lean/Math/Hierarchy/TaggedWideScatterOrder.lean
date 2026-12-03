@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideDatedLayout
+import Hierarchy.TaggedWideDatedLayout
 
 namespace OAI
 /-! # Physical nonoverlap of every earlier written scatter window -/

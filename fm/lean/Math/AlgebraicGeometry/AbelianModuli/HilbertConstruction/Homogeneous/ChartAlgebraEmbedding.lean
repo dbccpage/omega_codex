@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.SubalgebraChartEmbedding
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.LocalizationFlat
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.SubalgebraChartEmbedding
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.LocalizationFlat
 
 /-! # Chart Algebra Embedding -/
 

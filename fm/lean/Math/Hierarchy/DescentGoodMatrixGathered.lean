@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedGoodTapRows
-import hierarchy.DescentBankSavedPacket
+import Hierarchy.DescentReachedGoodTapRows
+import Hierarchy.DescentBankSavedPacket
 
 namespace OAI
 /-! # The recorded matrix page at the installed good bank -/

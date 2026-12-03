@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PhysicalRadial
-import number_theory.dirichlet_l.detector.OuterMellin
+import NumberTheory.DirichletL.Detector.PhysicalRadial
+import NumberTheory.DirichletL.Detector.OuterMellin
 
 namespace OAI
 

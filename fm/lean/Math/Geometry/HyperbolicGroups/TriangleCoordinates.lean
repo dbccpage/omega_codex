@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.VoltageTriangles
+import Geometry.HyperbolicGroups.VoltageTriangles
 
 namespace OAI
 

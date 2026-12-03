@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaResidueLocalCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueLocalCoefficient
 
 namespace OAI
 

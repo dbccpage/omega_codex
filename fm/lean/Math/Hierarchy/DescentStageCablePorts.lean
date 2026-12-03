@@ -1,5 +1,5 @@
-import hierarchy.DescentGrainSizes
-import hierarchy.DescentPackedCensusPorts
+import Hierarchy.DescentGrainSizes
+import Hierarchy.DescentPackedCensusPorts
 
 namespace OAI
 /-! # Authentic local signed cable ports at a selected group stage -/

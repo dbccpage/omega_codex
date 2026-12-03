@@ -1,4 +1,4 @@
-import hierarchy.ProbeStagePhysicalDirectory
+import Hierarchy.ProbeStagePhysicalDirectory
 
 namespace OAI
 /-! # Distinct mutable cells for blocks, colors, rows, and chunks -/

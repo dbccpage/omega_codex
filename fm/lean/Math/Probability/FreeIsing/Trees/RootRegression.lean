@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.BinaryRegression
-import probability.free_ising.trees.RootCorrelation
+import Probability.FreeIsing.Gaussian.BinaryRegression
+import Probability.FreeIsing.Trees.RootCorrelation
 
 namespace OAI
 

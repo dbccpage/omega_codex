@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.DensityComparisonComposition
+import Combinatorics.Progressions.Probability.DensityComparisonComposition
 
 namespace OAI
 

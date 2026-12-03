@@ -1,4 +1,4 @@
-import probability.free_ising.stochastic.FiniteCoordinateFiltration
+import Probability.FreeIsing.Stochastic.FiniteCoordinateFiltration
 
 namespace OAI
 

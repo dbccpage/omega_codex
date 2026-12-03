@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FiniteWeightAverages
-import number_theory.joint_dickman.amplification.BinMarginalMean
+import NumberTheory.JointDickman.Amplification.FiniteWeightAverages
+import NumberTheory.JointDickman.Amplification.BinMarginalMean
 import Mathlib.Algebra.Order.Floor.Semifield
 
 namespace OAI

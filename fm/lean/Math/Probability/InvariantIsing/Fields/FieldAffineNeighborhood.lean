@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSecondRecursion
+import Probability.InvariantIsing.Fields.FieldSecondRecursion
 
 namespace OAI
 

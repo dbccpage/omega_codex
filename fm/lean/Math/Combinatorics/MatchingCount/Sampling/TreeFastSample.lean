@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.graphs.RemainingBags
-import combinatorics.matching_count.sampling.TreeFastDescent
-import combinatorics.matching_count.sampling.TreeFastUnitCorrect
-import combinatorics.matching_count.machines.TreeCappedAssembly
+import Combinatorics.MatchingCount.Graphs.RemainingBags
+import Combinatorics.MatchingCount.Sampling.TreeFastDescent
+import Combinatorics.MatchingCount.Sampling.TreeFastUnitCorrect
+import Combinatorics.MatchingCount.Machines.TreeCappedAssembly
 
 namespace OAI
 

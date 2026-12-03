@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.TensorSlotReplacement
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorSlotReplacement
 
 namespace OAI
 

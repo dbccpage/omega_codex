@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBinReaddress
+import Hierarchy.DescentTerminalBinReaddress
 import Mathlib.Data.Nat.Log
 
 namespace OAI

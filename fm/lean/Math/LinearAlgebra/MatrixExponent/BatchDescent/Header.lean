@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.batch_descent.Plan
-import linear_algebra.matrix_exponent.batch_descent.Transform
+import LinearAlgebra.MatrixExponent.BatchDescent.Plan
+import LinearAlgebra.MatrixExponent.BatchDescent.Transform
 
 /-!
 # Splitting posted diagrams into ordered pieces

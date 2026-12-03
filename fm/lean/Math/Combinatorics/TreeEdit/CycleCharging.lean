@@ -1,4 +1,4 @@
-import combinatorics.tree_edit.SegmentComparison
+import Combinatorics.TreeEdit.SegmentComparison
 
 namespace OAI
 

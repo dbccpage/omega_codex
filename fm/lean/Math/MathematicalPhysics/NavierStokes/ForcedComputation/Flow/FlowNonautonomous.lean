@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.FlowSmooth
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.FlowSmooth
 
 namespace OAI
 

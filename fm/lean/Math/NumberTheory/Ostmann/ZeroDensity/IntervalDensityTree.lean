@@ -2,7 +2,7 @@ import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.BigOperators.Field
-import number_theory.ostmann.zero_density.DensityIncrementTree
+import NumberTheory.Ostmann.ZeroDensity.DensityIncrementTree
 
 namespace OAI
 

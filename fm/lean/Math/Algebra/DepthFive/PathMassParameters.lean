@@ -1,5 +1,5 @@
-import algebra.depth_five.PathMassLowerBound
-import algebra.depth_five.OccupationParameterBounds
+import Algebra.DepthFive.PathMassLowerBound
+import Algebra.DepthFive.OccupationParameterBounds
 
 namespace OAI
 

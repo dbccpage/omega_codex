@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterReset
+import Computability.NearSquareRoot.ScheduleInterpreterReset
 import Mathlib.Basic.Finite.Prod
 import Mathlib.Basic.Finite.Sum
 import Mathlib.Data.Fintype.Pi

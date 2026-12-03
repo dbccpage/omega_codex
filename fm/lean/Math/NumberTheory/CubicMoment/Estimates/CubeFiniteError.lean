@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubePairError
-import number_theory.cubic_moment.estimates.CubeModel
+import NumberTheory.CubicMoment.Estimates.CubePairError
+import NumberTheory.CubicMoment.Estimates.CubeModel
 
 namespace OAI
 

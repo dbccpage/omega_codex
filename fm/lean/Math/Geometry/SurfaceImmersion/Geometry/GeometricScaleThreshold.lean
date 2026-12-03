@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialFixedOrderThreshold
+import Geometry.SurfaceImmersion.Correction.PolynomialFixedOrderThreshold
 
 namespace OAI
 

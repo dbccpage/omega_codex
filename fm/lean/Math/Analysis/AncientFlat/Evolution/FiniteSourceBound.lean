@@ -1,6 +1,6 @@
-import analysis.ancient_flat.geometry.InnerExtensionCore
-import analysis.ancient_flat.weighted.ExactYNorm
-import analysis.ancient_flat.weighted.WeightedSourceHolder
+import Analysis.AncientFlat.Geometry.InnerExtensionCore
+import Analysis.AncientFlat.Weighted.ExactYNorm
+import Analysis.AncientFlat.Weighted.WeightedSourceHolder
 
 namespace OAI
 noncomputable section

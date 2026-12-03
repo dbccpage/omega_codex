@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RowTimeSplit
-import number_theory.duke_prime_degree.geometry.PositiveRootHolonomy
-import number_theory.duke_prime_degree.geometry.RootStableHolonomy
+import NumberTheory.DukePrimeDegree.Geometry.RowTimeSplit
+import NumberTheory.DukePrimeDegree.Geometry.PositiveRootHolonomy
+import NumberTheory.DukePrimeDegree.Geometry.RootStableHolonomy
 
 namespace OAI
 

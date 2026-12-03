@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulaySliceBasis
-import computability.vpvnp.MacaulayIndexISA
+import Computability.VPVNP.MacaulaySliceBasis
+import Computability.VPVNP.MacaulayIndexISA
 
 /-!
 # Widths of the numerical Macaulay queries

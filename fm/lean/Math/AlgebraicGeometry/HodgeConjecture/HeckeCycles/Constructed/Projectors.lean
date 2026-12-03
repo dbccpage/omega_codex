@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ProjectorTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComparisonProjectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ProjectorTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComparisonProjectors
 
 /-! # Projectors -/
 

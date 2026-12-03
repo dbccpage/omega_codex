@@ -1,5 +1,5 @@
-import computability.depth_three.SparseNormalize
-import computability.depth_three.SparsePrefix
+import Computability.DepthThree.SparseNormalize
+import Computability.DepthThree.SparsePrefix
 
 namespace OAI
 

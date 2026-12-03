@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LocalSeries
-import number_theory.dirichlet_l.detector.Euler
+import NumberTheory.DirichletL.Detector.LocalSeries
+import NumberTheory.DirichletL.Detector.Euler
 
 namespace OAI
 

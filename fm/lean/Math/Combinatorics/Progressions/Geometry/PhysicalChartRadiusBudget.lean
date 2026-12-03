@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedJetRootAllowance
+import Combinatorics.Progressions.Estimates.AllocatedJetRootAllowance
 
 namespace OAI
 

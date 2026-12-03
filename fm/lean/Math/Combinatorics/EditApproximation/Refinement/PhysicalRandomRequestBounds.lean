@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalRandomDataRequest
-import combinatorics.edit_approximation.geometry.LocalRandomQueryKeys
-import combinatorics.edit_approximation.refinement.PhysicalRefinementReadWork
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomDataRequest
+import Combinatorics.EditApproximation.Geometry.LocalRandomQueryKeys
+import Combinatorics.EditApproximation.Refinement.PhysicalRefinementReadWork
 
 namespace OAI
 

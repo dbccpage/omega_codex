@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundBinaryRowNameCodes
-import set_theory.partition_principle.transfinite.GroundCountableFunctionZF
+import SetTheory.PartitionPrinciple.Forcing.GroundBinaryRowNameCodes
+import SetTheory.PartitionPrinciple.Transfinite.GroundCountableFunctionZF
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.CanonicalPartialTable
-import computability.perfect_completeness.machines.CanonicalCoarseningEncoding
-import computability.perfect_completeness.machines.MetadataFreeTapeLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalPartialTable
+import Computability.PerfectCompleteness.Machines.CanonicalCoarseningEncoding
+import Computability.PerfectCompleteness.Machines.MetadataFreeTapeLemmas
 
 namespace OAI
 

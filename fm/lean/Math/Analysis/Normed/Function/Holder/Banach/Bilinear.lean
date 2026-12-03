@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.banach.Linear
-import analysis.normed.function.holder.banach.Operator
+import Analysis.Normed.Function.Holder.Banach.Linear
+import Analysis.Normed.Function.Holder.Banach.Operator
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 open scoped BoundedContinuousFunction ContDiff

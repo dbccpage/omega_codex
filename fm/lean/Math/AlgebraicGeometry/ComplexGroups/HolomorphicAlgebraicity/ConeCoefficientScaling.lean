@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.PuncturedFiberPolynomial
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.PuncturedFiberPolynomial
 import Mathlib.RingTheory.Polynomial.ScaleRoots
 
 /-! # Cone Coefficient Scaling -/

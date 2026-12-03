@@ -1,4 +1,4 @@
-import combinatorics.square_difference.ProductBounds
+import Combinatorics.SquareDifference.ProductBounds
 
 namespace OAI
 

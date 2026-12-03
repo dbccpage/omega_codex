@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.QuadraticCrosscapFactorization
+import Geometry.SurfaceImmersion.Whitney.QuadraticCrosscapFactorization
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 
 namespace OAI

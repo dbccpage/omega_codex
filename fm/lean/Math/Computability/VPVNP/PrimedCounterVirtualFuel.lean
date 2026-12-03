@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterData
-import computability.vpvnp.PrimedCounterResourcesWork
-import computability.vpvnp.LivePublicExpr
+import Computability.VPVNP.PrimedCounterData
+import Computability.VPVNP.PrimedCounterResourcesWork
+import Computability.VPVNP.LivePublicExpr
 
 /-!
 # The auxiliary verifier's private clock as a width-only operand

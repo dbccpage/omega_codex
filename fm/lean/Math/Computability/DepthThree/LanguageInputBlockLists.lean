@@ -1,4 +1,4 @@
-import computability.depth_three.LanguageParser
+import Computability.DepthThree.LanguageParser
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.List.GetD
 import Mathlib.Tactic.DeriveFintype

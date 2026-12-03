@@ -1,5 +1,5 @@
-import hierarchy.TraceResourceComposite
-import three_flat.diagonal.TraceNodePublishRun
+import Hierarchy.TraceResourceComposite
+import ThreeFlat.Diagonal.TraceNodePublishRun
 
 namespace OAI
 /-! # A single native procedure publishes charged roots and registers their input fibers -/

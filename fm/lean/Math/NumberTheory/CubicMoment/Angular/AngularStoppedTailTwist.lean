@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedTailEnergy
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedTailEnvelope
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedTailEnergy
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedTailEnvelope
 
 namespace OAI
 

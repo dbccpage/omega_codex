@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.interpolation.FinitePressureAlgebra
-import probability.sk_barriers.hierarchy.BlockEndpoints
-import probability.sk_barriers.scalar.EmbeddedSites
-import probability.sk_barriers.hierarchy.BlockSiteEmbedding
+import Probability.SKBarriers.Interpolation.FinitePressureAlgebra
+import Probability.SKBarriers.Hierarchy.BlockEndpoints
+import Probability.SKBarriers.Scalar.EmbeddedSites
+import Probability.SKBarriers.Hierarchy.BlockSiteEmbedding
 
 namespace OAI
 

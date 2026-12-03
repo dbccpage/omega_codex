@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.single.RowTotalCoordinates
-import number_theory.padic_hodge.integral_comparison.functor.SingleTotal
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CechSingle
+import NumberTheory.PadicHodge.IntegralComparison.Single.RowTotalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Functor.SingleTotal
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CechSingle
 
 /-! # Functor Single Coordinates -/
 

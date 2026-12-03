@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.RelationDestinations
-import combinatorics.matching_count.probability.Mean
+import Combinatorics.MatchingCount.Sampling.RelationDestinations
+import Combinatorics.MatchingCount.Probability.Mean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.algebras.TSimple
-import algebra.auslander_reiten.duality.RightDual
+import Algebra.AuslanderReiten.Algebras.TSimple
+import Algebra.AuslanderReiten.Duality.RightDual
 
 namespace OAI
 

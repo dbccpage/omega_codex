@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.ExpandedParticles
+import Combinatorics.TreewidthL1.ExpandedParticles
 
 namespace OAI
 

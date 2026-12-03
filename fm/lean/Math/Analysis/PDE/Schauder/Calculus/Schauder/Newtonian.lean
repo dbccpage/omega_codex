@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Kernel
+import Analysis.PDE.Schauder.Calculus.Schauder.Kernel
 
 /-! Harmonicity and size estimates for the actual Newtonian kernel away from its pole. -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardMonomorphism
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupMaps
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardMonomorphism
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupMaps
 
 /-! # Represented Kernel Character Map -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.MetricLocalGrowth
-import analysis.biholder_transport.cost_geometry.BranchGrowth
+import Analysis.BiholderTransport.Coordinates.MetricLocalGrowth
+import Analysis.BiholderTransport.CostGeometry.BranchGrowth
 
 namespace OAI
 

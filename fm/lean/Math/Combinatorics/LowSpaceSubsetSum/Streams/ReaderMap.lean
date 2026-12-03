@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationStoredRecords
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationStoredRecords
 
 namespace OAI
 

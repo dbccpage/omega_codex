@@ -1,5 +1,5 @@
-import three_flat.diagonal.SlotImage
-import three_flat.diagonal.CompressorRefreshGraph
+import ThreeFlat.Diagonal.SlotImage
+import ThreeFlat.Diagonal.CompressorRefreshGraph
 
 namespace OAI
 /-! # All six columns under disjoint concatenation of regular slots -/

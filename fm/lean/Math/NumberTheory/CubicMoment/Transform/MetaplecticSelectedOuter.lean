@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticShortLogInverse
-import number_theory.cubic_moment.angular.AngularLatticeModel
+import NumberTheory.CubicMoment.Transform.MetaplecticShortLogInverse
+import NumberTheory.CubicMoment.Angular.AngularLatticeModel
 
 namespace OAI
 

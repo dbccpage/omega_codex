@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.ObservationNoise
-import probability.strong_rayleigh.ReferenceObservation
+import Probability.StrongRayleigh.ObservationNoise
+import Probability.StrongRayleigh.ReferenceObservation
 
 namespace OAI
 

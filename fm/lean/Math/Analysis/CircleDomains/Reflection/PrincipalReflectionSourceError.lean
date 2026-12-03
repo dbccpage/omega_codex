@@ -1,6 +1,6 @@
-import analysis.circle_domains.reflection.PrincipalReflectionDefect
-import analysis.circle_domains.sobolev.PrincipalLocalizedDerivativeError
-import analysis.circle_domains.reflection.ReflectionWeightedL2
+import Analysis.CircleDomains.Reflection.PrincipalReflectionDefect
+import Analysis.CircleDomains.Sobolev.PrincipalLocalizedDerivativeError
+import Analysis.CircleDomains.Reflection.ReflectionWeightedL2
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.PrimeUniformizers
-import algebraic_geometry.divisors.line_bundles.FractionOrderLaws
+import AlgebraicGeometry.Divisors.LineBundles.Finite.PrimeUniformizers
+import AlgebraicGeometry.Divisors.LineBundles.FractionOrderLaws
 import Mathlib.RingTheory.OrderOfVanishing.Noetherian
 
 /-! # Prime Order Approximation -/

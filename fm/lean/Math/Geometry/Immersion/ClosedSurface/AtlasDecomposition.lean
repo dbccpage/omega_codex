@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.PhaseDifferentials
-import geometry.immersion.closed_surface.GoodAtlas
-import geometry.immersion.closed_surface.TangentDecomposition
+import Geometry.Immersion.ClosedSurface.PhaseDifferentials
+import Geometry.Immersion.ClosedSurface.GoodAtlas
+import Geometry.Immersion.ClosedSurface.TangentDecomposition
 
 namespace OAI
 

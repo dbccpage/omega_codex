@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedHistogram
-import hierarchy.DescentPhysicalDegree
+import Hierarchy.DescentSeedHistogram
+import Hierarchy.DescentPhysicalDegree
 
 namespace OAI
 /-! # The normalized site needs at most eight fixed histogram rows -/

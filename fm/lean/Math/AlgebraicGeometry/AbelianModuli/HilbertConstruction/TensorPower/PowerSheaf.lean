@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Presheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Presheaf
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.Sheafification
 
 /-! # Power Sheaf -/

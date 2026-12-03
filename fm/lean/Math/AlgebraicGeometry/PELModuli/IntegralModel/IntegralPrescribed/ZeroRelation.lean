@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.TransportCocycle
-import algebraic_geometry.pel_moduli.integral_model.family.PointZero
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.TransportCocycle
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointZero
 
 /-! # Zero Relation -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileClamp
-import probability.sk_barriers.scalar.ScalarAtomic
-import probability.sk_barriers.parisi.QuantileInterior
+import Probability.SKBarriers.Parisi.QuantileClamp
+import Probability.SKBarriers.Scalar.ScalarAtomic
+import Probability.SKBarriers.Parisi.QuantileInterior
 
 namespace OAI
 

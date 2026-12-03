@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ReferenceCutoffRecurrence
+import NumberTheory.Jacobsthal.Estimates.ReferenceCutoffRecurrence
 
 namespace OAI
 

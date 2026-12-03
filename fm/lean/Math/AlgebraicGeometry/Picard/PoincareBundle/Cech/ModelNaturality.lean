@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.cech.ModuleModels
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.ModuleModels
 
 /-! # Model Naturality -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPrimitiveBirthSource
-import hierarchy.DescentPhysicalBankPrimitive
-import hierarchy.DescentTerminalResetNodeCells
+import Hierarchy.DescentDatedPrimitiveBirthSource
+import Hierarchy.DescentPhysicalBankPrimitive
+import Hierarchy.DescentTerminalResetNodeCells
 
 namespace OAI
 /-! # Fresh and relay role registers on every coordinate of the installed date -/

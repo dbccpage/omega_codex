@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryBankFields
+import Computability.BorderVNP.CellPacketGeometryBankFields
 
 /-! # Compiling the final placement of a frozen heterogeneous bank row -/
 

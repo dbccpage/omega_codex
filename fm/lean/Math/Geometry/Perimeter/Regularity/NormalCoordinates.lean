@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.HasC1TraceAt
+import Geometry.Perimeter.Regularity.HasC1TraceAt
 
 namespace OAI
 

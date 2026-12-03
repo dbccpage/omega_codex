@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReportSourcePlacement
-import computability.border_vnp.CubeRouteEmitterInputs
+import Computability.BorderVNP.DiagonalReportSourcePlacement
+import Computability.BorderVNP.CubeRouteEmitterInputs
 
 /-! # The slotted row and the held report on one owner return -/
 

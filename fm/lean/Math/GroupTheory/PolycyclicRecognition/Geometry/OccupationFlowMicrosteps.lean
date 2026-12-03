@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.OccupationMicrostepLimit
-import group_theory.polycyclic_recognition.geometry.CoarseFlowBounds
+import GroupTheory.PolycyclicRecognition.Algebra.OccupationMicrostepLimit
+import GroupTheory.PolycyclicRecognition.Geometry.CoarseFlowBounds
 
 namespace OAI
 

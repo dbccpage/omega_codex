@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.Divergence
-import analysis.pde.weak.boundary.H1WeakGradient
+import Analysis.PDE.Weak.Elliptic.Divergence
+import Analysis.PDE.Weak.Boundary.H1WeakGradient
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 noncomputable section

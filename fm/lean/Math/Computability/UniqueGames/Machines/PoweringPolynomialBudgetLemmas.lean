@@ -1,8 +1,8 @@
-import computability.unique_games.machines.PoweringInitializeFrame
-import computability.unique_games.machines.PoweringMachineOuterLoopLemmas
-import computability.unique_games.machines.PoweringMachineVertex
-import computability.unique_games.machines.Runtime
-import computability.unique_games.pcp.PortTableEncoding
+import Computability.UniqueGames.Machines.PoweringInitializeFrame
+import Computability.UniqueGames.Machines.PoweringMachineOuterLoopLemmas
+import Computability.UniqueGames.Machines.PoweringMachineVertex
+import Computability.UniqueGames.Machines.Runtime
+import Computability.UniqueGames.PCP.PortTableEncoding
 
 namespace OAI
 

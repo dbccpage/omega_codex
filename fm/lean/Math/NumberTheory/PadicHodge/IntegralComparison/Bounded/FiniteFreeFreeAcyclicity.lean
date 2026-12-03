@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.FiniteFreeImage
-import number_theory.padic_hodge.integral_comparison.bounded.ImageFreeAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.FiniteFreeImage
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ImageFreeAcyclicity
 
 /-! # Finite Free Free Acyclicity -/
 

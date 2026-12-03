@@ -1,5 +1,5 @@
-import analysis.cotype.ProjectionCoefficients
-import analysis.cotype.BivariateSplit
+import Analysis.Cotype.ProjectionCoefficients
+import Analysis.Cotype.BivariateSplit
 
 namespace OAI
 

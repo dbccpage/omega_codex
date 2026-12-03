@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementDecoder
-import linear_algebra.spectral_books.port_graph.MapType
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoder
+import LinearAlgebra.SpectralBooks.PortGraph.MapType
 
 /-! # Numbered replacement ports and the single-role template
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.SurfaceCircularThreshold
-import geometry.surface_immersion.primitive.CircularSectionProfiles
-import geometry.surface_immersion.primitive.SpatialLoopAmplitude
+import Geometry.SurfaceImmersion.Primitive.SurfaceCircularThreshold
+import Geometry.SurfaceImmersion.Primitive.CircularSectionProfiles
+import Geometry.SurfaceImmersion.Primitive.SpatialLoopAmplitude
 
 namespace OAI
 

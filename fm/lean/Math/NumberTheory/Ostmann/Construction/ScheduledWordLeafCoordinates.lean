@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Set
-import number_theory.ostmann.construction.ScheduledFinalComparison
-import number_theory.ostmann.characters.TreeLeafIndex
+import NumberTheory.Ostmann.Construction.ScheduledFinalComparison
+import NumberTheory.Ostmann.Characters.TreeLeafIndex
 
 namespace OAI
 

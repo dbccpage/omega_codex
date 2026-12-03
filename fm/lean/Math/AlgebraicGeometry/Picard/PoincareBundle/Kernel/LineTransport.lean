@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.FramedFormulaPullback
-import algebraic_geometry.picard.poincare_bundle.poincare.KernelTrivialization
-import algebraic_geometry.picard.poincare_bundle.FrameRatioPullback
+import AlgebraicGeometry.Picard.PoincareBundle.FramedFormulaPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.KernelTrivialization
+import AlgebraicGeometry.Picard.PoincareBundle.FrameRatioPullback
 
 /-! # Line Transport -/
 

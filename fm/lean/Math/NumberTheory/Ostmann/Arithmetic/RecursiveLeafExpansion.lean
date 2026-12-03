@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RecursiveTransferWeight
-import number_theory.ostmann.construction.HistoryFourierConjugation
+import NumberTheory.Ostmann.Construction.RecursiveTransferWeight
+import NumberTheory.Ostmann.Construction.HistoryFourierConjugation
 
 namespace OAI
 

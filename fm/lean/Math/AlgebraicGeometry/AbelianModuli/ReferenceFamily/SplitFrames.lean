@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.frame.Labels
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Labels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.BaseChange
 
 /-! # Split Frames -/
 

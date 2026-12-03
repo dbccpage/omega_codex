@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.LocalCorrelationCentered
-import number_theory.ostmann.quadratic_center.QuadraticSumBound
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationCentered
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticSumBound
 
 namespace OAI
 

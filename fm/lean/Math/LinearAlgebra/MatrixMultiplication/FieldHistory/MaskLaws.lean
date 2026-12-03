@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.MaskCore
-import linear_algebra.matrix_multiplication.field_history.BranchWeights
+import LinearAlgebra.MatrixMultiplication.FieldHistory.MaskCore
+import LinearAlgebra.MatrixMultiplication.FieldHistory.BranchWeights
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ReferenceDeletionCapacity
+import NumberTheory.DirichletL.Energy.ReferenceDeletionCapacity
 
 namespace OAI
 

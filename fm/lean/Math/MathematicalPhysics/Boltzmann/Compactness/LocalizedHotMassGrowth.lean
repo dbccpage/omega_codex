@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.EndpointHistoryMass
-import mathematical_physics.boltzmann.branching.PhaseSliceLocalization
-import mathematical_physics.boltzmann.compactness.LocalizedBlockComparison
-import mathematical_physics.boltzmann.compactness.LocalizedDampedBalance
-import mathematical_physics.boltzmann.jets.GeometricLocalizedEntry
+import MathematicalPhysics.Boltzmann.Branching.EndpointHistoryMass
+import MathematicalPhysics.Boltzmann.Branching.PhaseSliceLocalization
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedBlockComparison
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedDampedBalance
+import MathematicalPhysics.Boltzmann.Jets.GeometricLocalizedEntry
 
 namespace OAI
 

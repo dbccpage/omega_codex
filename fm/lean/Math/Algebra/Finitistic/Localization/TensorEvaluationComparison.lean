@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.TensorEvaluationFunctor
+import Algebra.Finitistic.Localization.TensorEvaluationFunctor
 
 namespace OAI
 noncomputable section

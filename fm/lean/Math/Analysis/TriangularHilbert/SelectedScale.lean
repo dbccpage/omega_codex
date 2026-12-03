@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.IntervalMask
+import Analysis.TriangularHilbert.IntervalMask
 
 namespace OAI
 

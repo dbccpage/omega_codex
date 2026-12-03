@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.analysis.CompactGibbsIbp
+import Probability.LogConcave.Analysis.CompactGibbsIbp
 
 namespace OAI
 

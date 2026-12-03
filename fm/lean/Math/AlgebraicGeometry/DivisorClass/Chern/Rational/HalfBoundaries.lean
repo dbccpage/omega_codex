@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.PuncturedHalfBoundary
-import algebraic_geometry.divisor_class.chern.rational.ChainRepresentatives
-import algebraic_geometry.divisor_class.chern.CrossHalfBoundaryAlgebra
+import AlgebraicGeometry.DivisorClass.Chern.PuncturedHalfBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ChainRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.CrossHalfBoundaryAlgebra
 
 /-! # Half Boundaries -/
 

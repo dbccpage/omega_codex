@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.procedure.Capital
+import Analysis.FourierLLogL.Procedure.Capital
 
 /-! # The finite spatial and spectral play -/
 

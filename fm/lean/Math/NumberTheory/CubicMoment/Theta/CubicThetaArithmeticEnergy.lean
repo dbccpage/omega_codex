@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaJointRegularity
-import number_theory.cubic_moment.theta.CubicThetaArithmeticSection
-import number_theory.cubic_moment.theta.CubicThetaQuotientEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaJointRegularity
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticSection
+import NumberTheory.CubicMoment.Theta.CubicThetaQuotientEnergy
 
 namespace OAI
 

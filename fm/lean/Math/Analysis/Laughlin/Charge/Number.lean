@@ -1,5 +1,5 @@
-import analysis.laughlin.charge.Sectors
-import analysis.laughlin.pair.NormalOrder
+import Analysis.Laughlin.Charge.Sectors
+import Analysis.Laughlin.Pair.NormalOrder
 
 namespace OAI
 

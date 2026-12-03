@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaignData
-import optimization.linear_programming.price_game.ControlCampaignVotes
+import Optimization.LinearProgramming.PriceGame.ControlCampaignData
+import Optimization.LinearProgramming.PriceGame.ControlCampaignVotes
 
 /-! # A first-order outer campaign driver
 

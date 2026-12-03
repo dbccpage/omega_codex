@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinEnergyTransfer
+import NumberTheory.JointDickman.Analysis.MellinEnergyTransfer
 import Mathlib.Analysis.Real.Pi.Bounds
 
 namespace OAI

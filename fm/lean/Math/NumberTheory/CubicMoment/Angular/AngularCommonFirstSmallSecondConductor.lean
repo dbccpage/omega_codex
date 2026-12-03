@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularSquarefreeTwists
-import number_theory.cubic_moment.angular.AngularCommonSquarefreePrimeExponents
-import number_theory.cubic_moment.estimates.SmallSecondConductorPowers
+import NumberTheory.CubicMoment.Angular.AngularSquarefreeTwists
+import NumberTheory.CubicMoment.Angular.AngularCommonSquarefreePrimeExponents
+import NumberTheory.CubicMoment.Estimates.SmallSecondConductorPowers
 
 namespace OAI
 

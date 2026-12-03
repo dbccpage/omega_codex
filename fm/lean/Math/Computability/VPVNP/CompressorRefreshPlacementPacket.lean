@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRefreshPlacementTrace
-import computability.vpvnp.CompressorRefreshLevelDirectory
-import computability.vpvnp.CompressorBlockHeadWindows
-import computability.vpvnp.CompressorRefreshTraversalHeaders
-import computability.vpvnp.CompressorBlockCapacity
+import Computability.VPVNP.CompressorRefreshPlacementTrace
+import Computability.VPVNP.CompressorRefreshLevelDirectory
+import Computability.VPVNP.CompressorBlockHeadWindows
+import Computability.VPVNP.CompressorRefreshTraversalHeaders
+import Computability.VPVNP.CompressorBlockCapacity
 
 /-!
 # The selected refresh placement packet

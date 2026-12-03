@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.LineTwistClassification
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.LineTwistClassification
 
 /-! # Twist Line Bundles -/
 

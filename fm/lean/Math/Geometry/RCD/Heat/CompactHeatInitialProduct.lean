@@ -1,6 +1,6 @@
-import geometry.rcd.metric.CompactFactorInitialValue
-import geometry.rcd.heat.CompactHeatScalingData
-import geometry.rcd.metric.SubtypeDensitySupport
+import Geometry.RCD.Metric.CompactFactorInitialValue
+import Geometry.RCD.Heat.CompactHeatScalingData
+import Geometry.RCD.Metric.SubtypeDensitySupport
 
 namespace OAI
 

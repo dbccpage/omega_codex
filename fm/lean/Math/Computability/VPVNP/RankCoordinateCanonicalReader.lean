@@ -1,6 +1,6 @@
-import computability.vpvnp.RankCoordinatePlannedReads
-import computability.vpvnp.RankCoordinateSelectedPrepare
-import computability.vpvnp.RankQueryPrepareResources
+import Computability.VPVNP.RankCoordinatePlannedReads
+import Computability.VPVNP.RankCoordinateSelectedPrepare
+import Computability.VPVNP.RankQueryPrepareResources
 
 /-! # A fixed coordinate callback for both operations of the evaluator
 

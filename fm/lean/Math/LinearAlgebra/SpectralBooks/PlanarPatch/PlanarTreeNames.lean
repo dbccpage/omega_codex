@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPartition
-import linear_algebra.spectral_books.PortNetwork
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPartition
+import LinearAlgebra.SpectralBooks.PortNetwork
 import Mathlib.Combinatorics.SimpleGraph.Metric
 
 /-! # Canonical rooted tree certificates for planar port graphs

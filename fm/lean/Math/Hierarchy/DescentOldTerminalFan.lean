@@ -1,8 +1,8 @@
-import hierarchy.DescentTrunkWorld
-import hierarchy.DescentResetQuantum
-import hierarchy.DescentSharedRows
-import hierarchy.DescentFineGoodLeaf
-import hierarchy.DescentInstalledNames
+import Hierarchy.DescentTrunkWorld
+import Hierarchy.DescentResetQuantum
+import Hierarchy.DescentSharedRows
+import Hierarchy.DescentFineGoodLeaf
+import Hierarchy.DescentInstalledNames
 
 namespace OAI
 /-! # Decode actual paid and exceptional public sockets into the same grouped old tensor -/

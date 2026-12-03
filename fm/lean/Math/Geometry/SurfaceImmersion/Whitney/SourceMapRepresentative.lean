@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SourceArcChart
+import Geometry.SurfaceImmersion.Whitney.SourceArcChart
 
 namespace OAI
 

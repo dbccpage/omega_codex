@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.divided.Polynomial
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.Polynomial
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 
 /-! # Poincare Exact -/

@@ -1,10 +1,10 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.harmonic.GroupProbeEuler
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.Harmonic.GroupProbeEuler
 import Mathlib
-import topology.artin_groups.realizations.FrameFamilyWeightedLevel
-import topology.artin_groups.geometry.ConvexHullSupportedComp
-import topology.artin_groups.geometry.ProbeConvexEuler
-import topology.artin_groups.harmonic.ProbeActionLevelExterior
+import Topology.ArtinGroups.Realizations.FrameFamilyWeightedLevel
+import Topology.ArtinGroups.Geometry.ConvexHullSupportedComp
+import Topology.ArtinGroups.Geometry.ProbeConvexEuler
+import Topology.ArtinGroups.Harmonic.ProbeActionLevelExterior
 
 namespace OAI
 

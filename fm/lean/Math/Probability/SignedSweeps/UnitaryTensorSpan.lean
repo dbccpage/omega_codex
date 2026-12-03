@@ -1,4 +1,4 @@
-import probability.signed_sweeps.PolarDecomposition
+import Probability.SignedSweeps.PolarDecomposition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.histories.KernelEvaluation
-import combinatorics.chromatic.walls.EulerFiniteProduct
+import Combinatorics.Chromatic.Histories.KernelEvaluation
+import Combinatorics.Chromatic.Walls.EulerFiniteProduct
 
 namespace OAI
 

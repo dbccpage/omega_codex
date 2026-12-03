@@ -1,6 +1,6 @@
-import geometry.rcd.heat.LocalizedOsmoticNoiseRate
-import geometry.rcd.heat.HeatLocalOsmoticEstimate
-import geometry.rcd.heat.BoundedHeatMixedGramBounds
+import Geometry.RCD.Heat.LocalizedOsmoticNoiseRate
+import Geometry.RCD.Heat.HeatLocalOsmoticEstimate
+import Geometry.RCD.Heat.BoundedHeatMixedGramBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.diluted_spin.FirstSplitSchedule
-import probability.diluted_spin.ProjectionShiftError
-import probability.diluted_spin.RootMultileafMatrix
+import Probability.DilutedSpin.FirstSplitSchedule
+import Probability.DilutedSpin.ProjectionShiftError
+import Probability.DilutedSpin.RootMultileafMatrix
 
 namespace OAI
 

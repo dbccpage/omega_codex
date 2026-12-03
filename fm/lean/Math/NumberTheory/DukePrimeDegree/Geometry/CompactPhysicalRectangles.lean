@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootCompactTransversals
+import NumberTheory.DukePrimeDegree.Geometry.RootCompactTransversals
 
 namespace OAI
 

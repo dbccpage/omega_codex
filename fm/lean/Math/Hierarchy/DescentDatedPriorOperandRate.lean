@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPriorOperand
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDatedPriorOperand
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # All normalized prior-pointer scalar loads in the nonterminal ordinary branch -/

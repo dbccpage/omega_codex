@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DenseProgressionInnerFamily
-import combinatorics.progressions.estimates.JointCoefficientRetainedTest
+import Combinatorics.Progressions.Estimates.DenseProgressionInnerFamily
+import Combinatorics.Progressions.Estimates.JointCoefficientRetainedTest
 
 namespace OAI
 

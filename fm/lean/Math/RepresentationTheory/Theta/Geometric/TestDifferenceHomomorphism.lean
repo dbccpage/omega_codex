@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PointDifferenceHomomorphism
-import algebraic_geometry.picard.homomorphisms.RelativeGroup
+import RepresentationTheory.Theta.Geometric.PointDifferenceHomomorphism
+import AlgebraicGeometry.Picard.Homomorphisms.RelativeGroup
 
 /-! # Test Difference Homomorphism -/
 

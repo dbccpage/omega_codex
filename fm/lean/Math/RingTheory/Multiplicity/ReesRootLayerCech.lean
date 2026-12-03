@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.CechExact
-import ring_theory.multiplicity.ReesRootIteration
+import RingTheory.Multiplicity.CechExact
+import RingTheory.Multiplicity.ReesRootIteration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ReducedProduct
-import algebraic_geometry.cycle_class.thom.product.SupportCodimension
+import AlgebraicGeometry.CycleClass.Thom.ReducedProduct
+import AlgebraicGeometry.CycleClass.Thom.Product.SupportCodimension
 
 /-! # Graded Product Support -/
 

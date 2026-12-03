@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.affine.SiteComparison
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.SiteComparison
 
 /-! # Site Values -/
 

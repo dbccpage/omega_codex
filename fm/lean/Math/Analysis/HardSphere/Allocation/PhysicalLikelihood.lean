@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalLifted
-import analysis.hard_sphere.bridges.RouteAuxiliary
+import Analysis.HardSphere.Allocation.PhysicalLifted
+import Analysis.HardSphere.Bridges.RouteAuxiliary
 
 namespace OAI
 

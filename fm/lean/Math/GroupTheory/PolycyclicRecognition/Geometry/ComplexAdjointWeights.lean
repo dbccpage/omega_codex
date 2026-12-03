@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SimultaneousAdjointBasis
+import GroupTheory.PolycyclicRecognition.Geometry.SimultaneousAdjointBasis
 import Mathlib.Algebra.Lie.BaseChange
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Basis

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.approximation.CapLabelFreeLimit
+import MathematicalPhysics.Boltzmann.Approximation.CapLabelFreeLimit
 
 namespace OAI
 

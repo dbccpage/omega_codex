@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFragmentCables
-import computability.border_vnp.CubeHostScatterReadback
+import Computability.BorderVNP.DiagonalExternalFragmentCables
+import Computability.BorderVNP.CubeHostScatterReadback
 
 /-! # Disjoint native host writes from the supplied slabs of the real network
 

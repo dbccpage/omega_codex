@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveLeadingCorrelations
+import NumberTheory.Ostmann.QuadraticSieveLeadingCorrelations
 
 namespace OAI
 

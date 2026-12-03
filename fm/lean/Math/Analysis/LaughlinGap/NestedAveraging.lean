@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.laughlin_gap.IntertwinerAveraging
-import analysis.laughlin_gap.NestedSpin
-import analysis.laughlin_gap.PairDecomposition
-import analysis.laughlin_gap.PhysicalAveraging
+import Analysis.LaughlinGap.IntertwinerAveraging
+import Analysis.LaughlinGap.NestedSpin
+import Analysis.LaughlinGap.PairDecomposition
+import Analysis.LaughlinGap.PhysicalAveraging
 
 namespace OAI
 

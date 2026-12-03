@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PrescribedPositivity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComponentMembership
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.MultiplierSign
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PrescribedPositivity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComponentMembership
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.MultiplierSign
 
 /-! # Polarization Signs -/
 

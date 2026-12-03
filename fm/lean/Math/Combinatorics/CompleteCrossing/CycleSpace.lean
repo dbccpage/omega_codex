@@ -1,4 +1,4 @@
-import combinatorics.complete_crossing.Drawing
+import Combinatorics.CompleteCrossing.Drawing
 import Mathlib.Dynamics.PeriodicPts.Lemmas
 import Mathlib.LinearAlgebra.Span.Defs
 import Mathlib.Logic.Equiv.Fin.Rotate

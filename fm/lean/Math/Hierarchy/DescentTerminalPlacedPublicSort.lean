@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPublicSortBook
-import hierarchy.DescentTerminalPlacedChipInit
+import Hierarchy.DescentTerminalPublicSortBook
+import Hierarchy.DescentTerminalPlacedChipInit
 
 namespace OAI
 /-! # Sorted cohort, immutable rank and installed matrix in one printed input state -/

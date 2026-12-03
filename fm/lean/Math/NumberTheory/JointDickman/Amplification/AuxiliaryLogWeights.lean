@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AuxiliaryScalarBounds
+import NumberTheory.JointDickman.Amplification.AuxiliaryScalarBounds
 
 namespace OAI
 

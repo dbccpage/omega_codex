@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarOriginalPrograms
-import computability.border_vnp.DiagonalCalendarIssuedReportGeometry
-import computability.border_vnp.DiagonalCalendarPlacedOriginal
-import computability.border_vnp.DiagonalLocatedSignedSourceBounds
-import computability.border_vnp.PackedFrozenSignedOperandBounds
-import computability.border_vnp.DiagonalEnrichedSewnTagModels
+import Computability.BorderVNP.DiagonalCalendarOriginalPrograms
+import Computability.BorderVNP.DiagonalCalendarIssuedReportGeometry
+import Computability.BorderVNP.DiagonalCalendarPlacedOriginal
+import Computability.BorderVNP.DiagonalLocatedSignedSourceBounds
+import Computability.BorderVNP.PackedFrozenSignedOperandBounds
+import Computability.BorderVNP.DiagonalEnrichedSewnTagModels
 
 /-! # Representation of the selected report lookup fields on the original network -/
 

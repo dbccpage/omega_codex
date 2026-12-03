@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.VisitCardinality
+import Analysis.CircleDomains.Selection.VisitCardinality
 
 namespace OAI
 

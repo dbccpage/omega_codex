@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.DenseEncoding
-import optimization.linear_programming.recovery.PairBuilderMeta
+import Optimization.LinearProgramming.Recovery.DenseEncoding
+import Optimization.LinearProgramming.Recovery.PairBuilderMeta
 
 /-! Stage rectangular inputs and account for the exact two result addresses for either ordering. -/
 namespace OAI

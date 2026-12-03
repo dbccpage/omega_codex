@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RealPolarizedPolynomialOrbit
+import Combinatorics.Progressions.Polynomial.RealPolarizedPolynomialOrbit
 
 namespace OAI
 

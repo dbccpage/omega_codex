@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.CechUniversalModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveKernelMatrix
-import algebraic_geometry.hilbert_scheme.presentations.FiberwiseModuleCech
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.CechUniversalModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveKernelMatrix
+import AlgebraicGeometry.HilbertScheme.Presentations.FiberwiseModuleCech
 
 /-! # Sections Kernel Matrix -/
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.angular.OrdinaryCaps
-import geometry.cylinder_covering.angular.GeneralTheorem
+import Geometry.CylinderCovering.Angular.OrdinaryCaps
+import Geometry.CylinderCovering.Angular.GeneralTheorem
 
 namespace OAI
 

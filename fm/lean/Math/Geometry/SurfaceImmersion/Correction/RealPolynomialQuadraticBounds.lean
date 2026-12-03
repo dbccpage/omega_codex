@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.RealPolynomialVariationBounds
+import Geometry.SurfaceImmersion.Correction.RealPolynomialVariationBounds
 
 namespace OAI
 

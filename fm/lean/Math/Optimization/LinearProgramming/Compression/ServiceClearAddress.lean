@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.IngressCore
-import optimization.linear_programming.compression.ServiceAddressPlan
+import Optimization.LinearProgramming.Compression.IngressCore
+import Optimization.LinearProgramming.Compression.ServiceAddressPlan
 
 /-! Clear a bounded physical address window before the nested numerical call.
 The protected odd metadata words are captured before any volatile register is erased. -/

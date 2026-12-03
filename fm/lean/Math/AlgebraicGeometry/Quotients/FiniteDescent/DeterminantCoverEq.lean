@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.InvariantPolynomialOf
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantPolynomialOf
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.RingTheory.Ideal.Span
 import Mathlib.RingTheory.Spectrum.Prime.Topology

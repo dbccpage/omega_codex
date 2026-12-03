@@ -1,4 +1,4 @@
-import hierarchy.DescentIssuedContactShape
+import Hierarchy.DescentIssuedContactShape
 
 namespace OAI
 /-! # Read a portable contact ticket before communication across the old signed port -/

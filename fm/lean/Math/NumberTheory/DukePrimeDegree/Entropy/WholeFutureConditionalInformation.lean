@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.entropy.SelfConditionalKernel
-import number_theory.duke_prime_degree.entropy.ConditionalInformation
-import number_theory.duke_prime_degree.entropy.RemainingFutureInformation
-import number_theory.duke_prime_degree.geometry.NormalizedRestrictionLimit
+import NumberTheory.DukePrimeDegree.Entropy.SelfConditionalKernel
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalInformation
+import NumberTheory.DukePrimeDegree.Entropy.RemainingFutureInformation
+import NumberTheory.DukePrimeDegree.Geometry.NormalizedRestrictionLimit
 
 namespace OAI
 

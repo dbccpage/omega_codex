@@ -1,5 +1,5 @@
-import computability.fourier_transform.NetworkInvocation
-import computability.fourier_transform.FrameLifting
+import Computability.FourierTransform.NetworkInvocation
+import Computability.FourierTransform.FrameLifting
 
 namespace OAI
 

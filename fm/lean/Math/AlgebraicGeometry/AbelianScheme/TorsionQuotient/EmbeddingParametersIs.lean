@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.HomParametersMul
-import algebraic_geometry.abelian_scheme.torsion_quotient.EtaleEqualityIs
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.HomParametersMul
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.EtaleEqualityIs
 
 /-! # Embedding Parameters Is -/
 

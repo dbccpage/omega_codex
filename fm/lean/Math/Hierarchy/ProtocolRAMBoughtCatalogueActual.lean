@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMBoughtCatalogueROM
-import hierarchy.ProtocolRAMBoughtCatalogueSupport
-import hierarchy.ProtocolRAMBoughtTerminalGroups
-import hierarchy.ProtocolRAMBoughtTerminalPorts
-import hierarchy.ProtocolRAMStoredMarkFlags
+import Hierarchy.ProtocolRAMBoughtCatalogueROM
+import Hierarchy.ProtocolRAMBoughtCatalogueSupport
+import Hierarchy.ProtocolRAMBoughtTerminalGroups
+import Hierarchy.ProtocolRAMBoughtTerminalPorts
+import Hierarchy.ProtocolRAMStoredMarkFlags
 
 namespace OAI
 /-! # Purchased terminal geometry of the booted, priced native calendar -/

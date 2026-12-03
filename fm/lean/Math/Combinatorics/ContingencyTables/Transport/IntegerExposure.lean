@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.BalancedEnumeration
-import combinatorics.contingency_tables.transport.IntegerFutureKernel
-import combinatorics.contingency_tables.transport.IntegerSliceReindex
+import Combinatorics.ContingencyTables.Transport.BalancedEnumeration
+import Combinatorics.ContingencyTables.Transport.IntegerFutureKernel
+import Combinatorics.ContingencyTables.Transport.IntegerSliceReindex
 
 namespace OAI
 

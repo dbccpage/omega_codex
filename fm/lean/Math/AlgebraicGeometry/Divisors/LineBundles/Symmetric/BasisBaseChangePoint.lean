@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.BasisBaseChangeCover
-import algebraic_geometry.divisors.line_bundles.symmetric.BasisPoint
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.BasisBaseChangeCover
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.BasisPoint
 
 /-! # Basis Base Change Point -/
 

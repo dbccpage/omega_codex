@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedRootInputs
-import hierarchy.DescentFallbackRecordFit
+import Hierarchy.DescentPreparedRootInputs
+import Hierarchy.DescentFallbackRecordFit
 
 namespace OAI
 /-! # Static address certificates for the complete compiled root catalog -/

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.profile.SphereCalculus
-import analysis.ancient_flat.kernel.BilapNorm
+import Analysis.AncientFlat.Profile.SphereCalculus
+import Analysis.AncientFlat.Kernel.BilapNorm
 
 namespace OAI
 noncomputable section

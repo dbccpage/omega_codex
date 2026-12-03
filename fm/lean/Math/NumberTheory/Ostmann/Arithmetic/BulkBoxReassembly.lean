@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkProductMixtures
+import NumberTheory.Ostmann.Arithmetic.BulkProductMixtures
 
 namespace OAI
 

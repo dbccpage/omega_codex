@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.single.ColumnZeroCoordinates
-import number_theory.padic_hodge.integral_comparison.BicomplexHorizontalEdge
+import NumberTheory.PadicHodge.IntegralComparison.Single.ColumnZeroCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexHorizontalEdge
 import Mathlib.Algebra.Homology.Additive
 
 /-! # Single Edge -/

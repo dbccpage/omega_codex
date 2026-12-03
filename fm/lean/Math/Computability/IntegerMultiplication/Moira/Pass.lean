@@ -1,4 +1,4 @@
-import computability.integer_multiplication.moira.Equipo
+import Computability.IntegerMultiplication.Moira.Equipo
 
 namespace OAI
 namespace Computability

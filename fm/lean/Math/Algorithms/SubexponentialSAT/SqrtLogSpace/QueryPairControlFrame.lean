@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryTopFrame
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTopFrame
 
 /-! The actual emitted-pair callback excludes reads, peeks and writes on832/833.
 The mask words834/835 remain real callback inputs. This certificate does not

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkAllocatedTables
-import computability.vpvnp.CompressorShrinkBundleFrame
+import Computability.VPVNP.CompressorShrinkAllocatedTables
+import Computability.VPVNP.CompressorShrinkBundleFrame
 
 /-! # Resident inputs for the block's AB calendar
 

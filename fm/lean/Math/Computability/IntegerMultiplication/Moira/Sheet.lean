@@ -1,6 +1,6 @@
-import computability.integer_multiplication.moira.Cube
-import computability.integer_multiplication.morse.Alex
-import computability.integer_multiplication.morse.Catalogue
+import Computability.IntegerMultiplication.Moira.Cube
+import Computability.IntegerMultiplication.Morse.Alex
+import Computability.IntegerMultiplication.Morse.Catalogue
 
 namespace OAI
 namespace Computability

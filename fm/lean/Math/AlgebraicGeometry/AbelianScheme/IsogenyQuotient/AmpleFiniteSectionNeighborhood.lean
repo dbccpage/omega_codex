@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SectionHyperplanePreimage
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.FiniteMorphism
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SectionHyperplanePreimage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.FiniteMorphism
 
 /-! # Ample Finite Section Neighborhood -/
 

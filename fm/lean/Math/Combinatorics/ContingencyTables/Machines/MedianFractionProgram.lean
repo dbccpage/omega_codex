@@ -1,6 +1,6 @@
-import combinatorics.matching_count.complexity.TreeFractionCosts
-import combinatorics.matching_count.machines.TreeFastLookup
-import combinatorics.matroid_counting.CommonBases
+import Combinatorics.MatchingCount.Complexity.TreeFractionCosts
+import Combinatorics.MatchingCount.Machines.TreeFastLookup
+import Combinatorics.MatroidCounting.CommonBases
 
 namespace OAI
 

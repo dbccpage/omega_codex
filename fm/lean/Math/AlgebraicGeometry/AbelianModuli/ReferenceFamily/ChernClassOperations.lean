@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ChernTensorAdditivity
-import algebraic_geometry.abelian_moduli.reference_family.ChernEmbeddingIndependence
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ChernTensorAdditivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ChernEmbeddingIndependence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPairing
 
 /-! # Chern Class Operations -/
 

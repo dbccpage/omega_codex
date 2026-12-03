@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.NormalState
-import geometry.weak_mtw.geodesics.GeodesicScaling
-import geometry.weak_mtw.coordinates.ChartScaling
+import Geometry.WeakMTW.Coordinates.NormalState
+import Geometry.WeakMTW.Geodesics.GeodesicScaling
+import Geometry.WeakMTW.Coordinates.ChartScaling
 
 namespace OAI
 

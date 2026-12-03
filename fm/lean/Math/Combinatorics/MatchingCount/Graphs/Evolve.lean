@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreePairProposal
-import combinatorics.matching_count.graphs.PushedFlow
+import Combinatorics.MatchingCount.Machines.TreePairProposal
+import Combinatorics.MatchingCount.Graphs.PushedFlow
 
 namespace OAI
 

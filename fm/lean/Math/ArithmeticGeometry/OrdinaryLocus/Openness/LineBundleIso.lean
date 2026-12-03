@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.UnitEndIso
-import arithmetic_geometry.ordinary_locus.openness.ModuleIsoNeighborhood
-import arithmetic_geometry.ordinary_locus.openness.TensorRestriction
+import ArithmeticGeometry.OrdinaryLocus.Openness.UnitEndIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleIsoNeighborhood
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorRestriction
 
 /-! # Line Bundle Iso -/
 

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.Basic
+import NumberTheory.ShortEgyptian.Basic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nikodym.jacobi.Projective
+import Geometry.Nikodym.Jacobi.Projective
 
 noncomputable section
 namespace OAI.Geometry.Nikodym

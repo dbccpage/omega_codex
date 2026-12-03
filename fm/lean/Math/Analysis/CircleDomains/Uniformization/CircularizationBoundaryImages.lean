@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphereCompactFrontier
-import analysis.circle_domains.reflection.AnalyticCoreIteration
+import Analysis.CircleDomains.Topology.SphereCompactFrontier
+import Analysis.CircleDomains.Reflection.AnalyticCoreIteration
 
 namespace OAI
 

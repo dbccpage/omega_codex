@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingLineComparison
+import NumberTheory.Ostmann.Arithmetic.MovingLineComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.separation.ComplexSeparation
-import linear_algebra.matrix_multiplication.separation.ComplexSeparationCounting
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexSeparation
+import LinearAlgebra.MatrixMultiplication.Separation.ComplexSeparationCounting
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Tactic.Choose

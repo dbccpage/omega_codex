@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.SimplexTubeInterpolation
+import Analysis.LipschitzHilbert.Phase.SimplexTubeInterpolation
 
 namespace OAI
 

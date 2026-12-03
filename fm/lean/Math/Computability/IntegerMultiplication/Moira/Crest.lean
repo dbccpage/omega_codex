@@ -1,5 +1,5 @@
-import computability.integer_multiplication.morse.Catalogue
-import computability.integer_multiplication.bureau.Remark
+import Computability.IntegerMultiplication.Morse.Catalogue
+import Computability.IntegerMultiplication.Bureau.Remark
 
 namespace OAI
 namespace Computability

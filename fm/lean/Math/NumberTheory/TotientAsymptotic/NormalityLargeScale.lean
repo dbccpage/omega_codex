@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FullOmegaTail
-import number_theory.totient_asymptotic.PublishedNormality
+import NumberTheory.TotientAsymptotic.FullOmegaTail
+import NumberTheory.TotientAsymptotic.PublishedNormality
 
 namespace OAI
 

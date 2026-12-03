@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.FixedAtlasStartingFamily
-import geometry.surface_immersion.geometry.PreparedRadialSecondForm
-import geometry.surface_immersion.atlas.AtlasImmersionGeometry
+import Geometry.SurfaceImmersion.Atlas.FixedAtlasStartingFamily
+import Geometry.SurfaceImmersion.Geometry.PreparedRadialSecondForm
+import Geometry.SurfaceImmersion.Atlas.AtlasImmersionGeometry
 
 namespace OAI
 

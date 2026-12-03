@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalHomeFormat
-import hierarchy.DescentTerminalMeterSuffix
-import hierarchy.DescentTerminalHomeAny
+import Hierarchy.DescentTerminalHomeFormat
+import Hierarchy.DescentTerminalMeterSuffix
+import Hierarchy.DescentTerminalHomeAny
 
 namespace OAI
 /-! # A fixed terminal program sharing the native per-home measurement and local scalar records -/

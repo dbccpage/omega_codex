@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandMovement
-import hierarchy.DescentStemPostedBasis
-import hierarchy.DescentPhysicalOperandSetupRoom
+import Hierarchy.DescentDatedOperandMovement
+import Hierarchy.DescentStemPostedBasis
+import Hierarchy.DescentPhysicalOperandSetupRoom
 
 namespace OAI
 /-! Root-projected and earlier archive operands survive the directory that numbers the actual targets. -/

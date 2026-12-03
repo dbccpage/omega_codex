@@ -1,5 +1,5 @@
-import probability.switch_chain.CountEigenvalue
-import probability.switch_chain.CountCovering
+import Probability.SwitchChain.CountEigenvalue
+import Probability.SwitchChain.CountCovering
 
 namespace OAI
 

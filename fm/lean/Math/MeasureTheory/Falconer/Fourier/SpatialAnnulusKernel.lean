@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.PlaneFourierNonstationary
+import MeasureTheory.Falconer.Fourier.PlaneFourierNonstationary
 import Mathlib.Analysis.Calculus.BumpFunction.Basic
 import Mathlib.Analysis.InnerProductSpace.Calculus
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CuntzMatrices
-import analysis.kadison_kastler.CompleteAmplification
+import Analysis.KadisonKastler.CuntzMatrices
+import Analysis.KadisonKastler.CompleteAmplification
 
 namespace OAI
 

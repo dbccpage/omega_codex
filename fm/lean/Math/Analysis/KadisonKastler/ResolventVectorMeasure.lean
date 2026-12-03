@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ResolventCutLimit
+import Analysis.KadisonKastler.ResolventCutLimit
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 
 namespace OAI

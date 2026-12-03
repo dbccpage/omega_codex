@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.RelativeRetainedLawTransport
+import Combinatorics.Progressions.Probability.RelativeRetainedLawTransport
 
 namespace OAI
 

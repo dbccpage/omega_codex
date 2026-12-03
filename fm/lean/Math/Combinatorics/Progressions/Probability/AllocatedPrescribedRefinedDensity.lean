@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedNarrowReferenceTest
-import combinatorics.progressions.estimates.AllocatedStrideRefinedStatement
+import Combinatorics.Progressions.Estimates.AllocatedNarrowReferenceTest
+import Combinatorics.Progressions.Estimates.AllocatedStrideRefinedStatement
 
 namespace OAI
 

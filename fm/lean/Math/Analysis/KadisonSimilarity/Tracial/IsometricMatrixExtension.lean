@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.IntertwinerExtension
-import analysis.kadison_similarity.representation.SquareArrayPadding
+import Analysis.KadisonSimilarity.Representation.IntertwinerExtension
+import Analysis.KadisonSimilarity.Representation.SquareArrayPadding
 
 namespace OAI
 

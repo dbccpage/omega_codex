@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialSchurNorm
+import Analysis.Pureness.Tensor.SpatialSchurNorm
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

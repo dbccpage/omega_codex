@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.SmoothInverse
-import analysis.pde.elliptic.boundary.Normal
+import Analysis.PDE.Elliptic.Boundary.SmoothInverse
+import Analysis.PDE.Elliptic.Boundary.Normal
 
 noncomputable section
 open Set Filter Metric InnerProductSpace

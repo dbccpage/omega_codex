@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.EnergyGammaPairing
-import geometry.weak_hessian.calculus.VariableDissipationLimits
+import Geometry.WeakHessian.LocalBounds.EnergyGammaPairing
+import Geometry.WeakHessian.Calculus.VariableDissipationLimits
 
 namespace OAI
 

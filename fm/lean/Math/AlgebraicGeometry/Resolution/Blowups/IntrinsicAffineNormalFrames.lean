@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.affine.OpenBoundaryTransport
-import algebraic_geometry.resolution.blowups.relative.DifferentialEquiv
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenBoundaryTransport
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialEquiv
 
 /-! # Intrinsic Affine Normal Frames -/
 

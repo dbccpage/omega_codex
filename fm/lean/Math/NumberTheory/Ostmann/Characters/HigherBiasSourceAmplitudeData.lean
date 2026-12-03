@@ -1,8 +1,8 @@
-import number_theory.ostmann.characters.HigherBiasSourceBounds
-import number_theory.ostmann.characters.HigherBiasSourceConfigurationCost
-import number_theory.ostmann.characters.HigherBiasSourceConfigurationRolesCells
-import number_theory.ostmann.characters.HigherBiasSourceFixedConfigurationDefs
-import number_theory.ostmann.characters.HigherBiasSourceHalfProduct
+import NumberTheory.Ostmann.Characters.HigherBiasSourceBounds
+import NumberTheory.Ostmann.Characters.HigherBiasSourceConfigurationCost
+import NumberTheory.Ostmann.Characters.HigherBiasSourceConfigurationRolesCells
+import NumberTheory.Ostmann.Characters.HigherBiasSourceFixedConfigurationDefs
+import NumberTheory.Ostmann.Characters.HigherBiasSourceHalfProduct
 
 namespace OAI
 

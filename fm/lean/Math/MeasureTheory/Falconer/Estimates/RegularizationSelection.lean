@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.BlockRegularization
+import MeasureTheory.Falconer.Incidence.BlockRegularization
 
 namespace OAI
 

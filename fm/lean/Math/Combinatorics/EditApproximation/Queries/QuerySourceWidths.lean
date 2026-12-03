@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.queries.QueryFamilyScalarReads
+import Combinatorics.EditApproximation.Queries.QueryFamilyScalarReads
 
 namespace OAI
 

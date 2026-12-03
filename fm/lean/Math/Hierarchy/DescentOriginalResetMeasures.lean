@@ -1,4 +1,4 @@
-import hierarchy.DescentMatchedRootRegister
+import Hierarchy.DescentMatchedRootRegister
 
 namespace OAI
 /-! # Reached input measurements used by the scheduled reset archive -/

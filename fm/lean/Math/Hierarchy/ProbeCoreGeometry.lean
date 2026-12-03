@@ -1,5 +1,5 @@
-import hierarchy.ProbeCoreBoard
-import hierarchy.CorrectionFrame
+import Hierarchy.ProbeCoreBoard
+import Hierarchy.CorrectionFrame
 
 namespace OAI
 /-! # Physical layer distances and finite length codes on the core board -/

@@ -1,4 +1,4 @@
-import probability.continuum_transition.GibbsIntegrability
+import Probability.ContinuumTransition.GibbsIntegrability
 
 namespace OAI
 

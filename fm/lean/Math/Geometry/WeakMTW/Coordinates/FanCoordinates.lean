@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.ChartPairing
-import geometry.weak_mtw.geodesics.GlobalFlow
-import geometry.weak_mtw.coordinates.CoordinateEquation
+import Geometry.WeakMTW.Coordinates.ChartPairing
+import Geometry.WeakMTW.Geodesics.GlobalFlow
+import Geometry.WeakMTW.Coordinates.CoordinateEquation
 
 namespace OAI
 

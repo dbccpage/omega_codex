@@ -1,6 +1,6 @@
-import analysis.pde.variational.PeriodizedTests
-import analysis.pde.variational.WeakSolution
-import analysis.pde.weak.elliptic.TestSupport
+import Analysis.PDE.Variational.PeriodizedTests
+import Analysis.PDE.Variational.WeakSolution
+import Analysis.PDE.Weak.Elliptic.TestSupport
 
 open Set Filter _root_.MeasureTheory
 open scoped ContDiff Topology InnerProductSpace

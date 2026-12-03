@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkDiagramFrequencyAverageCRT
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorProductMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkDiagramFrequencyAverageCRT
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorProductMixed
 
 namespace OAI
 

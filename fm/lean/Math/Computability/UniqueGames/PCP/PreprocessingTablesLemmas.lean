@@ -1,16 +1,16 @@
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.pcp.AlphabetGraphLemmas
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.ExpanderRowControlLemmas
-import computability.unique_games.pcp.FinalConstantsLemmas
-import computability.unique_games.pcp.PoweringTableSemanticsLemmas
-import computability.unique_games.pcp.Preprocessing
-import computability.unique_games.pcp.PreprocessingOverlayTables
-import computability.unique_games.pcp.PreprocessingPaddingOffsets
-import computability.unique_games.pcp.PreprocessingPaddingTables
-import computability.unique_games.pcp.PreprocessingRegularSoundness
-import computability.unique_games.pcp.PreprocessingRegularTablesLemmas
-import computability.unique_games.pcp.PreprocessingTableSpectral
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.PCP.AlphabetGraphLemmas
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.ExpanderRowControlLemmas
+import Computability.UniqueGames.PCP.FinalConstantsLemmas
+import Computability.UniqueGames.PCP.PoweringTableSemanticsLemmas
+import Computability.UniqueGames.PCP.Preprocessing
+import Computability.UniqueGames.PCP.PreprocessingOverlayTables
+import Computability.UniqueGames.PCP.PreprocessingPaddingOffsets
+import Computability.UniqueGames.PCP.PreprocessingPaddingTables
+import Computability.UniqueGames.PCP.PreprocessingRegularSoundness
+import Computability.UniqueGames.PCP.PreprocessingRegularTablesLemmas
+import Computability.UniqueGames.PCP.PreprocessingTableSpectral
 
 namespace OAI
 

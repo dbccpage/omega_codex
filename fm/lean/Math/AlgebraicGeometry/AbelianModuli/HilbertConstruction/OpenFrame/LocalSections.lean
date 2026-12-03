@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.ModuleSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GeneratorNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.SectionMapValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.ModuleSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GeneratorNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.SectionMapValues
 
 /-! # Local Sections -/
 

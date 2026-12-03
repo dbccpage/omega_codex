@@ -1,4 +1,4 @@
-import set_theory.partition_principle.models.GroundInjectionRestrictions
+import SetTheory.PartitionPrinciple.Models.GroundInjectionRestrictions
 
 namespace OAI
 

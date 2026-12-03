@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMAddressAffineClass
+import Computability.NearSquareRoot.InterchangeROMAddressAffineClass
 
 /-! # Per-record budget of a binary address mask -/
 

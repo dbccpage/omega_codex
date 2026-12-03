@@ -1,5 +1,5 @@
-import probability.sle.gauge.StrictPastTilted
-import probability.sle.gauge.ActualPastThreshold
+import Probability.SLE.Gauge.StrictPastTilted
+import Probability.SLE.Gauge.ActualPastThreshold
 
 namespace OAI
 

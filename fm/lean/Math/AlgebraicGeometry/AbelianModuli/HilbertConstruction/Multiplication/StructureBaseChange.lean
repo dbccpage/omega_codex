@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.BaseChangeEquivariance
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.StructureRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.SelfPullbackTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.BaseChangeEquivariance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.StructureRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.SelfPullbackTranslations
 
 /-! # Structure Base Change -/
 

@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.PhysicalPointFactor
-import number_theory.duke_prime_degree.geometry.PhysicalPrefixRealMarginal
-import number_theory.duke_prime_degree.geometry.NormalizedFactorProduct
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalPointFactor
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalPrefixRealMarginal
+import NumberTheory.DukePrimeDegree.Geometry.NormalizedFactorProduct
 
 namespace OAI
 

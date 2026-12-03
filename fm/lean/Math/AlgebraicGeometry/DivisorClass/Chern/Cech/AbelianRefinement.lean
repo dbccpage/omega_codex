@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.cech.LocalSections
+import AlgebraicGeometry.DivisorClass.Chern.Cech.LocalSections
 
 /-! # Abelian Refinement -/
 

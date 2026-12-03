@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixCodegreeNoiseExit
-import combinatorics.triangle_removal.tracking.RootedCompletionMax
+import Combinatorics.TriangleRemoval.Tracking.PrefixCodegreeNoiseExit
+import Combinatorics.TriangleRemoval.Tracking.RootedCompletionMax
 
 namespace OAI
 

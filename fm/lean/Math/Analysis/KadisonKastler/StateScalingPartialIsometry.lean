@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateScalingAlgebra
-import analysis.factor_generation.DyadicComparison
+import Analysis.KadisonKastler.StateScalingAlgebra
+import Analysis.FactorGeneration.DyadicComparison
 
 namespace OAI
 

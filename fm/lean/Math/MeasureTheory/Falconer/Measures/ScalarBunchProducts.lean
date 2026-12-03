@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarBunchGeometry
+import MeasureTheory.Falconer.Geometry.ScalarBunchGeometry
 
 namespace OAI
 

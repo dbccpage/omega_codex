@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.ChartFrameSmooth
-import geometry.nodal_sets.elliptic.StereographicSecondDerivative
+import Geometry.NodalSets.Charts.ChartFrameSmooth
+import Geometry.NodalSets.Elliptic.StereographicSecondDerivative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularPairingOperator
+import Analysis.KadisonKastler.ModularPairingOperator
 
 namespace OAI
 

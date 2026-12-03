@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.deformation.AtTwoJetCoordinates
-import linear_algebra.finite_fourier.convolution_grid.AtTwoJetPowerBasis
-import linear_algebra.finite_fourier.convolution_grid.DyadicPackedAssembly
-import linear_algebra.finite_fourier.convolution_grid.PackedAssemblyProduct
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoJetCoordinates
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoJetPowerBasis
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.DyadicPackedAssembly
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.PackedAssemblyProduct
 
 /-! # The protected open convolution at two
 

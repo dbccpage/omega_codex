@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMSharedFields
-import computability.vpvnp.RAMSortCostLayout
-import computability.vpvnp.RAMBitTranscript
+import Computability.VPVNP.RAMSharedFields
+import Computability.VPVNP.RAMSortCostLayout
+import Computability.VPVNP.RAMBitTranscript
 
 /-!
 # Linear addressing of a site's incident fields

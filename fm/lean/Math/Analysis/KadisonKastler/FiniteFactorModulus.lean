@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteFactorStability
+import Analysis.KadisonKastler.FiniteFactorStability
 
 namespace OAI
 

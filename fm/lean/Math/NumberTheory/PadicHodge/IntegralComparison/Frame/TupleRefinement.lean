@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.presentation.ResolutionFaceMaps
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.ResolutionFaceMaps
 
 /-! # Tuple Refinement -/
 

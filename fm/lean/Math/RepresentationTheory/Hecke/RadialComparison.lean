@@ -1,5 +1,5 @@
-import representation_theory.hecke.SphericalAction
-import representation_theory.hecke.SphericalActionModelInverse
+import RepresentationTheory.Hecke.SphericalAction
+import RepresentationTheory.Hecke.SphericalActionModelInverse
 
 /-! # Radial Comparison -/
 

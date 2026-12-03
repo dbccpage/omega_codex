@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.section_fields.GeometricFiber
+import AlgebraicGeometry.SectionFields.GeometricFiber
 
 namespace OAI
 

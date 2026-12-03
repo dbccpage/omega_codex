@@ -1,5 +1,5 @@
-import algebraic_topology.fundamental_class.SmoothHomology
-import algebraic_geometry.cycle_class.geometric.RelativeScalarChains
+import AlgebraicTopology.FundamentalClass.SmoothHomology
+import AlgebraicGeometry.CycleClass.Geometric.RelativeScalarChains
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 
 /-! # Relative Smooth -/

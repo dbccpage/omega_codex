@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ParallelLineIntegration
+import Analysis.CircleDomains.Selection.ParallelLineIntegration
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

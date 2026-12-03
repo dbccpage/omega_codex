@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.CavityTrueShellQ
+import Probability.Perceptron.Cavity.CavityTrueShellQ
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedCompare
-import analysis.matrix_signing.arithmetic.BisectionArithmetic
+import Analysis.MatrixSigning.Machines.FixedCompare
+import Analysis.MatrixSigning.Arithmetic.BisectionArithmetic
 
 namespace OAI
 

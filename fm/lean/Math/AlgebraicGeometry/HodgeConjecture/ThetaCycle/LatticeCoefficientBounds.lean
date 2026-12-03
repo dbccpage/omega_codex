@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.QuadraticCoefficientMaps
-import algebraic_geometry.abelian_moduli.reference_family.LatticeDenominators
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.QuadraticCoefficientMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeDenominators
 
 /-! # Lattice Coefficient Bounds -/
 

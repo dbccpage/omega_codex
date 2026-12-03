@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordDimensionScale
+import NumberTheory.TotientAsymptotic.FordDimensionScale
 
 namespace OAI
 

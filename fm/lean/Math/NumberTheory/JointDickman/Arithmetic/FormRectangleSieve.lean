@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.RandomRectangleSieve
-import number_theory.joint_dickman.amplification.UnionSelection
-import number_theory.joint_dickman.arithmetic.SieveAffineLines
+import NumberTheory.JointDickman.Arithmetic.RandomRectangleSieve
+import NumberTheory.JointDickman.Amplification.UnionSelection
+import NumberTheory.JointDickman.Arithmetic.SieveAffineLines
 
 namespace OAI
 

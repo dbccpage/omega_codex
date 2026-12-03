@@ -1,5 +1,5 @@
-import probability.diluted_spin.ProjectionShiftError
-import probability.diluted_spin.TreeMeasurable
+import Probability.DilutedSpin.ProjectionShiftError
+import Probability.DilutedSpin.TreeMeasurable
 
 namespace OAI
 

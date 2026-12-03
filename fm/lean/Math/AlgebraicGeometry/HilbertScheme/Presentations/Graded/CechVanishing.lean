@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.DimensionShift
-import algebraic_geometry.hilbert_scheme.presentations.finite.GradedPolynomialModules
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.DimensionShift
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.GradedPolynomialModules
 
 /-! # Cech Vanishing -/
 

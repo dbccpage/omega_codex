@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTokenNumbers
-import hierarchy.DescentPackedRejection
+import Hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentPackedRejection
 
 namespace OAI
 /-! # Original packed lookup table for counts outside the seed alphabet -/

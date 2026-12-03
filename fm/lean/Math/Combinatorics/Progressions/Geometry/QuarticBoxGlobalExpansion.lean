@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticFrozenMiddleExpansion
+import Combinatorics.Progressions.Estimates.QuarticFrozenMiddleExpansion
 
 namespace OAI
 

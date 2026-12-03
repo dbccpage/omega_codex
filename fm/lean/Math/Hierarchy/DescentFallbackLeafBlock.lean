@@ -1,5 +1,5 @@
-import hierarchy.DescentTreeLaneAddresses
-import hierarchy.DescentProgramArgumentKeys
+import Hierarchy.DescentTreeLaneAddresses
+import Hierarchy.DescentProgramArgumentKeys
 
 namespace OAI
 /-! The actual p-word read on the public contact at a terminal exception-tree node. -/

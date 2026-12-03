@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PivotProductNormalization
-import number_theory.ostmann.characters.TemplateScheduledTransfer
+import NumberTheory.Ostmann.Characters.PivotProductNormalization
+import NumberTheory.Ostmann.Characters.TemplateScheduledTransfer
 
 namespace OAI
 

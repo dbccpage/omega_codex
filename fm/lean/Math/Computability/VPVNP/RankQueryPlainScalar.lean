@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryGramScalarSpace
+import Computability.VPVNP.RankQueryGramScalarSpace
 
 /-!
 # Scalar-entry routine for an ordinary determinant

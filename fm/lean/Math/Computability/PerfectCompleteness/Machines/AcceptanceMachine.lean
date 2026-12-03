@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.InitializationTemplateLemmas
-import computability.perfect_completeness.machines.OrClosure
-import computability.perfect_completeness.machines.TransitionMachine
+import Computability.PerfectCompleteness.Machines.InitializationTemplateLemmas
+import Computability.PerfectCompleteness.Machines.OrClosure
+import Computability.PerfectCompleteness.Machines.TransitionMachine
 
 namespace OAI
 

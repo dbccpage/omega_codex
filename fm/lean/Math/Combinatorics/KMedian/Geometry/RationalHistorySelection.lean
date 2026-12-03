@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseSelect
-import combinatorics.k_median.rounding.RationalPhysicalHistoryCount
-import combinatorics.k_median.geometry.RationalParameterizedHistory
+import Combinatorics.KMedian.Sparse.SparseSelect
+import Combinatorics.KMedian.Rounding.RationalPhysicalHistoryCount
+import Combinatorics.KMedian.Geometry.RationalParameterizedHistory
 
 namespace OAI
 

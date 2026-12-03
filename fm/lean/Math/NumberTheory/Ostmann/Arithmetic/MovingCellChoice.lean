@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingRoundedCellSums
+import NumberTheory.Ostmann.Arithmetic.MovingRoundedCellSums
 
 namespace OAI
 

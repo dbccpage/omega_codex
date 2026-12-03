@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalProcedure
-import three_flat.ram.TickStageSpec
-import three_flat.ram.TickFuel
+import ThreeFlat.RAM.PhysicalProcedure
+import ThreeFlat.RAM.TickStageSpec
+import ThreeFlat.RAM.TickFuel
 
 namespace OAI
 /-! # Linking native compressor passes with malformed-input rejection -/

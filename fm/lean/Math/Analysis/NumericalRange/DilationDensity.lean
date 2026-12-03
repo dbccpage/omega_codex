@@ -1,4 +1,4 @@
-import analysis.numerical_range.OptimalExtremal
+import Analysis.NumericalRange.OptimalExtremal
 
 namespace OAI
 

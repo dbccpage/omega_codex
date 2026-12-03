@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.estimates.ActualOuterMasks
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.recursion.AssemblyDescriptorList
-import measure_theory.falconer_completion.recursion.RecursiveProfileWithOverhead
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Recursion.AssemblyDescriptorList
+import MeasureTheory.FalconerCompletion.Recursion.RecursiveProfileWithOverhead
 
 namespace OAI
 

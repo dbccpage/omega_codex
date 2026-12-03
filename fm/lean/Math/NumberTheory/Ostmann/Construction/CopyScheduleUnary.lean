@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.ScheduledTransferGraph
-import number_theory.ostmann.construction.ScheduledRegularUnary
-import number_theory.ostmann.construction.TransferDirectedPhase
-import number_theory.ostmann.construction.WordTransferFullPeriod
+import NumberTheory.Ostmann.Construction.ScheduledTransferGraph
+import NumberTheory.Ostmann.Construction.ScheduledRegularUnary
+import NumberTheory.Ostmann.Construction.TransferDirectedPhase
+import NumberTheory.Ostmann.Construction.WordTransferFullPeriod
 
 namespace OAI
 

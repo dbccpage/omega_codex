@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.LagSquareSum
-import number_theory.joint_dickman.counting.SamplingMoments
-import number_theory.joint_dickman.amplification.ConditionedRootTests
+import NumberTheory.JointDickman.Counting.LagSquareSum
+import NumberTheory.JointDickman.Counting.SamplingMoments
+import NumberTheory.JointDickman.Amplification.ConditionedRootTests
 
 namespace OAI
 

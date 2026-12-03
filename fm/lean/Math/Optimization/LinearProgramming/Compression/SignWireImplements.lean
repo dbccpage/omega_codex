@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SignWireReusable
-import optimization.linear_programming.compression.SignWireProtocol
-import optimization.linear_programming.bit_ram.NativeLinked
+import Optimization.LinearProgramming.Compression.SignWireReusable
+import Optimization.LinearProgramming.Compression.SignWireProtocol
+import Optimization.LinearProgramming.BitRAM.NativeLinked
 
 /-! Linked BitRAM implementation of the lattice's canonical sign-word oracle,
 including a transcript-indexed persistent numerical cache and a uniform

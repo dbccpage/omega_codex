@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedPhysicalPencil
-import mathematical_physics.defocusing_nls.linear.HarmonicRadialNonvanishing
-import mathematical_physics.defocusing_nls.profile.RadialSpectralMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedPhysicalPencil
+import MathematicalPhysics.DefocusingNLS.Linear.HarmonicRadialNonvanishing
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralMode
 
 namespace OAI
 

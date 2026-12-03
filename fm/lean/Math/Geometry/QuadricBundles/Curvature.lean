@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Plurisubharmonic
+import Geometry.QuadricBundles.Plurisubharmonic
 
 namespace OAI
 

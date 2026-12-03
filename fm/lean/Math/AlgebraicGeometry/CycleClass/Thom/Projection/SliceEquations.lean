@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.normal.SliceDifferential
-import algebraic_geometry.cycle_class.thom.normal_pair.TangentKernel
-import algebraic_geometry.cycle_class.thom.product.SliceDifferential
-import algebraic_geometry.cycle_class.thom.TransverseProjectionLinear
+import AlgebraicGeometry.CycleClass.Thom.Normal.SliceDifferential
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.TangentKernel
+import AlgebraicGeometry.CycleClass.Thom.Product.SliceDifferential
+import AlgebraicGeometry.CycleClass.Thom.TransverseProjectionLinear
 
 /-! # Slice Equations -/
 

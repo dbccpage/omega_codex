@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-import number_theory.ostmann.zero_density.ProgressionPrincipalPNT
+import NumberTheory.Ostmann.ZeroDensity.ProgressionPrincipalPNT
 
 namespace OAI
 

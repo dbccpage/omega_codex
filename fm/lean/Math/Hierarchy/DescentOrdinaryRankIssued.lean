@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRankKeys
-import hierarchy.DescentOrdinaryRankSweep
+import Hierarchy.DescentOrdinaryRankKeys
+import Hierarchy.DescentOrdinaryRankSweep
 
 namespace OAI
 /-! The five numeric donor ranks are the outputs of the one fixed sweep of

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.ValuationExtension
-import algebraic_geometry.hilbert_scheme.presentations.affine.CoefficientPolynomialCriterion
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.ValuationExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.CoefficientPolynomialCriterion
 
 /-! # Valuation Polynomial Family -/
 

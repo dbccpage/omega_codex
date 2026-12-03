@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.RootCellIntegerComparison
-import number_theory.ostmann.arithmetic.MovingSpectatorCells
+import NumberTheory.Ostmann.Arithmetic.RootCellIntegerComparison
+import NumberTheory.Ostmann.Arithmetic.MovingSpectatorCells
 
 namespace OAI
 

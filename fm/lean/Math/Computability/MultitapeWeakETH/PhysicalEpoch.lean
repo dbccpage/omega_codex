@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.PhysicalBlocks
-import computability.multitape_weak_eth.Epoch
+import Computability.MultitapeWeakETH.PhysicalBlocks
+import Computability.MultitapeWeakETH.Epoch
 
 /-! # Interpreting an epoch table on physical tape configurations -/
 

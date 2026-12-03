@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometrySiteOffsets
+import Computability.BorderVNP.CellPacketGeometrySiteOffsets
 
 /-! # Public ordinals bounding the merged record and report fields of a cell -/
 

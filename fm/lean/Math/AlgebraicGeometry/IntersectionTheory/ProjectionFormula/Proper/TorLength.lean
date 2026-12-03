@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.SupportSpectrum
-import algebraic_geometry.intersection_theory.projection_formula.tor.FiniteLength
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.SupportSpectrum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.FiniteLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Tor Length -/
 

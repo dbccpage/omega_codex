@@ -1,5 +1,5 @@
 import Mathlib.Basic.Complex.BigOperators
-import analysis.mutually_unbiased.moments.DifferentMatrices
+import Analysis.MutuallyUnbiased.Moments.DifferentMatrices
 
 namespace OAI
 

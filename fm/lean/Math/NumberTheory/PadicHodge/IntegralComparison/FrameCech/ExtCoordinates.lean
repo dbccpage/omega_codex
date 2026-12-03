@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.Ext
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.Ext
 
 /-! # Ext Coordinates -/
 

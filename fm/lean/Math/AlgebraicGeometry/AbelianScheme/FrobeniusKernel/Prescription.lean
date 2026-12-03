@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDualityCanonical
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicTorsionFunctor
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsYZQuotients
-import algebraic_geometry.pel_moduli.cm_points.BlockRetraction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDualityCanonical
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicTorsionFunctor
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsYZQuotients
+import AlgebraicGeometry.PELModuli.CMPoints.BlockRetraction
 
 /-! # Prescription -/
 

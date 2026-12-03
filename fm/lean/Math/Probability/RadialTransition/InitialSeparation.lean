@@ -1,4 +1,4 @@
-import probability.radial_transition.PhysicalIteration
+import Probability.RadialTransition.PhysicalIteration
 
 namespace OAI
 

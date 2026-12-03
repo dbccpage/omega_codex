@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.TwoSidedThresholdOccurrence
-import number_theory.jacobsthal.estimates.TwoSidedThresholdStability
+import NumberTheory.Jacobsthal.Estimates.TwoSidedThresholdOccurrence
+import NumberTheory.Jacobsthal.Estimates.TwoSidedThresholdStability
 
 namespace OAI
 

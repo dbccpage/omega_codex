@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.AugmentationProduct
-import number_theory.padic_hodge.integral_comparison.BicomplexCoefficientEdge
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.AugmentationProduct
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexCoefficientEdge
 
 /-! # Augmentation Edge -/
 

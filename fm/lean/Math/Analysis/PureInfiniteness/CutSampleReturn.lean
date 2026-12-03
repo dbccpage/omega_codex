@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.SpectralCutReturn
-import analysis.pure_infiniteness.ScalarSampling
-import analysis.pure_infiniteness.FiniteCompressionError
+import Analysis.PureInfiniteness.SpectralCutReturn
+import Analysis.PureInfiniteness.ScalarSampling
+import Analysis.PureInfiniteness.FiniteCompressionError
 
 namespace OAI
 

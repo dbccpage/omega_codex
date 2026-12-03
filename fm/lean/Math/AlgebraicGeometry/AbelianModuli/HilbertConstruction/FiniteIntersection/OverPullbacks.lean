@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.Functor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.Functor
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
 
 /-! # Over Pullbacks -/

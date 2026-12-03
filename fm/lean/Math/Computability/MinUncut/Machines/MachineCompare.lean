@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.MachineUnaryCounter
+import Computability.MinUncut.Machines.MachineUnaryCounter
 
 namespace OAI
 

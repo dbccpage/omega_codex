@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.ModeDifferences
-import geometry.immersion.closed_surface.MeanError
+import Geometry.Immersion.ClosedSurface.ModeDifferences
+import Geometry.Immersion.ClosedSurface.MeanError
 
 namespace OAI
 

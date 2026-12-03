@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.ClassCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.ClassCoordinates
 
 /-! # Class Fixed -/
 

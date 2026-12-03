@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.HomDimensionZeroCycles
+import Topology.ArtinGroups.Complexes.HomDimensionZeroCycles
 
 namespace OAI
 

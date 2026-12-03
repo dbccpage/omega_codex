@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.RawObservable
+import Analysis.CoulombRadii.FieldAnalysis.RawObservable
 
 namespace OAI
 

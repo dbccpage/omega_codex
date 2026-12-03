@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalRandomBoundedQuery
-import combinatorics.edit_approximation.geometry.LocalOnlineSourceQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomBoundedQuery
+import Combinatorics.EditApproximation.Geometry.LocalOnlineSourceQuery
 
 namespace OAI
 

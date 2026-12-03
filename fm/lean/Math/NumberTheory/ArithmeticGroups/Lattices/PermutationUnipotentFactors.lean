@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ContinuousMaskedUnipotentFactors
-import number_theory.arithmetic_groups.lattices.TransitiveMatrixSupport
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousMaskedUnipotentFactors
+import NumberTheory.ArithmeticGroups.Lattices.TransitiveMatrixSupport
 
 /-! # Permutation Unipotent Factors -/
 

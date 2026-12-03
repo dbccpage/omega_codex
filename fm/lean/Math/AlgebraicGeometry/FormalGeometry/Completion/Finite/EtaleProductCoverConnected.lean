@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.NormalizedProductCoverFunctions
-import algebraic_geometry.formal_geometry.completion.RationalFiberConnected
+import AlgebraicGeometry.FormalGeometry.Completion.NormalizedProductCoverFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.RationalFiberConnected
 
 /-! # Etale Product Cover Connected -/
 

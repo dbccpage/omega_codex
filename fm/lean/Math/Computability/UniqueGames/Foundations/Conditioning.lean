@@ -1,4 +1,4 @@
-import computability.unique_games.foundations.FiniteTrialsLemmas
+import Computability.UniqueGames.Foundations.FiniteTrialsLemmas
 
 namespace OAI
 

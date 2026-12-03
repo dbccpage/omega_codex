@@ -1,6 +1,6 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import optimization.linear_programming.oracle_spec.PriceGame
-import optimization.linear_programming.price_game.Model
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Optimization.LinearProgramming.OracleSpec.PriceGame
+import Optimization.LinearProgramming.PriceGame.Model
 
 namespace OAI
 namespace Optimization

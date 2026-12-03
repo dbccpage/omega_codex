@@ -1,8 +1,8 @@
-import hierarchy.TraceReceiverMapSave
-import hierarchy.TraceReceiverWordSources
-import three_flat.ram.TickTerminalRecords
-import three_flat.ram.TerminalWireArchive
-import three_flat.diagonal.PhysicalStateHalfRows
+import Hierarchy.TraceReceiverMapSave
+import Hierarchy.TraceReceiverWordSources
+import ThreeFlat.RAM.TickTerminalRecords
+import ThreeFlat.RAM.TerminalWireArchive
+import ThreeFlat.Diagonal.PhysicalStateHalfRows
 
 namespace OAI
 /-! # Writing a terminal factor's external and shared pin addresses

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LipschitzLengthFiberMajorant
+import Analysis.CircleDomains.Sobolev.LipschitzLengthFiberMajorant
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 
 namespace OAI

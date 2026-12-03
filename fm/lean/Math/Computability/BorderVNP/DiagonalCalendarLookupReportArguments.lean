@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarLookupBeforeEmission
-import computability.border_vnp.DiagonalCalendarLookupArgumentEmission
-import computability.border_vnp.DiagonalReturnedReportProviderTerm
+import Computability.BorderVNP.DiagonalCalendarLookupBeforeEmission
+import Computability.BorderVNP.DiagonalCalendarLookupArgumentEmission
+import Computability.BorderVNP.DiagonalReturnedReportProviderTerm
 
 /-! # Argument launch on every report of the calibrated native lookup -/
 

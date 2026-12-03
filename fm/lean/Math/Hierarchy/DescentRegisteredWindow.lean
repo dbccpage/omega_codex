@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredOrdinaryStep
-import hierarchy.DescentRegisteredResetStep
-import hierarchy.DescentRegisterTimeline
-import hierarchy.DescentDatedBranchEvents
+import Hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentRegisteredResetStep
+import Hierarchy.DescentRegisterTimeline
+import Hierarchy.DescentDatedBranchEvents
 
 namespace OAI
 /-! # Each public register change uses the instruction at the original named cut -/

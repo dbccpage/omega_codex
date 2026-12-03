@@ -1,5 +1,5 @@
-import hierarchy.GridInstalledDistribution
-import hierarchy.GridInstalledFit
+import Hierarchy.GridInstalledDistribution
+import Hierarchy.GridInstalledFit
 
 namespace OAI
 /-! # The cofinal grid compiler on the installed evaluated program -/

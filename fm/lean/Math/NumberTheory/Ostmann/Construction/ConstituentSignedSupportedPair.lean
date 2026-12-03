@@ -1,8 +1,8 @@
-import number_theory.ostmann.construction.ConstituentCoreEnergy
-import number_theory.ostmann.construction.InitialConstituentPoisson
-import number_theory.ostmann.construction.ConstituentSignedPairRatio
-import number_theory.ostmann.construction.FiniteMatchedSupportedWindow
-import number_theory.ostmann.construction.ConstituentHProductLower
+import NumberTheory.Ostmann.Construction.ConstituentCoreEnergy
+import NumberTheory.Ostmann.Construction.InitialConstituentPoisson
+import NumberTheory.Ostmann.Construction.ConstituentSignedPairRatio
+import NumberTheory.Ostmann.Construction.FiniteMatchedSupportedWindow
+import NumberTheory.Ostmann.Construction.ConstituentHProductLower
 
 namespace OAI
 

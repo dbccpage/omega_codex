@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeHorizontalMean
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeHorizontalMean
 
 namespace OAI
 

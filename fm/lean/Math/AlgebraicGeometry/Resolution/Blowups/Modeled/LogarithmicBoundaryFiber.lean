@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.modeled.LogarithmicHypersurface
-import algebraic_geometry.resolution.blowups.boundary.Coordinates
-import algebraic_geometry.resolution.blowups.boundary.TransverseCoordinateFiber
+import AlgebraicGeometry.Resolution.Blowups.Modeled.LogarithmicHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Boundary.Coordinates
+import AlgebraicGeometry.Resolution.Blowups.Boundary.TransverseCoordinateFiber
 
 /-! # Logarithmic Boundary Fiber -/
 

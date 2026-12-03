@@ -1,4 +1,4 @@
-import geometry.doubling_hilbert.Rectangles
+import Geometry.DoublingHilbert.Rectangles
 
 namespace OAI
 

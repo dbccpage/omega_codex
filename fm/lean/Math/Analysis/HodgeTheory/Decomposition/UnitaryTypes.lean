@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.ExteriorPair
-import analysis.hodge_theory.decomposition.Pointwise
+import Analysis.HodgeTheory.Decomposition.ExteriorPair
+import Analysis.HodgeTheory.Decomposition.Pointwise
 
 /-! # Unitary Types -/
 

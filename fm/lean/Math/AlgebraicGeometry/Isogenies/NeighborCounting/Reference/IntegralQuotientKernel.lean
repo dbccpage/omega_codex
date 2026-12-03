@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.IntegralQuotients
-import algebraic_geometry.isogenies.neighbor_counting.IntegralCanonicalQuotientKernel
-import algebraic_geometry.isogenies.neighbor_counting.reference.GenericComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.IntegralQuotients
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralCanonicalQuotientKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.GenericComparison
 
 /-! # Integral Quotient Kernel -/
 

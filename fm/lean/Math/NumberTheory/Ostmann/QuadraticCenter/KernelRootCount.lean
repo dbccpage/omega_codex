@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.KernelDivisorBound
-import number_theory.ostmann.quadratic_center.KernelPopulation
-import number_theory.ostmann.quadratic_center.KernelRootArithmetic
+import NumberTheory.Ostmann.QuadraticCenter.KernelDivisorBound
+import NumberTheory.Ostmann.QuadraticCenter.KernelPopulation
+import NumberTheory.Ostmann.QuadraticCenter.KernelRootArithmetic
 
 namespace OAI
 

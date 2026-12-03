@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.VariableSequence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.VariableSequence
 import Mathlib.Algebra.Algebra.Equiv
 
 /-! # Translation -/

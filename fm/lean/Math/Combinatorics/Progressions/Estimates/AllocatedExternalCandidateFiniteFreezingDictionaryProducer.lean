@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalLocalFiniteFreezing
-import combinatorics.progressions.sampling.AllocatedExternalCandidateNativeFrozenScore
+import Combinatorics.Progressions.Estimates.AllocatedExternalLocalFiniteFreezing
+import Combinatorics.Progressions.Sampling.AllocatedExternalCandidateNativeFrozenScore
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PublishedHecke
-import number_theory.cubic_moment.estimates.WeightedAbel
+import NumberTheory.CubicMoment.Estimates.PublishedHecke
+import NumberTheory.CubicMoment.Estimates.WeightedAbel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.haze.Padding
+import Computability.IntegerMultiplication.Haze.Padding
 
 namespace OAI
 namespace Computability

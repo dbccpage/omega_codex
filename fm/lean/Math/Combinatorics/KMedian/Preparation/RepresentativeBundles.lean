@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.preparation.RepresentativeGeometry
+import Combinatorics.KMedian.Preparation.RepresentativeGeometry
 
 namespace OAI
 

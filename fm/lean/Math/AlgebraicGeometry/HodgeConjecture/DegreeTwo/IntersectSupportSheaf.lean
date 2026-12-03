@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportIs
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportIs
 
 /-! # Intersect Support Sheaf -/
 

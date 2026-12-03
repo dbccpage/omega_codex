@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.ConstructionDefinitions
-import geometry.cylinder_covering.rational.Realization
-import geometry.cylinder_covering.rational.Domain
+import Geometry.CylinderCovering.Rational.ConstructionDefinitions
+import Geometry.CylinderCovering.Rational.Realization
+import Geometry.CylinderCovering.Rational.Domain
 
 namespace OAI
 

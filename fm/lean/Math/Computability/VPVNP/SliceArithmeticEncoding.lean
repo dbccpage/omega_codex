@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticAdvice
-import computability.vpvnp.SliceArithmeticRound
-import computability.vpvnp.RAMTapeWordSlice
+import Computability.VPVNP.SliceArithmeticAdvice
+import Computability.VPVNP.SliceArithmeticRound
+import Computability.VPVNP.RAMTapeWordSlice
 
 /-!
 # Power-basis encodings at the evaluator interface

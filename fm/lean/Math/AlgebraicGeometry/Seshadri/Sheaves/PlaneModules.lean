@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.ChartModuleMap
-import algebraic_geometry.seshadri.geometry.PlaneChartAlgebra
+import AlgebraicGeometry.Seshadri.Sheaves.ChartModuleMap
+import AlgebraicGeometry.Seshadri.Geometry.PlaneChartAlgebra
 
 namespace OAI
 

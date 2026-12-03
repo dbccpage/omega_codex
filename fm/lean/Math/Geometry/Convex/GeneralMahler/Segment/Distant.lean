@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.segment.Average
-import geometry.convex.general_mahler.segment.FarArc
+import Geometry.Convex.GeneralMahler.Segment.Average
+import Geometry.Convex.GeneralMahler.Segment.FarArc
 
 namespace OAI
 /-! §08 the unbounded segments, central-with-distant and tails opposite. -/

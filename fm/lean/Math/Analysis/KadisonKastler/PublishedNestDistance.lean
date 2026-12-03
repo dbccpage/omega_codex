@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NestAveraging
+import Analysis.KadisonKastler.NestAveraging
 
 namespace OAI
 

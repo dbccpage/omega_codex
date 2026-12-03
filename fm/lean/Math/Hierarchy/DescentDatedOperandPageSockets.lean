@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandPages
-import hierarchy.DescentMaterialSocketRoom
-import hierarchy.DescentDatedOperandMux
+import Hierarchy.DescentDatedOperandPages
+import Hierarchy.DescentMaterialSocketRoom
+import Hierarchy.DescentDatedOperandMux
 
 namespace OAI
 /-! # Gather the operand pages from the measured previous donor into the successor group -/

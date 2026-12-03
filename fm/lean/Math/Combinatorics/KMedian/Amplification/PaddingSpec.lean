@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.expanders.CloudSpec
+import Combinatorics.KMedian.Expanders.CloudSpec
 
 namespace OAI
 

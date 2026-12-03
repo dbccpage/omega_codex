@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.CorrectedDisplay
+import Computability.MultitapeWeakETH.CorrectedDisplay
 
 /-! # Packing the corrected display into its common binary supply -/
 

@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.WreathLinear
+import Algebra.OddKaplansky.WreathLinear
 
 namespace OAI
 

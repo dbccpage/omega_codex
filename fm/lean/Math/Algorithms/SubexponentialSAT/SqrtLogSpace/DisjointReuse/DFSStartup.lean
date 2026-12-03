@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.CountDFS
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CountDFS
 
 /-! Concrete startup for the shared 80-register, 1220-stack DFS ABI.
 The input frame already contains the normalized body and actual parameter words.

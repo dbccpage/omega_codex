@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakBandProbability
+import Probability.BenjaminiSchramm.PeakBandProbability
 
 namespace OAI
 

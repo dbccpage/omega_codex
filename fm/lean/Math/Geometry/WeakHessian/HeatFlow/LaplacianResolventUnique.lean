@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.NormLpSqIntegral
-import geometry.weak_hessian.local_bounds.GammaNatMulLeft
+import Geometry.WeakHessian.Calculus.NormLpSqIntegral
+import Geometry.WeakHessian.LocalBounds.GammaNatMulLeft
 
 namespace OAI
 

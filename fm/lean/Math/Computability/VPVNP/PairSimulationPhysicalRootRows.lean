@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationPhysicalRootGather
-import computability.vpvnp.PairTerminalPrefixLayout
-import computability.vpvnp.PairTraversalArena
+import Computability.VPVNP.PairSimulationPhysicalRootGather
+import Computability.VPVNP.PairTerminalPrefixLayout
+import Computability.VPVNP.PairTraversalArena
 
 /-!
 # The endpoint directories in the selected traversal arena

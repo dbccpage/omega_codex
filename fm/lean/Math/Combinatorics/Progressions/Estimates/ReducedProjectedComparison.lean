@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SymbolCommonCorrections
-import combinatorics.progressions.linear.ReducedProjectionBounds
+import Combinatorics.Progressions.Estimates.SymbolCommonCorrections
+import Combinatorics.Progressions.Linear.ReducedProjectionBounds
 
 namespace OAI
 

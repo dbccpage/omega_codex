@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.Logarithm
+import Probability.SphericalField.Heat.Logarithm
 
 namespace OAI
 

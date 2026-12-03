@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.BoundaryKernel
+import Analysis.DirectCrouzeix.BoundaryKernel
 
 namespace OAI
 

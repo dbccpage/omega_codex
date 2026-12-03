@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.CountUnits
-import analysis.coulomb_radii.packets.ScreenBox
+import Analysis.CoulombRadii.Screening.CountUnits
+import Analysis.CoulombRadii.Packets.ScreenBox
 
 namespace OAI
 

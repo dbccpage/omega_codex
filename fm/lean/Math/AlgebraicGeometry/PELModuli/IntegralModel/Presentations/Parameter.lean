@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.Hilbert
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectivePresentations
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Hilbert
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectivePresentations
 
 /-! # Parameter -/
 

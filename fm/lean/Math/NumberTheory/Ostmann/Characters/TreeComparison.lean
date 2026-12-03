@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.QuartetOuterAverage
-import number_theory.ostmann.tree.PairedRationalReduction
+import NumberTheory.Ostmann.Characters.QuartetOuterAverage
+import NumberTheory.Ostmann.Tree.PairedRationalReduction
 
 namespace OAI
 

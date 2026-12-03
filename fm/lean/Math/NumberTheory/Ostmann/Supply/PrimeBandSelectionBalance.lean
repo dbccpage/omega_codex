@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SourcePriors
-import number_theory.ostmann.supply.ActualLogBudget
-import number_theory.ostmann.supply.Statement
+import NumberTheory.Ostmann.Construction.SourcePriors
+import NumberTheory.Ostmann.Supply.ActualLogBudget
+import NumberTheory.Ostmann.Supply.Statement
 
 namespace OAI
 

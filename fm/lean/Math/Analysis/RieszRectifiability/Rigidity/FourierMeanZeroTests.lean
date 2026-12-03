@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.MeasureBounds
+import Analysis.RieszRectifiability.Foundations.MeasureBounds
 
 namespace OAI
 

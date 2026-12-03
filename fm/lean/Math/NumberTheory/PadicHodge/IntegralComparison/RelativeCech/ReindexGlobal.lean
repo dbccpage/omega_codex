@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.ReindexTotal
-import number_theory.padic_hodge.integral_comparison.ordered_cech.ReindexFamilyTotal
-import number_theory.padic_hodge.integral_comparison.presheaf.OrderedCover
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.ReindexTotal
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.ReindexFamilyTotal
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.OrderedCover
 
 /-! # Reindex Global -/
 

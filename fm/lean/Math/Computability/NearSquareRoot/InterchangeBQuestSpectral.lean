@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBQuestAddress
-import computability.near_square_root.InterchangeSpectralPacked
+import Computability.NearSquareRoot.InterchangeBQuestAddress
+import Computability.NearSquareRoot.InterchangeSpectralPacked
 
 /-!
 # Space-bounded spectral sweeps on packed records

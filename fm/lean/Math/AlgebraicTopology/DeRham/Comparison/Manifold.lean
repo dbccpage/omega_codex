@@ -1,11 +1,11 @@
-import algebraic_topology.de_rham.comparison.CechTotal
-import algebraic_topology.de_rham.comparison.CechComplexAugmentation
-import algebraic_topology.cohomology.singular.ChartOpenDiffeomorph
-import algebraic_topology.de_rham.comparison.Euclidean
-import algebraic_topology.de_rham.comparison.SmoothSimplexDiffeomorph
-import algebraic_topology.de_rham.comparison.ManifoldCechAugmentationBridge
-import algebraic_topology.de_rham.comparison.IntegrationEvaluation
-import algebraic_topology.cohomology.singular.ManifoldSmoothCechComparison
+import AlgebraicTopology.DeRham.Comparison.CechTotal
+import AlgebraicTopology.DeRham.Comparison.CechComplexAugmentation
+import AlgebraicTopology.Cohomology.Singular.ChartOpenDiffeomorph
+import AlgebraicTopology.DeRham.Comparison.Euclidean
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexDiffeomorph
+import AlgebraicTopology.DeRham.Comparison.ManifoldCechAugmentationBridge
+import AlgebraicTopology.DeRham.Comparison.IntegrationEvaluation
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothCechComparison
 
 /-! # Manifold -/
 

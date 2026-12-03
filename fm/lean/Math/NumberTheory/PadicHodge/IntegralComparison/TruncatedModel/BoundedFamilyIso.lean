@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.BoundedFrameIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFamilyIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.BoundedFrameIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFamilyIso
 
 /-! # Bounded Family Iso -/
 

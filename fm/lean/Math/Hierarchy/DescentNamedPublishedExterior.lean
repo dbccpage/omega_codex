@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalShapeData
-import hierarchy.DescentNamedOriginalExterior
-import hierarchy.DescentTerminalPlacedPublicSort
-import hierarchy.DescentTerminalPublicFlightRows
+import Hierarchy.DescentTerminalShapeData
+import Hierarchy.DescentNamedOriginalExterior
+import Hierarchy.DescentTerminalPlacedPublicSort
+import Hierarchy.DescentTerminalPublicFlightRows
 
 namespace OAI
 /-! # The named terminal graph reads its original copied pins from the actual printed native rows -/

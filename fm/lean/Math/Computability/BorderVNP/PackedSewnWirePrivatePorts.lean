@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnWireImage
-import computability.border_vnp.FiniteCandidatePortNames
+import Computability.BorderVNP.PackedSewnWireImage
+import Computability.BorderVNP.FiniteCandidatePortNames
 
 /-! # Identifying the flattened private port rows in the retained-wire intervals -/
 

@@ -1,9 +1,9 @@
-import analysis.sphere_isometry.SubdivisionData
-import analysis.sphere_isometry.SubdivisionIncidence
-import analysis.sphere_isometry.SubdivisionRestriction
-import analysis.sphere_isometry.BarycentricZero
-import analysis.sphere_isometry.IteratedPoints
-import analysis.sphere_isometry.SubdivisionPointRestriction
+import Analysis.SphereIsometry.SubdivisionData
+import Analysis.SphereIsometry.SubdivisionIncidence
+import Analysis.SphereIsometry.SubdivisionRestriction
+import Analysis.SphereIsometry.BarycentricZero
+import Analysis.SphereIsometry.IteratedPoints
+import Analysis.SphereIsometry.SubdivisionPointRestriction
 
 /-!
 # Actual subdivisions used in the geometric Sperner argument

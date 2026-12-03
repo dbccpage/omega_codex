@@ -1,5 +1,5 @@
-import three_flat.BitNetwork
-import computability.border_vnp.BitVolume
+import ThreeFlat.BitNetwork
+import Computability.BorderVNP.BitVolume
 import Mathlib.Data.Finset.Sort
 import Mathlib.Logic.Equiv.Fin.Basic
 

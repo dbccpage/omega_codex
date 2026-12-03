@@ -1,5 +1,5 @@
-import three_flat.ram.TickSlotLookup
-import three_flat.ram.TickRootScanFrame
+import ThreeFlat.RAM.TickSlotLookup
+import ThreeFlat.RAM.TickRootScanFrame
 
 namespace OAI
 /-! # Native preparation of the terminal selected-root loop -/

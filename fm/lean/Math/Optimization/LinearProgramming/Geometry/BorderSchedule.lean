@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.BorderTailColumns
-import optimization.linear_programming.geometry.PivotPrefixTrace
-import optimization.linear_programming.geometry.MinorKeys
+import Optimization.LinearProgramming.Geometry.BorderTailColumns
+import Optimization.LinearProgramming.Geometry.PivotPrefixTrace
+import Optimization.LinearProgramming.Geometry.MinorKeys
 
 /-! Match the instruction-level candidate traversal with the proved geometric query tree,
 including a partial transcript when a service returns the restart tag. -/

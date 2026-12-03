@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.SpatialPrimitive
-import probability.free_ising.ising.ContinuousResponseEnergy
-import probability.free_ising.ising.ObservationIndependence
+import Probability.FreeIsing.Brownian.SpatialPrimitive
+import Probability.FreeIsing.Ising.ContinuousResponseEnergy
+import Probability.FreeIsing.Ising.ObservationIndependence
 
 namespace OAI
 

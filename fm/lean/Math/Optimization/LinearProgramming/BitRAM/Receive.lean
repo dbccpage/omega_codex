@@ -1,4 +1,4 @@
-import optimization.linear_programming.bit_ram.ReceiveLoop
+import Optimization.LinearProgramming.BitRAM.ReceiveLoop
 
 /-! Fixed RAM conversion from an incoming scalar-bit packet to a linked binary stack. -/
 namespace OAI

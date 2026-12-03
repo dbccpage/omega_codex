@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.sheet_flows.RectangleGeometry
-import mathematical_physics.sheet_flows.Trajectories
-import mathematical_physics.sheet_flows.Uniqueness
+import MathematicalPhysics.SheetFlows.RectangleGeometry
+import MathematicalPhysics.SheetFlows.Trajectories
+import MathematicalPhysics.SheetFlows.Uniqueness
 
 namespace OAI
 

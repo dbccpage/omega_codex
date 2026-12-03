@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverFactor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverFactor
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft
 
 /-! # Cover Derivative -/

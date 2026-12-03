@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalTotals
-import three_flat.diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.PhysicalTotals
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
 
 namespace OAI
 /-! # Energy and site counts along the chronological physical program -/

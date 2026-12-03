@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleGeneratorStagedPrelude
-import computability.near_square_root.ScheduleGeneratorStagingSerializeRows
-import computability.near_square_root.ScheduleGeneratorIndexedRules
-import computability.near_square_root.ScheduleGeneratorSyntaxDigitLiteral
+import Computability.NearSquareRoot.ScheduleGeneratorStagedPrelude
+import Computability.NearSquareRoot.ScheduleGeneratorStagingSerializeRows
+import Computability.NearSquareRoot.ScheduleGeneratorIndexedRules
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxDigitLiteral
 
 /-! # Effective rows of the complete positive branch with the paper's index convention -/
 

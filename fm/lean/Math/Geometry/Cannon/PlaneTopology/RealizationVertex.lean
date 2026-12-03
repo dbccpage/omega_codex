@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.GraphVerticesDenseOriginal
-import geometry.cannon.conformal.NormalizePackingCenters
+import Geometry.Cannon.PlaneTopology.GraphVerticesDenseOriginal
+import Geometry.Cannon.Conformal.NormalizePackingCenters
 
 namespace OAI
 

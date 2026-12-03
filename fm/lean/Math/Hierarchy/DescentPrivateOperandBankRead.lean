@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicOperandBankRead
-import hierarchy.DescentPhysicalOperandMenu
+import Hierarchy.DescentPublicOperandBankRead
+import Hierarchy.DescentPhysicalOperandMenu
 
 namespace OAI
 /-! The two genuine private rotor lookup pages on the same tape as the public and retained operands. -/

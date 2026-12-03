@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CyclicGeometricEnergy
-import number_theory.joint_dickman.counting.PeriodicPositiveSums
+import NumberTheory.JointDickman.Counting.CyclicGeometricEnergy
+import NumberTheory.JointDickman.Counting.PeriodicPositiveSums
 
 namespace OAI
 

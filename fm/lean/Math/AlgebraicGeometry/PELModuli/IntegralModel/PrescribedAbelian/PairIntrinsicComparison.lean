@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.Pair
-import algebraic_geometry.pel_moduli.integral_model.relative.ScalarIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.Pair
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ScalarIntrinsicComparison
 
 /-! # Pair Intrinsic Comparison -/
 

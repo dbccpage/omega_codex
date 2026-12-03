@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.AbsoluteMatrixSpan
-import probability.critical_percolation.linear_groups.AllPlaceKronecker
-import probability.critical_percolation.linear_groups.ProperPadicModels
-import probability.critical_percolation.linear_groups.ProjectiveEigenvalues
+import Probability.CriticalPercolation.LinearGroups.AbsoluteMatrixSpan
+import Probability.CriticalPercolation.LinearGroups.AllPlaceKronecker
+import Probability.CriticalPercolation.LinearGroups.ProperPadicModels
+import Probability.CriticalPercolation.LinearGroups.ProjectiveEigenvalues
 
 namespace OAI
 

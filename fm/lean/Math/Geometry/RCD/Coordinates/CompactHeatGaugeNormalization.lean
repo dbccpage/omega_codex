@@ -1,4 +1,4 @@
-import geometry.rcd.metric.FixedGaugeScaledPotential
+import Geometry.RCD.Metric.FixedGaugeScaledPotential
 
 namespace OAI
 

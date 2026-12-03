@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationMapEntryProgram
-import computability.vpvnp.PairSimulationMapNativeClock
-import computability.vpvnp.PairSimulationMapDriverExact
-import computability.vpvnp.PairSimulationPrivateScratch
+import Computability.VPVNP.PairSimulationMapEntryProgram
+import Computability.VPVNP.PairSimulationMapNativeClock
+import Computability.VPVNP.PairSimulationMapDriverExact
+import Computability.VPVNP.PairSimulationPrivateScratch
 
 /-!
 # Executing an entire grouped motif entry in private RAM

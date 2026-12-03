@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.derivation.QuadraticSandwich
-import analysis.kadison_similarity.representation.FiniteOrbitComparison
-import analysis.kadison_similarity.similarity.SimilarityMetric
+import Analysis.KadisonSimilarity.Derivation.QuadraticSandwich
+import Analysis.KadisonSimilarity.Representation.FiniteOrbitComparison
+import Analysis.KadisonSimilarity.Similarity.SimilarityMetric
 import Mathlib.Analysis.Normed.Operator.Extend
 
 namespace OAI

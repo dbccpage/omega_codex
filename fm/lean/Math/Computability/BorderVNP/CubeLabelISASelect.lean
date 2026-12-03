@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeFirstMinimum
-import computability.border_vnp.RoutingISANatural
-import computability.border_vnp.RoutingISARegisterFrame
+import Computability.BorderVNP.CubeFirstMinimum
+import Computability.BorderVNP.RoutingISANatural
+import Computability.BorderVNP.RoutingISARegisterFrame
 
 /-! # Native least-minimizer scan of the label trials
 

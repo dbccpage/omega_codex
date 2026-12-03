@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ServiceSlotMoves
+import Optimization.LinearProgramming.Compression.ServiceSlotMoves
 
 /-! Address and scalar framing for scanning two padded minor records backwards. -/
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.NearRectangleSum
+import Analysis.LipschitzHilbert.Geometry.NearRectangleSum
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.CoverConcentration
-import number_theory.padic_hodge.integral_comparison.principal_reference.CoverNaturality
-import number_theory.padic_hodge.integral_comparison.global.PureAdjunctionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.CoverConcentration
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.CoverNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Global.PureAdjunctionCoordinates
 
 /-! # Cover Pure Map -/
 

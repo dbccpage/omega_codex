@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ShrinkingSchwartzLocalization
-import analysis.riesz_rectifiability.rigidity.TemperedRealFiniteOrderBound
-import analysis.riesz_rectifiability.kernel.SchwartzSupportLocalization
-import analysis.riesz_rectifiability.rigidity.FractionalFourierAnnihilation
+import Analysis.RieszRectifiability.Kernel.ShrinkingSchwartzLocalization
+import Analysis.RieszRectifiability.Rigidity.TemperedRealFiniteOrderBound
+import Analysis.RieszRectifiability.Kernel.SchwartzSupportLocalization
+import Analysis.RieszRectifiability.Rigidity.FractionalFourierAnnihilation
 
 namespace OAI
 

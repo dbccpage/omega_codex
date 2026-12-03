@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.TransverseFrameUnits
-import algebraic_geometry.picard.poincare_bundle.CoordinateQuotientTransport
-import algebraic_geometry.picard.poincare_bundle.QuotientTransverseProduct
+import AlgebraicGeometry.Picard.PoincareBundle.TransverseFrameUnits
+import AlgebraicGeometry.Picard.PoincareBundle.CoordinateQuotientTransport
+import AlgebraicGeometry.Picard.PoincareBundle.QuotientTransverseProduct
 
 /-! # Axis Transport -/
 

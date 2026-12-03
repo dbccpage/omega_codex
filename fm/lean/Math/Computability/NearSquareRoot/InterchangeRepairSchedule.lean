@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangePackedPencil
-import computability.near_square_root.InterchangeSpectralRequest
+import Computability.NearSquareRoot.InterchangePackedPencil
+import Computability.NearSquareRoot.InterchangeSpectralRequest
 
 /-!
 # The full repair schedule for a group of interchange queries

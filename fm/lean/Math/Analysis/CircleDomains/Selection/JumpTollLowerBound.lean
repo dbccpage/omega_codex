@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ShrinkingJumpNeighborhoods
+import Analysis.CircleDomains.Topology.ShrinkingJumpNeighborhoods
 
 namespace OAI
 

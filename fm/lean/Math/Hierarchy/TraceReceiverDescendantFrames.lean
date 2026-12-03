@@ -1,8 +1,8 @@
-import hierarchy.TraceReceiverDescendantExecution
-import hierarchy.TraceReceiverEntryFrame
-import hierarchy.TraceReceiverOriginalFrame
-import hierarchy.GridReceiverDirectoryFrame
-import hierarchy.GridReceiverBanks
+import Hierarchy.TraceReceiverDescendantExecution
+import Hierarchy.TraceReceiverEntryFrame
+import Hierarchy.TraceReceiverOriginalFrame
+import Hierarchy.GridReceiverDirectoryFrame
+import Hierarchy.GridReceiverBanks
 
 namespace OAI
 /-! # Reading the journal, published node banks and codebooks at the mounted descendant entry -/

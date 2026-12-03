@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.PresheafScalarComplex
-import number_theory.padic_hodge.geometric_comparison.integral.IntrinsicFormsScalarIso
-import number_theory.padic_hodge.geometric_comparison.first_three.ThreeComplex
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.PresheafScalarComplex
+import NumberTheory.PadicHodge.GeometricComparison.Integral.IntrinsicFormsScalarIso
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.ThreeComplex
 
 /-! # Three Presheaf Scalar Complex -/
 

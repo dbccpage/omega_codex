@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.SchemeCocycleRecovery
-import algebraic_geometry.picard.poincare_bundle.AlgebraCocycleAssociativity
-import algebraic_geometry.picard.poincare_bundle.CocycleSchemeSolution
+import AlgebraicGeometry.Picard.PoincareBundle.SchemeCocycleRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.AlgebraCocycleAssociativity
+import AlgebraicGeometry.Picard.PoincareBundle.CocycleSchemeSolution
 
 /-! # Scheme Cocycle Splitting -/
 

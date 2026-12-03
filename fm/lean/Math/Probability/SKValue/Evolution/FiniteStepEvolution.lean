@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_value.control.ControlValue
-import probability.sk_value.evolution.EvolutionPatch
-import probability.sk_value.evolution.EvolveStrips
-import probability.sk_value.evolution.SmoothEvolution
-import probability.sk_value.evolution.TimePatch
+import Probability.SKValue.Control.ControlValue
+import Probability.SKValue.Evolution.EvolutionPatch
+import Probability.SKValue.Evolution.EvolveStrips
+import Probability.SKValue.Evolution.SmoothEvolution
+import Probability.SKValue.Evolution.TimePatch
 
 namespace OAI
 

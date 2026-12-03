@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticRetainedEstimate
-import number_theory.cubic_moment.estimates.ShortFactorPowers
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedEstimate
+import NumberTheory.CubicMoment.Estimates.ShortFactorPowers
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

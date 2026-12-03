@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.Stalk
-import number_theory.pi_exponent.ampleness.AffineFunctionFieldCompatibility
-import number_theory.pi_exponent.geometry.CurveNormalizationProper
+import NumberTheory.PiExponent.Ampleness.AffineFunctionFieldCompatibility
+import NumberTheory.PiExponent.Geometry.CurveNormalizationProper
 
 namespace OAI
 

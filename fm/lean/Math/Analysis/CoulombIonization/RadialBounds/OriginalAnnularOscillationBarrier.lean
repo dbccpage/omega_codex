@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.SpatialCapActualBarrier
-import analysis.coulomb_ionization.field_analysis.OriginalFieldOscillationBarrier
+import Analysis.CoulombIonization.Ionization.SpatialCapActualBarrier
+import Analysis.CoulombIonization.FieldAnalysis.OriginalFieldOscillationBarrier
 
 namespace OAI
 

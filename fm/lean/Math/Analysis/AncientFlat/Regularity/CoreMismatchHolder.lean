@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.CoreErrorHolder
-import analysis.ancient_flat.profile.SphereScaling
+import Analysis.AncientFlat.Regularity.CoreErrorHolder
+import Analysis.AncientFlat.Profile.SphereScaling
 
 namespace OAI
 noncomputable section

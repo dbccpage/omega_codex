@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISATableState
-import computability.border_vnp.TransmissionCost
+import Computability.BorderVNP.RoutingISATableState
+import Computability.BorderVNP.TransmissionCost
 
 /-! # Physical arrays of the per-cell sparse input interval directory -/
 

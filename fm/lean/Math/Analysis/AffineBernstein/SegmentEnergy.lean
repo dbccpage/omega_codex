@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.LogCaccioppoli
+import Analysis.AffineBernstein.LogCaccioppoli
 
 namespace OAI
 

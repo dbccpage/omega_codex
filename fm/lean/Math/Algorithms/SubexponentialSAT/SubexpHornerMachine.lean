@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpHornerSemantics
-import algorithms.subexponential_sat.SubexpHornerInitialize
-import algorithms.subexponential_sat.SubexpHornerCount
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.SubexpQuarticFlatMul
-import algorithms.subexponential_sat.SubexpFlatAdd
-import algorithms.subexponential_sat.PolynomialAlgorithm
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpHornerSemantics
+import Algorithms.SubexponentialSAT.SubexpHornerInitialize
+import Algorithms.SubexponentialSAT.SubexpHornerCount
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SubexpQuarticFlatMul
+import Algorithms.SubexponentialSAT.SubexpFlatAdd
+import Algorithms.SubexponentialSAT.PolynomialAlgorithm
 
 namespace OAI.Algorithms
 

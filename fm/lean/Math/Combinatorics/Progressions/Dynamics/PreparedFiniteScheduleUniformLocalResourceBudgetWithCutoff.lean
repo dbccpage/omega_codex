@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PreparedFiniteScheduleLocalResourceBudgetWithDegree
+import Combinatorics.Progressions.Polynomial.PreparedFiniteScheduleLocalResourceBudgetWithDegree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.ActualCovarianceComplex
-import number_theory.ostmann.conclusion.SelectedPermutation
+import NumberTheory.Ostmann.Conclusion.ActualCovarianceComplex
+import NumberTheory.Ostmann.Conclusion.SelectedPermutation
 
 namespace OAI
 

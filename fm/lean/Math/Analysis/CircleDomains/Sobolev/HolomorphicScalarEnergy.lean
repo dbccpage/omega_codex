@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ModelLocalEnergy
-import analysis.circle_domains.sobolev.ComplexCovectorEnergy
+import Analysis.CircleDomains.Sobolev.ModelLocalEnergy
+import Analysis.CircleDomains.Sobolev.ComplexCovectorEnergy
 
 namespace OAI
 

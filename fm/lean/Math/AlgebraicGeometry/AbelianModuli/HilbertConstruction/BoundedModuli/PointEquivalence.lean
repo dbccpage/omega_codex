@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.ClassifierRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.ClassifierRecovery
 
 /-! # Point Equivalence -/
 

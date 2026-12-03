@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.Spectral
+import Probability.InvariantIsing.Spectral.Spectral
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

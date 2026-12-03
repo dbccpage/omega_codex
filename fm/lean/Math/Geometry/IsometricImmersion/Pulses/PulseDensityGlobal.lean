@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.PulseActualDensity
+import Geometry.IsometricImmersion.Pulses.PulseActualDensity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.PrimeLists
+import NumberTheory.ShortEgyptian.PrimeLists
 
 namespace OAI
 

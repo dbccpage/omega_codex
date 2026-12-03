@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceMaskedVariationTail
-import analysis.lipschitz_hilbert.trees.SourceCenteredCoefficient
-import analysis.lipschitz_hilbert.trees.SourceBadEventUnion
-import analysis.lipschitz_hilbert.estimates.VariationDifference
+import Analysis.LipschitzHilbert.Trees.SourceMaskedVariationTail
+import Analysis.LipschitzHilbert.Trees.SourceCenteredCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceBadEventUnion
+import Analysis.LipschitzHilbert.Estimates.VariationDifference
 
 namespace OAI
 

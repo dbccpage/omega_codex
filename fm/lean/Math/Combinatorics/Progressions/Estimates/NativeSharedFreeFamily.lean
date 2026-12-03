@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeCoveredCommonFactorization
-import combinatorics.progressions.linear.CommonCoefficientBasisBudget
-import combinatorics.progressions.polynomial.NativeFreePolynomialLifts
+import Combinatorics.Progressions.Estimates.NativeCoveredCommonFactorization
+import Combinatorics.Progressions.Linear.CommonCoefficientBasisBudget
+import Combinatorics.Progressions.Polynomial.NativeFreePolynomialLifts
 
 namespace OAI
 

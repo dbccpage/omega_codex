@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.QuotientModuleDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.QuotientModuleDescent
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 
 /-! # Quotient Unit Kernel -/

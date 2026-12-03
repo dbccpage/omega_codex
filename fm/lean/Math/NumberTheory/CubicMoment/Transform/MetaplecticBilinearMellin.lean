@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticBilinear
-import number_theory.cubic_moment.estimates.SmoothShortContinuity
+import NumberTheory.CubicMoment.Transform.MetaplecticBilinear
+import NumberTheory.CubicMoment.Estimates.SmoothShortContinuity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.free_ising.energy.ArtanhResponseCoefficients
-import probability.free_ising.gibbs.CompensatedSquare
-import probability.free_ising.ising.CanonicalPosteriorStops
-import probability.free_ising.martingales.Pushforward
+import Probability.FreeIsing.Energy.ArtanhResponseCoefficients
+import Probability.FreeIsing.Gibbs.CompensatedSquare
+import Probability.FreeIsing.Ising.CanonicalPosteriorStops
+import Probability.FreeIsing.Martingales.Pushforward
 
 namespace OAI
 

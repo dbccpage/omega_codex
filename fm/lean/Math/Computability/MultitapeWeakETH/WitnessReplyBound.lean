@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.WitnessWalkRank
-import computability.multitape_weak_eth.TerminalProgram
+import Computability.MultitapeWeakETH.WitnessWalkRank
+import Computability.MultitapeWeakETH.TerminalProgram
 
 /-! # Bounding local replies on malformed private candidates -/
 

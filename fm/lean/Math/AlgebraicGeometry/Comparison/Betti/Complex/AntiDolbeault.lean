@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.ScalarSheaf
-import algebraic_geometry.comparison.betti.AntiDolbeaultResolution
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ScalarSheaf
+import AlgebraicGeometry.Comparison.Betti.AntiDolbeaultResolution
 
 /-! # Anti Dolbeault -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationTargetTape
-import computability.near_square_root.SynchronizedBatchDecode
-import computability.near_square_root.PrecisionGridSplitRank
+import Computability.NearSquareRoot.SynchronizedPermutationTargetTape
+import Computability.NearSquareRoot.SynchronizedBatchDecode
+import Computability.NearSquareRoot.PrecisionGridSplitRank
 
 /-! # Numerical source ranks for the block permutation slots
 

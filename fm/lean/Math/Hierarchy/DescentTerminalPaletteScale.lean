@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # The fixed local palette fits after the word exponent has already been chosen -/

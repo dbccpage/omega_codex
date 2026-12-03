@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAHeaderSpellingCard
-import computability.border_vnp.CubeISAHeaderInstallGeometry
-import computability.border_vnp.CubeISALocalRowArena
+import Computability.BorderVNP.CubeISAHeaderSpellingCard
+import Computability.BorderVNP.CubeISAHeaderInstallGeometry
+import Computability.BorderVNP.CubeISALocalRowArena
 import Mathlib.Data.Nat.Choose.Bounds
 
 /-! # Word and address bounds of the native declaration decoder

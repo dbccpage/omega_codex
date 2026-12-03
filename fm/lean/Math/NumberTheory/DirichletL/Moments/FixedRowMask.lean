@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.MaskDescent
+import NumberTheory.DirichletL.Hecke.MaskDescent
 
 namespace OAI
 

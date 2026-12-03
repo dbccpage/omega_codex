@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.minkowski.LieEq
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieEq
 
 /-! # Lie Mem -/
 

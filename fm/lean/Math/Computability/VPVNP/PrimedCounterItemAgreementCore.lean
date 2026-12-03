@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterData
-import computability.vpvnp.PrimedCounterAdminRun
-import computability.vpvnp.PrimedCounterDispatchRun
+import Computability.VPVNP.PrimedCounterData
+import Computability.VPVNP.PrimedCounterAdminRun
+import Computability.VPVNP.PrimedCounterDispatchRun
 
 /-!
 # Native and logical results of a scheduled parser call

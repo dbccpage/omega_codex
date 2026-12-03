@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.BaseMetricBounds
-import algebraic_geometry.divisor_class.chern.projective_line.CurvatureBound
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BaseMetricBounds
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.CurvatureBound
 
 /-! # Bochner Curvature -/
 

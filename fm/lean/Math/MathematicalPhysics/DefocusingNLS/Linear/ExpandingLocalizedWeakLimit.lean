@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLocalizationPhysical
-import mathematical_physics.defocusing_nls.linear.HomogeneousWeakSubsequence
-import mathematical_physics.defocusing_nls.linear.HomogeneousWeakObservation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLocalizationPhysical
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousWeakSubsequence
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousWeakObservation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.drinfeld.Ihara
+import Algebra.Drinfeld.Ihara
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentCensusScale
+import Hierarchy.DescentCensusScale
 
 namespace OAI
 /-! # Sharing intermediate doubles for public census coefficients -/

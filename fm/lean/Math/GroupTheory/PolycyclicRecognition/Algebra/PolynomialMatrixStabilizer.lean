@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixGroup
-import group_theory.polycyclic_recognition.algebra.NormalEigencharacters
-import group_theory.polycyclic_recognition.algebra.SeparateFiniteIndexDensity
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixGroup
+import GroupTheory.PolycyclicRecognition.Algebra.NormalEigencharacters
+import GroupTheory.PolycyclicRecognition.Algebra.SeparateFiniteIndexDensity
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 namespace OAI

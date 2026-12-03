@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ReceiverQCLM
-import analysis.vlasov_maxwell.flow.PhaseAcceleration
+import Analysis.VlasovMaxwell.Retarded.ReceiverQCLM
+import Analysis.VlasovMaxwell.Flow.PhaseAcceleration
 
 namespace OAI
 

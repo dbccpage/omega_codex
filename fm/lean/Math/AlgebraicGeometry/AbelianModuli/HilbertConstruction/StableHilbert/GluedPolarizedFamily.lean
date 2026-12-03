@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationFamilyCharts
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.PolarizedFamilyGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.ModeledTargetIsoExistence
-import algebraic_geometry.abelian_moduli.hilbert_construction.RefinedPolarizedChartRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationFamilyCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.PolarizedFamilyGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ModeledTargetIsoExistence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RefinedPolarizedChartRecovery
 
 /-! # Glued Polarized Family -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.UnitDivisorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.UnitDivisorSupport
 
 /-! # Inverse Divisor Support -/
 

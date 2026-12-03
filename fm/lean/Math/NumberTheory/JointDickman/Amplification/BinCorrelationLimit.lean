@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.ArithmeticBlockMean
-import number_theory.joint_dickman.counting.SubsequencePositiveBlocks
+import NumberTheory.JointDickman.Counting.ArithmeticBlockMean
+import NumberTheory.JointDickman.Counting.SubsequencePositiveBlocks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CutoffErrorL1
-import geometry.rcd.sobolev.HarmonicEnergyGradient
+import Geometry.RCD.Sobolev.CutoffErrorL1
+import Geometry.RCD.Sobolev.HarmonicEnergyGradient
 
 namespace OAI
 

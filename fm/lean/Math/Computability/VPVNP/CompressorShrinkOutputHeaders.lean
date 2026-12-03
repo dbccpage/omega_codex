@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkScheduledOutput
+import Computability.VPVNP.CompressorShrinkScheduledOutput
 
 /-! # Scalar inputs for the final shrinking publication groups
 

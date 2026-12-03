@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Angle
+import Geometry.Convex.GeneralMahler.Angle
 
 namespace OAI
 /-! Estimates for one-dimensional layers under changing coordinates. -/

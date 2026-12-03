@@ -1,6 +1,6 @@
-import hierarchy.DescentFallbackLeafScan
-import hierarchy.DescentStaticWordColumn
-import hierarchy.DescentRosterOrder
+import Hierarchy.DescentFallbackLeafScan
+import Hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentRosterOrder
 
 namespace OAI
 /-! # A public candidate-shape ROM, shared across all measured old hosts -/

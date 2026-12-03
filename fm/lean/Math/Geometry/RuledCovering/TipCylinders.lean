@@ -1,4 +1,4 @@
-import geometry.ruled_covering.ConeVolume
+import Geometry.RuledCovering.ConeVolume
 
 namespace OAI
 

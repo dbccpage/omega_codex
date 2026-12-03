@@ -1,7 +1,7 @@
-import category_theory.thomason.gray.GrayMappingInterchangeEvaluation
-import category_theory.thomason.simplicial.PosetSieveNaturality
-import category_theory.thomason.simplicial.SubdivisionUnions
-import category_theory.thomason.transfer.NonsingularFaceGluing
+import CategoryTheory.Thomason.Gray.GrayMappingInterchangeEvaluation
+import CategoryTheory.Thomason.Simplicial.PosetSieveNaturality
+import CategoryTheory.Thomason.Simplicial.SubdivisionUnions
+import CategoryTheory.Thomason.Transfer.NonsingularFaceGluing
 
 namespace OAI
 

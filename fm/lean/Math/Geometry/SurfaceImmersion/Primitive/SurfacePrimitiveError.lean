@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.SpatialLoopAmplitude
+import Geometry.SurfaceImmersion.Primitive.SpatialLoopAmplitude
 
 namespace OAI
 

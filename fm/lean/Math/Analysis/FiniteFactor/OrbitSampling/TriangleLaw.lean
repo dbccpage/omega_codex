@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.CutoffMass
+import Analysis.FiniteFactor.OrbitSampling.CutoffMass
 
 namespace OAI
 

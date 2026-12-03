@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPrimitive
-import computability.near_square_root.SynchronizedShortTransform
+import Computability.NearSquareRoot.SynchronizedPrimitive
+import Computability.NearSquareRoot.SynchronizedShortTransform
 
 /-! # Phase and reflection layers on the borrowed workspace
 

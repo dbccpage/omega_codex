@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.BoundedGlobalHeight
-import analysis.riesz_rectifiability.projections.ProjectionSingularMoments
+import Analysis.RieszRectifiability.Kernel.BoundedGlobalHeight
+import Analysis.RieszRectifiability.Projections.ProjectionSingularMoments
 
 namespace OAI
 

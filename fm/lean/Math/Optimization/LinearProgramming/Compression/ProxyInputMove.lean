@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceAddressPlan
-import optimization.linear_programming.ram.StrideCopy
+import Optimization.LinearProgramming.Compression.ServiceAddressPlan
+import Optimization.LinearProgramming.RAM.StrideCopy
 
 /-! Preserve the raw scalar input while moving it past the service header workspace. -/
 

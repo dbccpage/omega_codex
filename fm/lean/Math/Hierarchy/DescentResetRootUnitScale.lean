@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPrimeTariff
-import hierarchy.DescentResetIngressScale
-import hierarchy.DescentResetRemixTariff
+import Hierarchy.DescentResetPrimeTariff
+import Hierarchy.DescentResetIngressScale
+import Hierarchy.DescentResetRemixTariff
 
 namespace OAI
 /-! The complete per-host root tariff admits a rate chosen before the tail,

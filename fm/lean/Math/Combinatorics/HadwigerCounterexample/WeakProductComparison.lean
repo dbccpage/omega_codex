@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ProductComparisonScales
+import Combinatorics.HadwigerCounterexample.ProductComparisonScales
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.StationaryBundle
-import mathematical_physics.navier_stokes.forced_computation.programs.StartupEffective
-import mathematical_physics.navier_stokes.forced_computation.flow.SuspensionExpressions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.StationaryBundle
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.StartupEffective
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SuspensionExpressions
 
 namespace OAI
 

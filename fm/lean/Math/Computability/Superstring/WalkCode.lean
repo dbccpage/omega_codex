@@ -1,4 +1,4 @@
-import computability.superstring.ThreadSupport
+import Computability.Superstring.ThreadSupport
 
 namespace OAI
 

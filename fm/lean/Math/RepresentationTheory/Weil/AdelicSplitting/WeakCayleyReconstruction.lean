@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanWeylResolution
-import representation_theory.weil.adelic_splitting.ArchimedeanWeakSynthesis
-import representation_theory.weil.unitary_splitting.WeakGaussianLinearity
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanWeylResolution
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanWeakSynthesis
+import RepresentationTheory.Weil.UnitarySplitting.WeakGaussianLinearity
 
 /-! # Weak Cayley Reconstruction -/
 

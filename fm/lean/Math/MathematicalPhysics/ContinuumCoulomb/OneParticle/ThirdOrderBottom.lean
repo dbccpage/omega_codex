@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ThirdOrderPerturbation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ThirdOrderPerturbation
 
 namespace OAI
 

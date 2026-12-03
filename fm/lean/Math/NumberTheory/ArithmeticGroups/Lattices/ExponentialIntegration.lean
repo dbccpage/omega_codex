@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.ExponentialPolynomial
-import number_theory.arithmetic_groups.lattices.infinitesimal.Action
-import number_theory.arithmetic_groups.lattices.CoordinateIdeal
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialPolynomial
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Action
+import NumberTheory.ArithmeticGroups.Lattices.CoordinateIdeal
 
 /-! # Exponential Integration -/
 

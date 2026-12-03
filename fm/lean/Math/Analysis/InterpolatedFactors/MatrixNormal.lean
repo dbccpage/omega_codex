@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Matrices
+import Analysis.InterpolatedFactors.Matrices
 
 namespace OAI
 

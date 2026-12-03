@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.TopResidueValues
-import algebraic_geometry.comparison.betti.projective.LaurentModelMonomial
-import algebraic_geometry.comparison.betti.NegativeAnalyticMonomial
+import AlgebraicGeometry.Comparison.Betti.Projective.TopResidueValues
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentModelMonomial
+import AlgebraicGeometry.Comparison.Betti.NegativeAnalyticMonomial
 
 /-! # Negative Monomial Residue -/
 

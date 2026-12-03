@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.rational.RationalThreshold
+import Geometry.CylinderCovering.Rational.RationalThreshold
 
 namespace OAI
 

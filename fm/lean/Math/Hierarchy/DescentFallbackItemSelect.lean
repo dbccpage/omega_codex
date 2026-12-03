@@ -1,4 +1,4 @@
-import hierarchy.DescentTreePrefixIntervals
+import Hierarchy.DescentTreePrefixIntervals
 
 namespace OAI
 /-! # Choosing the chronological item of an occupied fallback-tree equality gate -/

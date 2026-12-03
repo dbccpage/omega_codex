@@ -1,4 +1,4 @@
-import number_theory.power_free.CurveThresholds
+import NumberTheory.PowerFree.CurveThresholds
 
 namespace OAI
 

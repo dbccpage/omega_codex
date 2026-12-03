@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeISAHeaderInstallBoot
-import computability.border_vnp.CubeISAHeaderInstall
-import computability.border_vnp.CubeISAHeaderDecodeFrame
-import computability.border_vnp.PackedHistoryGeometryExecute
+import Computability.BorderVNP.CubeISAHeaderInstallBoot
+import Computability.BorderVNP.CubeISAHeaderInstall
+import Computability.BorderVNP.CubeISAHeaderDecodeFrame
+import Computability.BorderVNP.PackedHistoryGeometryExecute
 
 /-! # Installing the cube header after the actual public geometry program
 

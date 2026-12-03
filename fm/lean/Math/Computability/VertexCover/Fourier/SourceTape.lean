@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.fourier.HonestTest
+import Computability.VertexCover.Fourier.HonestTest
 
 namespace OAI
 

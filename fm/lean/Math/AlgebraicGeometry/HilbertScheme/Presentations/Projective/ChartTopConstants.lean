@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.FieldPointFactors
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.FieldPointFactors
 
 /-! # Chart Top Constants -/
 

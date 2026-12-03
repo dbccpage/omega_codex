@@ -1,9 +1,9 @@
-import number_theory.ostmann.arithmetic.MovingPatternDiagonalObservable
-import number_theory.ostmann.arithmetic.MovingPatternDiagonalHaarComparison
-import number_theory.ostmann.arithmetic.MovingPatternCoefficientMass
-import number_theory.ostmann.arithmetic.MovingPatternRegularSupport
-import number_theory.ostmann.arithmetic.MovingDiagonalOuterWeight
-import number_theory.ostmann.arithmetic.MovingRegularCollisionSupport
+import NumberTheory.Ostmann.Arithmetic.MovingPatternDiagonalObservable
+import NumberTheory.Ostmann.Arithmetic.MovingPatternDiagonalHaarComparison
+import NumberTheory.Ostmann.Arithmetic.MovingPatternCoefficientMass
+import NumberTheory.Ostmann.Arithmetic.MovingPatternRegularSupport
+import NumberTheory.Ostmann.Arithmetic.MovingDiagonalOuterWeight
+import NumberTheory.Ostmann.Arithmetic.MovingRegularCollisionSupport
 
 namespace OAI
 

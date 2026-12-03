@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.SmallPartition
-import analysis.weak_infiniteness.SpectralDeletion
+import Analysis.WeakInfiniteness.SmallPartition
+import Analysis.WeakInfiniteness.SpectralDeletion
 
 namespace OAI
 

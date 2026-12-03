@@ -1,4 +1,4 @@
-import analysis.tree_potential.SegmentCancellation
+import Analysis.TreePotential.SegmentCancellation
 
 namespace OAI
 

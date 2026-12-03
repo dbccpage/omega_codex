@@ -1,4 +1,4 @@
-import probability.directional_walk.Regeneration
+import Probability.DirectionalWalk.Regeneration
 
 namespace OAI
 

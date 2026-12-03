@@ -1,10 +1,10 @@
-import geometry.surface_immersion.correction.GridFreeCorrection
-import geometry.surface_immersion.correction.GridGlobalQuadraticCorrection
-import geometry.surface_immersion.correction.GridFreeSupport
-import geometry.surface_immersion.correction.PolynomialAtlasFreeProfile
-import geometry.surface_immersion.atlas.AtlasLinearMapBounds
-import geometry.surface_immersion.atlas.CatalogPhaseBounds
-import geometry.surface_immersion.atlas.FiniteAtlasIncrement
+import Geometry.SurfaceImmersion.Correction.GridFreeCorrection
+import Geometry.SurfaceImmersion.Correction.GridGlobalQuadraticCorrection
+import Geometry.SurfaceImmersion.Correction.GridFreeSupport
+import Geometry.SurfaceImmersion.Correction.PolynomialAtlasFreeProfile
+import Geometry.SurfaceImmersion.Atlas.AtlasLinearMapBounds
+import Geometry.SurfaceImmersion.Atlas.CatalogPhaseBounds
+import Geometry.SurfaceImmersion.Atlas.FiniteAtlasIncrement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateConjugationDecay
-import group_theory.polycyclic_recognition.algebra.RescaledWordSums
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateConjugationDecay
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledWordSums
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.integer_multiplication.param.Spacing
+import Computability.IntegerMultiplication.Param.Spacing
 
 namespace OAI
 namespace Computability

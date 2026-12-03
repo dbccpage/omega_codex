@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.AssignmentAtoms
+import GroupTheory.SimpleAmenable.CentralCovers.AssignmentAtoms
 
 namespace OAI
 

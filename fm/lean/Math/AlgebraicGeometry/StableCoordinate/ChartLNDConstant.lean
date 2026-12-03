@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.LocalizationLND
-import algebraic_geometry.stable_coordinate.DerivationScalarUpgrade
-import algebraic_geometry.stable_coordinate.UnivariateLND
+import AlgebraicGeometry.StableCoordinate.LocalizationLND
+import AlgebraicGeometry.StableCoordinate.DerivationScalarUpgrade
+import AlgebraicGeometry.StableCoordinate.UnivariateLND
 import Mathlib.RingTheory.Localization.Away.Basic
 
 namespace OAI

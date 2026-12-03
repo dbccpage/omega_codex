@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.SimultaneousDrift
-import combinatorics.balanced_ryser.selection.SelectionTrueCountConcentration
+import Combinatorics.BalancedRyser.Probability.SimultaneousDrift
+import Combinatorics.BalancedRyser.Selection.SelectionTrueCountConcentration
 
 namespace OAI
 

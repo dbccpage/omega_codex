@@ -1,4 +1,4 @@
-import probability.classical_on.PinnedReference
+import Probability.ClassicalON.PinnedReference
 
 namespace OAI
 

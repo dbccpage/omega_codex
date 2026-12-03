@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.FixedCoefficientMoment
+import NumberTheory.Ostmann.QuadraticCenter.FixedCoefficientMoment
 
 namespace OAI
 

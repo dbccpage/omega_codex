@@ -1,7 +1,7 @@
-import combinatorics.progressions.fourier.ForecastSpatialCharacterSplit
-import combinatorics.progressions.lattices.ForecastBufferedIntegerDeckFactor
-import combinatorics.progressions.sampling.ForecastNativePullbackBudget
-import combinatorics.progressions.sampling.ForecastRawSpatialBoxReorder
+import Combinatorics.Progressions.Fourier.ForecastSpatialCharacterSplit
+import Combinatorics.Progressions.Lattices.ForecastBufferedIntegerDeckFactor
+import Combinatorics.Progressions.Sampling.ForecastNativePullbackBudget
+import Combinatorics.Progressions.Sampling.ForecastRawSpatialBoxReorder
 
 namespace OAI
 

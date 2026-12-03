@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalTerminalBootstrap
-import computability.vpvnp.CompressorBlockMetadata
-import computability.vpvnp.CompressorLevelOrder
+import Computability.VPVNP.PairTraversalTerminalBootstrap
+import Computability.VPVNP.CompressorBlockMetadata
+import Computability.VPVNP.CompressorLevelOrder
 
 /-!
 # Reading terminal bootstrap data from the selected level headers

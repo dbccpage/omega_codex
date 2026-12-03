@@ -1,8 +1,8 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.determinants.GenericNormalization
-import number_theory.siegel_zeros.local_algebra.PolynomialLaurent
-import number_theory.siegel_zeros.structure.ConeMapEval
+import NumberTheory.SiegelZeros.Determinants.GenericNormalization
+import NumberTheory.SiegelZeros.LocalAlgebra.PolynomialLaurent
+import NumberTheory.SiegelZeros.Structure.ConeMapEval
 
 namespace OAI
 

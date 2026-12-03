@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.HomologyLength
-import algebraic_geometry.intersection_theory.projection_formula.tor.Euler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomologyLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Euler
 
 /-! # Complex Euler Length -/
 

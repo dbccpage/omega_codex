@@ -1,4 +1,4 @@
-import computability.superstring.GroupBridge
+import Computability.Superstring.GroupBridge
 
 namespace OAI
 

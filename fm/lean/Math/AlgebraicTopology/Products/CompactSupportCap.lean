@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteCap
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteCompactRestriction
-import algebraic_topology.cohomology.singular.RelativeSequence
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteCap
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteCompactRestriction
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
 
 /-! # Compact Support Cap -/
 

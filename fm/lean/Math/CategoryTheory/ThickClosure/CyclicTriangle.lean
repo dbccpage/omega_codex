@@ -1,4 +1,4 @@
-import category_theory.thick_closure.UnrollDerived
+import CategoryTheory.ThickClosure.UnrollDerived
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.InstanceEquivalences
+import Computability.DirectedFeedback.Encoding.InstanceEquivalences
 
 namespace OAI
 

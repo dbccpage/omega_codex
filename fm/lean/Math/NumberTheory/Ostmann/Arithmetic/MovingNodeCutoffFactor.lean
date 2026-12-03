@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingCutoffPolynomials
-import number_theory.ostmann.arithmetic.MovingFourierSupported
+import NumberTheory.Ostmann.Arithmetic.MovingCutoffPolynomials
+import NumberTheory.Ostmann.Arithmetic.MovingFourierSupported
 
 namespace OAI
 

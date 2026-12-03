@@ -1,5 +1,5 @@
-import analysis.planar_packing.TableMomentsBase
-import analysis.planar_packing.TableDensityBridge
+import Analysis.PlanarPacking.TableMomentsBase
+import Analysis.PlanarPacking.TableDensityBridge
 
 namespace OAI
 

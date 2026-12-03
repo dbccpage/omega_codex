@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyOperations
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyOperations
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyEnumeration
 
 namespace OAI.Algorithms
 

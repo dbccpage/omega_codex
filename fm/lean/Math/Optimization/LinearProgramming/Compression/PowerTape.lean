@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.PowerBits
+import Optimization.LinearProgramming.Compression.PowerBits
 
 /-! A finite opcode stream for multiplying signed powers. Opcodes depend only on the
 constructed exponent bits. Numerical bases remain separate scalar inputs. -/

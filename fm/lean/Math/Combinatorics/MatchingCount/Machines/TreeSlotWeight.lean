@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.sampling.Sym2Order
-import combinatorics.matching_count.machines.TreeBottleneck
-import combinatorics.matching_count.machines.TreeRationalWeight
+import Combinatorics.MatchingCount.Sampling.Sym2Order
+import Combinatorics.MatchingCount.Machines.TreeBottleneck
+import Combinatorics.MatchingCount.Machines.TreeRationalWeight
 
 namespace OAI
 

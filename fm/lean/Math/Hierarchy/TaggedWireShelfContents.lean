@@ -1,8 +1,8 @@
-import hierarchy.TaggedWirePhysicalTerm
-import hierarchy.TaggedWireChronologicalMatrix
-import hierarchy.TaggedWireTurnHeader
-import hierarchy.TaggedWireTurnData
-import hierarchy.ProtocolRAMTurnShelf
+import Hierarchy.TaggedWirePhysicalTerm
+import Hierarchy.TaggedWireChronologicalMatrix
+import Hierarchy.TaggedWireTurnHeader
+import Hierarchy.TaggedWireTurnData
+import Hierarchy.ProtocolRAMTurnShelf
 
 namespace OAI
 /-! # The five physical shelf words of a terminal report -/

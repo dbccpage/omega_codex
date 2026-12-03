@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.SmoothIntervalPrimitive
+import Analysis.BernoulliCone.SmoothIntervalPrimitive
 
 namespace OAI
 

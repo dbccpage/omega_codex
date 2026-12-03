@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.open.FinitePointProjection
-import algebraic_geometry.cycle_class.thom.open.SimpleZero
-import algebraic_geometry.cycle_class.thom.local.InverseChartChange
+import AlgebraicGeometry.CycleClass.Thom.Open.FinitePointProjection
+import AlgebraicGeometry.CycleClass.Thom.Open.SimpleZero
+import AlgebraicGeometry.CycleClass.Thom.Local.InverseChartChange
 
 /-! # Product Simple Zero -/
 

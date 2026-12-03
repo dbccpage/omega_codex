@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.GoodWordForest
-import number_theory.two_point.bounds.GoodWeightedDifferenceSum
-import number_theory.two_point.bounds.AmbientTupleLabels
+import NumberTheory.TwoPoint.Walks.GoodWordForest
+import NumberTheory.TwoPoint.Bounds.GoodWeightedDifferenceSum
+import NumberTheory.TwoPoint.Bounds.AmbientTupleLabels
 
 namespace OAI
 

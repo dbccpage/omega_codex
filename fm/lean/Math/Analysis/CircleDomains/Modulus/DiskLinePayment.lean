@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.DisjointHolePayment
-import analysis.circle_domains.selection.ChordTolls
+import Analysis.CircleDomains.Modulus.DisjointHolePayment
+import Analysis.CircleDomains.Selection.ChordTolls
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

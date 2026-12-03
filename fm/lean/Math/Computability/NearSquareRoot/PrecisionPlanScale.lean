@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionPlanNode
-import computability.near_square_root.PhysicalWalshGridScaleNorm
+import Computability.NearSquareRoot.PrecisionPlanNode
+import Computability.NearSquareRoot.PhysicalWalshGridScaleNorm
 
 /-! # Numerical safety of the recursive plan's dyadic scale instruction
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataCrossValue
-import analysis.lipschitz_hilbert.trees.SourceAssignedMaskSums
+import Analysis.LipschitzHilbert.Packets.PacketDataCrossValue
+import Analysis.LipschitzHilbert.Trees.SourceAssignedMaskSums
 
 namespace OAI
 

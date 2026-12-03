@@ -1,8 +1,8 @@
-import hierarchy.DescentPhysicalResetTailTariff
-import hierarchy.DescentDatedNodeMetadataVolume
-import hierarchy.DescentRetainedMovementBits
-import hierarchy.DescentDatedLocalScale
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentPhysicalResetTailTariff
+import Hierarchy.DescentDatedNodeMetadataVolume
+import Hierarchy.DescentRetainedMovementBits
+import Hierarchy.DescentDatedLocalScale
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! # The numerical metadata charge in the compiled reset suffix -/

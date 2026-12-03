@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveVirtualPairCanonicalScan
+import Computability.VPVNP.LiveVirtualPairCanonicalScan
 
 /-! # The normalized payload scan fits before choosing the model and branch -/
 

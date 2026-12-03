@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.Density
+import Computability.MinUncut.Estimates.Density
 
 namespace OAI
 

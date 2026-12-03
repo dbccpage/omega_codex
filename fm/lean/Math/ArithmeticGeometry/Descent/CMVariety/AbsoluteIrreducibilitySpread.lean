@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.FactorizationPoints
-import arithmetic_geometry.descent.cm_variety.AlgebraicallyClosedSpecialization
+import ArithmeticGeometry.Models.SpreadingOut.FactorizationPoints
+import ArithmeticGeometry.Descent.CMVariety.AlgebraicallyClosedSpecialization
 
 /-! # Absolute Irreducibility Spread -/
 

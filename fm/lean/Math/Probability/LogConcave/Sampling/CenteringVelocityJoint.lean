@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.CenteringVelocityPicard
+import Probability.LogConcave.Numerics.CenteringVelocityPicard
 
 namespace OAI
 

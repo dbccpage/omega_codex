@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.HomComplex
-import number_theory.padic_hodge.integral_comparison.affine_open.Resolution
-import number_theory.padic_hodge.integral_comparison.HomComplexDual
-import number_theory.padic_hodge.integral_comparison.projective_resolution.Transport
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.HomComplex
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.HomComplexDual
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.Transport
 
 /-! # Resolution Dual Purity -/
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RowRestrictedDeckSiteMask
-import combinatorics.progressions.geometry.BoundedBooleanRowTransport
-import combinatorics.progressions.linear.PhysicalCubeMatrix
+import Combinatorics.Progressions.Estimates.RowRestrictedDeckSiteMask
+import Combinatorics.Progressions.Geometry.BoundedBooleanRowTransport
+import Combinatorics.Progressions.Linear.PhysicalCubeMatrix
 
 namespace OAI
 

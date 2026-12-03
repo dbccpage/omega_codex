@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.InitialHomSpaceNegative
-import topology.artin_groups.complexes.SupportedCoefficientCycles
-import topology.artin_groups.harmonic.FusionPacketAction
-import topology.artin_groups.complexes.LayerTotalHomDimension
+import Topology.ArtinGroups.Complexes.InitialHomSpaceNegative
+import Topology.ArtinGroups.Complexes.SupportedCoefficientCycles
+import Topology.ArtinGroups.Harmonic.FusionPacketAction
+import Topology.ArtinGroups.Complexes.LayerTotalHomDimension
 
 namespace OAI
 

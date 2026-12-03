@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ExponentialRemainder
+import Analysis.KadisonKastler.ExponentialRemainder
 import Mathlib.Topology.MetricSpace.Contracting
 
 namespace OAI

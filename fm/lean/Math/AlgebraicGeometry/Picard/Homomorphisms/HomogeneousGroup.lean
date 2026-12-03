@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.RelativeGroup
-import algebraic_geometry.picard.homomorphisms.PoincareDetection
+import AlgebraicGeometry.Picard.Homomorphisms.RelativeGroup
+import AlgebraicGeometry.Picard.Homomorphisms.PoincareDetection
 
 /-! # Homogeneous Group -/
 

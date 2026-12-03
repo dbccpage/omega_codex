@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.NonemptyAffineProjectionIncrement
-import analysis.riesz_rectifiability.flatness.ContractedDirectionTube
+import Analysis.RieszRectifiability.Projections.NonemptyAffineProjectionIncrement
+import Analysis.RieszRectifiability.Flatness.ContractedDirectionTube
 
 namespace OAI
 

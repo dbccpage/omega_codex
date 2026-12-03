@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalRandomBoundedQuery
-import combinatorics.edit_approximation.geometry.ChargedGlobalQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomBoundedQuery
+import Combinatorics.EditApproximation.Geometry.ChargedGlobalQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

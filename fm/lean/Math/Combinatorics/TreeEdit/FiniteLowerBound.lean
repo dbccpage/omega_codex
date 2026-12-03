@@ -1,5 +1,5 @@
-import combinatorics.tree_edit.FiniteParameters
-import combinatorics.tree_edit.CapInversion
+import Combinatorics.TreeEdit.FiniteParameters
+import Combinatorics.TreeEdit.CapInversion
 
 namespace OAI
 

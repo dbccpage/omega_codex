@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaMobiusContinuity
+import NumberTheory.CubicMoment.Theta.CubicThetaMobiusContinuity
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 namespace OAI

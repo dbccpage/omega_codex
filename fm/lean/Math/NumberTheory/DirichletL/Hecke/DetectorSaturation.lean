@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorNormalized
-import number_theory.dirichlet_l.hecke.DetectorDyadicActual
+import NumberTheory.DirichletL.Hecke.DetectorNormalized
+import NumberTheory.DirichletL.Hecke.DetectorDyadicActual
 
 namespace OAI
 

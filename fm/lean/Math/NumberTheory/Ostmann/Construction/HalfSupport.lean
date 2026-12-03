@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CoefficientRootSupport
-import number_theory.ostmann.construction.HalfRows
+import NumberTheory.Ostmann.Construction.CoefficientRootSupport
+import NumberTheory.Ostmann.Construction.HalfRows
 
 namespace OAI
 

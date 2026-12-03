@@ -1,4 +1,4 @@
-import hierarchy.DescentBoundedBitHistory
+import Hierarchy.DescentBoundedBitHistory
 
 namespace OAI
 /-! # Product and private-label contraction for normalized bit recipes -/

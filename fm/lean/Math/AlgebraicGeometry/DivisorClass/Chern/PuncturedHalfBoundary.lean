@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.PlaneProductCharts
-import algebraic_geometry.divisor_class.chern.PlaneHalfFillings
-import algebraic_geometry.divisor_class.chern.OrthantBoundaryRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.PlaneProductCharts
+import AlgebraicGeometry.DivisorClass.Chern.PlaneHalfFillings
+import AlgebraicGeometry.DivisorClass.Chern.OrthantBoundaryRepresentatives
 
 /-! # Punctured Half Boundary -/
 

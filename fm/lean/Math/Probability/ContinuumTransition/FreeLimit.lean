@@ -1,4 +1,4 @@
-import probability.continuum_transition.LowerLimit
+import Probability.ContinuumTransition.LowerLimit
 
 namespace OAI
 

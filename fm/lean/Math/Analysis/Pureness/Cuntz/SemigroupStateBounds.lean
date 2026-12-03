@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.SemigroupStates
+import Analysis.Pureness.Cuntz.SemigroupStates
 import Mathlib.Topology.Order.Compact
 import Mathlib.Tactic.NormNum
 

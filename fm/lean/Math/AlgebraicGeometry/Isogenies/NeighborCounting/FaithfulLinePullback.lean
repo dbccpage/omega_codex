@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.OpenHomComparison
-import algebraic_geometry.isogenies.neighbor_counting.FramedDescent
-import algebraic_geometry.isogenies.neighbor_counting.NormalizedSquares
+import AlgebraicGeometry.Isogenies.NeighborCounting.OpenHomComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.NormalizedSquares
 
 /-! # Faithful Line Pullback -/
 

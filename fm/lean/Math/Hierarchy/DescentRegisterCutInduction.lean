@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisteredWindow
+import Hierarchy.DescentRegisteredWindow
 
 namespace OAI
 /-! # The public register at each prefix of a selected arithmetic descent -/

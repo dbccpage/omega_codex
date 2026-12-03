@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HigherBiasSourcePrimeSets
+import NumberTheory.Ostmann.Characters.HigherBiasSourcePrimeSets
 
 namespace OAI
 

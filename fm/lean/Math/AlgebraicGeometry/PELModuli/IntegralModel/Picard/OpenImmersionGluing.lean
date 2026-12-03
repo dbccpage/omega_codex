@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.DisjointOpenGluing
-import algebraic_geometry.isogenies.neighbor_counting.FramedPullback
-import algebraic_geometry.picard.poincare_bundle.IsoDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.DisjointOpenGluing
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedPullback
+import AlgebraicGeometry.Picard.PoincareBundle.IsoDescent
 
 /-! # Open Immersion Gluing -/
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.CopyOperatorHaar
+import Analysis.Laughlin.FourBody.CopyOperatorHaar
 
 namespace OAI
 

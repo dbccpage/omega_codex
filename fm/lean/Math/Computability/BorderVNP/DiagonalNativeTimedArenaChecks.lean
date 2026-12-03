@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeTimedArenaSchedule
-import computability.border_vnp.DiagonalNativeTimedArenaReject
+import Computability.BorderVNP.DiagonalNativeTimedArenaSchedule
+import Computability.BorderVNP.DiagonalNativeTimedArenaReject
 
 /-! # Both modes and the complete malformed-exterior test for the selected reader -/
 

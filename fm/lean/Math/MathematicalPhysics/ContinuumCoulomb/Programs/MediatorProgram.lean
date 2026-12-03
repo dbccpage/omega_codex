@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.MediatorParameters
-import mathematical_physics.continuum_coulomb.programs.PolynomialTimeSize
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorParameters
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialTimeSize
 
 namespace OAI
 

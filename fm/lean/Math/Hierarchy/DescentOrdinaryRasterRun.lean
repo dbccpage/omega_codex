@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRasterReturn
-import hierarchy.DescentVenueQuantityAny
+import Hierarchy.DescentOrdinaryRasterReturn
+import Hierarchy.DescentVenueQuantityAny
 
 namespace OAI
 /-! # Padded ordinary successor census after the original old-actor and six-role records -/

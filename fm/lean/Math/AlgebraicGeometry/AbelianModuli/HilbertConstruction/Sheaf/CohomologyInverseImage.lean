@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.SheafInverseImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.SheafInverseImage
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt

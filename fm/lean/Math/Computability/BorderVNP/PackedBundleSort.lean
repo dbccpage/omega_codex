@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomBundleHeader
-import computability.border_vnp.CellPacketGeometrySchema
-import computability.border_vnp.CellPacketGeometryPhysical
+import Computability.BorderVNP.PackedBottomBundleHeader
+import Computability.BorderVNP.CellPacketGeometrySchema
+import Computability.BorderVNP.CellPacketGeometryPhysical
 
 /-! # Stable sorting of the six public fields of each bottom-bundle header
 

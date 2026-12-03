@@ -1,7 +1,7 @@
-import category_theory.thomason.chains.FinalPositiveSimplexSupport
-import category_theory.thomason.chains.SimplexBasisHeight
-import category_theory.thomason.gray.DirectedGlobeUniversal
-import category_theory.thomason.gray.OrderedAtomGrouping
+import CategoryTheory.Thomason.Chains.FinalPositiveSimplexSupport
+import CategoryTheory.Thomason.Chains.SimplexBasisHeight
+import CategoryTheory.Thomason.Gray.DirectedGlobeUniversal
+import CategoryTheory.Thomason.Gray.OrderedAtomGrouping
 
 namespace OAI
 

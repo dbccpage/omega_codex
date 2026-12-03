@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.BinaryArithmetic
+import Combinatorics.ParityLifts.BinaryArithmetic
 
 namespace OAI
 

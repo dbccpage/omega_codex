@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ParameterBaseChange
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.KernelTuples
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ParameterBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.KernelTuples
 
 /-! # Parameter Kernels -/
 

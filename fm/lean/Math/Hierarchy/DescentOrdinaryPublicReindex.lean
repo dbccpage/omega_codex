@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedTransportPublic
-import hierarchy.DescentReachedSourceOperand
+import Hierarchy.DescentReachedTransportPublic
+import Hierarchy.DescentReachedSourceOperand
 
 namespace OAI
 /-! Reindex the actual occupied bit-recipe slot along the selected-world equality

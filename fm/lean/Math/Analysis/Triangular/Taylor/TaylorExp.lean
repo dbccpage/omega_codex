@@ -1,7 +1,7 @@
-import analysis.triangular.taylor.TaylorExp00
-import analysis.triangular.taylor.TaylorExp01
-import analysis.triangular.taylor.TaylorExp10
-import analysis.triangular.taylor.TaylorExp11
+import Analysis.Triangular.Taylor.TaylorExp00
+import Analysis.Triangular.Taylor.TaylorExp01
+import Analysis.Triangular.Taylor.TaylorExp10
+import Analysis.Triangular.Taylor.TaylorExp11
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.mass_action.TypeFamilyCertificate
-import analysis.mass_action.AffineLocalConstructor
+import Analysis.MassAction.TypeFamilyCertificate
+import Analysis.MassAction.AffineLocalConstructor
 
 namespace OAI
 

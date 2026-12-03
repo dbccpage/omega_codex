@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.SectorInduction
+import Analysis.PathSelection.SectorInduction
 
 namespace OAI
 

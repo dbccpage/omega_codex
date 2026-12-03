@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.matrix_signing.complexity.NaturalPolynomial
-import analysis.matrix_signing.optimization.Transition
-import analysis.matrix_signing.optimization.UpperIndex
-import analysis.matrix_signing.potential.PenaltyParameter
-import analysis.matrix_signing.complexity.BitSupport
-import analysis.matrix_signing.complexity.RationalGridBits
+import Analysis.MatrixSigning.Complexity.NaturalPolynomial
+import Analysis.MatrixSigning.Optimization.Transition
+import Analysis.MatrixSigning.Optimization.UpperIndex
+import Analysis.MatrixSigning.Potential.PenaltyParameter
+import Analysis.MatrixSigning.Complexity.BitSupport
+import Analysis.MatrixSigning.Complexity.RationalGridBits
 
 namespace OAI
 

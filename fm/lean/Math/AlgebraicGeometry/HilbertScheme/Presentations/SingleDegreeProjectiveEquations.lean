@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.FinitelyGeneratedHomogeneousIdeals
-import algebraic_geometry.hilbert_scheme.presentations.saturation.ChartIdeals
-import algebraic_geometry.hilbert_scheme.presentations.GeneratedDegreeRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.FinitelyGeneratedHomogeneousIdeals
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.ChartIdeals
+import AlgebraicGeometry.HilbertScheme.Presentations.GeneratedDegreeRelations
 
 /-! # Single Degree Projective Equations -/
 

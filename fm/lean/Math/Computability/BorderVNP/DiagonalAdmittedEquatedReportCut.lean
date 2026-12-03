@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalAdmittedReindexedReportData
+import Computability.BorderVNP.DiagonalAdmittedReindexedReportData
 
 /-! # Report readback on an identified preparation equivalence -/
 

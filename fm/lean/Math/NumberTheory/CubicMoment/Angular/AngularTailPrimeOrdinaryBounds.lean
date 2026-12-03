@@ -1,9 +1,9 @@
-import number_theory.cubic_moment.angular.AngularTailPrimeLowGroup
-import number_theory.cubic_moment.angular.AngularTailPrimeHeckeWindow
-import number_theory.cubic_moment.estimates.TailPrimeOrdinaryGroup
-import number_theory.cubic_moment.estimates.TailPrimeHeightRanges
-import number_theory.cubic_moment.estimates.PrimeBoxRange
-import number_theory.cubic_moment.estimates.ScaleFirstTailHeightPrefix
+import NumberTheory.CubicMoment.Angular.AngularTailPrimeLowGroup
+import NumberTheory.CubicMoment.Angular.AngularTailPrimeHeckeWindow
+import NumberTheory.CubicMoment.Estimates.TailPrimeOrdinaryGroup
+import NumberTheory.CubicMoment.Estimates.TailPrimeHeightRanges
+import NumberTheory.CubicMoment.Estimates.PrimeBoxRange
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailHeightPrefix
 
 namespace OAI
 

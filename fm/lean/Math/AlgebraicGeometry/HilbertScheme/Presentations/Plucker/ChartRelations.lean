@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.plucker.Relations
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.Relations
 
 /-! # Chart Relations -/
 

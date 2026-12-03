@@ -1,4 +1,4 @@
-import number_theory.power_free.RootPairHilbert
+import NumberTheory.PowerFree.RootPairHilbert
 
 namespace OAI
 

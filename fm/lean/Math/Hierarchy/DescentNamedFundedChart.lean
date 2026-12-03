@@ -1,8 +1,8 @@
-import hierarchy.DescentFundedCensusRoles
-import hierarchy.DescentFundedSetupRate
-import hierarchy.DescentFundedCensusRate
-import hierarchy.DescentDatedResetMiddle
-import hierarchy.DescentStageVenueChange
+import Hierarchy.DescentFundedCensusRoles
+import Hierarchy.DescentFundedSetupRate
+import Hierarchy.DescentFundedCensusRate
+import Hierarchy.DescentDatedResetMiddle
+import Hierarchy.DescentStageVenueChange
 
 namespace OAI
 /-! # The charged reset atlas and its remix are fixed by the earlier public date -/

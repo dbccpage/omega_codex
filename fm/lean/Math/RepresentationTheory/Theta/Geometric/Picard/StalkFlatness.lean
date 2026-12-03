@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.picard.StalkParameters
-import representation_theory.theta.geometric.StandardChartPicardFlatness
-import representation_theory.theta.geometric.StalkChartProjection
-import representation_theory.theta.geometric.FlatSourceLocalizations
+import RepresentationTheory.Theta.Geometric.Picard.StalkParameters
+import RepresentationTheory.Theta.Geometric.StandardChartPicardFlatness
+import RepresentationTheory.Theta.Geometric.StalkChartProjection
+import RepresentationTheory.Theta.Geometric.FlatSourceLocalizations
 
 /-! # Stalk Flatness -/
 

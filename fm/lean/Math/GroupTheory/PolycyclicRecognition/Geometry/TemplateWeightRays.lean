@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.TemplateSymmetries
-import group_theory.polycyclic_recognition.analysis.TemplateSupportOrder
-import group_theory.polycyclic_recognition.analysis.SupportDirectionCap
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateSymmetries
+import GroupTheory.PolycyclicRecognition.Analysis.TemplateSupportOrder
+import GroupTheory.PolycyclicRecognition.Analysis.SupportDirectionCap
 
 namespace OAI
 

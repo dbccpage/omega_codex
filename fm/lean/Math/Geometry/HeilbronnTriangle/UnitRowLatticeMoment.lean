@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.RowLatticeMoment
-import geometry.heilbronn_triangle.PrimePowerData
+import Geometry.HeilbronnTriangle.RowLatticeMoment
+import Geometry.HeilbronnTriangle.PrimePowerData
 
 namespace OAI
 

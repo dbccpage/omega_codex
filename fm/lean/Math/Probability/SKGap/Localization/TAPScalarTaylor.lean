@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.stability.StableFields
+import Probability.SKGap.Stability.StableFields
 
 namespace OAI
 

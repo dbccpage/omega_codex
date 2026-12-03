@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.CoherentRealKinetic
+import Analysis.CoulombIonization.Localization.CoherentRealKinetic
 
 namespace OAI
 

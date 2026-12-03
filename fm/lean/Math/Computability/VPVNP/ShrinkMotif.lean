@@ -1,6 +1,6 @@
-import computability.vpvnp.MotifConversion
-import computability.vpvnp.ShrinkMotifGraph
-import computability.vpvnp.WireCATZero
+import Computability.VPVNP.MotifConversion
+import Computability.VPVNP.ShrinkMotifGraph
+import Computability.VPVNP.WireCATZero
 
 /-!
 # Converting the six-party demands over every field

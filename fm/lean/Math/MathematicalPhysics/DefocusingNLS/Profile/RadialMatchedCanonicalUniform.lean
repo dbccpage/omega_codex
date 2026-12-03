@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCanonicalFluxLimit
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFreeBoundaryAnalytic
-import mathematical_physics.defocusing_nls.spectrum.SpectralJointUniformLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCanonicalFluxLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFreeBoundaryAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralJointUniformLimit
 
 namespace OAI
 

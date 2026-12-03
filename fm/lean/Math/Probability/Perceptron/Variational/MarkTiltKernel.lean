@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.DecoratedTiltTotal
+import Probability.Perceptron.Variational.DecoratedTiltTotal
 
 namespace OAI
 

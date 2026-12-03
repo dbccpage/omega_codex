@@ -1,4 +1,4 @@
-import analysis.free_entropy.SeriesNorm
+import Analysis.FreeEntropy.SeriesNorm
 
 namespace OAI
 

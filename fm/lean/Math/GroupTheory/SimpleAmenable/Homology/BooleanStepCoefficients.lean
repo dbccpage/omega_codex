@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.TorusStepFunctions
-import group_theory.simple_amenable.configurations.BooleanStages
-import group_theory.simple_amenable.configurations.StageOrder
+import GroupTheory.SimpleAmenable.PolygonGeometry.TorusStepFunctions
+import GroupTheory.SimpleAmenable.Configurations.BooleanStages
+import GroupTheory.SimpleAmenable.Configurations.StageOrder
 
 namespace OAI
 

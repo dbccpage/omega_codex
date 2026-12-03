@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_controlled.Ideal
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductPullback
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Ideal
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductPullback
 
 /-! # Center Permissibility -/
 

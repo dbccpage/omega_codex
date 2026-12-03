@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.UnramifiedFieldCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedPullbackRefinements
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.UnramifiedFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedPullbackRefinements
 
 /-! # Scheme Unramified Field Criterion -/
 

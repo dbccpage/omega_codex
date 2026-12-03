@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalBlockEnergySum
-import analysis.conductivity.variational.PhysicalEnergyContinuous
-import analysis.conductivity.flux.VariableBlockTensor
+import Analysis.Conductivity.Branching.PhysicalBlockEnergySum
+import Analysis.Conductivity.Variational.PhysicalEnergyContinuous
+import Analysis.Conductivity.Flux.VariableBlockTensor
 
 namespace OAI
 

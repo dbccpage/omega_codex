@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.PullbackValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.CoordinatePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.SectionPullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ComponentRatios
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.PullbackValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.CoordinatePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.SectionPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ComponentRatios
 
 /-! # Projective Coordinate Pullback -/
 

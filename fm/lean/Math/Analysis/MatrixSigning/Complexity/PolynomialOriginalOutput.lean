@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialOriginalSigning
-import analysis.matrix_signing.realization.OriginalOutputRoutine
+import Analysis.MatrixSigning.Complexity.PolynomialOriginalSigning
+import Analysis.MatrixSigning.Realization.OriginalOutputRoutine
 
 namespace OAI
 

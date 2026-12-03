@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRefreshHeaderGroup
-import computability.vpvnp.CompressorRefreshPrepareGroup
-import computability.vpvnp.CompressorPublishedHeadWindows
-import computability.vpvnp.CompressorDefaultSelection
-import computability.vpvnp.CompressorDeterministicGroup
+import Computability.VPVNP.CompressorRefreshHeaderGroup
+import Computability.VPVNP.CompressorRefreshPrepareGroup
+import Computability.VPVNP.CompressorPublishedHeadWindows
+import Computability.VPVNP.CompressorDefaultSelection
+import Computability.VPVNP.CompressorDeterministicGroup
 
 /-!
 # From a current graph boundary to the native refresh selector

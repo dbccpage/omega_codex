@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamContractionWireChecks
-import computability.border_vnp.TeamSiteEndpointRuns
+import Computability.BorderVNP.TeamContractionWireChecks
+import Computability.BorderVNP.TeamSiteEndpointRuns
 
 /-! # Gluing the physically shared handoff fields across all real sites
 

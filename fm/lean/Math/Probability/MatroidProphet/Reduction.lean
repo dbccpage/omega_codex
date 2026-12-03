@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Statements
-import probability.matroid_prophet.Gluing
+import Probability.MatroidProphet.Statements
+import Probability.MatroidProphet.Gluing
 import Mathlib.Tactic.NormNum
 
 namespace OAI

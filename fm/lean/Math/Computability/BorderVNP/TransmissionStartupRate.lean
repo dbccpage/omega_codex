@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionStartupArena
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.TransmissionStartupArena
+import Computability.BorderVNP.TeamScales
 
 /-! # Word bounds for the physically allocated startup regions -/
 

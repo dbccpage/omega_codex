@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.UniformBath
-import analysis.hard_sphere.conditioning.PhysicalObservation
+import Analysis.HardSphere.Geometry.UniformBath
+import Analysis.HardSphere.Conditioning.PhysicalObservation
 
 namespace OAI
 

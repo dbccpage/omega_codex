@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMDateSpillRelocate
-import hierarchy.ProtocolRAMTurnWindowRun
-import hierarchy.ProtocolRAMTurnText
+import Hierarchy.ProtocolRAMDateSpillRelocate
+import Hierarchy.ProtocolRAMTurnWindowRun
+import Hierarchy.ProtocolRAMTurnText
 
 namespace OAI
 /-! # Native chronological publication with the absolute chord digit on both sides -/

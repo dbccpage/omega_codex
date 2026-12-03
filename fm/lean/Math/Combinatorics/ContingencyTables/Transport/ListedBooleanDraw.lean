@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.ListedBooleanStep
+import Combinatorics.ContingencyTables.Transport.ListedBooleanStep
 
 namespace OAI
 

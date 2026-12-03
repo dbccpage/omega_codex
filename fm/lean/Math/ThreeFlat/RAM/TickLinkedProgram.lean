@@ -1,5 +1,5 @@
-import three_flat.ram.TickTextBudget
-import three_flat.ram.TickPublicData
+import ThreeFlat.RAM.TickTextBudget
+import ThreeFlat.RAM.TickPublicData
 
 namespace OAI
 /-! # Installing both native procedures in one age-uniform RAM text -/

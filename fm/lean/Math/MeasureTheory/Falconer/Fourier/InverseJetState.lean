@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.InverseAngularSymbol
-import measure_theory.falconer.geometry.SeededSeparation
-import measure_theory.falconer.angular.FactorizedAngularState
+import MeasureTheory.Falconer.Angular.InverseAngularSymbol
+import MeasureTheory.Falconer.Geometry.SeededSeparation
+import MeasureTheory.Falconer.Angular.FactorizedAngularState
 
 namespace OAI
 

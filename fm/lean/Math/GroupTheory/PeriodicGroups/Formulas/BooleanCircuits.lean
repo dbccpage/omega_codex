@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.periodic_groups.rules.Recognizer
-import group_theory.periodic_groups.machines.RegisterLoops
+import GroupTheory.PeriodicGroups.Rules.Recognizer
+import GroupTheory.PeriodicGroups.Machines.RegisterLoops
 
 namespace OAI
 

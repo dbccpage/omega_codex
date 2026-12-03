@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalDisjoint
+import Computability.VPVNP.PairTraversalDisjoint
 import Mathlib.Data.List.Chain
 
 /-!

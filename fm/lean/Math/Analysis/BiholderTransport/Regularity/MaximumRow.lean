@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.GraphInverse
-import analysis.biholder_transport.regularity.MaximumConfiguration
+import Analysis.BiholderTransport.Regularity.GraphInverse
+import Analysis.BiholderTransport.Regularity.MaximumConfiguration
 
 namespace OAI
 

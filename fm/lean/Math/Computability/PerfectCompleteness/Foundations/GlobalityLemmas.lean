@@ -4,14 +4,14 @@ import Mathlib.Basic.Real.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Finiteness.Basic
 import Mathlib.Tactic.Ring
-import computability.unique_games.analysis.A13IndexLemmas
-import computability.unique_games.analysis.A5FrequencyTransportLemmas
-import computability.unique_games.analysis.FiberEnergyLemmas
-import computability.unique_games.analysis.HybridCounting
-import computability.unique_games.analysis.MatrixNoiseLemmas
-import computability.unique_games.analysis.MatrixRestrictions
-import computability.unique_games.analysis.RestrictionLemmas
-import computability.unique_games.gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Analysis.A13IndexLemmas
+import Computability.UniqueGames.Analysis.A5FrequencyTransportLemmas
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Analysis.HybridCounting
+import Computability.UniqueGames.Analysis.MatrixNoiseLemmas
+import Computability.UniqueGames.Analysis.MatrixRestrictions
+import Computability.UniqueGames.Analysis.RestrictionLemmas
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
 
 namespace OAI
 

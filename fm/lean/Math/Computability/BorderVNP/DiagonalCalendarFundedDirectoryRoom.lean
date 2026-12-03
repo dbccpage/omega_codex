@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarSlottedWriterRoom
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalCalendarSlottedWriterRoom
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
 
 /-! # Bounds for the issued writer at the startup geometry address -/
 

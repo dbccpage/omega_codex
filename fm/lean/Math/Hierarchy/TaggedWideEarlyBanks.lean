@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedLayout
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.TaggedWideDatedLayout
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # Rounded chronological role and ballot banks fit before the first native control write -/

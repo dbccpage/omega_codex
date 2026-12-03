@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryEnergy
 
 namespace OAI
 

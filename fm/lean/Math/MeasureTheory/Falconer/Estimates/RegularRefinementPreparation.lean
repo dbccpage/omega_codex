@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.BuildRegularRefinement
+import MeasureTheory.Falconer.Estimates.BuildRegularRefinement
 
 namespace OAI
 

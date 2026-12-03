@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialModeConstruction
-import geometry.surface_immersion.geometry.FiniteParametrixPowers
+import Geometry.SurfaceImmersion.Correction.PolynomialModeConstruction
+import Geometry.SurfaceImmersion.Geometry.FiniteParametrixPowers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.OneReflectionEnergy
-import number_theory.dirichlet_l.moments.DetectorDictionaryUniformTests
+import NumberTheory.DirichletL.Moments.OneReflectionEnergy
+import NumberTheory.DirichletL.Moments.DetectorDictionaryUniformTests
 
 namespace OAI
 

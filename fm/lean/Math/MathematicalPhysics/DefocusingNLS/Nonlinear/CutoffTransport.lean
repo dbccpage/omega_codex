@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffLaplacian
-import mathematical_physics.defocusing_nls.linear.ExpandingFreeStep
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffLaplacian
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFreeStep
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

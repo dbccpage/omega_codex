@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.progressions.estimates.FiniteGraphEnergy
-import combinatorics.progressions.estimates.RoundingRecoveryScale
-import combinatorics.progressions.linear.CommonRankCoefficientCorrections
+import Combinatorics.Progressions.Estimates.FiniteGraphEnergy
+import Combinatorics.Progressions.Estimates.RoundingRecoveryScale
+import Combinatorics.Progressions.Linear.CommonRankCoefficientCorrections
 
 namespace OAI
 

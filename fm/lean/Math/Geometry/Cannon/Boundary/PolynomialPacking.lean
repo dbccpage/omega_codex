@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.boundary.WordBall
+import Geometry.Cannon.Boundary.WordBall
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafImage
+import Computability.VPVNP.PairSimulationLeafImage
 
 /-!
 # Reloading leaf operands at the descriptor visit

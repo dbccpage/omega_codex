@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.DatumBounds
-import mathematical_physics.boltzmann.collision.AxialSecondMismatch
-import mathematical_physics.boltzmann.jets.JetCoreConvergence
-import mathematical_physics.boltzmann.jets.JetProfiles
+import MathematicalPhysics.Boltzmann.Branching.DatumBounds
+import MathematicalPhysics.Boltzmann.Collision.AxialSecondMismatch
+import MathematicalPhysics.Boltzmann.Jets.JetCoreConvergence
+import MathematicalPhysics.Boltzmann.Jets.JetProfiles
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Topology.Algebra.Order.Floor
 

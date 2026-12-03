@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.planar_graphs.PlanarBounds
-import geometry.cannon.plane_topology.RetainedFacesSurplus
-import geometry.cannon.plane_topology.VertexLinkOrder
-import geometry.cannon.circle_packing.OrientedArea
+import Geometry.Cannon.PlanarGraphs.PlanarBounds
+import Geometry.Cannon.PlaneTopology.RetainedFacesSurplus
+import Geometry.Cannon.PlaneTopology.VertexLinkOrder
+import Geometry.Cannon.CirclePacking.OrientedArea
 
 namespace OAI
 

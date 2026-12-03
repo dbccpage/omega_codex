@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.GlobalEquation
+import Geometry.ComplexTorus.RiemannProjectivity.GlobalEquation
 import Mathlib.Algebra.Module.Submodule.Union
-import geometry.complex_torus.riemann_projectivity.AnalyticCone
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticCone
 
 /-! # Separating Linear Coordinates -/
 

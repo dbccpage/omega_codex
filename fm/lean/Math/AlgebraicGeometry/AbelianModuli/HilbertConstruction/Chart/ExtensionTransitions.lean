@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.DegreeChartExtensions
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.DegreeChartExtensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
 
 /-! # Extension Transitions -/
 

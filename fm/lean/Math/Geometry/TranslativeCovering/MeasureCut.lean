@@ -1,4 +1,4 @@
-import geometry.translative_covering.BlockDimension
+import Geometry.TranslativeCovering.BlockDimension
 
 namespace OAI
 

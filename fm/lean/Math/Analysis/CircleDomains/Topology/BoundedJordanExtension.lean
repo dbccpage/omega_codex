@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CenteredJordanCoordinate
+import Analysis.CircleDomains.Topology.CenteredJordanCoordinate
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.paths.Admissible
-import analysis.hard_sphere.allocation.PhysicalGroupComparison
-import analysis.hard_sphere.orbitals.PhysicalOrbitalReference
+import Analysis.HardSphere.Paths.Admissible
+import Analysis.HardSphere.Allocation.PhysicalGroupComparison
+import Analysis.HardSphere.Orbitals.PhysicalOrbitalReference
 
 namespace OAI
 

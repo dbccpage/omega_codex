@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewFieldCount
-import computability.border_vnp.DiagonalExternalSewPortIndex
+import Computability.BorderVNP.DiagonalExternalSewFieldCount
+import Computability.BorderVNP.DiagonalExternalSewPortIndex
 
 /-! # Public addresses of occupied intervals in the actual skipped-partner fields -/
 

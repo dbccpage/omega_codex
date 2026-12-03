@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszNormalizedStep
+import NumberTheory.TwoPoint.Halasz.HalaszNormalizedStep
 
 namespace OAI
 

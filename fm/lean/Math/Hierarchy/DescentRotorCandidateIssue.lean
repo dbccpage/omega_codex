@@ -1,6 +1,6 @@
-import hierarchy.DescentInstalledRotorCandidate
-import hierarchy.DescentRotorStencilMode
-import hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentInstalledRotorCandidate
+import Hierarchy.DescentRotorStencilMode
+import Hierarchy.DescentIssuedGoodHeaders
 
 namespace OAI
 /-! # Short per-operation cable candidates from the actual reset's prior fields -/

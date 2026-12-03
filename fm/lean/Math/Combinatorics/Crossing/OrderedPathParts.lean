@@ -1,5 +1,5 @@
-import combinatorics.crossing.AffinePathHalves
-import combinatorics.crossing.AlternatingPaths
+import Combinatorics.Crossing.AffinePathHalves
+import Combinatorics.Crossing.AlternatingPaths
 
 namespace OAI
 

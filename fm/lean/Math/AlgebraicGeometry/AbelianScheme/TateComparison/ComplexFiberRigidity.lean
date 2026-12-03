@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexPELRigidity
-import algebraic_geometry.abelian_scheme.tate_comparison.FiberPolarizationType
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexPELRigidity
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiberPolarizationType
 
 /-! # Complex Fiber Rigidity -/
 

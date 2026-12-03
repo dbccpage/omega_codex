@@ -1,6 +1,6 @@
-import analysis.markov_type.FiniteWalkWitness
-import analysis.markov_type.MarkedPaths
-import analysis.markov_type.TailMoment
+import Analysis.MarkovType.FiniteWalkWitness
+import Analysis.MarkovType.MarkedPaths
+import Analysis.MarkovType.TailMoment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.metric_entropy.DimensionRatio
+import Analysis.MetricEntropy.DimensionRatio
 import Mathlib.Data.Nat.Prime.Defs
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas

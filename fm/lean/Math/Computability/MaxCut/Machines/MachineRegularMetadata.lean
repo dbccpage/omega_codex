@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineRegularLift
+import Computability.MaxCut.Machines.MachineRegularLift
 
 namespace OAI
 

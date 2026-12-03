@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.BalancedFourExt
+import Algebra.AuslanderReiten.Tensor.BalancedFourExt
 import Mathlib.Algebra.Category.ModuleCat.Basic
 
 namespace OAI

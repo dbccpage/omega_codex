@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ExistsSphericalScalarProducer
-import geometry.smooth_yau.geometry.ChartGradientProjectionCongrNhds
+import Geometry.SmoothYau.Estimates.ExistsSphericalScalarProducer
+import Geometry.SmoothYau.Geometry.ChartGradientProjectionCongrNhds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycles.functoriality.Covering
-import algebraic_geometry.cycle_class.geometric.ComplexFundamentalNaturality
-import algebraic_geometry.cycle_class.geometric.OpenFundamental
+import AlgebraicGeometry.Cycles.Functoriality.Covering
+import AlgebraicGeometry.CycleClass.Geometric.ComplexFundamentalNaturality
+import AlgebraicGeometry.CycleClass.Geometric.OpenFundamental
 
 /-! # Local Orientation -/
 

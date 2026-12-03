@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteGoodPartTransfer
-import combinatorics.progressions.probability.WeightedSupportedComplexMixture
+import Combinatorics.Progressions.Estimates.FiniteGoodPartTransfer
+import Combinatorics.Progressions.Probability.WeightedSupportedComplexMixture
 
 namespace OAI
 

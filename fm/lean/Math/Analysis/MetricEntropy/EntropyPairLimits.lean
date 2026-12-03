@@ -1,5 +1,5 @@
-import analysis.metric_entropy.EntropyPair
-import analysis.metric_entropy.Asymptotics
+import Analysis.MetricEntropy.EntropyPair
+import Analysis.MetricEntropy.Asymptotics
 
 namespace OAI
 

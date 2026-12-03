@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshSelectedDomain
-import computability.vpvnp.PairRefreshSelectedPublished
-import computability.vpvnp.PairVertexRoleNativeLeaf
+import Computability.VPVNP.PairRefreshSelectedDomain
+import Computability.VPVNP.PairRefreshSelectedPublished
+import Computability.VPVNP.PairVertexRoleNativeLeaf
 
 /-! # Exact native refresh execution on the selected vertex domain -/
 

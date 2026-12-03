@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedNumberRates
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentSeedNumberRates
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # Room for the short digits in the initial epoch -/

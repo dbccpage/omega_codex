@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.Betti
-import algebraic_geometry.cycle_class.thom.ComponentProduct
-import algebraic_topology.kunneth.CupPullbackSingular
+import AlgebraicGeometry.CycleClass.Thom.Betti
+import AlgebraicGeometry.CycleClass.Thom.ComponentProduct
+import AlgebraicTopology.Kunneth.CupPullbackSingular
 
 /-! # Component Restriction -/
 

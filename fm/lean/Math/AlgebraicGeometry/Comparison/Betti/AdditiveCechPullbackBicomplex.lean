@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.cech.PullbackNaturality
-import algebraic_geometry.comparison.betti.cech.FunctorAdditive
+import AlgebraicGeometry.Comparison.Betti.Cech.PullbackNaturality
+import AlgebraicGeometry.Comparison.Betti.Cech.FunctorAdditive
 
 /-! # Additive Cech Pullback Bicomplex -/
 

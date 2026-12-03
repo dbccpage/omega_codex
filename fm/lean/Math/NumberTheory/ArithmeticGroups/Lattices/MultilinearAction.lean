@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.MultilinearBasisCoordinates
-import number_theory.arithmetic_groups.lattices.CoordinateRepresentation
+import NumberTheory.ArithmeticGroups.Lattices.MultilinearBasisCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.CoordinateRepresentation
 
 /-! # Multilinear Action -/
 

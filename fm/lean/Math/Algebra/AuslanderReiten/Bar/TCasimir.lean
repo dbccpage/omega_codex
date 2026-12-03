@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cocycles.CocycleTwist
-import algebra.auslander_reiten.bar.BarCasimir
+import Algebra.AuslanderReiten.Cocycles.CocycleTwist
+import Algebra.AuslanderReiten.Bar.BarCasimir
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 namespace OAI

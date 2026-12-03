@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.AlgebraSheafScalars
-import number_theory.padic_hodge.integral_comparison.SchemeModuleSheafification
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraSheafScalars
+import NumberTheory.PadicHodge.IntegralComparison.SchemeModuleSheafification
 
 /-! # Algebra Sheafification Scalars -/
 

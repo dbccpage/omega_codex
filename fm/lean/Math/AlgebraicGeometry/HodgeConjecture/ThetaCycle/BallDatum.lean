@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Cm
-import number_theory.approximation.Weak
-import geometry.complex_ball.Fields
-import algebraic_geometry.hodge_conjecture.hecke_cycles.StandardLattice
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Cm
+import NumberTheory.Approximation.Weak
+import Geometry.ComplexBall.Fields
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.StandardLattice
 
 /-! # Ball Datum -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.PointSupport
-import algebraic_geometry.divisors.line_bundles.affine_line.HorizontalCycle
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.PointSupport
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.HorizontalCycle
 
 /-! # Point Relation -/
 

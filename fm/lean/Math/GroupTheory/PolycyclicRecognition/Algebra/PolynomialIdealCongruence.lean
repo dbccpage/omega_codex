@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialSubalgebraFiltration
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialSubalgebraFiltration
 
 namespace OAI
 

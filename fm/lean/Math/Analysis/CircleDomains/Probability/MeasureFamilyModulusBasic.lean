@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PublishedMeasureDuality
+import Analysis.CircleDomains.Probability.PublishedMeasureDuality
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 
 namespace OAI

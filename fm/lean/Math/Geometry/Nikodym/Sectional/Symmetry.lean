@@ -1,4 +1,4 @@
-import geometry.nikodym.sectional.MetricDerivative
+import Geometry.Nikodym.Sectional.MetricDerivative
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.SmoothCoordinateMetric

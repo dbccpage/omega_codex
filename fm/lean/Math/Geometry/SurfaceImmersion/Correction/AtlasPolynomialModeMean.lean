@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.AtlasCombinedModes
-import geometry.surface_immersion.correction.PolynomialQuadrature
-import geometry.surface_immersion.correction.AtlasSupportedPolynomialQuadratic
-import geometry.surface_immersion.correction.AtlasMetricLocalModel
+import Geometry.SurfaceImmersion.Correction.AtlasCombinedModes
+import Geometry.SurfaceImmersion.Correction.PolynomialQuadrature
+import Geometry.SurfaceImmersion.Correction.AtlasSupportedPolynomialQuadratic
+import Geometry.SurfaceImmersion.Correction.AtlasMetricLocalModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.GeometricTorsionPoints
+import ArithmeticGeometry.OrdinaryLocus.Openness.GeometricTorsionPoints
 
 /-! # Finite Rational Points -/
 

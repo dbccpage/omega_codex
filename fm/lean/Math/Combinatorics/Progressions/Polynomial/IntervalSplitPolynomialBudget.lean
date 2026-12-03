@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.IntervalSplitBudget
+import Combinatorics.Progressions.Dynamics.IntervalSplitBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceCostFormula
-import three_flat.diagonal.TraceStaticPorts
+import ThreeFlat.Diagonal.TraceCostFormula
+import ThreeFlat.Diagonal.TraceStaticPorts
 
 namespace OAI
 /-! # Number of row ports and total shared variables -/

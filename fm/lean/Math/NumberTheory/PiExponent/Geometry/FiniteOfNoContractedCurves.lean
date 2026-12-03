@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.IntegralCurveExistence
-import number_theory.pi_exponent.local_algebra.FiniteFromClosedFibers
+import NumberTheory.PiExponent.Geometry.IntegralCurveExistence
+import NumberTheory.PiExponent.LocalAlgebra.FiniteFromClosedFibers
 
 namespace OAI
 

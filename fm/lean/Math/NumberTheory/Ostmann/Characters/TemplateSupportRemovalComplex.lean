@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PolynomialFlagReplacementFiniteFamily
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagReplacementFiniteFamily
 
 namespace OAI
 

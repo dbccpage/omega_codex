@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularFrozenMetrics
+import Geometry.RCD.Coordinates.RegularFrozenMetrics
 
 namespace OAI
 

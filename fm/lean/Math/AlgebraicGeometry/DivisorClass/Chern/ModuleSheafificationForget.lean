@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.complex.SheafForget
-import algebraic_topology.de_rham.comparison.RationalSheafForget
-import algebraic_topology.cohomology.singular.SheafQuasiIso
+import AlgebraicGeometry.DivisorClass.Chern.Complex.SheafForget
+import AlgebraicTopology.DeRham.Comparison.RationalSheafForget
+import AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
 import Mathlib.CategoryTheory.Sites.PreservesSheafification
 
 /-! # Module Sheafification Forget -/

@@ -1,7 +1,7 @@
-import analysis.circle_domains.uniformization.SmoothMetricPlaneModel
-import analysis.circle_domains.topology.PrincipalSphereCharts
-import analysis.circle_domains.topology.ConformalSphericalMetric
-import analysis.circle_domains.uniformization.SmoothMetricUniformization
+import Analysis.CircleDomains.Uniformization.SmoothMetricPlaneModel
+import Analysis.CircleDomains.Topology.PrincipalSphereCharts
+import Analysis.CircleDomains.Topology.ConformalSphericalMetric
+import Analysis.CircleDomains.Uniformization.SmoothMetricUniformization
 
 namespace OAI
 

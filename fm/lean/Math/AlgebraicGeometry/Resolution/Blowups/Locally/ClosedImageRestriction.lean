@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.open.IdealSheafBaseChange
-import algebraic_geometry.resolution.blowups.SupportedBlowupSmoothGluing
+import AlgebraicGeometry.Resolution.Blowups.Open.IdealSheafBaseChange
+import AlgebraicGeometry.Resolution.Blowups.SupportedBlowupSmoothGluing
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! # Closed Image Restriction -/

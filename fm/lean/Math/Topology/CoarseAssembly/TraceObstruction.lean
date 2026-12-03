@@ -1,6 +1,6 @@
-import topology.coarse_assembly.CongruenceQuotients
-import topology.coarse_assembly.TraceSeparation
-import topology.coarse_assembly.Holonomy
+import Topology.CoarseAssembly.CongruenceQuotients
+import Topology.CoarseAssembly.TraceSeparation
+import Topology.CoarseAssembly.Holonomy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteTeamContraction
+import Computability.BorderVNP.FiniteTeamContraction
 
 /-! # Finite-field evaluation of the full physical layout
 

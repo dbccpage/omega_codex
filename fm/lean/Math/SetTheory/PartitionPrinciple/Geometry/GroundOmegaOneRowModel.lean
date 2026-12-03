@@ -1,4 +1,4 @@
-import set_theory.partition_principle.models.GroundInternalRowChoice
+import SetTheory.PartitionPrinciple.Models.GroundInternalRowChoice
 
 namespace OAI
 

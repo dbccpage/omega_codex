@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedIdealGridEnvelope
+import Combinatorics.Progressions.Sampling.AllocatedIdealGridEnvelope
 
 namespace OAI
 

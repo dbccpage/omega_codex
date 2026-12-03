@@ -1,9 +1,9 @@
 import Mathlib.Algebra.BigOperators.Intervals
-import number_theory.catalan.arithmetic.FinitePlaceNumerics
-import number_theory.catalan.arithmetic.FinitePlacePartialAssembly
-import number_theory.catalan.arithmetic.OddPrimeLossNormalization
-import number_theory.catalan.arithmetic.OddPrimeUpperPoolEnumeration
-import number_theory.catalan.determinants.OddLowerMinorTransfer
+import NumberTheory.Catalan.Arithmetic.FinitePlaceNumerics
+import NumberTheory.Catalan.Arithmetic.FinitePlacePartialAssembly
+import NumberTheory.Catalan.Arithmetic.OddPrimeLossNormalization
+import NumberTheory.Catalan.Arithmetic.OddPrimeUpperPoolEnumeration
+import NumberTheory.Catalan.Determinants.OddLowerMinorTransfer
 
 namespace OAI
 

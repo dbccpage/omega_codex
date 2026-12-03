@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.PencilRecovery
-import analysis.hyperbolic_cones.SpectralBounds
+import Analysis.HyperbolicCones.PencilRecovery
+import Analysis.HyperbolicCones.SpectralBounds
 
 namespace OAI
 

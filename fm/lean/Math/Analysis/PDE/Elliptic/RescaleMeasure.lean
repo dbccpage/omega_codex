@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.Scaling
+import Analysis.PDE.Elliptic.Scaling
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 open Set _root_.MeasureTheory _root_.MeasureTheory.Measure

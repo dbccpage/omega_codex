@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStencilPitch
+import Hierarchy.DescentResetStencilPitch
 
 namespace OAI
 /-! The signed output field and the complete gather key both fit the shared stencil pitch. -/

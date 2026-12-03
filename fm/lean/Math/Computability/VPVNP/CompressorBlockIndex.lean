@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBlockProgram
+import Computability.VPVNP.CompressorBlockProgram
 
 /-!
 # Selector visits in the fixed chronological block

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.DimensionalRateContinuity
+import Geometry.RCD.Metric.DimensionalRateContinuity
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

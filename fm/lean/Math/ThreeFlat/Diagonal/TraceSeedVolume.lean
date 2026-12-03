@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceDiagonalBudget
+import ThreeFlat.Diagonal.TraceDiagonalBudget
 
 namespace OAI
 /-! # The complete physical H seed adds polynomially many bits and instructions -/

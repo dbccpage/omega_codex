@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.PolygonAction
+import GroupTheory.SimpleAmenable.PolygonGeometry.PolygonAction
 
 namespace OAI
 

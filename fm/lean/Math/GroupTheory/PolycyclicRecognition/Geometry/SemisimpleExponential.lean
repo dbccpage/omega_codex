@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleSpectralOperator
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleSpectralOperator
 import Mathlib.Analysis.SpecialFunctions.Exponential
 
 namespace OAI

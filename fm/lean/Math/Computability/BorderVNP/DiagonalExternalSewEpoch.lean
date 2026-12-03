@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewAncestry
-import computability.border_vnp.DiagonalSiteExecution
+import Computability.BorderVNP.DiagonalExternalSewAncestry
+import Computability.BorderVNP.DiagonalSiteExecution
 
 /-! # Actual site-to-site execution retains every external attachment -/
 

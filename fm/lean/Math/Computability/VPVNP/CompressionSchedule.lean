@@ -1,7 +1,7 @@
-import computability.vpvnp.WireExpanders
-import computability.vpvnp.DegreeRefreshSupply
-import computability.vpvnp.PackedShrinkStep
-import computability.vpvnp.PackingLanes
+import Computability.VPVNP.WireExpanders
+import Computability.VPVNP.DegreeRefreshSupply
+import Computability.VPVNP.PackedShrinkStep
+import Computability.VPVNP.PackingLanes
 
 /-!
 # Choosing one fixed compression block

@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedWideTerminal
+import Hierarchy.ProbeFixedWideTerminal
 
 namespace OAI
 /-! # Physical bounds for the original eleven-column terminal role tape -/

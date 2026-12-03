@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverRootFrame
+import Hierarchy.TraceReceiverRootFrame
 
 namespace OAI
 /-! # Numeric read separation for every issued gather command -/

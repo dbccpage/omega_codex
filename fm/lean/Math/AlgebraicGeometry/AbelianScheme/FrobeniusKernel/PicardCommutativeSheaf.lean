@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterPicard
-import algebraic_geometry.picard.homomorphisms.DualHomomorphism
-import algebraic_geometry.abelian_scheme.cartier_duality.CommutativeSheavesAb
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CommGroupTypeMap
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterPicard
+import AlgebraicGeometry.Picard.Homomorphisms.DualHomomorphism
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CommutativeSheavesAb
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CommGroupTypeMap
 
 /-! # Picard Commutative Sheaf -/
 

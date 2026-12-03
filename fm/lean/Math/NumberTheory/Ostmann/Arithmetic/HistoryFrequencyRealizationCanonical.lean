@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealization
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealization
 
 namespace OAI
 

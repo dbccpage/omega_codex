@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactCoreAnnihilator
-import geometry.weak_hessian.local_bounds.TestScaling
+import Geometry.WeakHessian.Calculus.CompactCoreAnnihilator
+import Geometry.WeakHessian.LocalBounds.TestScaling
 
 namespace OAI
 

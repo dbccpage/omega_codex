@@ -1,5 +1,5 @@
-import probability.matroid_prophet.pivots.Phases
-import probability.matroid_prophet.residual.Generators
+import Probability.MatroidProphet.Pivots.Phases
+import Probability.MatroidProphet.Residual.Generators
 import Mathlib.Data.Int.Interval
 
 namespace OAI

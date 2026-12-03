@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedFieldPairInput
-import probability.invariant_ising.core.UnrestrictedEndpointKernel
-import probability.invariant_ising.magnetic.RestrictedFieldRootLoss
+import Probability.InvariantIsing.Magnetic.RestrictedFieldPairInput
+import Probability.InvariantIsing.Core.UnrestrictedEndpointKernel
+import Probability.InvariantIsing.Magnetic.RestrictedFieldRootLoss
 
 namespace OAI
 

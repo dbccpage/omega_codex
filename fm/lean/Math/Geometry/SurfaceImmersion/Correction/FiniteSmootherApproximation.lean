@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.FiniteSmootherBounds
+import Geometry.SurfaceImmersion.Correction.FiniteSmootherBounds
 
 namespace OAI
 

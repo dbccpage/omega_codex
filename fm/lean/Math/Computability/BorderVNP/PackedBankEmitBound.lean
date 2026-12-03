@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankEmit
-import computability.border_vnp.PackedBankHeaderCapacity
+import Computability.BorderVNP.PackedBankEmit
+import Computability.BorderVNP.PackedBankHeaderCapacity
 
 /-! # Word-width sufficiency for the complete packet emitter
 

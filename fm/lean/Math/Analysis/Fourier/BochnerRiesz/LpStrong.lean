@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.StrongConvergence
+import Analysis.Fourier.BochnerRiesz.StrongConvergence
 
 open OAI.Analysis.Fourier.Wave
 

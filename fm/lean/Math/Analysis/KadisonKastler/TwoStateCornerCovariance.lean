@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoStateCornerCocycle
-import analysis.kadison_kastler.TwoStateCornerEmbedding
+import Analysis.KadisonKastler.TwoStateCornerCocycle
+import Analysis.KadisonKastler.TwoStateCornerEmbedding
 
 namespace OAI
 

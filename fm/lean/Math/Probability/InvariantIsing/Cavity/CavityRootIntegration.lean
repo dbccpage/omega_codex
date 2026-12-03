@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityQuadraticNormalizer
-import probability.ising_perceptron.NormalizedRestrictionPi
+import Probability.InvariantIsing.Cavity.CavityQuadraticNormalizer
+import Probability.IsingPerceptron.NormalizedRestrictionPi
 
 namespace OAI
 

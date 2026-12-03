@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedPreviousPrimitive
-import hierarchy.DescentDatedCanonicalBirthRegisters
-import hierarchy.DescentDatedRolePriorFrames
-import hierarchy.DescentDatedHomeBook
+import Hierarchy.DescentDatedPreviousPrimitive
+import Hierarchy.DescentDatedCanonicalBirthRegisters
+import Hierarchy.DescentDatedRolePriorFrames
+import Hierarchy.DescentDatedHomeBook
 
 namespace OAI
 /-! # The previous primitive input of the dated terminal checkpoint -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationBasic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ClippedInverse
+import Probability.Ballisticity.Estimates.ClippedInverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.pressure.RandomOrbitIntegration
-import probability.invariant_ising.pressure.UniformPhysicalTail
+import Probability.InvariantIsing.Pressure.RandomOrbitIntegration
+import Probability.InvariantIsing.Pressure.UniformPhysicalTail
 
 namespace OAI
 

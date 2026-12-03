@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.DiagonalInjectiveLevelHomotopy
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveSectionLevelCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.DiagonalInjectiveLevelHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveSectionLevelCoordinates
 
 /-! # Injective Level Map Coordinates -/
 

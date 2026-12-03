@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.TowerCochainExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.HomologySupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.TowerCochainExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.HomologySupport
 
 /-! # Field Support -/
 

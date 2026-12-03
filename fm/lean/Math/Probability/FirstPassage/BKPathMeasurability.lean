@@ -1,4 +1,4 @@
-import probability.first_passage.BKQuantization
+import Probability.FirstPassage.BKQuantization
 import Mathlib.MeasureTheory.Function.Floor
 
 namespace OAI

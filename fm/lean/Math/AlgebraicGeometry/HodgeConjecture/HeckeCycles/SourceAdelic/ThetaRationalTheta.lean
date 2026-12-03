@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaJacobiComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaOscillatorFactor
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ThetaFactor
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.ScalarComparison
-import representation_theory.theta.adelic.DataTheta
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FunctionSurjectiveExt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaJacobiComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaOscillatorFactor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ThetaFactor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.ScalarComparison
+import RepresentationTheory.Theta.Adelic.DataTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FunctionSurjectiveExt
 
 /-! # Theta Rational Theta -/
 

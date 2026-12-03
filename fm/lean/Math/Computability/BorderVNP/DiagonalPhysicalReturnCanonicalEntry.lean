@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedCanonicalHost
-import computability.border_vnp.DiagonalReportSourcePlacement
+import Computability.BorderVNP.DiagonalPublishedCanonicalHost
+import Computability.BorderVNP.DiagonalReportSourcePlacement
 
 /-! # The canonical report words on the actual epoch and directory returns -/
 

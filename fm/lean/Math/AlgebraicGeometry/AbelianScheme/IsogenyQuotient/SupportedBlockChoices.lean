@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OppositeKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OppositeKernel
 
 /-! # Supported Block Choices -/
 

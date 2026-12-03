@@ -1,5 +1,5 @@
-import hierarchy.DegreeBorder
-import hierarchy.ModelMap
+import Hierarchy.DegreeBorder
+import Hierarchy.ModelMap
 
 namespace OAI
 /-! # Exact formula and ABP families in their degree-component border models -/

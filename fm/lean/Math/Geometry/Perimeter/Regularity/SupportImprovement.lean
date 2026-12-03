@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.SupportAffineEstimate
+import Geometry.Perimeter.Regularity.SupportAffineEstimate
 
 namespace OAI
 

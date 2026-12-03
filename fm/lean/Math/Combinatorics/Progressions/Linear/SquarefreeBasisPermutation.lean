@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.StdBasis
-import combinatorics.progressions.estimates.SquarefreePermutationFiltration
-import combinatorics.progressions.linear.BasisGradedCoordinateBasis
+import Combinatorics.Progressions.Estimates.SquarefreePermutationFiltration
+import Combinatorics.Progressions.Linear.BasisGradedCoordinateBasis
 
 namespace OAI
 

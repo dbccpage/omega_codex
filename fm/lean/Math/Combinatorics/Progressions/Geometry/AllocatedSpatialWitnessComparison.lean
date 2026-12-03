@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.AllocatedSpatialResidueMaskedComparison
-import combinatorics.progressions.lattices.SelectedResidueMaskedTest
-import combinatorics.progressions.probability.AllocatedMaskedCoefficientHaarLaw
+import Combinatorics.Progressions.Lattices.AllocatedSpatialResidueMaskedComparison
+import Combinatorics.Progressions.Lattices.SelectedResidueMaskedTest
+import Combinatorics.Progressions.Probability.AllocatedMaskedCoefficientHaarLaw
 
 namespace OAI
 

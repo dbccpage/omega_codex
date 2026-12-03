@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.AntiholomorphicContraction
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicContraction
 
 /-! # Antiholomorphic Contraction Anticommutation -/
 

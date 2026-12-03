@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.BarrierRetainedComparisonBarrier
-import analysis.coulomb_ionization.thomas_fermi.InverseThresholdLimitBarrier
+import Analysis.CoulombIonization.RadialBounds.BarrierRetainedComparisonBarrier
+import Analysis.CoulombIonization.ThomasFermi.InverseThresholdLimitBarrier
 
 namespace OAI
 

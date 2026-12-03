@@ -1,5 +1,5 @@
 import Mathlib.Topology.Algebra.GroupWithZero
-import combinatorics.progressions.probability.MixedCoveredDensityMass
+import Combinatorics.Progressions.Probability.MixedCoveredDensityMass
 
 namespace OAI
 

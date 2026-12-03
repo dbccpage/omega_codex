@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.FiniteCorners
+import Analysis.InterpolatedFactors.FiniteCorners
 
 namespace OAI
 

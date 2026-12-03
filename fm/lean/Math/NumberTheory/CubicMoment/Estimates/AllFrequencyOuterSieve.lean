@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.NoncubeOuterSieve
-import number_theory.cubic_moment.estimates.CubeFrequencies
-import number_theory.cubic_gram.CubicOperator
+import NumberTheory.CubicMoment.Estimates.NoncubeOuterSieve
+import NumberTheory.CubicMoment.Estimates.CubeFrequencies
+import NumberTheory.CubicGram.CubicOperator
 
 namespace OAI
 

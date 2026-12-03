@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.PrincipalCycle
-import algebraic_geometry.intersection_theory.projection_formula.support.DivisorImage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.PrincipalCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.DivisorImage
 
 /-! # Nested Cycle Relation -/
 

@@ -1,6 +1,6 @@
-import hierarchy.Catalyst
-import hierarchy.TaggedData
-import three_flat.bit_network.PinMap
+import Hierarchy.Catalyst
+import Hierarchy.TaggedData
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # Pinning matching zero padding on actual tagged networks -/

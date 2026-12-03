@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.MarkingOrientation
+import Combinatorics.SharpRamsey.Marking.MarkingOrientation
 
 namespace OAI
 

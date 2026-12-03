@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FixedPositiveCoefficientSource
-import combinatorics.progressions.geometry.PrincipalCoefficientPositiveSupport
+import Combinatorics.Progressions.Estimates.FixedPositiveCoefficientSource
+import Combinatorics.Progressions.Geometry.PrincipalCoefficientPositiveSupport
 
 namespace OAI
 

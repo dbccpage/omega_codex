@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_frame.Polynomials
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveFrame.Polynomials
 
 /-! # Labeled Determinant Polynomials -/
 

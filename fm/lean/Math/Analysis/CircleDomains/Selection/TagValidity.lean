@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.TagContainment
+import Analysis.CircleDomains.Selection.TagContainment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ScalarRegionLowerRange
-import analysis.circle_domains.topology.RetainedImageBoundary
+import Analysis.CircleDomains.Selection.ScalarRegionLowerRange
+import Analysis.CircleDomains.Topology.RetainedImageBoundary
 
 namespace OAI
 

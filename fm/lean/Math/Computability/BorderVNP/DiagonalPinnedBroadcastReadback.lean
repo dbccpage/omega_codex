@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedPinnedHost
-import computability.border_vnp.DiagonalPinnedScheduledBudget
+import Computability.BorderVNP.DiagonalSignedPinnedHost
+import Computability.BorderVNP.DiagonalPinnedScheduledBudget
 
 /-! # Recover the exact accepted signed broadcast from its returned writer -/
 

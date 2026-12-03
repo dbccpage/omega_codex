@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.RealFormSmooth
-import algebraic_geometry.complex_multiplication.FormRestrictScalars
-import analysis.differential_forms.manifold.LocalDerivative
+import AlgebraicGeometry.ComplexMultiplication.Reference.RealFormSmooth
+import AlgebraicGeometry.ComplexMultiplication.FormRestrictScalars
+import Analysis.DifferentialForms.Manifold.LocalDerivative
 
 /-! # Real Form Differential -/
 

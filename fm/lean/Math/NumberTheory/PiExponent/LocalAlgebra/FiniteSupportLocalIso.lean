@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.SectionOpens
-import number_theory.pi_exponent.geometry.SupportedSheaf
+import NumberTheory.PiExponent.Approximation.SectionOpens
+import NumberTheory.PiExponent.Geometry.SupportedSheaf
 
 namespace OAI
 

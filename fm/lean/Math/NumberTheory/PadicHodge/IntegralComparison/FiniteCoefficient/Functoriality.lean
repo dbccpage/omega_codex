@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.CoefficientPullback
-import algebraic_geometry.formal_geometry.completion.CohomologyFunctoriality
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.CoefficientPullback
+import AlgebraicGeometry.FormalGeometry.Completion.CohomologyFunctoriality
 
 /-! # Functoriality -/
 

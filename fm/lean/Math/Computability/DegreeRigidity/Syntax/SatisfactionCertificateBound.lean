@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SatisfactionRecursion
+import Computability.DegreeRigidity.Syntax.SatisfactionRecursion
 
 namespace OAI
 

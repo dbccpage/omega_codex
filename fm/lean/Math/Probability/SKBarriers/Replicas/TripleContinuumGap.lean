@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleContinuumTrial
-import probability.sk_barriers.locking.TripleNegativeCoefficient
+import Probability.SKBarriers.Replicas.TripleContinuumTrial
+import Probability.SKBarriers.Locking.TripleNegativeCoefficient
 
 namespace OAI
 

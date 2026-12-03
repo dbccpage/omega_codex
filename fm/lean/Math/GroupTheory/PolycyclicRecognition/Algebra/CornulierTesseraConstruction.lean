@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.RotationTriangulableModel
-import group_theory.polycyclic_recognition.analysis.CompactExtensionModels
-import group_theory.polycyclic_recognition.geometry.SolvableGroupLieAlgebra
+import GroupTheory.PolycyclicRecognition.Geometry.RotationTriangulableModel
+import GroupTheory.PolycyclicRecognition.Analysis.CompactExtensionModels
+import GroupTheory.PolycyclicRecognition.Geometry.SolvableGroupLieAlgebra
 
 namespace OAI
 

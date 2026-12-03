@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.FixedBatchTransition
-import combinatorics.k_median.process.FiniteGraph
+import Combinatorics.KMedian.Geometry.FixedBatchTransition
+import Combinatorics.KMedian.Process.FiniteGraph
 
 namespace OAI
 

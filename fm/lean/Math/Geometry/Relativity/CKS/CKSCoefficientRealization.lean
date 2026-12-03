@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CKSTensorFields
+import Geometry.Relativity.CKS.CKSTensorFields
 
 namespace OAI
 

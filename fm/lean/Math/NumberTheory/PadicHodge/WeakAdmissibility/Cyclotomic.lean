@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.Logarithm
-import number_theory.padic_hodge.weak_admissibility.DeRhamEnvelope
+import NumberTheory.PadicHodge.WeakAdmissibility.Logarithm
+import NumberTheory.PadicHodge.WeakAdmissibility.DeRhamEnvelope
 
 /-! # Cyclotomic -/
 

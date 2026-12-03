@@ -1,8 +1,8 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.CompleteWordPair
-import linear_algebra.matrix_fields.entropy.FiniteAverage
-import linear_algebra.matrix_fields.extraction.JointPairClassWindows
-import linear_algebra.matrix_fields.histories.InverseLinearRecovery
+import LinearAlgebra.MatrixFields.Construction.CompleteWordPair
+import LinearAlgebra.MatrixFields.Entropy.FiniteAverage
+import LinearAlgebra.MatrixFields.Extraction.JointPairClassWindows
+import LinearAlgebra.MatrixFields.Histories.InverseLinearRecovery
 
 namespace OAI
 

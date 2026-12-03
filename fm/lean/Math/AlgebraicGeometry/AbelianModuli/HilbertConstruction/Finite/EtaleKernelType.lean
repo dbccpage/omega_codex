@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.FieldMarkingsOf
-import algebraic_geometry.abelian_scheme.torsion_quotient.FiniteEtaleIff
-import algebraic_geometry.formal_geometry.completion.finite.EtaleGroupPointCount
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FieldMarkingsOf
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FiniteEtaleIff
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.EtaleGroupPointCount
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.Algebra.Group.ULift
 import Mathlib.Data.ZMod.Basic

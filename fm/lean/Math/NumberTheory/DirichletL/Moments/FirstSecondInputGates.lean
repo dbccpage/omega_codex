@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AmplificationChildSourceCaps
-import number_theory.dirichlet_l.moments.FirstChildLower
+import NumberTheory.DirichletL.Moments.AmplificationChildSourceCaps
+import NumberTheory.DirichletL.Moments.FirstChildLower
 
 namespace OAI
 

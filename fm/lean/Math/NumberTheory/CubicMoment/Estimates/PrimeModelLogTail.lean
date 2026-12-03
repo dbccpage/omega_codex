@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeModelTail
-import number_theory.cubic_moment.estimates.HeightWindowSum
+import NumberTheory.CubicMoment.Estimates.PrimeModelTail
+import NumberTheory.CubicMoment.Estimates.HeightWindowSum
 
 namespace OAI
 

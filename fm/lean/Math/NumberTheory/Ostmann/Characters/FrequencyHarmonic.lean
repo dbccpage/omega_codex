@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.Harmonic.Bounds
-import number_theory.ostmann.arithmetic.FrequencyMultiplicity
+import NumberTheory.Ostmann.Arithmetic.FrequencyMultiplicity
 
 namespace OAI
 

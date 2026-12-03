@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemOriginalSlots
-import hierarchy.DescentResetStemProjectIndex
+import Hierarchy.DescentResetStemOriginalSlots
+import Hierarchy.DescentResetStemProjectIndex
 
 namespace OAI
 /-! # Observations supplying the six inputs to every native stem word -/

@@ -1,4 +1,4 @@
-import geometry.einstein_four.ContinuousFieldDerivative
+import Geometry.EinsteinFour.ContinuousFieldDerivative
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 import Mathlib.Analysis.InnerProductSpace.Calculus
 

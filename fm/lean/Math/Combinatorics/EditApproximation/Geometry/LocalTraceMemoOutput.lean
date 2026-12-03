@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.LocalTraceProgram
-import combinatorics.edit_approximation.geometry.LocalFinalAccuracy
-import combinatorics.edit_approximation.geometry.ChargedGlobalQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.LocalTraceProgram
+import Combinatorics.EditApproximation.Geometry.LocalFinalAccuracy
+import Combinatorics.EditApproximation.Geometry.ChargedGlobalQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

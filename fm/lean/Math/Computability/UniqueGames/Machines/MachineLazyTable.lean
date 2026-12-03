@@ -1,11 +1,11 @@
 import Mathlib.Data.List.FinRange
-import computability.unique_games.machines.MachineCanonicalOutputLemmas
-import computability.unique_games.machines.MachineCloudPadding
-import computability.unique_games.machines.MachineLazyCodec
-import computability.unique_games.machines.MachineLazyRows
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineTableSplit
-import computability.unique_games.pcp.PreprocessingLazyWords
+import Computability.UniqueGames.Machines.MachineCanonicalOutputLemmas
+import Computability.UniqueGames.Machines.MachineCloudPadding
+import Computability.UniqueGames.Machines.MachineLazyCodec
+import Computability.UniqueGames.Machines.MachineLazyRows
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineTableSplit
+import Computability.UniqueGames.PCP.PreprocessingLazyWords
 
 namespace OAI
 

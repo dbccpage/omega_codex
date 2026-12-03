@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Module.ZLattice.Covolume
-import combinatorics.progressions.geometry.ProductEuclideanCoordinates
-import combinatorics.progressions.linear.ShortGeneratingBasisBound
+import Combinatorics.Progressions.Geometry.ProductEuclideanCoordinates
+import Combinatorics.Progressions.Linear.ShortGeneratingBasisBound
 
 namespace OAI
 

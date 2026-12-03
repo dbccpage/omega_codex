@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TensorSymbolSwap
+import Combinatorics.Chromatic.Shuffle.TensorSymbolSwap
 
 namespace OAI
 

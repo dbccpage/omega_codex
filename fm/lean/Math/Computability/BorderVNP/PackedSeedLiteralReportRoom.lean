@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSeedLiteralMatrix
-import computability.border_vnp.DiagonalTallyAllocatedInputsBundle
+import Computability.BorderVNP.PackedSeedLiteralMatrix
+import Computability.BorderVNP.DiagonalTallyAllocatedInputsBundle
 
 /-! # Native report arithmetic on a delivered original signed descriptor -/
 

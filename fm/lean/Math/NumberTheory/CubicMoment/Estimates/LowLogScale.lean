@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBLogScale
-import number_theory.cubic_moment.estimates.CorrectedBilinearScale
+import NumberTheory.CubicMoment.Estimates.SmallBLogScale
+import NumberTheory.CubicMoment.Estimates.CorrectedBilinearScale
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 namespace OAI

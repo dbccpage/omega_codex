@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FiniteResidueComparison
-import number_theory.two_point.bounds.CommonResidueLift
+import NumberTheory.TwoPoint.Bounds.FiniteResidueComparison
+import NumberTheory.TwoPoint.Bounds.CommonResidueLift
 import Mathlib.Data.Nat.Prime.Basic
 
 namespace OAI

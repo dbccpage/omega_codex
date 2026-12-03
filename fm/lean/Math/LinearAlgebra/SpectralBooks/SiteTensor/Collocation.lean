@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.Split
+import LinearAlgebra.SpectralBooks.SiteTensor.Split
 
 /-! # Collocated exterior operators in the endpoint-coupling recursion
 

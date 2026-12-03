@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.FiniteTreeGeometry
-import combinatorics.binary_edit.FiniteVectorRestrictions
-import combinatorics.binary_edit.WordFinite
+import Combinatorics.BinaryEdit.FiniteTreeGeometry
+import Combinatorics.BinaryEdit.FiniteVectorRestrictions
+import Combinatorics.BinaryEdit.WordFinite
 
 namespace OAI
 

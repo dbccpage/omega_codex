@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.NormalFrameJet
-import geometry.surface_immersion.geometry.SurfaceDirectionJet
+import Geometry.SurfaceImmersion.Geometry.NormalFrameJet
+import Geometry.SurfaceImmersion.Geometry.SurfaceDirectionJet
 
 namespace OAI
 

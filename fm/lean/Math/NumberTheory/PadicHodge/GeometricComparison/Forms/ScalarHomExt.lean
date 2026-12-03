@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.forms.HomExt
+import NumberTheory.PadicHodge.GeometricComparison.Forms.HomExt
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 
 /-! # Scalar Hom Ext -/

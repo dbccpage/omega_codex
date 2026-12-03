@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonFixedTrackProgress
-import group_theory.simple_amenable.homology.ConfigurationEquivariance
+import GroupTheory.SimpleAmenable.Configurations.PolygonFixedTrackProgress
+import GroupTheory.SimpleAmenable.Homology.ConfigurationEquivariance
 
 namespace OAI
 

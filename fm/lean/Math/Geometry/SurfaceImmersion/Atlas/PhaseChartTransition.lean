@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.SurfacePhaseCharts
-import geometry.surface_immersion.geometry.CurveSecondFields
-import geometry.surface_immersion.primitive.IntrinsicCrossingNaturality
+import Geometry.SurfaceImmersion.Atlas.SurfacePhaseCharts
+import Geometry.SurfaceImmersion.Geometry.CurveSecondFields
+import Geometry.SurfaceImmersion.Primitive.IntrinsicCrossingNaturality
 
 namespace OAI
 

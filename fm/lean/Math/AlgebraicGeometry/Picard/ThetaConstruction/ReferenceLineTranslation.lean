@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceEq
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.BaseTwists
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BaseChange
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceEq
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.BaseTwists
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BaseChange
 
 /-! # Reference Line Translation -/
 

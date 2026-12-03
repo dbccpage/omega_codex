@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.DirectionChoiceErrors
-import combinatorics.k_median_recovery.recovery.Advance
+import Combinatorics.KMedianRecovery.Recovery.DirectionChoiceErrors
+import Combinatorics.KMedianRecovery.Recovery.Advance
 
 namespace OAI
 

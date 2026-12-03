@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatEnvelopeContact
-import geometry.rcd.heat.FixedGaugeCalibration
-import geometry.rcd.transport.CompactContactFirstVariation
+import Geometry.RCD.Heat.HeatEnvelopeContact
+import Geometry.RCD.Heat.FixedGaugeCalibration
+import Geometry.RCD.Transport.CompactContactFirstVariation
 
 namespace OAI
 

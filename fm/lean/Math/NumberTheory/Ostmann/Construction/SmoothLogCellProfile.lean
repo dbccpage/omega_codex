@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
-import number_theory.ostmann.construction.SmoothGiantMassEstimate
+import NumberTheory.Ostmann.Construction.SmoothGiantMassEstimate
 
 namespace OAI
 

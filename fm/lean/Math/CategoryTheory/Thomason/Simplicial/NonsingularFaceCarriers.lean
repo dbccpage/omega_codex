@@ -1,9 +1,9 @@
-import category_theory.thomason.gray.PosetPrismEndpoints
-import category_theory.thomason.simplicial.CanonicalExtensionCartesian
-import category_theory.thomason.simplicial.FaceSimplexLift
-import category_theory.thomason.strict.StrictTerminalConeFunctor
-import category_theory.thomason.strict.UnderlyingCategory
-import category_theory.thomason.transfer.WeakFactorizationRecognition
+import CategoryTheory.Thomason.Gray.PosetPrismEndpoints
+import CategoryTheory.Thomason.Simplicial.CanonicalExtensionCartesian
+import CategoryTheory.Thomason.Simplicial.FaceSimplexLift
+import CategoryTheory.Thomason.Strict.StrictTerminalConeFunctor
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
+import CategoryTheory.Thomason.Transfer.WeakFactorizationRecognition
 import Mathlib.AlgebraicTopology.SimplicialSet.AnodyneExtensions.PushoutProduct
 import Mathlib.AlgebraicTopology.SimplicialSet.NonDegenerateSimplicesColimit
 import Mathlib.Data.Finset.Max

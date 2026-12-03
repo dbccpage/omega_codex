@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserCoordinateDifferences
-import mathematical_physics.continuum_coulomb.programs.CappedKernelProgram
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserCoordinateDifferences
+import MathematicalPhysics.ContinuumCoulomb.Programs.CappedKernelProgram
 
 namespace OAI
 

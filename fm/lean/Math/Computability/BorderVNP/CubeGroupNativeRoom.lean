@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeGroupWeightPhysicalSchedule
-import computability.border_vnp.CubeGroupChargeBounds
-import computability.border_vnp.CubeGroupPhysicalRows
-import computability.border_vnp.CubeSharedRowsCharge
+import Computability.BorderVNP.CubeGroupWeightPhysicalSchedule
+import Computability.BorderVNP.CubeGroupChargeBounds
+import Computability.BorderVNP.CubeGroupPhysicalRows
+import Computability.BorderVNP.CubeSharedRowsCharge
 
 /-! # The one-epoch team bound on the native output array
 

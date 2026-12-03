@@ -1,5 +1,5 @@
-import combinatorics.crossing.CircleChords
-import combinatorics.crossing.SegmentContinuity
+import Combinatorics.Crossing.CircleChords
+import Combinatorics.Crossing.SegmentContinuity
 
 namespace OAI
 

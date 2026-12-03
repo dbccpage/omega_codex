@@ -1,5 +1,5 @@
-import information_theory.secret_key.MatrixBasics
-import analysis.quantum.ppt_square.TensorPositivity
+import InformationTheory.SecretKey.MatrixBasics
+import Analysis.Quantum.PPTSquare.TensorPositivity
 
 namespace OAI
 

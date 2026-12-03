@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationLeafNativeCount
-import computability.vpvnp.PairSimulationStackSpace
-import computability.vpvnp.PairSimulationSelectorReindex
-import computability.vpvnp.PairSimulationVertexJobs
+import Computability.VPVNP.PairSimulationLeafNativeCount
+import Computability.VPVNP.PairSimulationStackSpace
+import Computability.VPVNP.PairSimulationSelectorReindex
+import Computability.VPVNP.PairSimulationVertexJobs
 
 /-!
 # Stack nominations as the leaves of the compressed coefficient counter

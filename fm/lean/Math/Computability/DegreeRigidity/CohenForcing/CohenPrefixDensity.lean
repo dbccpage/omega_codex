@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenGroundPoset
-import computability.degree_rigidity.set_models.InternalDenseInclusion
+import Computability.DegreeRigidity.CohenForcing.CohenGroundPoset
+import Computability.DegreeRigidity.SetModels.InternalDenseInclusion
 
 namespace OAI
 

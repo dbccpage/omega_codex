@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.PairMeanControl
-import group_theory.polycyclic_recognition.geometry.CartanHomKernel
+import GroupTheory.PolycyclicRecognition.Analysis.PairMeanControl
+import GroupTheory.PolycyclicRecognition.Geometry.CartanHomKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RoundPhaseBoundary
-import analysis.circle_domains.topology.IsolatedDiskComponent
+import Analysis.CircleDomains.Topology.RoundPhaseBoundary
+import Analysis.CircleDomains.Topology.IsolatedDiskComponent
 
 namespace OAI
 

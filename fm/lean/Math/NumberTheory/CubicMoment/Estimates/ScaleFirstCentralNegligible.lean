@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ScaleFirstEarlyNegligible
-import number_theory.cubic_moment.estimates.ScaleFirstLateNegligible
-import number_theory.cubic_moment.decomposition.StoppingBoundaryShift
+import NumberTheory.CubicMoment.Estimates.ScaleFirstEarlyNegligible
+import NumberTheory.CubicMoment.Estimates.ScaleFirstLateNegligible
+import NumberTheory.CubicMoment.Decomposition.StoppingBoundaryShift
 
 namespace OAI
 

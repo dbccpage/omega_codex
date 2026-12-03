@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Complex.JensenFormula
-import number_theory.jacobsthal.primes.UniformDirichletBasepoint
-import number_theory.ostmann.dirichlet.GrowthIntegral
-import number_theory.ostmann.dirichlet.Tail
-import number_theory.ostmann.dirichlet.Zeros
+import NumberTheory.Jacobsthal.Primes.UniformDirichletBasepoint
+import NumberTheory.Ostmann.Dirichlet.GrowthIntegral
+import NumberTheory.Ostmann.Dirichlet.Tail
+import NumberTheory.Ostmann.Dirichlet.Zeros
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TwoTargetFiltration
+import Combinatorics.Chromatic.Shuffle.TwoTargetFiltration
 
 namespace OAI
 

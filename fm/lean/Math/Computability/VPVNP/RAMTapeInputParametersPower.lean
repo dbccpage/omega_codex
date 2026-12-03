@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWordMul
-import computability.vpvnp.RAMTapeStackLift
+import Computability.VPVNP.RAMTapeWordMul
+import Computability.VPVNP.RAMTapeStackLift
 
 /-!
 # Binary powers for the live bucket exponent

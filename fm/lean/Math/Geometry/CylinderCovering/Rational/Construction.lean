@@ -1,11 +1,11 @@
-import geometry.cylinder_covering.rational.CostActual
-import geometry.cylinder_covering.rational.Coverage
-import geometry.cylinder_covering.rational.Eligibility
-import geometry.cylinder_covering.rational.Normalization
-import geometry.cylinder_covering.rational.Schedules
-import geometry.cylinder_covering.rational.TetrahedronDiameter
-import geometry.cylinder_covering.rational.TetrahedronVolume
-import geometry.cylinder_covering.rational.ScheduleExpansions
+import Geometry.CylinderCovering.Rational.CostActual
+import Geometry.CylinderCovering.Rational.Coverage
+import Geometry.CylinderCovering.Rational.Eligibility
+import Geometry.CylinderCovering.Rational.Normalization
+import Geometry.CylinderCovering.Rational.Schedules
+import Geometry.CylinderCovering.Rational.TetrahedronDiameter
+import Geometry.CylinderCovering.Rational.TetrahedronVolume
+import Geometry.CylinderCovering.Rational.ScheduleExpansions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.product.FiberNormalization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.FiberNormalization
 
 /-! # Transitions -/
 

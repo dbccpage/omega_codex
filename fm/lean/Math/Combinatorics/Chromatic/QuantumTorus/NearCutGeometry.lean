@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutatedAnchors
-import combinatorics.chromatic.graded_algebra.HomogeneousElementaryExpressions
-import combinatorics.chromatic.quantum_torus.CovectorPrescriptions
-import combinatorics.chromatic.walls.GenericAffineProbes
+import Combinatorics.Chromatic.Walls.MutatedAnchors
+import Combinatorics.Chromatic.GradedAlgebra.HomogeneousElementaryExpressions
+import Combinatorics.Chromatic.QuantumTorus.CovectorPrescriptions
+import Combinatorics.Chromatic.Walls.GenericAffineProbes
 
 namespace OAI
 

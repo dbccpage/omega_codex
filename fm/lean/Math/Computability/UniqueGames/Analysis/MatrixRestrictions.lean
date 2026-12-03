@@ -3,8 +3,8 @@ import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Basic.Real.Basic
 import Mathlib.LinearAlgebra.Quotient.Basic
 import Mathlib.Tactic.NormNum
-import computability.unique_games.analysis.SubspaceCountingLemmas
-import computability.unique_games.reduction.BinaryLinear
+import Computability.UniqueGames.Analysis.SubspaceCountingLemmas
+import Computability.UniqueGames.Reduction.BinaryLinear
 
 namespace OAI
 

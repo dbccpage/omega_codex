@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.cohomology.CechLinear
-import number_theory.pi_exponent.cohomology.CechZero
-import number_theory.pi_exponent.cohomology.CurveEuler
-import number_theory.pi_exponent.cohomology.FreeCechSections
+import NumberTheory.PiExponent.Cohomology.CechLinear
+import NumberTheory.PiExponent.Cohomology.CechZero
+import NumberTheory.PiExponent.Cohomology.CurveEuler
+import NumberTheory.PiExponent.Cohomology.FreeCechSections
 
 namespace OAI
 

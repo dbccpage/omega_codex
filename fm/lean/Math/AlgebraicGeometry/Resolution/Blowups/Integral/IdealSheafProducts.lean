@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.Data
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductPullback
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Data
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductPullback
 
 /-! # Ideal Sheaf Products -/
 

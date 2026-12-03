@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticPairKernel
-import number_theory.ostmann.quadratic.QuadraticSieveTranspose
+import NumberTheory.Ostmann.Quadratic.QuadraticPairKernel
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveTranspose
 
 namespace OAI
 

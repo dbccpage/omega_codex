@@ -1,4 +1,4 @@
-import probability.fk_maps.InventoryStopping
+import Probability.FKMaps.InventoryStopping
 
 namespace OAI
 

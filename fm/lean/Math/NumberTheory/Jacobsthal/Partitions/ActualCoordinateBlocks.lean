@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.jacobsthal.primes.OriginalPrimeBlocks
+import NumberTheory.Jacobsthal.Primes.OriginalPrimeBlocks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.normal.BranchPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Normal.BranchPushforward
 
 /-! # Norm Divisor -/
 

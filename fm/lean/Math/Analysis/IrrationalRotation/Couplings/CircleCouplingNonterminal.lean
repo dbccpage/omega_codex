@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.CircleCouplingLaw
-import analysis.irrational_rotation.sampling.MixedRadixNonterminal
+import Analysis.IrrationalRotation.Couplings.CircleCouplingLaw
+import Analysis.IrrationalRotation.Sampling.MixedRadixNonterminal
 
 namespace OAI
 

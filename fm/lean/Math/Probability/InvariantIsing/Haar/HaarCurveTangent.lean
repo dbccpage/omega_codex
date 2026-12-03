@@ -1,5 +1,5 @@
-import probability.invariant_ising.haar.HaarDirectionBound
-import probability.invariant_ising.haar.SpecialPlaneRotation
+import Probability.InvariantIsing.Haar.HaarDirectionBound
+import Probability.InvariantIsing.Haar.SpecialPlaneRotation
 
 namespace OAI
 

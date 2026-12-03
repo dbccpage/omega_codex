@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Lens
-import computability.integer_multiplication.net.Second
+import Computability.IntegerMultiplication.Strip.Lens
+import Computability.IntegerMultiplication.Net.Second
 
 namespace OAI
 namespace Computability

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.OpenPlaneBoxes
-import analysis.riesz_rectifiability.limits.WeakRieszInterior
-import analysis.riesz_rectifiability.limits.CorrectedLocalLimits
+import Analysis.RieszRectifiability.Flatness.OpenPlaneBoxes
+import Analysis.RieszRectifiability.Limits.WeakRieszInterior
+import Analysis.RieszRectifiability.Limits.CorrectedLocalLimits
 
 namespace OAI
 

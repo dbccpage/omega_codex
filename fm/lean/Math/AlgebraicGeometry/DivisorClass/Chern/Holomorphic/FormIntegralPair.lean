@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.FormMetric
-import algebraic_geometry.divisor_class.chern.holomorphic_section.InnerProduct
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.FormMetric
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.InnerProduct
 
 /-! # Form Integral Pair -/
 

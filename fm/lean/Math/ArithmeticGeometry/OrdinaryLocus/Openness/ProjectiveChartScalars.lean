@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveChartPolynomialMap
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveChartPolynomialMap
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenSections
 
 /-! # Projective Chart Scalars -/
 

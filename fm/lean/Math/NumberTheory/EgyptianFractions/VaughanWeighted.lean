@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.VaughanIdentity
-import number_theory.egyptian_fractions.VaughanHyperbola
+import NumberTheory.EgyptianFractions.VaughanIdentity
+import NumberTheory.EgyptianFractions.VaughanHyperbola
 import Mathlib
 
 namespace OAI

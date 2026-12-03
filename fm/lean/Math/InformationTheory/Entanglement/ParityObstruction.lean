@@ -1,4 +1,4 @@
-import information_theory.entanglement.ParityData
+import InformationTheory.Entanglement.ParityData
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.ExponentialPairIntegrability
-import mathematical_physics.boltzmann.collision.CollisionDissipation
-import mathematical_physics.boltzmann.collision.VelocityPolynomialBounds
-import mathematical_physics.boltzmann.compactness.LocalAdmissibility
+import MathematicalPhysics.Boltzmann.Branching.ExponentialPairIntegrability
+import MathematicalPhysics.Boltzmann.Collision.CollisionDissipation
+import MathematicalPhysics.Boltzmann.Collision.VelocityPolynomialBounds
+import MathematicalPhysics.Boltzmann.Compactness.LocalAdmissibility
 
 namespace OAI
 

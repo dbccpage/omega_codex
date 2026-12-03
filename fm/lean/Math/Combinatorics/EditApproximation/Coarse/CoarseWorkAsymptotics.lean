@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ParameterLocalAsymptotics
-import combinatorics.edit_approximation.coarse.CoarseParameters
-import combinatorics.edit_approximation.coarse.CoarseInitialWork
+import Combinatorics.EditApproximation.Geometry.ParameterLocalAsymptotics
+import Combinatorics.EditApproximation.Coarse.CoarseParameters
+import Combinatorics.EditApproximation.Coarse.CoarseInitialWork
 
 namespace OAI
 

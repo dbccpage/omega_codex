@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.SmoothReciprocalNormCompBound
+import MeasureTheory.FalconerCompletion.Graphs.SmoothReciprocalNormCompBound
 
 namespace OAI
 

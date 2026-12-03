@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.ActiveKernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.joint.ActiveKernelImage
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.ActiveKernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.ActiveKernelImage
 
 /-! # Active Kernel Image -/
 

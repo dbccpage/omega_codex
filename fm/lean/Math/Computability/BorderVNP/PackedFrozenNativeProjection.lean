@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenOuterProjection
-import computability.border_vnp.PackedFrozenNativeInnerProjection
-import computability.border_vnp.PackedHistoryNormalizedProfile
+import Computability.BorderVNP.PackedFrozenOuterProjection
+import Computability.BorderVNP.PackedFrozenNativeInnerProjection
+import Computability.BorderVNP.PackedHistoryNormalizedProfile
 
 /-! # Projection of every frozen-tape history onto its original geometric history
 

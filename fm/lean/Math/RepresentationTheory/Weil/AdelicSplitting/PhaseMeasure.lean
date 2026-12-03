@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.adelic_splitting.DeterminantMeasure
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.AdelicSplitting.DeterminantMeasure
 
 /-! # Phase Measure -/
 

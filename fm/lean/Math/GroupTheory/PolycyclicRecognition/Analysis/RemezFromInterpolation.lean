@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.RemezInput
-import group_theory.polycyclic_recognition.analysis.CoordinateRemez
+import GroupTheory.PolycyclicRecognition.Analysis.RemezInput
+import GroupTheory.PolycyclicRecognition.Analysis.CoordinateRemez
 
 namespace OAI
 

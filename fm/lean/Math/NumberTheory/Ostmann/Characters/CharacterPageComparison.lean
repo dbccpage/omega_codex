@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterIndexedRealZero
-import number_theory.ostmann.zero_density.CharacterRieszLocalDecay
+import NumberTheory.Ostmann.ZeroDensity.CharacterIndexedRealZero
+import NumberTheory.Ostmann.ZeroDensity.CharacterRieszLocalDecay
 
 namespace OAI
 

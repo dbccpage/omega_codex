@@ -1,5 +1,5 @@
-import analysis.markov_type.TriangularCompletion
-import analysis.markov_type.FiniteNormApproximation
+import Analysis.MarkovType.TriangularCompletion
+import Analysis.MarkovType.FiniteNormApproximation
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

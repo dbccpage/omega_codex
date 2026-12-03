@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.BoundaryUniqueness
+import Combinatorics.PolynomialVacuum.Cylinder.BoundaryUniqueness
 
 namespace OAI
 

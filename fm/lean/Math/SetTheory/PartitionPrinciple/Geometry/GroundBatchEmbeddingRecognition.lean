@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundLiftedCompressionFormulas
-import set_theory.partition_principle.definability.RecursivePrimitiveFormulas
-import set_theory.partition_principle.geometry.GroundBatchAttachment
+import SetTheory.PartitionPrinciple.Definability.GroundLiftedCompressionFormulas
+import SetTheory.PartitionPrinciple.Definability.RecursivePrimitiveFormulas
+import SetTheory.PartitionPrinciple.Geometry.GroundBatchAttachment
 
 namespace OAI
 

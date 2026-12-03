@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RescaledCellPackets
-import measure_theory.falconer.incidence.FrozenPacketProduct
+import MeasureTheory.Falconer.Estimates.RescaledCellPackets
+import MeasureTheory.Falconer.Incidence.FrozenPacketProduct
 
 namespace OAI
 

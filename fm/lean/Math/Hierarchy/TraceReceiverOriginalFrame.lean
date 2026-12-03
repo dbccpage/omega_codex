@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverOriginalRows
-import hierarchy.TraceReceiverAge
+import Hierarchy.TraceReceiverOriginalRows
+import Hierarchy.TraceReceiverAge
 
 namespace OAI
 /-! # The original leaf image survives the chronological compiler's earlier writes -/

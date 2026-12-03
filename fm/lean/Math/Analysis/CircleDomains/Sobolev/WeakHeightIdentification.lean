@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.HeightTestLimit
-import analysis.circle_domains.rigidity.ConductivityWeakFields
+import Analysis.CircleDomains.Uniformization.HeightTestLimit
+import Analysis.CircleDomains.Rigidity.ConductivityWeakFields
 
 namespace OAI
 

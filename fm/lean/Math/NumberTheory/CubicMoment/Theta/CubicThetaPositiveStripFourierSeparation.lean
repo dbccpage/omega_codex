@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCellFourierSeparation
-import number_theory.cubic_moment.theta.CubicThetaPositiveStripHorizontalDensity
+import NumberTheory.CubicMoment.Theta.CubicThetaCellFourierSeparation
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveStripHorizontalDensity
 
 namespace OAI
 

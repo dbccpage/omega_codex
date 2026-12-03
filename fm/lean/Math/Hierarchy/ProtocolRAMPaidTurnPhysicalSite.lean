@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPaidRawTurn
-import hierarchy.ProtocolRAMTurnCanonicalGeometry
+import Hierarchy.ProtocolRAMPaidRawTurn
+import Hierarchy.ProtocolRAMTurnCanonicalGeometry
 
 namespace OAI
 /-! # The purchased chart seat visits its mounted original row at the canonical boundary -/

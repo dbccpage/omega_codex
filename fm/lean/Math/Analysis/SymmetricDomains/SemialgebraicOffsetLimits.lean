@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.OffsetLimitClosedCone
-import analysis.symmetric_domains.FiniteCommonRamification
+import Analysis.SymmetricDomains.OffsetLimitClosedCone
+import Analysis.SymmetricDomains.FiniteCommonRamification
 
 namespace OAI
 

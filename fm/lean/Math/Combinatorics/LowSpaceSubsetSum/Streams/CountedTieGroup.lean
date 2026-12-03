@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.counting.CountedFill
-import combinatorics.low_space_subset_sum.streams.CountedJoinOne
-import combinatorics.low_space_subset_sum.counting.CountedReplayPotential
-import combinatorics.low_space_subset_sum.streams.TieGroup
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedFill
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedJoinOne
+import Combinatorics.LowSpaceSubsetSum.Counting.CountedReplayPotential
+import Combinatorics.LowSpaceSubsetSum.Streams.TieGroup
 
 namespace OAI
 

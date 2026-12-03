@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstAmplificationChoice
-import number_theory.dirichlet_l.moments.RadicalFamily
+import NumberTheory.DirichletL.Moments.FirstAmplificationChoice
+import NumberTheory.DirichletL.Moments.RadicalFamily
 
 namespace OAI
 

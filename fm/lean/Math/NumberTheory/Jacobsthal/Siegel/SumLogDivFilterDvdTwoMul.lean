@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.IntegerCharacter
-import number_theory.jacobsthal.siegel.SumLogPrimeFactors
+import NumberTheory.Jacobsthal.Siegel.IntegerCharacter
+import NumberTheory.Jacobsthal.Siegel.SumLogPrimeFactors
 
 namespace OAI
 

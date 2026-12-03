@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.NormalizedHessianUpper
-import analysis.affine_bernstein.MatrixUniformBounds
+import Analysis.AffineBernstein.NormalizedHessianUpper
+import Analysis.AffineBernstein.MatrixUniformBounds
 
 namespace OAI
 

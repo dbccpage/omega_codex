@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.thin_trees.pencil.BlockAssembly
-import combinatorics.thin_trees.pencil.MatrixConstraintRealization
-import combinatorics.thin_trees.pencil.ScalarConstraintRealization
+import Combinatorics.ThinTrees.Pencil.BlockAssembly
+import Combinatorics.ThinTrees.Pencil.MatrixConstraintRealization
+import Combinatorics.ThinTrees.Pencil.ScalarConstraintRealization
 
 namespace OAI
 

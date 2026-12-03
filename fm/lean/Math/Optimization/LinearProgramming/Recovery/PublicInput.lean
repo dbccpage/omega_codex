@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.SlackRAM
-import optimization.linear_programming.ram.FrameHeaders
-import optimization.linear_programming.primal_dual.CopyRAM
-import optimization.linear_programming.primal_dual.InputSize
+import Optimization.LinearProgramming.Recovery.SlackRAM
+import Optimization.LinearProgramming.RAM.FrameHeaders
+import Optimization.LinearProgramming.PrimalDual.CopyRAM
+import Optimization.LinearProgramming.PrimalDual.InputSize
 
 /-! A normal-entry prefix for the principal RAM. The unfixed A,b tape starts at scalar
 zero, so it is copied into a protected window before any numeric scratch is initialized. -/

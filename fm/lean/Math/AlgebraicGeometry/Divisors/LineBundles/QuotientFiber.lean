@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global.SpecialFiber
-import algebraic_geometry.divisors.line_bundles.deformation.Parameter
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecialFiber
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Parameter
 
 /-! # Quotient Fiber -/
 

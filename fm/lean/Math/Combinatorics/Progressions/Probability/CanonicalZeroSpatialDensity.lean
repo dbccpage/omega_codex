@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CanonicalSpatialSupport
+import Combinatorics.Progressions.Geometry.CanonicalSpatialSupport
 
 namespace OAI
 

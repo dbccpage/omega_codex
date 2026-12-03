@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.volume.ReversedRadial
-import analysis.biholder_transport.volume.OutwardSpectrum
+import Analysis.BiholderTransport.Volume.ReversedRadial
+import Analysis.BiholderTransport.Volume.OutwardSpectrum
 
 namespace OAI
 

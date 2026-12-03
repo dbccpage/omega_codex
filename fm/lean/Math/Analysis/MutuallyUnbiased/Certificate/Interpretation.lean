@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.certificate.IntegerMerge
-import analysis.mutually_unbiased.moments.AverageAlgebra
+import Analysis.MutuallyUnbiased.Certificate.IntegerMerge
+import Analysis.MutuallyUnbiased.Moments.AverageAlgebra
 
 namespace OAI
 

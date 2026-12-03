@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.coordinates.TensorTailMap
-import algebra.auslander_reiten.coordinates.TensorTopComparison
-import algebra.auslander_reiten.cones.TwoConeTopCokernel
+import Algebra.AuslanderReiten.Coordinates.TensorTailMap
+import Algebra.AuslanderReiten.Coordinates.TensorTopComparison
+import Algebra.AuslanderReiten.Cones.TwoConeTopCokernel
 
 namespace OAI
 

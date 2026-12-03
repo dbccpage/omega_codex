@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineMarkedGuide
+import Probability.SLE.Gauge.SerpentineMarkedGuide
 
 namespace OAI
 

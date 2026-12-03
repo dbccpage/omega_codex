@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer.angular.AngularBinKernel
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.graphs.GraphJetMul
+import MeasureTheory.Falconer.Angular.AngularBinKernel
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Graphs.GraphJetMul
 
 namespace OAI
 

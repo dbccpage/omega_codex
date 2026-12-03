@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.BoundedFreeWords
-import combinatorics.progressions.estimates.FiniteSeriesCoefficientBounds
-import combinatorics.progressions.estimates.FrozenCosetVariation
-import combinatorics.progressions.fourier.TorusCircleActions
-import combinatorics.progressions.geometry.QuotientCoordinateRadius
+import Combinatorics.Progressions.Estimates.BoundedFreeWords
+import Combinatorics.Progressions.Estimates.FiniteSeriesCoefficientBounds
+import Combinatorics.Progressions.Estimates.FrozenCosetVariation
+import Combinatorics.Progressions.Fourier.TorusCircleActions
+import Combinatorics.Progressions.Geometry.QuotientCoordinateRadius
 
 namespace OAI
 

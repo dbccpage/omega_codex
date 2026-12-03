@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.Dyadic
+import NumberTheory.DirichletL.Descent.Dyadic
 
 namespace OAI
 

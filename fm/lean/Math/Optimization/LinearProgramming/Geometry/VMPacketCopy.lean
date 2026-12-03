@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.VMPacketPhysical
-import optimization.linear_programming.ram.CallableOddBase
-import optimization.linear_programming.ram.CallableBase
-import optimization.linear_programming.bit_ram.PacketLayout
+import Optimization.LinearProgramming.Geometry.VMPacketPhysical
+import Optimization.LinearProgramming.RAM.CallableOddBase
+import Optimization.LinearProgramming.RAM.CallableBase
+import Optimization.LinearProgramming.BitRAM.PacketLayout
 
 /-! Transfer a BitRAM query to the isolated geometry machine at logical address 256,
 retaining the nested minor machine exactly and reconstructing both encoded address banks. -/

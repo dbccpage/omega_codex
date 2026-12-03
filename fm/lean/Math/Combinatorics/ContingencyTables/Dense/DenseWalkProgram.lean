@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseStepGrowth
+import Combinatorics.ContingencyTables.Dense.DenseStepGrowth
 
 namespace OAI
 

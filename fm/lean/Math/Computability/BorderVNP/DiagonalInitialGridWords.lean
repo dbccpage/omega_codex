@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPowerWords
-import computability.border_vnp.DiagonalInitialGrid
+import Computability.BorderVNP.DiagonalPowerWords
+import Computability.BorderVNP.DiagonalInitialGrid
 
 /-! # Recovering the fine unary positions in a conditioned public box
 

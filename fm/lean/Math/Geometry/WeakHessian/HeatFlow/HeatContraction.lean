@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.HeatComparison
-import geometry.weak_hessian.heat_flow.HeatCostTopology
-import geometry.weak_hessian.transport.EVIContraction
+import Geometry.WeakHessian.HeatFlow.HeatComparison
+import Geometry.WeakHessian.HeatFlow.HeatCostTopology
+import Geometry.WeakHessian.Transport.EVIContraction
 
 namespace OAI
 

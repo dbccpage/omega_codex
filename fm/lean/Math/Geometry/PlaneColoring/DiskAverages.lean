@@ -1,4 +1,4 @@
-import geometry.plane_coloring.Accumulation
+import Geometry.PlaneColoring.Accumulation
 
 namespace OAI
 

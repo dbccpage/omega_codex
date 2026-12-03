@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTControlledSpace
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.ScheduleRegisterTagFold
-import computability.near_square_root.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.CRTControlledSpace
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.ScheduleRegisterTagFold
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
 
 /-! # The register program for the high-row scan
 

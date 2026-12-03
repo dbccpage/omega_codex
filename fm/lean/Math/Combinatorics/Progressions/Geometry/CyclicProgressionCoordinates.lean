@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.QuarticBohrProgression
+import Combinatorics.Progressions.Fourier.QuarticBohrProgression
 
 namespace OAI
 

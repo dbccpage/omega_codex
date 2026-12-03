@@ -1,7 +1,7 @@
-import probability.diluted_spin.FiniteLogExpansion
-import probability.diluted_spin.MixedPatterns
-import probability.diluted_spin.PatternComparison
-import probability.diluted_spin.ProductPatterns
+import Probability.DilutedSpin.FiniteLogExpansion
+import Probability.DilutedSpin.MixedPatterns
+import Probability.DilutedSpin.PatternComparison
+import Probability.DilutedSpin.ProductPatterns
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.DuffyTriangle
+import GroupTheory.FiniteType.DuffyTriangle
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.AdjacentDuplicates
-import linear_algebra.matrix_exponent.Batcher
-import linear_algebra.matrix_exponent.CompareExchange
-import linear_algebra.matrix_exponent.BitonicMerge
+import LinearAlgebra.MatrixExponent.AdjacentDuplicates
+import LinearAlgebra.MatrixExponent.Batcher
+import LinearAlgebra.MatrixExponent.CompareExchange
+import LinearAlgebra.MatrixExponent.BitonicMerge
 
 /-! # Initial exact network for element distinctness -/
 

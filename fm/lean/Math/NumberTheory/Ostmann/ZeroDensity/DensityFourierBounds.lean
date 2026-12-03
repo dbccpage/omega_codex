@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.DensityCRTProduct
-import number_theory.ostmann.characters.AffineAction
-import number_theory.ostmann.preliminaries.TestFunctions
+import NumberTheory.Ostmann.ZeroDensity.DensityCRTProduct
+import NumberTheory.Ostmann.Characters.AffineAction
+import NumberTheory.Ostmann.Preliminaries.TestFunctions
 
 namespace OAI
 

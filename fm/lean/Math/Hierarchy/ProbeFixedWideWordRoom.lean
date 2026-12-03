@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSettlementPage
-import hierarchy.ProbeFixedStripSizes
-import hierarchy.ProtocolRAMCatalystTerminalScale
-import hierarchy.TaggedWideNativeArena
+import Hierarchy.ProbeFixedWideSettlementPage
+import Hierarchy.ProbeFixedStripSizes
+import Hierarchy.ProtocolRAMCatalystTerminalScale
+import Hierarchy.TaggedWideNativeArena
 
 namespace OAI
 /-! # A fixed height bound for the complete signed settlement page -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_residue.ResidueRestriction
-import number_theory.padic_hodge.integral_comparison.truncated_model.FractionClass
-import algebraic_geometry.crystalline.cohomology.OpenSectionGeometricPullback
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.ResidueRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FractionClass
+import AlgebraicGeometry.Crystalline.Cohomology.OpenSectionGeometricPullback
 
 /-! # Residue Fraction -/
 

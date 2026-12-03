@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.RestrictedSymbolGradeIteration
-import combinatorics.progressions.polynomial.MajorPhaseCoordinateDenominator
+import Combinatorics.Progressions.Dynamics.RestrictedSymbolGradeIteration
+import Combinatorics.Progressions.Polynomial.MajorPhaseCoordinateDenominator
 
 namespace OAI
 

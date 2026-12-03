@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SetModelMultiplicationStep
+import Computability.DegreeRigidity.SetModels.SetModelMultiplicationStep
 
 namespace OAI
 

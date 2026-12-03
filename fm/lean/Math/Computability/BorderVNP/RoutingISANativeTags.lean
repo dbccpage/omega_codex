@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Recognizing native opcode tables of parametrized assembly fragments -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeSlotWeight
+import Combinatorics.MatchingCount.Machines.TreeSlotWeight
 
 namespace OAI
 

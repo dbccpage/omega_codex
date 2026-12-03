@@ -1,5 +1,5 @@
-import algebraic_geometry.cartier_sections.FormalValuation
-import algebraic_geometry.cartier_sections.Weights
+import AlgebraicGeometry.CartierSections.FormalValuation
+import AlgebraicGeometry.CartierSections.Weights
 
 namespace OAI
 

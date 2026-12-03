@@ -1,5 +1,5 @@
-import hierarchy.NonlinearExpanders
-import three_flat.ExpanderCloudIteration
+import Hierarchy.NonlinearExpanders
+import ThreeFlat.ExpanderCloudIteration
 import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 
 namespace OAI

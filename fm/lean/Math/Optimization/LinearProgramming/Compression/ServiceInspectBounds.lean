@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.RationalMinorSize
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Compression.RationalMinorSize
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 namespace OAI
 namespace Optimization

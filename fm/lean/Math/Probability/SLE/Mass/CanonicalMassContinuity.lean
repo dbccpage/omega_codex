@@ -1,7 +1,7 @@
-import probability.sle.mass.RationalCanonicalMass
-import probability.sle.mass.RationalTraceMassSupport
-import probability.sle.mass.RationalTraceMassLocalVariation
-import probability.sle.mass.RationalTraceMassProgressiveVersion
+import Probability.SLE.Mass.RationalCanonicalMass
+import Probability.SLE.Mass.RationalTraceMassSupport
+import Probability.SLE.Mass.RationalTraceMassLocalVariation
+import Probability.SLE.Mass.RationalTraceMassProgressiveVersion
 
 namespace OAI
 

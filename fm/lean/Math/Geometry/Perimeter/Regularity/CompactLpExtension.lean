@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.HeightCompactness
+import Geometry.Perimeter.Regularity.HeightCompactness
 
 namespace OAI
 

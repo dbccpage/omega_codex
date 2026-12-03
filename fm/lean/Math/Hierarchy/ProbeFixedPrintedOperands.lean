@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPrintedRole
-import hierarchy.ProbePaidPurchasedHoriz
-import hierarchy.ProtocolRAMCoreCatalogueSource
+import Hierarchy.ProbeFixedPrintedRole
+import Hierarchy.ProbePaidPurchasedHoriz
+import Hierarchy.ProtocolRAMCoreCatalogueSource
 
 namespace OAI
 /-! # Discharging the physical metric lookups from the fixed format's real ROM and DFS tape -/

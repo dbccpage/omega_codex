@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.SphereDivergence
-import analysis.affine_bernstein.BilinearNewton
-import analysis.affine_bernstein.TensorFlux
+import Analysis.AffineBernstein.SphereDivergence
+import Analysis.AffineBernstein.BilinearNewton
+import Analysis.AffineBernstein.TensorFlux
 
 namespace OAI
 

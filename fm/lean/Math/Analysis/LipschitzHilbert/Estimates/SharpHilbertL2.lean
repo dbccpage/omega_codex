@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.estimates.HilbertFiniteL2
-import analysis.lipschitz_hilbert.estimates.HilbertArbitraryEndpoint
-import analysis.lipschitz_hilbert.estimates.PublishedHilbertInput
-import analysis.lipschitz_hilbert.estimates.SharpTimeMoment
+import Analysis.LipschitzHilbert.Estimates.HilbertFiniteL2
+import Analysis.LipschitzHilbert.Estimates.HilbertArbitraryEndpoint
+import Analysis.LipschitzHilbert.Estimates.PublishedHilbertInput
+import Analysis.LipschitzHilbert.Estimates.SharpTimeMoment
 
 namespace OAI
 

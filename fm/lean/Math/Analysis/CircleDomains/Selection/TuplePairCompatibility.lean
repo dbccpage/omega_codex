@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.FiniteTupleCompatibility
-import analysis.circle_domains.probability.TupleProductNull
-import analysis.circle_domains.probability.CircleNullImage
+import Analysis.CircleDomains.Selection.FiniteTupleCompatibility
+import Analysis.CircleDomains.Probability.TupleProductNull
+import Analysis.CircleDomains.Probability.CircleNullImage
 
 namespace OAI
 

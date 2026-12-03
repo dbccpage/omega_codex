@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.InteriorMaximum
-import analysis.biholder_transport.regularity.MaximumRow
+import Analysis.BiholderTransport.Regularity.InteriorMaximum
+import Analysis.BiholderTransport.Regularity.MaximumRow
 
 namespace OAI
 

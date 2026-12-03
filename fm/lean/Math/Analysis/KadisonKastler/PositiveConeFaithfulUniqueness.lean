@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PositiveConeUnitaryOrbit
-import analysis.kadison_kastler.PositiveConeFaithfulApproximation
-import analysis.kadison_kastler.StatePreservingSpatial
+import Analysis.KadisonKastler.PositiveConeUnitaryOrbit
+import Analysis.KadisonKastler.PositiveConeFaithfulApproximation
+import Analysis.KadisonKastler.StatePreservingSpatial
 
 namespace OAI
 

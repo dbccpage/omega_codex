@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.PositionBasis
-import representation_theory.weil.adelic_splitting.MixedFiniteDuality
+import RepresentationTheory.Weil.AdelicSplitting.PositionBasis
+import RepresentationTheory.Weil.AdelicSplitting.MixedFiniteDuality
 
 /-! # Mixed Integer Basis -/
 

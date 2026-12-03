@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryCellCenters
-import combinatorics.edit_approximation.binary.BinaryDyadicSampledGroups
-import combinatorics.edit_approximation.binary.BinaryUnskippedKernel
+import Combinatorics.EditApproximation.Binary.BinaryCellCenters
+import Combinatorics.EditApproximation.Binary.BinaryDyadicSampledGroups
+import Combinatorics.EditApproximation.Binary.BinaryUnskippedKernel
 
 namespace OAI
 

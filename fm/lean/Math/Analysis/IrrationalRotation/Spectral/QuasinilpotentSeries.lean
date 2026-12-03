@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.Analytic
-import analysis.irrational_rotation.model.OperatorProperties
+import Analysis.IrrationalRotation.Model.Analytic
+import Analysis.IrrationalRotation.Model.OperatorProperties
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Algebra.Algebra.Spectrum.Basic
 import Mathlib.Analysis.InnerProductSpace.LinearMap

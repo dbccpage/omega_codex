@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeConfiguredBatch
-import computability.near_square_root.InterchangePayloadBank
-import computability.near_square_root.InterchangeBatchFrame
+import Computability.NearSquareRoot.InterchangeConfiguredBatch
+import Computability.NearSquareRoot.InterchangePayloadBank
+import Computability.NearSquareRoot.InterchangeBatchFrame
 
 /-!
 # Identifying the packed lanes with the native ordered bank

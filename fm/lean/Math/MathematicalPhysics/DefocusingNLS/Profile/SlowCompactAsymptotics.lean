@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.SlowUniformAsymptoticBound
+import MathematicalPhysics.DefocusingNLS.Profile.SlowUniformAsymptoticBound
 
 namespace OAI
 

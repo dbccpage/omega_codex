@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedProfiledOffer
-import hierarchy.DescentProfiledDateSpanBudget
-import hierarchy.DescentRegisteredReceiverPurchase
+import Hierarchy.DescentNamedProfiledOffer
+import Hierarchy.DescentProfiledDateSpanBudget
+import Hierarchy.DescentRegisteredReceiverPurchase
 
 namespace OAI
 /-! # Uniform admission and signed-read addresses for the concrete named calendar -/

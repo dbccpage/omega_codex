@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.GlobalExposure
-import analysis.hard_sphere.allocation.NearLift
+import Analysis.HardSphere.Conditioning.GlobalExposure
+import Analysis.HardSphere.Allocation.NearLift
 
 namespace OAI
 

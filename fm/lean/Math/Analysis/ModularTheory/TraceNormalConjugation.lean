@@ -1,5 +1,5 @@
-import analysis.modular_theory.TracialRightAction
-import analysis.modular_theory.NormalAdjointMap
+import Analysis.ModularTheory.TracialRightAction
+import Analysis.ModularTheory.NormalAdjointMap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ReflectionFractions
+import Combinatorics.StripMass.ReflectionFractions
 
 namespace OAI
 

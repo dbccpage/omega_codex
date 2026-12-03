@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_section.Limit
-import number_theory.padic_hodge.integral_comparison.SequentialModuleDifference
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.Limit
+import NumberTheory.PadicHodge.IntegralComparison.SequentialModuleDifference
 
 /-! # Difference -/
 

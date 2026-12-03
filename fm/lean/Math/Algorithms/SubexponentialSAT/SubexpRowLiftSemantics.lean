@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpCoefficientLiftArray
-import algorithms.subexponential_sat.SubexpExplicitLift
-import algorithms.subexponential_sat.SubexpSelectedConversions
-import algorithms.subexponential_sat.PolynomialAlgorithm
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpCoefficientLiftArray
+import Algorithms.SubexponentialSAT.SubexpExplicitLift
+import Algorithms.SubexponentialSAT.SubexpSelectedConversions
+import Algorithms.SubexponentialSAT.PolynomialAlgorithm
 
 namespace OAI.Algorithms
 

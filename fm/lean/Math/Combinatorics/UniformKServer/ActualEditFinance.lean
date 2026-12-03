@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualEditCosts
+import Combinatorics.UniformKServer.ActualEditCosts
 
 namespace OAI
 

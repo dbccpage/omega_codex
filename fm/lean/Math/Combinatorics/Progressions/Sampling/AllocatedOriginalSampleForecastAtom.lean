@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedOriginalSampleQuadratureUniformBounds
-import combinatorics.progressions.geometry.CanonicalSpatialSupportTwo
-import combinatorics.progressions.sampling.ForecastContinuousRetainedExpansion
+import Combinatorics.Progressions.Estimates.AllocatedOriginalSampleQuadratureUniformBounds
+import Combinatorics.Progressions.Geometry.CanonicalSpatialSupportTwo
+import Combinatorics.Progressions.Sampling.ForecastContinuousRetainedExpansion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicHolomorphicLogarithm
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicExponentialCoordinates
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicHolomorphicLogarithm
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicExponentialCoordinates
 
 /-! # Intrinsic Holomorphic Exponential -/
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CorrugationFixedAmplitude
-import geometry.nodal_sets.elliptic.CorrugationGlobalJets
+import Geometry.NodalSets.Elliptic.CorrugationFixedAmplitude
+import Geometry.NodalSets.Elliptic.CorrugationGlobalJets
 
 namespace OAI
 

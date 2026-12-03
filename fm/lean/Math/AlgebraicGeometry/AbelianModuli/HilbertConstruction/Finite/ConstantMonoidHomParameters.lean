@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FamilyPower
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.MonoidHomParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackMonoidIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FamilyPower
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.MonoidHomParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackMonoidIso
 
 /-! # Constant Monoid Hom Parameters -/
 

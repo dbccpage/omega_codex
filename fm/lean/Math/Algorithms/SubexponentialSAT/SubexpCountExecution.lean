@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpProgramCorrectness
-import algorithms.subexponential_sat.SubexpJetExecution
-import algorithms.subexponential_sat.SubexpRepresentedBuilder
-import algorithms.subexponential_sat.SubexpCRTExecution
-import algorithms.subexponential_sat.SubexpTableExecution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpProgramCorrectness
+import Algorithms.SubexponentialSAT.SubexpJetExecution
+import Algorithms.SubexponentialSAT.SubexpRepresentedBuilder
+import Algorithms.SubexponentialSAT.SubexpCRTExecution
+import Algorithms.SubexponentialSAT.SubexpTableExecution
 
 namespace OAI.Algorithms
 

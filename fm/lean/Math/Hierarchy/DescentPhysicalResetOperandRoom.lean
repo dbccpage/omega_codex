@@ -1,8 +1,8 @@
-import hierarchy.DescentPhysicalOperandBounds
-import hierarchy.DescentPublishedOperandRoom
-import hierarchy.DescentDatedRetainedSpace
-import hierarchy.DescentPhysicalResetDateOperands
-import hierarchy.DescentResetControlPackedSources
+import Hierarchy.DescentPhysicalOperandBounds
+import Hierarchy.DescentPublishedOperandRoom
+import Hierarchy.DescentDatedRetainedSpace
+import Hierarchy.DescentPhysicalResetDateOperands
+import Hierarchy.DescentResetControlPackedSources
 
 namespace OAI
 /-! Static addressing of the two complete families requested by the ranked reset operand receiver. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceOneCovariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceDescent
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceOneCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceDescent
 
 /-! # Source Ball Covariance -/
 

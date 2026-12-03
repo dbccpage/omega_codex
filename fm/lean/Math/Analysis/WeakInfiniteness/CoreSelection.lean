@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.Plateau
+import Analysis.WeakInfiniteness.Plateau
 
 namespace OAI
 

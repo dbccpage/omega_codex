@@ -1,7 +1,7 @@
 import Mathlib.Data.List.Basic
-import computability.perfect_completeness.foundations.CanonicalEdgesLemmas
-import computability.perfect_completeness.foundations.CanonicalVertexNames
-import computability.perfect_completeness.machines.FiniteBlockMachineLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalEdgesLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalVertexNames
+import Computability.PerfectCompleteness.Machines.FiniteBlockMachineLemmas
 
 namespace OAI
 

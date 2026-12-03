@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided_power.Nilpotence
-import algebraic_geometry.crystalline.cohomology.free_relative.Augmentation
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.Nilpotence
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Augmentation
 
 /-! # Divided Reduction -/
 

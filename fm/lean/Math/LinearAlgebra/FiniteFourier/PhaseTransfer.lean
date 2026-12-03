@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.Transfer
-import linear_algebra.finite_fourier.RectangularTensorValue
-import linear_algebra.finite_fourier.PhaseRegroup
-import linear_algebra.finite_fourier.PhaseSublevels
-import linear_algebra.finite_fourier.ForceSupport
+import LinearAlgebra.FiniteFourier.Transfer
+import LinearAlgebra.FiniteFourier.RectangularTensorValue
+import LinearAlgebra.FiniteFourier.PhaseRegroup
+import LinearAlgebra.FiniteFourier.PhaseSublevels
+import LinearAlgebra.FiniteFourier.ForceSupport
 
 /-! # The value of a small binary feedback computation at a thin rectangle -/
 

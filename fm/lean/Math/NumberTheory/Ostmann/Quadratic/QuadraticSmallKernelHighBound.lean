@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSmallKernelBandBound
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallKernelBandBound
 
 namespace OAI
 

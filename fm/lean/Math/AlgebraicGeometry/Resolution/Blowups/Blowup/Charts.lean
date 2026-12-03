@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ReesGrading
+import AlgebraicGeometry.Resolution.Blowups.ReesGrading
 
 /-! # Charts -/
 

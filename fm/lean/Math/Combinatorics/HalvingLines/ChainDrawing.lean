@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Chains
+import Combinatorics.HalvingLines.Chains
 
 namespace OAI
 

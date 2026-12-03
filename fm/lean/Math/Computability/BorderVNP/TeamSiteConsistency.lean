@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteConsistencyHistory
-import computability.border_vnp.TeamSiteConsistencySchedules
+import Computability.BorderVNP.TeamSiteConsistencyHistory
+import Computability.BorderVNP.TeamSiteConsistencySchedules
 
 /-! # Unique physical team histories of native signed-RAM paths
 

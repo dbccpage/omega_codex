@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.HighShellSeparatedTerms
+import MeasureTheory.Falconer.Shells.HighShellSeparatedTerms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ExteriorClosureJets
-import geometry.surface_immersion.geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Geometry.ExteriorClosureJets
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
 
 namespace OAI
 

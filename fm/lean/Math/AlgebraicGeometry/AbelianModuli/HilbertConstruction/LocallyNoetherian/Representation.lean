@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.Functor
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.ParameterFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.Functor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.ParameterFiniteness
 import Mathlib.CategoryTheory.Yoneda
 
 /-! # Representation -/

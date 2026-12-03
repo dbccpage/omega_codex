@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALocalRowCode
+import Computability.BorderVNP.CubeISALocalRowCode
 
 /-! # Returning from the native local row tally
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTMultiscaleEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTMultiscaleEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.fourier_transform.PowerTables
-import computability.fourier_transform.WorkingPreparation
+import Computability.FourierTransform.PowerTables
+import Computability.FourierTransform.WorkingPreparation
 
 namespace OAI
 

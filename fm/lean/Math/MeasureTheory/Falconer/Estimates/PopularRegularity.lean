@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FinitePopularity
-import measure_theory.falconer.incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Estimates.FinitePopularity
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
 
 namespace OAI
 

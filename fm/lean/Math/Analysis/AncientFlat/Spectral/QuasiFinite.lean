@@ -1,4 +1,4 @@
-import analysis.ancient_flat.spectral.EigenFlag
+import Analysis.AncientFlat.Spectral.EigenFlag
 
 namespace OAI
 noncomputable section

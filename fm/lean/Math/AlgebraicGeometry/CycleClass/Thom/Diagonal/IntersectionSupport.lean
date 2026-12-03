@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.diagonal.AnalyticImage
-import algebraic_geometry.cycle_class.thom.diagonal.OpenProduct
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.AnalyticImage
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.OpenProduct
 
 /-! # Intersection Support -/
 

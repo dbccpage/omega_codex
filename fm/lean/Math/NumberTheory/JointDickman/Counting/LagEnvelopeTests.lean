@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SitePairTestSum
-import number_theory.joint_dickman.counting.LagEnvelopeMoments
+import NumberTheory.JointDickman.Probability.SitePairTestSum
+import NumberTheory.JointDickman.Counting.LagEnvelopeMoments
 
 namespace OAI
 

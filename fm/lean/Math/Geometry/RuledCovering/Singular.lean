@@ -1,6 +1,6 @@
-import geometry.ruled_covering.SingularGeometry
-import geometry.ruled_covering.SingularAsymptotics
-import geometry.ruled_covering.TipCylinders
+import Geometry.RuledCovering.SingularGeometry
+import Geometry.RuledCovering.SingularAsymptotics
+import Geometry.RuledCovering.TipCylinders
 
 namespace OAI
 

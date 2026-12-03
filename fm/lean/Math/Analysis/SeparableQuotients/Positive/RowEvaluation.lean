@@ -1,5 +1,5 @@
-import analysis.separable_quotients.positive.RowBasis
-import analysis.separable_quotients.positive.RealAdjoint
+import Analysis.SeparableQuotients.Positive.RowBasis
+import Analysis.SeparableQuotients.Positive.RealAdjoint
 
 namespace OAI
 

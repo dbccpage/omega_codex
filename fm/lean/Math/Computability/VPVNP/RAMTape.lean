@@ -1,4 +1,4 @@
-import computability.vpvnp.UniversalMachine
+import Computability.VPVNP.UniversalMachine
 import Mathlib.Data.Fintype.EquivFin
 
 /-!

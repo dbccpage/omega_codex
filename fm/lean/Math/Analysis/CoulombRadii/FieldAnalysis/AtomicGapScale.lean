@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.screening.UniformCountConsequences
-import analysis.coulomb_radii.thomas_fermi.AtomicRefinedGap
-import analysis.coulomb_radii.random_fields.ObservationSmallScale
+import Analysis.CoulombRadii.Screening.UniformCountConsequences
+import Analysis.CoulombRadii.ThomasFermi.AtomicRefinedGap
+import Analysis.CoulombRadii.RandomFields.ObservationSmallScale
 
 namespace OAI
 

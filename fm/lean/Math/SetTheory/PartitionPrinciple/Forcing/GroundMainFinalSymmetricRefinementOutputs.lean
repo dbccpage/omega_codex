@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainFinalStructuralRefinementOutputs
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalStructuralRefinementOutputs
 
 namespace OAI
 

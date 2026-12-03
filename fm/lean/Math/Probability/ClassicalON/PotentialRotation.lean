@@ -1,4 +1,4 @@
-import probability.classical_on.AxisRotation
+import Probability.ClassicalON.AxisRotation
 
 namespace OAI
 

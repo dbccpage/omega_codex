@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.PrimeOrderNaturality
-import algebraic_geometry.resolution.blowups.ClosedWeightedOrder
+import AlgebraicGeometry.Resolution.Blowups.Etale.PrimeOrderNaturality
+import AlgebraicGeometry.Resolution.Blowups.ClosedWeightedOrder
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Closed Point Power Root -/

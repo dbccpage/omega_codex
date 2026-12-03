@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsGeometricPointLift
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsGeometricPointLift
 
 /-! # Points Geometric Point Scalars -/
 

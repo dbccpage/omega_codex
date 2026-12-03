@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.BadDropMoment
-import probability.ballisticity.estimates.OperationalLengthMarks
-import probability.ballisticity.renewal.PositiveLengthMark
+import Probability.Ballisticity.Estimates.BadDropMoment
+import Probability.Ballisticity.Estimates.OperationalLengthMarks
+import Probability.Ballisticity.Renewal.PositiveLengthMark
 
 namespace OAI
 

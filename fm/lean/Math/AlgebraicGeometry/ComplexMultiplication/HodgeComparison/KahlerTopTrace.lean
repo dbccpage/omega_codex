@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerFunctionalPositive
-import algebraic_geometry.complex_multiplication.hodge_comparison.TopAlternating
-import algebraic_geometry.complex_multiplication.hodge_comparison.RealKahlerFunctional
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerFunctionalPositive
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.TopAlternating
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RealKahlerFunctional
 
 /-! # Kahler Top Trace -/
 

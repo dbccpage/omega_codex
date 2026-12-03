@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleDirectory
-import computability.vpvnp.CompressorRecordRefreshArgumentSite
+import Computability.VPVNP.PairShrinkRoleDirectory
+import Computability.VPVNP.CompressorRecordRefreshArgumentSite
 
 /-! # Refresh rows of a selected execution
 

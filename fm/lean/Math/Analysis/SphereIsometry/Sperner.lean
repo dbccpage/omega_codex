@@ -1,8 +1,8 @@
-import analysis.sphere_isometry.SpernerIncidence
-import analysis.sphere_isometry.SpernerBoundary
-import analysis.sphere_isometry.SubdivisionRestriction
-import analysis.sphere_isometry.SubdivisionIncidence
-import analysis.sphere_isometry.BarycentricZero
+import Analysis.SphereIsometry.SpernerIncidence
+import Analysis.SphereIsometry.SpernerBoundary
+import Analysis.SphereIsometry.SubdivisionRestriction
+import Analysis.SphereIsometry.SubdivisionIncidence
+import Analysis.SphereIsometry.BarycentricZero
 
 namespace OAI
 

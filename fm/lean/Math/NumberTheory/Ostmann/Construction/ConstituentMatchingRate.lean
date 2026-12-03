@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentMatchingAverage
-import number_theory.ostmann.construction.FixedPivotHYEnergy
-import number_theory.ostmann.construction.ScheduledRootIndex
+import NumberTheory.Ostmann.Construction.ConstituentMatchingAverage
+import NumberTheory.Ostmann.Construction.FixedPivotHYEnergy
+import NumberTheory.Ostmann.Construction.ScheduledRootIndex
 
 namespace OAI
 

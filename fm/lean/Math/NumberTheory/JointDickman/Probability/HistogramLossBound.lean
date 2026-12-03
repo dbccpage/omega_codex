@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.GeometricSampledIntegral
+import NumberTheory.JointDickman.Amplification.GeometricSampledIntegral
 
 namespace OAI
 

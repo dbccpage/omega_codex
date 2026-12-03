@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CauchyFourier
+import Analysis.KadisonKastler.CauchyFourier
 
 namespace OAI
 

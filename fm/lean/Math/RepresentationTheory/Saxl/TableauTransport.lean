@@ -1,4 +1,4 @@
-import representation_theory.saxl.SpechtDuality
+import RepresentationTheory.Saxl.SpechtDuality
 
 namespace OAI
 

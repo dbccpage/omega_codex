@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.ContinuousScalarRepresentative
-import analysis.circle_domains.sobolev.SobolevRepresentative
-import analysis.circle_domains.sobolev.ScalarSobolevLimit
+import Analysis.CircleDomains.Selection.ContinuousScalarRepresentative
+import Analysis.CircleDomains.Sobolev.SobolevRepresentative
+import Analysis.CircleDomains.Sobolev.ScalarSobolevLimit
 
 namespace OAI
 

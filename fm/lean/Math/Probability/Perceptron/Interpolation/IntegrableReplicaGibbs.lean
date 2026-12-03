@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.GibbsReplicaMean
-import probability.perceptron.variational.IntegrableGibbs
+import Probability.Perceptron.Interpolation.GibbsReplicaMean
+import Probability.Perceptron.Variational.IntegrableGibbs
 
 namespace OAI
 

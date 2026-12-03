@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.Evaluation
+import Algebra.FormalGroup.Honda.Evaluation
 
 namespace OAI
 

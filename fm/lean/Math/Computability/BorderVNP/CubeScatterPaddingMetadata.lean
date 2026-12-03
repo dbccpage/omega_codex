@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterPaddingArenaFields
-import computability.border_vnp.CubeScatterPaddingTableReadback
-import computability.border_vnp.RoutingISACellBanks
+import Computability.BorderVNP.CubeScatterPaddingArenaFields
+import Computability.BorderVNP.CubeScatterPaddingTableReadback
+import Computability.BorderVNP.RoutingISACellBanks
 
 /-! # Preserving the actual width, owner and three-word directory images
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandPriorTicket
-import hierarchy.DescentResetStemRoster
+import Hierarchy.DescentOperandPriorTicket
+import Hierarchy.DescentResetStemRoster
 
 namespace OAI
 /-! # The retained cable query selects its true signed old face in the physical reset depot -/

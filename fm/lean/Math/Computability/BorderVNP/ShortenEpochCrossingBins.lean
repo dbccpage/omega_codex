@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochEndpoints
-import computability.border_vnp.ShortenEpochIdeal
+import Computability.BorderVNP.ShortenEpochEndpoints
+import Computability.BorderVNP.ShortenEpochIdeal
 import Mathlib.Analysis.Complex.UpperHalfPlane.Measure
 import Mathlib.MeasureTheory.Measure.Prod
 

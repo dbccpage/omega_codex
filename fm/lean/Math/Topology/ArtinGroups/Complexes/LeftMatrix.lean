@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.PureHomSpaceHomogeneous
+import Topology.ArtinGroups.Complexes.PureHomSpaceHomogeneous
 
 namespace OAI
 

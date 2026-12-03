@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LocalMonotoneTransition
-import geometry.surface_immersion.correction.SmoothingAtlas
+import Geometry.SurfaceImmersion.Geometry.LocalMonotoneTransition
+import Geometry.SurfaceImmersion.Correction.SmoothingAtlas
 
 namespace OAI
 

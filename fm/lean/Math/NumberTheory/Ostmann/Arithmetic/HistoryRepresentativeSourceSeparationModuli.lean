@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationUnitsPair
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationAncestors
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationUnitsPair
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationAncestors
 
 namespace OAI
 

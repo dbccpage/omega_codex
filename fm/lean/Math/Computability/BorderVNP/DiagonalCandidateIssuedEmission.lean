@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCandidateFragmentRoom
-import computability.border_vnp.DiagonalCandidateReportFamily
-import computability.border_vnp.DiagonalIssuedEmissionAtFrame
+import Computability.BorderVNP.DiagonalCandidateFragmentRoom
+import Computability.BorderVNP.DiagonalCandidateReportFamily
+import Computability.BorderVNP.DiagonalIssuedEmissionAtFrame
 
 /-! # The actual fragment emitter recovered from the checked writer and report -/
 

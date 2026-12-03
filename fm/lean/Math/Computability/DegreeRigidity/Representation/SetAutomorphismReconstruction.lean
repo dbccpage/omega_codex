@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ModelAutomorphismInterpretation
+import Computability.DegreeRigidity.SetModels.ModelAutomorphismInterpretation
 
 namespace OAI
 

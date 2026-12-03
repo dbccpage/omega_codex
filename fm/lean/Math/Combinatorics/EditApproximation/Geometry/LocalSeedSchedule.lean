@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalMedianDrawLaw
-import combinatorics.edit_approximation.refinement.PhysicalSeedSchedule
+import Combinatorics.EditApproximation.Geometry.LocalMedianDrawLaw
+import Combinatorics.EditApproximation.Refinement.PhysicalSeedSchedule
 
 namespace OAI
 

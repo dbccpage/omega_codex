@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.ReductionProduct
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.CrystallineUniformLifting
-import number_theory.padic_hodge.integral_comparison.balanced.PositiveProductTorsion
-import number_theory.padic_hodge.integral_comparison.PositiveProductUniformDetection
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.ReductionProduct
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.CrystallineUniformLifting
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.PositiveProductTorsion
+import NumberTheory.PadicHodge.IntegralComparison.PositiveProductUniformDetection
 
 /-! # Uniform Top Product -/
 

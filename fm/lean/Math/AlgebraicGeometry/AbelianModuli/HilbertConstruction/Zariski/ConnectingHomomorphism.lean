@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CohomologyExact
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnderlyingAdditiveSheafExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CohomologyExact
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnderlyingAdditiveSheafExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyFunctor
 
 /-! # Connecting Homomorphism -/
 

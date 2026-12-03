@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.section.ComplexBifunctor
-import number_theory.padic_hodge.geometric_comparison.BifunctorDiagonalApp
-import algebraic_geometry.crystalline.cohomology.ComplexAssemblyQuasi
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexBifunctor
+import NumberTheory.PadicHodge.GeometricComparison.BifunctorDiagonalApp
+import AlgebraicGeometry.Crystalline.Cohomology.ComplexAssemblyQuasi
 
 /-! # Fixed Diagram Transformation -/
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.KahlerKoszul
-import analysis.hodge_theory.decomposition.EuclideanMetricDerivative
+import Analysis.HodgeTheory.Decomposition.KahlerKoszul
+import Analysis.HodgeTheory.Decomposition.EuclideanMetricDerivative
 
 /-! # Projective Connection -/
 

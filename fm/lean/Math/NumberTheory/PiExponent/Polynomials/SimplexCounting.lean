@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.polynomials.SimplexFloor
-import number_theory.pi_exponent.polynomials.SimplexUnweighted
+import NumberTheory.PiExponent.Polynomials.SimplexFloor
+import NumberTheory.PiExponent.Polynomials.SimplexUnweighted
 
 namespace OAI
 

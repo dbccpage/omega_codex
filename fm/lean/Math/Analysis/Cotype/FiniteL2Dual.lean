@@ -1,5 +1,5 @@
-import analysis.cotype.WalshDuality
-import analysis.cotype.WalshAmplification
+import Analysis.Cotype.WalshDuality
+import Analysis.Cotype.WalshAmplification
 
 namespace OAI
 

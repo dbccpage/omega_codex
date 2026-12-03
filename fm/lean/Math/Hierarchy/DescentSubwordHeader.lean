@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedImage
-import hierarchy.DescentPackedSubwords
+import Hierarchy.DescentDatedImage
+import Hierarchy.DescentPackedSubwords
 
 namespace OAI
 /-! # Fixed CPU words for the packed subword splitter -/

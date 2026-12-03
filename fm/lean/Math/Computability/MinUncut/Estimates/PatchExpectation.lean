@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.games.HintSimulation
+import Computability.MinUncut.Games.HintSimulation
 
 namespace OAI
 

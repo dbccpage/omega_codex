@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.modulus.BoundaryNormalizedAnnularCarriers
-import geometry.cannon.conformal.Chart
+import Geometry.Cannon.Modulus.BoundaryNormalizedAnnularCarriers
+import Geometry.Cannon.Conformal.Chart
 
 namespace OAI
 

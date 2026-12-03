@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul.CoefficientEvaluationHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CoefficientEvaluationHomotopy
 
 /-! # Coefficient Coordinates -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalWeightedInvariants
+import Combinatorics.KMedian.Rounding.RationalWeightedInvariants
 
 namespace OAI
 

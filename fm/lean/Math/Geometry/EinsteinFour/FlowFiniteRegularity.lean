@@ -1,5 +1,5 @@
-import geometry.einstein_four.FlowGermUniqueness
-import geometry.einstein_four.FlowVariationalRegularity
+import Geometry.EinsteinFour.FlowGermUniqueness
+import Geometry.EinsteinFour.FlowVariationalRegularity
 
 namespace OAI
 

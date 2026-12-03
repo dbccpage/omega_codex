@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarLogCoefficients
-import probability.invariant_ising.cavity.CavityVanishingPenalty
+import Probability.InvariantIsing.Cavity.CavityHaarLogCoefficients
+import Probability.InvariantIsing.Cavity.CavityVanishingPenalty
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenSelectedCarry
-import computability.border_vnp.PackedHistoryScheduleBudget
+import Computability.BorderVNP.PackedFrozenSelectedCarry
+import Computability.BorderVNP.PackedHistoryScheduleBudget
 
 /-! # Rekeying every inherited record at the real subdivision boundary -/
 

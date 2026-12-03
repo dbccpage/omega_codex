@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalGraphMenu
+import Hierarchy.DescentTerminalGraphMenu
 
 namespace OAI
 /-! # Bit charge of the finite shared terminal scalar key -/

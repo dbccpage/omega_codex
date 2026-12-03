@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointDerivative
-import algebraic_geometry.divisor_class.chern.CovectorTraceTransport
-import algebraic_geometry.divisor_class.chern.holomorphic.CovectorCommutator
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointDerivative
+import AlgebraicGeometry.DivisorClass.Chern.CovectorTraceTransport
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovectorCommutator
 
 /-! # Covector Hessian -/
 

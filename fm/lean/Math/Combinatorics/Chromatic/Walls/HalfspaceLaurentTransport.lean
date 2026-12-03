@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.BoundedWordLaurent
-import combinatorics.chromatic.walls.CompletedPathIndependence
+import Combinatorics.Chromatic.GradedAlgebra.BoundedWordLaurent
+import Combinatorics.Chromatic.Walls.CompletedPathIndependence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalIndexedNormEventual
-import number_theory.ostmann.characters.TemplateOneSidedPhaseTerminalMaskedMean
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalIndexedNormEventual
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseTerminalMaskedMean
 
 namespace OAI
 

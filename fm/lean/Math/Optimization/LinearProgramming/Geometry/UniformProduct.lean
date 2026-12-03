@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.UniformTable
+import Optimization.LinearProgramming.Geometry.UniformTable
 
 /-! Uniform multiplication of one row matrix by the transpose of another.
 The same fixed dot-product loop serves all dimensions. -/

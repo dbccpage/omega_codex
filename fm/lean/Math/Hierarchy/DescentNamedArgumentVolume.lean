@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryArgumentDateVolume
-import hierarchy.DescentNamedFundedBaseWidth
-import hierarchy.DescentArgumentGeometryReceipt
-import hierarchy.DescentNamedSignedDate
+import Hierarchy.DescentOrdinaryArgumentDateVolume
+import Hierarchy.DescentNamedFundedBaseWidth
+import Hierarchy.DescentArgumentGeometryReceipt
+import Hierarchy.DescentNamedSignedDate
 
 namespace OAI
 /-! # The complete native argument rectangle on a physically attained ordinary cut -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentInstalledRootMenu
-import hierarchy.DescentSharedBookImage
-import hierarchy.DescentResetReceiverCPU
+import Hierarchy.DescentInstalledRootMenu
+import Hierarchy.DescentSharedBookImage
+import Hierarchy.DescentResetReceiverCPU
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.WeightedMetricDerivative
-import analysis.hodge_theory.decomposition.ConnectionSymbolTrace
+import Analysis.HodgeTheory.Decomposition.WeightedMetricDerivative
+import Analysis.HodgeTheory.Decomposition.ConnectionSymbolTrace
 
 /-! # Covariant Adjoint Pair -/
 

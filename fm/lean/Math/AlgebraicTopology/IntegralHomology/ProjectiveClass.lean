@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.OpenUnion
-import algebraic_topology.integral_homology.ProjectiveLocal
+import AlgebraicTopology.IntegralHomology.OpenUnion
+import AlgebraicTopology.IntegralHomology.ProjectiveLocal
 
 namespace OAI
 

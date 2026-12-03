@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.level.IsoCalculus
-import algebraic_geometry.abelian_moduli.reference_family.AddedLevelIsomorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.IsoCalculus
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AddedLevelIsomorphisms
 
 /-! # Added Level Relabeling -/
 

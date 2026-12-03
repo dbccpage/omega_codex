@@ -1,6 +1,6 @@
-import analysis.pde.concentration.output.Pointwise
-import analysis.pde.concentration.output.Scale
-import analysis.pde.concentration.PatchIntegral
+import Analysis.PDE.Concentration.Output.Pointwise
+import Analysis.PDE.Concentration.Output.Scale
+import Analysis.PDE.Concentration.PatchIntegral
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

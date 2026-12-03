@@ -1,4 +1,4 @@
-import three_flat.routing.SpillLinks
+import ThreeFlat.Routing.SpillLinks
 import Mathlib.Tactic.Ring
 
 namespace OAI

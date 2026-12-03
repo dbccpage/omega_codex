@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.FieldMarkingComplexCoordinates
-import representation_theory.theta.geometric.reference.FirstStandardCoordinates
-import representation_theory.theta.geometric.family.EmbeddingInclusion
+import RepresentationTheory.Theta.Geometric.FieldMarkingComplexCoordinates
+import RepresentationTheory.Theta.Geometric.Reference.FirstStandardCoordinates
+import RepresentationTheory.Theta.Geometric.Family.EmbeddingInclusion
 
 /-! # Field Marking Kernel Rank -/
 

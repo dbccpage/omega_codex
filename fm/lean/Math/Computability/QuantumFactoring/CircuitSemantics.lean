@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ExactnessFurther
-import computability.quantum_factoring.GateSemantics
+import Computability.QuantumFactoring.ExactnessFurther
+import Computability.QuantumFactoring.GateSemantics
 
 namespace OAI
 

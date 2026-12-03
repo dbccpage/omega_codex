@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.frame.Locus
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Locus
 
 /-! # Spanning Base Change -/
 

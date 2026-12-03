@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentResetAtlasMenu
-import hierarchy.DescentResetRootsFromVenue
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentResetAtlasMenu
+import Hierarchy.DescentResetRootsFromVenue
 
 namespace OAI
 /-! # Publicly indexed reset root tables on the native precursor -/

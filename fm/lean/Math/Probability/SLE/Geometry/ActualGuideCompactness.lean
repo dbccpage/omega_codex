@@ -1,6 +1,6 @@
-import probability.sle.geometry.NormalizedAccessGuide
-import probability.sle.geometry.NormalizedLoewnerCharts
-import probability.sle.geometry.GuideCompactness
+import Probability.SLE.Geometry.NormalizedAccessGuide
+import Probability.SLE.Geometry.NormalizedLoewnerCharts
+import Probability.SLE.Geometry.GuideCompactness
 
 namespace OAI
 

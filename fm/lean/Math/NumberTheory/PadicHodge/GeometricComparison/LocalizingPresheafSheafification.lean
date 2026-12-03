@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.LocalizingPresheafSheaf
-import number_theory.padic_hodge.geometric_comparison.BasisSheafificationComposition
+import NumberTheory.PadicHodge.GeometricComparison.LocalizingPresheafSheaf
+import NumberTheory.PadicHodge.GeometricComparison.BasisSheafificationComposition
 import Mathlib.CategoryTheory.Sites.Abelian
-import algebraic_geometry.crystalline.cohomology.mixed_cech.Presheaf
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.Presheaf
 
 /-! # Localizing Presheaf Sheafification -/
 

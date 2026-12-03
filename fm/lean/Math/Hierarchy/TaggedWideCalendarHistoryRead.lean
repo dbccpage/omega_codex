@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideCalendarEndpointFields
-import hierarchy.TaggedWideMaskWord
-import hierarchy.TaggedWideRankedChecks
-import hierarchy.TaggedWideFundedHistoryMask
-import hierarchy.TaggedWidePathFirstNetwork
+import Hierarchy.TaggedWideCalendarEndpointFields
+import Hierarchy.TaggedWideMaskWord
+import Hierarchy.TaggedWideRankedChecks
+import Hierarchy.TaggedWideFundedHistoryMask
+import Hierarchy.TaggedWidePathFirstNetwork
 
 namespace OAI
 /-! # The history mask on the final output of the selected native program -/

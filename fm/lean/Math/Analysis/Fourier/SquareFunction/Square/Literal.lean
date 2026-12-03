@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.radius.SymbolDerivative
-import analysis.fourier.Main
+import Analysis.Fourier.SquareFunction.Radius.SymbolDerivative
+import Analysis.Fourier.Main
 
 open OAI.Analysis.Fourier.Wave
 

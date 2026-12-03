@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.ClockedVector
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ClockedVector
 
 namespace OAI
 

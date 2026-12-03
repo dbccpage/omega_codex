@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BiasedRotationBounds
+import Combinatorics.HadwigerCounterexample.BiasedRotationBounds
 
 namespace OAI
 

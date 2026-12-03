@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedLayerEffectiveWalsh
-import computability.near_square_root.PhysicalWalshPlanCommand
-import computability.near_square_root.PhysicalWalshCompileSelected
+import Computability.NearSquareRoot.FixedLayerEffectiveWalsh
+import Computability.NearSquareRoot.PhysicalWalshPlanCommand
+import Computability.NearSquareRoot.PhysicalWalshCompileSelected
 
 /-! # Lowering a compiled selected template to the effective Walsh branch
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.CavityShellExpansion
-import probability.perceptron.cascade.CavityRPCControl
+import Probability.Perceptron.Cavity.CavityShellExpansion
+import Probability.Perceptron.Cascade.CavityRPCControl
 
 namespace OAI
 

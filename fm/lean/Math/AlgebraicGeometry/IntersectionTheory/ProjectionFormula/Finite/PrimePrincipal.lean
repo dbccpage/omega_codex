@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.PrimeSemilocal
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalIdealPrincipal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.PrimeSemilocal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalIdealPrincipal
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 
 /-! # Prime Principal -/

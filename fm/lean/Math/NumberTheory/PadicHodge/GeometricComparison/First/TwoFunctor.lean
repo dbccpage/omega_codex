@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.first.TwoComplex
+import NumberTheory.PadicHodge.GeometricComparison.First.TwoComplex
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Two Functor -/

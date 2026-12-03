@@ -3,10 +3,10 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.support.SectionRestrictionIs
-import algebra.homology.DerivedCategoryConeNaturality
-import algebra.homology.MappingConeMapNaturality
+import Algebra.Homology.Notation
+import AlgebraicTopology.Support.SectionRestrictionIs
+import Algebra.Homology.DerivedCategoryConeNaturality
+import Algebra.Homology.MappingConeMapNaturality
 
 /-! # Section Restriction Cone Naturality -/
 

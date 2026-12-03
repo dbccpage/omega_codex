@@ -1,5 +1,5 @@
-import analysis.nuclear_ultrapower.CuntzAlgebra
-import analysis.nuclear_ultrapower.HilbertTensor
+import Analysis.NuclearUltrapower.CuntzAlgebra
+import Analysis.NuclearUltrapower.HilbertTensor
 
 namespace OAI
 

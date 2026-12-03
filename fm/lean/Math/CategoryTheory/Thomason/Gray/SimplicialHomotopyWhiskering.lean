@@ -1,7 +1,7 @@
-import category_theory.thomason.gray.SimplexCylinderGeneration
-import category_theory.thomason.simplicial.CanonicalExtensionAnodyneHorn
-import category_theory.thomason.simplicial.FixedInternalPathMaps
-import category_theory.thomason.simplicial.KanFiberComponentTransport
+import CategoryTheory.Thomason.Gray.SimplexCylinderGeneration
+import CategoryTheory.Thomason.Simplicial.CanonicalExtensionAnodyneHorn
+import CategoryTheory.Thomason.Simplicial.FixedInternalPathMaps
+import CategoryTheory.Thomason.Simplicial.KanFiberComponentTransport
 
 namespace OAI
 

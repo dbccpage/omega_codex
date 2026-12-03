@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalShelfControl
-import hierarchy.DescentTerminalPrintedFieldsRAM
-import hierarchy.DescentTerminalChipTapes
+import Hierarchy.DescentTerminalShelfControl
+import Hierarchy.DescentTerminalPrintedFieldsRAM
+import Hierarchy.DescentTerminalChipTapes
 
 namespace OAI
 /-! # Key issue from physical chronological headers and the checked routed shelf -/

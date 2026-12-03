@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PrimitiveCoordinateData
+import Geometry.SurfaceImmersion.Primitive.PrimitiveCoordinateData
 
 namespace OAI
 

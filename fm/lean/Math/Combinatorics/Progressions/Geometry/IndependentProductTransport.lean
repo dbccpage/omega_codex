@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProductPMFMap
-import combinatorics.progressions.estimates.RealWeightPMF
+import Combinatorics.Progressions.Estimates.ProductPMFMap
+import Combinatorics.Progressions.Estimates.RealWeightPMF
 
 namespace OAI
 

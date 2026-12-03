@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.BlockDecomposition
-import algebraic_geometry.pel_moduli.cm_points.BlockSchemeTower
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.PELModuli.CMPoints.BlockDecomposition
+import AlgebraicGeometry.PELModuli.CMPoints.BlockSchemeTower
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 
 /-! # Block Retraction -/
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SectionRestriction
+import ArithmeticGeometry.OrdinaryLocus.Openness.SectionRestriction
 
 /-! # Section Evaluation -/
 

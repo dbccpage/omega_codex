@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticUnitMiddle
-import number_theory.ostmann.quadratic.QuadraticVariableCorrectionCutoff
+import NumberTheory.Ostmann.Quadratic.QuadraticUnitMiddle
+import NumberTheory.Ostmann.Quadratic.QuadraticVariableCorrectionCutoff
 
 namespace OAI
 

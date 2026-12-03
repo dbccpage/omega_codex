@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.LevelRecoveryData
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.LevelRecoveryTransfer
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.LevelRecoveryData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.LevelRecoveryTransfer
 
 /-! # Level Embedded Recovery -/
 

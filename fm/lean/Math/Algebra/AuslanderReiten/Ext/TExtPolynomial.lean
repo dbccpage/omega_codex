@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.TExtRecurrence
-import algebra.auslander_reiten.algebras.TSimpleEnd
+import Algebra.AuslanderReiten.Ext.TExtRecurrence
+import Algebra.AuslanderReiten.Algebras.TSimpleEnd
 
 namespace OAI
 

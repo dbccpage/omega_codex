@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.FirstAmplifiedPaidAdmission
+import NumberTheory.DirichletL.Moments.FirstAmplifiedPaidAdmission
 
 namespace OAI
 

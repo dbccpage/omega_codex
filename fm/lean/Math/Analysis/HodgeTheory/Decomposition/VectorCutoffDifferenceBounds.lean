@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorCutoffGradient
-import algebraic_geometry.complex_multiplication.hodge_comparison.EllipticDifferenceEstimate
+import Analysis.HodgeTheory.Decomposition.VectorCutoffGradient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EllipticDifferenceEstimate
 
 /-! # Vector Cutoff Difference Bounds -/
 

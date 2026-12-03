@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.LocalBatchUniform
-import combinatorics.k_median.process.PhysicalRound
+import Combinatorics.KMedian.Process.LocalBatchUniform
+import Combinatorics.KMedian.Process.PhysicalRound
 
 namespace OAI
 

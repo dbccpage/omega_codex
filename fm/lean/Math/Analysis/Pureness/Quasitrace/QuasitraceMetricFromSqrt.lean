@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceMetricSize
+import Analysis.Pureness.Quasitrace.QuasitraceMetricSize
 
 namespace OAI
 noncomputable section

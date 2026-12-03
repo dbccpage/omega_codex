@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.StationaryProductIntegral
-import measure_theory.falconer.angular.AngularStationarySpatial
-import measure_theory.falconer.estimates.PositiveDistanceJetSupport
+import MeasureTheory.Falconer.Angular.StationaryProductIntegral
+import MeasureTheory.Falconer.Angular.AngularStationarySpatial
+import MeasureTheory.Falconer.Estimates.PositiveDistanceJetSupport
 
 namespace OAI
 

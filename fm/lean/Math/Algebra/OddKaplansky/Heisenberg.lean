@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.SquareCertificate
+import Algebra.OddKaplansky.SquareCertificate
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalObservationPrefix
-import hierarchy.DescentWideSeedCalendarFee
-import hierarchy.DescentEpochAdviceLayoutNumbers
-import hierarchy.DescentPackedEpochShelfLayout
+import Hierarchy.DescentTerminalObservationPrefix
+import Hierarchy.DescentWideSeedCalendarFee
+import Hierarchy.DescentEpochAdviceLayoutNumbers
+import Hierarchy.DescentPackedEpochShelfLayout
 
 namespace OAI
 /-! # Measured cardinalities of the original profile rows and their decision dictionary -/

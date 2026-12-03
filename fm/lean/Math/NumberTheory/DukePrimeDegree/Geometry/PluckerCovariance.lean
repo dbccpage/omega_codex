@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.DiagonalProjectiveRecurrence
+import NumberTheory.DukePrimeDegree.Dynamics.DiagonalProjectiveRecurrence
 import Mathlib.Topology.Instances.Matrix
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.Analysis.Matrix.MeasurableSpace

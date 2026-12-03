@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.ExternalEvaluationPure
-import algebra.auslander_reiten.bar.ExternalBarFreeCoordinate
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationPure
+import Algebra.AuslanderReiten.Bar.ExternalBarFreeCoordinate
 
 namespace OAI
 

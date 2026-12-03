@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.FunctionsMapRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FiberContainment
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.SectionRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.FunctionsMapRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FiberContainment
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.SectionRestriction
 
 /-! # Functions Local Rigidity -/
 

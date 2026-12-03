@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.ZetaIsomorphism
-import number_theory.prime_packets.NormalClosure
+import NumberTheory.DukePrimeDegree.Arithmetic.ZetaIsomorphism
+import NumberTheory.PrimePackets.NormalClosure
 
 namespace OAI
 

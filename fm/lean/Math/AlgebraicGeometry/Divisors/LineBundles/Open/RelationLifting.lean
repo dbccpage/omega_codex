@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.ChowRestriction
-import algebraic_geometry.divisors.line_bundles.open.PrincipalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.PrincipalRestriction
 
 /-! # Relation Lifting -/
 

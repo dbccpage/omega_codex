@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.SmoothCechTotal
-import algebraic_topology.de_rham.comparison.SmoothCechPartition
-import algebraic_topology.de_rham.comparison.DoubleComplexComparison
+import AlgebraicTopology.DeRham.Comparison.SmoothCechTotal
+import AlgebraicTopology.DeRham.Comparison.SmoothCechPartition
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexComparison
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 

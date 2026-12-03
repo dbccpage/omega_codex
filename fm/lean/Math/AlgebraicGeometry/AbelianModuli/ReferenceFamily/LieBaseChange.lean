@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LieTransport
-import algebraic_geometry.abelian_moduli.reference_family.pel.Objects
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Objects
 
 /-! # Lie Base Change -/
 

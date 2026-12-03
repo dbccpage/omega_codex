@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaLevelTransformation
-import number_theory.cubic_moment.theta.CubicThetaScaledUpperMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaLevelTransformation
+import NumberTheory.CubicMoment.Theta.CubicThetaScaledUpperMellin
 
 namespace OAI
 

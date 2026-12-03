@@ -1,8 +1,8 @@
-import measure_theory.falconer.shells.UnitPairEndgame
-import measure_theory.falconer.measures.SimilarityMeasures
-import measure_theory.falconer.estimates.StartingPreparation
-import measure_theory.falconer.geometry.ProjectionCube
-import measure_theory.falconer.radial.ClassicalAffineDistance
+import MeasureTheory.Falconer.Shells.UnitPairEndgame
+import MeasureTheory.Falconer.Measures.SimilarityMeasures
+import MeasureTheory.Falconer.Estimates.StartingPreparation
+import MeasureTheory.Falconer.Geometry.ProjectionCube
+import MeasureTheory.Falconer.Radial.ClassicalAffineDistance
 
 namespace OAI
 

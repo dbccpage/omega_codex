@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorBitOrigins
+import ThreeFlat.Diagonal.CompressorBitOrigins
 
 namespace OAI
 /-! # Physical origins of the surviving split supply words

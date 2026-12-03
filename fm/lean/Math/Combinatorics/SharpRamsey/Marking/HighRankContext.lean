@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.HighRankSuccess
+import Combinatorics.SharpRamsey.Marking.HighRankSuccess
 
 namespace OAI
 

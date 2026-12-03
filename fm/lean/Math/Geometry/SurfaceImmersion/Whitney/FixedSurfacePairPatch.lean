@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.ClosedFamilySeparator
-import geometry.surface_immersion.geometry.SurfaceCompactRepresentative
-import geometry.surface_immersion.whitney.SurfacePairPatchTranslation
+import Geometry.SurfaceImmersion.Geometry.ClosedFamilySeparator
+import Geometry.SurfaceImmersion.Geometry.SurfaceCompactRepresentative
+import Geometry.SurfaceImmersion.Whitney.SurfacePairPatchTranslation
 
 namespace OAI
 

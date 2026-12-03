@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OrthantBoundaryRepresentatives
-import algebraic_topology.duality.poincare.RationalHomologyMayerVietoris
+import AlgebraicGeometry.DivisorClass.Chern.OrthantBoundaryRepresentatives
+import AlgebraicTopology.Duality.Poincare.RationalHomologyMayerVietoris
 
 /-! # Sphere Assembly -/
 

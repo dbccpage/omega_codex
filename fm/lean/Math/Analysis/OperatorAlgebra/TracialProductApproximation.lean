@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialSpatialApproximation
-import analysis.operator_algebra.DensityUnitaryCoefficients
+import Analysis.OperatorAlgebra.TracialSpatialApproximation
+import Analysis.OperatorAlgebra.DensityUnitaryCoefficients
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.PhysicalWindow
-import analysis.ancient_flat.regularity.TimeScalarHolder
+import Analysis.AncientFlat.Evolution.PhysicalWindow
+import Analysis.AncientFlat.Regularity.TimeScalarHolder
 
 namespace OAI
 noncomputable section

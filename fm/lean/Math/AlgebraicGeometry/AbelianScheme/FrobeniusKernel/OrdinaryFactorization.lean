@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryOpposite
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Ordinary
-import algebraic_geometry.abelian_scheme.frobenius_kernel.MultiplicativeDual
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryOpposite
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Ordinary
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.MultiplicativeDual
 
 /-! # Ordinary Factorization -/
 

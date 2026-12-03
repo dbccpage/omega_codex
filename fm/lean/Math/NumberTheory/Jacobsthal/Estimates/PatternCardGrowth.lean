@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.SourceFullEventCount
+import NumberTheory.Jacobsthal.Probability.SourceFullEventCount
 
 namespace OAI
 

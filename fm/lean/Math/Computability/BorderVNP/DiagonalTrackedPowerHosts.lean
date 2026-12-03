@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewEnrichedOuter
-import computability.border_vnp.DiagonalEnrichedTerminal
+import Computability.BorderVNP.DiagonalExternalSewEnrichedOuter
+import Computability.BorderVNP.DiagonalEnrichedTerminal
 
 /-! # Exact original host of a tracked power slot throughout normalized shortening -/
 

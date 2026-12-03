@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFirstFlux
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactRadialTest
-import mathematical_physics.defocusing_nls.spectrum.SpectralInteriorFluxPrimitive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFirstFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactRadialTest
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralInteriorFluxPrimitive
 
 namespace OAI
 

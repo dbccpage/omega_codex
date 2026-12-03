@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryPhysicalProgram
-import combinatorics.edit_approximation.queries.QueryLocalProgramCost
-import combinatorics.edit_approximation.queries.QueryPhysicalReaderBounds
-import combinatorics.edit_approximation.queries.QuerySourceWidths
+import Combinatorics.EditApproximation.Queries.QueryPhysicalProgram
+import Combinatorics.EditApproximation.Queries.QueryLocalProgramCost
+import Combinatorics.EditApproximation.Queries.QueryPhysicalReaderBounds
+import Combinatorics.EditApproximation.Queries.QuerySourceWidths
 
 namespace OAI
 

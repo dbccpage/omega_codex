@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CentralAdaptedRebase
-import combinatorics.progressions.estimates.LinearMapIntegralCover
+import Combinatorics.Progressions.Estimates.CentralAdaptedRebase
+import Combinatorics.Progressions.Estimates.LinearMapIntegralCover
 
 namespace OAI
 

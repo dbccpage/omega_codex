@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.Contexts
-import combinatorics.independent_sets.machines.Tape
-import combinatorics.independent_sets.encoding.Encoding
-import combinatorics.independent_sets.fourier.LocalEquations
+import Combinatorics.IndependentSets.Fourier.Contexts
+import Combinatorics.IndependentSets.Machines.Tape
+import Combinatorics.IndependentSets.Encoding.Encoding
+import Combinatorics.IndependentSets.Fourier.LocalEquations
 
 namespace OAI
 

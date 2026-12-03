@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.BoundedHopfMapLipschitz
-import geometry.weak_hessian.calculus.CompactHopf
+import Geometry.WeakHessian.Transport.BoundedHopfMapLipschitz
+import Geometry.WeakHessian.Calculus.CompactHopf
 
 namespace OAI
 

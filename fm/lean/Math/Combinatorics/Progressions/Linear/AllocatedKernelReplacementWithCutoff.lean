@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedFixedKernelReplacement
+import Combinatorics.Progressions.Linear.AllocatedFixedKernelReplacement
 
 namespace OAI
 

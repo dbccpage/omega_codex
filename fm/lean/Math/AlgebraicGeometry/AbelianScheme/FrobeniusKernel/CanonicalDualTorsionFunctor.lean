@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicTorsionFunctor
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalTorsionCartierIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicTorsionFunctor
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalTorsionCartierIso
 
 /-! # Canonical Dual Torsion Functor -/
 

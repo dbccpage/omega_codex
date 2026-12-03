@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.ResidueBranchCycle
-import algebraic_geometry.divisors.line_bundles.ResidueBoundaryAddition
+import AlgebraicGeometry.Divisors.LineBundles.Affine.ResidueBranchCycle
+import AlgebraicGeometry.Divisors.LineBundles.ResidueBoundaryAddition
 
 /-! # Residue Branch Sum -/
 

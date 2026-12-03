@@ -1,8 +1,8 @@
 import Mathlib.Algebra.MvPolynomial.Variables
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import combinatorics.progressions.linear.RealKernelJetInverse
-import combinatorics.progressions.polynomial.BooleanBlockCoefficientPhase
-import combinatorics.progressions.polynomial.EmbeddedMatrixDeterminantPolynomial
+import Combinatorics.Progressions.Linear.RealKernelJetInverse
+import Combinatorics.Progressions.Polynomial.BooleanBlockCoefficientPhase
+import Combinatorics.Progressions.Polynomial.EmbeddedMatrixDeterminantPolynomial
 
 namespace OAI
 

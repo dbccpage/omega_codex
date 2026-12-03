@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsExcluded
+import NumberTheory.DirichletL.Detector.HighRowsExcluded
 
 namespace OAI
 

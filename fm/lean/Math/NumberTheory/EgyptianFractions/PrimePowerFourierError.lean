@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.ThreePrimeMangoldt
-import number_theory.egyptian_fractions.ThreePrimeContinuousFourier
+import NumberTheory.EgyptianFractions.ThreePrimeMangoldt
+import NumberTheory.EgyptianFractions.ThreePrimeContinuousFourier
 
 namespace OAI
 noncomputable section

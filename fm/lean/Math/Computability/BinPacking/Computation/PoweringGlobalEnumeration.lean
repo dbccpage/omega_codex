@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.computation.MachineExpanderRowDivision
-import computability.bin_packing.pcp.PoweringTableSemantics
+import Computability.BinPacking.Computation.MachineExpanderRowDivision
+import Computability.BinPacking.PCP.PoweringTableSemantics
 
 namespace OAI
 

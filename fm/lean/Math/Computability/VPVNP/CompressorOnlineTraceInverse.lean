@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorOnlineRowInverse
+import Computability.VPVNP.CompressorOnlineRowInverse
 
 /-! # Completeness of the physical online descriptor trace
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.SimultaneousCharacterLieLocus
-import algebraic_geometry.pel_moduli.integral_model.integral.LieCharacterComparison
-import algebraic_geometry.pel_moduli.integral_model.OverLocusClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SimultaneousCharacterLieLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.LieCharacterComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.OverLocusClassification
 
 /-! # Lie Rank Locus -/
 

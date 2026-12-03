@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.MultilinearAction
-import number_theory.arithmetic_groups.lattices.archimedean.TensorStabilizer
+import NumberTheory.ArithmeticGroups.Lattices.MultilinearAction
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.TensorStabilizer
 
 /-! # Algebra Tensor Forms -/
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRolePhysicalHidden
-import computability.vpvnp.PairShrinkRoleMapStart
-import computability.vpvnp.CompressorFormulaFootprint
+import Computability.VPVNP.PairShrinkRolePhysicalHidden
+import Computability.VPVNP.PairShrinkRoleMapStart
+import Computability.VPVNP.CompressorFormulaFootprint
 
 /-!
 # External memory during shrinking setup

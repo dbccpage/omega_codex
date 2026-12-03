@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.FieldContinuity
-import probability.perceptron.variational.IndexedObservableTransport
+import Probability.Perceptron.Variational.FieldContinuity
+import Probability.Perceptron.Variational.IndexedObservableTransport
 
 namespace OAI
 

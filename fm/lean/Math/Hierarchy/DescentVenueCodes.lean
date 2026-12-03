@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedVenueOrdinals
-import hierarchy.DescentColoredHost
-import hierarchy.DescentHubOccupancy
+import Hierarchy.DescentPackedVenueOrdinals
+import Hierarchy.DescentColoredHost
+import Hierarchy.DescentHubOccupancy
 
 namespace OAI
 /-! # Stable packed venue numbers and the actual old and born quotient locations -/

@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.SignedStationaryRadial
-import measure_theory.falconer.angular.StationaryRadialScaling
-import measure_theory.falconer.angular.FullCircleStationaryExpansion
+import MeasureTheory.Falconer.Angular.SignedStationaryRadial
+import MeasureTheory.Falconer.Angular.StationaryRadialScaling
+import MeasureTheory.Falconer.Angular.FullCircleStationaryExpansion
 
 namespace OAI
 

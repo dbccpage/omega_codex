@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiSchemeRatios
+import Geometry.EinsteinFour.JacobiSchemeRatios
 
 namespace OAI
 

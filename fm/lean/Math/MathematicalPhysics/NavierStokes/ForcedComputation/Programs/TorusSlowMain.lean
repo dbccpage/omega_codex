@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.SlowLoaded
-import mathematical_physics.navier_stokes.forced_computation.programs.SlowEffective
-import mathematical_physics.navier_stokes.forced_computation.programs.SlowTail
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SlowLoaded
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SlowEffective
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SlowTail
 
 namespace OAI
 

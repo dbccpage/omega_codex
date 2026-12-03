@@ -1,4 +1,4 @@
-import computability.depth_three.FiniteProbability
+import Computability.DepthThree.FiniteProbability
 import Mathlib.Algebra.Group.Hom.Defs
 import Mathlib.Data.Fintype.Card
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.LaurentDegree
+import AlgebraicGeometry.HilbertScheme.Presentations.LaurentDegree
 import Mathlib.LinearAlgebra.Finsupp.Supported
 
 /-! # Laurent Coordinates -/

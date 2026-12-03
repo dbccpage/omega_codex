@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdelicScalarEmbedding
-import algebraic_geometry.hodge_conjecture.cm_extraction.QuadraticTensorMap
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.UnitaryDet
-import algebraic_geometry.hodge_conjecture.cm_extraction.RestrictedInsert
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdelicScalarEmbedding
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.QuadraticTensorMap
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.UnitaryDet
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RestrictedInsert
 
 /-! # Quadratic Scalar Support -/
 

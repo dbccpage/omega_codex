@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.LocalizedL2
+import Analysis.Fourier.SquareFunction.LocalizedL2
 
 /-! The actual low/middle/high vector decomposition used for the cube
 oscillation argument, and its integration with no loss in the vector length. -/

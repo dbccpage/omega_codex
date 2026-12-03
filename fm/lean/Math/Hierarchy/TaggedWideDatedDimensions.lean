@@ -1,10 +1,10 @@
-import hierarchy.TaggedWideDatedLedger
-import hierarchy.ProbeFixedWideDated
-import hierarchy.ProbeFixedWidePacketRates
-import hierarchy.ProbeFixedMarketRows
-import hierarchy.TaggedWideSiteNumber
-import hierarchy.TaggedWireLinearRoleRoom
-import hierarchy.TaggedWirePacketMiddleColumns
+import Hierarchy.TaggedWideDatedLedger
+import Hierarchy.ProbeFixedWideDated
+import Hierarchy.ProbeFixedWidePacketRates
+import Hierarchy.ProbeFixedMarketRows
+import Hierarchy.TaggedWideSiteNumber
+import Hierarchy.TaggedWireLinearRoleRoom
+import Hierarchy.TaggedWirePacketMiddleColumns
 
 namespace OAI
 /-! # The genuine slot, owner and party counts on each chronological sheet -/

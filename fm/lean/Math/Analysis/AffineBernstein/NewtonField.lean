@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.NewtonTensor
-import analysis.affine_bernstein.NewtonPiola
+import Analysis.AffineBernstein.NewtonTensor
+import Analysis.AffineBernstein.NewtonPiola
 
 namespace OAI
 

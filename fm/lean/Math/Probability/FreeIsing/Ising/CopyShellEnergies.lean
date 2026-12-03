@@ -1,6 +1,6 @@
-import probability.free_ising.ising.CopyProductPathBound
-import probability.free_ising.ising.CopyResponseRowPaths
-import probability.free_ising.trees.WeightedPathSummation
+import Probability.FreeIsing.Ising.CopyProductPathBound
+import Probability.FreeIsing.Ising.CopyResponseRowPaths
+import Probability.FreeIsing.Trees.WeightedPathSummation
 
 namespace OAI
 

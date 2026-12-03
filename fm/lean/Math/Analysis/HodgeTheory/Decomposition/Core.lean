@@ -1,6 +1,6 @@
-import algebraic_geometry.betti.ProjectivePresentationComparison
-import algebraic_geometry.complex_multiplication.hodge_comparison.Conjugation
-import analysis.differential_forms.manifold.CovectorAction
+import AlgebraicGeometry.Betti.ProjectivePresentationComparison
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Conjugation
+import Analysis.DifferentialForms.Manifold.CovectorAction
 import Mathlib.Algebra.DirectSum.Module
 
 /-! # Core -/

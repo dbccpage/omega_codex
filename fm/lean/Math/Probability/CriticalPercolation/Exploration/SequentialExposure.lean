@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.QueryDelta
-import probability.critical_percolation.entropy.FiberValue
+import Probability.CriticalPercolation.Exploration.QueryDelta
+import Probability.CriticalPercolation.Entropy.FiberValue
 
 namespace OAI
 

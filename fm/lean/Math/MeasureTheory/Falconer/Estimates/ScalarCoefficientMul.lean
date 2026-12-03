@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarCoefficientAdd
+import MeasureTheory.Falconer.Estimates.ScalarCoefficientAdd
 
 namespace OAI
 

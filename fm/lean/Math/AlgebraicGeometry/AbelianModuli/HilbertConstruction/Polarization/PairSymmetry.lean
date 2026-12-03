@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairClass
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairClass
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassGroup
 
 /-! # Pair Symmetry -/
 

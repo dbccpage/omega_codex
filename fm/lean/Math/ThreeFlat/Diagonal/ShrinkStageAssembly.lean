@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkSiteTree
-import three_flat.diagonal.HistoryWordLayout
-import three_flat.diagonal.CompressorHalfOrder
+import ThreeFlat.Diagonal.ShrinkSiteTree
+import ThreeFlat.Diagonal.HistoryWordLayout
+import ThreeFlat.Diagonal.CompressorHalfOrder
 
 namespace OAI
 /-! # A full ordered assembler at the genuine physical shrink step -/

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.OutsideExceptionsWitness
+import NumberTheory.Jacobsthal.Paths.OutsideExceptionsWitness
 
 namespace OAI
 

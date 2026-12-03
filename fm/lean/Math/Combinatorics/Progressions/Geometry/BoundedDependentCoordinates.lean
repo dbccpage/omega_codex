@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RankQuotientHeightBudget
+import Combinatorics.Progressions.Linear.RankQuotientHeightBudget
 
 namespace OAI
 

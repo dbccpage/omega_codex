@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_patch.TrivalentNamedContour
-import linear_algebra.spectral_books.port_graph.PlanarAssemblyIncidence
+import LinearAlgebra.SpectralBooks.PlanarPatch.TrivalentNamedContour
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarAssemblyIncidence
 
 /-! # Vertex cycles and internal darts of a trivalent replacement tree -/
 

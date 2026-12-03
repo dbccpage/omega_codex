@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.locking.NarrowRetainedExpansion
+import Probability.SKBarriers.Locking.NarrowRetainedExpansion
 
 namespace OAI
 

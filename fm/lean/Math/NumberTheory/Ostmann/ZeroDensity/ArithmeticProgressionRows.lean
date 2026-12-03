@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ProgressionErrorRates
+import NumberTheory.Ostmann.ZeroDensity.ProgressionErrorRates
 
 namespace OAI
 

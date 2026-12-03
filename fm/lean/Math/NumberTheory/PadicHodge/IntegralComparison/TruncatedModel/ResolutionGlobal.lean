@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.ResolutionIntrinsicHomology
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicConeCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ResolutionIntrinsicHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicConeCoordinates
 
 /-! # Resolution Global -/
 

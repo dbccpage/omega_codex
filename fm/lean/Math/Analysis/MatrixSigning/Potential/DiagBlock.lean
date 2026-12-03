@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PosLower
-import analysis.matrix_signing.potential.EnergyMatrix
-import analysis.matrix_signing.potential.RowSquareSum
+import Analysis.MatrixSigning.Matrices.PosLower
+import Analysis.MatrixSigning.Potential.EnergyMatrix
+import Analysis.MatrixSigning.Potential.RowSquareSum
 
 namespace OAI
 

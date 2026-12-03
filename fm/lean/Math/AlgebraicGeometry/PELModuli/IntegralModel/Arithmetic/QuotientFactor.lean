@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.IsogenyFactorizationIs
-import arithmetic_geometry.models.FoundationsPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyFactorizationIs
+import ArithmeticGeometry.Models.FoundationsPullback
 import Mathlib.AlgebraicGeometry.Morphisms.LocalFlatDescent
 
 /-! # Quotient Factor -/

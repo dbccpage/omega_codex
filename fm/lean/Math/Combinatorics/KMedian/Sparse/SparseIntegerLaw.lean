@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.compression.AffineElimination
-import combinatorics.k_median.compression.IntegerRationalCompression
-import combinatorics.k_median.geometry.TrimIntegerLaw
+import Combinatorics.KMedian.Compression.AffineElimination
+import Combinatorics.KMedian.Compression.IntegerRationalCompression
+import Combinatorics.KMedian.Geometry.TrimIntegerLaw
 
 namespace OAI
 

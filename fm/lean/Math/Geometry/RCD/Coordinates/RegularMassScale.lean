@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularPairMass
-import geometry.rcd.sobolev.PoissonMassUnits
-import geometry.rcd.metric.FullMassScaling
+import Geometry.RCD.Coordinates.RegularPairMass
+import Geometry.RCD.Sobolev.PoissonMassUnits
+import Geometry.RCD.Metric.FullMassScaling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleInterpreterReset
-import computability.near_square_root.ScheduleInterpreterParallel
-import computability.near_square_root.ScheduleInterpreter
+import Computability.NearSquareRoot.ScheduleInterpreterReset
+import Computability.NearSquareRoot.ScheduleInterpreterParallel
+import Computability.NearSquareRoot.ScheduleInterpreter
 
 /-! # Reusing the digit-call tapes
 

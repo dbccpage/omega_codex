@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.Neighborhoods
-import algebraic_geometry.pel_moduli.integral_model.Specialization
-import algebraic_geometry.quotients.finite_descent.OrbitQuotientExists
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.Neighborhoods
+import AlgebraicGeometry.PELModuli.IntegralModel.Specialization
+import AlgebraicGeometry.Quotients.FiniteDescent.OrbitQuotientExists
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 
 /-! # Effective Finite Descent -/

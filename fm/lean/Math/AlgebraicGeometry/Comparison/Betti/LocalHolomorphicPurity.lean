@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.PurePullback
-import analysis.differential_forms.manifold.IntrinsicOpenEquivalence
+import Analysis.DifferentialForms.Manifold.PurePullback
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenEquivalence
 
 /-! # Local Holomorphic Purity -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.GridAllocation
+import Analysis.HardSphere.Geometry.GridAllocation
 
 namespace OAI
 

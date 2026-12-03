@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.RowErasureSlices
+import Computability.DirectedFeedback.Games.RowErasureSlices
 
 namespace OAI
 

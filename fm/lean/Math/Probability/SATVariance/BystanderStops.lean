@@ -1,4 +1,4 @@
-import probability.sat_variance.ShuffleAverages
+import Probability.SATVariance.ShuffleAverages
 
 namespace OAI
 

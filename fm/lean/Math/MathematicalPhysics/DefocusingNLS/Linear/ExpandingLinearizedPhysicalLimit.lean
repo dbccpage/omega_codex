@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSmoothFilter
-import mathematical_physics.defocusing_nls.linear.ExpandingOrderedCommutator
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSmoothFilter
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOrderedCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
 
 namespace OAI
 

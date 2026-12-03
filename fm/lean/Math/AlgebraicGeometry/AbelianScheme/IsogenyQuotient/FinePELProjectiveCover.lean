@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PELComplexOpenDetection
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PELComplexOpenDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Fine PEL Projective Cover -/

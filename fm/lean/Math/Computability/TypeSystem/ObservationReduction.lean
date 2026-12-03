@@ -1,4 +1,4 @@
-import computability.type_system.Substitution
+import Computability.TypeSystem.Substitution
 
 namespace OAI
 

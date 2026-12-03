@@ -1,4 +1,4 @@
-import analysis.weak_infiniteness.NonUnitalClosedRange
+import Analysis.WeakInfiniteness.NonUnitalClosedRange
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CircleIncrementContinuity
+import Analysis.CircleDomains.Topology.CircleIncrementContinuity
 
 namespace OAI
 

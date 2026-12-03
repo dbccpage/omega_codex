@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.RootInvariance
+import NumberTheory.PrimePackets.RootInvariance
 
 namespace OAI
 

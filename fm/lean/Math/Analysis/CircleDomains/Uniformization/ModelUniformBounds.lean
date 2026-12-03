@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ModelLocalEnergy
-import analysis.circle_domains.modulus.NormalizedUniformBounds
+import Analysis.CircleDomains.Sobolev.ModelLocalEnergy
+import Analysis.CircleDomains.Modulus.NormalizedUniformBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.construction.RootChildPartition
-import combinatorics.balanced_ryser.probability.EqualityPatternOrdering
+import Combinatorics.BalancedRyser.Construction.RootChildPartition
+import Combinatorics.BalancedRyser.Probability.EqualityPatternOrdering
 
 namespace OAI
 

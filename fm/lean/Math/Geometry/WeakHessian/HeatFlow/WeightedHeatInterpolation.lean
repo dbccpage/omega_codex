@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.GammaTimeDifferentiation
+import Geometry.WeakHessian.LocalBounds.GammaTimeDifferentiation
 
 namespace OAI
 

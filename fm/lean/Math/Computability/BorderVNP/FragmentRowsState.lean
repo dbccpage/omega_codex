@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentRows
-import computability.border_vnp.PackedReportWriter
+import Computability.BorderVNP.FragmentRows
+import Computability.BorderVNP.PackedReportWriter
 
 /-! # Register and memory specification for the three sparse input passes -/
 

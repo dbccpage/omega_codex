@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Powers
-import algebraic_geometry.complex_multiplication.hodge_comparison.CovectorProducts
-import algebraic_topology.de_rham.comparison.TopBidegree
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Powers
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CovectorProducts
+import AlgebraicTopology.DeRham.Comparison.TopBidegree
 
 /-! # Covector Product -/
 

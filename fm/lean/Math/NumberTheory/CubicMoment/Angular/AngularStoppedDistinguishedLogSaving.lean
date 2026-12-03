@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularStoppedDistinguishedSaving
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedLogSaving
-import number_theory.cubic_moment.decomposition.StoppedDistinguishedSaving
-import number_theory.cubic_moment.decomposition.StoppedPrimeScale
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularStoppedDistinguishedSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedLogSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedDistinguishedSaving
+import NumberTheory.CubicMoment.Decomposition.StoppedPrimeScale
 
 namespace OAI
 

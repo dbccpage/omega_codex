@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalSplit
-import computability.quantum_factoring.PhysicalOrderDecoder
-import computability.quantum_factoring.WideSplitCircuit
+import Computability.QuantumFactoring.PhysicalSplit
+import Computability.QuantumFactoring.PhysicalOrderDecoder
+import Computability.QuantumFactoring.WideSplitCircuit
 
 namespace OAI
 

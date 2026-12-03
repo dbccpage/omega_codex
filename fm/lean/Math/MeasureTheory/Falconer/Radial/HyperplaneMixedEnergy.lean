@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.HyperplaneSliceEnergy
-import measure_theory.falconer.radial.HyperplaneEnergy
+import MeasureTheory.Falconer.Slicing.HyperplaneSliceEnergy
+import MeasureTheory.Falconer.Radial.HyperplaneEnergy
 
 namespace OAI
 

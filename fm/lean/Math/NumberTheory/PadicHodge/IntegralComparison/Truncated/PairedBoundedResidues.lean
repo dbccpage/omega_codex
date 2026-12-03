@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated.PairedSelectedParameters
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSectionResidue
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.PairedSelectedParameters
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSectionResidue
 
 /-! # Paired Bounded Residues -/
 

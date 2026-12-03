@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.CanonicalMixed
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CanonicalMixed
 
 namespace OAI
 

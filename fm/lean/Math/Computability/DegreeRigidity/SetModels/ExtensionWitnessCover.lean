@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.ForcingWitnessCollection
-import computability.degree_rigidity.set_models.NameValueCover
+import Computability.DegreeRigidity.CohenForcing.ForcingWitnessCollection
+import Computability.DegreeRigidity.SetModels.NameValueCover
 
 namespace OAI
 

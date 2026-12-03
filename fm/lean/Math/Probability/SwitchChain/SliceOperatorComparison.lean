@@ -1,6 +1,6 @@
-import probability.switch_chain.SliceActualSynthesis
-import probability.switch_chain.SliceGramProfile
-import probability.switch_chain.SliceSynthesisBounds
+import Probability.SwitchChain.SliceActualSynthesis
+import Probability.SwitchChain.SliceGramProfile
+import Probability.SwitchChain.SliceSynthesisBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstNormalization
-import number_theory.dirichlet_l.moments.FixedRay
-import number_theory.dirichlet_l.moments.ChildAssembly
+import NumberTheory.DirichletL.Moments.FirstNormalization
+import NumberTheory.DirichletL.Moments.FixedRay
+import NumberTheory.DirichletL.Moments.ChildAssembly
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.L2PairingBound
-import mathematical_physics.boltzmann.compactness.PairBoundedTruncation
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Branching.L2PairingBound
+import MathematicalPhysics.Boltzmann.Compactness.PairBoundedTruncation
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.SpecificLimits.Basic
 

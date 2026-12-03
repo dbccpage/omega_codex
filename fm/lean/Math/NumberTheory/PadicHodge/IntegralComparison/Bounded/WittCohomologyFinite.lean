@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.Modules
-import number_theory.padic_hodge.integral_comparison.truncated.WittFinite
-import number_theory.padic_hodge.integral_comparison.bounded.CohomologyTorsion
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.Modules
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.WittFinite
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CohomologyTorsion
 
 /-! # Witt Cohomology Finite -/
 

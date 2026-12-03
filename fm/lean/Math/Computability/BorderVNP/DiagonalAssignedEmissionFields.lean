@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEmittedReceivedNumber
-import computability.border_vnp.DiagonalSignedGlobalSparseLaunch
+import Computability.BorderVNP.DiagonalEmittedReceivedNumber
+import Computability.BorderVNP.DiagonalSignedGlobalSparseLaunch
 
 namespace OAI
 namespace Computability

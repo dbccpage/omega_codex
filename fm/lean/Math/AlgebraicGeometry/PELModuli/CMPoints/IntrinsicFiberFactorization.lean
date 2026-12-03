@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.ScalarFactorTransport
-import algebraic_geometry.pel_moduli.cm_points.AbelianArithmeticModels
+import AlgebraicGeometry.PELModuli.CMPoints.ScalarFactorTransport
+import AlgebraicGeometry.PELModuli.CMPoints.AbelianArithmeticModels
 
 /-! # Intrinsic Fiber Factorization -/
 

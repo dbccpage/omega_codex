@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.CrossUniverseLeftMap
+import Analysis.WeakInfiniteness.CrossUniverseLeftMap
 
 namespace OAI
 

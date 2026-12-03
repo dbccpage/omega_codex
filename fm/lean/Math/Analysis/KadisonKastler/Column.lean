@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.PairedRepresentations
-import analysis.kadison_kastler.HilbertMatrix
-import analysis.kadison_kastler.CyclicRestriction
-import analysis.kadison_kastler.RectangularHilbert
+import Analysis.KadisonKastler.PairedRepresentations
+import Analysis.KadisonKastler.HilbertMatrix
+import Analysis.KadisonKastler.CyclicRestriction
+import Analysis.KadisonKastler.RectangularHilbert
 
 namespace OAI
 

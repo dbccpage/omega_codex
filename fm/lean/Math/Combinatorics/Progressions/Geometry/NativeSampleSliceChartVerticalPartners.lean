@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.NativeSliceLawVerticalPartners
+import Combinatorics.Progressions.Probability.NativeSliceLawVerticalPartners
 
 namespace OAI
 

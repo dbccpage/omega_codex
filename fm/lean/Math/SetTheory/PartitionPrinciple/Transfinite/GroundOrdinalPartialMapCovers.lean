@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundProjectedRowChooserWitnesses
+import SetTheory.PartitionPrinciple.Forcing.GroundProjectedRowChooserWitnesses
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimaryNormMultiplicity
-import number_theory.cubic_moment.transform.MetaplecticCubeMean
+import NumberTheory.CubicMoment.Estimates.PrimaryNormMultiplicity
+import NumberTheory.CubicMoment.Transform.MetaplecticCubeMean
 
 namespace OAI
 

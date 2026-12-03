@@ -1,6 +1,6 @@
-import computability.vpvnp.SliceArithmeticMagnitude
-import computability.vpvnp.SliceArithmeticSubtract
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.SliceArithmeticMagnitude
+import Computability.VPVNP.SliceArithmeticSubtract
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-! # Register and stream interface for signed witness counts -/
 

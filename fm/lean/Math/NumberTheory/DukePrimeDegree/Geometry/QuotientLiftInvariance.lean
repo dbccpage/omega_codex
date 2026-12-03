@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.QuotientLiftMeasure
+import NumberTheory.DukePrimeDegree.Geometry.QuotientLiftMeasure
 
 namespace OAI
 

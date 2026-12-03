@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFOptimality
-import probability.sk_barriers.parisi.SupportMinima
+import Probability.SKBarriers.Parisi.CDFOptimality
+import Probability.SKBarriers.Parisi.SupportMinima
 
 namespace OAI
 

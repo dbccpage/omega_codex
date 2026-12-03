@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.BackgroundDomains
+import Combinatorics.LowSpaceSubsetSum.Storage.BackgroundDomains
 
 namespace OAI
 

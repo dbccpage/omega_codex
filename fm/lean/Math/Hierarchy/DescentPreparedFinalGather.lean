@@ -1,5 +1,5 @@
-import hierarchy.DescentPreparedRootInputs
-import hierarchy.DescentPreparedMatrixFrame
+import Hierarchy.DescentPreparedRootInputs
+import Hierarchy.DescentPreparedMatrixFrame
 
 namespace OAI
 /-! # Reading a permanently stored root operand from the final dated window -/

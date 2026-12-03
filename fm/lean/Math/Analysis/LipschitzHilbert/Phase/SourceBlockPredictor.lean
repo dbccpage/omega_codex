@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceEitherGrid
-import analysis.lipschitz_hilbert.trees.SourceBlockGraph
-import analysis.lipschitz_hilbert.trees.SourceSnapshotAmplitudeScale
+import Analysis.LipschitzHilbert.Trees.SourceEitherGrid
+import Analysis.LipschitzHilbert.Trees.SourceBlockGraph
+import Analysis.LipschitzHilbert.Trees.SourceSnapshotAmplitudeScale
 
 namespace OAI
 

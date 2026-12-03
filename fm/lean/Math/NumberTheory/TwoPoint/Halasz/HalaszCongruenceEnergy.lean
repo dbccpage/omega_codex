@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszFiberEnergy
-import number_theory.two_point.halasz.HalaszCongruenceExponent
+import NumberTheory.TwoPoint.Halasz.HalaszFiberEnergy
+import NumberTheory.TwoPoint.Halasz.HalaszCongruenceExponent
 
 namespace OAI
 

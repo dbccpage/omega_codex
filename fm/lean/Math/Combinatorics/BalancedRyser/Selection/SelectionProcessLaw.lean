@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.selection.SelectionProcess
-import combinatorics.balanced_ryser.selection.SelectionThinning
+import Combinatorics.BalancedRyser.Selection.SelectionProcess
+import Combinatorics.BalancedRyser.Selection.SelectionThinning
 
 namespace OAI
 

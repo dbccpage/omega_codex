@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.UnitIndexEnergy
+import Combinatorics.Chromatic.GradedAlgebra.UnitIndexEnergy
 
 namespace OAI
 

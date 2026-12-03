@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.interpolation.Young
-import analysis.fourier.local_smoothing.interpolation.Density
-import analysis.fourier.local_smoothing.interpolation.Exponents
+import Analysis.Fourier.LocalSmoothing.Interpolation.Young
+import Analysis.Fourier.LocalSmoothing.Interpolation.Density
+import Analysis.Fourier.LocalSmoothing.Interpolation.Exponents
 
 open OAI.Analysis.Fourier.Wave
 

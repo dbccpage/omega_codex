@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.FactorialDivisors
+import AlgebraicGeometry.NumericalDimension.FactorialDivisors
 
 namespace OAI
 

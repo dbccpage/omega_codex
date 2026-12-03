@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteBottomGridModel
-import computability.border_vnp.PackedBottomBoxLocality
+import Computability.BorderVNP.FiniteBottomGridModel
+import Computability.BorderVNP.PackedBottomBoxLocality
 
 /-! # Physical locality and size of the original finite-field boxes
 

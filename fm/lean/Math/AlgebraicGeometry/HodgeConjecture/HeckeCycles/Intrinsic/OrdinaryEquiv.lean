@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ComponentPointEquiv
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FrobeniusKernelLifts
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.PointFrobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ComponentPointEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FrobeniusKernelLifts
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.PointFrobenius
 
 /-! # Ordinary Equiv -/
 

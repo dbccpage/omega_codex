@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedSeedDecode
-import hierarchy.TraceReceiverPreparedLeaf
-import hierarchy.TraceReceiverLeafRoom
+import Hierarchy.HistorySelectedSeedDecode
+import Hierarchy.TraceReceiverPreparedLeaf
+import Hierarchy.TraceReceiverLeafRoom
 
 namespace OAI
 /-! # The physical template and mask preparation feeds the selected seed publisher -/

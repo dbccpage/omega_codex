@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.PrimeRegular
-import algebraic_geometry.cycle_class.thom.scheme_divisor.GraphImage
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.PrimeRegular
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.GraphImage
 
 /-! # Divisor Regular Image -/
 

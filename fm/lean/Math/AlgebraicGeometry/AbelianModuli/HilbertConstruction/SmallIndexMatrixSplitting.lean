@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MatrixSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MatrixSplitting
 
 /-! # Small Index Matrix Splitting -/
 

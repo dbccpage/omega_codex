@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Concentration
+import Combinatorics.ListHadwiger.Concentration
 
 namespace OAI
 

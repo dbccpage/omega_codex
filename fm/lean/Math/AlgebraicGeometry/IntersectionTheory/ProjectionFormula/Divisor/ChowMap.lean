@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.Divisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.Divisor
 
 /-! # Chow Map -/
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.KillingScalarExtension
-import number_theory.arithmetic_groups.lattices.ExponentialNormal
+import NumberTheory.ArithmeticGroups.Lattices.KillingScalarExtension
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialNormal
 
 /-! # Adjoint Volume -/
 

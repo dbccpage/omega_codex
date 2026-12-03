@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.finite.TypeEmbeddingDimension
-import algebraic_geometry.resolution.blowups.smooth.BlowupChart
-import algebraic_geometry.resolution.blowups.affine.OpenDimension
+import AlgebraicGeometry.Resolution.Blowups.Finite.TypeEmbeddingDimension
+import AlgebraicGeometry.Resolution.Blowups.Smooth.BlowupChart
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenDimension
 
 /-! # Blowup Dimension -/
 

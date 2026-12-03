@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.Covering
-import number_theory.padic_hodge.integral_comparison.incoming.CoverDescent
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Covering
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.CoverDescent
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Section Sheaf -/

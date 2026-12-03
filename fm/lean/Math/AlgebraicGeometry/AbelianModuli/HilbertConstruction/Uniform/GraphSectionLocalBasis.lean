@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ModuleResidueRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.UniformGraphPowerGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldSectionIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatAlgebraLocalBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ModuleResidueRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.UniformGraphPowerGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldSectionIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatAlgebraLocalBasis
 
 /-! # Graph Section Local Basis -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.ModuleAugmentation
-import algebraic_geometry.sheaf_cohomology.cech.Resolution
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ModuleAugmentation
+import AlgebraicGeometry.SheafCohomology.Cech.Resolution
 import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 
 /-! # Module Cycle Sequence -/

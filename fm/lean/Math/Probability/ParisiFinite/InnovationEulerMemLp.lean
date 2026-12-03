@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.HorizonGrid
+import Probability.ParisiFinite.HorizonGrid
 
 namespace OAI
 

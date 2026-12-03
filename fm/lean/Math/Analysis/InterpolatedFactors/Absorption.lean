@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Mixed
+import Analysis.InterpolatedFactors.Mixed
 
 namespace OAI
 

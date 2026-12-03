@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialTailData
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialCorrection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialTailData
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialCorrection
 
 namespace OAI
 

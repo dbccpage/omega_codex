@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.HypotheticalSubbinLower
-import number_theory.jacobsthal.sieve.LastPrimeModulusCount
+import NumberTheory.Jacobsthal.Estimates.HypotheticalSubbinLower
+import NumberTheory.Jacobsthal.Sieve.LastPrimeModulusCount
 
 namespace OAI
 

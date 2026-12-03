@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTControlledReserveCompiler
-import computability.near_square_root.CRTControlledElementaryRun
-import computability.near_square_root.PrecisionWalshWidth
-import computability.integer_multiplication.carry.Figure
+import Computability.NearSquareRoot.CRTControlledReserveCompiler
+import Computability.NearSquareRoot.CRTControlledElementaryRun
+import Computability.NearSquareRoot.PrecisionWalshWidth
+import Computability.IntegerMultiplication.Carry.Figure
 
 /-! # Preparing the logarithmic reserve descriptors beside a full record array -/
 

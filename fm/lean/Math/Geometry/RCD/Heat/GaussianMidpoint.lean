@@ -1,6 +1,6 @@
-import geometry.rcd.transport.PointwiseReduced
-import geometry.rcd.sobolev.GeometricMeanSum
-import geometry.rcd.transport.PlanLogDensity
+import Geometry.RCD.Transport.PointwiseReduced
+import Geometry.RCD.Sobolev.GeometricMeanSum
+import Geometry.RCD.Transport.PlanLogDensity
 
 namespace OAI
 

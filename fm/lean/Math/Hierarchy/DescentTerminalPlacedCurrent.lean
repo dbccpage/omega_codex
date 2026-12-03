@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalBranchLeafReads
-import hierarchy.DescentTerminalPlacedHistogram
-import hierarchy.DescentTerminalChipBootWords
-import hierarchy.DescentTerminalFromChip
+import Hierarchy.DescentTerminalBranchLeafReads
+import Hierarchy.DescentTerminalPlacedHistogram
+import Hierarchy.DescentTerminalChipBootWords
+import Hierarchy.DescentTerminalFromChip
 
 namespace OAI
 /-! # Reached observations for the fixed five-scan terminal checker -/

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideHistoryUnit
-import hierarchy.TaggedWideAddressShape
-import hierarchy.ProbeFixedOriginalSockets
-import hierarchy.ProbeFixedLinkMenu
+import Hierarchy.TaggedWideHistoryUnit
+import Hierarchy.TaggedWideAddressShape
+import Hierarchy.ProbeFixedOriginalSockets
+import Hierarchy.ProbeFixedLinkMenu
 
 namespace OAI
 /-! # Selecting the same concrete published and private placement for each native program -/

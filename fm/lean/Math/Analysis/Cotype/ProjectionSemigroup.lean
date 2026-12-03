@@ -1,4 +1,4 @@
-import analysis.cotype.ProjectionAverages
+import Analysis.Cotype.ProjectionAverages
 
 namespace OAI
 

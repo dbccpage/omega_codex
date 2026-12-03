@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuarticCyclicPositiveCorrelation
+import Combinatorics.Progressions.Estimates.QuarticCyclicPositiveCorrelation
 
 namespace OAI
 

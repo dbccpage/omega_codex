@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusScalarInput
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusScalarInput
 
 namespace OAI
 

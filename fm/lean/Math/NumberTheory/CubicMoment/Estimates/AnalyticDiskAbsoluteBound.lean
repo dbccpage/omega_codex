@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.AnalyticDiskZeroMass
+import NumberTheory.CubicMoment.Estimates.AnalyticDiskZeroMass
 
 namespace OAI
 

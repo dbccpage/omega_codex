@@ -1,4 +1,4 @@
-import computability.vpvnp.CircuitComposition
+import Computability.VPVNP.CircuitComposition
 
 /-! # Retaining shared operands in arbitrary target rings -/
 

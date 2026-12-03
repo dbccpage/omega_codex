@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.lower_bounds.DensityCoefficient
-import probability.log_concave.sampling.Map
+import Probability.LogConcave.LowerBounds.DensityCoefficient
+import Probability.LogConcave.Sampling.Map
 
 namespace OAI
 

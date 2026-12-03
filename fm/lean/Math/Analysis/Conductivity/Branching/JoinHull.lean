@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.RecoverJoinChild
+import Analysis.Conductivity.Branching.RecoverJoinChild
 
 namespace OAI
 

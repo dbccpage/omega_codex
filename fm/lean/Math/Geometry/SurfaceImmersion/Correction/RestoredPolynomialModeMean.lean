@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasPolynomialModeMean
-import geometry.surface_immersion.correction.RestoredQuadratureMean
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialModeMean
+import Geometry.SurfaceImmersion.Correction.RestoredQuadratureMean
 
 namespace OAI
 

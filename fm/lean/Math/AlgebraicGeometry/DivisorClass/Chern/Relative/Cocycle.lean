@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.relative.CechSequence
-import algebraic_geometry.divisor_class.chern.rational.SectionCechTransgression
-import algebraic_geometry.divisor_class.chern.First
+import AlgebraicGeometry.DivisorClass.Chern.Relative.CechSequence
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SectionCechTransgression
+import AlgebraicGeometry.DivisorClass.Chern.First
 
 /-! # Cocycle -/
 

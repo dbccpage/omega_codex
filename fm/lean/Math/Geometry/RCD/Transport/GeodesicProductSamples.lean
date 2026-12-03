@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PointedVerticalGeodesic
-import geometry.rcd.transport.GeodesicPackingSamples
+import Geometry.RCD.Transport.PointedVerticalGeodesic
+import Geometry.RCD.Transport.GeodesicPackingSamples
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.PathWeights
+import RingTheory.BassTrace.PathWeights
 
 namespace OAI
 

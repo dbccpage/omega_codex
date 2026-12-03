@@ -1,5 +1,5 @@
-import hierarchy.DescentClosedReset
-import hierarchy.DescentResetSerialRoom
+import Hierarchy.DescentClosedReset
+import Hierarchy.DescentResetSerialRoom
 
 namespace OAI
 /-! The real dated word width covers both original old-socket ordinals and signed serials. -/

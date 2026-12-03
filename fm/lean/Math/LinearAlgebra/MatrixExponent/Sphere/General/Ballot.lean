@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.sphere.waves.Scenario
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.sphere.general.Pruned
-import linear_algebra.matrix_exponent.transcript.match.Reciprocal
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.assembly.prepare.Parcel
-import linear_algebra.matrix_exponent.sphere.print.Shows
-import linear_algebra.matrix_exponent.sphere.waves.Price
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Scenario
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Sphere.General.Pruned
+import LinearAlgebra.MatrixExponent.Transcript.Match.Reciprocal
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
+import LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Price
 
 /-! # Indexing selectors on occupied occurrences -/
 

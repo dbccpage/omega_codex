@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorTags
-import computability.vpvnp.BitSlotIndex
+import ThreeFlat.Diagonal.CompressorTags
+import Computability.VPVNP.BitSlotIndex
 import Mathlib.Data.Fintype.Pi
 
 namespace OAI

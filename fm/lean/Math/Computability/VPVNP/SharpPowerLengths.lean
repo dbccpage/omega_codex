@@ -1,4 +1,4 @@
-import computability.vpvnp.TensorPowerLengths
+import Computability.VPVNP.TensorPowerLengths
 import Mathlib.Data.Nat.Find
 
 /-! # Selecting a tensor power with polynomial overhead in its length

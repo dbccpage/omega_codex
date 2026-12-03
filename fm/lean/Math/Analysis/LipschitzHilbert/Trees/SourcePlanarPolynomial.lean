@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceVectorPolynomial
+import Analysis.LipschitzHilbert.Trees.SourceVectorPolynomial
 
 namespace OAI
 

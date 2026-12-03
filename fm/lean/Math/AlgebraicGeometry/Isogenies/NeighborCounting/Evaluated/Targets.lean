@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.Lifts
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifts
 import Mathlib.AlgebraicGeometry.ValuativeCriterion
 
 /-! # Targets -/

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.graph_geometry.OrbitalScales
-import probability.critical_percolation.growth.SparseDoubling
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.GraphGeometry.OrbitalScales
+import Probability.CriticalPercolation.Growth.SparseDoubling
 
 namespace OAI
 

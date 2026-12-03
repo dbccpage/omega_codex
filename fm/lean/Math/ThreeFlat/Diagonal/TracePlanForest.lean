@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceCursorAtoms
-import three_flat.diagonal.TraceCursorBoundary
+import ThreeFlat.Diagonal.TraceCursorAtoms
+import ThreeFlat.Diagonal.TraceCursorBoundary
 
 namespace OAI
 /-! # Contraction of the physically addressed initial history forest -/

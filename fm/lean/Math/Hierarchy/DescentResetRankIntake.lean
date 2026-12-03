@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSignedMemory
-import hierarchy.DescentResetCandidatePair
-import hierarchy.DescentResetPeerUnionRAM
+import Hierarchy.DescentResetSignedMemory
+import Hierarchy.DescentResetCandidatePair
+import Hierarchy.DescentResetPeerUnionRAM
 
 namespace OAI
 /-! # Rank receipt of the paired candidate sheets at a reached reset -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.DescentComponentIsomorphisms
-import algebraic_geometry.picard.poincare_bundle.geometric.RecoveredFibers
-import algebraic_geometry.picard.poincare_bundle.ordinary.SquareGluing
+import AlgebraicGeometry.Picard.PoincareBundle.DescentComponentIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.RecoveredFibers
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.SquareGluing
 
 /-! # Square Descent -/
 

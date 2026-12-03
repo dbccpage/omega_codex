@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RelativeMatrixExtension
-import analysis.kadison_kastler.MatrixCentralVectorTests
+import Analysis.KadisonKastler.RelativeMatrixExtension
+import Analysis.KadisonKastler.MatrixCentralVectorTests
 
 namespace OAI
 

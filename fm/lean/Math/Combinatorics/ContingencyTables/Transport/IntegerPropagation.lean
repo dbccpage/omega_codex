@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.RationalWalks
-import combinatorics.matching_count.complexity.TreePolynomialSums
+import Combinatorics.ContingencyTables.Transport.RationalWalks
+import Combinatorics.MatchingCount.Complexity.TreePolynomialSums
 
 namespace OAI
 

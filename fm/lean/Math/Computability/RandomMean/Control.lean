@@ -1,4 +1,4 @@
-import computability.random_mean.Orientation
+import Computability.RandomMean.Orientation
 
 namespace OAI
 

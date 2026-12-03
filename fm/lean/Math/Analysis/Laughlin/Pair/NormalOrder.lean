@@ -1,4 +1,4 @@
-import analysis.laughlin.three_body.PairAction
+import Analysis.Laughlin.ThreeBody.PairAction
 
 namespace OAI
 

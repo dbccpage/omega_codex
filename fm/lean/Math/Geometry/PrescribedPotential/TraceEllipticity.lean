@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.MatrixFrameNormalization
+import Geometry.PrescribedPotential.MatrixFrameNormalization
 
 namespace OAI
 

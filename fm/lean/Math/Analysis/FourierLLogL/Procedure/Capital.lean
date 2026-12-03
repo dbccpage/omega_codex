@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.thermal.Update
+import Analysis.FourierLLogL.Thermal.Update
 /-! # Deterministic budget state and caps -/
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

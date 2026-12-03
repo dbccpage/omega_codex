@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.ScheduledCountInput
-import combinatorics.contingency_tables.sampling.OriginalBoxPush
-import combinatorics.contingency_tables.sampling.AllSamplingAccuracy
+import Combinatorics.ContingencyTables.Machines.ScheduledCountInput
+import Combinatorics.ContingencyTables.Sampling.OriginalBoxPush
+import Combinatorics.ContingencyTables.Sampling.AllSamplingAccuracy
 
 namespace OAI
 

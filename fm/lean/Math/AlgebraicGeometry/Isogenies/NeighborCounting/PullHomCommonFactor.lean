@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.PullHom
-import algebraic_geometry.isogenies.neighbor_counting.ModulePullbackHom
+import AlgebraicGeometry.Picard.PoincareBundle.PullHom
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModulePullbackHom
 
 /-! # Pull Hom Common Factor -/
 

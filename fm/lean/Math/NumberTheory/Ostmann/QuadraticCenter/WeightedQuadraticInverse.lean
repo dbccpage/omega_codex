@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.EffectiveQuadraticInverse
-import number_theory.ostmann.characters.WeightedPhaseExtraction
+import NumberTheory.Ostmann.QuadraticCenter.EffectiveQuadraticInverse
+import NumberTheory.Ostmann.Characters.WeightedPhaseExtraction
 
 namespace OAI
 

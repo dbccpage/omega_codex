@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.RootBlocks
+import NumberTheory.DukePrimeDegree.Dynamics.RootBlocks
 
 namespace OAI
 

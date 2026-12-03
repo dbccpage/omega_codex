@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyRAMAllocatedRun
-import computability.border_vnp.DiagonalTallyPacketEmitRun
+import Computability.BorderVNP.DiagonalTallyRAMAllocatedRun
+import Computability.BorderVNP.DiagonalTallyPacketEmitRun
 
 /-! # Building cube tally operands from the chosen ID array -/
 

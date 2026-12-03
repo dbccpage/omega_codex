@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.EquationLoci
+import AlgebraicGeometry.HilbertScheme.Presentations.EquationLoci
 import Mathlib.AlgebraicGeometry.AffineSpace
 
 /-! # Section Zero Locus -/

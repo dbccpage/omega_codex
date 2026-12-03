@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.UnorderedObservations
+import Analysis.CoulombIonization.Localization.UnorderedObservations
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.CollisionPruningMultiplication
+import MeasureTheory.Falconer.Measures.CollisionPruningMultiplication
 
 namespace OAI
 

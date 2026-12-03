@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.PowerScaling
-import algebraic_geometry.resolution.blowups.smooth.CompanionOrder
-import algebraic_geometry.resolution.blowups.ideal_sheaf.ProductPullback
+import AlgebraicGeometry.Resolution.Blowups.Global.PowerScaling
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CompanionOrder
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.ProductPullback
 
 /-! # Companion Ideal -/
 

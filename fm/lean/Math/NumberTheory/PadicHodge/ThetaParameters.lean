@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.IntrinsicParameters
-import representation_theory.hecke.GeometricParameters
-import representation_theory.hecke.ThetaCentral
-import linear_algebra.endomorphisms.Commuting
+import NumberTheory.PadicHodge.IntrinsicParameters
+import RepresentationTheory.Hecke.GeometricParameters
+import RepresentationTheory.Hecke.ThetaCentral
+import LinearAlgebra.Endomorphisms.Commuting
 
 /-! # Theta Parameters -/
 

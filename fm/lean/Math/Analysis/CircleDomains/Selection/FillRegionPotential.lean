@@ -1,8 +1,8 @@
-import analysis.circle_domains.selection.FirstEntryRange
-import analysis.circle_domains.probability.ReversedPhysicalOccupation
-import analysis.circle_domains.topology.AllowedPathReversal
-import analysis.circle_domains.selection.LastEntryCuts
-import analysis.circle_domains.selection.ChainPotentialBands
+import Analysis.CircleDomains.Selection.FirstEntryRange
+import Analysis.CircleDomains.Probability.ReversedPhysicalOccupation
+import Analysis.CircleDomains.Topology.AllowedPathReversal
+import Analysis.CircleDomains.Selection.LastEntryCuts
+import Analysis.CircleDomains.Selection.ChainPotentialBands
 
 namespace OAI
 

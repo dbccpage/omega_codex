@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.DyadicPrimeAxis
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridProduct
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeAxis
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridProduct
 
 /-! # Multiplication on a dyadic prime grid
 

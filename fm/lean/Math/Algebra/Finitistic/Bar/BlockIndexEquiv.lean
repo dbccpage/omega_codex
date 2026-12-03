@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.SignedBlockModel
+import Algebra.Finitistic.Bar.SignedBlockModel
 
 namespace OAI
 noncomputable section

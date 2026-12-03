@@ -1,4 +1,4 @@
-import probability.diluted_spin.HeterogeneousFullVariance
+import Probability.DilutedSpin.HeterogeneousFullVariance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.BadCrossingEpisodes
-import probability.ballisticity.estimates.BadOccupationLimit
+import Probability.Ballisticity.Stationary.BadCrossingEpisodes
+import Probability.Ballisticity.Estimates.BadOccupationLimit
 
 namespace OAI
 

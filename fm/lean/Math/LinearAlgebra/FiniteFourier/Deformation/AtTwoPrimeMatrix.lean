@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeCRT
-import linear_algebra.finite_fourier.deformation.AtTwoPrimePresentation
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeCRT
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimePresentation
 import Mathlib.LinearAlgebra.Basis.Prod
 
 /-! # Cyclic columns of the prime-axis transform

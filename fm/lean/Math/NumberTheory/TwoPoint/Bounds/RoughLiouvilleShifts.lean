@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.RoughFourierSieve
-import number_theory.two_point.bounds.RoughShiftEndpoints
+import NumberTheory.TwoPoint.Bounds.RoughFourierSieve
+import NumberTheory.TwoPoint.Bounds.RoughShiftEndpoints
 
 namespace OAI
 

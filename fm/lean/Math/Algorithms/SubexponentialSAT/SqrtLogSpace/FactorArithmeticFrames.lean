@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.CommandRegisterFrames
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorBase
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CommandRegisterFrames
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorBase
 
 /-! Register footprints of the original concrete factor arithmetic commands. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.FactorArithmeticFrames

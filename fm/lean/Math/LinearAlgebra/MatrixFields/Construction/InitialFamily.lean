@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.InitialHash
-import linear_algebra.matrix_fields.histories.InitialOrbit
+import LinearAlgebra.MatrixFields.Extraction.InitialHash
+import LinearAlgebra.MatrixFields.Histories.InitialOrbit
 
 namespace OAI
 

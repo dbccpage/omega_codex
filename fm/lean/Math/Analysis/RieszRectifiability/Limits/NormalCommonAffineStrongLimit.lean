@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.NormalFrameSourceEnergy
-import analysis.riesz_rectifiability.limits.ScaledCommonAffineStrongLimit
-import analysis.riesz_rectifiability.limits.FiniteCommonSubsequence
+import Analysis.RieszRectifiability.Packing.NormalFrameSourceEnergy
+import Analysis.RieszRectifiability.Limits.ScaledCommonAffineStrongLimit
+import Analysis.RieszRectifiability.Limits.FiniteCommonSubsequence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.BootstrapIndex
+import NumberTheory.TotientAsymptotic.BootstrapIndex
 
 namespace OAI
 

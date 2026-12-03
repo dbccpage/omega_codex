@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryRefreshBatchRates
+import ThreeFlat.RAM.HistoryRefreshBatchRates
 
 namespace OAI
 /-! # Width of the elected refresh batch -/

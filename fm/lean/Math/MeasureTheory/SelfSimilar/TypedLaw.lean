@@ -1,4 +1,4 @@
-import measure_theory.self_similar.PairGain
+import MeasureTheory.SelfSimilar.PairGain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.Groups
-import number_theory.cm_field.NormOneUnits
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Groups
+import NumberTheory.CMField.NormOneUnits
 
 /-! # Unitary Determinant -/
 

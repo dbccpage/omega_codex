@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.GroundStateFinite
+import Probability.InvariantIsing.Pressure.GroundStateFinite
 
 namespace OAI
 

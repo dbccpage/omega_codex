@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedOriginalNumberBill
-import hierarchy.DescentOriginalNumberVolume
-import hierarchy.DescentResetPrimitiveReceivedVolume
-import hierarchy.DescentResetDigits
+import Hierarchy.DescentNamedOriginalNumberBill
+import Hierarchy.DescentOriginalNumberVolume
+import Hierarchy.DescentResetPrimitiveReceivedVolume
+import Hierarchy.DescentResetDigits
 
 namespace OAI
 /-! The fully installed original parent numberer at the previous host and group volume. -/

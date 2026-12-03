@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GiantOuterFactors
-import number_theory.ostmann.arithmetic.MovingKernelPair
+import NumberTheory.Ostmann.Construction.GiantOuterFactors
+import NumberTheory.Ostmann.Arithmetic.MovingKernelPair
 
 namespace OAI
 

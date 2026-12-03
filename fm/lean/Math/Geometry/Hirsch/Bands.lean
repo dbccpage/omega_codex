@@ -1,4 +1,4 @@
-import geometry.hirsch.Straddlers
+import Geometry.Hirsch.Straddlers
 
 noncomputable section
 

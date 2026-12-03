@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteRootReduction
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicSmoothness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteRootReduction
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicSmoothness
 
 namespace OAI
 

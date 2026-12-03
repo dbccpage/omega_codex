@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_ricci.GlobalKahlerEnergy
-import geometry.prescribed_ricci.KahlerEnergyChain
+import Geometry.PrescribedRicci.GlobalKahlerEnergy
+import Geometry.PrescribedRicci.KahlerEnergyChain
 
 namespace OAI
 

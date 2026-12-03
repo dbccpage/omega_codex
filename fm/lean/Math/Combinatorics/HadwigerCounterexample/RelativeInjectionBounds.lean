@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.TableInjectionTransfer
+import Combinatorics.HadwigerCounterexample.TableInjectionTransfer
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.fk_maps.PathCLT
+import Probability.FKMaps.PathCLT
 
 namespace OAI
 

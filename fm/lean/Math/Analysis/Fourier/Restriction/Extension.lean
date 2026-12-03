@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Pairing
-import analysis.fourier.restriction.DualNorm
+import Analysis.Fourier.Restriction.Pairing
+import Analysis.Fourier.Restriction.DualNorm
 
 open OAI.Analysis.Fourier.Wave
 

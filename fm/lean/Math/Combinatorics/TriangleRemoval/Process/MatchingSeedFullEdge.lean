@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.TriangleGrowth
-import combinatorics.triangle_removal.process.RootSet
-import combinatorics.triangle_removal.process.MatchingSeedEdgeRoots
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth
+import Combinatorics.TriangleRemoval.Process.RootSet
+import Combinatorics.TriangleRemoval.Process.MatchingSeedEdgeRoots
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.TerminalEnumeration
-import computability.multitape_weak_eth.ResidentHistory
+import Computability.MultitapeWeakETH.TerminalEnumeration
+import Computability.MultitapeWeakETH.ResidentHistory
 
 /-! # The logs used by the outer sum are retained histories for the private reader -/
 

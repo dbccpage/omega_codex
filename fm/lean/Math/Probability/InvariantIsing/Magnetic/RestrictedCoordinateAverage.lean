@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedCoordinateOverlap
+import Probability.InvariantIsing.Magnetic.RestrictedCoordinateOverlap
 
 namespace OAI
 

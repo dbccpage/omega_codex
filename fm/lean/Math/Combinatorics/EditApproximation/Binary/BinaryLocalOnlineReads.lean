@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedOnlineReads
-import combinatorics.edit_approximation.binary.BinaryPreparedLocalOnline
+import Combinatorics.EditApproximation.Binary.BinaryPreparedOnlineReads
+import Combinatorics.EditApproximation.Binary.BinaryPreparedLocalOnline
 
 namespace OAI
 

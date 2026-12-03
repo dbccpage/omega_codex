@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.planar_graphs.Support
-import geometry.cannon.plane_topology.FreeArcDeleteConnected
+import Geometry.Cannon.PlanarGraphs.Support
+import Geometry.Cannon.PlaneTopology.FreeArcDeleteConnected
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.FiniteDual
+import Analysis.TriangularHilbert.FiniteDual
 
 namespace OAI
 

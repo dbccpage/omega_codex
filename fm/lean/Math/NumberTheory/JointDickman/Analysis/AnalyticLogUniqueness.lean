@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.AnalyticLogBranch
+import NumberTheory.JointDickman.Analysis.AnalyticLogBranch
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

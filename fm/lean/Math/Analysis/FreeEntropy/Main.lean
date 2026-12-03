@@ -1,4 +1,4 @@
-import analysis.free_entropy.CutoffSeparation
+import Analysis.FreeEntropy.CutoffSeparation
 
 namespace OAI
 

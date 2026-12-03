@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.WordBlocks
+import Algebra.GroupRing.WordBlocks
 
 namespace OAI
 

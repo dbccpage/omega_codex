@@ -1,4 +1,4 @@
-import computability.vpvnp.FixedProgramModelData
+import Computability.VPVNP.FixedProgramModelData
 
 /-!
 # The model's label order on the native evaluator input

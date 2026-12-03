@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialKernel
-import algebraic_geometry.hilbert_scheme.presentations.DegreeGeneratedIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeGeneratedIdeal
 
 /-! # Single Degree Ideal Reconstruction -/
 

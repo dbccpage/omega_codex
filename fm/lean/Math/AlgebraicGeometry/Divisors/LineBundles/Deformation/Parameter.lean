@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global.Deformation
-import algebraic_geometry.divisors.line_bundles.graph.OpenAmbient
+import AlgebraicGeometry.Divisors.LineBundles.Global.Deformation
+import AlgebraicGeometry.Divisors.LineBundles.Graph.OpenAmbient
 import Mathlib.Algebra.Polynomial.Eval.Algebra
 
 /-! # Parameter -/

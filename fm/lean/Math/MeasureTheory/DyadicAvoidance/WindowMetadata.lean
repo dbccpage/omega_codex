@@ -1,6 +1,6 @@
-import measure_theory.dyadic_avoidance.TreePreorder
-import measure_theory.dyadic_avoidance.WindowRecursion
-import measure_theory.dyadic_avoidance.WindowPlacement
+import MeasureTheory.DyadicAvoidance.TreePreorder
+import MeasureTheory.DyadicAvoidance.WindowRecursion
+import MeasureTheory.DyadicAvoidance.WindowPlacement
 
 namespace OAI
 

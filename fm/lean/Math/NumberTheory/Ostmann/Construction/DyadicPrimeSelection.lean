@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.PrimeReciprocalBound
+import NumberTheory.Ostmann.Preliminaries.PrimeReciprocalBound
 
 namespace OAI
 

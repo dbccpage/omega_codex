@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.SquareInduction06
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.SquareInduction06
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

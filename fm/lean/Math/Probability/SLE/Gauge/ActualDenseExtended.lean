@@ -1,5 +1,5 @@
-import probability.sle.gauge.ActualDenseGoodState
-import probability.sle.geometry.ConditionalStopExtension
+import Probability.SLE.Gauge.ActualDenseGoodState
+import Probability.SLE.Geometry.ConditionalStopExtension
 
 namespace OAI
 

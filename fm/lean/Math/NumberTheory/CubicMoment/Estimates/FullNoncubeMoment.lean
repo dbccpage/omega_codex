@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.DilatedNoncubeMass
-import number_theory.cubic_moment.estimates.LogarithmicNoncube
-import number_theory.cubic_moment.estimates.FullPrimeConvolution
+import NumberTheory.CubicMoment.Estimates.DilatedNoncubeMass
+import NumberTheory.CubicMoment.Estimates.LogarithmicNoncube
+import NumberTheory.CubicMoment.Estimates.FullPrimeConvolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.compression.GaussianListOperations
+import Combinatorics.KMedian.Compression.GaussianListOperations
 
 namespace OAI
 

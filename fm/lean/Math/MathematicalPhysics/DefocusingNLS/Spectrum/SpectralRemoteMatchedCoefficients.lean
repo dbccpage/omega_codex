@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteActualCoefficients
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteIncomingDecay
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSmooth
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteActualCoefficients
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteIncomingDecay
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSmooth
 
 namespace OAI
 

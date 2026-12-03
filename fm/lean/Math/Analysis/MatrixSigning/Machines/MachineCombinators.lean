@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedLoop
+import Analysis.MatrixSigning.Machines.FixedLoop
 
 namespace OAI
 

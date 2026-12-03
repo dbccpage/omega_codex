@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.RationalCoefficientComparison
-import algebraic_geometry.complex_multiplication.FiniteComparison
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
+import AlgebraicGeometry.ComplexMultiplication.Reference.RationalCoefficientComparison
+import AlgebraicGeometry.ComplexMultiplication.FiniteComparison
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
 
 /-! # Tensor Comparison -/
 

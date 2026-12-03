@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.Open
-import analysis.differential_forms.manifold.LocalDerivative
+import Analysis.DifferentialForms.Manifold.Open
+import Analysis.DifferentialForms.Manifold.LocalDerivative
 
 /-! # Open Derivative -/
 

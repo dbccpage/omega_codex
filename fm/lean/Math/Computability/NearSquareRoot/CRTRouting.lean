@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTIsomorphism
+import Computability.NearSquareRoot.CRTIsomorphism
 
 /-! # Balanced CRT merges on a padded box
 

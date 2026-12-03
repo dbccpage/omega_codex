@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.HierarchicalProjectedPredictionLemmas
-import computability.perfect_completeness.foundations.StoppedProjectedPhysicalAdvice
+import Computability.PerfectCompleteness.Foundations.HierarchicalProjectedPredictionLemmas
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedPhysicalAdvice
 
 namespace OAI
 

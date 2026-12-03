@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.MaskedCoordinateData
-import analysis.circle_domains.rigidity.BoundaryTrace
-import analysis.circle_domains.topology.AssignedCollarExclusion
+import Analysis.CircleDomains.Rigidity.MaskedCoordinateData
+import Analysis.CircleDomains.Rigidity.BoundaryTrace
+import Analysis.CircleDomains.Topology.AssignedCollarExclusion
 
 namespace OAI
 

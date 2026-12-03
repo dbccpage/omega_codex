@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.DivisorRestriction
-import algebraic_geometry.intersection_theory.projection_formula.PositiveCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.DivisorRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PositiveCycle
 
 /-! # Unit Divisor Support -/
 

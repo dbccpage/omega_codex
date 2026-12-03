@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryNumericSpace
-import combinatorics.edit_approximation.binary.BinaryWarmupAverage
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryNumericSpace
+import Combinatorics.EditApproximation.Binary.BinaryWarmupAverage
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

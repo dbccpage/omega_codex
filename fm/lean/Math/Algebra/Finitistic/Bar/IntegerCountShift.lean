@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.IntegerCountRestriction
+import Algebra.Finitistic.Bar.IntegerCountRestriction
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

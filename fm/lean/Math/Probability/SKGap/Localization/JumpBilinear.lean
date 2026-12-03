@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.Centered
-import probability.sk_gap.localization.JumpWeight
-import probability.sk_gap.stability.ConditionalMean
+import Probability.SKGap.Localization.Centered
+import Probability.SKGap.Localization.JumpWeight
+import Probability.SKGap.Stability.ConditionalMean
 
 namespace OAI
 

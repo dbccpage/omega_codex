@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridWitnessAlive
-import computability.border_vnp.PackedBottomReportSources
+import Computability.BorderVNP.PackedGridWitnessAlive
+import Computability.BorderVNP.PackedBottomReportSources
 
 /-! # Recovering the unique live seed reports from the actual physical unary wires -/
 

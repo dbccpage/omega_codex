@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.TierKeyProcess
+import Combinatorics.UniformKServer.TierKeyProcess
 
 namespace OAI
 

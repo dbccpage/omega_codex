@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.SourceTheory
-import computability.degree_rigidity.syntax.FiniteTerm
-import computability.degree_rigidity.syntax.BoundedFormulaRename
+import Computability.DegreeRigidity.Representation.SourceTheory
+import Computability.DegreeRigidity.Syntax.FiniteTerm
+import Computability.DegreeRigidity.Syntax.BoundedFormulaRename
 
 namespace OAI
 

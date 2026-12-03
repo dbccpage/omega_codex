@@ -1,4 +1,4 @@
-import computability.fourier_circuit.MonomialFeedback
+import Computability.FourierCircuit.MonomialFeedback
 
 namespace OAI
 

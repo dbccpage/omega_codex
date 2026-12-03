@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedInnerAmplitude
-import mathematical_physics.defocusing_nls.profile.RadialPressureMaximum
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedInnerAmplitude
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureMaximum
 
 namespace OAI
 

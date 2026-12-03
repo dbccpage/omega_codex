@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathScaleProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathScaleProgram
 
 namespace OAI
 

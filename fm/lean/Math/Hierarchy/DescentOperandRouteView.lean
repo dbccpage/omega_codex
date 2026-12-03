@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryNodeArguments
-import hierarchy.DescentHiddenOrder
-import hierarchy.DescentOperandRouteRAM
+import Hierarchy.DescentOrdinaryNodeArguments
+import Hierarchy.DescentHiddenOrder
+import Hierarchy.DescentOperandRouteRAM
 
 namespace OAI
 /-! # The numbers printed for a scalar's actual bound variable, cable, or external port -/

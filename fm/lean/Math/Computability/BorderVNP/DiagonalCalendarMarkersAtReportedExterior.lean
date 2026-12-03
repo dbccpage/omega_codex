@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalInstalledReturnMemory
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalSelectedLookupFrameFields
-import computability.border_vnp.DiagonalCalendarInstalledMarkerPacket
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
-import computability.border_vnp.DiagonalSelectedLookupHeader
+import Computability.BorderVNP.DiagonalInstalledReturnMemory
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalSelectedLookupFrameFields
+import Computability.BorderVNP.DiagonalCalendarInstalledMarkerPacket
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalSelectedLookupHeader
 
 /-! # Issued geometry markers on the checked site at its original exterior -/
 

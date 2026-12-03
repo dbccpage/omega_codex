@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleMovingAction
-import group_theory.polycyclic_recognition.geometry.JordanTransversalLinearMap
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleMovingAction
+import GroupTheory.PolycyclicRecognition.Geometry.JordanTransversalLinearMap
 
 namespace OAI
 

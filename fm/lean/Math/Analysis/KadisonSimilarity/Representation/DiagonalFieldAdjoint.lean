@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.DiagonalFieldAlgebra
+import Analysis.KadisonSimilarity.Representation.DiagonalFieldAlgebra
 import Mathlib.MeasureTheory.Function.AEEqOfIntegral
 
 namespace OAI

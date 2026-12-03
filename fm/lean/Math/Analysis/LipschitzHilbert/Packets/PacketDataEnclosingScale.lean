@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataScaleRestriction
+import Analysis.LipschitzHilbert.Packets.PacketDataScaleRestriction
 
 namespace OAI
 

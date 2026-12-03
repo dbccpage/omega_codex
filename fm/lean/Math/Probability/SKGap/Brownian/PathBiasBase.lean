@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.TruncationGoodSet
+import Probability.SKGap.Localization.TruncationGoodSet
 
 namespace OAI
 

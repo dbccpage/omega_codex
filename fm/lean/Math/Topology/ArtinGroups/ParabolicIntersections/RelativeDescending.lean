@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.RelativeLowerConnected
-import topology.artin_groups.parabolic_intersections.RelativeUpperConnected
+import Topology.ArtinGroups.ParabolicIntersections.RelativeLowerConnected
+import Topology.ArtinGroups.ParabolicIntersections.RelativeUpperConnected
 
 namespace OAI
 

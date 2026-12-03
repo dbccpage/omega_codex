@@ -1,14 +1,14 @@
-import hierarchy.DescentTerminalPlacedChip
-import hierarchy.DescentEarnedStageInvoice
-import hierarchy.DescentDatedSeedAppendedProfile
-import hierarchy.DescentDatedSeedInitialHeld
-import hierarchy.DescentOriginalFundedCourse
-import hierarchy.DescentTerminalPaidCensusRoom
-import hierarchy.DescentNamedScheduledPacketHomes
-import hierarchy.DescentTerminalReadoutBounds
-import hierarchy.DescentTerminalTrailingPrice
-import hierarchy.DescentNamedWideStageHost
-import hierarchy.DescentNamedScheduledWideFlight
+import Hierarchy.DescentTerminalPlacedChip
+import Hierarchy.DescentEarnedStageInvoice
+import Hierarchy.DescentDatedSeedAppendedProfile
+import Hierarchy.DescentDatedSeedInitialHeld
+import Hierarchy.DescentOriginalFundedCourse
+import Hierarchy.DescentTerminalPaidCensusRoom
+import Hierarchy.DescentNamedScheduledPacketHomes
+import Hierarchy.DescentTerminalReadoutBounds
+import Hierarchy.DescentTerminalTrailingPrice
+import Hierarchy.DescentNamedWideStageHost
+import Hierarchy.DescentNamedScheduledWideFlight
 
 namespace OAI
 /-! # One funded native procedure for every external and hidden assignment -/

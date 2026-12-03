@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.potential.SymmetricMap
-import analysis.matrix_signing.matrices.SandwichCLM
-import analysis.matrix_signing.arithmetic.ScalarPsi
-import analysis.matrix_signing.matrices.RealTraceSum
+import Analysis.MatrixSigning.Potential.SymmetricMap
+import Analysis.MatrixSigning.Matrices.SandwichCLM
+import Analysis.MatrixSigning.Arithmetic.ScalarPsi
+import Analysis.MatrixSigning.Matrices.RealTraceSum
 
 namespace OAI
 

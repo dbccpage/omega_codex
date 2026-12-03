@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallySignedHeaderSeed
-import computability.border_vnp.RoutingISASignedReaderKeepFragments
-import computability.border_vnp.RoutingISASignedReaderArena
+import Computability.BorderVNP.DiagonalTallySignedHeaderSeed
+import Computability.BorderVNP.RoutingISASignedReaderKeepFragments
+import Computability.BorderVNP.RoutingISASignedReaderArena
 
 /-! # Addresses of all original signed header reads in the physical startup arena -/
 

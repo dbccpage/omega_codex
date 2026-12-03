@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.TriangleGrowth2
-import combinatorics.triangle_removal.process.TriangleHypergraph
-import combinatorics.triangle_removal.process.BornEdges
-import combinatorics.triangle_removal.queries.RecordedCallForest
-import combinatorics.triangle_removal.process.EdgeMatching
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth2
+import Combinatorics.TriangleRemoval.Process.TriangleHypergraph
+import Combinatorics.TriangleRemoval.Process.BornEdges
+import Combinatorics.TriangleRemoval.Queries.RecordedCallForest
+import Combinatorics.TriangleRemoval.Process.EdgeMatching
 
 namespace OAI
 

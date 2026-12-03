@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.DensityConservation
+import NumberTheory.Jacobsthal.Analysis.DensityConservation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseTable
-import computability.border_vnp.CellSerializedLength
+import Computability.BorderVNP.CellSparseTable
+import Computability.BorderVNP.CellSerializedLength
 
 /-! # The two passes emitting a right fold of Boolean cell terms
 

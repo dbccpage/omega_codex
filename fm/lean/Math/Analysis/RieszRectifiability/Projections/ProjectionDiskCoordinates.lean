@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.NativeHausdorffGrowth
+import Analysis.RieszRectifiability.Foundations.NativeHausdorffGrowth
 
 namespace OAI
 

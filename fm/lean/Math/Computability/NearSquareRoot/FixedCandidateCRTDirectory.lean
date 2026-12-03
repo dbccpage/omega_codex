@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateCRTDispatch
-import computability.near_square_root.CRTTableNativePlanSpec
+import Computability.NearSquareRoot.FixedCandidateCRTDispatch
+import Computability.NearSquareRoot.CRTTableNativePlanSpec
 
 /-! # The complete physical batch directory generated from each CRT stage seed -/
 

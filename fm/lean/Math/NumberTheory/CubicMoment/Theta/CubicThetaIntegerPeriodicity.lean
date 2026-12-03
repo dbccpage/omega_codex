@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedModel
-import number_theory.cubic_moment.theta.CubicThetaNormalizedSeries
-import number_theory.cubic_moment.theta.CubicThetaAngularFrequency
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedModel
+import NumberTheory.CubicMoment.Theta.CubicThetaNormalizedSeries
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularFrequency
 
 namespace OAI
 

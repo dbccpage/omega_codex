@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.support.CriticalCollision
-import geometry.weak_mtw.support.CompactHomotopyContinuation
-import geometry.weak_mtw.support.CriticalNonconjugacy
+import Geometry.WeakMTW.Support.CriticalCollision
+import Geometry.WeakMTW.Support.CompactHomotopyContinuation
+import Geometry.WeakMTW.Support.CriticalNonconjugacy
 
 namespace OAI
 

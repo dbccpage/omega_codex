@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.PullbackUnits
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ModuleIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.PullbackUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ModuleIsomorphisms
 
 /-! # Tensor Base Change -/
 

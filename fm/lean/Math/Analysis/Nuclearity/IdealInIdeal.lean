@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.MultiplierIntertwining
-import analysis.jiang_su.nonunital.ClosedIdealBasic
+import Analysis.PureInfiniteness.MultiplierIntertwining
+import Analysis.JiangSu.Nonunital.ClosedIdealBasic
 
 namespace OAI
 

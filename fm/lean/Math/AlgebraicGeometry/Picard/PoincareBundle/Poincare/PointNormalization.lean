@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledPoincareDetection
-import algebraic_geometry.picard.poincare_bundle.line.Bundles
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPoincareDetection
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Bundles
 
 /-! # Point Normalization -/
 

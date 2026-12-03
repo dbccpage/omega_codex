@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.CenteredJacobiChart
+import Geometry.CubicTorus.Profiles.CenteredJacobiChart
 
 namespace OAI
 

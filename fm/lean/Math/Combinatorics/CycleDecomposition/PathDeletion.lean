@@ -1,4 +1,4 @@
-import combinatorics.cycle_decomposition.Lovasz
+import Combinatorics.CycleDecomposition.Lovasz
 
 namespace OAI
 

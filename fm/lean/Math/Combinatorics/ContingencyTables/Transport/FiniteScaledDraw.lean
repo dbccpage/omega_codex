@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.FiniteFairBits
-import combinatorics.contingency_tables.machines.FiniteWordWalk
-import combinatorics.contingency_tables.transport.BoundedOffsetLaw
+import Combinatorics.ContingencyTables.Machines.FiniteFairBits
+import Combinatorics.ContingencyTables.Machines.FiniteWordWalk
+import Combinatorics.ContingencyTables.Transport.BoundedOffsetLaw
 
 namespace OAI
 

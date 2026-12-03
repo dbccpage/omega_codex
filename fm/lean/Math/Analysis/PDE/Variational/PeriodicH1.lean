@@ -1,6 +1,6 @@
-import analysis.pde.variational.GlobalWeakSolution
-import analysis.pde.variational.LocalizedEquation
-import analysis.pde.weak.elliptic.CutoffExistence
+import Analysis.PDE.Variational.GlobalWeakSolution
+import Analysis.PDE.Variational.LocalizedEquation
+import Analysis.PDE.Weak.Elliptic.CutoffExistence
 
 open Set Filter _root_.MeasureTheory
 open scoped ContDiff Topology

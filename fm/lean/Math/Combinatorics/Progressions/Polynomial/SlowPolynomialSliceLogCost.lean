@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Real.Pi.Bounds
-import combinatorics.progressions.dynamics.ModeThresholdLogBudget
+import Combinatorics.Progressions.Dynamics.ModeThresholdLogBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialStability
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularUniqueness
-import mathematical_physics.defocusing_nls.profile.RadialExteriorExpansionCompatibility
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialStability
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorExpansionCompatibility
 
 namespace OAI
 

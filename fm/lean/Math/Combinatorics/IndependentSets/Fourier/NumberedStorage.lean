@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.Soundness
+import Combinatorics.IndependentSets.Fourier.Soundness
 
 namespace OAI
 

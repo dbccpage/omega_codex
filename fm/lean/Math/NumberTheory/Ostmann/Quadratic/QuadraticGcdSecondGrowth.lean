@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticCorrectionMoment
-import number_theory.ostmann.quadratic.QuadraticGcdSecondTotal
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionMoment
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdSecondTotal
 
 namespace OAI
 

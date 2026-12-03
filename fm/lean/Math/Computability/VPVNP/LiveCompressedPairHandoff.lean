@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveProgramCompressedPair
-import computability.vpvnp.LivePairStageTagPaths
-import computability.vpvnp.LiveStagePaths
-import computability.vpvnp.LiveDeterministicPaths
+import Computability.VPVNP.LiveProgramCompressedPair
+import Computability.VPVNP.LivePairStageTagPaths
+import Computability.VPVNP.LiveStagePaths
+import Computability.VPVNP.LiveDeterministicPaths
 
 /-!
 # Factoring native compressed-pair paths into online and terminal stages

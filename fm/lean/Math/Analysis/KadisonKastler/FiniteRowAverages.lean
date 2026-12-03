@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteMatrixBounds
-import analysis.kadison_kastler.MultiplicationNewtonStep
+import Analysis.KadisonKastler.FiniteMatrixBounds
+import Analysis.KadisonKastler.MultiplicationNewtonStep
 
 namespace OAI
 

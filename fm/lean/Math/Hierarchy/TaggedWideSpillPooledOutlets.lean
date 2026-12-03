@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSpillPooledLive
-import hierarchy.ProtocolRAMDateSpillRoles
-import hierarchy.TaggedWirePacketNeighborSlots
+import Hierarchy.TaggedWideSpillPooledLive
+import Hierarchy.ProtocolRAMDateSpillRoles
+import Hierarchy.TaggedWirePacketNeighborSlots
 
 namespace OAI
 /-! # The original signed roles drive the true physical chord word at the dated site -/

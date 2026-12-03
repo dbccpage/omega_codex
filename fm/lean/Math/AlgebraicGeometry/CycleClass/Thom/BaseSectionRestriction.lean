@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphSection
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphSection
 
 /-! # Base Section Restriction -/
 

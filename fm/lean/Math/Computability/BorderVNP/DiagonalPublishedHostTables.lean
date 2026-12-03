@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalPublishedHostCables
-import computability.border_vnp.DiagonalExternalFragmentHostWords
-import computability.border_vnp.DiagonalRoutedSourceReports
-import computability.border_vnp.PackedNativeDemandIntervals
-import computability.border_vnp.CubeRouteProfileInputs
+import Computability.BorderVNP.DiagonalPublishedHostCables
+import Computability.BorderVNP.DiagonalExternalFragmentHostWords
+import Computability.BorderVNP.DiagonalRoutedSourceReports
+import Computability.BorderVNP.PackedNativeDemandIntervals
+import Computability.BorderVNP.CubeRouteProfileInputs
 
 /-! # Authentic host tables on the signed receiving memories -/
 

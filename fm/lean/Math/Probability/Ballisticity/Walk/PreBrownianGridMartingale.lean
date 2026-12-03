@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.MartingaleExponentialSubmartingale
+import Probability.Ballisticity.Estimates.MartingaleExponentialSubmartingale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.CharacteristicProducts
-import combinatorics.honeycomb_chords.ResidualMeans
+import Combinatorics.HoneycombChords.CharacteristicProducts
+import Combinatorics.HoneycombChords.ResidualMeans
 
 namespace OAI
 

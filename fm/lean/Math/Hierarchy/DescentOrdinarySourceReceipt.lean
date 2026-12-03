@@ -1,5 +1,5 @@
-import hierarchy.DescentIncidentRankReturned
-import hierarchy.DescentOrdinarySignedRanks
+import Hierarchy.DescentIncidentRankReturned
+import Hierarchy.DescentOrdinarySignedRanks
 
 namespace OAI
 /-! An ordinary cable's source ordinal traverses two measured four-hop

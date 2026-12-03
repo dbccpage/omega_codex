@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.PointHitOccupation
-import analysis.circle_domains.topology.QuotientInteriorBalls
-import analysis.circle_domains.probability.CodePairOccupation
+import Analysis.CircleDomains.Probability.PointHitOccupation
+import Analysis.CircleDomains.Topology.QuotientInteriorBalls
+import Analysis.CircleDomains.Probability.CodePairOccupation
 
 namespace OAI
 

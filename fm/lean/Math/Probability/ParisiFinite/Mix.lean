@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.MeasurableStepParam
+import Probability.ParisiFinite.MeasurableStepParam
 
 namespace OAI
 

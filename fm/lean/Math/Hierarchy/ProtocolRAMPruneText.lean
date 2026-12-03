@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPruneFlag
-import hierarchy.ProbeStageProgramSize
+import Hierarchy.ProtocolRAMPruneFlag
+import Hierarchy.ProbeStageProgramSize
 
 namespace OAI
 /-! # Physical program text of the final signed score comparison -/

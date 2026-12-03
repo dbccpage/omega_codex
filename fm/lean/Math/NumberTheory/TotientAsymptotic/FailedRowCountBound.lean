@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FailedRowValueCount
-import number_theory.totient_asymptotic.FailedRowCofactor
-import number_theory.totient_asymptotic.FailedRowTotalMass
+import NumberTheory.TotientAsymptotic.FailedRowValueCount
+import NumberTheory.TotientAsymptotic.FailedRowCofactor
+import NumberTheory.TotientAsymptotic.FailedRowTotalMass
 
 namespace OAI
 

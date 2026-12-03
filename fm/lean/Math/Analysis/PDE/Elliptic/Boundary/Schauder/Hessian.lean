@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.schauder.Coefficient
-import analysis.pde.elliptic.boundary.schauder.Curvature
+import Analysis.PDE.Elliptic.Boundary.Schauder.Coefficient
+import Analysis.PDE.Elliptic.Boundary.Schauder.Curvature
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

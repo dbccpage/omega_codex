@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderProgramFit
-import computability.vpvnp.LiveHeaderSingleRun
+import Computability.VPVNP.LiveHeaderProgramFit
+import Computability.VPVNP.LiveHeaderSingleRun
 
 /-!
 # Memory invariants for the sixteen incident-field stages

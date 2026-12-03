@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.CompensationEqualityPatternsLaws
-import number_theory.ostmann.arithmetic.CompensationEqualityPatternsTests
-import number_theory.ostmann.construction.CanonicalHistoryProductChoicesPair
+import NumberTheory.Ostmann.Arithmetic.CompensationEqualityPatternsLaws
+import NumberTheory.Ostmann.Arithmetic.CompensationEqualityPatternsTests
+import NumberTheory.Ostmann.Construction.CanonicalHistoryProductChoicesPair
 
 namespace OAI
 

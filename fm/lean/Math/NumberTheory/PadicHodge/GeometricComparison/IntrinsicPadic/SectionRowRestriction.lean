@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionBifunctor
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechTotal
-import number_theory.padic_hodge.geometric_comparison.bounded.ChartSectionFunctorIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ChartImage
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionBifunctor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechTotal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.ChartSectionFunctorIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ChartImage
 
 /-! # Section Row Restriction -/
 

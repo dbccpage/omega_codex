@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorWidths
-import hierarchy.DescentSignedCableFields
+import Hierarchy.DescentDonorWidths
+import Hierarchy.DescentSignedCableFields
 
 namespace OAI
 /-! # The ordinary origin and eleven-role ticket fit the purchased donor lookup -/

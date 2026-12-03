@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeReadLocation
-import computability.border_vnp.RoutingISASignedTaskArena
-import computability.border_vnp.DiagonalTallyAllocatedCube
+import Computability.BorderVNP.FiniteEvaluatorCubeReadLocation
+import Computability.BorderVNP.RoutingISASignedTaskArena
+import Computability.BorderVNP.DiagonalTallyAllocatedCube
 
 /-! # Field lookup addresses in the signed evaluator's physical allocation
 

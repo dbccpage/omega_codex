@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SumFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.MapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SumFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.MapGluing
 
 /-! # Sum Frame Transport -/
 

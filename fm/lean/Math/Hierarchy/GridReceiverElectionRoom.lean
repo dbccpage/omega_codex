@@ -1,5 +1,5 @@
-import hierarchy.GridReceiverDirectoryElection
-import hierarchy.GridReceiverTaskCount
+import Hierarchy.GridReceiverDirectoryElection
+import Hierarchy.GridReceiverTaskCount
 
 namespace OAI
 /-! # Public allocation for the native selected-root election -/

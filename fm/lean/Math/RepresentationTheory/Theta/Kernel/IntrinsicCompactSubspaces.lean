@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicCompactFrameComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactFrameComparison
 
 /-! # Intrinsic Compact Subspaces -/
 

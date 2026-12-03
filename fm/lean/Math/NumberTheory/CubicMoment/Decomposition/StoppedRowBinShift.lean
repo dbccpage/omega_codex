@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedRowRestriction
-import number_theory.cubic_moment.decomposition.StoppingBinShift
+import NumberTheory.CubicMoment.Decomposition.StoppedRowRestriction
+import NumberTheory.CubicMoment.Decomposition.StoppingBinShift
 
 namespace OAI
 

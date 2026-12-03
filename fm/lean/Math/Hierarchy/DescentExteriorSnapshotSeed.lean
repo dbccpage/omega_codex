@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorHopSnapshots
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentExteriorHopSnapshots
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # The original finite incidence order initializes exterior ancestry -/

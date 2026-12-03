@@ -1,6 +1,6 @@
-import algebraic_geometry.betti.ProjectivePresentationCohomology
-import algebraic_geometry.betti.ProjectiveComponentForms
-import algebraic_geometry.betti.RealizationProjectiveComponentRaw
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
+import AlgebraicGeometry.Betti.ProjectiveComponentForms
+import AlgebraicGeometry.Betti.RealizationProjectiveComponentRaw
 
 /-! # Projective Presentation Comparison -/
 

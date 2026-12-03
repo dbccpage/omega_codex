@@ -1,7 +1,7 @@
-import algebra.finitistic.ordinary.OrdinaryRestrictionHomology
+import Algebra.Finitistic.Ordinary.OrdinaryRestrictionHomology
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
-import algebra.finitistic.selected.SelectedBaseIterates
-import algebra.finitistic.selected.SelectedDerivedFunctor
+import Algebra.Finitistic.Selected.SelectedBaseIterates
+import Algebra.Finitistic.Selected.SelectedDerivedFunctor
 import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 
 namespace OAI

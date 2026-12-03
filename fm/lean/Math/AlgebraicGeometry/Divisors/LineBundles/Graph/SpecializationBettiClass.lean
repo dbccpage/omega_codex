@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.ClosureClassRestriction
-import algebraic_geometry.divisors.line_bundles.graph.SpecializationCycleClass
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ClosureClassRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Graph.SpecializationCycleClass
 
 /-! # Specialization Betti Class -/
 

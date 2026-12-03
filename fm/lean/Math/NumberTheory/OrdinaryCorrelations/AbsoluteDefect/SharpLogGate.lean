@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicSubintervalSharpSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicSubintervalSharpSmall
 
 namespace OAI
 

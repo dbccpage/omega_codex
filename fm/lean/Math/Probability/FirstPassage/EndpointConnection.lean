@@ -1,4 +1,4 @@
-import probability.first_passage.EndpointBlocks
+import Probability.FirstPassage.EndpointBlocks
 
 namespace OAI
 

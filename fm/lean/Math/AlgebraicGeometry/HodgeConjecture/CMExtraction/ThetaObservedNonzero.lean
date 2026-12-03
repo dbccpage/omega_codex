@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.Action
+import RepresentationTheory.Theta.Geometric.Intrinsic.Action
 
 /-! # Theta Observed Nonzero -/
 

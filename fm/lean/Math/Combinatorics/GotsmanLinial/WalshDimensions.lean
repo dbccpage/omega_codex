@@ -1,4 +1,4 @@
-import combinatorics.gotsman_linial.Walsh
+import Combinatorics.GotsmanLinial.Walsh
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.Powerset
 import Mathlib.LinearAlgebra.Dimension.Constructions

@@ -1,9 +1,9 @@
-import algebraic_geometry.divisors.line_bundles.section.AffineNeighborhoodInside
-import algebraic_geometry.divisors.line_bundles.affine.SectionChartCone
-import algebraic_geometry.divisors.line_bundles.conormal.SupportCover
-import algebraic_geometry.divisors.line_bundles.global.NormalConeEmbedding
-import algebraic_geometry.divisors.line_bundles.relative.AffineIsomorphism
-import algebraic_geometry.divisors.line_bundles.graph.OpenAmbient
+import AlgebraicGeometry.Divisors.LineBundles.Section.AffineNeighborhoodInside
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SectionChartCone
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.SupportCover
+import AlgebraicGeometry.Divisors.LineBundles.Global.NormalConeEmbedding
+import AlgebraicGeometry.Divisors.LineBundles.Relative.AffineIsomorphism
+import AlgebraicGeometry.Divisors.LineBundles.Graph.OpenAmbient
 
 /-! # Graph Normal Cone -/
 

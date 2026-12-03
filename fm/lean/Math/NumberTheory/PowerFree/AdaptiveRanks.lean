@@ -1,4 +1,4 @@
-import number_theory.power_free.PatchBounds
+import NumberTheory.PowerFree.PatchBounds
 
 namespace OAI
 

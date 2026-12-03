@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.RecursiveLimitDust
-import analysis.circle_domains.rigidity.MatchedEndsHomeomorph
-import analysis.circle_domains.rigidity.RemovableNormalizedExtension
+import Analysis.CircleDomains.Uniformization.RecursiveLimitDust
+import Analysis.CircleDomains.Rigidity.MatchedEndsHomeomorph
+import Analysis.CircleDomains.Rigidity.RemovableNormalizedExtension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.diluted_spin.CompoundRate
+import Probability.DilutedSpin.CompoundRate
 
 namespace OAI
 

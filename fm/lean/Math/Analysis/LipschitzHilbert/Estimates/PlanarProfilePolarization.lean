@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PlanarProfileBounds
+import Analysis.LipschitzHilbert.Estimates.PlanarProfileBounds
 
 namespace OAI
 

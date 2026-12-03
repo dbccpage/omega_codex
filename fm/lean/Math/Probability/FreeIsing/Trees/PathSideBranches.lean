@@ -1,4 +1,4 @@
-import probability.free_ising.trees.ConeCoding
+import Probability.FreeIsing.Trees.ConeCoding
 
 namespace OAI
 

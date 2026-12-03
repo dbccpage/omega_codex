@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPriorPad
-import hierarchy.DescentOrdinaryPriorRetileRate
-import hierarchy.DescentOrdinaryHostPadPrice
+import Hierarchy.DescentOrdinaryPriorPad
+import Hierarchy.DescentOrdinaryPriorRetileRate
+import Hierarchy.DescentOrdinaryHostPadPrice
 
 namespace OAI
 /-! The incoming seven-field bank changes its lane pitch at the old host population.

@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.RecursiveModels
+import Analysis.DiamondDistortion.RecursiveModels
 
 namespace OAI
 

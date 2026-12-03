@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import analysis.mutually_unbiased.pair_polynomial.Terms
+import Analysis.MutuallyUnbiased.PairPolynomial.Terms
 
 namespace OAI
 

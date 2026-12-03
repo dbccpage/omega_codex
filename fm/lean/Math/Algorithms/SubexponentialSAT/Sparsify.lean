@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Encoding
-import algorithms.subexponential_sat.SunflowerBranch
-import algorithms.subexponential_sat.Sunflower
-import algorithms.subexponential_sat.InsertionInvariant
-import algorithms.subexponential_sat.SparsificationConstants
-import algorithms.subexponential_sat.BranchTree
-import algorithms.subexponential_sat.RemovalCharging
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Encoding
+import Algorithms.SubexponentialSAT.SunflowerBranch
+import Algorithms.SubexponentialSAT.Sunflower
+import Algorithms.SubexponentialSAT.InsertionInvariant
+import Algorithms.SubexponentialSAT.SparsificationConstants
+import Algorithms.SubexponentialSAT.BranchTree
+import Algorithms.SubexponentialSAT.RemovalCharging
 
 namespace OAI.Algorithms
 

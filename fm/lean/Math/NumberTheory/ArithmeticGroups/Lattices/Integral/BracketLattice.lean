@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.ConjugatedIntegralBracketLattice
-import number_theory.arithmetic_groups.lattices.bracket.UnitConjugationEquiv
-import number_theory.arithmetic_groups.lattices.LatticeEquivTransport
-import number_theory.arithmetic_groups.lattices.SelfAdjointBracketRealization
+import NumberTheory.ArithmeticGroups.Lattices.ConjugatedIntegralBracketLattice
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.UnitConjugationEquiv
+import NumberTheory.ArithmeticGroups.Lattices.LatticeEquivTransport
+import NumberTheory.ArithmeticGroups.Lattices.SelfAdjointBracketRealization
 
 /-! # Bracket Lattice -/
 

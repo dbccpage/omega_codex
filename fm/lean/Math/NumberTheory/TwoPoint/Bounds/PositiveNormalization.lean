@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ShiftTransfer
-import number_theory.two_point.bounds.RoughShiftBoundary
+import NumberTheory.TwoPoint.Bounds.ShiftTransfer
+import NumberTheory.TwoPoint.Bounds.RoughShiftBoundary
 
 namespace OAI
 

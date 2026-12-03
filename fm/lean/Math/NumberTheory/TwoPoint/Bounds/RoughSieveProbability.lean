@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.FiniteRoughSieve
+import NumberTheory.TwoPoint.Bounds.FiniteRoughSieve
 import Mathlib.Data.Nat.Prime.Basic
 
 namespace OAI

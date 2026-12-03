@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.BulkPositionShapeOrder
-import number_theory.ostmann.construction.DiagonalPermutationCountBasic
+import NumberTheory.Ostmann.Conclusion.BulkPositionShapeOrder
+import NumberTheory.Ostmann.Construction.DiagonalPermutationCountBasic
 
 namespace OAI
 

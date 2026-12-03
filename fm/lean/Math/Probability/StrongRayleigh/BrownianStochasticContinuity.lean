@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.ContinuousModification
+import Probability.StrongRayleigh.ContinuousModification
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.RowEigenvector
+import Combinatorics.PolynomialVacuum.Algebra.RowEigenvector
 
 namespace OAI
 

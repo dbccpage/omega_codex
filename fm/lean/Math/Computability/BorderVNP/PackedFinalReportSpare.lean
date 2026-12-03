@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFinalReportTemplate
-import computability.border_vnp.CellPacketGeometryHistoryGateCost
-import computability.border_vnp.CellPacketGeometryHistoryKeys
-import computability.border_vnp.DiagonalExternalSewFields
+import Computability.BorderVNP.PackedFinalReportTemplate
+import Computability.BorderVNP.CellPacketGeometryHistoryGateCost
+import Computability.BorderVNP.CellPacketGeometryHistoryKeys
+import Computability.BorderVNP.DiagonalExternalSewFields
 
 /-! # Real count fields and the skipped owner in the native history template
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.SmoothNil
+import AlgebraicGeometry.Crystalline.Cohomology.SmoothNil
 import Mathlib.RingTheory.Etale.Basic
 
 /-! # Nil Lifting -/

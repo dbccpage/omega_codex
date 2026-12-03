@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.NegativeTwistLaurentAction
-import number_theory.padic_hodge.integral_comparison.intrinsic.TwistResidueCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.NegativeTwistLaurentAction
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TwistResidueCoordinates
 
 /-! # Negative Twist Residue Naturality -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayReadArms
-import computability.vpvnp.AffinePinCoefficient
+import Computability.VPVNP.MacaulayReadArms
+import Computability.VPVNP.AffinePinCoefficient
 
 /-! # Calling the affine pin routine on the decoded Macaulay row
 

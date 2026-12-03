@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.ExteriorCollar
+import Analysis.Crouzeix.ExteriorCollar
 
 namespace OAI
 

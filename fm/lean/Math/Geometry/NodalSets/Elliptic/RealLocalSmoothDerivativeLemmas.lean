@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCompactTestDerivative
-import geometry.nodal_sets.elliptic.RealInteriorWeakUniqueness
+import Geometry.NodalSets.Elliptic.RealCompactTestDerivative
+import Geometry.NodalSets.Elliptic.RealInteriorWeakUniqueness
 
 namespace OAI
 

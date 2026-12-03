@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleInterpreterRelease
+import Computability.NearSquareRoot.ScheduleInterpreterRelease
 
 /-!
 # Clocked attempt with physical product publication

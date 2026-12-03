@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityCutoffZero
-import probability.invariant_ising.cavity.CavityContinuousReplicaTilt
+import Probability.InvariantIsing.Cavity.CavityCutoffZero
+import Probability.InvariantIsing.Cavity.CavityContinuousReplicaTilt
 
 namespace OAI
 

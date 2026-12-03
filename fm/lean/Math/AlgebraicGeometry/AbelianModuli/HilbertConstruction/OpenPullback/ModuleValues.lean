@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_module.MapRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.TensorCompositionUnits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenModule.MapRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.TensorCompositionUnits
 
 /-! # Module Values -/
 

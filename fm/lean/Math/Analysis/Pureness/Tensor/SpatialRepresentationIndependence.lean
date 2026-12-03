@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialRepresentationComparison
+import Analysis.Pureness.Tensor.SpatialRepresentationComparison
 
 namespace OAI
 noncomputable section

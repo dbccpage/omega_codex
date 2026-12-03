@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PrimitiveTensorRemainder
+import Geometry.SurfaceImmersion.Primitive.PrimitiveTensorRemainder
 
 namespace OAI
 

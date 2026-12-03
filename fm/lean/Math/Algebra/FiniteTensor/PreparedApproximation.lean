@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.finite_tensor.JacobianAlgebraicity
-import algebra.finite_tensor.PreparedCoefficients
+import Algebra.FiniteTensor.JacobianAlgebraicity
+import Algebra.FiniteTensor.PreparedCoefficients
 
 namespace OAI
 

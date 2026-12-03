@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientRetraction
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientRetraction
 import Mathlib.LinearAlgebra.Projection
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.RingTheory.LocalRing.Module

@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ArrayMoments
-import probability.free_ising.martingales.SpatialPredictableL2
+import Probability.FreeIsing.Brownian.ArrayMoments
+import Probability.FreeIsing.Martingales.SpatialPredictableL2
 
 namespace OAI
 

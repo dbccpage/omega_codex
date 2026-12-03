@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSNative
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSStartup
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSNative
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSStartup
 
 /-! Concrete count command including startup and physical full-word export.
 The actual positivity suffix is appended by the shared native integration.

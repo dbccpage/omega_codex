@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.calculus.JetPullback
-import analysis.biholder_transport.coordinates.NormalPoleTaylor
+import Analysis.BiholderTransport.Calculus.JetPullback
+import Analysis.BiholderTransport.Coordinates.NormalPoleTaylor
 
 namespace OAI
 

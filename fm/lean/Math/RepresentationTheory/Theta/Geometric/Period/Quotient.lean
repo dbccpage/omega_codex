@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.reference.Domain
+import RepresentationTheory.Theta.Geometric.Reference.Domain
 
 /-! # Quotient -/
 

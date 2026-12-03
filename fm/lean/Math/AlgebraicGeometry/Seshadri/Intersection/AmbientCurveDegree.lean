@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.IntegralCurveEuler
-import algebraic_geometry.seshadri.sheaves.LinePullbackTensor
+import AlgebraicGeometry.Seshadri.Intersection.IntegralCurveEuler
+import AlgebraicGeometry.Seshadri.Sheaves.LinePullbackTensor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.green.FluxEstimate
+import Analysis.PDE.Green.FluxEstimate
 
 /-! A uniform integral bound for the normal derivative of the boundary cutoff. -/
 

@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.EnergyDecay
+import Probability.ThorpShuffle.EnergyDecay
 
 namespace OAI
 

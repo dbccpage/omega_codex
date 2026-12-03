@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAHeaderDecode
+import Computability.BorderVNP.CubeISAHeaderDecode
 
 /-! # Individual words returned by the native declaration decoder -/
 

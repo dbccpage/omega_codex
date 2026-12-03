@@ -1,10 +1,10 @@
-import hierarchy.ProtocolRAMCatalystLiveOwners
-import hierarchy.ProbeCatalystStripInput
-import hierarchy.ProbeStripGeometryFormats
-import hierarchy.ProtocolRAMStockStageFrame
-import hierarchy.ProbeCatalystPortSupport
-import hierarchy.ProbeCatalystPlacedDebit
-import hierarchy.ProtocolRAMCatalystArchiveChronology
+import Hierarchy.ProtocolRAMCatalystLiveOwners
+import Hierarchy.ProbeCatalystStripInput
+import Hierarchy.ProbeStripGeometryFormats
+import Hierarchy.ProtocolRAMStockStageFrame
+import Hierarchy.ProbeCatalystPortSupport
+import Hierarchy.ProbeCatalystPlacedDebit
+import Hierarchy.ProtocolRAMCatalystArchiveChronology
 
 namespace OAI
 /-! # The external catalyst archive reads the second physical signed-cash column -/

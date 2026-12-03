@@ -1,5 +1,5 @@
-import hierarchy.DescentSelectorWordBudget
-import hierarchy.DescentDatedOperandSelectionRun
+import Hierarchy.DescentSelectorWordBudget
+import Hierarchy.DescentDatedOperandSelectionRun
 
 namespace OAI
 /-! # Word-scaled native charge of the key computation and selected candidate -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEntryParity
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEntryParity
 
 namespace OAI
 

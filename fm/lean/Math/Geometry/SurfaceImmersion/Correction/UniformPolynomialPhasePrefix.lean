@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.UniformPolynomialPhaseSolver
-import geometry.surface_immersion.geometry.LocalIsometryBounds
+import Geometry.SurfaceImmersion.Correction.UniformPolynomialPhaseSolver
+import Geometry.SurfaceImmersion.Geometry.LocalIsometryBounds
 
 namespace OAI
 

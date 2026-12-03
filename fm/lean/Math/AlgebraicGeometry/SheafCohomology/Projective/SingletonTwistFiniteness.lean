@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.SingletonWeights
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechWeights
-import algebraic_geometry.sheaf_cohomology.projective.FiniteHomologyOfTerm
+import AlgebraicGeometry.SheafCohomology.Projective.SingletonWeights
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechWeights
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteHomologyOfTerm
 
 /-! # Singleton Twist Finiteness -/
 

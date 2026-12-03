@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FiniteCellPrior
+import NumberTheory.Ostmann.Construction.FiniteCellPrior
 
 namespace OAI
 

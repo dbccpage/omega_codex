@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechExact
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechExact
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 import Mathlib.Algebra.Homology.HomologySequence
 
 /-! # Top Cech Right Exact -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.DimensionGrid
-import combinatorics.chromatic.shuffle.UnitalGradeAlgebra
+import Combinatorics.Chromatic.Shuffle.DimensionGrid
+import Combinatorics.Chromatic.Shuffle.UnitalGradeAlgebra
 
 namespace OAI
 

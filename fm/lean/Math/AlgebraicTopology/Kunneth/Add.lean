@@ -1,8 +1,8 @@
-import algebraic_geometry.betti.ProjectivePresentationCohomology
-import algebraic_topology.products.CupCohomology
-import algebraic_topology.kunneth.CanonicalCohomology
-import algebraic_topology.kunneth.CupPullbackSingular
-import algebraic_topology.kunneth.PresentationCupPurity
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
+import AlgebraicTopology.Products.CupCohomology
+import AlgebraicTopology.Kunneth.CanonicalCohomology
+import AlgebraicTopology.Kunneth.CupPullbackSingular
+import AlgebraicTopology.Kunneth.PresentationCupPurity
 import Mathlib.Algebra.DirectSum.Module
 import Mathlib.CategoryTheory.Limits.Shapes.BinaryProducts.ProdComparison
 

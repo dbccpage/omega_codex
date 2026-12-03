@@ -1,5 +1,5 @@
-import representation_theory.theta.PoissonAutomorphyNormalizationData
-import representation_theory.weil.local.RealTestSpace
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
+import RepresentationTheory.Weil.Local.RealTestSpace
 
 /-! # Schwartz Comparison -/
 

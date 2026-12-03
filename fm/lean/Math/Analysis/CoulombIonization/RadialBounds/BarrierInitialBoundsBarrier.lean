@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.BarrierInitialPoissonBarrier
-import analysis.coulomb_ionization.radial_bounds.Cut
+import Analysis.CoulombIonization.FieldAnalysis.BarrierInitialPoissonBarrier
+import Analysis.CoulombIonization.RadialBounds.Cut
 
 namespace OAI
 

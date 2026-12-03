@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.DimensionPointPushforward
-import algebraic_geometry.divisors.line_bundles.proper.SupportDimensionDrop
-import algebraic_geometry.divisors.line_bundles.open.FiberPushforward
-import algebraic_geometry.divisors.line_bundles.open.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.point.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.DimensionPointPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Proper.SupportDimensionDrop
+import AlgebraicGeometry.Divisors.LineBundles.Open.FiberPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Point.ChowTransport
 
 /-! # Chow Ne -/
 

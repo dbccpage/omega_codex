@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.EntropyComparison
-import mathematical_physics.peps_subvolume.PinnedSpectral
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.EntropyComparison
+import MathematicalPhysics.PEPSSubvolume.PinnedSpectral
 
 namespace OAI
 

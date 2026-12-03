@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.Reciprocal
+import NumberTheory.DirichletL.Hecke.Reciprocal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ContinuousIntegerComparison
+import NumberTheory.Ostmann.Arithmetic.ContinuousIntegerComparison
 
 namespace OAI
 

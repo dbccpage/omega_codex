@@ -1,4 +1,4 @@
-import combinatorics.graph_threshold.Thresholds
+import Combinatorics.GraphThreshold.Thresholds
 import Mathlib.Data.Nat.Choose.Bounds
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 

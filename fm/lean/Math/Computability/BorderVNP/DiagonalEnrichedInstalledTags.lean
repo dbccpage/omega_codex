@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTagSubdivision
-import computability.border_vnp.PackedOuterInstalledModels
-import computability.border_vnp.DiagonalEnrichedDenseSiteReplay
+import Computability.BorderVNP.DiagonalTagSubdivision
+import Computability.BorderVNP.PackedOuterInstalledModels
+import Computability.BorderVNP.DiagonalEnrichedDenseSiteReplay
 
 /-! # Birth observations on the actual enriched epoch's installed child directories -/
 

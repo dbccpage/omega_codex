@@ -1,4 +1,4 @@
-import computability.superstring.LayerBridge
+import Computability.Superstring.LayerBridge
 
 namespace OAI
 

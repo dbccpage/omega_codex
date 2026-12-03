@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.criticality.RestrictedSeed
-import probability.critical_percolation.gluing.MoveWitness
-import probability.critical_percolation.product_measure.MeasurableSetRestrict
-import probability.critical_percolation.product_measure.MonotoneIndicatorUpper
-import probability.critical_percolation.gluing.CorridorNormalization
+import Probability.CriticalPercolation.Criticality.RestrictedSeed
+import Probability.CriticalPercolation.Gluing.MoveWitness
+import Probability.CriticalPercolation.ProductMeasure.MeasurableSetRestrict
+import Probability.CriticalPercolation.ProductMeasure.MonotoneIndicatorUpper
+import Probability.CriticalPercolation.Gluing.CorridorNormalization
 
 namespace OAI
 

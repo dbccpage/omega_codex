@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.ConsecutiveFieldPressure
-import probability.invariant_ising.cavity.ConsecutivePhysicalIncrement
-import probability.invariant_ising.pressure.GroundStateMean
+import Probability.InvariantIsing.Cavity.ConsecutiveFieldPressure
+import Probability.InvariantIsing.Cavity.ConsecutivePhysicalIncrement
+import Probability.InvariantIsing.Pressure.GroundStateMean
 
 namespace OAI
 

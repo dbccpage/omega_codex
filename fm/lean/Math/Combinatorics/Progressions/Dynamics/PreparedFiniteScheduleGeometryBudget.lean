@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.InitializedEarlyCanonicalSliceScales
-import combinatorics.progressions.estimates.PreparedFiniteNestedSourceRelativeInitializerBounds
-import combinatorics.progressions.polynomial.PreparedUniformDegreeTolerance
+import Combinatorics.Progressions.Estimates.InitializedEarlyCanonicalSliceScales
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedSourceRelativeInitializerBounds
+import Combinatorics.Progressions.Polynomial.PreparedUniformDegreeTolerance
 
 namespace OAI
 

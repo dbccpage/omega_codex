@@ -5,11 +5,11 @@ Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
-import algebraic_geometry.sheaf_cohomology.projective.PositiveTwistEquivalence
-import algebraic_geometry.sheaf_cohomology.projective.PositiveTwistTensorCech
-import algebraic_geometry.sheaf_cohomology.projective.ShiftedQuotient
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechExact
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleFinitePresentation
+import AlgebraicGeometry.SheafCohomology.Projective.PositiveTwistEquivalence
+import AlgebraicGeometry.SheafCohomology.Projective.PositiveTwistTensorCech
+import AlgebraicGeometry.SheafCohomology.Projective.ShiftedQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechExact
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleFinitePresentation
 
 /-! # Serre Vanishing -/
 

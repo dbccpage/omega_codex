@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.CanonicalMellinBands
-import number_theory.joint_dickman.counting.TypicalShortEnergy
-import number_theory.two_point_correlations.MRTTypicalDensity
+import NumberTheory.JointDickman.Analysis.CanonicalMellinBands
+import NumberTheory.JointDickman.Counting.TypicalShortEnergy
+import NumberTheory.TwoPointCorrelations.MRTTypicalDensity
 
 namespace OAI
 

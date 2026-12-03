@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularHeatFrameGeometry
-import geometry.rcd.coordinates.RegularInitialChart
-import geometry.rcd.sobolev.BoundedDyadicScale
+import Geometry.RCD.Coordinates.RegularHeatFrameGeometry
+import Geometry.RCD.Coordinates.RegularInitialChart
+import Geometry.RCD.Sobolev.BoundedDyadicScale
 
 namespace OAI
 

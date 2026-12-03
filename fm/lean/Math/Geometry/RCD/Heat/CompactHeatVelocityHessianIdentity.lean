@@ -1,7 +1,7 @@
-import geometry.rcd.heat.BoundedHeatVelocityHessian
-import geometry.rcd.heat.CompactHeatVelocityPotential
-import geometry.rcd.metric.CompactFactorL2
-import geometry.rcd.sobolev.HessianActionRepresentatives
+import Geometry.RCD.Heat.BoundedHeatVelocityHessian
+import Geometry.RCD.Heat.CompactHeatVelocityPotential
+import Geometry.RCD.Metric.CompactFactorL2
+import Geometry.RCD.Sobolev.HessianActionRepresentatives
 
 namespace OAI
 

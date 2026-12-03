@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTerminalPackedBudget
-import computability.vpvnp.PairVertexGeometrySegment
-import computability.vpvnp.PairSimulationLeafRole
-import computability.vpvnp.PairSimulationTerminalRootGatherCode
+import Computability.VPVNP.PairTerminalPackedBudget
+import Computability.VPVNP.PairVertexGeometrySegment
+import Computability.VPVNP.PairSimulationLeafRole
+import Computability.VPVNP.PairSimulationTerminalRootGatherCode
 
 /-!
 # Fixed terminal code with the live leaf and endpoint registers

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.harmonic.PrimitiveResultant
-import number_theory.jacobsthal.partitions.NonlinearCoordinateDegree
+import NumberTheory.Jacobsthal.Harmonic.PrimitiveResultant
+import NumberTheory.Jacobsthal.Partitions.NonlinearCoordinateDegree
 
 namespace OAI
 

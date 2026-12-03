@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.packets.ScreenBox
-import analysis.coulomb_radii.localization.ShellIMS
+import Analysis.CoulombRadii.Packets.ScreenBox
+import Analysis.CoulombRadii.Localization.ShellIMS
 
 namespace OAI
 

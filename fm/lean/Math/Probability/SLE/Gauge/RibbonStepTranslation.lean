@@ -1,6 +1,6 @@
-import probability.sle.gauge.UniformActualRibbonPassage
-import probability.sle.gauge.LocalAffinePassage
-import probability.sle.gauge.RibbonMiddleMass
+import Probability.SLE.Gauge.UniformActualRibbonPassage
+import Probability.SLE.Gauge.LocalAffinePassage
+import Probability.SLE.Gauge.RibbonMiddleMass
 
 namespace OAI
 

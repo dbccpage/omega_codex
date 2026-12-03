@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
-import computability.near_square_root.InterchangeFar
+import Computability.NearSquareRoot.InterchangeFar
 
 /-! # Rational address coordinates for the label routing
 

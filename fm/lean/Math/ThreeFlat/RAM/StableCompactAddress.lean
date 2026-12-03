@@ -1,7 +1,7 @@
-import three_flat.ram.StableCompactProgram
-import three_flat.ram.StableCompactLibrary
-import three_flat.ram.HistoryFactorLibrary
-import three_flat.routing.StableCompactRows
+import ThreeFlat.RAM.StableCompactProgram
+import ThreeFlat.RAM.StableCompactLibrary
+import ThreeFlat.RAM.HistoryFactorLibrary
+import ThreeFlat.Routing.StableCompactRows
 
 namespace OAI
 /-! # Native public words for the stable-compaction fibre network -/

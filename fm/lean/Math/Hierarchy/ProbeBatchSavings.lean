@@ -1,4 +1,4 @@
-import hierarchy.ProbeStockRemainder
+import Hierarchy.ProbeStockRemainder
 
 namespace OAI
 /-! # Simultaneous savings from the integer histograms of the disjoint failed balls -/

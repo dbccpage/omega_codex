@@ -2,8 +2,8 @@ import Mathlib.Data.Fintype.CardEmbedding
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import analysis.mutually_unbiased.moments.Averages
-import analysis.mutually_unbiased.moments.Sampling
+import Analysis.MutuallyUnbiased.Moments.Averages
+import Analysis.MutuallyUnbiased.Moments.Sampling
 
 namespace OAI
 

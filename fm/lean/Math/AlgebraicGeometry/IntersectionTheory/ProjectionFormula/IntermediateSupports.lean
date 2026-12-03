@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.DivisorThroughPoint
-import algebraic_geometry.intersection_theory.projection_formula.support.DivisorImage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.DivisorThroughPoint
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.DivisorImage
 
 /-! # Intermediate Supports -/
 

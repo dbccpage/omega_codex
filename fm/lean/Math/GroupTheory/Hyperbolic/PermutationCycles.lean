@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.WordPaths
+import GroupTheory.Hyperbolic.WordPaths
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Module.FiniteDimension
-import geometry.nodal_sets.elliptic.UniformContact
+import Geometry.NodalSets.Elliptic.UniformContact
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.doubling_hilbert.Energy
+import Geometry.DoublingHilbert.Energy
 
 namespace OAI
 

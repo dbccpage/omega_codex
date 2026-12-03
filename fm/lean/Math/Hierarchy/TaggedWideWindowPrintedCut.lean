@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideWindowCutAnchor
-import hierarchy.TaggedWidePrintedCutReceipt
+import Hierarchy.TaggedWideWindowCutAnchor
+import Hierarchy.TaggedWidePrintedCutReceipt
 
 namespace OAI
 /-! # The literal purchased cut on each retained native window -/

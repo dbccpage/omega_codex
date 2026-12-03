@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MeasuredBallSetIntegrals
+import Geometry.RCD.Metric.MeasuredBallSetIntegrals
 
 namespace OAI
 

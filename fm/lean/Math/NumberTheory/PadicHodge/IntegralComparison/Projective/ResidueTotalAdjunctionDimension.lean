@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective.TotalAdjunctionDimensionData
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TotalAdjunctionDimensionData
 
 /-! # Residue Total Adjunction Dimension -/
 

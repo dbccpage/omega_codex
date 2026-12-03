@@ -1,5 +1,5 @@
-import information_theory.entanglement.HilbertRecovery
-import information_theory.entanglement.FiniteRecovery
+import InformationTheory.Entanglement.HilbertRecovery
+import InformationTheory.Entanglement.FiniteRecovery
 
 namespace OAI
 

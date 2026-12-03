@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeckSelection
+import Computability.BorderVNP.CoverDeckSelection
 
 /-! # Comparing the natural dot products with the exact conditional variance score
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ArithmeticCandidateKernel
-import number_theory.joint_dickman.arithmetic.PrimeDigitCRT
+import NumberTheory.JointDickman.Probability.ArithmeticCandidateKernel
+import NumberTheory.JointDickman.Arithmetic.PrimeDigitCRT
 
 namespace OAI
 

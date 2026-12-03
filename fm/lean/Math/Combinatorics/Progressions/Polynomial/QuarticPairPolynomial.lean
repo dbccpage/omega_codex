@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.QuarticPairNiltest
+import Combinatorics.Progressions.Nilpotent.QuarticPairNiltest
 
 namespace OAI
 

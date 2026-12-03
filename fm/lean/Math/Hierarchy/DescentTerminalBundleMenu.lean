@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalOperandTilesRAM
-import hierarchy.DescentBundleTerminal
-import hierarchy.DescentBundleTagKeys
-import hierarchy.DescentTerminalSparseHeader
-import hierarchy.DescentTerminalControlBits
+import Hierarchy.DescentTerminalOperandTilesRAM
+import Hierarchy.DescentBundleTerminal
+import Hierarchy.DescentBundleTagKeys
+import Hierarchy.DescentTerminalSparseHeader
+import Hierarchy.DescentTerminalControlBits
 
 namespace OAI
 /-! # Paid terminal scalar requests directly from the genuine retained bundle chart -/

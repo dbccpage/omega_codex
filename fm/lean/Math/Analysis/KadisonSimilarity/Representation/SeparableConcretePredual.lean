@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.ConcretePredualDuality
+import Analysis.KadisonSimilarity.Representation.ConcretePredualDuality
 
 namespace OAI
 

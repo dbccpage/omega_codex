@@ -1,4 +1,4 @@
-import dynamics.standard_map.ManyGood
+import Dynamics.StandardMap.ManyGood
 
 namespace OAI
 

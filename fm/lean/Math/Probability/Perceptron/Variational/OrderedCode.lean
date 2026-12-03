@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.RoundedMarkedSelection
+import Probability.Perceptron.Variational.RoundedMarkedSelection
 
 namespace OAI
 

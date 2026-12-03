@@ -1,9 +1,9 @@
-import hierarchy.DescentOrdinaryBornInventory
-import hierarchy.DescentOperandPhysicalInput
-import hierarchy.DescentPackedLayoutChoice
-import hierarchy.DescentBundleSelected
-import hierarchy.DescentOperandStateCodec
-import hierarchy.DescentOrdinaryAtomFieldRAM
+import Hierarchy.DescentOrdinaryBornInventory
+import Hierarchy.DescentOperandPhysicalInput
+import Hierarchy.DescentPackedLayoutChoice
+import Hierarchy.DescentBundleSelected
+import Hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentOrdinaryAtomFieldRAM
 
 namespace OAI
 /-! # The actual public p-word ports of one of the six newborn party rows -/

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.spectral.QuasinilpotentSeries
-import analysis.irrational_rotation.spectral.TracialInvertibleDeterminant
+import Analysis.IrrationalRotation.Spectral.QuasinilpotentSeries
+import Analysis.IrrationalRotation.Spectral.TracialInvertibleDeterminant
 
 namespace OAI
 

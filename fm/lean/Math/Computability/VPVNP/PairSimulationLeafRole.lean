@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafPlacement
-import computability.vpvnp.PrivateRAMRegisterOperands
+import Computability.VPVNP.PairSimulationLeafPlacement
+import Computability.VPVNP.PrivateRAMRegisterOperands
 
 /-! # The eleven-public-word leaf segment of the final-vertex program -/
 

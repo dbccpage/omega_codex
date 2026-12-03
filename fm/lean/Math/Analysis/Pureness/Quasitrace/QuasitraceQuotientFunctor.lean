@@ -1,4 +1,4 @@
-import analysis.pureness.states.QuotientGenuineQuasitrace
+import Analysis.Pureness.States.QuotientGenuineQuasitrace
 
 namespace OAI
 noncomputable section

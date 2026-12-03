@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.AbelianSheafPullback
-import arithmetic_geometry.ordinary_locus.openness.AdjunctionExtOne
-import arithmetic_geometry.ordinary_locus.openness.CohomologyTerminal
+import ArithmeticGeometry.OrdinaryLocus.Openness.AbelianSheafPullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.AdjunctionExtOne
+import ArithmeticGeometry.OrdinaryLocus.Openness.CohomologyTerminal
 
 /-! # Pushforward Cohomology -/
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.quadratic.QuadraticBiasSelection
-import number_theory.ostmann.construction.TailBudgetNegligible
-import number_theory.ostmann.construction.DyadicPrimePopulation
-import number_theory.ostmann.construction.TailPrimeRange
+import NumberTheory.Ostmann.Quadratic.QuadraticBiasSelection
+import NumberTheory.Ostmann.Construction.TailBudgetNegligible
+import NumberTheory.Ostmann.Construction.DyadicPrimePopulation
+import NumberTheory.Ostmann.Construction.TailPrimeRange
 
 namespace OAI
 

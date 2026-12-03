@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ShearingMeasureLimits
-import number_theory.duke_prime_degree.dynamics.OrbitWindowMeasures
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingMeasureLimits
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitWindowMeasures
 
 namespace OAI
 

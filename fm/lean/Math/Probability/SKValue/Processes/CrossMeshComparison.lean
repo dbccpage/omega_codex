@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.processes.CrossMesh
+import Probability.SKValue.Processes.CrossMesh
 
 namespace OAI
 

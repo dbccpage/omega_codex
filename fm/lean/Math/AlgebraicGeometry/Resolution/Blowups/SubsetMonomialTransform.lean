@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.SubsetCoordinateBlowup
-import algebraic_geometry.resolution.blowups.MonomialBlowupChart
+import AlgebraicGeometry.Resolution.Blowups.SubsetCoordinateBlowup
+import AlgebraicGeometry.Resolution.Blowups.MonomialBlowupChart
 
 /-! # Subset Monomial Transform -/
 

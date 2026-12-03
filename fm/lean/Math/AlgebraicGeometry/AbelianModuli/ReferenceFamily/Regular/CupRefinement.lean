@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.Refinement
-import algebraic_geometry.abelian_moduli.reference_family.regular_pair.CupSymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.Refinement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RegularPair.CupSymmetry
 
 /-! # Cup Refinement -/
 

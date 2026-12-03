@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.AtlasPhaseJetBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasPhaseJetBounds
 
 namespace OAI
 

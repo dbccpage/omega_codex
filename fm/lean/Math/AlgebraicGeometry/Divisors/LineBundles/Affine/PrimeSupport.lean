@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImage
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImage
 
 /-! # Prime Support -/
 

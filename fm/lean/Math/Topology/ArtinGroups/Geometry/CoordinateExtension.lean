@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.SphericalCartanPos
+import Topology.ArtinGroups.Geometry.SphericalCartanPos
 
 namespace OAI
 

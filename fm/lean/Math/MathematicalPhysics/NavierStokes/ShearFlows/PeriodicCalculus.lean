@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.shear_flows.ForceIdentities
+import MathematicalPhysics.NavierStokes.ShearFlows.ForceIdentities
 
 namespace OAI
 

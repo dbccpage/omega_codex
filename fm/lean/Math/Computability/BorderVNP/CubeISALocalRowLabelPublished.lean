@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowLabelArena
-import computability.border_vnp.CubeLabelPublishedVolume
+import Computability.BorderVNP.CubeISALocalRowLabelArena
+import Computability.BorderVNP.CubeLabelPublishedVolume
 
 /-! # Label scratch on the compact directory produced by the native geometry
 

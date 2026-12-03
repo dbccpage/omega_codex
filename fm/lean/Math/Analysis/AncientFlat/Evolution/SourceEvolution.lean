@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.SourceInitialDerivative
-import analysis.ancient_flat.evolution.SimilarityCovariance
+import Analysis.AncientFlat.Evolution.SourceInitialDerivative
+import Analysis.AncientFlat.Evolution.SimilarityCovariance
 
 namespace OAI
 noncomputable section

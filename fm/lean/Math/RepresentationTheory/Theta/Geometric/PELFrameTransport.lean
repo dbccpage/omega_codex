@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitFrameTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.IntrinsicPELMaps
-import algebraic_geometry.abelian_scheme.tate_comparison.PELTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitFrameTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntrinsicPELMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELTransport
 
 /-! # PEL Frame Transport -/
 

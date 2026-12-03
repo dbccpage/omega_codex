@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CompactDoublePairs
-import geometry.surface_immersion.whitney.CrosscapAxisCoordinates
+import Geometry.SurfaceImmersion.Whitney.CompactDoublePairs
+import Geometry.SurfaceImmersion.Whitney.CrosscapAxisCoordinates
 
 namespace OAI
 

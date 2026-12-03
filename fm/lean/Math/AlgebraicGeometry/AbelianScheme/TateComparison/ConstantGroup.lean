@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.ConstantBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.ConstantBaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Constant Group -/

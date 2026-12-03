@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.convexity.RegularSimplexSimilarity
-import geometry.triangular_covering.Main
-import geometry.cylinder_covering.convexity.GlobalDefinitions
+import Geometry.CylinderCovering.Convexity.RegularSimplexSimilarity
+import Geometry.TriangularCovering.Main
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RotatedNonstationary
-import measure_theory.falconer.angular.SmoothCapPartition
+import MeasureTheory.Falconer.Estimates.RotatedNonstationary
+import MeasureTheory.Falconer.Angular.SmoothCapPartition
 
 namespace OAI
 

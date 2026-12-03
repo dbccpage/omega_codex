@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RetainedTreeFilter
-import computability.quantum_factoring.RetainedSplitPolynomial
+import Computability.QuantumFactoring.RetainedTreeFilter
+import Computability.QuantumFactoring.RetainedSplitPolynomial
 
 namespace OAI
 

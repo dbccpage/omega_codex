@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.normal.Cone
+import AlgebraicGeometry.Divisors.LineBundles.Normal.Cone
 import Mathlib.Algebra.Polynomial.Laurent
 
 /-! # Iff -/

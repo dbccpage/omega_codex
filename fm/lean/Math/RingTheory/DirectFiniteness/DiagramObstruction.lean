@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.OpenDiagrams
+import RingTheory.DirectFiniteness.OpenDiagrams
 
 namespace OAI
 

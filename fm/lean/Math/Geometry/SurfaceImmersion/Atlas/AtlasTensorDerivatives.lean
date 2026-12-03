@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.TensorRestoreFinite
+import Geometry.SurfaceImmersion.Geometry.TensorRestoreFinite
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.Deriv.Mul
 

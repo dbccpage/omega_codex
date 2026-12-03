@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.CoreTraceEmbeddingSymmetry
-import analysis.kadison_kastler.CoreTraceTranslationVector
-import analysis.kadison_kastler.CoreFrequencyTranslation
-import analysis.kadison_kastler.CoreTraceVectorTracial
-import analysis.kadison_kastler.CoreTraceMonomialReduction
+import Analysis.KadisonKastler.CoreTraceEmbeddingSymmetry
+import Analysis.KadisonKastler.CoreTraceTranslationVector
+import Analysis.KadisonKastler.CoreFrequencyTranslation
+import Analysis.KadisonKastler.CoreTraceVectorTracial
+import Analysis.KadisonKastler.CoreTraceMonomialReduction
 
 namespace OAI
 

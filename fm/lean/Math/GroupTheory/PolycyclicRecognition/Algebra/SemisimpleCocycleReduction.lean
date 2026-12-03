@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleMovingLang
-import group_theory.polycyclic_recognition.algebra.ProjectedFactorSystem
-import group_theory.polycyclic_recognition.algebra.FactorSystemCocycleReduction
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleMovingLang
+import GroupTheory.PolycyclicRecognition.Algebra.ProjectedFactorSystem
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemCocycleReduction
 
 namespace OAI
 

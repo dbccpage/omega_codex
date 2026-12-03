@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BundleIsoSectionRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BundleIsoSectionRestriction
 
 /-! # Fiber Comparison -/
 

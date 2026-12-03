@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.EmissionBoundedRecursion
+import Computability.QuantumFactoring.EmissionBoundedRecursion
 
 namespace OAI
 

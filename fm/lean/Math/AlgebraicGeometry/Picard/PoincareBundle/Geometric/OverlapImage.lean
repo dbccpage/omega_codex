@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.cech.AdjunctionChange
-import algebraic_geometry.picard.poincare_bundle.cech.OverlapExtension
-import algebraic_geometry.picard.poincare_bundle.geometric.CechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.AdjunctionChange
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.OverlapExtension
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechInvariant
 
 /-! # Overlap Image -/
 

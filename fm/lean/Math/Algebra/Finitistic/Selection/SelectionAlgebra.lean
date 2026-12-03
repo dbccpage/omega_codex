@@ -3,7 +3,7 @@ import Mathlib.Tactic.Abel
 import Mathlib.Algebra.MonoidAlgebra.MapDomain
 import Mathlib.Basic.Complex.Basic
 import Mathlib.Tactic.NormNum
-import algebra.finitistic.selection.GroupSelection
+import Algebra.Finitistic.Selection.GroupSelection
 
 namespace OAI
 namespace LittleFinitistic

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.ChargePenalty
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.ChargePenalty
 
 namespace OAI
 

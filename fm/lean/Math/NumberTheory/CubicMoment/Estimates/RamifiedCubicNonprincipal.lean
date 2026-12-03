@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RamifiedPrimaryDecomposition
-import number_theory.cubic_moment.estimates.CubicNumeratorCubeFactor
+import NumberTheory.CubicMoment.Estimates.RamifiedPrimaryDecomposition
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorCubeFactor
 
 namespace OAI
 

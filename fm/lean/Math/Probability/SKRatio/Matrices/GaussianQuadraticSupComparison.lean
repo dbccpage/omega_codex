@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.GaussianCoordinates
-import probability.sk_ratio.matrices.QuadraticCoeff
+import Probability.SKRatio.Matrices.GaussianCoordinates
+import Probability.SKRatio.Matrices.QuadraticCoeff
 
 namespace OAI
 

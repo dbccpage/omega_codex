@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.HistoryKernelSpec
+import Computability.MultitapeWeakETH.HistoryKernelSpec
 
 /-! # Global exponents of the selected refresh reader -/
 

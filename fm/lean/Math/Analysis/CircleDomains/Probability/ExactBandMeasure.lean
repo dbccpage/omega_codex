@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.MaskedLevelData
+import Analysis.CircleDomains.Rigidity.MaskedLevelData
 
 namespace OAI
 

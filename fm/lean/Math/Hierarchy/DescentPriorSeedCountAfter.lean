@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedNodeHostCount
-import hierarchy.DescentDatedSeedAfterCountCode
+import Hierarchy.DescentSeedNodeHostCount
+import Hierarchy.DescentDatedSeedAfterCountCode
 
 namespace OAI
 

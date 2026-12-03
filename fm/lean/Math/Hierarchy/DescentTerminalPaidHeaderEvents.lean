@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalSocketWidths
-import hierarchy.DescentTerminalSpanRead
+import Hierarchy.DescentTerminalSocketWidths
+import Hierarchy.DescentTerminalSpanRead
 
 namespace OAI
 /-! # Deciding one header event on each paid row using genuine endpoint intervals -/

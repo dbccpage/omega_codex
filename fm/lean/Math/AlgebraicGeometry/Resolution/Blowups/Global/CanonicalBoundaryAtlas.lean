@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.CanonicalBoundaryTransform
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
-import algebraic_geometry.resolution.blowups.ChosenGlobalReesCover
-import algebraic_geometry.resolution.blowups.global_controlled.DifferentialBound
+import AlgebraicGeometry.Resolution.Blowups.CanonicalBoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.ChosenGlobalReesCover
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.DifferentialBound
 
 /-! # Canonical Boundary Atlas -/
 

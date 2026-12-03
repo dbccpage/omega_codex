@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.Adjunction
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.Adjunction
 import Mathlib.CategoryTheory.Functor.KanExtension.Adjunction
 
 /-! # Global Sections -/

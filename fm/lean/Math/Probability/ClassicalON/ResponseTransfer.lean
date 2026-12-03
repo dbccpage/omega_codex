@@ -1,4 +1,4 @@
-import probability.classical_on.SecondBound
+import Probability.ClassicalON.SecondBound
 
 namespace OAI
 

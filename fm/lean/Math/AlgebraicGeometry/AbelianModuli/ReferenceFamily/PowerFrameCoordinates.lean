@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.RestrictionMaps
-import algebraic_geometry.abelian_moduli.reference_family.tensor.FrameCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.tensor.FrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.RestrictionMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.FrameTransitions
 
 /-! # Power Frame Coordinates -/
 

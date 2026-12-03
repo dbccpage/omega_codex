@@ -1,16 +1,16 @@
-import linear_algebra.matrix_exponent.sphere.panel.Terminal
-import linear_algebra.matrix_exponent.rounds.contraction.Pass
-import linear_algebra.matrix_exponent.assembly.SpanTiles
-import linear_algebra.matrix_exponent.sphere.panel.Border
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.assembly.SpanSupplies
-import linear_algebra.matrix_exponent.sphere.waves.Price
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.sphere.waves.Scenario
-import linear_algebra.matrix_exponent.sphere.surface.Cardinality
-import linear_algebra.matrix_exponent.sphere.panel.Shapes
-import linear_algebra.matrix_exponent.assembly.shipment.Bound
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Pass
+import LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Border
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Price
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Sphere.Waves.Scenario
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Shapes
+import LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
 
 /-!
 # Detecting the child that carries the exterior

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalSelectedLookupProjections
-import computability.border_vnp.DiagonalCalendarWriterPacketLabel
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalCalendarWriterPacketLabel
 
 /-! # The packet labels on the physical calendar lookup -/
 

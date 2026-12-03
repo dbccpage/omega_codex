@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.PulseSpatialParts
+import Geometry.IsometricImmersion.Pulses.PulseSpatialParts
 
 namespace OAI
 

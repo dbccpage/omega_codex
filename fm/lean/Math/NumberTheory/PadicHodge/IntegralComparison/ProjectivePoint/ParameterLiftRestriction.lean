@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ParameterRefinement
-import number_theory.padic_hodge.integral_comparison.projective_point.ParameterReplacement
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ParameterRefinement
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ParameterReplacement
 
 /-! # Parameter Lift Restriction -/
 

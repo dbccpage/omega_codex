@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistorySupportReduction
-import number_theory.ostmann.arithmetic.HistorySupportReductionSources
-import number_theory.ostmann.construction.ActualAmplitude
-import number_theory.ostmann.construction.SourceFrequencyBounds
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReduction
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReductionSources
+import NumberTheory.Ostmann.Construction.ActualAmplitude
+import NumberTheory.Ostmann.Construction.SourceFrequencyBounds
 
 namespace OAI
 

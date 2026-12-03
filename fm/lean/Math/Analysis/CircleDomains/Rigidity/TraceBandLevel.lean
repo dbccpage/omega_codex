@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.BandLimits
+import Analysis.CircleDomains.Uniformization.BandLimits
 
 namespace OAI
 

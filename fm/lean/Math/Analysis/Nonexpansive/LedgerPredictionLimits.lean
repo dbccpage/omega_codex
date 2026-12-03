@@ -1,5 +1,5 @@
-import analysis.nonexpansive.PredictionCutoff
-import analysis.nonexpansive.BlockEstimates
+import Analysis.Nonexpansive.PredictionCutoff
+import Analysis.Nonexpansive.BlockEstimates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.wave.Basic
+import Analysis.Fourier.Wave.Basic
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 open _root_.MeasureTheory FourierTransform

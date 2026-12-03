@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularMonomialProducer
-import combinatorics.chromatic.quantum_torus.ExpressionAdditiveOperations
+import Combinatorics.Chromatic.Walls.TriangularMonomialProducer
+import Combinatorics.Chromatic.QuantumTorus.ExpressionAdditiveOperations
 
 namespace OAI
 

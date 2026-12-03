@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.UniformGeometricMeanFamily
-import geometry.surface_immersion.correction.UniformAtlasMean
+import Geometry.SurfaceImmersion.Correction.UniformGeometricMeanFamily
+import Geometry.SurfaceImmersion.Correction.UniformAtlasMean
 
 namespace OAI
 

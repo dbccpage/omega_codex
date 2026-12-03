@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.FiniteNets
+import Combinatorics.SparsestCut.FiniteNets
 
 namespace OAI
 

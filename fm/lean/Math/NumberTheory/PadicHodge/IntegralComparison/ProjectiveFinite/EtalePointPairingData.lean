@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.principal.FiniteEtaleAdjunctionPairing
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientResidueClass
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientWeight
-import number_theory.padic_hodge.integral_comparison.projective_point.CoefficientLocalClass
-import number_theory.padic_hodge.integral_comparison.finite_etale.SectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FiniteEtaleAdjunctionPairing
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientResidueClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientWeight
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.CoefficientLocalClass
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.SectionUnit
 
 /-! # Etale Point Pairing Data -/
 

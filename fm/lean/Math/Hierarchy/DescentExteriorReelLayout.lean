@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorPrime
-import hierarchy.DescentExteriorSelectedPublication
+import Hierarchy.DescentExteriorPrime
+import Hierarchy.DescentExteriorSelectedPublication
 
 namespace OAI
 /-! # Physical exterior words from all and only the selected local rotation receipts -/

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleGeneratedTensor
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.geometry.LineBundleProduct
+import NumberTheory.PiExponent.Ampleness.AmpleGeneratedTensor
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
 
 namespace OAI
 

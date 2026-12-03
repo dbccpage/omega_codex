@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.scalar.tail.Limit
-import geometry.convex.general_mahler.scalar.tail.Tower
+import Geometry.Convex.GeneralMahler.Scalar.Tail.Limit
+import Geometry.Convex.GeneralMahler.Scalar.Tail.Tower
 
 namespace OAI
 /-! Interval AD bounding envelopes DD, CQ, KR. -/

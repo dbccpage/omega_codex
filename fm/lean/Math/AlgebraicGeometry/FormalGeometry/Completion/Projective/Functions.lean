@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.projective.LiteralCycles
-import algebraic_geometry.formal_geometry.completion.ComparisonCech
-import algebraic_geometry.formal_geometry.completion.IdempotentObstruction
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.LiteralCycles
+import AlgebraicGeometry.FormalGeometry.Completion.ComparisonCech
+import AlgebraicGeometry.FormalGeometry.Completion.IdempotentObstruction
 
 /-! # Functions -/
 

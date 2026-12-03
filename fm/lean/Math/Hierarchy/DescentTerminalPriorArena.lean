@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPrimitiveArena
-import hierarchy.DescentTerminalActorRepack
-import hierarchy.DescentTerminalPopulationPage
-import hierarchy.DescentTerminalFrozenCountBank
+import Hierarchy.DescentTerminalPrimitiveArena
+import Hierarchy.DescentTerminalActorRepack
+import Hierarchy.DescentTerminalPopulationPage
+import Hierarchy.DescentTerminalFrozenCountBank
 
 namespace OAI
 /-! # Population and actor fields immediately after the terminal frozen roster -/

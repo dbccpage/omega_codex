@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.DifferentialUnitGluing
+import AlgebraicGeometry.Resolution.Blowups.DifferentialUnitGluing
 
 /-! # Equality Gluing -/
 

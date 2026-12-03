@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FreeDiagonalGNS
+import Analysis.KadisonKastler.FreeDiagonalGNS
 
 namespace OAI
 

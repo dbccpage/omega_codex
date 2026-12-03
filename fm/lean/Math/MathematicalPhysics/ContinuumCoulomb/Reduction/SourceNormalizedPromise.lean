@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceNormalizedSpectrum
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceNormalizedSpectrum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytification.Stalk
-import algebraic_geometry.comparison.betti.ModuleBaseChangeIso
+import AlgebraicGeometry.Comparison.Betti.Analytification.Stalk
+import AlgebraicGeometry.Comparison.Betti.ModuleBaseChangeIso
 
 /-! # Stalk -/
 

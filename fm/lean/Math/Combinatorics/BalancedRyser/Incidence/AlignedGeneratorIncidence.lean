@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.AffineInjectionGuards
-import combinatorics.balanced_ryser.local.AlignedTokenPointLaw
+import Combinatorics.BalancedRyser.Incidence.AffineInjectionGuards
+import Combinatorics.BalancedRyser.Local.AlignedTokenPointLaw
 
 namespace OAI
 

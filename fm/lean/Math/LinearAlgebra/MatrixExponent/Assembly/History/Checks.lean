@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.assembly.history.Entry
-import linear_algebra.matrix_exponent.packing.FieldLift
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
-import linear_algebra.matrix_exponent.packing.RestoreCost
-import linear_algebra.matrix_exponent.assembly.group.Model
+import LinearAlgebra.MatrixExponent.Assembly.History.Entry
+import LinearAlgebra.MatrixExponent.Packing.FieldLift
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
+import LinearAlgebra.MatrixExponent.Packing.RestoreCost
+import LinearAlgebra.MatrixExponent.Assembly.Group.Model
 
 /-!
 # Standardized factors of a wire-saving step

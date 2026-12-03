@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoRatioFiniteMatrix
-import analysis.kadison_kastler.MatrixProductStateSwap
+import Analysis.KadisonKastler.TwoRatioFiniteMatrix
+import Analysis.KadisonKastler.MatrixProductStateSwap
 
 namespace OAI
 

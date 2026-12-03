@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationFastLower
+import Geometry.NodalSets.Elliptic.CorrugationFastLower
 
 namespace OAI
 

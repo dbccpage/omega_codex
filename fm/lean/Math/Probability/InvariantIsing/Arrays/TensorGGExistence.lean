@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorObjectiveContinuity
-import probability.invariant_ising.arrays.TensorLimitExistence
-import probability.invariant_ising.arrays.TensorArrayGeometry
+import Probability.InvariantIsing.Arrays.TensorObjectiveContinuity
+import Probability.InvariantIsing.Arrays.TensorLimitExistence
+import Probability.InvariantIsing.Arrays.TensorArrayGeometry
 
 namespace OAI
 

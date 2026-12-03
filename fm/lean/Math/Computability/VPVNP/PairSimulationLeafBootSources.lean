@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafBootRows
+import Computability.VPVNP.PairSimulationLeafBootRows
 
 /-! # The cached-source and capacity prefix of the linked leaf startup -/
 

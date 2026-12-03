@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.RationalSupplyReduction
-import number_theory.egyptian_fractions.SupplySize
+import NumberTheory.EgyptianFractions.RationalSupplyReduction
+import NumberTheory.EgyptianFractions.SupplySize
 
 namespace OAI
 noncomputable section

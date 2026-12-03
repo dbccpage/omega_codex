@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.FreeCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.ChartFractionRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.FreeCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.ChartFractionRestriction
 
 /-! # Chart Compatibility -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.DetectedTranslationCoordinateBudget
-import combinatorics.progressions.geometry.TranslationCoordinateBudget
+import Combinatorics.Progressions.Geometry.DetectedTranslationCoordinateBudget
+import Combinatorics.Progressions.Geometry.TranslationCoordinateBudget
 
 namespace OAI
 

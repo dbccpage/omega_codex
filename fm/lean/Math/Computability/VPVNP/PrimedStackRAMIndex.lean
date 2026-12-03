@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAM
+import Computability.VPVNP.PrimedStackRAM
 
 /-!
 # Dense counter addresses computed by the word opcodes

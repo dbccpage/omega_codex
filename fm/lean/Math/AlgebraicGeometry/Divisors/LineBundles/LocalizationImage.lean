@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.MultiplicationSequence
+import AlgebraicGeometry.Divisors.LineBundles.MultiplicationSequence
 import Mathlib.Algebra.Module.LocalizedModule.Basic
 import Mathlib.RingTheory.Finiteness.Basic
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PolarizedCoefficientPermutation
+import Combinatorics.Progressions.Estimates.PolarizedCoefficientPermutation
 
 namespace OAI
 

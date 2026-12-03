@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticMultiples
-import number_theory.ostmann.quadratic.QuadraticResidueDecomposition
+import NumberTheory.Ostmann.Quadratic.QuadraticMultiples
+import NumberTheory.Ostmann.Quadratic.QuadraticResidueDecomposition
 
 namespace OAI
 

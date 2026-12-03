@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.MatrixReplicaBridge
+import Probability.SKBarriers.Replicas.MatrixReplicaBridge
 
 namespace OAI
 

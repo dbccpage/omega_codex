@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.ChartModules
-import algebraic_geometry.formal_geometry.completion.infinitesimal.ChartTransition
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.ChartModules
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.ChartTransition
 import Mathlib.RingTheory.AdicCompletion.Functoriality
 
 /-! # Module Naturality -/

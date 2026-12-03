@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.PlantedInformation
-import probability.free_ising.posterior.ProgressiveIsingPosterior
+import Probability.FreeIsing.Conditioning.PlantedInformation
+import Probability.FreeIsing.Posterior.ProgressiveIsingPosterior
 
 namespace OAI
 

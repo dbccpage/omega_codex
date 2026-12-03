@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportOpenRestriction
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportOpenNaturality
-import algebraic_geometry.cycle_class.thom.supported.SourceNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportOpenRestriction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportOpenNaturality
+import AlgebraicGeometry.CycleClass.Thom.Supported.SourceNaturality
 
 /-! # Source Open Naturality -/
 

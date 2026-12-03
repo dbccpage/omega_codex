@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ActualActionValues
-import combinatorics.edit_approximation.geometry.WideActions
-import combinatorics.edit_approximation.geometry.Bellman
+import Combinatorics.EditApproximation.Geometry.ActualActionValues
+import Combinatorics.EditApproximation.Geometry.WideActions
+import Combinatorics.EditApproximation.Geometry.Bellman
 
 namespace OAI
 

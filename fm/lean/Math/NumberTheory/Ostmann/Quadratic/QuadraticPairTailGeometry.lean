@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFirstTailNormalization
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstTailNormalization
 
 namespace OAI
 

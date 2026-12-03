@@ -1,6 +1,6 @@
-import analysis.fourier.square_function.SmoothRadiusPlancherel
-import analysis.fourier.square_function.KernelDilation
-import analysis.fourier.square_function.FourierDilation
+import Analysis.Fourier.SquareFunction.SmoothRadiusPlancherel
+import Analysis.Fourier.SquareFunction.KernelDilation
+import Analysis.Fourier.SquareFunction.FourierDilation
 
 open OAI.Analysis.Fourier.Wave
 

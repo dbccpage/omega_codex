@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeConservation
-import analysis.lipschitz_hilbert.estimates.StoppedScalarExpansion
-import analysis.lipschitz_hilbert.trees.SourceMassStopping
+import Analysis.LipschitzHilbert.Trees.SourceTreeConservation
+import Analysis.LipschitzHilbert.Estimates.StoppedScalarExpansion
+import Analysis.LipschitzHilbert.Trees.SourceMassStopping
 
 namespace OAI
 

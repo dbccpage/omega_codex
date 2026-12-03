@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialUnipotentModel
-import group_theory.polycyclic_recognition.geometry.AnalyticNilpotentLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialUnipotentModel
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticNilpotentLogarithm
 
 namespace OAI
 

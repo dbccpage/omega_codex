@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.Model
-import probability.invariant_ising.core.Ward
+import Probability.InvariantIsing.Core.Model
+import Probability.InvariantIsing.Core.Ward
 
 namespace OAI
 

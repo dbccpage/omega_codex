@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointLevelMass
+import Probability.SLE.Multipoint.MultipointLevelMass
 
 namespace OAI
 

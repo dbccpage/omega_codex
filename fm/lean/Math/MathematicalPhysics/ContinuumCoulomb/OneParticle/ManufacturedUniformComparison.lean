@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedTensorLower
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedTensorLower
 
 namespace OAI
 

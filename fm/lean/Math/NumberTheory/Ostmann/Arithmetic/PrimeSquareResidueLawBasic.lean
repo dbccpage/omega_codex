@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ResidueHaar
+import NumberTheory.Ostmann.Arithmetic.ResidueHaar
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import set_theory.partition_principle.forcing.GroundBinaryRowNameCodes
-import set_theory.partition_principle.forcing.GroundIndexedGraphNameFamilies
-import set_theory.partition_principle.forcing.GroundOutsideRowNames
-import set_theory.partition_principle.models.GroundOrdinalPartitionInjectionAssembly
+import SetTheory.PartitionPrinciple.Forcing.GroundBinaryRowNameCodes
+import SetTheory.PartitionPrinciple.Forcing.GroundIndexedGraphNameFamilies
+import SetTheory.PartitionPrinciple.Forcing.GroundOutsideRowNames
+import SetTheory.PartitionPrinciple.Models.GroundOrdinalPartitionInjectionAssembly
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalUnitTraceHeader
-import computability.border_vnp.TransmissionJointInstall
+import Computability.BorderVNP.FiniteDiagonalUnitTraceHeader
+import Computability.BorderVNP.TransmissionJointInstall
 
 /-! # The actual all-batch boot supplies the finite team's broadcast snapshot
 

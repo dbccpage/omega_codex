@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.CoordinateCenterReduced
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoordinateCenterReduced
 
 /-! # Local Domain -/
 

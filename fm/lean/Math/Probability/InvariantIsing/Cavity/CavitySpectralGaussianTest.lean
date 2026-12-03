@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGaussianJointTest
-import probability.invariant_ising.spectral.SpectralArrayGeometry
+import Probability.InvariantIsing.Cavity.CavityGaussianJointTest
+import Probability.InvariantIsing.Spectral.SpectralArrayGeometry
 
 namespace OAI
 

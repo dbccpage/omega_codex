@@ -1,10 +1,10 @@
-import hierarchy.DescentDatedSignedSpace
-import hierarchy.DescentMatcherRoomCalendar
-import hierarchy.DescentRegisteredMatcherSpace
-import hierarchy.DescentRegisteredClipRoom
-import hierarchy.DescentRegisteredOrdinaryMeterRoom
-import hierarchy.DescentRegisteredClipRoom
-import hierarchy.DescentDatedPhysicalObservation
+import Hierarchy.DescentDatedSignedSpace
+import Hierarchy.DescentMatcherRoomCalendar
+import Hierarchy.DescentRegisteredMatcherSpace
+import Hierarchy.DescentRegisteredClipRoom
+import Hierarchy.DescentRegisteredOrdinaryMeterRoom
+import Hierarchy.DescentRegisteredClipRoom
+import Hierarchy.DescentDatedPhysicalObservation
 
 namespace OAI
 /-! # The reached original venue in the physical matcher's incoming coordinates -/

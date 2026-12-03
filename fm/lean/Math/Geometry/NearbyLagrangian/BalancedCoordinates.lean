@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.PhaseConjugacy
-import geometry.nearby_lagrangian.Stabilization
+import Geometry.NearbyLagrangian.PhaseConjugacy
+import Geometry.NearbyLagrangian.Stabilization
 
 namespace OAI
 

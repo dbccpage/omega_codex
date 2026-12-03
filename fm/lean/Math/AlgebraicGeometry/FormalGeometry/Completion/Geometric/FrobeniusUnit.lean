@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.FrobeniusRationalUnit
+import AlgebraicGeometry.FormalGeometry.Completion.FrobeniusRationalUnit
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Frobenius Unit -/

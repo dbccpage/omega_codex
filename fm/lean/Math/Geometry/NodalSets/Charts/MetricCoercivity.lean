@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.UniformTripleBounds
+import Geometry.NodalSets.Elliptic.UniformTripleBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.ConditionalProduct
-import number_theory.prime_packets.ConditionalFibers
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalProduct
+import NumberTheory.PrimePackets.ConditionalFibers
 
 namespace OAI
 

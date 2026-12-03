@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.FieldAdelicCharacter
-import representation_theory.theta.adelic.GlobalNormCharacter
-import representation_theory.theta.adelic.GlobalCharacters
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.FieldAdelicCharacter
+import RepresentationTheory.Theta.Adelic.GlobalNormCharacter
+import RepresentationTheory.Theta.Adelic.GlobalCharacters
 
 /-! # Global Splitting Characters -/
 

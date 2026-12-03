@@ -1,5 +1,5 @@
-import probability.spanning_forest.IntrinsicBridge
-import probability.spanning_forest.FiniteUSTRelabel
+import Probability.SpanningForest.IntrinsicBridge
+import Probability.SpanningForest.FiniteUSTRelabel
 
 namespace OAI
 

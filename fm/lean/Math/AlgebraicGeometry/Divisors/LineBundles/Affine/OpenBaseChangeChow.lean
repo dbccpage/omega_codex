@@ -1,9 +1,9 @@
-import algebraic_geometry.divisors.line_bundles.affine.ProjectiveCompactificationChowEquiv
-import algebraic_geometry.divisors.line_bundles.free.ChartsOpenBaseChange
-import algebraic_geometry.divisors.line_bundles.free.InfinityCharts
-import algebraic_geometry.divisors.line_bundles.free.ChartsRankFromOpen
-import algebraic_geometry.divisors.line_bundles.CartesianComplementRange
-import algebraic_geometry.divisors.line_bundles.conormal.CompactificationNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.Affine.ProjectiveCompactificationChowEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Free.ChartsOpenBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Free.InfinityCharts
+import AlgebraicGeometry.Divisors.LineBundles.Free.ChartsRankFromOpen
+import AlgebraicGeometry.Divisors.LineBundles.CartesianComplementRange
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.CompactificationNoetherian
 
 /-! # Open Base Change Chow -/
 

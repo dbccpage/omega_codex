@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.ComplexTheorem
+import RingTheory.Multiplicity.ComplexTheorem
 
 namespace OAI
 

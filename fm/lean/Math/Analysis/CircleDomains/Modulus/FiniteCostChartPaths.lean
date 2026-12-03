@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LipschitzIntervalPaths
-import analysis.circle_domains.modulus.BilipschitzPathCost
+import Analysis.CircleDomains.Sobolev.LipschitzIntervalPaths
+import Analysis.CircleDomains.Modulus.BilipschitzPathCost
 
 namespace OAI
 

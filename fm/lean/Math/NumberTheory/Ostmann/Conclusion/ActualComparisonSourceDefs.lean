@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.MixedPrimeBiasDefs
-import number_theory.ostmann.construction.BroadBandBalance
-import number_theory.ostmann.construction.SourceRangeSeparation
+import NumberTheory.Ostmann.Characters.MixedPrimeBiasDefs
+import NumberTheory.Ostmann.Construction.BroadBandBalance
+import NumberTheory.Ostmann.Construction.SourceRangeSeparation
 
 namespace OAI
 

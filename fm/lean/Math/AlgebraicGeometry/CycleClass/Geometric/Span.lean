@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.Extension
-import algebraic_geometry.cycle_class.geometric.RegularThom
-import algebraic_geometry.cycle_class.geometric.SingularBoundaryPurity
-import algebraic_geometry.betti.ProjectiveCohomology
+import AlgebraicGeometry.CycleClass.Geometric.Extension
+import AlgebraicGeometry.CycleClass.Geometric.RegularThom
+import AlgebraicGeometry.CycleClass.Geometric.SingularBoundaryPurity
+import AlgebraicGeometry.Betti.ProjectiveCohomology
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Span -/

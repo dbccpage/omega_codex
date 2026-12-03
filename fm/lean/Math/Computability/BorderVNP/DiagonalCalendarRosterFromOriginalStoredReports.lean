@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarCheckedOperation
-import computability.border_vnp.DiagonalCalendarIssuedReportRoster
-import computability.border_vnp.DiagonalCalendarNativeNext
-import computability.border_vnp.DiagonalCalendarSiteOnStoredOriginalReports
+import Computability.BorderVNP.DiagonalCalendarCheckedOperation
+import Computability.BorderVNP.DiagonalCalendarIssuedReportRoster
+import Computability.BorderVNP.DiagonalCalendarNativeNext
+import Computability.BorderVNP.DiagonalCalendarSiteOnStoredOriginalReports
 
 /-! # The registration roster of a stored original report -/
 

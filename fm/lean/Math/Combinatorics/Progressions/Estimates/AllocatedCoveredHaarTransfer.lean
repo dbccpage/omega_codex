@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.AllocatedCoefficientSampler
-import combinatorics.progressions.sampling.ControlledJointGrid
+import Combinatorics.Progressions.Sampling.AllocatedCoefficientSampler
+import Combinatorics.Progressions.Sampling.ControlledJointGrid
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteScalarRestriction
-import algebraic_geometry.complex_points.analytic.RegularCycleFundamentalClass
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_topology.duality.poincare.LocallyFiniteRestrictionCoefficients
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteScalarRestriction
+import AlgebraicGeometry.ComplexPoints.Analytic.RegularCycleFundamentalClass
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteRestrictionCoefficients
 
 /-! # Regular Fundamental Trace -/
 

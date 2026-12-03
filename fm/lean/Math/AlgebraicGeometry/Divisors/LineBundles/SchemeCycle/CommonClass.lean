@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.CommonSupport
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.GysinLocal
-import algebraic_geometry.cycle_class.thom.normal.GysinRestriction
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.CommonSupport
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.GysinLocal
+import AlgebraicGeometry.CycleClass.Thom.Normal.GysinRestriction
 
 /-! # Common Class -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.estimates.CurvePolicy
-import probability.ballisticity.crossings.BadCrossingLaw
-import probability.ballisticity.geometry.SpatialConfinement
-import probability.ballisticity.estimates.DescendingTrials
+import Probability.Ballisticity.Estimates.CurvePolicy
+import Probability.Ballisticity.Crossings.BadCrossingLaw
+import Probability.Ballisticity.Geometry.SpatialConfinement
+import Probability.Ballisticity.Estimates.DescendingTrials
 
 namespace OAI
 

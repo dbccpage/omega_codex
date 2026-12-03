@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.KernelExponentialBound
-import probability.invariant_ising.fields.FieldIncrementMgf
+import Probability.InvariantIsing.Core.KernelExponentialBound
+import Probability.InvariantIsing.Fields.FieldIncrementMgf
 
 namespace OAI
 

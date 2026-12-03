@@ -1,5 +1,5 @@
-import hierarchy.DescentIntegerScale
-import hierarchy.DescentConditionalRow
+import Hierarchy.DescentIntegerScale
+import Hierarchy.DescentConditionalRow
 
 namespace OAI
 /-! # Integer comparisons of the actual conditional Walsh row scores -/

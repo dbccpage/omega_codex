@@ -1,5 +1,5 @@
-import algebra.depth_five.BalancedWordSum
-import algebra.depth_five.WordWeightParameters
+import Algebra.DepthFive.BalancedWordSum
+import Algebra.DepthFive.WordWeightParameters
 
 namespace OAI
 

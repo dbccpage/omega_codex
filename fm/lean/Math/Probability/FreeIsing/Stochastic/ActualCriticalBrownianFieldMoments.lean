@@ -1,5 +1,5 @@
-import probability.free_ising.energy.ActualCriticalFieldMoments
-import probability.free_ising.stochastic.SelectedBrownianFieldLaw
+import Probability.FreeIsing.Energy.ActualCriticalFieldMoments
+import Probability.FreeIsing.Stochastic.SelectedBrownianFieldLaw
 
 namespace OAI
 

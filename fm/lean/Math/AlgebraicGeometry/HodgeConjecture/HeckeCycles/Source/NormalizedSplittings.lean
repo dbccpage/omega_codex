@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Characters
-import representation_theory.theta.adelic.ConstructNormalizedSplittings
-import representation_theory.theta.adelic.CongruenceLevel
-import representation_theory.weil.adelic_splitting.No
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Characters
+import RepresentationTheory.Theta.Adelic.ConstructNormalizedSplittings
+import RepresentationTheory.Theta.Adelic.CongruenceLevel
+import RepresentationTheory.Weil.AdelicSplitting.No
 
 /-! # Normalized Splittings -/
 

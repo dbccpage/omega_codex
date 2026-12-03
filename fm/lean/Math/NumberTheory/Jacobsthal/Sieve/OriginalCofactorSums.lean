@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.TwoSingletonBins
+import NumberTheory.Jacobsthal.Partitions.TwoSingletonBins
 
 namespace OAI
 

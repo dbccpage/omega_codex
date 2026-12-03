@@ -1,5 +1,5 @@
-import analysis.c_star_algebra.pure_infiniteness.Cutoffs
-import analysis.tracial_splitting.MatrixNormalization
+import Analysis.CStarAlgebra.PureInfiniteness.Cutoffs
+import Analysis.TracialSplitting.MatrixNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledLift
-import computability.near_square_root.NamedPackedRate
+import Computability.NearSquareRoot.CRTControlledLift
+import Computability.NearSquareRoot.NamedPackedRate
 
 /-! # One physical row-preparation command at all prefix geometries -/
 

@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.CompactApprox
-import analysis.fourier.radial.BRConjecture
+import Analysis.Fourier.BochnerRiesz.CompactApprox
+import Analysis.Fourier.Radial.BRConjecture
 
 open OAI.Analysis.Fourier.Wave
 

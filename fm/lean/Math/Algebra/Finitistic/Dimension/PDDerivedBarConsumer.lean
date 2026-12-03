@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDBarDetection
+import Algebra.Finitistic.Dimension.PDBarDetection
 import Mathlib.Algebra.Homology.DerivedCategory.Basic
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 

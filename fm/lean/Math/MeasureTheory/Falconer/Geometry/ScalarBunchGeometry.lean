@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarCompressedBunching
+import MeasureTheory.Falconer.Estimates.ScalarCompressedBunching
 
 namespace OAI
 

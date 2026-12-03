@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RestrictedNoStopParameters
-import number_theory.cubic_moment.theta.CubicThetaCentralRestrictedNoStopCentral
+import NumberTheory.CubicMoment.Estimates.RestrictedNoStopParameters
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralRestrictedNoStopCentral
 
 namespace OAI
 

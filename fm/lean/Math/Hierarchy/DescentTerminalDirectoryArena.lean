@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalAddressBanks
-import hierarchy.DescentTerminalPlaneArena
-import hierarchy.DescentTerminalRowArenaSort
-import hierarchy.DescentTerminalMeterSuffix
+import Hierarchy.DescentTerminalAddressBanks
+import Hierarchy.DescentTerminalPlaneArena
+import Hierarchy.DescentTerminalRowArenaSort
+import Hierarchy.DescentTerminalMeterSuffix
 
 namespace OAI
 /-! # Home-page windows and paid row-event staging after the actual terminal sort -/

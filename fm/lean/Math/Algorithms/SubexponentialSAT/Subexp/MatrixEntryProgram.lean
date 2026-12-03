@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MatrixEntryCore
-import algorithms.subexponential_sat.subexp.MatrixInputProgram
-import algorithms.subexponential_sat.subexp.MatrixScanProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MatrixEntryCore
+import Algorithms.SubexponentialSAT.Subexp.MatrixInputProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixScanProgram
 
 namespace OAI.Algorithms
 

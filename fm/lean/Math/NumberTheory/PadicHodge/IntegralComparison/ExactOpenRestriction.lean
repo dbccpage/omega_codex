@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleHomology
 import Mathlib.Algebra.Homology.ShortComplex.PreservesHomology
 import Mathlib.CategoryTheory.Functor.ReflectsIso.Balanced
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory

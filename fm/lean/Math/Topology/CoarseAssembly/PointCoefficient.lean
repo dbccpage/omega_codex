@@ -1,5 +1,5 @@
-import topology.coarse_assembly.SupportedNormalization
-import topology.coarse_assembly.CompactHomotopy
+import Topology.CoarseAssembly.SupportedNormalization
+import Topology.CoarseAssembly.CompactHomotopy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FinitePopularity
+import MeasureTheory.Falconer.Estimates.FinitePopularity
 
 namespace OAI
 

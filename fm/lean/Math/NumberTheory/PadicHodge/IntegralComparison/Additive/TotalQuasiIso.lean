@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.mapped.TotalQuasiIso
-import algebraic_topology.de_rham.comparison.DoubleComplexMap
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.TotalQuasiIso
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMap
 import Mathlib.Algebra.Category.Grp.ZModuleEquivalence
 
 /-! # Total Quasi Iso -/

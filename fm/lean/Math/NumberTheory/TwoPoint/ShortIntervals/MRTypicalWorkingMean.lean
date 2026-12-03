@@ -1,6 +1,6 @@
-import number_theory.two_point.fourier.MajorArcWorkingMean
-import number_theory.two_point.fourier.MinorArcWorkingMean
-import number_theory.two_point.fourier.MinorArcAlternative
+import NumberTheory.TwoPoint.Fourier.MajorArcWorkingMean
+import NumberTheory.TwoPoint.Fourier.MinorArcWorkingMean
+import NumberTheory.TwoPoint.Fourier.MinorArcAlternative
 
 namespace OAI
 

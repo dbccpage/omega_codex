@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.pcp.Quadratic
+import Combinatorics.KMedian.PCP.Quadratic
 
 namespace OAI
 

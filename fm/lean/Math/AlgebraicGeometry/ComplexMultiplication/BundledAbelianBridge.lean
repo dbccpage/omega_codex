@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.ProjectivePresentationComparison
-import algebraic_geometry.complex_multiplication.AbelianGroups
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
+import AlgebraicGeometry.ComplexMultiplication.ProjectivePresentationComparison
+import AlgebraicGeometry.ComplexMultiplication.AbelianGroups
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
 
 /-! # Bundled Abelian Bridge -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedEarlyWindowSelectionBudget
-import combinatorics.progressions.probability.AllocatedEarlyCoverCoefficientMass
+import Combinatorics.Progressions.Dynamics.AllocatedEarlyWindowSelectionBudget
+import Combinatorics.Progressions.Probability.AllocatedEarlyCoverCoefficientMass
 
 namespace OAI
 

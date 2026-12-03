@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tensor.TensorWords
+import Analysis.KadisonSimilarity.Tensor.TensorWords
 import Mathlib.LinearAlgebra.Multilinear.Curry
 import Mathlib.Analysis.Normed.Operator.Extend
 

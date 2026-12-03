@@ -1,8 +1,8 @@
-import probability.free_ising.estimates.ThresholdArithmetic
-import probability.free_ising.ising.CopyEnergyIntegrability
-import probability.free_ising.ising.CopyResponseRowSummability
-import probability.free_ising.ising.CopyShellEnergies
-import probability.free_ising.trees.WeightedShellSummation
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
+import Probability.FreeIsing.Ising.CopyEnergyIntegrability
+import Probability.FreeIsing.Ising.CopyResponseRowSummability
+import Probability.FreeIsing.Ising.CopyShellEnergies
+import Probability.FreeIsing.Trees.WeightedShellSummation
 
 namespace OAI
 

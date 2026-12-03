@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.NormalizedPoissonEulerGradient
-import geometry.rcd.sobolev.EulerForcing
-import geometry.rcd.coordinates.NormalizedPairing
+import Geometry.RCD.Coordinates.NormalizedPoissonEulerGradient
+import Geometry.RCD.Sobolev.EulerForcing
+import Geometry.RCD.Coordinates.NormalizedPairing
 
 namespace OAI
 

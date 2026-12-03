@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionBase
-import algebraic_geometry.crystalline.cohomology.DeRhamPullbackTo
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionBase
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamPullbackTo
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeSlots
-import computability.near_square_root.InterchangeSpecialization
-import computability.near_square_root.InterchangeTriangular
+import Computability.NearSquareRoot.InterchangeSlots
+import Computability.NearSquareRoot.InterchangeSpecialization
+import Computability.NearSquareRoot.InterchangeTriangular
 
 /-!
 # Address program for the query-dependent endpoint change

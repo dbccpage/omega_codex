@@ -1,4 +1,4 @@
-import probability.directional_walk.Model
+import Probability.DirectionalWalk.Model
 
 namespace OAI
 

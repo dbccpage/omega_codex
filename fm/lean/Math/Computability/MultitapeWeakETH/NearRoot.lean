@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.Exponent
-import computability.multitape_weak_eth.Main
-import computability.near_square_root.Main
+import Computability.MultitapeWeakETH.Exponent
+import Computability.MultitapeWeakETH.Main
+import Computability.NearSquareRoot.Main
 
 /-! # Optimal logarithmic exponent for exact integer multiplication -/
 

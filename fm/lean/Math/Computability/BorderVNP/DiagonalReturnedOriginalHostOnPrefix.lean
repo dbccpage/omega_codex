@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReceivedOriginalVisits
-import computability.border_vnp.DiagonalReplayReportStages
-import computability.border_vnp.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalReceivedOriginalVisits
+import Computability.BorderVNP.DiagonalReplayReportStages
+import Computability.BorderVNP.DiagonalJointSparseWindow
 
 /-! # Original delivered bundles on the same returned native control family -/
 

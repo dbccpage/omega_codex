@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.RootSupportSwitch
-import group_theory.polycyclic_recognition.geometry.CartanWordModel
-import group_theory.polycyclic_recognition.analysis.WordChartPivot
-import group_theory.polycyclic_recognition.algebra.PolynomialEnvelopes
+import GroupTheory.PolycyclicRecognition.Geometry.RootSupportSwitch
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordModel
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartPivot
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialEnvelopes
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import probability.ballisticity.estimates.OccupationSampling
-import probability.ballisticity.estimates.LocalRadiusOrder
-import probability.ballisticity.stationary.EpisodePotentialIteration
-import probability.ballisticity.stationary.EpisodeMeanDrop
-import probability.ballisticity.crossings.BadCrossingLaw
+import Probability.Ballisticity.Estimates.OccupationSampling
+import Probability.Ballisticity.Estimates.LocalRadiusOrder
+import Probability.Ballisticity.Stationary.EpisodePotentialIteration
+import Probability.Ballisticity.Stationary.EpisodeMeanDrop
+import Probability.Ballisticity.Crossings.BadCrossingLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactLimitCappedTransform
-import analysis.riesz_rectifiability.limits.WeakL2Subsequence
+import Analysis.RieszRectifiability.Limits.CompactLimitCappedTransform
+import Analysis.RieszRectifiability.Limits.WeakL2Subsequence
 
 namespace OAI
 

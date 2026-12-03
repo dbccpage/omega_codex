@@ -1,8 +1,8 @@
-import computability.vpvnp.PermanentExpandedTerm
-import computability.vpvnp.PermanentGraphRows
-import computability.vpvnp.PermanentPortProduct
-import computability.vpvnp.PermanentEntryProduct
-import computability.vpvnp.PermanentClauseChoices
+import Computability.VPVNP.PermanentExpandedTerm
+import Computability.VPVNP.PermanentGraphRows
+import Computability.VPVNP.PermanentPortProduct
+import Computability.VPVNP.PermanentEntryProduct
+import Computability.VPVNP.PermanentClauseChoices
 
 /-!
 # The squarefree interior coefficient of a cycle-cover term

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.CoordinateStrip
+import Probability.Ballisticity.Geometry.CoordinateStrip
 
 namespace OAI
 

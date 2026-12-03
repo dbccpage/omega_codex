@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrimeDivisibleDifferenceComponent
-import algebraic_geometry.abelian_moduli.hilbert_construction.ComponentConstantFiniteImage
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ImageHomRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrimeDivisibleDifferenceComponent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ComponentConstantFiniteImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ImageHomRigidity
 
 /-! # Prime Divisible Difference Vanishing -/
 

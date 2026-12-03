@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProductComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.CoordinatePreimages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProductComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.CoordinatePreimages
 
 /-! # Projection Preimages -/
 

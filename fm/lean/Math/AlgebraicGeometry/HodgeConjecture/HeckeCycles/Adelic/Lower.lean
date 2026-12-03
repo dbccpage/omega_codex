@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.Quadratic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.Fourier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.Quadratic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.Fourier
 
 /-! # Lower -/
 

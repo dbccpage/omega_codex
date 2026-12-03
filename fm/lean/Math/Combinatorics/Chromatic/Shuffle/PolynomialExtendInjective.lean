@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.TripleAssociativity
+import Combinatorics.Chromatic.Shuffle.TripleAssociativity
 
 namespace OAI
 

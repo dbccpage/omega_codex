@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentPackedMinimum
-import hierarchy.DescentTerminalUniversalWrite
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPackedMinimum
+import Hierarchy.DescentTerminalUniversalWrite
 
 namespace OAI
 /-! # Total execution of the score scans on arbitrary preceding words -/

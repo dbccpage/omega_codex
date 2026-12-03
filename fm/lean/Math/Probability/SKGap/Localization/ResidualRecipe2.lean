@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.stability.OrdinaryRecipe
-import probability.sk_gap.localization.PhiRegularity
-import probability.sk_gap.localization.ResidualInduction
+import Probability.SKGap.Stability.OrdinaryRecipe
+import Probability.SKGap.Localization.PhiRegularity
+import Probability.SKGap.Localization.ResidualInduction
 
 namespace OAI
 

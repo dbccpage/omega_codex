@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.AtlasPeriodicMetric
-import geometry.surface_immersion.correction.AtlasPrimitivePolynomial
+import Geometry.SurfaceImmersion.Primitive.AtlasPeriodicMetric
+import Geometry.SurfaceImmersion.Correction.AtlasPrimitivePolynomial
 
 namespace OAI
 

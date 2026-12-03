@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.FormulaExpansion
-import computability.multitape_weak_eth.GridProgram
+import Computability.MultitapeWeakETH.FormulaExpansion
+import Computability.MultitapeWeakETH.GridProgram
 
 /-! # Finite expansion of sparse model counts at the common number-field templates -/
 

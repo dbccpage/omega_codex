@@ -1,10 +1,10 @@
-import hierarchy.DescentCalibratedResetChart
-import hierarchy.DescentMeasuredLaneRoom
-import hierarchy.DescentNextStagePitch
-import hierarchy.DescentScheduledResetChart
-import hierarchy.DescentResetReceiverScale
-import hierarchy.DescentTerminalChartScale
-import hierarchy.DescentWalshDyadicChosen
+import Hierarchy.DescentCalibratedResetChart
+import Hierarchy.DescentMeasuredLaneRoom
+import Hierarchy.DescentNextStagePitch
+import Hierarchy.DescentScheduledResetChart
+import Hierarchy.DescentResetReceiverScale
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentWalshDyadicChosen
 
 namespace OAI
 /-! # The last genuine reset fills the terminal signed word -/

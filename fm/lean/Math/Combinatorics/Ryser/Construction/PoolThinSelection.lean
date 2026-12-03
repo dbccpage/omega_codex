@@ -1,7 +1,7 @@
-import combinatorics.ryser.construction.PoolThinProbability
-import combinatorics.ryser.construction.GroupBounds
-import combinatorics.ryser.construction.FiniteOutsideAction
-import combinatorics.ryser.construction.CoordinateCompatibility
+import Combinatorics.Ryser.Construction.PoolThinProbability
+import Combinatorics.Ryser.Construction.GroupBounds
+import Combinatorics.Ryser.Construction.FiniteOutsideAction
+import Combinatorics.Ryser.Construction.CoordinateCompatibility
 
 namespace OAI
 

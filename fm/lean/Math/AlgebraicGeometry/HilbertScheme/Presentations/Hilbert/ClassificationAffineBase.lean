@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ArbitraryAffineClassification
+import AlgebraicGeometry.HilbertScheme.Presentations.ArbitraryAffineClassification
 
 /-! # Classification Affine Base -/
 

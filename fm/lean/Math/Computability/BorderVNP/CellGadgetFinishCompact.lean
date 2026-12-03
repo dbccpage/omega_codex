@@ -1,5 +1,5 @@
-import computability.border_vnp.CellReportedWord
-import computability.border_vnp.CellCompactFields
+import Computability.BorderVNP.CellReportedWord
+import Computability.BorderVNP.CellCompactFields
 
 /-! # Binary subtotal comparisons in the public generator description -/
 

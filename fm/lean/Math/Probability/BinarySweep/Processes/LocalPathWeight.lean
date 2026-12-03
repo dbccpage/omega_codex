@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.processes.AssignmentWeight
+import Probability.BinarySweep.Processes.AssignmentWeight
 
 namespace OAI
 

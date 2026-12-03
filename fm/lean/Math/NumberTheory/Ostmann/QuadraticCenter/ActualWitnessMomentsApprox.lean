@@ -1,8 +1,8 @@
-import number_theory.ostmann.quadratic_center.ActualArrayMeanScales
-import number_theory.ostmann.quadratic_center.ActualWitnessMomentsGrid
-import number_theory.ostmann.quadratic_center.PositiveFrequencyEnvelopeEnergy
-import number_theory.ostmann.quadratic_center.PositiveFrequencySupport
-import number_theory.ostmann.quadratic_center.WitnessStatistics
+import NumberTheory.Ostmann.QuadraticCenter.ActualArrayMeanScales
+import NumberTheory.Ostmann.QuadraticCenter.ActualWitnessMomentsGrid
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyEnvelopeEnergy
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencySupport
+import NumberTheory.Ostmann.QuadraticCenter.WitnessStatistics
 
 namespace OAI
 

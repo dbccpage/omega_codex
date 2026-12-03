@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.ListSetCells
-import combinatorics.low_space_subset_sum.storage.PartitionBlockCells
-import combinatorics.low_space_subset_sum.storage.StoredLeafPreparation
+import Combinatorics.LowSpaceSubsetSum.Storage.ListSetCells
+import Combinatorics.LowSpaceSubsetSum.Storage.PartitionBlockCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredLeafPreparation
 
 namespace OAI
 

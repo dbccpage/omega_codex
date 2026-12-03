@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.SectionEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.SectionEquality
 
 /-! # Isomorphism Section Vanishing -/
 

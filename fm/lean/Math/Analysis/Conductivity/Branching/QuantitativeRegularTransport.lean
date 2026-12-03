@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.geometry.ControlledCorrectionBoxes
-import analysis.conductivity.variational.QuantitativePhysicalMoments
+import Analysis.Conductivity.Geometry.ControlledCorrectionBoxes
+import Analysis.Conductivity.Variational.QuantitativePhysicalMoments
 
 namespace OAI
 

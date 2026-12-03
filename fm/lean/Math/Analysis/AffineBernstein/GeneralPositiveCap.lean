@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.AffineFamily
-import analysis.affine_bernstein.PositiveLimitCap
-import analysis.affine_bernstein.GeneralCapCoordinates
+import Analysis.AffineBernstein.AffineFamily
+import Analysis.AffineBernstein.PositiveLimitCap
+import Analysis.AffineBernstein.GeneralCapCoordinates
 
 namespace OAI
 

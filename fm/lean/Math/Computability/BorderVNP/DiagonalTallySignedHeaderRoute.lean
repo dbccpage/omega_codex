@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallySignedHeaderReplay
-import computability.border_vnp.CubeScatterReturnedOwnedDeck
+import Computability.BorderVNP.DiagonalTallySignedHeaderReplay
+import Computability.BorderVNP.CubeScatterReturnedOwnedDeck
 
 /-! # The parsed signed claim at the genuine route and owned traversal return -/
 

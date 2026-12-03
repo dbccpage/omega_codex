@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentPowerSeriesSubstitution
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPowerSeriesSubstitution
 import Mathlib.RingTheory.PowerSeries.Log
 import Mathlib.RingTheory.Nilpotent.Exp
 

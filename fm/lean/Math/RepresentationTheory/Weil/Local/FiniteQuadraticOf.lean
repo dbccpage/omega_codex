@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FiniteQuadratic
+import RepresentationTheory.Weil.Local.FiniteQuadratic
 import Mathlib.GroupTheory.Coset.Basic
 
 /-! # Finite Quadratic Of -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.LogarithmicCoordinateBaseChange
-import algebraic_geometry.resolution.blowups.boundary_model.LogarithmicCoordinates
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
-import algebraic_geometry.resolution.blowups.LogarithmicFiltration
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicCoordinateBaseChange
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.LogarithmicCoordinates
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicFiltration
 
 /-! # Logarithmic Naturality -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.DifferenceFiberTriviality
-import algebraic_geometry.picard.theta_construction.DifferenceBaseChangeValues
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceFiberTriviality
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceBaseChangeValues
 
 /-! # Difference Fiber Homogeneity -/
 

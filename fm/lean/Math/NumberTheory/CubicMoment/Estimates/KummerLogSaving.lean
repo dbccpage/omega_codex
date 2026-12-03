@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeLogSavingPowers
-import number_theory.cubic_moment.estimates.PublishedKummerPrime
+import NumberTheory.CubicMoment.Estimates.PrimeLogSavingPowers
+import NumberTheory.CubicMoment.Estimates.PublishedKummerPrime
 
 namespace OAI
 

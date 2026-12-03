@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.general.family.Coefficients
-import analysis.pde.dirichlet.CalculusLocalFamilyCoefficients
+import Analysis.Fourier.WavePackets.General.Family.Coefficients
+import Analysis.PDE.Dirichlet.CalculusLocalFamilyCoefficients
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

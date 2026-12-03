@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.affine.DiagonalStalk
-import algebraic_geometry.cycle_class.thom.local.PolynomialDiagonalRegular
+import AlgebraicGeometry.CycleClass.Thom.Affine.DiagonalStalk
+import AlgebraicGeometry.CycleClass.Thom.Local.PolynomialDiagonalRegular
 
 /-! # Diagonal Equations -/
 

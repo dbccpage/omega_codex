@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.TupleBarInsertion
+import GroupTheory.PolycyclicRecognition.Algebra.TupleBarInsertion
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 namespace OAI

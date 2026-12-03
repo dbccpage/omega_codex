@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ZeroTailPolynomialRoots
-import mathematical_physics.defocusing_nls.certificates.PolynomialRectangleCount
+import MathematicalPhysics.DefocusingNLS.Certificates.ZeroTailPolynomialRoots
+import MathematicalPhysics.DefocusingNLS.Certificates.PolynomialRectangleCount
 
 namespace OAI
 

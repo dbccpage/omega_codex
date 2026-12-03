@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.tensor_squares.Arithmetic
-import representation_theory.saxl.Model
+import RepresentationTheory.TensorSquares.Arithmetic
+import RepresentationTheory.Saxl.Model
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTTableSemantics
-import computability.near_square_root.CRTTableInterval
-import computability.near_square_root.CRTRouting
+import Computability.NearSquareRoot.CRTTableSemantics
+import Computability.NearSquareRoot.CRTTableInterval
+import Computability.NearSquareRoot.CRTRouting
 
 /-! # CRT offsets read from a generated triangular table
 

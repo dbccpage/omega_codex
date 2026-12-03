@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszPrimitiveExpansion
-import number_theory.joint_dickman.amplification.LogScaleBigO
-import number_theory.joint_dickman.analysis.RieszSecantBounds
-import number_theory.joint_dickman.amplification.UnsmoothingPowerBound
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszPrimitiveExpansion
+import NumberTheory.JointDickman.Amplification.LogScaleBigO
+import NumberTheory.JointDickman.Analysis.RieszSecantBounds
+import NumberTheory.JointDickman.Amplification.UnsmoothingPowerBound
 
 namespace OAI
 

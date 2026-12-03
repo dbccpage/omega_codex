@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.AffineFitPerturbation
+import Geometry.RCD.Coordinates.AffineFitPerturbation
 
 namespace OAI
 

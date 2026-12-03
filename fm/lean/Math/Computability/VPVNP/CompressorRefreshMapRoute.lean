@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshMapCallWords
-import computability.vpvnp.CompressorRecordRegisterSetup
+import Computability.VPVNP.CompressorRefreshMapCallWords
+import Computability.VPVNP.CompressorRecordRegisterSetup
 
 /-!
 # Selecting the refresh map's grid row and port

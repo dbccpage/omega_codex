@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.ProductOrbitCongruence
-import combinatorics.progressions.estimates.RealificationModuleTopology
-import combinatorics.progressions.fourier.ProductFrequencyKernel
-import combinatorics.progressions.linear.TripleProductBasisBounds
-import combinatorics.progressions.nilpotent.CellwiseNiltestDiscretization
+import Combinatorics.Progressions.Estimates.ProductOrbitCongruence
+import Combinatorics.Progressions.Estimates.RealificationModuleTopology
+import Combinatorics.Progressions.Fourier.ProductFrequencyKernel
+import Combinatorics.Progressions.Linear.TripleProductBasisBounds
+import Combinatorics.Progressions.Nilpotent.CellwiseNiltestDiscretization
 
 namespace OAI
 

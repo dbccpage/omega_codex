@@ -1,5 +1,5 @@
-import combinatorics.boolean_functions.Rounding
-import combinatorics.boolean_functions.FiniteCLT
+import Combinatorics.BooleanFunctions.Rounding
+import Combinatorics.BooleanFunctions.FiniteCLT
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import geometry.nodal_sets.elliptic.RealDifferenceQuotientTest
-import geometry.nodal_sets.elliptic.RealIntervalDerivativeControl
+import Geometry.NodalSets.Elliptic.RealDifferenceQuotientTest
+import Geometry.NodalSets.Elliptic.RealIntervalDerivativeControl
 
 namespace OAI
 

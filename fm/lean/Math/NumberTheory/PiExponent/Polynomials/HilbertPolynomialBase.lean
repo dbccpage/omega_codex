@@ -2,7 +2,7 @@ import Lean.Elab.Tactic.Omega
 import Mathlib.Data.Finsupp.Multiset
 import Mathlib.Data.Sym.Card
 import Mathlib.RingTheory.PowerSeries.WellKnown
-import number_theory.pi_exponent.analysis.HilbertSeries
+import NumberTheory.PiExponent.Analysis.HilbertSeries
 
 namespace OAI
 

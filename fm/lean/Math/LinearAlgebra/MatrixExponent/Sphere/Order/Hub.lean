@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.sphere.layout.Host
-import linear_algebra.matrix_exponent.sphere.general.Pruned
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Host
+import LinearAlgebra.MatrixExponent.Sphere.General.Pruned
 import Mathlib.Data.List.NodupEquivFin
-import linear_algebra.matrix_exponent.sphere.control.Depth
-import linear_algebra.matrix_exponent.sphere.layout.Sharing
+import LinearAlgebra.MatrixExponent.Sphere.Control.Depth
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Sharing
 
 /-! # Number of bundle incidences after routing -/
 

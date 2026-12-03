@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.Event
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Event
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.critical.Endgame
-import probability.free_ising.estimates.EndpointTimeScale
+import Probability.FreeIsing.Critical.Endgame
+import Probability.FreeIsing.Estimates.EndpointTimeScale
 
 namespace OAI
 

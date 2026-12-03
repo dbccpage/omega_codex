@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelApproximants
-import probability.sle.loewner.ActualRadiusStops
+import Probability.SLE.Mass.LevelApproximants
+import Probability.SLE.Loewner.ActualRadiusStops
 
 namespace OAI
 

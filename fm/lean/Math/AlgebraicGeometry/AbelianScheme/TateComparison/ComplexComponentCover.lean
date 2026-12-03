@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexAlbaneseCoordinates
-import algebraic_geometry.pel_moduli.integral_model.Coproduct
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexAlbaneseCoordinates
+import AlgebraicGeometry.PELModuli.IntegralModel.Coproduct
 
 /-! # Complex Component Cover -/
 

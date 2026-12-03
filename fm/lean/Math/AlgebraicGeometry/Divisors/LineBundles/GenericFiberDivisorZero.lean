@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.RationalPullback
+import AlgebraicGeometry.Divisors.LineBundles.RationalPullback
 
 /-! # Generic Fiber Divisor Zero -/
 

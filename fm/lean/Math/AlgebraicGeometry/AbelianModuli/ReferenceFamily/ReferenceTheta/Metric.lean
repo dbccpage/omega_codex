@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizationMetric
-import representation_theory.theta.geometric.QuotientIndexedFrames
-import representation_theory.theta.geometric.GaugeOpens
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizationMetric
+import RepresentationTheory.Theta.Geometric.QuotientIndexedFrames
+import RepresentationTheory.Theta.Geometric.GaugeOpens
 
 /-! # Metric -/
 

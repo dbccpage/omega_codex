@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationGrid
+import Combinatorics.KMedian.Preparation.PreparationGrid
 
 namespace OAI
 

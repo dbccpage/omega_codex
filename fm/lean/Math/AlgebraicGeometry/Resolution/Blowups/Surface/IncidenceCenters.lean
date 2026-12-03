@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.OrderedUniformIncidencePrefix
-import algebraic_geometry.resolution.blowups.global_surface.CenterNaturality
+import AlgebraicGeometry.Resolution.Blowups.OrderedUniformIncidencePrefix
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.CenterNaturality
 
 /-! # Incidence Centers -/
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinarySectionMap
-import number_theory.padic_hodge.integral_comparison.sheaf.ComplexBasisGluingLarge
-import number_theory.padic_hodge.integral_comparison.intrinsic.EtaleOpenBasis
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinarySectionMap
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.ComplexBasisGluingLarge
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.EtaleOpenBasis
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionRestriction
 
 /-! # Model Sheaf Comparison -/
 

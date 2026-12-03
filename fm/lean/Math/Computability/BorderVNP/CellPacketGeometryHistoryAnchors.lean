@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryHistoryFields
+import Computability.BorderVNP.CellPacketGeometryHistoryFields
 
 /-! # Site-major order of every genuine historical and final row in the native template -/
 

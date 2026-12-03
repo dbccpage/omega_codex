@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.Arithmetic
+import NumberTheory.TotientAsymptotic.Arithmetic
 import Mathlib.Data.Nat.Factorization.Basic
 import Mathlib.NumberTheory.Divisors
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.UniformProductCap
-import analysis.affine_bernstein.WholeSphereInverse
-import analysis.affine_bernstein.ProjectiveEnergyContinuity
+import Analysis.AffineBernstein.UniformProductCap
+import Analysis.AffineBernstein.WholeSphereInverse
+import Analysis.AffineBernstein.ProjectiveEnergyContinuity
 
 namespace OAI
 

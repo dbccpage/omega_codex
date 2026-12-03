@@ -1,5 +1,5 @@
-import combinatorics.ryser.probability.Concentration
-import combinatorics.ryser.probability.Product
+import Combinatorics.Ryser.Probability.Concentration
+import Combinatorics.Ryser.Probability.Product
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

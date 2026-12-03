@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszDenominatorCalculus
+import NumberTheory.TwoPointCorrelations.HalaszDenominatorCalculus
 
 namespace OAI
 

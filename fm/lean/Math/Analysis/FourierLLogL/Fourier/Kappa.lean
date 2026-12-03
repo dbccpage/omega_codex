@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.fourier.Haar
+import Analysis.FourierLLogL.Fourier.Haar
 /-! # The translation-averaged Haar kernel -/
 
 open MeasureTheory Filter Set Function

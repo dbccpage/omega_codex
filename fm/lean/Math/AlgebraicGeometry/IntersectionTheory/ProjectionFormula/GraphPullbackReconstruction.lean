@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.Support
-import algebraic_geometry.intersection_theory.projection_formula.ChowPushforwardCast
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.Support
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowPushforwardCast
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowPullback
 
 /-! # Graph Pullback Reconstruction -/
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.InternalUncountableSentence
-import computability.degree_rigidity.set_models.InternalGraphEquiv
-import computability.degree_rigidity.set_models.ElementarySchemas
+import Computability.DegreeRigidity.SetModels.InternalUncountableSentence
+import Computability.DegreeRigidity.SetModels.InternalGraphEquiv
+import Computability.DegreeRigidity.SetModels.ElementarySchemas
 
 namespace OAI
 

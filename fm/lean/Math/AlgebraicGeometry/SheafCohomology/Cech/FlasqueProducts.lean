@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.Terms
+import AlgebraicGeometry.SheafCohomology.Cech.Terms
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 /-! # Flasque Products -/

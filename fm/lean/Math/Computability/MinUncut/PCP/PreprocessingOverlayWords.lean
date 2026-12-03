@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.ExpanderRowControl
-import computability.min_uncut.pcp.PreprocessingLazyWords
+import Computability.MinUncut.PCP.ExpanderRowControl
+import Computability.MinUncut.PCP.PreprocessingLazyWords
 
 namespace OAI
 

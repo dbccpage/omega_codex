@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PaddingActiveState
-import number_theory.two_point.bounds.ActiveStateComparison
-import number_theory.two_point.bounds.ResidueLawUniform
+import NumberTheory.TwoPoint.Bounds.PaddingActiveState
+import NumberTheory.TwoPoint.Bounds.ActiveStateComparison
+import NumberTheory.TwoPoint.Bounds.ResidueLawUniform
 
 namespace OAI
 

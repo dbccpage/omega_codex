@@ -1,6 +1,6 @@
-import computability.border_vnp.CellTableTermEmit
-import computability.border_vnp.CellPrefixEmit
-import computability.border_vnp.CellReportedWord
+import Computability.BorderVNP.CellTableTermEmit
+import Computability.BorderVNP.CellPrefixEmit
+import Computability.BorderVNP.CellReportedWord
 
 /-! # Physical emission of a reported binary subtotal check
 

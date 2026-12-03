@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.DividedPowerDescent
-import number_theory.padic_hodge.integral_comparison.truncated.ChartDividedPowers
-import number_theory.padic_hodge.integral_comparison.smooth.StandardEtaleCoordinates
-import number_theory.padic_hodge.integral_comparison.divided_power.IdealTransport
+import NumberTheory.PadicHodge.IntegralComparison.Principal.DividedPowerDescent
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.ChartDividedPowers
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.StandardEtaleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.IdealTransport
 
 /-! # Smooth Divided Powers -/
 

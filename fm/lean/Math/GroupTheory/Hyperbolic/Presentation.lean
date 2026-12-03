@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Incidence
+import GroupTheory.Hyperbolic.Incidence
 
 namespace OAI
 

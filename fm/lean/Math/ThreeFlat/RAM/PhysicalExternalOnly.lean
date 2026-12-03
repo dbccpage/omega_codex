@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalProgramValue
+import ThreeFlat.RAM.PhysicalProgramValue
 
 namespace OAI
 /-! # Relocation of the physical descriptor and contraction program -/

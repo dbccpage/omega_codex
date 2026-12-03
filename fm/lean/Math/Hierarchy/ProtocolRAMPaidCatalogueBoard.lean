@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCoreCatalogueNative
-import hierarchy.ProtocolRAMBoughtCatalogue
+import Hierarchy.ProtocolRAMCoreCatalogueNative
+import Hierarchy.ProtocolRAMBoughtCatalogue
 
 namespace OAI
 /-! # The literal joint catalogue of core and chronological purchased rows -/

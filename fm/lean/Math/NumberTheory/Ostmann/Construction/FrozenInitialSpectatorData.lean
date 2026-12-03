@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TailSpectatorFamily
-import number_theory.ostmann.construction.ScheduledComparisonCutoffs
+import NumberTheory.Ostmann.Construction.TailSpectatorFamily
+import NumberTheory.Ostmann.Construction.ScheduledComparisonCutoffs
 
 namespace OAI
 

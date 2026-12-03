@@ -1,4 +1,4 @@
-import analysis.littlewood.Spreading
+import Analysis.Littlewood.Spreading
 
 namespace OAI
 

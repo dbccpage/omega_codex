@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.PeriodCurvatureInvariance
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.ChernComparison
-import algebraic_geometry.abelian_moduli.reference_family.AmpleChernInvariant
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodCurvatureInvariance
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.ChernComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AmpleChernInvariant
 
 /-! # Curvature Invariant -/
 

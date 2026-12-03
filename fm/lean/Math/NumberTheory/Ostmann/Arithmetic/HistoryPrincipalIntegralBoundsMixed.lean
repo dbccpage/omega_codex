@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPrincipalMassBoundsBasic
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridMixed
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralAverage
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPrincipalMassBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridMixed
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralAverage
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralBoundsBasic
 
 namespace OAI
 

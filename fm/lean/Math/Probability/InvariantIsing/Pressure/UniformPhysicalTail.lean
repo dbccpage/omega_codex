@@ -1,6 +1,6 @@
-import probability.invariant_ising.pressure.UniformHaarMeanTail
-import probability.invariant_ising.cavity.CavityOrientedFamily
-import probability.invariant_ising.spectral.SpectralCountComparison
+import Probability.InvariantIsing.Pressure.UniformHaarMeanTail
+import Probability.InvariantIsing.Cavity.CavityOrientedFamily
+import Probability.InvariantIsing.Spectral.SpectralCountComparison
 
 namespace OAI
 

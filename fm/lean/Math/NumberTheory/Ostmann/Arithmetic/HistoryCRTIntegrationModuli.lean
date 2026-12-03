@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryCRTIntegrationBlocks
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTIntegrationBlocks
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationSelected
 
 namespace OAI
 

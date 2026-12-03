@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.MatrixMixture
+import Combinatorics.ThinTrees.MatrixMixture
 
 namespace OAI
 

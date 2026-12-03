@@ -1,6 +1,6 @@
-import information_theory.boolean_noise.EntropyScalars
-import information_theory.boolean_noise.FiniteNoise
-import information_theory.soft_channel.Model
+import InformationTheory.BooleanNoise.EntropyScalars
+import InformationTheory.BooleanNoise.FiniteNoise
+import InformationTheory.SoftChannel.Model
 
 namespace OAI
 

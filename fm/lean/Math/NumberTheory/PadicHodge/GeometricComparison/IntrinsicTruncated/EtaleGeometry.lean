@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.EtaleLift
-import number_theory.padic_hodge.integral_comparison.NilpotentGeometricConnectedness
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.EtaleLift
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentGeometricConnectedness
 
 /-! # Etale Geometry -/
 

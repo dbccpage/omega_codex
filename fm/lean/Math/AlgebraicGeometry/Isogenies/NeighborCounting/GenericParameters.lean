@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.Neighbors
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.Neighbors
 
 /-! # Generic Parameters -/
 

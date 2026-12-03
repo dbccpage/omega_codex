@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.QuotientParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.MultiplicationMatrices
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.QuotientParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.MultiplicationMatrices
 
 /-! # Lifted Homogeneous Matrices -/
 

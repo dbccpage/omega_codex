@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.acyclic.Functor
+import AlgebraicGeometry.Comparison.Betti.Acyclic.Functor
 
 /-! # Coefficient Derived Naturality -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.TensorPullback
-import algebraic_geometry.quotients.finite_descent.SectionBase
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionBase
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Ample Pullback Is -/

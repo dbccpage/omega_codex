@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathsGraph
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathsGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingProgram
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.GeometricRigidity
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
-import algebraic_geometry.abelian_moduli.reference_family.TorsionGeometricDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
-import algebraic_geometry.abelian_moduli.reference_family.level.Stabilizers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.GeometricRigidity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionGeometricDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Stabilizers
 
 /-! # Pure Torsion Rigidity -/
 

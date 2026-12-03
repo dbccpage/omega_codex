@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.FiniteSpectralMeasure
+import Probability.InvariantIsing.Spectral.FiniteSpectralMeasure
 import Mathlib.MeasureTheory.Measure.Portmanteau
 
 namespace OAI

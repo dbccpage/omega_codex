@@ -1,10 +1,10 @@
-import computability.vpvnp.CompressorRefreshMiddleRecords
-import computability.vpvnp.CompressorRefreshExternalReplay
-import computability.vpvnp.CompressorRefreshTermDataFrame
-import computability.vpvnp.CompressorRefreshIncidenceWorkerSafety
-import computability.vpvnp.CompressorRefreshStageVisits
-import computability.vpvnp.CompressorTermWorkerFootprint
-import computability.vpvnp.CompressorSourceZip
+import Computability.VPVNP.CompressorRefreshMiddleRecords
+import Computability.VPVNP.CompressorRefreshExternalReplay
+import Computability.VPVNP.CompressorRefreshTermDataFrame
+import Computability.VPVNP.CompressorRefreshIncidenceWorkerSafety
+import Computability.VPVNP.CompressorRefreshStageVisits
+import Computability.VPVNP.CompressorTermWorkerFootprint
+import Computability.VPVNP.CompressorSourceZip
 
 /-!
 # Cursor and address checks for the complete native refresh schedule

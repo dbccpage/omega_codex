@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SquarefreeTwists
-import number_theory.cubic_moment.estimates.StructuredMeanValue
+import NumberTheory.CubicMoment.Estimates.SquarefreeTwists
+import NumberTheory.CubicMoment.Estimates.StructuredMeanValue
 
 namespace OAI
 

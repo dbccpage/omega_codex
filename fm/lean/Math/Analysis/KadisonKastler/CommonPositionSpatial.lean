@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonPositionFiniteIsomorphism
-import analysis.kadison_kastler.FiniteFactorSpatial
+import Analysis.KadisonKastler.CommonPositionFiniteIsomorphism
+import Analysis.KadisonKastler.FiniteFactorSpatial
 
 namespace OAI
 

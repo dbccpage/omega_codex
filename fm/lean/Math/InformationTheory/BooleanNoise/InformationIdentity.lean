@@ -1,6 +1,6 @@
-import information_theory.boolean_noise.FiniteInformation
-import information_theory.boolean_noise.FiniteDistribution
-import information_theory.boolean_noise.EntropyScalars
+import InformationTheory.BooleanNoise.FiniteInformation
+import InformationTheory.BooleanNoise.FiniteDistribution
+import InformationTheory.BooleanNoise.EntropyScalars
 
 namespace OAI
 

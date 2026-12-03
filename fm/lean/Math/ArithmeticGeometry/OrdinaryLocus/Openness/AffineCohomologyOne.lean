@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AdditiveGlobalExact
+import ArithmeticGeometry.OrdinaryLocus.Openness.AdditiveGlobalExact
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
 
 /-! # Affine Cohomology One -/

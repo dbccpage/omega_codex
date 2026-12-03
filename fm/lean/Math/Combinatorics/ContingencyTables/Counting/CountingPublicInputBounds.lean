@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingTerminalBounds
-import combinatorics.contingency_tables.counting.ComputedCountingParameters
-import combinatorics.contingency_tables.AlgorithmStatements
+import Combinatorics.ContingencyTables.Counting.CountingTerminalBounds
+import Combinatorics.ContingencyTables.Counting.ComputedCountingParameters
+import Combinatorics.ContingencyTables.AlgorithmStatements
 
 namespace OAI
 

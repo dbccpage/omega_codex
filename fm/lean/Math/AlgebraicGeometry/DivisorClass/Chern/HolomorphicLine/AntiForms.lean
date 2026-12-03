@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Data
-import algebraic_geometry.divisor_class.chern.SmoothHolomorphicScalar
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Data
+import AlgebraicGeometry.DivisorClass.Chern.SmoothHolomorphicScalar
 
 /-! # Anti Forms -/
 

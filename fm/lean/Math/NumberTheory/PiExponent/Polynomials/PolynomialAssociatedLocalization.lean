@@ -5,7 +5,7 @@ import Mathlib.RingTheory.Ideal.AssociatedPrime.Localization
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 import Mathlib.RingTheory.Polynomial.Basic
 import Mathlib.RingTheory.Regular.RegularSequence
-import number_theory.pi_exponent.local_algebra.RegularPairExtObstruction
+import NumberTheory.PiExponent.LocalAlgebra.RegularPairExtObstruction
 
 namespace OAI
 

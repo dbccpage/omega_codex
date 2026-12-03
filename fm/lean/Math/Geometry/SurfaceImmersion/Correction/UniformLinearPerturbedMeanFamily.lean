@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.UniformLinearPerturbedMeanData
-import geometry.surface_immersion.correction.UniformLinearChartedMeanFamily
+import Geometry.SurfaceImmersion.Correction.UniformLinearPerturbedMeanData
+import Geometry.SurfaceImmersion.Correction.UniformLinearChartedMeanFamily
 
 namespace OAI
 

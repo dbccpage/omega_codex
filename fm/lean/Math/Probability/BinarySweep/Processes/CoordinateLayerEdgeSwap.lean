@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.processes.SupportTimeBoundBounds
+import Probability.BinarySweep.Processes.SupportTimeBoundBounds
 
 namespace OAI
 

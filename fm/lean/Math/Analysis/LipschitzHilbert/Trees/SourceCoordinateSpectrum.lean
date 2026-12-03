@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceVectorSchwartz
-import analysis.lipschitz_hilbert.packets.SourcePacketSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceVectorSchwartz
+import Analysis.LipschitzHilbert.Packets.SourcePacketSpectrum
 
 namespace OAI
 

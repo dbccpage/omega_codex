@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.ComponentFactorData
-import algebraic_geometry.pel_moduli.cm_points.ScalarFactorPair
-import algebraic_geometry.pel_moduli.cm_points.ComplexDiagramSpreading
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentFactorData
+import AlgebraicGeometry.PELModuli.CMPoints.ScalarFactorPair
+import AlgebraicGeometry.PELModuli.CMPoints.ComplexDiagramSpreading
 
 /-! # Component Diagram -/
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootRectangleInclusion
-import number_theory.duke_prime_degree.geometry.RootFiberReference
+import NumberTheory.DukePrimeDegree.Geometry.RootRectangleInclusion
+import NumberTheory.DukePrimeDegree.Geometry.RootFiberReference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.BRFarField
+import Analysis.Fourier.Restriction.BRFarField
 
 open OAI.Analysis.Fourier.Wave
 

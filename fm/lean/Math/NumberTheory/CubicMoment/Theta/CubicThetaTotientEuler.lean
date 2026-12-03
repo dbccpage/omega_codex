@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCubeConstant
-import number_theory.cubic_moment.estimates.PrimeToThreeIdeals
+import NumberTheory.CubicMoment.Theta.CubicThetaCubeConstant
+import NumberTheory.CubicMoment.Estimates.PrimeToThreeIdeals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitCosetComponents
-import algebraic_geometry.abelian_scheme.tate_comparison.CentralConvolution
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitCosetComponents
+import AlgebraicGeometry.AbelianScheme.TateComparison.CentralConvolution
 
 /-! # Split Support -/
 

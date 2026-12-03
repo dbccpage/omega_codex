@@ -1,5 +1,5 @@
-import geometry.nikodym.TubeVolumeContinuity
-import geometry.nikodym.CompactMaximal
+import Geometry.Nikodym.TubeVolumeContinuity
+import Geometry.Nikodym.CompactMaximal
 
 open _root_.MeasureTheory Set Filter
 open scoped ENNReal Topology

@@ -1,7 +1,7 @@
-import optimization.linear_programming.ram.CallableScopedRun
-import optimization.linear_programming.ram.CallableScopedAccess
-import optimization.linear_programming.ram.CallableOddBase
-import optimization.linear_programming.ram.Footprint
+import Optimization.LinearProgramming.RAM.CallableScopedRun
+import Optimization.LinearProgramming.RAM.CallableScopedAccess
+import Optimization.LinearProgramming.RAM.CallableOddBase
+import Optimization.LinearProgramming.RAM.Footprint
 
 namespace OAI
 namespace Optimization

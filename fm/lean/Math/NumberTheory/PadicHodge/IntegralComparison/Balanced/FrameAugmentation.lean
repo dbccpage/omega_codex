@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.balanced.FrameCechCohomology
-import number_theory.padic_hodge.integral_comparison.frame_cech.AugmentationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.FrameCechCohomology
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.AugmentationNaturality
 
 /-! # Frame Augmentation -/
 

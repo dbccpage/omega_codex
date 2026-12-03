@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.curvature.MetricCurvatureJet
+import Geometry.IsometricImmersion.Curvature.MetricCurvatureJet
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

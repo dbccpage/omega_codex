@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.OracleSegments
-import optimization.linear_programming.ram.CallableOddLeaf
-import optimization.linear_programming.recovery.OracleLayout
+import Optimization.LinearProgramming.Geometry.OracleSegments
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
+import Optimization.LinearProgramming.Recovery.OracleLayout
 
 /-! Decompose a scalar-oracle machine step. A query determines the complete returned
 memory and charges the request and response words. -/

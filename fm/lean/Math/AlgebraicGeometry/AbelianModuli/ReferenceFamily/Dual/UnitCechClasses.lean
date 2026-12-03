@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.UnitCechCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.UnitCechCoefficients
 import Mathlib.Algebra.Category.Ring.Limits
 import Mathlib.Algebra.Category.Ring.Adjunctions
 import Mathlib.CategoryTheory.Sites.Whiskering

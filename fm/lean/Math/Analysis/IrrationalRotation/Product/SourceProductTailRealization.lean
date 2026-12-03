@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.SourceProductTail
-import analysis.irrational_rotation.product.SourceProductTailAttenuation
-import analysis.irrational_rotation.product.ProductScaleRealization
+import Analysis.IrrationalRotation.Model.SourceProductTail
+import Analysis.IrrationalRotation.Product.SourceProductTailAttenuation
+import Analysis.IrrationalRotation.Product.ProductScaleRealization
 
 namespace OAI
 

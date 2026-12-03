@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarTubes
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarTiming
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPulseExpressions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarTubes
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarTiming
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPulseExpressions
 
 namespace OAI
 

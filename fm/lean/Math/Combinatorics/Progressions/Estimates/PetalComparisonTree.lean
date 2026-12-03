@@ -1,9 +1,9 @@
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import Mathlib.RingTheory.Flat.Equalizer
-import combinatorics.progressions.estimates.FourBalancedRelations
-import combinatorics.progressions.geometry.MultidegreeCoordinateFreezing
-import combinatorics.progressions.linear.QuotientProjectionCoordinates
-import combinatorics.progressions.polynomial.RealGradedSymbolPolynomial
+import Combinatorics.Progressions.Estimates.FourBalancedRelations
+import Combinatorics.Progressions.Geometry.MultidegreeCoordinateFreezing
+import Combinatorics.Progressions.Linear.QuotientProjectionCoordinates
+import Combinatorics.Progressions.Polynomial.RealGradedSymbolPolynomial
 
 namespace OAI
 

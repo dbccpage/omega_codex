@@ -1,7 +1,7 @@
-import analysis.pure_infiniteness.FiniteJointSubalgebra
-import analysis.pure_infiniteness.JointSpectralPartition
-import analysis.pure_infiniteness.JointSpectralSecondMoment
-import analysis.pure_infiniteness.JointSpectralQuadratic
+import Analysis.PureInfiniteness.FiniteJointSubalgebra
+import Analysis.PureInfiniteness.JointSpectralPartition
+import Analysis.PureInfiniteness.JointSpectralSecondMoment
+import Analysis.PureInfiniteness.JointSpectralQuadratic
 
 namespace OAI
 

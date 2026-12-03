@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CountableCollarLaws
+import Analysis.CircleDomains.Probability.CountableCollarLaws
 
 namespace OAI
 

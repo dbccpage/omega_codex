@@ -1,4 +1,4 @@
-import analysis.strict_means.Eigenmeasure
+import Analysis.StrictMeans.Eigenmeasure
 
 namespace OAI
 

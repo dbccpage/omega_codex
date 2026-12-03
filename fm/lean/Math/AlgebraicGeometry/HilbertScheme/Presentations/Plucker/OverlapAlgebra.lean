@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.plucker.ChartAlgebra
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.ChartMaps
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.ChartAlgebra
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.ChartMaps
 
 /-! # Overlap Algebra -/
 

@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import combinatorics.balanced_ryser.construction.Construction
-import combinatorics.balanced_ryser.probability.FourCycle
+import Combinatorics.BalancedRyser.Construction.Construction
+import Combinatorics.BalancedRyser.Probability.FourCycle
 
 namespace OAI
 

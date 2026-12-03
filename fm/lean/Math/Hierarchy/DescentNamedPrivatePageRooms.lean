@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedOriginalHeader
-import hierarchy.DescentAtlasPacketAddresses
-import hierarchy.DescentResetPeerRootPages
+import Hierarchy.DescentNamedOriginalHeader
+import Hierarchy.DescentAtlasPacketAddresses
+import Hierarchy.DescentResetPeerRootPages
 
 namespace OAI
 /-! # Earlier exceptional root-bank apertures on the attained named reset -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.PrimeOrderApproximation
-import algebraic_geometry.divisors.line_bundles.normal.PointResidue
-import algebraic_geometry.divisors.line_bundles.affine.PrimeSupport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.PrimeOrderApproximation
+import AlgebraicGeometry.Divisors.LineBundles.Normal.PointResidue
+import AlgebraicGeometry.Divisors.LineBundles.Affine.PrimeSupport
 
 /-! # Prime Order Approximation -/
 

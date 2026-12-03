@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.WeightedCandidateGcd
-import number_theory.joint_dickman.probability.WeightedCandidateKernel
-import number_theory.joint_dickman.amplification.CandidateRemainderRemoval
+import NumberTheory.JointDickman.Amplification.WeightedCandidateGcd
+import NumberTheory.JointDickman.Probability.WeightedCandidateKernel
+import NumberTheory.JointDickman.Amplification.CandidateRemainderRemoval
 
 namespace OAI
 

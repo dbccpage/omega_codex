@@ -1,4 +1,4 @@
-import combinatorics.square_difference.FourierLift
+import Combinatorics.SquareDifference.FourierLift
 
 namespace OAI
 

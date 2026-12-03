@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.RemainingBags
+import Combinatorics.MatchingCount.Graphs.RemainingBags
 
 namespace OAI
 

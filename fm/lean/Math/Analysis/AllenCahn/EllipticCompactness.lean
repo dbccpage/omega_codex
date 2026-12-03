@@ -1,5 +1,5 @@
-import analysis.allen_cahn.ConeDerivatives
-import analysis.allen_cahn.CompactCone
+import Analysis.AllenCahn.ConeDerivatives
+import Analysis.AllenCahn.CompactCone
 
 namespace OAI
 

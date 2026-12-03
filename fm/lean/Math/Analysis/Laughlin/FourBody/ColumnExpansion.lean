@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.PhysicalGram
-import analysis.laughlin.operators.PositiveFockLift
+import Analysis.Laughlin.FourBody.PhysicalGram
+import Analysis.Laughlin.Operators.PositiveFockLift
 
 namespace OAI
 

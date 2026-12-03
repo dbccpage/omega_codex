@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.CascadeStageCurl
-import analysis.conductivity.variational.CrossingGradient
+import Analysis.Conductivity.Flux.CascadeStageCurl
+import Analysis.Conductivity.Variational.CrossingGradient
 
 namespace OAI
 

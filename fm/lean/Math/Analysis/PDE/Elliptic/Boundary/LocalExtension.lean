@@ -1,5 +1,5 @@
-import analysis.pde.green.LocalExtension
-import analysis.pde.elliptic.boundary.NormalHolder
+import Analysis.PDE.Green.LocalExtension
+import Analysis.PDE.Elliptic.Boundary.NormalHolder
 
 /-! Localization of the boundary estimate. No extension of a solution or its
 equation through the artificial outer edge of a chart is assumed. -/

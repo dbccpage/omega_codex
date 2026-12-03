@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.PreparedWindows
-import combinatorics.ramsey_five.marking.HighDomainPreRound
-import combinatorics.ramsey_five.iteration.HighWindowStage
-import combinatorics.ramsey_five.entropy.HighEntropyNumerics
-import combinatorics.ramsey_five.entropy.FlagAlphabetLogs
+import Combinatorics.RamseyFive.Entropy.PreparedWindows
+import Combinatorics.RamseyFive.Marking.HighDomainPreRound
+import Combinatorics.RamseyFive.Iteration.HighWindowStage
+import Combinatorics.RamseyFive.Entropy.HighEntropyNumerics
+import Combinatorics.RamseyFive.Entropy.FlagAlphabetLogs
 
 namespace OAI
 

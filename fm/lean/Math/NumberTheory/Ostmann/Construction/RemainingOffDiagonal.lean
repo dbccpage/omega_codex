@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.JoinedFrame
-import number_theory.ostmann.construction.RemainingDiagonal
+import NumberTheory.Ostmann.Construction.JoinedFrame
+import NumberTheory.Ostmann.Construction.RemainingDiagonal
 
 namespace OAI
 

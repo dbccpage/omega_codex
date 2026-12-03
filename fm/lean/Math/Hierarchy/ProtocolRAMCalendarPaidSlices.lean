@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPaidReporter
-import hierarchy.ProtocolRAMCalendarPriced
+import Hierarchy.ProtocolRAMCalendarPaidReporter
+import Hierarchy.ProtocolRAMCalendarPriced
 
 namespace OAI
 /-! # Deriving the paid occurrence list from the exact installed calendar -/

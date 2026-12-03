@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitBasicCodes
-import computability.quantum_factoring.BitStackRationals
+import Optimization.LinearProgramming.Lattice.BitBasicCodes
+import Computability.QuantumFactoring.BitStackRationals
 
 /-! Data carried by a residual query. The physical frames do not require the geometry proofs. -/
 namespace OAI

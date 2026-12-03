@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.gluing.ConditionalGluing
-import probability.critical_percolation.product_measure.ProductEmbedding
+import Probability.CriticalPercolation.Gluing.ConditionalGluing
+import Probability.CriticalPercolation.ProductMeasure.ProductEmbedding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Group.Integral
-import number_theory.jacobsthal.estimates.InvariantFiniteness
+import NumberTheory.Jacobsthal.Estimates.InvariantFiniteness
 
 namespace OAI
 

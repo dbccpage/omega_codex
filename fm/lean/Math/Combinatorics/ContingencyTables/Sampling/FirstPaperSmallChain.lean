@@ -1,9 +1,9 @@
-import combinatorics.contingency_tables.transport.ReferenceEdgeAcceptance
-import combinatorics.contingency_tables.sampling.PhysicalPaperCapacity
-import combinatorics.contingency_tables.sampling.PhysicalSmallEnergy
-import combinatorics.contingency_tables.transport.CompletionEnergyComparison
-import combinatorics.contingency_tables.transport.FiniteChainGraphComparison
-import combinatorics.contingency_tables.sampling.SmallProposal
+import Combinatorics.ContingencyTables.Transport.ReferenceEdgeAcceptance
+import Combinatorics.ContingencyTables.Sampling.PhysicalPaperCapacity
+import Combinatorics.ContingencyTables.Sampling.PhysicalSmallEnergy
+import Combinatorics.ContingencyTables.Transport.CompletionEnergyComparison
+import Combinatorics.ContingencyTables.Transport.FiniteChainGraphComparison
+import Combinatorics.ContingencyTables.Sampling.SmallProposal
 
 namespace OAI
 

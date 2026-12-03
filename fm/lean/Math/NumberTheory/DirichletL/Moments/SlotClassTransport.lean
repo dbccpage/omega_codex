@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.CommonHeightEnvelope
-import number_theory.dirichlet_l.moments.AllocatedNaturalSource
-import number_theory.dirichlet_l.moments.AmplificationFamilyEnergy
+import NumberTheory.DirichletL.Moments.CommonHeightEnvelope
+import NumberTheory.DirichletL.Moments.AllocatedNaturalSource
+import NumberTheory.DirichletL.Moments.AmplificationFamilyEnergy
 
 namespace OAI
 

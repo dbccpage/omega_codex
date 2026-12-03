@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SourcePriorGridDeletionMass
+import NumberTheory.Ostmann.Construction.SourcePriorGridDeletionMass
 
 namespace OAI
 

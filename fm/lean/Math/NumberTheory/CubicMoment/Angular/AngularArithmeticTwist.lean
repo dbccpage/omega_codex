@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ShortMoebiusProducts
-import number_theory.cubic_moment.estimates.ResidueIdealCharacters
-import number_theory.cubic_moment.angular.AngularPrimitiveDualMoments
+import NumberTheory.CubicMoment.Estimates.ShortMoebiusProducts
+import NumberTheory.CubicMoment.Estimates.ResidueIdealCharacters
+import NumberTheory.CubicMoment.Angular.AngularPrimitiveDualMoments
 
 namespace OAI
 

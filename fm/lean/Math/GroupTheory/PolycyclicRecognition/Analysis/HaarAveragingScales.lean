@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.HaarAveraging
-import group_theory.polycyclic_recognition.algebra.PolynomialTripling
+import GroupTheory.PolycyclicRecognition.Analysis.HaarAveraging
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialTripling
 
 namespace OAI
 

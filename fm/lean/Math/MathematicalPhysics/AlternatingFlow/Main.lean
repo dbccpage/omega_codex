@@ -1,6 +1,6 @@
-import mathematical_physics.alternating_flow.AnalyticResult
-import mathematical_physics.alternating_flow.ForceNames
-import mathematical_physics.alternating_flow.Compilers
+import MathematicalPhysics.AlternatingFlow.AnalyticResult
+import MathematicalPhysics.AlternatingFlow.ForceNames
+import MathematicalPhysics.AlternatingFlow.Compilers
 
 namespace OAI
 

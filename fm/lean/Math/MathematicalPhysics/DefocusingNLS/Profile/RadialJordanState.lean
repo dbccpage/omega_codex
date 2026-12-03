@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialJordanChannels
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicSmoothness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialJordanChannels
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicSmoothness
 
 namespace OAI
 

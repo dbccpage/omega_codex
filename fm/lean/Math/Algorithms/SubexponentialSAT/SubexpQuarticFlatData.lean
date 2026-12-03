@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpQuarticMachine
-import algorithms.subexponential_sat.FourWordPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpQuarticMachine
+import Algorithms.SubexponentialSAT.FourWordPrograms
 
 namespace OAI.Algorithms
 

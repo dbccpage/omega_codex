@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.SiteReferenceErrorBudget
-import combinatorics.progressions.estimates.AllocatedIdealReferenceInsertion
-import combinatorics.progressions.fourier.AllocatedSiteBufferFourier
-import combinatorics.progressions.linear.AllocatedSiteEnvelopeKernel
+import Combinatorics.Progressions.Dynamics.SiteReferenceErrorBudget
+import Combinatorics.Progressions.Estimates.AllocatedIdealReferenceInsertion
+import Combinatorics.Progressions.Fourier.AllocatedSiteBufferFourier
+import Combinatorics.Progressions.Linear.AllocatedSiteEnvelopeKernel
 
 namespace OAI
 

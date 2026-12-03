@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.AdditiveCechImage
-import algebraic_geometry.comparison.betti.AdditiveHomology
-import algebraic_geometry.sheaf_cohomology.cech.TopZeroCycles
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechImage
+import AlgebraicGeometry.Comparison.Betti.AdditiveHomology
+import AlgebraicGeometry.SheafCohomology.Cech.TopZeroCycles
 
 /-! # Pullback Global Isomorphism -/
 

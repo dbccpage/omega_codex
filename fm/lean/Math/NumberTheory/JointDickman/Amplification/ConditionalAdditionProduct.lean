@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.ManuscriptAdditionProduct
-import number_theory.joint_dickman.arithmetic.ConditionalPrimeParameters
-import number_theory.joint_dickman.amplification.ProductComparison
+import NumberTheory.JointDickman.Amplification.ManuscriptAdditionProduct
+import NumberTheory.JointDickman.Arithmetic.ConditionalPrimeParameters
+import NumberTheory.JointDickman.Amplification.ProductComparison
 
 namespace OAI
 

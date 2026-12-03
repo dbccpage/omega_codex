@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HigherBiasSourceHalfMean
-import number_theory.ostmann.characters.TemplateOneSidedCancellationGuards
+import NumberTheory.Ostmann.Characters.HigherBiasSourceHalfMean
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationGuards
 
 namespace OAI
 

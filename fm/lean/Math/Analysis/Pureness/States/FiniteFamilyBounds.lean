@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteFamilyMetric
-import analysis.pureness.quasitrace.QuasitraceMatrixDiagonal
+import Analysis.Pureness.States.FiniteFamilyMetric
+import Analysis.Pureness.Quasitrace.QuasitraceMatrixDiagonal
 
 namespace OAI
 noncomputable section

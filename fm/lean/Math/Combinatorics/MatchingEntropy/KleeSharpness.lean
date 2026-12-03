@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.TriangleExpansion
+import Combinatorics.MatchingEntropy.TriangleExpansion
 
 namespace OAI
 

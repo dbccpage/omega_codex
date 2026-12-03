@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.RestrictedSmoothAcyclicity
-import algebraic_geometry.comparison.betti.complex.SheafCohomology
-import algebraic_geometry.comparison.betti.godement.Cech
+import AlgebraicGeometry.Comparison.Betti.RestrictedSmoothAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Complex.SheafCohomology
+import AlgebraicGeometry.Comparison.Betti.Godement.Cech
 
 /-! # Sheaf Cohomology -/
 

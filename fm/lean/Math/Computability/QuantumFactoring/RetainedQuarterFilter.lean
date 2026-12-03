@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.RetainedTreeFilter
-import computability.quantum_factoring.TreeRootOutput
-import computability.quantum_factoring.TreeQuarterPhysical
+import Computability.QuantumFactoring.RetainedTreeFilter
+import Computability.QuantumFactoring.TreeRootOutput
+import Computability.QuantumFactoring.TreeQuarterPhysical
 
 namespace OAI
 

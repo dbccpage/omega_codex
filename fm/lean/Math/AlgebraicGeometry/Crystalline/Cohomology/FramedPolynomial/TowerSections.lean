@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.Tower
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.DerivedSections
-import algebraic_geometry.crystalline.cohomology.finite.WittFrames
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.Tower
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.DerivedSections
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.WittFrames
 import Mathlib.CategoryTheory.Sites.GlobalSections
 
 /-! # Tower Sections -/

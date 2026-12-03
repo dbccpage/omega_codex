@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSampleSlots
-import number_theory.ostmann.arithmetic.MovingSlotRealization
+import NumberTheory.Ostmann.Arithmetic.MovingSampleSlots
+import NumberTheory.Ostmann.Arithmetic.MovingSlotRealization
 
 namespace OAI
 

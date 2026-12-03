@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.SamplingTestTrialBridge
+import Analysis.IrrationalRotation.Sampling.SamplingTestTrialBridge
 
 namespace OAI
 

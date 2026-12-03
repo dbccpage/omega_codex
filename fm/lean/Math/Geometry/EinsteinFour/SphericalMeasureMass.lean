@@ -1,4 +1,4 @@
-import geometry.einstein_four.SphericalMeasureCharts
+import Geometry.EinsteinFour.SphericalMeasureCharts
 
 namespace OAI
 

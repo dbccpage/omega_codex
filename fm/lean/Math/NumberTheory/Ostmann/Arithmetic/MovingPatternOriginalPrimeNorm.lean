@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPatternOriginalIntegralNorm
-import number_theory.ostmann.arithmetic.MovingPatternPrimeSupport
-import number_theory.ostmann.arithmetic.MovingSeparatedNorm
-import number_theory.ostmann.arithmetic.MovingLeafAmplitude
+import NumberTheory.Ostmann.Arithmetic.MovingPatternOriginalIntegralNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeSupport
+import NumberTheory.Ostmann.Arithmetic.MovingSeparatedNorm
+import NumberTheory.Ostmann.Arithmetic.MovingLeafAmplitude
 
 namespace OAI
 

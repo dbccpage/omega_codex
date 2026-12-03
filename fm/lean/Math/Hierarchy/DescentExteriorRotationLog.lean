@@ -1,9 +1,9 @@
-import hierarchy.DescentExteriorRotationSlot
-import hierarchy.DescentExteriorReelPrograms
+import Hierarchy.DescentExteriorRotationSlot
+import Hierarchy.DescentExteriorReelPrograms
 
-import hierarchy.DescentExteriorDateTables
-import hierarchy.DescentExteriorPublished
-import hierarchy.DescentExteriorPrintedCalendar
+import Hierarchy.DescentExteriorDateTables
+import Hierarchy.DescentExteriorPublished
+import Hierarchy.DescentExteriorPrintedCalendar
 
 namespace OAI
 /-! # The physically retained per-date rotation words give the complete matrix execution -/

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderRun
-import mathematical_physics.navier_stokes.material.Machines
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderRun
+import MathematicalPhysics.NavierStokes.Material.Machines
 
 namespace OAI
 

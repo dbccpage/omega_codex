@@ -1,4 +1,4 @@
-import probability.critical_z3.LatticePaths
+import Probability.CriticalZ3.LatticePaths
 
 namespace OAI
 

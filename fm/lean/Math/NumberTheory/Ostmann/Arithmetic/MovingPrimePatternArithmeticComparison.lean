@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimePatternSquareError
-import number_theory.ostmann.arithmetic.MovingPrimePatternLineComparison
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternSquareError
+import NumberTheory.Ostmann.Arithmetic.MovingPrimePatternLineComparison
 
 namespace OAI
 

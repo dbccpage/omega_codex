@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.FreeCoefficientCorrectionControl
-import combinatorics.progressions.estimates.SharedFreeComparisonLift
-import combinatorics.progressions.polynomial.DegreewiseAffineRecovery
-import combinatorics.progressions.polynomial.DegreewiseProperAffineRecovery
+import Combinatorics.Progressions.Estimates.FreeCoefficientCorrectionControl
+import Combinatorics.Progressions.Estimates.SharedFreeComparisonLift
+import Combinatorics.Progressions.Polynomial.DegreewiseAffineRecovery
+import Combinatorics.Progressions.Polynomial.DegreewiseProperAffineRecovery
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FactorExtensionMap
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionMap
 import Mathlib.Topology.Algebra.Group.Basic
 import Mathlib.Topology.Homeomorph.Lemmas
 

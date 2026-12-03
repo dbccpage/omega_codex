@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.TorsionBase
-import algebraic_geometry.pel_moduli.integral_model.IsogenyComplement
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
+import AlgebraicGeometry.PELModuli.IntegralModel.TorsionBase
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyComplement
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
 
 /-! # Isogeny Kernel Torsion -/
 

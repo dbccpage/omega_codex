@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundStrongLimitFormulas
-import set_theory.partition_principle.transfinite.GroundIntervalRecursion
+import SetTheory.PartitionPrinciple.Definability.GroundStrongLimitFormulas
+import SetTheory.PartitionPrinciple.Transfinite.GroundIntervalRecursion
 
 namespace OAI
 

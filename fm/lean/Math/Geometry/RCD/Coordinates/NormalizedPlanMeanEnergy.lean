@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PlanMeanEnergy
+import Geometry.RCD.Transport.PlanMeanEnergy
 
 namespace OAI
 

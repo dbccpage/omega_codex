@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.GuardedHistory
-import computability.multitape_weak_eth.HistoryCutoffs
+import Computability.MultitapeWeakETH.GuardedHistory
+import Computability.MultitapeWeakETH.HistoryCutoffs
 
 /-! # Executing the full private site reader on bit tapes -/
 

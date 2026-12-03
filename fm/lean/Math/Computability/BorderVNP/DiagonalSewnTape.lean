@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTapeBottom
-import computability.border_vnp.DiagonalExternalSewDenseSum
+import Computability.BorderVNP.DiagonalTapeBottom
+import Computability.BorderVNP.DiagonalExternalSewDenseSum
 
 /-! # The exact substituted parse row on the attained dense histories -/
 

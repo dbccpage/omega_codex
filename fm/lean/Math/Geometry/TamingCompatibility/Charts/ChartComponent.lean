@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.Helmholtz
-import geometry.taming_compatibility.elliptic.DerivativeIndex
-import geometry.taming_compatibility.functional.PiCompact
+import Geometry.TamingCompatibility.DifferentialForms.Helmholtz
+import Geometry.TamingCompatibility.Elliptic.DerivativeIndex
+import Geometry.TamingCompatibility.Functional.PiCompact
 
 namespace OAI
 

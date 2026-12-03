@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalJointSchedule
+import Computability.BorderVNP.DiagonalJointSchedule
 
 /-! # Simultaneous room on the actual stretched sequence of lengths
 

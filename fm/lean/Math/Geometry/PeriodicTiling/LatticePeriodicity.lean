@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.EuclideanBasic
-import geometry.periodic_tiling.TilingTransport
+import Geometry.PeriodicTiling.EuclideanBasic
+import Geometry.PeriodicTiling.TilingTransport
 import Mathlib.GroupTheory.OrderOfElement
 import Mathlib.LinearAlgebra.Basis.SMul
 import Mathlib.LinearAlgebra.StdBasis

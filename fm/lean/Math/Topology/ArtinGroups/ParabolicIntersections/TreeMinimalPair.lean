@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.TreeBranch
-import topology.artin_groups.parabolic_intersections.NormalizerAlgebra
+import Topology.ArtinGroups.ParabolicIntersections.TreeBranch
+import Topology.ArtinGroups.ParabolicIntersections.NormalizerAlgebra
 
 namespace OAI
 

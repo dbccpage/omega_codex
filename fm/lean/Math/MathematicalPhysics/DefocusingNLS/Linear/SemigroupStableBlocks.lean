@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SemigroupSymmetryFrame
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphFrameBounds
+import MathematicalPhysics.DefocusingNLS.Linear.SemigroupSymmetryFrame
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphFrameBounds
 
 namespace OAI
 

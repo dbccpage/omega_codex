@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.Parameters
+import Combinatorics.MatchingPSD.Parameters
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.nuclearity.PositiveFunctionalKernel
+import Analysis.Nuclearity.PositiveFunctionalKernel
 
 namespace OAI
 

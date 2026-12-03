@@ -1,6 +1,6 @@
-import probability.sle.loewner.SlitRawCapacity
-import probability.sle.loewner.SlitRealCharacteristics
-import probability.sle.geometry.GeometricTubeSupport
+import Probability.SLE.Loewner.SlitRawCapacity
+import Probability.SLE.Loewner.SlitRealCharacteristics
+import Probability.SLE.Geometry.GeometricTubeSupport
 
 namespace OAI
 

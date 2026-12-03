@@ -1,5 +1,5 @@
-import hierarchy.DescentContactSenderScale
-import hierarchy.DescentContactDonorFrontPrice
+import Hierarchy.DescentContactSenderScale
+import Hierarchy.DescentContactDonorFrontPrice
 
 namespace OAI
 /-! # Previous-host donor reconstruction charged at the physical receiver pitch -/

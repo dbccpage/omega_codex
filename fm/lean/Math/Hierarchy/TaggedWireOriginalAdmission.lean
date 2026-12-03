@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireStripReplay
-import hierarchy.ProtocolRAMCalendarStripChoices
+import Hierarchy.TaggedWireStripReplay
+import Hierarchy.ProtocolRAMCalendarStripChoices
 
 namespace OAI
 /-! # The native pre-choice election reads only the genuine earlier banks -/

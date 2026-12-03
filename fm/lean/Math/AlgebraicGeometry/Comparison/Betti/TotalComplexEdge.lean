@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.TotalComplexFunctor
-import algebraic_geometry.sheaf_cohomology.cech.UpNatHorizontalEdge
+import AlgebraicGeometry.Comparison.Betti.TotalComplexFunctor
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatHorizontalEdge
 
 /-! # Total Complex Edge -/
 

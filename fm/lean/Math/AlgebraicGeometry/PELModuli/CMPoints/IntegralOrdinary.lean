@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.SectionGenericIso
-import algebraic_geometry.pel_moduli.cm_points.OrdinaryCM
-import algebraic_geometry.pel_moduli.cm_points.OrdinaryFromFactorization
+import AlgebraicGeometry.PELModuli.CMPoints.SectionGenericIso
+import AlgebraicGeometry.PELModuli.CMPoints.OrdinaryCM
+import AlgebraicGeometry.PELModuli.CMPoints.OrdinaryFromFactorization
 
 /-! # Integral Ordinary -/
 

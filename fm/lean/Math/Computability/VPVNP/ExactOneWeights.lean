@@ -1,5 +1,5 @@
-import computability.vpvnp.ExactOneSolutions
-import computability.vpvnp.HardnessWeights
+import Computability.VPVNP.ExactOneSolutions
+import Computability.VPVNP.HardnessWeights
 
 /-!
 # Weighted exact-one reduction

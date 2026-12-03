@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarNumbers
-import hierarchy.DescentOrdinaryRateData
+import Hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentOrdinaryRateData
 
 namespace OAI
 /-! # Uniform ordinary and reset gains for a fixed menu -/

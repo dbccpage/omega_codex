@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech.FamilyRefinement
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Cech.FamilyRefinement
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
 
 /-! # Family Coefficient Naturality -/
 

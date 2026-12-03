@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.TwoSlots
-import algebraic_geometry.hodge_conjecture.cm_reduction.BridgeSwitch
-import algebraic_geometry.hodge_conjecture.cm_reduction.ChangedEndpoint
-import algebraic_geometry.hodge_conjecture.cm_reduction.Paths
+import AlgebraicGeometry.HodgeConjecture.CMReduction.TwoSlots
+import AlgebraicGeometry.HodgeConjecture.CMReduction.BridgeSwitch
+import AlgebraicGeometry.HodgeConjecture.CMReduction.ChangedEndpoint
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Paths
 
 /-! # Endpoint Path -/
 

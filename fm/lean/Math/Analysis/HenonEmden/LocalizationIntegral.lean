@@ -1,4 +1,4 @@
-import analysis.henon_emden.SymmetricVirial
+import Analysis.HenonEmden.SymmetricVirial
 
 namespace OAI
 

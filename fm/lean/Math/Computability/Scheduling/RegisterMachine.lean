@@ -1,4 +1,4 @@
-import computability.scheduling.TreeData
+import Computability.Scheduling.TreeData
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ChargedTerminalCost
-import combinatorics.edit_approximation.refinement.ComputedRefinementReadBudget
-import combinatorics.edit_approximation.refinement.ComputedWarmupReadBudget
+import Combinatorics.EditApproximation.Geometry.ChargedTerminalCost
+import Combinatorics.EditApproximation.Refinement.ComputedRefinementReadBudget
+import Combinatorics.EditApproximation.Refinement.ComputedWarmupReadBudget
 
 namespace OAI
 

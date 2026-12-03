@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.LieIntegrationInput
-import group_theory.polycyclic_recognition.geometry.NilpotentLieModel
-import group_theory.polycyclic_recognition.geometry.ExponentialHeightKernel
-import group_theory.polycyclic_recognition.geometry.TriangularRealizationInput
+import GroupTheory.PolycyclicRecognition.Geometry.LieIntegrationInput
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentLieModel
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialHeightKernel
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularRealizationInput
 
 namespace OAI
 

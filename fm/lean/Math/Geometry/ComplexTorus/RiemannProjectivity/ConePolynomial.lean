@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.ConeParameter
-import geometry.complex_torus.riemann_projectivity.ParameterEquationsOn
-import geometry.complex_torus.riemann_projectivity.LocalFiber
+import Geometry.ComplexTorus.RiemannProjectivity.ConeParameter
+import Geometry.ComplexTorus.RiemannProjectivity.ParameterEquationsOn
+import Geometry.ComplexTorus.RiemannProjectivity.LocalFiber
 
 /-! # Cone Polynomial -/
 

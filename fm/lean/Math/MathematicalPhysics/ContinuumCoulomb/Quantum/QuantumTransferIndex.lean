@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepCursor
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepCursor
 
 namespace OAI
 

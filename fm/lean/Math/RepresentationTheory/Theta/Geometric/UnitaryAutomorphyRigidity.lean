@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.CompactLattice
+import RepresentationTheory.Theta.Geometric.CompactLattice
 
 /-! # Unitary Automorphy Rigidity -/
 

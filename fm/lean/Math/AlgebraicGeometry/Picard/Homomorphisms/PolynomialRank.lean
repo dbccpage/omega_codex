@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.Polynomial
+import AlgebraicGeometry.Picard.Homomorphisms.Polynomial
 import Mathlib.RingTheory.Flat.Rank
 
 /-! # Polynomial Rank -/

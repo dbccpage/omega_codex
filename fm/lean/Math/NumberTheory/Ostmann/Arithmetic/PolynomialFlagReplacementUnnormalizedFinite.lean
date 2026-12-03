@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PolynomialFlagMass
-import number_theory.ostmann.arithmetic.PolynomialFlagReplacementFiniteReindex
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagMass
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagReplacementFiniteReindex
 
 namespace OAI
 

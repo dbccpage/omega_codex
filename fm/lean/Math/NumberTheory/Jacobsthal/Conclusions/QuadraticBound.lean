@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.conclusions.JacobsthalFromRootLower
-import number_theory.jacobsthal.conclusions.SourceRootCompletion
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalFromRootLower
+import NumberTheory.Jacobsthal.Conclusions.SourceRootCompletion
 
 namespace OAI
 

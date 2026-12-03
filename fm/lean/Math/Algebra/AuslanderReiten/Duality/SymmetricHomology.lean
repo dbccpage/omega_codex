@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.duality.SymmetricStableDuality
-import algebra.auslander_reiten.stable.StableTargetHomology
-import algebra.auslander_reiten.homology.LinearHomologyCongr
-import algebra.auslander_reiten.complete.SelfInjectiveComplex
+import Algebra.AuslanderReiten.Duality.SymmetricStableDuality
+import Algebra.AuslanderReiten.Stable.StableTargetHomology
+import Algebra.AuslanderReiten.Homology.LinearHomologyCongr
+import Algebra.AuslanderReiten.Complete.SelfInjectiveComplex
 
 namespace OAI
 

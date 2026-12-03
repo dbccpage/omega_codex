@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductTestedKernelMoments
-import analysis.irrational_rotation.sampling.ProductSamplingAsymptotics
+import Analysis.IrrationalRotation.Product.ProductTestedKernelMoments
+import Analysis.IrrationalRotation.Sampling.ProductSamplingAsymptotics
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.GluedModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.GluedModels
 
 /-! # General Models -/
 

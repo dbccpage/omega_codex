@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.QuadraticCorrelationCounting
-import number_theory.ostmann.quadratic_center.QuadraticCorrelationModes
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticCorrelationCounting
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticCorrelationModes
 
 namespace OAI
 

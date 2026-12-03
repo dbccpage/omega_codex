@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.QuadraticStationaryL1
+import MeasureTheory.Falconer.Angular.QuadraticStationaryL1
 import Mathlib.Analysis.Calculus.Deriv.Support
 
 namespace OAI

@@ -1,4 +1,4 @@
-import probability.free_ising.Model
+import Probability.FreeIsing.Model
 
 namespace OAI
 

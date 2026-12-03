@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshXorReserve
+import Computability.NearSquareRoot.PhysicalWalshXorReserve
 
 /-! # Charging packed row headers and setup to the full permutation stream
 

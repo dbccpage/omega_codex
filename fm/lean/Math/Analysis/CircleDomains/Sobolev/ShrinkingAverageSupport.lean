@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PositiveLocalAverages
+import Analysis.CircleDomains.Sobolev.PositiveLocalAverages
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 namespace OAI

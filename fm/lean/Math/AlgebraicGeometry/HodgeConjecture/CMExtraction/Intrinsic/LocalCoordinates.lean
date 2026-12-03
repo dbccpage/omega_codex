@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Multiplicity
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalUnitaryPhase
-import algebraic_geometry.hodge_conjecture.cm_extraction.LocalCoordinateIntegral
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Multiplicity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalUnitaryPhase
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LocalCoordinateIntegral
 
 /-! # Local Coordinates -/
 

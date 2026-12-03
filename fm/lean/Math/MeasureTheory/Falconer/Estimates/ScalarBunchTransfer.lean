@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarUniformTrim
-import measure_theory.falconer.estimates.ScalarBunchingTotals
+import MeasureTheory.Falconer.Estimates.ScalarUniformTrim
+import MeasureTheory.Falconer.Estimates.ScalarBunchingTotals
 
 namespace OAI
 

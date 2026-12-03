@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenBaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenBaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-! # Affine Chart Pullback -/

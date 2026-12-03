@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPolarizedSubdivision
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZThird
-import mathematical_physics.continuum_coulomb.quantum.QubitThirdPhased
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPolarizedSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZThird
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitThirdPhased
 
 namespace OAI
 

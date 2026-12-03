@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedDonorNumeral
-import hierarchy.DescentMeasuredHaloChart
-import hierarchy.DescentParentLocalRank
-import hierarchy.DescentOrdinaryRankBanks
+import Hierarchy.DescentDatedDonorNumeral
+import Hierarchy.DescentMeasuredHaloChart
+import Hierarchy.DescentParentLocalRank
+import Hierarchy.DescentOrdinaryRankBanks
 
 namespace OAI
 /-! # Selecting the old node's local donor rank from the measured receiver header -/

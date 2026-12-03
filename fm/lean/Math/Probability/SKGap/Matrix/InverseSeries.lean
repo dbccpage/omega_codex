@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.WordPartnerContraction
-import probability.sk_gap.stability.OrdinaryCutLeft
+import Probability.SKGap.Matrix.WordPartnerContraction
+import Probability.SKGap.Stability.OrdinaryCutLeft
 
 namespace OAI
 

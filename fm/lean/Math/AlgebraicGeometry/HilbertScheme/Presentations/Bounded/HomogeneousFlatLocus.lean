@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.DegreeLoci
-import algebraic_geometry.hilbert_scheme.presentations.finite.DegreeFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.DegreeLoci
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.DegreeFlatness
 
 /-! # Homogeneous Flat Locus -/
 

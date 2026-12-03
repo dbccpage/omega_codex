@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.ClosedRestrictionTensor
-import number_theory.pi_exponent.geometry.ProjectiveSectionExtension
+import NumberTheory.PiExponent.Approximation.ClosedRestrictionTensor
+import NumberTheory.PiExponent.Geometry.ProjectiveSectionExtension
 
 namespace OAI
 

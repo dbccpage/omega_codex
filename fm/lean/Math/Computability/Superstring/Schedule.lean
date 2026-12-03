@@ -1,4 +1,4 @@
-import computability.superstring.Attachments
+import Computability.Superstring.Attachments
 
 namespace OAI
 

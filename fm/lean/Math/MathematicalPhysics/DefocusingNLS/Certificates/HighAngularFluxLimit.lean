@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularRayFlux
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularRayFlux
 
 namespace OAI
 

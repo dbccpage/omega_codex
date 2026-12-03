@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixCentralVectorTests
-import analysis.kadison_kastler.PairedMatrixProjection
+import Analysis.KadisonKastler.MatrixCentralVectorTests
+import Analysis.KadisonKastler.PairedMatrixProjection
 
 namespace OAI
 

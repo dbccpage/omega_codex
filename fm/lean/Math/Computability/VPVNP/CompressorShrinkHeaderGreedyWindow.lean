@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockIndex
-import computability.vpvnp.CompressorScriptWindow
+import Computability.VPVNP.CompressorBlockIndex
+import Computability.VPVNP.CompressorScriptWindow
 
 /-! # The nine initial visits in each shrinking substep
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PrincipalChebyshevEstimate
-import number_theory.ostmann.zero_density.SmoothPrincipalPNTBridge
+import NumberTheory.Ostmann.ZeroDensity.PrincipalChebyshevEstimate
+import NumberTheory.Ostmann.ZeroDensity.SmoothPrincipalPNTBridge
 
 namespace OAI
 

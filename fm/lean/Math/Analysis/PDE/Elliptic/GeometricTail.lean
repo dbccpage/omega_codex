@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.MeasureDecay
+import Analysis.PDE.Elliptic.MeasureDecay
 
 open Set BoxIntegral _root_.MeasureTheory
 open scoped ENNReal

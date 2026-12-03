@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.NormPowerVariableWeightControl
-import geometry.smooth_yau.nodal_measure.ExistsSupportedBoxNodalQuasimodes
+import Geometry.SmoothYau.Estimates.NormPowerVariableWeightControl
+import Geometry.SmoothYau.NodalMeasure.ExistsSupportedBoxNodalQuasimodes
 
 namespace OAI
 

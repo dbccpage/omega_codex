@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.FiniteFreeTrace
+import RepresentationTheory.RestrictedTilting.FiniteFreeTrace
 
 namespace OAI
 

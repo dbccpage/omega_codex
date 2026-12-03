@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.SmallContextCoordinates
-import combinatorics.contingency_tables.sampling.FirstPaperContextChildren
-import combinatorics.contingency_tables.sampling.SmallContextCount
+import Combinatorics.ContingencyTables.Sampling.SmallContextCoordinates
+import Combinatorics.ContingencyTables.Sampling.FirstPaperContextChildren
+import Combinatorics.ContingencyTables.Sampling.SmallContextCount
 
 namespace OAI
 

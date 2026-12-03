@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialSequenceQuotient
-import analysis.kadison_kastler.UltrafilterDiagonal
+import Analysis.KadisonKastler.TracialSequenceQuotient
+import Analysis.KadisonKastler.UltrafilterDiagonal
 
 namespace OAI
 

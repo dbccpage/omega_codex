@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_topology.products.SimplexFaceIdentities
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicTopology.Products.SimplexFaceIdentities
 
 /-! # Cap -/
 

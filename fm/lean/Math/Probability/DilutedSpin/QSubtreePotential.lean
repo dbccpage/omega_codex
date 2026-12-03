@@ -1,5 +1,5 @@
-import probability.diluted_spin.FiniteEncoding
-import probability.diluted_spin.SubsetTree
+import Probability.DilutedSpin.FiniteEncoding
+import Probability.DilutedSpin.SubsetTree
 
 namespace OAI
 

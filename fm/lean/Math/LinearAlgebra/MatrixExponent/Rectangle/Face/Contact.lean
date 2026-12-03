@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_exponent.rectangle.Support
-import linear_algebra.matrix_exponent.UpperBound
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixExponent.Rectangle.Support
+import LinearAlgebra.MatrixExponent.UpperBound
 import Mathlib.Analysis.Convex.Continuous
-import linear_algebra.matrix_exponent.rectangle.profile.Scale
-import linear_algebra.matrix_exponent.rectangle.minimum.FaceZero
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Scale
+import LinearAlgebra.MatrixExponent.Rectangle.Minimum.FaceZero
 import Mathlib.Topology.Order.Monotone
 
 section

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketMiddle
-import hierarchy.TaggedWidePadding
+import Hierarchy.TaggedWirePacketMiddle
+import Hierarchy.TaggedWidePadding
 
 namespace OAI
 /-! # Zero extension of the actual two-sided role words of a signed repair -/

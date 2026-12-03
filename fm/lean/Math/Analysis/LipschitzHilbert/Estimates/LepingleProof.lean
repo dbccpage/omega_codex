@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.RealFiniteVariation
-import analysis.lipschitz_hilbert.estimates.LepingleIntervals
+import Analysis.LipschitzHilbert.Estimates.RealFiniteVariation
+import Analysis.LipschitzHilbert.Estimates.LepingleIntervals
 
 namespace OAI
 

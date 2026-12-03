@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.IntrinsicKahlerAdjoint
-import algebraic_geometry.divisor_class.chern.holomorphic.AntiMultiplication
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.IntrinsicKahlerAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AntiMultiplication
 
 /-! # Adjoint Frame Covector -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedFields
-import computability.border_vnp.PackedBankEmit
+import Computability.BorderVNP.PackedInheritedFields
+import Computability.BorderVNP.PackedBankEmit
 
 /-! # A shared operand type for the sparse records of heterogeneous seed sites -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.bubble.Moments
-import geometry.cat0_fillings.transport.Integrals
-import geometry.cat0_fillings.transport.Cauchy
+import Geometry.CAT0Fillings.Bubble.Moments
+import Geometry.CAT0Fillings.Transport.Integrals
+import Geometry.CAT0Fillings.Transport.Cauchy
 
 namespace OAI
 

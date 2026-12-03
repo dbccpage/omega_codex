@@ -1,5 +1,5 @@
-import combinatorics.crossing.FiniteCircleCoordinates
-import combinatorics.crossing.PhysicalSpokeAveraging
+import Combinatorics.Crossing.FiniteCircleCoordinates
+import Combinatorics.Crossing.PhysicalSpokeAveraging
 
 namespace OAI
 

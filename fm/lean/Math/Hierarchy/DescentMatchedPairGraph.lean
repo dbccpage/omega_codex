@@ -1,5 +1,5 @@
-import hierarchy.DescentMatchedPairRead
-import hierarchy.DescentPackLabels
+import Hierarchy.DescentMatchedPairRead
+import Hierarchy.DescentPackLabels
 
 namespace OAI
 /-! # Recovering the two original graph edges and four real sites of a physical pair -/

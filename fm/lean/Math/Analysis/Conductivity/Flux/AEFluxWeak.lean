@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.C1WeakDivergence
+import Analysis.Conductivity.Flux.C1WeakDivergence
 
 namespace OAI
 

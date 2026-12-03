@@ -1,8 +1,8 @@
-import computability.degree_rigidity.representation.SourceTheory
-import computability.degree_rigidity.set_models.NameEncoding
-import computability.degree_rigidity.syntax.FiniteTerm
-import computability.degree_rigidity.ordinal_codes.RankOrdinal
-import computability.degree_rigidity.set_models.NameExtension
+import Computability.DegreeRigidity.Representation.SourceTheory
+import Computability.DegreeRigidity.SetModels.NameEncoding
+import Computability.DegreeRigidity.Syntax.FiniteTerm
+import Computability.DegreeRigidity.OrdinalCodes.RankOrdinal
+import Computability.DegreeRigidity.SetModels.NameExtension
 
 namespace OAI
 

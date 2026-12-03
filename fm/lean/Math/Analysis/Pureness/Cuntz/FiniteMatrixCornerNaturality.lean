@@ -1,5 +1,5 @@
-import analysis.pureness.states.QuotientMatrixCornerLift
-import analysis.pureness.stabilization.MatrixEntries
+import Analysis.Pureness.States.QuotientMatrixCornerLift
+import Analysis.Pureness.Stabilization.MatrixEntries
 
 namespace OAI
 noncomputable section

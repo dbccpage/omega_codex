@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.BasePointFrame
-import number_theory.padic_hodge.integral_comparison.crystalline.LocalFramePoint
-import number_theory.padic_hodge.integral_comparison.TerminalModuleProjective
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallineCohomology
-import number_theory.padic_hodge.integral_comparison.module.SheafLinearSections
-import number_theory.padic_hodge.integral_comparison.truncated.WittFinite
-import number_theory.padic_hodge.integral_comparison.bounded.CohomologyTorsion
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.BasePointFrame
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.LocalFramePoint
+import NumberTheory.PadicHodge.IntegralComparison.TerminalModuleProjective
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafLinearSections
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.WittFinite
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.CohomologyTorsion
 
 /-! # Base Point Cohomology -/
 

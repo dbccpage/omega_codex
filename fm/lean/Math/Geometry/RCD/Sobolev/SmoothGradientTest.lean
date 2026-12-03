@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SmoothLocalLipschitz
-import geometry.rcd.sobolev.PhysicalBallMeasuredTests
+import Geometry.RCD.Sobolev.SmoothLocalLipschitz
+import Geometry.RCD.Sobolev.PhysicalBallMeasuredTests
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.VelocityCommutant
+import NumberTheory.DukePrimeDegree.Dynamics.VelocityCommutant
 
 namespace OAI
 

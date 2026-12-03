@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyScoreBound
-import probability.sk_barriers.scalar.TiltedExponentialSquare
+import Probability.SKBarriers.Hierarchy.HierarchyScoreBound
+import Probability.SKBarriers.Scalar.TiltedExponentialSquare
 
 namespace OAI
 

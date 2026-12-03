@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.MellinTransform
+import NumberTheory.Ostmann.Tree.MellinTransform
 
 namespace OAI
 

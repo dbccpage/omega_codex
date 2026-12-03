@@ -1,5 +1,5 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.TetrahedronSingular
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.TetrahedronSingular
 import Mathlib.Analysis.Convex.Contractible
 
 namespace OAI

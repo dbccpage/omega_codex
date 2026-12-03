@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReturnedFundedOpen
+import Computability.BorderVNP.DiagonalReturnedFundedOpen
 
 /-! # The header and dictionary width of the returned signed opener -/
 

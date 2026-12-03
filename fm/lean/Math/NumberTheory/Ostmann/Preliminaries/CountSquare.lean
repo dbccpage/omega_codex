@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.CountGrowth
-import number_theory.ostmann.preliminaries.PrimeBlock
-import number_theory.ostmann.preliminaries.PrimeBlockUpper
+import NumberTheory.Ostmann.Preliminaries.CountGrowth
+import NumberTheory.Ostmann.Preliminaries.PrimeBlock
+import NumberTheory.Ostmann.Preliminaries.PrimeBlockUpper
 
 namespace OAI
 

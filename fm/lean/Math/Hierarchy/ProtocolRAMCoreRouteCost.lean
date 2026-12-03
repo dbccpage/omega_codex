@@ -1,9 +1,9 @@
-import hierarchy.ProtocolRAMRowText
-import hierarchy.ProtocolRAMCoreRouteDirectory
-import hierarchy.ProtocolRAMCoreRouteBounds
-import hierarchy.ProtocolRAMBoughtCatalogueCost
-import hierarchy.ProtocolRAMBoughtCatalogueFits
-import hierarchy.ProtocolRAMCalendarHardware
+import Hierarchy.ProtocolRAMRowText
+import Hierarchy.ProtocolRAMCoreRouteDirectory
+import Hierarchy.ProtocolRAMCoreRouteBounds
+import Hierarchy.ProtocolRAMBoughtCatalogueCost
+import Hierarchy.ProtocolRAMBoughtCatalogueFits
+import Hierarchy.ProtocolRAMCalendarHardware
 
 namespace OAI
 /-! # Address, native clock and text bounds for the two route-directory scans -/

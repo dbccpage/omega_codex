@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ActualIntegerTransfer
-import number_theory.ostmann.construction.RemainingSupport
-import number_theory.ostmann.construction.RowDiagonal
+import NumberTheory.Ostmann.Construction.ActualIntegerTransfer
+import NumberTheory.Ostmann.Construction.RemainingSupport
+import NumberTheory.Ostmann.Construction.RowDiagonal
 
 namespace OAI
 

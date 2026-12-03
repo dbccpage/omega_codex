@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.Model
+import Combinatorics.Chromatic.Model
 
 namespace OAI
 

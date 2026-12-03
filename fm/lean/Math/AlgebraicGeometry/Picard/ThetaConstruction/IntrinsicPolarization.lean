@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicEndomorphisms
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RiemannForm
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicEndomorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RiemannForm
 
 /-! # Intrinsic Polarization -/
 

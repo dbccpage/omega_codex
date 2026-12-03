@@ -1,4 +1,4 @@
-import analysis.free_entropy.FlowSeparation
+import Analysis.FreeEntropy.FlowSeparation
 
 namespace OAI
 

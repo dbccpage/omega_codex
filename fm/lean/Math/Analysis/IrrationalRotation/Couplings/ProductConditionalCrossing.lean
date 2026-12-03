@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ProductConditionalKernels
-import analysis.irrational_rotation.product.OneCoordinateCrossing
+import Analysis.IrrationalRotation.Couplings.ProductConditionalKernels
+import Analysis.IrrationalRotation.Product.OneCoordinateCrossing
 
 namespace OAI
 

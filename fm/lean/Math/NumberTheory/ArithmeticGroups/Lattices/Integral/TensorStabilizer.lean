@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.MultilinearAction
-import number_theory.arithmetic_groups.lattices.StabilizerSaturation
-import number_theory.arithmetic_groups.lattices.LatticeFrameAction
+import NumberTheory.ArithmeticGroups.Lattices.MultilinearAction
+import NumberTheory.ArithmeticGroups.Lattices.StabilizerSaturation
+import NumberTheory.ArithmeticGroups.Lattices.LatticeFrameAction
 
 /-! # Tensor Stabilizer -/
 

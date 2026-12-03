@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedEarnedCalendarRates
-import hierarchy.DescentTerminalEarnedChipClock
-import hierarchy.DescentWalshDyadicBudget
+import Hierarchy.DescentNamedEarnedCalendarRates
+import Hierarchy.DescentTerminalEarnedChipClock
+import Hierarchy.DescentWalshDyadicBudget
 
 namespace OAI
 /-! # Price of the actual chip and terminal word program on the calibrated named shell -/

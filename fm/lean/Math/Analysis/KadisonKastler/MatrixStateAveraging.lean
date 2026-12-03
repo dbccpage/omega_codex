@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PreparedPairIrreducibility
-import analysis.kadison_kastler.PreparedPairState
+import Analysis.KadisonKastler.PreparedPairIrreducibility
+import Analysis.KadisonKastler.PreparedPairState
 
 namespace OAI
 

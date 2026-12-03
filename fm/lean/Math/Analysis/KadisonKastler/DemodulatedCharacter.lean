@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PoissonCharacter
-import analysis.kadison_kastler.PoissonProductEstimates
+import Analysis.KadisonKastler.PoissonCharacter
+import Analysis.KadisonKastler.PoissonProductEstimates
 
 namespace OAI
 

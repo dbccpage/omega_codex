@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.HigherBootstrap
+import Analysis.PDE.Dirichlet.Rough.Boundary.HigherBootstrap
 
 noncomputable section
 open Set Filter

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.presentation.TupleProducts
-import number_theory.padic_hodge.integral_comparison.free.PresentationSheafSections
-import number_theory.padic_hodge.integral_comparison.CoveringPresentationResolution
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.TupleProducts
+import NumberTheory.PadicHodge.IntegralComparison.Free.PresentationSheafSections
+import NumberTheory.PadicHodge.IntegralComparison.CoveringPresentationResolution
 
 /-! # Resolution Terms -/
 

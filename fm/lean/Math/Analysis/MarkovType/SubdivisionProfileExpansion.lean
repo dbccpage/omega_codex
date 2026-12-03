@@ -1,4 +1,4 @@
-import analysis.markov_type.SubdivisionProfileDefs
+import Analysis.MarkovType.SubdivisionProfileDefs
 import Mathlib.Algebra.BigOperators.Fin
 import Lean.Elab.Tactic.Omega
 

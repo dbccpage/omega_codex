@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.WeightedBezout
-import number_theory.pi_exponent.polynomials.PowerCoverBasis
+import NumberTheory.PiExponent.LocalAlgebra.WeightedBezout
+import NumberTheory.PiExponent.Polynomials.PowerCoverBasis
 
 namespace OAI
 

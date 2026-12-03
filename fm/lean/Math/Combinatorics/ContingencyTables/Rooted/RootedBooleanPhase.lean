@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedOracleAcceptance
-import combinatorics.contingency_tables.counting.CompanionBooleanPhase
+import Combinatorics.ContingencyTables.Rooted.RootedOracleAcceptance
+import Combinatorics.ContingencyTables.Counting.CompanionBooleanPhase
 
 namespace OAI
 

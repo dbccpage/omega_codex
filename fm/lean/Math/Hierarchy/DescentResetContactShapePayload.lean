@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPublicWordLookup
-import hierarchy.DescentContactSenderTicket
-import hierarchy.DescentContactCandidateShelf
+import Hierarchy.DescentResetPublicWordLookup
+import Hierarchy.DescentContactSenderTicket
+import Hierarchy.DescentContactCandidateShelf
 
 namespace OAI
 /-! # Actual directed endpoint shapes from short old root, socket and tree height -/

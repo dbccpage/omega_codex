@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.FreshAccrual
+import Combinatorics.SharpRamsey.Selection.FreshAccrual
 
 namespace OAI
 

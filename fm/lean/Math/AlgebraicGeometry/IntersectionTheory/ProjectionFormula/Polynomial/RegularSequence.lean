@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.regular.SequenceFlatBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Regular.SequenceFlatBaseChange
 import Mathlib.RingTheory.MvPolynomial.Ideal
 
 /-! # Regular Sequence -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.SupportFiniteType
-import algebraic_geometry.foundations.scheme.ClosedImmersionDimension
-import algebraic_geometry.foundations.scheme.SpecScalarTransport
+import AlgebraicGeometry.CycleClass.Geometric.SupportFiniteType
+import AlgebraicGeometry.Foundations.Scheme.ClosedImmersionDimension
+import AlgebraicGeometry.Foundations.Scheme.SpecScalarTransport
 import Mathlib.AlgebraicGeometry.FunctionField
 
 /-! # Support Affine Quotient -/

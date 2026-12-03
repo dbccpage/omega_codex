@@ -1,9 +1,9 @@
-import hierarchy.DescentIssuedMountedGoodAbsent
-import hierarchy.DescentIssuedMountedFallAbsent
-import hierarchy.DescentReachedBankPadding
-import hierarchy.DescentIssuedRangeRequests
-import hierarchy.DescentNamedOperandWordRoom
-import hierarchy.DescentRegisteredRangeRequests
+import Hierarchy.DescentIssuedMountedGoodAbsent
+import Hierarchy.DescentIssuedMountedFallAbsent
+import Hierarchy.DescentReachedBankPadding
+import Hierarchy.DescentIssuedRangeRequests
+import Hierarchy.DescentNamedOperandWordRoom
+import Hierarchy.DescentRegisteredRangeRequests
 
 namespace OAI
 /-! # The issued zero operand count of an occupied device with an empty node slot -/

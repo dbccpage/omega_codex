@@ -1,4 +1,4 @@
-import analysis.strict_means.BoxExtension
+import Analysis.StrictMeans.BoxExtension
 
 namespace OAI
 

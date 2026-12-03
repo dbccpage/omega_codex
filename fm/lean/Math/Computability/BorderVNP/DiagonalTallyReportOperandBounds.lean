@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyReportRanges
-import computability.border_vnp.DiagonalTallyReportReadExtent
+import Computability.BorderVNP.DiagonalTallyReportRanges
+import Computability.BorderVNP.DiagonalTallyReportReadExtent
 
 /-! # Arithmetic of every emitted count and shifted-use operand -/
 

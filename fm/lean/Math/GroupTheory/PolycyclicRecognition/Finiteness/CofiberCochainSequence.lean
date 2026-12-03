@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.CochainSuccessor
-import group_theory.polycyclic_recognition.algebra.RepCofiber
-import group_theory.polycyclic_recognition.finiteness.RepCochainMaps
+import GroupTheory.PolycyclicRecognition.Finiteness.CochainSuccessor
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Finiteness.RepCochainMaps
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 namespace OAI

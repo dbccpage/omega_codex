@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.KernelVelocityFrames
-import number_theory.duke_prime_degree.dynamics.VelocityRootProjection
+import NumberTheory.DukePrimeDegree.Dynamics.KernelVelocityFrames
+import NumberTheory.DukePrimeDegree.Dynamics.VelocityRootProjection
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

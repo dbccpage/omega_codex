@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.TreeNodeDepth
+import Probability.ParisiFinite.TreeNodeDepth
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianPrunedIncidence
+import MeasureTheory.Falconer.Slicing.GaussianPrunedIncidence
 
 namespace OAI
 

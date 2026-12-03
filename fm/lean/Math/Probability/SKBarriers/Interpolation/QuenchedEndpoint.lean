@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.interpolation.ZeroFieldEndpoint
-import probability.sk_barriers.calculus.CoordinateGaussianLaw
+import Probability.SKBarriers.Interpolation.ZeroFieldEndpoint
+import Probability.SKBarriers.Calculus.CoordinateGaussianLaw
 
 namespace OAI
 

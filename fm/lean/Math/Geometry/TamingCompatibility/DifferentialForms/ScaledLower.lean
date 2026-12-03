@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.PrincipalTransport
+import Geometry.TamingCompatibility.Elliptic.PrincipalTransport
 
 namespace OAI
 

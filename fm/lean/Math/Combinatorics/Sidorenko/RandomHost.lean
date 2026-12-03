@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Symmetrization
+import Combinatorics.Sidorenko.Symmetrization
 
 namespace OAI
 

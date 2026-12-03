@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.CompactParameterConvergence
-import mathematical_physics.boltzmann.branching.PublishedInputs
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Branching.CompactParameterConvergence
+import MathematicalPhysics.Boltzmann.Branching.PublishedInputs
+import MathematicalPhysics.Boltzmann.Model
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace

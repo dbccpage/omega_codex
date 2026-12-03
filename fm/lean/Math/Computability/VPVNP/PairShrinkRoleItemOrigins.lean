@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationResidentMapLoopExact
+import Computability.VPVNP.PairSimulationResidentMapLoopExact
 
 /-!
 # Resident map invariants with an arbitrary prepared origin

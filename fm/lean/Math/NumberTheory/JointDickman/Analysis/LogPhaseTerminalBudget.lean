@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.LogPhaseScale
+import NumberTheory.JointDickman.Analysis.LogPhaseScale
 
 namespace OAI
 

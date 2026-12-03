@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.EnvelopeOne
-import algebraic_geometry.crystalline.cohomology.finite.PDForms
-import algebraic_geometry.crystalline.cohomology.pd.DerivationCommutator
-import algebraic_geometry.crystalline.cohomology.OrderedPD
+import AlgebraicGeometry.Crystalline.Cohomology.EnvelopeOne
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.PDForms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DerivationCommutator
+import AlgebraicGeometry.Crystalline.Cohomology.OrderedPD
 import Mathlib.RingTheory.Kaehler.Polynomial
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 

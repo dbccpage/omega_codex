@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.barycentric.SectorDefinitions
-import geometry.cylinder_covering.radial.Coordinates
-import geometry.cylinder_covering.radial.SectorEuclidean
+import Geometry.CylinderCovering.Barycentric.SectorDefinitions
+import Geometry.CylinderCovering.Radial.Coordinates
+import Geometry.CylinderCovering.Radial.SectorEuclidean
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.estimates.ClippingTime
-import probability.ballisticity.renewal.ClippingPositiveNumbers
-import probability.ballisticity.estimates.SmallScaleTailMoment
+import Probability.Ballisticity.Estimates.ClippingTime
+import Probability.Ballisticity.Renewal.ClippingPositiveNumbers
+import Probability.Ballisticity.Estimates.SmallScaleTailMoment
 
 namespace OAI
 

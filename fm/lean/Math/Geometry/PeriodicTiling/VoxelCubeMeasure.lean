@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.VoxelGeometry
+import Geometry.PeriodicTiling.VoxelGeometry
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Measure.AEDisjoint
 

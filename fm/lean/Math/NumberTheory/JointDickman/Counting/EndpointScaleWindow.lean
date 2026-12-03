@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientWindow
+import NumberTheory.JointDickman.Counting.CoefficientWindow
 
 namespace OAI
 

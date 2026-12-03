@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.ArithmeticBins
+import NumberTheory.DirichletL.CubicSieve.ArithmeticBins
 
 namespace OAI
 

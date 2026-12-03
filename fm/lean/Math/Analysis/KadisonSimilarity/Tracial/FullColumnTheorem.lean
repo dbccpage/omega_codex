@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.FullColumns
-import analysis.kadison_similarity.derivation.CyclicApproximation
+import Analysis.KadisonSimilarity.Tracial.FullColumns
+import Analysis.KadisonSimilarity.Derivation.CyclicApproximation
 
 namespace OAI
 

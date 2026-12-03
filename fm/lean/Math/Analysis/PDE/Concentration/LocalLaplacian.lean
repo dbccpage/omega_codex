@@ -1,4 +1,4 @@
-import analysis.pde.concentration.WeakLaplacian
+import Analysis.PDE.Concentration.WeakLaplacian
 
 namespace OAI.Analysis.PDE.Concentration
 

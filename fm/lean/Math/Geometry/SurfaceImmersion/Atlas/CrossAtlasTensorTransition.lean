@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CrossAtlasJetRelation
-import geometry.surface_immersion.atlas.AtlasTensorTransition
+import Geometry.SurfaceImmersion.Atlas.CrossAtlasJetRelation
+import Geometry.SurfaceImmersion.Atlas.AtlasTensorTransition
 
 namespace OAI
 

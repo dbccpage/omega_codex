@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.RadialSquaredDistance
-import geometry.rcd.metric.VolumeBudget
+import Geometry.RCD.Harmonic.RadialSquaredDistance
+import Geometry.RCD.Metric.VolumeBudget
 
 namespace OAI
 

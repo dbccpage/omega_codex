@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.LocalSquare
+import Analysis.Fourier.SquareFunction.LocalSquare
 
 /-! Uniform finite geometric sums for the low and high scale ranges. -/
 

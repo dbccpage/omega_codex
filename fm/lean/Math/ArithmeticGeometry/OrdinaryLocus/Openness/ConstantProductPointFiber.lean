@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ConstantFamilyPointFiber
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantFamilyPointFiber
 
 /-! # Constant Product Point Fiber -/
 

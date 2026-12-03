@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreePhysicalEquation
-import mathematical_physics.defocusing_nls.profile.RadialFreeSlowLogarithm
-import mathematical_physics.defocusing_nls.profile.RadialFreeMatchingWronskian
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreePhysicalEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSlowLogarithm
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeMatchingWronskian
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.RayFamily
-import number_theory.dirichlet_l.RayQuotient
+import NumberTheory.DirichletL.Hecke.RayFamily
+import NumberTheory.DirichletL.RayQuotient
 
 namespace OAI
 

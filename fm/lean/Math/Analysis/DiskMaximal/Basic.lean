@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Model
+import Analysis.DiskMaximal.Model
 
 namespace OAI
 

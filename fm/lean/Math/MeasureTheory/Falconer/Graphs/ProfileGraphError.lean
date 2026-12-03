@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.ProfileGraphBudget
-import measure_theory.falconer.graphs.GraphEnergyError
-import measure_theory.falconer.graphs.DyadicRowCount
+import MeasureTheory.Falconer.Graphs.ProfileGraphBudget
+import MeasureTheory.Falconer.Graphs.GraphEnergyError
+import MeasureTheory.Falconer.Graphs.DyadicRowCount
 
 namespace OAI
 

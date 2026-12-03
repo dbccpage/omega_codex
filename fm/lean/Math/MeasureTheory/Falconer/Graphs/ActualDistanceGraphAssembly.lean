@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.ParentAbsoluteGraphAssembly
-import measure_theory.falconer.graphs.GraphOriginalGraphRemoval
+import MeasureTheory.Falconer.Graphs.ParentAbsoluteGraphAssembly
+import MeasureTheory.Falconer.Graphs.GraphOriginalGraphRemoval
 
 namespace OAI
 

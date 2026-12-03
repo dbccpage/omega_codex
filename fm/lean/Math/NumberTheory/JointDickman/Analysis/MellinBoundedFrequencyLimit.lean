@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinPrefixBound
-import number_theory.joint_dickman.amplification.UniformPrefixLimit
+import NumberTheory.JointDickman.Analysis.MellinPrefixBound
+import NumberTheory.JointDickman.Amplification.UniformPrefixLimit
 
 namespace OAI
 

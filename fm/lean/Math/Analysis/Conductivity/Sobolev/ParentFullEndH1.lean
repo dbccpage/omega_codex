@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalTestEnergy
-import analysis.conductivity.branching.ParentCompletedEndJet
-import analysis.conductivity.branching.ParentEndPartition
-import analysis.conductivity.variational.EndPartitionJet
+import Analysis.Conductivity.Variational.PhysicalTestEnergy
+import Analysis.Conductivity.Branching.ParentCompletedEndJet
+import Analysis.Conductivity.Branching.ParentEndPartition
+import Analysis.Conductivity.Variational.EndPartitionJet
 
 namespace OAI
 

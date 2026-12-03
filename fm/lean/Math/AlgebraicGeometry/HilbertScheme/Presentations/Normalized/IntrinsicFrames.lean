@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.FrameRestriction
-import algebraic_geometry.hilbert_scheme.presentations.projective.NormalizedTransitions
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.FrameRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.NormalizedTransitions
 
 /-! # Intrinsic Frames -/
 

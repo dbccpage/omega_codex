@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticGrowthProvider
-import number_theory.cubic_moment.estimates.IdealEulerExclusion
+import NumberTheory.CubicMoment.Transform.MetaplecticGrowthProvider
+import NumberTheory.CubicMoment.Estimates.IdealEulerExclusion
 
 namespace OAI
 

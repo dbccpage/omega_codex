@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.machines.PoweringRuntimeBudget
-import computability.directed_feedback.machines.FinalCNFTime
+import Computability.DirectedFeedback.Machines.PoweringRuntimeBudget
+import Computability.DirectedFeedback.Machines.FinalCNFTime
 
 namespace OAI
 

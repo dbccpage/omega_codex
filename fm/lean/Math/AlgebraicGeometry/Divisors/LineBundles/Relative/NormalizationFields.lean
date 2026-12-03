@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.relative.NormalizationLocal
-import algebraic_geometry.divisors.line_bundles.SpecFieldOf
+import AlgebraicGeometry.Divisors.LineBundles.Relative.NormalizationLocal
+import AlgebraicGeometry.Divisors.LineBundles.SpecFieldOf
 
 /-! # Normalization Fields -/
 

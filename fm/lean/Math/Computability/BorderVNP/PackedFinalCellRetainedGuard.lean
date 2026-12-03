@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFinalCellObservationTail
-import computability.border_vnp.CubePhysicalRetainedBottom
+import Computability.BorderVNP.PackedFinalCellObservationTail
+import Computability.BorderVNP.CubePhysicalRetainedBottom
 
 /-! # A placed guard recovers the birth work and the true incident words
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshFrontSquare
-import computability.near_square_root.PhysicalWalshCompileInteriorEnds
+import Computability.NearSquareRoot.PhysicalWalshFrontSquare
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorEnds
 
 /-! # Total and rate-sensitive executions of the same selected Walsh gate -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.PlaneAnchorComparison
-import analysis.riesz_rectifiability.kernel.AnchorPerturbation
+import Analysis.RieszRectifiability.Flatness.PlaneAnchorComparison
+import Analysis.RieszRectifiability.Kernel.AnchorPerturbation
 
 namespace OAI
 

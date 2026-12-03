@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.ArchimedeanGaussian
-import representation_theory.weil.unitary_splitting.RealGaussianPhase
-import representation_theory.weil.unitary_splitting.RealCharacter
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanGaussian
+import RepresentationTheory.Weil.UnitarySplitting.RealGaussianPhase
+import RepresentationTheory.Weil.UnitarySplitting.RealCharacter
 
 /-! # Archimedean Norm Gaussian -/
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.MetricDistance
+import Geometry.EinsteinFour.MetricDistance
 import Mathlib.Analysis.Calculus.Deriv.AffineMap
 
 namespace OAI

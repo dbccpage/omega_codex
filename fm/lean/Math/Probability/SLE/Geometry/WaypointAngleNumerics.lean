@@ -1,4 +1,4 @@
-import probability.sle.geometry.PublishedConformalExitLaw
+import Probability.SLE.Geometry.PublishedConformalExitLaw
 
 namespace OAI
 

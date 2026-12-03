@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.WeightedSumPos
+import Probability.ParisiFinite.WeightedSumPos
 
 namespace OAI
 

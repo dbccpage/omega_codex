@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.MetricReadBounds
+import Geometry.SurfaceImmersion.Atlas.MetricReadBounds
 
 namespace OAI
 

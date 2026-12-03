@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.entropy.EntropyBound
+import Probability.SKGap.Entropy.EntropyBound
 
 namespace OAI
 

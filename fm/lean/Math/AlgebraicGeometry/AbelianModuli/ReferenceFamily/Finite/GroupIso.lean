@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ConstantSectionsOn
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.GroupIsomorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConstantSectionsOn
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.GroupIsomorphisms
 
 /-! # Group Iso -/
 

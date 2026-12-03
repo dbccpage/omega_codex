@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPhysicalPinStart
-import computability.border_vnp.DiagonalNativeProfilePrefix
+import Computability.BorderVNP.DiagonalPhysicalPinStart
+import Computability.BorderVNP.DiagonalNativeProfilePrefix
 
 /-! # Parsing physical exterior and substituted-index fields before the private validation -/
 

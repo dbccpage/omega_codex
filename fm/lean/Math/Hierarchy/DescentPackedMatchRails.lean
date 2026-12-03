@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchOrdinary
-import hierarchy.DescentPackedMatchChooserFrame
+import Hierarchy.DescentPackedMatchOrdinary
+import Hierarchy.DescentPackedMatchChooserFrame
 
 namespace OAI
 /-! # The original signed and winner words retained by the chosen matcher -/

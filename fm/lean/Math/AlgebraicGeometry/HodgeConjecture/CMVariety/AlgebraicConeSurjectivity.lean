@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicFiniteConeFibers
-import geometry.complex_torus.riemann_projectivity.AnalyticCone
-import geometry.complex_torus.riemann_projectivity.AnalyticIrreducibilityEq
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicRegularCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicFiniteConeFibers
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticCone
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticIrreducibilityEq
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicRegularCone
 import Mathlib.Analysis.Normed.Module.Connected
 
 /-! # Algebraic Cone Surjectivity -/

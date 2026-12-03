@@ -1,4 +1,4 @@
-import analysis.henon_emden.Tails
+import Analysis.HenonEmden.Tails
 
 namespace OAI
 

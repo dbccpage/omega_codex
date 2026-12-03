@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.StratificationPointPartition
-import algebraic_geometry.complex_points.analytic.StratumSeparation
+import AlgebraicGeometry.ComplexPoints.Analytic.StratificationPointPartition
+import AlgebraicGeometry.ComplexPoints.Analytic.StratumSeparation
 
 /-! # Smooth Strata -/
 

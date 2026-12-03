@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.trajectories.IsolatedCancellation
-import probability.binary_sweep.conditional.PlacementAlternation
+import Probability.BinarySweep.Trajectories.IsolatedCancellation
+import Probability.BinarySweep.Conditional.PlacementAlternation
 
 namespace OAI
 

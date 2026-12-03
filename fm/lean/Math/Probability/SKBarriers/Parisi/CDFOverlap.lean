@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFTiltedStability
-import probability.sk_barriers.parisi.CDFSpinRegularity
-import probability.sk_barriers.parisi.CDFTerminalStability
+import Probability.SKBarriers.Parisi.CDFTiltedStability
+import Probability.SKBarriers.Parisi.CDFSpinRegularity
+import Probability.SKBarriers.Parisi.CDFTerminalStability
 
 namespace OAI
 

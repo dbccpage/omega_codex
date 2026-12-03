@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.pd.FormsTensor
-import algebraic_geometry.crystalline.cohomology.ExteriorCoordinate
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamGlobal
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormsTensor
+import AlgebraicGeometry.Crystalline.Cohomology.ExteriorCoordinate
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamGlobal
 
 /-! # Forms Tensor Naturality -/
 

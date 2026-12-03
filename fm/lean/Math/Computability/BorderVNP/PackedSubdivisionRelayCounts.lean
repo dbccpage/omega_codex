@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSubdivisionRelay
+import Computability.BorderVNP.PackedSubdivisionRelay
 
 /-! # Exact input and fiber cardinalities of an interior relay -/
 

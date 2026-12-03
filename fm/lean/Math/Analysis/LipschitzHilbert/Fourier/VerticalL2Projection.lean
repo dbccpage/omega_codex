@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.NormalizedBandProjection
-import analysis.lipschitz_hilbert.trees.SourceLatticePolarizationSpectrum
-import analysis.lipschitz_hilbert.estimates.ShortL2Operator
+import Analysis.LipschitzHilbert.Fourier.NormalizedBandProjection
+import Analysis.LipschitzHilbert.Trees.SourceLatticePolarizationSpectrum
+import Analysis.LipschitzHilbert.Estimates.ShortL2Operator
 
 namespace OAI
 

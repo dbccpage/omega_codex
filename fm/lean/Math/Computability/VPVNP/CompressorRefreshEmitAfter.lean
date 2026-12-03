@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRefreshPlacementEmission
-import computability.vpvnp.CompressorRefreshCoreBuild
-import computability.vpvnp.CompressorRefreshCopyGroup
-import computability.vpvnp.CompressorRefreshPayloadSpace
-import computability.vpvnp.CompressorDeterministicGroup
+import Computability.VPVNP.CompressorRefreshPlacementEmission
+import Computability.VPVNP.CompressorRefreshCoreBuild
+import Computability.VPVNP.CompressorRefreshCopyGroup
+import Computability.VPVNP.CompressorRefreshPayloadSpace
+import Computability.VPVNP.CompressorDeterministicGroup
 
 /-! # The canonical incidence and traversal output following a selected refresh -/
 

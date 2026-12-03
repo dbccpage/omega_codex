@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.BesselComparison
-import analysis.laughlin_fock.PolynomialPositivity
+import Analysis.LaughlinFock.BesselComparison
+import Analysis.LaughlinFock.PolynomialPositivity
 
 namespace OAI
 

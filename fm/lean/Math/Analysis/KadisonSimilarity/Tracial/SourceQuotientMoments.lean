@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.SourceMomentSequence
-import analysis.kadison_similarity.tracial.TracialUltrapowerHom
-import analysis.kadison_similarity.tracial.QuotientMomentLimit
+import Analysis.KadisonSimilarity.Tracial.SourceMomentSequence
+import Analysis.KadisonSimilarity.Tracial.TracialUltrapowerHom
+import Analysis.KadisonSimilarity.Tracial.QuotientMomentLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.ConditionalGaussianSquares
+import Probability.SKRatio.Matrices.ConditionalGaussianSquares
 
 namespace OAI
 

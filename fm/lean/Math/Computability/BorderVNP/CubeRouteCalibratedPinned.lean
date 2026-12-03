@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteRawHistogram
-import computability.border_vnp.CubeRouteCommonSchedules
-import computability.border_vnp.CubeRouteCalibratedPreparation
+import Computability.BorderVNP.CubeRouteRawHistogram
+import Computability.BorderVNP.CubeRouteCommonSchedules
+import Computability.BorderVNP.CubeRouteCalibratedPreparation
 
 /-! # Constructing the joint route on the actual pinned public schedule -/
 

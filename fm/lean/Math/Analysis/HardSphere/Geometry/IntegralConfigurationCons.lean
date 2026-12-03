@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.NormSqIntegral
-import analysis.hard_sphere.path_bounds.ConfigurationTailLp
+import Analysis.HardSphere.Geometry.NormSqIntegral
+import Analysis.HardSphere.PathBounds.ConfigurationTailLp
 
 namespace OAI
 

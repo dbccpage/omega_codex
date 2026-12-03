@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.CappedFold
-import combinatorics.k_median_recovery.encoding.LabelSize
-import combinatorics.k_median_recovery.branching.CompletionBound
-import combinatorics.k_median_recovery.machines.DeleteFold
+import Combinatorics.KMedianRecovery.Machines.CappedFold
+import Combinatorics.KMedianRecovery.Encoding.LabelSize
+import Combinatorics.KMedianRecovery.Branching.CompletionBound
+import Combinatorics.KMedianRecovery.Machines.DeleteFold
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizationPointBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardCanonicalBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferenceCartierRepresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizationPointBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardCanonicalBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferenceCartierRepresentation
 
 /-! # Character Point Base Change -/
 

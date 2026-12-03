@@ -1,6 +1,6 @@
-import analysis.cuntz.State
-import analysis.quasitrace.Defect
-import geometry.bundle_tests.Obstruction
+import Analysis.Cuntz.State
+import Analysis.Quasitrace.Defect
+import Geometry.BundleTests.Obstruction
 
 namespace OAI
 

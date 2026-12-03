@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.QuotientComplexPoints
-import algebraic_geometry.complex_points.analytic.PolynomialEvaluation
+import AlgebraicGeometry.Foundations.Scheme.QuotientComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialEvaluation
 import Mathlib.RingTheory.Nullstellensatz
 
 /-! # Presentation Complex Points -/

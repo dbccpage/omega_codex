@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.HomologyKernelCokernel
-import algebraic_geometry.intersection_theory.projection_formula.tor.SecondShift
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomologyKernelCokernel
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.SecondShift
 
 /-! # One Second -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ConstantPullbackNormalization
-import algebraic_geometry.comparison.betti.SingularGlobalNaturality
+import AlgebraicGeometry.Comparison.Betti.ConstantPullbackNormalization
+import AlgebraicGeometry.Comparison.Betti.SingularGlobalNaturality
 
 /-! # Singular Augmentation Naturality -/
 

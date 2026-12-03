@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.OpenPresentation
-import number_theory.padic_hodge.integral_comparison.crystalline.LocalAffine
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.Covers
-import number_theory.padic_hodge.integral_comparison.incoming.Image
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.OpenPresentation
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.LocalAffine
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.Covers
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.Image
 
 /-! # Presentation Cover -/
 

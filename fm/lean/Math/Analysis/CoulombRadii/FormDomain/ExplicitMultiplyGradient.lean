@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.localization.SmoothMultiplier
+import Analysis.CoulombRadii.Localization.SmoothMultiplier
 
 namespace OAI
 

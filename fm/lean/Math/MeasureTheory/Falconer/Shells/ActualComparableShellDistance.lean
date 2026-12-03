@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.ActualComparableShellRebin
-import measure_theory.falconer.geometry.SeparatedDistanceMaximum
+import MeasureTheory.Falconer.Shells.ActualComparableShellRebin
+import MeasureTheory.Falconer.Geometry.SeparatedDistanceMaximum
 
 namespace OAI
 

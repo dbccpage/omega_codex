@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointCutoffExhaustion
-import probability.sle.multipoint.MultipointActualPhases
+import Probability.SLE.Multipoint.MultipointCutoffExhaustion
+import Probability.SLE.Multipoint.MultipointActualPhases
 
 namespace OAI
 

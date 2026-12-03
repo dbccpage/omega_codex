@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.DualPicardAutomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.LevelRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
+import AlgebraicGeometry.PELModuli.IntegralModel.DualPicardAutomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.LevelRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
 
 /-! # Automorphism Equations -/
 

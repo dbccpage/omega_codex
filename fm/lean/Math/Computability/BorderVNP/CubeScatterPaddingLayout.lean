@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterCableAddress
-import computability.border_vnp.CubeCableHostScatter
+import Computability.BorderVNP.CubeScatterCableAddress
+import Computability.BorderVNP.CubeCableHostScatter
 
 /-! # Runtime header and arithmetic layout for the physical padding check -/
 

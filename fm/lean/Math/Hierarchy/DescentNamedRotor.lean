@@ -1,5 +1,5 @@
-import hierarchy.DescentTrivalentRotor
-import hierarchy.DescentNamedContact
+import Hierarchy.DescentTrivalentRotor
+import Hierarchy.DescentNamedContact
 
 namespace OAI
 /-! # Removing dummy binary coordinates at the actual physical rotor terminals -/

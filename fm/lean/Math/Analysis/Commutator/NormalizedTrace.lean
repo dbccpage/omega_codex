@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.ProjectionFaithfulFunctional
-import analysis.commutator.TraceDimension
-import analysis.commutator.DyadicDimensionNormal
+import Analysis.Commutator.ProjectionFaithfulFunctional
+import Analysis.Commutator.TraceDimension
+import Analysis.Commutator.DyadicDimensionNormal
 
 namespace OAI
 

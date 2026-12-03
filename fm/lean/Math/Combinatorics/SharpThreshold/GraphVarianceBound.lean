@@ -1,9 +1,9 @@
-import combinatorics.sharp_threshold.Probability
-import combinatorics.sharp_threshold.FourierVariance
-import combinatorics.sharp_threshold.FourierDirichlet
-import combinatorics.sharp_threshold.BlockSize
-import combinatorics.sharp_threshold.VarianceReduction
-import combinatorics.sharp_threshold.GraphBlockAverage
+import Combinatorics.SharpThreshold.Probability
+import Combinatorics.SharpThreshold.FourierVariance
+import Combinatorics.SharpThreshold.FourierDirichlet
+import Combinatorics.SharpThreshold.BlockSize
+import Combinatorics.SharpThreshold.VarianceReduction
+import Combinatorics.SharpThreshold.GraphBlockAverage
 
 namespace OAI
 

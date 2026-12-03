@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionConeGraph
+import Analysis.RieszRectifiability.Projections.ProjectionConeGraph
 
 namespace OAI
 

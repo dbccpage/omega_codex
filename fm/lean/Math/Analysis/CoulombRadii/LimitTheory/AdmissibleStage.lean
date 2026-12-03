@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.limit_theory.TailFinish
+import Analysis.CoulombRadii.LimitTheory.TailFinish
 
 namespace OAI
 

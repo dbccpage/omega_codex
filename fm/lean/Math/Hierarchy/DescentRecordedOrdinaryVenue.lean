@@ -1,8 +1,8 @@
-import hierarchy.DescentStageVenuePaidPages
-import hierarchy.DescentReachedPaidFundedReturn
-import hierarchy.DescentReachedOrdinaryReturn
-import hierarchy.DescentOrdinaryVenueProof
-import hierarchy.DescentStageVenueAny
+import Hierarchy.DescentStageVenuePaidPages
+import Hierarchy.DescentReachedPaidFundedReturn
+import Hierarchy.DescentReachedOrdinaryReturn
+import Hierarchy.DescentOrdinaryVenueProof
+import Hierarchy.DescentStageVenueAny
 
 namespace OAI
 /-! # The genuine clipped funds, presence, signed and peer fields in one next ordinary venue -/

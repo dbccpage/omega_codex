@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.curvature.IntrinsicCurvature
-import geometry.isometric_immersion.calculus.HessianCommutator
+import Geometry.IsometricImmersion.Curvature.IntrinsicCurvature
+import Geometry.IsometricImmersion.Calculus.HessianCommutator
 import Mathlib.Tactic.LinearCombination
 
 namespace OAI

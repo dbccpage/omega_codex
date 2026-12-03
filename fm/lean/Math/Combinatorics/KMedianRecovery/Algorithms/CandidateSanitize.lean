@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.BranchBalls
-import combinatorics.k_median_recovery.sampling.MetricBestProbability
-import combinatorics.k_median_recovery.encoding.FinSetDecode
+import Combinatorics.KMedianRecovery.Branching.BranchBalls
+import Combinatorics.KMedianRecovery.Sampling.MetricBestProbability
+import Combinatorics.KMedianRecovery.Encoding.FinSetDecode
 
 namespace OAI
 

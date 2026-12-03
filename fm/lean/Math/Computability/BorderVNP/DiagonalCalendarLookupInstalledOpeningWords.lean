@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarLookupOpeningWords
-import computability.border_vnp.DiagonalSelectedLookupExterior
+import Computability.BorderVNP.DiagonalCalendarLookupOpeningWords
+import Computability.BorderVNP.DiagonalSelectedLookupExterior
 
 /-! # Native opening words at each installed lookup exterior -/
 

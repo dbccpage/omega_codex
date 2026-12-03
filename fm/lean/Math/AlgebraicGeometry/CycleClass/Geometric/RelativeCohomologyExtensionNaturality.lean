@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCochainTriple
-import algebraic_geometry.cycle_class.geometric.RelativeCochainFunctoriality
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainTriple
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainFunctoriality
 
 /-! # Relative Cohomology Extension Naturality -/
 

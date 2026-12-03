@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RegularWeightCap
+import NumberTheory.JointDickman.Amplification.RegularWeightCap
 
 namespace OAI
 

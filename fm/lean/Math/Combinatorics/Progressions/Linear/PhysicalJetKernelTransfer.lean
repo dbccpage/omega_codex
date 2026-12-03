@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PhysicalJetTentSampling
+import Combinatorics.Progressions.Sampling.PhysicalJetTentSampling
 
 namespace OAI
 

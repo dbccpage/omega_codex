@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.GlobalFunctions
-import algebraic_geometry.pel_moduli.integral_model.picard.ModuleHomSheaf
-import algebraic_geometry.pel_moduli.integral_model.picard.FaithfulLinePullback
-import arithmetic_geometry.ordinary_locus.openness.ModulePullbackOpen
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.GlobalFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ModuleHomSheaf
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.FaithfulLinePullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModulePullbackOpen
 
 /-! # Faithful Pullback Unit -/
 

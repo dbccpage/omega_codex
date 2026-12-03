@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicRelativeJoined
-import computability.border_vnp.ShortenPublicDirectoryOccupancy
+import Computability.BorderVNP.ShortenPublicRelativeJoined
+import Computability.BorderVNP.ShortenPublicDirectoryOccupancy
 
 /-! # The physical site, pointer and charge banks on the next classifier's input -/
 

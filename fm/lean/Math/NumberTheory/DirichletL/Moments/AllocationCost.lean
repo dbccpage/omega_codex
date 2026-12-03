@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SourceLiveColumn
+import NumberTheory.DirichletL.Moments.SourceLiveColumn
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRegisteredPrograms
-import hierarchy.DescentOrdinaryMarkShapeRate
+import Hierarchy.DescentNamedRegisteredPrograms
+import Hierarchy.DescentOrdinaryMarkShapeRate
 
 namespace OAI
 /-! The registered mark uses the donor's original lane width and the signed successor's lane width. -/

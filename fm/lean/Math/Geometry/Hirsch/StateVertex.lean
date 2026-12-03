@@ -1,4 +1,4 @@
-import geometry.hirsch.Signatures
+import Geometry.Hirsch.Signatures
 
 noncomputable section
 

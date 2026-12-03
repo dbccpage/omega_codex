@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.NormalizedIntersectionFiniteVolume
-import number_theory.arithmetic_groups.lattices.OrthogonalSiegelBruhatReduction
+import NumberTheory.ArithmeticGroups.Lattices.NormalizedIntersectionFiniteVolume
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalSiegelBruhatReduction
 
 /-! # Translated Intersection Finite Volume -/
 

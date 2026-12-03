@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryPairBulkTransportAssigned
-import number_theory.ostmann.arithmetic.HistorySignedDecodeSupportedIntegral
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorCRT
-import number_theory.ostmann.arithmetic.HistorySignedXiTransportBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkTransportAssigned
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeSupportedIntegral
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorCRT
+import NumberTheory.Ostmann.Arithmetic.HistorySignedXiTransportBasic
 
 namespace OAI
 

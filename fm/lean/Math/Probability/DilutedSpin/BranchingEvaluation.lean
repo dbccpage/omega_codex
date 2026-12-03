@@ -1,4 +1,4 @@
-import probability.diluted_spin.ProductTower
+import Probability.DilutedSpin.ProductTower
 
 namespace OAI
 

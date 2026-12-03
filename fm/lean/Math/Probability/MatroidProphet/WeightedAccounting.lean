@@ -1,4 +1,4 @@
-import probability.matroid_prophet.Constants
+import Probability.MatroidProphet.Constants
 import Mathlib.Algebra.Order.Field.GeomSum
 import Mathlib.Data.Finset.Max
 import Mathlib.Algebra.Order.BigOperators.Group.Finset

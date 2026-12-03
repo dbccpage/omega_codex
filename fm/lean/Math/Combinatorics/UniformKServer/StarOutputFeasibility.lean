@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarOutputData
+import Combinatorics.UniformKServer.StarOutputData
 
 namespace OAI
 

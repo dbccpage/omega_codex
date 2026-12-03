@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalChosenTallyCapacity
-import computability.border_vnp.DiagonalSignedReceivedScale
+import Computability.BorderVNP.DiagonalChosenTallyCapacity
+import Computability.BorderVNP.DiagonalSignedReceivedScale
 
 /-! # Length bounds for every marked report on the chosen signed grid -/
 

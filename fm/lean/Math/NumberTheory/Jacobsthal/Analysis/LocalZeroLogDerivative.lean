@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.UniformDirichletBasepoint
+import NumberTheory.Jacobsthal.Primes.UniformDirichletBasepoint
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.WeightedSectionError
-import group_theory.polycyclic_recognition.geometry.SequenceWeightedSectionError
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedSectionError
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceWeightedSectionError
 
 namespace OAI
 

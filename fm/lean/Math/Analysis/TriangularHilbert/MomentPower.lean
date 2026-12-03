@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.CyclicDensity
+import Analysis.TriangularHilbert.CyclicDensity
 
 namespace OAI
 

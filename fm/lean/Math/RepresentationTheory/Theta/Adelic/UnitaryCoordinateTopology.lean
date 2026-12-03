@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.UnitaryBasisCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.UnitaryBasisCoordinates
 
 /-! # Unitary Coordinate Topology -/
 

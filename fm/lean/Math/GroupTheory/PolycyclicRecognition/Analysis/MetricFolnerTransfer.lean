@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.MetricFolnerVolume
-import group_theory.polycyclic_recognition.analysis.SourceMetricFolner
-import group_theory.polycyclic_recognition.analysis.FolnerRatio
+import GroupTheory.PolycyclicRecognition.Analysis.MetricFolnerVolume
+import GroupTheory.PolycyclicRecognition.Analysis.SourceMetricFolner
+import GroupTheory.PolycyclicRecognition.Analysis.FolnerRatio
 import Mathlib.MeasureTheory.Measure.Real
 
 namespace OAI

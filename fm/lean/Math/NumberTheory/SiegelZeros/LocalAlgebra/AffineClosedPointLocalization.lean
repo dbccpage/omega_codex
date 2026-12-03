@@ -2,8 +2,8 @@ import Mathlib.RingTheory.FiniteType
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.RingTheory.Localization.LocalizationLocalization
-import number_theory.siegel_zeros.local_algebra.TriangularLocalParametersTransport
-import number_theory.siegel_zeros.structure.SplitClosedPointCompatibility
+import NumberTheory.SiegelZeros.LocalAlgebra.TriangularLocalParametersTransport
+import NumberTheory.SiegelZeros.Structure.SplitClosedPointCompatibility
 
 namespace OAI
 

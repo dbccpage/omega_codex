@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.RingTheory.SimpleRing.Basic
 import Mathlib.Algebra.CharP.Algebra
-import algebra.finitistic.selection.FiniteQuotient
-import algebra.finitistic.selection.GroupSelection
+import Algebra.Finitistic.Selection.FiniteQuotient
+import Algebra.Finitistic.Selection.GroupSelection
 
 namespace OAI
 open scoped commutatorElement

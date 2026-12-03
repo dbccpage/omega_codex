@@ -1,6 +1,6 @@
-import analysis.nonexpansive.CommonTerminal
-import analysis.nonexpansive.TerminalSequence
-import analysis.nonexpansive.Basic
+import Analysis.Nonexpansive.CommonTerminal
+import Analysis.Nonexpansive.TerminalSequence
+import Analysis.Nonexpansive.Basic
 
 namespace OAI
 

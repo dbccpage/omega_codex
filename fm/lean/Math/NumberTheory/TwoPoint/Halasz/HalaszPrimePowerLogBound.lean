@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPositiveLog
-import number_theory.two_point.bounds.ThetaLogError
+import NumberTheory.TwoPoint.Halasz.HalaszPositiveLog
+import NumberTheory.TwoPoint.Bounds.ThetaLogError
 import Mathlib.NumberTheory.Chebyshev
 
 namespace OAI

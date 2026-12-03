@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryStageResult
+import ThreeFlat.RAM.HistoryStageResult
 
 namespace OAI
 /-! # The real bounded-join hub, link and operand tables -/

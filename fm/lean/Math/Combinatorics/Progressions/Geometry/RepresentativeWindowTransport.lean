@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RepresentativeWindowPatch
-import combinatorics.progressions.lattices.CRTIntegerRepresentative
-import combinatorics.progressions.lattices.IntegerRepresentativeFraction
+import Combinatorics.Progressions.Estimates.RepresentativeWindowPatch
+import Combinatorics.Progressions.Lattices.CRTIntegerRepresentative
+import Combinatorics.Progressions.Lattices.IntegerRepresentativeFraction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.SubfunctorChart
+import AlgebraicGeometry.FormalGeometry.Completion.SubfunctorChart
 import Mathlib.AlgebraicGeometry.Sites.Representability
 
 /-! # Subfunctor Scheme Gluing -/

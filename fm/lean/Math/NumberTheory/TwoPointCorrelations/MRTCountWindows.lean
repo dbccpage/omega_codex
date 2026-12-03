@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTCofactorWindow
+import NumberTheory.TwoPointCorrelations.MRTCofactorWindow
 
 namespace OAI
 

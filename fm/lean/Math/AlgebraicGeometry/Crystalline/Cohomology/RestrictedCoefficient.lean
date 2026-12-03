@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.ZariskiOpenModules
-import algebraic_geometry.crystalline.cohomology.CoefficientResolution
-import algebraic_geometry.crystalline.cohomology.ExactInjective
-import algebraic_geometry.crystalline.cohomology.cech.Cover
+import AlgebraicGeometry.Crystalline.Cohomology.ZariskiOpenModules
+import AlgebraicGeometry.Crystalline.Cohomology.CoefficientResolution
+import AlgebraicGeometry.Crystalline.Cohomology.ExactInjective
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Cover
 
 /-! # Restricted Coefficient -/
 

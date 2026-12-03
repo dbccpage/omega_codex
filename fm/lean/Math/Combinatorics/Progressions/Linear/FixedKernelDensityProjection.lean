@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PhysicalRowsSiteReconstruction
-import combinatorics.progressions.lattices.IntegerPeriodPivot
+import Combinatorics.Progressions.Estimates.PhysicalRowsSiteReconstruction
+import Combinatorics.Progressions.Lattices.IntegerPeriodPivot
 
 namespace OAI
 

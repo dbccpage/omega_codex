@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarInheritedRange
-import hierarchy.DescentResetSelectedPrimaryRange
-import hierarchy.DescentRetainedAssignedDigits
+import Hierarchy.DescentCalendarInheritedRange
+import Hierarchy.DescentResetSelectedPrimaryRange
+import Hierarchy.DescentRetainedAssignedDigits
 
 namespace OAI
 /-! # The acquired reset menu emits the inherited original range digits -/

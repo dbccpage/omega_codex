@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.IntegerAffineResidues
-import combinatorics.progressions.linear.AllocatedKernelPrimitiveBudget
+import Combinatorics.Progressions.Lattices.IntegerAffineResidues
+import Combinatorics.Progressions.Linear.AllocatedKernelPrimitiveBudget
 
 namespace OAI
 

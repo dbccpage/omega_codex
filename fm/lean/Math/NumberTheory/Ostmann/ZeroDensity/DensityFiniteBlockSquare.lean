@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityBlockCauchy
+import NumberTheory.Ostmann.ZeroDensity.DensityBlockCauchy
 
 namespace OAI
 

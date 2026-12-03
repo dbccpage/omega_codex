@@ -1,4 +1,4 @@
-import information_theory.entanglement.TraceInstrument
+import InformationTheory.Entanglement.TraceInstrument
 
 namespace OAI
 

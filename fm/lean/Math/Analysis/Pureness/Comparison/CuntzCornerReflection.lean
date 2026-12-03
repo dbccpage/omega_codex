@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.ComparisonCornerCompression
+import Analysis.Pureness.Comparison.ComparisonCornerCompression
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

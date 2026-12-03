@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.LineBundleFrameCocycle
+import NumberTheory.PiExponent.Geometry.LineBundleFrameCocycle
 
 namespace OAI
 

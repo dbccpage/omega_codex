@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.WickContraction
-import linear_algebra.spectral_books.fermion.WickKernel
+import LinearAlgebra.SpectralBooks.Fermion.WickContraction
+import LinearAlgebra.SpectralBooks.Fermion.WickKernel
 
 /-! # Reverse Laurent expansion of a truncated contraction
 

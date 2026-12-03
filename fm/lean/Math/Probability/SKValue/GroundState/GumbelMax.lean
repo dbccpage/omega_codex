@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.ground_state.RotatedCoefficients
-import probability.sk_value.ground_state.ExponentialMoments
+import Probability.SKValue.GroundState.RotatedCoefficients
+import Probability.SKValue.GroundState.ExponentialMoments
 
 namespace OAI
 

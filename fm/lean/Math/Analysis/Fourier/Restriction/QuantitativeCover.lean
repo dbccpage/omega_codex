@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Branching
+import Analysis.Fourier.Restriction.Branching
 
 noncomputable section
 namespace OAI.Analysis.Fourier.Restriction

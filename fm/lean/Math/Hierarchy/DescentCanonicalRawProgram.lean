@@ -1,6 +1,6 @@
-import hierarchy.DescentCanonicalPeerGeometry
-import hierarchy.DescentResetPeerOldReadings
-import hierarchy.DescentCanonicalFrontScene
+import Hierarchy.DescentCanonicalPeerGeometry
+import Hierarchy.DescentResetPeerOldReadings
+import Hierarchy.DescentCanonicalFrontScene
 
 namespace OAI
 /-! # The calendar prints the same private, two signed and trunk probes as the attained reset -/

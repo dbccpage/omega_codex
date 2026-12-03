@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.FixedResidueReduction
+import NumberTheory.JointDickman.Probability.FixedResidueReduction
 
 namespace OAI
 

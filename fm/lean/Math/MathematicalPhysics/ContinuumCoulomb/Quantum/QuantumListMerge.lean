@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListGraph
 import Mathlib.Data.List.Nodup
 import Mathlib.Data.List.ProdSigma
 

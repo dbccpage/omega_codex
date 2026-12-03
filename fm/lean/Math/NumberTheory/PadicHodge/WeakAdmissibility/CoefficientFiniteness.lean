@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.WittFinite
-import number_theory.padic_hodge.weak_admissibility.UnramifiedCoefficients
+import NumberTheory.PadicHodge.WeakAdmissibility.WittFinite
+import NumberTheory.PadicHodge.WeakAdmissibility.UnramifiedCoefficients
 
 /-! # Coefficient Finiteness -/
 

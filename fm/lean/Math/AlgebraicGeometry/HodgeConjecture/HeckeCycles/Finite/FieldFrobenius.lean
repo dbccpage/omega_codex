@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EndTransportCM
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupBaseChange
-import algebraic_geometry.formal_geometry.completion.Frobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EndTransportCM
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.Frobenius
 
 /-! # Field Frobenius -/
 

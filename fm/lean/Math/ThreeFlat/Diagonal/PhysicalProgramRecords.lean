@@ -1,11 +1,11 @@
-import three_flat.diagonal.FixedTileCapacity
-import three_flat.diagonal.PhysicalBlockRecordBounds
-import three_flat.diagonal.PhysicalProgramLength
-import three_flat.diagonal.PhysicalShrinkFamily
-import three_flat.diagonal.PhysicalShrinkBase
-import three_flat.diagonal.PhysicalRefreshFamily
-import three_flat.diagonal.PhysicalRepeatWidth
-import three_flat.diagonal.ProgramDirectory
+import ThreeFlat.Diagonal.FixedTileCapacity
+import ThreeFlat.Diagonal.PhysicalBlockRecordBounds
+import ThreeFlat.Diagonal.PhysicalProgramLength
+import ThreeFlat.Diagonal.PhysicalShrinkFamily
+import ThreeFlat.Diagonal.PhysicalShrinkBase
+import ThreeFlat.Diagonal.PhysicalRefreshFamily
+import ThreeFlat.Diagonal.PhysicalRepeatWidth
+import ThreeFlat.Diagonal.ProgramDirectory
 
 namespace OAI
 /-! # Actual native row and symbol ordering in the complete shared history register -/

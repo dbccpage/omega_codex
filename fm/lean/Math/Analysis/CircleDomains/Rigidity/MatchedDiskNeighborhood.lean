@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.FiniteMatchedField
+import Analysis.CircleDomains.Rigidity.FiniteMatchedField
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

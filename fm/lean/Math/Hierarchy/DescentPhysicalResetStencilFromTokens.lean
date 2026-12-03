@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetPrimeReceipt
-import hierarchy.DescentPhysicalResetStencil
+import Hierarchy.DescentPhysicalResetPrimeReceipt
+import Hierarchy.DescentPhysicalResetStencil
 
 namespace OAI
 /-! # Reading the recorded graph on the public reset date's actual input banks -/

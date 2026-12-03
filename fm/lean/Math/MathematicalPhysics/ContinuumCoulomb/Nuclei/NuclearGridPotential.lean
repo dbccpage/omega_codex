@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.MoserGridPotential
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedGridError
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserGridPotential
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedGridError
 
 namespace OAI
 

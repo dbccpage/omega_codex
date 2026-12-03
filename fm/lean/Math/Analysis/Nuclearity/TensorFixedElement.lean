@@ -1,5 +1,5 @@
-import analysis.nuclearity.NuclearTensorFunctional
-import analysis.pure_infiniteness.AbelianPositiveFixer
+import Analysis.Nuclearity.NuclearTensorFunctional
+import Analysis.PureInfiniteness.AbelianPositiveFixer
 
 namespace OAI
 

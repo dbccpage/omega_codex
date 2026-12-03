@@ -1,4 +1,4 @@
-import computability.integer_multiplication.garden.Furrow
+import Computability.IntegerMultiplication.Garden.Furrow
 
 namespace OAI
 namespace Computability

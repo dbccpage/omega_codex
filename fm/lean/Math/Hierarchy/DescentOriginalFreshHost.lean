@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOriginalOperandSite
-import hierarchy.DescentFallbackRootSocket
+import Hierarchy.DescentResetOriginalOperandSite
+import Hierarchy.DescentFallbackRootSocket
 
 namespace OAI
 /-! # The physical site of each newly installed reset operand -/

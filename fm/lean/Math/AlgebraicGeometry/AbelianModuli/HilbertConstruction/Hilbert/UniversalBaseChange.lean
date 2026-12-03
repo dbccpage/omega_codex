@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.UniversalBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.FamilyFunctoriality
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ParameterEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.UniversalBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.FamilyFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ParameterEquivalence
 
 /-! # Universal Base Change -/
 

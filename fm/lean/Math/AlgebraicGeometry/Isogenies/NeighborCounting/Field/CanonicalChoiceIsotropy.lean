@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.field.CanonicalAlternation
-import algebraic_geometry.isogenies.neighbor_counting.ReducedCanonicalAdjoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsPerfectKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.CanonicalAlternation
+import AlgebraicGeometry.Isogenies.NeighborCounting.ReducedCanonicalAdjoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsPerfectKernel
 
 /-! # Canonical Choice Isotropy -/
 

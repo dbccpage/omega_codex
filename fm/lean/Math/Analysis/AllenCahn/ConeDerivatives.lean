@@ -1,4 +1,4 @@
-import analysis.allen_cahn.SechSpectrum
+import Analysis.AllenCahn.SechSpectrum
 
 namespace OAI
 

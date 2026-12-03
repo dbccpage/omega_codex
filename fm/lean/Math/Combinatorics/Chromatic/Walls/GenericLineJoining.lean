@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.LineOldTransport
+import Combinatorics.Chromatic.Walls.LineOldTransport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.CoordinateLanesDisjoint
-import probability.ballisticity.estimates.PrefixVariation
+import Probability.Ballisticity.Geometry.CoordinateLanesDisjoint
+import Probability.Ballisticity.Estimates.PrefixVariation
 
 namespace OAI
 

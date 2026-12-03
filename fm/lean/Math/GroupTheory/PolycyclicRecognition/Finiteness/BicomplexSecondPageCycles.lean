@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexFiniteHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexFiniteHomology
 
 namespace OAI
 

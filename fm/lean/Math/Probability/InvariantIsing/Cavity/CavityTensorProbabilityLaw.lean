@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityRotationArray
-import probability.invariant_ising.arrays.NSpinTensorFrozen
-import probability.invariant_ising.arrays.TensorDiagonalCGF
+import Probability.InvariantIsing.Cavity.CavityRotationArray
+import Probability.InvariantIsing.Arrays.NSpinTensorFrozen
+import Probability.InvariantIsing.Arrays.TensorDiagonalCGF
 
 namespace OAI
 

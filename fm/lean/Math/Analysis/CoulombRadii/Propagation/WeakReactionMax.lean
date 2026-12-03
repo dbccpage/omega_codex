@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.TfReaction
-import analysis.coulomb_radii.propagation.MaximumMollifier
+import Analysis.CoulombRadii.Propagation.TfReaction
+import Analysis.CoulombRadii.Propagation.MaximumMollifier
 
 namespace OAI
 

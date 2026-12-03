@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.LaurentIdealCoefficients
+import Combinatorics.Chromatic.Shuffle.LaurentIdealCoefficients
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.TensorSpectralComparison
-import computability.vpvnp.MotifWirePowers
-import computability.vpvnp.MotifOrdinarySum
-import computability.vpvnp.MotifSupplyEnergy
-import computability.vpvnp.MotifWidths
+import Computability.VPVNP.TensorSpectralComparison
+import Computability.VPVNP.MotifWirePowers
+import Computability.VPVNP.MotifOrdinarySum
+import Computability.VPVNP.MotifSupplyEnergy
+import Computability.VPVNP.MotifWidths
 
 /-!
 # Fixed base identities for wire motifs

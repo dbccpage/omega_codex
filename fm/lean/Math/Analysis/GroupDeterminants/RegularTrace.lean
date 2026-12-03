@@ -1,4 +1,4 @@
-import analysis.group_determinants.TransferAlgebra
+import Analysis.GroupDeterminants.TransferAlgebra
 
 namespace OAI
 

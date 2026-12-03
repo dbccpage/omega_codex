@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LowCommonBlock
-import number_theory.cubic_moment.estimates.CommonWeightSum
-import number_theory.cubic_moment.estimates.SmallBCommonSum
+import NumberTheory.CubicMoment.Estimates.LowCommonBlock
+import NumberTheory.CubicMoment.Estimates.CommonWeightSum
+import NumberTheory.CubicMoment.Estimates.SmallBCommonSum
 
 namespace OAI
 

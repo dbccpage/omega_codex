@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorHilbert
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorSeriesMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorHilbert
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorSeriesMatrix
 
 namespace OAI
 

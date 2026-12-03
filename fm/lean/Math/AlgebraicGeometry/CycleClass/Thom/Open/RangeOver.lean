@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.RangeSectionPullback
-import algebraic_geometry.cycle_class.thom.BaseSectionVectorChange
+import AlgebraicGeometry.CycleClass.Thom.Open.RangeSectionPullback
+import AlgebraicGeometry.CycleClass.Thom.BaseSectionVectorChange
 
 /-! # Range Over -/
 

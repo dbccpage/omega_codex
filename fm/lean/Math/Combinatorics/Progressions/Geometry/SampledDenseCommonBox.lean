@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.DenseSubboxCost
+import Combinatorics.Progressions.Estimates.DenseSubboxCost
 
 namespace OAI
 

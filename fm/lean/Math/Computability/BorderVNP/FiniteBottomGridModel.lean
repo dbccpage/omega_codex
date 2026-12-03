@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteBottomGridFactors
-import computability.border_vnp.FiniteBottomGridTables
-import computability.border_vnp.PackedBottomScalarValue
+import Computability.BorderVNP.FiniteBottomGridFactors
+import Computability.BorderVNP.FiniteBottomGridTables
+import Computability.BorderVNP.PackedBottomScalarValue
 
 /-! # Concrete finite-field bottom cells model the grouped physical grid
 

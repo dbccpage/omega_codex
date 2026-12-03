@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.StateExpectation
+import Probability.GaussianInformation.Dyadic.StateExpectation
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

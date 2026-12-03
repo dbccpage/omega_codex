@@ -1,5 +1,5 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.estimates.NativeBoundedVariablePatchExpansion
+import Combinatorics.Progressions.Estimates.NativeBoundedVariablePatchExpansion
 
 namespace OAI
 

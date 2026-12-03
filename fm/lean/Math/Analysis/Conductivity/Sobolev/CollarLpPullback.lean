@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.CollarMeasureTransport
-import analysis.conductivity.fourier.CollarAngularInverse
+import Analysis.Conductivity.Branching.CollarMeasureTransport
+import Analysis.Conductivity.Fourier.CollarAngularInverse
 
 namespace OAI
 

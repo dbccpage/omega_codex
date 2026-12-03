@@ -1,8 +1,8 @@
-import hierarchy.DescentIssuedCommonChart
-import hierarchy.DescentDonorPublicCounts
-import hierarchy.DescentIssuedDonorChart
-import hierarchy.DescentIssuedPanelRegister
-import hierarchy.DescentOrdinaryDonorRows
+import Hierarchy.DescentIssuedCommonChart
+import Hierarchy.DescentDonorPublicCounts
+import Hierarchy.DescentIssuedDonorChart
+import Hierarchy.DescentIssuedPanelRegister
+import Hierarchy.DescentOrdinaryDonorRows
 
 namespace OAI
 /-! # The bounded eleven-role donors of the actual chronological branch -/

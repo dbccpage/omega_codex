@@ -1,4 +1,4 @@
-import analysis.group_determinants.WeightedProjections
+import Analysis.GroupDeterminants.WeightedProjections
 
 namespace OAI
 

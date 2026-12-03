@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticFirstFrequencyCutoff
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstFrequencyCutoff
 
 namespace OAI
 

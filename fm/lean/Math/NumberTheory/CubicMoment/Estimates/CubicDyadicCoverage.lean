@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.CubicCoreCoverage
-import number_theory.cubic_moment.estimates.StructuredResidualFrequencies
-import number_theory.cubic_gram.CubeEstimates
+import NumberTheory.CubicMoment.Estimates.CubicCoreCoverage
+import NumberTheory.CubicMoment.Estimates.StructuredResidualFrequencies
+import NumberTheory.CubicGram.CubeEstimates
 
 namespace OAI
 

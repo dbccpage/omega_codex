@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ReceiverQCLM
+import Analysis.VlasovMaxwell.Retarded.ReceiverQCLM
 
 namespace OAI
 

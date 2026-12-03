@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideChordAperture
-import hierarchy.TaggedWidePadding
+import Hierarchy.TaggedWideChordAperture
+import Hierarchy.TaggedWidePadding
 
 namespace OAI
 /-! # The unique contiguous physical word shared by signed and routing gates -/

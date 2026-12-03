@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.nilpotent.Bounds
-import geometry.cylinder_covering.nilpotent.Counterexample
+import Geometry.CylinderCovering.Nilpotent.Bounds
+import Geometry.CylinderCovering.Nilpotent.Counterexample
 
 namespace OAI
 

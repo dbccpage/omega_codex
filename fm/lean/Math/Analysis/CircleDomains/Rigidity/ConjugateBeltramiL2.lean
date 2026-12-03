@@ -1,6 +1,6 @@
-import geometry.cannon.beltrami.MultiplyLp
-import analysis.circle_domains.rigidity.ConductivityContraction
-import analysis.circle_domains.sobolev.ComplexSobolevTransport
+import Geometry.Cannon.Beltrami.MultiplyLp
+import Analysis.CircleDomains.Rigidity.ConductivityContraction
+import Analysis.CircleDomains.Sobolev.ComplexSobolevTransport
 
 namespace OAI
 

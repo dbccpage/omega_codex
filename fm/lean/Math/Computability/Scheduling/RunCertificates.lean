@@ -1,4 +1,4 @@
-import computability.scheduling.FrameInvariants
+import Computability.Scheduling.FrameInvariants
 
 namespace OAI
 

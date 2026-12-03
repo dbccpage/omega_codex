@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomologyComposition
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomologyNatTrans
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomologyNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomologyComposition
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomologyNatTrans
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomologyNaturality
 
 /-! # Twisted Homology -/
 

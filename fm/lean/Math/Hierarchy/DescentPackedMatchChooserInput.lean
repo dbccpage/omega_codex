@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedCensusReturn
-import hierarchy.DescentPackedMatchingWords
+import Hierarchy.DescentPackedCensusReturn
+import Hierarchy.DescentPackedMatchingWords
 
 namespace OAI
 /-! # The chooser's fixed program and the predecessor words it actually reads -/

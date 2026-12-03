@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedTestUniformNormalizedComparison
+import Combinatorics.Progressions.Estimates.AllocatedTestUniformNormalizedComparison
 
 namespace OAI
 

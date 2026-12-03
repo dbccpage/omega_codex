@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.PrimePowerFourierError
+import NumberTheory.EgyptianFractions.PrimePowerFourierError
 
 namespace OAI
 noncomputable section

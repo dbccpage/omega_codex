@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.torus.AbelianModel
-import representation_theory.theta.geometric.torus.Manifold
-import representation_theory.theta.geometric.AlgebraicAction
+import RepresentationTheory.Theta.Geometric.Torus.AbelianModel
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
+import RepresentationTheory.Theta.Geometric.AlgebraicAction
 
 /-! # Hom -/
 

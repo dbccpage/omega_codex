@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainSuccessorCompressionActors
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainSuccessorCompressionActors
 
 namespace OAI
 

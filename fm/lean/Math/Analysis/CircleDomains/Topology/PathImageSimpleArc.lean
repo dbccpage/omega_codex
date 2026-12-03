@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.ArcNullImage
-import analysis.circle_domains.probability.PathHitLaws
-import analysis.circle_domains.uniformization.Conformal
+import Analysis.CircleDomains.Probability.ArcNullImage
+import Analysis.CircleDomains.Probability.PathHitLaws
+import Analysis.CircleDomains.Uniformization.Conformal
 import Mathlib.Topology.Connected.LocallyConnected
 import Mathlib.Topology.Separation.Hausdorff
 import Mathlib.Analysis.Convex.Topology

@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.IntegerResidues
-import number_theory.ordinary_correlations.high_trace.FreeResidues
-import number_theory.ordinary_correlations.high_trace.OrientedSubpathRefl
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntegerResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.OrientedSubpathRefl
 
 namespace OAI
 

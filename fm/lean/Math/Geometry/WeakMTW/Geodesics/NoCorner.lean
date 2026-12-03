@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.IntrinsicUniqueness
-import geometry.weak_mtw.coordinates.TwoPointSpeed
+import Geometry.WeakMTW.Geodesics.IntrinsicUniqueness
+import Geometry.WeakMTW.Coordinates.TwoPointSpeed
 
 namespace OAI
 

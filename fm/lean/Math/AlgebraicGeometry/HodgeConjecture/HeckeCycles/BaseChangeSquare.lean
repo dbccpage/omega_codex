@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChangeCoherence
-import number_theory.padic_hodge.geometric_comparison.Geometry
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChangeCoherence
+import NumberTheory.PadicHodge.GeometricComparison.Geometry
 
 /-! # Base Change Square -/
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideStack
-import hierarchy.TaggedDyadicBanks
+import Hierarchy.TaggedWideStack
+import Hierarchy.TaggedDyadicBanks
 
 namespace OAI
 /-! # Rounded module populations and dyadic stage slots -/

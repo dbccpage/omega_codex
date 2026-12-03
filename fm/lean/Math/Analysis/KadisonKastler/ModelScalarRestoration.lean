@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModelWordExpansion
-import analysis.kadison_kastler.SubwordExpansion
+import Analysis.KadisonKastler.ModelWordExpansion
+import Analysis.KadisonKastler.SubwordExpansion
 
 namespace OAI
 

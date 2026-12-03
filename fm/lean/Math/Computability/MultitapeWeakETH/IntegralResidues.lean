@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.IntegralInstructions
+import Computability.MultitapeWeakETH.IntegralInstructions
 import Mathlib.Data.Int.ModEq
 
 /-! # Bounded-word evaluation of an integral-basis arithmetic expression -/

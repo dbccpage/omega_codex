@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.PeriodicRenormalizedCompactness
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicRenormalizedCompactness
 
 namespace OAI
 

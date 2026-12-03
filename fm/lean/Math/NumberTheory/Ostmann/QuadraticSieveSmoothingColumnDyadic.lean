@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveSmoothingColumnDyadicBasic
+import NumberTheory.Ostmann.QuadraticSieveSmoothingColumnDyadicBasic
 
 namespace OAI
 

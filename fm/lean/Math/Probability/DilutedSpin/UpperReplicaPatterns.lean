@@ -1,6 +1,6 @@
-import probability.diluted_spin.ClippedModelFacts
-import probability.diluted_spin.FiniteTowerPi
-import probability.diluted_spin.TopologyDecay
+import Probability.DilutedSpin.ClippedModelFacts
+import Probability.DilutedSpin.FiniteTowerPi
+import Probability.DilutedSpin.TopologyDecay
 
 namespace OAI
 

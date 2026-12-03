@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tensor.ProductRightAlgebra
+import AlgebraicGeometry.CycleClass.Thom.Tensor.ProductRightAlgebra
 import Mathlib.RingTheory.Flat.Stability
 
 /-! # Product Right Base Change -/

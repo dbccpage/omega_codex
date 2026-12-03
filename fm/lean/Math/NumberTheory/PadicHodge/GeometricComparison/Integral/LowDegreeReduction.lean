@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral.LowDegreeBaseChange
-import number_theory.padic_hodge.geometric_comparison.QuotientModule
+import NumberTheory.PadicHodge.GeometricComparison.Integral.LowDegreeBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.QuotientModule
 
 /-! # Low Degree Reduction -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentDonorShape
+import Hierarchy.DescentDonorShape
 
 namespace OAI
 /-! # Decoding a stored matcher panel and its layout bit -/

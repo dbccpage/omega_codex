@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstructedEndpointCharacterPriors
+import NumberTheory.Ostmann.Construction.ConstructedEndpointCharacterPriors
 
 namespace OAI
 

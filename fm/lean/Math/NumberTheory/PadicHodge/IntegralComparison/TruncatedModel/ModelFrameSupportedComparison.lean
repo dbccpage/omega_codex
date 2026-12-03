@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameSupported
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalComparison
-import number_theory.padic_hodge.integral_comparison.truncated_model.IncomingBaseHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameSupported
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalComparison
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IncomingBaseHomotopy
 
 /-! # Model Frame Supported Comparison -/
 

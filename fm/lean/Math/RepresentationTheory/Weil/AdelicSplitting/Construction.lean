@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.Assembly
+import RepresentationTheory.Weil.AdelicSplitting.Assembly
 import Lean.Util.CollectAxioms
 
 /-! # Construction -/

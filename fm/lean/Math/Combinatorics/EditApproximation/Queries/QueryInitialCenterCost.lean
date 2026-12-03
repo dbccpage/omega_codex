@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.queries.QueryGridCost
-import combinatorics.edit_approximation.queries.QueryInitialConeCenters
-import combinatorics.edit_approximation.queries.QueryScalarDispatch
-import combinatorics.edit_approximation.queries.QueryHistoryBounds
-import combinatorics.edit_approximation.binary.BinaryInitialGuardWork
+import Combinatorics.EditApproximation.Queries.QueryGridCost
+import Combinatorics.EditApproximation.Queries.QueryInitialConeCenters
+import Combinatorics.EditApproximation.Queries.QueryScalarDispatch
+import Combinatorics.EditApproximation.Queries.QueryHistoryBounds
+import Combinatorics.EditApproximation.Binary.BinaryInitialGuardWork
 
 namespace OAI
 

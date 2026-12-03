@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.angular.CartesianFailure
+import Geometry.CylinderCovering.Angular.CartesianFailure
 
 namespace OAI
 

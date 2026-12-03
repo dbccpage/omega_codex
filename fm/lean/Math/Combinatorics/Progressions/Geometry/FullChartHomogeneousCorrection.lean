@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RestrictedMajorCorrectionOnSet
-import combinatorics.progressions.geometry.FullTaggedChartCoefficientRange
+import Combinatorics.Progressions.Estimates.RestrictedMajorCorrectionOnSet
+import Combinatorics.Progressions.Geometry.FullTaggedChartCoefficientRange
 
 namespace OAI
 

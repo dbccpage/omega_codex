@@ -1,5 +1,5 @@
-import hierarchy.DescentPriorOperandColumns
-import hierarchy.DescentColumnHardware
+import Hierarchy.DescentPriorOperandColumns
+import Hierarchy.DescentColumnHardware
 
 namespace OAI
 /-! # Hardware tariff for the prior-operand scalar extractor -/

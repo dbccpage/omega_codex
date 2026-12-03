@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.SourceWitnessBasicScales
-import number_theory.ordinary_correlations.high_trace.PackedGapPrefactor
-import number_theory.ordinary_correlations.high_trace.ComponentBoundAfterGap
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceWitnessBasicScales
+import NumberTheory.OrdinaryCorrelations.HighTrace.PackedGapPrefactor
+import NumberTheory.OrdinaryCorrelations.HighTrace.ComponentBoundAfterGap
 
 namespace OAI
 

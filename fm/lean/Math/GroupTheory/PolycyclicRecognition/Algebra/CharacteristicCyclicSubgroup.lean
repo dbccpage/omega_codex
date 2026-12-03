@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CyclicPowerIndex
-import group_theory.polycyclic_recognition.algebra.CharacteristicFiniteIndex
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicPowerIndex
+import GroupTheory.PolycyclicRecognition.Algebra.CharacteristicFiniteIndex
 
 namespace OAI
 

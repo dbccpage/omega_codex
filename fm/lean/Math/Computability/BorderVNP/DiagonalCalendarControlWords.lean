@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarControlFormats
-import computability.border_vnp.DiagonalCalendarControlDirectories
-import computability.border_vnp.DiagonalSignedControlWordRoom
+import Computability.BorderVNP.DiagonalCalendarControlFormats
+import Computability.BorderVNP.DiagonalCalendarControlDirectories
+import Computability.BorderVNP.DiagonalSignedControlWordRoom
 
 /-! # All published scalar controls fit the physical signed word -/
 

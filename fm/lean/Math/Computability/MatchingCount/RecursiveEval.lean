@@ -1,4 +1,4 @@
-import computability.matching_count.RawContractionCompiler
+import Computability.MatchingCount.RawContractionCompiler
 
 namespace OAI
 

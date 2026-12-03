@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.CoordinateChange
-import representation_theory.weil.unitary_splitting.HeisenbergStability
+import RepresentationTheory.Weil.UnitarySplitting.CoordinateChange
+import RepresentationTheory.Weil.UnitarySplitting.HeisenbergStability
 
 /-! # Fourier Covariance -/
 

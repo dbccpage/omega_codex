@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordRefreshFinish
+import Computability.VPVNP.CompressorRecordRefreshFinish
 
 /-!
 # Packed allocation of one degree-refresh level

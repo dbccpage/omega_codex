@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.ActualAngularEquation23
+import MeasureTheory.Falconer.Angular.ActualAngularEquation23
 
 namespace OAI
 

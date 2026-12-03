@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
-import algebraic_geometry.comparison.betti.algebraic.Forms
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Forms
 
 /-! # Adapter -/
 

@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.GreedyTableComplexity
-import combinatorics.contingency_tables.AlgorithmStatements
-import combinatorics.matching_count.tapes.Parse
-import combinatorics.matching_count.complexity.TreeChoiceCosts
+import Combinatorics.ContingencyTables.Sampling.GreedyTableComplexity
+import Combinatorics.ContingencyTables.AlgorithmStatements
+import Combinatorics.MatchingCount.Tapes.Parse
+import Combinatorics.MatchingCount.Complexity.TreeChoiceCosts
 
 namespace OAI
 

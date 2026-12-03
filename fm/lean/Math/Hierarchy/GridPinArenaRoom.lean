@@ -1,6 +1,6 @@
-import hierarchy.GridPinHeaderSource
-import hierarchy.GridPinArenaSlices
-import hierarchy.GridPinBankRoom
+import Hierarchy.GridPinHeaderSource
+import Hierarchy.GridPinArenaSlices
+import Hierarchy.GridPinBankRoom
 
 namespace OAI
 /-! # Physical bank windows for a calibrated pin publisher -/

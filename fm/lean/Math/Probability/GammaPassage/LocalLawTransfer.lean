@@ -1,5 +1,5 @@
-import probability.gamma_passage.LocalCenteredConcentration
-import probability.gamma_passage.FiniteMoments
+import Probability.GammaPassage.LocalCenteredConcentration
+import Probability.GammaPassage.FiniteMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CutoffError
-import analysis.riesz_rectifiability.kernel.EnergyFromTruncations
+import Analysis.RieszRectifiability.Kernel.CutoffError
+import Analysis.RieszRectifiability.Kernel.EnergyFromTruncations
 
 namespace OAI
 

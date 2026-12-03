@@ -1,5 +1,5 @@
-import geometry.complex_ball.Intrinsic
-import geometry.complex_ball.ArithmeticQuotientOf
+import Geometry.ComplexBall.Intrinsic
+import Geometry.ComplexBall.ArithmeticQuotientOf
 
 /-! # Normalization Adapter -/
 

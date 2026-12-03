@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeCellIntegralFreezingMass
+import NumberTheory.Ostmann.Arithmetic.PrimeCellIntegralFreezingMass
 
 namespace OAI
 

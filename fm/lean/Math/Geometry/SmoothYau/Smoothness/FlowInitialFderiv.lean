@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.IntegralPathSolution
+import Geometry.SmoothYau.DifferentialEq.IntegralPathSolution
 
 namespace OAI
 

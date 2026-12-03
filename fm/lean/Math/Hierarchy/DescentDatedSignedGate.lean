@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSignedHeader
-import hierarchy.DescentDatedSignedReturnRecords
-import hierarchy.DescentDatedSignedMapReads
+import Hierarchy.DescentDatedSignedHeader
+import Hierarchy.DescentDatedSignedReturnRecords
+import Hierarchy.DescentDatedSignedMapReads
 
 namespace OAI
 /-! The receiver gate recovers actual query and comparison operands on all

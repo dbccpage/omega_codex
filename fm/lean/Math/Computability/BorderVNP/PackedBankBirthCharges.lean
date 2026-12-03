@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankInheritedSiteCharges
-import computability.border_vnp.PackedInheritedPaidState
+import Computability.BorderVNP.PackedBankInheritedSiteCharges
+import Computability.BorderVNP.PackedInheritedPaidState
 
 /-! # Exact resource accounting when a persistent seed site is born
 

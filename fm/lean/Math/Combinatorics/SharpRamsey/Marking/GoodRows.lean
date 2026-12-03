@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.HighRankEndpoints
-import combinatorics.sharp_ramsey.marking.AtomEscape
+import Combinatorics.SharpRamsey.Marking.HighRankEndpoints
+import Combinatorics.SharpRamsey.Marking.AtomEscape
 
 namespace OAI
 

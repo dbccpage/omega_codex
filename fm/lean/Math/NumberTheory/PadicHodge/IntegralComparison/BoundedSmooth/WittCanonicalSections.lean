@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittFormSections
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameMapVectors
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Diagonal
-import number_theory.padic_hodge.integral_comparison.module.PresheafSections
-import number_theory.padic_hodge.integral_comparison.relative_frame.FormNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittFormSections
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameMapVectors
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Diagonal
+import NumberTheory.PadicHodge.IntegralComparison.Module.PresheafSections
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.FormNaturality
 
 /-! # Witt Canonical Sections -/
 

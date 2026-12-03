@@ -1,4 +1,4 @@
-import three_flat.ram.TraceBucketCapacity
+import ThreeFlat.RAM.TraceBucketCapacity
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

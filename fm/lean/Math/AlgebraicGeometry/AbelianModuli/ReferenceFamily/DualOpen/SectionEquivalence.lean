@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Product
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberRingEquivalence
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.SectionCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.open.LiftSectionMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Product
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberRingEquivalence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.SectionCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.LiftSectionMap
 
 /-! # Section Equivalence -/
 

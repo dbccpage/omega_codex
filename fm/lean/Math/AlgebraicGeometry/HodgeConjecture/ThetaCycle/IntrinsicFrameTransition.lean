@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.AdaptedTotal
-import algebraic_geometry.hodge_conjecture.theta_cycle.TransportedGraphFrame
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.AdaptedTotal
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TransportedGraphFrame
 
 /-! # Intrinsic Frame Transition -/
 

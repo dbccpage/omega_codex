@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.ComplexDiagramNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexDiagramNaturality
 
 /-! # Complex Diagram Map Laws -/
 

@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.incidence.AlignedGeneratorIncidence
-import combinatorics.balanced_ryser.local.AlignedHistoryKernel
-import combinatorics.balanced_ryser.local.InjectionExposureMixture
-import combinatorics.balanced_ryser.local.LocalInjectionFreeLaw
-import combinatorics.balanced_ryser.local.LocalPrescribedGeometry
+import Combinatorics.BalancedRyser.Incidence.AlignedGeneratorIncidence
+import Combinatorics.BalancedRyser.Local.AlignedHistoryKernel
+import Combinatorics.BalancedRyser.Local.InjectionExposureMixture
+import Combinatorics.BalancedRyser.Local.LocalInjectionFreeLaw
+import Combinatorics.BalancedRyser.Local.LocalPrescribedGeometry
 
 namespace OAI
 

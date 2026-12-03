@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderAdvice
-import computability.vpvnp.LiveEvaluatorAdvicePackSweep
+import Computability.VPVNP.LiveHeaderAdvice
+import Computability.VPVNP.LiveEvaluatorAdvicePackSweep
 
 /-!
 # The distributed advice used to initialize the evaluator

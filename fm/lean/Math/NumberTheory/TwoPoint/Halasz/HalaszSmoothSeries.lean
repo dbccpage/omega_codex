@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTSmoothEuler
-import number_theory.two_point.fourier.ModFiveSmoothedPsi
+import NumberTheory.TwoPoint.ShortIntervals.MRTSmoothEuler
+import NumberTheory.TwoPoint.Fourier.ModFiveSmoothedPsi
 import Mathlib.NumberTheory.LSeries.Convolution
 
 namespace OAI

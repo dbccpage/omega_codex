@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.TensorPlaneCoordinates
-import geometry.surface_immersion.correction.TensorMeanIteration
+import Geometry.SurfaceImmersion.Atlas.TensorPlaneCoordinates
+import Geometry.SurfaceImmersion.Correction.TensorMeanIteration
 
 namespace OAI
 

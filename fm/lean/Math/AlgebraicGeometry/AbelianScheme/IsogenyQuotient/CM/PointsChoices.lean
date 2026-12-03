@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsTateBlocks
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TateChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockTateChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TateKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Construction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsTateBlocks
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TateChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockTateChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TateKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Construction
 
 /-! # Points Choices -/
 

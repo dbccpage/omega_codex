@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledDualGroupComparison
-import algebraic_geometry.picard.homomorphisms.CanonicalDualData
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualGroupComparison
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualData
 
 /-! # Dual Data Equality -/
 

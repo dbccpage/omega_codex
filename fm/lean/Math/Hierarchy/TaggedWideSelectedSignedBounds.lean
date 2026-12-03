@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireFundedSignedApertures
-import hierarchy.TaggedWideSelectedPreclipArchive
-import hierarchy.TaggedWideIndexedCursor
-import hierarchy.TaggedWideChordAperture
+import Hierarchy.TaggedWireFundedSignedApertures
+import Hierarchy.TaggedWideSelectedPreclipArchive
+import Hierarchy.TaggedWideIndexedCursor
+import Hierarchy.TaggedWideChordAperture
 
 namespace OAI
 /-! # Strict native aperture room for the input and preclip sides of a signed vote -/

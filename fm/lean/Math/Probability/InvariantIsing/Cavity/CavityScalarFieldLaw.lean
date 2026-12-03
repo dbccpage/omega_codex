@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityScalarSpin
-import probability.invariant_ising.cavity.CavityGaussianImage
-import probability.invariant_ising.cavity.CavitySpectralStack
+import Probability.InvariantIsing.Cavity.CavityScalarSpin
+import Probability.InvariantIsing.Cavity.CavityGaussianImage
+import Probability.InvariantIsing.Cavity.CavitySpectralStack
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.directional_walk.DyadicCover
+import Probability.DirectionalWalk.DyadicCover
 
 namespace OAI
 

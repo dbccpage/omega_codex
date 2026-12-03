@@ -1,4 +1,4 @@
-import model_theory.categoricity.ArrayEmbeddings
+import ModelTheory.Categoricity.ArrayEmbeddings
 
 namespace OAI
 

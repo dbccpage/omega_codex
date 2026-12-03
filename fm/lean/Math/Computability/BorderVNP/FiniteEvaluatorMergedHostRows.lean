@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorMergedOwned
-import computability.border_vnp.FiniteEvaluatorReportFactors
-import computability.border_vnp.FiniteEvaluatorPrepareReportsReady
-import computability.border_vnp.DiagonalNativeCellProduct
+import Computability.BorderVNP.FiniteEvaluatorMergedOwned
+import Computability.BorderVNP.FiniteEvaluatorReportFactors
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsReady
+import Computability.BorderVNP.DiagonalNativeCellProduct
 
 /-! # Field host factors from the actual owned-row RAM
 

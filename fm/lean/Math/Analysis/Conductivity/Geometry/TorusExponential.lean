@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.TorusNonresonance
+import Analysis.Conductivity.Fourier.TorusNonresonance
 
 namespace OAI
 

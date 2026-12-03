@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRetainedFrame
-import probability.invariant_ising.cavity.CavityPhysicalFactor
+import Probability.InvariantIsing.Cavity.CavityRetainedFrame
+import Probability.InvariantIsing.Cavity.CavityPhysicalFactor
 
 namespace OAI
 

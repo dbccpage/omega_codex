@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.FieldMarkingBall
-import representation_theory.theta.geometric.reference_universal.Polarization
-import representation_theory.theta.geometric.reference_universal.MarkingKernel
+import RepresentationTheory.Theta.Geometric.Reference.FieldMarkingBall
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.Polarization
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.MarkingKernel
 
 /-! # Imaginary Sign -/
 

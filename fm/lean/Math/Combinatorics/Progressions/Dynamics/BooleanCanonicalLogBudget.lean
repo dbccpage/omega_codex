@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.ModeThresholdLogBudget
-import combinatorics.progressions.estimates.CanonicalCubeMinorThreshold
-import combinatorics.progressions.polynomial.PolynomialThresholdBudget
+import Combinatorics.Progressions.Dynamics.ModeThresholdLogBudget
+import Combinatorics.Progressions.Estimates.CanonicalCubeMinorThreshold
+import Combinatorics.Progressions.Polynomial.PolynomialThresholdBudget
 
 namespace OAI
 

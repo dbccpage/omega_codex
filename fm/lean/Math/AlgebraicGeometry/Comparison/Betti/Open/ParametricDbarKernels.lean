@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.ParametricDbarDirections
-import algebraic_geometry.comparison.betti.open.ParametricCorrectionKernels
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricDbarDirections
+import AlgebraicGeometry.Comparison.Betti.Open.ParametricCorrectionKernels
 
 /-! # Parametric Dbar Kernels -/
 

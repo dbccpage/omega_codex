@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.Principal
+import AlgebraicGeometry.Quotients.FiniteDescent.Principal
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.RingTheory.Ideal.Colon
 

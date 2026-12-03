@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Abelian Translations M -/

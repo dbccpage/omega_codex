@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.FirstPaperImplementedLaw
+import Combinatorics.ContingencyTables.Sampling.FirstPaperImplementedLaw
 
 namespace OAI
 

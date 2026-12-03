@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.barycentric.SectorNeighborhoodDefinitions
-import geometry.cylinder_covering.radial.RiemannDefinitions
-import geometry.cylinder_covering.angular.CapsDefinitions
+import Geometry.CylinderCovering.Barycentric.SectorNeighborhoodDefinitions
+import Geometry.CylinderCovering.Radial.RiemannDefinitions
+import Geometry.CylinderCovering.Angular.CapsDefinitions
 
 namespace OAI
 

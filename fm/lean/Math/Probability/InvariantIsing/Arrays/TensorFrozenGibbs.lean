@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorDiagonalCGF
+import Probability.InvariantIsing.Arrays.TensorDiagonalCGF
 
 namespace OAI
 

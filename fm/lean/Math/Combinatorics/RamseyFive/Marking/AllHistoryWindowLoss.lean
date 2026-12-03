@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.WindowDeletionCount
+import Combinatorics.RamseyFive.Marking.WindowDeletionCount
 
 namespace OAI
 

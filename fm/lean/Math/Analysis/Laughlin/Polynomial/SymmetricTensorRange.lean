@@ -1,4 +1,4 @@
-import analysis.laughlin.polynomial.SymmetricTensorOrbit
+import Analysis.Laughlin.Polynomial.SymmetricTensorOrbit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleComparisonReturn
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleIntrinsicCotangentSlots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleComparisonReturn
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleIntrinsicCotangentSlots
 
 /-! # Intrinsic Source One Forms -/
 

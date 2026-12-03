@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentKernelCompletion
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentKernelCompletion
 
 namespace OAI
 

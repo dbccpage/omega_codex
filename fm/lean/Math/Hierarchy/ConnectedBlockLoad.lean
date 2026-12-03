@@ -1,5 +1,5 @@
-import hierarchy.ConnectedCut
-import hierarchy.OrthogonalCutLoad
+import Hierarchy.ConnectedCut
+import Hierarchy.OrthogonalCutLoad
 
 namespace OAI
 /-! # The prescribed load on every block of a connected graph -/

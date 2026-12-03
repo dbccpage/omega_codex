@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSignedHaloRight
-import hierarchy.DescentResetSignedHaloDate
+import Hierarchy.DescentResetSignedHaloRight
+import Hierarchy.DescentResetSignedHaloDate
 
 namespace OAI
 /-! # Read either end on the original donor board after the contact mass pass -/

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarArena
-import hierarchy.ProtocolRAMReserveUse
+import Hierarchy.ProtocolRAMCalendarArena
+import Hierarchy.ProtocolRAMReserveUse
 
 namespace OAI
 /-! # The physical record, region and page layouts of the native reserve pass -/

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryExecution
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadLoaderCore
-import algorithms.subexponential_sat.sqrt_log_space.SignatureHeadPrepare
-import algorithms.subexponential_sat.sqrt_log_space.HeadAcceptedProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadLoaderCore
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureHeadPrepare
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedProgram
 
 /-! Fixed two-pass visit of one emitted attained-signature tuple. The first
 pass reconstructs the entire ambient representative assignment; the second

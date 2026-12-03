@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedPrivateArchive
-import hierarchy.DescentNamedPrefixRangeRoom
-import hierarchy.DescentDatePortArchiveWidths
+import Hierarchy.DescentNamedPrivateArchive
+import Hierarchy.DescentNamedPrefixRangeRoom
+import Hierarchy.DescentDatePortArchiveWidths
 
 namespace OAI
 /-! # Exact local node capacity at the seed and all its registered successors -/

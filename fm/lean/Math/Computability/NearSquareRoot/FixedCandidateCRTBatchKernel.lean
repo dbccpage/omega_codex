@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedCandidateCRTBudgetNative
-import computability.near_square_root.CRTTableNativePlanAction
-import computability.near_square_root.SynchronizedPermutationSweepConjugate
+import Computability.NearSquareRoot.FixedCandidateCRTBudgetNative
+import Computability.NearSquareRoot.CRTTableNativePlanAction
+import Computability.NearSquareRoot.SynchronizedPermutationSweepConjugate
 
 /-! # One physical sparse batch on the original padded CRT array -/
 

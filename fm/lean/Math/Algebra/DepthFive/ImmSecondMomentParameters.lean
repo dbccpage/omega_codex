@@ -1,7 +1,7 @@
-import algebra.depth_five.ImmCompatibleTrace
-import algebra.depth_five.BidegreeLocalProductAverage
-import algebra.depth_five.PairingAverageCardinality
-import algebra.depth_five.PairingOccupationAverage
+import Algebra.DepthFive.ImmCompatibleTrace
+import Algebra.DepthFive.BidegreeLocalProductAverage
+import Algebra.DepthFive.PairingAverageCardinality
+import Algebra.DepthFive.PairingOccupationAverage
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.AutomorphicFamilies
+import RepresentationTheory.Theta.Geometric.AutomorphicFamilies
 
 /-! # Automorphy Factor Operations -/
 

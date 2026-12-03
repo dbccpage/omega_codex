@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.ParameterAsymptotics
+import Combinatorics.EditApproximation.Geometry.ParameterAsymptotics
 
 namespace OAI
 

@@ -2,9 +2,9 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.arithmetic.DivisorSquareMean
-import number_theory.ostmann.zero_density.BetaDerivative
-import number_theory.ostmann.zero_density.Mollifier
+import NumberTheory.Ostmann.Arithmetic.DivisorSquareMean
+import NumberTheory.Ostmann.ZeroDensity.BetaDerivative
+import NumberTheory.Ostmann.ZeroDensity.Mollifier
 
 namespace OAI
 

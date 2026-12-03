@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideTerminal
-import hierarchy.ProtocolRAMDateSpillRankTape
-import hierarchy.ProtocolRAMDateSpillAmount
+import Hierarchy.ProbeFixedWideTerminal
+import Hierarchy.ProtocolRAMDateSpillRankTape
+import Hierarchy.ProtocolRAMDateSpillAmount
 
 namespace OAI
 /-! # The original fixed-format calendar's dated native spill program -/

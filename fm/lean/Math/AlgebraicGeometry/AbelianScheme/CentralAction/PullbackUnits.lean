@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.LinePullbackFormula
+import AlgebraicGeometry.AbelianScheme.CentralAction.LinePullbackFormula
 
 /-! # Pullback Units -/
 

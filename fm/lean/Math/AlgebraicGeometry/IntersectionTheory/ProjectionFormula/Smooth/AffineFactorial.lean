@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.LocalEquations
-import algebraic_geometry.intersection_theory.projection_formula.divisor.ThroughSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.LocalEquations
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.ThroughSupport
 
 /-! # Affine Factorial -/
 

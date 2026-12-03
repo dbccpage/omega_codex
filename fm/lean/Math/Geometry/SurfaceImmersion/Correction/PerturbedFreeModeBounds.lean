@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PerturbedFreeMode
+import Geometry.SurfaceImmersion.Correction.PerturbedFreeMode
 
 namespace OAI
 

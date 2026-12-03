@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.LocallyTranslatedLineIso
-import representation_theory.theta.geometric.KernelLabelFibers
-import representation_theory.theta.geometric.DifferenceTranslationCocycle
+import RepresentationTheory.Theta.Geometric.LocallyTranslatedLineIso
+import RepresentationTheory.Theta.Geometric.KernelLabelFibers
+import RepresentationTheory.Theta.Geometric.DifferenceTranslationCocycle
 
 /-! # Kernel Difference Transport -/
 

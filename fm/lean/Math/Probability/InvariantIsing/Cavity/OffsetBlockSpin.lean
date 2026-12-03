@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.OffsetBlockSymmetry
-import probability.invariant_ising.magnetic.RestrictedFullTail
-import probability.invariant_ising.cavity.CavityPrefixOverlap
+import Probability.InvariantIsing.Cavity.OffsetBlockSymmetry
+import Probability.InvariantIsing.Magnetic.RestrictedFullTail
+import Probability.InvariantIsing.Cavity.CavityPrefixOverlap
 
 namespace OAI
 

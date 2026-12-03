@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.ArchNormRegularizationPhase
-import representation_theory.theta.adelic.RealGaussianPhaseComparison
-import representation_theory.theta.adelic.RealFieldCharacters
-import representation_theory.weil.unitary_splitting.GaussianFormula
+import RepresentationTheory.Theta.Adelic.ArchNormRegularizationPhase
+import RepresentationTheory.Theta.Adelic.RealGaussianPhaseComparison
+import RepresentationTheory.Theta.Adelic.RealFieldCharacters
+import RepresentationTheory.Weil.UnitarySplitting.GaussianFormula
 
 /-! # Real Norm Weil Data -/
 

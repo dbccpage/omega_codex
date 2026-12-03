@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.HomPresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.HomPresheaf
 
 /-! # Hom Base Change -/
 

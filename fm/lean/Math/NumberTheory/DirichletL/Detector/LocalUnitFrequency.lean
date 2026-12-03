@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.SixthFrequency
-import number_theory.dirichlet_l.detector.PhysicalLocalEuler
+import NumberTheory.DirichletL.Detector.SixthFrequency
+import NumberTheory.DirichletL.Detector.PhysicalLocalEuler
 
 namespace OAI
 

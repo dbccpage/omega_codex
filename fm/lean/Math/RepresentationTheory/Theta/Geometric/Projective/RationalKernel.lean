@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.AnalyticCountableSelection
-import representation_theory.theta.geometric.rational.PeriodEq
-import representation_theory.theta.geometric.period.DomainTopology
+import RepresentationTheory.Theta.Geometric.AnalyticCountableSelection
+import RepresentationTheory.Theta.Geometric.Rational.PeriodEq
+import RepresentationTheory.Theta.Geometric.Period.DomainTopology
 
 /-! # Rational Kernel -/
 

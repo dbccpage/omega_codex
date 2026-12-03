@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceClockFactors
-import three_flat.diagonal.TraceUniformPair
-import three_flat.diagonal.TraceRelay
+import ThreeFlat.Diagonal.TraceClockFactors
+import ThreeFlat.Diagonal.TraceUniformPair
+import ThreeFlat.Diagonal.TraceRelay
 
 namespace OAI
 /-! # Evaluating the universal local checks on a copied program -/

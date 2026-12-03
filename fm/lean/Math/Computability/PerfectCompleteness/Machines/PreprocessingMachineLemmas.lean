@@ -1,8 +1,8 @@
-import computability.perfect_completeness.foundations.PCPSource
-import computability.perfect_completeness.machines.BinaryInputReduction
-import computability.perfect_completeness.machines.NormalizationMachine
-import computability.unique_games.machines.GraphIterationBoundsLemmas
-import computability.unique_games.pcp.LoopInitializationLemmas
+import Computability.PerfectCompleteness.Foundations.PCPSource
+import Computability.PerfectCompleteness.Machines.BinaryInputReduction
+import Computability.PerfectCompleteness.Machines.NormalizationMachine
+import Computability.UniqueGames.Machines.GraphIterationBoundsLemmas
+import Computability.UniqueGames.PCP.LoopInitializationLemmas
 
 namespace OAI
 

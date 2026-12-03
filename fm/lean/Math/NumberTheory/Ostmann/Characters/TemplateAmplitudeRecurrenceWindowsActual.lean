@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSourceAmplitudeData
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsPivotRange
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsRetained
+import NumberTheory.Ostmann.Characters.HigherBiasSourceAmplitudeData
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsPivotRange
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsRetained
 
 namespace OAI
 

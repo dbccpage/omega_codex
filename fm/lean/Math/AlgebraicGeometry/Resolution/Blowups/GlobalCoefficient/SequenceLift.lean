@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.global.SequenceStepCountTransport
-import algebraic_geometry.resolution.blowups.global_coefficient.Upper
-import algebraic_geometry.resolution.blowups.global.RetractedCoefficientCoverTransform
-import algebraic_geometry.resolution.blowups.global_coefficient.Terminal
-import algebraic_geometry.resolution.blowups.global.SequenceHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceStepCountTransport
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.Upper
+import AlgebraicGeometry.Resolution.Blowups.Global.RetractedCoefficientCoverTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.Terminal
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceHypersurface
 
 /-! # Sequence Lift -/
 

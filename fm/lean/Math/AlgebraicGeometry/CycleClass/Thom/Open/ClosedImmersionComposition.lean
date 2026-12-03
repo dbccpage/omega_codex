@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
 
 /-! # Closed Immersion Composition -/
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.couplings.CircleCouplingHybrid
-import analysis.irrational_rotation.analysis.RationalGraphs
-import analysis.irrational_rotation.operators.OperatorCompactTransfer
+import Analysis.IrrationalRotation.Couplings.CircleCouplingHybrid
+import Analysis.IrrationalRotation.Analysis.RationalGraphs
+import Analysis.IrrationalRotation.Operators.OperatorCompactTransfer
 
 namespace OAI
 

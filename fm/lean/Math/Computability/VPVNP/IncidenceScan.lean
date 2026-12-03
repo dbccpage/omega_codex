@@ -1,4 +1,4 @@
-import computability.vpvnp.IncidenceColumn
+import Computability.VPVNP.IncidenceColumn
 
 /-!
 # One pass of the incidence-matrix machine

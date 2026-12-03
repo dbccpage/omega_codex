@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionPieceEstimate
-import computability.near_square_root.PhysicalWalshGrouped
+import Computability.NearSquareRoot.PrecisionPieceEstimate
+import Computability.NearSquareRoot.PhysicalWalshGrouped
 
 /-! # Numerical correctness of the physical grouped Walsh pass
 

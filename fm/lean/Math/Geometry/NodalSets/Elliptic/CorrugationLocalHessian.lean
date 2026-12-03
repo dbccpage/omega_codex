@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CorrugationEnvelopeJets
-import geometry.nodal_sets.elliptic.CorrugationGlobalJets
+import Geometry.NodalSets.Elliptic.CorrugationEnvelopeJets
+import Geometry.NodalSets.Elliptic.CorrugationGlobalJets
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.RerootTemplate
-import combinatorics.triangle_removal.process.PowerEulerError
-import combinatorics.triangle_removal.tracking.BalancedJump
+import Combinatorics.TriangleRemoval.Embeddings.RerootTemplate
+import Combinatorics.TriangleRemoval.Process.PowerEulerError
+import Combinatorics.TriangleRemoval.Tracking.BalancedJump
 
 namespace OAI
 

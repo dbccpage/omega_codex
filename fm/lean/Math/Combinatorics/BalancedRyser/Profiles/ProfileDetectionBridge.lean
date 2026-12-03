@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.profiles.AnalyticDetection
-import combinatorics.balanced_ryser.profiles.ProfileCoefficients
-import combinatorics.balanced_ryser.profiles.ProfileDetection
-import combinatorics.balanced_ryser.profiles.ProfileIdentifiability
+import Combinatorics.BalancedRyser.Profiles.AnalyticDetection
+import Combinatorics.BalancedRyser.Profiles.ProfileCoefficients
+import Combinatorics.BalancedRyser.Profiles.ProfileDetection
+import Combinatorics.BalancedRyser.Profiles.ProfileIdentifiability
 
 namespace OAI
 

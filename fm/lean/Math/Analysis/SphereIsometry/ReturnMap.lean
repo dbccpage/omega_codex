@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.RadialContact
+import Analysis.SphereIsometry.RadialContact
 import Mathlib.Topology.Algebra.GroupWithZero
 import Mathlib.Topology.ContinuousOn
 

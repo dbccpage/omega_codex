@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalRootGatherCode
+import Computability.VPVNP.PairSimulationTerminalRootGatherCode
 
 /-!
 # Native boot of the terminal root gather

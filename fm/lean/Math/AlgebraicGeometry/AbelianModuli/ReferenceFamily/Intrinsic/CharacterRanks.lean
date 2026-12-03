@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.TangentEquiv
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Lie
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.TangentEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Lie
 
 /-! # Character Ranks -/
 

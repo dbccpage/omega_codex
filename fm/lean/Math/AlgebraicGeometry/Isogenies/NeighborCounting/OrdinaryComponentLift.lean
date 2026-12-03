@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.SplitComponentKernel
-import algebraic_geometry.isogenies.neighbor_counting.ComponentSurjective
-import algebraic_geometry.isogenies.neighbor_counting.QuotientGraphs
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitComponentKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.ComponentSurjective
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientGraphs
 
 /-! # Ordinary Component Lift -/
 

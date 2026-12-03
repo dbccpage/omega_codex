@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.FiniteKernel
-import algebraic_geometry.quotients.finite_descent.Scheme
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.FiniteKernel
+import AlgebraicGeometry.Quotients.FiniteDescent.Scheme
 
 /-! # Image -/
 

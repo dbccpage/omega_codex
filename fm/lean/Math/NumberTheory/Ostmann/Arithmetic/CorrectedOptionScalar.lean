@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedValue
-import number_theory.ostmann.arithmetic.HistoryBulkActualRootReferenceFamilyWitness
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedValue
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualRootReferenceFamilyWitness
 
 namespace OAI
 

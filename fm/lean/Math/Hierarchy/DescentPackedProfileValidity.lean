@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalEpochSheetCharge
-import hierarchy.DescentEpochVoteHeader
-import hierarchy.DescentPackedProfileTape
-import hierarchy.ProtocolRAMSumScoresCheap
+import Hierarchy.DescentOriginalEpochSheetCharge
+import Hierarchy.DescentEpochVoteHeader
+import Hierarchy.DescentPackedProfileTape
+import Hierarchy.ProtocolRAMSumScoresCheap
 
 namespace OAI
 /-! # Checking all actual and padded profile fields in one native lookup per packed word -/

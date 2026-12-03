@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorTensorReference
-import probability.invariant_ising.magnetic.RestrictedRotationProbability
-import probability.invariant_ising.cavity.CavityOrientationProbability
+import Probability.InvariantIsing.Fields.PriorTensorReference
+import Probability.InvariantIsing.Magnetic.RestrictedRotationProbability
+import Probability.InvariantIsing.Cavity.CavityOrientationProbability
 
 namespace OAI
 

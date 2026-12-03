@@ -1,6 +1,6 @@
-import hierarchy.DescentRotorFlatPhysical
-import hierarchy.DescentOrderedRotorDigits
-import hierarchy.DescentRotorWindowArchive
+import Hierarchy.DescentRotorFlatPhysical
+import Hierarchy.DescentOrderedRotorDigits
+import Hierarchy.DescentRotorWindowArchive
 
 namespace OAI
 /-! # The selected public rotor tap on its original sorted old occurrence -/

@@ -1,9 +1,9 @@
-import computability.vpvnp.LiveVirtualPairOccurrence
-import computability.vpvnp.LiveVirtualPairPaperDescriptor
-import computability.vpvnp.LiveVirtualPairShadowCapacity
-import computability.vpvnp.PairTerminalVertexPackedShadow
-import computability.vpvnp.PairVertexRootEntry
-import computability.vpvnp.PairTerminalFootprint
+import Computability.VPVNP.LiveVirtualPairOccurrence
+import Computability.VPVNP.LiveVirtualPairPaperDescriptor
+import Computability.VPVNP.LiveVirtualPairShadowCapacity
+import Computability.VPVNP.PairTerminalVertexPackedShadow
+import Computability.VPVNP.PairVertexRootEntry
+import Computability.VPVNP.PairTerminalFootprint
 
 /-! # The cursor leaf's header and auxiliary reset words at a selected vertex -/
 

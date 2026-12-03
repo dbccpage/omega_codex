@@ -1,5 +1,5 @@
-import hierarchy.DescentResetMiddleFee
-import hierarchy.DescentResetEndpointTariff
+import Hierarchy.DescentResetMiddleFee
+import Hierarchy.DescentResetEndpointTariff
 
 namespace OAI
 /-! # Pricing the actual old-coordinate and paid-flow GL transaction at a scheduled reset -/

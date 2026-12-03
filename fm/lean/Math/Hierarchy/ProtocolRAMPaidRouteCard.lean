@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCoreSpillRoom
+import Hierarchy.ProtocolRAMCoreSpillRoom
 
 namespace OAI
 /-! # The additional paired route header covers whole spills and each chronological feed lane -/

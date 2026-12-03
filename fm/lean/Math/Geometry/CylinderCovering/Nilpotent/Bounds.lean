@@ -1,14 +1,14 @@
-import geometry.cylinder_covering.nilpotent.ConstructionDefinitions
-import geometry.cylinder_covering.nilpotent.Construction
-import geometry.cylinder_covering.nilpotent.Field
-import geometry.cylinder_covering.nilpotent.Cost
-import geometry.cylinder_covering.nilpotent.ApexPhysical
-import geometry.cylinder_covering.nilpotent.Similarity
-import geometry.cylinder_covering.nilpotent.ShadowSimilarity
-import geometry.cylinder_covering.nilpotent.ShadowConsequences
-import geometry.cylinder_covering.nilpotent.ShadowMeasure
-import geometry.cylinder_covering.nilpotent.Volume
-import geometry.cylinder_covering.convexity.TetrahedronIdentification
+import Geometry.CylinderCovering.Nilpotent.ConstructionDefinitions
+import Geometry.CylinderCovering.Nilpotent.Construction
+import Geometry.CylinderCovering.Nilpotent.Field
+import Geometry.CylinderCovering.Nilpotent.Cost
+import Geometry.CylinderCovering.Nilpotent.ApexPhysical
+import Geometry.CylinderCovering.Nilpotent.Similarity
+import Geometry.CylinderCovering.Nilpotent.ShadowSimilarity
+import Geometry.CylinderCovering.Nilpotent.ShadowConsequences
+import Geometry.CylinderCovering.Nilpotent.ShadowMeasure
+import Geometry.CylinderCovering.Nilpotent.Volume
+import Geometry.CylinderCovering.Convexity.TetrahedronIdentification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralForcedFlux
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleShellEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForcedFlux
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleShellEnergy
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

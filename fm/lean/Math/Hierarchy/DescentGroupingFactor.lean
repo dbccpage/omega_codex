@@ -1,4 +1,4 @@
-import hierarchy.DescentDyadicMixing
+import Hierarchy.DescentDyadicMixing
 
 namespace OAI
 /-! # Choosing one dyadic factor for all exceptional load and padding -/

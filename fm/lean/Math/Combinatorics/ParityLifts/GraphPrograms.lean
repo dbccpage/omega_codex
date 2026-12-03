@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.BitTables
+import Combinatorics.ParityLifts.BitTables
 
 namespace OAI
 

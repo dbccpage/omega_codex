@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.OrderSequenceExtension
-import algebraic_geometry.resolution.blowups.ideal_sheaf.EqualityGluing
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderSequenceExtension
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.EqualityGluing
 
 /-! # Supported Open Ideal Uniqueness -/
 

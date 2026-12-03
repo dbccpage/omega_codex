@@ -2,7 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Data.Fintype.Powerset
 import Mathlib.Data.Nat.Cast.Order.Field
 import Mathlib.Order.Filter.AtTopBot.Basic
-import combinatorics.balanced_ryser.construction.Construction
+import Combinatorics.BalancedRyser.Construction.Construction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeKernelSeriesCore
-import geometry.taming_compatibility.hodge.HodgeKernelAction
+import Geometry.TamingCompatibility.Hodge.HodgeKernelSeriesCore
+import Geometry.TamingCompatibility.Hodge.HodgeKernelAction
 
 namespace OAI
 

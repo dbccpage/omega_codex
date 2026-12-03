@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.QuadraticFieldForms
-import representation_theory.theta.adelic.QuadraticLocalCharacter
-import representation_theory.weil.unitary_splitting.HermitianGaussianDiscriminant
-import representation_theory.weil.unitary_splitting.TensorUnitary
+import RepresentationTheory.Theta.Adelic.QuadraticFieldForms
+import RepresentationTheory.Theta.Adelic.QuadraticLocalCharacter
+import RepresentationTheory.Weil.UnitarySplitting.HermitianGaussianDiscriminant
+import RepresentationTheory.Weil.UnitarySplitting.TensorUnitary
 
 /-! # Intrinsic Diagonal Character -/
 

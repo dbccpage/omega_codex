@@ -1,6 +1,6 @@
-import three_flat.diagonal.TickInstalledTeam
-import three_flat.diagonal.TickBucketChronology
-import three_flat.diagonal.BucketFiniteLabels
+import ThreeFlat.Diagonal.TickInstalledTeam
+import ThreeFlat.Diagonal.TickBucketChronology
+import ThreeFlat.Diagonal.BucketFiniteLabels
 
 namespace OAI
 /-! # Per-tick group checks from the finite RAM rows and old proposal bits -/

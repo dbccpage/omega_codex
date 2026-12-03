@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedRootRegisterJoin
-import hierarchy.DescentDatedRolePriorFrames
-import hierarchy.DescentNamedFinalInputs
-import hierarchy.DescentResetHubRectangle
+import Hierarchy.DescentDatedRootRegisterJoin
+import Hierarchy.DescentDatedRolePriorFrames
+import Hierarchy.DescentNamedFinalInputs
+import Hierarchy.DescentResetHubRectangle
 
 namespace OAI
 /-! # The actual named date uses the admitted prior-root rectangle and its saved addresses -/

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.PacketAngularCover
-import analysis.lipschitz_hilbert.packets.PacketLatticeData
-import analysis.lipschitz_hilbert.trees.SourceThreeGridMaximal
+import Analysis.LipschitzHilbert.Phase.PacketAngularCover
+import Analysis.LipschitzHilbert.Packets.PacketLatticeData
+import Analysis.LipschitzHilbert.Trees.SourceThreeGridMaximal
 
 namespace OAI
 

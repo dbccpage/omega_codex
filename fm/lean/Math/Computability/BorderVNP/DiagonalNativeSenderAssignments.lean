@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativePreparedRoute
-import computability.border_vnp.TransmissionSenderCount
+import Computability.BorderVNP.DiagonalNativePreparedRoute
+import Computability.BorderVNP.TransmissionSenderCount
 
 /-! # Removing the sender predicate from the local choice domain
 

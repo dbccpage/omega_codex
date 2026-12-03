@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.pcp.Occurrences
-import computability.min_uncut.encoding.GameDecoder
-import computability.min_uncut.games.Reindexing
+import Computability.MinUncut.PCP.Occurrences
+import Computability.MinUncut.Encoding.GameDecoder
+import Computability.MinUncut.Games.Reindexing
 
 namespace OAI
 

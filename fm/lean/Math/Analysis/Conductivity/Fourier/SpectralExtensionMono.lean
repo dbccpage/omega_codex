@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.MatrixFiniteLaminate
-import analysis.conductivity.variational.SynchronizedChartWaves
-import analysis.conductivity.branching.JoinHull
+import Analysis.Conductivity.Variational.MatrixFiniteLaminate
+import Analysis.Conductivity.Variational.SynchronizedChartWaves
+import Analysis.Conductivity.Branching.JoinHull
 
 namespace OAI
 

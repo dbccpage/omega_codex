@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticRetainedSubpower
-import number_theory.cubic_moment.transform.MetaplecticNegativeSubpower
-import number_theory.cubic_moment.estimates.MellinWeightFamily
+import NumberTheory.CubicMoment.Transform.MetaplecticRetainedSubpower
+import NumberTheory.CubicMoment.Transform.MetaplecticNegativeSubpower
+import NumberTheory.CubicMoment.Estimates.MellinWeightFamily
 
 namespace OAI
 

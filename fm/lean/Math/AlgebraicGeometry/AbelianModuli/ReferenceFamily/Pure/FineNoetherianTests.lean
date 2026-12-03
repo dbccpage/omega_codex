@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.TestUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PolarizedNoetherianModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.TestUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PolarizedNoetherianModel
 
 /-! # Fine Noetherian Tests -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.LineGridPoincare
-import analysis.lipschitz_hilbert.estimates.VariationPerturbation
+import Analysis.LipschitzHilbert.Trees.LineGridPoincare
+import Analysis.LipschitzHilbert.Estimates.VariationPerturbation
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 namespace OAI

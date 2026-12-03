@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.PhysicalGrid
+import Analysis.CoulombIonization.FormDomain.PhysicalGrid
 
 namespace OAI
 

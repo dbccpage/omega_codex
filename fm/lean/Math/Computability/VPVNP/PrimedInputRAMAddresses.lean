@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMTranscript
-import computability.vpvnp.RAMSortCostLayout
+import Computability.VPVNP.PrimedInputRAMTranscript
+import Computability.VPVNP.RAMSortCostLayout
 
 /-!
 # Computing the scratch read from a raw incident bit position

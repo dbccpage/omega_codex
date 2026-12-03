@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.moments.Curvature
+import Probability.SKSupport.Moments.Curvature
 
 namespace OAI
 

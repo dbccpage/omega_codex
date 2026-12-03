@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.CoreHistoryOutMaximumBarrier
-import analysis.coulomb_ionization.radial_bounds.CoupledCoreExcessBarrier
+import Analysis.CoulombIonization.Localization.CoreHistoryOutMaximumBarrier
+import Analysis.CoulombIonization.RadialBounds.CoupledCoreExcessBarrier
 
 namespace OAI
 

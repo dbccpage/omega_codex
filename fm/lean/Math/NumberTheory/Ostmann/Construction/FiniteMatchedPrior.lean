@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MatchedPriorCorrelation
+import NumberTheory.Ostmann.Arithmetic.MatchedPriorCorrelation
 
 namespace OAI
 

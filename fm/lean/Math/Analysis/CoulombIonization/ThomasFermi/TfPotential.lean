@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfPowerIntegralDeriv
-import analysis.coulomb_ionization.thomas_fermi.TfDilation
+import Analysis.CoulombIonization.ThomasFermi.TfPowerIntegralDeriv
+import Analysis.CoulombIonization.ThomasFermi.TfDilation
 
 namespace OAI
 

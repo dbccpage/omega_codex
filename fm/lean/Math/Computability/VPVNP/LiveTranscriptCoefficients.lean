@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeLiveProcessor
-import computability.vpvnp.CursorCoefficientContraction
-import computability.vpvnp.GroupIncidentContraction
+import Computability.VPVNP.RAMTapeLiveProcessor
+import Computability.VPVNP.CursorCoefficientContraction
+import Computability.VPVNP.GroupIncidentContraction
 
 /-!
 # Contractions of the actual compiled universal coefficients

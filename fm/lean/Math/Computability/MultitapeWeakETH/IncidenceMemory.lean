@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.IncidenceProgram
-import computability.vpvnp.CompressorDescriptorSpace
-import computability.vpvnp.CompressorRecordsShrinkFrame
+import Computability.MultitapeWeakETH.IncidenceProgram
+import Computability.VPVNP.CompressorDescriptorSpace
+import Computability.VPVNP.CompressorRecordsShrinkFrame
 
 /-! # Initial packed incidence memory for a formula graph -/
 

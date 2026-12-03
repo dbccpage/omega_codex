@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.SpherePressure
+import Probability.JammingConcavity.SpherePressure
 
 namespace OAI
 

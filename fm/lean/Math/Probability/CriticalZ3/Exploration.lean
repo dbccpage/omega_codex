@@ -1,4 +1,4 @@
-import probability.critical_z3.AdaptiveReveals
+import Probability.CriticalZ3.AdaptiveReveals
 
 namespace OAI
 

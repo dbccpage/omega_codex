@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryCochain
+import Algebra.Finitistic.Ordinary.OrdinaryCochain
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.Algebra.Homology.Additive
 import Mathlib.RingTheory.TensorProduct.Maps

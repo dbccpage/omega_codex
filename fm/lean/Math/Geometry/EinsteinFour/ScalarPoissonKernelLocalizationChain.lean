@@ -1,5 +1,5 @@
-import geometry.einstein_four.ScalarPoissonKernelLocalization
-import geometry.einstein_four.ScalarPoissonKernelSobolev
+import Geometry.EinsteinFour.ScalarPoissonKernelLocalization
+import Geometry.EinsteinFour.ScalarPoissonKernelSobolev
 
 namespace OAI
 

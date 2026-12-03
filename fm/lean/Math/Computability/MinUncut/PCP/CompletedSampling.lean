@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.Overlap
+import Computability.MinUncut.PCP.Overlap
 
 namespace OAI
 

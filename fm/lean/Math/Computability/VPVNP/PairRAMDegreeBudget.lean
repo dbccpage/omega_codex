@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressedRAMDegree
-import computability.vpvnp.CursorBranchBudget
-import computability.vpvnp.RAMApplications
+import Computability.VPVNP.CompressedRAMDegree
+import Computability.VPVNP.CursorBranchBudget
+import Computability.VPVNP.RAMApplications
 
 /-!
 # The exponent-field bound for the virtual RAM

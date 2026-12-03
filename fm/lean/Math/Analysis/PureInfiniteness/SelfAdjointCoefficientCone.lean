@@ -1,6 +1,6 @@
-import analysis.nuclearity.UnitizedConeMembership
-import analysis.weak_infiniteness.CPSchwarz
-import analysis.jiang_su.nuclearity.NuclearNormApproximation
+import Analysis.Nuclearity.UnitizedConeMembership
+import Analysis.WeakInfiniteness.CPSchwarz
+import Analysis.JiangSu.Nuclearity.NuclearNormApproximation
 
 namespace OAI
 

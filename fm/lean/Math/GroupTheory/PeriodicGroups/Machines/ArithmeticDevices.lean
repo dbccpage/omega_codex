@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.machines.BinaryRegisters
+import GroupTheory.PeriodicGroups.Machines.BinaryRegisters
 
 namespace OAI
 

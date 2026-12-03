@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.BasisTransport
-import representation_theory.theta.adelic.CompactSupport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.BasisTransport
+import RepresentationTheory.Theta.Adelic.CompactSupport
 
 /-! # Intrinsic Finite Test Return -/
 

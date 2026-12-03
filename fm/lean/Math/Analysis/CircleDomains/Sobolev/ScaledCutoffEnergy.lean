@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.FiniteWeightedCutoffs
+import Analysis.CircleDomains.Modulus.FiniteWeightedCutoffs
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 

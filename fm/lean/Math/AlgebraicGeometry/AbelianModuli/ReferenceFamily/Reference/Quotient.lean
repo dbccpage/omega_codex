@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.Datum
-import number_theory.arithmetic_groups.Diagonal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
+import NumberTheory.ArithmeticGroups.Diagonal
 
 /-! # Quotient -/
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowParameter
+import Geometry.IsometricImmersion.Flows.FlowParameter
 
 namespace OAI
 

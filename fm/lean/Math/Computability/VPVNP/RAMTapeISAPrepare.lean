@@ -1,8 +1,8 @@
-import computability.vpvnp.RAMTapeISASemantics
-import computability.vpvnp.RAMTapeISAComparison
-import computability.vpvnp.RAMTapePrivateISALoad
-import computability.vpvnp.RAMTapePrivateISAStore
-import computability.vpvnp.RAMTapeWordISAStage
+import Computability.VPVNP.RAMTapeISASemantics
+import Computability.VPVNP.RAMTapeISAComparison
+import Computability.VPVNP.RAMTapePrivateISALoad
+import Computability.VPVNP.RAMTapePrivateISAStore
+import Computability.VPVNP.RAMTapeWordISAStage
 
 /-!
 # Compiling the deterministic work of every RAM instruction

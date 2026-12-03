@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.FacePotential
-import analysis.matrix_signing.optimization.FixedPart
+import Analysis.MatrixSigning.Potential.FacePotential
+import Analysis.MatrixSigning.Optimization.FixedPart
 
 namespace OAI
 

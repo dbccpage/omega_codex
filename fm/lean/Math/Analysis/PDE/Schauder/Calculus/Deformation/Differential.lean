@@ -1,7 +1,7 @@
-import analysis.pde.schauder.calculus.deformation.Zero
-import analysis.pde.schauder.calculus.periodic.DeformationOperator
-import analysis.pde.schauder.calculus.SliceDerivative
-import analysis.pde.schauder.calculus.LinearizationAlgebra
+import Analysis.PDE.Schauder.Calculus.Deformation.Zero
+import Analysis.PDE.Schauder.Calculus.Periodic.DeformationOperator
+import Analysis.PDE.Schauder.Calculus.SliceDerivative
+import Analysis.PDE.Schauder.Calculus.LinearizationAlgebra
 
 open Set Module
 open scoped ContDiff Matrix.Norms.Elementwise

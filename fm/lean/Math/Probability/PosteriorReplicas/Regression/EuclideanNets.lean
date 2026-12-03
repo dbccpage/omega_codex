@@ -1,5 +1,5 @@
-import probability.posterior_replicas.regression.FiniteNets
-import probability.posterior_replicas.regression.FrostmanGeometry
+import Probability.PosteriorReplicas.Regression.FiniteNets
+import Probability.PosteriorReplicas.Regression.FrostmanGeometry
 
 namespace OAI
 

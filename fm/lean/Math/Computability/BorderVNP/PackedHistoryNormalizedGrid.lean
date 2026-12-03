@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryNormalizedGridRoutes
-import computability.border_vnp.PackedHistoryNormalizedGridShape
-import computability.border_vnp.PackedHistoryNormalizedTransport
+import Computability.BorderVNP.PackedHistoryNormalizedGridRoutes
+import Computability.BorderVNP.PackedHistoryNormalizedGridShape
+import Computability.BorderVNP.PackedHistoryNormalizedTransport
 
 /-! # The assigned grouped grid at the base of the normalized site history -/
 

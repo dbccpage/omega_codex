@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSuccessors
-import computability.vpvnp.StructuredStackCount
-import computability.vpvnp.StructuredStackTotal
+import Computability.VPVNP.RAMTapeSuccessors
+import Computability.VPVNP.StructuredStackCount
+import Computability.VPVNP.StructuredStackTotal
 
 /-!
 # Rejecting malformed successor fields

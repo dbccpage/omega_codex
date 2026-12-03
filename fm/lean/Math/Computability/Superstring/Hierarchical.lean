@@ -1,4 +1,4 @@
-import computability.superstring.Model
+import Computability.Superstring.Model
 
 namespace OAI
 

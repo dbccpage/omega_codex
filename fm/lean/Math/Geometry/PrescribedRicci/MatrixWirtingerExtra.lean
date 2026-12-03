@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.LocalKahlerEnergy
+import Geometry.PrescribedRicci.LocalKahlerEnergy
 
 namespace OAI
 

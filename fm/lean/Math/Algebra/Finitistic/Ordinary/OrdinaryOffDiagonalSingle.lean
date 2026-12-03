@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalObjects
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalObjects
 import Mathlib.Algebra.Homology.Single
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.integral.Height
-import algebraic_geometry.cycle_class.thom.normalization.Charts
-import algebraic_geometry.cycle_class.thom.SemilocalDivisorNorm
+import AlgebraicGeometry.CycleClass.Thom.Integral.Height
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Charts
+import AlgebraicGeometry.CycleClass.Thom.SemilocalDivisorNorm
 
 /-! # Height -/
 

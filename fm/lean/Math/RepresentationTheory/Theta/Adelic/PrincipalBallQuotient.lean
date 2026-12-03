@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.PrincipalArchimedeanQuotient
-import representation_theory.theta.adelic.GeometricBallProjection
-import representation_theory.theta.adelic.BallOrbitQuotient
+import RepresentationTheory.Theta.Adelic.PrincipalArchimedeanQuotient
+import RepresentationTheory.Theta.Adelic.GeometricBallProjection
+import RepresentationTheory.Theta.Adelic.BallOrbitQuotient
 
 /-! # Principal Ball Quotient -/
 

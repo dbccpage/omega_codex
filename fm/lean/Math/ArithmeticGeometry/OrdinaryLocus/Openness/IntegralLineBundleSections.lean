@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundleQuasicoherent
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleQuasicoherent
 import Mathlib.AlgebraicGeometry.FunctionField
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 

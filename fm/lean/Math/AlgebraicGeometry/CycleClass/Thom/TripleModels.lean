@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.ComparisonLow
+import AlgebraicTopology.Kunneth.ComparisonLow
 
 /-! # Triple Models -/
 

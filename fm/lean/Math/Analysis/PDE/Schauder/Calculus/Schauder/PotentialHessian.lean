@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Distribution
-import analysis.pde.schauder.calculus.schauder.Reflection
+import Analysis.PDE.Schauder.Calculus.Schauder.Distribution
+import Analysis.PDE.Schauder.Calculus.Schauder.Reflection
 
 /-! Identification of the actual Newtonian potential Hessian, including its point-mass term. -/
 

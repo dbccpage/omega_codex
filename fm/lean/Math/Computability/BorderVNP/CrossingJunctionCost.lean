@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingJunctionSites
+import Computability.BorderVNP.CrossingJunctionSites
 
 /-!
 # Cost of a realized crossing network

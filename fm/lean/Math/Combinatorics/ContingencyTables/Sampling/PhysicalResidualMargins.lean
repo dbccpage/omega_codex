@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperPhysicalVariance
-import combinatorics.contingency_tables.transport.RectangleCompletions
+import Combinatorics.ContingencyTables.Sampling.FirstPaperPhysicalVariance
+import Combinatorics.ContingencyTables.Transport.RectangleCompletions
 
 namespace OAI
 

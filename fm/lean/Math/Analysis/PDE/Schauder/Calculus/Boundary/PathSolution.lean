@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.PathData
+import Analysis.PDE.Schauder.Calculus.Boundary.PathData
 
 noncomputable section
 open Set Filter Module

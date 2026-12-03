@@ -1,4 +1,4 @@
-import probability.sle.angle.AnglePolynomialGenerator
+import Probability.SLE.Angle.AnglePolynomialGenerator
 
 namespace OAI
 

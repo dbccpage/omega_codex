@@ -1,6 +1,6 @@
-import three_flat.diagonal.NavigationPackedMount
-import three_flat.diagonal.PhysicalNodeTape
-import three_flat.diagonal.PhysicalNodePublication
+import ThreeFlat.Diagonal.NavigationPackedMount
+import ThreeFlat.Diagonal.PhysicalNodeTape
+import ThreeFlat.Diagonal.PhysicalNodePublication
 
 namespace OAI
 /-! # Execution of the packed chronological node archive -/

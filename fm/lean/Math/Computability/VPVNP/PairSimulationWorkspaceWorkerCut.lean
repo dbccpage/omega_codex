@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationWorkerCut
-import computability.vpvnp.CompressorWorkspaceIntervals
+import Computability.VPVNP.PairSimulationWorkerCut
+import Computability.VPVNP.CompressorWorkspaceIntervals
 
 /-! # Recovering a semantic term from the physical workspace-framed selector -/
 

@@ -1,5 +1,5 @@
-import algebraic_topology.products.CupCohomology
-import algebraic_topology.products.Cup
+import AlgebraicTopology.Products.CupCohomology
+import AlgebraicTopology.Products.Cup
 
 /-! # Cup Cohomology Algebra -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.PrimeFamilyCutoff
+import Combinatorics.Progressions.Lattices.PrimeFamilyCutoff
 
 namespace OAI
 

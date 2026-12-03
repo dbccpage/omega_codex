@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.SpecialEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticEquationPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.Specialization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.EquationImages
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ArithmeticGroupEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.SpecialEnd
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.SpecialEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticEquationPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.Specialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.EquationImages
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ArithmeticGroupEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.SpecialEnd
 
 /-! # Equation Data -/
 

@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.certificate.IntegerMerge
-import analysis.mutually_unbiased.mixed_data.Expression
-import analysis.mutually_unbiased.mixed_merge.Block66
+import Analysis.MutuallyUnbiased.Certificate.IntegerMerge
+import Analysis.MutuallyUnbiased.MixedData.Expression
+import Analysis.MutuallyUnbiased.MixedMerge.Block66
 
 namespace OAI
 

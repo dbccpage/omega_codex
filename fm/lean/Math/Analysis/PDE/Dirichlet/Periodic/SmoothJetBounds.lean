@@ -1,5 +1,5 @@
-import analysis.calculus.coefficients.Lattice
-import analysis.pde.dirichlet.periodic.Data
+import Analysis.Calculus.Coefficients.Lattice
+import Analysis.PDE.Dirichlet.Periodic.Data
 
 open Set Filter Module Metric
 open scoped Topology ContDiff

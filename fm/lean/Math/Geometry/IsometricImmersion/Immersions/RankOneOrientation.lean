@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.coordinates.OrientationNet
-import geometry.isometric_immersion.immersions.RankOne2
+import Geometry.IsometricImmersion.Coordinates.OrientationNet
+import Geometry.IsometricImmersion.Immersions.RankOne2
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 

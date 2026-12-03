@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentLinearFlow
-import group_theory.polycyclic_recognition.algebra.CanonicalNilpotentLogarithm
-import group_theory.polycyclic_recognition.geometry.CoordinateLieBrackets
-import group_theory.polycyclic_recognition.geometry.LieWordDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentLinearFlow
+import GroupTheory.PolycyclicRecognition.Algebra.CanonicalNilpotentLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.CoordinateLieBrackets
+import GroupTheory.PolycyclicRecognition.Geometry.LieWordDerivative
 import Mathlib.Algebra.Lie.Derivation.Basic
 
 namespace OAI

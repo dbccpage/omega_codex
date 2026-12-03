@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.AssignmentTester
-import computability.vertex_cover.pcp.CodeComposition
+import Computability.VertexCover.PCP.AssignmentTester
+import Computability.VertexCover.PCP.CodeComposition
 
 namespace OAI
 

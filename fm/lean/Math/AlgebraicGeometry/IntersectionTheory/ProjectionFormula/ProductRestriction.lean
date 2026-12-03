@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ProductDimension
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDimension
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
 
 /-! # Product Restriction -/

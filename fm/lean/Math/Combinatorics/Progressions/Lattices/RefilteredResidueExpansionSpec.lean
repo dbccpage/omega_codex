@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.LowerRefilteredCyclicExpansion
-import combinatorics.progressions.linear.NativeMarkedKernelRepresentatives
+import Combinatorics.Progressions.Estimates.LowerRefilteredCyclicExpansion
+import Combinatorics.Progressions.Linear.NativeMarkedKernelRepresentatives
 
 namespace OAI
 

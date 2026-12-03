@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticSmallGcdSum
-import number_theory.ostmann.quadratic.QuadraticRoughDyadic
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallGcdSum
+import NumberTheory.Ostmann.Quadratic.QuadraticRoughDyadic
 
 namespace OAI
 

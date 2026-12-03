@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularMeanPinching
+import Geometry.RCD.Coordinates.RegularMeanPinching
 
 namespace OAI
 

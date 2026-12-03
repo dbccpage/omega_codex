@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.TransverseDefectCompare
+import Geometry.TamingCompatibility.Concentration.TransverseDefectCompare
 
 namespace OAI
 

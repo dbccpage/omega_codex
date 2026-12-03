@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBookBoardInput
-import hierarchy.DescentTerminalHeaderGroupSlots
+import Hierarchy.DescentTerminalBookBoardInput
+import Hierarchy.DescentTerminalHeaderGroupSlots
 
 namespace OAI
 /-! # Reindexing the measured terminal directory into the real graph's two paid row orders -/

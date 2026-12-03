@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.UniformKernelBound
-import linear_algebra.finite_fourier.PrimeBound
+import LinearAlgebra.FiniteFourier.UniformKernelBound
+import LinearAlgebra.FiniteFourier.PrimeBound
 
 /-! # Integral tensor products of bounded-width local matrices
 

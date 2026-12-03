@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_history.MaskCore
+import LinearAlgebra.MatrixMultiplication.FieldHistory.MaskCore
 
 namespace OAI
 

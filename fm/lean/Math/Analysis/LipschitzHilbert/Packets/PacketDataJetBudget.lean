@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataJetControl
+import Analysis.LipschitzHilbert.Packets.PacketDataJetControl
 
 namespace OAI
 

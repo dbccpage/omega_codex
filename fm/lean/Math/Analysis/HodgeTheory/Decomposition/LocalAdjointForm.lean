@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.EuclideanForms
-import analysis.differential_forms.manifold.ChartEquiv
+import Analysis.HodgeTheory.Decomposition.EuclideanForms
+import Analysis.DifferentialForms.Manifold.ChartEquiv
 
 /-! # Local Adjoint Form -/
 

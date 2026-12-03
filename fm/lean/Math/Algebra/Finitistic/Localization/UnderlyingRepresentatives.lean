@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Category.ModuleCat.Algebra
-import algebra.finitistic.localization.ConcreteChainRepresentatives
-import algebra.finitistic.rectification.ColumnComplex
+import Algebra.Finitistic.Localization.ConcreteChainRepresentatives
+import Algebra.Finitistic.Rectification.ColumnComplex
 
 namespace OAI
 noncomputable section

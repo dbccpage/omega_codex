@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.EllipticLimit
-import analysis.pde.dirichlet.MatrixTransport
+import Analysis.PDE.Nonlinear.EllipticLimit
+import Analysis.PDE.Dirichlet.MatrixTransport
 
 /-! The regularity limit theorem in any finite Euclidean coordinate system. -/
 

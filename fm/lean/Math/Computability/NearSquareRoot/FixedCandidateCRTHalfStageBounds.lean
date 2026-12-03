@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedCandidateCRTDispatchCases
+import Computability.NearSquareRoot.FixedCandidateCRTDispatchCases
 
 /-! # Coverage of the fixed-candidate CRT half-stage directory -/
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FiniteProjectionCenters
+import Combinatorics.HadwigerCounterexample.FiniteProjectionCenters
 
 namespace OAI
 

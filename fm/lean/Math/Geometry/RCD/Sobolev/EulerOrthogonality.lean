@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.EuclideanHarmonicModel
-import geometry.rcd.sobolev.EulerRigidity
+import Geometry.RCD.Harmonic.EuclideanHarmonicModel
+import Geometry.RCD.Sobolev.EulerRigidity
 
 namespace OAI
 

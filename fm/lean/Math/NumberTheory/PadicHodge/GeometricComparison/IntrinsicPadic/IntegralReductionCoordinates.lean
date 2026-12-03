@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCechCoordinates
-import number_theory.padic_hodge.geometric_comparison.CochainReduction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCechCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CochainReduction
 
 /-! # Integral Reduction Coordinates -/
 

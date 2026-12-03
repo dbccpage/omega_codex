@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.BoundedOf
+import Probability.ParisiFinite.BoundedOf
 
 namespace OAI
 

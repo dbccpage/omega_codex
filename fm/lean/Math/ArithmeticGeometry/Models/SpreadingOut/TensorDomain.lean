@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.TensorSpecialization
+import ArithmeticGeometry.Models.SpreadingOut.TensorSpecialization
 import Mathlib.RingTheory.TensorProduct.Nontrivial
 
 /-! # Tensor Domain -/

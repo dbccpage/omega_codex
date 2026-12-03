@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeFullNormal
-import geometry.hyperbolic_groups.WalkClasses
-import geometry.hyperbolic_groups.ActualDegree
-import geometry.hyperbolic_groups.PlanarFacePartition
+import Geometry.HyperbolicGroups.ConeFullNormal
+import Geometry.HyperbolicGroups.WalkClasses
+import Geometry.HyperbolicGroups.ActualDegree
+import Geometry.HyperbolicGroups.PlanarFacePartition
 
 namespace OAI
 

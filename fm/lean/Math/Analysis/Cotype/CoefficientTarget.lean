@@ -1,5 +1,5 @@
-import analysis.cotype.Damping
-import analysis.cotype.Moments
+import Analysis.Cotype.Damping
+import Analysis.Cotype.Moments
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

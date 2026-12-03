@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.shifted_crossing.ShortenLimits
-import linear_algebra.spectral_books.shifted_crossing.ShortenFinite
+import LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenLimits
+import LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenFinite
 
 /-! # The limiting shifted crossing in a normed spectral space -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreHilbertSum
+import Analysis.KadisonKastler.RegularCoreHilbertSum
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 import Mathlib.Basic.Denumerable
 import Mathlib.Algebra.Order.Interval.Set.Group

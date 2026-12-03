@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReturnedClaimClock
-import computability.border_vnp.RoutingISAScheduleClockFinish
-import computability.border_vnp.DiagonalTallySelectedOperands
+import Computability.BorderVNP.DiagonalReturnedClaimClock
+import Computability.BorderVNP.RoutingISAScheduleClockFinish
+import Computability.BorderVNP.DiagonalTallySelectedOperands
 
 /-! # The selected public finish window on each returning private-call suffix -/
 

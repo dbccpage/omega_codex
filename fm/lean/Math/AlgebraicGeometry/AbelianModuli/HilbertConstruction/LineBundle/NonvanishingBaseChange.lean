@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.NonvanishingFunctorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NonvanishingFunctorComparison
 
 /-! # Nonvanishing Base Change -/
 

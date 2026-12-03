@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.QuadraticContactRemainders
-import probability.perceptron.variational.LocalMaxSecondDerivNonpos
+import Probability.Perceptron.Variational.QuadraticContactRemainders
+import Probability.Perceptron.Variational.LocalMaxSecondDerivNonpos
 
 namespace OAI
 

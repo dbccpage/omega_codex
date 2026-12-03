@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataMaskedValue
-import analysis.lipschitz_hilbert.trees.SourcePathIntegrand
+import Analysis.LipschitzHilbert.Packets.PacketDataMaskedValue
+import Analysis.LipschitzHilbert.Trees.SourcePathIntegrand
 
 namespace OAI
 

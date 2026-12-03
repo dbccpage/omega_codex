@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.AdaptiveMeshCounting
-import combinatorics.progression_coloring.TernarySign
+import Combinatorics.ProgressionColoring.AdaptiveMeshCounting
+import Combinatorics.ProgressionColoring.TernarySign
 import Mathlib.Topology.MetricSpace.Lipschitz
 import Mathlib.Topology.Order.IntermediateValue
 

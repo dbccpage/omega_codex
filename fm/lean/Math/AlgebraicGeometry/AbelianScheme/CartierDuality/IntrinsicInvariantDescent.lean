@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.DescentRelationMorphisms
-import algebraic_geometry.picard.poincare_bundle.ordinary.AffineEffectivity
-import algebraic_geometry.picard.poincare_bundle.cech.InvariantUniversal
+import AlgebraicGeometry.AbelianScheme.CartierDuality.DescentRelationMorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.AffineEffectivity
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.InvariantUniversal
 
 /-! # Intrinsic Invariant Descent -/
 

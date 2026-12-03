@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Unit
-import algebraic_geometry.abelian_scheme.torsion_quotient.RepresentabilityAnd
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Unit
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.RepresentabilityAnd
 
 /-! # Construction -/
 

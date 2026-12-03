@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ConstantCohomology
-import algebraic_geometry.quotients.finite_descent.CechAffineBaseChange
-import algebraic_geometry.quotients.finite_descent.FieldPoint
+import AlgebraicGeometry.Quotients.FiniteDescent.ConstantCohomology
+import AlgebraicGeometry.Quotients.FiniteDescent.CechAffineBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.FieldPoint
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-! # Affine Constant -/

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.TupleZeroProgram
-import algorithms.subexponential_sat.ExecCNFTupleSplit
-import algorithms.subexponential_sat.ExecCNFTupleEnumeration
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.TupleZeroProgram
+import Algorithms.SubexponentialSAT.ExecCNFTupleSplit
+import Algorithms.SubexponentialSAT.ExecCNFTupleEnumeration
 
 namespace OAI.Algorithms
 

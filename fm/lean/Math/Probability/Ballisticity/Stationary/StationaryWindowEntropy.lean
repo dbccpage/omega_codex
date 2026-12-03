@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.entropy.WindowEntropy
-import probability.ballisticity.entropy.BadWindowEntropy
-import probability.ballisticity.estimates.LocalRadiusOrder
-import probability.ballisticity.crossings.BadCrossingLaw
+import Probability.Ballisticity.Entropy.WindowEntropy
+import Probability.Ballisticity.Entropy.BadWindowEntropy
+import Probability.Ballisticity.Estimates.LocalRadiusOrder
+import Probability.Ballisticity.Crossings.BadCrossingLaw
 
 namespace OAI
 

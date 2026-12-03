@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.barycentric.SectorNeighborhoodDefinitions
-import geometry.cylinder_covering.barycentric.Sector
-import geometry.cylinder_covering.radial.Triangle
+import Geometry.CylinderCovering.Barycentric.SectorNeighborhoodDefinitions
+import Geometry.CylinderCovering.Barycentric.Sector
+import Geometry.CylinderCovering.Radial.Triangle
 
 namespace OAI
 

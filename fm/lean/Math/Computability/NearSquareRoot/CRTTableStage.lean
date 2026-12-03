@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableTags
+import Computability.NearSquareRoot.CRTTableTags
 
 /-! # One internal node of the balanced CRT permutation -/
 

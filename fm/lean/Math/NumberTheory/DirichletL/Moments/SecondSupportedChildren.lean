@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondOriginalChildren
-import number_theory.dirichlet_l.moments.SecondDivisorSupport
+import NumberTheory.DirichletL.Moments.SecondOriginalChildren
+import NumberTheory.DirichletL.Moments.SecondDivisorSupport
 
 namespace OAI
 

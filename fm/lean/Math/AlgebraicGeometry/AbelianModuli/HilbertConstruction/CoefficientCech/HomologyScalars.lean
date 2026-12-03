@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyForget
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PresheafScalarAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyForget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PresheafScalarAction
 import Mathlib.Algebra.Homology.ShortComplex.Linear
 
 /-! # Homology Scalars -/

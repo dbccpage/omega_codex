@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FiniteLogBlockMass
-import number_theory.ostmann.preliminaries.MertensHarmonicBands
+import NumberTheory.Ostmann.Construction.FiniteLogBlockMass
+import NumberTheory.Ostmann.Preliminaries.MertensHarmonicBands
 
 namespace OAI
 

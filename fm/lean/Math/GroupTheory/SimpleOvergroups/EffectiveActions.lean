@@ -1,11 +1,11 @@
 import Mathlib
-import computability.finite_compiler.Effectivity
-import computability.finite_compiler.Quotients
-import computability.finite_compiler.Rewriting
-import computability.finite_compiler.Selectors
-import group_theory.boone_higman.Basic
-import group_theory.simple_overgroups.EffectiveFold
-import group_theory.simple_overgroups.NamedActions
+import Computability.FiniteCompiler.Effectivity
+import Computability.FiniteCompiler.Quotients
+import Computability.FiniteCompiler.Rewriting
+import Computability.FiniteCompiler.Selectors
+import GroupTheory.BooneHigman.Basic
+import GroupTheory.SimpleOvergroups.EffectiveFold
+import GroupTheory.SimpleOvergroups.NamedActions
 
 namespace OAI
 

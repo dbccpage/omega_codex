@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISASignedPrepInputCut
-import computability.border_vnp.RoutingISASignedPrepArguments
-import computability.border_vnp.FiniteEvaluatorOwnedControlReturns
+import Computability.BorderVNP.RoutingISASignedPrepInputCut
+import Computability.BorderVNP.RoutingISASignedPrepArguments
+import Computability.BorderVNP.FiniteEvaluatorOwnedControlReturns
 
 /-! # Admitted owned cube assignments and physical report rows -/
 

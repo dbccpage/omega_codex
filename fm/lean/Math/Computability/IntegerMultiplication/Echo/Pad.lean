@@ -1,4 +1,4 @@
-import computability.integer_multiplication.echo.Field
+import Computability.IntegerMultiplication.Echo.Field
 
 namespace OAI
 namespace Computability

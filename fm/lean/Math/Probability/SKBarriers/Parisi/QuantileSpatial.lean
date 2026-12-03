@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFAtomicRepresentation
+import Probability.SKBarriers.Parisi.CDFAtomicRepresentation
 
 namespace OAI
 

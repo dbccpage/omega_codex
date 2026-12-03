@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.PrimeBlockCauchy
-import number_theory.ostmann.preliminaries.PrimeBlockFrequencies
-import number_theory.ostmann.preliminaries.PrimeBlockResidues
+import NumberTheory.Ostmann.Preliminaries.PrimeBlockCauchy
+import NumberTheory.Ostmann.Preliminaries.PrimeBlockFrequencies
+import NumberTheory.Ostmann.Preliminaries.PrimeBlockResidues
 
 namespace OAI
 

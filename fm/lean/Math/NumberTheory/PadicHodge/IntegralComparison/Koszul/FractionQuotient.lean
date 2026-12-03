@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul_point.BasisCoordinates
-import number_theory.padic_hodge.integral_comparison.koszul.ScalarPartialClass
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.BasisCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.ScalarPartialClass
 
 /-! # Fraction Quotient -/
 

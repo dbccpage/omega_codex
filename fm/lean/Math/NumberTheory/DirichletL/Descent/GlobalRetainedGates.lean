@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.SecondUniformCutoff
-import number_theory.dirichlet_l.descent.ActualChildStateTriples
-import number_theory.dirichlet_l.descent.GlobalPrioritySource
+import NumberTheory.DirichletL.Inversion.SecondUniformCutoff
+import NumberTheory.DirichletL.Descent.ActualChildStateTriples
+import NumberTheory.DirichletL.Descent.GlobalPrioritySource
 
 namespace OAI
 

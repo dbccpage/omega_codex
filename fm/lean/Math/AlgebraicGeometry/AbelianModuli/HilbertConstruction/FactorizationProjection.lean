@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.UniversalFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.ParameterQuasiProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.UniversalFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.ParameterQuasiProjectivity
 
 /-! # Factorization Projection -/
 

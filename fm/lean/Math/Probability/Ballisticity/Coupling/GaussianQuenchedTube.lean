@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.coupling.QuenchedGaussian
-import probability.ballisticity.renewal.PositiveQuenchedEvent
-import probability.ballisticity.geometry.HeightTubeWindow
+import Probability.Ballisticity.Coupling.QuenchedGaussian
+import Probability.Ballisticity.Renewal.PositiveQuenchedEvent
+import Probability.Ballisticity.Geometry.HeightTubeWindow
 
 namespace OAI
 

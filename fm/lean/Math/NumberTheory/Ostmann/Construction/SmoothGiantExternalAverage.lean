@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SmoothGiantIntervalBridge
+import NumberTheory.Ostmann.Construction.SmoothGiantIntervalBridge
 
 namespace OAI
 

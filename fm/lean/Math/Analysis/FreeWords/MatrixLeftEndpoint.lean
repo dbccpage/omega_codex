@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.HaarLeftEndpoint
-import analysis.free_words.MatrixLeftEndpointDefinitions
+import Analysis.FreeWords.HaarLeftEndpoint
+import Analysis.FreeWords.MatrixLeftEndpointDefinitions
 
 namespace OAI
 

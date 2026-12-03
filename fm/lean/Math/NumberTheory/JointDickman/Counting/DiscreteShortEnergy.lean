@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.ResidueCoarseShort
+import NumberTheory.JointDickman.Counting.ResidueCoarseShort
 
 namespace OAI
 

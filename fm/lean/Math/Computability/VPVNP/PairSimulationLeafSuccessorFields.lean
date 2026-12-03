@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationLeafSuccessorSelect
-import computability.vpvnp.PairSimulationLeafSuccessorEndpoints
-import computability.vpvnp.PairSimulationLeafSortFields
+import Computability.VPVNP.PairSimulationLeafSuccessorSelect
+import Computability.VPVNP.PairSimulationLeafSuccessorEndpoints
+import Computability.VPVNP.PairSimulationLeafSortFields
 
 /-!
 # Executing both successor fields in the native leaf loader

@@ -1,4 +1,4 @@
-import analysis.nonexpansive.AdaptiveSelection
+import Analysis.Nonexpansive.AdaptiveSelection
 
 namespace OAI
 

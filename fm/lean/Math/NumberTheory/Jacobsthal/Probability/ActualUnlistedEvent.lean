@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.UnlistedLocalMass
-import number_theory.jacobsthal.partitions.SourceRawBoxFactory
+import NumberTheory.Jacobsthal.Estimates.UnlistedLocalMass
+import NumberTheory.Jacobsthal.Partitions.SourceRawBoxFactory
 
 namespace OAI
 

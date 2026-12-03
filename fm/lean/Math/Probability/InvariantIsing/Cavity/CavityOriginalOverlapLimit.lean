@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityOriginalSpinLimit
-import probability.invariant_ising.cavity.CavityPhysicalOverlapCutoff
-import probability.invariant_ising.cavity.CavitySplitOverlapTest
+import Probability.InvariantIsing.Cavity.CavityOriginalSpinLimit
+import Probability.InvariantIsing.Cavity.CavityPhysicalOverlapCutoff
+import Probability.InvariantIsing.Cavity.CavitySplitOverlapTest
 
 namespace OAI
 

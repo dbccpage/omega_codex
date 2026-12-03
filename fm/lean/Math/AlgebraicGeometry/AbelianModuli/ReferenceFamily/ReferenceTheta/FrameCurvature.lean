@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.LocalLog
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizationCurvature
-import analysis.differential_forms.manifold.DegreeZero
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.LocalLog
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizationCurvature
+import Analysis.DifferentialForms.Manifold.DegreeZero
 
 /-! # Frame Curvature -/
 

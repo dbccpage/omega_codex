@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.MatrixFactorization
-import combinatorics.hadwiger_counterexample.FrameIntersectionBounds
+import Combinatorics.HadwigerCounterexample.MatrixFactorization
+import Combinatorics.HadwigerCounterexample.FrameIntersectionBounds
 
 namespace OAI
 

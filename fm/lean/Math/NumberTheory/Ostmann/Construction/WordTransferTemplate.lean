@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.BranchingHistoryIntegrality
-import number_theory.ostmann.arithmetic.RecursiveNodeExpansion
+import NumberTheory.Ostmann.Construction.BranchingHistoryIntegrality
+import NumberTheory.Ostmann.Arithmetic.RecursiveNodeExpansion
 
 namespace OAI
 

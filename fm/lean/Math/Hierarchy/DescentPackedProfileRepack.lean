@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedProfileRepackWords
+import Hierarchy.DescentPackedProfileRepackWords
 
 namespace OAI
 /-! # Native transfer from the original compact proposal to a dated matcher raw bank -/

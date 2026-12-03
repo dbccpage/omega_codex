@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeDemandCore
+import Computability.BorderVNP.DiagonalNativeDemandCore
 
 /-! # Native report ownership for the selected packet and its original sparse directory -/
 

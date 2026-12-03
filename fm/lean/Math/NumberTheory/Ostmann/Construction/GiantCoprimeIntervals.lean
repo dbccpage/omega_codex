@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GiantCoprimeRemoval
-import number_theory.ostmann.arithmetic.ResidueIntervals
+import NumberTheory.Ostmann.Construction.GiantCoprimeRemoval
+import NumberTheory.Ostmann.Arithmetic.ResidueIntervals
 
 namespace OAI
 

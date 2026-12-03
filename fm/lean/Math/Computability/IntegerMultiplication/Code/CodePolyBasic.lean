@@ -1,5 +1,5 @@
-import computability.integer_multiplication.code.Auto
-import computability.integer_multiplication.code.Repeat
+import Computability.IntegerMultiplication.Code.Auto
+import Computability.IntegerMultiplication.Code.Repeat
 import Mathlib.Tactic.Ring
 
 namespace OAI

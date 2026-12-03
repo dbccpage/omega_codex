@@ -1,4 +1,4 @@
-import dynamics.standard_map.ArrayTests
+import Dynamics.StandardMap.ArrayTests
 
 namespace OAI
 

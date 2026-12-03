@@ -1,4 +1,4 @@
-import geometry.rcd.metric.BallMassFubini
+import Geometry.RCD.Metric.BallMassFubini
 import Mathlib.MeasureTheory.Covering.Besicovitch
 
 namespace OAI

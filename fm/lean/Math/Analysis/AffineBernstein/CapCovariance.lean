@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.CapPerturbation
-import analysis.affine_bernstein.TriangularGraph
-import analysis.affine_bernstein.CapChangeOfVariables
+import Analysis.AffineBernstein.CapPerturbation
+import Analysis.AffineBernstein.TriangularGraph
+import Analysis.AffineBernstein.CapChangeOfVariables
 
 namespace OAI
 

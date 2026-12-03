@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.Projective
-import algebraic_topology.cohomology.singular.Formulas
+import AlgebraicTopology.DeRham.Comparison.Projective
+import AlgebraicTopology.Cohomology.Singular.Formulas
 
 /-! # Loop Evaluation Eq -/
 

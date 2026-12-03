@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GenericLiftingClosedMono
-import algebraic_geometry.picard.theta_construction.GenericZeroLift
-import algebraic_geometry.picard.theta_construction.RelativeFiniteType
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceZeroScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GenericLiftingClosedMono
+import AlgebraicGeometry.Picard.ThetaConstruction.GenericZeroLift
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFiniteType
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceZeroScheme
 
 /-! # Translation Kernel Proper -/
 

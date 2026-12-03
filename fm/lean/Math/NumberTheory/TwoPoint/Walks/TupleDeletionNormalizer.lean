@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PrimeTuplePool
-import number_theory.two_point.bounds.PrimeDegreeTail
-import number_theory.two_point.bounds.PaddingDivisorEncoding
+import NumberTheory.TwoPoint.Bounds.PrimeTuplePool
+import NumberTheory.TwoPoint.Bounds.PrimeDegreeTail
+import NumberTheory.TwoPoint.Bounds.PaddingDivisorEncoding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.mass_action.LocalCertificateRadius
-import analysis.mass_action.AffineGlobalGluing
+import Analysis.MassAction.LocalCertificateRadius
+import Analysis.MassAction.AffineGlobalGluing
 
 namespace OAI
 

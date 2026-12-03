@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarLocalDensity
-import probability.sk_barriers.scalar.ScalarTentGeometry
-import probability.sk_barriers.gaussian.FiberLipschitzTent
+import Probability.SKBarriers.Scalar.ScalarLocalDensity
+import Probability.SKBarriers.Scalar.ScalarTentGeometry
+import Probability.SKBarriers.Gaussian.FiberLipschitzTent
 
 namespace OAI
 

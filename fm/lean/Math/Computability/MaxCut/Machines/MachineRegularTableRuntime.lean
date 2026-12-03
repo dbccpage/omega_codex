@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.MachineRegularTableTrace
-import computability.max_cut.machines.MachineCanonicalOutput
-import computability.max_cut.pcp.PreprocessingStageMaps
+import Computability.MaxCut.Machines.MachineRegularTableTrace
+import Computability.MaxCut.Machines.MachineCanonicalOutput
+import Computability.MaxCut.PCP.PreprocessingStageMaps
 
 namespace OAI
 

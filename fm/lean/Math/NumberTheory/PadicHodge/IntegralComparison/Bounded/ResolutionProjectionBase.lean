@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ToBoundedPresheafExt
-import number_theory.padic_hodge.integral_comparison.ExhaustiveSheafSectionComplex
-import number_theory.padic_hodge.integral_comparison.bounded_section.Reconstruction
+import NumberTheory.PadicHodge.IntegralComparison.ToBoundedPresheafExt
+import NumberTheory.PadicHodge.IntegralComparison.ExhaustiveSheafSectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSection.Reconstruction
 
 /-! # Resolution Projection Base -/
 

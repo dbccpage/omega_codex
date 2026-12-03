@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFourierL1
-import mathematical_physics.defocusing_nls.profile.RadianFourierContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFourierL1
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierContinuity
 import Mathlib.Analysis.Fourier.RiemannLebesgueLemma
 import Mathlib.Topology.ContinuousMap.ZeroAtInfty
 

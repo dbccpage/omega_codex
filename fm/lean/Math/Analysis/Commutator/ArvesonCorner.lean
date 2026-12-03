@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ArvesonFinite
-import analysis.commutator.CpMapOperations
+import Analysis.Commutator.ArvesonFinite
+import Analysis.Commutator.CpMapOperations
 
 namespace OAI
 

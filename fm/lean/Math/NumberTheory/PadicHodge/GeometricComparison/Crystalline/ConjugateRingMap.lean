@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameRingFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameRingFunctor
 
 /-! # Conjugate Ring Map -/
 

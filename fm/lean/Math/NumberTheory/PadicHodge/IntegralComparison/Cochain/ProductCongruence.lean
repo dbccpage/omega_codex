@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cochain.CohomologyCup
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.CohomologyCup
 
 /-! # Product Congruence -/
 

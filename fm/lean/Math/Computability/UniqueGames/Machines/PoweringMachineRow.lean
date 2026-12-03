@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.pcp.GenericGraphTables
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.PCP.GenericGraphTables
 
 namespace OAI
 

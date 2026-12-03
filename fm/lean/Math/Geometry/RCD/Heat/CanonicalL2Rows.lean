@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CanonicalLocalBounds
-import geometry.rcd.heat.HeatUniformTails
-import geometry.rcd.sobolev.TightL2Difference
+import Geometry.RCD.Heat.CanonicalLocalBounds
+import Geometry.RCD.Heat.HeatUniformTails
+import Geometry.RCD.Sobolev.TightL2Difference
 
 namespace OAI
 

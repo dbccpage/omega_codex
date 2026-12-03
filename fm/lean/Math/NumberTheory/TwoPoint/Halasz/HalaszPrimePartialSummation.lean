@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPrimeMass
-import number_theory.two_point.bounds.PrimePartialSummation
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeMass
+import NumberTheory.TwoPoint.Bounds.PrimePartialSummation
 
 namespace OAI
 

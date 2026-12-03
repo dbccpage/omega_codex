@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.CharacterZeroCountRate
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroCountRate
 
 namespace OAI
 

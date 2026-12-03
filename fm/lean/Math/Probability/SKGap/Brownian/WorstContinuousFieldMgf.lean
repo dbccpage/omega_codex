@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.ExpDrift
-import probability.sk_gap.localization.SemigroupAbs
-import probability.sk_gap.localization.ExpAbsSum
+import Probability.SKGap.Localization.ExpDrift
+import Probability.SKGap.Localization.SemigroupAbs
+import Probability.SKGap.Localization.ExpAbsSum
 
 namespace OAI
 

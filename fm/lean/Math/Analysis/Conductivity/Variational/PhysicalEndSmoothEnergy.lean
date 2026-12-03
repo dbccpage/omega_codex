@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.conductivity.variational.FullEndClosedEnergy
-import analysis.conductivity.sources.AngularPhysicalTest
-import analysis.conductivity.sources.FaceIntegral
-import analysis.conductivity.variational.PhysicalFaceSum
-import analysis.conductivity.sources.EndPointEnergy
-import analysis.conductivity.geometry.AffineCylinderIntegral
+import Analysis.Conductivity.Variational.FullEndClosedEnergy
+import Analysis.Conductivity.Sources.AngularPhysicalTest
+import Analysis.Conductivity.Sources.FaceIntegral
+import Analysis.Conductivity.Variational.PhysicalFaceSum
+import Analysis.Conductivity.Sources.EndPointEnergy
+import Analysis.Conductivity.Geometry.AffineCylinderIntegral
 
 namespace OAI
 

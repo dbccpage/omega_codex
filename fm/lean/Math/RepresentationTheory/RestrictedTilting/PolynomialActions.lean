@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.restricted_tilting.PlaneCharts
+import RepresentationTheory.RestrictedTilting.PlaneCharts
 
 namespace OAI
 

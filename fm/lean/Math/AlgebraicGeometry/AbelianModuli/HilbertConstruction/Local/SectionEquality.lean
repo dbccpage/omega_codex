@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ImageSectionMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.CoordinatesOnOpenSubschemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ImageSectionMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoordinatesOnOpenSubschemes
 
 /-! # Section Equality -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridVerifierFactors
-import computability.border_vnp.ParseBooleanPowerSites
-import computability.border_vnp.DiagonalInitialSiteWords
+import Computability.BorderVNP.PackedGridVerifierFactors
+import Computability.BorderVNP.ParseBooleanPowerSites
+import Computability.BorderVNP.DiagonalInitialSiteWords
 
 /-! # Matching the reported use bit to the verifier's actual power word
 

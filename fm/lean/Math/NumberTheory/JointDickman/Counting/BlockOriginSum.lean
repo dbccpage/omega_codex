@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.BlockCounting
-import number_theory.joint_dickman.amplification.FiniteWeightedUnion
+import NumberTheory.JointDickman.Counting.BlockCounting
+import NumberTheory.JointDickman.Amplification.FiniteWeightedUnion
 
 namespace OAI
 

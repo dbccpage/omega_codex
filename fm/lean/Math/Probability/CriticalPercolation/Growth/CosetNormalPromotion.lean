@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.growth.CosetFiniteIndex
-import probability.critical_percolation.growth.CosetTransfer
-import probability.critical_percolation.criticality.BoundedNormalJoins
+import Probability.CriticalPercolation.Growth.CosetFiniteIndex
+import Probability.CriticalPercolation.Growth.CosetTransfer
+import Probability.CriticalPercolation.Criticality.BoundedNormalJoins
 
 namespace OAI
 

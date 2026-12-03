@@ -1,4 +1,4 @@
-import probability.directional_walk.Widths
+import Probability.DirectionalWalk.Widths
 
 namespace OAI
 

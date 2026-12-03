@@ -1,5 +1,5 @@
-import hierarchy.BinaryTree
-import hierarchy.BinaryTreeSplit
+import Hierarchy.BinaryTree
+import Hierarchy.BinaryTreeSplit
 
 namespace OAI
 /-! # Restricting vertex-table arguments to one child of a binary tree -/

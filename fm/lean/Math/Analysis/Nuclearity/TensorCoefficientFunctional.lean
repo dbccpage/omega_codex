@@ -1,5 +1,5 @@
-import analysis.nuclearity.NuclearTensorFunctional
-import analysis.operator_algebra.CyclicCoefficientApproximation
+import Analysis.Nuclearity.NuclearTensorFunctional
+import Analysis.OperatorAlgebra.CyclicCoefficientApproximation
 
 namespace OAI
 

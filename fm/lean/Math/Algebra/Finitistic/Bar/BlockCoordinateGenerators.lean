@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.IndexedMultibarTotal
+import Algebra.Finitistic.Bar.IndexedMultibarTotal
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct

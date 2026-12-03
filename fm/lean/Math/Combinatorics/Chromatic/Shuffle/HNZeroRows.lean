@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNSlope
-import combinatorics.chromatic.walls.StringStrip
+import Combinatorics.Chromatic.Shuffle.HNSlope
+import Combinatorics.Chromatic.Walls.StringStrip
 
 namespace OAI
 

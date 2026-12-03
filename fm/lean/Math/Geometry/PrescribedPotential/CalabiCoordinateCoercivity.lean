@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedNormalFrames
-import geometry.prescribed_potential.CalabiBochner
-import geometry.prescribed_potential.CalabiConnection
-import geometry.prescribed_potential.CalabiFrameAlgebra
-import geometry.prescribed_potential.CalabiNormAlgebra
+import Geometry.PrescribedPotential.BoundedNormalFrames
+import Geometry.PrescribedPotential.CalabiBochner
+import Geometry.PrescribedPotential.CalabiConnection
+import Geometry.PrescribedPotential.CalabiFrameAlgebra
+import Geometry.PrescribedPotential.CalabiNormAlgebra
 
 namespace OAI
 

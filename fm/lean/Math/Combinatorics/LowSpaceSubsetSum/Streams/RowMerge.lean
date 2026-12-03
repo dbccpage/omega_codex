@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.Tournament
-import combinatorics.low_space_subset_sum.streams.CyclicCursor
+import Combinatorics.LowSpaceSubsetSum.Streams.Tournament
+import Combinatorics.LowSpaceSubsetSum.Streams.CyclicCursor
 
 namespace OAI
 

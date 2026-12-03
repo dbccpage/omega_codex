@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.BlockCandidates
-import number_theory.joint_dickman.amplification.RootCutDecay
+import NumberTheory.JointDickman.Counting.BlockCandidates
+import NumberTheory.JointDickman.Amplification.RootCutDecay
 
 namespace OAI
 

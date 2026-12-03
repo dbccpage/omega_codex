@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.UniformPartialGraph
-import computability.degree_rigidity.computability.ArithmeticRelations
-import computability.degree_rigidity.representation.GenericTotality
+import Computability.DegreeRigidity.Effective.UniformPartialGraph
+import Computability.DegreeRigidity.Computability.ArithmeticRelations
+import Computability.DegreeRigidity.Representation.GenericTotality
 
 namespace OAI
 

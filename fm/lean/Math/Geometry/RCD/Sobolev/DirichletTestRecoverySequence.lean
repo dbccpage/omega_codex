@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.RecoveredTestEnergy
-import geometry.rcd.sobolev.InteriorSmoothTestBounds
-import geometry.rcd.coordinates.NormalizedUniformL2
-import geometry.rcd.sobolev.PoissonLocality
+import Geometry.RCD.Sobolev.RecoveredTestEnergy
+import Geometry.RCD.Sobolev.InteriorSmoothTestBounds
+import Geometry.RCD.Coordinates.NormalizedUniformL2
+import Geometry.RCD.Sobolev.PoissonLocality
 
 namespace OAI
 

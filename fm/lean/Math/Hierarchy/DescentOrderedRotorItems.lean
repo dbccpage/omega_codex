@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWords
-import hierarchy.DescentSparseWordOrder
+import Hierarchy.DescentPackedWords
+import Hierarchy.DescentSparseWordOrder
 
 namespace OAI
 /-! # Physical packet digits in the chronological order of each true bundle cell -/

@@ -1,8 +1,8 @@
-import computability.vpvnp.AdviceInterpreter
-import computability.vpvnp.AdviceCircuitCompiler
-import computability.vpvnp.AdviceReturnBit
-import computability.vpvnp.RAMTapeSuccessorRecord
-import computability.vpvnp.UniversalCountStack
+import Computability.VPVNP.AdviceInterpreter
+import Computability.VPVNP.AdviceCircuitCompiler
+import Computability.VPVNP.AdviceReturnBit
+import Computability.VPVNP.RAMTapeSuccessorRecord
+import Computability.VPVNP.UniversalCountStack
 
 /-! # Using the circuit-advice interpreter as a counting verifier
 

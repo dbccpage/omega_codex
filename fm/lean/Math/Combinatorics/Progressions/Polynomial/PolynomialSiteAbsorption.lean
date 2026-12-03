@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AbsorbedSiteTests
-import combinatorics.progressions.fourier.FactoredPolynomialCharacter
+import Combinatorics.Progressions.Estimates.AbsorbedSiteTests
+import Combinatorics.Progressions.Fourier.FactoredPolynomialCharacter
 
 namespace OAI
 

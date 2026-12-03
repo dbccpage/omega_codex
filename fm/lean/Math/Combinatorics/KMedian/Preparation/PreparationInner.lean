@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.FiniteClipping
-import combinatorics.k_median.geometry.BundleRounding
+import Combinatorics.KMedian.Probability.FiniteClipping
+import Combinatorics.KMedian.Geometry.BundleRounding
 
 namespace OAI
 

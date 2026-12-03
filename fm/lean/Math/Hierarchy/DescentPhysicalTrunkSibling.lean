@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetTrunkScene
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentPhysicalResetTrunkScene
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # The same compact relay row remains available to the later source-ticket reader -/

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.GraphCounting
+import RingTheory.BassTrace.GraphCounting
 
 namespace OAI
 

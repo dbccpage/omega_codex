@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.UniformRadialRestrictions
-import measure_theory.falconer.radial.RadialLpEnergy
+import MeasureTheory.Falconer.Radial.UniformRadialRestrictions
+import MeasureTheory.Falconer.Radial.RadialLpEnergy
 
 namespace OAI
 

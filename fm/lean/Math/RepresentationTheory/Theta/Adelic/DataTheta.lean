@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.BallGeometryData
-import representation_theory.theta.adelic.SpecialUnitaryTheta
+import RepresentationTheory.Theta.Adelic.BallGeometryData
+import RepresentationTheory.Theta.Adelic.SpecialUnitaryTheta
 
 /-! # Data Theta -/
 

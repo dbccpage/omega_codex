@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.GromovGrowthBridge
+import GroupTheory.PolycyclicRecognition.Algebra.GromovGrowthBridge
 import Gromov.FormalConjecturesCheck
 
 namespace OAI

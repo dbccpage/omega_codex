@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.AnalyticDerivation
-import algebraic_geometry.hodge_conjecture.degree_two.EtaleDerivation
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AnalyticDerivation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.EtaleDerivation
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
 
 /-! # Tangent Realization -/
 

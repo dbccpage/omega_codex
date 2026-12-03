@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszBoundedSmooth
-import number_theory.two_point.short_intervals.MRTTypicalEulerBound
-import number_theory.two_point.short_intervals.MRTTypicalCoarse
+import NumberTheory.TwoPoint.Halasz.HalaszBoundedSmooth
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalEulerBound
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalCoarse
 
 namespace OAI
 

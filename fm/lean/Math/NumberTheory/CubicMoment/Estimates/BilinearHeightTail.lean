@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HighCutoffWindow
-import number_theory.cubic_moment.estimates.HeightWindowSum
+import NumberTheory.CubicMoment.Estimates.HighCutoffWindow
+import NumberTheory.CubicMoment.Estimates.HeightWindowSum
 
 namespace OAI
 

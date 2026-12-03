@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CorrugationGlobalError
-import geometry.nodal_sets.elliptic.CorrugationHighRegime
+import Geometry.NodalSets.Elliptic.CorrugationGlobalError
+import Geometry.NodalSets.Elliptic.CorrugationHighRegime
 
 namespace OAI
 

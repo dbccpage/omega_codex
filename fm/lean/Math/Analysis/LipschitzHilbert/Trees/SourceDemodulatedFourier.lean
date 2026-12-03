@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceVerticalDemodulation
-import analysis.lipschitz_hilbert.phase.PlanarSliceFourierAngular
-import analysis.lipschitz_hilbert.trees.SourceCoordinateSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceVerticalDemodulation
+import Analysis.LipschitzHilbert.Phase.PlanarSliceFourierAngular
+import Analysis.LipschitzHilbert.Trees.SourceCoordinateSpectrum
 
 namespace OAI
 

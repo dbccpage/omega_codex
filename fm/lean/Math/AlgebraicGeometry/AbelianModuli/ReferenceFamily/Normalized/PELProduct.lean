@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized.PolarizedLevelProduct
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.ProductAction
-import algebraic_geometry.abelian_moduli.reference_family.pel.ComplexDualTests
-import algebraic_geometry.abelian_moduli.reference_family.pel.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.PolarizedLevelProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.ProductAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.ComplexDualTests
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.BaseChange
 
 /-! # PEL Product -/
 

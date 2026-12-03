@@ -1,9 +1,9 @@
-import geometry.periodic_tiling.ResidueLiftPairs
-import geometry.periodic_tiling.ResidueCountBound
-import geometry.periodic_tiling.DisjointSuccessorPairs
-import geometry.periodic_tiling.FinitePairRatio
-import geometry.periodic_tiling.FiniteEventUnion
-import geometry.periodic_tiling.MarkedTile
+import Geometry.PeriodicTiling.ResidueLiftPairs
+import Geometry.PeriodicTiling.ResidueCountBound
+import Geometry.PeriodicTiling.DisjointSuccessorPairs
+import Geometry.PeriodicTiling.FinitePairRatio
+import Geometry.PeriodicTiling.FiniteEventUnion
+import Geometry.PeriodicTiling.MarkedTile
 import Mathlib.Tactic.Push
 
 namespace OAI

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.sphere.Block
-import linear_algebra.matrix_exponent.sphere.private.Preparation
-import linear_algebra.matrix_exponent.sphere.Coupled
+import LinearAlgebra.MatrixExponent.Sphere.Block
+import LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
+import LinearAlgebra.MatrixExponent.Sphere.Coupled
 
 /-!
 # Fusion of simultaneous collisions

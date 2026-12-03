@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ResolutionAugment
-import algebraic_geometry.intersection_theory.projection_formula.tor.Flat
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ResolutionAugment
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Flat
 
 /-! # Second Shift -/
 

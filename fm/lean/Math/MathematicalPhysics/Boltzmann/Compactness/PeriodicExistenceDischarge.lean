@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.AdmissibleDatumCongruence
-import mathematical_physics.boltzmann.compactness.KineticDilationIntegral
-import mathematical_physics.boltzmann.compactness.PhysicalEvolution
-import mathematical_physics.boltzmann.compactness.PhysicalGlobalRenormalized
+import MathematicalPhysics.Boltzmann.Branching.AdmissibleDatumCongruence
+import MathematicalPhysics.Boltzmann.Compactness.KineticDilationIntegral
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEvolution
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalGlobalRenormalized
 
 namespace OAI
 

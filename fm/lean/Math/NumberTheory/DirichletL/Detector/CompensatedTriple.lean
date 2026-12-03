@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.TuplePrincipal
+import NumberTheory.DirichletL.Detector.TuplePrincipal
 
 namespace OAI
 

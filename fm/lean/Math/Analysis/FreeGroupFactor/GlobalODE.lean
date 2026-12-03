@@ -1,4 +1,4 @@
-import analysis.free_group_factor.Model
+import Analysis.FreeGroupFactor.Model
 
 namespace OAI
 

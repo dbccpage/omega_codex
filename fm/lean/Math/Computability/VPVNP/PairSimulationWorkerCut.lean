@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationSelectorRow
-import computability.vpvnp.CompressorOnlineOrdinalForward
-import computability.vpvnp.CompressorOnlineBranchCut
+import Computability.VPVNP.PairSimulationSelectorRow
+import Computability.VPVNP.CompressorOnlineOrdinalForward
+import Computability.VPVNP.CompressorOnlineBranchCut
 
 /-! # The native term-worker cut at a physical calendar boundary
 

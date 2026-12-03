@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.ModuleBarTensorTransport
-import algebra.auslander_reiten.tensor.ExternalTensorHomTransport
-import algebra.auslander_reiten.tensor.ExternalTensorHomPairTransport
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorTransport
+import Algebra.AuslanderReiten.Tensor.ExternalTensorHomTransport
+import Algebra.AuslanderReiten.Tensor.ExternalTensorHomPairTransport
 
 namespace OAI
 

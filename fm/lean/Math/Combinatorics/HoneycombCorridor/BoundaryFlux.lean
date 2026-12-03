@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.VisitRecursion
+import Combinatorics.HoneycombCorridor.VisitRecursion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeArgumentCells
-import computability.border_vnp.DiagonalPhysicalPinStart
-import computability.border_vnp.DiagonalNativeCalibratedWindow
+import Computability.BorderVNP.DiagonalNativeArgumentCells
+import Computability.BorderVNP.DiagonalPhysicalPinStart
+import Computability.BorderVNP.DiagonalNativeCalibratedWindow
 
 /-! # Clock and sparse arguments at jointly reachable private-call boundaries -/
 

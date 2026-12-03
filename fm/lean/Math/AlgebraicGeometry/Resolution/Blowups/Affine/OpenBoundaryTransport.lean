@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.global.MixedBoundary
-import algebraic_geometry.resolution.blowups.boundary.LocalSmoothness
-import algebraic_geometry.resolution.blowups.mixed.CenterEtaleBaseChange
-import algebraic_geometry.resolution.blowups.affine.ComplexNaturality
-import algebraic_geometry.resolution.blowups.ComplexAffineDifferentialIdeal
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedBoundary
+import AlgebraicGeometry.Resolution.Blowups.Boundary.LocalSmoothness
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterEtaleBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Affine.ComplexNaturality
+import AlgebraicGeometry.Resolution.Blowups.ComplexAffineDifferentialIdeal
 
 /-! # Open Boundary Transport -/
 

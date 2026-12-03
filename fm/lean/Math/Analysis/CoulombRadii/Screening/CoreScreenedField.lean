@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.SumSpinDuplicate
-import analysis.coulomb_radii.packets.PacketDensity
+import Analysis.CoulombRadii.FieldAnalysis.SumSpinDuplicate
+import Analysis.CoulombRadii.Packets.PacketDensity
 
 namespace OAI
 

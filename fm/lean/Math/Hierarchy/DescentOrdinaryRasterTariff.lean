@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryVenueIngress
-import hierarchy.DescentOrdinaryVenueClip
-import hierarchy.DescentScalarVenueTariff
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentOrdinaryVenueIngress
+import Hierarchy.DescentOrdinaryVenueClip
+import Hierarchy.DescentScalarVenueTariff
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Clock, instruction names, and page sizes for the clipped ordinary receiver -/

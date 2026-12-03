@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.flow.ClosedEulerianCrudeBudget
+import Analysis.VlasovMaxwell.Flow.ClosedEulerianCrudeBudget
 
 namespace OAI
 

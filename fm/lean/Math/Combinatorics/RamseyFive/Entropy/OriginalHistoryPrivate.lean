@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.UniformHistory
+import Combinatorics.RamseyFive.Entropy.UniformHistory
 
 namespace OAI
 

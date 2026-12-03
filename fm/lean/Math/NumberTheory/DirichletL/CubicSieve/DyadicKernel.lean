@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.mean_square.PoissonSource
-import number_theory.dirichlet_l.cubic_sieve.QuantitativePassage
+import NumberTheory.DirichletL.MeanSquare.PoissonSource
+import NumberTheory.DirichletL.CubicSieve.QuantitativePassage
 
 namespace OAI
 

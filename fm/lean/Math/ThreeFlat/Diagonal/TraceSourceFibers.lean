@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSourceRectangle
-import three_flat.diagonal.LaneCursorRows
+import ThreeFlat.Diagonal.TraceSourceRectangle
+import ThreeFlat.Diagonal.LaneCursorRows
 
 namespace OAI
 /-! # Bounded hidden reservations and contiguous external pins of each lane -/

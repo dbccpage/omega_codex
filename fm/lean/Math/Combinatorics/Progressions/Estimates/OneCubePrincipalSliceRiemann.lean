@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.OneCubeSlicedSourceLaw
+import Combinatorics.Progressions.Probability.OneCubeSlicedSourceLaw
 
 namespace OAI
 

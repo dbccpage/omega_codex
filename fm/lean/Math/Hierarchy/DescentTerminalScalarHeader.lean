@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalControlBits
+import Hierarchy.DescentTerminalControlBits
 
 namespace OAI
 /-! # Numeric local scalar headers in fixed bounded fields -/

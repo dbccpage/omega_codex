@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.Cones
+import CategoryTheory.Thomason.Cones
 
 namespace OAI
 

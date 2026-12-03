@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Tactic.FinCases
-import analysis.laughlin.spin.TensorAction
+import Analysis.Laughlin.Spin.TensorAction
 
 namespace OAI
 

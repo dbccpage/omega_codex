@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalingCoisometryEstimates
-import analysis.kadison_kastler.ModularConjugationData
+import Analysis.KadisonKastler.ScalingCoisometryEstimates
+import Analysis.KadisonKastler.ModularConjugationData
 
 namespace OAI
 

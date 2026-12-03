@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.SurvivingLane
+import Probability.Ballisticity.Estimates.SurvivingLane
 
 namespace OAI
 

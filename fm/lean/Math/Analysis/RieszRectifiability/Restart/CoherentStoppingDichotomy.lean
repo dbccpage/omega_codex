@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.CoherentRegionParameterization
+import Analysis.RieszRectifiability.Foundations.CoherentRegionParameterization
 
 namespace OAI
 

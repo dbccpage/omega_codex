@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AmplitudeWordRank
-import group_theory.polycyclic_recognition.analysis.SubmersivePolynomialImage
+import GroupTheory.PolycyclicRecognition.Algebra.AmplitudeWordRank
+import GroupTheory.PolycyclicRecognition.Analysis.SubmersivePolynomialImage
 
 namespace OAI
 

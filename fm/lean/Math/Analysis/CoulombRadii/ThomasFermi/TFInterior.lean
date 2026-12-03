@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.variational.CorrectionDensity
-import analysis.coulomb_radii.thomas_fermi.TfExtendNonneg
-import analysis.coulomb_radii.radial_bounds.InteriorBarrier
+import Analysis.CoulombRadii.Variational.CorrectionDensity
+import Analysis.CoulombRadii.ThomasFermi.TfExtendNonneg
+import Analysis.CoulombRadii.RadialBounds.InteriorBarrier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableLevel
+import Computability.NearSquareRoot.CRTTableLevel
 
 /-! # Packing a complete CRT control setting at one depth
 

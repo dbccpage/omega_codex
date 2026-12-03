@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshOpen
-import computability.near_square_root.CRTControlledXor
+import Computability.NearSquareRoot.PhysicalWalshOpen
+import Computability.NearSquareRoot.CRTControlledXor
 
 /-! # A named command contract for the binary rectangle
 

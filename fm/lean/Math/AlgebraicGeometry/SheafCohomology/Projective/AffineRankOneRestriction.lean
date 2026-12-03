@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.AffineRankOne
+import AlgebraicGeometry.SheafCohomology.Projective.AffineRankOne
 
 /-! # Affine Rank One Restriction -/
 

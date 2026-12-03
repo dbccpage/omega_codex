@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ClosedTimeCounts
+import Analysis.CircleDomains.Topology.ClosedTimeCounts
 
 namespace OAI
 

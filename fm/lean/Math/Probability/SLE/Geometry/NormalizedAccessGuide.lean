@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonFrontFreshness
-import probability.sle.geometry.PublishedBoundaryExtension
+import Probability.SLE.Gauge.RibbonFrontFreshness
+import Probability.SLE.Geometry.PublishedBoundaryExtension
 
 namespace OAI
 

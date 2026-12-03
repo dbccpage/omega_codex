@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeTailMellinScale
-import number_theory.cubic_moment.angular.AngularGroupedPrimeHeight
-import number_theory.cubic_moment.angular.AngularPrimeTailProductMean
+import NumberTheory.CubicMoment.Estimates.PrimeTailMellinScale
+import NumberTheory.CubicMoment.Angular.AngularGroupedPrimeHeight
+import NumberTheory.CubicMoment.Angular.AngularPrimeTailProductMean
 
 namespace OAI
 

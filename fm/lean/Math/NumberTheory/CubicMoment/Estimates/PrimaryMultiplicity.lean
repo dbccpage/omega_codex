@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SharpPrimaryMoments
+import NumberTheory.CubicMoment.Estimates.SharpPrimaryMoments
 
 namespace OAI
 

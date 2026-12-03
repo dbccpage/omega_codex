@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CountableMatrixTypeI
-import analysis.bounded_hochschild.MultimodularMatrixBound
+import Analysis.BoundedHochschild.CountableMatrixTypeI
+import Analysis.BoundedHochschild.MultimodularMatrixBound
 
 namespace OAI
 

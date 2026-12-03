@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityBlockMarkedLaw
-import probability.invariant_ising.cavity.CavityReplicaRadius
-import probability.invariant_ising.cavity.CavityFiniteGroupSelection
-import probability.invariant_ising.cavity.CavitySelectedReplicaTest
+import Probability.InvariantIsing.Cavity.CavityBlockMarkedLaw
+import Probability.InvariantIsing.Cavity.CavityReplicaRadius
+import Probability.InvariantIsing.Cavity.CavityFiniteGroupSelection
+import Probability.InvariantIsing.Cavity.CavitySelectedReplicaTest
 
 namespace OAI
 

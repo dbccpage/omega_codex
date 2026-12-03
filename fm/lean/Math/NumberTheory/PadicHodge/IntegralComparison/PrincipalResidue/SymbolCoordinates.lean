@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.koszul.RefinedResidueSingleCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_point.Fraction
-import number_theory.padic_hodge.integral_comparison.principal.PushforwardSection
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.RefinedResidueSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.Fraction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PushforwardSection
 
 /-! # Symbol Coordinates -/
 

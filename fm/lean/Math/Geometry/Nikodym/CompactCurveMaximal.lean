@@ -1,7 +1,7 @@
-import geometry.nikodym.SublevelMaximal
-import geometry.nikodym.CompactCurveDistance
-import geometry.nikodym.CurveDistanceSlice
-import geometry.nikodym.MetricMaximal
+import Geometry.Nikodym.SublevelMaximal
+import Geometry.Nikodym.CompactCurveDistance
+import Geometry.Nikodym.CurveDistanceSlice
+import Geometry.Nikodym.MetricMaximal
 
 open Set Filter Metric _root_.MeasureTheory
 open scoped ENNReal Topology

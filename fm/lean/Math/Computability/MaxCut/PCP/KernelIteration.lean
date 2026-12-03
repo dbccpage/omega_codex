@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.Parameters
-import computability.max_cut.pcp.ProductCollisionBounds
+import Computability.MaxCut.PCP.Parameters
+import Computability.MaxCut.PCP.ProductCollisionBounds
 
 namespace OAI
 

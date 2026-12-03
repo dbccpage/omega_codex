@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.VandermondeSubmoduleInterpolation
+import GroupTheory.PolycyclicRecognition.Algebra.VandermondeSubmoduleInterpolation
 import Mathlib.LinearAlgebra.Lagrange
 import Mathlib.Algebra.Polynomial.Lifts
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis

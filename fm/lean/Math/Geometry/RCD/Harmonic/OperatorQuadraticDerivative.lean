@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.MatrixNormConversion
+import Geometry.RCD.Coordinates.MatrixNormConversion
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.potentials.IntermediateRegularity
+import Geometry.WeakMTW.Potentials.IntermediateRegularity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.ChartOperatorIdentity
+import Geometry.NodalSets.Charts.ChartOperatorIdentity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedQuietAttemptStock
-import hierarchy.ProtocolRAMCommittedPortLayout
+import Hierarchy.ProbeFixedQuietAttemptStock
+import Hierarchy.ProtocolRAMCommittedPortLayout
 
 namespace OAI
 /-! # Exact cash preservation of the two idle modes in the paid native chart -/

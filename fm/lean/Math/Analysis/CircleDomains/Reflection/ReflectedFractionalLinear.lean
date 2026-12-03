@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.ReflectedSphereNormalization
-import analysis.circle_domains.topology.EntireHomeomorphAffine
+import Analysis.CircleDomains.Reflection.ReflectedSphereNormalization
+import Analysis.CircleDomains.Topology.EntireHomeomorphAffine
 
 namespace OAI
 

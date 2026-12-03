@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.TopDilationTail
-import analysis.lipschitz_hilbert.estimates.TopAreaAverage
-import analysis.lipschitz_hilbert.estimates.SquareTailLayer
+import Analysis.LipschitzHilbert.Estimates.TopDilationTail
+import Analysis.LipschitzHilbert.Estimates.TopAreaAverage
+import Analysis.LipschitzHilbert.Estimates.SquareTailLayer
 
 namespace OAI
 

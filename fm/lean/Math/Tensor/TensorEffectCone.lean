@@ -1,4 +1,4 @@
-import tensor.TensorEffectOrder
+import Tensor.TensorEffectOrder
 
 /-! The conic hull of available effects is the full PSD cone. Local binary
 effects and calibrated reversible pullbacks suffice; effect saturation and

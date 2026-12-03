@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.flows.EscapingLevelEnergyObstruction
-import geometry.cannon.scalar_limits.IntervalAvoiding
+import Geometry.Cannon.Flows.EscapingLevelEnergyObstruction
+import Geometry.Cannon.ScalarLimits.IntervalAvoiding
 
 namespace OAI
 

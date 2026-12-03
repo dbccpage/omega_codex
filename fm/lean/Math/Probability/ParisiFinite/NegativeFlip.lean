@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.InsertionApprox
-import probability.parisi_finite.ParamGate
+import Probability.ParisiFinite.InsertionApprox
+import Probability.ParisiFinite.ParamGate
 
 namespace OAI
 

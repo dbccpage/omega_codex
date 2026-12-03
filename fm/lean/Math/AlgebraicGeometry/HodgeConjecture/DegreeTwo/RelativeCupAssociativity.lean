@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeCupCohomology
-import algebraic_topology.products.CupCohomologyAlgebra
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCupCohomology
+import AlgebraicTopology.Products.CupCohomologyAlgebra
 
 /-! # Relative Cup Associativity -/
 

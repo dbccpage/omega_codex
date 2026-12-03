@@ -1,5 +1,5 @@
-import probability.gaussian_regression.Main
-import probability.projection_moments.Model
+import Probability.GaussianRegression.Main
+import Probability.ProjectionMoments.Model
 
 namespace OAI
 

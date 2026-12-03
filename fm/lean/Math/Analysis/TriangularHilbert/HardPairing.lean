@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.ErrorPairing
+import Analysis.TriangularHilbert.ErrorPairing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.PuncturedCauchy
+import AlgebraicGeometry.Comparison.Betti.PuncturedCauchy
 
 /-! # Punctured Parametric Dbar Primitive -/
 

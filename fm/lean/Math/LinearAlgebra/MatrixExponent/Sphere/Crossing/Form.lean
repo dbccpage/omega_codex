@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.sphere.private.Preparation
+import LinearAlgebra.MatrixExponent.Sphere.Private.Preparation
 import Mathlib.Algebra.BigOperators.Intervals
-import linear_algebra.matrix_exponent.sphere.Interpolation
-import linear_algebra.matrix_exponent.sphere.Seam
-import linear_algebra.matrix_exponent.sphere.Block
-import linear_algebra.matrix_exponent.sphere.Width
+import LinearAlgebra.MatrixExponent.Sphere.Interpolation
+import LinearAlgebra.MatrixExponent.Sphere.Seam
+import LinearAlgebra.MatrixExponent.Sphere.Block
+import LinearAlgebra.MatrixExponent.Sphere.Width
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import linear_algebra.matrix_exponent.sphere.Coupled
+import LinearAlgebra.MatrixExponent.Sphere.Coupled
 import Mathlib.RingTheory.AdjoinRoot
 
 section

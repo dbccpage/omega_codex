@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportCode
-import number_theory.ostmann.construction.ReorderNaturalityReinsert
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportCode
+import NumberTheory.Ostmann.Construction.ReorderNaturalityReinsert
 
 namespace OAI
 

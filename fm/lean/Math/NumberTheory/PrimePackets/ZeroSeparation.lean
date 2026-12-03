@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.SubquadraticGrowth
+import NumberTheory.PrimePackets.SubquadraticGrowth
 
 namespace OAI
 

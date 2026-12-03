@@ -1,6 +1,6 @@
-import hierarchy.ProbeArbitraryPlacement
-import hierarchy.ProbeHistogramPhysical
-import hierarchy.TaggedWireExpansion
+import Hierarchy.ProbeArbitraryPlacement
+import Hierarchy.ProbeHistogramPhysical
+import Hierarchy.TaggedWireExpansion
 
 namespace OAI
 /-! # A fixed signed packet on any order of its actual physical sites -/

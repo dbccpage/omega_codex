@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarRationalProjection
+import MeasureTheory.Falconer.Geometry.ScalarRationalProjection
 
 namespace OAI
 

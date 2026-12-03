@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.ChangeLpLp
-import geometry.weak_hessian.measure.IntegralExponentialMeasure
-import geometry.weak_hessian.local_bounds.Smul
-import geometry.weak_hessian.local_bounds.CoreAlgebra
-import geometry.weak_hessian.heat_flow.DriftResolvent
-import geometry.weak_hessian.heat_flow.LaplacianResolventUnique
+import Geometry.WeakHessian.LocalBounds.ChangeLpLp
+import Geometry.WeakHessian.Measure.IntegralExponentialMeasure
+import Geometry.WeakHessian.LocalBounds.Smul
+import Geometry.WeakHessian.LocalBounds.CoreAlgebra
+import Geometry.WeakHessian.HeatFlow.DriftResolvent
+import Geometry.WeakHessian.HeatFlow.LaplacianResolventUnique
 
 namespace OAI
 

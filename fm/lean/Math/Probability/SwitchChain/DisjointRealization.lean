@@ -1,5 +1,5 @@
-import probability.switch_chain.DisjointBoundary
-import probability.switch_chain.DisjointInternal
+import Probability.SwitchChain.DisjointBoundary
+import Probability.SwitchChain.DisjointInternal
 
 namespace OAI
 

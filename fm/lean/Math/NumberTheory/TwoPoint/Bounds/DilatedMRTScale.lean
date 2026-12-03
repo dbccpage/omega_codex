@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.DilatedShortSums
-import number_theory.two_point.bounds.DilatedWindowParameters
-import number_theory.two_point.bounds.SmoothProductBounds
+import NumberTheory.TwoPoint.Bounds.DilatedShortSums
+import NumberTheory.TwoPoint.Bounds.DilatedWindowParameters
+import NumberTheory.TwoPoint.Bounds.SmoothProductBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.HarmonicAffineNondegeneracy
-import geometry.rcd.harmonic.AffineCenterBounds
+import Geometry.RCD.Harmonic.HarmonicAffineNondegeneracy
+import Geometry.RCD.Harmonic.AffineCenterBounds
 
 namespace OAI
 

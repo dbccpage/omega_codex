@@ -1,5 +1,5 @@
-import probability.sat_computability.FinitePushforward
-import probability.diluted_spin.FiniteEncoding
+import Probability.SATComputability.FinitePushforward
+import Probability.DilutedSpin.FiniteEncoding
 
 namespace OAI
 

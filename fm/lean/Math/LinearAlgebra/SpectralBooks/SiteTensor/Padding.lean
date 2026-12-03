@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_tensor.Push
-import linear_algebra.spectral_books.site_tensor.Nonzero
+import LinearAlgebra.SpectralBooks.SiteTensor.Push
+import LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
 
 /-! # A uniform dyadic format for finite-site tensors
 

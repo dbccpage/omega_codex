@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.DensityExhaustion
+import Combinatorics.StripMass.DensityExhaustion
 
 namespace OAI
 

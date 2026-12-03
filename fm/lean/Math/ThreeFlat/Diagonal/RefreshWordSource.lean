@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshHistogramStep
-import three_flat.diagonal.HistogramBitAddresses
+import ThreeFlat.Diagonal.RefreshHistogramStep
+import ThreeFlat.Diagonal.HistogramBitAddresses
 
 namespace OAI
 /-! # Local bit addresses on the bundle and sparse wires of a physical refresh -/

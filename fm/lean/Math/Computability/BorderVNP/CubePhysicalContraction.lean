@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeGlobalExpansion
-import computability.border_vnp.CubePhysicalCommon
-import computability.border_vnp.DiagonalPowerSites
+import Computability.BorderVNP.CubeGlobalExpansion
+import Computability.BorderVNP.CubePhysicalCommon
+import Computability.BorderVNP.DiagonalPowerSites
 
 /-! # The global tagged cube contraction in Sections 8 and 11
 

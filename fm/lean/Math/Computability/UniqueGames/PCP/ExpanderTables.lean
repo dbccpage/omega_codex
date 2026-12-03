@@ -1,5 +1,5 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import computability.unique_games.pcp.ZigzagGraphsLemmas
+import Computability.UniqueGames.PCP.ZigzagGraphsLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalRoutedReportCutSupport
-import computability.border_vnp.DiagonalBootedRouteDecoding
+import Computability.BorderVNP.DiagonalRoutedReportCutSupport
+import Computability.BorderVNP.DiagonalBootedRouteDecoding
 
 /-! # Recovering the full starting machine and prefix from the supported decoder -/
 

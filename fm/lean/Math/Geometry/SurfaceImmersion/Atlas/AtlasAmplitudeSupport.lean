@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasGlobalFreeModes
-import geometry.surface_immersion.atlas.SupportedAtlasDifferential
+import Geometry.SurfaceImmersion.Correction.AtlasGlobalFreeModes
+import Geometry.SurfaceImmersion.Atlas.SupportedAtlasDifferential
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorSignedCubeAllocation
-import computability.border_vnp.CubeScatterReturnedOwnedDeck
+import Computability.BorderVNP.FiniteEvaluatorSignedCubeAllocation
+import Computability.BorderVNP.CubeScatterReturnedOwnedDeck
 
 /-! # Lookup pointers decoded from the signed task extension
 

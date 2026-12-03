@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.AllocatedInactiveGridSpectrum
-import combinatorics.progressions.sampling.ForecastInactiveFixedSupport
+import Combinatorics.Progressions.Fourier.AllocatedInactiveGridSpectrum
+import Combinatorics.Progressions.Sampling.ForecastInactiveFixedSupport
 
 namespace OAI
 

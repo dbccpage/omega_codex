@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.DetectorPlainSource
-import number_theory.dirichlet_l.moments.DetectorPlainSlotProfile
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceFiber
-import number_theory.dirichlet_l.dictionary.InverseRawRealRadial
+import NumberTheory.DirichletL.Moments.DetectorPlainSource
+import NumberTheory.DirichletL.Moments.DetectorPlainSlotProfile
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceFiber
+import NumberTheory.DirichletL.Dictionary.InverseRawRealRadial
 
 namespace OAI
 

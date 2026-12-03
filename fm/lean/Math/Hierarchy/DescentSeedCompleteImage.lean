@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedCountImage
-import hierarchy.DescentSeedTokenProgram
+import Hierarchy.DescentSeedCountImage
+import Hierarchy.DescentSeedTokenProgram
 
 namespace OAI
 /-! Exact final seed RAM including published roles and palette pages. -/

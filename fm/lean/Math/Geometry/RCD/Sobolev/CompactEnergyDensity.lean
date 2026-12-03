@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatCompactUniform
-import geometry.rcd.heat.HeatEnergyDensity
-import geometry.rcd.sobolev.GammaL2Stability
+import Geometry.RCD.Heat.HeatCompactUniform
+import Geometry.RCD.Heat.HeatEnergyDensity
+import Geometry.RCD.Sobolev.GammaL2Stability
 
 namespace OAI
 

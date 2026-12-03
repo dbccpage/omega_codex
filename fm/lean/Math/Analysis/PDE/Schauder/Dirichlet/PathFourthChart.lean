@@ -1,7 +1,7 @@
-import analysis.pde.schauder.dirichlet.PathFourthFrame
-import analysis.pde.schauder.dirichlet.PathFourthCoefficient
-import analysis.pde.schauder.dirichlet.PathFourthLower
-import analysis.pde.elliptic.boundary.fourth.PhysicalData
+import Analysis.PDE.Schauder.Dirichlet.PathFourthFrame
+import Analysis.PDE.Schauder.Dirichlet.PathFourthCoefficient
+import Analysis.PDE.Schauder.Dirichlet.PathFourthLower
+import Analysis.PDE.Elliptic.Boundary.Fourth.PhysicalData
 
 noncomputable section
 open Set Filter Module

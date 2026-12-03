@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalCellMarking
-import analysis.lipschitz_hilbert.trees.SourceTerminalScale
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalCellMarking
+import Analysis.LipschitzHilbert.Trees.SourceTerminalScale
 
 namespace OAI
 

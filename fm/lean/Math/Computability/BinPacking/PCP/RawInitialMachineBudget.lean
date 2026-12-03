@@ -2,7 +2,7 @@ import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import computability.bin_packing.pcp.RawInitialPredicate
+import Computability.BinPacking.PCP.RawInitialPredicate
 
 namespace OAI
 

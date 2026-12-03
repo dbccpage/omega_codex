@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.surface_area.BoundedPlanarResidue
+import Geometry.BallPacking.SurfaceArea.BoundedPlanarResidue
 
 namespace OAI
 

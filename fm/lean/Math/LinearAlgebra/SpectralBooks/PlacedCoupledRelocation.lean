@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_tensor.Joint
-import linear_algebra.spectral_books.Prices
+import LinearAlgebra.SpectralBooks.SiteTensor.Joint
+import LinearAlgebra.SpectralBooks.Prices
 
 /-! # Joint convexity for arbitrary tensors placed in a spectral space
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.RadialCutoffEnergyTransfer
+import Geometry.RCD.Sobolev.RadialCutoffEnergyTransfer
 
 namespace OAI
 

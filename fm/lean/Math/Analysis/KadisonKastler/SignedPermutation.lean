@@ -1,4 +1,4 @@
-import analysis.factor_generation.MatrixUnits
+import Analysis.FactorGeneration.MatrixUnits
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
 import Mathlib.GroupTheory.SemidirectProduct
 import Mathlib.LinearAlgebra.Matrix.Permutation

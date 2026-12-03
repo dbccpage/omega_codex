@@ -1,5 +1,5 @@
-import analysis.pureness.completion.SharedMatrixBridge
-import analysis.pureness.comparison.SpatialIdentification
+import Analysis.Pureness.Completion.SharedMatrixBridge
+import Analysis.Pureness.Comparison.SpatialIdentification
 
 namespace OAI
 open scoped CStarAlgebra

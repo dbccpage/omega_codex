@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.PeakSurgeryGeometry
-import probability.benjamini_schramm.LayerFrontierGeometry
-import probability.unimodular_percolation.kernel.Sprinkling
+import Probability.BenjaminiSchramm.PeakSurgeryGeometry
+import Probability.BenjaminiSchramm.LayerFrontierGeometry
+import Probability.UnimodularPercolation.Kernel.Sprinkling
 
 namespace OAI
 

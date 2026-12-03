@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GaussianMellin
-import number_theory.dirichlet_l.detector.PhysicalAnalytic
+import NumberTheory.DirichletL.Detector.GaussianMellin
+import NumberTheory.DirichletL.Detector.PhysicalAnalytic
 
 namespace OAI
 

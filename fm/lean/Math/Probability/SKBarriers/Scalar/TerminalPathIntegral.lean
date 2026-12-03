@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.TerminalPathStability
+import Probability.SKBarriers.Scalar.TerminalPathStability
 
 namespace OAI
 

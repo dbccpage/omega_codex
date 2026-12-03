@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.LocalPeriodicCoefficientSupport
-import geometry.surface_immersion.primitive.LocalPeriodicExpansionInit
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicCoefficientSupport
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicExpansionInit
 
 namespace OAI
 

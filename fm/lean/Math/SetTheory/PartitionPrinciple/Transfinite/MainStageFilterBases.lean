@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.ExternalFilterBases
+import SetTheory.PartitionPrinciple.Forcing.ExternalFilterBases
 
 namespace OAI
 

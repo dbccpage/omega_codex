@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.cancellation.ScalarPivot
+import Topology.ArtinGroups.Cancellation.ScalarPivot
 
 namespace OAI
 

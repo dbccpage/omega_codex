@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalEnds
+import Computability.BorderVNP.CubePhysicalEnds
 
 /-! # Placing each packet's vertices at its actual product-alphabet labels
 

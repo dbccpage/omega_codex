@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.CoordinateActiveComparison
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.CoordinateKernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.reference.KernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.EmbeddedActiveFamilies
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.CoordinateActiveComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.CoordinateKernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.KernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.EmbeddedActiveFamilies
 
 /-! # Generic Comparison -/
 

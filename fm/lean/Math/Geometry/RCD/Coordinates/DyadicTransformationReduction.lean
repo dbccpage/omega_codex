@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.FiniteDepthNormalization
-import geometry.rcd.coordinates.NormalizationComposition
-import geometry.rcd.sobolev.BoundedDyadicScale
+import Geometry.RCD.Coordinates.FiniteDepthNormalization
+import Geometry.RCD.Coordinates.NormalizationComposition
+import Geometry.RCD.Sobolev.BoundedDyadicScale
 
 namespace OAI
 

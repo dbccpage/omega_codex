@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CechAffineBaseChange
-import algebraic_geometry.quotients.finite_descent.TensorExtensionQuasi
+import AlgebraicGeometry.Quotients.FiniteDescent.CechAffineBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorExtensionQuasi
 
 /-! # Cech Model Base Change -/
 

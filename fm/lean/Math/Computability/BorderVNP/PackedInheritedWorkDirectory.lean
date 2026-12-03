@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedExtent
+import Computability.BorderVNP.PackedInheritedExtent
 
 /-! # Shared permanent work and extent columns
 

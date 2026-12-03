@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedLocal
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliRounding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedLocal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliRounding
 
 namespace OAI
 

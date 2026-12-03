@@ -1,5 +1,5 @@
-import hierarchy.DescentSelectedHubs
-import hierarchy.DescentIntegralSiteLoad
+import Hierarchy.DescentSelectedHubs
+import Hierarchy.DescentIntegralSiteLoad
 
 namespace OAI
 /-! # Endpoint multiplicity in an actual fiber of the hub quotient -/

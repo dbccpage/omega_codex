@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.normal.Retraction
-import algebraic_geometry.cycle_class.thom.normal.RetractionEquations
-import algebraic_geometry.cycle_class.thom.normal.RetractionZeroLocus
-import algebraic_geometry.cycle_class.thom.open.ClosedImmersionComposition
-import algebraic_geometry.cycle_class.thom.Equation
+import AlgebraicGeometry.CycleClass.Thom.Normal.Retraction
+import AlgebraicGeometry.CycleClass.Thom.Normal.RetractionEquations
+import AlgebraicGeometry.CycleClass.Thom.Normal.RetractionZeroLocus
+import AlgebraicGeometry.CycleClass.Thom.Open.ClosedImmersionComposition
+import AlgebraicGeometry.CycleClass.Thom.Equation
 
 /-! # Retraction Comparison -/
 

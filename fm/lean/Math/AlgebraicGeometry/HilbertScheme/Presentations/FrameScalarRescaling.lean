@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.FrameTransitionCocycles
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameTransitionCocycles
 
 /-! # Frame Scalar Rescaling -/
 

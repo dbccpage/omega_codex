@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.InwardVectorCharacters
+import GroupTheory.PolycyclicRecognition.Algebra.InwardVectorCharacters
 
 namespace OAI
 

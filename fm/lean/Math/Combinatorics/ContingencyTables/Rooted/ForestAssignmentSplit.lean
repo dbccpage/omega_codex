@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.ForestLiteralCount
-import combinatorics.contingency_tables.rooted.LargePairEnumeration
+import Combinatorics.ContingencyTables.Rooted.ForestLiteralCount
+import Combinatorics.ContingencyTables.Rooted.LargePairEnumeration
 
 namespace OAI
 

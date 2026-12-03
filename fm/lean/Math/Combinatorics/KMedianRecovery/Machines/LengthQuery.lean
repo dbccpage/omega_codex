@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.OrientedSearch
-import combinatorics.k_median_recovery.recovery.CrossCount
+import Combinatorics.KMedianRecovery.Recovery.OrientedSearch
+import Combinatorics.KMedianRecovery.Recovery.CrossCount
 
 namespace OAI
 

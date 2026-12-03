@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPlacementPrice
-import hierarchy.DescentBadBundles
-import hierarchy.DescentResetTraffic
+import Hierarchy.DescentResetPlacementPrice
+import Hierarchy.DescentBadBundles
+import Hierarchy.DescentResetTraffic
 
 namespace OAI
 /-! # Available old mass and directed contact capacity at genuinely good reset bases -/

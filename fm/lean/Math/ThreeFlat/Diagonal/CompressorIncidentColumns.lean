@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorIncidentRows
-import three_flat.diagonal.ShrinkChoiceNative
-import three_flat.diagonal.ShrinkCrossings
+import ThreeFlat.Diagonal.CompressorIncidentRows
+import ThreeFlat.Diagonal.ShrinkChoiceNative
+import ThreeFlat.Diagonal.ShrinkCrossings
 
 namespace OAI
 /-! # Trace incidence columns at the stored histogram and tile-choice addresses -/

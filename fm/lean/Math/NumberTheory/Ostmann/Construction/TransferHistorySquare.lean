@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Basic
-import number_theory.ostmann.construction.TransferHistoryUniqueness
+import NumberTheory.Ostmann.Construction.TransferHistoryUniqueness
 
 namespace OAI
 

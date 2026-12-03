@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.CappedFold
-import combinatorics.k_median_recovery.encoding.LabelSize
+import Combinatorics.KMedianRecovery.Machines.CappedFold
+import Combinatorics.KMedianRecovery.Encoding.LabelSize
 
 namespace OAI
 

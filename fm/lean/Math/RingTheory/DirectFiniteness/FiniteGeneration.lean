@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.ScalarFormulas
+import RingTheory.DirectFiniteness.ScalarFormulas
 
 namespace OAI
 

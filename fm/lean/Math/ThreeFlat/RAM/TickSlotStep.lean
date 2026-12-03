@@ -1,4 +1,4 @@
-import three_flat.ram.TickSlotWrites
+import ThreeFlat.RAM.TickSlotWrites
 
 namespace OAI
 /-! # A native test-and-append instruction loop for group/slot ownership -/

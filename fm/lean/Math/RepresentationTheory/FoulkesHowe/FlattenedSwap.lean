@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.FlattenedForm
-import representation_theory.foulkes_howe.RowSwap
+import RepresentationTheory.FoulkesHowe.FlattenedForm
+import RepresentationTheory.FoulkesHowe.RowSwap
 
 namespace OAI
 

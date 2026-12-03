@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTerminalVertexPackedHeaders
-import computability.vpvnp.PairTraversalRootAddress
-import computability.vpvnp.PairVertexRootPacket
-import computability.vpvnp.PairVertexRootInputs
+import Computability.VPVNP.PairTerminalVertexPackedHeaders
+import Computability.VPVNP.PairTraversalRootAddress
+import Computability.VPVNP.PairVertexRootPacket
+import Computability.VPVNP.PairVertexRootInputs
 
 /-!
 # The root argument at a selected physical vertex

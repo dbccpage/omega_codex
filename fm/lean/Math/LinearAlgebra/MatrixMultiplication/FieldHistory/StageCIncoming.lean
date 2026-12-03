@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_history.Support
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStageCStatistics
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStageCProductRates
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Support
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStageCStatistics
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStageCProductRates
 
 namespace OAI
 

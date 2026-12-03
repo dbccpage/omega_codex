@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedSiteGeometry
-import hierarchy.DescentSeedTokenNumbers
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentTerminalEpochChart
-import hierarchy.ProtocolRAMScan
+import Hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentTerminalEpochChart
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # Input addresses of the packed original seed and its shared dictionary -/

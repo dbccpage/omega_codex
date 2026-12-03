@@ -1,10 +1,10 @@
 import Mathlib
-import topology.artin_groups.quivers.LengthCases
-import topology.artin_groups.quivers.PacketIndex
-import topology.artin_groups.quivers.TokenTestVector
-import topology.artin_groups.complexes.MinimalGeneratorDualCycle
-import topology.artin_groups.complexes.CoefficientTopDualRestrict
-import topology.artin_groups.complexes.MinimalEmbedding
+import Topology.ArtinGroups.Quivers.LengthCases
+import Topology.ArtinGroups.Quivers.PacketIndex
+import Topology.ArtinGroups.Quivers.TokenTestVector
+import Topology.ArtinGroups.Complexes.MinimalGeneratorDualCycle
+import Topology.ArtinGroups.Complexes.CoefficientTopDualRestrict
+import Topology.ArtinGroups.Complexes.MinimalEmbedding
 
 namespace OAI
 

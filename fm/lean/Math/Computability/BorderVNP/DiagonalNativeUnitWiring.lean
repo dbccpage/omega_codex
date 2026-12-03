@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalNativeBroadcastUnit
-import computability.border_vnp.TransmissionPinIndex
-import computability.border_vnp.TransmissionAcross
-import computability.border_vnp.RoutingMessages
+import Computability.BorderVNP.DiagonalNativeBroadcastUnit
+import Computability.BorderVNP.TransmissionPinIndex
+import Computability.BorderVNP.TransmissionAcross
+import Computability.BorderVNP.RoutingMessages
 
 /-! # The unit column on actual wired inputs
 

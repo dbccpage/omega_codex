@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
+import Algorithms.SubexponentialSAT.LeanCompat
 
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 universe u v w
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralForcedClassicalAE
-import mathematical_physics.defocusing_nls.spectrum.SpectralCutoffFluxTrace
-import mathematical_physics.defocusing_nls.spectrum.SpectralEndpointTest
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForcedClassicalAE
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCutoffFluxTrace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEndpointTest
 
 namespace OAI
 

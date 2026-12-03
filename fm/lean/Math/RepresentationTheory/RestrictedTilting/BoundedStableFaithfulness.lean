@@ -1,8 +1,8 @@
-import representation_theory.restricted_tilting.Basic
-import representation_theory.restricted_tilting.LowDegreeTrace
-import representation_theory.restricted_tilting.SmallGroupTrace
-import representation_theory.restricted_tilting.TorusWeightProjection
-import representation_theory.restricted_tilting.RationalHomWeights
+import RepresentationTheory.RestrictedTilting.Basic
+import RepresentationTheory.RestrictedTilting.LowDegreeTrace
+import RepresentationTheory.RestrictedTilting.SmallGroupTrace
+import RepresentationTheory.RestrictedTilting.TorusWeightProjection
+import RepresentationTheory.RestrictedTilting.RationalHomWeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialMatrixCenter
-import analysis.kadison_similarity.tracial.TracialBaseGeometry
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixCenter
+import Analysis.KadisonSimilarity.Tracial.TracialBaseGeometry
 
 namespace OAI
 

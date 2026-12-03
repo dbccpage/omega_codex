@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickAuxiliary
-import three_flat.ram.LiteralTable
+import ThreeFlat.Diagonal.TickAuxiliary
+import ThreeFlat.RAM.LiteralTable
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

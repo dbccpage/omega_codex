@@ -1,6 +1,6 @@
-import hierarchy.DescentParallelIncidentStream
-import hierarchy.DescentPackedOperandPublic
-import hierarchy.DescentSignedCableCodec
+import Hierarchy.DescentParallelIncidentStream
+import Hierarchy.DescentPackedOperandPublic
+import Hierarchy.DescentSignedCableCodec
 
 namespace OAI
 /-! # Recover the actual next signed six-field record at each paid physical receiver slot -/

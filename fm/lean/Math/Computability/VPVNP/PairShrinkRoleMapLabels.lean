@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleMapWitness
-import computability.vpvnp.PairSimulationMapResidentRows
-import computability.vpvnp.CompressorSlotState
+import Computability.VPVNP.PairShrinkRoleMapWitness
+import Computability.VPVNP.PairSimulationMapResidentRows
+import Computability.VPVNP.CompressorSlotState
 
 /-!
 # Histogram exponents of a scheduled shrinking kernel

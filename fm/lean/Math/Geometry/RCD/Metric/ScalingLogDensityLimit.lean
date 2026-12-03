@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledKernelCoupling
-import geometry.rcd.sobolev.UniformRealAlgebra
+import Geometry.RCD.Heat.ScaledKernelCoupling
+import Geometry.RCD.Sobolev.UniformRealAlgebra
 
 namespace OAI
 

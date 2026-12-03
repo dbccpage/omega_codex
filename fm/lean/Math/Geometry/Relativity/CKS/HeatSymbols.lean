@@ -1,4 +1,4 @@
-import geometry.relativity.cks.AngularSymbols
+import Geometry.Relativity.CKS.AngularSymbols
 
 namespace OAI
 

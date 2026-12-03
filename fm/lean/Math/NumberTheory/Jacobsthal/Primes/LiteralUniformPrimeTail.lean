@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.analysis.CorrectedCompactTransfer
-import number_theory.jacobsthal.estimates.ScaledOriginalTail
-import number_theory.jacobsthal.partitions.CompactSelectedPartition
+import NumberTheory.Jacobsthal.Analysis.CorrectedCompactTransfer
+import NumberTheory.Jacobsthal.Estimates.ScaledOriginalTail
+import NumberTheory.Jacobsthal.Partitions.CompactSelectedPartition
 
 namespace OAI
 

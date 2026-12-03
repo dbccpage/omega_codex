@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.TriangularRealizationInput
-import group_theory.polycyclic_recognition.geometry.CartanIntegratedAction
-import group_theory.polycyclic_recognition.geometry.CartanAmbientWords
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularRealizationInput
+import GroupTheory.PolycyclicRecognition.Geometry.CartanIntegratedAction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanAmbientWords
 
 namespace OAI
 

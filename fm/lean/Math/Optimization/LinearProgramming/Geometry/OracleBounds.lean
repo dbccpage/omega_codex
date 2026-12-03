@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.Eval.Defs
-import optimization.linear_programming.geometry.OracleConcreteBounds
+import Optimization.LinearProgramming.Geometry.OracleConcreteBounds
 
 /-! Polynomial bounds for repeated geometric label calls in the full recovery machine. -/
 namespace OAI

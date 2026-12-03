@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFiniteRankAnalytic
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFiniteRankAnalytic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedBranch
-import hierarchy.DescentPickedAtomCount
+import Hierarchy.DescentRecordedBranch
+import Hierarchy.DescentPickedAtomCount
 
 namespace OAI
 /-! # The complete wire volume before a selected motif is contracted -/

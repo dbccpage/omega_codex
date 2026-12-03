@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionReceivedFields
+import Computability.BorderVNP.TransmissionReceivedFields
 
 /-! # Readback of the original one-copy site descriptions from the true joint wiring -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Switch
-import algebraic_geometry.hodge_conjecture.cm_reduction.ComplexOperations
-import algebraic_geometry.hodge_conjecture.cm_reduction.CupAppend
-import algebraic_geometry.complex_multiplication.cm.KnownRealization
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Switch
+import AlgebraicGeometry.HodgeConjecture.CMReduction.ComplexOperations
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CupAppend
+import AlgebraicGeometry.ComplexMultiplication.CM.KnownRealization
 
 /-! # Switch Pullback -/
 

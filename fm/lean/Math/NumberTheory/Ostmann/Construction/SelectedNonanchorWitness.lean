@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedAnchorMatchingCount
-import number_theory.ostmann.construction.ScheduledMatchedPrimeRanges
+import NumberTheory.Ostmann.Construction.SelectedAnchorMatchingCount
+import NumberTheory.Ostmann.Construction.ScheduledMatchedPrimeRanges
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceFinalGraph
-import mathematical_physics.continuum_coulomb.one_particle.PrefactorSourceContactCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceFinalGraph
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PrefactorSourceContactCorrectness
 
 namespace OAI
 

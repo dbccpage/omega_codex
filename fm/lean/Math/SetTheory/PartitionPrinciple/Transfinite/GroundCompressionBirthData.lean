@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundCompressionOrigins
-import set_theory.partition_principle.transfinite.GroundBatchBirths
+import SetTheory.PartitionPrinciple.Geometry.GroundCompressionOrigins
+import SetTheory.PartitionPrinciple.Transfinite.GroundBatchBirths
 
 namespace OAI
 

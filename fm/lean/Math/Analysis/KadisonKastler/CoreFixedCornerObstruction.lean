@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CoreCornerCommutation
-import analysis.kadison_kastler.CoreFrequencyCovariance
-import analysis.kadison_kastler.RegularActionPackets
+import Analysis.KadisonKastler.CoreCornerCommutation
+import Analysis.KadisonKastler.CoreFrequencyCovariance
+import Analysis.KadisonKastler.RegularActionPackets
 
 namespace OAI
 

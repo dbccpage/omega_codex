@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialDyadicTailGates
+import NumberTheory.DirichletL.Inversion.InitialDyadicTailGates
 
 namespace OAI
 

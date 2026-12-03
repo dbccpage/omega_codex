@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.ImageImmersion
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.ImageImmersion
 
 /-! # Open Immersion -/
 

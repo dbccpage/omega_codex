@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.PartitionIntegral
-import analysis.lipschitz_hilbert.trees.FiniteLineGrid
-import analysis.lipschitz_hilbert.estimates.SlopeBoxMask
+import Analysis.LipschitzHilbert.Estimates.PartitionIntegral
+import Analysis.LipschitzHilbert.Trees.FiniteLineGrid
+import Analysis.LipschitzHilbert.Estimates.SlopeBoxMask
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.MeasureTheory.Group.Integral

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCorrectionArcScale
+import NumberTheory.TwoPoint.ShortIntervals.MRTCorrectionArcScale
 
 namespace OAI
 

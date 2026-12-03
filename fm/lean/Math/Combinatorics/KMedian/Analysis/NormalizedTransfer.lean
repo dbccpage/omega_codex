@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.analysis.ScalarTransfer
+import Combinatorics.KMedian.Analysis.ScalarTransfer
 
 namespace OAI
 

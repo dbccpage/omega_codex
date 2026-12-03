@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialIdealExtensionCoordinates
-import group_theory.polycyclic_recognition.geometry.AbelianLieModel
-import group_theory.polycyclic_recognition.algebra.AbelianDynkinInput
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialIdealExtensionCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.AbelianLieModel
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianDynkinInput
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentResetArgumentAtSocket
-import hierarchy.DescentFundedJobCalendar
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentResetArgumentAtSocket
+import Hierarchy.DescentFundedJobCalendar
 
 namespace OAI
 /-! # The graph and literal operand menu used for a named public socket -/

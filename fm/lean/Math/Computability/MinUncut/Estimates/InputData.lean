@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.PreprocessingRegularBounds
-import computability.min_uncut.estimates.Basic2
+import Computability.MinUncut.PCP.PreprocessingRegularBounds
+import Computability.MinUncut.Estimates.Basic2
 
 namespace OAI
 

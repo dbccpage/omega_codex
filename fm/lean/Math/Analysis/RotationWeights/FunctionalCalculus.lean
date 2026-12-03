@@ -1,4 +1,4 @@
-import analysis.rotation_weights.FiberActions
+import Analysis.RotationWeights.FiberActions
 
 namespace OAI
 

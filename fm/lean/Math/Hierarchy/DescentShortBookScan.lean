@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedBookScan
-import hierarchy.DescentSharedLeafLookup
+import Hierarchy.DescentSharedBookScan
+import Hierarchy.DescentSharedLeafLookup
 
 namespace OAI
 /-! # Every host directory field fits a short packed score, including padded rows -/

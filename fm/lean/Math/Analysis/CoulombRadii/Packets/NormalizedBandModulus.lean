@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.limit_theory.UniformGroundStateCountControl
-import analysis.coulomb_radii.packets.AtomicMesh
-import analysis.coulomb_radii.random_fields.ObservationSmallScale
-import analysis.coulomb_radii.field_analysis.PoissonInterior
+import Analysis.CoulombRadii.LimitTheory.UniformGroundStateCountControl
+import Analysis.CoulombRadii.Packets.AtomicMesh
+import Analysis.CoulombRadii.RandomFields.ObservationSmallScale
+import Analysis.CoulombRadii.FieldAnalysis.PoissonInterior
 
 namespace OAI
 

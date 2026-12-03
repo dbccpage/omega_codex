@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.affine_bernstein.ConvexSmoothMax
-import analysis.affine_bernstein.CapChangeOfVariables
-import analysis.affine_bernstein.ParametricGraphJets
-import analysis.affine_bernstein.ParametricAffineArea
+import Analysis.AffineBernstein.ConvexSmoothMax
+import Analysis.AffineBernstein.CapChangeOfVariables
+import Analysis.AffineBernstein.ParametricGraphJets
+import Analysis.AffineBernstein.ParametricAffineArea
 
 namespace OAI
 

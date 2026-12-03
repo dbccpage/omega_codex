@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.BilinearProducts
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.LineProducts
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.VerticalProducts
-import algebraic_geometry.formal_geometry.completion.geometric.IntegralConnected
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.BilinearProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.LineProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.VerticalProducts
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.IntegralConnected
 
 /-! # Global Products -/
 

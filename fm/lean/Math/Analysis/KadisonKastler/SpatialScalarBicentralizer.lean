@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularCoisometryBicentralizer
-import analysis.kadison_kastler.CanonicalPositiveCone
-import analysis.kadison_kastler.HilbertConjugation
+import Analysis.KadisonKastler.ModularCoisometryBicentralizer
+import Analysis.KadisonKastler.CanonicalPositiveCone
+import Analysis.KadisonKastler.HilbertConjugation
 
 namespace OAI
 

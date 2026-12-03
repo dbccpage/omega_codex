@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.PrincipalCochainExact
-import number_theory.padic_hodge.geometric_comparison.AdicCohomology
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalCochainExact
+import NumberTheory.PadicHodge.GeometricComparison.AdicCohomology
 
 /-! # Cochain Quotient Cohomology -/
 

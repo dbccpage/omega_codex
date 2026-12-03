@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicativeFrameCoefficients
-import algebraic_geometry.isogenies.neighbor_counting.ModuleScalar
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
-import algebraic_geometry.picard.poincare_bundle.FrameRatioPullback
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicativeFrameCoefficients
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModuleScalar
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
+import AlgebraicGeometry.Picard.PoincareBundle.FrameRatioPullback
 
 /-! # Rescaled Line Frames -/
 

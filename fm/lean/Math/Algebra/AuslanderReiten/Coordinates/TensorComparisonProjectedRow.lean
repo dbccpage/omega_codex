@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.coordinates.TensorComparisonNaturality
-import algebra.auslander_reiten.coordinates.TensorComparisonHomotopy
-import algebra.auslander_reiten.coordinates.TensorComparisonScalar
+import Algebra.AuslanderReiten.Coordinates.TensorComparisonNaturality
+import Algebra.AuslanderReiten.Coordinates.TensorComparisonHomotopy
+import Algebra.AuslanderReiten.Coordinates.TensorComparisonScalar
 
 namespace OAI
 

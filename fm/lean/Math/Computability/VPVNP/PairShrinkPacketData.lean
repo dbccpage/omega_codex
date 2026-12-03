@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkJobOperands
+import Computability.VPVNP.PairShrinkJobOperands
 
 /-!
 # Packet premises of the resident shrinking-party gather

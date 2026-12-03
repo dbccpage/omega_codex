@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterCPURow
-import three_flat.bit_network.UsedHidden
+import Hierarchy.TaggedShorterCPURow
+import ThreeFlat.BitNetwork.UsedHidden
 
 namespace OAI
 /-! # Cell accounting of the actual CPU row verifier -/

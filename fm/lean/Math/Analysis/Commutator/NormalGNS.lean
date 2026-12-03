@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.commutator.BicommutantRange
-import analysis.commutator.KaplanskyRange
-import analysis.commutator.TracialRightClosure
-import analysis.commutator.VonNeumannCStar
-import analysis.commutator.WeakOperatorAlgebra
-import analysis.commutator.WeakOperatorLimit
+import Analysis.Commutator.BicommutantRange
+import Analysis.Commutator.KaplanskyRange
+import Analysis.Commutator.TracialRightClosure
+import Analysis.Commutator.VonNeumannCStar
+import Analysis.Commutator.WeakOperatorAlgebra
+import Analysis.Commutator.WeakOperatorLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.CheapPath
+import Probability.GammaPassage.CheapPath
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.Fintype.BigOperators
 

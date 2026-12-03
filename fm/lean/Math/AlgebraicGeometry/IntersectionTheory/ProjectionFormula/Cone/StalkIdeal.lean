@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.FiberSupport
-import algebraic_geometry.intersection_theory.projection_formula.cone.Generic
-import algebraic_geometry.intersection_theory.projection_formula.IndependentSmooth
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.FiberSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.Generic
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IndependentSmooth
 
 /-! # Stalk Ideal -/
 

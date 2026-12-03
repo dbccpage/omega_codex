@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.OpenConvolution
-import linear_algebra.finite_fourier.CircuitRingCombine
+import LinearAlgebra.FiniteFourier.OpenConvolution
+import LinearAlgebra.FiniteFourier.CircuitRingCombine
 
 /-! # Integer Bézout assembly of the three open reductions
 

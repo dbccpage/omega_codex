@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.NuclearColumn
-import analysis.weak_infiniteness.PerturbationRows
+import Analysis.WeakInfiniteness.NuclearColumn
+import Analysis.WeakInfiniteness.PerturbationRows
 
 namespace OAI
 

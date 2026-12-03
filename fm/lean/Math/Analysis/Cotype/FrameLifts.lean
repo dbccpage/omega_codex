@@ -1,4 +1,4 @@
-import analysis.cotype.EquivariantPairing
+import Analysis.Cotype.EquivariantPairing
 
 namespace OAI
 

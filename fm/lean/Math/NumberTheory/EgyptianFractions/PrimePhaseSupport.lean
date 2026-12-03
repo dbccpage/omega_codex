@@ -1,3 +1,3 @@
-import number_theory.egyptian_fractions.PrimePoolSelection
-import number_theory.egyptian_fractions.DeterministicPhaseWindow
-import number_theory.egyptian_fractions.ResidueWideDenominator
+import NumberTheory.EgyptianFractions.PrimePoolSelection
+import NumberTheory.EgyptianFractions.DeterministicPhaseWindow
+import NumberTheory.EgyptianFractions.ResidueWideDenominator

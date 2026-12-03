@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.InnerFieldCap
-import analysis.coulomb_ionization.radial_bounds.CoulombTailStatistic
+import Analysis.CoulombIonization.FieldAnalysis.InnerFieldCap
+import Analysis.CoulombIonization.RadialBounds.CoulombTailStatistic
 
 namespace OAI
 

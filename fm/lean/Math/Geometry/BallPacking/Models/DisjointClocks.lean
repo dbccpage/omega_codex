@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.hamiltonian.LiftedCompact
+import Geometry.BallPacking.Hamiltonian.LiftedCompact
 
 namespace OAI
 

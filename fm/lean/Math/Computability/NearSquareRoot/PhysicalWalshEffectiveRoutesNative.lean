@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshEffectiveRoutes
-import computability.near_square_root.PhysicalWalshCompileSwapUpper
-import computability.near_square_root.PhysicalWalshFrontSquareStage
-import computability.near_square_root.PhysicalWalshCompileNodeRouted
+import Computability.NearSquareRoot.PhysicalWalshEffectiveRoutes
+import Computability.NearSquareRoot.PhysicalWalshCompileSwapUpper
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareStage
+import Computability.NearSquareRoot.PhysicalWalshCompileNodeRouted
 
 /-! # Emitting the midpoint Walsh pieces from named native stages -/
 

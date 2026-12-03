@@ -1,4 +1,4 @@
-import computability.integer_multiplication.lea.Input
+import Computability.IntegerMultiplication.Lea.Input
 
 namespace OAI
 namespace Computability

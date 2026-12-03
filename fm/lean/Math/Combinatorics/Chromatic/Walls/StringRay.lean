@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.StringPositiveFactor
+import Combinatorics.Chromatic.Walls.StringPositiveFactor
 
 namespace OAI
 

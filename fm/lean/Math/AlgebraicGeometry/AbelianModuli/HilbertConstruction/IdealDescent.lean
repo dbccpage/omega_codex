@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.OpenEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.OpenEquality
 import Mathlib.AlgebraicGeometry.RelativeGluing
 
 /-! # Ideal Descent -/

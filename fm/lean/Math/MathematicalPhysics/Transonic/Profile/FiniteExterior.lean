@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.profile.ExteriorTail
+import MathematicalPhysics.Transonic.Profile.ExteriorTail
 
 namespace OAI
 

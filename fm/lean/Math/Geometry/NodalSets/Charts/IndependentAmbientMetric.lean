@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.ManifoldMatrixSmooth
-import geometry.nodal_sets.charts.TargetWarpedMetric
-import geometry.nodal_sets.elliptic.AmbientMatrixForm
+import Geometry.NodalSets.Charts.ManifoldMatrixSmooth
+import Geometry.NodalSets.Charts.TargetWarpedMetric
+import Geometry.NodalSets.Elliptic.AmbientMatrixForm
 
 namespace OAI
 

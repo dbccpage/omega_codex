@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.InverseHaarTranslations
-import number_theory.arithmetic_groups.lattices.compact.Cover
+import NumberTheory.ArithmeticGroups.Lattices.InverseHaarTranslations
+import NumberTheory.ArithmeticGroups.Lattices.Compact.Cover
 
 /-! # Quotient Lattice -/
 

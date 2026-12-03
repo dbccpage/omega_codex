@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ActualLocalL2
-import number_theory.ostmann.construction.InitialEtaPhysical
-import number_theory.ostmann.construction.RepeatedPhysical
+import NumberTheory.Ostmann.Construction.ActualLocalL2
+import NumberTheory.Ostmann.Construction.InitialEtaPhysical
+import NumberTheory.Ostmann.Construction.RepeatedPhysical
 
 namespace OAI
 

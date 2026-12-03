@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryGatheredValues
+import Combinatorics.EditApproximation.Binary.BinaryGatheredValues
 
 namespace OAI
 

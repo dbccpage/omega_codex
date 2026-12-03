@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.fourier.Decoder
-import computability.vertex_cover.games.Stochastic
+import Computability.VertexCover.Fourier.Decoder
+import Computability.VertexCover.Games.Stochastic
 
 namespace OAI
 

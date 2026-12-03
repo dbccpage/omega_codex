@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.PointBallCounts
-import measure_theory.falconer.geometry.DyadicSeparation
-import measure_theory.falconer.estimates.LocalPacketRegularity
+import MeasureTheory.Falconer.Geometry.PointBallCounts
+import MeasureTheory.Falconer.Geometry.DyadicSeparation
+import MeasureTheory.Falconer.Estimates.LocalPacketRegularity
 
 namespace OAI
 

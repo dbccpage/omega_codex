@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.theta_construction.DifferenceClassBaseChange
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceClassBaseChange
 
 /-! # Difference Fiber Triviality -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialRightSupportDischarge
+import Analysis.KadisonSimilarity.Tracial.TracialRightSupportDischarge
 
 namespace OAI
 

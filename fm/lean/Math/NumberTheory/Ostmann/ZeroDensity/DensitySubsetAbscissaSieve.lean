@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityVariableAbscissaSieve
-import number_theory.ostmann.zero_density.DensityGaussianSubset
+import NumberTheory.Ostmann.ZeroDensity.DensityVariableAbscissaSieve
+import NumberTheory.Ostmann.ZeroDensity.DensityGaussianSubset
 
 namespace OAI
 

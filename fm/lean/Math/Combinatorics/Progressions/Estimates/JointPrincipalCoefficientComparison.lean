@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ResidueCoefficientFamily
+import Combinatorics.Progressions.Lattices.ResidueCoefficientFamily
 
 namespace OAI
 

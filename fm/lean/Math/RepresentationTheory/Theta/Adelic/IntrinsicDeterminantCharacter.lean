@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.ModelSplittingCharacters
-import representation_theory.theta.adelic.QuadraticFieldForms
-import representation_theory.weil.unitary_splitting.GenericDeterminantCharacter
+import RepresentationTheory.Theta.Adelic.ModelSplittingCharacters
+import RepresentationTheory.Theta.Adelic.QuadraticFieldForms
+import RepresentationTheory.Weil.UnitarySplitting.GenericDeterminantCharacter
 
 /-! # Intrinsic Determinant Character -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeRecordWord
-import computability.vpvnp.RAMSortBlockSlices
+import Computability.VPVNP.RAMTapeRecordWord
+import Computability.VPVNP.RAMSortBlockSlices
 
 /-!
 # Completing the serialized pre-sort block

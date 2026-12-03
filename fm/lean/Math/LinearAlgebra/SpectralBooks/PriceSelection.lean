@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.Doubling
-import linear_algebra.spectral_books.Spectrum
-import linear_algebra.spectral_books.StrictComparison
+import LinearAlgebra.SpectralBooks.Doubling
+import LinearAlgebra.SpectralBooks.Spectrum
+import LinearAlgebra.SpectralBooks.StrictComparison
 
 /-!
 # Doubling via the normalized spectrum

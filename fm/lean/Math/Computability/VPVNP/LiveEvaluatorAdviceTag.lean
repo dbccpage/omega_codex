@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveEvaluatorAdvicePrepared
+import Computability.VPVNP.LiveEvaluatorAdvicePrepared
 
 /-!
 # The stage tag and the evaluator's advice banks

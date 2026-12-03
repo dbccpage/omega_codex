@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.GenerationLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GenerationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.GenerationResidues
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.ResidueDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.GenerationLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GenerationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.GenerationResidues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.ResidueDetection
 
 /-! # Generation Locus -/
 

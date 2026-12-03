@@ -1,8 +1,8 @@
-import geometry.surface_immersion.correction.FiniteSurfaceCorrection
-import geometry.surface_immersion.atlas.AtlasSphericalTensorBound
-import geometry.surface_immersion.geometry.SingleEuclideanRestoreBound
-import geometry.surface_immersion.atlas.DisjointAtlasBounds
-import geometry.surface_immersion.geometry.ScaledQuadraticBudgets
+import Geometry.SurfaceImmersion.Correction.FiniteSurfaceCorrection
+import Geometry.SurfaceImmersion.Atlas.AtlasSphericalTensorBound
+import Geometry.SurfaceImmersion.Geometry.SingleEuclideanRestoreBound
+import Geometry.SurfaceImmersion.Atlas.DisjointAtlasBounds
+import Geometry.SurfaceImmersion.Geometry.ScaledQuadraticBudgets
 
 namespace OAI
 

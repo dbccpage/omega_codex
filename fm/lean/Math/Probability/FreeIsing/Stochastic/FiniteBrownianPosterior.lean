@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.PathLikelihood
-import probability.free_ising.conditioning.FiniteBayesCondExp
+import Probability.FreeIsing.Brownian.PathLikelihood
+import Probability.FreeIsing.Conditioning.FiniteBayesCondExp
 
 namespace OAI
 

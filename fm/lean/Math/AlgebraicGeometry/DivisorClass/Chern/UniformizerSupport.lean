@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothDVR
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothDVR
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 

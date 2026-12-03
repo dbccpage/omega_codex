@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.IndependentColumnBatches
-import combinatorics.hadwiger_counterexample.CollisionInequality
+import Combinatorics.HadwigerCounterexample.IndependentColumnBatches
+import Combinatorics.HadwigerCounterexample.CollisionInequality
 
 namespace OAI
 

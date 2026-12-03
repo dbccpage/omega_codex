@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldHeightBoundaryContinuity
+import Probability.InvariantIsing.Fields.FieldHeightBoundaryContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorCurrentGraph
-import computability.vpvnp.CompressorBlockStartupPrefix
+import Computability.VPVNP.CompressorCurrentGraph
+import Computability.VPVNP.CompressorBlockStartupPrefix
 
 /-!
 # The current graph after the four initial block packets

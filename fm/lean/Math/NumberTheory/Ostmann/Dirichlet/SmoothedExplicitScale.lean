@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.SmoothedExplicitKernelBounds
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitKernelBounds
 
 namespace OAI
 

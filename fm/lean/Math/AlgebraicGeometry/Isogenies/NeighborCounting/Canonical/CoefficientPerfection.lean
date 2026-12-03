@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.PairingValues
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SourcePolarizationAdjoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsSheafKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PerfectBlocks
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.PairingValues
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SourcePolarizationAdjoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsSheafKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PerfectBlocks
 
 /-! # Coefficient Perfection -/
 

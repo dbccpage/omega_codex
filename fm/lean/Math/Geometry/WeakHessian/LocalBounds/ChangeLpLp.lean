@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CheegerEnergySlope
-import geometry.weak_hessian.sobolev.NormMinimalRelaxedGradient
+import Geometry.WeakHessian.Sobolev.CheegerEnergySlope
+import Geometry.WeakHessian.Sobolev.NormMinimalRelaxedGradient
 
 namespace OAI
 

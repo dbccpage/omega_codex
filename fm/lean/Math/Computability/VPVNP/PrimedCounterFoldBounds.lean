@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterVisit
+import Computability.VPVNP.PrimedCounterVisit
 
 /-!
 # Bounds on every executed prefix of node calls

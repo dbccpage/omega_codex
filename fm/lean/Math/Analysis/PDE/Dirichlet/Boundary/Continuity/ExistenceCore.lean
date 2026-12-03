@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.boundary.continuity.Compact
-import analysis.pde.dirichlet.boundary.continuity.Data
-import analysis.pde.schauder.dirichlet.UniformFourthRegularity
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Compact
+import Analysis.PDE.Dirichlet.Boundary.Continuity.Data
+import Analysis.PDE.Schauder.Dirichlet.UniformFourthRegularity
 
 noncomputable section
 open Set Filter Module

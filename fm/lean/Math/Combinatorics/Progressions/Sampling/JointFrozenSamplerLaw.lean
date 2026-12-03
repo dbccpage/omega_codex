@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.estimates.AllocatedEnormousProfiles
+import Combinatorics.Progressions.Estimates.AllocatedEnormousProfiles
 
 namespace OAI
 

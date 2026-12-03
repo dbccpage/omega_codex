@@ -1,7 +1,7 @@
-import computability.degree_rigidity.constructibility.UniformSeparationName
-import computability.degree_rigidity.syntax.SetSatisfactionBounded
-import computability.degree_rigidity.representation.GroundInclusion
-import computability.degree_rigidity.representation.SourceTheory
+import Computability.DegreeRigidity.Constructibility.UniformSeparationName
+import Computability.DegreeRigidity.Syntax.SetSatisfactionBounded
+import Computability.DegreeRigidity.Representation.GroundInclusion
+import Computability.DegreeRigidity.Representation.SourceTheory
 
 namespace OAI
 

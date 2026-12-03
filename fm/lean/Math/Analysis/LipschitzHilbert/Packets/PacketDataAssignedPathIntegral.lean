@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedPathIntegral
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedLabelCount
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedVertexPath
+import Analysis.LipschitzHilbert.Trees.SourceAssignedPathIntegral
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedLabelCount
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedVertexPath
 
 namespace OAI
 

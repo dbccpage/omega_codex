@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalDenseWindow
+import Hierarchy.DescentTerminalDenseWindow
 
 namespace OAI
 /-! # Reading a vertex word across two consecutive physical texture words -/

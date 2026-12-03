@@ -1,7 +1,7 @@
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Data.Fintype.EquivFin
-import combinatorics.progressions.estimates.ModularMultilinearAmbientSublevel
-import combinatorics.progressions.sampling.ForecastPreparedScaleBudget
+import Combinatorics.Progressions.Estimates.ModularMultilinearAmbientSublevel
+import Combinatorics.Progressions.Sampling.ForecastPreparedScaleBudget
 
 namespace OAI
 

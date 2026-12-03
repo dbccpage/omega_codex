@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.witness.ProfilePartition
-import combinatorics.chromatic.walls.LaurentPolynomialEnergy
+import Combinatorics.Chromatic.Witness.ProfilePartition
+import Combinatorics.Chromatic.Walls.LaurentPolynomialEnergy
 
 namespace OAI
 

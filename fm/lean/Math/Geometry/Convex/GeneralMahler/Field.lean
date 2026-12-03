@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.CDF
-import geometry.convex.general_mahler.Bias
+import Geometry.Convex.GeneralMahler.CDF
+import Geometry.Convex.GeneralMahler.Bias
 
 namespace OAI
 /-! §02, Gaussian field notation and mean equations. -/

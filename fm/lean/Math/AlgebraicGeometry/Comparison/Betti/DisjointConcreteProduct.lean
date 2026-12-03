@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.DisjointOpenImages
-import algebraic_geometry.comparison.betti.DisjointSheafSections
+import AlgebraicGeometry.Comparison.Betti.DisjointOpenImages
+import AlgebraicGeometry.Comparison.Betti.DisjointSheafSections
 
 /-! # Disjoint Concrete Product -/
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMBinaryHaloAuto
-import computability.near_square_root.InterchangeROMBinaryBudget
-import computability.near_square_root.InterchangeBeadConvert
-import computability.near_square_root.InterchangeFatRecursion
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloAuto
+import Computability.NearSquareRoot.InterchangeROMBinaryBudget
+import Computability.NearSquareRoot.InterchangeBeadConvert
+import Computability.NearSquareRoot.InterchangeFatRecursion
 
 /-! # A canonical native request for each binary interchange packet -/
 

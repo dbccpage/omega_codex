@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeDPCounts
-import combinatorics.matching_count.arithmetic.TreeFraction
-import combinatorics.matching_count.machines.TreeListMore
+import Combinatorics.MatchingCount.Sampling.TreeDPCounts
+import Combinatorics.MatchingCount.Arithmetic.TreeFraction
+import Combinatorics.MatchingCount.Machines.TreeListMore
 
 namespace OAI
 

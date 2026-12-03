@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.RigidifiedPicardDifference
+import RepresentationTheory.Theta.Geometric.RigidifiedPicardDifference
 
 /-! # Rigidified Parameter Pullback -/
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.CoordinateProjection
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarProjection
-import number_theory.padic_hodge.geometric_comparison.intrinsic.FormsScalarOpenNaturality
-import number_theory.padic_hodge.geometric_comparison.finite.TotalIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.CoordinateProjection
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarProjection
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.FormsScalarOpenNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalIso
 
 /-! # Scalar Naturality -/
 

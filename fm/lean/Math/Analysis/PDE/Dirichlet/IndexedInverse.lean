@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.MatrixTransport
-import analysis.normed.function.holder.C2HolderIsometryMap
-import analysis.pde.schauder.calculus.schauder.MatrixInverse
+import Analysis.PDE.Dirichlet.MatrixTransport
+import Analysis.Normed.Function.Holder.C2HolderIsometryMap
+import Analysis.PDE.Schauder.Calculus.Schauder.MatrixInverse
 
 open Set Metric
 open scoped Matrix.Norms.Elementwise

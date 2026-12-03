@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateSupportRemovalHeightBasic
-import number_theory.ostmann.characters.TemplateSupportRemovalSelected
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalHeightBasic
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalSelected
 
 namespace OAI
 

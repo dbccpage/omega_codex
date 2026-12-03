@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchFiniteCuts
-import computability.border_vnp.BranchTarget
-import computability.vpvnp.LogBounds
+import Computability.BorderVNP.BranchFiniteCuts
+import Computability.BorderVNP.BranchTarget
+import Computability.VPVNP.LogBounds
 
 /-! # Bit lengths of the finite fields used to choose the branch
 

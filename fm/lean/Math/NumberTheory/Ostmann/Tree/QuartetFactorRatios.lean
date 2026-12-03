@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.QuartetZero
+import NumberTheory.Ostmann.Tree.QuartetZero
 
 namespace OAI
 

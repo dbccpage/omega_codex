@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.probability.PairVisitProbability
-import combinatorics.triangle_removal.probability.RootPathVisitProbability
-import combinatorics.triangle_removal.probability.RootPairVisitProbability2
+import Combinatorics.TriangleRemoval.Probability.PairVisitProbability
+import Combinatorics.TriangleRemoval.Probability.RootPathVisitProbability
+import Combinatorics.TriangleRemoval.Probability.RootPairVisitProbability2
 
 namespace OAI
 

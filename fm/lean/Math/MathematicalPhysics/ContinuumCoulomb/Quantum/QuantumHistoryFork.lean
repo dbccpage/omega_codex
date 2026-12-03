@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListInitialAccuracy
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedLabelEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListInitialAccuracy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedLabelEnergy
 
 namespace OAI
 

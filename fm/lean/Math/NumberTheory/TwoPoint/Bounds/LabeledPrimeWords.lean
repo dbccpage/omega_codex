@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ReciprocalSampling
-import number_theory.two_point.walks.WitnessSelection
+import NumberTheory.TwoPoint.Bounds.ReciprocalSampling
+import NumberTheory.TwoPoint.Walks.WitnessSelection
 import Mathlib.Algebra.BigOperators.Associated
 
 namespace OAI

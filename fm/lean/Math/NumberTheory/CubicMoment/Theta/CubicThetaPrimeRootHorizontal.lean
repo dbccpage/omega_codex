@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootAverageBound
-import number_theory.cubic_moment.theta.CubicThetaHorizontalSection
-import number_theory.cubic_moment.theta.CubicThetaHorizontalFourierVanishing
-import number_theory.cubic_moment.theta.CubicThetaHorizontalFourierAlgebra
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootAverageBound
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalSection
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalFourierVanishing
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalFourierAlgebra
 
 namespace OAI
 

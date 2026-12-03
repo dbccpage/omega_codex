@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.TorusDerivatives
+import Analysis.PeriodicLattice.TorusDerivatives
 
 namespace OAI
 

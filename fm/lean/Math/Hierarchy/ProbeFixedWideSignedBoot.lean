@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSettlement
-import hierarchy.ProtocolRAMCatalystMasterUpper
-import hierarchy.TaggedWireRoleFiniteBoot
+import Hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProtocolRAMCatalystMasterUpper
+import Hierarchy.TaggedWireRoleFiniteBoot
 
 namespace OAI
 /-! # Signed roles on the same initial tape as the charged physical calendar -/

@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.CapCalculus
+import Analysis.BernoulliCone.CapCalculus
 
 namespace OAI
 

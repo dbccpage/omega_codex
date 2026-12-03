@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyAllocatedTaskSource
+import Computability.BorderVNP.DiagonalTallyAllocatedTaskSource
 
 /-! # The delivered host and report bits through the typed producer and descriptor patches -/
 

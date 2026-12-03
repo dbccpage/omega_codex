@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.Model
-import geometry.cannon.conformal.AnalyticFixInftyAffine
+import Geometry.Cannon.Model
+import Geometry.Cannon.Conformal.AnalyticFixInftyAffine
 
 namespace OAI
 

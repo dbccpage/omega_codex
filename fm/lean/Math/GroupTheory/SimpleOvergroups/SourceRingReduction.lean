@@ -1,11 +1,11 @@
 import Mathlib
-import group_theory.boone_higman.AlgebraPresentations
-import group_theory.finite_type.CWWhitehead
-import group_theory.finite_type.StageConstruction
-import group_theory.finite_type.StageGeometry
-import group_theory.finite_type.StageGeometryProperties
-import group_theory.finite_type.Steinberg
-import group_theory.simple_overgroups.TwoEnlargements
+import GroupTheory.BooneHigman.AlgebraPresentations
+import GroupTheory.FiniteType.CWWhitehead
+import GroupTheory.FiniteType.StageConstruction
+import GroupTheory.FiniteType.StageGeometry
+import GroupTheory.FiniteType.StageGeometryProperties
+import GroupTheory.FiniteType.Steinberg
+import GroupTheory.SimpleOvergroups.TwoEnlargements
 
 namespace OAI
 

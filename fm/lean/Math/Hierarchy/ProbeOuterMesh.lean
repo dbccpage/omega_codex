@@ -1,6 +1,6 @@
-import hierarchy.ProbeFeed
-import hierarchy.ProbeLedger
-import hierarchy.ProbeCooling
+import Hierarchy.ProbeFeed
+import Hierarchy.ProbeLedger
+import Hierarchy.ProbeCooling
 
 namespace OAI
 /-! # Physical injection and cooling increments on a fixed outer mesh -/

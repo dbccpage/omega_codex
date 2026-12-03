@@ -1,20 +1,20 @@
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.AlphabetRetractionLemmas
-import computability.unique_games.pcp.AmplificationIteration
-import computability.unique_games.pcp.FinalBooleanVerifier
-import computability.unique_games.pcp.PreprocessingTablesLemmas
-import computability.unique_games.pcp.RoundSize
-import computability.unique_games.pcp.SourceAddressArithmeticLemmas
-import computability.unique_games.pcp.SourceHonestLemmas
-import computability.unique_games.pcp.SourceLoopInitLemmas
-import computability.unique_games.pcp.SourceNoiseParameterLemmas
-import computability.unique_games.pcp.SourceQueryLoopLemmas
-import computability.unique_games.pcp.SourceQueryOrderLemmas
-import computability.unique_games.pcp.SourceRuntimeSpace
-import computability.unique_games.pcp.SourceSignaturePrepareLemmas
-import computability.unique_games.pcp.SourceTupleBody
-import computability.unique_games.pcp.SourceTupleBound
-import computability.unique_games.reduction.FinalParametersLemmas
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.AlphabetRetractionLemmas
+import Computability.UniqueGames.PCP.AmplificationIteration
+import Computability.UniqueGames.PCP.FinalBooleanVerifier
+import Computability.UniqueGames.PCP.PreprocessingTablesLemmas
+import Computability.UniqueGames.PCP.RoundSize
+import Computability.UniqueGames.PCP.SourceAddressArithmeticLemmas
+import Computability.UniqueGames.PCP.SourceHonestLemmas
+import Computability.UniqueGames.PCP.SourceLoopInitLemmas
+import Computability.UniqueGames.PCP.SourceNoiseParameterLemmas
+import Computability.UniqueGames.PCP.SourceQueryLoopLemmas
+import Computability.UniqueGames.PCP.SourceQueryOrderLemmas
+import Computability.UniqueGames.PCP.SourceRuntimeSpace
+import Computability.UniqueGames.PCP.SourceSignaturePrepareLemmas
+import Computability.UniqueGames.PCP.SourceTupleBody
+import Computability.UniqueGames.PCP.SourceTupleBound
+import Computability.UniqueGames.Reduction.FinalParametersLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.segment.First
+import Geometry.Convex.GeneralMahler.Segment.First
 
 namespace OAI
 /-! Completion of short widths (≤.16), with explicit rounded budgets. -/

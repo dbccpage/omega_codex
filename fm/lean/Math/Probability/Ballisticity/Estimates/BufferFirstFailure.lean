@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.RawPairLocality
+import Probability.Ballisticity.Estimates.RawPairLocality
 
 namespace OAI
 

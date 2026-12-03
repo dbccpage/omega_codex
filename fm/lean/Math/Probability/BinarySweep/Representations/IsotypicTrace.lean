@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.representations.MultiplicityBound
+import Probability.BinarySweep.Representations.MultiplicityBound
 
 namespace OAI
 

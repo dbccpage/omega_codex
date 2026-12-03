@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.TransversePositivePart
+import Geometry.RCD.Harmonic.TransversePositivePart
 
 namespace OAI
 

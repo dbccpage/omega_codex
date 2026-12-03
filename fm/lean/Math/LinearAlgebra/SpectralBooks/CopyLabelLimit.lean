@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.CopyLabelOneShot
-import linear_algebra.spectral_books.CopyLabelPower
+import LinearAlgebra.SpectralBooks.CopyLabelOneShot
+import LinearAlgebra.SpectralBooks.CopyLabelPower
 
 /-! # Removing the bounded overhead in the copying degeneration
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentArchiveCellReads
-import hierarchy.DescentResetRetainedIssue
-import hierarchy.DescentResetRetainedPriorBanks
-import hierarchy.DescentOrdinaryHostPad
+import Hierarchy.DescentArchiveCellReads
+import Hierarchy.DescentResetRetainedIssue
+import Hierarchy.DescentResetRetainedPriorBanks
+import Hierarchy.DescentOrdinaryHostPad
 
 namespace OAI
 /-! # The prior registered range word at the genuine inverse-remixed reset donor -/

@@ -1,4 +1,4 @@
-import optimization.linear_programming.native_price.Tape
+import Optimization.LinearProgramming.NativePrice.Tape
 
 /-! Recover one little-endian payload by walking backwards and evaluating Horner's rule. -/
 namespace OAI

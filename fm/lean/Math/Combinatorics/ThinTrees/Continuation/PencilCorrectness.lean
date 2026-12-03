@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.FiniteContinuation
-import combinatorics.thin_trees.continuation.Pencil
+import Combinatorics.ThinTrees.Continuation.FiniteContinuation
+import Combinatorics.ThinTrees.Continuation.Pencil
 
 namespace OAI
 

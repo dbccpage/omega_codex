@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.HierarchicalArrays
-import computability.perfect_completeness.sampling.BucketSampler
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalArrays
+import Computability.PerfectCompleteness.Sampling.BucketSampler
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

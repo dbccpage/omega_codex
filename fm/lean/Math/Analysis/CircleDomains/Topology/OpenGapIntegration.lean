@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FiniteGapIntegration
-import analysis.circle_domains.transfer.BoundedScalarFillings
+import Analysis.CircleDomains.Selection.FiniteGapIntegration
+import Analysis.CircleDomains.Transfer.BoundedScalarFillings
 
 namespace OAI
 

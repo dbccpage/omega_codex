@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.StationaryArcLength
+import MeasureTheory.Falconer.Angular.StationaryArcLength
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

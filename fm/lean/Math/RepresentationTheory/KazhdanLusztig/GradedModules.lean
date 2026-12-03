@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.ModuleAlgebra
+import RepresentationTheory.KazhdanLusztig.ModuleAlgebra
 
 namespace OAI
 

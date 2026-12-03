@@ -1,6 +1,6 @@
-import linear_algebra.circulant_hadamard.RamifiedEisenstein
-import linear_algebra.circulant_hadamard.RamifiedUnit
-import linear_algebra.circulant_hadamard.LocalDVR
+import LinearAlgebra.CirculantHadamard.RamifiedEisenstein
+import LinearAlgebra.CirculantHadamard.RamifiedUnit
+import LinearAlgebra.CirculantHadamard.LocalDVR
 import Mathlib.RingTheory.Ideal.GoingUp
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Eval
 

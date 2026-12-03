@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.AnalyticRepresentationGroup
-import group_theory.polycyclic_recognition.geometry.AnalyticTriangularRealization
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticRepresentationGroup
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticTriangularRealization
 
 namespace OAI
 

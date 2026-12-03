@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistorySignedNumeratorsAncestors
-import number_theory.ostmann.construction.CanonicalHistoryProductChoicesValues
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportPlan
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportRowsCoefficients
+import NumberTheory.Ostmann.Arithmetic.HistorySignedNumeratorsAncestors
+import NumberTheory.Ostmann.Construction.CanonicalHistoryProductChoicesValues
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportPlan
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportRowsCoefficients
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestRationalMarking
-import representation_theory.theta.geometric.intrinsic.LevelTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestRationalMarking
+import RepresentationTheory.Theta.Geometric.Intrinsic.LevelTransport
 
 /-! # Test Level -/
 

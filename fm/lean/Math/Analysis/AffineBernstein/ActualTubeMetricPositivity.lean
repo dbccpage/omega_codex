@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.affine_bernstein.MatrixMetric
-import analysis.affine_bernstein.ActualInvariantTube
-import analysis.affine_bernstein.TensorIntegration
-import analysis.affine_bernstein.RoundSliceContractions
-import analysis.affine_bernstein.JointTubeMetrics
+import Analysis.AffineBernstein.MatrixMetric
+import Analysis.AffineBernstein.ActualInvariantTube
+import Analysis.AffineBernstein.TensorIntegration
+import Analysis.AffineBernstein.RoundSliceContractions
+import Analysis.AffineBernstein.JointTubeMetrics
 
 namespace OAI
 

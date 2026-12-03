@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralBallQuantizer
-import probability.invariant_ising.spectral.SpectralQuantizationWeak
+import Probability.InvariantIsing.Spectral.SpectralBallQuantizer
+import Probability.InvariantIsing.Spectral.SpectralQuantizationWeak
 
 namespace OAI
 

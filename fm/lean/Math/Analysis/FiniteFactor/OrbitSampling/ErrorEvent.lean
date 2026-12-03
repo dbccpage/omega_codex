@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.Error
+import Analysis.FiniteFactor.OrbitSampling.Error
 
 namespace OAI
 

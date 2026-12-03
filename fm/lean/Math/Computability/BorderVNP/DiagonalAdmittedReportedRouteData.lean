@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalAdmittedReportCut
+import Computability.BorderVNP.DiagonalAdmittedReportCut
 
 /-! # The jointly prepared route and its own physical report inputs -/
 

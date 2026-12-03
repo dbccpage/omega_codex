@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicModules
-import algebraic_geometry.comparison.betti.holomorphic.IntrinsicFunctionSheaf
-import algebraic_geometry.comparison.betti.holomorphic.FormFrames
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicModules
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.IntrinsicFunctionSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FormFrames
 
 /-! # Intrinsic Coefficient Action -/
 

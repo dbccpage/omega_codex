@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.degree_two.Transport
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicProductMaps
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialComplex
-import algebraic_geometry.hodge_conjecture.degree_two.ComponentsRange
-import algebraic_geometry.hodge_conjecture.degree_two.FiniteImagesEq
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyCompactness
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Transport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicProductMaps
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialComplex
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ComponentsRange
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FiniteImagesEq
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyCompactness
 
 /-! # Abelian Uniformization Eq -/
 

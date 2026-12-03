@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.search.RationalInner
+import Computability.MinUncut.Search.RationalInner
 
 namespace OAI
 

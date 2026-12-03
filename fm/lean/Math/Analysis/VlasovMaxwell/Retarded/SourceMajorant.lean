@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.RepresentativeClosedBinSourceIndices
-import analysis.vlasov_maxwell.flow.ClosedEulerianTimeBudget
+import Analysis.VlasovMaxwell.Population.RepresentativeClosedBinSourceIndices
+import Analysis.VlasovMaxwell.Flow.ClosedEulerianTimeBudget
 
 namespace OAI
 

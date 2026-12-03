@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.CanonicalWordLow
-import topology.artin_groups.complexes.PositiveWord
+import Topology.ArtinGroups.Complexes.CanonicalWordLow
+import Topology.ArtinGroups.Complexes.PositiveWord
 
 namespace OAI
 

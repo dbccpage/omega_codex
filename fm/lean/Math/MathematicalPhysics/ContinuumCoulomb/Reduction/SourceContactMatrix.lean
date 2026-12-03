@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceContactTransport
-import mathematical_physics.continuum_coulomb.one_particle.RationalContactBudget
-import mathematical_physics.continuum_coulomb.reduction.SourceGridGeometry
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedFrequency
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceContactTransport
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalContactBudget
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceGridGeometry
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedFrequency
 
 namespace OAI
 

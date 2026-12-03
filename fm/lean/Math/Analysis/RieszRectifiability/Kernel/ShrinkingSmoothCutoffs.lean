@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ExpandingSmoothCutoffs
+import Analysis.RieszRectifiability.Kernel.ExpandingSmoothCutoffs
 
 namespace OAI
 

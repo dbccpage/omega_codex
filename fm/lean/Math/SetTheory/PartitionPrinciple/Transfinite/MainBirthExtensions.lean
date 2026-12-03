@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.MainDiagramGluing
+import SetTheory.PartitionPrinciple.Geometry.MainDiagramGluing
 
 namespace OAI
 

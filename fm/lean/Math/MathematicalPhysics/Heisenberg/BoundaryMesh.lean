@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.MeshPin
+import MathematicalPhysics.Heisenberg.MeshPin
 
 namespace OAI
 

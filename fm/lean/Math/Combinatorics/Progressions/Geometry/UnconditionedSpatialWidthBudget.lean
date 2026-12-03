@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CenteredReferenceCap
-import combinatorics.progressions.estimates.SelectedPhysicalReferenceCap
+import Combinatorics.Progressions.Estimates.CenteredReferenceCap
+import Combinatorics.Progressions.Estimates.SelectedPhysicalReferenceCap
 
 namespace OAI
 

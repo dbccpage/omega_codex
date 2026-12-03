@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.RoundDiskCoordinates
+import Analysis.CircleDomains.Topology.RoundDiskCoordinates
 
 namespace OAI
 

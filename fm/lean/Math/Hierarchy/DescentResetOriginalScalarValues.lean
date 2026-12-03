@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerJointAuxValues
+import Hierarchy.DescentResetPeerJointAuxValues
 
 namespace OAI
 /-! # Removing the self-marker and reading its original local shape -/

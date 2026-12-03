@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallMemory
-import optimization.linear_programming.ram.Layout
+import Optimization.LinearProgramming.RAM.CallMemory
+import Optimization.LinearProgramming.RAM.Layout
 
 /-! Inlining any fixed program as a subroutine, with its original register space isolated
 from the caller and a separate continuation address for each return tag. -/

@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.WithinInterpolation
-import analysis.ancient_flat.evolution.InitialCore
+import Analysis.AncientFlat.Regularity.WithinInterpolation
+import Analysis.AncientFlat.Evolution.InitialCore
 
 namespace OAI
 noncomputable section

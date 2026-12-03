@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.WeylInverse01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.WeylInverse01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

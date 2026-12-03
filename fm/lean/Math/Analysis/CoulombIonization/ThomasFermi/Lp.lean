@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfWeight
+import Analysis.CoulombIonization.ThomasFermi.TfWeight
 
 namespace OAI
 

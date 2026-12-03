@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.affine.GluingMorphismTransfer
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.GluingMorphismTransfer
 
 /-! # Gluing Reflection -/
 

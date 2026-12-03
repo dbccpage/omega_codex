@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.BundleIsoSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.IsoBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.BaseChangeFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.BundleIsoSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.IsoBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.BaseChangeFunctor
 
 /-! # Bundle Iso Section Restriction -/
 

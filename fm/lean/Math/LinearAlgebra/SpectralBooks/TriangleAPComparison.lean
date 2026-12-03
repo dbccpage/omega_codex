@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.TriangleAPDiagonal
-import linear_algebra.spectral_books.TriangleAPDegeneration
-import linear_algebra.spectral_books.RestrictionClosure
+import LinearAlgebra.SpectralBooks.TriangleAPDiagonal
+import LinearAlgebra.SpectralBooks.TriangleAPDegeneration
+import LinearAlgebra.SpectralBooks.RestrictionClosure
 
 /-! # The comparison between the triangle of wires and the common pair of labels -/
 

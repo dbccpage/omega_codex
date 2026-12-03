@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWLeafStatistics
-import linear_algebra.matrix_multiplication.recovery.InheritedMasks
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWLeafStatistics
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMasks
 
 namespace OAI
 

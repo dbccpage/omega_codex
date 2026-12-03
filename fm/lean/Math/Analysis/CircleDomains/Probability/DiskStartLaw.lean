@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CenteredArcLaw
+import Analysis.CircleDomains.Probability.CenteredArcLaw
 
 namespace OAI
 

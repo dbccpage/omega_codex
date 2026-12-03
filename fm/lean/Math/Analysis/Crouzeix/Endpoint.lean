@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.BoundaryForms
-import analysis.crouzeix.SteinMetric
+import Analysis.Crouzeix.BoundaryForms
+import Analysis.Crouzeix.SteinMetric
 
 namespace OAI
 

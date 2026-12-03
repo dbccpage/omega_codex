@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.AnnularSquareBound
+import Analysis.LipschitzHilbert.Fourier.AnnularSquareBound
 
 namespace OAI
 

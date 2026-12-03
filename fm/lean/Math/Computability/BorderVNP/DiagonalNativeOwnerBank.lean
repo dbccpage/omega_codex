@@ -1,8 +1,8 @@
-import computability.border_vnp.FragmentTaskDirectoryReturn
-import computability.border_vnp.FiniteEvaluatorOwnedReportSeed
-import computability.border_vnp.RoutingISASignedReaderKeepInputs
-import computability.border_vnp.RoutingISASignedPrepReportAllocation
-import computability.border_vnp.RoutingISAScheduleClockArgumentVisits
+import Computability.BorderVNP.FragmentTaskDirectoryReturn
+import Computability.BorderVNP.FiniteEvaluatorOwnedReportSeed
+import Computability.BorderVNP.RoutingISASignedReaderKeepInputs
+import Computability.BorderVNP.RoutingISASignedPrepReportAllocation
+import Computability.BorderVNP.RoutingISAScheduleClockArgumentVisits
 
 /-! # Physical receiving-team words at the signed task builder
 

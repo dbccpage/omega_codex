@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.PreparedCenteredShortProbabilityBadProduct
+import Combinatorics.Progressions.Probability.PreparedCenteredShortProbabilityBadProduct
 
 namespace OAI
 

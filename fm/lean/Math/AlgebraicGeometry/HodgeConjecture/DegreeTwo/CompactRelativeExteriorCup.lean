@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactExteriorCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactExteriorCup
 
 /-! # Compact Relative Exterior Cup -/
 

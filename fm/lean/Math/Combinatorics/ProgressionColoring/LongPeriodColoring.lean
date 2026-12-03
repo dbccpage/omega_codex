@@ -1,7 +1,7 @@
-import combinatorics.progression_coloring.LongPeriodEligibility
-import combinatorics.progression_coloring.BlockCoverage
-import combinatorics.progression_coloring.LiteralLabelRectangles
-import combinatorics.progression_coloring.CyclicBlockLabels
+import Combinatorics.ProgressionColoring.LongPeriodEligibility
+import Combinatorics.ProgressionColoring.BlockCoverage
+import Combinatorics.ProgressionColoring.LiteralLabelRectangles
+import Combinatorics.ProgressionColoring.CyclicBlockLabels
 
 namespace OAI
 

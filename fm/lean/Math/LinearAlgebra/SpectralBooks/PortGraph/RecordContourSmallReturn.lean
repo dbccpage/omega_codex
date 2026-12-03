@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementContourWord
-import linear_algebra.spectral_books.port_graph.RecordReplacementSmallShape
-import linear_algebra.spectral_books.port_graph.ReplacementEncoder
-import linear_algebra.spectral_books.TrivalentNumberedTurn
-import geometry.hyperbolic_groups.WordPictureBase
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementContourWord
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmallShape
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
+import LinearAlgebra.SpectralBooks.TrivalentNumberedTurn
+import Geometry.HyperbolicGroups.WordPictureBase
 
 /-! # Boundary of the one-role replacement
 

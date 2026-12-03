@@ -1,4 +1,4 @@
-import optimization.linear_programming.games.Recovery
+import Optimization.LinearProgramming.Games.Recovery
 import Mathlib.Data.Nat.Factorial.Basic
 import Mathlib.Data.Nat.Size
 

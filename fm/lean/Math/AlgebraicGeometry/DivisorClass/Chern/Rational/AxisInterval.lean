@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.axis.HalfProductMaps
-import algebraic_geometry.divisor_class.chern.rational.HalfBoundaries
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfProductMaps
+import AlgebraicGeometry.DivisorClass.Chern.Rational.HalfBoundaries
 
 /-! # Axis Interval -/
 

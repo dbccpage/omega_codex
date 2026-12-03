@@ -1,13 +1,13 @@
-import computability.vpvnp.PairShrinkInputRetention
-import computability.vpvnp.CompressorShrinkResidentFinal
-import computability.vpvnp.CompressorShrinkReadbackTransfer
-import computability.vpvnp.CompressorShrinkSlotRetention
-import computability.vpvnp.CompressorSelectedPayloadHistory
-import computability.vpvnp.CompressorBlockProgram
-import computability.vpvnp.CompressorCurrentGraph
-import computability.vpvnp.PairShrinkPhysicalSourceBounds
-import computability.vpvnp.PairShrinkResidentTermCapture
-import computability.vpvnp.CompressorShrinkSliceInterval
+import Computability.VPVNP.PairShrinkInputRetention
+import Computability.VPVNP.CompressorShrinkResidentFinal
+import Computability.VPVNP.CompressorShrinkReadbackTransfer
+import Computability.VPVNP.CompressorShrinkSlotRetention
+import Computability.VPVNP.CompressorSelectedPayloadHistory
+import Computability.VPVNP.CompressorBlockProgram
+import Computability.VPVNP.CompressorCurrentGraph
+import Computability.VPVNP.PairShrinkPhysicalSourceBounds
+import Computability.VPVNP.PairShrinkResidentTermCapture
+import Computability.VPVNP.CompressorShrinkSliceInterval
 
 /-!
 # Source records of a selected shrinking level

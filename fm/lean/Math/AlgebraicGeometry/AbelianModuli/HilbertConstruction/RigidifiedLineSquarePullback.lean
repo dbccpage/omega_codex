@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RigidifiedLineBundles
-import algebraic_geometry.formal_geometry.completion.rigidified.IsoPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RigidifiedLineBundles
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.IsoPullback
 
 /-! # Rigidified Line Square Pullback -/
 

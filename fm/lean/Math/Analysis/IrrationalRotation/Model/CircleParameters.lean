@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.Analytic
+import Analysis.IrrationalRotation.Model.Analytic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.MeasureTheory.Function.LpSeminorm.Basic
 import Mathlib.Topology.ContinuousMap.Basic

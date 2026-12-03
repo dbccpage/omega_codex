@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalRunBudget
-import three_flat.diagonal.PhysicalBlockEffects
-import three_flat.diagonal.PhysicalEffectBounds
-import three_flat.diagonal.BlockEnergyPotential
+import ThreeFlat.Diagonal.PhysicalRunBudget
+import ThreeFlat.Diagonal.PhysicalBlockEffects
+import ThreeFlat.Diagonal.PhysicalEffectBounds
+import ThreeFlat.Diagonal.BlockEnergyPotential
 
 namespace OAI
 /-! # Exponential decay on every terminal branch of the repeated physical program -/

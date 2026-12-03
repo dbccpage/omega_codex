@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalCellTracePositive
-import computability.border_vnp.FiniteDiagonalCellTrace
+import Computability.BorderVNP.FiniteDiagonalCellTracePositive
+import Computability.BorderVNP.FiniteDiagonalCellTrace
 
 /-! # Unique returning native field-cell choices and scalar product
 

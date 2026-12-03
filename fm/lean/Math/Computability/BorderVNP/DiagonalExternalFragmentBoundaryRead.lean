@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFragmentCableMemory
-import computability.border_vnp.DiagonalExternalFragmentRestore
+import Computability.BorderVNP.DiagonalExternalFragmentCableMemory
+import Computability.BorderVNP.DiagonalExternalFragmentRestore
 
 /-! # Decoding every actual crossing-wire lane of a supplied cell
 

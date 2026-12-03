@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkNativeChild
+import ThreeFlat.Diagonal.ShrinkNativeChild
 
 namespace OAI
 /-! # Both directions of the retained shrinking-stage ownership directory -/

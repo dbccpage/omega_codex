@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.Evaluation
-import representation_theory.weil.adelic_splitting.CosetTestFamilies
+import RepresentationTheory.Theta.Adelic.Evaluation
+import RepresentationTheory.Weil.AdelicSplitting.CosetTestFamilies
 
 /-! # Intrinsic -/
 

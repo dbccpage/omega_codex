@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSelectedPreclipStrict
-import hierarchy.TaggedWideRoleShelfBounds
+import Hierarchy.TaggedWideSelectedPreclipStrict
+import Hierarchy.TaggedWideRoleShelfBounds
 
 namespace OAI
 /-! # Published middle lanes of the selected signed attempt, on its terminal memory -/

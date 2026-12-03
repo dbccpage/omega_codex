@@ -1,7 +1,7 @@
-import analysis.fourier.wave_packets.Preprojection
-import analysis.fourier.wave_packets.LogarithmicFactors
-import analysis.fourier.wave_packets.RestrictedSector
-import analysis.fourier.wave_packets.SectorFromPDE
+import Analysis.Fourier.WavePackets.Preprojection
+import Analysis.Fourier.WavePackets.LogarithmicFactors
+import Analysis.Fourier.WavePackets.RestrictedSector
+import Analysis.Fourier.WavePackets.SectorFromPDE
 
 open OAI.Analysis.Fourier.Wave
 

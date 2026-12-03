@@ -1,8 +1,8 @@
-import analysis.kadison_kastler.RegularCoreCommutant
-import analysis.kadison_kastler.RegularCoreCentralField
-import analysis.kadison_kastler.SpectralCommutant
-import analysis.kadison_kastler.DiagonalDecomposition
-import analysis.kadison_kastler.PreparedPairCorrection
+import Analysis.KadisonKastler.RegularCoreCommutant
+import Analysis.KadisonKastler.RegularCoreCentralField
+import Analysis.KadisonKastler.SpectralCommutant
+import Analysis.KadisonKastler.DiagonalDecomposition
+import Analysis.KadisonKastler.PreparedPairCorrection
 
 namespace OAI
 

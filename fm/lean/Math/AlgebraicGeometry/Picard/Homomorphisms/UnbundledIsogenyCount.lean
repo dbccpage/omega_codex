@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.OrdinaryDivision
+import AlgebraicGeometry.Picard.Homomorphisms.OrdinaryDivision
 
 /-! # Unbundled Isogeny Count -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.LeadingProfileStability
-import geometry.surface_immersion.primitive.BoundaryProfileGeometry
+import Geometry.SurfaceImmersion.Primitive.LeadingProfileStability
+import Geometry.SurfaceImmersion.Primitive.BoundaryProfileGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.dirichlet.DriftCutoffSchauder
-import analysis.pde.schauder.calculus.boundary.ScaledEquiv
+import Analysis.PDE.Schauder.Dirichlet.DriftCutoffSchauder
+import Analysis.PDE.Schauder.Calculus.Boundary.ScaledEquiv
 
 noncomputable section
 open Set Metric Filter

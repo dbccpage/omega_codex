@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SymbolicWorkspaceAddress
-import optimization.linear_programming.compression.SymbolicResidentLayout
+import Optimization.LinearProgramming.Compression.SymbolicWorkspaceAddress
+import Optimization.LinearProgramming.Compression.SymbolicResidentLayout
 
 /-! A counted allocator places all mixed-query work above a caller-selected
 floor. The cache, complete query row, and any older high register below that

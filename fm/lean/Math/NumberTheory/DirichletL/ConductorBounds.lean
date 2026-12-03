@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.FiniteConductor
+import NumberTheory.DirichletL.FiniteConductor
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 

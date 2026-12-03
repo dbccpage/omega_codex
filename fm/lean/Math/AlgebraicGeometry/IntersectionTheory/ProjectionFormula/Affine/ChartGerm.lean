@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.ClosedSupportCoordinates
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ClosedSupportCoordinates
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowMoving
 
 /-! # Chart Germ -/
 

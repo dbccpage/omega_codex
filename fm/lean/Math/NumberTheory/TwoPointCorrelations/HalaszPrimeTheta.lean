@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszPrimeOscillation
+import NumberTheory.TwoPointCorrelations.HalaszPrimeOscillation
 
 namespace OAI
 

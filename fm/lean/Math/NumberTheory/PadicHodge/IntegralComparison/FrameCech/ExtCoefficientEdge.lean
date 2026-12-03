@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.frame_cech.ExtBicomplex
-import number_theory.padic_hodge.integral_comparison.resolution_hom.CoefficientEdge
-import number_theory.padic_hodge.integral_comparison.BicomplexCoefficientEdge
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.ExtBicomplex
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.CoefficientEdge
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexCoefficientEdge
 
 /-! # Ext Coefficient Edge -/
 

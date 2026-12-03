@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMVirtualParametersCode
+import Computability.VPVNP.RAMVirtualParametersCode
 
 /-!
 # Fixed powers and literals in the live pair's native registers

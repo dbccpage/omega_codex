@@ -1,6 +1,6 @@
-import analysis.nuclearity.PositiveConeNullIdeal
-import analysis.nuclearity.ElementaryGeneratedIdeal
-import analysis.nuclearity.CommutantNullCone
+import Analysis.Nuclearity.PositiveConeNullIdeal
+import Analysis.Nuclearity.ElementaryGeneratedIdeal
+import Analysis.Nuclearity.CommutantNullCone
 
 namespace OAI
 

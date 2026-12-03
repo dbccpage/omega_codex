@@ -1,6 +1,6 @@
-import probability.sle.gauge.SerpentineExteriorBounds
-import probability.sle.gauge.SerpentineMarkedRegion
-import probability.sle.geometry.MarkedRouteClearance
+import Probability.SLE.Gauge.SerpentineExteriorBounds
+import Probability.SLE.Gauge.SerpentineMarkedRegion
+import Probability.SLE.Geometry.MarkedRouteClearance
 
 namespace OAI
 

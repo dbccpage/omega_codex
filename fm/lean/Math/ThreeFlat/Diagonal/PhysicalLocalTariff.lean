@@ -1,9 +1,9 @@
-import three_flat.diagonal.PhysicalTreeResources
-import three_flat.diagonal.PhysicalRunCharges
-import three_flat.diagonal.PhysicalBlockSchedule
-import three_flat.diagonal.HistoryPhysicalStages
-import three_flat.diagonal.CompressorHalfPorts
-import three_flat.diagonal.ShrinkTableOrdinal
+import ThreeFlat.Diagonal.PhysicalTreeResources
+import ThreeFlat.Diagonal.PhysicalRunCharges
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.HistoryPhysicalStages
+import ThreeFlat.Diagonal.CompressorHalfPorts
+import ThreeFlat.Diagonal.ShrinkTableOrdinal
 
 namespace OAI
 /-! # Finite tile prices and the incident width of every native port layout -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorTallySemantics
-import computability.vpvnp.EvaluatorRoutineSafety
+import Computability.VPVNP.EvaluatorTallySemantics
+import Computability.VPVNP.EvaluatorRoutineSafety
 
 /-! # All-branch clock and storage bounds for unary evaluator scans
 

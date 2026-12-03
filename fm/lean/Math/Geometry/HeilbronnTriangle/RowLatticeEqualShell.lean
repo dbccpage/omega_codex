@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.ZeroEqualMatrices
-import geometry.heilbronn_triangle.ZeroAffineShell
-import geometry.heilbronn_triangle.RowLatticeMatrices
+import Geometry.HeilbronnTriangle.ZeroEqualMatrices
+import Geometry.HeilbronnTriangle.ZeroAffineShell
+import Geometry.HeilbronnTriangle.RowLatticeMatrices
 
 namespace OAI
 

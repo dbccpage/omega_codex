@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.ConvexPatch
-import linear_algebra.spectral_books.LocalPatch
-import linear_algebra.spectral_books.SpineConditioning
+import LinearAlgebra.SpectralBooks.ConvexPatch
+import LinearAlgebra.SpectralBooks.LocalPatch
+import LinearAlgebra.SpectralBooks.SpineConditioning
 import Mathlib.Analysis.Convex.Hull
 
 /-! # Passing from interior tangent prices to the price of a Euclidean patch

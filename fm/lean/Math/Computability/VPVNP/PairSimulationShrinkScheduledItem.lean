@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationShrinkScheduledRow
-import computability.vpvnp.PairSimulationShrinkLiveOperands
-import computability.vpvnp.PairShrinkGatherQuiet
-import computability.vpvnp.PairSimulationResidentMapLoopExact
+import Computability.VPVNP.PairSimulationShrinkScheduledRow
+import Computability.VPVNP.PairSimulationShrinkLiveOperands
+import Computability.VPVNP.PairShrinkGatherQuiet
+import Computability.VPVNP.PairSimulationResidentMapLoopExact
 
 /-!
 # The concrete shrinking-map item of the exact row interpreter

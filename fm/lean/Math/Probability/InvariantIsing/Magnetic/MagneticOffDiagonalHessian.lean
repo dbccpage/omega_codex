@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticHeightOrder
-import probability.invariant_ising.magnetic.MagneticRadialHessian
-import probability.invariant_ising.fields.FieldHessianAlgebra
+import Probability.InvariantIsing.Magnetic.MagneticHeightOrder
+import Probability.InvariantIsing.Magnetic.MagneticRadialHessian
+import Probability.InvariantIsing.Fields.FieldHessianAlgebra
 
 namespace OAI
 

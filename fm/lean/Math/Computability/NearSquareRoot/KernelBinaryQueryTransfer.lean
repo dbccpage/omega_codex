@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelBinaryQuerySigns
-import linear_algebra.finite_fourier.PrimeRectangleDiagonal
+import Computability.NearSquareRoot.KernelBinaryQuerySigns
+import LinearAlgebra.FiniteFourier.PrimeRectangleDiagonal
 
 /-! # The diagonal geometry block is the physical binary query -/
 

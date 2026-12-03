@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowJetVariation
-import mathematical_physics.continuum_coulomb.nuclei.FlowJetGronwall
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowJetVariation
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowJetGronwall
 
 namespace OAI
 

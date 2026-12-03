@@ -1,5 +1,5 @@
-import three_flat.ram.DescriptorDriver
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.RAM.DescriptorDriver
+import ThreeFlat.RAM.DescriptorExpr
 
 namespace OAI
 /-! # Native ordered table updates with reads of earlier rows

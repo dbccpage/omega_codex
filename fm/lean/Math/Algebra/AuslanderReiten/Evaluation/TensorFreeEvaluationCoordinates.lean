@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.evaluation.TensorBetaEvaluation
+import Algebra.AuslanderReiten.Evaluation.TensorBetaEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BandComparison
-import number_theory.totient_asymptotic.UnbandedCubeCost
+import NumberTheory.TotientAsymptotic.BandComparison
+import NumberTheory.TotientAsymptotic.UnbandedCubeCost
 
 namespace OAI
 

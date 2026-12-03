@@ -1,5 +1,5 @@
 import Mathlib.Order.Interval.Set.Infinite
-import number_theory.ostmann.zero_density.SmoothTruncatedContour
+import NumberTheory.Ostmann.ZeroDensity.SmoothTruncatedContour
 
 namespace OAI
 

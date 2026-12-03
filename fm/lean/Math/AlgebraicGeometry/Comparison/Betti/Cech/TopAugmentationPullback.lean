@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.cech.PullbackGlobalIsomorphism
+import AlgebraicGeometry.Comparison.Betti.Cech.PullbackGlobalIsomorphism
 
 /-! # Top Augmentation Pullback -/
 

@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.Gluing
+import Algebra.OddKaplansky.Gluing
 
 namespace OAI
 

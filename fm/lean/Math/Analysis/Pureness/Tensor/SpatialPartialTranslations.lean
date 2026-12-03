@@ -1,7 +1,7 @@
-import analysis.pureness.group_algebra.FreeGroupPartialTranslations
-import analysis.pureness.tensor.SpatialCoordinateProjection
-import analysis.pureness.tensor.SpatialCommutingTensor
-import analysis.pureness.operators.ProjectionWeightedBounds
+import Analysis.Pureness.GroupAlgebra.FreeGroupPartialTranslations
+import Analysis.Pureness.Tensor.SpatialCoordinateProjection
+import Analysis.Pureness.Tensor.SpatialCommutingTensor
+import Analysis.Pureness.Operators.ProjectionWeightedBounds
 
 namespace OAI
 noncomputable section

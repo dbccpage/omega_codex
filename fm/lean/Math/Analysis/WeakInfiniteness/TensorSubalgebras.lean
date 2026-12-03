@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.FaithfulRepresentation
-import analysis.weak_infiniteness.NonunitalExactness
+import Analysis.WeakInfiniteness.FaithfulRepresentation
+import Analysis.WeakInfiniteness.NonunitalExactness
 
 namespace OAI
 

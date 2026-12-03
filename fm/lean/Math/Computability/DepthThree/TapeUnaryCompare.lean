@@ -1,5 +1,5 @@
-import computability.depth_three.TapeUnaryCompareScan
-import computability.depth_three.TapeRewind
+import Computability.DepthThree.TapeUnaryCompareScan
+import Computability.DepthThree.TapeRewind
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

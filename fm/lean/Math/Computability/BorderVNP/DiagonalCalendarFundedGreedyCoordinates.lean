@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPlannerReportCoordinates
-import computability.border_vnp.DiagonalCalendarFundedWriterInputs
-import computability.border_vnp.DiagonalFundedOwnerReindex
+import Computability.BorderVNP.DiagonalCalendarPlannerReportCoordinates
+import Computability.BorderVNP.DiagonalCalendarFundedWriterInputs
+import Computability.BorderVNP.DiagonalFundedOwnerReindex
 
 /-! # The registered greedy owner on the funded writer's cable indices -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.List.Range
-import computability.unique_games.machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineLemmas
 
 namespace OAI
 

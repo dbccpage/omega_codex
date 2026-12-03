@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.Alteration
+import RingTheory.DirectFiniteness.Alteration
 
 namespace OAI
 

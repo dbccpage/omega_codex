@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.ordinary.OverlapPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.OverlapPullback
 
 /-! # Square Gluing -/
 

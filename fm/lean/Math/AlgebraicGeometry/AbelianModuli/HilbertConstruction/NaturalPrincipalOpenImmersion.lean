@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalPrincipalMapDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.ImmersionPrincipalCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalPrincipalMapDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.ImmersionPrincipalCriterion
 
 /-! # Natural Principal Open Immersion -/
 

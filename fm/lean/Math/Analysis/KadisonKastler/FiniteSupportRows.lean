@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CentralSupportCover
-import analysis.kadison_kastler.ProjectionMatrices
-import analysis.kadison_kastler.RowRepresentationContraction
+import Analysis.KadisonKastler.CentralSupportCover
+import Analysis.KadisonKastler.ProjectionMatrices
+import Analysis.KadisonKastler.RowRepresentationContraction
 
 namespace OAI
 
